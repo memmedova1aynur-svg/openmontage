@@ -123,3 +123,13 @@ Azərbaycan dili: `ə ğ ı İ ö ü ş ç` şriftdə olmalıdır; `i→İ`, `ı
 9. Təsdiqlənmiş videolara DƏYMƏ. İstifadəçi «yalnız bunu et» deyəndə başqa heç nəyi dəyişmə.
 
 **Karusel:** səhifənin çərçivəsi eyni (etiket, ikon, monoşrift mövzu etiketi, qalın başlıq + yaşıl vurğu qutusu + italik serif, «Sənin növbən» qutusu, «Sürüşdür →», sayğac, xətt), amma hər karuselin fonu (tünd / orta yaşıl / ağ) və interfeys metaforası (qəbz, uçuş bileti, işıqfor, batareya...) fərqli olmalıdır; iki karusel eyni şablonun kopyası olmamalıdır. Cümlələr məntiqli olmalıdır (məs. işıqforda qırmızı = dayan), uydurma rəqəm və statistika yoxdur.
+
+## Xəyyam və bütün müştərilər: HƏR videoda məcburi qaydalar (istifadəçi tələbi, 2026-11-28 — soruşmadan tətbiq et)
+İstifadəçi bunları hər dəfə təkrar demək istəmir. Hər videoda, demədən, təhvildən əvvəl yoxla:
+1. **Rakurs (kadraj):** üz ortada (±4%), baş yuxarı üçdə birdə, aşağıda stol/boş sahə kəsilir (kadr alt hissəsi stolun üst kənarına qədər, əllər qismən qala bilər). Kameranın əyriliyi ölçülür və düzəldilir. Zoom 1,35x-dən çox yox (yumşalma). Açar söz yazıları baş/üzü örtmür (≤2–3 sətir).
+2. **Güzgü effekti:** hər videoda `adjust.mirror=true`.
+3. **Rəng korreksiyası:** ölçülərək (parlaqlıq, kontrast, doyma, kəskinlik orijinalla müqayisə) tətbiq olunur; həddindən artıq doyma/kəskinlik yox.
+4. **Doğru altyazılar:** audioya baxılıb səhvlər düzəldilir (ASR səhvləri, durğu işarələri, tire sözləri), cümlə-cümlə blok, blokda ≤3 söz, hook təkrarlanmır; altyazı mikrofon səviyyəsində kart ilə. Əmin olunmayan sözlər istifadəçiyə deyilir.
+5. **Axıcı kəsimlər:** təkrar/boş hissələr kəsiləndə sərt jump-cut yox: cümlə sərhədində, səsin ən sakit yerində kəsim + 0,2 s kadr-kadr üst-üstə solma (video xfade; səs sakit nöqtədə + 12 ms keçid, uzunluq dəyişmir). Sonluğa ~0,35 s nəfəs payı + səs sönməsi.
+6. **Yarımçıq cümlə yox:** video tam fikir/cümlə ilə başlayır və bitir; kəsim cümlənin ortasına düşmür; animasiya pəncərəsi cümlə sərhədlərinə uyğunlaşdırılır (altyazı yetim parçası qalmır); son söz tam eşidilir.
+Bu 6 maddə `montaj/MONTAJ_QAYDALARI.md` və təhvil yoxlama siyahısının ayrılmaz hissəsidir; yeni sessiyada ilk iş bunları oxu.
