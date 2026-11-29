@@ -272,21 +272,6 @@ def _lerp_expr(keys: list[dict[str, float]], field: str, t0: float) -> str:
 HDR_TO_SDR = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,"
               "zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
 
-# Tam diapazonlu mənbə (iPhone HEVC: yuvj420p / color_range=pc, 0–255) çıxışda `tv` (16–235) kimi işarələnir. Konvertasiya edilməsə
-# pleyer 0–255 dəyərləri yenidən dartır: qaralar batır, rənglər doyur, dəri qırmızımtıl görünür. Ona görə zəncirin əvvəlində çevrilir.
-FULL_TO_LIMITED = "scale=in_range=full:out_range=limited,format=yuv420p"
-
-
-def is_full_range(m: dict[str, Any]) -> bool:
-    return str(m.get("pixFmt") or "").startswith("yuvj") or str(m.get("colorRange") or "").lower() in ("pc", "full", "jpeg")
-
-
-def input_color(m: dict[str, Any]) -> list[str]:
-    """Mənbənin rəng girişi: HDR → SDR tonmap, tam diapazon → məhdud (tv). SDR məhdud diapazonda heç nə əlavə olunmur."""
-    if m.get("hdr"):
-        return [HDR_TO_SDR]
-    return [FULL_TO_LIMITED] if is_full_range(m) else []
-
 
 def color_filters(adj: dict[str, Any]) -> list[str]:
     """Rəng düzəlişi (ölçüdən əvvəl). Render və `session looks` eyni funksiyanı işlədir."""
@@ -396,7 +381,9 @@ def _layout_chain(c: dict[str, Any], m: dict[str, Any], W: int, H: int, mirror: 
 def video_chain(c: dict[str, Any], m: dict[str, Any], W: int, H: int, fps_str: str,
                 mirror_all: bool, frames: int, tag: str = "x") -> str:
     """Bir video klip üçün filtr zənciri (input → [W x H], yuv420p)."""
-    f: list[str] = input_color(m)
+    f: list[str] = []
+    if m.get("hdr"):
+        f.append(HDR_TO_SDR)
     if c.get("layout"):  # dərs kadrı: danışan paneldə (kadraj yerinə)
         adj = c.get("adjust") or {}
         f.append(_layout_chain(c, m, W, H, bool(adj.get("mirror")) ^ bool(mirror_all), adj, tag))
@@ -565,7 +552,7 @@ def build_command(project: dict[str, Any], media_root: Path, out: Path, workdir:
             sc = min(0.9, max(0.15, float(pip.get("scale", 0.42))))
             bw = max(2, int(W * 0.006))
             adj = c.get("adjust") or {}
-            parts = input_color(m) + color_filters(adj) + [
+            parts = ([HDR_TO_SDR] if m.get("hdr") else []) + color_filters(adj) + [
                 f"scale={_even(W * sc) - 2 * bw}:-2:flags=lanczos"] + sharpen_filter(adj) + [
                 f"pad=iw+{2 * bw}:ih+{2 * bw}:{bw}:{bw}:color=white", retime(m, fps_str),
                 f"tpad=stop_mode=clone:stop_duration=1,trim=end_frame={o['frames']}", "setpts=PTS-STARTPTS", "format=yuv420p"]
