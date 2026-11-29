@@ -58,6 +58,6 @@
   "ad_principles": "Tətbiq sahəsi: yalnız istifadəçinin öz marketinq videoları (müştəri profilinə bağlı deyil). Marketinq/satış/xidmət mövzusu; açar söz animasiyası + sözə bağlı yazı"
  },
  "inferred_by_agent": true,
- "approved_by_user": false,
+ "approved_by_user": true,
  "note": "Ölçülər avtomatikdir. `decisions` agentin kontakt şəklinə baxıb çıxardığı FƏRZİYYƏDİR; istifadəçi təsdiq edənə qədər qayda deyil."
 }
