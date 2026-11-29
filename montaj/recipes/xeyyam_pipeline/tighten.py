@@ -1,3 +1,4 @@
+import os
 import sys,json,subprocess,wave,numpy as np
 L,i=sys.argv[1],int(sys.argv[2]); thr=float(sys.argv[3]) if len(sys.argv)>3 else 420
 src=f'/tmp/claude-0/new_xeyyam/t/{L}2_cyan.mp4'
@@ -16,8 +17,8 @@ while k<n:
         j=k
         while j<n and not sm[j]: j+=1
         gs,ge=k*0.02,j*0.02
-        if gs>0.05 and j<n and (ge-gs)>0.31:   # interior pause
-            cuts.append([round(gs+0.10,2),round(ge-0.10,2)])
+        if gs>0.05 and j<n and (ge-gs)>float(os.environ.get('TG_MIN','0.31')):   # interior pause
+            cuts.append([round(gs+float(os.environ.get('TG_PE','0.10')),2),round(ge-float(os.environ.get('TG_PS','0.10')),2)])
         k=j
     else: k+=1
 import os

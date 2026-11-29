@@ -1,7 +1,8 @@
 import sys,json,subprocess
 L=sys.argv[1]; M=json.loads(sys.argv[2]); out=sys.argv[3]
 inp=sys.argv[4] if len(sys.argv)>4 else f'p/{L}.mp4'; TAIL=0.35 if len(sys.argv)<=4 else 0.0
-o=0.2; n=len(M); fc=''
+import os
+o=float(os.environ.get('XF','0.2')); n=len(M); fc=''
 for i,(s,t) in enumerate(M):
     ext=o if i<n-1 else TAIL
     fc+=f"[0:v]trim=start={s}:end={t+ext},setpts=PTS-STARTPTS[v{i}];"
