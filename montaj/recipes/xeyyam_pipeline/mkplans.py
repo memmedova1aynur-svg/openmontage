@@ -1,6 +1,6 @@
 import json,glob,os
 B='/tmp/claude-0/new_xeyyam/'
-MUS={1:34,2:1076,3:839,4:1167,5:900,6:600,7:1084}
+MUS={1:34,2:1076,3:839,4:1167,5:1000,6:600,7:1084}
 SC={1:('sA',23.04,6.37,6.0),2:('sB',24.52,7.35,6.0),3:('sC',32.5,9.85,9.85),4:('sD',33.8,10.2,10.2),5:('sE',42.4,9.9,9.9),6:('sF',39.4,9.7,9.7),7:('sG',23.8,13.6,13.6)}
 KEY={1:[(0.2,4.3,'Sözlər niyə unudulur?'),(16.7,6.0,'Məkan və səs yaddaşı əvvəl formalaşır'),(33.8,7.0,'Tanış məkan və ya səslə bağla')],
 2:[(0.2,3.2,'Təxmin edən beyin'),(34.7,4.8,'Öyrənmək = geri çağırmaq'),(47.75,4.5,'Hazır cavab vermə, fürsət ver')],
@@ -137,7 +137,7 @@ const o3=window.setTime;window.setTime=(t)=>{o3(t);const tt=t-5.2;if(tt>0){const
      "dissolve":{"auto":"broll","dur":0.8},
      "zooms":([{"from":0.3,"to":1.35,"scale":1.09,"cy":0.5},{"from":12.5,"to":13.35,"scale":1.1,"cy":0.5},{"from":16.0,"to":17.1,"scale":1.08,"cy":0.5},{"from":43.8,"to":46.4,"scale":1.08,"cy":0.5},{"from":54.0,"to":58.4,"scale":1.07,"cy":0.5},{"from":62.0,"to":67.8,"scale":1.07,"cy":0.5}] if i==6 else []),
      "sfx":([{"kind":"pop","t":23.57,"vol":0.12},{"kind":"pop","t":24.31,"vol":0.12},{"kind":"pop","t":25.06,"vol":0.12},{"kind":"ding","t":26.54,"vol":0.14}] if i==1 else [{"kind":"pop","t":33.1,"vol":0.12},{"kind":"pop","t":33.8,"vol":0.12},{"kind":"pop","t":35.0,"vol":0.12},{"kind":"ding","t":39.8,"vol":0.14}] if i==3 else [{"kind":"pop","t":34.8,"vol":0.12},{"kind":"pop","t":39.0,"vol":0.12},{"kind":"ding","t":40.7,"vol":0.14}] if i==4 else [{"kind":"pop","t":43.6,"vol":0.12},{"kind":"snip","t":47.9,"vol":0.12},{"kind":"pop","t":48.8,"vol":0.12},{"kind":"pop","t":49.8,"vol":0.12},{"kind":"ding","t":50.5,"vol":0.14}] if i==5 else [{"kind":"pop","t":40.0,"vol":0.12},{"kind":"swish","t":41.0,"vol":0.1},{"kind":"pop","t":43.4,"vol":0.12},{"kind":"ding","t":45.5,"vol":0.14}] if i==6 else [{"kind":"pop","t":24.5,"vol":0.12},{"kind":"swish","t":27.9,"vol":0.1},{"kind":"pop","t":33.3,"vol":0.12},{"kind":"ding","t":35.8,"vol":0.14}] if i==7 else [{"kind":"pop","t":25.25,"vol":0.12},{"kind":"ding","t":28.9,"vol":0.14}] if i==2 else []),
-     "music":[{"start":0.0,"volume":"auto","fadeIn":1.0,"fadeOut":2.0,"duck":True,"file":B+f'mus/m{MUS[i]}.mp3'}]}
+     "music":[{"start":0.0,"volume":"auto","fadeIn":1.0,"fadeOut":2.0,"duck":True,"file":B+f'mus/m{MUS[i]}.mp3',**({"under":19} if i==5 else {})}]}
     if i>=4:
         _Ri=_rm(i)[0]; plan['sfx']=[{**x,'t':round(_Ri(x['t']),3)} for x in plan['sfx']]
         if i==6: plan['sfx']=[{'kind':'pop','t':0.3,'vol':0.1},{'kind':'pop','t':12.5,'vol':0.1},{'kind':'pop','t':15.95,'vol':0.1}]+[{'kind':'pop','t':t0,'vol':0.07} for t0,_ in ICONS]
