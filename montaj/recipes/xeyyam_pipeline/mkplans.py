@@ -7,7 +7,7 @@ KEY={1:[(0.2,4.3,'Sözlər niyə unudulur?'),(16.7,6.0,'Məkan və səs yaddaş�
 3:[(0.2,4.4,'Öyrənməyin əsas maneəsi'),(12.6,4.0,'Diqqət öyrənmənin qapısıdır'),(42.7,8.0,'Səbəbi bilmək ilk addımdır')],
 4:[(0.2,3.8,'Unutmaq problemdir?'),(16.2,7.5,'Ebbinghaus: mənasız sözlərlə sınaq'),(55.0,7.0,'Unutmaq öyrənməni dayandırmasın')],
 5:[(0.2,4.4,'Plan və nəticə'),(9.2,9.0,'Yazılı plan daha uğurlu edir'),(28.8,6.5,'Özünü müşahidə et')],
-6:[(0.2,3.6,'Tanış situasiya'),(20.3,6.0,'Qapı effekti'),(52.5,6.0,'Məlumat silinmir')],
+6:[(3.1,3.4,'Tanış situasiya'),(20.3,6.0,'Qapı effekti'),(52.5,6.0,'Məlumat silinmir')],
 7:[(0.2,3.8,'Çalışma və nəticə'),(14.7,6.5,'U-şəkilli əlaqə'),(45.9,5.0,'Optimal nöqtəni tap')]}
 CORR={1:[("Niyət","Niyə"),("məhkan","məkan-"),("ipucuları","ipucları"),("etdiyə","etdikdə"),("məlumatiyyat","məlumatı yadda")],
 2:[("bacarıqıdır","bacarığıdır"),("növbət","növbəti"),("təfə","dəfə"),("Beynə","Beyinə")],
@@ -16,11 +16,25 @@ CORR={1:[("Niyət","Niyə"),("məhkan","məkan-"),("ipucuları","ipucları"),("e
 5:[("əqiqətən","həqiqətən"),("meyərdir","meyardır")],
 6:[("yaşamısızmı","yaşamısınızmı"),("uğumlaşır","uyğunlaşır"),("vəlki","əvvəlki"),("xatırlamaqımız","xatırlamağımız")],
 7:[("ilmi","elmi"),("aparlanan","aparılan"),("un","U-"),("xeyirdir","xeyrdir"),("baxdığımız","baxdığımız")]}
+import os
+WARP={}
+def _rm(i):
+    f=B+f'pausemap{i}.json'
+    cuts=json.load(open(f))['cuts'] if os.path.exists(f) else []
+    def R(t): return t-sum(min(max(t-a,0),b-a) for a,b in cuts)
+    return R,cuts
+for _i in (4,5,6,7):
+    _R,_cuts=_rm(_i)
+    if _cuts:
+        _sc,_at,_d,_d0=SC[_i]; _at2=_R(_at); _d2=_R(_at+_d)-_at2
+        WARP[_i]=[(round(_R(a)-_at2,3),round(b-a,3)) for a,b in _cuts if _at<=a<_at+_d]
+        SC[_i]=(_sc,round(_at2,3),round(_d2,3),_d0)
+        KEY[_i]=[(round(_R(st),3),du,tx) for st,du,tx in KEY[_i]]
 for i in range(1,8):
     s,at,d,d0=SC[i]
     h=open(B+f'scenes/{s}.html',encoding='utf8').read()
     DEL={2:0.5}.get(i,0.0)
-    k=d0/(d-DEL)
+    k=1.0 if i>=4 else d0/(d-DEL)
     if i==3:
         h=h.replace('const DUR=6.2;','const DUR=9.85;').replace("ez((t-0.1)/0.4)","ez((t-0.3)/0.4)")
         h=h.replace("const k=bk((t-0.6-i*0.7)/0.5);g.setAttribute('opacity',cl((t-0.6-i*0.7)/0.15)","const RT=[0.6,1.3,2.5];const k=bk((t-RT[i])/0.5);g.setAttribute('opacity',cl((t-RT[i])/0.15)")
@@ -98,19 +112,28 @@ const o3=window.setTime;window.setTime=(t)=>{o3(t);const tt=t-5.2;if(tt>0){const
         dyn += '})();\n'
         h=h.replace('</script>',dyn+'</script>')
     j=h.rindex('</script>')
-    h=h[:j]+';(function(){const o=window.setTime;window.setTime=(t)=>o(Math.max(0,t-%.3f)*%.5f);})();\n'%(DEL,k)+h[j:]
+    h=h[:j]+';(function(){const o=window.setTime;window.setTime=(t)=>o(Math.max(0,t-%.3f)*%.5f+%s);})();\n'%(DEL,k,('0' if not WARP.get(i) else '['+','.join('[%s,%s]'%(p,r) for p,r in WARP[i])+'].reduce((s,x)=>s+(t>=x[0]?x[1]:0),0)'))+h[j:]
     open(B+f'scenes/{s}_{i}.html','w',encoding='utf8').write(h)
     g=[]
     for st,du,tx in KEY[i]:
         g.append({"type":"veil","start":st,"dur":du,"a":0.0,"y":0.21,"h":0.42,"bleed":True})
         g.append({"type":"type","font":"Work Sans","align":"left","x":0.5,"w":0.88,"size":0.05,"y":0.15,"color":"#FFFFFF","text":tx,"start":st,"dur":du,"anim":{"in":"fade","d":0.5,"out":"fade","dOut":0.4}})
+    if i==6:
+        for t0,du in ((0.15,1.5),(12.4,1.15),(15.85,1.25)):
+            for k,(xx,yy,sz,dl) in enumerate(((0.36,0.215,0.085,0.0),(0.5,0.185,0.12,0.15),(0.64,0.22,0.075,0.3))):
+                g.append({'type':'type','text':'?','font':'Work Sans','align':'center','x':xx,'w':0.2,'y':yy,'size':sz,'color':'#F5D547','start':round(t0+dl,2),'dur':round(du-dl,2),'anim':{'in':'pop','d':0.3,'out':'fade','dOut':0.25}})
+    if i==6: g.append({'type':'viewfinder','bleed':True,'x':0.5,'y':0.5,'m':0.04,'start':0.0,'dur':1.65,'corners':True,'anim':{'in':'fade','d':0.25,'out':'fade','dOut':0.3}})
     html=B+f'scenes/{s}_{i}.html'
     plan={"approach":"maarif","title":f"Xəyyam t{i}","look":None,"corrections":[{"from":a,"to":b} for a,b in CORR[i]],
      "captions":{"enabled":True,"style":{"preset":"lesson","size":0.042,"weight":700,"y":(0.665 if i>=4 else 0.8),"bg":"#1B1B1F@0.85"}},
      "graphics":g,
      "broll":[{"make":{"kind":"atelier","props":{"html":html}},"mode":"cover","at":at,"dur":d}],
      "dissolve":{"auto":"broll","dur":0.8},
+     "zooms":([{"from":0.3,"to":1.35,"scale":1.09,"cy":0.5},{"from":12.5,"to":13.35,"scale":1.1,"cy":0.5},{"from":16.0,"to":17.1,"scale":1.08,"cy":0.5},{"from":43.8,"to":46.4,"scale":1.08,"cy":0.5},{"from":54.0,"to":58.4,"scale":1.07,"cy":0.5},{"from":62.0,"to":67.8,"scale":1.07,"cy":0.5}] if i==6 else []),
      "sfx":([{"kind":"pop","t":23.57,"vol":0.12},{"kind":"pop","t":24.31,"vol":0.12},{"kind":"pop","t":25.06,"vol":0.12},{"kind":"ding","t":26.54,"vol":0.14}] if i==1 else [{"kind":"pop","t":33.1,"vol":0.12},{"kind":"pop","t":33.8,"vol":0.12},{"kind":"pop","t":35.0,"vol":0.12},{"kind":"ding","t":39.8,"vol":0.14}] if i==3 else [{"kind":"pop","t":34.8,"vol":0.12},{"kind":"pop","t":39.0,"vol":0.12},{"kind":"ding","t":40.7,"vol":0.14}] if i==4 else [{"kind":"pop","t":43.6,"vol":0.12},{"kind":"snip","t":47.9,"vol":0.12},{"kind":"pop","t":48.8,"vol":0.12},{"kind":"pop","t":49.8,"vol":0.12},{"kind":"ding","t":50.5,"vol":0.14}] if i==5 else [{"kind":"pop","t":40.0,"vol":0.12},{"kind":"swish","t":41.0,"vol":0.1},{"kind":"pop","t":43.4,"vol":0.12},{"kind":"ding","t":45.5,"vol":0.14}] if i==6 else [{"kind":"pop","t":24.5,"vol":0.12},{"kind":"swish","t":27.9,"vol":0.1},{"kind":"pop","t":33.3,"vol":0.12},{"kind":"ding","t":35.8,"vol":0.14}] if i==7 else [{"kind":"pop","t":25.25,"vol":0.12},{"kind":"ding","t":28.9,"vol":0.14}] if i==2 else []),
      "music":[{"start":0.0,"volume":"auto","fadeIn":1.0,"fadeOut":2.0,"duck":True,"file":B+f'mus/m{MUS[i]}.mp3'}]}
+    if i>=4:
+        _Ri=_rm(i)[0]; plan['sfx']=[{**x,'t':round(_Ri(x['t']),3)} for x in plan['sfx']]
+        if i==6: plan['sfx']+=[{'kind':'pop','t':0.3,'vol':0.1},{'kind':'pop','t':12.5,'vol':0.1},{'kind':'pop','t':15.95,'vol':0.1}]
     json.dump(plan,open(B+f'plans/p{i}.json','w'),ensure_ascii=False,indent=1)
 print('ok')

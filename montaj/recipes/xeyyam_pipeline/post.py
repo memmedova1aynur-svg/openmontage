@@ -18,7 +18,7 @@ PH={ # sequence replacements on stripped tokens
 4:[(['necədən'],['nə','qədər']),(['nəyə','məsəsəsən'],['niyə']),(['nəyə','məsəsən'],['niyə'])],
 7:[(['un','şəkilli'],['U-şəkilli'])]}
 WORD={1:{'niyət':'Niyə','ipucuları':'ipucları'},2:{'bacarıqıdır':'bacarığıdır','bacarıqdır':'bacarığıdır','məlumata':'məlumatı','beynə':'Beyinə'},3:{'mani':'mane','yeniyyətmələrdə':'yeniyetmələrdə','aparlanan':'aparılan','soruqlamışdır':'sorğulamışdır','bilirsək':'bilirsiniz','3':'üç'},
-4:{'təcrübləndirəcək':'təəccübləndirəcək','təcübləndirəcək':'təəccübləndirəcək','əzmərləyir':'əzbərləyir','aparlıb':'aparılıb'},5:{'əqiqətən':'həqiqətən','meyərdir':'meyardır','meyyardır':'meyardır','aparlan':'aparılan'},
+4:{'unuturuq':'unuduruq','təcrübləndirəcək':'təəccübləndirəcək','təcübləndirəcək':'təəccübləndirəcək','əzmərləyir':'əzbərləyir','aparlıb':'aparılıb'},5:{'əqiqətən':'həqiqətən','meyərdir':'meyardır','meyyardır':'meyardır','aparlan':'aparılan'},
 6:{'yaşamısızmı':'yaşamısınızmı','uğumlaşır':'uyğunlaşır','vəlki':'əvvəlki','xatırlamaqımız':'xatırlamağımız'},
 7:{'ilmi':'elmi','aparlanan':'aparılan','xeyirdir':'xeyrdir','mütənazib':'mütənasib','qrafika':'qrafikə'}}
 def strip(w): return re.sub(r'[^\wəğıİöüşçƏĞÖÜŞÇ-]','',w).lower()
@@ -104,10 +104,16 @@ def run(i):
         p['clips'].append(c)
     for c in p['clips']:
         if c['track']=='v2': c['fadeOut']=1.0
-    v=[c for c in p['clips'] if c['track']=='v1'][0]
-    cx=CX[L]
-    v['frame']={'aspect':'source','s':SS[L],'mode':'auto','keys':[{'t':0,'cx':cx,'cy':CY.get(L,0.5)}],'rotate':0}
-    v['adjust']={**(v.get('adjust') or {}),**ADJ[L],'mirror':True}
+    cx=CX[L]; cyv=CY.get(L,0.5)
+    for v in [c for c in p['clips'] if c['track']=='v1']:
+        fr=v.get('frame') or {}
+        if fr.get('smoothZoom') or fr.get('push') or fr.get('pull'):
+            fr=dict(fr); fr['s']=SS[L]; fr['aspect']='source'; fr['rotate']=0
+            fr['keys']=[{**k,'cx':cx,'cy':cyv} for k in (fr.get('keys') or [{'t':v.get('srcIn',0)}])]
+            v['frame']=fr
+        else:
+            v['frame']={'aspect':'source','s':SS[L],'mode':'auto','keys':[{'t':v.get('srcIn',0),'cx':cx,'cy':cyv}],'rotate':0}
+        v['adjust']={**(v.get('adjust') or {}),**ADJ[L],'mirror':True}
     store.save(pid,p,p.get('revision'))
     print(pid,len(keep),'blocks; cx',cx)
     for s,e,t in keep[:6]+keep[-3:]: print(f'  {s:5.2f}-{e:5.2f} {t}')
