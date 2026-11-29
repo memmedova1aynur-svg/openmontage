@@ -48,3 +48,4 @@ Həftədə 5 paylaşım: B.e., Ç.a., Çər., Cümə, Şənbə (Cümə axşamı 
 - 28 Dek və 1 Yan karuselləri planlanmalı (istifadəçi özü edəcək); 29–30 Dek videoları bir neçə gün sonra yeri dəyişdiriləcək.
 - Real nəticə/rəy materialları Xəyyamdan gəlməlidir.
 - Yeni plan 1 yanvardan sonra lazımdır.
+- **Görüləcək işlər (istifadəçi, 2026-11-29):** (1) Xəyyam üçün yeni karusellər hazırlamaq (ideya bankından, §6); (2) dekabr ayında 1–2 dəfə kreativ çəkiliş — ssenari/çəkiliş planı təklif et (yeni set, mövzular, hook-lar; geyim qruplarından fərqli görüntü).
