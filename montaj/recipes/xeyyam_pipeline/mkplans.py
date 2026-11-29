@@ -30,6 +30,7 @@ for _i in (4,5,6,7):
         WARP[_i]=[(round(_R(a)-_at2,3),round(b-a,3)) for a,b in _cuts if _at<=a<_at+_d]
         SC[_i]=(_sc,round(_at2,3),round(_d2,3),_d0)
         KEY[_i]=[(round(_R(st),3),du,tx) for st,du,tx in KEY[_i]]
+SC[6]=('sF',999.0,1.0,1.0); WARP.pop(6,None)
 for i in range(1,8):
     s,at,d,d0=SC[i]
     h=open(B+f'scenes/{s}.html',encoding='utf8').read()
@@ -122,18 +123,26 @@ const o3=window.setTime;window.setTime=(t)=>{o3(t);const tt=t-5.2;if(tt>0){const
         for t0,du in ((0.15,1.5),(12.4,1.15),(15.85,1.25)):
             for k,(xx,yy,sz,dl) in enumerate(((0.36,0.215,0.085,0.0),(0.5,0.185,0.12,0.15),(0.64,0.22,0.075,0.3))):
                 g.append({'type':'type','text':'?','font':'Work Sans','align':'center','x':xx,'w':0.2,'y':yy,'size':sz,'color':'#F5D547','start':round(t0+dl,2),'dur':round(du-dl,2),'anim':{'in':'pop','d':0.3,'out':'fade','dOut':0.25}})
+    if i==6:
+        ICONS=[(1.7,'🤔'),(3.3,'🛋️'),(4.96,'💡'),(7.28,'📦'),(8.28,'🚶'),(10.5,'🚪'),(11.6,'✋'),(14.0,'🙋'),(17.5,'🧠'),(20.1,'🚪'),(22.0,'🔬'),(24.3,'🔄'),(29.6,'💭'),(30.6,'🧠'),(33.9,'🗂️'),(38.0,'🔄'),(42.5,'😵'),(46.1,'🗑️'),(50.0,'🔑'),(53.1,'💭'),(56.8,'🔍'),(58.9,'📚'),(62.5,'🏠'),(67.4,'✅')]
+        for n,(t0,em) in enumerate(ICONS):
+            xx=0.76 if n%2==0 else 0.24
+            g.append({'type':'veil','start':t0,'dur':1.2,'a':0.0,'y':0.21,'h':0.42,'bleed':True})
+            g.append({'type':'type','text':em,'font':'Work Sans','align':'center','x':xx,'w':0.3,'y':0.3,'size':0.12,'start':t0,'dur':1.2,'anim':{'in':'pop','d':0.3,'out':'fade','dOut':0.25}})
+        for t0,du in ((0.15,1.5),(12.4,1.15),(15.85,1.25)):
+            g.append({'type':'veil','start':t0,'dur':du,'a':0.0,'y':0.21,'h':0.42,'bleed':True})
     if i==6: g.append({'type':'viewfinder','bleed':True,'x':0.5,'y':0.5,'m':0.04,'start':0.0,'dur':1.65,'corners':True,'anim':{'in':'fade','d':0.25,'out':'fade','dOut':0.3}})
     html=B+f'scenes/{s}_{i}.html'
     plan={"approach":"maarif","title":f"Xəyyam t{i}","look":None,"corrections":[{"from":a,"to":b} for a,b in CORR[i]],
      "captions":{"enabled":True,"style":{"preset":"lesson","size":0.042,"weight":700,"y":(0.665 if i>=4 else 0.8),"bg":"#1B1B1F@0.85"}},
      "graphics":g,
-     "broll":[{"make":{"kind":"atelier","props":{"html":html}},"mode":"cover","at":at,"dur":d}],
+     "broll":([] if i==6 else [{"make":{"kind":"atelier","props":{"html":html}},"mode":"cover","at":at,"dur":d}]),
      "dissolve":{"auto":"broll","dur":0.8},
      "zooms":([{"from":0.3,"to":1.35,"scale":1.09,"cy":0.5},{"from":12.5,"to":13.35,"scale":1.1,"cy":0.5},{"from":16.0,"to":17.1,"scale":1.08,"cy":0.5},{"from":43.8,"to":46.4,"scale":1.08,"cy":0.5},{"from":54.0,"to":58.4,"scale":1.07,"cy":0.5},{"from":62.0,"to":67.8,"scale":1.07,"cy":0.5}] if i==6 else []),
      "sfx":([{"kind":"pop","t":23.57,"vol":0.12},{"kind":"pop","t":24.31,"vol":0.12},{"kind":"pop","t":25.06,"vol":0.12},{"kind":"ding","t":26.54,"vol":0.14}] if i==1 else [{"kind":"pop","t":33.1,"vol":0.12},{"kind":"pop","t":33.8,"vol":0.12},{"kind":"pop","t":35.0,"vol":0.12},{"kind":"ding","t":39.8,"vol":0.14}] if i==3 else [{"kind":"pop","t":34.8,"vol":0.12},{"kind":"pop","t":39.0,"vol":0.12},{"kind":"ding","t":40.7,"vol":0.14}] if i==4 else [{"kind":"pop","t":43.6,"vol":0.12},{"kind":"snip","t":47.9,"vol":0.12},{"kind":"pop","t":48.8,"vol":0.12},{"kind":"pop","t":49.8,"vol":0.12},{"kind":"ding","t":50.5,"vol":0.14}] if i==5 else [{"kind":"pop","t":40.0,"vol":0.12},{"kind":"swish","t":41.0,"vol":0.1},{"kind":"pop","t":43.4,"vol":0.12},{"kind":"ding","t":45.5,"vol":0.14}] if i==6 else [{"kind":"pop","t":24.5,"vol":0.12},{"kind":"swish","t":27.9,"vol":0.1},{"kind":"pop","t":33.3,"vol":0.12},{"kind":"ding","t":35.8,"vol":0.14}] if i==7 else [{"kind":"pop","t":25.25,"vol":0.12},{"kind":"ding","t":28.9,"vol":0.14}] if i==2 else []),
      "music":[{"start":0.0,"volume":"auto","fadeIn":1.0,"fadeOut":2.0,"duck":True,"file":B+f'mus/m{MUS[i]}.mp3'}]}
     if i>=4:
         _Ri=_rm(i)[0]; plan['sfx']=[{**x,'t':round(_Ri(x['t']),3)} for x in plan['sfx']]
-        if i==6: plan['sfx']+=[{'kind':'pop','t':0.3,'vol':0.1},{'kind':'pop','t':12.5,'vol':0.1},{'kind':'pop','t':15.95,'vol':0.1}]
+        if i==6: plan['sfx']=[{'kind':'pop','t':0.3,'vol':0.1},{'kind':'pop','t':12.5,'vol':0.1},{'kind':'pop','t':15.95,'vol':0.1}]+[{'kind':'pop','t':t0,'vol':0.07} for t0,_ in ICONS]
     json.dump(plan,open(B+f'plans/p{i}.json','w'),ensure_ascii=False,indent=1)
 print('ok')
