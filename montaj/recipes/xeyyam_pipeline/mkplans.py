@@ -83,10 +83,13 @@ window.setTime=(t)=>{
  foot.setAttribute('opacity',ez((t-12.0)/0.4)*fadeOut(t));foot.setAttribute('transform','translate(0 '+((1-ez((t-12.0)/0.4))*30)+')');
 """+h[b:]
         h=h.replace('const DUR=6.4;','const DUR=13.6;')
-    if i>=4:
+    if i>=3:
         dyn = '''
 ;(function(){const P=[];for(let k=0;k<18;k++){const c=N('circle',{cx:0,cy:0,r:2+(k%4)*1.6,fill:'#fff',opacity:0});P.push(c)}
 const o2=window.setTime;window.setTime=(t)=>{o2(t);P.forEach((c,k)=>{const sp=0.045+0.02*(k%5);const u=((t*sp+k*0.137)%1);c.setAttribute('cx',(k*173%1000)+40+34*Math.sin(t*0.9+k));c.setAttribute('cy',1960-u*2100);c.setAttribute('opacity',0.16*Math.sin(Math.PI*u)*fadeOut(t))})};
+'''
+        if i==3:
+            dyn += '''const o4=window.setTime;window.setTime=(t)=>{o4(t);rg.forEach((g,k)=>{const on=(t>3.5)&&(Math.floor((t-3.5)/1.0)%3===k)&&(((t-3.5)%1.0)<0.7);const r=g.firstChild;r.setAttribute('stroke',on?AC:'rgba(232,251,244,.2)');r.setAttribute('stroke-width',on?6:3);g.f.setAttribute('width',760*lvl[k]*eio((t-[0.6,1.3,2.5][k]-0.3)/1.2)*(1+0.05*Math.sin(t*2.6+k*1.7)*cl((t-[0.6,1.3,2.5][k]-1.5)/0.5)))})};
 '''
         if i==4:
             dyn += '''const ring=N('circle',{cx:324,cy:864.6,r:20,fill:'none',stroke:'#fff','stroke-width':4,opacity:0});
