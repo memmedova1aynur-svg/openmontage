@@ -4,12 +4,12 @@ os.environ.setdefault('MONTAJ_DATA_DIR',os.path.expanduser('~/montaj-data'))
 from montaj import store
 B='/tmp/claude-0/new_xeyyam/'
 exec(open(B+'mkplans.py').read().split("for i in range(1,8):")[0])
-CX=json.load(open(B+'cx.json')); CX['A']=0.585; CX['B']=0.58; CX['C']=0.58; CX['D']=0.5; CX['E']=0.508
+CX=json.load(open(B+'cx.json')); CX['A']=0.585; CX['B']=0.58; CX['C']=0.58; CX['D']=0.5; CX['E']=0.508; CX['F']=0.503
 ADJ={'A':dict(shadows=0.1,contrast=1.05,depth=0.4,highlights=1.0,vibrance=0.0,sharpen=0.4,brightness=-0.04,saturation=0.97)}
 for L in 'BC': ADJ[L]=ADJ['A']
 for L in 'DEFG': ADJ[L]=ADJ['A']
 SS={L:round(max(0.84,min(0.9091,(1-CX[L])/0.48)),4) for L in 'ABCDEFG'}
-SS['A']=0.82; SS['B']=0.82; SS['C']=0.82; SS['D']=0.82; SS['E']=0.82
+SS['A']=0.82; SS['B']=0.82; SS['C']=0.82; SS['D']=0.82; SS['E']=0.82; SS['F']=0.82
 CY={'A':0.5}
 PH={ # sequence replacements on stripped tokens
 1:[(['məhkan','səs'],['məkan-səs']),(['etdiyə','də'],['etdikdə']),(['etdiyik','də'],['etdikdə']),(['məlumatiyyatla'],['məlumatı','yadda']),(['məlumatiyyat','da'],['məlumatı','yadda'])],
