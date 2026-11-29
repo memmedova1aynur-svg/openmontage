@@ -1,14 +1,14 @@
 import json,glob,os
 B='/tmp/claude-0/new_xeyyam/'
 MUS={1:34,2:1076,3:839,4:1167,5:729,6:5,7:1084}
-SC={1:('sA',23.04,6.37,6.0),2:('sB',24.52,7.35,6.0),3:('sC',32.5,9.85,9.85),4:('sD',33.8,10.2,10.2),5:('sE',42.4,9.9,9.9),6:('sF',39.4,9.7,9.7),7:('sG',31.16,6.19,6.4)}
+SC={1:('sA',23.04,6.37,6.0),2:('sB',24.52,7.35,6.0),3:('sC',32.5,9.85,9.85),4:('sD',33.8,10.2,10.2),5:('sE',42.4,9.9,9.9),6:('sF',39.4,9.7,9.7),7:('sG',23.8,13.6,13.6)}
 KEY={1:[(0.2,4.3,'Sözlər niyə unudulur?'),(16.7,6.0,'Məkan və səs yaddaşı əvvəl formalaşır'),(33.8,7.0,'Tanış məkan və ya səslə bağla')],
 2:[(0.2,3.2,'Təxmin edən beyin'),(34.7,4.8,'Öyrənmək = geri çağırmaq'),(47.75,4.5,'Hazır cavab vermə, fürsət ver')],
 3:[(0.2,4.4,'Öyrənməyin əsas maneəsi'),(12.6,4.0,'Diqqət öyrənmənin qapısıdır'),(42.7,8.0,'Səbəbi bilmək ilk addımdır')],
 4:[(0.2,3.8,'Unutmaq problemdir?'),(16.2,7.5,'Ebbinghaus: mənasız sözlərlə sınaq'),(55.0,7.0,'Unutmaq öyrənməni dayandırmasın')],
 5:[(0.2,4.4,'Plan və nəticə'),(9.2,9.0,'Yazılı plan daha uğurlu edir'),(28.8,6.5,'Özünü müşahidə et')],
 6:[(0.2,3.6,'Tanış situasiya'),(20.3,6.0,'Qapı effekti'),(52.5,6.0,'Məlumat silinmir')],
-7:[(0.2,3.8,'Kim daha uğurlu olur?'),(14.7,6.5,'U-şəkilli əlaqə'),(45.9,5.0,'Optimal nöqtəni tap')]}
+7:[(0.2,3.8,'Çalışma və nəticə'),(14.7,6.5,'U-şəkilli əlaqə'),(45.9,5.0,'Optimal nöqtəni tap')]}
 CORR={1:[("Niyət","Niyə"),("məhkan","məkan-"),("ipucuları","ipucları"),("etdiyə","etdikdə"),("məlumatiyyat","məlumatı yadda")],
 2:[("bacarıqıdır","bacarığıdır"),("növbət","növbəti"),("təfə","dəfə"),("Beynə","Beyinə")],
 3:[("mani","mane"),("yeni yetmələrdə","yeniyetmələrdə"),("aparlanan","aparılan"),("soruqlamışdır","sorğulamışdır")],
@@ -64,6 +64,25 @@ window.setTime=(t)=>{
  tag.setAttribute('opacity',ez((t-6.0)/0.4)*fadeOut(t));tag.setAttribute('transform','translate(0 '+((1-ez((t-6.0)/0.5))*40)+')');
 """+h[b:]
         h=h.replace('const DUR=6.4;','const DUR=9.7;')
+    if i==7:
+        a=h.index('window.setTime=(t)=>{'); b=h.index('};</script>')
+        h=h[:a]+"""
+const pos=u=>[X0+u*(X1-X0),Y1-(Y1-Y0-40)*(1-Math.pow(2*u-1,2)*0.8)];
+const run=N('circle',{cx:X0,cy:Y1,r:17,fill:AC,opacity:0});
+const ring=N('circle',{cx:topx,cy:topy,r:26,fill:'none',stroke:AC,'stroke-width':5,opacity:0});
+const q=T('?',{x:topx+150,y:topy-30,'font-size':110,'font-weight':800,fill:AC,opacity:0});
+window.setTime=(t)=>{
+ ttl.setAttribute('opacity',ez((t-0.5)/0.4)*fadeOut(t));
+ const p=t<4.0?0.5*eio((t-0.7)/3.1):0.5+0.5*eio((t-4.0)/3.4);
+ path.setAttribute('d',crv(cl(p)));path.setAttribute('opacity',cl((t-0.7)/0.2)*fadeOut(t));
+ let ru=p; if(t>7.5){ru=((t-7.5)%2.4)/2.4;} const [rx,ry]=pos(cl(ru));run.setAttribute('cx',rx);run.setAttribute('cy',ry);run.setAttribute('opacity',(t>0.7?1:0)*fadeOut(t)*(t>7.5&&t<9.4?1:(t<=7.5?1:0.0)));
+ pk.setAttribute('opacity',ez((t-9.5)/0.4)*fadeOut(t));tag.setAttribute('opacity',ez((t-9.9)/0.4)*fadeOut(t));
+ tag.setAttribute('transform','translate(0 '+((1-ez((t-9.9)/0.5))*40)+')');
+ const rp=((t-10.0)%1.2)/1.2; if(t>10.0){ring.setAttribute('r',26+60*rp);ring.setAttribute('opacity',(1-rp)*0.8*fadeOut(t))}
+ q.setAttribute('opacity',ez((t-11.3)/0.3)*fadeOut(t));q.setAttribute('transform','translate(0 '+(-10*Math.abs(Math.sin(t*3)))+')');
+ foot.setAttribute('opacity',ez((t-12.0)/0.4)*fadeOut(t));foot.setAttribute('transform','translate(0 '+((1-ez((t-12.0)/0.4))*30)+')');
+"""+h[b:]
+        h=h.replace('const DUR=6.4;','const DUR=13.6;')
     if i>=4:
         dyn = '''
 ;(function(){const P=[];for(let k=0;k<18;k++){const c=N('circle',{cx:0,cy:0,r:2+(k%4)*1.6,fill:'#fff',opacity:0});P.push(c)}
@@ -88,7 +107,7 @@ const o3=window.setTime;window.setTime=(t)=>{o3(t);const tt=t-5.2;if(tt>0){const
      "graphics":g,
      "broll":[{"make":{"kind":"atelier","props":{"html":html}},"mode":"cover","at":at,"dur":d}],
      "dissolve":{"auto":"broll","dur":0.8},
-     "sfx":([{"kind":"pop","t":23.57,"vol":0.12},{"kind":"pop","t":24.31,"vol":0.12},{"kind":"pop","t":25.06,"vol":0.12},{"kind":"ding","t":26.54,"vol":0.14}] if i==1 else [{"kind":"pop","t":33.1,"vol":0.12},{"kind":"pop","t":33.8,"vol":0.12},{"kind":"pop","t":35.0,"vol":0.12},{"kind":"ding","t":39.8,"vol":0.14}] if i==3 else [{"kind":"pop","t":34.8,"vol":0.12},{"kind":"pop","t":39.0,"vol":0.12},{"kind":"ding","t":40.7,"vol":0.14}] if i==4 else [{"kind":"pop","t":43.6,"vol":0.12},{"kind":"snip","t":47.9,"vol":0.12},{"kind":"pop","t":48.8,"vol":0.12},{"kind":"pop","t":49.8,"vol":0.12},{"kind":"ding","t":50.5,"vol":0.14}] if i==5 else [{"kind":"pop","t":40.0,"vol":0.12},{"kind":"swish","t":41.0,"vol":0.1},{"kind":"pop","t":43.4,"vol":0.12},{"kind":"ding","t":45.5,"vol":0.14}] if i==6 else [{"kind":"pop","t":25.25,"vol":0.12},{"kind":"ding","t":28.9,"vol":0.14}] if i==2 else []),
+     "sfx":([{"kind":"pop","t":23.57,"vol":0.12},{"kind":"pop","t":24.31,"vol":0.12},{"kind":"pop","t":25.06,"vol":0.12},{"kind":"ding","t":26.54,"vol":0.14}] if i==1 else [{"kind":"pop","t":33.1,"vol":0.12},{"kind":"pop","t":33.8,"vol":0.12},{"kind":"pop","t":35.0,"vol":0.12},{"kind":"ding","t":39.8,"vol":0.14}] if i==3 else [{"kind":"pop","t":34.8,"vol":0.12},{"kind":"pop","t":39.0,"vol":0.12},{"kind":"ding","t":40.7,"vol":0.14}] if i==4 else [{"kind":"pop","t":43.6,"vol":0.12},{"kind":"snip","t":47.9,"vol":0.12},{"kind":"pop","t":48.8,"vol":0.12},{"kind":"pop","t":49.8,"vol":0.12},{"kind":"ding","t":50.5,"vol":0.14}] if i==5 else [{"kind":"pop","t":40.0,"vol":0.12},{"kind":"swish","t":41.0,"vol":0.1},{"kind":"pop","t":43.4,"vol":0.12},{"kind":"ding","t":45.5,"vol":0.14}] if i==6 else [{"kind":"pop","t":24.5,"vol":0.12},{"kind":"swish","t":27.9,"vol":0.1},{"kind":"pop","t":33.3,"vol":0.12},{"kind":"ding","t":35.8,"vol":0.14}] if i==7 else [{"kind":"pop","t":25.25,"vol":0.12},{"kind":"ding","t":28.9,"vol":0.14}] if i==2 else []),
      "music":[{"start":0.0,"volume":"auto","fadeIn":1.0,"fadeOut":2.0,"duck":True,"file":B+f'mus/m{MUS[i]}.mp3'}]}
     json.dump(plan,open(B+f'plans/p{i}.json','w'),ensure_ascii=False,indent=1)
 print('ok')
