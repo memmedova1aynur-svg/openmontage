@@ -133,3 +133,13 @@ Azərbaycan dili: `ə ğ ı İ ö ü ş ç` şriftdə olmalıdır; `i→İ`, `ı
 5. **Axıcı kəsimlər:** təkrar/boş hissələr kəsiləndə sərt jump-cut yox: cümlə sərhədində, səsin ən sakit yerində kəsim + 0,2 s kadr-kadr üst-üstə solma (video xfade; səs sakit nöqtədə + 12 ms keçid, uzunluq dəyişmir). Sonluğa ~0,35 s nəfəs payı + səs sönməsi.
 6. **Yarımçıq cümlə yox:** video tam fikir/cümlə ilə başlayır və bitir; kəsim cümlənin ortasına düşmür; animasiya pəncərəsi cümlə sərhədlərinə uyğunlaşdırılır (altyazı yetim parçası qalmır); son söz tam eşidilir.
 Bu 6 maddə `montaj/MONTAJ_QAYDALARI.md` və təhvil yoxlama siyahısının ayrılmaz hissəsidir; yeni sessiyada ilk iş bunları oxu.
+
+## Xəyyam — təsdiqlənmiş video 1 metodu (2026-11-29, istifadəçi: «mükəmməl, bütün videolara eyni metod»)
+Bütün Xəyyam videolarında soruşmadan tətbiq et (skriptlər: `montaj/recipes/xeyyam_pipeline/`):
+1. **Kəsim:** cümlə sərhədində, ən sakit nöqtədə; təkrar/rejissor hissələri kəsilir; sərhədlərdə 0,2 s xfade (video), səs sərt+12 ms; sonda +0,35 s nəfəs və 0,3 s səs sönməsi.
+2. **Kadr:** `frame.s=0.82`, `cy=0.5`, `cx` = üz (MediaPipe) ilə köynək mərkəzinin arası (~0.585); masa qismən görünür (çox yaxın KƏSMƏ; max ~1,25x); güzgü `mirror=true`.
+3. **Rəng (variant 3 «yumşaq», istifadəçi seçdi):** `shadows 0.1, contrast 1.05, depth 0.4, highlights 1.0, vibrance 0, sharpen 0.4, brightness -0.04, saturation 0.97`. Mənbə işıqlı olduğundan parlaqlıq artırılmır; masa ~166/255.
+4. **Arxa pərdə işığı (istifadəçi: mavi-firuzə, bənövşəyi yox):** insan seqmentasiyası (`mask.py`) ilə YALNIZ fona, kənarlarda güclü/ortada zəif firuzə `#1EBED7`, screen 18% (30% süni idi). Kadr/rəngdən ƏVVƏL baza video üzərində tətbiq olunur.
+5. **Altyazı:** Montserrat 700, ağ, ölçü 0,042, y 0,80 (mikrofon səviyyəsi), `#1B1B1F@0.85` kart; animasiya pəncərəsində gizli; pəncərə cümlə sərhədinə uyğunlaşdırılır.
+6. **Maarifləndirici:** yuxarı solda 2–3 ağ açar söz (Work Sans), bir kiçik animasiya (kodla, öz rəngi, cover B-roll, dissolve 0,8 / fadeOut 1,0); animasiyaya səs effekti: sətir/element açılanda `pop` (vol 0,12), nəticədə `ding` (vol 0,14); musiqi hər videoda fərqli.
+7. **Təhvil:** əvvəl storyboard göstər → təsdiq → montaj; bir dəfəyə mükəmməl (kadr/rəng/altyazı/kəsim/cümlə yoxlanıb).

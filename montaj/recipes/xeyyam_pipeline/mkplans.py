@@ -1,0 +1,39 @@
+import json,glob,os
+B='/tmp/claude-0/new_xeyyam/'
+MUS={1:34,2:1076,3:839,4:1167,5:729,6:5,7:1084}
+SC={1:('sA',23.04,6.37,6.0),2:('sB',24.52,7.35,6.0),3:('sC',33.65,4.4,6.2),4:('sD',33.92,6.71,6.4),5:('sE',45.84,7.01,6.4),6:('sF',32.38,6.23,6.4),7:('sG',31.16,6.19,6.4)}
+KEY={1:[(0.2,4.3,'Sözlər niyə unudulur?'),(16.7,6.0,'Məkan və səs yaddaşı əvvəl formalaşır'),(33.8,7.0,'Tanış məkan və ya səslə bağla')],
+2:[(0.2,3.2,'Beyin təxmin etməyi sevir'),(34.7,4.8,'Öyrənmək = geri çağırmaq'),(48.2,4.5,'Hazır cavab vermə, fürsət ver')],
+3:[(0.2,4.4,'Öyrənməyə nə mane olur?'),(12.8,4.0,'Diqqət öyrənmənin qapısıdır'),(43.4,8.0,'Səbəbi bilmək ilk addımdır')],
+4:[(0.2,3.8,'Niyə unuduruq?'),(16.0,7.5,'Ebbinghaus: mənasız sözlərlə sınaq'),(55.6,6.5,'Unutmaq normaldır')],
+5:[(0.2,4.4,'Plan qurarkən nəyə diqqət?'),(9.2,9.0,'Yazılı plan daha uğurlu edir'),(28.8,6.5,'Özünü müşahidə et')],
+6:[(0.2,3.6,'Mən bura niyə gəlmişdim?'),(20.3,6.0,'Qapı effekti'),(52.5,6.0,'Məlumat silinmir')],
+7:[(0.2,3.8,'Kim daha uğurlu olur?'),(14.7,6.5,'U-şəkilli əlaqə'),(45.9,5.0,'Optimal nöqtəni tap')]}
+CORR={1:[("Niyət","Niyə"),("məhkan","məkan-"),("ipucuları","ipucları"),("etdiyə","etdikdə"),("məlumatiyyat","məlumatı yadda")],
+2:[("bacarıqıdır","bacarığıdır"),("növbət","növbəti"),("təfə","dəfə"),("Beynə","Beyinə")],
+3:[("mani","mane"),("yeni yetmələrdə","yeniyetmələrdə"),("aparlanan","aparılan"),("soruqlamışdır","sorğulamışdır")],
+4:[("təcrübləndirəcək","təəccübləndirəcək"),("aparlıb","aparılıb"),("necədən","nə qədər"),("məsəsəsən","niyə")],
+5:[("əqiqətən","həqiqətən"),("meyərdir","meyardır")],
+6:[("yaşamısızmı","yaşamısınızmı"),("uğumlaşır","uyğunlaşır"),("vəlki","əvvəlki"),("xatırlamaqımız","xatırlamağımız")],
+7:[("ilmi","elmi"),("aparlanan","aparılan"),("un","U-"),("xeyirdir","xeyrdir"),("baxdığımız","baxdığımız")]}
+for i in range(1,8):
+    s,at,d,d0=SC[i]
+    h=open(B+f'scenes/{s}.html',encoding='utf8').read()
+    k=d0/d
+    j=h.rindex('</script>')
+    h=h[:j]+';(function(){const o=window.setTime;window.setTime=(t)=>o(t*%.5f);})();\n'%k+h[j:]
+    open(B+f'scenes/{s}_{i}.html','w',encoding='utf8').write(h)
+    g=[]
+    for st,du,tx in KEY[i]:
+        g.append({"type":"veil","start":st,"dur":du,"a":0.0,"y":0.21,"h":0.42,"bleed":True})
+        g.append({"type":"type","font":"Work Sans","align":"left","x":0.5,"w":0.88,"size":0.05,"y":0.15,"color":"#FFFFFF","text":tx,"start":st,"dur":du,"anim":{"in":"fade","d":0.5,"out":"fade","dOut":0.4}})
+    html=B+f'scenes/{s}_{i}.html'
+    plan={"approach":"maarif","title":f"Xəyyam t{i}","look":None,"corrections":[{"from":a,"to":b} for a,b in CORR[i]],
+     "captions":{"enabled":True,"style":{"preset":"lesson","size":0.042,"weight":700,"y":0.8,"bg":"#1B1B1F@0.85"}},
+     "graphics":g,
+     "broll":[{"make":{"kind":"atelier","props":{"html":html}},"mode":"cover","at":at,"dur":d}],
+     "dissolve":{"auto":"broll","dur":0.8},
+     "sfx":([{"kind":"pop","t":23.57,"vol":0.12},{"kind":"pop","t":24.31,"vol":0.12},{"kind":"pop","t":25.06,"vol":0.12},{"kind":"ding","t":26.54,"vol":0.14}] if i==1 else []),
+     "music":[{"start":0.0,"volume":"auto","fadeIn":1.0,"fadeOut":2.0,"duck":True,"file":B+f'mus/m{MUS[i]}.mp3'}]}
+    json.dump(plan,open(B+f'plans/p{i}.json','w'),ensure_ascii=False,indent=1)
+print('ok')
