@@ -3,7 +3,7 @@ B='/tmp/claude-0/new_xeyyam/'
 MUS={1:34,2:1076,3:839,4:1167,5:729,6:5,7:1084}
 SC={1:('sA',23.04,6.37,6.0),2:('sB',24.52,7.35,6.0),3:('sC',33.65,4.4,6.2),4:('sD',33.92,6.71,6.4),5:('sE',45.84,7.01,6.4),6:('sF',32.38,6.23,6.4),7:('sG',31.16,6.19,6.4)}
 KEY={1:[(0.2,4.3,'Sözlər niyə unudulur?'),(16.7,6.0,'Məkan və səs yaddaşı əvvəl formalaşır'),(33.8,7.0,'Tanış məkan və ya səslə bağla')],
-2:[(0.2,3.2,'Təxmin edən beyin'),(34.7,4.8,'Öyrənmək = geri çağırmaq'),(48.2,4.5,'Hazır cavab vermə, fürsət ver')],
+2:[(0.2,3.2,'Təxmin edən beyin'),(34.7,4.8,'Öyrənmək = geri çağırmaq'),(47.6,4.5,'Hazır cavab vermə, fürsət ver')],
 3:[(0.2,4.4,'Öyrənməyə nə mane olur?'),(12.8,4.0,'Diqqət öyrənmənin qapısıdır'),(43.4,8.0,'Səbəbi bilmək ilk addımdır')],
 4:[(0.2,3.8,'Niyə unuduruq?'),(16.0,7.5,'Ebbinghaus: mənasız sözlərlə sınaq'),(55.6,6.5,'Unutmaq normaldır')],
 5:[(0.2,4.4,'Plan qurarkən nəyə diqqət?'),(9.2,9.0,'Yazılı plan daha uğurlu edir'),(28.8,6.5,'Özünü müşahidə et')],
