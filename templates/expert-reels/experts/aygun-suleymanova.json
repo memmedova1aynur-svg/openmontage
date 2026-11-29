@@ -17,7 +17,9 @@
   "video_types": "ekspert danışığı (kameraya birbaşa), qısa praktik məsləhətlər",
   "cautions": [
     "Titul/vəzifə yalnız danışıqdan və ya istifadəçidən gələndə yazılır.",
-    "Bütün videolar güzgü effekti ilə çəkilib: yekun renderdə video kadrları çevrilir (mirrorAll), yazı və qrafika çevrilmir."
+    "Bütün videolar güzgü effekti ilə çəkilib: yekun renderdə video kadrları çevrilir (mirrorAll), yazı və qrafika çevrilmir.",
+    "Kadraj (istifadəçi göstərişi, bütün videolar): masa kadrın yalnız aşağı ~15%-ində görünür, qalanı kəsilir; yanlardan kəsilmə problem deyil. Baş üstü boşluq ≤40%. Fırlatma (rotate) tətbiq olunmur: divar düzdür, framefix-in əyrilik ölçməsi yanlışdır.",
+    "Rəng: olduğu kimi saxlanır (look: null), yazı arxasına qaranlıq qradiyent (veil) qoyulmur; yazı tünd zeytun rəngindədir."
   ],
   "mirrorAll": true,
   "theme_source": "krem + zeytun yaşılı ailəsi (istifadəçi seçimi); Instagram səhifəsi verilmədiyi üçün vurğu rəngi çəkiliş mühitindəki taxta masa tonundan götürülüb",
