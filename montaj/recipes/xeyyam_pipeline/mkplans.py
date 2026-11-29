@@ -3,7 +3,7 @@ B='/tmp/claude-0/new_xeyyam/'
 MUS={1:34,2:1076,3:839,4:1167,5:729,6:5,7:1084}
 SC={1:('sA',23.04,6.37,6.0),2:('sB',24.52,7.35,6.0),3:('sC',33.65,4.4,6.2),4:('sD',33.92,6.71,6.4),5:('sE',45.84,7.01,6.4),6:('sF',32.38,6.23,6.4),7:('sG',31.16,6.19,6.4)}
 KEY={1:[(0.2,4.3,'Sözlər niyə unudulur?'),(16.7,6.0,'Məkan və səs yaddaşı əvvəl formalaşır'),(33.8,7.0,'Tanış məkan və ya səslə bağla')],
-2:[(0.2,3.2,'Beyin təxmin etməyi sevir'),(34.7,4.8,'Öyrənmək = geri çağırmaq'),(48.2,4.5,'Hazır cavab vermə, fürsət ver')],
+2:[(0.2,3.2,'Təxmin edən beyin'),(34.7,4.8,'Öyrənmək = geri çağırmaq'),(48.2,4.5,'Hazır cavab vermə, fürsət ver')],
 3:[(0.2,4.4,'Öyrənməyə nə mane olur?'),(12.8,4.0,'Diqqət öyrənmənin qapısıdır'),(43.4,8.0,'Səbəbi bilmək ilk addımdır')],
 4:[(0.2,3.8,'Niyə unuduruq?'),(16.0,7.5,'Ebbinghaus: mənasız sözlərlə sınaq'),(55.6,6.5,'Unutmaq normaldır')],
 5:[(0.2,4.4,'Plan qurarkən nəyə diqqət?'),(9.2,9.0,'Yazılı plan daha uğurlu edir'),(28.8,6.5,'Özünü müşahidə et')],
@@ -19,9 +19,10 @@ CORR={1:[("Niyət","Niyə"),("məhkan","məkan-"),("ipucuları","ipucları"),("e
 for i in range(1,8):
     s,at,d,d0=SC[i]
     h=open(B+f'scenes/{s}.html',encoding='utf8').read()
-    k=d0/d
+    DEL={2:0.5}.get(i,0.0)
+    k=d0/(d-DEL)
     j=h.rindex('</script>')
-    h=h[:j]+';(function(){const o=window.setTime;window.setTime=(t)=>o(t*%.5f);})();\n'%k+h[j:]
+    h=h[:j]+';(function(){const o=window.setTime;window.setTime=(t)=>o(Math.max(0,t-%.3f)*%.5f);})();\n'%(DEL,k)+h[j:]
     open(B+f'scenes/{s}_{i}.html','w',encoding='utf8').write(h)
     g=[]
     for st,du,tx in KEY[i]:
@@ -33,7 +34,7 @@ for i in range(1,8):
      "graphics":g,
      "broll":[{"make":{"kind":"atelier","props":{"html":html}},"mode":"cover","at":at,"dur":d}],
      "dissolve":{"auto":"broll","dur":0.8},
-     "sfx":([{"kind":"pop","t":23.57,"vol":0.12},{"kind":"pop","t":24.31,"vol":0.12},{"kind":"pop","t":25.06,"vol":0.12},{"kind":"ding","t":26.54,"vol":0.14}] if i==1 else []),
+     "sfx":([{"kind":"pop","t":23.57,"vol":0.12},{"kind":"pop","t":24.31,"vol":0.12},{"kind":"pop","t":25.06,"vol":0.12},{"kind":"ding","t":26.54,"vol":0.14}] if i==1 else [{"kind":"pop","t":25.25,"vol":0.12},{"kind":"ding","t":28.9,"vol":0.14}] if i==2 else []),
      "music":[{"start":0.0,"volume":"auto","fadeIn":1.0,"fadeOut":2.0,"duck":True,"file":B+f'mus/m{MUS[i]}.mp3'}]}
     json.dump(plan,open(B+f'plans/p{i}.json','w'),ensure_ascii=False,indent=1)
 print('ok')
