@@ -1,6 +1,6 @@
 import json,glob,os
 B='/tmp/claude-0/new_xeyyam/'
-MUS={1:34,2:1076,3:839,4:1167,5:729,6:5,7:1084}
+MUS={1:34,2:1076,3:839,4:1167,5:900,6:600,7:1084}
 SC={1:('sA',23.04,6.37,6.0),2:('sB',24.52,7.35,6.0),3:('sC',32.5,9.85,9.85),4:('sD',33.8,10.2,10.2),5:('sE',42.4,9.9,9.9),6:('sF',39.4,9.7,9.7),7:('sG',23.8,13.6,13.6)}
 KEY={1:[(0.2,4.3,'Sözlər niyə unudulur?'),(16.7,6.0,'Məkan və səs yaddaşı əvvəl formalaşır'),(33.8,7.0,'Tanış məkan və ya səslə bağla')],
 2:[(0.2,3.2,'Təxmin edən beyin'),(34.7,4.8,'Öyrənmək = geri çağırmaq'),(47.75,4.5,'Hazır cavab vermə, fürsət ver')],
@@ -124,11 +124,8 @@ const o3=window.setTime;window.setTime=(t)=>{o3(t);const tt=t-5.2;if(tt>0){const
             for k,(xx,yy,sz,dl) in enumerate(((0.36,0.215,0.085,0.0),(0.5,0.185,0.12,0.15),(0.64,0.22,0.075,0.3))):
                 g.append({'type':'type','text':'?','font':'Work Sans','align':'center','x':xx,'w':0.2,'y':yy,'size':sz,'color':'#F5D547','start':round(t0+dl,2),'dur':round(du-dl,2),'anim':{'in':'pop','d':0.3,'out':'fade','dOut':0.25}})
     if i==6:
-        ICONS=[(1.7,'🤔'),(3.3,'🛋️'),(4.96,'💡'),(7.28,'📦'),(8.28,'🚶'),(10.5,'🚪'),(11.6,'✋'),(14.0,'🙋'),(17.5,'🧠'),(20.1,'🚪'),(22.0,'🔬'),(24.3,'🔄'),(29.6,'💭'),(30.6,'🧠'),(33.9,'🗂️'),(38.0,'🔄'),(42.5,'😵'),(46.1,'🗑️'),(50.0,'🔑'),(53.1,'💭'),(56.8,'🔍'),(58.9,'📚'),(62.5,'🏠'),(67.4,'✅')]
-        for n,(t0,em) in enumerate(ICONS):
-            xx=0.76 if n%2==0 else 0.24
-            g.append({'type':'veil','start':t0,'dur':1.2,'a':0.0,'y':0.21,'h':0.42,'bleed':True})
-            g.append({'type':'type','text':em,'font':'Work Sans','align':'center','x':xx,'w':0.3,'y':0.3,'size':0.12,'start':t0,'dur':1.2,'anim':{'in':'pop','d':0.3,'out':'fade','dOut':0.25}})
+        ICONS=[(1.7,'think'),(3.3,'sofa'),(4.96,'bulb'),(7.28,'box'),(8.28,'walk'),(10.5,'door'),(11.6,'hand'),(14.0,'users'),(17.5,'brain'),(20.1,'door2'),(22.0,'micro'),(24.3,'swap'),(29.6,'chat'),(30.6,'brain2'),(33.9,'folder'),(38.0,'refresh'),(42.5,'alert'),(46.1,'trash'),(50.0,'key'),(53.1,'chat2'),(56.8,'search'),(58.9,'book'),(62.5,'house'),(67.4,'check')]
+        json.dump(ICONS,open(B+'icons6.json','w'))
         for t0,du in ((0.15,1.5),(12.4,1.15),(15.85,1.25)):
             g.append({'type':'veil','start':t0,'dur':du,'a':0.0,'y':0.21,'h':0.42,'bleed':True})
     if i==6: g.append({'type':'viewfinder','bleed':True,'x':0.5,'y':0.5,'m':0.04,'start':0.0,'dur':1.65,'corners':True,'anim':{'in':'fade','d':0.25,'out':'fade','dOut':0.3}})
