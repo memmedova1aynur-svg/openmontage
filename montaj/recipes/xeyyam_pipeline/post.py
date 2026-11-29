@@ -16,7 +16,7 @@ PH={ # sequence replacements on stripped tokens
 2:[(['növbət','təfə'],['növbəti','dəfə']),(['növbətdəfə'],['növbəti','dəfə'])],
 3:[(['yeni','yetmələrdə'],['yeniyetmələrdə'])],
 4:[(['necədən'],['nə','qədər']),(['nəyə','məsəsəsən'],['niyə']),(['nəyə','məsəsən'],['niyə'])],
-7:[(['un','şəkilli'],['U-şəkilli'])]}
+7:[(['un','şəkilli'],['U-şəkilli']),(['dəli','ilə'],['Beləliklə'])]}
 WORD={1:{'niyət':'Niyə','ipucuları':'ipucları'},2:{'bacarıqıdır':'bacarığıdır','bacarıqdır':'bacarığıdır','məlumata':'məlumatı','beynə':'Beyinə'},3:{'mani':'mane','yeniyyətmələrdə':'yeniyetmələrdə','aparlanan':'aparılan','soruqlamışdır':'sorğulamışdır','bilirsək':'bilirsiniz','3':'üç'},
 4:{'unuturuq':'unuduruq','təcrübləndirəcək':'təəccübləndirəcək','təcübləndirəcək':'təəccübləndirəcək','əzmərləyir':'əzbərləyir','aparlıb':'aparılıb'},5:{'əqiqətən':'həqiqətən','meyərdir':'meyardır','meyyardır':'meyardır','aparlan':'aparılan'},
 6:{'yaşamısızmı':'yaşamısınızmı','uğumlaşır':'uyğunlaşır','vəlki':'əvvəlki','xatırlamaqımız':'xatırlamağımız'},
