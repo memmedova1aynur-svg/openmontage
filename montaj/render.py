@@ -386,7 +386,8 @@ def video_chain(c: dict[str, Any], m: dict[str, Any], W: int, H: int, fps_str: s
         # böyük HDR mənbə (məs. 4K → 1080p): eyni nisbətdə, kadraj açarı yoxdursa əvvəl kiçilt, sonra tonemap — ~4x sürətli
         mw, mh = int(m.get("width") or 0), int(m.get("height") or 0)
         if (mw > W and mh > H and abs(mw / mh - W / H) < 0.01 and not c.get("layout") and not c.get("split")
-                and not (c.get("frame") or {}).get("keys")):
+                and not ((c.get("frame") or {}).get("mode") in ("auto", "manual") and (c.get("frame") or {}).get("keys"))
+                and abs(float((c.get("frame") or {}).get("rotate") or 0)) <= 0.05):
             f.append(f"scale={W}:{H}:flags=lanczos")
         f.append(HDR_TO_SDR)
     if c.get("layout"):  # dərs kadrı: danışan paneldə (kadraj yerinə)
