@@ -7,6 +7,10 @@ description: Azərbaycan dilində Instagram Reels, TikTok və Shorts üçün qı
 
 Qısa videolar üçün təbii, danışıq Azərbaycan dilində mətn yazır. Hazır mətn çıxarır, video istehsalına özü başlamır.
 
+## Əsas qayda: real detal olmadan yazma
+
+Biznes və ya məhsul üçün yazanda ad, şəhər, əsas məhsul və fərqləndirici cəhət məlum olmalıdır. Bunlardan biri yoxdursa, ssenari yazmazdan əvvəl qısa soruş. Verilməyən fakt (təzə üyüdülür, əl ilə hazırlanır, endirim və s.) uydurma, yer tutucu yaz. Hook-larda hər qəhvə, kafe və ya məhsul reklamında olan klişelərdən ("niyə... ?", "fərqi hiss et", "bir də geri qayıdır") qaç. Cümlələr reklam yox, insan danışığı kimi olsun, hər cümlə yalnız bu biznesə aid olsun.
+
 ## Başlamazdan əvvəl soruş (yalnız verilməyibsə)
 
 1. Mövzu və ya məhsul nədir?
