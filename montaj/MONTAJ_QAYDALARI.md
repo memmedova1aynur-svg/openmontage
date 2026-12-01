@@ -50,6 +50,7 @@ Video başdan sona izləyicini saxlamalı, dinamik olmalıdır — mexaniki "hə
 verən pauza qalır; saniyə həddi ilə mexaniki kəsim yoxdur. Arxa səs kəsiləndə/təmizlənəndə ekspertin səsi dəyişmir (`voice-clean`).
 
 **Zoom və keçidlər (MƏCBURİ — icra statusu §4; icra olunana qədər də qayda qüvvədədir, §4-dəki əvəzi tətbiq olunur).** Zoom yalnız hamar və yumşaq olur: planda `zooms` standart olaraq hamardır (smoothstep yaxınlaşma + qısa hamar geri çəkilmə, `scale` ≤1.12), `multicam` calm da hamardır. `smooth:false` (sıçrayış) işlədilmir.
+**Səs–görüntü sinxronu:** hissələri `-f concat -c copy` ilə birləşdirəndə hər hissədə video və səs uzunluğu kadra qədər EYNİ olmalıdır (`-frames:v N` + səsi `N/30` s-ə `atrim/apad`); əks halda fərq toplanır (Həll 1 v11: sonda 0.23 s). Ən etibarlısı `concat` filtri (v=1:a=1). Təhvildən əvvəl bir neçə nöqtədə kadrı mənbə ilə müqayisə et.
 Kəsimdə keçid hiss edilməməlidir: kəsim cümlə sərhədində, səsin ən sakit yerində, 12 ms səs keçidi, lazım olsa J/L-cut. Sərt sıçrayış yoxdur.
 
 **Altyazı.** `skills/creative/caption-typography.md`: 4 rol ayrıdır (altyazı, hook, vurğu, CTA); Azərbaycan hərfləri düzgün; ≤2 sətir;
