@@ -135,3 +135,23 @@ Bu bölmə əvvəlki §1–§5-i **əvəz etmir**, üstünə əlavə olunur. Zid
 - **Reyestr qalıcılığı:** `master_ledger.json` `MONTAJ_DATA_DIR`-dədir (konteyner müvəqqətidir). Sessiyalararası təkrarın qarşısı üçün reyestri `09 — Content Metadata`-ya (Drive) yüklə və növbəti sessiyada geri qoy; yoxdursa Drive-da `02`-də eyni mənbənin nəticəsini axtar.
 - **Gülüş/reaksiya** avtomatik tanınmır, yalnız səs-küy namizədi çıxarılır; vizual kateqoriyalar (Before & After, Day in My Life, Showreel) agentin kadrlara baxışı ilə təyin olunur.
 - Ödənişli xidmət/API istifadəçi açıq deyəndə; orijinal fayllar silinmir (kod `place`-də yalnız kopyalayır, testlə yoxlanıb).
+
+## 7. AGENCY 2027 inteqrasiyası (Control Center v1.0; hesab: mediaaynur@gmail.com)
+Departament: **Creative Production** (Bakı 08:00). Əmrlər: `python -m montaj.agency …`; Drive oxuma/yazma — Drive konnektoru (MCP), kod şəbəkəyə çıxmır.
+Drive kodları: AGENCY 2027 `1P_90c2rXLnUSFp0boNQMZwUYDbvawREV` · Control Center `1UpI2SBW7yhPrRi3yvBlnraiL-5dksDBjQuMF5kNyRuk` · Brand & Editing DNA `1uKR2eliJzUzFfR2FUFam70QAnL_mE4ZiJ8B6cAam5Ko` · Daily Reports `1MmAJw740tQmXUBq7kaaP5QuKrds1yhX_` · Creative Production Output `1FN8Fyrv2mkO5GvnHRUYkwYAco_C2OyHj`.
+
+### 7.1 Hər icra (sıra)
+1. Control Center-i oxu (protokol dəyişə bilər). Daily Reports-da **eyni tarixli Management/Strategy** sənədini yoxla: yoxdursa asılı montaj işi `BLOCKED`, müstəqil iş davam edir.
+2. Tapşırıq mənbəyi: (a) Management/Strategy hesabatındakı Creative Production tapşırıqları; (b) ehtiyat — `tasks scan`: müştəri qovluqlarında hələ işlənməmiş video **namizəd** kimi çıxır (özü montaj başlatmır). Dublikat: `tasks scan --reports-text` əvvəlki hesabatlardakı fayl kodlarını və `master ledger`-i yoxlayır; tapşırıq ID `CP-YYYYMMDD-<müştəri>-<mənbə hash>`.
+3. Müştəri tapşırığından əvvəl DNA: Drive-dakı Registry-ni oxu → `dna sync --file` → `dna brief --client "<ad>"` (registry + profil + təsdiqlənmiş Error Library qaydaları + ziddiyyət/xəbərdarlıq). **Üstünlük: təsdiqli profil və qaydalar > registry v1 (ilkin standart).** Registry-nin yeni rəng/şrift/rebrend təklifi istifadəçi təsdiqləmədən tətbiq olunmur.
+4. Montaj: §1–§6. Orijinal video heç vaxt köçürülmür/silinmir/dəyişdirilmir (yerli yükləmə surətdir, Drive-dakı fayla toxunulmur). Köhnə "✅ qovluğa köçürmə" adəti **tətbiq olunmur** — tamamlanma yalnız Daily Report-da qeyd olunur.
+5. Hazır video və əlavə kontent: `Creative Production Output/<müştəri>/<paket>/NN — …` (konnektor `create_file`, `base64Content` fayl istinadı ilə). Link alınandan sonra `handoff place --drive-link`. Funny/BTS xam (04), yalnız Drive qovluq izni olan müştəri qovluğuna.
+6. **Daily Report:** `YYYY-MM-DD — Creative Production`, sütunlar: müştəri, tapşırıq ID, giriş mənbəyi, nəticə, fayl linki, status, növbəti addım (`report build`; status yalnız PENDING / IN PROGRESS / COMPLETED / WAITING APPROVAL / REVISION / BLOCKED; linksiz COMPLETED rədd olunur). Eyni tarix+departament sənədi varsa **yeni yaratma**. Yazandan sonra `read_file_content` ilə oxu və `report verify` ilə təsdiqlə. Yazma/icazə xətası hesabatda açıq yazılır.
+7. Montajı icra olunmuş kimi göstərmə: `COMPLETED` yalnız `verify` keçib və Drive linki alınıbsa. Müştəri əlaqəsi, ödəniş, icazəsiz paylaşım yoxdur.
+
+### 7.2 Ziddiyyətlər və həlləri (AGENCY 2027 ↔ mövcud sistem)
+- Registry Nərgiz üçün "açıq krem və qırmızı" deyir, təsdiqli profil "tünd lacivərt, açıq mavi, krem, məhdud qızılı" → **profil üstündür**, `dna brief` bunu `conflicts` kimi göstərir.
+- Registry-də olub profili olmayan: Aygün Süleymanova, Aynur Məmmədova (Personal Brand), Company Brand → yeni rəng/şrift uydurulmur, brif istənir. Profili olub registry-də olmayan: Kənan Zərbiyev, Psixosən, Rəşad Rəşidov, Sevinc Məhsimova, Ülkər Rəşidova → mövcud profillə işlənir, DNA bölməsi yoxdur.
+- «Aynur …» qovluğu iki müştəriyə uyğun gəlir (Həkimova / Məmmədova) → avtomatik seçilmir, `QEYRİ-MÜƏYYƏN`.
+- Mövcud 3-variant tələbi ↔ "minimum müdaxilə": §6.1 (avto rejim) qüvvədədir.
+- **Konnektor məhdudiyyəti:** mövcud Google Doc-un məzmunu yenilənmir (yalnız yeni fayl yaradılır) → gün üçün hesabat **bir dəfə, icranın sonunda** yazılır; sonradan status dəyişməsi üçün ya yeni gün sənədi, ya Docs API inteqrasiyası lazımdır.

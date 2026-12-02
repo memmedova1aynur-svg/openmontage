@@ -17,3 +17,6 @@ Qayda mənbəyi: `montaj/MONTAJ_QAYDALARI.md` (§1–§5 montaj, **§6 Master in
 7. `handoff place` (02/03/04–08, `--qc` ilə tapılan/düzəldilən/yoxlanmayan), `handoff errorlib`, `handoff drive-plan`, `handoff report`.
 
 Əmr prefiksi: `python -m montaj.master`. Orijinallar silinmir; Drive-a yazma avtomatik deyil (link alınmayınca "yükləndi" demə); ödənişli xidmət yoxdur.
+
+## AGENCY 2027 (montaj/MONTAJ_QAYDALARI.md §7)
+Control Center oxu → eyni tarixli Management/Strategy hesabatını yoxla (yoxdursa asılı iş BLOCKED) → `python -m montaj.agency tasks scan` (namizəd + dublikat) → `dna sync/brief` (təsdiqli profil registry-dən üstündür) → montaj (§1–§6) → Output qovluğuna yüklə → `report build` ilə `YYYY-MM-DD — Creative Production` sənədini Daily Reports-a yaz, oxuyub `report verify` et. COMPLETED yalnız `verify` + Drive linki ilə.
