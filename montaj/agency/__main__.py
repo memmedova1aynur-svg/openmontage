@@ -19,17 +19,26 @@ def main(argv: list[str] | None = None) -> int:
     d.add_argument("--client")
     t = sub.add_parser("tasks")
     t.add_argument("sub", choices=["scan", "id"])
-    t.add_argument("--files", help="JSON: {files:[…], folders:{id:ad}}")
-    t.add_argument("--reports-text")
+    t.add_argument("--files", help="JSON: {files:[…], folders:{id:{title,parent}}}")
+    t.add_argument("--report", action="append", help="TARİX=fayl (Daily Reports-dan oxunmuş mətn; təkrarlana bilər)")
+    t.add_argument("--assignments", help="Management hesabatı mətni (Creative Production tapşırıqları)")
+    t.add_argument("--direct", action="append", help="istifadəçinin birbaşa montaj tapşırığı verdiyi müştəri")
     t.add_argument("--date")
     t.add_argument("--client")
     t.add_argument("--source", action="append")
     r = sub.add_parser("report")
-    r.add_argument("sub", choices=["build", "verify"])
-    r.add_argument("--rows", required=True)
+    r.add_argument("sub", choices=["build", "verify", "title"])
+    r.add_argument("--rows")
+    r.add_argument("--existing", action="append", help="Daily Reports-dakı mövcud sənəd başlıqları")
+    r.add_argument("--previous-link", default="")
     r.add_argument("--date")
     r.add_argument("--out")
     r.add_argument("--readback")
+    pg = sub.add_parser("drive")
+    pg.add_argument("sub", choices=["merge"])
+    pg.add_argument("--pages", nargs="+", required=True)
+    pg.add_argument("--folders", help="JSON: {id:{title,parent}}")
+    pg.add_argument("--out", required=True)
     a = ap.parse_args(argv)
     if a.cmd == "dna":
         if a.sub == "sync":
@@ -51,10 +60,23 @@ def main(argv: list[str] | None = None) -> int:
             print(tasks.task_id(a.date, a.client, a.source or []))
         else:
             data = json.loads(Path(a.files).read_text(encoding="utf-8"))
-            rep = Path(a.reports_text).read_text(encoding="utf-8") if a.reports_text else ""
-            for c in tasks.scan(data["files"], data["folders"], list(dna.load_registry() or dna.PROFILE_OF), None, rep):
+            reps = [(x.split("=", 1)[0], Path(x.split("=", 1)[1]).read_text(encoding="utf-8")) for x in a.report or []]
+            asg = tasks.parse_assignments(Path(a.assignments).read_text(encoding="utf-8")) if a.assignments else []
+            for c in tasks.scan(data["files"], data["folders"], list(dna.PROFILE_OF), reps, asg, a.direct):
                 who = c["client"] or ("QEYRİ-MÜƏYYƏN: " + ", ".join(c["client_candidates"]) if c["client_candidates"] else "registry-də YOXDUR")
-                print(f"{c['status']:11} {c['folder']} — {who} — {c['new']}/{c['total']} yeni")
+                print(f"{c['status']:11} {c['folder']} — {who} — {c['todo']}/{c['total']} icra olunmamış"
+                      f"{' (retry ' + str(c['retry']) + ')' if c['retry'] else ''} — {c['reason']}")
+    elif a.cmd == "drive":
+        from montaj.agency import drive_pages
+
+        m = drive_pages.merge_pages(a.pages)
+        folders = json.loads(Path(a.folders).read_text(encoding="utf-8")) if a.folders else {}
+        Path(a.out).write_text(json.dumps({"files": m["files"], "folders": folders}, ensure_ascii=False), encoding="utf-8")
+        print(f"{len(m['files'])} fayl, {m['pages']} səhifə, dublikat {m['duplicates']}, tam={m['complete']}")
+        return 0 if m["complete"] else 1
+    elif a.sub == "title":
+        v = reports.next_version(a.date, a.existing or [])
+        print(reports.title(a.date, version=v))
     else:
         rows = json.loads(Path(a.rows).read_text(encoding="utf-8"))
         if a.sub == "build":
@@ -62,8 +84,9 @@ def main(argv: list[str] | None = None) -> int:
             if bad:
                 print("\n".join("! " + b for b in bad), file=sys.stderr)
                 return 2
-            Path(a.out).write_text(reports.build_html(a.date, rows), encoding="utf-8")
-            print(a.out, "←", reports.title(a.date))
+            v = reports.next_version(a.date, a.existing or [])
+            Path(a.out).write_text(reports.build_html(a.date, rows, version=v, previous_link=a.previous_link), encoding="utf-8")
+            print(a.out, "←", reports.title(a.date, version=v))
         else:
             miss = reports.verify_readback(rows, Path(a.readback).read_text(encoding="utf-8"))
             print("təsdiqləndi" if not miss else "\n".join("! " + m for m in miss))

@@ -20,10 +20,10 @@ EXPERTS = Path(__file__).resolve().parents[2] / "templates" / "expert-reels" / "
 PROFILE_OF = {
     "Sura Malik": "sura-malik", "Rəhimə Niyazlı": "rahime-niyazli", "Aynur Həkimova": "aynur-hakimova",
     "Nərgiz Məmmədova": "nargiz-mammadova", "Səidə Əliyeva": "saide-aliyeva", "Aytən Cəlilova": "aytan-calilova",
-    "Lamiyə İsmayılova": "lamiye", "Xəyyam Həsənov": "xeyyam-huseynov", "Aygün Süleymanova": None,
+    "Lamiyə İsmayılova": "lamiye", "Xəyyam Həsənov": "xeyyam-huseynov", "Aygün Süleymanova": "aygun-suleymanova",
     "Xalidə Baycan": "xalide-baycan", "Nilufər Mehdiyeva": "nilufer-mehdiyeva", "DataClone": "data-clone-academy",
     "Günel Dəmirova": "gunel-damirova", "Murad Elxan": "murad-mirzayev", "Pikment": "pikment",
-    "Aynur Məmmədova — Personal Brand": None, "Company Brand": None,
+    "Aynur Məmmədova — Personal Brand": "aynur-mammadova-personal", "Company Brand": "company-brand",
 }
 
 
@@ -86,7 +86,14 @@ def brief(name: str) -> dict[str, Any]:
     return {"client": name, "brand_dna": (sec or {}).get("brand"), "editing_dna": (sec or {}).get("editing"),
             "profile_file": PROFILE_OF.get(name), "profile_palette": fam, "profile_notes": (prof or {}).get("notes"),
             "error_library_rules": [e["rule"] for e in active_rules(name)], "conflicts": conflicts, "warnings": warn,
+            "standards": standards(name), "profile_status": (prof or {}).get("status"),
             "precedence": "təsdiqli profil/qaydalar > registry v1 (ilkin standart)"}
+
+
+def standards(name: str) -> dict[str, Any] | None:
+    """Müştərinin AYRI saxlanan standartları (məs. Nərgiz: registry vizual kimliyi ↔ mövcud montaj profili). Avtomatik birləşdirilmir."""
+    f = Path(__file__).resolve().parent / "standards" / f"{(PROFILE_OF.get(name) or '')}.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else None
 
 
 def coverage() -> dict[str, list[str]]:

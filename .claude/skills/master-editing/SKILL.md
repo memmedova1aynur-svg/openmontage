@@ -20,3 +20,6 @@ Qayda mənbəyi: `montaj/MONTAJ_QAYDALARI.md` (§1–§5 montaj, **§6 Master in
 
 ## AGENCY 2027 (montaj/MONTAJ_QAYDALARI.md §7)
 Control Center oxu → eyni tarixli Management/Strategy hesabatını yoxla (yoxdursa asılı iş BLOCKED) → `python -m montaj.agency tasks scan` (namizəd + dublikat) → `dna sync/brief` (təsdiqli profil registry-dən üstündür) → montaj (§1–§6) → Output qovluğuna yüklə → `report build` ilə `YYYY-MM-DD — Creative Production` sənədini Daily Reports-a yaz, oxuyub `report verify` et. COMPLETED yalnız `verify` + Drive linki ilə.
+
+## Mərhələ 2 (MONTAJ_QAYDALARI.md §8)
+Səlahiyyət: Management təyin edir, Strategy istiqamət verir, istifadəçinin birbaşa tapşırığı etibarlıdır. BLOCKED/FAILED/PENDING işlənmiş sayılmır. Drive axtarışını səhifələ (`drive merge`). Hesabat yenilənmirsə `v2` ayrıca sənəd. Real montaj sınağı — ayrıca icazə. Konnektor yükləmə ≈7,5 MB limitlidir; özəl fayllar `drive.py` ilə endirilmir.

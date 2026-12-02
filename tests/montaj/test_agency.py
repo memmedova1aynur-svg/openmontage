@@ -34,7 +34,8 @@ def test_parse_and_brief():
     p.write_text(REG, encoding="utf-8")
     b = dna.brief("Nərgiz Məmmədova")
     assert b["profile_file"] == "nargiz-mammadova" and b["conflicts"]          # registry rəngi ↔ təsdiqli profil
-    assert "profil yoxdur" in " ".join(dna.brief("Aygün Süleymanova")["warnings"]).lower() or dna.brief("Aygün Süleymanova")["warnings"]
+    ay = dna.brief("Aygün Süleymanova")
+    assert ay["profile_status"] == "initial" and ay["profile_palette"] is None   # ilkin profil: rəng uydurulmayıb
 
 
 def test_find_clients_ambiguous_and_diacritics():
@@ -45,17 +46,96 @@ def test_find_clients_ambiguous_and_diacritics():
     assert dna.find_clients("Ülkər", names) == []                             # registry-də yoxdur
 
 
-def test_scan_dedup():
-    files = [{"id": "A" * 28, "title": "1.mp4", "parentId": "f1", "createdTime": "2026-12-01"},
-             {"id": "B" * 28, "title": "2.mp4", "parentId": "f1", "createdTime": "2026-12-01"},
-             {"id": "C" * 28, "title": "3.mp4", "parentId": "f2", "createdTime": "2026-11-01"}]
-    folders = {"f1": "Seide 29.11.26", "f2": "Sura ✅"}
-    r = tasks.scan(files, folders, list(dna.PROFILE_OF), None, "əvvəlki hesabat " + "A" * 28)
-    assert r[0]["folder"] == "Seide 29.11.26" and r[0]["new"] == 1 and r[0]["status"] == "PENDING"
-    assert r[1]["status"] == "MARKED_DONE"
-    r2 = tasks.scan(files, folders, list(dna.PROFILE_OF), None, "A" * 28 + " " + "B" * 28)
-    assert r2[0]["status"] == "DUPLICATE"
-    assert tasks.task_id("2026-12-02", "Səidə Əliyeva", ["x", "y"]) == tasks.task_id("2026-12-02", "Səidə Əliyeva", ["y", "x"])
+FOLDERS = {"r": {"title": "Montaj ✅", "parent": None},
+           "f1": {"title": "Seide 29.11.26", "parent": None}, "f2": {"title": "Sura ✅", "parent": "r"},
+           "1S-CnA8fCuct8EeqAUK2wHFKgPBAOyos8": {"title": "Aynur x 24.11.26", "parent": None}, "f1s": {"title": "alt qovluq", "parent": "f1"},
+           "f4": {"title": "Ülkər", "parent": None}}
+F = lambda i, p, d="2026-12-01": {"id": i * 28, "title": "x.mp4", "parentId": p, "createdTime": d}
+ROW = "| Səidə Əliyeva | CP-1 | Drive | nəticə | — | {st} | n |\n"
+
+
+def _rep(st, fid):
+    return "| a | b | c |\n" + ROW.format(st=st).replace("Drive", f"fayl {fid * 28}")
+
+
+def test_scan_requires_authority_and_status_semantics():
+    names = list(dna.PROFILE_OF)
+    files = [F("A", "f1"), F("B", "f1"), F("C", "f2")]
+    r = {c["folder"]: c for c in tasks.scan(files, FOLDERS, names)}
+    assert r["Seide 29.11.26"]["status"] == "BLOCKED" and "təyinat" in r["Seide 29.11.26"]["reason"]   # səlahiyyət yoxdur
+    assert r["Sura ✅"]["status"] == "MARKED_DONE"
+    # BLOCKED/FAILED işlənmiş sayılmır → retry; COMPLETED isə dublikat
+    blocked = [("2026-12-02", _rep("BLOCKED", "A")), ("2026-12-01", _rep("COMPLETED", "A"))]
+    s = tasks.scan(files[:1], FOLDERS, names, blocked, direct=["Səidə Əliyeva"])[0]
+    assert s["status"] == "PENDING" and s["retry"] == 1 and s["authority"] == "user"
+    done = [("2026-12-02", _rep("COMPLETED", "A"))]
+    assert tasks.scan(files[:1], FOLDERS, names, done, direct=["Səidə Əliyeva"])[0]["status"] == "DUPLICATE"
+    failed_after_done = [("2026-12-01", _rep("COMPLETED", "A")), ("2026-12-02", _rep("FAILED", "A"))]
+    assert tasks.scan(files[:1], FOLDERS, names, failed_after_done, direct=["Səidə Əliyeva"])[0]["retry"] == 1
+
+
+def test_management_assignment_and_subfolder_and_confirmed_map():
+    names = list(dna.PROFILE_OF)
+    mgmt = "| Səidə Əliyeva | MG-7 | Creative Production — montaj | PENDING |\n| x | y | z |"
+    asg = tasks.parse_assignments(mgmt)
+    assert asg and asg[0]["client"] == "Səidə Əliyeva"
+    r = tasks.scan([F("A", "f1s")], FOLDERS, names, None, asg)[0]                  # alt qovluq → üst qovluğun müştərisi
+    assert r["client"] == "Səidə Əliyeva" and r["status"] == "PENDING" and r["authority"] == "management"
+    a = tasks.scan([F("D", "1S-CnA8fCuct8EeqAUK2wHFKgPBAOyos8")], FOLDERS, names, None, None, ["Aynur Həkimova"])[0]
+    assert a["client"] == "Aynur Həkimova" and a["how"] == "confirmed_map" and a["status"] == "PENDING"   # qeyri-müəyyənlik yoxdur
+
+
+def test_hold_for_unconfirmed_clients_but_user_can_override():
+    names = list(dna.PROFILE_OF)
+    h = tasks.scan([F("E", "f4")], FOLDERS, names)[0]
+    assert h["client"] == "Ülkər Rəşidova" and h["status"] == "HOLD"               # profil silinmir, amma avtomatik növbədə deyil
+    u = tasks.scan([F("E", "f4")], FOLDERS, names, direct=["Ülkər Rəşidova"])[0]
+    assert u["status"] == "PENDING" and u["authority"] == "user"                   # istifadəçinin birbaşa göstərişi keçir
+    cs = tasks.client_status()
+    assert all(not v["auto_queue"] for v in cs.values())                           # 8 müştəri avtomatik növbədə deyil
+    assert "Ülkər Rəşidova" in cs and "Company Brand" in cs
+
+
+def test_profiles_preserved_and_new_profiles_load():
+    from montaj import session
+
+    for stem in ("kenan-zarbiyev", "psixosen", "rashad-rashidov", "sevinc-mahsimova", "ulker-rashidova"):
+        assert (dna.EXPERTS / f"{stem}.json").is_file()                            # köhnə profillər silinməyib
+    for n in ("Aygün Süleymanova", "Aynur Məmmədova", "Company Brand", "Aynur Həkimova"):
+        assert session.expert_profile(n)
+    assert session.expert_profile("Aynur Məmmədova")["name"] != session.expert_profile("Aynur Həkimova")["name"]
+    assert session.expert_profile("Aygün Süleymanova")["agency"]["approved"] is False   # rəng/şrift uydurulmayıb
+    assert session.expert_profile("Aynur Həkimova")["drive_folders"][0]["folder_id"].startswith("1S-CnA8")
+
+
+def test_nargiz_standards_kept_separate():
+    s = dna.standards("Nərgiz Məmmədova")
+    assert set(s["standards"]) == {"registry_visual_identity", "video_montage_profile"} and s["active_standard"] is None
+    prof = dna.profile("Nərgiz Məmmədova")
+    assert "lacivərt" in str(prof["palette"]) or "lacivərt" in str(prof)             # mövcud profil dəyişməyib
+
+
+def test_drive_pages_complete_flag(tmp_path):
+    import json
+
+    from montaj.agency import drive_pages
+
+    def pg(n, ids, tok):
+        p = tmp_path / n
+        p.write_text(json.dumps({"files": [{"id": i} for i in ids], **({"nextPageToken": "t"} if tok else {})}))
+        return p
+    ok = drive_pages.merge_pages([pg("1", ["a", "b"], True), pg("2", ["b", "c"], False)])
+    assert ok["complete"] and len(ok["files"]) == 3 and ok["duplicates"] == 1
+    assert not drive_pages.merge_pages([pg("3", ["a"], True)])["complete"]            # yarımçıq siyahı tam sayılmır
+
+
+def test_report_versioning_keeps_previous():
+    base = "2026-12-02 — Creative Production"
+    assert reports.next_version("2026-12-02", []) == 1 and reports.next_version("2026-12-02", [base]) == 2
+    assert reports.next_version("2026-12-02", [base, base + " v2"]) == 3
+    assert reports.title("2026-12-02", version=2) == base + " v2"
+    assert "Əvvəlki versiya" in reports.build_html("2026-12-02", [], version=2, previous_link="https://x")
+    assert "FAILED" in reports.STATUSES
 
 
 def test_report_validate_and_readback():

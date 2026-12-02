@@ -6,14 +6,28 @@ from __future__ import annotations
 import html
 from typing import Any
 
-STATUSES = ("PENDING", "IN PROGRESS", "COMPLETED", "WAITING APPROVAL", "REVISION", "BLOCKED")
+# Control Center v1.0-ın 6 statusu + FAILED (istifadəçi 2026-12-02: uğursuz icra; yenidən icra oluna bilər)
+STATUSES = ("PENDING", "IN PROGRESS", "COMPLETED", "WAITING APPROVAL", "REVISION", "BLOCKED", "FAILED")
 DEPT = "Creative Production"
 COLS = ("client", "task_id", "source", "result", "file_link", "status", "next_step")
 HEAD = ("Müştəri", "Tapşırıq ID", "Giriş mənbəyi", "Nəticə", "Fayl linki", "Status", "Növbəti addım")
 
 
-def title(date: str, dept: str = DEPT) -> str:
-    return f"{date} — {dept}"
+def title(date: str, dept: str = DEPT, version: int = 1) -> str:
+    return f"{date} — {dept}" + (f" v{version}" if version > 1 else "")
+
+
+def next_version(date: str, existing_titles: list[str], dept: str = DEPT) -> int:
+    """Daily Reports-da eyni gün+departament üçün mövcud sənədlərə görə növbəti versiya (1 = ilk).
+    Konnektor mövcud sənədi yeniləyə bilmədiyi üçün dəyişiklik ayrıca versiyalı sənəd kimi yazılır; əvvəlkilər QORUNUR."""
+    base = title(date, dept)
+    n = 0
+    for t in existing_titles:
+        if t == base:
+            n = max(n, 1)
+        elif t.startswith(base + " v") and t[len(base) + 2:].isdigit():
+            n = max(n, int(t[len(base) + 2:]))
+    return n + 1
 
 
 def validate(rows: list[dict[str, Any]]) -> list[str]:
@@ -29,12 +43,14 @@ def validate(rows: list[dict[str, Any]]) -> list[str]:
     return bad
 
 
-def build_html(date: str, rows: list[dict[str, Any]], notes: list[str] | None = None, dept: str = DEPT) -> str:
+def build_html(date: str, rows: list[dict[str, Any]], notes: list[str] | None = None, dept: str = DEPT, version: int = 1,
+               previous_link: str = "") -> str:
     e = html.escape
     th = "".join(f"<th>{e(h)}</th>" for h in HEAD)
     trs = "".join("<tr>" + "".join(f"<td>{e(str(r.get(c) or '—'))}</td>" for c in COLS) + "</tr>" for r in rows)
     nl = "".join(f"<li>{e(n)}</li>" for n in (notes or []))
-    return (f"<html><body><h1>{e(title(date, dept))}</h1><p>Tarix: {e(date)} · Departament: {e(dept)} · Protokol: Control Center v1.0</p>"
+    prev = f" · Əvvəlki versiya (qorunub): {e(previous_link)}" if previous_link else ""
+    return (f"<html><body><h1>{e(title(date, dept, version))}</h1><p>Tarix: {e(date)} · Departament: {e(dept)} · Protokol: Control Center v1.0 · Versiya: {version}{prev}</p>"
             f"<table border='1'><tr>{th}</tr>{trs}</table><h2>Qeydlər, yazma/icazə xətaları, həll olunmayanlar</h2><ul>{nl or '<li>yoxdur</li>'}</ul>"
             "</body></html>")
 
