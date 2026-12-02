@@ -128,9 +128,9 @@
    "session_permission_mode": "default",
    "session_connection": "disconnected",
    "session_branch": "claude/eloquent-faraday-ctl1yj",
-   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb. OYANMA yoxlanıb (yuxarıya bax); ikitərəfli cavab təsdiq gözləyir.",
-   "wake_test": "2026-12-02 22:16: 'disconnected' sessiya mesajdan ~8 san sonra AVTOMATİK oyandı (worker_epoch 19→20, connected), mesajı oxudu, cavab üçün telefonda təsdiq gözləyir. Cavab 'ok' hələ gəlməyib."
+   "link_status": "VERIFIED",
+   "link_note": "2026-12-02: dayanmış (disconnected) sessiya mesajla avtomatik oyandı; istifadəçi telefonda təsdiq verdi; 'ok' cavabı 22:53-də gəldi — ikitərəfli sınaq uğurlu.",
+   "wake_test": "2026-12-02 22:16 oyandı (~8 san), 22:53 cavab alındı"
   },
   "Nilufər Mehdiyeva": {
    "client_id": "CL-nilufer-mehdiyeva",

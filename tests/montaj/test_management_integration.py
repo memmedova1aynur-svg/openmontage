@@ -131,7 +131,7 @@ def test_legacy_table_format_still_works():
 def test_session_registry_marks_only_tested_link_verified():
     rd = {r["client"]: r for r in workspace.readiness()}
     assert rd["Xəyyam Həsənov"]["link_status"] == "VERIFIED"
-    assert [c for c, r in rd.items() if r["link_status"] == "VERIFIED"] == ["Xəyyam Həsənov"]   # digərləri yoxlanılmamış
+    assert sorted(c for c, r in rd.items() if r["link_status"] == "VERIFIED") == ["Xalidə Baycan", "Xəyyam Həsənov"]   # digərləri yoxlanılmamış
     assert rd["Səidə Əliyeva"]["mode"] == "default" and rd["Səidə Əliyeva"]["link_status"].startswith("UNVERIFIED")
     assert rd["Company Brand"]["session_id"] is None and "UNVERIFIED" in rd["Company Brand"]["link_status"]
 
