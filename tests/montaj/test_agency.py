@@ -145,7 +145,7 @@ def test_montage_record_requires_ids_date_status_and_link(tmp_path, monkeypatch)
     from montaj.errors import UserError
 
     monkeypatch.setenv("MONTAJ_DATA_DIR", str(tmp_path))
-    ok = dict(source_file_id="A" * 28, client="Səidə Əliyeva", montage_date="2026-12-03", status="WAITING APPROVAL", output_link="https://d/x")
+    ok = {"source_file_id": "A" * 28, "client": "Səidə Əliyeva", "montage_date": "2026-12-03", "status": "WAITING APPROVAL", "output_link": "https://d/x"}
     r = records.record(**ok)
     assert records.load()[0]["source_file_id"] == "A" * 28 and r["status"] == "WAITING APPROVAL"
     for bad in ({"source_file_id": "kisa"}, {"montage_date": "03.12.2026"}, {"status": "DONE"}, {"status": "COMPLETED", "output_link": ""}):
@@ -259,7 +259,7 @@ def test_shipped_client_memory_is_consistent():
 
     from montaj.agency import clientmem
 
-    files = sorted(clientmem.ROOT.glob("*.json"))
+    files = sorted(f for f in clientmem.ROOT.glob("*.json") if not f.name.startswith("_"))
     assert len(files) >= 20
     for f in files:
         m = json.loads(f.read_text(encoding="utf-8"))
@@ -298,3 +298,36 @@ def test_active_files_use_only_correct_names():
             if any(b in txt for b in bad) and "aliases" not in txt and "tarixi" not in txt and "alias" not in txt:
                 hits.append(f.name)
     assert hits == [], hits
+
+
+def test_new_upload_with_prior_edit_evidence_is_not_verified():
+    import datetime as dt
+
+    from montaj.agency import archive
+
+    now = dt.datetime(2026, 12, 2, 12, 0, tzinfo=dt.timezone.utc)
+    uuid_name = "F4AAC616-424C-43FF-ABAD-45CE41EF5A2E.mp4"
+    base = {"parentId": AYNUR, "createdTime": NEW, "modifiedTime": NEW, "fileSize": "44633670", "mimeType": "video/mp4", "title": uuid_name}
+    clean = tasks.scan([{**base, "id": "A" * 28}], FOLDERS, _names(), now=now, evidence_texts={"x": "başqa mətn"})[0]
+    assert clean["status"] == archive.NEW_VERIFIED
+    traced = tasks.scan([{**base, "id": "A" * 28}], FOLDERS, _names(), now=now, evidence_texts={"client_memory/x.json": "F4AAC616 montaj edildi v3"})[0]
+    assert traced["status"] == archive.NEW_UNVERIFIED and traced["executable_ids"] == []                     # əvvəl montaj izi → doğrulanmır
+    twins = tasks.scan([{**base, "id": "A" * 28}, {**base, "id": "B" * 28, "createdTime": OLD, "modifiedTime": OLD}], FOLDERS, _names(), now=now, evidence_texts={})[0]
+    assert twins["counts"].get("NEW_UNVERIFIED") == 1 and twins["counts"].get("ARCHIVE_UNVERIFIED") == 1       # eyni ad+ölçülü köhnə fayl var
+    assert archive.stem(uuid_name) == "F4AAC616" and archive.stem("IMG_2665.mov") == "IMG_2665"
+
+
+def test_cli_commands_still_wired(tmp_path, capsys):
+    """Əvvəlki mərhələlərdə yazılmış CLI əmrləri itməyib (regressiya: `drive merge`, `memory`, `report title`)."""
+    import json
+
+    from montaj.agency.__main__ import main
+
+    p1 = tmp_path / "p1.json"
+    p1.write_text(json.dumps({"files": [{"id": "a"}, {"id": "b"}]}))
+    out = tmp_path / "o.json"
+    assert main(["drive", "merge", "--pages", str(p1), "--out", str(out)]) == 0                     # tək səhifə, token yoxdur → siyahı tamdır
+    assert json.loads(out.read_text())["files"]
+    assert main(["memory", "conflicts"]) == 0
+    assert main(["report", "title", "--date", "2026-12-02", "--existing", "2026-12-02 — Creative Production"]) == 0
+    assert "v2" in capsys.readouterr().out

@@ -87,6 +87,20 @@ def parse_assignments(text: str) -> list[dict[str, Any]]:
     return out
 
 
+def default_evidence_texts() -> dict[str, str]:
+    """Əvvəl montaj izi axtarılan mənbələr: müştəri yaddaşı, profil history, montaj qeydləri (pilot hazırlıq faylları istisna)."""
+    from montaj.agency import clientmem, records
+
+    out: dict[str, str] = {}
+    for f in sorted(clientmem.root().glob("*.json")):
+        if not f.name.startswith("_"):
+            out[f"client_memory/{f.name}"] = f.read_text(encoding="utf-8")
+    for f in sorted(dna.EXPERTS.glob("*.json")):
+        out[f"profil/{f.name}"] = json.dumps(json.loads(f.read_text(encoding="utf-8")).get("history") or [], ensure_ascii=False)
+    out["montage_records"] = json.dumps(records.load(), ensure_ascii=False)
+    return out
+
+
 def client_status() -> dict[str, dict[str, Any]]:
     return json.loads((HERE / "client_status.json").read_text(encoding="utf-8"))["clients"]
 
@@ -118,7 +132,8 @@ def resolve_folder(fid: str, folders: dict[str, dict[str, Any]], names: list[str
 
 def scan(files: list[dict[str, Any]], folders: dict[str, dict[str, Any]], names: list[str],
          reports: list[tuple[str, str]] | None = None, assignments: list[dict[str, Any]] | None = None,
-         direct_ids: list[str] | None = None, now: Any = None, memory_edited: set[str] | None = None) -> list[dict[str, Any]]:
+         direct_ids: list[str] | None = None, now: Any = None, memory_edited: set[str] | None = None,
+         evidence_texts: dict[str, str] | None = None) -> list[dict[str, Any]]:
     """Qovluq üzrə təsnifat (arxiv siyasəti — archive.py). İCAZƏ yalnız KONKRET FAYL ID-ləri ilə verilir:
     direct_ids (istifadəçinin birbaşa tapşırığı) və ya Management-in TƏSDİQLƏNMİŞ növbəsindəki ID-lər. Qovluq/müştəri adı icazə deyil.
     Qaytarır: qovluq üzrə say + icra oluna bilən fayllar (yalnız icazəli)."""
@@ -130,8 +145,11 @@ def scan(files: list[dict[str, Any]], folders: dict[str, dict[str, Any]], names:
     direct = set(direct_ids or [])
     managed = {i for a in (assignments or []) if a.get("approved") for i in a["ids"]}
     by: dict[str, list[dict[str, Any]]] = {}
+    index: dict[tuple[str, str], list[str]] = {}
     for f in files:
         by.setdefault(f["parentId"], []).append(f)
+        index.setdefault((f.get("title", ""), str(f.get("fileSize", ""))), []).append(f["id"])
+    texts = evidence_texts if evidence_texts is not None else default_evidence_texts()
     out = []
     for pid, fs in by.items():
         r = resolve_folder(pid, folders, names)
@@ -145,7 +163,8 @@ def scan(files: list[dict[str, Any]], folders: dict[str, dict[str, Any]], names:
             fid = f["id"]
             a = "user" if fid in direct else ("management" if fid in managed else None)
             cl = archive.classify(f, authorized=a is not None, state=file_state(fid, states), client_confirmed=confirmed,
-                                  in_memory_edited=fid in (memory_edited or set()), now=now)
+                                  in_memory_edited=fid in (memory_edited or set()), now=now,
+                                  evidence=archive.prior_evidence(f, index, texts) if f["createdTime"][:10] >= archive.CYCLE_START else None)
             if cl["cls"] == "AUTHORIZED":
                 if c is None:
                     cl = {**cl, "cls": "BLOCKED", "executable": False, "why": "müştəri qeyri-müəyyən"}

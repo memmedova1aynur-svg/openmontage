@@ -100,6 +100,8 @@ def summary(client: str) -> dict[str, Any]:
 def open_conflicts() -> list[dict[str, Any]]:
     out = []
     for f in sorted(root().glob("*.json")):
+        if f.name.startswith("_"):
+            continue
         m = json.loads(f.read_text(encoding="utf-8"))
         out += [{"client": m["client"], **c} for c in m["conflicts"] if isinstance(c, dict) and c.get("status") == "open"]
     return out
@@ -113,6 +115,8 @@ def migrate_not_edited_to_archive() -> int:
     Heç nə silinmir (qeyd köçürülür, prefikslə). İstifadəçinin açıq 'toxunma/dayan' göstərişi olan qeydlər `videos_not_edited`-də qalır."""
     n = 0
     for f in sorted(root().glob("*.json")):
+        if f.name.startswith("_"):
+            continue
         m = json.loads(f.read_text(encoding="utf-8"))
         exp = m["experience"]
         exp.setdefault("archive_unverified", [])

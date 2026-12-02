@@ -46,19 +46,39 @@ def upload_complete(f: dict[str, Any], now: dt.datetime | None = None) -> tuple[
     return True, "ok"
 
 
+def stem(title: str) -> str:
+    """Faylın axtarış açarı: UUID tipli adın ilk 8 simvolu (F4AAC616-…), digərlərində ad (uzantısız); <8 simvol = açar yoxdur."""
+    base = title.rsplit(".", 1)[0]
+    return base[:8] if len(base) >= 36 and base.count("-") == 4 else base
+
+
+def prior_evidence(f: dict[str, Any], index: dict[tuple[str, str], list[str]], texts: dict[str, str]) -> list[str]:
+    """Yeni yüklənmiş faylın əvvəl montaj edilmiş OLA BİLƏCƏYİNƏ dair sübutlar (yoxlama #3): (a) eyni ad+ölçülü başqa fayl Drive-da var;
+    (b) fayl adının açarı müştəri yaddaşı/profil history/montaj qeydləri/hesabatlarda keçir."""
+    ev = []
+    twins = [i for i in index.get((f.get("title", ""), str(f.get("fileSize", ""))), []) if i != f["id"]]
+    if twins:
+        ev.append(f"Drive-da eyni ad+ölçülü başqa fayl var: {', '.join(x[:8] + '…' for x in twins)}")
+    k = stem(f.get("title", ""))
+    if len(k) >= 8:
+        ev += [f"'{k}' izi: {src}" for src, tx in texts.items() if k in tx]
+    return ev
+
+
 def classify(f: dict[str, Any], *, authorized: bool, state: str, client_confirmed: bool, in_memory_edited: bool = False,
-             now: dt.datetime | None = None, cycle_start: str = CYCLE_START) -> dict[str, Any]:
+             now: dt.datetime | None = None, cycle_start: str = CYCLE_START, evidence: list[str] | None = None) -> dict[str, Any]:
     """Bir faylın sinfi. state: tasks.file_state nəticəsi ('done'|'active'|'retry'|'new')."""
     if state == "done" or in_memory_edited:
         return {"cls": "ALREADY_PROCESSED", "executable": False, "why": "hesabat/yaddaşda montaj izi var"}
     if state == "active":
         return {"cls": "IN_PROGRESS", "executable": False, "why": "IN PROGRESS — təkrar başlamır"}
     if authorized:
-        return {"cls": "AUTHORIZED", "executable": True, "retry": state == "retry", "why": "birbaşa/Management təsdiqli tapşırıq"}
+        return {"cls": "AUTHORIZED", "executable": True, "retry": state == "retry", "why": "birbaşa/Management təsdiqli tapşırıq", "evidence": evidence or []}
     if is_archive(f["createdTime"], cycle_start):
         return {"cls": "ARCHIVE_UNVERIFIED", "executable": False, "why": f"{ARCHIVE}: 01.12.2026-dan əvvəl"}
     ok, why = upload_complete(f, now)
-    checks = {"upload_complete": ok, "client_confirmed": client_confirmed, "not_previously_edited": True}
+    checks = {"upload_complete": ok, "client_confirmed": client_confirmed, "not_previously_edited": not evidence}
     failed = [k for k, v in checks.items() if not v]
     cls = "NEW_VERIFIED" if not failed else "NEW_UNVERIFIED"
-    return {"cls": cls, "executable": False, "checks": checks, "failed": failed, "why": why if not ok else ("müştəri təsdiqlənməyib" if failed else "yoxlamalar keçdi; icazə gözlənilir")}
+    return {"cls": cls, "executable": False, "checks": checks, "failed": failed, "why": why if not ok else ("müştəri təsdiqlənməyib" if not client_confirmed else "; ".join(evidence or []) if evidence else "yoxlamalar keçdi; icazə gözlənilir"),
+            "evidence": evidence or []}

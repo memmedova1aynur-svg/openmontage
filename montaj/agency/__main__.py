@@ -77,6 +77,29 @@ def main(argv: list[str] | None = None) -> int:
                 from montaj.agency import queue
 
                 print(json.dumps(queue.plan(rows), ensure_ascii=False, indent=1))
+    elif a.cmd == "memory":
+        from montaj.agency import clientmem
+
+        if a.sub == "conflicts":
+            for c in clientmem.open_conflicts():
+                print(f"[{c['client']}] {c.get('topic')}: {c.get('note')}")
+        elif a.sub == "show":
+            print(json.dumps(clientmem.load(a.client), ensure_ascii=False, indent=1))
+        else:
+            for f in sorted(x for x in clientmem.root().glob("*.json") if not x.name.startswith("_")):
+                s = clientmem.summary(json.loads(f.read_text(encoding="utf-8"))["client"])
+                print(f"{s['client']}: montaj {s['edited']}, edilməyib {s['not_edited']}, düzəliş {s['corrections']} (təsdiqli {s['confirmed']}), açıq ziddiyyət {s['open_conflicts']}")
+    elif a.cmd == "drive":
+        from montaj.agency import drive_pages
+
+        m = drive_pages.merge_pages(a.pages)
+        folders = json.loads(Path(a.folders).read_text(encoding="utf-8")) if a.folders else {}
+        Path(a.out).write_text(json.dumps({"files": m["files"], "folders": folders}, ensure_ascii=False), encoding="utf-8")
+        print(f"{len(m['files'])} fayl, {m['pages']} səhifə, dublikat {m['duplicates']}, tam={m['complete']}")
+        return 0 if m["complete"] else 1
+    elif a.cmd == "report" and a.sub == "title":
+        v = reports.next_version(a.date, a.existing or [])
+        print(reports.title(a.date, version=v))
     else:
         rows = json.loads(Path(a.rows).read_text(encoding="utf-8"))
         if a.sub == "build":
