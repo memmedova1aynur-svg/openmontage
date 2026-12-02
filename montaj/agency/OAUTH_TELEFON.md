@@ -12,3 +12,13 @@
 
 **Səlahiyyət:** yalnız oxuma (+ yeni fayl yükləmə), fayllar public edilmir, token diskə/Git-ə yazılmır, 1 saatlıq access token özü yenilənir. Ləğv: https://myaccount.google.com/permissions.
 **OAuth olmadan:** konnektor ≤7,5 MB yükləmə / ≤10 MB endirmə limitlidir; 40+ MB videolar parça-parça yüklənir, amma tək hazır video linki alınmır (`automation delivery --size …`) → bu halda montaj COMPLETED yazılmır.
+
+## Minimal icazələr (scope)
+| Məqsəd | Scope | Niyə |
+|---|---|---|
+| Video endirmə (xam fayllar) | `https://www.googleapis.com/auth/drive.readonly` | Yalnız oxuma; mövcud faylları dəyişə/silə bilmir |
+| Hazır montajı Drive-a qaytarma | `https://www.googleapis.com/auth/drive.file` | Yalnız tətbiqin özünün yaratdığı fayllar; digər faylları görmür/dəyişmir |
+Tam `drive` scope-u istənmir və kod tərəfindən rədd edilir. Qeyd: `drive.file` ilə yükləmə mövcud 01–10 qovluqlarına icazə verməyə bilər (qovluğu tətbiq yaratmayıb) — onda nəticə tətbiqin öz yaratdığı «Montaj nəticələri» qovluğuna yüklənir və link Daily Report-a yazılır; sizin qovluqlara köçürmək sizin ixtiyarınızdadır (dəyişdirmə/silmə yoxdur).
+
+## Təhlükəsizlik qeydi
+Mühit dəyişənləri həmin mühitdəki bütün sessiyalar tərəfindən oxuna bilər (bütün müştəri söhbətləri eyni mühitdədir). Token yalnız `drive.readonly`+`drive.file` səlahiyyətlidir və istənilən vaxt https://myaccount.google.com/permissions ilə ləğv olunur. Dəyərlər YENİ sessiyada görünür — mövcud sessiyalar yenilənmir.

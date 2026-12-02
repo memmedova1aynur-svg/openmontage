@@ -16,7 +16,8 @@
    "name": "Şəxsi brend",
    "instagram": "https://www.instagram.com/1aynurmemmedova/",
    "workspace_client": "Aynur Məmmədova — Personal Brand",
-   "service_scope": "confirmed"
+   "service_scope": "confirmed",
+   "name_confirmed": "istifadəçi 2026-12-02: «Şəxsi brend» = «Aynur Məmmədova — Personal Brand» (eyni layihə)"
   },
   {
    "n": 2,
@@ -158,5 +159,9 @@
    "workspace_client": "Nilufər Mehdiyeva",
    "service_scope": "shoot_montage_only"
   }
+ ],
+ "_decisions": [
+  "2026-12-02: xidmət həcmi təsdiqlənməmiş müştərilər (Ülkər, Rəşad, Kənan, Psixosən, Sevinc) BLOCKED qalır (istifadəçi).",
+  "2026-12-02: Company Brand layihəsinə toxunulmur (istifadəçi)."
  ]
 }
