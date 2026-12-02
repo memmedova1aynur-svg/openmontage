@@ -29,3 +29,6 @@ Müştəri tapşırığından əvvəl `python -m montaj.agency dna brief --clien
 
 ## ARXİV SİYASƏTİ (MONTAJ_QAYDALARI.md §10 — DAİMİ)
 Mövcud Drive videoları `ARCHIVE — UNVERIFIED`: montaj tapşırığı sayma, növbəyə qoyma, təkrar montaj etmə, kütləvi montaj etmə; '✅ yoxdur' ≠ montaj edilməyib; 01.12.2026-dan sonrakı fayl da avtomatik 'edilməmiş' deyil (3 yoxlama: yükləmə tamam, müştəri təsdiqli, əvvəl edilməyib). Yalnız istifadəçinin birbaşa və ya Management-in təsdiqlənmiş tapşırığı (konkret fayl ID-ləri). Hər yeni montaj: mənbə fayl ID, müştəri, tarix, status, link (`montaj.agency.records`). Növbə yalnız dry-run.
+
+## Phase 3 (MONTAJ_QAYDALARI.md §11–§12)
+Üstünlük: istifadəçinin ən son təsdiqli göstərişi > müştəri DNA > Error Library > Master > ilkin (`precedence.py`; `dna brief` effektiv qaydaları göstərir). Birdəfəlik düzəliş daimi qayda olmur. Standart: bir keyfiyyətli yekun montaj. Error Prevention: `prevention.json` (səbəb/düzəliş/müştəri/test). Drive: PUBLIC etmə, token Git-ə yazma; böyük fayl → `gdrive_transfer` (OAuth) və ya ≤5,5 MB konnektor parçaları. Pilot/real montaj — ayrıca icazə.

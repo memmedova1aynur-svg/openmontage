@@ -128,3 +128,25 @@ def test_session_new_reads_client_rules_automatically():
     src = (ROOT / "montaj" / "session.py").read_text(encoding="utf-8")
     assert "prevention.summary(a.client)" in src
     assert "Error Library (təsdiqli)" in prevention.summary("Sura Malik")
+
+
+def test_pilot_readiness_blocks_without_permission_and_access(monkeypatch):
+    import datetime as dt
+
+    from montaj.agency import pilot
+
+    monkeypatch.delenv("GDRIVE_ACCESS_TOKEN", raising=False)
+    monkeypatch.delenv("GDRIVE_PROXY_INJECTED", raising=False)
+    fid = "1wtrbwGxhUdAnAs2GctFcoyyCfchkwX5b"
+    meta = {"id": fid, "parentId": "1P8DegbANhE7eY5uO12gft-odd7F8FWFk", "createdTime": "2026-12-01T18:42:35Z", "modifiedTime": "2026-12-01T18:42:35Z",
+            "fileSize": "44633670", "mimeType": "video/mp4"}
+    folders = {"1P8DegbANhE7eY5uO12gft-odd7F8FWFk": {"title": "Seide 29.11.26", "parent": None}}
+    now = dt.datetime(2026, 12, 2, 16, 0, tzinfo=dt.timezone.utc)
+    r = pilot.readiness(meta, folders, "Səidə Əliyeva", now=now)
+    assert r["classification"]["cls"] == "NEW_VERIFIED" and r["folder_resolution"] == "confirmed_map"      # 3 yoxlama keçdi, amma...
+    assert not r["classification"]["executable"] and any("icazə yoxdur" in b for b in r["blockers"])        # ...icazəsiz icra olunmur
+    assert any("fayla giriş" in b for b in r["blockers"]) and not r["technically_ready"]                  # 44,6 MB: konnektor 10 MB limiti, token yox
+    ok = pilot.readiness(meta, folders, "Səidə Əliyeva", direct_ids=[fid], now=now)
+    assert ok["classification"]["executable"] and ok["access"]["public_link_used"] is False
+    monkeypatch.setenv("GDRIVE_ACCESS_TOKEN", "x")
+    assert pilot.readiness(meta, folders, "Səidə Əliyeva", direct_ids=[fid], now=now)["technically_ready"]
