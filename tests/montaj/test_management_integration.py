@@ -80,3 +80,49 @@ def test_every_dna_client_has_workspace():
     reg = workspace.registry()
     assert set(dna.PROFILE_OF) <= set(reg)
     assert len({v["client_id"] for v in reg.values()}) == len(reg)
+
+
+def _doc(items_json, date="2026-12-02", extra=""):
+    return ("2026-12-02 — Management\n\nASSIGNMENTS\\_JSON\n\n"
+            '{"schema\\_version":"1.0","date":"' + date + '","execution\\_enabled":false,"assignments":' + items_json + "}"
+            "\n\nEND\\_ASSIGNMENTS\\_JSON\n" + extra)
+
+
+def test_real_management_report_v1_empty_queue_is_zero_tasks():
+    from pathlib import Path
+
+    from montaj.agency import mgmt
+
+    txt = (Path(__file__).parent / "fixtures" / "management_doc_real_v1.md").read_text(encoding="utf-8")
+    rep = mgmt.parse_report(txt, "2026-12-02 — Management")
+    assert rep["format"] == "json" and rep["items"] == [] and rep["errors"] == [] and rep["meta"]["execution_enabled"] is False
+    assert mgmt.assignments(txt, "2026-12-02 — Management") == [] == mgmt.parse_assignments(txt, "2026-12-02 — Management")
+    assert mgmt.assignments(txt, "2026-12-02 — Strategy") == []     # yalnız Management başlığı
+
+
+def test_json_assignments_authorization_rules():
+    import json
+
+    from montaj.agency import mgmt
+
+    ok = {"task_id": "CP-1", "client_id": "CL-x", "client_name": "Xəyyam Həsənov", "source_file_ids": [F1], "upload_verified": True,
+          "prior_edit_checked": True, "authorization": "APPROVED", "priority": "P1", "editing_instructions": "sürətli", "status": "PENDING", "output_url": ""}
+    bad_up = {**ok, "task_id": "CP-2", "upload_verified": False}
+    bad_auth = {**ok, "task_id": "CP-3", "authorization": "PENDING"}
+    folder = {**ok, "task_id": "CP-4", "source_file_ids": ["short"]}
+    alias = {**ok, "task_id": "CP-5", "client_name": "Xəyyam Həsənov".replace("Həsənov", "Həsənov"), "status": "WAITING APPROVAL"}
+    res = mgmt.assignments(_doc(json.dumps([ok, bad_up, bad_auth, folder, alias]).replace("[", "\\[").replace("]", "\\]")), "2026-12-02 — Management")
+    flags = {r["task_id"]: r["approved"] for r in res}
+    assert flags == {"CP-1": True, "CP-2": False, "CP-3": False, "CP-4": False, "CP-5": False}
+    assert res[0]["priority"] == "P1" and res[0]["client"] == "Xəyyam Həsənov"
+    # səhv tarix / schema → heç nə icazəli deyil
+    assert mgmt.assignments(_doc(json.dumps([ok]), date="2026-11-01"), "2026-12-02 — Management") == []
+    assert mgmt.assignments(_doc("[]").replace('"1.0"', '"9"'), "2026-12-02 — Management") == []
+
+
+def test_legacy_table_format_still_works():
+    from montaj.agency import mgmt
+
+    tbl = "| Müştəri | Tapşırıq ID | Mənbə fayl ID | Status |\n|--|--|--|--|\n| Səidə Əliyeva | CP-9 | " + F1 + " | PENDING |\n"
+    r = mgmt.assignments(tbl, "2026-12-02 — Management")
+    assert r and r[0]["approved"] and r[0]["ids"] == [F1]

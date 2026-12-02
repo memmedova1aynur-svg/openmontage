@@ -58,10 +58,79 @@ def department_of(title: str) -> str | None:
     return m.group(1) if m else None
 
 
+_JSON_BLOCK = re.compile(r"ASSIGNMENTS\\?_JSON\s*(.*?)\s*END\\?_ASSIGNMENTS\\?_JSON", re.DOTALL)
+_AUTH_OK = {"APPROVED", "AUTHORIZED", "TƏSDİQLƏNİB", "TESDIQLENIB", "TRUE", "YES"}
+_J_FIELDS = ("task_id", "client_id", "client_name", "source_file_ids", "upload_verified", "prior_edit_checked", "authorization",
+             "priority", "editing_instructions", "status", "output_url")
+
+
+def _unescape(s: str) -> str:
+    """Drive/Docs mətn çıxışı Markdown qaçışları əlavə edir (`\\_`, `\\[`, `\\]`) — JSON-dan əvvəl təmizlənir."""
+    return re.sub(r"\\([_\[\]{}*#()<>.!+-])", r"\1", s)
+
+
+def parse_report(text: str, doc_title: str) -> dict[str, Any]:
+    """Faktiki Management formatı (2026-12-02 v1): `ASSIGNMENTS_JSON … END_ASSIGNMENTS_JSON` arasında JSON
+    {schema_version, date, execution_enabled, assignments:[…]}. Boş siyahı = SIFIR tapşırıq (xəta deyil).
+    Qaytarır: {format: json|table|none, meta, items, errors}. JSON bloku yoxdursa köhnə cədvəl formatına düşür."""
+    import json
+
+    out: dict[str, Any] = {"format": "none", "meta": {}, "items": [], "errors": []}
+    if department_of(doc_title) != "Management":
+        out["errors"].append("başlıq `YYYY-MM-DD — Management` deyil")
+        return out
+    m = _JSON_BLOCK.search(text)
+    if not m:
+        rows = parse_table(text)
+        out.update(format="table" if rows else "none")
+        return out
+    out["format"] = "json"
+    try:
+        data = json.loads(_unescape(m.group(1)))
+    except ValueError as e:
+        out["errors"].append(f"JSON oxunmadı: {e}")
+        return out
+    out["meta"] = {k: data.get(k) for k in ("schema_version", "date", "execution_enabled")}
+    if data.get("schema_version") != "1.0":
+        out["errors"].append(f"naməlum schema_version: {data.get('schema_version')}")
+    t = re.match(r"^(\d{4}-\d{2}-\d{2})", doc_title.strip())
+    if t and data.get("date") and data["date"] != t.group(1):
+        out["errors"].append("hesabat tarixi başlıqdakı tarixlə üst-üstə düşmür")
+    items = data.get("assignments")
+    if not isinstance(items, list):
+        out["errors"].append("`assignments` siyahı deyil")
+        return out
+    out["items"] = items
+    return out
+
+
+def _json_assignment(a: dict[str, Any], names: list[str]) -> dict[str, Any]:
+    client = canonical(a.get("client_name") or "")
+    if client not in names:
+        found = dna.find_clients(a.get("client_name") or "", names)
+        client = found[0] if len(found) == 1 else None
+    ids = [x for x in (a.get("source_file_ids") or []) if isinstance(x, str) and re.match(r"^[A-Za-z0-9_-]{25,}$", x)]
+    status = str(a.get("status", "")).strip()
+    auth = str(a.get("authorization", "")).strip().upper() in _AUTH_OK
+    why = (None if client else "müştəri tanınmadı", None if ids else "konkret fayl ID yoxdur",
+           None if status in AUTHORIZING else f"status {status} icazə vermir", None if auth else "authorization təsdiqlənməyib",
+           None if a.get("upload_verified") is True else "upload_verified deyil", None if a.get("prior_edit_checked") is True else "prior_edit_checked deyil")
+    why_not = next((w for w in why if w), None)
+    return {"client": client, "ids": ids, "status": status, "task_id": a.get("task_id"), "client_id": a.get("client_id"),
+            "priority": a.get("priority"), "instructions": a.get("editing_instructions"), "approved": why_not is None, "why_not": why_not}
+
+
 def assignments(text: str, doc_title: str) -> list[dict[str, Any]]:
-    """Management hesabatından icazəli montaj tapşırıqları (yalnız Management başlıqlı sənəd; konkret fayl ID; icazəli status)."""
+    """Management hesabatından icazəli montaj tapşırıqları (yalnız Management başlıqlı sənəd; konkret fayl ID; icazəli status).
+    Faktiki JSON formatı (ASSIGNMENTS_JSON) üstündür; yoxdursa köhnə cədvəl formatı."""
     if department_of(doc_title) != "Management":
         return []
+    rep = parse_report(text, doc_title)
+    if rep["format"] == "json":
+        if rep["errors"]:
+            return []   # səhv formatlı hesabatdan heç nə icazəli sayılmır
+        names = list(dna.PROFILE_OF)
+        return [_json_assignment(a, names) for a in rep["items"] if isinstance(a, dict)]
     out = []
     names = list(dna.PROFILE_OF)
     for r in parse_table(text):
@@ -73,6 +142,9 @@ def assignments(text: str, doc_title: str) -> list[dict[str, Any]]:
         out.append({"client": client, "ids": r["file_ids"], "status": r["status"], "task_id": r.get("task_id"), "approved": ok,
                     "why_not": None if ok else ("müştəri tanınmadı" if not client else "konkret fayl ID yoxdur" if not r["file_ids"] else f"status {r['status']} icazə vermir")})
     return out
+
+
+parse_assignments = assignments   # ad: istifadəçi/Management sənədində `parse_assignments`
 
 
 def handoff_check(mgmt_text: str, mgmt_title: str, cp_text: str) -> list[str]:
