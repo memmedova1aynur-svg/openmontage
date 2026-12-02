@@ -16,6 +16,7 @@ import time
 from pathlib import Path
 from typing import Any
 
+from montaj.agency.names import canonical
 from montaj.master.errorlib import slug
 
 ROOT = Path(__file__).resolve().parents[1] / "client_memory"
@@ -29,10 +30,12 @@ def root() -> Path:
 
 
 def path(client: str) -> Path:
+    client = canonical(client) or client
     return root() / f"{slug(client)}.json"
 
 
 def blank(client: str) -> dict[str, Any]:
+    client = canonical(client) or client
     return {"client": client, "updated": None, "sources": [], "access": {}, "experience": {"videos_edited": [], "videos_not_edited": [], "archive_unverified": []},
             "approved_style": {k: [] for k in STYLE_KEYS}, "corrections": [], "recurring_errors": [], "skills_files": [],
             "registry_dna": None, "conflicts": [], "open_items": [], "notes": []}

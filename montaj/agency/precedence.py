@@ -15,6 +15,7 @@ import json
 from pathlib import Path
 from typing import Any
 
+from montaj.agency.names import canonical
 from montaj.master import errorlib
 
 HERE = Path(__file__).resolve().parent / "rules"
@@ -26,6 +27,7 @@ def _load(name: str) -> list[dict[str, Any]]:
 
 
 def candidates(client: str) -> list[dict[str, Any]]:
+    client = canonical(client) or client
     out: list[dict[str, Any]] = []
     for f in sorted(HERE.glob("user_rules_*.json")):
         out += _load(f.name)

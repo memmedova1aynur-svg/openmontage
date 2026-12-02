@@ -1,0 +1,7 @@
+{
+ "_note": "Düzgün müştəri adları (istifadəçi qərarı, 2026-12-02, Phase 4). Köhnə/səhv yazılışlar YALNIZ tarixi məlumatı (köhnə hesabat, sessiya, branch adı, gündəlik cədvəl) tanımaq üçün alias kimi saxlanır; yeni yazılarda ədalət: canonical ad.",
+ "canonical": {
+  "Aygün Süleymanova": ["Aygün İsmayılova", "Aygun Ismayilova", "Aygün Ismayılova", "Aygün", "Aygun", "aygun-suleymanova", "ayguen"],
+  "Xəyyam Həsənov": ["Xəyyam Hüseynov", "Xeyyam Huseynov", "Xəyyam Huseynov", "Xeyyam Hasanov", "Xəyyam Hasanov", "Xəyyam", "Xeyyam", "xeyyam-huseynov", "xeyyam-hasanov", "Xeyyam Huseynov"]
+ }
+}

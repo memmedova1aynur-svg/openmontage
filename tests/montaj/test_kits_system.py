@@ -314,7 +314,7 @@ def test_client_kit_preferences_restrict_suggestions_and_drive_glass_style():
     import json as _j
     from pathlib import Path
 
-    prof = _j.loads((Path(__file__).resolve().parents[2] / "templates" / "expert-reels" / "experts" / "xeyyam-huseynov.json").read_text(encoding="utf-8"))
+    prof = _j.loads((Path(__file__).resolve().parents[2] / "templates" / "expert-reels" / "experts" / "xeyyam-hasanov.json").read_text(encoding="utf-8"))
     pref = prof["kit_preferences"]
     assert pref["only"] and set(pref["preferred"]) == {"milkglass", "glasscaps", "pblur", "notification"}
     sug = memory.suggest(prof, 5)

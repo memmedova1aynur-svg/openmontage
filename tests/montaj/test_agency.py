@@ -266,3 +266,35 @@ def test_shipped_client_memory_is_consistent():
         assert m["client"] and m["sources"], f.name                                      # mənbəsiz qeyd yoxdur
         assert all(c.get("confidence") in clientmem.CONF for c in m["corrections"] if isinstance(c, dict)), f.name
         assert not any("+994" in json.dumps(m, ensure_ascii=False) or "050 3" in json.dumps(m, ensure_ascii=False) for _ in [0]), f.name   # telefon nömrəsi yox
+
+
+def test_client_names_are_standardized_with_historical_aliases():
+    from montaj import session
+    from montaj.agency import clientmem, names
+
+    for old, good in (("Aygün İsmayılova", "Aygün Süleymanova"), ("aygun ismayilova", "Aygün Süleymanova"), ("Xəyyam Hüseynov", "Xəyyam Həsənov"),
+                      ("Xeyyam Huseynov", "Xəyyam Həsənov"), ("xeyyam-huseynov", "Xəyyam Həsənov")):
+        assert names.canonical(old) == good and names.is_alias(old)
+    assert names.canonical("Lamiyə İsmayılova") == "Lamiyə İsmayılova" and not names.is_alias("Aygün Süleymanova")   # başqa müştəri qarışmır
+    assert session.expert_profile("Xəyyam Hüseynov")["name"] == "Xəyyam Həsənov"                                   # alias ilə profil tapılır
+    assert session.expert_profile("Aygün İsmayılova")["name"] == "Aygün Süleymanova"
+    assert dna.brief("Aygün İsmayılova")["client"] == "Aygün Süleymanova"
+    assert clientmem.path("Xəyyam Hüseynov") == clientmem.path("Xəyyam Həsənov")
+    assert tasks.task_id("2026-12-02", "Xəyyam Hüseynov", ["a"]) == tasks.task_id("2026-12-02", "Xəyyam Həsənov", ["a"])
+    assert (dna.EXPERTS / "xeyyam-hasanov.json").is_file() and not (dna.EXPERTS / "xeyyam-huseynov.json").exists()
+
+
+def test_active_files_use_only_correct_names():
+    """Aktiv fayllarda (alias cədvəli və aliases sahələri istisna) səhv yazılış yoxdur."""
+    import json
+
+    from montaj.agency import names
+
+    bad = [a for a in json.loads(names._F.read_text(encoding="utf-8"))["canonical"]["Xəyyam Həsənov"] + ["Aygün İsmayılova"] if " " in a]
+    hits = []
+    for base in (dna.EXPERTS, tasks.HERE / "rules", tasks.HERE.parent / "client_memory"):
+        for f in base.glob("*.json"):
+            txt = f.read_text(encoding="utf-8")
+            if any(b in txt for b in bad) and "aliases" not in txt and "tarixi" not in txt and "alias" not in txt:
+                hits.append(f.name)
+    assert hits == [], hits

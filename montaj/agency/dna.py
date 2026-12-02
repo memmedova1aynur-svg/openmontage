@@ -12,6 +12,7 @@ import re
 from pathlib import Path
 from typing import Any
 
+from montaj.agency.names import canonical
 from montaj.config import data_dir
 from montaj.master.errorlib import active_rules, slug
 
@@ -20,7 +21,7 @@ EXPERTS = Path(__file__).resolve().parents[2] / "templates" / "expert-reels" / "
 PROFILE_OF = {
     "Sura Malik": "sura-malik", "Rəhimə Niyazlı": "rahime-niyazli", "Aynur Həkimova": "aynur-hakimova",
     "Nərgiz Məmmədova": "nargiz-mammadova", "Səidə Əliyeva": "saide-aliyeva", "Aytən Cəlilova": "aytan-calilova",
-    "Lamiyə İsmayılova": "lamiye", "Xəyyam Həsənov": "xeyyam-huseynov", "Aygün Süleymanova": "aygun-suleymanova",
+    "Lamiyə İsmayılova": "lamiye", "Xəyyam Həsənov": "xeyyam-hasanov", "Aygün Süleymanova": "aygun-suleymanova",
     "Xalidə Baycan": "xalide-baycan", "Nilufər Mehdiyeva": "nilufer-mehdiyeva", "DataClone": "data-clone-academy",
     "Günel Dəmirova": "gunel-damirova", "Murad Elxan": "murad-mirzayev", "Pikment": "pikment",
     "Aynur Məmmədova — Personal Brand": "aynur-mammadova-personal", "Company Brand": "company-brand",
@@ -52,6 +53,9 @@ def load_registry() -> dict[str, dict[str, str]]:
 
 
 def find_clients(query: str, names: list[str]) -> list[str]:
+    c = canonical(query)
+    if c in names:                      # alias → düzgün ad (dəqiq uyğunluq)
+        return [c]
     """Qovluq/ad → registry adları. Ən azı 3 hərfli ön söz uyğunluğu; bir neçə uyğunluq = qeyri-müəyyən (siyahı qaytarır)."""
     q = slug(query).split("-")[0]
     if len(q) < 3:
@@ -66,6 +70,7 @@ def profile(name: str) -> dict[str, Any] | None:
 
 
 def brief(name: str) -> dict[str, Any]:
+    name = canonical(name) or name
     """Montajdan əvvəl oxunan yığcam DNA: registry + profil + təsdiqlənmiş qaydalar + xəbərdarlıqlar."""
     reg = load_registry()
     sec = reg.get(name)
@@ -86,7 +91,8 @@ def brief(name: str) -> dict[str, Any]:
     return {"client": name, "brand_dna": (sec or {}).get("brand"), "editing_dna": (sec or {}).get("editing"),
             "profile_file": PROFILE_OF.get(name), "profile_palette": fam, "profile_notes": (prof or {}).get("notes"),
             "error_library_rules": [e["rule"] for e in active_rules(name)], "conflicts": conflicts, "warnings": warn,
-            "client_memory": _memory_summary(name), "standards": standards(name), "profile_status": (prof or {}).get("status"),
+            "client_memory": _memory_summary(name), "provisional": [x for x in provisional() if x["client"] == "*" or name in x["client"]],
+            "standards": standards(name), "profile_status": (prof or {}).get("status"),
             "precedence": "təsdiqli profil/qaydalar > registry v1 (ilkin standart)"}
 
 
@@ -101,6 +107,11 @@ def _memory_summary(name: str) -> dict[str, Any] | None:
             "confirmed_rules": [c["rule"] for c in m["corrections"] if isinstance(c, dict) and c.get("confidence") == "user_confirmed"],
             "open_conflicts_list": [{"topic": c.get("topic"), "note": c.get("note")} for c in m["conflicts"] if isinstance(c, dict) and c.get("status") == "open"],
             "open_items": m["open_items"]}
+
+
+def provisional() -> list[dict[str, Any]]:
+    """Agentin SEÇDİYİ, istifadəçi təsdiqləməmiş parametrlər (provisional) — təsdiqlənənədək ayrıca işarələnir."""
+    return json.loads((Path(__file__).resolve().parent / "provisional.json").read_text(encoding="utf-8"))
 
 
 def standards(name: str) -> dict[str, Any] | None:

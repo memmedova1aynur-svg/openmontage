@@ -30,6 +30,9 @@ _STATUS = re.compile(r"(ARCHIVE — UNVERIFIED|\bPENDING\b|\bIN PROGRESS\b|\bCOM
 
 
 def task_id(date: str, client: str, source_ids: list[str]) -> str:
+    from montaj.agency.names import canonical
+
+    client = canonical(client) or client
     h = hashlib.sha1("|".join(sorted(source_ids)).encode()).hexdigest()[:6]
     return f"CP-{date.replace('-', '')}-{slug(client)[:18]}-{h}"
 

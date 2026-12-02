@@ -32,6 +32,16 @@ def root() -> Path:
     return Path(d) if d else Path(__file__).resolve().parent.parent / "editing_errors"
 
 
+def _canon(client: str | None) -> str | None:
+    """Alias → düzgün ad (geç import: agency.names bu modula baxır)."""
+    try:
+        from montaj.agency.names import canonical
+
+        return canonical(client)
+    except ImportError:
+        return client
+
+
 def slug(name: str) -> str:
     s = unicodedata.normalize("NFKD", name.replace("ı", "i").replace("İ", "i").replace("ə", "e").replace("Ə", "e"))
     s = "".join(c for c in s if not unicodedata.combining(c)).lower()
@@ -39,6 +49,7 @@ def slug(name: str) -> str:
 
 
 def _path(scope: str, client: str | None) -> Path:
+    client = _canon(client)
     if scope == "general":
         return root() / "general.json"
     if not client:
@@ -101,6 +112,7 @@ def retire(eid: str, client: str | None = None) -> dict[str, Any]:
 
 
 def list_all(client: str | None = None, status: str | None = None) -> list[dict[str, Any]]:
+    client = _canon(client)
     out = _load(_path("general", None))
     if client:
         out += _load(_path("client", client))

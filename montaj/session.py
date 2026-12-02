@@ -725,6 +725,13 @@ def glossary_terms(prof: dict[str, Any]) -> list[str]:
 def profile_path(name: str) -> Path | None:
     import unicodedata
 
+    try:  # alias → düzgün ad
+        from montaj.agency.names import canonical
+
+        name = canonical(name) or name
+    except ImportError:
+        pass
+
     def norm(x: str) -> str:
         x = x.lower().translate(str.maketrans("əöüğışç", "eougisc"))
         return "".join(ch for ch in unicodedata.normalize("NFKD", x) if ch.isalnum())
@@ -743,6 +750,12 @@ def expert_profile(name: str) -> dict[str, Any] | None:
         x = x.lower().translate(str.maketrans("əöüğışç", "eougisc"))
         return "".join(ch for ch in unicodedata.normalize("NFKD", x) if ch.isalnum())
     d = Path(__file__).resolve().parent.parent / "templates" / "expert-reels" / "experts"
+    try:  # alias (köhnə/səhv yazılış) → düzgün müştəri adı
+        from montaj.agency.names import canonical
+
+        name = canonical(name) or name
+    except ImportError:
+        pass
     want = norm(name)
     for f in sorted(d.glob("*.json")):
         if f.name.startswith("_"):

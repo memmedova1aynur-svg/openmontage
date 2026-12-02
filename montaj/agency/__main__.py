@@ -21,7 +21,8 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("sub", choices=["scan", "queue", "id"])
     t.add_argument("--files", help="JSON: {files:[…], folders:{id:{title,parent}}}")
     t.add_argument("--report", action="append", help="TARİX=fayl (Daily Reports-dan oxunmuş mətn; təkrarlana bilər)")
-    t.add_argument("--assignments", help="Management hesabatı mətni (Creative Production tapşırıqları)")
+    t.add_argument("--assignments", help="Management hesabatı mətni (fayl)")
+    t.add_argument("--assignments-title", default="", help="Management sənədinin başlığı (YYYY-MM-DD — Management)")
     t.add_argument("--direct-id", action="append", help="istifadəçinin birbaşa montaj tapşırığı verdiyi KONKRET fayl ID-si (təkrarlana bilər)")
     t.add_argument("--date")
     t.add_argument("--client")
@@ -64,7 +65,9 @@ def main(argv: list[str] | None = None) -> int:
         else:  # scan | queue (queue yalnız dry-run)
             data = json.loads(Path(a.files).read_text(encoding="utf-8"))
             reps = [(x.split("=", 1)[0], Path(x.split("=", 1)[1]).read_text(encoding="utf-8")) for x in a.report or []]
-            asg = tasks.parse_assignments(Path(a.assignments).read_text(encoding="utf-8")) if a.assignments else []
+            from montaj.agency import mgmt
+
+            asg = mgmt.assignments(Path(a.assignments).read_text(encoding="utf-8"), a.assignments_title) if a.assignments else []
             rows = tasks.scan(data["files"], data["folders"], list(dna.PROFILE_OF), reps, asg, a.direct_id)
             for c in rows:
                 who = c["client"] or ("QEYRİ-MÜƏYYƏN: " + ", ".join(c["client_candidates"]) if c["client_candidates"] else "registry-də YOXDUR")

@@ -58,5 +58,11 @@
     "source": "istifadəçi, Phase 3 (2026-12-02)",
     "keep": "montaj profilinin digər işlək parametrləri (qrafika quruluşu, altyazı, kəsim, musiqi, kadraj)",
     "standards_file": "montaj/agency/standards/nargiz-mammadova.json"
+  },
+  "theme_provisional": {
+    "status": "provisional",
+    "chosen_by": "agent",
+    "note": "Hex kodları istifadəçi tərəfindən təsdiqlənməyib (yalnız istiqamət: açıq krem + qırmızı); provisional.json#pv01",
+    "fallback": "theme_legacy"
   }
 }

@@ -150,3 +150,51 @@ def test_pilot_readiness_blocks_without_permission_and_access(monkeypatch):
     assert ok["classification"]["executable"] and ok["access"]["public_link_used"] is False
     monkeypatch.setenv("GDRIVE_ACCESS_TOKEN", "x")
     assert pilot.readiness(meta, folders, "Səidə Əliyeva", direct_ids=[fid], now=now)["technically_ready"]
+
+
+FIX = ROOT / "tests" / "montaj" / "fixtures" / "management_doc_drive_readback.md"
+
+
+def test_management_parser_on_real_drive_roundtrip_readback():
+    """Fixture = Drive-a yazılıb konnektorla GERİ OXUNMUŞ sənədin mətni (real Doc→markdown çevrilməsi, qaçırılmış simvollar daxil)."""
+    from montaj.agency import mgmt
+
+    txt = FIX.read_text(encoding="utf-8")
+    a = {x["task_id"]: x for x in mgmt.assignments(txt, "2026-12-02 — Management")}
+    assert a["MG-TEST-1"]["approved"] and a["MG-TEST-1"]["ids"] == ["1wtrbwGxhUdAnAs2GctFcoyyCfchkwX5b"] and a["MG-TEST-1"]["client"] == "Səidə Əliyeva"
+    assert not a["MG-TEST-2"]["approved"] and a["MG-TEST-2"]["client"] == "Aygün Süleymanova" and "fayl ID" in a["MG-TEST-2"]["why_not"]   # qovluq ID icazə deyil; alias → düzgün ad
+    assert not a["MG-TEST-3"]["approved"] and "WAITING APPROVAL" in a["MG-TEST-3"]["why_not"]
+    assert mgmt.assignments(txt, "2026-12-02 — Creative Production") == []                      # başqa departamentin sənədi icazə vermir
+
+
+def test_control_center_management_creative_production_handoff():
+    """Konkret fayl ID + müştəri + tapşırıq + status + nəticə linki ilə Management → Creative Production ötürməsi (dry-run növbə daxil)."""
+    from montaj.agency import mgmt, queue, reports, tasks
+
+    mtxt = FIX.read_text(encoding="utf-8")
+    asg = mgmt.assignments(mtxt, "2026-12-02 — Management")
+    fid = "1wtrbwGxhUdAnAs2GctFcoyyCfchkwX5b"
+    folders = {"P": {"title": "Seide 29.11.26", "parent": None}}
+    files = [{"id": fid, "parentId": "P", "createdTime": "2026-12-01T18:42:35Z", "modifiedTime": "2026-12-01T18:42:35Z", "fileSize": "44633670", "mimeType": "video/mp4"},
+             {"id": "B" * 28, "parentId": "P", "createdTime": "2026-12-01T18:43:00Z", "modifiedTime": "2026-12-01T18:43:00Z", "fileSize": "1000", "mimeType": "video/mp4"}]
+    rows = tasks.scan(files, folders, list(tasks.dna.PROFILE_OF), None, asg)
+    plan = queue.plan(rows)
+    assert [t["source_file_id"] for t in plan["tasks"]] == [fid] and plan["tasks"][0]["authority"] == "management" and plan["mode"] == "dry-run"
+    # CP hesabat sətri (Control Center sahələri) — Drive-da yazılıb oxunduğunu simulyasiya edən markdown
+    cp_row = {"client": "Səidə Əliyeva", "task_id": "CP-20261202-seide-eliyeva-770f49", "source": f"fayl [file:{fid}]", "result": "Gözləyir", "file_link": "", "status": "PENDING",
+              "next_step": "icazə"}
+    cp_txt = reports.build_html("2026-12-02", [cp_row])
+    assert not [b for b in mgmt.handoff_check(mtxt, "2026-12-02 — Management", _html_to_md(cp_txt))]
+    broken = _html_to_md(cp_txt).replace("Səidə Əliyeva", "Sura Malik")
+    assert any("müştəri uyğun deyil" in b for b in mgmt.handoff_check(mtxt, "2026-12-02 — Management", broken))
+    completed_no_link = _html_to_md(reports.build_html("2026-12-02", [{**cp_row, "status": "COMPLETED", "file_link": "https://x"}])).replace("https://x", "—")
+    assert any("linki yoxdur" in b for b in mgmt.handoff_check(mtxt, "2026-12-02 — Management", completed_no_link))
+    missing = _html_to_md(reports.build_html("2026-12-02", []))
+    assert any("izi yoxdur" in b for b in mgmt.handoff_check(mtxt, "2026-12-02 — Management", missing))
+
+
+def _html_to_md(html):
+    import re
+
+    rows = re.findall(r"<tr.*?</tr>", html, re.DOTALL)
+    return "\n".join("| " + " | ".join(re.sub(r"<[^>]+>", "", c).strip() for c in re.findall(r"<t[hd]>(.*?)</t[hd]>", r, re.DOTALL)) + " |" for r in rows)
