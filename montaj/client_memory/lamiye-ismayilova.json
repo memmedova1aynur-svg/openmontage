@@ -11,6 +11,11 @@
    "type": "profile",
    "ref": "templates/expert-reels/experts/lamiye.json",
    "note": "profil: 4 history (27.10) — sketç/flat illüstrasiya səhnələri"
+  },
+  {
+   "type": "user",
+   "ref": "Phase 3 göstərişi 2026-12-02",
+   "note": "istifadəçi mesajı"
   }
  ],
  "access": {
@@ -47,7 +52,17 @@
   "delivery": [],
   "other": []
  },
- "corrections": [],
+ "corrections": [
+  {
+   "date": "2026-12-02",
+   "quote": "Lamiyə: standart olaraq real B-roll istifadə et, animasiya tətbiq etmə.",
+   "kind": "effekt",
+   "rule": "Standart: real B-roll, animasiya yox",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "istifadəçi, Phase 3 §3"
+  }
+ ],
  "recurring_errors": [],
  "skills_files": [],
  "registry_dna": {
@@ -57,7 +72,7 @@
  "conflicts": [
   {
    "topic": "animasiya",
-   "status": "open",
+   "status": "resolved",
    "a": {
     "source": "Registry v1",
     "value": "Yalnız real ara kadrlar, animasiya yox, sənədli ritm"
@@ -66,7 +81,15 @@
     "source": "profil history 2026-10-27 (istifadəçi seçimi)",
     "value": "flat cizgi/sketç illüstrasiya səhnələri bəyənilib"
    },
-   "note": "Registry-nin 'animasiya yox' ifadəsi əvvəlki təsdiqli seçimlə ziddiyyətdədir; təsdiqli əvvəlki seçim qorunur, istifadəçi qərar verməlidir"
+   "note": "Registry-nin 'animasiya yox' ifadəsi əvvəlki təsdiqli seçimlə ziddiyyətdədir; təsdiqli əvvəlki seçim qorunur, istifadəçi qərar verməlidir",
+   "resolution": "Standart real B-roll, animasiya yox (u002); 27.10 flat-illüstrasiya seçimi yalnız istifadəçi istəyəndə",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u002",
+    "r003"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
   }
  ],
  "open_items": [

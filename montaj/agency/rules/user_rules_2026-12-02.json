@@ -1,0 +1,161 @@
+{
+ "_note": "İstifadəçinin 2026-12-02 (Phase 3) birbaşa, təsdiqlənmiş göstərişləri. level=1 (ən son, konkret, təsdiqlənmiş). scope: client | all. Birdəfəlik video düzəlişi (scope=video) avtomatik daimi qayda OLMUR.",
+ "rules": [
+  {
+   "id": "u001",
+   "topic": "visual_identity",
+   "clients": [
+    "Nərgiz Məmmədova"
+   ],
+   "value": "açıq krem + qırmızı istiqaməti; montaj profilinin digər işlək parametrləri (qrafika quruluşu, altyazı, kəsim, musiqi, kadraj) saxlanır",
+   "level": 1,
+   "scope": "client",
+   "date": "2026-12-02",
+   "source": "istifadəçi, Phase 3 §3",
+   "confidence": "user_confirmed"
+  },
+  {
+   "id": "u002",
+   "topic": "broll_animation",
+   "clients": [
+    "Lamiyə İsmayılova"
+   ],
+   "value": "standart: real B-roll; animasiya tətbiq edilmir",
+   "level": 1,
+   "scope": "client",
+   "date": "2026-12-02",
+   "source": "istifadəçi, Phase 3 §3",
+   "confidence": "user_confirmed"
+  },
+  {
+   "id": "u003",
+   "topic": "positioning",
+   "clients": [
+    "Sura Malik"
+   ],
+   "value": "bağça həyatı, 0–6 yaş inkişafı, mütəxəssis hazırlığı; laktasiya biliklərini SİLMƏ (arxa plana keç)",
+   "level": 1,
+   "scope": "client",
+   "date": "2026-12-02",
+   "source": "istifadəçi, Phase 3 §3 (+ 2026-12-01 Sura sessiyası)",
+   "confidence": "user_confirmed"
+  },
+  {
+   "id": "u004",
+   "topic": "cut_rhythm",
+   "clients": [
+    "Aynur Həkimova"
+   ],
+   "value": "dinamik və sıx montaj",
+   "level": 1,
+   "scope": "client",
+   "date": "2026-12-02",
+   "source": "istifadəçi, Phase 3 §3",
+   "confidence": "user_confirmed"
+  },
+  {
+   "id": "u005",
+   "topic": "straighten",
+   "clients": [
+    "Aygün Süleymanova"
+   ],
+   "value": "kadr əyriliyi lazım olduqda TƏBİİ şəkildə (ölçülmüş, süni deyil) düzəldilir",
+   "level": 1,
+   "scope": "client",
+   "date": "2026-12-02",
+   "source": "istifadəçi, Phase 3 §3",
+   "confidence": "user_confirmed"
+  },
+  {
+   "id": "u006",
+   "topic": "face_color",
+   "clients": [
+    "*"
+   ],
+   "value": "üz sarı/narıncı görünməsin; təbii dəri rəngi qorunur",
+   "level": 1,
+   "scope": "all",
+   "date": "2026-12-02",
+   "source": "istifadəçi, Phase 3 §3 (+ 2026-12-01)",
+   "confidence": "user_confirmed"
+  },
+  {
+   "id": "u007",
+   "topic": "pauses",
+   "clients": [
+    "*"
+   ],
+   "value": "pauzalar danışığın məna və ritminə görə kəsilir (saniyə həddi yalnız namizəd tapır, qərar deyil)",
+   "level": 1,
+   "scope": "all",
+   "date": "2026-12-02",
+   "source": "istifadəçi, Phase 3 §3",
+   "confidence": "user_confirmed"
+  },
+  {
+   "id": "u008",
+   "topic": "last_words",
+   "clients": [
+    "*"
+   ],
+   "value": "son sözlər kəsilmir (quyruq payı + ölçülmüş yoxlama)",
+   "level": 1,
+   "scope": "all",
+   "date": "2026-12-02",
+   "source": "istifadəçi, Phase 3 §3",
+   "confidence": "user_confirmed"
+  },
+  {
+   "id": "u009",
+   "topic": "av_sync",
+   "clients": [
+    "*"
+   ],
+   "value": "səs və görüntü sinxronu hər təhvildən əvvəl yoxlanır",
+   "level": 1,
+   "scope": "all",
+   "date": "2026-12-02",
+   "source": "istifadəçi, Phase 3 §3",
+   "confidence": "user_confirmed"
+  },
+  {
+   "id": "u010",
+   "topic": "deliverable",
+   "clients": [
+    "*"
+   ],
+   "value": "standart: BİR keyfiyyətli yekun montaj; alternativ variantlar yalnız ehtiyac olduqda",
+   "level": 1,
+   "scope": "all",
+   "date": "2026-12-02",
+   "source": "istifadəçi, Phase 3 §3",
+   "confidence": "user_confirmed"
+  },
+  {
+   "id": "u011",
+   "topic": "speed_target",
+   "clients": [
+    "*"
+   ],
+   "value": "4–5 dəq/video optimallaşdırma HƏDƏFİDİR, məcburi keyfiyyət məhdudiyyəti deyil",
+   "level": 1,
+   "scope": "all",
+   "date": "2026-12-02",
+   "source": "istifadəçi, Phase 3 §3",
+   "confidence": "user_confirmed"
+  },
+  {
+   "id": "u005b",
+   "topic": "profile",
+   "clients": [
+    "Aygün Süleymanova"
+   ],
+   "value": "əvvəlki təsdiqlənmiş krem + zeytun profili qorunur",
+   "level": 1,
+   "scope": "client",
+   "date": "2026-12-02",
+   "source": "istifadəçi, Phase 3 §3",
+   "confidence": "user_confirmed"
+  }
+ ]
+}

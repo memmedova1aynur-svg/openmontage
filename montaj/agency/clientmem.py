@@ -126,3 +126,18 @@ def migrate_not_edited_to_archive() -> int:
         m["updated"] = time.strftime("%Y-%m-%d")
         f.write_text(json.dumps(m, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return n
+
+
+def resolve_conflict(client: str, topic: str, resolution: str, by: str, rule_ids: list[str], veto: str = "istifadəçi geri qaytara bilər") -> bool:
+    """Açıq ziddiyyəti `resolved` edir (qeyd silinmir; hal/həll/kim/tarix əlavə olunur)."""
+    m = load(client)
+    hit = False
+    for c in m["conflicts"]:
+        if isinstance(c, dict) and c.get("topic") == topic and c.get("status") == "open":
+            c.update({"status": "resolved", "resolution": resolution, "resolved_by": by, "rule_ids": rule_ids, "veto": veto,
+                      "resolved_on": time.strftime("%Y-%m-%d")})
+            hit = True
+    if hit:
+        m["updated"] = time.strftime("%Y-%m-%d")
+        path(client).write_text(json.dumps(m, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return hit

@@ -1,11 +1,11 @@
 {
  "client": "Nərgiz Məmmədova",
  "rule": "İki standart AYRI saxlanır. Heç biri digərini avtomatik əvəz etmir; ziddiyyətli parametrlərdə (rəng, cover) agent istifadəçidən seçim istəyir və ya aktiv standartı qeyd edir.",
- "active_standard": null,
+ "active_standard": "registry_visual_identity (vizual kimlik) + video_montage_profile (digər parametrlər)",
  "standards": {
   "registry_visual_identity": {
    "source": "AGENCY 2027 Brand & Editing DNA Registry v1 (02.12.2026) — ilkin iş standartı",
-   "status": "proposed",
+   "status": "approved_direction (2026-12-02)",
    "editing_dna": "Açıq krem və qırmızı, premium sadə cover, dinamik nümunələr",
    "palette_words": [
     "açıq krem",
@@ -21,7 +21,8 @@
     "krem",
     "məhdud qızılı vurğu"
    ],
-   "note": "Dəyişdirilmir; profil faylına toxunulmayıb."
+   "note": "Dəyişdirilmir; profil faylına toxunulmayıb.",
+   "palette_words_superseded_by_identity": true
   }
  },
  "conflicting_parameters": [
@@ -32,5 +33,14 @@
   "premium sadə cover üslubu",
   "dinamik nümunələr",
   "krem (hər ikisində var)"
+ ],
+ "decision": {
+  "date": "2026-12-02",
+  "by": "istifadəçi",
+  "text": "Vizual kimlik açıq krem və qırmızı istiqamətindədir; montaj profilinin digər işlək parametrləri qorunur."
+ },
+ "conflicting_parameters_resolved": [
+  "rəng ailəsi → krem+qırmızı",
+  "cover rəngləri → krem+qırmızı"
  ]
 }

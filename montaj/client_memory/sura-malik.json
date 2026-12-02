@@ -31,6 +31,11 @@
    "type": "profile",
    "ref": "templates/expert-reels/experts/sura-malik.json",
    "note": "profil: 10 history qeydi"
+  },
+  {
+   "type": "user",
+   "ref": "Phase 3 göstərişi 2026-12-02",
+   "note": "istifadəçi mesajı"
   }
  ],
  "access": {
@@ -113,6 +118,15 @@
    "confidence": "reported",
    "scope": "client",
    "source": "session_01QtEJT4rrCzaYpDGAKuNbx1"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "Sura: bağça həyatı, 0–6 yaş inkişafı və mütəxəssis hazırlığı istiqamətini nəzərə al. Laktasiya biliklərini silmə.",
+   "kind": "məzmun",
+   "rule": "Mövqe: bağça həyatı, 0–6 yaş, mütəxəssis hazırlığı; laktasiya bilikləri saxlanır",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "istifadəçi, Phase 3 §3"
   }
  ],
  "recurring_errors": [
@@ -134,7 +148,7 @@
  "conflicts": [
   {
    "topic": "mövqe / auditoriya",
-   "status": "open",
+   "status": "resolved",
    "a": {
     "source": "Registry v1",
     "value": "Laktasiya və uşaq inkişafı üzrə təlimçi"
@@ -143,7 +157,15 @@
     "source": "istifadəçi 2026-12-01 (Sura sessiyası)",
     "value": "laktasiya arxa plana; mövzu bağça həyatı, 0–6 yaş inkişaf, müəllim təlimləri"
    },
-   "note": "Registry köhnəlmiş ola bilər — istifadəçi təsdiqləməlidir"
+   "note": "Registry köhnəlmiş ola bilər — istifadəçi təsdiqləməlidir",
+   "resolution": "Sura: bağça həyatı + 0–6 yaş + mütəxəssis hazırlığı; laktasiya bilikləri saxlanır (Registry v1 köhnəlib)",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u003",
+    "r001"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
   }
  ],
  "open_items": [

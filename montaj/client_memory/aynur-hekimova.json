@@ -16,6 +16,11 @@
    "type": "branch",
    "ref": "claude/aynur-hakimova-video-sr276l",
    "note": "render: wbPreserve və s."
+  },
+  {
+   "type": "user",
+   "ref": "Phase 3 göstərişi 2026-12-02",
+   "note": "istifadəçi mesajı"
   }
  ],
  "access": {
@@ -116,6 +121,15 @@
    "confidence": "reported",
    "scope": "client",
    "source": "session_01QtEJT7ugwnVzwiayqpbi5X"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "Aynur Həkimova: dinamik və sıx montaj.",
+   "kind": "kəsim",
+   "rule": "Dinamik, sıx montaj",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "istifadəçi, Phase 3 §3"
   }
  ],
  "recurring_errors": [
@@ -135,7 +149,7 @@
  "conflicts": [
   {
    "topic": "kəsim ritmi",
-   "status": "open",
+   "status": "resolved",
    "a": {
     "source": "Registry v1",
     "value": "təmkinli kəsim"
@@ -144,7 +158,15 @@
     "source": "istifadəçi 2026-12-01",
     "value": "sıx, daha dinamik, peşəkar Reels; A/O/U və fasilələr çıxarılsın"
    },
-   "note": "Təsdiqli son istifadəçi göstərişi üstündür; registry-ni yeniləmək lazımdır"
+   "note": "Təsdiqli son istifadəçi göstərişi üstündür; registry-ni yeniləmək lazımdır",
+   "resolution": "Dinamik və sıx montaj (u004) Registry-nin 'təmkinli'sini əvəz edir",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u004",
+    "r002"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
   }
  ],
  "open_items": [

@@ -21,6 +21,11 @@
    "type": "file",
    "ref": "montaj/agency/standards/nargiz-mammadova.json",
    "note": "iki AYRI standart (registry kimliyi ↔ montaj profili)"
+  },
+  {
+   "type": "user",
+   "ref": "Phase 3 göstərişi 2026-12-02",
+   "note": "istifadəçi mesajı"
   }
  ],
  "access": {
@@ -131,6 +136,15 @@
    "confidence": "user_confirmed",
    "scope": "client",
    "source": "session_01QtEJT4Vws97L9SRRDvT3AG"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "Nərgiz: vizual kimlik açıq krem və qırmızı istiqamətindədir. Montaj profilinin digər işlək parametrlərini qoru.",
+   "kind": "rəng",
+   "rule": "Vizual kimlik: açıq krem + qırmızı; qalan profil parametrləri saxlanır",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "istifadəçi, Phase 3 §3"
   }
  ],
  "recurring_errors": [
@@ -153,7 +167,7 @@
  "conflicts": [
   {
    "topic": "rəng kimliyi",
-   "status": "open",
+   "status": "resolved",
    "a": {
     "source": "Registry v1 (ilkin standart)",
     "value": "Açıq krem və qırmızı, premium sadə cover"
@@ -162,7 +176,15 @@
     "source": "təsdiqli montaj profili + 29.11 'qırmızı kənar ikonları çıxart' (istifadəçi)",
     "value": "tünd lacivərt, açıq mavi, krem, məhdud qızılı; qırmızı kənar ikonlar istənilmir"
    },
-   "note": "İki standart AYRI saxlanır (standards/nargiz-mammadova.json). Qırmızı bir müştəri sözü ilə kənar ikonda rədd edilib, registry isə qırmızını identitet kimi verir — istifadəçi seçməlidir, avtomatik dəyişmə yoxdur"
+   "note": "İki standart AYRI saxlanır (standards/nargiz-mammadova.json). Qırmızı bir müştəri sözü ilə kənar ikonda rədd edilib, registry isə qırmızını identitet kimi verir — istifadəçi seçməlidir, avtomatik dəyişmə yoxdur",
+   "resolution": "Vizual kimlik açıq krem + qırmızı (u001); montaj profilinin digər parametrləri qalır; theme kodları çalar kimi türədilib",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u001",
+    "r004"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
   }
  ],
  "open_items": [

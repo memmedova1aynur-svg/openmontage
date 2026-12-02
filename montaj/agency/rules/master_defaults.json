@@ -1,0 +1,16 @@
+{
+ "_note": "Ümumi Master Editing System qaydaları (level 4) və ilkin/təsdiqlənməmiş təkliflər (level 5). MONTAJ_QAYDALARI.md-dən çıxarılıb.",
+ "rules": [
+  {"id": "m001", "topic": "mirror", "clients": ["*"], "value": "hflip/güzgü yalnız istifadəçi istəyəndə və ya müştəri üçün təsdiqli olduqda", "level": 4, "source": "MONTAJ_QAYDALARI §3"},
+  {"id": "m002", "topic": "dissolve_cuts", "clients": ["*"], "value": "danışıq kəsimində dissolve yoxdur; sakitlikdə kəsim + 12 ms səs keçidi", "level": 4, "source": "MONTAJ_QAYDALARI §4"},
+  {"id": "m003", "topic": "background_blur", "clients": ["*"], "value": "fon bulanıqlaşdırma/qaraltma yalnız istifadəçi istəyəndə və kənar artefaktsızdırsa", "level": 4, "source": "IS_AXINI 3c + istifadəçi sessiyaları"},
+  {"id": "m004", "topic": "color_grade", "clients": ["*"], "value": "look: auto; sabit müştəri filtri yoxdur", "level": 4, "source": "IS_AXINI 'Görüntü keyfiyyəti'"},
+  {"id": "m005", "topic": "straighten", "clients": ["*"], "value": "əyrilik ölçülür və yalnız ölçülübsə düzəldilir", "level": 4, "source": "framefix"},
+  {"id": "m006", "topic": "deliverable", "clients": ["*"], "value": "3 storyboard variantı", "level": 4, "source": "MONTAJ_QAYDALARI §1.3"},
+  {"id": "m007", "topic": "pauses", "clients": ["*"], "value": "mexaniki saniyə həddi ilə kəsim yoxdur (≥1,2 s yalnız namizəd)", "level": 4, "source": "Error Library g001"},
+  {"id": "r001", "topic": "positioning", "clients": ["Sura Malik"], "value": "Laktasiya və uşaq inkişafı üzrə təlimçi", "level": 5, "source": "Registry v1 (ilkin)"},
+  {"id": "r002", "topic": "cut_rhythm", "clients": ["Aynur Həkimova"], "value": "təmkinli kəsim", "level": 5, "source": "Registry v1 (ilkin)"},
+  {"id": "r003", "topic": "broll_animation", "clients": ["Lamiyə İsmayılova"], "value": "yalnız real ara kadrlar, animasiya yox", "level": 5, "source": "Registry v1 (ilkin)"},
+  {"id": "r004", "topic": "visual_identity", "clients": ["Nərgiz Məmmədova"], "value": "açıq krem və qırmızı", "level": 5, "source": "Registry v1 (ilkin)"}
+ ]
+}

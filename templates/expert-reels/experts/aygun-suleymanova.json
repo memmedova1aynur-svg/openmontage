@@ -39,5 +39,10 @@
     "registry_editing_dna": "Səmimi refleksiya; klinik ekspertlik iddiası yox.",
     "registry_brand_dna": "Psixologiya tələbəsi; öyrənmə psixologiyası, motivasiya.",
     "note": "Əvvəl 02.12.2026-da bu faylın yerinə branch-dan xəbərsiz 'ilkin' profil yaradılmışdı (rəng təsdiqlənməyib yazılmışdı) — YANLIŞ idi; indi mövcud real profil bərpa olundu. Registry ilə fərqlər (fəaliyyət təsviri) client_memory-də ziddiyyət kimi açıqdır."
+  },
+  "framing_policy": {
+    "straighten": "lazım olduqda təbii şəkildə (ölçülmüş əyrilik); süni/həddindən artıq yox",
+    "profile": "krem + zeytun təsdiqlənmiş profil qorunur",
+    "source": "istifadəçi, Phase 3 (2026-12-02)"
   }
 }

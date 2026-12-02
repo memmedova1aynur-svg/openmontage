@@ -180,9 +180,10 @@ def test_profiles_preserved_and_new_profiles_load():
 
 def test_nargiz_standards_kept_separate():
     s = dna.standards("Nərgiz Məmmədova")
-    assert set(s["standards"]) == {"registry_visual_identity", "video_montage_profile"} and s["active_standard"] is None
+    assert set(s["standards"]) == {"registry_visual_identity", "video_montage_profile"} and s["decision"]["date"] == "2026-12-02"
     prof = dna.profile("Nərgiz Məmmədova")
-    assert "lacivərt" in str(prof["palette"]) or "lacivərt" in str(prof)             # mövcud profil dəyişməyib
+    assert "krem və qırmızı" in prof["palette"]["family"] and "lacivərt" in str(prof["palette"]["legacy"])    # yeni kimlik + köhnə saxlanıb
+    assert prof["theme_legacy"]["primary"] and prof["theme"]["primary"] != prof["theme_legacy"]["primary"]
 
 
 def test_drive_pages_complete_flag(tmp_path):

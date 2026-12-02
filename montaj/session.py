@@ -97,6 +97,13 @@ def cmd_new(a: argparse.Namespace) -> None:
     options = {"format": a.format or [], "goal": a.goal or [], "style": a.style or [], "extras": a.extras or [],
                "duration": a.duration, "cutMode": a.cut, "aspect": a.aspect, "language": "az", "useAi": False}
     prof = expert_profile(a.client) if a.client else None
+    if a.client:  # Error Prevention: müştərinin təsdiqli qaydaları, Error Library və yoxlamalar yeni montajdan əvvəl avtomatik oxunur (best-effort)
+        try:
+            from montaj.agency import prevention
+
+            print(prevention.summary(a.client))
+        except Exception as _e:  # noqa: BLE001
+            print(f"(qaydalar oxunmadı: {_e})")
     if prof and glossary_terms(prof):
         options["hotwords"] = " ".join(glossary_terms(prof))  # Whisper-ə müştərinin terminləri
     proj = store.load(pid)

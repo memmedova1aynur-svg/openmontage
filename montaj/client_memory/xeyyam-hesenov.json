@@ -126,7 +126,7 @@
  "conflicts": [
   {
    "topic": "güzgü (mirror)",
-   "status": "open",
+   "status": "resolved",
    "a": {
     "source": "Xəyyam 'hər videoda məcburi' (2026-11-28/29)",
     "value": "mirror=true hər videoda"
@@ -135,11 +135,19 @@
     "source": "IS_AXINI 3. / MONTAJ_QAYDALARI §3 / Rəhimə 2026-11-01",
     "value": "hflip yalnız istifadəçi istəyəndə"
    },
-   "note": "Xəyyam üçün təsdiqli (user: 'mükəmməl, bütün videolara eyni metod'); ümumi qayda ilə ziddiyyət — müştəri-səviyyəli istisna kimi saxla"
+   "note": "Xəyyam üçün təsdiqli (user: 'mükəmməl, bütün videolara eyni metod'); ümumi qayda ilə ziddiyyət — müştəri-səviyyəli istisna kimi saxla",
+   "resolution": "Müştəri-səviyyəli təsdiqli DNA (c001) Master-ı əvəz edir — Xəyyam istisnası",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "c001",
+    "m001"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
   },
   {
    "topic": "pauza həddi",
-   "status": "open",
+   "status": "resolved",
    "a": {
     "source": "Xəyyam metodu (2026-11-29)",
     "value": "yalnız >0,55 s kəsilir"
@@ -148,11 +156,19 @@
     "source": "Error Library g001 (2026-11-25)",
     "value": "saniyə həddi ilə mexaniki kəsim yoxdur"
    },
-   "note": "Xəyyam metodu tarixcə sonradır; müştəri-səviyyəli istisna kimi saxla, istifadəçi təsdiqləsin"
+   "note": "Xəyyam metodu tarixcə sonradır; müştəri-səviyyəli istisna kimi saxla, istifadəçi təsdiqləsin",
+   "resolution": "Daha son ümumi göstəriş (u007) üstündür: 0,55 s yalnız namizəd tapır, qərar məna/ritmə görədir",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u007",
+    "c005"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
   },
   {
    "topic": "rəng korreksiyası",
-   "status": "open",
+   "status": "resolved",
    "a": {
     "source": "Xəyyam 'yumşaq' variant (user seçdi)",
     "value": "sabit parametrlər + fon firuzə 18 %"
@@ -161,7 +177,15 @@
     "source": "Error Library g002 / IS_AXINI look: auto",
     "value": "müştəriyə bağlı sabit filtr yoxdur"
    },
-   "note": "Xəyyam üçün istifadəçi seçimidir; saxla, ümumiləşdirmə"
+   "note": "Xəyyam üçün istifadəçi seçimidir; saxla, ümumiləşdirmə",
+   "resolution": "'Yumşaq' variant (c006) qalır, amma üz sarı/narıncı olmasın qaydası (u006) üstündür və ölçülür",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "c006",
+    "u006"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
   }
  ],
  "open_items": [],

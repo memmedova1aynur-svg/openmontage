@@ -16,6 +16,11 @@
    "type": "profile",
    "ref": "templates/expert-reels/experts/aygun-suleymanova.json",
    "note": "profil bərpa olundu (branch ayguen-profile)"
+  },
+  {
+   "type": "user",
+   "ref": "Phase 3 göstərişi 2026-12-02",
+   "note": "istifadəçi mesajı"
   }
  ],
  "access": {
@@ -94,6 +99,15 @@
    "confidence": "reported",
    "scope": "client",
    "source": "session_01QtEJT4vjs4mCv5VCbVZNDj"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "Aygün: əvvəlki təsdiqlənmiş krem və zeytun profilini qoru. Kadr əyriliyini lazım olduqda təbii şəkildə düzəlt.",
+   "kind": "kadraj",
+   "rule": "Krem+zeytun profili saxlanır; əyrilik lazım olduqda təbii düzəlir",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "istifadəçi, Phase 3 §3"
   }
  ],
  "recurring_errors": [
@@ -112,7 +126,7 @@
  "conflicts": [
   {
    "topic": "fəaliyyət təsviri",
-   "status": "open",
+   "status": "resolved",
    "a": {
     "source": "Registry v1",
     "value": "Psixologiya tələbəsi; klinik ekspertlik iddiası yox"
@@ -121,11 +135,19 @@
     "source": "branch ayguen-profile (29.11) / magical-planck (23.11)",
     "value": "'Öyrənmə, yaddaş və öz-özünü təşkil üzrə praktik məsləhətlər' / 'Psixoloq və təlimçi'"
    },
-   "note": "Üç mənbə üç təsvir verir; titul yalnız danışıqdan/istifadəçidən (profil qaydası) — istifadəçi təsdiqi lazımdır"
+   "note": "Üç mənbə üç təsvir verir; titul yalnız danışıqdan/istifadəçidən (profil qaydası) — istifadəçi təsdiqi lazımdır",
+   "resolution": "Təsdiqli profil təsviri (level 2) Registry-ni (level 5) əvəz edir; titul yalnız danışıqdan/istifadəçidən",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "c-profile",
+    "r-registry"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
   },
   {
    "topic": "əyrilik/rotate",
-   "status": "open",
+   "status": "resolved",
    "a": {
     "source": "profil cautions (branch 29.11): 'rotate tətbiq olunmur: divar düzdür, framefix ölçməsi yanlışdır'",
     "value": "rotate yox"
@@ -134,7 +156,15 @@
     "source": "istifadəçi 2026-11-29 (Aygün sessiyası)",
     "value": "'Eğriliği düzeltməmişsən... rakursu ayarlamamışsan'"
    },
-   "note": "Eyni gün iki əks göstəriş: istifadəçi sonuncu sözdür, amma profil qaydası rotate-i qadağan edir — açıq qalır, istifadəçi aydınlaşdırsın"
+   "note": "Eyni gün iki əks göstəriş: istifadəçi sonuncu sözdür, amma profil qaydası rotate-i qadağan edir — açıq qalır, istifadəçi aydınlaşdırsın",
+   "resolution": "Əyrilik lazım olduqda ölçülərək təbii düzəlir (u005) — 'rotate yox' profil qaydasını əvəz edir",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u005",
+    "c008"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
   }
  ],
  "open_items": [

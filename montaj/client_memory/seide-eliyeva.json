@@ -57,7 +57,7 @@
  "conflicts": [
   {
    "topic": "güzgü (hflip)",
-   "status": "open",
+   "status": "resolved",
    "a": {
     "source": "profil history saide-01…10",
     "value": "hflip tətbiq edilib"
@@ -66,7 +66,14 @@
     "source": "Rəhimə qeydi 2026-11-01 + IS_AXINI",
     "value": "hflip yox / yalnız istifadəçi istəyəndə"
    },
-   "note": "Səidə üçün cari seçimi istifadəçi təsdiqləməlidir"
+   "note": "Səidə üçün cari seçimi istifadəçi təsdiqləməlidir",
+   "resolution": "Təsdiqli müştəri qaydası yoxdur → Master (m001): hflip yalnız istifadəçi istəyəndə; profil history tarixidir",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "m001"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
   }
  ],
  "open_items": [],
