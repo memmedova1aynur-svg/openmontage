@@ -43,6 +43,32 @@ def main(argv: list[str] | None = None) -> int:
     mm = sub.add_parser("memory")
     mm.add_argument("sub", choices=["summary", "show", "conflicts"])
     mm.add_argument("--client")
+    au = sub.add_parser("automation")
+    au.add_argument("sub", choices=["ingest", "board", "next", "route", "complete", "revision"])
+    au.add_argument("--files")
+    au.add_argument("--report", action="append")
+    au.add_argument("--assignments")
+    au.add_argument("--assignments-title", default="")
+    au.add_argument("--direct-id", action="append")
+    au.add_argument("--date", default="")
+    au.add_argument("--client")
+    au.add_argument("--task")
+    au.add_argument("--status")
+    au.add_argument("--link", default="")
+    au.add_argument("--qc", help="JSON: {passed:bool, unverified:[…]}")
+    au.add_argument("--duration", type=float)
+    au.add_argument("--note", default="")
+    fb = sub.add_parser("feedback")
+    fb.add_argument("sub", choices=["add", "rules", "promote"])
+    fb.add_argument("--category", choices=["GLOBAL RULE", "CLIENT RULE", "VIDEO RULE"])
+    fb.add_argument("--client")
+    fb.add_argument("--file-id", default="")
+    fb.add_argument("--type", default="other")
+    fb.add_argument("--cause", default="")
+    fb.add_argument("--fix", default="")
+    fb.add_argument("--rule", default="")
+    fb.add_argument("--id")
+    fb.add_argument("--to", choices=["client", "global"])
     pg = sub.add_parser("drive")
     pg.add_argument("sub", choices=["merge"])
     pg.add_argument("--pages", nargs="+", required=True)
@@ -82,6 +108,36 @@ def main(argv: list[str] | None = None) -> int:
                 from montaj.agency import queue
 
                 print(json.dumps(queue.plan(rows), ensure_ascii=False, indent=1))
+    elif a.cmd == "automation":
+        from montaj.agency import automation, mgmt
+
+        if a.sub == "ingest":
+            data = json.loads(Path(a.files).read_text(encoding="utf-8"))
+            reps = [(x.split("=", 1)[0], Path(x.split("=", 1)[1]).read_text(encoding="utf-8")) for x in a.report or []]
+            asg = mgmt.assignments(Path(a.assignments).read_text(encoding="utf-8"), a.assignments_title) if a.assignments else []
+            rows = tasks.scan(data["files"], data["folders"], list(dna.PROFILE_OF), reps, asg, a.direct_id)
+            print(json.dumps(automation.ingest(rows, a.date), ensure_ascii=False, indent=1))
+        elif a.sub == "board":
+            print(json.dumps(automation.board(), ensure_ascii=False, indent=1))
+        elif a.sub == "next":
+            print(json.dumps(automation.next_tasks(a.client), ensure_ascii=False, indent=1))
+        elif a.sub == "route":
+            for t in automation.next_tasks(a.client):
+                print(json.dumps(automation.route(t), ensure_ascii=False, indent=1))
+        elif a.sub == "revision":
+            print(json.dumps(automation.revision(a.client, a.task, a.note), ensure_ascii=False, indent=1))
+        else:
+            qc = json.loads(a.qc) if a.qc else None
+            print(json.dumps(automation.complete(a.client, a.task, a.status, link=a.link, qc=qc, duration_s=a.duration, date=a.date), ensure_ascii=False, indent=1))
+    elif a.cmd == "feedback":
+        from montaj.agency import feedback
+
+        if a.sub == "add":
+            print(json.dumps(feedback.record(category=a.category, client=a.client, type=a.type, cause=a.cause, fix=a.fix, rule=a.rule, source_file_id=a.file_id), ensure_ascii=False, indent=1))
+        elif a.sub == "promote":
+            print(json.dumps(feedback.promote(a.client, a.id, a.to), ensure_ascii=False, indent=1))
+        else:
+            print(json.dumps(feedback.rules_for(a.client, a.file_id), ensure_ascii=False, indent=1))
     elif a.cmd == "mode":
         from montaj.agency import mode
 

@@ -35,3 +35,6 @@ Mövcud Drive videoları `ARCHIVE — UNVERIFIED`: montaj tapşırığı sayma, 
 
 ## SÜRƏT STANDARTI (MONTAJ_QAYDALARI.md §14 — DAİMİ)
 Vaxt: endirmədən QC-dən keçmiş MP4-ə — standart 4–5 dəq, mürəkkəb 6–7, maksimum 10 (`perf.Run` hər mərhələni qeyd edir; gözləmə/şəbəkə ayrıca). Whisper yalnız large-v3-turbo; model/analiz keşi; QC paralel (`qc_suite`); bir keyfiyyətli final variant; yalnız dəyişəni yenidən render. 10 dəq aşılsa: səbəb, lazımsız əməliyyatı dayandır, işi qoru, hesabatda göstər; yoxlanılmamış videonu COMPLETED yazma. PRODUCTION rejimi: hər video üçün tam test YOX (`mode.needs_full_tests`), konkret video QC həmişə; DEVELOPMENT: kod/test. İstifadəçi telefondadır — kompüter/terminal tələb etmə.
+
+## PHASE 6 — Management ↔ müştəri iş mühitləri (MONTAJ_QAYDALARI.md §15)
+Bu söhbət yalnız sistem/qayda/skill/avtomatlaşdırma üçündür; müştəri montajı burada icra olunmur. Müştəri söhbətində: `automation next --client "<ad>"` (növbə), `dna brief`, `feedback rules --client … --file-id …` oxu; iş bitəndə `automation complete` (COMPLETED yalnız link + QC keçib). Düzəlişi GLOBAL/CLIENT/VIDEO RULE kimi yaz (defolt VIDEO; daimiləşdirmə yalnız istifadəçi qərarı). Dublikat/arxiv növbəyə düşmür; icra qapısı bağlıdır.

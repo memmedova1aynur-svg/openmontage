@@ -1,0 +1,149 @@
+{
+ "_note": "Müştəri → daimi iş mühiti: client_id, profil, yaddaş faylı, MÖVCUD Claude Code söhbəti (session_id). Söhbətlər birləşdirilmir. Siyahı 2026-12-02 list_sessions (ilk 50) əsasında; tapılmayanlar null.",
+ "clients": {
+  "Sura Malik": {
+   "client_id": "CL-sura-malik",
+   "slug": "sura-malik",
+   "profile": "sura-malik",
+   "memory": "montaj/client_memory/sura-malik.json",
+   "session_id": "session_01QtEJT4rrCzaYpDGAKuNbx1",
+   "session_title": "Sura Malik"
+  },
+  "Rəhimə Niyazlı": {
+   "client_id": "CL-rehime-niyazli",
+   "slug": "rehime-niyazli",
+   "profile": "rahime-niyazli",
+   "memory": "montaj/client_memory/rehime-niyazli.json",
+   "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
+   "session_title": "Rəhimə Niyazlı video montajı"
+  },
+  "Aynur Həkimova": {
+   "client_id": "CL-aynur-hekimova",
+   "slug": "aynur-hekimova",
+   "profile": "aynur-hakimova",
+   "memory": "montaj/client_memory/aynur-hekimova.json",
+   "session_id": "session_01QtEJT7ugwnVzwiayqpbi5X",
+   "session_title": "Aynur Həkimova"
+  },
+  "Nərgiz Məmmədova": {
+   "client_id": "CL-nergiz-memmedova",
+   "slug": "nergiz-memmedova",
+   "profile": "nargiz-mammadova",
+   "memory": "montaj/client_memory/nergiz-memmedova.json",
+   "session_id": "session_01QtEJT4Vws97L9SRRDvT3AG",
+   "session_title": "Nərgiz Məmmədova"
+  },
+  "Səidə Əliyeva": {
+   "client_id": "CL-seide-eliyeva",
+   "slug": "seide-eliyeva",
+   "profile": "saide-aliyeva",
+   "memory": "montaj/client_memory/seide-eliyeva.json",
+   "session_id": "session_01QtEJT7Cg84PBTzJFWkojCY",
+   "session_title": "Səidə Əliyeva"
+  },
+  "Aytən Cəlilova": {
+   "client_id": "CL-ayten-celilova",
+   "slug": "ayten-celilova",
+   "profile": "aytan-calilova",
+   "memory": "montaj/client_memory/ayten-celilova.json",
+   "session_id": "session_01QtEJT8dqUyat3AMSSMQ2Lz",
+   "session_title": "Aytən Cəlilova"
+  },
+  "Lamiyə İsmayılova": {
+   "client_id": "CL-lamiye-ismayilova",
+   "slug": "lamiye-ismayilova",
+   "profile": "lamiye",
+   "memory": "montaj/client_memory/lamiye-ismayilova.json",
+   "session_id": "session_01QtEJT4djvKkd8AXsub1kCP",
+   "session_title": "Lamiyə ismayılova"
+  },
+  "Xəyyam Həsənov": {
+   "client_id": "CL-xeyyam-hesenov",
+   "slug": "xeyyam-hesenov",
+   "profile": "xeyyam-hasanov",
+   "memory": "montaj/client_memory/xeyyam-hesenov.json",
+   "session_id": "session_01QtEJT8rnbm4fBb4Z1S1FXk",
+   "session_title": "Xəyyam Həsənov"
+  },
+  "Aygün Süleymanova": {
+   "client_id": "CL-aygun-suleymanova",
+   "slug": "aygun-suleymanova",
+   "profile": "aygun-suleymanova",
+   "memory": "montaj/client_memory/aygun-suleymanova.json",
+   "session_id": "session_01QtEJT4vjs4mCv5VCbVZNDj",
+   "session_title": "Aygün Süleymanova"
+  },
+  "Xalidə Baycan": {
+   "client_id": "CL-xalide-baycan",
+   "slug": "xalide-baycan",
+   "profile": "xalide-baycan",
+   "memory": "montaj/client_memory/xalide-baycan.json",
+   "session_id": "session_01QtEJT4g5KAwvW1fg6B5zpG",
+   "session_title": "Xalidə Baycan"
+  },
+  "Nilufər Mehdiyeva": {
+   "client_id": "CL-nilufer-mehdiyeva",
+   "slug": "nilufer-mehdiyeva",
+   "profile": "nilufer-mehdiyeva",
+   "memory": "montaj/client_memory/nilufer-mehdiyeva.json",
+   "session_id": "session_01QtEJT64hNRbDvCBVaH4Qhj",
+   "session_title": "Nilufər Mehdiyeva"
+  },
+  "DataClone": {
+   "client_id": "CL-dataclone",
+   "slug": "dataclone",
+   "profile": "data-clone-academy",
+   "memory": "montaj/client_memory/dataclone.json",
+   "session_id": "session_01QtEJT7J64NAYediVYvtfAa",
+   "session_title": "Data Clone"
+  },
+  "Günel Dəmirova": {
+   "client_id": "CL-gunel-demirova",
+   "slug": "gunel-demirova",
+   "profile": "gunel-damirova",
+   "memory": "montaj/client_memory/gunel-demirova.json",
+   "session_id": "session_01QtEJT6HxqyFLLUuTvQLgjm",
+   "session_title": "Günel Dəmirova"
+  },
+  "Murad Elxan": {
+   "client_id": "CL-murad-elxan",
+   "slug": "murad-elxan",
+   "profile": "murad-mirzayev",
+   "memory": "montaj/client_memory/murad-elxan.json",
+   "session_id": "session_01QtEJT4wLqFFeWtofXEiF72",
+   "session_title": "Murad Mirzəyev"
+  },
+  "Pikment": {
+   "client_id": "CL-pikment",
+   "slug": "pikment",
+   "profile": "pikment",
+   "memory": "montaj/client_memory/pikment.json",
+   "session_id": "session_01QtEJT6SSajYY9Pv68TqwD7",
+   "session_title": "Pikment"
+  },
+  "Aynur Məmmədova — Personal Brand": {
+   "client_id": "CL-aynur-memmedova-personal",
+   "slug": "aynur-memmedova-personal-brand",
+   "profile": "aynur-mammadova-personal",
+   "memory": "montaj/client_memory/aynur-memmedova-personal-brand.json",
+   "session_id": "session_01QtEJT8gdApSiV7ykNnXGbp",
+   "session_title": "Aynur Məmmədova (ARXİV statusunda)"
+  },
+  "Company Brand": {
+   "client_id": "CL-company-brand",
+   "slug": "company-brand",
+   "profile": "company-brand",
+   "memory": "montaj/client_memory/company-brand.json",
+   "session_id": null,
+   "session_title": null
+  },
+  "Ülkər Rəşidova": {
+   "client_id": "CL-ulker-residova",
+   "slug": "ulker-residova",
+   "profile": null,
+   "memory": "montaj/client_memory/ulker-residova.json",
+   "session_id": "session_01QtEJT5XpkLFSE9SzFp4J9z",
+   "session_title": "Ülkər"
+  }
+ }
+}
