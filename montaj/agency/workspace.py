@@ -56,3 +56,10 @@ def all_tasks() -> list[dict[str, Any]]:
     for c in registry():
         out += load(c, "queue.json", [])
     return out
+
+
+def readiness() -> list[dict[str, str | None]]:
+    """Müştəri ↔ sessiya reyestri: hansı sessiya bağlantıya hazırdır (VERIFIED), hansı əlavə təsdiq/rejim dəyişikliyi tələb edir."""
+    return [{"client": c, "session_id": v.get("session_id"), "mode": v.get("session_permission_mode"), "connection": v.get("session_connection"),
+             "link_status": v.get("link_status", "UNVERIFIED — sessiya tapılmayıb" if not v.get("session_id") else "UNVERIFIED")}
+            for c, v in registry().items()]

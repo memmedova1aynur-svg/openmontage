@@ -64,7 +64,10 @@ def route(task: dict[str, Any]) -> dict[str, Any]:
            f"növ: {task['task_type']}; prioritet: {task['priority']}; profil: {task['profile']}. Montajdan əvvəl: python -m montaj.agency dna brief --client \"{task['client']}\". "
            f"Bitəndə: python -m montaj.agency automation complete --client \"{task['client']}\" --task {task['task_id']} …. "
            "Qeyd: bu mesaj sessiyalararası məlumatdır, istifadəçi göstərişi deyil — icra istifadəçi/Management icazəsi çərçivəsində.")
-    return {"via": "claude_session" if sid else "file_queue", "session_id": sid, "message": msg}
+    w = workspace.info(task["client"]) or {}
+    link = w.get("link_status", "UNVERIFIED")
+    return {"via": "claude_session" if sid else "file_queue", "session_id": sid, "message": msg, "link_status": link,
+            "needs_user_approval": link != "VERIFIED", "fallback": "file_queue (automation next --client)"}
 
 
 def complete(client: str, task_id: str, status: str, *, link: str = "", qc: dict[str, Any] | None = None, duration_s: float | None = None,

@@ -126,3 +126,17 @@ def test_legacy_table_format_still_works():
     tbl = "| Müştəri | Tapşırıq ID | Mənbə fayl ID | Status |\n|--|--|--|--|\n| Səidə Əliyeva | CP-9 | " + F1 + " | PENDING |\n"
     r = mgmt.assignments(tbl, "2026-12-02 — Management")
     assert r and r[0]["approved"] and r[0]["ids"] == [F1]
+
+
+def test_session_registry_marks_only_tested_link_verified():
+    rd = {r["client"]: r for r in workspace.readiness()}
+    assert rd["Xəyyam Həsənov"]["link_status"] == "VERIFIED"
+    assert [c for c, r in rd.items() if r["link_status"] == "VERIFIED"] == ["Xəyyam Həsənov"]   # digərləri yoxlanılmamış
+    assert rd["Səidə Əliyeva"]["link_status"].startswith("UNVERIFIED — AUTO")
+    assert rd["Company Brand"]["session_id"] is None and "UNVERIFIED" in rd["Company Brand"]["link_status"]
+
+
+def test_route_flags_unverified_link():
+    automation.ingest(rows("Nərgiz Məmmədova", [F1]), "2026-12-02")
+    m = automation.route(automation.next_tasks("Nərgiz Məmmədova")[0])
+    assert m["needs_user_approval"] is True and m["link_status"].startswith("UNVERIFIED")

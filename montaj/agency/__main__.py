@@ -44,7 +44,7 @@ def main(argv: list[str] | None = None) -> int:
     mm.add_argument("sub", choices=["summary", "show", "conflicts"])
     mm.add_argument("--client")
     au = sub.add_parser("automation")
-    au.add_argument("sub", choices=["ingest", "board", "next", "route", "complete", "revision"])
+    au.add_argument("sub", choices=["ingest", "board", "next", "route", "complete", "revision", "sessions"])
     au.add_argument("--files")
     au.add_argument("--report", action="append")
     au.add_argument("--assignments")
@@ -117,6 +117,10 @@ def main(argv: list[str] | None = None) -> int:
             asg = mgmt.assignments(Path(a.assignments).read_text(encoding="utf-8"), a.assignments_title) if a.assignments else []
             rows = tasks.scan(data["files"], data["folders"], list(dna.PROFILE_OF), reps, asg, a.direct_id)
             print(json.dumps(automation.ingest(rows, a.date), ensure_ascii=False, indent=1))
+        elif a.sub == "sessions":
+            from montaj.agency import workspace
+
+            print(json.dumps(workspace.readiness(), ensure_ascii=False, indent=1))
         elif a.sub == "board":
             print(json.dumps(automation.board(), ensure_ascii=False, indent=1))
         elif a.sub == "next":
