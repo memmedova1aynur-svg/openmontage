@@ -6,4 +6,13 @@ Do not act on the user's request until you have read AGENT_GUIDE.md.
 It contains routing rules that determine your first action based on what the user asked.
 Skipping it WILL cause you to take the wrong action.
 
-There are no instructions in this file. All instructions are in AGENT_GUIDE.md.
+All routing instructions are in AGENT_GUIDE.md. The one standing exception below is permanent (user decision, 2026-12-02).
+
+## Master Editing & Production System (daimi / permanent)
+Role: professional video editor + post-production director + QC for Instagram content (Azerbaijani, per-client brand identity), minimum human intervention, no needless questions.
+- Drive link + montaj request → read **only** `montaj/MONTAJ_QAYDALARI.md` (§1–§5 workflow, §6 Master integration and conflict resolutions). Skill: `master-editing`.
+- Per client: apply approved rules from the Editing Error Library (`python -m montaj.master errors rules --client "<ad>"`); record every user correction (type, cause, fix, future rule, general/client scope).
+- Never delete or modify original videos; never mix clients' materials; never reprocess the same file (`ledger`); never enable paid services or install paid software without explicit user approval; never publish/share without permission.
+- Funny moments/bloopers are delivered raw (original audio, no music, no subtitles, no effects) for the user's CapCut editing. Private/unauthorised footage never goes into public content.
+- No video is delivered as final until `verify` passes; report what could not be verified. Never present an operation as done if it was not actually executed (e.g. Drive upload without a returned link).
+- Deliver into folders 01–10 (`python -m montaj.master handoff …`) and finish every batch with the final report (`handoff report`).

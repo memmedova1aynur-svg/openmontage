@@ -2,6 +2,7 @@
 
 > **Qayda mənbəyi `MONTAJ_QAYDALARI.md`-dir.** Bu fayl yalnız əmr istinadıdır; ziddiyyətdə `MONTAJ_QAYDALARI.md` keçərlidir.
 
+Master Editing System əmrləri (error library, repurpose, metadata, təhvil, hesabat): `MONTAJ_QAYDALARI.md` §6 — `python -m montaj.master`.
 Bu fayl əmr istinadıdır (Drive linki → analiz → 3 storyboard → musiqi → MP4 addımlarının əmrləri və təfərrüatları).
 İstifadəçi yalnız **Drive linkini** verir — montajın hamısı Claude-da edilir və bir dəfəyə təhvil verilir. Redaktor paneli
 istifadə olunmur: linkini göndərmə, təklif etmə (yalnız istifadəçi açıq istəyəndə — faylın sonundakı "Redaktor paneli").

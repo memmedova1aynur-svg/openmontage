@@ -96,3 +96,42 @@ Bunlar qaydadan azad etmir: §2-dəki qaydalar məcburidir, kod isə ayrıca iş
 ```
 `variation` `storyboard` çıxışındakı təklifdən götürülür. Qrafika `y`-ləri preflight-da interfeys zonasına görə avtomatik düzəlir.
 Azərbaycan dili: `ə ğ ı İ ö ü ş ç` şriftdə olmalıdır; `i→İ`, `ı→I` (`lib/az_text`); rəqəmlər `1 200`, `4,5`.
+
+## 6. Master Editing & Production System (inteqrasiya; 2026-12-02, istifadəçi tapşırığı)
+Bu bölmə əvvəlki §1–§5-i **əvəz etmir**, üstünə əlavə olunur. Ziddiyyətdə aşağıdakı həllər keçərlidir. Əmrlər: `python -m montaj.master …`
+(mövcud `montaj.session`-a toxunmur). Rolu: montaj mütəxəssisi + post-production direktoru + QC; məqsəd — minimum müdaxilə, premium, təbii, müştərinin brendinə uyğun Reels.
+
+### 6.1 Ziddiyyətlər və həlləri
+| # | Master tələbi | Mövcud qayda | Həll |
+|---|---|---|---|
+| 1 | "Minimum insan müdaxiləsi, müstəqil qərar" | Hər video üçün 3 storyboard variantı, qərar istifadəçinindir (§1.3) | Variantlar qalır (istifadəçi qərarı). **Avto rejim:** istifadəçi "özün seç/avtomatik" desə, agent tövsiyə etdiyi variantı seçir, səbəbini 1 cümlə yazır, QC-dən keçirib təhvil verir. Başqa suallar verilmir. |
+| 2 | "Uzun pauzaları çıxart" | Mexaniki saniyə həddi ilə kəsim yoxdur (§2) | §2 keçərlidir: boş gözləmə/alınmayan cəhd/təkrar çıxır, vurğu və nəfəs qalır, ≥1,2 s yalnız namizəd (0,25 s payla). |
+| 3 | "Düzəlt və yenidən yoxla" | "Tam render bir dəfə, verify bir dəfə" (§1.6) | Qayda xərc üçündür, düzgünlük üstündür: `verify` "bad" tapsa yalnız həmin səhv düzəlir, yenidən render + `verify`; **ən çoxu 2 dövr**, qalan səhv hesabata yazılır, video "keyfiyyətdən keçməyib" kimi təhvil verilir. |
+| 4 | "Lazımsız zoom/animasiya/keçid yoxdur" | Hamar zoom, dissolve, B-roll/animasiya məzmuna görə | Uyğundur: yalnız məzmundan gələn, hamar. Mexaniki "hər N saniyə effekt" yoxdur. |
+| 5 | "Mövzuya uyğun real ara kadrlar, müəllif hüququ" | Claude səhnələri (`scenes`), stock (Mixkit/Pixabay/Wikimedia CC0) | Real kadr = müştəri materialı və ya lisenziyası yoxlanmış stock. `scenes` qrafika/animasiyadır, real görüntü kimi təqdim olunmur. |
+| 6 | "Instagram üçün 9:16 1080×1920" | Kurs dərsi (növ 15) 16:9, karusel 4:5 | 9:16 standartdır; növ 15 və karusel öz formatını saxlayır. |
+| 7 | "Editing DNA" sənədi | Müştəri profili (`templates/expert-reels/experts/<ad>.json`) + `history/approved/rejected` + `kit_decisions.json` | **Editing DNA = profil + müştərinin təsdiqlənmiş Error Library qaydaları.** Ayrıca DNA faylı yaradılmır. |
+| 8 | "Editing Error Library" | Yoxdur (`fix-word` lüğəti və `kit_decisions` qismən) | Yeni: `montaj/editing_errors/`. Kit/üslub yaddaşı (`memory.py`) və lüğət (`fix-word`) qalır; Error Library düzəliş qaydalarını saxlayır. |
+| 9 | "Hazır materialları Drive nəticə qovluqlarına yerləşdir" | Drive yalnız linkdən YÜKLƏMƏ (`drive.py`), təhvil `SendUserFile` ilə | Yerli 01–10 struktur + manifest + `drive-plan` qurulur. Drive-a yazma Drive konnektoru ilə əl ilə/yarımavtomatik (6.4). Yazıldığı yoxlanmayınca "Drive-dadır" yazılmır. |
+| 10 | "Eyni faylı təkrar emal etmə" | Yalnız transkript keşi | Yeni: işlənmiş fayl reyestri (`ledger`). Konteyner müvəqqətidir → reyestrin qalıcılığı 6.4-də. |
+| 11 | `AGENT_GUIDE.md` "Rule Zero: hər video pipeline-dan keçir" | Montaj paneli ayrıca giriş nöqtəsidir | Drive linki + montaj sorğusu → montaj paneli (Rule Zero tətbiq olunmur). Link olmadan sıfırdan/AI video → pipeline. |
+| 12 | `CLAUDE.md`: "təlimat yoxdur" | — | CLAUDE.md-yə daimi qısa Master bölməsi əlavə edildi; təfərrüat bu faylda. |
+
+### 6.2 Hər paketdə əlavə addımlar (mövcud §1 axınının ətrafında)
+1. **Başlamazdan əvvəl:** `errors rules --client "<ad>"` — təsdiqlənmiş ümumi + müştəri qaydalarını oxu və tətbiq et. `ledger check <drive-kodu> --client "<ad>"`: `processed` → təkrar emal etmə; `other_client` → DAYAN (müştərilər qarışdırılmır). `handoff init --client --batch` + hər mənbə üçün `handoff source`.
+2. **Montaj:** §1–§5 olduğu kimi.
+3. **Səhv/düzəliş qeydi:** istifadəçi düzəliş verəndə dərhal `errors add --type … --cause … --fix … --rule … --scope client|general --client "<ad>"`. Müştəri düzəlişi dərhal qüvvədədir; ümumi (`general`) qayda yalnız istifadəçi təsdiqləyəndən sonra (`errors approve <id>`); özünün QC-də tapdığı (`--source qc`) də təsdiqsiz `pending` qalır. Tapılan və düzəldilən səhvlər `place --qc '{"found":[…],"fixed":[…],"unverified":[…]}'` ilə manifestə yazılır.
+4. **Əlavə kontent (Content Repurposing):** əsas videolardan sonra `repurpose <pid> --sheet <qovluq>` → `repurpose.json` + kontakt şəkli. Agent kontakt şəklinə baxıb 11 kateqoriyanı (Funny Moments, Bloopers, BTS, Creative Director at Work, Expert Conversations, Cinematic B-roll, Client Experience, Before & After, Day in My Life, Agency Showreel, Personal Brand) təyin edir; `decision` sahəsini doldurur. Heuristika (söz işarələri, səs-küy namizədi) **təklifdir** — dinlə/bax, sonra seç. `private_flag` olan və ya paylaşım icazəsi bilinməyən hissə ictimai kontentə qoyulmur.
+   - **Funny/Bloopers:** orijinal səslə, musiqisiz, altyazısız, effektsiz — yalnız kəsim (söz yarımçıq kəsilmir), `04 — Funny Moments`. İstifadəçi CapCut-da özü montaj edir.
+   - Digər kateqoriyalar: seçilmiş kadrlar + uyğun olduqda hazır montaj (adi `session` axını); `05/06/07/08`-ə qoyulur, hamısı `pending_approval`.
+5. **Metadata:** hər hazır video üçün `montaj.master.metadata.prefill` → agent 11 sahəni yalnız danışıq/profil əsasında doldurur (hook, CTA, cover başlığı, caption, satış potensialı + səbəb, paylaşım ardıcıllığı, Instagram səhifəsi) → `meta export --dir <09 qovluğu>` → `content_planner.json/.csv`. Fakt (qiymət, tarix, əlaqə) uydurulmur; çatışan sahə `null` qalır və `validate` göstərir.
+6. **Təhvil:** `handoff place` (02 Edited, 03 Quality Checked = `verify` keçib, 04–08), `handoff errorlib` (10), `meta export` (09), `handoff drive-plan`, `handoff report` → yekun hesabat (§10 sahələri).
+
+### 6.3 Qovluq xəritəsi
+`01 Raw Footage` (yalnız mənbə qeydləri) · `02 Edited Reels` · `03 Quality Checked` · `04 Funny Moments` · `05 Personal Brand Content` · `06 Agency Content` · `07 Cinematic B-roll` · `08 Before & After` · `09 Content Metadata` · `10 Editing Error Library`. Yerli kök: `$MONTAJ_OUT_DIR/master/<müştəri>/<paket>/`.
+
+### 6.4 Məhdudiyyətlər (dürüst)
+- **Drive-a yazma `montaj.master`-da avtomatik deyil.** `drive.py` yalnız endirir. Drive konnektoru (MCP) bu sessiyada oxuma üçün yoxlanıb (qovluq siyahısı alındı); `create_file` qovluq yarada və fayl yükləyə bilir (fayl istinadı ilə), lakin **yükləmə və böyük video ölçüsü yoxlanmayıb**, konnektorun yaratmadığı fayllara `update/move/trash` Drive tərəfindən rədd oluna bilər. Agent `drive_upload_plan.json` əsasında yalnız **müştərinin öz qovluğuna** yükləyir (mənbə qovluğu dəyişmir, orijinal silinmir); link alınmayınca "Drive-a yükləndi" yazılmır, hesabatda "yüklənməyib".
+- **Reyestr qalıcılığı:** `master_ledger.json` `MONTAJ_DATA_DIR`-dədir (konteyner müvəqqətidir). Sessiyalararası təkrarın qarşısı üçün reyestri `09 — Content Metadata`-ya (Drive) yüklə və növbəti sessiyada geri qoy; yoxdursa Drive-da `02`-də eyni mənbənin nəticəsini axtar.
+- **Gülüş/reaksiya** avtomatik tanınmır, yalnız səs-küy namizədi çıxarılır; vizual kateqoriyalar (Before & After, Day in My Life, Showreel) agentin kadrlara baxışı ilə təyin olunur.
+- Ödənişli xidmət/API istifadəçi açıq deyəndə; orijinal fayllar silinmir (kod `place`-də yalnız kopyalayır, testlə yoxlanıb).

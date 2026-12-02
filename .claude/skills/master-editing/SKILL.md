@@ -1,0 +1,19 @@
+---
+name: master-editing
+description: "Master Editing & Production System: müştəri Drive materialından Instagram Reels montajı, keyfiyyət yoxlaması, Editing Error Library, istifadə edilməmiş materialdan əlavə kontent (funny/BTS/B-roll…), Content Planner metadata, 01–10 təhvil qovluqları və yekun hesabat. İstifadəçi Drive linki + montaj/təhvil/hesabat/düzəliş qeydi/əlavə kontent istəyəndə işlət."
+---
+
+# Master Editing & Production
+
+Qayda mənbəyi: `montaj/MONTAJ_QAYDALARI.md` (§1–§5 montaj, **§6 Master inteqrasiyası və ziddiyyət həlləri**). Əmr istinadı: `montaj/IS_AXINI.md`. Bu skill yalnız qısa axındır.
+
+## Axın
+1. `errors rules --client "<ad>"` oxu və tətbiq et; `ledger check <kod> --client "<ad>"` (`processed` → ötür, `other_client` → dayan).
+2. `handoff init --client "<ad>" --batch "<paket>"`, hər mənbə üçün `handoff source`.
+3. Hər video: `montaj.session` axını (new → storyboard → framefix → voice-clean → music → variants → choose → render → verify). Avto rejim yalnız istifadəçi istəyəndə.
+4. İstifadəçi düzəliş verəndə dərhal `errors add …` (5 sahə). Müştəri qaydası dərhal qüvvədədir, ümumi qayda istifadəçi təsdiqindən sonra (`errors approve`).
+5. Əsas videolardan sonra `repurpose <pid> --sheet <qovluq>`; kontakt şəklinə bax, 11 kateqoriyanı təyin et. Funny/Bloopers — xam (musiqisiz, altyazısız, effektsiz). Məxfi/icazəsiz hissə ictimai kontentə girmir.
+6. Metadata (11 sahə, yalnız danışıq/profildən) → `meta export`.
+7. `handoff place` (02/03/04–08, `--qc` ilə tapılan/düzəldilən/yoxlanmayan), `handoff errorlib`, `handoff drive-plan`, `handoff report`.
+
+Əmr prefiksi: `python -m montaj.master`. Orijinallar silinmir; Drive-a yazma avtomatik deyil (link alınmayınca "yükləndi" demə); ödənişli xidmət yoxdur.

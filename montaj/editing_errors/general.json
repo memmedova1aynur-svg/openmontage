@@ -1,0 +1,14 @@
+[
+ {"id": "g001", "date": "2026-11-25", "type": "cut", "cause": "Pauzalar saniyə həddi ilə mexaniki kəsilirdi, nitq robotik səsləndi.",
+  "fix": "Pauza məna və ritmə görə qərarlaşdırılır; yalnız boş gözləmə, alınmayan cəhd və təkrar çıxarılır.",
+  "rule": "Saniyə həddi ilə mexaniki pauza kəsimi yoxdur; vurğu və nəfəs pauzası qalır, uzun sükut (>=1,2 s) yalnız namizəddir, kəsiləndə 0,25 s nəfəs payı qalır.",
+  "scope": "general", "client": null, "source": "seed", "status": "approved", "note": "montaj/IS_AXINI.md 'Danışıq və kəsim qaydaları' — istifadəçi qaydası 2026-11-25"},
+ {"id": "g002", "date": "2026-11-25", "type": "color", "cause": "Müştəriyə bağlı sabit rəng filtri və hazır şablonlar görüntünü süni göstərirdi.",
+  "fix": "Hər video ayrıca ölçülür, yalnız ehtiyac olan parametr dəyişir (`look: auto`).",
+  "rule": "Hazır rəng şablonu, saturation artımı, üz/dəri emalı yoxdur; brend rəngi yalnız altyazı və qrafikaya aiddir.",
+  "scope": "general", "client": null, "source": "seed", "status": "approved", "note": "montaj/IS_AXINI.md 'Görüntü keyfiyyəti' — istifadəçi qaydası 2026-11-25"},
+ {"id": "g003", "date": "2026-12-02", "type": "visual", "cause": "Rədd edilmiş üslub dəstləri (colorblock, kinetic, handnote, intertitle) təkrar təklif olunurdu.",
+  "fix": "Rədd edilmiş dəstlər montaj/kit_decisions.json-da saxlanır və təklifdən çıxarılır.",
+  "rule": "Rədd edilmiş üslub dəsti yenidən təklif olunmur; yeni dəst əvvəl eskiz kimi göstərilir, bəyəniləndən sonra qurulur.",
+  "scope": "general", "client": null, "source": "seed", "status": "approved", "note": "montaj/MONTAJ_QAYDALARI.md §4"}
+]
