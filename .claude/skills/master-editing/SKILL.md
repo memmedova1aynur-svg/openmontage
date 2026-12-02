@@ -32,3 +32,6 @@ Mövcud Drive videoları `ARCHIVE — UNVERIFIED`: montaj tapşırığı sayma, 
 
 ## Phase 3 (MONTAJ_QAYDALARI.md §11–§12)
 Üstünlük: istifadəçinin ən son təsdiqli göstərişi > müştəri DNA > Error Library > Master > ilkin (`precedence.py`; `dna brief` effektiv qaydaları göstərir). Birdəfəlik düzəliş daimi qayda olmur. Standart: bir keyfiyyətli yekun montaj. Error Prevention: `prevention.json` (səbəb/düzəliş/müştəri/test). Drive: PUBLIC etmə, token Git-ə yazma; böyük fayl → `gdrive_transfer` (OAuth) və ya ≤5,5 MB konnektor parçaları. Pilot/real montaj — ayrıca icazə.
+
+## SÜRƏT STANDARTI (MONTAJ_QAYDALARI.md §14 — DAİMİ)
+Vaxt: endirmədən QC-dən keçmiş MP4-ə — standart 4–5 dəq, mürəkkəb 6–7, maksimum 10 (`perf.Run` hər mərhələni qeyd edir; gözləmə/şəbəkə ayrıca). Whisper yalnız large-v3-turbo; model/analiz keşi; QC paralel (`qc_suite`); bir keyfiyyətli final variant; yalnız dəyişəni yenidən render. 10 dəq aşılsa: səbəb, lazımsız əməliyyatı dayandır, işi qoru, hesabatda göstər; yoxlanılmamış videonu COMPLETED yazma. PRODUCTION rejimi: hər video üçün tam test YOX (`mode.needs_full_tests`), konkret video QC həmişə; DEVELOPMENT: kod/test. İstifadəçi telefondadır — kompüter/terminal tələb etmə.

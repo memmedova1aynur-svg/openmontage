@@ -25,9 +25,10 @@ MATCH = 0.78       # hərf-qarışıqlığı nəzərə alınmış oxşarlıq hə
 
 
 def _words(audio: np.ndarray, model_name: str, hotwords: str | None) -> list[tuple[str, float, float]]:
-    from faster_whisper import WhisperModel
 
-    m = WhisperModel(model_name, device="cpu", compute_type="int8")
+    from montaj import transcribe as _tr
+
+    m = _tr.get_model(model_name)
     segs, _ = m.transcribe(audio, language="az", word_timestamps=True, beam_size=5, condition_on_previous_text=False, hotwords=hotwords or None)
     return [(fold(w.word), float(w.start), float(w.end)) for s in segs for w in (s.words or []) if fold(w.word)]
 
@@ -58,7 +59,8 @@ def compare(cues: list[tuple[float, float, str]], heard: dict[str, list[tuple[st
 
 
 def run(pid: str, video: Path, models: list[str]) -> list[dict[str, Any]]:
-    from montaj import session as s, store
+    from montaj import session as s
+    from montaj import store
     from montaj.media import read_mono
     from montaj.session import expert_profile, glossary_terms
 

@@ -42,8 +42,8 @@ def warm_face(rgb: np.ndarray, face: dict[str, float]) -> dict[str, Any]:
     return {"ok": ok, "msg": msg, "hue_deg": round(hsv[0] * 360, 1), "sat": round(hsv[1], 2)}
 
 
-def av_sync(mp4: Path, tol: float = 0.1) -> dict[str, Any]:
-    """Səs və görüntü uzunluğu fərqi (yığımda toplanan kadr yuvarlaqlaşması səhvi — Hell1 v4–v11)."""
+def av_sync(mp4: Path, tol: float = 0.12) -> dict[str, Any]:
+    """Səs və görüntü uzunluğu fərqi (yığımda toplanan kadr yuvarlaqlaşması səhvi — Hell1 v4–v11). Tolerantlıq 0,12 s (≈3 kadr: AAC quyruq payı 0,1 s normaldır, yalançı xəbərdarlıq verməsin)."""
     from montaj.final_qa import probe
 
     pr = probe(mp4)

@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 import difflib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -28,7 +29,7 @@ from pathlib import Path
 from typing import Any
 
 # Whisper uydurmaları (yalnız musiqi/sükut olan yerdə): "Altyazı M.K.", "Subtitles by…" və s.
-HALLUC = re.compile(r"altyaz|subtit|m\s*\.\s*k\.|abunə ol|izlədiyiniz üçün", re.I)
+HALLUC = re.compile(r"altyaz|subtit|m\s*\.\s*k\.|abunə ol|izlədiyiniz üçün", re.IGNORECASE)
 FILLERS_OK = {"gözlə", "hə", "yox", "bax"}  # danışıqda təbii təkrar ola bilən sözlər (xəbərdarlıq, səhv yox)
 
 
@@ -45,8 +46,8 @@ def probe(mp4: Path) -> dict[str, Any]:
 
 def loudness(mp4: Path) -> tuple[float | None, float | None]:
     r = subprocess.run(["ffmpeg", "-nostats", "-i", str(mp4), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True)
-    i = re.findall(r"^\s+I:\s+(-?[\d.]+) LUFS", r.stderr, re.M)
-    p = re.findall(r"^\s+Peak:\s+(-?[\d.]+) dBFS", r.stderr, re.M)
+    i = re.findall(r"^\s+I:\s+(-?[\d.]+) LUFS", r.stderr, re.MULTILINE)
+    p = re.findall(r"^\s+Peak:\s+(-?[\d.]+) dBFS", r.stderr, re.MULTILINE)
     return (float(i[-1]) if i else None, float(p[-1]) if p else None)
 
 
@@ -57,13 +58,33 @@ def hard_cuts(mp4: Path, thr: float = 0.32) -> list[float]:
     return [round(float(t), 2) for t in re.findall(r"pts_time:([\d.]+)", r.stderr) if float(t) > 0.1]
 
 
-def asr_words(mp4: Path, model: str | None) -> list[dict[str, Any]]:
+def asr_words_fast(mp4: Path, model: str | None = None) -> list[dict[str, Any]]:
+    """SÜRƏTLİ QA tanıması: bütün səs BİR keçidlə (large-v3-turbo, beam 1) — RTF ≈0,3 (39 s səs ≈ 11 s). Pauza-pauza hissələrə bölən `asr_words`
+    ≈ 5-6× yavaşdır (77 s). Sintetik Azərbaycan testində təkrar cümlə sürətli rejimdə də tapıldı; amma əvvəlki real halda (Həll 1) bütöv-fayl tanıması
+    təkrarı «təmizləmişdi» → kritik/hero videolarda və ya şübhədə `--thorough`."""
+    import numpy as np
+
+    from montaj import transcribe as _tr
+    from montaj.media import read_mono
+
+    x = read_mono(mp4, 16000).astype(np.float32)
+    segs, _ = _tr.get_model(model or _tr.DEFAULT_MODEL).transcribe(x, language="az", word_timestamps=True, vad_filter=False,
+                                                                   condition_on_previous_text=False, beam_size=1)
+    out = []
+    for sg in segs:
+        if HALLUC.search(sg.text or ""):
+            continue
+        for w in sg.words or []:
+            out.append({"w": w.word.strip(), "s": round(float(w.start), 3), "e": round(float(w.end), 3), "p": round(float(w.probability), 3)})
+    return [w for w in out if w["p"] >= 0.15]
+
+
+def asr_words(mp4: Path, model: str | None = None) -> list[dict[str, Any]]:
     """Yoxlama üçün tanınma. Səs pauzalardan hissələrə bölünür və hər hissə AYRICA, əvvəlki mətnə
     əsaslanmadan tanınır (condition_on_previous_text=False). Səbəb: bütöv faylda Whisper təkrarları
     "təmizləyir" — Həll 1-dəki "Məsələn, məsələn" bütöv tanımada itdi, hissə-hissə tanımada tapıldı.
     Model: "medium" (large-v3-turbo eyni sınaqda təkrarı atdı)."""
     import numpy as np
-    from faster_whisper import WhisperModel
 
     from montaj.media import read_mono
 
@@ -83,13 +104,15 @@ def asr_words(mp4: Path, model: str | None) -> list[dict[str, Any]]:
         else:
             i += 1
     cuts.append(len(x) / sr)
-    m = WhisperModel(model or "medium", device="cpu", compute_type="int8")
+    from montaj import transcribe as _tr
+
+    m = _tr.get_model(model or _tr.DEFAULT_MODEL)   # large-v3-turbo: medium-dan ~1,6× sürətli, təkrar cümləni də tapır (ölçülüb 2026-12-02)
     out: list[dict[str, Any]] = []
     for a, b in zip(cuts, cuts[1:]):
         if b - a < 0.25:
             continue
         segs, _ = m.transcribe(x[int(a * sr):int(b * sr)], language="az", word_timestamps=True, vad_filter=False,
-                               condition_on_previous_text=False, beam_size=5)
+                               condition_on_previous_text=False, beam_size=int(os.environ.get("MONTAJ_QA_BEAM", "2")))
         for sg in segs:
             if HALLUC.search(sg.text or ""):   # Whisper uydurması (musiqi/sükut üstündə) — bütöv seqment atılır
                 continue
@@ -164,7 +187,7 @@ def caption_checks(caps: list[list[Any]]) -> list[dict[str, Any]]:
 
 
 def run(mp4: Path, script: str | None = None, captions: list | None = None, allow_cuts: list[float] | None = None,
-        model: str | None = None) -> dict[str, Any]:
+        model: str | None = None, mode: str = "retake") -> dict[str, Any]:
     rep: dict[str, Any] = {"mp4": str(mp4), "checks": [], "problems": []}
     pr = probe(mp4)
     v = next((s for s in pr["streams"] if s["codec_type"] == "video"), {})
@@ -176,7 +199,7 @@ def run(mp4: Path, script: str | None = None, captions: list | None = None, allo
         rep["problems"].append({"t": None, "what": f"kodek H.264 deyil ({v.get('codec_name')})", "level": "warn"})
     if not a:
         rep["problems"].append({"t": None, "what": "səs yoxdur", "level": "bad"})
-    elif v.get("duration") and a.get("duration") and abs(float(v["duration"]) - float(a["duration"])) > 0.1:
+    elif v.get("duration") and a.get("duration") and abs(float(v["duration"]) - float(a["duration"])) > 0.12:
         rep["problems"].append({"t": None, "what": "səs və görüntü uzunluğu fərqlidir", "level": "bad"})
     li, lp = loudness(mp4)
     rep["checks"].append(f"səs: {li} LUFS, pik {lp} dBFS")
@@ -191,7 +214,14 @@ def run(mp4: Path, script: str | None = None, captions: list | None = None, allo
             continue
         rep["problems"].append({"t": t, "what": "sərt kəsik (keçidsiz atlama) — danışıq içindədirsə yumşaq keçid lazımdır", "level": "warn"})
     rep["checks"].append(f"görüntüdə {len(cuts)} kəskin dəyişiklik tapıldı ({len(allow)} planlı keçid istisna)")
-    words = asr_words(mp4, model)
+    # Rejimlər (ölçülüb 39 s Azərbaycan nitqi, 4 nüvə CPU): retake = pauza-pauza `small` (31 s, təkrar cümləni TAPIR; standart),
+    # fast = bütöv-fayl turbo (15 s, ASR fərqli yazsa təkrarı QAÇIRA bilər), accurate = pauza-pauza turbo (77 s), medium (124 s) artıq istifadə olunmur.
+    if mode == "fast":
+        words = asr_words_fast(mp4, model)
+    elif mode == "accurate":
+        words = asr_words(mp4, model)
+    else:
+        words = asr_words(mp4, model or "small")
     rep["transcript"] = " ".join(w["w"] for w in words)
     rep["checks"].append(f"yekun səs yenidən tanındı: {len(words)} söz")
     rep["problems"] += word_repeats(words)
@@ -215,12 +245,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--script", help="danışığın mətni (txt)")
     ap.add_argument("--captions", help="altyazılar JSON: [[başla, son, mətn], ...]")
     ap.add_argument("--allow-cuts", default="", help="planlı sərt keçidlər (B-roll, səhnə→danışıq), vergüllə saniyələr")
-    ap.add_argument("--model", default=None, help="Whisper modeli (standart: medium)")
+    ap.add_argument("--mode", choices=["retake", "fast", "accurate"], default="retake", help="retake (standart, təkrar cümləni tapır) | fast | accurate")
+    ap.add_argument("--model", default=None, help="Whisper modeli (standart rejimə görə)")
     a = ap.parse_args(argv)
     mp4 = Path(a.mp4)
     rep = run(mp4, Path(a.script).read_text(encoding="utf-8") if a.script else None,
               json.loads(Path(a.captions).read_text(encoding="utf-8")) if a.captions else None,
-              [float(x) for x in a.allow_cuts.split(",") if x.strip()], a.model)
+              [float(x) for x in a.allow_cuts.split(",") if x.strip()], a.model, a.mode)
     mp4.with_name(mp4.stem + "_qa.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
     for c in rep["checks"]:
         print("✓", c)

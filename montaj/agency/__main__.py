@@ -35,6 +35,11 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--date")
     r.add_argument("--out")
     r.add_argument("--readback")
+    md = sub.add_parser("mode")
+    md.add_argument("sub", choices=["status", "stamp", "plan"])
+    md.add_argument("--client")
+    md.add_argument("--passed", type=int, default=0)
+    md.add_argument("--js", type=int, default=0)
     mm = sub.add_parser("memory")
     mm.add_argument("sub", choices=["summary", "show", "conflicts"])
     mm.add_argument("--client")
@@ -77,6 +82,15 @@ def main(argv: list[str] | None = None) -> int:
                 from montaj.agency import queue
 
                 print(json.dumps(queue.plan(rows), ensure_ascii=False, indent=1))
+    elif a.cmd == "mode":
+        from montaj.agency import mode
+
+        if a.sub == "stamp":
+            print(json.dumps(mode.stamp(a.passed, 0, a.js), ensure_ascii=False))
+        elif a.sub == "plan":
+            print(json.dumps(mode.production_plan(a.client or ""), ensure_ascii=False, indent=1))
+        else:
+            print(f"rejim: {mode.current_mode()}; tam test lazımdır: {mode.needs_full_tests()}")
     elif a.cmd == "memory":
         from montaj.agency import clientmem
 

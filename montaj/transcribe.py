@@ -17,7 +17,7 @@ from typing import Any
 DEFAULT_MODEL = os.environ.get("MONTAJ_WHISPER_MODEL", "large-v3-turbo")
 
 # Azərbaycan dilində tipik pauza/doldurucu sözlər (kiçik hərflə, durğu işarəsiz).
-AZ_FILLERS = {"ee", "eee", "eeee", "ə", "əə", "əəə", "ıı", "ııı", "hmm", "hm", "mm", "mmm", "ah", "eh", "ım", "ıı"}
+AZ_FILLERS = {"ee", "eee", "eeee", "ə", "əə", "əəə", "ıı", "ııı", "hmm", "hm", "mm", "mmm", "ah", "eh", "ım"}
 
 
 def available() -> dict[str, Any]:
@@ -25,12 +25,23 @@ def available() -> dict[str, Any]:
     return {"installed": installed, "model": DEFAULT_MODEL}
 
 
-def transcribe(src: Path, start: float, end: float, language: str | None = "az", hotwords: str | None = None) -> dict[str, Any]:
+_MODELS: dict[str, Any] = {}
+
+
+def get_model(name: str | None = None) -> Any:
+    """Whisper modelini BİR dəfə yükləyir və proses boyu təkrar istifadə edir (hər çağırışda yenidən yükləmə ~3–5 s itkisi idi)."""
     from faster_whisper import WhisperModel  # yalnız lazım olanda yüklənir
 
+    n = name or DEFAULT_MODEL
+    if n not in _MODELS:
+        _MODELS[n] = WhisperModel(n, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4)
+    return _MODELS[n]
+
+
+def transcribe(src: Path, start: float, end: float, language: str | None = "az", hotwords: str | None = None) -> dict[str, Any]:
     from montaj.media import read_mono
 
-    model = WhisperModel(DEFAULT_MODEL, device="cpu", compute_type="int8")
+    model = get_model()
     # PyAV versiya fərqlərindən asılı olmamaq üçün səsi ffmpeg ilə oxuyuruq
     audio = read_mono(src, 16000)
     a, b = int(max(0, start) * 16000), int(end * 16000)
