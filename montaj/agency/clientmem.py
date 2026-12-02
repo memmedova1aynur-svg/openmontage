@@ -33,7 +33,7 @@ def path(client: str) -> Path:
 
 
 def blank(client: str) -> dict[str, Any]:
-    return {"client": client, "updated": None, "sources": [], "access": {}, "experience": {"videos_edited": [], "videos_not_edited": []},
+    return {"client": client, "updated": None, "sources": [], "access": {}, "experience": {"videos_edited": [], "videos_not_edited": [], "archive_unverified": []},
             "approved_style": {k: [] for k in STYLE_KEYS}, "corrections": [], "recurring_errors": [], "skills_files": [],
             "registry_dna": None, "conflicts": [], "open_items": [], "notes": []}
 
@@ -57,7 +57,8 @@ def merge(client: str, patch: dict[str, Any]) -> dict[str, Any]:
             if _key(x) not in have:
                 m[k].append(x)
                 have.add(_key(x))
-    for sec in ("videos_edited", "videos_not_edited"):
+    m["experience"].setdefault("archive_unverified", [])
+    for sec in ("videos_edited", "videos_not_edited", "archive_unverified"):
         have = {_key(x) for x in m["experience"][sec]}
         for x in (patch.get("experience") or {}).get(sec) or []:
             if _key(x) not in have:
@@ -87,6 +88,7 @@ def merge(client: str, patch: dict[str, Any]) -> dict[str, Any]:
 def summary(client: str) -> dict[str, Any]:
     m = load(client)
     return {"client": client, "edited": len(m["experience"]["videos_edited"]), "not_edited": len(m["experience"]["videos_not_edited"]),
+            "archive_unverified": len(m["experience"].get("archive_unverified", [])),
             "corrections": len(m["corrections"]), "confirmed": sum(1 for c in m["corrections"] if isinstance(c, dict) and c.get("confidence") == "user_confirmed"),
             "open_conflicts": sum(1 for c in m["conflicts"] if isinstance(c, dict) and c.get("status") == "open"),
             "sources": len(m["sources"]), "updated": m["updated"]}
@@ -98,3 +100,29 @@ def open_conflicts() -> list[dict[str, Any]]:
         m = json.loads(f.read_text(encoding="utf-8"))
         out += [{"client": m["client"], **c} for c in m["conflicts"] if isinstance(c, dict) and c.get("status") == "open"]
     return out
+
+
+KEEP_WORDS = ("istifadəçi", "göstəriş")  # istifadəçinin AÇIQ "toxunma/dayan" göstərişi olan qeydlər
+
+
+def migrate_not_edited_to_archive() -> int:
+    """Birdəfəlik düzəliş (istifadəçi 2026-12-02): sessiyalardan çıxarılmış 'montaj edilməyib' iddiaları təsdiq DEYİL → `archive_unverified`.
+    Heç nə silinmir (qeyd köçürülür, prefikslə). İstifadəçinin açıq 'toxunma/dayan' göstərişi olan qeydlər `videos_not_edited`-də qalır."""
+    n = 0
+    for f in sorted(root().glob("*.json")):
+        m = json.loads(f.read_text(encoding="utf-8"))
+        exp = m["experience"]
+        exp.setdefault("archive_unverified", [])
+        keep, moved = [], []
+        for x in exp["videos_not_edited"]:
+            s = x if isinstance(x, str) else json.dumps(x, ensure_ascii=False)
+            (keep if any(w in s for w in KEEP_WORDS) and ("etmə" in s or "dəymməz" in s or "dəyməz" in s or "dayandırıl" in s) else moved).append(x)
+        for x in moved:
+            tagged = f"[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] {x}" if isinstance(x, str) else x
+            if tagged not in exp["archive_unverified"]:
+                exp["archive_unverified"].append(tagged)
+                n += 1
+        exp["videos_not_edited"] = keep
+        m["updated"] = time.strftime("%Y-%m-%d")
+        f.write_text(json.dumps(m, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return n

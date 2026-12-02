@@ -26,7 +26,7 @@ ACTIVE = {"IN PROGRESS"}
 RETRY = {"BLOCKED", "FAILED", "PENDING", "REVISION"}
 HERE = Path(__file__).resolve().parent
 _ID = re.compile(r"[A-Za-z0-9_-]{25,}")
-_STATUS = re.compile(r"\b(PENDING|IN PROGRESS|COMPLETED|WAITING APPROVAL|REVISION|BLOCKED|FAILED)\b")
+_STATUS = re.compile(r"(ARCHIVE — UNVERIFIED|\bPENDING\b|\bIN PROGRESS\b|\bCOMPLETED\b|\bWAITING APPROVAL\b|\bREVISION\b|\bBLOCKED\b|\bFAILED\b)")
 
 
 def task_id(date: str, client: str, source_ids: list[str]) -> str:
@@ -79,7 +79,8 @@ def parse_assignments(text: str) -> list[dict[str, Any]]:
     for r in parse_rows(text):
         if re.search(r"creative production|montaj", r["line"], re.IGNORECASE) and r["status"] not in DONE:
             who = [n for n in names if n.split(" — ")[0] in r["line"]]
-            out.append({"client": who[0] if who else None, "ids": sorted(r["ids"]), "status": r["status"]})
+            approved = bool(re.search(r"\bAPPROVED\b|təsdiqlənmiş|təsdiqli", r["line"], re.IGNORECASE))
+            out.append({"client": who[0] if who else None, "ids": sorted(r["ids"]), "status": r["status"], "approved": approved})
     return out
 
 
@@ -114,14 +115,17 @@ def resolve_folder(fid: str, folders: dict[str, dict[str, Any]], names: list[str
 
 def scan(files: list[dict[str, Any]], folders: dict[str, dict[str, Any]], names: list[str],
          reports: list[tuple[str, str]] | None = None, assignments: list[dict[str, Any]] | None = None,
-         direct: list[str] | None = None) -> list[dict[str, Any]]:
-    """files: Drive videoları (id, parentId, createdTime); folders: id → {title, parent}.
-    direct: istifadəçinin birbaşa tapşırıq verdiyi müştəri adları. Qaytarır: qovluq üzrə namizədlər."""
+         direct_ids: list[str] | None = None, now: Any = None, memory_edited: set[str] | None = None) -> list[dict[str, Any]]:
+    """Qovluq üzrə təsnifat (arxiv siyasəti — archive.py). İCAZƏ yalnız KONKRET FAYL ID-ləri ilə verilir:
+    direct_ids (istifadəçinin birbaşa tapşırığı) və ya Management-in TƏSDİQLƏNMİŞ növbəsindəki ID-lər. Qovluq/müştəri adı icazə deyil.
+    Qaytarır: qovluq üzrə say + icra oluna bilən fayllar (yalnız icazəli)."""
+    from montaj.agency import archive
+
     states = id_states(reports or [])
     cst = client_status()
-    names = list(dict.fromkeys([*names, *cst]))  # registry-də olmayan köhnə müştərilər də tanınır (HOLD ilə)
-    asg_clients = {a["client"] for a in (assignments or []) if a["client"]}
-    asg_ids = {i for a in (assignments or []) for i in a["ids"]}
+    names = list(dict.fromkeys([*names, *cst]))
+    direct = set(direct_ids or [])
+    managed = {i for a in (assignments or []) if a.get("approved") for i in a["ids"]}
     by: dict[str, list[dict[str, Any]]] = {}
     for f in files:
         by.setdefault(f["parentId"], []).append(f)
@@ -129,25 +133,41 @@ def scan(files: list[dict[str, Any]], folders: dict[str, dict[str, Any]], names:
     for pid, fs in by.items():
         r = resolve_folder(pid, folders, names)
         c = r["client"]
-        kinds = {f["id"]: file_state(f["id"], states) for f in fs}
-        todo = [i for i, k in kinds.items() if k in ("new", "retry")]
-        retry = [i for i, k in kinds.items() if k == "retry"]
-        authority = ("user" if c and c in (direct or []) else
-                     "management" if (c and c in asg_clients) or asg_ids & {f["id"] for f in fs} else "none")
-        queue_ok = authority == "user" or (c is not None and cst.get(c, {}).get("auto_queue", True))
-        if r["user_marked_done"]:
-            st, why = "MARKED_DONE", "qovluq istifadəçi tərəfindən ✅ işarələnib (tamamlanma təsdiqi deyil)"
-        elif not todo:
-            st, why = "DUPLICATE", "bütün fayllar COMPLETED/WAITING APPROVAL/IN PROGRESS"
-        elif c is None:
-            st, why = "BLOCKED", "müştəri qeyri-müəyyən/tapılmadı: " + (", ".join(r["candidates"]) or "registry-də yoxdur")
-        elif not queue_ok:
-            st, why = "HOLD", cst[c]["reason"]
-        elif authority == "none":
-            st, why = "BLOCKED", "Management təyinatı və istifadəçi göstərişi yoxdur"
+        confirmed = r["how"] == "confirmed_map"
+        counts: dict[str, int] = {}
+        exe: list[str] = []
+        retry = 0
+        auth: dict[str, str] = {}
+        for f in fs:
+            fid = f["id"]
+            a = "user" if fid in direct else ("management" if fid in managed else None)
+            cl = archive.classify(f, authorized=a is not None, state=file_state(fid, states), client_confirmed=confirmed,
+                                  in_memory_edited=fid in (memory_edited or set()), now=now)
+            if cl["cls"] == "AUTHORIZED":
+                if c is None:
+                    cl = {**cl, "cls": "BLOCKED", "executable": False, "why": "müştəri qeyri-müəyyən"}
+                elif a != "user" and not cst.get(c, {}).get("auto_queue", True):
+                    cl = {**cl, "cls": "HOLD", "executable": False, "why": cst[c]["reason"]}
+            counts[cl["cls"]] = counts.get(cl["cls"], 0) + 1
+            if cl["executable"]:
+                exe.append(fid)
+                auth[fid] = a or ""
+                retry += 1 if cl.get("retry") else 0
+        if exe:
+            st = "PENDING"
+        elif counts.get("NEW_VERIFIED"):
+            st = archive.NEW_VERIFIED
+        elif counts.get("NEW_UNVERIFIED"):
+            st = archive.NEW_UNVERIFIED
+        elif counts.get("BLOCKED"):
+            st = "BLOCKED"
+        elif counts.get("HOLD"):
+            st = "HOLD"
+        elif counts.get("ALREADY_PROCESSED") or counts.get("IN_PROGRESS"):
+            st = "ALREADY_PROCESSED"
         else:
-            st, why = "PENDING", f"icra olunabilər (səlahiyyət: {authority})" + ("; əvvəlki BLOCKED/FAILED yenidən icra" if retry else "")
+            st = archive.ARCHIVE
         out.append({"folder_id": pid, "folder": r["folder"], "client": c, "client_candidates": r["candidates"], "how": r["how"],
-                    "authority": authority, "status": st, "reason": why, "total": len(fs), "todo": len(todo), "retry": len(retry),
-                    "todo_ids": todo, "newest": max(f["createdTime"] for f in fs)})
+                    "user_marked_done": r["user_marked_done"], "status": st, "counts": counts, "total": len(fs), "executable_ids": exe,
+                    "authority": auth, "retry": retry, "newest": max(f["createdTime"] for f in fs)})
     return sorted(out, key=lambda x: x["newest"], reverse=True)

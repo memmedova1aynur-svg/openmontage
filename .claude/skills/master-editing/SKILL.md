@@ -26,3 +26,6 @@ Səlahiyyət: Management təyin edir, Strategy istiqamət verir, istifadəçinin
 
 ## Müştəri yaddaşı (MONTAJ_QAYDALARI.md §9)
 Müştəri tapşırığından əvvəl `python -m montaj.agency dna brief --client "<ad>"` və `memory conflicts`. Yeni düzəliş `clientmem.merge` ilə (yalnız əlavə). Müştəri-səviyyəli təsdiqli metodlar ümumi qaydadan istisnadır; ziddiyyəti istifadəçi həll edir.
+
+## ARXİV SİYASƏTİ (MONTAJ_QAYDALARI.md §10 — DAİMİ)
+Mövcud Drive videoları `ARCHIVE — UNVERIFIED`: montaj tapşırığı sayma, növbəyə qoyma, təkrar montaj etmə, kütləvi montaj etmə; '✅ yoxdur' ≠ montaj edilməyib; 01.12.2026-dan sonrakı fayl da avtomatik 'edilməmiş' deyil (3 yoxlama: yükləmə tamam, müştəri təsdiqli, əvvəl edilməyib). Yalnız istifadəçinin birbaşa və ya Management-in təsdiqlənmiş tapşırığı (konkret fayl ID-ləri). Hər yeni montaj: mənbə fayl ID, müştəri, tarix, status, link (`montaj.agency.records`). Növbə yalnız dry-run.

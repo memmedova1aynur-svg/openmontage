@@ -24,8 +24,9 @@
     "state": "profildə qeyd olunub"
    }
   ],
-  "videos_not_edited": [
-   "Bu sessiyada heç bir material/tapşırıq verilməyib"
+  "videos_not_edited": [],
+  "archive_unverified": [
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] Bu sessiyada heç bir material/tapşırıq verilməyib"
   ]
  },
  "approved_style": {

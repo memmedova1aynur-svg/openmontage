@@ -60,11 +60,12 @@
     "state": "profildə qeyd olunub"
    }
   ],
-  "videos_not_edited": [
-   "Laktasiya kursu böyük videoları (3 Noy): Drive kvotası, montaj olmayıb",
-   "Montaj brifi (25 Noy): Drive linki '<LİNK>' boş qalıb",
-   "6361FE55 (reytinq): rəqəmlər dəyişdiyi üçün buraxılıb",
-   "95F303EE (danışıq yox)"
+  "videos_not_edited": [],
+  "archive_unverified": [
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] Laktasiya kursu böyük videoları (3 Noy): Drive kvotası, montaj olmayıb",
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] Montaj brifi (25 Noy): Drive linki '<LİNK>' boş qalıb",
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] 6361FE55 (reytinq): rəqəmlər dəyişdiyi üçün buraxılıb",
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] 95F303EE (danışıq yox)"
   ]
  },
  "approved_style": {

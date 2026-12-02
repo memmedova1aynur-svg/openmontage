@@ -46,54 +46,124 @@ def test_find_clients_ambiguous_and_diacritics():
     assert dna.find_clients("Ülkər", names) == []                             # registry-də yoxdur
 
 
+AYNUR = "1S-CnA8fCuct8EeqAUK2wHFKgPBAOyos8"          # təsdiqli xəritədə (Aynur Həkimova)
 FOLDERS = {"r": {"title": "Montaj ✅", "parent": None},
            "f1": {"title": "Seide 29.11.26", "parent": None}, "f2": {"title": "Sura ✅", "parent": "r"},
-           "1S-CnA8fCuct8EeqAUK2wHFKgPBAOyos8": {"title": "Aynur x 24.11.26", "parent": None}, "f1s": {"title": "alt qovluq", "parent": "f1"},
+           AYNUR: {"title": "Aynur x 24.11.26", "parent": None}, "f1s": {"title": "alt qovluq", "parent": "f1"},
            "f4": {"title": "Ülkər", "parent": None}}
-F = lambda i, p, d="2026-12-01": {"id": i * 28, "title": "x.mp4", "parentId": p, "createdTime": d}
-ROW = "| Səidə Əliyeva | CP-1 | Drive | nəticə | — | {st} | n |\n"
+OLD = "2026-11-20T10:00:00Z"        # 01.12.2026-dan əvvəl
+NEW = "2026-12-01T18:00:00Z"        # dövr başladıqdan sonra (yükləmə çoxdan bitib)
+
+
+def F(i, p, created=OLD, mod=None, size="1000000"):
+    return {"id": i * 28, "title": "x.mp4", "parentId": p, "createdTime": created, "modifiedTime": mod or created, "fileSize": size,
+            "mimeType": "video/mp4"}
 
 
 def _rep(st, fid):
-    return "| a | b | c |\n" + ROW.format(st=st).replace("Drive", f"fayl {fid * 28}")
+    return f"| a | b | c |\n| Səidə Əliyeva | CP-1 | fayl {fid * 28} | nəticə | — | {st} | n |\n"
 
 
-def test_scan_requires_authority_and_status_semantics():
-    names = list(dna.PROFILE_OF)
-    files = [F("A", "f1"), F("B", "f1"), F("C", "f2")]
-    r = {c["folder"]: c for c in tasks.scan(files, FOLDERS, names)}
-    assert r["Seide 29.11.26"]["status"] == "BLOCKED" and "təyinat" in r["Seide 29.11.26"]["reason"]   # səlahiyyət yoxdur
-    assert r["Sura ✅"]["status"] == "MARKED_DONE"
-    # BLOCKED/FAILED işlənmiş sayılmır → retry; COMPLETED isə dublikat
-    blocked = [("2026-12-02", _rep("BLOCKED", "A")), ("2026-12-01", _rep("COMPLETED", "A"))]
-    s = tasks.scan(files[:1], FOLDERS, names, blocked, direct=["Səidə Əliyeva"])[0]
-    assert s["status"] == "PENDING" and s["retry"] == 1 and s["authority"] == "user"
-    done = [("2026-12-02", _rep("COMPLETED", "A"))]
-    assert tasks.scan(files[:1], FOLDERS, names, done, direct=["Səidə Əliyeva"])[0]["status"] == "DUPLICATE"
-    failed_after_done = [("2026-12-01", _rep("COMPLETED", "A")), ("2026-12-02", _rep("FAILED", "A"))]
-    assert tasks.scan(files[:1], FOLDERS, names, failed_after_done, direct=["Səidə Əliyeva"])[0]["retry"] == 1
+def _names():
+    return list(dna.PROFILE_OF)
 
 
-def test_management_assignment_and_subfolder_and_confirmed_map():
-    names = list(dna.PROFILE_OF)
-    mgmt = "| Səidə Əliyeva | MG-7 | Creative Production — montaj | PENDING |\n| x | y | z |"
-    asg = tasks.parse_assignments(mgmt)
-    assert asg and asg[0]["client"] == "Səidə Əliyeva"
-    r = tasks.scan([F("A", "f1s")], FOLDERS, names, None, asg)[0]                  # alt qovluq → üst qovluğun müştərisi
-    assert r["client"] == "Səidə Əliyeva" and r["status"] == "PENDING" and r["authority"] == "management"
-    a = tasks.scan([F("D", "1S-CnA8fCuct8EeqAUK2wHFKgPBAOyos8")], FOLDERS, names, None, None, ["Aynur Həkimova"])[0]
-    assert a["client"] == "Aynur Həkimova" and a["how"] == "confirmed_map" and a["status"] == "PENDING"   # qeyri-müəyyənlik yoxdur
+def test_existing_archive_is_never_queued_regardless_of_checkmark_or_client():
+    """İstifadəçi qaydası: 298 köhnə video ARCHIVE — UNVERIFIED; ✅ olmaması 'montaj edilməyib' demək deyil; avtomatik növbə yoxdur."""
+    files = [F(c, f) for c in "ABCDE" for f in ("f1", "f2", AYNUR, "f4", "r")]
+    rows = tasks.scan(files, FOLDERS, _names())
+    assert all(r["status"] == "ARCHIVE — UNVERIFIED" and not r["executable_ids"] for r in rows)
+    assert sum(r["counts"]["ARCHIVE_UNVERIFIED"] for r in rows) == len(files)
+    from montaj.agency import queue
+
+    assert queue.plan(rows)["tasks"] == [] and queue.plan(rows)["archive_untouched"] == len(files)
 
 
-def test_hold_for_unconfirmed_clients_but_user_can_override():
-    names = list(dna.PROFILE_OF)
-    h = tasks.scan([F("E", "f4")], FOLDERS, names)[0]
-    assert h["client"] == "Ülkər Rəşidova" and h["status"] == "HOLD"               # profil silinmir, amma avtomatik növbədə deyil
-    u = tasks.scan([F("E", "f4")], FOLDERS, names, direct=["Ülkər Rəşidova"])[0]
-    assert u["status"] == "PENDING" and u["authority"] == "user"                   # istifadəçinin birbaşa göstərişi keçir
-    cs = tasks.client_status()
-    assert sum(1 for v in cs.values() if not v["auto_queue"]) == 7                    # köhnə 5 + Personal Brand + Company Brand
-    assert "Ülkər Rəşidova" in cs and "Company Brand" in cs
+def test_new_material_needs_three_checks_and_is_still_not_executable():
+    import datetime as dt
+
+    now = dt.datetime(2026, 12, 2, 12, 0, tzinfo=dt.timezone.utc)
+    ok = tasks.scan([F("A", AYNUR, NEW)], FOLDERS, _names(), now=now)[0]                      # təsdiqli müştəri, yükləmə bitib
+    assert ok["status"] == "NEW — VERIFIED (təyinat gözləyir)" and ok["executable_ids"] == []   # yoxlamalar keçdi, amma icazə yoxdur
+    guess = tasks.scan([F("B", "f1", NEW)], FOLDERS, _names(), now=now)[0]                    # müştəri yalnız ad təxminidir
+    assert guess["status"] == "NEW — UNVERIFIED" and guess["executable_ids"] == []
+    fresh = tasks.scan([F("C", AYNUR, NEW, mod="2026-12-02T11:55:00Z")], FOLDERS, _names(), now=now)[0]   # 5 dəq əvvəl dəyişib → yükləmə davam edə bilər
+    assert fresh["status"] == "NEW — UNVERIFIED"
+    assert tasks.scan([F("D", AYNUR, NEW, size="0")], FOLDERS, _names(), now=now)[0]["status"] == "NEW — UNVERIFIED"
+
+
+def test_only_explicit_file_ids_authorize_and_folder_or_client_does_not():
+    files = [F("A", AYNUR), F("B", AYNUR)]
+    asg = tasks.parse_assignments(f"| Aynur Həkimova | MG-7 | Creative Production montaj {'A' * 28} | PENDING | APPROVED |")
+    assert asg[0]["approved"] and asg[0]["ids"] == ["A" * 28]
+    r = tasks.scan(files, FOLDERS, _names(), None, asg)[0]
+    assert r["status"] == "PENDING" and r["executable_ids"] == ["A" * 28] and r["authority"]["A" * 28] == "management"   # B toxunulmaz arxivdir
+    unapproved = tasks.parse_assignments(f"| Aynur Həkimova | MG-7 | Creative Production montaj {'A' * 28} | PENDING |")
+    assert not unapproved[0]["approved"]
+    assert tasks.scan(files, FOLDERS, _names(), None, unapproved)[0]["executable_ids"] == []             # təsdiqsiz Management sətri icazə deyil
+    folder_only = tasks.parse_assignments(f"| Aynur Həkimova | MG-8 | Creative Production montaj {AYNUR} | PENDING | APPROVED |")
+    assert tasks.scan(files, FOLDERS, _names(), None, folder_only)[0]["executable_ids"] == []            # qovluq ID-si icazə deyil
+    d = tasks.scan(files, FOLDERS, _names(), direct_ids=["B" * 28])[0]
+    assert d["executable_ids"] == ["B" * 28] and d["authority"]["B" * 28] == "user"                      # birbaşa istifadəçi tapşırığı
+
+
+def test_blocked_failed_not_processed_and_done_not_repeated():
+    f = [F("A", AYNUR)]
+    for st, ex in (("BLOCKED", 1), ("FAILED", 1), ("PENDING", 1), ("COMPLETED", 0), ("WAITING APPROVAL", 0), ("IN PROGRESS", 0)):
+        r = tasks.scan(f, FOLDERS, _names(), [("2026-12-02", _rep(st, "A"))], direct_ids=["A" * 28])[0]
+        assert len(r["executable_ids"]) == ex, st
+    later_fail = [("2026-12-01", _rep("COMPLETED", "A")), ("2026-12-02", _rep("FAILED", "A"))]
+    r = tasks.scan(f, FOLDERS, _names(), later_fail, direct_ids=["A" * 28])[0]
+    assert r["executable_ids"] and r["retry"] == 1                                                   # son status FAILED → yenidən icra
+
+
+def test_hold_blocks_auto_but_not_direct_user_instruction_and_client_must_be_known():
+    asg = [{"client": "Ülkər Rəşidova", "ids": ["E" * 28], "status": "PENDING", "approved": True}]
+    assert tasks.scan([F("E", "f4")], FOLDERS, _names(), None, asg)[0]["status"] == "HOLD"
+    assert tasks.scan([F("E", "f4")], FOLDERS, _names(), direct_ids=["E" * 28])[0]["status"] == "PENDING"
+    unk = {"x": {"title": "Naməlum qovluq", "parent": None}}
+    assert tasks.scan([F("Z", "x")], unk, _names(), direct_ids=["Z" * 28])[0]["status"] == "BLOCKED"
+
+
+def test_mass_montage_guard_and_execute_disabled():
+    import pytest
+
+    from montaj.agency import archive, queue
+
+    files = [F(c, AYNUR) for c in "ABCDEFG"]
+    rows = tasks.scan(files, FOLDERS, _names(), direct_ids=[c * 28 for c in "ABCDEFG"])
+    p = queue.plan(rows)
+    assert p["mode"] == "dry-run" and len(p["tasks"]) == archive.MAX_PER_RUN and p["mass_guard"] and p["deferred"] == 4
+    with pytest.raises(PermissionError):
+        queue.execute(p)
+
+
+def test_montage_record_requires_ids_date_status_and_link(tmp_path, monkeypatch):
+    import pytest
+
+    from montaj.agency import records
+    from montaj.errors import UserError
+
+    monkeypatch.setenv("MONTAJ_DATA_DIR", str(tmp_path))
+    ok = dict(source_file_id="A" * 28, client="Səidə Əliyeva", montage_date="2026-12-03", status="WAITING APPROVAL", output_link="https://d/x")
+    r = records.record(**ok)
+    assert records.load()[0]["source_file_id"] == "A" * 28 and r["status"] == "WAITING APPROVAL"
+    for bad in ({"source_file_id": "kisa"}, {"montage_date": "03.12.2026"}, {"status": "DONE"}, {"status": "COMPLETED", "output_link": ""}):
+        with pytest.raises(UserError):
+            records.record(**{**ok, **bad})
+    assert reports.validate([records.report_row(r)]) == []
+    assert reports.validate([{**records.report_row(r), "source_file_id": ""}])
+
+
+def test_memory_migration_keeps_entries_and_marks_unverified(tmp_path, monkeypatch):
+    from montaj.agency import clientmem
+
+    monkeypatch.setenv("MONTAJ_CLIENT_MEMORY_DIR", str(tmp_path))
+    clientmem.merge("T", {"experience": {"videos_not_edited": ["x video montaj edilməyib", "istifadəçi göstərişi ilə dayandırıldı: heç nə etmə"]}})
+    assert clientmem.migrate_not_edited_to_archive() == 1
+    m = clientmem.load("T")
+    assert len(m["experience"]["videos_not_edited"]) == 1 and "ARCHIVE — UNVERIFIED" in m["experience"]["archive_unverified"][0]
+    assert "x video" in m["experience"]["archive_unverified"][0]                                      # silinmir, köçürülür
 
 
 def test_profiles_preserved_and_new_profiles_load():
