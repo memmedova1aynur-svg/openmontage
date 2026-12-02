@@ -1,0 +1,6 @@
+{
+ "_note": "Avtomatik montaj triggerinin QAPISI. Hər üç bayraq istifadəçi təsdiqi ilə true olur; hamısı true olmayınca trigger YARADILMIR və avtomatik montaj aktivləşmir (queue.can_enable).",
+ "pilot_approved_by_user": false,
+ "management_format_verified_on_real_report": false,
+ "user_enabled_automation": false
+}

@@ -331,3 +331,13 @@ def test_cli_commands_still_wired(tmp_path, capsys):
     assert main(["memory", "conflicts"]) == 0
     assert main(["report", "title", "--date", "2026-12-02", "--existing", "2026-12-02 — Creative Production"]) == 0
     assert "v2" in capsys.readouterr().out
+
+
+def test_automation_gate_blocks_trigger_until_pilot_and_real_management_format():
+    from montaj.agency import queue
+
+    g = queue.gate()
+    assert set(g) == {"pilot_approved_by_user", "management_format_verified_on_real_report", "user_enabled_automation"}
+    assert not queue.can_enable() and queue.plan([])["automation_enabled"] is False                        # hələ aktiv deyil
+    bp = (tasks.HERE / "pilots" / "TRIGGER_BLUEPRINT.md").read_text(encoding="utf-8")
+    assert "AKTİVLƏŞDİRİLMƏYİB" in bp and "pilot" in bp.lower()

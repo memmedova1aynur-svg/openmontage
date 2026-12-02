@@ -8,9 +8,22 @@ Arxiv (`ARCHIVE — UNVERIFIED`), yeni-amma-icazəsiz material, `IN PROGRESS` v�
 
 from __future__ import annotations
 
+import json
+from pathlib import Path
 from typing import Any
 
 from montaj.agency import archive
+
+GATE = Path(__file__).resolve().parent / "automation_gate.json"
+
+
+def gate() -> dict[str, bool]:
+    return {k: bool(v) for k, v in json.loads(GATE.read_text(encoding="utf-8")).items() if not k.startswith("_")}
+
+
+def can_enable() -> bool:
+    """Avtomatik montaj/trigger yalnız 3 şərt birlikdə: real pilot istifadəçi tərəfindən təsdiqlənib + Management formatı REAL hesabatda yoxlanıb + istifadəçi açıb."""
+    return all(gate().values())
 
 
 def plan(scan_rows: list[dict[str, Any]], limit: int = archive.MAX_PER_RUN) -> dict[str, Any]:
@@ -19,6 +32,7 @@ def plan(scan_rows: list[dict[str, Any]], limit: int = archive.MAX_PER_RUN) -> d
     chosen = cands[: max(0, min(limit, archive.MAX_PER_RUN))]
     return {"mode": "dry-run", "tasks": chosen, "deferred": len(cands) - len(chosen),
             "mass_guard": len(cands) > len(chosen), "archive_untouched": sum(r["counts"].get("ARCHIVE_UNVERIFIED", 0) for r in scan_rows),
+            "gate": gate(), "automation_enabled": can_enable(),
             "note": "Heç nə icra olunmur; real montaj hər tapşırıq üçün ayrıca istifadəçi icazəsi ilə."}
 
 
