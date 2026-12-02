@@ -302,7 +302,8 @@ def color_filters(adj: dict[str, Any]) -> list[str]:
         f.append(f"smartblur=lr=2.0:ls={min(1.0, 0.2 + 0.6 * soft):.2f}:lt=8")
     temp = float(adj.get("temperature") or 6500)
     if abs(temp - 6500) > 50:
-        f.append(f"colortemperature=temperature={temp:.0f}")
+        # wbPreserve: ağ balansı düzəlişi parlaqlığı dəyişmədən (pl=1) — isti/qırmızımtıl çəkilişi neytrallaşdırmaq üçün
+        f.append(f"colortemperature=temperature={temp:.0f}" + (":pl=1" if adj.get("wbPreserve") else ""))
     tint = float(adj.get("tint") or 0)
     if abs(tint) > 0.002:  # yaşıl (+) / bənövşəyi (−) çaların yüngül düzəlişi (adaptiv ağ balansı)
         f.append(f"colorchannelmixer=gg={1 - max(-0.05, min(0.05, tint)):.4f}")
