@@ -1,0 +1,75 @@
+{
+ "client": "Səidə Əliyeva",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT7Cg84PBTzJFWkojCY",
+   "note": "Səidə sessiyası TAM oxunub: yalnız ad yazılıb, montaj YOXDUR"
+  },
+  {
+   "type": "profile",
+   "ref": "templates/expert-reels/experts/saide-aliyeva.json",
+   "note": "profil: saide-01…10 history (Drive 1CelsURw… yalnız #01-də)"
+  }
+ ],
+ "access": {
+  "mode": "tam (bu sessiya); profil history-də fayl adları yox"
+ },
+ "experience": {
+  "videos_edited": [
+   {
+    "name": "saide-01…saide-10 (profil history; mövzu başlıqları, tarixsiz)",
+    "date": null,
+    "state": "profildə qeyd olunub; mənbə Drive faylları adla yazılmayıb"
+   }
+  ],
+  "videos_not_edited": [
+   "Seide 29.11.26 qovluğundakı 8 video (01.12 yüklənib): bu sessiyada və repo/profil tarixçəsində izi yoxdur; qovluqda 05402A82….mp4 iki dəfə yüklənib (eyni ölçü)"
+  ]
+ },
+ "approved_style": {
+  "captions": [
+   "profil history: box/chip altyazı + dəyişən fon (grid/orbs/diagonal/dots)"
+  ],
+  "music": [
+   "profil history: SFX/musiqi yox (10 videoda)"
+  ],
+  "color": [],
+  "transitions": [],
+  "effects_sfx": [],
+  "hook_cta": [],
+  "framing": [
+   "profil history: hflip tətbiq edilib (köhnə qeyd; sonrakı 'hflip yox' qaydası ilə ziddiyyət)"
+  ],
+  "audio": [],
+  "delivery": [],
+  "other": []
+ },
+ "corrections": [],
+ "recurring_errors": [],
+ "skills_files": [],
+ "registry_dna": {
+  "brand": "İnklüziv təhsil təlimçisi.",
+  "editing": "İnsanyönümlü, real nümunələr, həssas və aydın təqdimat."
+ },
+ "conflicts": [
+  {
+   "topic": "güzgü (hflip)",
+   "status": "open",
+   "a": {
+    "source": "profil history saide-01…10",
+    "value": "hflip tətbiq edilib"
+   },
+   "b": {
+    "source": "Rəhimə qeydi 2026-11-01 + IS_AXINI",
+    "value": "hflip yox / yalnız istifadəçi istəyəndə"
+   },
+   "note": "Səidə üçün cari seçimi istifadəçi təsdiqləməlidir"
+  }
+ ],
+ "open_items": [],
+ "notes": [
+  "Səidə sessiyasının TƏK istifadəçi mesajı 29.11 20:14: 'Səidə Əliyeva'. Əvvəlki montajlar başqa (köhnə/arxivli) sessiyalarda olub ola bilər — transkriptlər oxunmayıb."
+ ]
+}

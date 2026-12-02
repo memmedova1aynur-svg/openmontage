@@ -34,6 +34,9 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--date")
     r.add_argument("--out")
     r.add_argument("--readback")
+    mm = sub.add_parser("memory")
+    mm.add_argument("sub", choices=["summary", "show", "conflicts"])
+    mm.add_argument("--client")
     pg = sub.add_parser("drive")
     pg.add_argument("sub", choices=["merge"])
     pg.add_argument("--pages", nargs="+", required=True)
@@ -66,6 +69,18 @@ def main(argv: list[str] | None = None) -> int:
                 who = c["client"] or ("QEYRİ-MÜƏYYƏN: " + ", ".join(c["client_candidates"]) if c["client_candidates"] else "registry-də YOXDUR")
                 print(f"{c['status']:11} {c['folder']} — {who} — {c['todo']}/{c['total']} icra olunmamış"
                       f"{' (retry ' + str(c['retry']) + ')' if c['retry'] else ''} — {c['reason']}")
+    elif a.cmd == "memory":
+        from montaj.agency import clientmem
+
+        if a.sub == "conflicts":
+            for c in clientmem.open_conflicts():
+                print(f"[{c['client']}] {c.get('topic')}: {c.get('note')}")
+        elif a.sub == "show":
+            print(json.dumps(clientmem.load(a.client), ensure_ascii=False, indent=1))
+        else:
+            for f in sorted(clientmem.root().glob("*.json")):
+                s = clientmem.summary(json.loads(f.read_text(encoding="utf-8"))["client"])
+                print(f"{s['client']}: montaj {s['edited']}, edilməyib {s['not_edited']}, düzəliş {s['corrections']} (təsdiqli {s['confirmed']}), açıq ziddiyyət {s['open_conflicts']}")
     elif a.cmd == "drive":
         from montaj.agency import drive_pages
 

@@ -35,7 +35,7 @@ def test_parse_and_brief():
     b = dna.brief("Nərgiz Məmmədova")
     assert b["profile_file"] == "nargiz-mammadova" and b["conflicts"]          # registry rəngi ↔ təsdiqli profil
     ay = dna.brief("Aygün Süleymanova")
-    assert ay["profile_status"] == "initial" and ay["profile_palette"] is None   # ilkin profil: rəng uydurulmayıb
+    assert ay["profile_status"] == "active" and ay["profile_palette"] is None   # real profil: palette.confirmed var, family yoxdur
 
 
 def test_find_clients_ambiguous_and_diacritics():
@@ -92,7 +92,7 @@ def test_hold_for_unconfirmed_clients_but_user_can_override():
     u = tasks.scan([F("E", "f4")], FOLDERS, names, direct=["Ülkər Rəşidova"])[0]
     assert u["status"] == "PENDING" and u["authority"] == "user"                   # istifadəçinin birbaşa göstərişi keçir
     cs = tasks.client_status()
-    assert all(not v["auto_queue"] for v in cs.values())                           # 8 müştəri avtomatik növbədə deyil
+    assert sum(1 for v in cs.values() if not v["auto_queue"]) == 7                    # köhnə 5 + Personal Brand + Company Brand
     assert "Ülkər Rəşidova" in cs and "Company Brand" in cs
 
 
@@ -104,7 +104,7 @@ def test_profiles_preserved_and_new_profiles_load():
     for n in ("Aygün Süleymanova", "Aynur Məmmədova", "Company Brand", "Aynur Həkimova"):
         assert session.expert_profile(n)
     assert session.expert_profile("Aynur Məmmədova")["name"] != session.expert_profile("Aynur Həkimova")["name"]
-    assert session.expert_profile("Aygün Süleymanova")["agency"]["approved"] is False   # rəng/şrift uydurulmayıb
+    assert session.expert_profile("Aygün Süleymanova")["palette"]["confirmed"]["cream"] == "#F3EBD8"   # real profil bərpa olundu
     assert session.expert_profile("Aynur Həkimova")["drive_folders"][0]["folder_id"].startswith("1S-CnA8")
 
 
@@ -151,3 +151,47 @@ def test_report_validate_and_readback():
 def test_readback_unescapes_underscores():
     row = {"client": "X", "task_id": "CP-1", "source": "s", "result": "r", "file_link": "https://d/a_b_c", "status": "PENDING", "next_step": "n"}
     assert reports.verify_readback([row], "CP-1 PENDING https://d/a\\_b\\_c") == []
+
+
+def test_client_memory_is_additive_and_flags_bad_confidence(tmp_path, monkeypatch):
+    import pytest
+
+    from montaj.agency import clientmem
+
+    monkeypatch.setenv("MONTAJ_CLIENT_MEMORY_DIR", str(tmp_path))
+    clientmem.merge("Test Müştəri", {"sources": [{"type": "session", "ref": "s1"}], "approved_style": {"music": ["Mixkit"]},
+                                      "corrections": [{"quote": "q", "confidence": "user_confirmed"}],
+                                      "experience": {"videos_edited": ["v1"]}})
+    m = clientmem.merge("Test Müştəri", {"approved_style": {"music": ["Mixkit", "CC0"]}, "experience": {"videos_edited": ["v1", "v2"]},
+                                         "conflicts": [{"topic": "güzgü", "status": "open"}]})
+    assert m["approved_style"]["music"] == ["Mixkit", "CC0"] and m["experience"]["videos_edited"] == ["v1", "v2"]   # silinmir, dublikat yoxdur
+    assert clientmem.summary("Test Müştəri")["open_conflicts"] == 1 and clientmem.open_conflicts()[0]["client"] == "Test Müştəri"
+    with pytest.raises(ValueError):
+        clientmem.merge("Test Müştəri", {"approved_style": {"naməlum": ["x"]}})
+    with pytest.raises(ValueError):
+        clientmem.merge("Test Müştəri", {"corrections": [{"quote": "x", "confidence": "bəlkə"}]})
+
+
+def test_brief_surfaces_confirmed_rules_and_conflicts(tmp_path, monkeypatch):
+    from montaj.agency import clientmem
+
+    monkeypatch.setenv("MONTAJ_CLIENT_MEMORY_DIR", str(tmp_path))
+    clientmem.merge("Sura Malik", {"corrections": [{"quote": "q", "rule": "R1", "confidence": "user_confirmed"},
+                                                  {"quote": "q2", "rule": "R2", "confidence": "reported"}],
+                                   "conflicts": [{"topic": "T", "status": "open", "note": "N"}]})
+    b = dna.brief("Sura Malik")["client_memory"]
+    assert b["confirmed_rules"] == ["R1"] and b["open_conflicts_list"][0]["topic"] == "T"
+
+
+def test_shipped_client_memory_is_consistent():
+    import json
+
+    from montaj.agency import clientmem
+
+    files = sorted(clientmem.ROOT.glob("*.json"))
+    assert len(files) >= 20
+    for f in files:
+        m = json.loads(f.read_text(encoding="utf-8"))
+        assert m["client"] and m["sources"], f.name                                      # mənbəsiz qeyd yoxdur
+        assert all(c.get("confidence") in clientmem.CONF for c in m["corrections"] if isinstance(c, dict)), f.name
+        assert not any("+994" in json.dumps(m, ensure_ascii=False) or "050 3" in json.dumps(m, ensure_ascii=False) for _ in [0]), f.name   # telefon nömrəsi yox

@@ -1,0 +1,186 @@
+{
+ "client": "Aytən Cəlilova",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT8dqUyat3AMSSMQ2Lz",
+   "note": "Aytən Cəlilova (25.11–01.12): istifadəçi mesajları demək olar tam oxunub"
+  },
+  {
+   "type": "profile",
+   "ref": "templates/expert-reels/experts/aytan-calilova.json",
+   "note": "profil: 15 history qeydi (26–28.10)"
+  },
+  {
+   "type": "branch",
+   "ref": "claude/nice-heisenberg-agm5wc",
+   "note": "approved/rejected (glasscaps), rəng qaydası (main-də yoxdur)"
+  }
+ ],
+ "access": {
+  "mode": "qismən (ən yaxşı oxunan müştəri)",
+  "note": "assistent təhvil mesajlarından yalnız son 3 nəticə oxunub"
+ },
+ "experience": {
+  "videos_edited": [
+   {
+    "name": "Reklam T14 'Öyrənməyi Öyrən' (9_Reklam_T14, v1–v6)",
+    "date": "2026-11-25/27",
+    "state": "təsdiqlənib ('Reklam 9 bəyənildi paylaşıldı')"
+   },
+   {
+    "name": "8 sadə Reels: Reel1–4 + Həll1–4",
+    "date": "2026-11-26/30",
+    "state": "təhvil verilib; Reel 1 caption paylaşılıb"
+   },
+   {
+    "name": "Reel 1 təkmilləşdirilmiş (düşüncə buludları)",
+    "date": "2026-11-30",
+    "state": "'Ümumi olaraq yaxşıdır, bəyəndim' + düzəlişlər"
+   },
+   {
+    "name": "Kamera arxası/gülməli kompilyasiya",
+    "date": "2026-11-30",
+    "state": "təsdiqlənib ('Oldu' — qeyri-müəyyən)"
+   },
+   {
+    "name": "Hell1 v4…v12",
+    "date": "2026-12-01",
+    "state": "düzəliş gözləyir (v12: sinxron düzəldildi; paylaşılmayıb)"
+   }
+  ],
+  "videos_not_edited": [
+   "Reel 2–4 və Həll 2–4 final montajı: istifadəçi 30.11 'Digərlərini də sona qədər bitir, ən sonda baxacam'",
+   "Hell2: nəticə oxunmayıb"
+  ]
+ },
+ "approved_style": {
+  "captions": [
+   "Sadə altyazı ilkin; peşəkarda dinamik/böyük yazı; orfoqrafiya ayrıca yoxlanır"
+  ],
+  "music": [
+   "Reklam: dinamik; dərs/fikir videosunda sakit, az səsli otaq havası; Hell1: sakit mahnı bir az dinamikləşdirilsin"
+  ],
+  "color": [
+   "MÜTLƏQ: üz sarı/narıncı olmasın; neytral, azca soyuq; ağ köynək ağ (coolskin.py, ton 18–20°, doyma ≤0,40); başlanğıc/son kadr rəng ortası"
+  ],
+  "transitions": [
+   "Hiss edilməyən, yumşaq, axıcı keçidlər; A/B-rol arasında 'qəribəlik' olmasın; yavaş zoom out"
+  ],
+  "effects_sfx": [
+   "Animasiyalı hissədə az SFX, altyazısız; şüşə kapsul QƏTİYYƏN YOX (rədd edilib); düşüncə buludları gec başlayır, böyüyür, ekranı doldurur"
+  ],
+  "hook_cta": [
+   "Sonda 'Öyrənməyi Öyrən' təlimin adı; caption: ilk sətir həllin özü, bir CTA ('Direct-ə yazın'), 3 hashtag"
+  ],
+  "framing": [
+   "Ayaqüstə danışıqda alt/üst sərhəd (ayaq/döşəmə görünməsin); başın üstündə boşluq az; son kart başın üstünə düşməsin"
+  ],
+  "audio": [],
+  "delivery": [
+   "30.11: göndərilən video iOS-da yüklənmir/paylaşılmır → uyğun format/ölçü"
+  ],
+  "other": [
+   "Güzgü çəkilişi → hamısı çevrilir; B-roll ciddi, qısa, yalnız bir dənə; Reel hədəfi ≥25 s; söz sonu payı ≤0,5 s; tək-nöqtə düzəlişdə qalan hissələrə toxunma"
+  ]
+ },
+ "corrections": [
+  {
+   "date": "2026-11-25",
+   "quote": "Aytən üçün qətiyyən şüşə kapsul olmasın.",
+   "kind": "effekt",
+   "rule": "Şüşə kapsul qadağan",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT8dqUyat3AMSSMQ2Lz"
+  },
+  {
+   "date": "2026-11-25",
+   "quote": "Daha smoot keçidlər. Doğru rakurs və kəsim (ayaqlar görünməsin). B roll daha ciddi və peşəkar",
+   "kind": "keçid",
+   "rule": "Smooth keçid, ayaq görünməsin, B-roll ciddi",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT8dqUyat3AMSSMQ2Lz"
+  },
+  {
+   "date": "2026-11-26",
+   "quote": "Mən axı dedim, başqa heç nəyi dəyişdirməz. Sadəcə onu dəyişdir.",
+   "kind": "digər",
+   "rule": "Tək-nöqtə düzəlişdə qalan hissələr toxunulmaz",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT8dqUyat3AMSSMQ2Lz"
+  },
+  {
+   "date": "2026-11-26",
+   "quote": "Hər şey əladır. Altyazılarda bəzi sözlərdə səhvliklər var... Amma montajı dəyişdirmə",
+   "kind": "altyazı",
+   "rule": "Orfoqrafiya ayrıca yoxlanır, montaj dəyişməz",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT8dqUyat3AMSSMQ2Lz"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "Rəng korreksiyası et deyəndə üzə daha çox sarılıq, narıncılıq vermiş olursan... soyuq tonlar istəyirəm... bunu yadında saxla, çünki bir çox videolarda bu səhvi eləyirsən",
+   "kind": "rəng",
+   "rule": "Daimi: üz sarı-narıncı olmaz",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT8dqUyat3AMSSMQ2Lz"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "bu səfər də səslə görüntü üst-üstə düşmür. Niyə belə oldu ki?",
+   "kind": "digər",
+   "rule": "Kadr-dəqiq uzunluq + sinxron ölçmə",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT8dqUyat3AMSSMQ2Lz"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "Hər dəfə 2-3 dəfə baxıb səhvləri tapmaq yerinə bir dəfəlik mükəmməl halda editləyib mənə təhvil verəsən",
+   "kind": "digər",
+   "rule": "Təhvildən əvvəl özünü başdan sona yoxla",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT8dqUyat3AMSSMQ2Lz"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "Videoda ikinci B-roll hissəsini çıxart. Sadəcə bir dənə",
+   "kind": "kəsim",
+   "rule": "Hell1-də yalnız 1 B-roll (niyyət qeyri-müəyyən)",
+   "confidence": "reported",
+   "scope": "client",
+   "source": "session_01QtEJT8dqUyat3AMSSMQ2Lz"
+  }
+ ],
+ "recurring_errors": [
+  "Üzdə sarılıq/narıncılıq (30.11–01.12)",
+  "Səs/görüntü sinxronu (Hell1 v4–v11)",
+  "Yarımçıq kəsilən söz/cümlə; təkrar cümlə qalması",
+  "Son kartın başın üstünə düşməsi; tək-nöqtə düzəlişdə digər hissələrin dəyişməsi",
+  "B-roll çoxluğu",
+  "Altyazı orfoqrafiyası",
+  "Kadrda ayaq/döşəmə",
+  "Bəzi videolarda səsin olmaması (27.11)"
+ ],
+ "skills_files": [
+  "templates/expert-reels/experts/aytan-calilova.json",
+  "branch nice-heisenberg (montaj/coolskin.py, final_qa)",
+  "skill ig-caption, master-editing"
+ ],
+ "registry_dna": {
+  "brand": "Öyrənməyi öyrənmək.",
+  "editing": "Editorial ekspert üslubu, strukturlaşdırılmış izah."
+ },
+ "conflicts": [],
+ "open_items": [
+  "Hell1 v12 təsdiqi; Reel 2–4/Həll 2–4 final; iOS yükləmə problemi"
+ ],
+ "notes": []
+}

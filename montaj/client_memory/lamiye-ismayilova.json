@@ -1,0 +1,77 @@
+{
+ "client": "Lamiyə İsmayılova",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT4djvKkd8AXsub1kCP",
+   "note": "29.11 sessiya yalnız adla açılıb; agent 'nə istəyirsiniz?' deyib; montaj YOXDUR (tam oxunub)"
+  },
+  {
+   "type": "profile",
+   "ref": "templates/expert-reels/experts/lamiye.json",
+   "note": "profil: 4 history (27.10) — sketç/flat illüstrasiya səhnələri"
+  }
+ ],
+ "access": {
+  "mode": "tam"
+ },
+ "experience": {
+  "videos_edited": [
+   {
+    "name": "4 video profil history-də (vebinar reklamı, duyu bütünləmə, 'Hər davranış inad deyil', 'Öyrəşəcək')",
+    "date": "2026-10-27",
+    "state": "profildə qeyd olunub"
+   }
+  ],
+  "videos_not_edited": [
+   "Bu sessiyada heç bir material/tapşırıq verilməyib"
+  ]
+ },
+ "approved_style": {
+  "captions": [
+   "box (soft green) / plate / paper (cırıq ağ kağız + sarı marker)"
+  ],
+  "music": [],
+  "color": [],
+  "transitions": [],
+  "effects_sfx": [
+   "istifadəçi seçdi: prompt-motion.com #9 parlaq flat cizgi üslubu; sözlərə uyğun sketç səhnələr; hazır verdiyi açılışa toxunma"
+  ],
+  "hook_cta": [
+   "açılışda hamar saya '100' + əllə çəkilmiş halqa (statik '100' qutusu bəyənilmədi)"
+  ],
+  "framing": [],
+  "audio": [],
+  "delivery": [],
+  "other": []
+ },
+ "corrections": [],
+ "recurring_errors": [],
+ "skills_files": [],
+ "registry_dna": {
+  "brand": "Uşaq inkişafı, sensor həssaslıq.",
+  "editing": "Yalnız real ara kadrlar, animasiya yox, sənədli ritm."
+ },
+ "conflicts": [
+  {
+   "topic": "animasiya",
+   "status": "open",
+   "a": {
+    "source": "Registry v1",
+    "value": "Yalnız real ara kadrlar, animasiya yox, sənədli ritm"
+   },
+   "b": {
+    "source": "profil history 2026-10-27 (istifadəçi seçimi)",
+    "value": "flat cizgi/sketç illüstrasiya səhnələri bəyənilib"
+   },
+   "note": "Registry-nin 'animasiya yox' ifadəsi əvvəlki təsdiqli seçimlə ziddiyyətdədir; təsdiqli əvvəlki seçim qorunur, istifadəçi qərar verməlidir"
+  }
+ ],
+ "open_items": [
+  "Müştərinin tapşırığı və materialı hələ gəlməyib"
+ ],
+ "notes": [
+  "Təsdiqlənmiş montaj təcrübəsi və üslub yoxdur — yalnız profil faylı (repo məlumatı, istifadəçi təsdiqi deyil)"
+ ]
+}

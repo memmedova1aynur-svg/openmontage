@@ -23,3 +23,6 @@ Control Center oxu → eyni tarixli Management/Strategy hesabatını yoxla (yoxd
 
 ## Mərhələ 2 (MONTAJ_QAYDALARI.md §8)
 Səlahiyyət: Management təyin edir, Strategy istiqamət verir, istifadəçinin birbaşa tapşırığı etibarlıdır. BLOCKED/FAILED/PENDING işlənmiş sayılmır. Drive axtarışını səhifələ (`drive merge`). Hesabat yenilənmirsə `v2` ayrıca sənəd. Real montaj sınağı — ayrıca icazə. Konnektor yükləmə ≈7,5 MB limitlidir; özəl fayllar `drive.py` ilə endirilmir.
+
+## Müştəri yaddaşı (MONTAJ_QAYDALARI.md §9)
+Müştəri tapşırığından əvvəl `python -m montaj.agency dna brief --client "<ad>"` və `memory conflicts`. Yeni düzəliş `clientmem.merge` ilə (yalnız əlavə). Müştəri-səviyyəli təsdiqli metodlar ümumi qaydadan istisnadır; ziddiyyəti istifadəçi həll edir.

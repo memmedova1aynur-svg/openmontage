@@ -86,8 +86,21 @@ def brief(name: str) -> dict[str, Any]:
     return {"client": name, "brand_dna": (sec or {}).get("brand"), "editing_dna": (sec or {}).get("editing"),
             "profile_file": PROFILE_OF.get(name), "profile_palette": fam, "profile_notes": (prof or {}).get("notes"),
             "error_library_rules": [e["rule"] for e in active_rules(name)], "conflicts": conflicts, "warnings": warn,
-            "standards": standards(name), "profile_status": (prof or {}).get("status"),
+            "client_memory": _memory_summary(name), "standards": standards(name), "profile_status": (prof or {}).get("status"),
             "precedence": "təsdiqli profil/qaydalar > registry v1 (ilkin standart)"}
+
+
+def _memory_summary(name: str) -> dict[str, Any] | None:
+    """Daimi müştəri yaddaşından: xülasə + istifadəçinin təsdiqlədiyi qaydalar + açıq ziddiyyətlər (avtomatik həll olunmur)."""
+    from montaj.agency import clientmem
+
+    if not clientmem.path(name).is_file():
+        return None
+    m = clientmem.load(name)
+    return {**clientmem.summary(name),
+            "confirmed_rules": [c["rule"] for c in m["corrections"] if isinstance(c, dict) and c.get("confidence") == "user_confirmed"],
+            "open_conflicts_list": [{"topic": c.get("topic"), "note": c.get("note")} for c in m["conflicts"] if isinstance(c, dict) and c.get("status") == "open"],
+            "open_items": m["open_items"]}
 
 
 def standards(name: str) -> dict[str, Any] | None:

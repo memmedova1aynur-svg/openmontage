@@ -1,0 +1,170 @@
+{
+ "client": "Rəhimə Niyazlı",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT6RP5TPsNuozBkaen8",
+   "note": "Rəhimə video montajı (28–29.11)"
+  },
+  {
+   "type": "session",
+   "ref": "session_01QtEJT7cUMcrxX1j3kRzaPm",
+   "note": "köhnə sessiya, əsas hissə oxunmayıb"
+  },
+  {
+   "type": "profile",
+   "ref": "templates/expert-reels/experts/rahime-niyazli.json",
+   "note": "profil: 18 history qeydi"
+  },
+  {
+   "type": "branch",
+   "ref": "claude/rehime-niyazli-video-xdv9i9",
+   "note": "qaydalar 2a + lüğət (main-ə daxil deyil)"
+  }
+ ],
+ "access": {
+  "mode": "qismən",
+  "note": "~11-28 14:00 → 11-29 11:26 oxunub"
+ },
+ "experience": {
+  "videos_edited": [
+   {
+    "name": "V2 Gözəl bağça (v3 56 s)",
+    "date": "2026-11-28/29",
+    "state": "təhvil verilib"
+   },
+   {
+    "name": "V3 Diplom kifayət deyil (v5 58,6 s)",
+    "date": "2026-11-29",
+    "state": "təsdiqlənib"
+   },
+   {
+    "name": "V4 10 dərslik təlim reklamı (v3)",
+    "date": "2026-11-28",
+    "state": "təhvil verilib"
+   },
+   {
+    "name": "V5 Metodist xidməti (v2 56,7 s)",
+    "date": "2026-11-29",
+    "state": "düzəliş gözləyir"
+   },
+   {
+    "name": "history: rahime-1…11 + v1101-1…7",
+    "date": null,
+    "state": "profildə qeyd olunub"
+   }
+  ],
+  "videos_not_edited": [
+   "V1 adı oxunmayıb"
+  ]
+ },
+ "approved_style": {
+  "captions": [
+   "V3: qutusuz qalın ağ; V5: bordo qutuda krem; nöqtə siyahı sətir əvvəlində; narıncı #E0662A vurğu #B8460F"
+  ],
+  "music": [
+   "Hər videoya fərqli trek ('Close Up', 'Feeling Happy'); əvvəldə eşidilməli; under 12 LU, fadeOut ≈2,5 s"
+  ],
+  "color": [
+   "look: auto + yalnız sharpen 0,65; 'Peşəkar görüntüdür'; təbii fon"
+  ],
+  "transitions": [
+   "Hamar keçid məcburi: dissolve auto 0,3 + səs fade 0,08 s; ani keçid qəbul edilmir (branch qaydası)"
+  ],
+  "effects_sfx": [
+   "Fon BLUR bəyənilmədi; qaraltma yalnız V2-də, güc 0,2, bütün video boyu davamlı"
+  ],
+  "hook_cta": [
+   "Üst kartlar ≤2 sətir; sonda çağırış (TELİM yaz); ig-caption lint"
+  ],
+  "framing": [
+   "Əyrilik düzəlişi (pərdə xətləri 3,4°/2,1°); üz hündürlüyün ~41–45 %-də"
+  ],
+  "audio": [
+   "Son sözdən sonra 0,6–0,7 s quyruq; loudnorm −14,5; danışıq səsinə afade qoyma"
+  ],
+  "delivery": [],
+  "other": []
+ },
+ "corrections": [
+  {
+   "date": "2026-11-28",
+   "quote": "Arxanın blurlamağını... peşəkar deyil, bilinir... əlini tərpətdikcə",
+   "kind": "effekt",
+   "rule": "Fon blur yoxdur",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT6RP5TPsNuozBkaen8"
+  },
+  {
+   "date": "2026-11-28",
+   "quote": "Keçidlər anidir. Keçidləri yumşalt, smooth et.",
+   "kind": "keçid",
+   "rule": "Hamar keçid; son söz üçün quyruq",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT6RP5TPsNuozBkaen8"
+  },
+  {
+   "date": "2026-11-28",
+   "quote": "alt yazıları yazan alət əvvəllər daha yaxşı idi... sözləri doğru yazmaya bilir.",
+   "kind": "altyazı",
+   "rule": "35 terminlik lüğət + captionqa",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT6RP5TPsNuozBkaen8"
+  },
+  {
+   "date": "2026-11-28",
+   "quote": "Sonuncu cümlənin sonuncu sözü eşidilmir. Bir də başdan sona bir dəfə videoya bax.",
+   "kind": "kəsim",
+   "rule": "0,6 s quyruq; təhvildən əvvəl tam baxış",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT6RP5TPsNuozBkaen8"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Burada başının üstündə yazı hələ də qalıb... Geri qalan heç nəyə toxunma. Hər şey mükəmməldir.",
+   "kind": "altyazı",
+   "rule": "Yalnız istənəni dəyiş",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT6RP5TPsNuozBkaen8"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "5-ci videoda burada təşkili sözü tam eşidilmir... son kadr 0,1 saniyə tez bitsin",
+   "kind": "kəsim",
+   "rule": "'təşkili' tam; son kadr 0,1 s tez",
+   "confidence": "reported",
+   "scope": "client",
+   "source": "session_01QtEJT6RP5TPsNuozBkaen8"
+  }
+ ],
+ "recurring_errors": [
+  "Son sözün kəsilməsi",
+  "Yarımçıq söz/cümlə qalıqları",
+  "Altyazı yazılış səhvləri (ə/e, ğ/x/q, bağça/baxça)",
+  "Kadr əyriliyi",
+  "Ani keçidlər",
+  "Üst yazının başa düşməsi",
+  "Qaraltmanın qəfil bitməsi"
+ ],
+ "skills_files": [
+  "templates/expert-reels/experts/rahime-niyazli.json",
+  "branch claude/rehime-niyazli-video-xdv9i9 (QAYDALAR 2a, glossary — main-də YOXDUR)",
+  "montaj.captionqa"
+ ],
+ "registry_dna": {
+  "brand": "Montessori, bağça işi.",
+  "editing": "Praktik nümayiş, material detalları, sakit ritm."
+ },
+ "conflicts": [],
+ "open_items": [
+  "V5 v2 təsdiqi + caption",
+  "'təşkili' / quyruq düzəlişi sonrası dinləmə"
+ ],
+ "notes": []
+}

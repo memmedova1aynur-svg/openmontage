@@ -1,0 +1,168 @@
+{
+ "client": "Xəyyam Həsənov",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT8rnbm4fBb4Z1S1FXk",
+   "note": "Xəyyam Həsənov (25.11–29.11; agent hesabatında 'Dek 29' yazılıb — tarix səhv ola bilər)"
+  },
+  {
+   "type": "session",
+   "ref": "session_01QtEJT6257UWNjd4PJvstuu",
+   "note": "köhnə arxivli; eyni müştəri təsdiqlənməyib"
+  },
+  {
+   "type": "branch",
+   "ref": "claude/xeyyam-hasanov-video-wcis97",
+   "note": "montaj/XEYYAM_YADDAS.md + QAYDALAR 21–23 + recipes/xeyyam_pipeline (main-də YOXDUR)"
+  },
+  {
+   "type": "profile",
+   "ref": "templates/expert-reels/experts/xeyyam-huseynov.json",
+   "note": "profil: 43 history qeydi"
+  }
+ ],
+ "access": {
+  "mode": "qismən",
+  "note": "25–28 Noy mesajları oxunmayıb; sitatların bir hissəsi qayda mətnindən parafrazdır"
+ },
+ "experience": {
+  "videos_edited": [
+   {
+    "name": "Video 1–6 (təsdiqlənmiş metod)",
+    "date": "2026-11-29",
+    "state": "təsdiqlənib"
+   },
+   {
+    "name": "Video 7 (video7_final_instagram_v2.mp4, 61,6 s, 25 MB)",
+    "date": "2026-11-29",
+    "state": "təhvil verilib"
+   }
+  ],
+  "videos_not_edited": [
+   "Drive qovluğu 'Xəyyam Həsənov — 26.11.26' fayllarının tam siyahısı oxunmayıb",
+   "29–30 Dek videoları yenidən yerləşdiriləcək"
+  ]
+ },
+ "approved_style": {
+  "captions": [
+   "Montserrat 700 ağ, 0,042, #1B1B1F@0,85 kart, mikrofon səviyyəsində; cümlə-cümlə, blokda ≤3 söz; animasiya pəncərəsində gizli"
+  ],
+  "music": [
+   "Hər videoda fərqli Mixkit; nitq zolağı payı ≤0,3; nitqdən 16–19 LU aşağı"
+  ],
+  "color": [
+   "'Yumşaq' variant: shadows 0,1, contrast 1,05, depth 0,4, sharpen 0,4, brightness −0,04, saturation 0,97 (istifadəçi seçdi); fona firuzə #1EBED7 18 %"
+  ],
+  "transitions": [
+   "xfade 0,1 s; yalnız >0,55 s fasilələr kəsilir; söz sonundan +0,22 s, sözdən əvvəl 0,14 s"
+  ],
+  "effects_sfx": [
+   "Maarifləndirici: kiçik kodla animasiya + pop 0,12/ding 0,14; video 6: emoji stikerlər, sarı '?', viewfinder REC, punch-in 1,07–1,10×; reklam: tam ekran animasiya, şüşə/kölgə zolağı yox, mavi/bənövşəyi yox"
+  ],
+  "hook_cta": [
+   "Hook = ən maraqlı cümlə; CTA 'Direct-ə yazın'/'Bizə yazın'"
+  ],
+  "framing": [
+   "Güzgü mirror=true; frame.s≈0,82, masa qismən; zoom ≤1,35×; üz ±4 %"
+  ],
+  "audio": [
+   "DeepFilterNet atten 100 + highpass; D setində declick3 + rustle_fix"
+  ],
+  "delivery": [
+   "H.264 High@4.1, CRF 23, maxrate 8M, ≤40 MB"
+  ],
+  "other": []
+ },
+ "corrections": [
+  {
+   "date": "2026-11-29",
+   "quote": "mükəmməl, bütün videolara eyni metod (video 1)",
+   "kind": "digər",
+   "rule": "Video 1 metodu bütün Xəyyam videolarında soruşmadan",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT8rnbm4fBb4Z1S1FXk"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Yox bunları bəyənmədim-bu qədər ciddiyətə ehtiyac yoxdur. İçdən səmimi günlük",
+   "kind": "məzmun",
+   "rule": "Kreativ çəkiliş ssenarisi səmimi/gündəlik",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT8rnbm4fBb4Z1S1FXk"
+  },
+  {
+   "date": "2026-11-25",
+   "quote": "intertitle rədd; editorial seçildi; handnote, colorblock, kinetic rədd",
+   "kind": "effekt",
+   "rule": "Rədd edilmiş dəstlər təklif olunmur (kit_decisions.json)",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "git/montaj/kit_decisions.json"
+  }
+ ],
+ "recurring_errors": [
+  "Zoom bölünmə nöqtələrində cızırtı",
+  "Yaxa mikrofonu klikləri/xışıltı (D seti)",
+  "Söz sonunun DeepFilterNet tərəfindən yeyilməsi",
+  "Kəsim ətrafında ölü fasilə",
+  "Animasiya donub qalması",
+  "'Sözlü' kimi səslənən musiqi",
+  "100 MB fayl telefona yüklənmir"
+ ],
+ "skills_files": [
+  "montaj/XEYYAM_YADDAS.md (branch)",
+  "montaj/recipes/xeyyam_pipeline/*, xeyyam_carousel/* (branch)",
+  "Drive: 'Xəyyam — yaddaş: üslub, qaydalar, mövzular (2026-11-29)' və 'görüləcək işlər (dekabr 2026)'"
+ ],
+ "registry_dna": {
+  "brand": "Təhsil və təlim mentoru.",
+  "editing": "Eksperiment, vizual nümayiş, sual əsaslı hook; təhsil koçu ifadəsi yox."
+ },
+ "conflicts": [
+  {
+   "topic": "güzgü (mirror)",
+   "status": "open",
+   "a": {
+    "source": "Xəyyam 'hər videoda məcburi' (2026-11-28/29)",
+    "value": "mirror=true hər videoda"
+   },
+   "b": {
+    "source": "IS_AXINI 3. / MONTAJ_QAYDALARI §3 / Rəhimə 2026-11-01",
+    "value": "hflip yalnız istifadəçi istəyəndə"
+   },
+   "note": "Xəyyam üçün təsdiqli (user: 'mükəmməl, bütün videolara eyni metod'); ümumi qayda ilə ziddiyyət — müştəri-səviyyəli istisna kimi saxla"
+  },
+  {
+   "topic": "pauza həddi",
+   "status": "open",
+   "a": {
+    "source": "Xəyyam metodu (2026-11-29)",
+    "value": "yalnız >0,55 s kəsilir"
+   },
+   "b": {
+    "source": "Error Library g001 (2026-11-25)",
+    "value": "saniyə həddi ilə mexaniki kəsim yoxdur"
+   },
+   "note": "Xəyyam metodu tarixcə sonradır; müştəri-səviyyəli istisna kimi saxla, istifadəçi təsdiqləsin"
+  },
+  {
+   "topic": "rəng korreksiyası",
+   "status": "open",
+   "a": {
+    "source": "Xəyyam 'yumşaq' variant (user seçdi)",
+    "value": "sabit parametrlər + fon firuzə 18 %"
+   },
+   "b": {
+    "source": "Error Library g002 / IS_AXINI look: auto",
+    "value": "müştəriyə bağlı sabit filtr yoxdur"
+   },
+   "note": "Xəyyam üçün istifadəçi seçimidir; saxla, ümumiləşdirmə"
+  }
+ ],
+ "open_items": [],
+ "notes": []
+}

@@ -1,0 +1,76 @@
+{
+ "client": "Pikment",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT6SSajYY9Pv68TqwD7",
+   "note": "Pikment (28.11): brend launch reklamı, Remotion"
+  },
+  {
+   "type": "profile",
+   "ref": "templates/expert-reels/experts/pikment.json",
+   "note": "profil: history boşdur"
+  }
+ ],
+ "access": {
+  "mode": "qismən",
+  "note": "Son ~200 hadisə + 1 istifadəçi mesajı; ilk brif oxunmayıb"
+ },
+ "experience": {
+  "videos_edited": [
+   {
+    "name": "Pikment_001_Launch_v3.mp4 (26 s, −14,8 LUFS) — müştəri Reels montajı deyil, brend reklamı",
+    "date": "2026-11-28",
+    "state": "düzəliş gözləyir (v3 təsdiqi + səs dinləməsi)"
+   }
+  ],
+  "videos_not_edited": []
+ },
+ "approved_style": {
+  "captions": [],
+  "music": [
+   "ElevenLabs pulsuz plan kommersiya üçün lisenziyalı DEYİL — ödənişli plana keçmədən dərc etmə"
+  ],
+  "color": [],
+  "transitions": [
+   "Brend qradiyentli zolaq aşağıdan yuxarı süpürərək səhnə dəyişir (v3)"
+  ],
+  "effects_sfx": [
+   "Ritmə uyğun SFX; 'TEZLİKLƏ' hərfləri ardıcıl; kartlar hər vuruşda"
+  ],
+  "hook_cta": [],
+  "framing": [],
+  "audio": [],
+  "delivery": [],
+  "other": []
+ },
+ "corrections": [
+  {
+   "date": "2026-11-28",
+   "quote": "...sonda hər kəsin öz rəngi var deyəndə G hərfinin aşağısı tam görünmür. Onu düzəlt.",
+   "kind": "effekt",
+   "rule": "Gradient sözlərdə descender kəsilməsin; gecikmə/ölü an yox",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT6SSajYY9Pv68TqwD7"
+  }
+ ],
+ "recurring_errors": [
+  "Gradient mətndə 'g' kəsilməsi",
+  "Mətnlərin üst-üstə düşməsi",
+  "Ölü/donuq anlar"
+ ],
+ "skills_files": [
+  "remotion-composer/src/productions/Pikment001V2.tsx"
+ ],
+ "registry_dna": {
+  "brand": "Təhsil platforması.",
+  "editing": "Mövcud kimliyi qoru; təxminən 50/50 Nilufər və ekspert kontenti, razılıqla."
+ },
+ "conflicts": [],
+ "open_items": [
+  "Kommersiya lisenziyası (ElevenLabs) həll olunmayıb"
+ ],
+ "notes": []
+}
