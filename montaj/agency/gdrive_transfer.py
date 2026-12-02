@@ -30,12 +30,21 @@ class TransferError(RuntimeError):
 
 
 def _headers() -> dict[str, str]:
+    """Sıra: (1) əl ilə qısamüddətli GDRIVE_ACCESS_TOKEN; (2) avtomatik yenilənən OAuth (client+refresh token, gdrive_auth); (3) proxy-inject. Token heç yerdə çap olunmur."""
     tok = os.environ.get("GDRIVE_ACCESS_TOKEN")
     if tok:
         return {"Authorization": f"Bearer {tok}"}
+    from montaj.agency import gdrive_auth
+
+    tm = gdrive_auth.TokenManager()
+    if tm.configured():
+        try:
+            return {"Authorization": f"Bearer {tm.access_token()}"}
+        except gdrive_auth.AuthError as e:
+            raise TransferError(str(e)) from None
     if os.environ.get("GDRIVE_PROXY_INJECTED") == "1":           # proxy Authorization başlığını özü əlavə edir (request_credential)
         return {"Authorization": "Bearer proxy-injected"}
-    raise TransferError("Drive API tokeni yoxdur (GDRIVE_ACCESS_TOKEN və ya proxy-inject). Token Git-ə yazılmır; ayrıca giriş icazəsi lazımdır.")
+    raise TransferError("Drive API girişi yoxdur: GDRIVE_CLIENT_ID/GDRIVE_CLIENT_SECRET/GDRIVE_REFRESH_TOKEN (tövsiyə) və ya GDRIVE_ACCESS_TOKEN. Quraşdırma: montaj/agency/OAUTH_QURULUM.md")
 
 
 def _retry(fn, tries: int = 6, base: float = 0.5):
