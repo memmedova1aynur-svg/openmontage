@@ -1,0 +1,50 @@
+{
+ "name": "ref3",
+ "schema": 1,
+ "source": {
+  "file_name": "17MAtMR-XTbYFvWmvDsR10FV3CPrDJjd0.mp4",
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 48.3
+ },
+ "rhythm": {
+  "cuts": 4,
+  "shots": 5,
+  "avg_shot_s": 9.66,
+  "median_shot_s": 2.76,
+  "longest_shot_s": 26.77,
+  "shots_under_1s_pct": 0,
+  "cuts_in_first_3s": 1,
+  "cuts_per_third": [
+   2,
+   2,
+   0
+  ],
+  "cuts_per_10s": 0.8
+ },
+ "cut_times": [
+  2.07,
+  3.53,
+  18.77,
+  21.53
+ ],
+ "audio": {
+  "loudness_lufs": -13.8,
+  "loudness_range_lu": 2.4,
+  "silence_s": 1.4
+ },
+ "decisions": {
+  "hook_method": "Cümlə ortasından başlayır, ilk saniyədə əl jesti + üzən kart animasiyası, 100% qızıl rəqəm",
+  "typography": "Rəngli (sarı/ağ) qalın kondensə yazı gövdə üstündə, 2-4 söz, vurğu sözü sarı; fon (bənövşəyi) ilə uyğun palitra",
+  "transitions": "Az kəsim (4); əsas dəyişiklik elementin girişi; sonda qara Instagram kartı",
+  "broll_use": "Üzən kart UI animasiyası + 3D qızıl rəqəm; real B-roll yox",
+  "composition": "Ən sakit nümunə: orta plan 9.7 s, kəsim az (0.8/10 s), dinamika yazı və elementdən gəlir",
+  "sound": "-13.8 LUFS",
+  "retention": "Kəsim yox, element və vurğu rəngi saxlayır",
+  "ad_principles": "Tətbiq sahəsi: yalnız istifadəçinin öz marketinq videoları (müştəri profilinə bağlı deyil). Marketinq/satış/xidmət mövzusu; açar söz animasiyası + sözə bağlı yazı"
+ },
+ "inferred_by_agent": true,
+ "approved_by_user": true,
+ "note": "Ölçülər avtomatikdir. `decisions` agentin kontakt şəklinə baxıb çıxardığı FƏRZİYYƏDİR; istifadəçi təsdiq edənə qədər qayda deyil."
+}
