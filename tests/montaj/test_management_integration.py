@@ -132,7 +132,7 @@ def test_session_registry_marks_only_tested_link_verified():
     rd = {r["client"]: r for r in workspace.readiness()}
     assert rd["Xəyyam Həsənov"]["link_status"] == "VERIFIED"
     assert [c for c, r in rd.items() if r["link_status"] == "VERIFIED"] == ["Xəyyam Həsənov"]   # digərləri yoxlanılmamış
-    assert rd["Səidə Əliyeva"]["link_status"].startswith("UNVERIFIED — AUTO")
+    assert rd["Səidə Əliyeva"]["mode"] == "default" and rd["Səidə Əliyeva"]["link_status"].startswith("UNVERIFIED")
     assert rd["Company Brand"]["session_id"] is None and "UNVERIFIED" in rd["Company Brand"]["link_status"]
 
 
@@ -140,3 +140,38 @@ def test_route_flags_unverified_link():
     automation.ingest(rows("Nərgiz Məmmədova", [F1]), "2026-12-02")
     m = automation.route(automation.next_tasks("Nərgiz Məmmədova")[0])
     assert m["needs_user_approval"] is True and m["link_status"].startswith("UNVERIFIED")
+
+
+def test_unconfirmed_service_and_scope_block_routing():
+    r = automation.ingest(rows("Ülkər Rəşidova", [F1]), "2026-12-02")
+    assert len(r["blocked"]) == 1
+    t = workspace.load("Ülkər Rəşidova", "queue.json", [])[0]
+    assert "təsdiqlənməyib" in t["blocked_reason"]
+    ok = taskmodel.make(task_id="CP-x", client="Nilufər Mehdiyeva", source_file_id=F2, task_type="MONTAJ")
+    assert ok["status"] == "PENDING"
+    caption = taskmodel.make(task_id="CP-y", client="Nilufər Mehdiyeva", source_file_id=F2, task_type="CAPTION")
+    assert caption["status"] == "BLOCKED" and "çəkiliş/montaj" in caption["blocked_reason"]
+    assert taskmodel.make(task_id="CP-z", client="Səidə Əliyeva", source_file_id=F2)["status"] == "PENDING"   # reyestrdə olmaq icazə deyil, amma xidmət təsdiqlidir
+
+
+def test_instagram_registry_comparison():
+    c = workspace.compare()
+    assert set(c["unconfirmed_service"]) == {"Ülkər Rəşid", "Rəşad Rəşidov", "Kənan Zərbiyev", "Psixosən", "Sevinc Məhsimova"}
+    assert "Company Brand" in c["workspace_not_in_instagram"]
+    assert len(workspace.instagram()["profiles"]) == 21
+
+
+def test_report_rows_one_per_task_and_delivery_plan(monkeypatch):
+    from montaj.agency import gdrive_auth, reports
+
+    for k in ("GDRIVE_CLIENT_ID", "GDRIVE_CLIENT_SECRET", "GDRIVE_REFRESH_TOKEN"):
+        monkeypatch.delenv(k, raising=False)
+    automation.ingest(rows("Aytən Cəlilova", [F3]), "2026-12-02")
+    automation.ingest(rows("Aytən Cəlilova", [F3]), "2026-12-02")      # dublikat
+    r = automation.report_rows(__import__("time").strftime("%Y-%m-%d"))
+    assert len(r) == 1 and r[0]["status"] == "PENDING" and reports.validate(r) == []
+    big = automation.delivery_plan(44_633_670)
+    assert big["method"] == "connector_parts" and big["single_file_link"] is False and big["parts"] == 9
+    assert automation.delivery_plan(3_000_000)["method"] == "connector_single"
+    monkeypatch.setattr(gdrive_auth.TokenManager, "configured", lambda self: True)
+    assert automation.delivery_plan(44_633_670)["method"] == "drive_api_resumable"

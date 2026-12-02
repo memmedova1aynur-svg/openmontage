@@ -60,11 +60,11 @@
    "memory": "montaj/client_memory/seide-eliyeva.json",
    "session_id": "session_01QtEJT7Cg84PBTzJFWkojCY",
    "session_title": "Səidə Əliyeva",
-   "session_permission_mode": "auto",
-   "session_connection": "disconnected",
+   "session_permission_mode": "default",
+   "session_connection": "connected",
    "session_branch": "claude/clever-babbage-6u8gtt",
-   "link_status": "UNVERIFIED — AUTO REJİM",
-   "link_note": "Rejim hələ Auto: cavab/icra təsnifatçı tərəfindən rədd oluna bilər. İstifadəçi Accept edits-ə keçməlidir (mən icazə dəyişmirəm). Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "2026-12-02: istifadəçi Accept edits-ə keçirdi (get_session ilə təsdiqləndi: default, connected). Ayrıca sınaq edilməyib."
   },
   "Aytən Cəlilova": {
    "client_id": "CL-ayten-celilova",
@@ -129,7 +129,8 @@
    "session_connection": "disconnected",
    "session_branch": "claude/eloquent-faraday-ctl1yj",
    "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb. OYANMA yoxlanıb (yuxarıya bax); ikitərəfli cavab təsdiq gözləyir.",
+   "wake_test": "2026-12-02 22:16: 'disconnected' sessiya mesajdan ~8 san sonra AVTOMATİK oyandı (worker_epoch 19→20, connected), mesajı oxudu, cavab üçün telefonda təsdiq gözləyir. Cavab 'ok' hələ gəlməyib."
   },
   "Nilufər Mehdiyeva": {
    "client_id": "CL-nilufer-mehdiyeva",

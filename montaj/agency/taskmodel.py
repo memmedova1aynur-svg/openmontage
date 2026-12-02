@@ -45,7 +45,14 @@ def make(*, task_id: str, client: str, source_file_id: str, task_type: str = "MO
     c = canonical(client) or client
     w = workspace.info(c)
     why = None
-    if not w:
+    scope = workspace.scope_of(c)
+    if scope == "unconfirmed" or (scope is None and w is not None):
+        why = "xidmət həcmi/istiqaməti təsdiqlənməyib (Instagram reyestri)" if scope == "unconfirmed" else "Instagram reyestrində yoxdur"
+    elif scope == "shoot_montage_only" and task_type not in workspace.instagram()["allowed_types_by_scope"]["shoot_montage_only"]:
+        why = "bu müştəri üçün yalnız çəkiliş/montaj xidməti təsdiqlənib"
+    if why:
+        pass
+    elif not w:
         why = "müştəri registry-də yoxdur"
     elif not w["profile"]:
         why = "montaj profili yoxdur (DNA/brif lazımdır)"

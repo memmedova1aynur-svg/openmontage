@@ -103,3 +103,35 @@ def board() -> list[dict[str, Any]]:
         out.setdefault(t["client"], {}).setdefault(t["status"], 0)
         out[t["client"]][t["status"]] += 1
     return [{"client": c, "counts": v} for c, v in sorted(out.items())]
+
+
+STATUS_NEXT = {"COMPLETED": "—", "WAITING APPROVAL": "istifadəçi baxıb təsdiqləsin", "REVISION": "düzəliş icra olunsun", "BLOCKED": "maneə aradan qalxsın",
+               "FAILED": "səbəb araşdırılıb yenidən icra", "PENDING": "icra gözlənilir", "IN PROGRESS": "icra gedir"}
+
+
+def report_rows(date: str) -> list[dict[str, Any]]:
+    """Control Center «Creative Production» hesabatı üçün sətirlər: bütün müştərilərin bu tarixli tapşırıqları (hər tapşırıq BİR sətir → dublikat yoxdur)."""
+    rows = []
+    for t in workspace.all_tasks():
+        if not t["history"][0]["t"].startswith(date):
+            continue
+        q = t.get("qc") or {}
+        qc_txt = "QC keçdi" if q.get("passed") and not q.get("unverified") else ("QC: yoxlanılmayan məqam " + ", ".join(q.get("unverified", [])) if q else "QC yoxdur")
+        dur = f"; müddət {t['duration_s'] / 60:.1f} dəq" if t.get("duration_s") else ""
+        rows.append({"kind": "montage", "client": t["client"], "task_id": t["task_id"], "source": f"{t['origin']} [file:{t['source_file_id']}]",
+                     "source_file_id": t["source_file_id"], "montage_date": date, "result": f"{t['task_type']} · {qc_txt}{dur}" + (f" · {t['blocked_reason']}" if t.get("blocked_reason") else ""),
+                     "file_link": t["result_link"], "status": t["status"], "next_step": STATUS_NEXT.get(t["status"], "—")})
+    return rows
+
+
+def delivery_plan(size_bytes: int) -> dict[str, Any]:
+    """Hazır videonun Drive-a qaytarılma yolu: OAuth varsa Drive API (resumable), yoxdursa konnektor ≤5,5 MB parçaları (yalnız parçalı yükləmə; tək hazır video linki alınmır)."""
+    from montaj.agency import gdrive_auth, gdrive_transfer
+
+    oauth = gdrive_auth.TokenManager().configured()
+    if oauth:
+        return {"method": "drive_api_resumable", "single_file_link": True}
+    if size_bytes <= 7_000_000:
+        return {"method": "connector_single", "single_file_link": True, "note": "konnektor limiti ≈7,5 MB"}
+    return {"method": "connector_parts", "single_file_link": False, "parts": -(-size_bytes // gdrive_transfer.PART),
+            "note": "OAuth yoxdur: video parçalarla yüklənir, tək link alınmır → COMPLETED yazılmır (WAITING APPROVAL). Çıxış: OAuth (OAUTH_TELEFON.md) və ya Reels ≤7 MB sıxılmış önizləmə."}

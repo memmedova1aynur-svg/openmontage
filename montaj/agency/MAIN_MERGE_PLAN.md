@@ -17,3 +17,11 @@
 
 **Geri qaytarma:** `git revert -m 1 <merge-commit>` (main-də tək əməliyyat); integration branch silinmir. Heç bir köhnə branch silinmir (əvvəlki 9 branch və qalanlar olduğu kimi qalır).
 **Hələ birləşdirilməyənlər:** youthful-meitner, magical-planck, new-session-2e75k3, youthful-johnson, montaj-sistem-v2-nin qalan faylları (assets/ayra-library, remotion qaydaları) — ayrıca qərar.
+
+---
+## Vəziyyət yeniləməsi (2026-12-02, Phase 6) — HAZIRLIQ, icra YOX
+- `origin/main` = `678dfcb`; integration branch ondan **86 commit irəlidədir**, `main` irəliləməyib → `git merge-tree --write-tree origin/main HEAD` **toqquşmasız** (fast-forward-a uyğun, amma plan merge-commit tələb edir).
+- Testlər: 221 Python + 13 JS keçib (`test_stamp.json`), ruff yeni fayllarda təmiz.
+- **Ön şərt 1 (real pilot):** istifadəçi Phase 6-da «real pilot tələb olunmur» dedi → ön şərt LƏĞV edilmiş sayılır, amma qərar sənədləşməlidir (istifadəçi merge təsdiqində bunu açıq təsdiq etsin). Ön şərt 2 (Drive OAuth): açıq, merge-i bloklamır, yalnız real fayl ötürməsini. Ön şərt 3 (Management formatı): real v1 (boş növbə) oxundu; DOLU tapşırıqlı real hesabat yoxdur → parser PR təsvirində «boş növbə ilə təsdiqlənib» yazılır. Ön şərt 4 (provisional): `provisional.json` pv01–pv06 hələ provisional.
+- **PR təsvir qaralaması:** (a) 9 branch + 13 skill birləşir; (b) yeni: master/agency/client_workspaces/feedback/automation/perf/mode; (c) avtomatik icra qapısı bağlı, `.claude/settings.json` dəyişməyib; (d) test sübutu 221+13; (e) rollback `git revert -m 1 <merge>`; (f) açıq risklər: OAuth, dolu Management formatı, provisional.
+- **Merge YALNIZ istifadəçinin açıq təsdiqi ilə.** Merge üsulu: merge commit (squash yox).

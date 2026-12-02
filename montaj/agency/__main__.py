@@ -44,7 +44,7 @@ def main(argv: list[str] | None = None) -> int:
     mm.add_argument("sub", choices=["summary", "show", "conflicts"])
     mm.add_argument("--client")
     au = sub.add_parser("automation")
-    au.add_argument("sub", choices=["ingest", "board", "next", "route", "complete", "revision", "sessions"])
+    au.add_argument("sub", choices=["ingest", "board", "next", "route", "complete", "revision", "sessions", "report", "oauth", "delivery", "compare"])
     au.add_argument("--files")
     au.add_argument("--report", action="append")
     au.add_argument("--assignments")
@@ -58,6 +58,9 @@ def main(argv: list[str] | None = None) -> int:
     au.add_argument("--qc", help="JSON: {passed:bool, unverified:[…]}")
     au.add_argument("--duration", type=float)
     au.add_argument("--note", default="")
+    au.add_argument("--existing", action="append")
+    au.add_argument("--out")
+    au.add_argument("--size", type=int, default=0)
     fb = sub.add_parser("feedback")
     fb.add_argument("sub", choices=["add", "rules", "promote"])
     fb.add_argument("--category", choices=["GLOBAL RULE", "CLIENT RULE", "VIDEO RULE"])
@@ -117,6 +120,27 @@ def main(argv: list[str] | None = None) -> int:
             asg = mgmt.assignments(Path(a.assignments).read_text(encoding="utf-8"), a.assignments_title) if a.assignments else []
             rows = tasks.scan(data["files"], data["folders"], list(dna.PROFILE_OF), reps, asg, a.direct_id)
             print(json.dumps(automation.ingest(rows, a.date), ensure_ascii=False, indent=1))
+        elif a.sub == "compare":
+            from montaj.agency import workspace
+
+            print(json.dumps(workspace.compare(), ensure_ascii=False, indent=1))
+        elif a.sub == "oauth":
+            from montaj.agency import gdrive_auth
+
+            env = __import__("os").environ
+            print(json.dumps({k: bool(env.get(k)) for k in ("GDRIVE_CLIENT_ID", "GDRIVE_CLIENT_SECRET", "GDRIVE_REFRESH_TOKEN")}
+                             | {"configured": gdrive_auth.TokenManager().configured()}, ensure_ascii=False))
+        elif a.sub == "delivery":
+            print(json.dumps(automation.delivery_plan(a.size), ensure_ascii=False, indent=1))
+        elif a.sub == "report":
+            rows = automation.report_rows(a.date)
+            bad = reports.validate(rows)
+            if bad:
+                print("\n".join("! " + b for b in bad), file=sys.stderr)
+                return 2
+            v = reports.next_version(a.date, a.existing or [])
+            Path(a.out).write_text(reports.build_html(a.date, rows, version=v), encoding="utf-8")
+            print(a.out, "←", reports.title(a.date, version=v), f"({len(rows)} sətir)")
         elif a.sub == "sessions":
             from montaj.agency import workspace
 

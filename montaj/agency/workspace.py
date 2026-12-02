@@ -63,3 +63,30 @@ def readiness() -> list[dict[str, str | None]]:
     return [{"client": c, "session_id": v.get("session_id"), "mode": v.get("session_permission_mode"), "connection": v.get("session_connection"),
              "link_status": v.get("link_status", "UNVERIFIED — sessiya tapılmayıb" if not v.get("session_id") else "UNVERIFIED")}
             for c, v in registry().items()]
+
+
+def instagram() -> dict[str, Any]:
+    return json.loads((ROOT / "instagram_registry.json").read_text(encoding="utf-8"))
+
+
+def scope_of(client: str) -> str | None:
+    """Müştərinin Instagram reyestrindəki xidmət statusu (confirmed/unconfirmed/shoot_montage_only); reyestrdə yoxdursa None."""
+    c = canonical(client) or client
+    for p in instagram()["profiles"]:
+        if p["workspace_client"] == c or p["name"] == c:
+            return p["service_scope"]
+    return None
+
+
+def compare() -> dict[str, list[str]]:
+    """Müştəri–sessiya reyestri ↔ Instagram reyestri."""
+    ig = instagram()["profiles"]
+    reg = registry()
+    linked = {p["workspace_client"] for p in ig if p["workspace_client"]}
+    return {
+        "instagram_without_workspace": [p["name"] for p in ig if not p["workspace_client"] or p["workspace_client"] not in reg],
+        "workspace_not_in_instagram": [c for c in reg if c not in linked],
+        "name_differs": [f"{p['name']} ↔ {p['workspace_client']}" for p in ig if p["workspace_client"] and p["workspace_client"] != p["name"]],
+        "no_session": [c for c, v in reg.items() if not v.get("session_id")],
+        "unconfirmed_service": [p["name"] for p in ig if p["service_scope"] == "unconfirmed"],
+    }
