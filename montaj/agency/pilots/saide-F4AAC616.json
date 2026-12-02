@@ -70,5 +70,14 @@
   "3. session new --client 'Səidə Əliyeva' (qaydalar avtomatik oxunur) → framefix → voice-clean → transkript → music → bir keyfiyyətli plan → render → verify + final_qa",
   "4. coolskin/üz rəngi, A/V sinxron, son söz, əyrilik yoxlamaları (prevention p001–p009)",
   "5. nəticə: gdrive_transfer.upload (parçalı/ resumable) + records.record + Daily Report"
- ]
+ ],
+ "env_smoke_test_synthetic_2026-12-02": {
+  "note": "Real pilot DEYİL — sintetik 12,5 s klip (müştəri materialı yox) ilə mühit yoxlaması",
+  "new": "4 s",
+  "storyboard_quick_with_whisper_large-v3-turbo": "20 s, 35 söz tanındı",
+  "apply+render": "10 s, 1080x1920, −14,0 LUFS, 14,1 MB",
+  "verify": "qara/donmuş kadr 0, səs sıçrayışı yox, texniki uyğun",
+  "final_qa": "default model 'medium' CPU-da >200 s (12 s klip!) → pilotda `HF_HUB_OFFLINE=1 python -m montaj.final_qa <mp4> --model large-v3-turbo` (30 s) işlədilir"
+ },
+ "blockers_update": "OAuth sorğusu istifadəçi tərəfindən rədd edildi; refresh-token axını (gdrive_auth.py) hazırdır, mühit parametrləri gözlənilir (OAUTH_QURULUM.md)"
 }

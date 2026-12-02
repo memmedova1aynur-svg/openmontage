@@ -303,3 +303,12 @@ Eyni mövzuda ən aşağı səviyyə qalib, eyni səviyyədə ən son tarix; eyn
 - **Ölçülmüş məhdudiyyətlər:** konnektor yükləmə ≈7,5 MB/fayl, endirmə ≤10 MB/fayl (44,6 MB orijinal endirilmədi); mühitdə Drive API tokeni yoxdur (`CLOUDSDK_AUTH_ACCESS_TOKEN` 14 simvolluq saxta dəyər, API 401). Mövcud Drive faylını (44,6 MB) çəkmək üçün Drive API oxu tokeni (`drive.readonly`) lazımdır.
 - **Növbə:** `python -m montaj.agency tasks queue` — yalnız dry-run (§10). Trigger planı: `montaj/agency/pilots/TRIGGER_BLUEPRINT.md` (yaradılmayıb).
 - **Pilot (Səidə, F4AAC616…mp4, 44 633 670 B):** `montaj/agency/pilots/saide-F4AAC616.json` — sinif `NEW_VERIFIED` (3 yoxlama keçdi; qovluq xəritəsi istifadəçi sözü ilə təsdiqli), texniki hazır deyil: icazə yoxdur + fayla giriş yolu (token). Real montaj ayrıca icazə ilə.
+
+
+## 13. Phase 4 (2026-12-02): adlar, OAuth, pilot vəziyyəti
+- **Düzgün adlar:** Aygün Süleymanova, Xəyyam Həsənov (`montaj/agency/aliases.json`, `names.canonical`); köhnə yazılışlar (Aygün İsmayılova, Xəyyam Hüseynov…) yalnız tarixi tanıma üçün alias. Profil faylı `xeyyam-hasanov.json`.
+- **Drive OAuth:** `montaj/agency/gdrive_auth.py` + `OAUTH_QURULUM.md` — refresh token mühit parametrlərində (GDRIVE_CLIENT_ID/SECRET/REFRESH_TOKEN), access token yalnız yaddaşda, avtomatik yenilənir; Git/hesabat/söhbətdə token yoxdur. Rəsmi icazə linki istifadəçinin öz OAuth client ID-si olmadan qurula bilməz.
+- **Pilot (Səidə):** real fayl çəkilməyib (giriş yoxdur). Mühit sınağı sintetik klipdə keçdi. `final_qa` pilotda `--model large-v3-turbo` ilə (standart `medium` CPU-da >200 s).
+- **Management:** real hesabat yoxdur → parser «format_verified=false» (`automation_gate.json`); yalnız Drive roundtrip fixture-i ilə sınanıb.
+- **Yeni yükləmə yoxlaması:** 3 yoxlamaya əvvəlki-montaj sübutu (eyni ad+ölçülü fayl, yaddaş/profil/qeyd izləri) əlavə edildi.
+- **Avtomatlaşdırma qapısı:** pilot təsdiqi + real Management formatı + istifadəçi açarı olmadan trigger yoxdur.
