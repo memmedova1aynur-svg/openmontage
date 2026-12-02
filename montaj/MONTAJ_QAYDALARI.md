@@ -223,3 +223,69 @@ Hər müştərinin əvvəlki montaj təcrübəsi `montaj/client_memory/<müştə
 - **Kütləvi montaj yoxdur:** növbə yalnız dry-run (`queue.plan`), icrada ən çoxu 3 tapşırıq, `queue.execute` deaktivdir. Real montaj hər tapşırıq üçün ayrıca icazə ilə.
 - **Hər yeni montajın qeydi** (`montaj.agency.records`): mənbə fayl ID, müştəri, montaj tarixi, status, hazır video linki; Daily Report-da `Mənbə fayl ID` və `Montaj tarixi` sütunları; link olmadan `COMPLETED` yazılmır.
 - Daily Report-da arxiv fayllar tək xülasə sətri ilə (`ARCHIVE — UNVERIFIED`, N video, toxunulmayıb) göstərilir, hər qovluq ayrıca `BLOCKED/PENDING` kimi yox.
+
+---
+<!-- aşağıdakı bölmələr branch claude/xeyyam-hasanov-video-wcis97-dən gətirilib (tarix: 2026-11-28/29); üstünlük sırası §11-ə tabedir -->
+
+## Sonluq effekti: «Qaralma» (Fade to black)
+- Müştərinin bəyəndiyi effekt: video bitəndə ekran yumşaq qaralıb yox olur (səs də eyni vaxtda sönür). Adı: **Qaralma / Fade to black**.
+- Planda: layihə səviyyəsində `"endFade": {"dur": 0.45}` (render.py: son `dur` saniyədə `fade=out` + `afade`). Hər videoya avtomatik qoyulmur — istifadəçi «qaralma qoy» deyəndə və ya lazım olanda işlədilir.
+
+
+## Üç səviyyəli üslub sistemi və təhvildən əvvəl yoxlama siyahısı (2026-11, təcrübədən)
+
+**Üç səviyyə (hər müştəri üçün):**
+- **Reklam:** animasiyalı, dinamik. Arxada yazı, fokus/qaralma, tam ekran kodla yazılmış animasiya səhnələri (kitabxana, taymer, batareya və s.), SFX hər animasiyaya bağlı, musiqi. Şüşə (glass) effekti və kölgə kimi bulanıq zolaq QADAĞANDIR. Hər reklamın animasiya dili və rəng ailəsi fərqli olmalıdır (başqa ekspertin editinə oxşamasın; mavi/bənövşəyi yox).
+- **Maarifləndirici:** reklam ilə söhbət arasında. Sadə, səmimi, «məsləhət verirəm» hissi. Yuxarı solda 2-3 açar söz yazısı + videoya bir kiçik animasiya (hər video üçün öz mövzusuna uyğun, öz rəngi). SFX yoxdur, B-roll yoxdur.
+- **Söhbət / sual-cavab / podcast:** yalnız sadə ağ altyazı. Animasiya, B-roll, ikon, rol, banner, musiqi yoxdur. Hook = ən maraqlı cümlə əvvələ çıxarılır (sonra sual-cavab bütöv).
+
+**Hər videoda mütləq:** güzgü çevirmə, üzü ortalama (kadraj), əyriliyin ölçülməsi və düzəldilməsi, rəng korreksiyasının ÖLÇÜLƏREK yoxlanması (avtomatik korreksiya çox zaman yalnız kəskinlik 0.14 qoyur: kontrast/dərinlik/kölgə açma/parlaq nəzarət/canlılıq/kəskinlik əl ilə gücləndirilir, orijinalla parlaqlıq-kontrast-doyma müqayisə olunur).
+
+**Təhvildən əvvəl yoxlama (istifadəçi hər videonu 50 dəfə gözləməsin; bir dəfəyə hazır göndər):**
+1. Altyazı: hər cümlə öz bloklarında bitir, yeni cümlə yeni blokda; blokda ≤3 söz; tire sözləri ("bol-bol", "söz-bə-söz", "5–10") bir blokda; yazılış və durğu işarələri (transkriptdəki səhvlər audioya baxılıb düzəldilir, əmin olmadıqlar istifadəçiyə deyilir); cümlə əvvəlində böyük hərf; hook cümləsi təkrarlanmasın.
+2. Hook: ilk kadrın səsi ölçülür (söz yarımçıq başlamasın), sonluğun tam olması yoxlanır.
+3. Qaralma (focus dim): gücü ~35% (reklamda 20% də ola bilər), `fadeIn: 0, fadeOut: 0`, müddət video + 0.4 s (başdan sona), aşağı hissə (hər əl/stol) orijinaldan geniş yumşaq keçidlə qarışdırılır (`(Y/H-0.5)/0.35`); divar parlaqlığı ilk və son kadrda ölçülür. Güclü qaralma «süni» görünür.
+4. Keçidlər: animasiyaya giriş 0.8 s, çıxış 1.0-1.5 s; animasiya özü çıxışdan əvvəl öz fonuna yox olur; mənbə kəsimi (jump cut) olan yerdə kadr-kadr üst-üstə solma.
+5. Animasiya səhnələrində altyazı yoxdur (gizlədilir). Altyazı yeri: mikrofon/yaxa mikrofonu görünən kadrda altyazı mikrofon səviyyəsinə (~62-67%) qaldırılır, arxasına `#1B1B1F@0.85` kart.
+6. Animasiya mətnləri bir-birinə/xəttə düşməməlidir (kadrları gözlə yoxla). Başlıq yazısı ekranın 84%-ni keçməsin.
+7. Musiqi: hər videoya fərqli (digər videolarla eyni olmasın).
+8. İş sırası: əvvəl 540p önizləmə (50-90 s), təsdiqdən sonra 1080p. Render zamanı paralel iş yaddaşı aşır.
+9. Təsdiqlənmiş videolara DƏYMƏ. İstifadəçi «yalnız bunu et» deyəndə başqa heç nəyi dəyişmə.
+
+**Karusel:** səhifənin çərçivəsi eyni (etiket, ikon, monoşrift mövzu etiketi, qalın başlıq + yaşıl vurğu qutusu + italik serif, «Sənin növbən» qutusu, «Sürüşdür →», sayğac, xətt), amma hər karuselin fonu (tünd / orta yaşıl / ağ) və interfeys metaforası (qəbz, uçuş bileti, işıqfor, batareya...) fərqli olmalıdır; iki karusel eyni şablonun kopyası olmamalıdır. Cümlələr məntiqli olmalıdır (məs. işıqforda qırmızı = dayan), uydurma rəqəm və statistika yoxdur.
+
+## Xəyyam və bütün müştərilər: HƏR videoda məcburi qaydalar (istifadəçi tələbi, 2026-11-28 — soruşmadan tətbiq et)
+İstifadəçi bunları hər dəfə təkrar demək istəmir. Hər videoda, demədən, təhvildən əvvəl yoxla:
+1. **Rakurs (kadraj):** üz ortada (±4%), baş yuxarı üçdə birdə, aşağıda stol/boş sahə kəsilir (kadr alt hissəsi stolun üst kənarına qədər, əllər qismən qala bilər). Kameranın əyriliyi ölçülür və düzəldilir. Zoom 1,35x-dən çox yox (yumşalma). Açar söz yazıları baş/üzü örtmür (≤2–3 sətir).
+2. **Güzgü effekti:** hər videoda `adjust.mirror=true`.
+3. **Rəng korreksiyası:** ölçülərək (parlaqlıq, kontrast, doyma, kəskinlik orijinalla müqayisə) tətbiq olunur; həddindən artıq doyma/kəskinlik yox.
+4. **Doğru altyazılar:** audioya baxılıb səhvlər düzəldilir (ASR səhvləri, durğu işarələri, tire sözləri), cümlə-cümlə blok, blokda ≤3 söz, hook təkrarlanmır; altyazı mikrofon səviyyəsində kart ilə. Əmin olunmayan sözlər istifadəçiyə deyilir.
+5. **Axıcı kəsimlər:** təkrar/boş hissələr kəsiləndə sərt jump-cut yox: cümlə sərhədində, səsin ən sakit yerində kəsim + 0,2 s kadr-kadr üst-üstə solma (video xfade; səs sakit nöqtədə + 12 ms keçid, uzunluq dəyişmir). Sonluğa ~0,35 s nəfəs payı + səs sönməsi.
+6. **Yarımçıq cümlə yox:** video tam fikir/cümlə ilə başlayır və bitir; kəsim cümlənin ortasına düşmür; animasiya pəncərəsi cümlə sərhədlərinə uyğunlaşdırılır (altyazı yetim parçası qalmır); son söz tam eşidilir.
+Bu 6 maddə `montaj/MONTAJ_QAYDALARI.md` və təhvil yoxlama siyahısının ayrılmaz hissəsidir; yeni sessiyada ilk iş bunları oxu.
+
+## Xəyyam — təsdiqlənmiş video 1 metodu (2026-11-29, istifadəçi: «mükəmməl, bütün videolara eyni metod»)
+Bütün Xəyyam videolarında soruşmadan tətbiq et (skriptlər: `montaj/recipes/xeyyam_pipeline/`):
+1. **Kəsim:** cümlə sərhədində, ən sakit nöqtədə; təkrar/rejissor hissələri kəsilir; sərhədlərdə 0,2 s xfade (video), səs sərt+12 ms; sonda +0,35 s nəfəs və 0,3 s səs sönməsi.
+2. **Kadr:** `frame.s=0.82`, `cy=0.5`, `cx` = üz (MediaPipe) ilə köynək mərkəzinin arası (~0.585); masa qismən görünür (çox yaxın KƏSMƏ; max ~1,25x); güzgü `mirror=true`.
+3. **Rəng (variant 3 «yumşaq», istifadəçi seçdi):** `shadows 0.1, contrast 1.05, depth 0.4, highlights 1.0, vibrance 0, sharpen 0.4, brightness -0.04, saturation 0.97`. Mənbə işıqlı olduğundan parlaqlıq artırılmır; masa ~166/255.
+4. **Arxa pərdə işığı (istifadəçi: mavi-firuzə, bənövşəyi yox):** insan seqmentasiyası (`mask.py`) ilə YALNIZ fona, kənarlarda güclü/ortada zəif firuzə `#1EBED7`, screen 18% (30% süni idi). Kadr/rəngdən ƏVVƏL baza video üzərində tətbiq olunur.
+5. **Altyazı:** Montserrat 700, ağ, ölçü 0,042, y 0,80 (mikrofon səviyyəsi), `#1B1B1F@0.85` kart; animasiya pəncərəsində gizli; pəncərə cümlə sərhədinə uyğunlaşdırılır.
+6. **Maarifləndirici:** yuxarı solda 2–3 ağ açar söz (Work Sans), bir kiçik animasiya (kodla, öz rəngi, cover B-roll, dissolve 0,8 / fadeOut 1,0); animasiyaya səs effekti: sətir/element açılanda `pop` (vol 0,12), nəticədə `ding` (vol 0,14); musiqi hər videoda fərqli.
+7. **Təhvil:** əvvəl storyboard göstər → təsdiq → montaj; bir dəfəyə mükəmməl (kadr/rəng/altyazı/kəsim/cümlə yoxlanıb).
+8. **Animasiya başlanğıcı (istifadəçi qeydi, video 1-dən; video 1 dəyişməyib):** animasiya cümlə başlayan kimi yox, ~0,5 s gec başlayır (səhnənin içində `setTime(t-0.5)` gecikməsi; dissolve 0,8 s onsuz da qarışdırır). SFX vaxtı da gecikməyə görə hesablanır. Animasiya elementləri danışıqdakı sözlə eyni anda və ya bir az sonra çıxmalıdır, əvvəl yox.
+9. **Kəsim ətrafında fasilə və söz sonu (istifadəçi düzəlişi, video 2):** təsdiqdən əvvəl hər kəsim yerində ölü fasilə yoxlanır: son nitqdən sonra ən çox ~0,2 s və növbəti nitqdən əvvəl ~0,15 s sakitlik qalır (cəmi ≤0,5 s); nəticə videoda 0,4 s-dən uzun fasilə olmamalıdır (səs enerjisi ilə yoxla). Eyni zamanda sözün sonu KƏSİLMƏSİN: cümlənin son hecasının sönməsi üçün söz bitəndən sonra +0,2 s saxla və səsi 60 ms yumşaq söndür (12 ms yox). Vaxt dəyişəndə sonrakı açar söz/animasiya/SFX vaxtları sürüşdürülür.
+10. **Animasiya və uzun cümlə:** animasiya cümlə sərhədinə uyğun yerləşir, ~0,5 s gec başlayır; elementlər danışıqdakı sözlə sinxron çıxır (lazım olsa səhnə vaxtları nitqə görə əl ilə qurulur).
+11. **Altyazı mikrofonun üstündə (istifadəçi, video 4):** mikrofon görünən kadrda altyazı mikrofon səviyyəsində (parlaq otaq kadrında y=0,665) durur ki, mikrofon görünməsin; üslub dəyişmir.
+12. **Arxa səs xışıltısı (parlaq otaq/ağ köynək videolarında güclü):** `voice-clean --mode on --atten 100` (standart 20 dB azdır, qalıq xışıltı eşidilir) + təmizlənmiş wav-a `highpass 75 Hz`; yoxlama: təmiz nitqdə pauza səviyyəsi ≤ −55 dB (nitqə nisbətən). Əvvəlki qayda: hər videoda `voice-clean --mode on` (DeepFilterNet) tətbiq olunur (xışıltı/tıqqıltı azalır, danışıq səviyyəsi bərpa olunur); nəticə səs enerjisi ilə yoxlanır (arxa fon ~2x azalmalıdır).
+13. **Animasiya dinamikası (istifadəçi, video 3-dən):** danışıq bitəndən sonra animasiya 1–2 s donub qalmasın: animasiya nitq bitəndən ən çox ~0,4 s sonra bitir, iş vaxtı daim hərəkət var (yüksələn zərrəciklər, pulsasiya edən halqa/nöqtə, sayğac, keçid), uzun boş dayanma yoxdur. Rəng tonları dəyişmir. Çox uzun cümlədə elementlər nitqin sözləri ilə sinxron çıxır.
+14. **Cümlələr arası fasilələr (istifadəçi, videolar 4–7):** təmizlənmiş nitq üzərində (DeepFilterNet çıxışı) 0,31 s-dən uzun hər boşluq ~0,2 s-ə qədər sıxılır (hər tərəfdən 0,10 s saxla), kəsimlər 0,2 s xfade ilə yumşaqdır. Boşluq aşkarı XAM səsdə yox, təmizlənmiş səsdə aparılır (xam səsdə nəfəs/xışıltı boşluğu gizlədir, təmizləmədən sonra isə ölü fasilə qalır). Sonrakı bütün vaxtlar (animasiya, açar söz, SFX) `pausemap` ilə yenidən hesablanır, animasiya içi vaxtlar warp ilə nitqə uyğun saxlanır. Skript: `montaj/recipes/xeyyam_pipeline/tighten.py`.
+15. **Kamera effekti (viewfinder):** hook cümləsi "kamera arxasından" effekti üçün uyğundursa planda `{"type":"viewfinder","corners":true,"m":0.04,"start":0,"dur":<hook sonu>}` (REC + taymkod + künc xətləri) qoyulur və növbəti cümlədə yox olur (istifadəçi video 6 üçün istədi).
+16. **Söz sonu bərpası və post-təmizləmə (video 4, istifadəçi):** DeepFilterNet atten 100 yumşaq söz sonlarını (son heca) yeyə bilir; ona görə təmizlənmiş wav-a `postclean.py` tətbiq olunur: hər cümlə sonundan -0,05…+0,14 s pəncərədə orijinalın (highpass 75 Hz) 55%-i geri qarışdırılır.
+17. **Dinamik montaj (video 6, istifadəçi):** başın üstündə sual işarəsi (`type` "?" pop animasiyası, sarı, 3 ədəd) sual cümlələrində; punch-in zoomlar (`zooms`, 1,07–1,10x, hamar) əsas fikirlərdə; viewfinder hook-da. Zoom klipləri bölür, ona görə kadr/rəng/güzgü bütün `v1` klip parçalarına tətbiq olunur və altyazı yenidən qurulması voice-clean-dən SONRA edilir (voice-clean altyazını avtomatik bərpa edir).
+18. **Musiqi seçimi (video 5, istifadəçi):** musiqi «sözlü kimi» səslənib danışığı basdırmasın: ölçülür — 300–3400 Hz (nitq zolağı) enerji payı ≤0,3, impulslu səs yoxdur (4–5 kHz yuxarı keçiddən sonra kurtozis ≤12). Nitq zolağında dolu pad/sintezator treklər (məs. Mixkit #900) yasaqdır. Musiqi nitqdən 16–19 LU aşağı (`under`).
+19. **Mikrofon sürtünmə/cızırtı səsi (video 6):** DeepFilterNet-dən sonra `rustle_fix.py`: səssiz (pitch yox), aşağı-orta tezlikli (150–3000 Hz > 4–8 kHz-in 3 qatı), qısa partlayış (qonşu orta səviyyənin 2,2 qatından çox), spektri düz (flatness>0,03) kadrlar −12 dB azaldılır (15 ms yumşaq keçid) + highpass 90 Hz. Çoxlu əl hərəkəti olan çəkilişlərdə (köynəyə sürtünən yaxa mikrofonu) tətbiq et; nitq səviyyəsi dəyişmir (p90 ±2%).
+20. **Zoom və səs (video 6):** `zooms` videoda klipləri (və səs klipini) bölür; bölünmə nöqtələrində səsdə mikro-kəsilmə/cızırtı yarana bilər (çoxlu zoomlu videoda cızırtı şikayəti bu dövrdə başladı). Çarə: zoomsuz plan ilə ikinci render (yalnız səs üçün), zoomlu videonun görüntüsü + zoomsuz renderin səsi `ffmpeg -map 0:v -map 1:a -c copy` ilə birləşdirilir (skript: `fix6_audio.sh`, mkplans-da `ZOOMS=0`).
+21. **Mikrofon klik cızırtısı (videolar 6, 7):** bəzi çəkilişlərdə yaxa mikrofonu saniyədə ~20 çox qısa (0,15 ms) klik verir; DeepFilterNet nitq içində onları silmir. `declick3.py`: 3 kHz-dən yuxarı zolaqda pikləri yerli medianın 3,5 qatında yumşaq kəsir (nitq səviyyəsi dəyişmir, HF enerjinin ~0,3%-i). Yoxlama: `imp.py` impuls sayı ≤5/s (təmiz videolarda 4–6/s).
+22. **Keçidlər (video 7, istifadəçi):** xfade 0,1 s (0,2 s kölgə yaradır), yalnız 0,55 s-dən uzun fasilələr kəsilir, söz sonundan sonra 0,22 s, sözdən əvvəl 0,14 s saxlanılır; seqment sərhədləri enerji ilə yoxlanır (növbəti sözün başlanğıcını götürməsin, söz sonunu kəsməsin).
+23. **Təhvil faylı:** telefona yükləmək/Instagram üçün H.264 High@4.1, CRF 23, maxrate 8M, `+faststart`, ~40 MB; 100 MB-dan böyük fayl tətbiqdə yüklənmir.

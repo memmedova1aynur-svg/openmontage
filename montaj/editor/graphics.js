@@ -134,7 +134,7 @@
       return e;
     };
     if (type === 'gcard') {  // süd şüşəsi kartı: damcı ikonu + (kicker) + mətn / nöqtəli sətirlər
-      const p = panel({ width: `${VW * (clip.w ?? 0.87)}px`, padding: `${fs * 0.7}px ${fs * 0.85}px`, borderRadius: `${fs * 0.95}px`, display: 'flex', alignItems: 'center', gap: `${fs * 0.55}px` });
+      const p = panel({ width: `${VW * (clip.w ?? 0.87)}px`, padding: `${fs * 0.7}px ${fs * 0.85}px`, borderRadius: `${fs * 0.95}px`, display: 'flex', alignItems: 'center', gap: `${fs * 0.55}px`, ...(clip.h ? { height: `${H * clip.h}px` } : {}) });  // clip.h: sabit hündürlük (mətnsiz şüşə panel — altyazı lövhəsi)
       if (clip.icon === 'drop' || clip.icon === 'book') p.append(dropSvg(fs * 1.15, pinkA, false));
       const col = node(doc, 'div', { display: 'flex', flexDirection: 'column', gap: `${fs * 0.12}px` });
       if (clip.kicker) col.append(txt({ fontSize: `${fs * 0.32}px`, fontWeight: '700', letterSpacing: '0.18em', textTransform: 'uppercase', opacity: '0.75' }, clip.kicker));
@@ -177,9 +177,9 @@
       return wrap;
     }
     if (type === 'pblur') {  // mütərəqqi bulanıqlıq: kadrın yuxarısı yuxarıdan aşağı sönən bulanıqlıq (maska qradiyent); özü yalnız çox yüngül tündləşmə
-      const h = H * (clip.h ?? 0.42), stops = [0, 0.2, 0.4, 0.6, 0.8, 1].map((k) => [k, Math.pow(1 - k, 1.5)]);
-      const css = MASK ? stops.map(([k, a]) => `rgba(255,255,255,${a}) ${k * 100}%`).join(',') : stops.map(([k, a]) => `rgba(20,5,12,${a * (clip.a ?? 0.16)}) ${k * 100}%`).join(',');
-      return node(doc, 'div', { width: `${VW}px`, height: `${h}px`, background: `linear-gradient(to bottom, ${css})` });
+      const h = H * (clip.h ?? 0.42), stops = [0, 0.2, 0.4, 0.6, 0.8, 1].map((k) => [k, Math.pow(1 - k, clip.pw ?? 1.5)]);
+      const css = MASK ? stops.map(([k, a]) => `rgba(255,255,255,${a}) ${k * 100}%`).join(',') : stops.map(([k, a]) => `rgba(${clip.tint || '20,5,12'},${a * (clip.a ?? 0.16)}) ${k * 100}%`).join(',');
+      return node(doc, 'div', { width: `${VW}px`, height: `${h}px`, background: `linear-gradient(to ${clip.flip ? 'top' : 'bottom'}, ${css})` });  // flip: kadrın AŞAĞISINDAN yuxarı sönən bulanıqlıq (altyazı zonası); pw: sönmə əyrisi
     }
     if (type === 'veil') {  // yazının arxasında kadrın yuxarısında tam enli, çox yumşaq tünd keçid (kinoda "title-safe" qradiyent) — ləkə yox
       const a = Number(clip.a ?? 0.42);
@@ -273,6 +273,13 @@
       if (clip.sub) bot.append(node(doc, 'div', { fontSize: `${fs * 0.42}px`, fontWeight: '700', color: clip.accent || th.accent || '#C9577D' }, clip.sub));
       wrap.append(top, bot);
       return wrap;
+    }
+    if (type === 'plate') {  // şüşəsiz düz lövhə (altyazı altlığı): tünd rəng, yuxarıda nazik brend qradiyent xətti; mətn yoxdur (altyazı üstə düşür)
+      const w = VW * (clip.w ?? 0.54), h = H * (clip.h ?? 0.15), r = H * (clip.r ?? 0.016), ac = H * 0.0055;
+      const p = node(doc, 'div', { width: `${w}px`, height: `${h}px`, boxSizing: 'border-box', borderRadius: `${r}px`, overflow: 'hidden', position: 'relative',
+        background: clip.bg || '#0F3B2E', boxShadow: `0 ${H * 0.005}px ${H * 0.018}px rgba(0,0,0,0.30)` });
+      p.append(node(doc, 'div', { position: 'absolute', left: '0', top: '0', width: '100%', height: `${ac}px`, background: 'linear-gradient(90deg,#3E9E57,#6CC57E,#B5E9CF)' }));
+      return p;
     }
     if (type === 'caption') {
       const wrap = node(doc, 'div', { ...base, maxWidth: `${H * (clip.maxW ?? 0.52)}px`, padding: `${fs * 0.15}px ${fs * 0.3}px`,
@@ -424,7 +431,7 @@
   // Standart yer (x, y mərkəz, 0..1) — render (graphics.py DEFAULT_XY) ilə eyni
   const DEFAULT_XY = { caption: [0.5, 0.74], title: [0.5, 0.14], section: [0.5, 0.22], emphasis: [0.5, 0.62], list: [0.5, 0.42], card: [0.5, 0.42],
     offer: [0.5, 0.58], cta: [0.5, 0.585], badge: [0.5, 0.215], lower: [0.24, 0.82], choice: [0.5, 0.45],
-    type: [0.5, 0.17], note: [0.5, 0.17], block: [0.5, 0.15], bars: [0.5, 0.5], veil: [0.5, 0.2], frame: [0.5, 0.5], slate: [0.5, 0.5], viewfinder: [0.5, 0.5], gcard: [0.5, 0.17], gbanner: [0.5, 0.12], gcaps: [0.5, 0.15], pblur: [0.5, 0.21] };  // reklam kartları üzün altında
+    type: [0.5, 0.17], note: [0.5, 0.17], block: [0.5, 0.15], bars: [0.5, 0.5], veil: [0.5, 0.2], frame: [0.5, 0.5], slate: [0.5, 0.5], viewfinder: [0.5, 0.5], gcard: [0.5, 0.17], gbanner: [0.5, 0.12], gcaps: [0.5, 0.15], pblur: [0.5, 0.21], plate: [0.5, 0.835] };  // reklam kartları üzün altında
   function pos(clip) { const d = DEFAULT_XY[clip.type] || [0.5, 0.5]; return [clip.x ?? d[0], clip.y ?? d[1]]; }
 
   root.MG = { ANIMS, animState, build, defaults, statePoints, rgba, pos, DEFAULT_XY };
