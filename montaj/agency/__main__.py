@@ -18,11 +18,11 @@ def main(argv: list[str] | None = None) -> int:
     d.add_argument("--file")
     d.add_argument("--client")
     t = sub.add_parser("tasks")
-    t.add_argument("sub", choices=["scan", "id"])
+    t.add_argument("sub", choices=["scan", "queue", "id"])
     t.add_argument("--files", help="JSON: {files:[…], folders:{id:{title,parent}}}")
     t.add_argument("--report", action="append", help="TARİX=fayl (Daily Reports-dan oxunmuş mətn; təkrarlana bilər)")
     t.add_argument("--assignments", help="Management hesabatı mətni (Creative Production tapşırıqları)")
-    t.add_argument("--direct", action="append", help="istifadəçinin birbaşa montaj tapşırığı verdiyi müştəri")
+    t.add_argument("--direct-id", action="append", help="istifadəçinin birbaşa montaj tapşırığı verdiyi KONKRET fayl ID-si (təkrarlana bilər)")
     t.add_argument("--date")
     t.add_argument("--client")
     t.add_argument("--source", action="append")
@@ -61,37 +61,19 @@ def main(argv: list[str] | None = None) -> int:
     elif a.cmd == "tasks":
         if a.sub == "id":
             print(tasks.task_id(a.date, a.client, a.source or []))
-        else:
+        else:  # scan | queue (queue yalnız dry-run)
             data = json.loads(Path(a.files).read_text(encoding="utf-8"))
             reps = [(x.split("=", 1)[0], Path(x.split("=", 1)[1]).read_text(encoding="utf-8")) for x in a.report or []]
             asg = tasks.parse_assignments(Path(a.assignments).read_text(encoding="utf-8")) if a.assignments else []
-            for c in tasks.scan(data["files"], data["folders"], list(dna.PROFILE_OF), reps, asg, a.direct):
+            rows = tasks.scan(data["files"], data["folders"], list(dna.PROFILE_OF), reps, asg, a.direct_id)
+            for c in rows:
                 who = c["client"] or ("QEYRİ-MÜƏYYƏN: " + ", ".join(c["client_candidates"]) if c["client_candidates"] else "registry-də YOXDUR")
-                print(f"{c['status']:11} {c['folder']} — {who} — {c['todo']}/{c['total']} icra olunmamış"
-                      f"{' (retry ' + str(c['retry']) + ')' if c['retry'] else ''} — {c['reason']}")
-    elif a.cmd == "memory":
-        from montaj.agency import clientmem
+                cnt = ", ".join(f"{k}={v}" for k, v in sorted(c["counts"].items()))
+                print(f"{c['status']:30} {c['folder']} — {who} — {c['total']} fayl ({cnt})")
+            if a.sub == "queue":
+                from montaj.agency import queue
 
-        if a.sub == "conflicts":
-            for c in clientmem.open_conflicts():
-                print(f"[{c['client']}] {c.get('topic')}: {c.get('note')}")
-        elif a.sub == "show":
-            print(json.dumps(clientmem.load(a.client), ensure_ascii=False, indent=1))
-        else:
-            for f in sorted(clientmem.root().glob("*.json")):
-                s = clientmem.summary(json.loads(f.read_text(encoding="utf-8"))["client"])
-                print(f"{s['client']}: montaj {s['edited']}, edilməyib {s['not_edited']}, düzəliş {s['corrections']} (təsdiqli {s['confirmed']}), açıq ziddiyyət {s['open_conflicts']}")
-    elif a.cmd == "drive":
-        from montaj.agency import drive_pages
-
-        m = drive_pages.merge_pages(a.pages)
-        folders = json.loads(Path(a.folders).read_text(encoding="utf-8")) if a.folders else {}
-        Path(a.out).write_text(json.dumps({"files": m["files"], "folders": folders}, ensure_ascii=False), encoding="utf-8")
-        print(f"{len(m['files'])} fayl, {m['pages']} səhifə, dublikat {m['duplicates']}, tam={m['complete']}")
-        return 0 if m["complete"] else 1
-    elif a.sub == "title":
-        v = reports.next_version(a.date, a.existing or [])
-        print(reports.title(a.date, version=v))
+                print(json.dumps(queue.plan(rows), ensure_ascii=False, indent=1))
     else:
         rows = json.loads(Path(a.rows).read_text(encoding="utf-8"))
         if a.sub == "build":

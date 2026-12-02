@@ -7,10 +7,10 @@ import html
 from typing import Any
 
 # Control Center v1.0-ın 6 statusu + FAILED (istifadəçi 2026-12-02: uğursuz icra; yenidən icra oluna bilər)
-STATUSES = ("PENDING", "IN PROGRESS", "COMPLETED", "WAITING APPROVAL", "REVISION", "BLOCKED", "FAILED")
+STATUSES = ("PENDING", "IN PROGRESS", "COMPLETED", "WAITING APPROVAL", "REVISION", "BLOCKED", "FAILED", "ARCHIVE — UNVERIFIED")
 DEPT = "Creative Production"
-COLS = ("client", "task_id", "source", "result", "file_link", "status", "next_step")
-HEAD = ("Müştəri", "Tapşırıq ID", "Giriş mənbəyi", "Nəticə", "Fayl linki", "Status", "Növbəti addım")
+COLS = ("client", "task_id", "source", "source_file_id", "montage_date", "result", "file_link", "status", "next_step")
+HEAD = ("Müştəri", "Tapşırıq ID", "Giriş mənbəyi", "Mənbə fayl ID", "Montaj tarixi", "Nəticə", "Fayl linki", "Status", "Növbəti addım")
 
 
 def title(date: str, dept: str = DEPT, version: int = 1) -> str:
@@ -38,6 +38,10 @@ def validate(rows: list[dict[str, Any]]) -> list[str]:
         for k in ("client", "task_id", "source", "result", "next_step"):
             if not str(r.get(k) or "").strip():
                 bad.append(f"sətir {i}: {k} boşdur")
+        if r.get("kind") == "montage":
+            for k in ("source_file_id", "montage_date"):
+                if not str(r.get(k) or "").strip():
+                    bad.append(f"sətir {i}: montaj sətri üçün {k} lazımdır")
         if r.get("status") == "COMPLETED" and not r.get("file_link"):
             bad.append(f"sətir {i}: COMPLETED üçün fayl linki lazımdır (link yoxdursa status COMPLETED ola bilməz)")
     return bad
