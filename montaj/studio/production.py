@@ -122,7 +122,7 @@ def run_montage(client: str, file_id: str, *, work: Path = WORK, upload: bool = 
             "font_family": fam, "font_file": ttf, "font_dir": str(Path(ttf).parent), "purpose": "montaj tapşırığı", "package_ok": bool(month_ok)}
     job = pipeline.Job(root=cdir / "jobs", folder_name=folder, files=[local], mode="real", options=opts, direct_authorized=direct)
     # cover/caption mətni transkriptdən (uydurma yoxdur): ilk cümlənin başlanğıcı
-    st = job.run()
+    st = job.run(resume=True)
     if st["status"] != "DONE":
         return {"ok": False, "status": st["status"], "block": st.get("block"), "detail": st.get("detail") or st.get("error")}
     res = {"ok": True, "state": st, "local_final": st["export"]["path"], "src_sha256": src_hash, "music": mus_info, "adapter_note": ad["dna_note"],

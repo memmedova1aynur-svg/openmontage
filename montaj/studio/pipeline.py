@@ -302,12 +302,13 @@ class Job:
         mus, sfx = self.options.get("music_path"), bool(self.options.get("sfx"))
         notes = []
         ins = ["-i", self.state["cut"]["path"]]
-        filt = ["[0:a]aresample=48000,volume=1.0[vo]"]
+        has_mus = bool(mus)
+        filt = ["[0:a]aresample=48000,volume=1.0,asplit=2[vo][vosc]"] if has_mus else ["[0:a]aresample=48000,volume=1.0[vo]"]
         mix = "[vo]"
         idx = 1
         if mus:
             ins += ["-stream_loop", "-1", "-i", str(mus)]
-            filt.append(f"[{idx}:a]aresample=48000,volume={self.options.get("music_gain", 0.22)}[mu];[mu][vo]sidechaincompress=threshold=0.04:ratio=8:attack=20:release=400[duck]")
+            filt.append(f"[{idx}:a]aresample=48000,volume={self.options.get("music_gain", 0.22)}[mu];[mu][vosc]sidechaincompress=threshold=0.04:ratio=8:attack=20:release=400[duck]")
             mix += "[duck]"
             idx += 1
         else:
