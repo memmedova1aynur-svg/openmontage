@@ -208,7 +208,8 @@
    "profile": "aynur-mammadova-personal",
    "memory": "montaj/client_memory/aynur-memmedova-personal-brand.json",
    "session_id": "session_01QtEJT8gdApSiV7ykNnXGbp",
-   "session_title": "Aynur Məmmədova (ARXİV statusunda)"
+   "session_title": "Aynur Məmmədova (ARXİV statusunda)",
+   "session_archived": true
   },
   "Company Brand": {
    "client_id": "CL-company-brand",
