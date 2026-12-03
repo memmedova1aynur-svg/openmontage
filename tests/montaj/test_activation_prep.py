@@ -124,3 +124,24 @@ def test_exchange_channels_do_not_overclaim():
 def test_ulker_identity_is_not_defaulted_to_confirmed(reg):
     r = readiness.check("Ülkər Rəşidova")
     assert not r["ready"] and any("identifikasiyası" in b for b in r["blockers"])          # boş sahə susmaya görə CONFIRMED sayılmır
+
+
+def test_client_name_map_is_unique_per_client_id_and_points_to_existing_profiles():
+    import json
+    m = json.loads((AG / "client_name_map.json").read_text(encoding="utf-8"))["clients"]
+    root = Path(__file__).resolve().parents[2]
+    ws = json.loads((root / "montaj" / "client_workspaces" / "clients.json").read_text(encoding="utf-8"))
+    ws = ws.get("clients", ws)
+    by_id = {v["client_id"]: k for k, v in ws.items() if v.get("client_id")}
+    assert set(m) == {"CL-kenan-zerbiyev", "CL-resad-residov", "CL-ulker-residova"}
+    names = [v["canonical_name"] for v in m.values()]
+    assert len(names) == len(set(names)) and len({v["profile_file"] for v in m.values()}) == 3     # dublikat yoxdur
+    for cid, v in m.items():
+        assert by_id[cid] == v["canonical_name"] and (root / v["profile_file"]).is_file() and v["price_azn"] == 300
+        assert services.terms_for(v["canonical_name"], "2026-12")["package"] == "CONTENT_PRODUCTION" and v["variants_confirmed"] is False
+
+
+def test_lamiye_real_broll_only_user_confirmed():
+    from montaj.agency import clientmem
+    m = clientmem.load("Lamiyə İsmayılova")
+    assert any(c.get("date") == "2026-12-03" and c["confidence"] == "user_confirmed" and "animasiya" in c["rule"] for c in m["corrections"] if isinstance(c, dict))
