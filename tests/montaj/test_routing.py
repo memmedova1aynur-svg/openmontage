@@ -27,10 +27,10 @@ def test_verified_client_routes_to_its_own_session_only():
 
 
 def test_unverified_or_ambiguous_clients_are_blocked_not_misrouted():
-    rs = routing.route_assignments(report([item("Lamiyə İsmayılova"), item("Səidə Əliyeva", tid="M2"), item("Kənan Zərbiyev", tid="M3"), item("Rəşad Rəşidov", tid="M4")]), "2026-12-05 — Management", NOW)
+    rs = routing.route_assignments(report([item("Lamiyə İsmayılova"), item("Nilufər Mehdiyeva", tid="M2"), item("Kənan Zərbiyev", tid="M3"), item("Rəşad Rəşidov", tid="M4")]), "2026-12-05 — Management", NOW)
     assert [r["action"] for r in rs] == ["BLOCKED"] * 4
-    assert any("identifikasiyası" in b for b in rs[2]["blockers"]) and any("identifikasiyası" in b for b in rs[3]["blockers"])      # Kənan/Rəşad artıq tanınır (client_id xəritəsi), lakin kimlik/link bloku qalır
-    assert all(r["client"] in ("Lamiyə İsmayılova", "Səidə Əliyeva", "Kənan Zərbiyev", "Rəşad Rəşidov") for r in rs)
+    assert all(any("link_status" in b for b in rs[i]["blockers"]) and not any("identifikasiyası" in b for b in rs[i]["blockers"]) for i in (2, 3))      # Kənan/Rəşad tanınır, kimlik təsdiqlənib; yeganə texniki blok link əl sıxması
+    assert all(r["client"] in ("Lamiyə İsmayılova", "Nilufər Mehdiyeva", "Kənan Zərbiyev", "Rəşad Rəşidov") for r in rs)
 
 
 def test_murad_and_ulker_route_to_own_session_after_handshake_and_name_map_has_no_duplicates():

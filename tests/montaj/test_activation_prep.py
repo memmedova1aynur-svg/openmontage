@@ -22,7 +22,7 @@ def reg(monkeypatch, tmp_path):
 
 def test_no_client_is_ready_today_and_reasons_are_specific(reg):
     res = {r["client"]: r for r in readiness.all_clients()}
-    assert {k for k, r in res.items() if r["ready"]} == {"Xəyyam Həsənov", "Xalidə Baycan", "Rəhimə Niyazlı", "Aynur Həkimova", "Günel Dəmirova", "Sura Malik", "Nərgiz Məmmədova", "Aytən Cəlilova", "Aygün Süleymanova", "DataClone", "Murad Elxan", "Ülkər Rəşidova"}   # yalnız sınaqdan keçib VERIFIED olanlar
+    assert {k for k, r in res.items() if r["ready"]} == {"Xəyyam Həsənov", "Xalidə Baycan", "Rəhimə Niyazlı", "Aynur Həkimova", "Günel Dəmirova", "Sura Malik", "Nərgiz Məmmədova", "Aytən Cəlilova", "Aygün Süleymanova", "DataClone", "Murad Elxan", "Ülkər Rəşidova", "Səidə Əliyeva"}   # yalnız sınaqdan keçib VERIFIED olanlar
     assert res["Murad Elxan"]["ready"] and not res["Murad Elxan"]["blockers"]            # kimlik (istifadəçi) + link (HS-B1) təsdiqləndi 2026-12-03
     assert any("Validə" in k or r["blockers"] for k, r in res.items() if "Validə" in k)
     for n in ("Pikment", "Aynur Məmmədova — Personal Brand"):

@@ -59,11 +59,12 @@
     "Səidə Əliyeva": {
       "session_id": "session_01QtEJT7Cg84PBTzJFWkojCY",
       "session_title": "Səidə Əliyeva",
-      "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+      "registry_link_status": "VERIFIED",
       "audit_status": "EMPTY_SHELL",
       "evidence": "title only; session asked 'which task?' — never did client work",
       "issues": "blank session: no client DNA/history loaded",
-      "auto_verified": false
+      "auto_verified": false,
+      "note_after_handshake": "2026-12-03: HS-C1 düzgün cavab → VERIFIED; identity istifadəçi təsdiqi ilə CONFIRMED"
     },
     "Aytən Cəlilova": {
       "session_id": "session_01QtEJT8dqUyat3AMSSMQ2Lz",

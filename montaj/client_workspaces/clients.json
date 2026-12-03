@@ -63,8 +63,8 @@
       "session_permission_mode": "default",
       "session_connection": "connected",
       "session_branch": "claude/clever-babbage-6u8gtt",
-      "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-      "link_note": "2026-12-02: istifadəçi Accept edits-ə keçirdi (get_session ilə təsdiqləndi: default, connected). Ayrıca sınaq edilməyib.",
+      "link_status": "VERIFIED",
+      "link_note": "2026-12-03: HS-C1 nonce cavabı düzgün gəldi (cross-session bildiriş); istifadəçi göstərişi: yalnız düzgün nonce cavabı gələnlər VERIFIED.",
       "identity_status": "CONFIRMED",
       "identity_note": "istifadəçi təsdiqi 2026-12-03 (Qrup B-2): sessiya «Səidə Əliyeva» müştərisinə aiddir; hazırlıq promptu yerləşdirilib. Link ayrıca əl sıxma ilə yoxlanır. Yaradıcı məlumat (DNA/qiymət/kvota) çatışmazlıqları ayrıca qalır."
     },

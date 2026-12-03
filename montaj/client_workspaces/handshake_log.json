@@ -121,8 +121,12 @@
         "session_id": "session_01QtEJT7Cg84PBTzJFWkojCY",
         "nonce": "HS-C1",
         "expected_reply": "HS-OK Səidə Əliyeva HS-C1",
-        "status": "DELIVERED_DECLINED_AWAITING_USER_CONFIRMATION_IN_SESSION",
-        "note": "2026-12-03 14:18: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi («təsdiq etsəniz, cavab göndərərəm»). VERIFIED DEYİL. İstifadəçi həmin sessiyada təsdiq yazmalıdır."
+        "status": "VERIFIED",
+        "note": "Düzgün nonce cavabı (istifadəçi sessiyada təsdiq yazandan sonra) → VERIFIED.",
+        "reply": "HS-OK Səidə Əliyeva HS-C1",
+        "nonce_match": true,
+        "reply_at": "2026-12-03T14:23:18+00:00",
+        "verified_at": "2026-12-03T14:23:26+00:00"
       },
       "Lamiyə İsmayılova": {
         "session_id": "session_01QtEJT4djvKkd8AXsub1kCP",
