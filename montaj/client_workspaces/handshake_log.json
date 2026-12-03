@@ -13,7 +13,10 @@
   "Rəhimə Niyazlı": {
    "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
    "nonce": "HS-A2",
-   "status": "DELIVERED_AWAITING_REPLY"
+   "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+   "reply": "HS-OK Rəhimə Niyazlı HS-A2",
+   "reply_at": "2026-12-03T12:06:59+00:00",
+   "nonce_match": true
   },
   "Aynur Həkimova": {
    "session_id": "session_01QtEJT7ugwnVzwiayqpbi5X",
