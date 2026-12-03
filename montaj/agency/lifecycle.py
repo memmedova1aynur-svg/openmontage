@@ -25,7 +25,7 @@ from typing import Any, Protocol
 
 import requests
 
-from montaj.agency import archive, identity, workspace
+from montaj.agency import archive, identity, intake, workspace
 from montaj.agency import drive_exchange as dx
 from montaj.agency import drive_flow as df
 from montaj.agency import feedback as fb
@@ -102,7 +102,8 @@ class RealOps:
                 return out
 
     def search_shoot_folders(self) -> list[dict[str, Any]]:
-        return self._list(f"mimeType = '{df.FOLDER_MIME}' and trashed = false and name contains 'Çəkiliş'")
+        """YALNIZ təsdiqlənmiş «Yeni çəkilişlər» giriş qovluğu + qeydiyyatlı çəkiliş qovluqları (bütün Drive axtarılmır)."""
+        return intake.scan_targets(self, identity.registered_folders())
 
     def children(self, folder_id: str) -> list[dict[str, Any]]:
         return self._list(f"'{folder_id}' in parents and trashed = false")

@@ -210,7 +210,7 @@
   "Murad Elxan": {
    "client_id": "CL-murad-elxan",
    "links": {},
-   "note": "client_id mövcud reyestrdən",
+   "note": "client_id mövcud reyestrdən | 2026-12-03: sessiya «Murad Mirzəyev» eyni şəxs ola bilər, təsdiqlənməyib; yeni müştəri yaradılmır.",
    "current": {
     "package": "CONTENT_PRODUCTION",
     "price_override_azn": null,
@@ -314,7 +314,7 @@
   "Nilufər Mehdiyeva": {
    "client_id": "CL-nilufer-mehdiyeva",
    "links": {},
-   "note": "fərdi paket; xidmət qaydaları ayrıca müəyyənləşdiriləcək",
+   "note": "fərdi paket; xidmət qaydaları ayrıca müəyyənləşdiriləcək | Standart paket öhdəlikləri AVTOMATİK tətbiq olunmur; fərdi qaydalar sonradan; mövcud razılaşdırılmış işlər qorunur.",
    "current": {
     "package": "INDIVIDUAL",
     "price_override_azn": null,
@@ -327,7 +327,7 @@
   "Pikment": {
    "client_id": "CL-pikment",
    "links": {},
-   "note": "fərdi paket; xidmət qaydaları ayrıca müəyyənləşdiriləcək",
+   "note": "fərdi paket; xidmət qaydaları ayrıca müəyyənləşdiriləcək | Standart paket öhdəlikləri AVTOMATİK tətbiq olunmur; fərdi qaydalar sonradan; mövcud razılaşdırılmış işlər qorunur.",
    "current": {
     "package": "INDIVIDUAL",
     "price_override_azn": null,
@@ -340,7 +340,7 @@
   "Aynur Məmmədova — Personal Brand": {
    "client_id": "CL-aynur-memmedova-personal",
    "links": {},
-   "note": "daxili layihə; xidmət qaydaları ayrıca müəyyənləşdiriləcək",
+   "note": "daxili layihə; xidmət qaydaları ayrıca müəyyənləşdiriləcək | Standart paket öhdəlikləri AVTOMATİK tətbiq olunmur; fərdi qaydalar sonradan; mövcud razılaşdırılmış işlər qorunur.",
    "current": {
     "package": null,
     "price_override_azn": null,
@@ -353,7 +353,7 @@
   "Marketinq agentliyi (gələcək)": {
    "client_id": null,
    "links": {},
-   "note": "gələcək daxili layihə; client_id və iş sahəsi hələ yoxdur (təxmin edilmir). Reyestrdəki «Company Brand» ilə eyniliyi təsdiq gözləyir",
+   "note": "gələcək daxili layihə; client_id və iş sahəsi hələ yoxdur (təxmin edilmir). Reyestrdəki «Company Brand» ilə eyniliyi təsdiq gözləyir | Standart paket öhdəlikləri AVTOMATİK tətbiq olunmur; fərdi qaydalar sonradan; mövcud razılaşdırılmış işlər qorunur.",
    "current": {
     "package": null,
     "price_override_azn": null,
@@ -714,5 +714,10 @@
    "note": "aktiv müştəri deyil (daimi müştəri deyil); mövcud faylları silinmir",
    "before": null
   }
- ]
+ ],
+ "agency": {
+  "display_name": "İDEA Creative Agency",
+  "name_is_temporary": true,
+  "note": "Müvəqqəti ad; daimi ad deyil (istifadəçi 2026-12-03). Əvvəlki «Company Brand» ilə eyniliyi təsdiqlənməyib."
+ }
 }

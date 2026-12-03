@@ -64,7 +64,8 @@
    "session_connection": "connected",
    "session_branch": "claude/clever-babbage-6u8gtt",
    "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "2026-12-02: istifadəçi Accept edits-ə keçirdi (get_session ilə təsdiqləndi: default, connected). Ayrıca sınaq edilməyib."
+   "link_note": "2026-12-02: istifadəçi Accept edits-ə keçirdi (get_session ilə təsdiqləndi: default, connected). Ayrıca sınaq edilməyib.",
+   "identity_status": "EMPTY_SHELL_UNCONFIRMED"
   },
   "Aytən Cəlilova": {
    "client_id": "CL-ayten-celilova",
@@ -90,7 +91,8 @@
    "session_connection": "connected",
    "session_branch": "claude/ecstatic-volta-2am8z0",
    "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq."
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq.",
+   "identity_status": "EMPTY_SHELL_UNCONFIRMED"
   },
   "Xəyyam Həsənov": {
    "client_id": "CL-xeyyam-hesenov",
@@ -143,7 +145,8 @@
    "session_connection": "connected",
    "session_branch": "claude/beautiful-cori-a6zmes",
    "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq."
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq.",
+   "identity_status": "EMPTY_SHELL_UNCONFIRMED"
   },
   "DataClone": {
    "client_id": "CL-dataclone",
@@ -182,7 +185,9 @@
    "session_connection": "connected",
    "session_branch": "claude/determined-cerf-ej2g94",
    "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq."
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq.",
+   "identity_status": "POSSIBLE_MATCH_UNCONFIRMED",
+   "identity_note": "2026-12-03 audit: sessiya başlığı «Murad Mirzəyev», agent yalnız «Murad» deyə salamlayıb; sessiyada heç bir müştəri məlumatı/soyad sübutu yoxdur. Eyni şəxs ola bilər, lakin sessiyadan TƏSDİQ OLUNMADI. Yeni müştəri yaradılmır; client_id, qovluqlar və profil dəyişmir. İstifadəçi təsdiqləyənədək avtomatik icra bloklanır."
   },
   "Pikment": {
    "client_id": "CL-pikment",
@@ -211,7 +216,9 @@
    "profile": "company-brand",
    "memory": "montaj/client_memory/company-brand.json",
    "session_id": null,
-   "session_title": null
+   "session_title": null,
+   "identity_status": "LIKELY_SAME_AS_FUTURE_AGENCY_UNCONFIRMED",
+   "identity_note": "client_status.json: «Gələcək agentlik brendi: ad və rənglər təsdiqlənməyib» — gələcək marketinq agentliyi ilə eyni ola bilər; istifadəçi təsdiqləməyincə BİRLƏŞDİRİLMİR. Sessiya və Drive qovluğu yoxdur."
   },
   "Ülkər Rəşidova": {
    "client_id": "CL-ulker-residova",
@@ -234,7 +241,9 @@
    "session_id": "session_01QtEJT7MyDc4wnTDGWNJZ6E",
    "session_title": "Kənan Zərbiyev",
    "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "mövcud boş sessiya (29.11 yalnız adla açılıb); other_sessions-dan; bağlantı sınanmayıb"
+   "link_note": "mövcud boş sessiya (29.11 yalnız adla açılıb); other_sessions-dan; bağlantı sınanmayıb",
+   "identity_status": "EMPTY_SHELL_UNCONFIRMED",
+   "identity_note": "2026-12-03 audit: başlıq «Kənan Zərbiyev» ad üzrə uyğundur; sessiya boşdur (yalnız ad göndərilib), müştəri məlumatı yüklənməyib."
   },
   "Rəşad Rəşidov": {
    "client_id": "CL-resad-residov",
@@ -244,7 +253,9 @@
    "session_id": "session_01QtEJT5coPYahBvLUsGVwtu",
    "session_title": "Rəşad",
    "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "başlıq yalnız «Rəşad»; boş sessiya; müştəri uyğunluğu təsdiq gözləyir"
+   "link_note": "başlıq yalnız «Rəşad»; boş sessiya; müştəri uyğunluğu təsdiq gözləyir",
+   "identity_status": "EMPTY_SHELL_UNCONFIRMED",
+   "identity_note": "2026-12-03 audit: sessiya başlığı yalnız «Rəşad»; agent salamlayıb, tapşırıq soruşub; müştəri soyadı/məlumatı sübutu yoxdur."
   }
  },
  "other_sessions": [

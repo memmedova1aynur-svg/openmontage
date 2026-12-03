@@ -15,7 +15,15 @@ import datetime as dt
 from collections.abc import Callable
 from typing import Any
 
-from montaj.agency import archive, identity, lifecycle, queue, workspace
+from montaj.agency import (
+    archive,
+    identity,
+    lifecycle,
+    queue,
+    scope,
+    technical,
+    workspace,
+)
 from montaj.agency import drive_exchange as dx
 from montaj.agency import drive_flow as df
 
@@ -34,6 +42,8 @@ def fire_text(client: str) -> str:
 
 
 def wake_spec(session_id: str, client: str, now: dt.datetime) -> dict[str, Any]:
+    if technical.is_technical(session_id):
+        raise df.FlowError("texniki sınaq sessiyası müştəri işi üçün oyadıla bilməz")
     """Mövcud müştəri sessiyasını oyatmağın YEGANƏ sınanmış yolu: `create_trigger(persistent_session_id=<sessiya>, run_once_at=<indi+2dəq>)`.
     `fire_trigger` istifadə OLUNMUR — sınaq göstərdi ki, o, mövcud sessiyanı deyil, YENİ sessiya yaradır (origin=force_run_trigger)."""
     at = (now + dt.timedelta(minutes=WAKE_DELAY_MIN)).replace(second=0, microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -142,6 +152,7 @@ def publish_checked(client: str, task: dict[str, Any], *, meta_fn: Callable[[str
         raise df.FlowError(f"tapşırıq növbəyə qoyulmadı: {why}")
     if lifecycle.has_video_for_source(client, sid):
         raise df.FlowError("tapşırıq növbəyə qoyulmadı: bu mənbədən artıq video hazırlanıb (səbəbsiz təkrar montaj yoxdur; düzəliş üçün request_revision)")
+    scope.check("publish_task", client, dx.exchange_folder(client))
     return dx.publish_task(client, task)
 
 

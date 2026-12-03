@@ -140,7 +140,8 @@
    "audit_status": "NAME_MISMATCH",
    "evidence": "session title is 'Murad Mirzəyev' (different surname); blank session",
    "issues": "registry client 'Murad Elxan' ≠ session title 'Murad Mirzəyev' — user must confirm they are the same person",
-   "auto_verified": false
+   "auto_verified": false,
+   "round2": "POSSIBLE_MATCH_UNCONFIRMED: agent «Salam, Murad!» demiş; soyad sübutu yoxdur"
   },
   "Pikment": {
    "session_id": "session_01QtEJT6SSajYY9Pv68TqwD7",
@@ -177,6 +178,24 @@
    "evidence": "title 'Ülkər' (surname absent); asked what 'Ülkər' means",
    "issues": "title lacks surname; blank session",
    "auto_verified": false
+  },
+  "Kənan Zərbiyev": {
+   "session_id": "session_01QtEJT7MyDc4wnTDGWNJZ6E",
+   "session_title": "Kənan Zərbiyev",
+   "audit_status": "EMPTY_SHELL",
+   "evidence": "title uyğun; agent «nə etmək istəyirsiniz?» soruşub; montaj/müştəri məlumatı yoxdur",
+   "auto_verified": false,
+   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Rəşad Rəşidov": {
+   "session_id": "session_01QtEJT5coPYahBvLUsGVwtu",
+   "session_title": "Rəşad",
+   "audit_status": "EMPTY_SHELL",
+   "evidence": "başlıq yalnız «Rəşad»; agent salamlayıb, tapşırıq soruşub",
+   "auto_verified": false,
+   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
   }
- }
+ },
+ "round2_audited_on": "2026-12-03",
+ "round2_method": "get_session + list_events (read-only; mesaj göndərilməyib). Kənan/Rəşad/Murad: son assistent mesajı yalnız salam/«nə istəyirsiniz?»; müştəri məlumatı yoxdur."
 }

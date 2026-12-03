@@ -89,6 +89,11 @@ def register(client: str, shoot_date: str, folder_id: str, files: list[dict[str,
     return {"registered": True, "shoot_id": sid, "auto_eligible": eligible}
 
 
+def registered_folders() -> list[str]:
+    """Qeydiyyatlı çəkiliş qovluqlarının Drive ID-ləri (bütün müştərilər üzrə)."""
+    return sorted({s["folder_id"] for shoots in _all().values() for s in shoots.values()})
+
+
 def owner_of(file_id: str) -> dict[str, Any] | None:
     for shoots in _all().values():
         for s in shoots.values():

@@ -15,6 +15,7 @@ from montaj.agency import (
     identity,
     lifecycle,
     queue,
+    readiness,
     services,
     taskmodel,
     workspace,
@@ -49,6 +50,10 @@ def plan(scan_results: list[dict[str, Any]]) -> dict[str, Any]:
         ok, why = services.is_service_allowed(c, "Montaj", month, reg)
         if not ok:
             blocked.append({"client": c, "shoot_date": iso, "why": f"Montaj: {why}"})
+            continue
+        rd = readiness.check(c, month)
+        if not rd["ready"]:
+            blocked.append({"client": c, "shoot_date": iso, "why": "avtomatik icra bloklanıb: " + "; ".join(rd["blockers"])})
             continue
         t = services.terms_for(c, month, reg)
         quota = t["quota"].get("reels")

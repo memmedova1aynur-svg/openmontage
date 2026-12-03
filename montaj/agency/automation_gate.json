@@ -5,6 +5,6 @@
  "_real_pilot_waived_on": "2026-12-02",
  "management_format_verified_on_real_report": false,
  "user_enabled_automation": false,
- "_management_format_note": "2026-12-02: real Management v1 (ASSIGNMENTS_JSON) parser ilə oxundu — boş növbə = 0 tapşırıq; DOLU tapşırıqlı real hesabat hələ yoxdur → bayraq false qalır (sintetik fikstur real hesabat sayılmır).",
+ "_management_format_note": "2026-12-02: real Management v1 (ASSIGNMENTS_JSON) parser ilə oxundu — boş növbə = 0 tapşırıq; DOLU tapşırıqlı real hesabat hələ yoxdur → bayraq false qalır (sintetik fikstur real hesabat sayılmır). 2026-12-03: Daily Reports-da iki real Management hesabatı (12-02, 12-03) parser ilə oxundu: schema 1.0, execution_enabled=false, 0 tapşırıq; DOLU tapşırıqlı hesabat yoxdur → bayraq false.",
  "_waiver_note": "Waiver pilotun keçirilməsini ifadə etmir; hər videonun keyfiyyət nəzarəti (verify) məcburi qalır."
 }

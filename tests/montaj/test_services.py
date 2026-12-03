@@ -174,6 +174,6 @@ def test_master_sheet_has_folder_mapping_without_guessing():
 
 def test_agent_registry_structure():
     a = json.loads((S.STORE.parent / "agent_registry.json").read_text(encoding="utf-8"))
-    assert len(a["agents"]) == 5 and all(x["can_write_registry"] is False and x["confirmed"] is False and x["name"] is None for x in a["agents"])
+    assert len(a["agents"]) == 5 and all(x["can_write_registry"] is False and x["confirmed"] is True and x["name"] and x["integration_verified"] is False for x in a["agents"])
     assert a["single_source_of_truth"]["drive_folder_id"] == R.AGENCY_FOLDER
     assert {d.replace("AGENCY 2027 — ", "") for d in a["single_source_of_truth"]["documents"]} == set(R.DOCS)

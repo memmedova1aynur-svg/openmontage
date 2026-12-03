@@ -10,8 +10,8 @@ AUDIT = workspace.ROOT / "session_audit.json"
 def test_audit_covers_registry_and_never_auto_verifies():
     a = json.loads(AUDIT.read_text(encoding="utf-8"))["clients"]
     reg = workspace.registry()
-    unaudited = {"Kənan Zərbiyev", "Rəşad Rəşidov"}                                                          # 2026-12-03 reyestrə əlavə olunub, sessiya auditi hələ yoxdur
-    assert set(a) | unaudited == set(reg) and not set(a) & unaudited
+    assert set(a) == set(reg)
+    assert all(a[c]["audit_status"] == "EMPTY_SHELL" for c in ("Kənan Zərbiyev", "Rəşad Rəşidov"))                # 2026-12-03 round 2
     for c, e in a.items():
         assert e["auto_verified"] is False
         assert e["session_id"] == reg[c].get("session_id")

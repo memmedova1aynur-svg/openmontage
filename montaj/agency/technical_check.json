@@ -1,0 +1,42 @@
+{
+ "checked_on": "2026-12-03",
+ "isolation": "AGENCY 2027 daxilində ayrıca [TEXNİKİ] qovluq; müştəri qovluqlarına toxunulmayıb",
+ "steps": {
+  "technical_folder": {
+   "ok": true,
+   "created": true
+  },
+  "montage_folder_four_sections": {
+   "ok": true,
+   "names": [
+    "Təsdiq gözləyən",
+    "Düzəliş edilən",
+    "Təsdiqlənmiş videolar",
+    "Kamera arxası"
+   ]
+  },
+  "upload_to_correct_folder": {
+   "ok": true,
+   "parent_is_pending_section": true
+  },
+  "download_roundtrip_md5": {
+   "ok": true
+  },
+  "task_exchange_write_read": {
+   "ok": true
+  },
+  "source_download_ability": {
+   "ok": true,
+   "bytes": 2048
+  },
+  "session_link": {
+   "ok": null,
+   "status": "NOT_VERIFIED",
+   "why": "müştəri sessiyasına real mesaj/oyatma real müştəri sessiyasını işlədir və icazə pəncərəsi tələb edir; izolyasiya üçün göndərilmədi"
+  },
+  "delete_or_share": {
+   "performed": false
+  }
+ },
+ "technical_folder_id": "1JsFm2Dt36Y8NJN-ufpue-Wkkb1-HSi3f"
+}

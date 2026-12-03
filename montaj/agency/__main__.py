@@ -124,7 +124,18 @@ def main(argv: list[str] | None = None) -> int:
     sv.add_argument("--note", default="")
     sv.add_argument("--out")
     sv.add_argument("--dry", action="store_true")
+    rdp = sub.add_parser("readiness", help="müştəri üzrə avtomatik icraya hazırlıq (blokerlər); intake: giriş qovluğu")
+    rdp.add_argument("sub", choices=["all", "client", "intake"])
+    rdp.add_argument("--client")
     a = ap.parse_args(argv)
+    if a.cmd == "readiness":
+        import json as _j
+
+        from montaj.agency import intake as _in
+        from montaj.agency import readiness as _rd
+        out = _in.load() if a.sub == "intake" else (_rd.check(a.client) if a.sub == "client" else _rd.all_clients())
+        print(_j.dumps(out, ensure_ascii=False, indent=1))
+        return 0
     if a.cmd == "services":
         from montaj.agency import registry_drive as rd
         from montaj.agency import services as sv_

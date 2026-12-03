@@ -28,3 +28,11 @@ Giriş «Müştəri – Çəkiliş DD.MM.YY», çıxış «Müştəri – Montaj
 
 ## Hələ aktiv deyil
 `automation_gate.json` bütün bayraqlar bağlıdır; real icra, sosial media paylaşımı, müştəriyə göndərmə, main-ə merge yoxdur.
+
+## Final integration (2026-12-03)
+- Agentlər: `agent_registry.json` (5 təsdiqlənmiş ad, Bakı saatları); mübadilə imkanları: `exchange_channels.json` (push əsas, polling ehtiyat; dəstəklənməyən imkan işlək göstərilmir).
+- Hazırlıq: `python -m montaj.agency readiness all|client|intake` — identifikasiya və texniki bağlantısı təsdiqlənməyən müştəri avtomatik icradan bloklanır.
+- Giriş qovluğu: «Yeni çəkilişlər» (`intake_folder.json`); yalnız o və qeydiyyatlı çəkiliş qovluqları yoxlanılır.
+- Dispetçer scope: `scope.py` (silmə/paylaşma/sosial/müştəriyə göndərmə/təsdiq/reyestr yazma qadağan; yazma yalnız müştərinin qeydiyyatlı qovluqlarına).
+- Texniki sınaq təcridi: `technical.json`, `technical_check.json`.
+- ChatGPT üçün ID/format: `CHATGPT_INTEGRATION.md`.

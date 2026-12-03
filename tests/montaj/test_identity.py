@@ -4,7 +4,7 @@ import datetime as dt
 
 import pytest
 
-from montaj.agency import identity
+from montaj.agency import identity, workspace
 
 NOW = dt.datetime(2026, 12, 10, 12, 0, tzinfo=dt.timezone.utc)
 SEIDE_FOLDER = "1P8DegbANhE7eY5uO12gft-odd7F8FWFk"      # folder_map: Səidə Əliyeva
@@ -89,6 +89,8 @@ def test_publish_checked_blocks_old_wrong_client_and_partial_before_drive(monkey
 
     published = []
     monkeypatch.setattr(dx, "publish_task", lambda c, t: published.append(t) or {"published": True})
+    for cl in ("Aynur Həkimova", "Səidə Əliyeva", "Xalidə Baycan"):
+        workspace.save(cl, df.FOLDERS, {"delivery": "D-" + cl, "exchange": "EX-" + cl})              # scope: hədəf qeydiyyatlı _exchange olmalıdır
     identity.register("Aynur Həkimova", "2026-12-05", AYNUR_FOLDER, files("new1"), "user")
     identity.register("Səidə Əliyeva", "2026-11-29", SEIDE_FOLDER, files("old1"), "user")
     good = {"task_id": "T1", "client": "Aynur Həkimova", "source_file_id": "new1"}

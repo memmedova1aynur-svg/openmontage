@@ -151,7 +151,7 @@ def claim_remote(client: str, task_id: str, agent: str) -> bool:
 
 def _file_meta(fid: str) -> dict[str, Any] | None:
     r = gt._retry(lambda: requests.get(f"{gt.API}/drive/v3/files/{fid}", headers=gt._headers(), timeout=30,
-                                       params={"fields": "id,md5Checksum,parents,trashed,webViewLink", "supportsAllDrives": "true"}))
+                                       params={"fields": "id,name,mimeType,ownedByMe,md5Checksum,parents,trashed,webViewLink", "supportsAllDrives": "true"}))
     return r.json() if r.status_code == 200 else None
 
 
