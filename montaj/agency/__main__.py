@@ -77,7 +77,49 @@ def main(argv: list[str] | None = None) -> int:
     pg.add_argument("--pages", nargs="+", required=True)
     pg.add_argument("--folders", help="JSON: {id:{title,parent}}")
     pg.add_argument("--out", required=True)
+    gf = sub.add_parser("gflow", help="Drive OAuth iş axını (endirmə/yükləmə/növbə mübadiləsi)")
+    gf.add_argument("sub", choices=["auth", "check-write", "register-folder", "enqueue", "claim", "download", "upload", "submit"])
+    gf.add_argument("--client")
+    gf.add_argument("--task")
+    gf.add_argument("--agent", default="agent")
+    gf.add_argument("--folder")
+    gf.add_argument("--confirmed-by", default="")
+    gf.add_argument("--source-id")
+    gf.add_argument("--type", default="MONTAJ")
+    gf.add_argument("--priority", default="P2")
+    gf.add_argument("--file")
+    gf.add_argument("--link", default="")
+    gf.add_argument("--md5", default="")
+    gf.add_argument("--status", default="WAITING APPROVAL")
+    gf.add_argument("--qc", help="JSON: {passed:bool, unverified:[…]}")
     a = ap.parse_args(argv)
+    if a.cmd == "gflow":
+        from montaj.agency import drive_flow as df
+        from montaj.agency import taskmodel
+
+        try:
+            if a.sub == "auth":
+                res = df.auth_status()
+            elif a.sub == "check-write":
+                res = df.check_write(a.folder)
+            elif a.sub == "register-folder":
+                df.register_delivery_folder(a.client, a.folder, a.confirmed_by)
+                res = {"registered": True}
+            elif a.sub == "enqueue":
+                res = df.enqueue(a.client, taskmodel.make(task_id=a.task, client=a.client, source_file_id=a.source_id, task_type=a.type, priority=a.priority, origin="direct", by=a.agent))
+            elif a.sub == "claim":
+                res = df.claim(a.client, a.agent) or {"claimed": None}
+            elif a.sub == "download":
+                res = df.download_for_task(a.client, a.task)
+            elif a.sub == "upload":
+                res = df.upload_result(a.client, a.task, Path(a.file))
+            else:
+                res = df.submit_result(a.client, a.task, a.agent, link=a.link, md5=a.md5, status=a.status, qc=json.loads(a.qc) if a.qc else None)
+        except (df.FlowError, ValueError) as e:
+            print(f"XƏTA: {e}", file=sys.stderr)
+            return 2
+        print(json.dumps(res, ensure_ascii=False, indent=1, default=str))
+        return 0
     if a.cmd == "dna":
         if a.sub == "sync":
             txt = Path(a.file).read_text(encoding="utf-8")
