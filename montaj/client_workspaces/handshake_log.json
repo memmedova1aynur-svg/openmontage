@@ -92,7 +92,11 @@
         "session_id": "session_01QtEJT4wLqFFeWtofXEiF72",
         "nonce": "HS-B1",
         "expected_reply": "HS-OK Murad Elxan HS-B1",
-        "status": "DELIVERED_AWAITING_REPLY"
+        "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+        "reply": "HS-OK Murad Elxan HS-B1",
+        "nonce_match": true,
+        "reply_at": "2026-12-03T13:51:33+00:00",
+        "note": "Düzgün nonce cavabı gəldi. Link VERIFIED yazılmadı: istifadəçi təsdiqi gözlənilir. Identity CONFIRMED (istifadəçi, 2026-12-03)."
       },
       "Ülkər Rəşidova": {
         "session_id": "session_01QtEJT5XpkLFSE9SzFp4J9z",
