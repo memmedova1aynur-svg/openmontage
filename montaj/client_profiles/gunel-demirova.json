@@ -1,0 +1,256 @@
+{
+ "schema": "1.0",
+ "client": "Günel Dəmirova",
+ "client_id": null,
+ "updated": "2026-12-03",
+ "sections": {
+  "brand": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Nağıl terapiyası."
+   },
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)"
+  },
+  "editing": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Hekayəçilik, kitab və real material detalları.",
+    "approved_style": {
+     "captions": [
+      "Söz-söz dəqiq; əsas sözlər sarı marker; Montserrat Bold ağ+kölgə; təbii söhbətdə kart altyazı (krem kart, tünd mətn); dəftər stili bəyənilmədi"
+     ],
+     "music": [
+      "Mixkit kids dinamik; danışıqda −21 dB + ducking"
+     ],
+     "color": [
+      "Təbii: qradasiyasız, yalnız yüngül kəskinlik (unsharp ~0,14); 'Reklamın rəng korreksiyasını bəyəndim'; doyma/kontrast artırma, kino qaranlığı, vinyetka, dən bəyənilmədi"
+     ],
+     "transitions": [
+      "Axıcı kəsim (sükut ≥0,28 s kəsilir); yol xəritəsində keçid səsi ('mükəmməl')"
+     ],
+     "effects_sfx": [
+      "pop/whoosh (kino-canlı), zəng səsi; müqayisə sütunları, müəllim lövhəsi 'əla'; ikon/ox baş/üz üstünə düşməsin"
+     ],
+     "framing": [
+      "Bütün xam videolar güzgü çəkilişidir (hflip); böyütmə ≤~1,2× (1,4–1,5× 'çox yaxınlaşdırmısan')"
+     ],
+     "audio": [
+      "highpass 120–170 Hz, afftdn, külək anlarında <300 Hz ~80 % azalt; loudnorm −14 LUFS"
+     ],
+     "delivery": [
+      "Master crf 12–16 (~200 MB) telefondan yüklənmir → ayrıca IG versiyası 22–48 MB"
+     ]
+    }
+   },
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)"
+  },
+  "visual": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "content": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "copywriting": {
+   "status": "DERIVED",
+   "data": {
+    "hook_cta": [
+     "Reel öz hook-unu daşıyır; CTA caption-da, link yox, emojisiz, 3 heşteq"
+    ]
+   },
+   "source": "client_memory.approved_style.hook_cta"
+  },
+  "feed": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  }
+ },
+ "approved_examples": [],
+ "rejected_examples": [],
+ "custom_rules": [
+  {
+   "rule": "Bütün videolarda reklamdakı təbii rəng",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT6HxqyFLLUuTvQLgjm",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Böyütmə ≤~1,2×",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT6HxqyFLLUuTvQLgjm",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Təbii söhbətdə kart altyazı",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT6HxqyFLLUuTvQLgjm",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Külək anları avtomatik aşkarlanıb azaldılır",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT6HxqyFLLUuTvQLgjm",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Hər videoya ayrıca IG versiyası (≤48 MB)",
+   "scope": "general",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT6HxqyFLLUuTvQLgjm",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Caption-lar uzunmüddətli yaddaşa yazılmır",
+   "scope": "general",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT6HxqyFLLUuTvQLgjm",
+   "date": "2026-12-03"
+  }
+ ],
+ "history": [
+  {
+   "n": 1,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "brand",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Nağıl terapiyası."
+   }
+  },
+  {
+   "n": 2,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Hekayəçilik, kitab və real material detalları."
+   }
+  },
+  {
+   "n": 3,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)",
+   "before": {
+    "summary": "Hekayəçilik, kitab və real material detalları."
+   },
+   "after": {
+    "summary": "Hekayəçilik, kitab və real material detalları.",
+    "approved_style": {
+     "captions": [
+      "Söz-söz dəqiq; əsas sözlər sarı marker; Montserrat Bold ağ+kölgə; təbii söhbətdə kart altyazı (krem kart, tünd mətn); dəftər stili bəyənilmədi"
+     ],
+     "music": [
+      "Mixkit kids dinamik; danışıqda −21 dB + ducking"
+     ],
+     "color": [
+      "Təbii: qradasiyasız, yalnız yüngül kəskinlik (unsharp ~0,14); 'Reklamın rəng korreksiyasını bəyəndim'; doyma/kontrast artırma, kino qaranlığı, vinyetka, dən bəyənilmədi"
+     ],
+     "transitions": [
+      "Axıcı kəsim (sükut ≥0,28 s kəsilir); yol xəritəsində keçid səsi ('mükəmməl')"
+     ],
+     "effects_sfx": [
+      "pop/whoosh (kino-canlı), zəng səsi; müqayisə sütunları, müəllim lövhəsi 'əla'; ikon/ox baş/üz üstünə düşməsin"
+     ],
+     "framing": [
+      "Bütün xam videolar güzgü çəkilişidir (hflip); böyütmə ≤~1,2× (1,4–1,5× 'çox yaxınlaşdırmısan')"
+     ],
+     "audio": [
+      "highpass 120–170 Hz, afftdn, külək anlarında <300 Hz ~80 % azalt; loudnorm −14 LUFS"
+     ],
+     "delivery": [
+      "Master crf 12–16 (~200 MB) telefondan yüklənmir → ayrıca IG versiyası 22–48 MB"
+     ]
+    }
+   }
+  },
+  {
+   "n": 4,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "copywriting",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style.hook_cta",
+   "before": {},
+   "after": {
+    "hook_cta": [
+     "Reel öz hook-unu daşıyır; CTA caption-da, link yox, emojisiz, 3 heşteq"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Bütün videolarda reklamdakı təbii rəng",
+   "confirmed": true
+  },
+  {
+   "n": 6,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Böyütmə ≤~1,2×",
+   "confirmed": true
+  },
+  {
+   "n": 7,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Təbii söhbətdə kart altyazı",
+   "confirmed": true
+  },
+  {
+   "n": 8,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Külək anları avtomatik aşkarlanıb azaldılır",
+   "confirmed": true
+  },
+  {
+   "n": 9,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Hər videoya ayrıca IG versiyası (≤48 MB)",
+   "confirmed": true
+  },
+  {
+   "n": 10,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Caption-lar uzunmüddətli yaddaşa yazılmır",
+   "confirmed": true
+  }
+ ]
+}

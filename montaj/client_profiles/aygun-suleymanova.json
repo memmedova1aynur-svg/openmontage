@@ -1,0 +1,208 @@
+{
+ "schema": "1.0",
+ "client": "Aygün Süleymanova",
+ "client_id": null,
+ "updated": "2026-12-03",
+ "sections": {
+  "brand": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Psixologiya tələbəsi."
+   },
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)"
+  },
+  "editing": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Səmimi refleksiya; klinik ekspertlik iddiası yox.",
+    "approved_style": {
+     "color": [
+      "Krem + zeytun yaşılı (istifadəçi seçimi); video rəngi: qaraltma YOX; olduğu kimi və ya doğru korreksiya; look: null; yazı arxasında qaranlıq veil yox; yazı tünd zeytun"
+     ],
+     "framing": [
+      "Masa kadrın yalnız aşağı ~15 %-i; rakurs/əyrilik düzəlsin (köhnə profil: rotate yox — ziddiyyət)"
+     ]
+    }
+   },
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)"
+  },
+  "visual": {
+   "status": "DERIVED",
+   "data": {
+    "palette_confirmed_in_profile_file": {
+     "olive_deep": "#2F3A22",
+     "olive": "#4A5A33",
+     "cream": "#F3EBD8"
+    }
+   },
+   "source": "templates/expert-reels/experts profil faylı (repo; rəng-şrift təsdiqi aydın deyil)"
+  },
+  "content": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "copywriting": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "feed": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  }
+ },
+ "approved_examples": [],
+ "rejected_examples": [],
+ "custom_rules": [
+  {
+   "rule": "mirrorAll",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4vjs4mCv5VCbVZNDj",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Qaraltma yox; rakurs/əyrilik düzəlt; tam video",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4vjs4mCv5VCbVZNDj",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Yavaşlatma yox; yalnız səs 0,2 s irəli",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4vjs4mCv5VCbVZNDj",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Təkrar mövzuda yalnız biri (agent 11-i saxlayıb 1-i çıxardı — niyyət təsdiqi gözlənilir)",
+   "scope": "client",
+   "confirmed": false,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4vjs4mCv5VCbVZNDj",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Krem+zeytun profili saxlanır; əyrilik lazım olduqda təbii düzəlir",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "istifadəçi, Phase 3 §3",
+   "date": "2026-12-03"
+  }
+ ],
+ "history": [
+  {
+   "n": 1,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "brand",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Psixologiya tələbəsi."
+   }
+  },
+  {
+   "n": 2,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Səmimi refleksiya; klinik ekspertlik iddiası yox."
+   }
+  },
+  {
+   "n": 3,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)",
+   "before": {
+    "summary": "Səmimi refleksiya; klinik ekspertlik iddiası yox."
+   },
+   "after": {
+    "summary": "Səmimi refleksiya; klinik ekspertlik iddiası yox.",
+    "approved_style": {
+     "color": [
+      "Krem + zeytun yaşılı (istifadəçi seçimi); video rəngi: qaraltma YOX; olduğu kimi və ya doğru korreksiya; look: null; yazı arxasında qaranlıq veil yox; yazı tünd zeytun"
+     ],
+     "framing": [
+      "Masa kadrın yalnız aşağı ~15 %-i; rakurs/əyrilik düzəlsin (köhnə profil: rotate yox — ziddiyyət)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 4,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "visual",
+   "status": "DERIVED",
+   "source": "templates/expert-reels/experts profil faylı (repo; rəng-şrift təsdiqi aydın deyil)",
+   "before": {},
+   "after": {
+    "palette_confirmed_in_profile_file": {
+     "olive_deep": "#2F3A22",
+     "olive": "#4A5A33",
+     "cream": "#F3EBD8"
+    }
+   }
+  },
+  {
+   "n": 5,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "mirrorAll",
+   "confirmed": true
+  },
+  {
+   "n": 6,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Qaraltma yox; rakurs/əyrilik düzəlt; tam video",
+   "confirmed": true
+  },
+  {
+   "n": 7,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Yavaşlatma yox; yalnız səs 0,2 s irəli",
+   "confirmed": true
+  },
+  {
+   "n": 8,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Təkrar mövzuda yalnız biri (agent 11-i saxlayıb 1-i çıxardı — niyyət təsdiqi gözlənilir)",
+   "confirmed": false
+  },
+  {
+   "n": 9,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Krem+zeytun profili saxlanır; əyrilik lazım olduqda təbii düzəlir",
+   "confirmed": true
+  }
+ ]
+}

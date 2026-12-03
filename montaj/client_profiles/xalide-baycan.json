@@ -1,0 +1,229 @@
+{
+ "schema": "1.0",
+ "client": "Xalidə Baycan",
+ "client_id": null,
+ "updated": "2026-12-03",
+ "sections": {
+  "brand": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Praktik bağça metodisti."
+   },
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)"
+  },
+  "editing": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Real fəaliyyət və materiallar, praktik kadrlar.",
+    "approved_style": {
+     "captions": [
+      "Söz-söz altyazı, deyilən söz firuzəyi; reklamda Inter Display Black iri; PRO-da Lora serif başlıq"
+     ],
+     "color": [
+      "Reklamda krem + tünd yaşıl-qara əsas; çəhrayı/sarı/parlaq firuzəyi rədd ('uşaqcadır')"
+     ],
+     "transitions": [
+      "Dinamik reklam: kadr hər 2–4 s"
+     ],
+     "effects_sfx": [
+      "12-01: B-roll yox; animasiya qalsın, yumşaq uşaq-inkişaf temalı; SFX yumşaq"
+     ],
+     "audio": [
+      "−14 LUFS, pik ≤−2,9 dBTP; başlanğıc sükutu ≤0,08 s"
+     ]
+    }
+   },
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)"
+  },
+  "visual": {
+   "status": "DERIVED",
+   "data": {
+    "palette_confirmed_in_profile_file": {
+     "pink": "#F66CA1",
+     "turquoise": "#35C4CC",
+     "yellow": "#FFD21A"
+    }
+   },
+   "source": "templates/expert-reels/experts profil faylı (repo; rəng-şrift təsdiqi aydın deyil)"
+  },
+  "content": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "copywriting": {
+   "status": "DERIVED",
+   "data": {
+    "hook_cta": [
+     "Açılış 'MONTESSORİ METODU'; sonluq 'BİZƏ YAZIN'; yuxarıda təlim adı/ad yazısı çıxarıldı"
+    ]
+   },
+   "source": "client_memory.approved_style.hook_cta"
+  },
+  "feed": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  }
+ },
+ "approved_examples": [],
+ "rejected_examples": [],
+ "custom_rules": [
+  {
+   "rule": "Reklamda 2 əsas ton",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4g5KAwvW1fg6B5zpG",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Sürətli ritm; üst ad yazısı yoxdur",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4g5KAwvW1fg6B5zpG",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Təkrar cümlələr çıxarılır; təhvildən əvvəl tam baxış",
+   "scope": "general",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4g5KAwvW1fg6B5zpG",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "B-roll yoxdur",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4g5KAwvW1fg6B5zpG",
+   "date": "2026-12-03"
+  }
+ ],
+ "history": [
+  {
+   "n": 1,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "brand",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Praktik bağça metodisti."
+   }
+  },
+  {
+   "n": 2,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Real fəaliyyət və materiallar, praktik kadrlar."
+   }
+  },
+  {
+   "n": 3,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)",
+   "before": {
+    "summary": "Real fəaliyyət və materiallar, praktik kadrlar."
+   },
+   "after": {
+    "summary": "Real fəaliyyət və materiallar, praktik kadrlar.",
+    "approved_style": {
+     "captions": [
+      "Söz-söz altyazı, deyilən söz firuzəyi; reklamda Inter Display Black iri; PRO-da Lora serif başlıq"
+     ],
+     "color": [
+      "Reklamda krem + tünd yaşıl-qara əsas; çəhrayı/sarı/parlaq firuzəyi rədd ('uşaqcadır')"
+     ],
+     "transitions": [
+      "Dinamik reklam: kadr hər 2–4 s"
+     ],
+     "effects_sfx": [
+      "12-01: B-roll yox; animasiya qalsın, yumşaq uşaq-inkişaf temalı; SFX yumşaq"
+     ],
+     "audio": [
+      "−14 LUFS, pik ≤−2,9 dBTP; başlanğıc sükutu ≤0,08 s"
+     ]
+    }
+   }
+  },
+  {
+   "n": 4,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "copywriting",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style.hook_cta",
+   "before": {},
+   "after": {
+    "hook_cta": [
+     "Açılış 'MONTESSORİ METODU'; sonluq 'BİZƏ YAZIN'; yuxarıda təlim adı/ad yazısı çıxarıldı"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "visual",
+   "status": "DERIVED",
+   "source": "templates/expert-reels/experts profil faylı (repo; rəng-şrift təsdiqi aydın deyil)",
+   "before": {},
+   "after": {
+    "palette_confirmed_in_profile_file": {
+     "pink": "#F66CA1",
+     "turquoise": "#35C4CC",
+     "yellow": "#FFD21A"
+    }
+   }
+  },
+  {
+   "n": 6,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Reklamda 2 əsas ton",
+   "confirmed": true
+  },
+  {
+   "n": 7,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Sürətli ritm; üst ad yazısı yoxdur",
+   "confirmed": true
+  },
+  {
+   "n": 8,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Təkrar cümlələr çıxarılır; təhvildən əvvəl tam baxış",
+   "confirmed": true
+  },
+  {
+   "n": 9,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "B-roll yoxdur",
+   "confirmed": true
+  }
+ ]
+}

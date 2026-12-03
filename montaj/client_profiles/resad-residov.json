@@ -1,0 +1,66 @@
+{
+ "schema": "1.0",
+ "client": "Rəşad Rəşidov",
+ "client_id": null,
+ "updated": "2026-12-03",
+ "sections": {
+  "brand": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "editing": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "visual": {
+   "status": "DERIVED",
+   "data": {
+    "palette_confirmed_in_profile_file": {
+     "black": "#151515",
+     "copper": "#C66A3B",
+     "cream": "#F3EFE6"
+    }
+   },
+   "source": "templates/expert-reels/experts profil faylı (repo; rəng-şrift təsdiqi aydın deyil)"
+  },
+  "content": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "copywriting": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "feed": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  }
+ },
+ "approved_examples": [],
+ "rejected_examples": [],
+ "custom_rules": [],
+ "history": [
+  {
+   "n": 1,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "visual",
+   "status": "DERIVED",
+   "source": "templates/expert-reels/experts profil faylı (repo; rəng-şrift təsdiqi aydın deyil)",
+   "before": {},
+   "after": {
+    "palette_confirmed_in_profile_file": {
+     "black": "#151515",
+     "copper": "#C66A3B",
+     "cream": "#F3EFE6"
+    }
+   }
+  }
+ ]
+}

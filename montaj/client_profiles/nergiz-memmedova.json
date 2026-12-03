@@ -1,0 +1,254 @@
+{
+ "schema": "1.0",
+ "client": "Nərgiz Məmmədova",
+ "client_id": null,
+ "updated": "2026-12-03",
+ "sections": {
+  "brand": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "İngilis dili mentoru."
+   },
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)"
+  },
+  "editing": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Açıq krem və qırmızı, premium sadə cover, dinamik nümunələr.",
+    "approved_style": {
+     "captions": [
+      "Reklamda peşəkar altyazı, sadə/açıq (çox tünd deyil); qırmızı kənar ikonlar çıxarılsın"
+     ],
+     "music": [
+      "Reklamda musiqi qalsın, səsi yüksək olmasın"
+     ],
+     "transitions": [
+      "Smooth keçidlər, axıcı reklam"
+     ],
+     "effects_sfx": [
+      "Açıq yaxanı örtən kart (qısa qalır; aşağıdan sürüşmə deyil)"
+     ],
+     "framing": [
+      "Yer/ayaq görünməsin; ştativ əyriliyi tam düzəlsin; çox yaxınlaşdırma yox"
+     ]
+    }
+   },
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)"
+  },
+  "visual": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "content": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "copywriting": {
+   "status": "DERIVED",
+   "data": {
+    "hook_cta": [
+     "WhatsApp çağırışı; '12 illik müəllim, 5 illik təlimçi'; caption: ilk sətir həll, 'WhatsApp-a yazın', 3 hashtag"
+    ]
+   },
+   "source": "client_memory.approved_style.hook_cta"
+  },
+  "feed": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  }
+ },
+ "approved_examples": [],
+ "rejected_examples": [],
+ "custom_rules": [
+  {
+   "rule": "Reklamda peşəkar altyazı",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4Vws97L9SRRDvT3AG",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Açıq yaxa kartla örtülür",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4Vws97L9SRRDvT3AG",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Musiqi azalt; həddindən çox zoom yox",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4Vws97L9SRRDvT3AG",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Altyazı açıq/sadə; əyriliyi tam düzəlt; keyfiyyət",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4Vws97L9SRRDvT3AG",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "İstifadəçi CapCut-da kəsəcəksə bütün dublları saxla",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4Vws97L9SRRDvT3AG",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Karusel qapağında Nərgizin şəkli yox",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4Vws97L9SRRDvT3AG",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Vizual kimlik: açıq krem + qırmızı; qalan profil parametrləri saxlanır",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "istifadəçi, Phase 3 §3",
+   "date": "2026-12-03"
+  }
+ ],
+ "history": [
+  {
+   "n": 1,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "brand",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "İngilis dili mentoru."
+   }
+  },
+  {
+   "n": 2,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Açıq krem və qırmızı, premium sadə cover, dinamik nümunələr."
+   }
+  },
+  {
+   "n": 3,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)",
+   "before": {
+    "summary": "Açıq krem və qırmızı, premium sadə cover, dinamik nümunələr."
+   },
+   "after": {
+    "summary": "Açıq krem və qırmızı, premium sadə cover, dinamik nümunələr.",
+    "approved_style": {
+     "captions": [
+      "Reklamda peşəkar altyazı, sadə/açıq (çox tünd deyil); qırmızı kənar ikonlar çıxarılsın"
+     ],
+     "music": [
+      "Reklamda musiqi qalsın, səsi yüksək olmasın"
+     ],
+     "transitions": [
+      "Smooth keçidlər, axıcı reklam"
+     ],
+     "effects_sfx": [
+      "Açıq yaxanı örtən kart (qısa qalır; aşağıdan sürüşmə deyil)"
+     ],
+     "framing": [
+      "Yer/ayaq görünməsin; ştativ əyriliyi tam düzəlsin; çox yaxınlaşdırma yox"
+     ]
+    }
+   }
+  },
+  {
+   "n": 4,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "copywriting",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style.hook_cta",
+   "before": {},
+   "after": {
+    "hook_cta": [
+     "WhatsApp çağırışı; '12 illik müəllim, 5 illik təlimçi'; caption: ilk sətir həll, 'WhatsApp-a yazın', 3 hashtag"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Reklamda peşəkar altyazı",
+   "confirmed": true
+  },
+  {
+   "n": 6,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Açıq yaxa kartla örtülür",
+   "confirmed": true
+  },
+  {
+   "n": 7,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Musiqi azalt; həddindən çox zoom yox",
+   "confirmed": true
+  },
+  {
+   "n": 8,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Altyazı açıq/sadə; əyriliyi tam düzəlt; keyfiyyət",
+   "confirmed": true
+  },
+  {
+   "n": 9,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "İstifadəçi CapCut-da kəsəcəksə bütün dublları saxla",
+   "confirmed": true
+  },
+  {
+   "n": 10,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Karusel qapağında Nərgizin şəkli yox",
+   "confirmed": true
+  },
+  {
+   "n": 11,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Vizual kimlik: açıq krem + qırmızı; qalan profil parametrləri saxlanır",
+   "confirmed": true
+  }
+ ]
+}
