@@ -52,8 +52,35 @@ def test_tech_check_done_and_idempotent(monkeypatch):
 def test_montage_task_is_never_auto_executed(monkeypatch):
     d = fake(monkeypatch)
     d.create("F", "task_MONT-0001.json", {**T, "task_id": "MONT-0001", "task_type": "MONTAGE"})
-    assert ex.poll("F")[0]["status"] == "NEEDS_OPERATOR"
+    assert ex.poll("F")[0]["status"] == "REJECTED"                                   # istehsalat sahələri yoxdur
     assert not any(f["name"].startswith("claim_") for f in d.files.values())      # iddia/icra yoxdur
+    d.create("F", "task_PUB-0001.json", {**T, "task_id": "PUB-0001", "task_type": "PUBLISH"})
+    assert ex.poll("F")[0]["status"] == "NEEDS_OPERATOR"                             # PUBLISH heç vaxt icra olunmur
+
+
+PT = {"task_id": "MONT-0001", "client": "Günel Dəmirova", "task_type": "MONTAGE", "priority": "P2", "status": "QUEUED", "source_file_ids": ["1uYI0jUAQZi70ocpNvyxg3Q8xqM0OMT1N"],
+      "authorization": "APPROVED", "upload_verified": True, "prior_edit_checked": True}
+
+
+def test_production_task_validation():
+    assert ex.validate_production(PT) == []
+    assert any("icazəsi yoxdur" in e for e in ex.validate_production({**PT, "client": "Kənan Zərbiyev"}))      # toxunulmaz
+    assert any("icazəsi yoxdur" in e for e in ex.validate_production({**PT, "client": "Pikment"}))
+    assert any("icazəsi yoxdur" in e for e in ex.validate_production({**PT, "task_type": "PUBLISH"}))
+    assert ex.validate_production({**PT, "authorization": "PENDING"})
+    assert ex.validate_production({**PT, "source_file_ids": []})
+    assert ex.validate_production({**PT, "source_file_ids": ["x" * 20] * 4})                     # kütləvi qadağan
+    assert ex.validate_production({**PT, "task_type": "REVISION"})                               # prior_edit_file_id yoxdur
+
+
+def test_production_scope_and_global_gate():
+    from montaj.agency import queue
+    assert queue.can_enable() is False                                                           # qlobal qapı bağlı
+    assert queue.production_allowed("Günel Dəmirova", "MONTAGE")[0] is True
+    assert queue.production_allowed("Günel Dəmirova", "PUBLISH")[0] is False
+    for c in ("Rəhimə Niyazlı", "Xəyyam Həsənov", "Lamiyə İsmayılova", "Kənan Zərbiyev", "Murad Elxan", "Ülkər Rəşidova", "Rəşad Rəşidov", "DataClone", "Pikment", "Nilufər Mehdiyeva",
+              "Aynur Məmmədova — Personal Brand", "Company Brand"):
+        assert queue.production_allowed(c, "MONTAGE")[0] is False, c
 
 
 def test_invalid_and_secret_tasks_rejected(monkeypatch):

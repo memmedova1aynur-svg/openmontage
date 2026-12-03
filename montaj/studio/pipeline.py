@@ -128,9 +128,9 @@ def captions_from_words(words: list[dict[str, Any]], max_words: int = 4, max_cha
     return caps
 
 
-def write_ass(path: Path, caps: list[tuple[float, float, str]], hook: str | None, font: str, hook_until: float = 2.5) -> None:
+def write_ass(path: Path, caps: list[tuple[float, float, str]], hook: str | None, font: str, hook_until: float = 2.5, fontfile: Path | None = None) -> None:
     allt = " ".join([c[2] for c in caps] + ([hook] if hook else []))
-    miss = design.missing_glyphs(allt, design.font_path("Inter", True))
+    miss = design.missing_glyphs(allt, fontfile or design.font_path("Inter", True))
     if miss:
         raise PipelineError(f"altyazı şrifti glifləri yoxdur: {''.join(miss)}")
     head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n[V4+ Styles]\n"
@@ -227,8 +227,9 @@ class Job:
                 blockers.append("yaradıcı məlumat çatışmır: " + ", ".join(gate["missing"]))
             if blockers:
                 return {**out, "ok": False, "block": "HAZIRLIQ_BLOKU", "detail": "; ".join(blockers)}
-            if not queue.can_enable():
-                return {**out, "ok": False, "block": "DRY_RUN_AVTOMATİKA_BAĞLI", "detail": "avtomatik icra qapısı bağlıdır; render edilmir"}
+            ok_p, why_p = queue.production_allowed(res["client"], "MONTAGE")
+            if not ok_p:
+                return {**out, "ok": False, "block": "DRY_RUN_AVTOMATİKA_BAĞLI", "detail": f"istehsalat icazəsi yoxdur: {why_p}; render edilmir"}
         return out
 
     def st_classify(self) -> dict[str, Any]:
@@ -263,7 +264,7 @@ class Job:
         dur = probe(main)["duration"]
         from montaj import transcribe
         fill = transcribe.filler_ranges(self.state["transcribe"]["words"])
-        sil = silences(main)
+        sil = silences(main, min_d=float(self.options.get("silence_min_s", 0.6)))
         keep = keep_segments(dur, sil, fill)
         return {"duration": dur, "silences": sil, "fillers": fill, "keep": keep, "kept_s": round(sum(b - a for a, b in keep), 2), "removed_s": round(dur - sum(b - a for a, b in keep), 2)}
 
@@ -272,23 +273,25 @@ class Job:
         keep = self.state["clean"]["keep"]
         parts_v = "".join(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS[v{i}];[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS[a{i}];" for i, (a, b) in enumerate(keep))
         cat = "".join(f"[v{i}][a{i}]" for i in range(len(keep))) + f"concat=n={len(keep)}:v=1:a=1[cv][ca]"
-        color = "eq=contrast=1.03:saturation=1.05:gamma=1.0,colorbalance=rs=0.01:bs=-0.01"       # təbii: yüngül kontrast/doyma, dəri tonuna toxunmur
-        vf = f"[cv]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,{color},fps=30,format=yuv420p[vo]"
+        color = self.options.get("color_vf", "eq=contrast=1.03:saturation=1.05:gamma=1.0,colorbalance=rs=0.01:bs=-0.01")       # təbii: yüngül kontrast/doyma, dəri tonuna toxunmur
+        flip = "hflip," if self.options.get("hflip") else ""
+        vf = f"[cv]{flip}scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,{color},fps=30,format=yuv420p[vo]"
         out = self._path("cut.mp4")
         sh(["ffmpeg", "-y", "-hide_banner", "-i", str(main), "-filter_complex", parts_v + cat + ";" + vf, "-map", "[vo]", "-map", "[ca]",
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "192k", str(out)])
         words = remap(self.state["transcribe"]["words"], keep)
         return {"path": str(out), "words": words, "duration": probe(out)["duration"], "boundaries": [round(sum(b - a for a, b in keep[: i + 1]), 3) for i in range(len(keep) - 1)],
-                "color": "eq contrast 1.03 / saturation 1.05 + yüngül colorbalance (təbii)", "reframe": "9:16 mərkəz kəsik"}
+                "color": self.options.get("color_vf", "eq contrast 1.03 / saturation 1.05 + yüngül colorbalance (təbii)"), "hflip": bool(self.options.get("hflip")), "reframe": "9:16 mərkəz kəsik"}
 
     def st_subtitles(self) -> dict[str, Any]:
         words = self.state["cut"]["words"]
         caps = captions_from_words(words)
         hook = self.options.get("hook_text")
         ass = self._path("subs.ass")
-        write_ass(ass, caps, hook, "Inter")
+        ff_ = self.options.get("font_file")
+        write_ass(ass, caps, hook, self.options.get("font_family", "Inter"), fontfile=Path(ff_) if ff_ else None)
         out = self._path("subbed.mp4")
-        sh(["ffmpeg", "-y", "-hide_banner", "-i", self.state["cut"]["path"], "-vf", f"ass={ass}:fontsdir={design.FONT_DIRS[0]}", "-c:v", "libx264", "-preset", "veryfast",
+        sh(["ffmpeg", "-y", "-hide_banner", "-i", self.state["cut"]["path"], "-vf", f"ass={ass}:fontsdir={self.options.get('font_dir') or design.FONT_DIRS[0]}", "-c:v", "libx264", "-preset", "veryfast",
             "-crf", "18", "-pix_fmt", "yuv420p", "-an", str(out)], timeout=900)
         longest = max((len(c[2]) for c in caps), default=0)
         cps = max(((len(c[2]) / max(0.2, c[1] - c[0])) for c in caps), default=0)
@@ -304,7 +307,7 @@ class Job:
         idx = 1
         if mus:
             ins += ["-stream_loop", "-1", "-i", str(mus)]
-            filt.append(f"[{idx}:a]aresample=48000,volume=0.22[mu];[mu][vo]sidechaincompress=threshold=0.04:ratio=8:attack=20:release=400[duck]")
+            filt.append(f"[{idx}:a]aresample=48000,volume={self.options.get("music_gain", 0.22)}[mu];[mu][vo]sidechaincompress=threshold=0.04:ratio=8:attack=20:release=400[duck]")
             mix += "[duck]"
             idx += 1
         else:
@@ -337,7 +340,7 @@ class Job:
     def st_cover(self) -> dict[str, Any]:
         fr = self._path("frame.png")
         sh(["ffmpeg", "-y", "-hide_banner", "-ss", "1.0", "-i", self.state["export"]["path"], "-frames:v", "1", str(fr)])
-        title = self.options.get("cover_title") or self.options.get("hook_text") or ""
+        title = self.options.get("cover_title") or self.options.get("hook_text") or " ".join(w["w"] for w in self.state["cut"]["words"][:6])
         meta = design.render_reels_cover(self.state["identify"]["client"], title, self._path("cover"), frame=fr)
         ver = design.verify(meta)
         return {**meta, "verify": ver, "ok": ver["ok"], "problems": ver["problems"], "glyphs_ok": not design.missing_glyphs(title, design.font_path("Inter", True))}

@@ -3,7 +3,23 @@
  "shared_exchange_folder_id": "1RNUo1C77V_JcJc59x2H35rCprb6u922h",
  "shared_exchange_note": "ChatGPT-nin oxuyub yazdığı ortaq _exchange qovluğu ([TEXNİKİ] Yoxlama altında); real müştəri _exchange qovluqları ayrıdır",
  "agent": "claude-exchange",
- "auto_executed_task_types": ["TECH_CHECK"],
- "never_auto_executed": ["MONTAGE", "EDIT", "DELIVER", "PUBLISH", "SHARE", "DELETE", "ANY_OTHER"],
- "gate": "real müştəri istehsalatı qapısı BAĞLI; poller yalnız zərərsiz texniki yoxlama icra edir"
+ "auto_executed_task_types": [
+  "TECH_CHECK"
+ ],
+ "never_auto_executed": [
+  "PUBLISH",
+  "SHARE",
+  "DELETE",
+  "MOVE_ORIGINAL",
+  "ANY_OTHER"
+ ],
+ "gate": "real istehsalat YALNIZ montaj/studio/production_scope.json-dakı aktiv müştərilər/əməliyyatlar üçün (queue.production_allowed); qlobal qapı bağlıdır",
+ "production_task_types": [
+  "MONTAGE",
+  "MONTAGE_COMPLETE",
+  "QC",
+  "REVISION",
+  "BTS"
+ ],
+ "max_production_tasks_per_poll": 1
 }
