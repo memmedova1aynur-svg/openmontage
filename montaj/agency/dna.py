@@ -28,6 +28,29 @@ PROFILE_OF = {
 }
 
 
+NAME_MAP_FILE = Path(__file__).resolve().parent / "client_name_map.json"
+
+
+def name_map() -> dict[str, dict[str, Any]]:
+    """client_id əsaslı vahid ad xəritəsi (Kənan, Rəşad, Ülkər). {kanonik ad: qeyd}; dublikat yoxdur."""
+    if not NAME_MAP_FILE.is_file():
+        return {}
+    d = json.loads(NAME_MAP_FILE.read_text(encoding="utf-8")).get("clients", {})
+    return {v["canonical_name"]: {**v, "client_id": cid} for cid, v in d.items()}
+
+
+def known_names() -> list[str]:
+    """Management/routing ad siyahısı: registry adları + client_id xəritəsindəki adlar (təkrarsız)."""
+    return list(dict.fromkeys([*PROFILE_OF, *name_map()]))
+
+
+def profile_stem(name: str) -> str | None:
+    if PROFILE_OF.get(name):
+        return PROFILE_OF[name]
+    v = name_map().get(name)
+    return Path(v["profile_file"]).stem if v else None
+
+
 def registry_path() -> Path:
     return data_dir() / "agency" / "dna_registry.md"
 
@@ -64,7 +87,7 @@ def find_clients(query: str, names: list[str]) -> list[str]:
 
 
 def profile(name: str) -> dict[str, Any] | None:
-    key = PROFILE_OF.get(name)
+    key = profile_stem(name)
     f = EXPERTS / f"{key}.json" if key else None
     return json.loads(f.read_text(encoding="utf-8")) if f and f.is_file() else None
 
@@ -89,7 +112,7 @@ def brief(name: str) -> dict[str, Any]:
         conflicts.append(f"Registry rəng ifadəsi: «{sec['editing']}» ↔ profil rəng ailəsi: «{fam}». Təsdiqli profil üstündür; "
                          "registry rəngini yalnız istifadəçi təsdiqləsə tətbiq et.")
     return {"client": name, "brand_dna": (sec or {}).get("brand"), "editing_dna": (sec or {}).get("editing"),
-            "profile_file": PROFILE_OF.get(name), "profile_palette": fam, "profile_notes": (prof or {}).get("notes"),
+            "profile_file": profile_stem(name), "profile_palette": fam, "profile_notes": (prof or {}).get("notes"),
             "error_library_rules": [e["rule"] for e in active_rules(name)], "conflicts": conflicts, "warnings": warn,
             "client_memory": _memory_summary(name), "provisional": [x for x in provisional() if x["client"] == "*" or name in x["client"]],
             "standards": standards(name), "profile_status": (prof or {}).get("status"),
@@ -116,7 +139,7 @@ def provisional() -> list[dict[str, Any]]:
 
 def standards(name: str) -> dict[str, Any] | None:
     """Müştərinin AYRI saxlanan standartları (məs. Nərgiz: registry vizual kimliyi ↔ mövcud montaj profili). Avtomatik birləşdirilmir."""
-    f = Path(__file__).resolve().parent / "standards" / f"{(PROFILE_OF.get(name) or '')}.json"
+    f = Path(__file__).resolve().parent / "standards" / f"{(profile_stem(name) or '')}.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else None
 
 

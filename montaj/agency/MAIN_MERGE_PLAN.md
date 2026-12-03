@@ -48,3 +48,9 @@
 - Testlər: 250 Python (buraxılan 0; 9 bütövlük testi branch-lar fetch edildikdən sonra keçir) + 13 JS.
 - Avtomatik icra bayraqları false. Avtomatik başlama dizaynı: `AUTO_START_DESIGN.md` (aktiv deyil).
 - Merge: merge commit (squash yox), istifadəçinin açıq icazəsi ilə.
+
+
+## Status 2026-12-03 (avto-başlama hazırlığı; main-ə YENİ merge YOXDUR)
+- `automation_gate.json` yenidən strukturlaşdı: `real_pilot_performed=false` (real pilot keçirilməyib), `real_pilot_waived_by_user=true` (istifadəçi 2026-12-02-də ləğv edib), `management_format_verified_on_real_report=false`, `user_enabled_automation=false`. Köhnə `pilot_approved_by_user` adı ləğv edilib (yuxarıdakı sətir 4 tarixi qeyddir).
+- Yeni: `identity.py` (çəkiliş identifikasiyası), `dispatch.py` (decide/plan/publish_checked/wake_spec), `session_audit.json` (18 sessiya faktiki auditi, link_status dəyişmir).
+- Real DOLU Management hesabatı hələ yoxlanılmayıb (yalnız sintetik fikstur) — «verified» kimi göstərilmir.

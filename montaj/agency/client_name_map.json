@@ -1,0 +1,55 @@
+{
+ "_note": "client_id əsaslı vahid xəritə (2026-12-03). Hər client_id-yə bir kanonik ad və bir mövcud profil faylı; dublikat profil/client yaradılmır. 2026-12-03 istifadəçi göstərişi ilə Management (mgmt.assignments), DNA (dna.profile_stem/known_names) və routing-ə BAĞLANIB. Aylıq xidmət statusu yalnız service_registry.json-dan; kimlik (identity_status) və link (link_status) clients.json-da ayrıca saxlanır; ad tanınması icra icazəsi DEYİL (readiness.check bloklayır).",
+ "clients": {
+  "CL-kenan-zerbiyev": {
+   "canonical_name": "Kənan Zərbiyev",
+   "slug": "kenan-zerbiyev",
+   "profile_file": "templates/expert-reels/experts/kenan-zarbiyev.json",
+   "workspace_profile_key": "kenan-zerbiyev",
+   "memory": "montaj/client_memory/kenan-zerbiyev.json",
+   "session_id": "session_01QtEJT7MyDc4wnTDGWNJZ6E",
+   "variants": [
+    "Kənan",
+    "Kenan Zerbiyev",
+    "kenan-zerbiyev"
+   ],
+   "variants_confirmed": false,
+   "package": "CONTENT_PRODUCTION",
+   "price_azn": 300
+  },
+  "CL-resad-residov": {
+   "canonical_name": "Rəşad Rəşidov",
+   "slug": "resad-residov",
+   "profile_file": "templates/expert-reels/experts/rashad-rashidov.json",
+   "workspace_profile_key": "resad-residov",
+   "memory": "montaj/client_memory/resad-residov.json",
+   "session_id": "session_01QtEJT5coPYahBvLUsGVwtu",
+   "variants": [
+    "Rəşad",
+    "Resad Residov",
+    "resad-residov"
+   ],
+   "variants_confirmed": false,
+   "package": "CONTENT_PRODUCTION",
+   "price_azn": 300
+  },
+  "CL-ulker-residova": {
+   "canonical_name": "Ülkər Rəşidova",
+   "slug": "ulker-residova",
+   "profile_file": "templates/expert-reels/experts/ulker-rashidova.json",
+   "workspace_profile_key": null,
+   "memory": "montaj/client_memory/ulker-residova.json",
+   "session_id": "session_01QtEJT5XpkLFSE9SzFp4J9z",
+   "variants": [
+    "Ülkər",
+    "Ülkər Rəşid",
+    "ulker-residova"
+   ],
+   "variants_confirmed": true,
+   "package": "CONTENT_PRODUCTION",
+   "price_azn": 300,
+   "variants_note": "«Ülkər Rəşid» = «Ülkər Rəşidova»: istifadəçi təsdiqi 2026-12-03"
+  }
+ },
+ "wired": true
+}

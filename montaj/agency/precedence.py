@@ -31,6 +31,9 @@ SAFETY_FLOOR = {
     "auto_execute": "avtomatik icra yalnız automation_gate.json-un 3 bayrağı ilə",
     "paid_service": "ödənişli xidmət açıq icazəsiz aktivləşmir",
     "token_in_git": "token/secret Git-ə və loqa yazılmır",
+    "send_to_client": "müştəriyə video yalnız istifadəçinin açıq icazəsi ilə göndərilir",
+    "social_publish": "sosial mediada paylaşım yalnız istifadəçinin açıq icazəsi ilə",
+    "approve_without_user": "video «Təsdiqlənmiş videolar»-a yalnız istifadəçinin yekun təsdiqindən sonra keçir",
 }
 
 

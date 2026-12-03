@@ -1,0 +1,208 @@
+{
+ "schema": "1.0",
+ "client": "Xəyyam Həsənov",
+ "client_id": null,
+ "updated": "2026-12-03",
+ "sections": {
+  "brand": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Təhsil və təlim mentoru."
+   },
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)"
+  },
+  "editing": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Eksperiment, vizual nümayiş, sual əsaslı hook; təhsil koçu ifadəsi yox.",
+    "approved_style": {
+     "captions": [
+      "Montserrat 700 ağ, 0,042, #1B1B1F@0,85 kart, mikrofon səviyyəsində; cümlə-cümlə, blokda ≤3 söz; animasiya pəncərəsində gizli"
+     ],
+     "music": [
+      "Hər videoda fərqli Mixkit; nitq zolağı payı ≤0,3; nitqdən 16–19 LU aşağı"
+     ],
+     "color": [
+      "'Yumşaq' variant: shadows 0,1, contrast 1,05, depth 0,4, sharpen 0,4, brightness −0,04, saturation 0,97 (istifadəçi seçdi); fona firuzə #1EBED7 18 %"
+     ],
+     "transitions": [
+      "xfade 0,1 s; yalnız >0,55 s fasilələr kəsilir; söz sonundan +0,22 s, sözdən əvvəl 0,14 s"
+     ],
+     "effects_sfx": [
+      "Maarifləndirici: kiçik kodla animasiya + pop 0,12/ding 0,14; video 6: emoji stikerlər, sarı '?', viewfinder REC, punch-in 1,07–1,10×; reklam: tam ekran animasiya, şüşə/kölgə zolağı yox, mavi/bənövşəyi yox"
+     ],
+     "framing": [
+      "Güzgü mirror=true; frame.s≈0,82, masa qismən; zoom ≤1,35×; üz ±4 %"
+     ],
+     "audio": [
+      "DeepFilterNet atten 100 + highpass; D setində declick3 + rustle_fix"
+     ],
+     "delivery": [
+      "H.264 High@4.1, CRF 23, maxrate 8M, ≤40 MB"
+     ]
+    }
+   },
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)"
+  },
+  "visual": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "content": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "copywriting": {
+   "status": "DERIVED",
+   "data": {
+    "hook_cta": [
+     "Hook = ən maraqlı cümlə; CTA 'Direct-ə yazın'/'Bizə yazın'"
+    ]
+   },
+   "source": "client_memory.approved_style.hook_cta"
+  },
+  "feed": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  }
+ },
+ "approved_examples": [],
+ "rejected_examples": [],
+ "custom_rules": [
+  {
+   "rule": "Video 1 metodu bütün Xəyyam videolarında soruşmadan",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT8rnbm4fBb4Z1S1FXk",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Kreativ çəkiliş ssenarisi səmimi/gündəlik",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT8rnbm4fBb4Z1S1FXk",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Rədd edilmiş dəstlər təklif olunmur (kit_decisions.json)",
+   "scope": "general",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "git/montaj/kit_decisions.json",
+   "date": "2026-12-03"
+  }
+ ],
+ "history": [
+  {
+   "n": 1,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "brand",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Təhsil və təlim mentoru."
+   }
+  },
+  {
+   "n": 2,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Eksperiment, vizual nümayiş, sual əsaslı hook; təhsil koçu ifadəsi yox."
+   }
+  },
+  {
+   "n": 3,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)",
+   "before": {
+    "summary": "Eksperiment, vizual nümayiş, sual əsaslı hook; təhsil koçu ifadəsi yox."
+   },
+   "after": {
+    "summary": "Eksperiment, vizual nümayiş, sual əsaslı hook; təhsil koçu ifadəsi yox.",
+    "approved_style": {
+     "captions": [
+      "Montserrat 700 ağ, 0,042, #1B1B1F@0,85 kart, mikrofon səviyyəsində; cümlə-cümlə, blokda ≤3 söz; animasiya pəncərəsində gizli"
+     ],
+     "music": [
+      "Hər videoda fərqli Mixkit; nitq zolağı payı ≤0,3; nitqdən 16–19 LU aşağı"
+     ],
+     "color": [
+      "'Yumşaq' variant: shadows 0,1, contrast 1,05, depth 0,4, sharpen 0,4, brightness −0,04, saturation 0,97 (istifadəçi seçdi); fona firuzə #1EBED7 18 %"
+     ],
+     "transitions": [
+      "xfade 0,1 s; yalnız >0,55 s fasilələr kəsilir; söz sonundan +0,22 s, sözdən əvvəl 0,14 s"
+     ],
+     "effects_sfx": [
+      "Maarifləndirici: kiçik kodla animasiya + pop 0,12/ding 0,14; video 6: emoji stikerlər, sarı '?', viewfinder REC, punch-in 1,07–1,10×; reklam: tam ekran animasiya, şüşə/kölgə zolağı yox, mavi/bənövşəyi yox"
+     ],
+     "framing": [
+      "Güzgü mirror=true; frame.s≈0,82, masa qismən; zoom ≤1,35×; üz ±4 %"
+     ],
+     "audio": [
+      "DeepFilterNet atten 100 + highpass; D setində declick3 + rustle_fix"
+     ],
+     "delivery": [
+      "H.264 High@4.1, CRF 23, maxrate 8M, ≤40 MB"
+     ]
+    }
+   }
+  },
+  {
+   "n": 4,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "copywriting",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style.hook_cta",
+   "before": {},
+   "after": {
+    "hook_cta": [
+     "Hook = ən maraqlı cümlə; CTA 'Direct-ə yazın'/'Bizə yazın'"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Video 1 metodu bütün Xəyyam videolarında soruşmadan",
+   "confirmed": true
+  },
+  {
+   "n": 6,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Kreativ çəkiliş ssenarisi səmimi/gündəlik",
+   "confirmed": true
+  },
+  {
+   "n": 7,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Rədd edilmiş dəstlər təklif olunmur (kit_decisions.json)",
+   "confirmed": true
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "schema": "1.0",
+ "record_id": "T-DEMO-1-APP-03",
+ "record_type": "APPROVAL",
+ "task_id": "T-DEMO-1",
+ "client_id": "CL-sinaq",
+ "source": "sintetik",
+ "status": "AWAITING_APPROVAL",
+ "priority": "NORMAL",
+ "department_from": "Quality & Growth",
+ "department_to": "Management",
+ "result": null,
+ "approval": "PENDING",
+ "next_stage": "istifadəçi təsdiqi",
+ "created": "2026-12-03T15:10:27"
+}

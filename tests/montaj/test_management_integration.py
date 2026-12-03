@@ -55,8 +55,8 @@ def test_completed_needs_link_and_clean_qc_then_revision_history():
 
 
 def test_route_message_flags_peer_message_not_user_instruction():
-    automation.ingest(rows("Nərgiz Məmmədova", [F1]), "2026-12-02")
-    m = automation.route(automation.next_tasks("Nərgiz Məmmədova")[0])
+    automation.ingest(rows("Pikment", [F1]), "2026-12-02")
+    m = automation.route(automation.next_tasks("Pikment")[0])
     assert m["via"] == "claude_session" and "istifadəçi göstərişi deyil" in m["message"] and F1 in m["message"]
 
 
@@ -133,14 +133,14 @@ def test_legacy_table_format_still_works():
 def test_session_registry_marks_only_tested_link_verified():
     rd = {r["client"]: r for r in workspace.readiness()}
     assert rd["Xəyyam Həsənov"]["link_status"] == "VERIFIED"
-    assert sorted(c for c, r in rd.items() if r["link_status"] == "VERIFIED") == ["Xalidə Baycan", "Xəyyam Həsənov"]   # digərləri yoxlanılmamış
-    assert rd["Səidə Əliyeva"]["mode"] == "default" and rd["Səidə Əliyeva"]["link_status"].startswith("UNVERIFIED")
+    assert sorted(c for c, r in rd.items() if r["link_status"] == "VERIFIED") == ["Aygün Süleymanova", "Aynur Həkimova", "Aytən Cəlilova", "DataClone", "Günel Dəmirova", "Kənan Zərbiyev", "Lamiyə İsmayılova", "Murad Elxan", "Nilufər Mehdiyeva", "Nərgiz Məmmədova", "Rəhimə Niyazlı", "Rəşad Rəşidov", "Sura Malik", "Səidə Əliyeva", "Xalidə Baycan", "Xəyyam Həsənov", "Ülkər Rəşidova"]   # yalnız əl sıxma/ikitərəfli sınaq keçənlər
+    assert rd["Pikment"]["link_status"].startswith("UNVERIFIED")
     assert rd["Company Brand"]["session_id"] is None and "UNVERIFIED" in rd["Company Brand"]["link_status"]
 
 
 def test_route_flags_unverified_link():
-    automation.ingest(rows("Nərgiz Məmmədova", [F1]), "2026-12-02")
-    m = automation.route(automation.next_tasks("Nərgiz Məmmədova")[0])
+    automation.ingest(rows("Pikment", [F1]), "2026-12-02")
+    m = automation.route(automation.next_tasks("Pikment")[0])
     assert m["needs_user_approval"] is True and m["link_status"].startswith("UNVERIFIED")
 
 

@@ -1,0 +1,42 @@
+{
+ "schema": "1.0",
+ "client": "Ülkər Rəşidova",
+ "client_id": null,
+ "updated": "2026-12-03",
+ "sections": {
+  "brand": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "editing": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "visual": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "content": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "copywriting": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "feed": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  }
+ },
+ "approved_examples": [],
+ "rejected_examples": [],
+ "custom_rules": [],
+ "history": []
+}

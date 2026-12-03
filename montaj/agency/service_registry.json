@@ -1,0 +1,776 @@
+{
+ "schema_version": "1.0",
+ "updated": "2026-12-03",
+ "source_note": "Vahid məlumat mənbəyi (AGENCY 2027). Dəyişikliklər yalnız history-yə əlavə olunur; keçmiş aylar dəyişmir.",
+ "packages": {
+  "CONTENT_PRODUCTION": {
+   "name": "Content Production",
+   "price_azn": 300,
+   "includes_packages": [],
+   "services": [
+    "Ayda iki dəfə iki saatlıq çəkiliş",
+    "20 Reels",
+    "4 karusel",
+    "2 poster",
+    "Montaj",
+    "Altyazı",
+    "Musiqi",
+    "Cover",
+    "Caption",
+    "İlkin vizual kimlik və profil quruluşu",
+    "Təsdiqdən sonra paylaşım üçün hazırlıq"
+   ],
+   "monthly_quota": {
+    "shoots": 2,
+    "shoot_hours_each": 2,
+    "reels": 20,
+    "carousels": 4,
+    "posters": 2
+   }
+  },
+  "INSTAGRAM_MANAGEMENT": {
+   "name": "Instagram Management",
+   "price_azn": 500,
+   "includes_packages": [
+    "CONTENT_PRODUCTION"
+   ],
+   "services": [
+    "Instagram auditi",
+    "Rəqib analizi",
+    "Strateji paylaşım təqvimi",
+    "Fərdi Editing DNA",
+    "Kreativ çəkiliş formatları",
+    "Həftəlik əlçatan analitika",
+    "Kontent testləri",
+    "Aylıq inkişaf hesabatı"
+   ],
+   "monthly_quota": {}
+  },
+  "BRAND_MANAGEMENT": {
+   "name": "Brand Management",
+   "price_azn": 750,
+   "includes_packages": [
+    "INSTAGRAM_MANAGEMENT"
+   ],
+   "services": [
+    "Fərdi Brand DNA",
+    "Bazar və auditoriya araşdırması",
+    "Mövqeləndirmə",
+    "Ekspert imici",
+    "Kommunikasiya strategiyası",
+    "Satış yönümlü kommunikasiya",
+    "Kreativ direktor nəzarəti",
+    "90 günlük brend inkişaf planı"
+   ],
+   "monthly_quota": {}
+  },
+  "INDIVIDUAL": {
+   "name": "Fərdi paket",
+   "price_azn": null,
+   "includes_packages": [],
+   "services": [],
+   "monthly_quota": {},
+   "rules_pending": true,
+   "note": "Nilufər Mehdiyeva və Pikment üçün xidmət qaydaları ayrıca müəyyənləşdiriləcək; təxmin edilmir"
+  },
+  "INDIVIDUAL_NILUFER": {
+   "name": "Fərdi paket — Nilufər",
+   "price_azn": null,
+   "includes_packages": [],
+   "services": [
+    "Ayda 2 çəkiliş",
+    "Montaj"
+   ],
+   "monthly_quota": {
+    "shoots": 2
+   },
+   "rules_pending": false,
+   "note": "İstifadəçi qaydası 2026-12-03: ayda 2 çəkiliş + montaj; Instagram səhifəsi agentlikdə deyil; mövzu/content strategiyası hazırlanmır (idealar özündən); qiymət və Reels sayı verilməyib — təxmin edilmir"
+  }
+ },
+ "addons": {
+  "ready_topics": {
+   "name": "Hazır kontent mövzuları",
+   "standard_included": false,
+   "price_azn": null
+  },
+  "spoken_scripts": {
+   "name": "Danışıq ssenariləri",
+   "standard_included": false,
+   "price_azn": null
+  },
+  "creative_ads": {
+   "name": "Kreativ reklam",
+   "standard_included": false,
+   "price_azn": null
+  },
+  "daily_story": {
+   "name": "Gündəlik story",
+   "standard_included": false,
+   "price_azn": null
+  },
+  "dm_sales": {
+   "name": "DM və satış idarəetməsi",
+   "standard_included": false,
+   "price_azn": null
+  }
+ },
+ "addons_note": "Bu xidmətlər standart paketlərə daxil DEYİL; yalnız istifadəçinin açıq təsdiqi ilə əlavə xidmət kimi aktivləşir. Qiymətlər təyin olunmayıb (təxmin edilmir).",
+ "clients": {
+  "Sura Malik": {
+   "client_id": "CL-sura-malik",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Rəhimə Niyazlı": {
+   "client_id": "CL-rehime-niyazli",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Aynur Həkimova": {
+   "client_id": "CL-aynur-hekimova",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Nərgiz Məmmədova": {
+   "client_id": "CL-nergiz-memmedova",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Səidə Əliyeva": {
+   "client_id": "CL-seide-eliyeva",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Lamiyə İsmayılova": {
+   "client_id": "CL-lamiye-ismayilova",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Xəyyam Həsənov": {
+   "client_id": "CL-xeyyam-hesenov",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Aygün Süleymanova": {
+   "client_id": "CL-aygun-suleymanova",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Murad Elxan": {
+   "client_id": "CL-murad-elxan",
+   "links": {},
+   "note": "client_id mövcud reyestrdən | 2026-12-03: sessiya «Murad Mirzəyev» eyni şəxs ola bilər, təsdiqlənməyib; yeni müştəri yaradılmır.",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Günel Dəmirova": {
+   "client_id": "CL-gunel-demirova",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Kənan Zərbiyev": {
+   "client_id": "CL-kenan-zerbiyev",
+   "links": {},
+   "note": "client_id mövcud client_memory/<slug>.json adlandırmasından (CL-<slug> konvensiyası); iş sahəsi qeydi ayrıca",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Xalidə Baycan": {
+   "client_id": "CL-xalide-baycan",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Aytən Cəlilova": {
+   "client_id": "CL-ayten-celilova",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "DataClone": {
+   "client_id": "CL-dataclone",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Ülkər Rəşidova": {
+   "client_id": "CL-ulker-residova",
+   "links": {},
+   "note": "client_id mövcud reyestrdən",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Rəşad Rəşidov": {
+   "client_id": "CL-resad-residov",
+   "links": {},
+   "note": "client_id mövcud client_memory/<slug>.json adlandırmasından (CL-<slug> konvensiyası); iş sahəsi qeydi ayrıca",
+   "current": {
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "CONTENT_PRODUCTION",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Nilufər Mehdiyeva": {
+   "client_id": "CL-nilufer-mehdiyeva",
+   "links": {},
+   "note": "fərdi paket; xidmət qaydaları ayrıca müəyyənləşdiriləcək | Standart paket öhdəlikləri AVTOMATİK tətbiq olunmur; fərdi qaydalar sonradan; mövcud razılaşdırılmış işlər qorunur.",
+   "current": {
+    "package": "INDIVIDUAL_NILUFER",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "INDIVIDUAL",
+    "addons": [],
+    "commitments": [
+     "Ayda 2 çəkiliş + montaj; Instagram səhifəsi agentlikdə deyil; mövzu/content strategiyası hazırlanmır (idealarını özü hazırlayır)"
+    ]
+   }
+  },
+  "Pikment": {
+   "client_id": "CL-pikment",
+   "links": {},
+   "note": "fərdi paket; xidmət qaydaları ayrıca müəyyənləşdiriləcək | Standart paket öhdəlikləri AVTOMATİK tətbiq olunmur; fərdi qaydalar sonradan; mövcud razılaşdırılmış işlər qorunur.",
+   "current": {
+    "package": "INDIVIDUAL",
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "INDIVIDUAL",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Aynur Məmmədova — Personal Brand": {
+   "client_id": "CL-aynur-memmedova-personal",
+   "links": {},
+   "note": "daxili layihə; xidmət qaydaları ayrıca müəyyənləşdiriləcək | Standart paket öhdəlikləri AVTOMATİK tətbiq olunmur; fərdi qaydalar sonradan; mövcud razılaşdırılmış işlər qorunur.",
+   "current": {
+    "package": null,
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "INTERNAL",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Marketinq agentliyi (gələcək)": {
+   "client_id": null,
+   "links": {},
+   "note": "gələcək daxili layihə; client_id və iş sahəsi hələ yoxdur (təxmin edilmir). Reyestrdəki «Company Brand» ilə eyniliyi təsdiq gözləyir | Standart paket öhdəlikləri AVTOMATİK tətbiq olunmur; fərdi qaydalar sonradan; mövcud razılaşdırılmış işlər qorunur.",
+   "current": {
+    "package": null,
+    "price_override_azn": null,
+    "status": "ACTIVE",
+    "segment": "INTERNAL",
+    "addons": [],
+    "commitments": []
+   }
+  },
+  "Validə": {
+   "client_id": null,
+   "links": {},
+   "note": "aktiv müştəri deyil (daimi müştəri deyil); mövcud faylları silinmir",
+   "current": {
+    "package": null,
+    "price_override_azn": null,
+    "status": "INACTIVE",
+    "segment": "INACTIVE",
+    "addons": [],
+    "commitments": []
+   }
+  }
+ },
+ "history": [
+  {
+   "seq": 1,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Sura Malik",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 2,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Rəhimə Niyazlı",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 3,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Aynur Həkimova",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 4,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Nərgiz Məmmədova",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 5,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Səidə Əliyeva",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 6,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Lamiyə İsmayılova",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 7,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Xəyyam Həsənov",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 8,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Aygün Süleymanova",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 9,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Murad Elxan",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 10,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Günel Dəmirova",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 11,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Kənan Zərbiyev",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud client_memory/<slug>.json adlandırmasından (CL-<slug> konvensiyası); iş sahəsi qeydi ayrıca",
+   "before": null
+  },
+  {
+   "seq": 12,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Xalidə Baycan",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 13,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Aytən Cəlilova",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 14,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "DataClone",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 15,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Ülkər Rəşidova",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud reyestrdən",
+   "before": null
+  },
+  {
+   "seq": 16,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Rəşad Rəşidov",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "CONTENT_PRODUCTION",
+    "package": "CONTENT_PRODUCTION",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "client_id mövcud client_memory/<slug>.json adlandırmasından (CL-<slug> konvensiyası); iş sahəsi qeydi ayrıca",
+   "before": null
+  },
+  {
+   "seq": 17,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Nilufər Mehdiyeva",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "INDIVIDUAL",
+    "package": "INDIVIDUAL",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "fərdi paket; xidmət qaydaları ayrıca müəyyənləşdiriləcək",
+   "before": null
+  },
+  {
+   "seq": 18,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Pikment",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "INDIVIDUAL",
+    "package": "INDIVIDUAL",
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "fərdi paket; xidmət qaydaları ayrıca müəyyənləşdiriləcək",
+   "before": null
+  },
+  {
+   "seq": 19,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Aynur Məmmədova — Personal Brand",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "INTERNAL",
+    "package": null,
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "daxili layihə; xidmət qaydaları ayrıca müəyyənləşdiriləcək",
+   "before": null
+  },
+  {
+   "seq": 20,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Marketinq agentliyi (gələcək)",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "INTERNAL",
+    "package": null,
+    "price_override_azn": null,
+    "status": "ACTIVE"
+   },
+   "note": "gələcək daxili layihə; client_id və iş sahəsi hələ yoxdur (təxmin edilmir). Reyestrdəki «Company Brand» ilə eyniliyi təsdiq gözləyir",
+   "before": null
+  },
+  {
+   "seq": 21,
+   "ts": "2026-12-03 10:19:21",
+   "actor": "user (AGENCY 2027 sorğusu, 2026-12-03)",
+   "client": "Validə",
+   "kind": "CLIENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "segment": "INACTIVE",
+    "package": null,
+    "price_override_azn": null,
+    "status": "INACTIVE"
+   },
+   "note": "aktiv müştəri deyil (daimi müştəri deyil); mövcud faylları silinmir",
+   "before": null
+  },
+  {
+   "seq": 22,
+   "ts": "2026-12-03 12:49:05",
+   "actor": "user",
+   "client": "Nilufər Mehdiyeva",
+   "kind": "PACKAGE_CHANGED",
+   "effective_month": "2026-12",
+   "data": {
+    "package": "INDIVIDUAL_NILUFER",
+    "confirmation": "ayda 2 dəfə çəkiliş və montaj; Instagram bizdə deyil; strategiya lazım deyil"
+   },
+   "note": "istifadəçi qaydası 2026-12-03",
+   "before": {
+    "package": "INDIVIDUAL",
+    "status": "ACTIVE",
+    "addons": [],
+    "price_azn": null
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-12-03 12:49:05",
+   "actor": "user",
+   "client": "Nilufər Mehdiyeva",
+   "kind": "COMMITMENT_ADDED",
+   "effective_month": "2026-12",
+   "data": {
+    "text": "Ayda 2 çəkiliş + montaj; Instagram səhifəsi agentlikdə deyil; mövzu/content strategiyası hazırlanmır (idealarını özü hazırlayır)"
+   },
+   "note": "",
+   "before": {
+    "package": "INDIVIDUAL_NILUFER",
+    "status": "ACTIVE",
+    "addons": [],
+    "price_azn": null
+   }
+  }
+ ],
+ "agency": {
+  "display_name": "İDEA Creative Agency",
+  "name_is_temporary": true,
+  "note": "Müvəqqəti ad; daimi ad deyil (istifadəçi 2026-12-03). Əvvəlki «Company Brand» ilə eyniliyi təsdiqlənməyib."
+ }
+}

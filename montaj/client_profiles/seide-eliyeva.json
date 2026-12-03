@@ -1,0 +1,135 @@
+{
+ "schema": "1.0",
+ "client": "Səidə Əliyeva",
+ "client_id": null,
+ "updated": "2026-12-03",
+ "sections": {
+  "brand": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "İnklüziv təhsil təlimçisi."
+   },
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)"
+  },
+  "editing": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "İnsanyönümlü, real nümunələr, həssas və aydın təqdimat.",
+    "approved_style": {
+     "captions": [
+      "profil history: box/chip altyazı + dəyişən fon (grid/orbs/diagonal/dots)"
+     ],
+     "music": [
+      "profil history: SFX/musiqi yox (10 videoda)"
+     ],
+     "framing": [
+      "profil history: hflip tətbiq edilib (köhnə qeyd; sonrakı 'hflip yox' qaydası ilə ziddiyyət)"
+     ]
+    }
+   },
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)"
+  },
+  "visual": {
+   "status": "DERIVED",
+   "data": {
+    "font_note": "Montserrat ExtraBold + Medium",
+    "palette_confirmed_in_profile_file": {
+     "light_bg": "#F8F9FA",
+     "deep_teal": "#2E6F73",
+     "bright_teal": "#3BA7B6"
+    }
+   },
+   "source": "templates/expert-reels/experts profil faylı (repo; rəng-şrift təsdiqi aydın deyil)"
+  },
+  "content": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "copywriting": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "feed": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  }
+ },
+ "approved_examples": [],
+ "rejected_examples": [],
+ "custom_rules": [],
+ "history": [
+  {
+   "n": 1,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "brand",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "İnklüziv təhsil təlimçisi."
+   }
+  },
+  {
+   "n": 2,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "İnsanyönümlü, real nümunələr, həssas və aydın təqdimat."
+   }
+  },
+  {
+   "n": 3,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)",
+   "before": {
+    "summary": "İnsanyönümlü, real nümunələr, həssas və aydın təqdimat."
+   },
+   "after": {
+    "summary": "İnsanyönümlü, real nümunələr, həssas və aydın təqdimat.",
+    "approved_style": {
+     "captions": [
+      "profil history: box/chip altyazı + dəyişən fon (grid/orbs/diagonal/dots)"
+     ],
+     "music": [
+      "profil history: SFX/musiqi yox (10 videoda)"
+     ],
+     "framing": [
+      "profil history: hflip tətbiq edilib (köhnə qeyd; sonrakı 'hflip yox' qaydası ilə ziddiyyət)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 4,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "visual",
+   "status": "DERIVED",
+   "source": "templates/expert-reels/experts profil faylı (repo; rəng-şrift təsdiqi aydın deyil)",
+   "before": {},
+   "after": {
+    "font_note": "Montserrat ExtraBold + Medium",
+    "palette_confirmed_in_profile_file": {
+     "light_bg": "#F8F9FA",
+     "deep_teal": "#2E6F73",
+     "bright_teal": "#3BA7B6"
+    }
+   }
+  }
+ ]
+}

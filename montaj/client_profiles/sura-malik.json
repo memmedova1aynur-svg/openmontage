@@ -1,0 +1,192 @@
+{
+ "schema": "1.0",
+ "client": "Sura Malik",
+ "client_id": null,
+ "updated": "2026-12-03",
+ "sections": {
+  "brand": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Laktasiya və uşaq inkişafı üzrə təlimçi."
+   },
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)"
+  },
+  "editing": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "İsti, etibarlı ekspert tonu; real təlim kadrları, təbii rəng, aydın altyazı.",
+    "approved_style": {
+     "captions": [
+      "Reels: açıq çəhrayı qutuda ağ yazı oxunmur (kontrast 1,33) → qutu tündləşdirildi; təlim dərslərində altyazı YOX (agent qərarı)"
+     ],
+     "music": [
+      "Reels/Sura 2: Mixkit, danışıqdan ~16 LU aşağı; təlim dərsləri: musiqi yox"
+     ],
+     "color": [
+      "profilə görə standart rəng C; HDR → SDR"
+     ],
+     "effects_sfx": [
+      "Reels-də yalnız hook kartı; vurğu kartları üzü/IG zonasını örtdüyü üçün çıxarıldı",
+      "dəstlər: milkglass, glasscaps, viewfinder, editorial, pblur, notification, frame"
+     ],
+     "framing": [
+      "Reels: güzgü çevirmə hamısına tətbiq edilib (sessiya qeydi); təlim: reframe/güzgü yox, giriş yazısı yalnız danışmağa başlayanda"
+     ]
+    }
+   },
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)"
+  },
+  "visual": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "content": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "copywriting": {
+   "status": "DERIVED",
+   "data": {
+    "hook_cta": [
+     "Hər Reels-də hook kartı; kamera vizörü yalnız mövzuya uyğun hook-da; karuselə CTA 'Göndərin' + 'MÜƏLLİM'"
+    ]
+   },
+   "source": "client_memory.approved_style.hook_cta"
+  },
+  "feed": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  }
+ },
+ "approved_examples": [],
+ "rejected_examples": [],
+ "custom_rules": [
+  {
+   "rule": "Storyboard variantları → seçim → tək tam render",
+   "scope": "general",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4rrCzaYpDGAKuNbx1",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Yeni mövqe: 0–6 yaş inkişaf, bağça, müəllim təlimləri",
+   "scope": "client",
+   "confirmed": false,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT4rrCzaYpDGAKuNbx1",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Mövqe: bağça həyatı, 0–6 yaş, mütəxəssis hazırlığı; laktasiya bilikləri saxlanır",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "istifadəçi, Phase 3 §3",
+   "date": "2026-12-03"
+  }
+ ],
+ "history": [
+  {
+   "n": 1,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "brand",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Laktasiya və uşaq inkişafı üzrə təlimçi."
+   }
+  },
+  {
+   "n": 2,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "İsti, etibarlı ekspert tonu; real təlim kadrları, təbii rəng, aydın altyazı."
+   }
+  },
+  {
+   "n": 3,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)",
+   "before": {
+    "summary": "İsti, etibarlı ekspert tonu; real təlim kadrları, təbii rəng, aydın altyazı."
+   },
+   "after": {
+    "summary": "İsti, etibarlı ekspert tonu; real təlim kadrları, təbii rəng, aydın altyazı.",
+    "approved_style": {
+     "captions": [
+      "Reels: açıq çəhrayı qutuda ağ yazı oxunmur (kontrast 1,33) → qutu tündləşdirildi; təlim dərslərində altyazı YOX (agent qərarı)"
+     ],
+     "music": [
+      "Reels/Sura 2: Mixkit, danışıqdan ~16 LU aşağı; təlim dərsləri: musiqi yox"
+     ],
+     "color": [
+      "profilə görə standart rəng C; HDR → SDR"
+     ],
+     "effects_sfx": [
+      "Reels-də yalnız hook kartı; vurğu kartları üzü/IG zonasını örtdüyü üçün çıxarıldı",
+      "dəstlər: milkglass, glasscaps, viewfinder, editorial, pblur, notification, frame"
+     ],
+     "framing": [
+      "Reels: güzgü çevirmə hamısına tətbiq edilib (sessiya qeydi); təlim: reframe/güzgü yox, giriş yazısı yalnız danışmağa başlayanda"
+     ]
+    }
+   }
+  },
+  {
+   "n": 4,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "copywriting",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style.hook_cta",
+   "before": {},
+   "after": {
+    "hook_cta": [
+     "Hər Reels-də hook kartı; kamera vizörü yalnız mövzuya uyğun hook-da; karuselə CTA 'Göndərin' + 'MÜƏLLİM'"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Storyboard variantları → seçim → tək tam render",
+   "confirmed": true
+  },
+  {
+   "n": 6,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Yeni mövqe: 0–6 yaş inkişaf, bağça, müəllim təlimləri",
+   "confirmed": false
+  },
+  {
+   "n": 7,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Mövqe: bağça həyatı, 0–6 yaş, mütəxəssis hazırlığı; laktasiya bilikləri saxlanır",
+   "confirmed": true
+  }
+ ]
+}

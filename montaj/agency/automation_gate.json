@@ -1,7 +1,17 @@
 {
- "_note": "Avtomatik montaj triggerinin QAPISI. Hər üç bayraq istifadəçi təsdiqi ilə true olur; hamısı true olmayınca trigger YARADILMIR və avtomatik montaj aktivləşmir (queue.can_enable).",
- "pilot_approved_by_user": false,
+ "_note": "Avtomatik başlamanın QAPISI. İki AYRI məsələ: (a) real pilot tələbi — istifadəçi 2026-12-02 tarixində LƏĞV etdi (waiver); bu, real pilotun KEÇİRİLDİYİ demək DEYİL; (b) avtomatik icra icazəsi — istifadəçinin ayrıca açıq qərarı. can_enable = pilot tələbi ödənib (icra olunub VƏ YA ləğv edilib) + Management formatı REAL hesabatda yoxlanıb + user_enabled_automation.",
+ "real_pilot_performed": false,
+ "real_pilot_waived_by_user": true,
+ "_real_pilot_waived_on": "2026-12-02",
  "management_format_verified_on_real_report": false,
  "user_enabled_automation": false,
- "_management_format_note": "2026-12-02: real Management v1 (ASSIGNMENTS_JSON) parser ilə oxundu — boş növbə = 0 tapşırıq; DOLU tapşırıqlı real hesabat hələ yoxdur → bayraq false qalır."
+ "_management_format_note": "2026-12-02: real Management v1 (ASSIGNMENTS_JSON) parser ilə oxundu — boş növbə = 0 tapşırıq; DOLU tapşırıqlı real hesabat hələ yoxdur → bayraq false qalır (sintetik fikstur real hesabat sayılmır). 2026-12-03: Daily Reports-da iki real Management hesabatı (12-02, 12-03) parser ilə oxundu: schema 1.0, execution_enabled=false, 0 tapşırıq; DOLU tapşırıqlı hesabat yoxdur → bayraq false.",
+ "_waiver_note": "Waiver pilotun keçirilməsini ifadə etmir; hər videonun keyfiyyət nəzarəti (verify) məcburi qalır.",
+ "scoped_production": {
+  "enabled": true,
+  "by": "istifadəçi",
+  "on": "2026-12-03",
+  "scope_file": "montaj/studio/production_scope.json",
+  "_note": "YALNIZ production_scope.json-dakı aktiv müştərilər/əməliyyatlar. Qlobal user_enabled_automation false qalır (qlobal qapı açılmayıb)."
+ }
 }

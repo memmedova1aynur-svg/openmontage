@@ -1,0 +1,578 @@
+{
+ "status": "DONE",
+ "stages": {
+  "identify": "DONE",
+  "classify": "DONE",
+  "transcribe": "DONE",
+  "clean": "DONE",
+  "cut": "DONE",
+  "subtitles": "DONE",
+  "audio": "DONE",
+  "export": "DONE",
+  "cover": "DONE",
+  "caption": "DONE",
+  "qc": "DONE",
+  "archive": "DONE"
+ },
+ "timing": {
+  "classify": 0.13,
+  "transcribe": 0.0,
+  "clean": 0.12,
+  "cut": 8.71,
+  "subtitles": 2.39,
+  "audio": 0.38,
+  "export": 0.52,
+  "cover": 0.3,
+  "caption": 0.0,
+  "qc": 1.74,
+  "archive": 0.01
+ },
+ "identify": {
+  "ok": true,
+  "client": "Sınaq Müştəri",
+  "client_id": "CL-sinaq-musteri",
+  "technical_ready": true,
+  "blockers": [],
+  "client_name": "Sınaq Müştəri",
+  "shoot_date": "2026-12-05",
+  "archive": false
+ },
+ "job_id": "602fee67f2e9",
+ "classify": {
+  "ok": true,
+  "items": [
+   {
+    "name": "main.mp4",
+    "path": "/tmp/tmpw0acf3yu/src/main.mp4",
+    "md5": "52caf1ff06e60779f9ea6f0472fa28c8",
+    "sha256": "90b95f75d082b70cc53c21c3ada299d6e6879e863ad255146b8160889a4976f5",
+    "role": "main",
+    "duplicate_of": null,
+    "mean_volume": -21.9,
+    "width": 1280,
+    "height": 720,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "fps": 30.0,
+    "duration": 12.0,
+    "size": 4622366
+   }
+  ],
+  "main": "/tmp/tmpw0acf3yu/src/main.mp4",
+  "bts": [],
+  "duplicates": []
+ },
+ "transcribe": {
+  "words": [
+   {
+    "w": "Salam",
+    "s": 0.4,
+    "e": 0.75,
+    "p": 0.95
+   },
+   {
+    "w": "dostlar",
+    "s": 0.82,
+    "e": 1.17,
+    "p": 0.95
+   },
+   {
+    "w": "bu",
+    "s": 1.24,
+    "e": 1.59,
+    "p": 0.95
+   },
+   {
+    "w": "gün",
+    "s": 1.66,
+    "e": 2.01,
+    "p": 0.95
+   },
+   {
+    "w": "sizə",
+    "s": 2.08,
+    "e": 2.43,
+    "p": 0.95
+   },
+   {
+    "w": "vacib",
+    "s": 2.5,
+    "e": 2.85,
+    "p": 0.95
+   },
+   {
+    "w": "bir",
+    "s": 2.92,
+    "e": 3.27,
+    "p": 0.95
+   },
+   {
+    "w": "məsləhət",
+    "s": 3.34,
+    "e": 3.69,
+    "p": 0.95
+   },
+   {
+    "w": "verəcəyəm",
+    "s": 3.76,
+    "e": 4.11,
+    "p": 0.95
+   },
+   {
+    "w": "əlaqə",
+    "s": 4.18,
+    "e": 4.53,
+    "p": 0.95
+   },
+   {
+    "w": "üçün",
+    "s": 4.6,
+    "e": 4.95,
+    "p": 0.95
+   },
+   {
+    "w": "yazın",
+    "s": 5.02,
+    "e": 5.37,
+    "p": 0.95
+   }
+  ],
+  "engine": "injected",
+  "n_words": 12
+ },
+ "clean": {
+  "duration": 12.0,
+  "silences": [
+   [
+    3.99993,
+    6.00007
+   ]
+  ],
+  "fillers": [],
+  "keep": [
+   [
+    0.0,
+    4.12
+   ],
+   [
+    5.88,
+    12.0
+   ]
+  ],
+  "kept_s": 10.24,
+  "removed_s": 1.76
+ },
+ "cut": {
+  "path": "/home/user/openmontage/montaj/studio/samples/jobs/sinaq-musteri/602fee67f2e9/cut.mp4",
+  "words": [
+   {
+    "w": "Salam",
+    "s": 0.4,
+    "e": 0.75,
+    "p": 0.95
+   },
+   {
+    "w": "dostlar",
+    "s": 0.82,
+    "e": 1.17,
+    "p": 0.95
+   },
+   {
+    "w": "bu",
+    "s": 1.24,
+    "e": 1.59,
+    "p": 0.95
+   },
+   {
+    "w": "gün",
+    "s": 1.66,
+    "e": 2.01,
+    "p": 0.95
+   },
+   {
+    "w": "sizə",
+    "s": 2.08,
+    "e": 2.43,
+    "p": 0.95
+   },
+   {
+    "w": "vacib",
+    "s": 2.5,
+    "e": 2.85,
+    "p": 0.95
+   },
+   {
+    "w": "bir",
+    "s": 2.92,
+    "e": 3.27,
+    "p": 0.95
+   },
+   {
+    "w": "məsləhət",
+    "s": 3.34,
+    "e": 3.69,
+    "p": 0.95
+   },
+   {
+    "w": "verəcəyəm",
+    "s": 3.76,
+    "e": 4.11,
+    "p": 0.95
+   }
+  ],
+  "duration": 10.252993,
+  "boundaries": [
+   4.12
+  ],
+  "color": "eq contrast 1.03 / saturation 1.05 + yüngül colorbalance (təbii)",
+  "reframe": "9:16 mərkəz kəsik"
+ },
+ "subtitles": {
+  "path": "/home/user/openmontage/montaj/studio/samples/jobs/sinaq-musteri/602fee67f2e9/subbed.mp4",
+  "ass": "/home/user/openmontage/montaj/studio/samples/jobs/sinaq-musteri/602fee67f2e9/subs.ass",
+  "n_captions": 3,
+  "max_chars": 23,
+  "max_cps": 22.5,
+  "subtitles_ok": true,
+  "hook_text": "Vacib məsləhət"
+ },
+ "audio": {
+  "path": "/home/user/openmontage/montaj/studio/samples/jobs/sinaq-musteri/602fee67f2e9/mix.wav",
+  "music": false,
+  "sfx_at": [],
+  "notes": [
+   "musiqi seçilmədi (lisenziyalı trek verilməyib)"
+  ],
+  "target_lufs": -14
+ },
+ "export": {
+  "path": "/home/user/openmontage/montaj/studio/samples/jobs/sinaq-musteri/602fee67f2e9/final.mp4",
+  "width": 1080,
+  "height": 1920,
+  "vcodec": "h264",
+  "acodec": "aac",
+  "fps": 30.0,
+  "duration": 10.233333,
+  "size": 3370698
+ },
+ "cover": {
+  "kind": "reels_cover",
+  "path": "/home/user/openmontage/montaj/studio/samples/jobs/sinaq-musteri/602fee67f2e9/cover/reels_cover.png",
+  "size": [
+   1080,
+   1920
+  ],
+  "provisional": true,
+  "blocks": [
+   {
+    "text": "Vacib məsləhət",
+    "lines": 2,
+    "size": 132,
+    "y0": 640,
+    "y1": 950,
+    "color": "#1B1B1B"
+   }
+  ],
+  "contrast": 15.64,
+  "safe_zone_3x4": [
+   240,
+   1680
+  ],
+  "uses_video_frame": true,
+  "verify": {
+   "ok": true,
+   "problems": [],
+   "path": "/home/user/openmontage/montaj/studio/samples/jobs/sinaq-musteri/602fee67f2e9/cover/reels_cover.png",
+   "distinct_colors_64px": 554,
+   "contrast": 15.64
+  },
+  "ok": true,
+  "problems": [],
+  "glyphs_ok": true
+ },
+ "caption": {
+  "text": "Vacib məsləhət\n\nSalam dostlar bu gün sizə vacib bir məsləhət verəcəyəm\n\nYazın: əlaqə üçün",
+  "draft": true,
+  "needs_review": true,
+  "cta_source": "seçim/profil",
+  "hashtags": [],
+  "note": "şablon əsaslı qaralama (heç bir LLM/uydurma yoxdur); hashtag və CTA yalnız profildə/seçimdə varsa; mətni insan yoxlayır"
+ },
+ "qc": {
+  "score": {
+   "components": {
+    "brand": {
+     "score": 3,
+     "max": 15,
+     "checks": [
+      {
+       "id": "brand_dna_present",
+       "points": 3,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "visual_tokens_approved",
+       "points": 5,
+       "kind": "auto",
+       "result": false,
+       "note": "təsdiqli vizual DNA yoxdur → provisional"
+      },
+      {
+       "id": "tone_matches_brand",
+       "points": 4,
+       "kind": "human",
+       "result": null,
+       "note": ""
+      },
+      {
+       "id": "no_rejected_patterns",
+       "points": 3,
+       "kind": "human",
+       "result": null,
+       "note": ""
+      }
+     ]
+    },
+    "editing": {
+     "score": 15,
+     "max": 15,
+     "checks": [
+      {
+       "id": "editing_dna_present",
+       "points": 3,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "confirmed_rules_applied",
+       "points": 4,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "pacing_ok",
+       "points": 4,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "subtitles_az_ok",
+       "points": 4,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      }
+     ]
+    },
+    "hook": {
+     "score": 5,
+     "max": 10,
+     "checks": [
+      {
+       "id": "hook_in_first_3s",
+       "points": 5,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "hook_clarity",
+       "points": 5,
+       "kind": "human",
+       "result": null,
+       "note": ""
+      }
+     ]
+    },
+    "cover": {
+     "score": 12,
+     "max": 15,
+     "checks": [
+      {
+       "id": "cover_exists_dims",
+       "points": 4,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "cover_contrast",
+       "points": 4,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "cover_title_az_legible",
+       "points": 4,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "cover_matches_brand",
+       "points": 3,
+       "kind": "human",
+       "result": null,
+       "note": ""
+      }
+     ]
+    },
+    "caption": {
+     "score": 7,
+     "max": 10,
+     "checks": [
+      {
+       "id": "caption_length",
+       "points": 3,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "caption_no_mojibake",
+       "points": 2,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "caption_purpose_line",
+       "points": 2,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "caption_tone",
+       "points": 3,
+       "kind": "human",
+       "result": null,
+       "note": ""
+      }
+     ]
+    },
+    "feed": {
+     "score": 0,
+     "max": 10,
+     "checks": [
+      {
+       "id": "fit_with_existing_posts",
+       "points": 5,
+       "kind": "auto",
+       "result": null,
+       "note": "mövcud paylaşım təqdim olunmayıb"
+      },
+      {
+       "id": "internal_harmony",
+       "points": 5,
+       "kind": "auto",
+       "result": null,
+       "note": "kifayət qədər real dizayn yoxdur"
+      }
+     ]
+    },
+    "content_purpose": {
+     "score": 10,
+     "max": 15,
+     "checks": [
+      {
+       "id": "purpose_declared",
+       "points": 5,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "matches_task_brief",
+       "points": 5,
+       "kind": "human",
+       "result": null,
+       "note": ""
+      },
+      {
+       "id": "within_package",
+       "points": 5,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      }
+     ]
+    },
+    "technical": {
+     "score": 10,
+     "max": 10,
+     "checks": [
+      {
+       "id": "format_1080x1920_h264_aac",
+       "points": 3,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "loudness_target",
+       "points": 3,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "no_black_or_frozen",
+       "points": 2,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      },
+      {
+       "id": "duration_range",
+       "points": 2,
+       "kind": "auto",
+       "result": true,
+       "note": ""
+      }
+     ]
+    }
+   },
+   "needs_human": [
+    "brand.tone_matches_brand",
+    "brand.no_rejected_patterns",
+    "hook.hook_clarity",
+    "cover.cover_matches_brand",
+    "caption.caption_tone",
+    "content_purpose.matches_task_brief"
+   ],
+   "unknown_auto": [
+    "feed.fit_with_existing_posts",
+    "feed.internal_harmony"
+   ],
+   "total": 62.0,
+   "band": "REDO",
+   "blockers": [],
+   "decision": "AWAITING_HUMAN_REVIEW",
+   "confidence": "auto_only",
+   "simulated_review": false,
+   "auto_total_pct": 80.5,
+   "auto_band_pct": "REVISE_AND_RECHECK",
+   "note": "insan yoxlamaları bilinmir: yekun bal/qərar insan baxışından sonra; avtomatik hissə faizlə göstərilir"
+  },
+  "ctx_summary": {
+   "lufs": -14.0,
+   "true_peak": -4.8,
+   "black": [],
+   "frozen": [],
+   "long_pauses": 0
+  }
+ },
+ "archive": {
+  "archive_dir": "montaj/studio/samples/jobs/sinaq-musteri/archive/602fee67f2e9",
+  "manifest": "montaj/studio/samples/jobs/sinaq-musteri/archive/602fee67f2e9/manifest.json",
+  "originals_unchanged": true
+ },
+ "total_seconds": 14.33
+}
