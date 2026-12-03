@@ -28,20 +28,22 @@
   "Rəhimə Niyazlı": {
    "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
    "session_title": "Rəhimə Niyazlı video montajı",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "registry_link_status": "VERIFIED",
    "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
    "evidence": "title+branch match; 5 videos delivered, 'METODIST' caption (client-specific work)",
    "issues": "",
-   "auto_verified": false
+   "auto_verified": false,
+   "note_after_handshake": "2026-12-03T12:12:18+00:00: VERIFIED (əl sıxma)"
   },
   "Aynur Həkimova": {
    "session_id": "session_01QtEJT7ugwnVzwiayqpbi5X",
    "session_title": "Aynur Həkimova",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "registry_link_status": "VERIFIED",
    "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
    "evidence": "title+branch match; v4 video delivered (tilt/tone fixes)",
    "issues": "",
-   "auto_verified": false
+   "auto_verified": false,
+   "note_after_handshake": "2026-12-03T12:12:18+00:00: VERIFIED (əl sıxma)"
   },
   "Nərgiz Məmmədova": {
    "session_id": "session_01QtEJT4Vws97L9SRRDvT3AG",
@@ -127,11 +129,12 @@
   "Günel Dəmirova": {
    "session_id": "session_01QtEJT6HxqyFLLUuTvQLgjm",
    "session_title": "Günel Dəmirova",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "registry_link_status": "VERIFIED",
    "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
    "evidence": "title+branch match; downloaded/reviewed 4 videos from the 29.11.26 folder (Günel)",
    "issues": "",
-   "auto_verified": false
+   "auto_verified": false,
+   "note_after_handshake": "2026-12-03T12:12:18+00:00: VERIFIED (əl sıxma)"
   },
   "Murad Elxan": {
    "session_id": "session_01QtEJT4wLqFFeWtofXEiF72",

@@ -22,7 +22,7 @@ def reg(monkeypatch, tmp_path):
 
 def test_no_client_is_ready_today_and_reasons_are_specific(reg):
     res = {r["client"]: r for r in readiness.all_clients()}
-    assert {k for k, r in res.items() if r["ready"]} == {"Xəyyam Həsənov", "Xalidə Baycan"}              # yalnız əvvəlcədən sınanıb VERIFIED olanlar
+    assert {k for k, r in res.items() if r["ready"]} == {"Xəyyam Həsənov", "Xalidə Baycan", "Rəhimə Niyazlı", "Aynur Həkimova", "Günel Dəmirova"}   # yalnız sınaqdan keçib VERIFIED olanlar
     assert any("identifikasiyası" in b for b in res["Murad Elxan"]["blockers"])
     assert any("Validə" in k or r["blockers"] for k, r in res.items() if "Validə" in k)
     for n in ("Nilufər Mehdiyeva", "Pikment", "Aynur Məmmədova — Personal Brand"):
@@ -34,7 +34,7 @@ def test_no_client_is_ready_today_and_reasons_are_specific(reg):
 
 
 def test_ready_only_when_everything_confirmed(reg, monkeypatch):
-    c = "Rəhimə Niyazlı"
+    c = "Sura Malik"
     assert not readiness.check(c)["ready"]
     w = dict(readiness._ws(c))
     monkeypatch.setattr(readiness, "_ws", lambda _c: w)

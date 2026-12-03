@@ -8,51 +8,54 @@
   "Sura Malik": {
    "session_id": "session_01QtEJT4rrCzaYpDGAKuNbx1",
    "nonce": "HS-A1",
-   "status": "DELIVERED_AWAITING_REPLY"
+   "status": "NO_REPLY_NOT_VERIFIED"
   },
   "Rəhimə Niyazlı": {
    "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
    "nonce": "HS-A2",
-   "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+   "status": "VERIFIED",
    "reply": "HS-OK Rəhimə Niyazlı HS-A2",
    "reply_at": "2026-12-03T12:06:59+00:00",
-   "nonce_match": true
+   "nonce_match": true,
+   "verified_at": "2026-12-03T12:12:18+00:00"
   },
   "Aynur Həkimova": {
    "session_id": "session_01QtEJT7ugwnVzwiayqpbi5X",
    "nonce": "HS-A3",
-   "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+   "status": "VERIFIED",
    "reply": "HS-OK Aynur Həkimova HS-A3",
    "reply_at": "2026-12-03T12:07:43+00:00",
-   "nonce_match": true
+   "nonce_match": true,
+   "verified_at": "2026-12-03T12:12:18+00:00"
   },
   "Nərgiz Məmmədova": {
    "session_id": "session_01QtEJT4Vws97L9SRRDvT3AG",
    "nonce": "HS-A4",
-   "status": "DELIVERED_AWAITING_REPLY"
+   "status": "NO_REPLY_NOT_VERIFIED"
   },
   "Aytən Cəlilova": {
    "session_id": "session_01QtEJT8dqUyat3AMSSMQ2Lz",
    "nonce": "HS-A5",
-   "status": "DELIVERED_AWAITING_REPLY"
+   "status": "NO_REPLY_NOT_VERIFIED"
   },
   "Aygün Süleymanova": {
    "session_id": "session_01QtEJT4vjs4mCv5VCbVZNDj",
    "nonce": "HS-A6",
-   "status": "DELIVERED_AWAITING_REPLY"
+   "status": "NO_REPLY_NOT_VERIFIED"
   },
   "Günel Dəmirova": {
    "session_id": "session_01QtEJT6HxqyFLLUuTvQLgjm",
    "nonce": "HS-A7",
-   "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+   "status": "VERIFIED",
    "reply": "HS-OK Günel Dəmirova HS-A7",
    "reply_at": "2026-12-03T12:08:23+00:00",
-   "nonce_match": true
+   "nonce_match": true,
+   "verified_at": "2026-12-03T12:12:18+00:00"
   },
   "DataClone": {
    "session_id": "session_01QtEJT7J64NAYediVYvtfAa",
    "nonce": "HS-A8",
-   "status": "DELIVERED_AWAITING_REPLY"
+   "status": "NO_REPLY_NOT_VERIFIED"
   }
  }
 }

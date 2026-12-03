@@ -24,8 +24,8 @@
    "session_permission_mode": "default",
    "session_connection": "connected",
    "session_branch": "claude/rehime-niyazli-video-xdv9i9",
-   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq."
+   "link_status": "VERIFIED",
+   "link_note": "2026-12-03: əl sıxma (read-only) — mesaj çatdı, sessiya düzgün kodla cavab verdi (HS-A2); istifadəçi «Qrup A təsdiqlənsin» ilə təsdiqlədi."
   },
   "Aynur Həkimova": {
    "client_id": "CL-aynur-hekimova",
@@ -37,8 +37,8 @@
    "session_permission_mode": "default",
    "session_connection": "disconnected",
    "session_branch": "claude/aynur-hakimova-video-sr276l",
-   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+   "link_status": "VERIFIED",
+   "link_note": "2026-12-03: əl sıxma (read-only) — mesaj çatdı, sessiya düzgün kodla cavab verdi (HS-A3); istifadəçi «Qrup A təsdiqlənsin» ilə təsdiqlədi."
   },
   "Nərgiz Məmmədova": {
    "client_id": "CL-nergiz-memmedova",
@@ -171,8 +171,8 @@
    "session_permission_mode": "default",
    "session_connection": "disconnected",
    "session_branch": "claude/loving-ptolemy-am088o",
-   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+   "link_status": "VERIFIED",
+   "link_note": "2026-12-03: əl sıxma (read-only) — mesaj çatdı, sessiya düzgün kodla cavab verdi (HS-A7); istifadəçi «Qrup A təsdiqlənsin» ilə təsdiqlədi."
   },
   "Murad Elxan": {
    "client_id": "CL-murad-elxan",
