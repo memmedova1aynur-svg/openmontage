@@ -158,7 +158,7 @@ def run_montage(client: str, file_id: str, *, work: Path = WORK, upload: bool = 
            "seconds_total": round(time.time() - t0, 1)}
     if st["subtitles"]["max_chars"] > 0:
         res["subtitle_review_required"] = True
-    if upload:
+    if upload and scope().get("drive_upload", True):
         delivery = workspace.load(client, df.FOLDERS, {}).get("delivery")
         if not delivery:
             raise ProductionError("təhvil qovluğu qeydə alınmayıb")

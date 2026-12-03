@@ -90,5 +90,7 @@
    "reason": "təsdiqlənmiş və paylaşılmış reklam (istifadəçi 2026-12-03): mənbə fayl ID-si qeydə alınmayıb → bu reklamın mənbəyi dəqiqləşənə qədər Xalidə mənbələri MONTAGE-a verilmir"
   }
  },
- "note": "Siyahıdakı müştəri ≠ hər faylı icra et. Hər tapşırıq konkret mənbə fayl ID-ləri, authorization=APPROVED, upload_verified=true, prior_edit_checked=true daşımalıdır; mənbə Drive-da müştərinin raw qovluğunun altında yoxlanır; qorunan/artıq işlənmiş mənbə rədd edilir; təsdiq statusu bilinməyən = ayrıca qeyd (təxmin yox)."
+ "note": "Siyahıdakı müştəri ≠ hər faylı icra et. Hər tapşırıq konkret mənbə fayl ID-ləri, authorization=APPROVED, upload_verified=true, prior_edit_checked=true daşımalıdır; mənbə Drive-da müştərinin raw qovluğunun altında yoxlanır; qorunan/artıq işlənmiş mənbə rədd edilir; təsdiq statusu bilinməyən = ayrıca qeyd (təxmin yox).",
+ "drive_upload": false,
+ "delivery": "müştərinin öz sessiyasında (SendUserFile); Drive-a avtomatik yükləmə YOXDUR (2026-12-03 FINAL EDITING WORKFLOW)"
 }

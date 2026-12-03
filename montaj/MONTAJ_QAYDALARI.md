@@ -338,3 +338,6 @@ Eyni mövzuda ən aşağı səviyyə qalib, eyni səviyyədə ən son tarix; eyn
 
 ## 16. Xidmət idarəetməsi (2026-12-03)
 Bax: `montaj/agency/SERVICE_MANAGEMENT.md` — vahid xidmət reyestri, paket/qiymət ayrılığı, dəyişiklik tarixçəsi, Drive sənədləri.
+
+## 17. Final Editing Workflow & Master Editing Standard (2026-12-03)
+Bax: `montaj/MASTER_EDITING_STANDARD.md` — storyboard təsdiqi qapısı, Drive yalnız xam mənbə, təhvil müştəri sessiyasında, QC özünüdüzəliş. Ən son konkret istifadəçi göstərişi kimi §6/§11/§14-dəki Drive-təhvil və birbaşa icra qaydalarını bu iş axınında üstələyir.
