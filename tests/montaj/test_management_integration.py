@@ -133,7 +133,7 @@ def test_legacy_table_format_still_works():
 def test_session_registry_marks_only_tested_link_verified():
     rd = {r["client"]: r for r in workspace.readiness()}
     assert rd["Xəyyam Həsənov"]["link_status"] == "VERIFIED"
-    assert sorted(c for c, r in rd.items() if r["link_status"] == "VERIFIED") == ["Aygün Süleymanova", "Aynur Həkimova", "Aytən Cəlilova", "DataClone", "Günel Dəmirova", "Nərgiz Məmmədova", "Rəhimə Niyazlı", "Sura Malik", "Xalidə Baycan", "Xəyyam Həsənov"]   # yalnız əl sıxma/ikitərəfli sınaq keçənlər
+    assert sorted(c for c, r in rd.items() if r["link_status"] == "VERIFIED") == ["Aygün Süleymanova", "Aynur Həkimova", "Aytən Cəlilova", "DataClone", "Günel Dəmirova", "Murad Elxan", "Nərgiz Məmmədova", "Rəhimə Niyazlı", "Sura Malik", "Xalidə Baycan", "Xəyyam Həsənov", "Ülkər Rəşidova"]   # yalnız əl sıxma/ikitərəfli sınaq keçənlər
     assert rd["Səidə Əliyeva"]["mode"] == "default" and rd["Səidə Əliyeva"]["link_status"].startswith("UNVERIFIED")
     assert rd["Company Brand"]["session_id"] is None and "UNVERIFIED" in rd["Company Brand"]["link_status"]
 

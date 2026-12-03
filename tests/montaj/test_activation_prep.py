@@ -22,13 +22,12 @@ def reg(monkeypatch, tmp_path):
 
 def test_no_client_is_ready_today_and_reasons_are_specific(reg):
     res = {r["client"]: r for r in readiness.all_clients()}
-    assert {k for k, r in res.items() if r["ready"]} == {"Xəyyam Həsənov", "Xalidə Baycan", "Rəhimə Niyazlı", "Aynur Həkimova", "Günel Dəmirova", "Sura Malik", "Nərgiz Məmmədova", "Aytən Cəlilova", "Aygün Süleymanova", "DataClone"}   # yalnız sınaqdan keçib VERIFIED olanlar
-    assert not any("identifikasiyası" in b for b in res["Murad Elxan"]["blockers"])      # istifadəçi təsdiqlədi 2026-12-03
-    assert any("link" in b.lower() or "VERIFIED" in b for b in res["Murad Elxan"]["blockers"])   # lakin link hələ təsdiqlənməyib
+    assert {k for k, r in res.items() if r["ready"]} == {"Xəyyam Həsənov", "Xalidə Baycan", "Rəhimə Niyazlı", "Aynur Həkimova", "Günel Dəmirova", "Sura Malik", "Nərgiz Məmmədova", "Aytən Cəlilova", "Aygün Süleymanova", "DataClone", "Murad Elxan", "Ülkər Rəşidova"}   # yalnız sınaqdan keçib VERIFIED olanlar
+    assert res["Murad Elxan"]["ready"] and not res["Murad Elxan"]["blockers"]            # kimlik (istifadəçi) + link (HS-B1) təsdiqləndi 2026-12-03
     assert any("Validə" in k or r["blockers"] for k, r in res.items() if "Validə" in k)
     for n in ("Pikment", "Aynur Məmmədova — Personal Brand"):
         assert any("paket" in b or "qaydalar" in b for b in res[n]["blockers"])
-    for n in ("Kənan Zərbiyev", "Rəşad Rəşidov", "Ülkər Rəşidova"):
+    for n in ("Kənan Zərbiyev", "Rəşad Rəşidov"):
         assert not any("qovluğu" in b for b in res[n]["blockers"])                        # qovluqlar 2026-12-03 yaradılıb və qeyd olunub
         assert not res[n]["ready"]                                                        # identity/link hələ təsdiqlənməyib
     v = next(r for k, r in res.items() if "Validə" in k)
@@ -121,9 +120,10 @@ def test_exchange_channels_do_not_overclaim():
     assert d["push_one_shot_wake"]["status"] == "VERIFIED_FOR_ONE_SESSION"
 
 
-def test_ulker_identity_is_not_defaulted_to_confirmed(reg):
-    r = readiness.check("Ülkər Rəşidova")
-    assert not r["ready"] and any("identifikasiyası" in b for b in r["blockers"])          # boş sahə susmaya görə CONFIRMED sayılmır
+def test_ulker_identity_is_explicit_not_defaulted(reg):
+    w = readiness._ws("Ülkər Rəşidova")
+    assert w["identity_status"] == "CONFIRMED" and "istifadəçi təsdiqi" in w["identity_note"]          # susmaya görə deyil, açıq istifadəçi təsdiqi
+    assert readiness.check("Ülkər Rəşidova")["ready"]
 
 
 def test_client_name_map_is_unique_per_client_id_and_points_to_existing_profiles():
@@ -138,7 +138,7 @@ def test_client_name_map_is_unique_per_client_id_and_points_to_existing_profiles
     assert len(names) == len(set(names)) and len({v["profile_file"] for v in m.values()}) == 3     # dublikat yoxdur
     for cid, v in m.items():
         assert by_id[cid] == v["canonical_name"] and (root / v["profile_file"]).is_file() and v["price_azn"] == 300
-        assert services.terms_for(v["canonical_name"], "2026-12")["package"] == "CONTENT_PRODUCTION" and v["variants_confirmed"] is False
+        assert services.terms_for(v["canonical_name"], "2026-12")["package"] == "CONTENT_PRODUCTION" and v["variants_confirmed"] is (cid == "CL-ulker-residova")
 
 
 def test_lamiye_real_broll_only_user_confirmed():

@@ -92,21 +92,23 @@
         "session_id": "session_01QtEJT4wLqFFeWtofXEiF72",
         "nonce": "HS-B1",
         "expected_reply": "HS-OK Murad Elxan HS-B1",
-        "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+        "status": "VERIFIED",
         "reply": "HS-OK Murad Elxan HS-B1",
         "nonce_match": true,
         "reply_at": "2026-12-03T13:51:33+00:00",
-        "note": "Düzgün nonce cavabı gəldi. Link VERIFIED yazılmadı: istifadəçi təsdiqi gözlənilir. Identity CONFIRMED (istifadəçi, 2026-12-03)."
+        "note": "Düzgün nonce cavabı + istifadəçi göstərişi (2026-12-03): VERIFIED.",
+        "verified_at": "2026-12-03T13:52:40+00:00"
       },
       "Ülkər Rəşidova": {
         "session_id": "session_01QtEJT5XpkLFSE9SzFp4J9z",
         "nonce": "HS-B2",
         "expected_reply": "HS-OK Ülkər Rəşidova HS-B2",
-        "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+        "status": "VERIFIED",
         "reply": "HS-OK Ülkər Rəşidova HS-B2",
         "nonce_match": true,
         "reply_at": "2026-12-03T13:51:27+00:00",
-        "note": "Düzgün nonce cavabı gəldi (cross-session bildiriş). Link VERIFIED yazılmadı: istifadəçi təsdiqi gözlənilir. Identity (NAME_UNCONFIRMED) ayrıca blokdur."
+        "note": "Düzgün nonce cavabı + istifadəçi göstərişi (2026-12-03): VERIFIED.",
+        "verified_at": "2026-12-03T13:52:40+00:00"
       }
     }
   }

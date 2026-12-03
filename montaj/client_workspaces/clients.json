@@ -186,8 +186,8 @@
       "session_permission_mode": "default",
       "session_connection": "connected",
       "session_branch": "claude/determined-cerf-ej2g94",
-      "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-      "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq.",
+      "link_status": "VERIFIED",
+      "link_note": "2026-12-03: HS-B1 nonce cavabı düzgün gəldi (cross-session bildiriş); istifadəçi 'yalnız düzgün nonce cavabı gələnləri VERIFIED et' göstərişi verdi.",
       "identity_status": "CONFIRMED",
       "identity_note": "istifadəçi təsdiqi 2026-12-03: Murad Mirzəyev = Murad Elxan (eyni şəxs). Sessiya başlığı «Murad Mirzəyev». Link hələ təsdiqlənməyib (əl sıxma gözlənilir)."
     },
@@ -233,10 +233,10 @@
       "session_permission_mode": "default",
       "session_connection": "disconnected",
       "session_branch": "claude/jolly-einstein-5ab5nz",
-      "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-      "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb.",
-      "identity_status": "NAME_UNCONFIRMED",
-      "identity_note": "2026-12-03: sessiya başlığı yalnız «Ülkər»; Instagram reyestrində ad «Ülkər Rəşid», workspace-də «Ülkər Rəşidova»; profil statusu 'paused' təsdiqlənməyib. İstifadəçi eyniliyi təsdiqləməyincə CONFIRMED sayılmır (əvvəl sahə boş idi və susmaya görə CONFIRMED sayılırdı)."
+      "link_status": "VERIFIED",
+      "link_note": "2026-12-03: HS-B2 nonce cavabı düzgün gəldi (cross-session bildiriş); istifadəçi 'yalnız düzgün nonce cavabı gələnləri VERIFIED et' göstərişi verdi.",
+      "identity_status": "CONFIRMED",
+      "identity_note": "istifadəçi təsdiqi 2026-12-03: «Ülkər Rəşidova» = «Ülkər Rəşid» (eyni şəxs). Əvvəl NAME_UNCONFIRMED idi."
     },
     "Kənan Zərbiyev": {
       "client_id": "CL-kenan-zerbiyev",

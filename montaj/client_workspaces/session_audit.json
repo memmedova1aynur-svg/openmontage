@@ -1,209 +1,211 @@
 {
- "audited_on": "2026-12-03",
- "method": "claude-code-remote get_session (read-only; no messages sent). Session record = title, branch, status, post-turn summary. Transcripts were NOT read in full.",
- "rule": "This file is evidence only. It never changes clients.json link_status; VERIFIED requires a tested technical link (and user confirmation).",
- "all_sessions_same": {
-  "repo": "memmedova1aynur-svg/openmontage",
-  "environment": "env_01RhdDrNu9oY8b3XgmHwNcgB",
-  "cross_session_inbound": "available",
-  "trigger_tools_in_session_toolset": [
-   "list_triggers",
-   "create_trigger",
-   "update_trigger",
-   "delete_trigger",
-   "fire_trigger",
-   "send_later"
-  ]
- },
- "clients": {
-  "Sura Malik": {
-   "session_id": "session_01QtEJT4rrCzaYpDGAKuNbx1",
-   "session_title": "Sura Malik",
-   "registry_link_status": "VERIFIED",
-   "audit_status": "ACTIVITY_UNREAD",
-   "evidence": "title+branch match; real work (carousel headlines for mothers); transcript not read",
-   "issues": "client↔content not confirmed from transcript",
-   "auto_verified": false,
-   "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
+  "audited_on": "2026-12-03",
+  "method": "claude-code-remote get_session (read-only; no messages sent). Session record = title, branch, status, post-turn summary. Transcripts were NOT read in full.",
+  "rule": "This file is evidence only. It never changes clients.json link_status; VERIFIED requires a tested technical link (and user confirmation).",
+  "all_sessions_same": {
+    "repo": "memmedova1aynur-svg/openmontage",
+    "environment": "env_01RhdDrNu9oY8b3XgmHwNcgB",
+    "cross_session_inbound": "available",
+    "trigger_tools_in_session_toolset": [
+      "list_triggers",
+      "create_trigger",
+      "update_trigger",
+      "delete_trigger",
+      "fire_trigger",
+      "send_later"
+    ]
   },
-  "Rəhimə Niyazlı": {
-   "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
-   "session_title": "Rəhimə Niyazlı video montajı",
-   "registry_link_status": "VERIFIED",
-   "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
-   "evidence": "title+branch match; 5 videos delivered, 'METODIST' caption (client-specific work)",
-   "issues": "",
-   "auto_verified": false,
-   "note_after_handshake": "2026-12-03T12:12:18+00:00: VERIFIED (əl sıxma)"
+  "clients": {
+    "Sura Malik": {
+      "session_id": "session_01QtEJT4rrCzaYpDGAKuNbx1",
+      "session_title": "Sura Malik",
+      "registry_link_status": "VERIFIED",
+      "audit_status": "ACTIVITY_UNREAD",
+      "evidence": "title+branch match; real work (carousel headlines for mothers); transcript not read",
+      "issues": "client↔content not confirmed from transcript",
+      "auto_verified": false,
+      "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
+    },
+    "Rəhimə Niyazlı": {
+      "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
+      "session_title": "Rəhimə Niyazlı video montajı",
+      "registry_link_status": "VERIFIED",
+      "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
+      "evidence": "title+branch match; 5 videos delivered, 'METODIST' caption (client-specific work)",
+      "issues": "",
+      "auto_verified": false,
+      "note_after_handshake": "2026-12-03T12:12:18+00:00: VERIFIED (əl sıxma)"
+    },
+    "Aynur Həkimova": {
+      "session_id": "session_01QtEJT7ugwnVzwiayqpbi5X",
+      "session_title": "Aynur Həkimova",
+      "registry_link_status": "VERIFIED",
+      "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
+      "evidence": "title+branch match; v4 video delivered (tilt/tone fixes)",
+      "issues": "",
+      "auto_verified": false,
+      "note_after_handshake": "2026-12-03T12:12:18+00:00: VERIFIED (əl sıxma)"
+    },
+    "Nərgiz Məmmədova": {
+      "session_id": "session_01QtEJT4Vws97L9SRRDvT3AG",
+      "session_title": "Nərgiz Məmmədova",
+      "registry_link_status": "VERIFIED",
+      "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
+      "evidence": "title+branch match; 7 videos (Cambridge, trial lesson) delivered; context 899k/1M tokens",
+      "issues": "context almost full — auto-compact risk",
+      "auto_verified": false,
+      "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
+    },
+    "Səidə Əliyeva": {
+      "session_id": "session_01QtEJT7Cg84PBTzJFWkojCY",
+      "session_title": "Səidə Əliyeva",
+      "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+      "audit_status": "EMPTY_SHELL",
+      "evidence": "title only; session asked 'which task?' — never did client work",
+      "issues": "blank session: no client DNA/history loaded",
+      "auto_verified": false
+    },
+    "Aytən Cəlilova": {
+      "session_id": "session_01QtEJT8dqUyat3AMSSMQ2Lz",
+      "session_title": "Aytən Cəlilova",
+      "registry_link_status": "VERIFIED",
+      "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
+      "evidence": "title+branch match; Hell1_edit v12 delivered, rules pushed",
+      "issues": "",
+      "auto_verified": false,
+      "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
+    },
+    "Lamiyə İsmayılova": {
+      "session_id": "session_01QtEJT4djvKkd8AXsub1kCP",
+      "session_title": "Lamiyə ismayılova",
+      "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+      "audit_status": "EMPTY_SHELL",
+      "evidence": "title only; first message was just the name",
+      "issues": "blank session",
+      "auto_verified": false
+    },
+    "Xəyyam Həsənov": {
+      "session_id": "session_01QtEJT8rnbm4fBb4Z1S1FXk",
+      "session_title": "Xəyyam Həsənov",
+      "registry_link_status": "VERIFIED",
+      "audit_status": "VERIFIED_PREVIOUSLY",
+      "evidence": "registry VERIFIED (Master link test answered 'ok'); extensive client work",
+      "issues": "",
+      "auto_verified": false
+    },
+    "Aygün Süleymanova": {
+      "session_id": "session_01QtEJT4vjs4mCv5VCbVZNDj",
+      "session_title": "Aygün Süleymanova",
+      "registry_link_status": "VERIFIED",
+      "audit_status": "ACTIVITY_UNREAD",
+      "evidence": "title+branch match; 391k tokens of work, paused by user",
+      "issues": "paused at user request; transcript not read",
+      "auto_verified": false,
+      "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
+    },
+    "Xalidə Baycan": {
+      "session_id": "session_01QtEJT4g5KAwvW1fg6B5zpG",
+      "session_title": "Xalidə Baycan",
+      "registry_link_status": "VERIFIED",
+      "audit_status": "VERIFIED_PREVIOUSLY",
+      "evidence": "registry VERIFIED; Montessori ad delivered 2026-12-02",
+      "issues": "",
+      "auto_verified": false
+    },
+    "Nilufər Mehdiyeva": {
+      "session_id": "session_01QtEJT64hNRbDvCBVaH4Qhj",
+      "session_title": "Nilufər Mehdiyeva",
+      "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+      "audit_status": "EMPTY_SHELL",
+      "evidence": "title only; asked what task to do",
+      "issues": "blank session",
+      "auto_verified": false
+    },
+    "DataClone": {
+      "session_id": "session_01QtEJT7J64NAYediVYvtfAa",
+      "session_title": "Data Clone",
+      "registry_link_status": "VERIFIED",
+      "audit_status": "EMPTY_SHELL",
+      "evidence": "title 'Data Clone'; asked what is meant (brand/repo/motion style)",
+      "issues": "blank + ambiguous scope",
+      "auto_verified": false,
+      "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
+    },
+    "Günel Dəmirova": {
+      "session_id": "session_01QtEJT6HxqyFLLUuTvQLgjm",
+      "session_title": "Günel Dəmirova",
+      "registry_link_status": "VERIFIED",
+      "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
+      "evidence": "title+branch match; downloaded/reviewed 4 videos from the 29.11.26 folder (Günel)",
+      "issues": "",
+      "auto_verified": false,
+      "note_after_handshake": "2026-12-03T12:12:18+00:00: VERIFIED (əl sıxma)"
+    },
+    "Murad Elxan": {
+      "session_id": "session_01QtEJT4wLqFFeWtofXEiF72",
+      "session_title": "Murad Mirzəyev",
+      "registry_link_status": "VERIFIED",
+      "audit_status": "NAME_MISMATCH",
+      "evidence": "session title is 'Murad Mirzəyev' (different surname); blank session",
+      "issues": "registry client 'Murad Elxan' ≠ session title 'Murad Mirzəyev' — user must confirm they are the same person",
+      "auto_verified": false,
+      "round2": "POSSIBLE_MATCH_UNCONFIRMED: agent «Salam, Murad!» demiş; soyad sübutu yoxdur",
+      "note_after_handshake": "2026-12-03: HS-B1 düzgün cavab + istifadəçi göstərişi → VERIFIED; identity istifadəçi təsdiqi ilə CONFIRMED (Mirzəyev = Elxan)"
+    },
+    "Pikment": {
+      "session_id": "session_01QtEJT6SSajYY9Pv68TqwD7",
+      "session_title": "Pikment",
+      "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+      "audit_status": "ACTIVITY_UNREAD",
+      "evidence": "title+branch match; Pikment_001_Launch v3 rendered",
+      "issues": "branch name 'open-generative-ai-repo' is a generic name; audio check pending",
+      "auto_verified": false
+    },
+    "Aynur Məmmədova — Personal Brand": {
+      "session_id": "session_01QtEJT8gdApSiV7ykNnXGbp",
+      "session_title": "Aynur Məmmədova (ARXİV statusunda)",
+      "registry_link_status": null,
+      "audit_status": "ARCHIVED_BRANCH_MISMATCH",
+      "evidence": "session ARCHIVED; actual branch claude/affectionate-goldberg-pueov4 (registry: none); latest work 'Qəhvə Evi' script",
+      "issues": "archived (needs unarchive to receive a task); content ('Qəhvə Evi') ≠ 'Personal Brand' — scope unclear",
+      "auto_verified": false
+    },
+    "Company Brand": {
+      "session_id": null,
+      "session_title": null,
+      "registry_link_status": null,
+      "audit_status": "NO_SESSION",
+      "evidence": "registry has no session",
+      "issues": "",
+      "auto_verified": false
+    },
+    "Ülkər Rəşidova": {
+      "session_id": "session_01QtEJT5XpkLFSE9SzFp4J9z",
+      "session_title": "Ülkər",
+      "registry_link_status": "VERIFIED",
+      "audit_status": "EMPTY_SHELL",
+      "evidence": "title 'Ülkər' (surname absent); asked what 'Ülkər' means",
+      "issues": "title lacks surname; blank session",
+      "auto_verified": false,
+      "note_after_handshake": "2026-12-03: HS-B2 düzgün cavab + istifadəçi göstərişi → VERIFIED; identity istifadəçi təsdiqi ilə CONFIRMED (Ülkər Rəşid = Ülkər Rəşidova)"
+    },
+    "Kənan Zərbiyev": {
+      "session_id": "session_01QtEJT7MyDc4wnTDGWNJZ6E",
+      "session_title": "Kənan Zərbiyev",
+      "audit_status": "EMPTY_SHELL",
+      "evidence": "title uyğun; agent «nə etmək istəyirsiniz?» soruşub; montaj/müştəri məlumatı yoxdur",
+      "auto_verified": false,
+      "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+    },
+    "Rəşad Rəşidov": {
+      "session_id": "session_01QtEJT5coPYahBvLUsGVwtu",
+      "session_title": "Rəşad",
+      "audit_status": "EMPTY_SHELL",
+      "evidence": "başlıq yalnız «Rəşad»; agent salamlayıb, tapşırıq soruşub",
+      "auto_verified": false,
+      "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+    }
   },
-  "Aynur Həkimova": {
-   "session_id": "session_01QtEJT7ugwnVzwiayqpbi5X",
-   "session_title": "Aynur Həkimova",
-   "registry_link_status": "VERIFIED",
-   "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
-   "evidence": "title+branch match; v4 video delivered (tilt/tone fixes)",
-   "issues": "",
-   "auto_verified": false,
-   "note_after_handshake": "2026-12-03T12:12:18+00:00: VERIFIED (əl sıxma)"
-  },
-  "Nərgiz Məmmədova": {
-   "session_id": "session_01QtEJT4Vws97L9SRRDvT3AG",
-   "session_title": "Nərgiz Məmmədova",
-   "registry_link_status": "VERIFIED",
-   "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
-   "evidence": "title+branch match; 7 videos (Cambridge, trial lesson) delivered; context 899k/1M tokens",
-   "issues": "context almost full — auto-compact risk",
-   "auto_verified": false,
-   "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
-  },
-  "Səidə Əliyeva": {
-   "session_id": "session_01QtEJT7Cg84PBTzJFWkojCY",
-   "session_title": "Səidə Əliyeva",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "audit_status": "EMPTY_SHELL",
-   "evidence": "title only; session asked 'which task?' — never did client work",
-   "issues": "blank session: no client DNA/history loaded",
-   "auto_verified": false
-  },
-  "Aytən Cəlilova": {
-   "session_id": "session_01QtEJT8dqUyat3AMSSMQ2Lz",
-   "session_title": "Aytən Cəlilova",
-   "registry_link_status": "VERIFIED",
-   "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
-   "evidence": "title+branch match; Hell1_edit v12 delivered, rules pushed",
-   "issues": "",
-   "auto_verified": false,
-   "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
-  },
-  "Lamiyə İsmayılova": {
-   "session_id": "session_01QtEJT4djvKkd8AXsub1kCP",
-   "session_title": "Lamiyə ismayılova",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "audit_status": "EMPTY_SHELL",
-   "evidence": "title only; first message was just the name",
-   "issues": "blank session",
-   "auto_verified": false
-  },
-  "Xəyyam Həsənov": {
-   "session_id": "session_01QtEJT8rnbm4fBb4Z1S1FXk",
-   "session_title": "Xəyyam Həsənov",
-   "registry_link_status": "VERIFIED",
-   "audit_status": "VERIFIED_PREVIOUSLY",
-   "evidence": "registry VERIFIED (Master link test answered 'ok'); extensive client work",
-   "issues": "",
-   "auto_verified": false
-  },
-  "Aygün Süleymanova": {
-   "session_id": "session_01QtEJT4vjs4mCv5VCbVZNDj",
-   "session_title": "Aygün Süleymanova",
-   "registry_link_status": "VERIFIED",
-   "audit_status": "ACTIVITY_UNREAD",
-   "evidence": "title+branch match; 391k tokens of work, paused by user",
-   "issues": "paused at user request; transcript not read",
-   "auto_verified": false,
-   "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
-  },
-  "Xalidə Baycan": {
-   "session_id": "session_01QtEJT4g5KAwvW1fg6B5zpG",
-   "session_title": "Xalidə Baycan",
-   "registry_link_status": "VERIFIED",
-   "audit_status": "VERIFIED_PREVIOUSLY",
-   "evidence": "registry VERIFIED; Montessori ad delivered 2026-12-02",
-   "issues": "",
-   "auto_verified": false
-  },
-  "Nilufər Mehdiyeva": {
-   "session_id": "session_01QtEJT64hNRbDvCBVaH4Qhj",
-   "session_title": "Nilufər Mehdiyeva",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "audit_status": "EMPTY_SHELL",
-   "evidence": "title only; asked what task to do",
-   "issues": "blank session",
-   "auto_verified": false
-  },
-  "DataClone": {
-   "session_id": "session_01QtEJT7J64NAYediVYvtfAa",
-   "session_title": "Data Clone",
-   "registry_link_status": "VERIFIED",
-   "audit_status": "EMPTY_SHELL",
-   "evidence": "title 'Data Clone'; asked what is meant (brand/repo/motion style)",
-   "issues": "blank + ambiguous scope",
-   "auto_verified": false,
-   "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
-  },
-  "Günel Dəmirova": {
-   "session_id": "session_01QtEJT6HxqyFLLUuTvQLgjm",
-   "session_title": "Günel Dəmirova",
-   "registry_link_status": "VERIFIED",
-   "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
-   "evidence": "title+branch match; downloaded/reviewed 4 videos from the 29.11.26 folder (Günel)",
-   "issues": "",
-   "auto_verified": false,
-   "note_after_handshake": "2026-12-03T12:12:18+00:00: VERIFIED (əl sıxma)"
-  },
-  "Murad Elxan": {
-   "session_id": "session_01QtEJT4wLqFFeWtofXEiF72",
-   "session_title": "Murad Mirzəyev",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "audit_status": "NAME_MISMATCH",
-   "evidence": "session title is 'Murad Mirzəyev' (different surname); blank session",
-   "issues": "registry client 'Murad Elxan' ≠ session title 'Murad Mirzəyev' — user must confirm they are the same person",
-   "auto_verified": false,
-   "round2": "POSSIBLE_MATCH_UNCONFIRMED: agent «Salam, Murad!» demiş; soyad sübutu yoxdur"
-  },
-  "Pikment": {
-   "session_id": "session_01QtEJT6SSajYY9Pv68TqwD7",
-   "session_title": "Pikment",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "audit_status": "ACTIVITY_UNREAD",
-   "evidence": "title+branch match; Pikment_001_Launch v3 rendered",
-   "issues": "branch name 'open-generative-ai-repo' is a generic name; audio check pending",
-   "auto_verified": false
-  },
-  "Aynur Məmmədova — Personal Brand": {
-   "session_id": "session_01QtEJT8gdApSiV7ykNnXGbp",
-   "session_title": "Aynur Məmmədova (ARXİV statusunda)",
-   "registry_link_status": null,
-   "audit_status": "ARCHIVED_BRANCH_MISMATCH",
-   "evidence": "session ARCHIVED; actual branch claude/affectionate-goldberg-pueov4 (registry: none); latest work 'Qəhvə Evi' script",
-   "issues": "archived (needs unarchive to receive a task); content ('Qəhvə Evi') ≠ 'Personal Brand' — scope unclear",
-   "auto_verified": false
-  },
-  "Company Brand": {
-   "session_id": null,
-   "session_title": null,
-   "registry_link_status": null,
-   "audit_status": "NO_SESSION",
-   "evidence": "registry has no session",
-   "issues": "",
-   "auto_verified": false
-  },
-  "Ülkər Rəşidova": {
-   "session_id": "session_01QtEJT5XpkLFSE9SzFp4J9z",
-   "session_title": "Ülkər",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "audit_status": "EMPTY_SHELL",
-   "evidence": "title 'Ülkər' (surname absent); asked what 'Ülkər' means",
-   "issues": "title lacks surname; blank session",
-   "auto_verified": false
-  },
-  "Kənan Zərbiyev": {
-   "session_id": "session_01QtEJT7MyDc4wnTDGWNJZ6E",
-   "session_title": "Kənan Zərbiyev",
-   "audit_status": "EMPTY_SHELL",
-   "evidence": "title uyğun; agent «nə etmək istəyirsiniz?» soruşub; montaj/müştəri məlumatı yoxdur",
-   "auto_verified": false,
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
-  },
-  "Rəşad Rəşidov": {
-   "session_id": "session_01QtEJT5coPYahBvLUsGVwtu",
-   "session_title": "Rəşad",
-   "audit_status": "EMPTY_SHELL",
-   "evidence": "başlıq yalnız «Rəşad»; agent salamlayıb, tapşırıq soruşub",
-   "auto_verified": false,
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
-  }
- },
- "round2_audited_on": "2026-12-03",
- "round2_method": "get_session + list_events (read-only; mesaj göndərilməyib). Kənan/Rəşad/Murad: son assistent mesajı yalnız salam/«nə istəyirsiniz?»; müştəri məlumatı yoxdur."
+  "round2_audited_on": "2026-12-03",
+  "round2_method": "get_session + list_events (read-only; mesaj göndərilməyib). Kənan/Rəşad/Murad: son assistent mesajı yalnız salam/«nə istəyirsiniz?»; müştəri məlumatı yoxdur."
 }

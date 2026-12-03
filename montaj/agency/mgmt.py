@@ -139,10 +139,10 @@ def assignments(text: str, doc_title: str) -> list[dict[str, Any]]:
     if rep["format"] == "json":
         if rep["errors"]:
             return []   # səhv formatlı hesabatdan heç nə icazəli sayılmır
-        names = list(dna.PROFILE_OF)
+        names = dna.known_names()
         return _gate([_json_assignment(a, names) for a in rep["items"] if isinstance(a, dict)], rep["meta"].get("execution_enabled") is True)
     out = []
-    names = list(dna.PROFILE_OF)
+    names = dna.known_names()
     enabled = bool(_TABLE_FLAG.search(text))
     for r in parse_table(text):
         client = canonical(r.get("client", ""))

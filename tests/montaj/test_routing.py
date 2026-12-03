@@ -27,10 +27,19 @@ def test_verified_client_routes_to_its_own_session_only():
 
 
 def test_unverified_or_ambiguous_clients_are_blocked_not_misrouted():
-    rs = routing.route_assignments(report([item("Lamiyə İsmayılova"), item("Murad Elxan", tid="M2"), item("Kənan Zərbiyev", tid="M3")]), "2026-12-05 — Management", NOW)
-    assert [r["action"] for r in rs] == ["BLOCKED", "BLOCKED", "SKIPPED"]
-    assert not any("identifikasiyası" in b for b in rs[1]["blockers"]) and any("VERIFIED" in b or "link" in b.lower() for b in rs[1]["blockers"])      # Murad təsdiqləndi; link hələ yox
-    assert rs[2]["why"] == "müştəri tanınmadı"                                           # Kənan Management/DNA adlar siyahısında yoxdur — səhv yönləndirilmir, atlanır
+    rs = routing.route_assignments(report([item("Lamiyə İsmayılova"), item("Səidə Əliyeva", tid="M2"), item("Kənan Zərbiyev", tid="M3"), item("Rəşad Rəşidov", tid="M4")]), "2026-12-05 — Management", NOW)
+    assert [r["action"] for r in rs] == ["BLOCKED"] * 4
+    assert any("identifikasiyası" in b for b in rs[2]["blockers"]) and any("identifikasiyası" in b for b in rs[3]["blockers"])      # Kənan/Rəşad artıq tanınır (client_id xəritəsi), lakin kimlik/link bloku qalır
+    assert all(r["client"] in ("Lamiyə İsmayılova", "Səidə Əliyeva", "Kənan Zərbiyev", "Rəşad Rəşidov") for r in rs)
+
+
+def test_murad_and_ulker_route_to_own_session_after_handshake_and_name_map_has_no_duplicates():
+    rs = routing.route_assignments(report([item("Murad Elxan", tid="M5"), item("Ülkər Rəşid", tid="M6")]), "2026-12-05 — Management", NOW)
+    assert [r["action"] for r in rs] == ["WAKE_ONE_SHOT"] * 2 and rs[0]["session_id"].endswith("4wLqFFeWtofXEiF72") and rs[1]["session_id"].endswith("5XpkLFSE9SzFp4J9z")   # alias «Ülkər Rəşid» → eyni client_id
+    from montaj.agency import dna
+    names = dna.known_names()
+    assert len(names) == len(set(names)) and {"Kənan Zərbiyev", "Rəşad Rəşidov", "Ülkər Rəşidova"} <= set(names)
+    assert dna.profile_stem("Kənan Zərbiyev") == "kenan-zarbiyev" and dna.profile_stem("Ülkər Rəşidova") == "ulker-rashidova"
 
 
 def test_unapproved_assignments_and_unknown_clients_are_skipped():

@@ -1,5 +1,5 @@
 {
- "_note": "client_id əsaslı vahid xəritə (2026-12-03). Hər client_id-yə YALNIZ bir kanonik ad və bir mövcud profil faylı. Dublikat profil/client yaradılmır; variantlar yalnız tanıma üçündür. Bu xəritə Management/routing-ə BAĞLANMAYIB (identity/link təsdiqindən sonra istifadəçi qərarı ilə).",
+ "_note": "client_id əsaslı vahid xəritə (2026-12-03). Hər client_id-yə bir kanonik ad və bir mövcud profil faylı; dublikat profil/client yaradılmır. 2026-12-03 istifadəçi göstərişi ilə Management (mgmt.assignments), DNA (dna.profile_stem/known_names) və routing-ə BAĞLANIB. Aylıq xidmət statusu yalnız service_registry.json-dan; kimlik (identity_status) və link (link_status) clients.json-da ayrıca saxlanır; ad tanınması icra icazəsi DEYİL (readiness.check bloklayır).",
  "clients": {
   "CL-kenan-zerbiyev": {
    "canonical_name": "Kənan Zərbiyev",
@@ -45,9 +45,11 @@
     "Ülkər Rəşid",
     "ulker-residova"
    ],
-   "variants_confirmed": false,
+   "variants_confirmed": true,
    "package": "CONTENT_PRODUCTION",
-   "price_azn": 300
+   "price_azn": 300,
+   "variants_note": "«Ülkər Rəşid» = «Ülkər Rəşidova»: istifadəçi təsdiqi 2026-12-03"
   }
- }
+ },
+ "wired": true
 }
