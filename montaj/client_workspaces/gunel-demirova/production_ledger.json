@@ -1,0 +1,37 @@
+{
+ "client": "Günel Dəmirova",
+ "items": {
+  "1uYI0jUAQZi70ocpNvyxg3Q8xqM0OMT1N": {
+   "name": "05EC16CE-D999-4641-9205-EB3068EB4587.mp4",
+   "status": "AWAITING_APPROVAL",
+   "output_id": "1oivBhmeT72ww2hkk8DKUySt_njLGegQI",
+   "link": "https://drive.google.com/file/d/1oivBhmeT72ww2hkk8DKUySt_njLGegQI/view?usp=drivesdk",
+   "date": "2026-12-03",
+   "qc": "AWAITING_HUMAN_REVIEW"
+  },
+  "1Bsy0nT-tpcgHipsitsyCsJ4YA-uynNfS": {
+   "name": "0DAB6714-4D7F-4750-A0BE-09DB2459EBEC.mp4",
+   "status": "AWAITING_APPROVAL",
+   "output_id": "15jy1TgPlNc_gzcLLzEeL5jFmzLU0pjPo",
+   "link": "https://drive.google.com/file/d/15jy1TgPlNc_gzcLLzEeL5jFmzLU0pjPo/view?usp=drivesdk",
+   "date": "2026-12-03",
+   "qc": "AWAITING_HUMAN_REVIEW"
+  },
+  "1XDVgQ83ZoimxWjg2PxP2hi4KSlhHJJWZ": {
+   "name": "B9DF5161-BE78-4EC8-831E-E62684F64DA3.mp4",
+   "status": "AWAITING_APPROVAL",
+   "output_id": "1tWlcWDo1X07RMh2l-9x98dIBWxUD2eJ3",
+   "link": "https://drive.google.com/file/d/1tWlcWDo1X07RMh2l-9x98dIBWxUD2eJ3/view?usp=drivesdk",
+   "date": "2026-12-03",
+   "qc": "AWAITING_HUMAN_REVIEW"
+  },
+  "1bVj-szf9JdvNWWIQc2MKQvt6kxqFHTgE": {
+   "name": "28B14D2B-DED1-4797-A840-57C7CE3A1E35.mp4",
+   "status": "AWAITING_APPROVAL",
+   "output_id": "1OVu2U_FPDF6pRIqqsKbiiBeNHiSi2FXb",
+   "link": "https://drive.google.com/file/d/1OVu2U_FPDF6pRIqqsKbiiBeNHiSi2FXb/view?usp=drivesdk",
+   "date": "2026-12-03",
+   "qc": "AWAITING_HUMAN_REVIEW"
+  }
+ }
+}

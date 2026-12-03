@@ -169,5 +169,5 @@ def run_montage(client: str, file_id: str, *, work: Path = WORK, upload: bool = 
         led = ledger(client)
         led["items"][file_id] = {"name": meta["name"], "status": "AWAITING_APPROVAL", "output_id": up["id"], "link": ver["link"], "date": time.strftime("%Y-%m-%d"), "qc": st["qc"]["score"]["decision"]}
         _save_ledger(client, led)
-        records.record(source_file_id=file_id, client=client, montage_date=time.strftime("%Y-%m-%d"), status="AWAITING_APPROVAL", output_link=ver["link"])
+        records.record(source_file_id=file_id, client=client, montage_date=time.strftime("%Y-%m-%d"), status="WAITING APPROVAL", output_link=ver["link"])
     return res

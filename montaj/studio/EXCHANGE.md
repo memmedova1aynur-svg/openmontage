@@ -23,3 +23,9 @@ Digər hər növ (MONTAGE, EDIT, …) → `NEEDS_OPERATOR`, icra edilmir.
 - Saatlıq scheduled task yaradıldı və FİRE edildi: təzə sessiya repo klonu və `/home/user/openmontage` olmadan açıldı → poll icra OLUNMADI. Task söndürüldü (`trig_01DM18wUeDB1BsQMrm34wA5d`, silinməyib). Səbəb: tool ilə repo mənbəyi (source) əlavə etmək olmur; ayrıca, kod `main`-də yox, inkişaf branch-indədir (main-ə merge qadağandır).
 - Nəticə: mövcud şəraitdə sessiyanın açıq qalması və ya əl ilə «poll» tələb olunur. Tam avtomatik üçün istifadəçi tərəfdə: claude.ai Routines-da həmin scheduled task-ı repo + branch `claude/oauth-drive-integration-7zdowc` ilə yenidən qurmaq (saatlıq minimum; ani cavab yoxdur) və ya həmin sessiyaya persistent_session_id ilə saatlıq oyatma (kontekst bahalıdır).
 - ChatGPT tərəfinin yazma qabiliyyəti: TECH-0001 faylını ChatGPT yazıb və biz oxuduq (real). `result_*` faylını ChatGPT-nin oxuması hələ təsdiqlənməyib.
+
+## 5. İstehsalat tapşırıqları və Routine üçün yekun təlimat (2026-12-03)
+- Növlər: MONTAGE, MONTAGE_COMPLETE, QC, REVISION, BTS. Tələb olunan sahələr: `source_file_ids`, `authorization: APPROVED`, `upload_verified: true`, `prior_edit_checked: true`. Yalnız `production_scope.json`-dakı 8 aktiv müştəri; 12 toxunulmaz müştəri rədd edilir.
+- Hər poll ən çoxu 1 istehsalat tapşırığı icra edir (resurs həddi); eyni mənbə fayl ledger-ə görə təkrar işlənmir; nəticə `result_<ID>.json`, yekun status AWAITING_APPROVAL.
+- Routine (istifadəçi tərəfdə qurulmalıdır): repo `memmedova1aynur-svg/openmontage`, branch `claude/oauth-drive-integration-7zdowc`, mühit dəyişənləri GDRIVE_CLIENT_ID/SECRET/REFRESH_TOKEN, saatlıq, əmr: `python -m montaj.studio.exchange poll`. Repo klonu olmayan sessiya poll icra edə bilmir.
+- Qeyd statusu lüğəti: records.record «WAITING APPROVAL» istifadə edir (ledger-də AWAITING_APPROVAL); >48 MB export avtomatik yenidən kodlanır.

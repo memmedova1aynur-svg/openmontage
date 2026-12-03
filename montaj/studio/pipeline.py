@@ -385,7 +385,17 @@ class Job:
         p = probe(out)
         mm = self.options.get("max_mb")
         if mm and p["size"] > mm * 1e6:
-            raise PipelineError(f"ixrac faylı {p['size'] / 1e6:.1f} MB > {mm} MB")
+            # həddi aşan fayl: bitrate-i müddətə görə hesablayıb yenidən kodla (rədd etmə)
+            dur = max(float(p.get("duration") or 1), 1.0)
+            vb = int((mm * 0.93 * 8e6 / dur) - 192_000)
+            big = out
+            out = self._path("final_small.mp4")
+            sh(["ffmpeg", "-y", "-hide_banner", "-i", str(big), "-c:v", "libx264", "-preset", "medium", "-b:v", str(max(vb, 600_000)),
+                "-maxrate", str(max(int(vb * 1.2), 700_000)), "-bufsize", str(max(vb * 2, 1_400_000)), "-pix_fmt", "yuv420p",
+                "-c:a", "copy", "-movflags", "+faststart", str(out)])
+            p = probe(out)
+            if p["size"] > mm * 1e6:
+                raise PipelineError(f"ixrac faylı {p['size'] / 1e6:.1f} MB > {mm} MB (yenidən kodlamadan sonra)")
         if (p["width"], p["height"], p["vcodec"]) != (1080, 1920, "h264"):
             raise PipelineError(f"ixrac formatı yanlışdır: {p}")
         return {"path": str(out), **p}

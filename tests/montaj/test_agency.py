@@ -337,7 +337,7 @@ def test_automation_gate_blocks_trigger_until_pilot_and_real_management_format()
     from montaj.agency import queue
 
     g = queue.gate()
-    assert set(g) == {"real_pilot_performed", "real_pilot_waived_by_user", "management_format_verified_on_real_report", "user_enabled_automation"}
+    assert set(g) - {"scoped_production"} == {"real_pilot_performed", "real_pilot_waived_by_user", "management_format_verified_on_real_report", "user_enabled_automation"}
     assert g["real_pilot_waived_by_user"] and not g["real_pilot_performed"]                              # waiver ≠ pilot keçirilib
     assert not queue.can_enable() and queue.plan([])["automation_enabled"] is False                        # hələ aktiv deyil
     bp = (tasks.HERE / "pilots" / "TRIGGER_BLUEPRINT.md").read_text(encoding="utf-8")

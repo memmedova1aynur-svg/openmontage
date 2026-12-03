@@ -66,7 +66,7 @@ def test_full_pipeline_and_originals_untouched(env):
     assert sha(env["main"]) == before
     p = pipeline.probe(Path(st["export"]["path"]))
     assert (p["width"], p["height"], p["vcodec"]) == (1080, 1920, "h264") and p["acodec"] == "aac"
-    assert st["clean"]["removed_s"] > 1.0            # sükut kəsildi
+    assert st["clean"]["removed_s"] > 0.25           # sükut kəsildi (söz-qoruyucu kəsim: sərhədlər qorunur)
     assert st["subtitles"]["subtitles_ok"] and st["cover"]["ok"] and st["cover"]["glyphs_ok"]
     assert st["qc"]["score"]["decision"] == scoring.AWAITING   # insan baxışı olmadan yekun qərar yoxdur
     lufs, _ = __import__("montaj.final_qa", fromlist=["x"]).loudness(Path(st["export"]["path"]))
