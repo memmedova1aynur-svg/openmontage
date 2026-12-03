@@ -73,7 +73,7 @@ def mean_volume(path: Path) -> float | None:
     return float(m.group(1)) if m else None
 
 
-def silences(path: Path, noise_db: int = -35, min_d: float = 0.6) -> list[tuple[float, float]]:
+def silences(path: Path, noise_db: int = -32, min_d: float = 0.6) -> list[tuple[float, float]]:
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(path), "-af", f"silencedetect=noise={noise_db}dB:d={min_d}", "-vn", "-f", "null", "-"], capture_output=True, text=True, check=False)
     st = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", r.stderr)]
     en = [float(x) for x in re.findall(r"silence_end: (-?[\d.]+)", r.stderr)]
@@ -275,13 +275,32 @@ class Job:
         cat = "".join(f"[v{i}][a{i}]" for i in range(len(keep))) + f"concat=n={len(keep)}:v=1:a=1[cv][ca]"
         color = self.options.get("color_vf", "eq=contrast=1.03:saturation=1.05:gamma=1.0,colorbalance=rs=0.01:bs=-0.01")       # təbii: yüngül kontrast/doyma, dəri tonuna toxunmur
         flip = "hflip," if self.options.get("hflip") else ""
-        vf = f"[cv]{flip}scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,{color},fps=30,format=yuv420p[vo]"
+        zoom = ""
+        zmax = float(self.options.get("zoom_max", 0))
+        if zmax > 1.0:
+            wk = remap(self.state["transcribe"]["words"], keep)
+            ends = [w["e"] for w in wk if w["w"].rstrip().endswith((".", "?", "!"))]
+            tot = sum(b - a for a, b in keep)
+            marks = [0.0]
+            for e_ in ends + [tot]:
+                if e_ - marks[-1] >= 3.0:
+                    marks.append(round(e_, 2))
+            if marks[-1] < tot - 1e-3:
+                marks[-1] = round(tot, 2)
+            expr = "1"
+            for i in range(len(marks) - 1, 0, -1):
+                a, b = marks[i - 1], marks[i]
+                lo, hi = (1.0, zmax) if (i % 2) else (zmax, 1.0)
+                seg = f"{lo}+({hi}-{lo})*(t-{a})/{max(b - a, 0.1)}"
+                expr = f"if(lt(t,{b}),{seg},{expr})"
+            zoom = f"scale=w='trunc(1080*({expr})/2)*2':h='trunc(1920*({expr})/2)*2':eval=frame,crop=1080:1920,"
+        vf = f"[cv]{flip}scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,{zoom}{color},fps=30,format=yuv420p[vo]"
         out = self._path("cut.mp4")
         sh(["ffmpeg", "-y", "-hide_banner", "-i", str(main), "-filter_complex", parts_v + cat + ";" + vf, "-map", "[vo]", "-map", "[ca]",
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "192k", str(out)])
         words = remap(self.state["transcribe"]["words"], keep)
         return {"path": str(out), "words": words, "duration": probe(out)["duration"], "boundaries": [round(sum(b - a for a, b in keep[: i + 1]), 3) for i in range(len(keep) - 1)],
-                "color": self.options.get("color_vf", "eq contrast 1.03 / saturation 1.05 + yüngül colorbalance (təbii)"), "hflip": bool(self.options.get("hflip")), "reframe": "9:16 mərkəz kəsik"}
+                "color": self.options.get("color_vf", "eq contrast 1.03 / saturation 1.05 + yüngül colorbalance (təbii)"), "hflip": bool(self.options.get("hflip")), "zoom_max": float(self.options.get("zoom_max", 0)), "reframe": "9:16 mərkəz kəsik"}
 
     def st_subtitles(self) -> dict[str, Any]:
         words = self.state["cut"]["words"]
@@ -303,7 +322,9 @@ class Job:
         notes = []
         ins = ["-i", self.state["cut"]["path"]]
         has_mus = bool(mus)
-        filt = ["[0:a]aresample=48000,volume=1.0,asplit=2[vo][vosc]"] if has_mus else ["[0:a]aresample=48000,volume=1.0[vo]"]
+        vc = self.options.get("voice_filter", "")
+        vc = f"{vc}," if vc else ""
+        filt = [f"[0:a]{vc}aresample=48000,volume=1.0,asplit=2[vo][vosc]"] if has_mus else [f"[0:a]{vc}aresample=48000,volume=1.0[vo]"]
         mix = "[vo]"
         idx = 1
         if mus:
@@ -327,13 +348,16 @@ class Job:
         tmp = self._path("mix_pre.wav")
         sh(["ffmpeg", "-y", "-hide_banner", *ins, "-filter_complex", ";".join(filt), "-map", "[mx]", "-t", str(cut["duration"]), "-c:a", "pcm_s16le", str(tmp)])
         loudnorm_two_pass(tmp, out)
-        return {"path": str(out), "music": bool(mus), "sfx_at": sfx_times, "notes": notes, "target_lufs": -14}
+        return {"path": str(out), "music": bool(mus), "sfx_at": sfx_times, "notes": notes, "target_lufs": -14, "voice_filter": self.options.get("voice_filter", "")}
 
     def st_export(self) -> dict[str, Any]:
         out = self._path("final.mp4")
         sh(["ffmpeg", "-y", "-hide_banner", "-i", self.state["subtitles"]["path"], "-i", self.state["audio"]["path"], "-map", "0:v", "-map", "1:a", "-c:v", "copy",
             "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)])
         p = probe(out)
+        mm = self.options.get("max_mb")
+        if mm and p["size"] > mm * 1e6:
+            raise PipelineError(f"ixrac faylı {p['size'] / 1e6:.1f} MB > {mm} MB")
         if (p["width"], p["height"], p["vcodec"]) != (1080, 1920, "h264"):
             raise PipelineError(f"ixrac formatı yanlışdır: {p}")
         return {"path": str(out), **p}
@@ -360,6 +384,11 @@ class Job:
         return {"text": cap, "draft": True, "needs_review": True, "cta_source": "seçim/profil" if cta else None, "hashtags": [],
                 "note": "şablon əsaslı qaralama (heç bir LLM/uydurma yoxdur); hashtag və CTA yalnız profildə/seçimdə varsa; mətni insan yoxlayır"}
 
+    def _first_sentence(self) -> str:
+        t = " ".join(w["w"] for w in self.state["cut"]["words"])
+        m = re.split(r"(?<=[.!?])\s+", t)
+        return m[0] if m else t
+
     def st_qc(self) -> dict[str, Any]:
         from montaj import final_qa
         from montaj import qc as qcm
@@ -376,7 +405,7 @@ class Job:
         sub = self.state["subtitles"]
         client = self.state["identify"]["client"]
         ctx = {"gate": gate, "tokens": profile.visual_tokens(client),
-               "confirmed_rules": [r["rule"] for r in prof["custom_rules"] if r["confirmed"]], "hook_text": self.options.get("hook_text"),
+               "confirmed_rules": [r["rule"] for r in prof["custom_rules"] if r["confirmed"]], "hook_text": self.options.get("hook_text") or (self._first_sentence() if self.options.get("hook_from_speech") else None),
                "video": {"probe": probe(fin), "lufs": lufs, "true_peak": tp, "black": black, "frozen": frozen, "long_pauses": len(pauses), "avg_shot_s": round(sum(b - a for a, b in keep) / len(keep), 2),
                          "subtitles_ok": sub["subtitles_ok"], "first_caption_start": (words[0]["s"] if words else None), "applied_rules": rules},
                "cover": {**self.state["cover"]["verify"], "glyphs_ok": self.state["cover"]["glyphs_ok"]}, "caption": self.state["caption"]["text"],

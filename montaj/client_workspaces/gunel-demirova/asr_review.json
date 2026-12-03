@@ -1,0 +1,25 @@
+{
+ "note": "ASR çıxışında şübhəli, LAKİN avtomatik düzəldilməyən sözlər — insan yoxlayır (təxmin yoxdur)",
+ "uncertain": {
+  "05EC16CE": [
+   "Üz (hisslərini)",
+   "hırslənir"
+  ],
+  "28B14D2B": [
+   "küməkləyə",
+   "hazırladı",
+   "amaniz",
+   "inan (problemi)",
+   "anlamaqına düzəldildi→anlamasına"
+  ],
+  "0DAB6714": [
+   "mənim heç kimdə dostluq",
+   "ifadə edəməyə çalışır",
+   "xəbər derə→verə"
+  ],
+  "B9DF5161": [
+   "kartonqu",
+   "hər şəyə reyal"
+  ]
+ }
+}

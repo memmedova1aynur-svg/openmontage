@@ -26,13 +26,40 @@ ADAPTERS: dict[str, dict[str, Any]] = {
     "_default": {"hflip": False, "color_vf": "eq=contrast=1.02:saturation=1.0", "silence_min_s": 0.5, "music_query": "upbeat corporate", "music_gain": 0.10, "font": ("Montserrat", 700),
                  "dna_note": "təsdiqli Editing DNA yoxdur → neytral təbii parametrlər (provisional)"},
     # client_memory.approved_style (user_confirmed): güzgü çəkilişi → hflip; təbii rəng (yalnız yüngül kəskinlik); sükut ≥0,28 s kəsilir; Mixkit kids dinamik −21 dB + ducking
-    "Günel Dəmirova": {"hflip": True, "color_vf": UNSHARP, "silence_min_s": 0.3, "music_query": "kids happy upbeat", "music_gain": 0.09, "font": ("Montserrat", 700),
+    "Günel Dəmirova": {"hflip": True, "color_vf": UNSHARP, "silence_min_s": 0.3, "zoom_max": 1.08, "voice_filter": "highpass=f=150,afftdn=nf=-25", "hook_from_speech": True,
+                       "applied_rules": ["Bütün videolarda reklamdakı təbii rəng", "Böyütmə ≤~1,2×", "Hər videoya ayrıca IG versiyası (≤48 MB)", "Caption-lar uzunmüddətli yaddaşa yazılmır"], "music_query": "kids happy upbeat", "music_gain": 0.09, "font": ("Montserrat", 700),
                        "dna_note": "client_memory: hflip, təbii rəng+unsharp 0.14, sükut ≥0.28 s, musiqi −21 dB + ducking, Montserrat Bold; sarı marker/kart altyazı HƏLƏ tətbiq olunmur"},
 }
 
 
 class ProductionError(Exception):
     pass
+
+
+def _corrections(client: str) -> dict[str, str]:
+    p = workspace._dir(client) / "asr_corrections.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.is_file() else {}
+
+
+def _make_transcriber(client: str):
+    """faster-whisper + müştəri üzrə YOXLANMIŞ orfoqrafiya düzəlişləri (yalnız aydın ASR səhvləri; mənanı dəyişən təxmin yoxdur)."""
+    import re as _re
+
+    from montaj import transcribe
+    corr = {k.lower(): v for k, v in _corrections(client).items()}
+
+    def run(path: Path) -> list[dict[str, Any]]:
+        dur = pipeline.probe(path)["duration"]
+        words = transcribe.transcribe(path, 0, dur, "az")["words"]
+        for w in words:
+            m = _re.match(r"^(\W*)(.*?)(\W*)$", w["w"], _re.DOTALL)
+            pre, core, post = m.groups()
+            fix = corr.get(core.lower())
+            if fix:
+                w["w"] = pre + (fix[0].upper() + fix[1:] if core[:1].isupper() else fix) + post
+                w["corrected"] = True
+        return words
+    return run
 
 
 def scope() -> dict[str, Any]:
@@ -118,9 +145,11 @@ def run_montage(client: str, file_id: str, *, work: Path = WORK, upload: bool = 
     except Exception as e:  # noqa: BLE001 — musiqi tapılmasa musiqisiz davam, açıq qeyd
         mus_info = {"error": str(e)[:120]}
     month_ok = services.is_service_allowed(client, "Montaj", services.current_month())[0]
-    opts = {"hflip": ad["hflip"], "color_vf": ad["color_vf"], "silence_min_s": ad["silence_min_s"], "music_path": mus_path, "music_gain": ad["music_gain"], "sfx": True,
+    transcriber = _make_transcriber(client)
+    opts = {"zoom_max": ad.get("zoom_max", 0), "voice_filter": ad.get("voice_filter", ""), "hook_from_speech": ad.get("hook_from_speech", False), "applied_rules": ad.get("applied_rules", []), "max_mb": 48,
+            "hflip": ad["hflip"], "color_vf": ad["color_vf"], "silence_min_s": ad["silence_min_s"], "music_path": mus_path, "music_gain": ad["music_gain"], "sfx": True,
             "font_family": fam, "font_file": ttf, "font_dir": str(Path(ttf).parent), "purpose": "montaj tapşırığı", "package_ok": bool(month_ok)}
-    job = pipeline.Job(root=cdir / "jobs", folder_name=folder, files=[local], mode="real", options=opts, direct_authorized=direct)
+    job = pipeline.Job(root=cdir / "jobs", folder_name=folder, files=[local], mode="real", options=opts, direct_authorized=direct, transcriber=transcriber)
     # cover/caption mətni transkriptdən (uydurma yoxdur): ilk cümlənin başlanğıcı
     st = job.run(resume=True)
     if st["status"] != "DONE":
