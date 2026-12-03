@@ -80,8 +80,31 @@ def silences(path: Path, noise_db: int = -32, min_d: float = 0.6) -> list[tuple[
     return [(max(0.0, a), b) for a, b in zip(st, en, strict=False)]
 
 
-def keep_segments(dur: float, sil: list[tuple[float, float]], fillers: list[tuple[float, float]], pad: float = 0.12, min_keep: float = 0.5) -> list[tuple[float, float]]:
-    cut = [(a + pad, b - pad) for a, b in sil if b - a > 2 * pad + 0.2] + [(max(0.0, a - 0.03), b + 0.03) for a, b in fillers]
+def _protect(cuts: list[tuple[float, float]], words: list[dict[str, Any]], fillers: list[tuple[float, float]]) -> list[tuple[float, float]]:
+    """Sükut kəsimi heç vaxt danışılan sözün içinə düşməsin: kəsim aralığı qonşu sözlərin arasına sıxılır (Whisper vaxtları qeyri-dəqiq ola bilər)."""
+    fset = {(round(a, 2), round(b, 2)) for a, b in fillers}
+    spoken = [w for w in words if not any(abs(w["s"] - a) < 0.2 and abs(w["e"] - b) < 0.2 for a, b in fset)]
+    out = []
+    for ca, cb in cuts:
+        for _ in range(6):
+            hit = next((w for w in spoken if w["e"] + 0.06 > ca and w["s"] - 0.06 < cb), None)
+            if not hit:
+                break
+            if hit["s"] - ca < cb - hit["e"]:
+                ca = max(ca, hit["e"] + 0.06)
+            else:
+                cb = min(cb, hit["s"] - 0.06)
+        if cb - ca >= 0.2:
+            out.append((ca, cb))
+    return out
+
+
+def keep_segments(dur: float, sil: list[tuple[float, float]], fillers: list[tuple[float, float]], pad: float = 0.2, min_keep: float = 0.5,
+                  words: list[dict[str, Any]] | None = None) -> list[tuple[float, float]]:
+    scut = [(a + pad, b - pad) for a, b in sil if b - a > 2 * pad + 0.2]
+    if words:
+        scut = _protect(scut, words, fillers)
+    cut = scut + [(max(0.0, a - 0.03), b + 0.03) for a, b in fillers]
     cut.sort()
     merged: list[list[float]] = []
     for a, b in cut:
@@ -265,7 +288,7 @@ class Job:
         from montaj import transcribe
         fill = transcribe.filler_ranges(self.state["transcribe"]["words"])
         sil = silences(main, min_d=float(self.options.get("silence_min_s", 0.6)))
-        keep = keep_segments(dur, sil, fill)
+        keep = keep_segments(dur, sil, fill, words=self.state["transcribe"]["words"])
         return {"duration": dur, "silences": sil, "fillers": fill, "keep": keep, "kept_s": round(sum(b - a for a, b in keep), 2), "removed_s": round(dur - sum(b - a for a, b in keep), 2)}
 
     def st_cut(self) -> dict[str, Any]:
@@ -299,6 +322,11 @@ class Job:
         sh(["ffmpeg", "-y", "-hide_banner", "-i", str(main), "-filter_complex", parts_v + cat + ";" + vf, "-map", "[vo]", "-map", "[ca]",
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "192k", str(out)])
         words = remap(self.state["transcribe"]["words"], keep)
+        from montaj import transcribe as _tr
+        fill_n = len(_tr.filler_ranges(self.state["transcribe"]["words"]))
+        lost = len(self.state["transcribe"]["words"]) - len(words) - fill_n
+        if lost > 0:
+            raise PipelineError(f"kəsim {lost} sözü itirdi (söz kəsilməməlidir)")
         return {"path": str(out), "words": words, "duration": probe(out)["duration"], "boundaries": [round(sum(b - a for a, b in keep[: i + 1]), 3) for i in range(len(keep) - 1)],
                 "color": self.options.get("color_vf", "eq contrast 1.03 / saturation 1.05 + yüngül colorbalance (təbii)"), "hflip": bool(self.options.get("hflip")), "zoom_max": float(self.options.get("zoom_max", 0)), "reframe": "9:16 mərkəz kəsik"}
 
