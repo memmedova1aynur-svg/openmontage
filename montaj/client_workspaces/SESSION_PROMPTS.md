@@ -15,6 +15,7 @@ TƏSDİQLƏNMİŞ MƏLUMAT:
 - Mənbə qovluğunda 8 video var (7 unikal; 05402A82-...mp4 iki dəfə yüklənib). Çəkiliş tarixi 01.12.2026-dan əvvəldir → ARXİV, montaj və növbə YOXDUR.
 AÇIQ MƏSƏLƏ: güzgü (hflip) yalnız istifadəçi istəyəndə tətbiq olunur; Səidə üçün cari seçimi istifadəçi təsdiqləməyib.
 YOXDUR: təsdiqlənmiş üslub tarixçəsi, konkret tapşırıq və fayl ID-ləri, rəng/şrift təsdiqi.
+DNA QAYDASI: Brand DNA və Editing DNA çatışması bu sessiyanın texniki hazırlığına mane deyil (yaradıcı məlumat sonradan tamamlanacaq). Lakin DNA tələb edən istehsalat tapşırıqları DNA təsdiqlənənədək BLOKLANMIŞ qalır; heç nə uydurma.
 QAYDALAR: orijinal videoları silmə/dəyişmə; təkrar emal etmə; heç nəyi paylaşma/göndərmə; çatışan məlumatı uydurma, soruş. Tapşırıq yalnız istifadəçinin birbaşa göstərişi (konkret fayl ID-ləri) və ya Management-in təsdiqli növbəsi ilə icra olunur.
 İNDİ: yuxarıdakıları oxuyub qəbul et və bir cümlə ilə cavab ver: «Səidə Əliyeva sessiyası hazırdır, tapşırıq gözləyirəm».
 ```
@@ -31,6 +32,7 @@ TƏSDİQLƏNMİŞ MƏLUMAT:
 - İSTİFADƏÇİ QƏRARI (2026-12-03, müştəri qaydası): cari montajlarda YALNIZ real ara kadrlar istifadə olunur; animasiya YOX (flat/sketç illüstrasiya daxil). 27.10.2026 flat/sketç seçimi tarixi qeyddir, cari montajlara tətbiq olunmur və silinmir.
 - Drive: təhvil (Edited Reels) 1pNOSlXGoR6EBE6u0GW6dTVu_pnmxImy6; _exchange 1Bi-SyM3xnngF5ijZq74qkDIVGp4-9leL.
 YOXDUR: konkret tapşırıq və material, rəng/şrift təsdiqi, təsdiqlənmiş yeni üslub tarixçəsi.
+DNA QAYDASI: Brand DNA və Editing DNA çatışması bu sessiyanın texniki hazırlığına mane deyil (yaradıcı məlumat sonradan tamamlanacaq). Lakin DNA tələb edən istehsalat tapşırıqları DNA təsdiqlənənədək BLOKLANMIŞ qalır; heç nə uydurma.
 QAYDALAR: orijinal videoları silmə/dəyişmə; təkrar emal etmə; heç nəyi paylaşma/göndərmə; çatışan məlumatı uydurma, soruş. Tapşırıq yalnız istifadəçinin birbaşa göstərişi (konkret fayl ID-ləri) və ya Management-in təsdiqli növbəsi ilə icra olunur.
 İNDİ: oxuyub qəbul et və bir cümlə ilə cavab ver: «Lamiyə İsmayılova sessiyası hazırdır, tapşırıq gözləyirəm».
 ```
@@ -45,6 +47,7 @@ TƏSDİQLƏNMİŞ MƏLUMAT:
 - Mövcud profil faylı: templates/expert-reels/experts/kenan-zarbiyev.json (yeni profil yaratma).
 - Drive: təhvil (Edited Reels) 13DZeHCDKXt5VRKsJSImVn3tBCK_6WlHy; _exchange 1DbD6IqhOvvWyAqxUfs0i71ewXNh572vt.
 YOXDUR (uydurma, istifadəçidən gözlə): Brand DNA, Editing DNA, fəaliyyət istiqaməti (Instagram reyestrində təsdiqlənməyib), üslub, rəng/şrift, konkret tapşırıq və material.
+DNA QAYDASI: Brand DNA və Editing DNA çatışması bu sessiyanın texniki hazırlığına mane deyil (yaradıcı məlumat sonradan tamamlanacaq). Lakin DNA tələb edən istehsalat tapşırıqları DNA təsdiqlənənədək BLOKLANMIŞ qalır; heç nə uydurma.
 QAYDALAR: orijinal videoları silmə/dəyişmə; təkrar emal etmə; heç nəyi paylaşma/göndərmə; DNA və xidmət həcmini təxmin etmə. Tapşırıq yalnız istifadəçinin birbaşa göstərişi (konkret fayl ID-ləri) və ya Management-in təsdiqli növbəsi ilə icra olunur.
 İNDİ: oxuyub qəbul et və cavab ver: «Kənan Zərbiyev sessiyası hazırdır; DNA və tapşırığı gözləyirəm».
 ```
@@ -59,6 +62,7 @@ TƏSDİQLƏNMİŞ MƏLUMAT:
 - Mövcud profil faylı: templates/expert-reels/experts/rashad-rashidov.json (yeni profil yaratma).
 - Drive: təhvil (Edited Reels) 1qq2mODL555yEZs7tWp1Tu_3XWxRL_IZK; _exchange 1U16mu1XEARxzbAgod7or6ty4uzDIhMsJ.
 YOXDUR (uydurma, istifadəçidən gözlə): soyad təsdiqi, Brand DNA, Editing DNA, fəaliyyət istiqaməti, üslub, rəng/şrift, konkret tapşırıq və material.
+DNA QAYDASI: Brand DNA və Editing DNA çatışması bu sessiyanın texniki hazırlığına mane deyil (yaradıcı məlumat sonradan tamamlanacaq). Lakin DNA tələb edən istehsalat tapşırıqları DNA təsdiqlənənədək BLOKLANMIŞ qalır; heç nə uydurma.
 QAYDALAR: orijinal videoları silmə/dəyişmə; təkrar emal etmə; heç nəyi paylaşma/göndərmə; DNA və xidmət həcmini təxmin etmə. Tapşırıq yalnız istifadəçinin birbaşa göstərişi (konkret fayl ID-ləri) və ya Management-in təsdiqli növbəsi ilə icra olunur.
 İNDİ: oxuyub qəbul et və cavab ver: «Rəşad sessiyası hazırdır; soyad, DNA və tapşırığı gözləyirəm».
 ```
@@ -76,6 +80,7 @@ FƏRDİ XİDMƏT QAYDALARI (istifadəçi, 2026-12-03; paket INDIVIDUAL_NILUFER):
 - Qiymət və aylıq video (Reels) kvotası HƏLƏ TƏYİN OLUNMAYIB: təxmin etmə, hesablama, söz vermə.
 - Drive (mövcud, yenidən yaratma): təhvil (Edited Reels) 1CkVygn2l00AgUgTYHVrj-rNK7J0eYuAt; _exchange 1qPEDVH_y0hyFUewYGcoGbOuqfyAi7-FK.
 YOXDUR: üslub, rəng/şrift, konkret tapşırıq və material.
+DNA QAYDASI: Brand DNA və Editing DNA çatışması bu sessiyanın texniki hazırlığına mane deyil (yaradıcı məlumat sonradan tamamlanacaq). Lakin DNA tələb edən istehsalat tapşırıqları DNA təsdiqlənənədək BLOKLANMIŞ qalır; heç nə uydurma.
 QAYDALAR: orijinal videoları silmə/dəyişmə; təkrar emal etmə; heç nəyi paylaşma/göndərmə. Funny/bloopers kadrları xam (orijinal səs, musiqisiz, altyazısız, effektsiz) təhvil verilir. Tapşırıq yalnız istifadəçinin birbaşa göstərişi və ya Management-in təsdiqli növbəsi ilə icra olunur.
 İNDİ: oxuyub qəbul et və cavab ver: «Nilufər Mehdiyeva sessiyası hazırdır; tapşırığı gözləyirəm».
 ```
