@@ -145,3 +145,10 @@ def test_lamiye_real_broll_only_user_confirmed():
     from montaj.agency import clientmem
     m = clientmem.load("Lamiyə İsmayılova")
     assert any(c.get("date") == "2026-12-03" and c["confidence"] == "user_confirmed" and "animasiya" in c["rule"] for c in m["corrections"] if isinstance(c, dict))
+
+
+def test_creative_dna_is_separate_from_technical_readiness_and_blocks_production(reg, monkeypatch):
+    assert readiness.check("Ülkər Rəşidova")["ready"]                                       # texniki hazırlıq DNA tələb etmir
+    cr = readiness.creative("Ülkər Rəşidova")
+    assert not cr["complete"] and cr["missing"] == ["brand", "editing"]
+    assert readiness.creative("Səidə Əliyeva")["complete"] and not readiness.creative("Kənan Zərbiyev")["complete"]

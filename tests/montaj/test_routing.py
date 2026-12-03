@@ -35,7 +35,9 @@ def test_unverified_or_ambiguous_clients_are_blocked_not_misrouted():
 
 def test_murad_and_ulker_route_to_own_session_after_handshake_and_name_map_has_no_duplicates():
     rs = routing.route_assignments(report([item("Murad Elxan", tid="M5"), item("Ülkər Rəşid", tid="M6")]), "2026-12-05 — Management", NOW)
-    assert [r["action"] for r in rs] == ["WAKE_ONE_SHOT"] * 2 and rs[0]["session_id"].endswith("4wLqFFeWtofXEiF72") and rs[1]["session_id"].endswith("5XpkLFSE9SzFp4J9z")   # alias «Ülkər Rəşid» → eyni client_id
+    assert rs[0]["action"] == "WAKE_ONE_SHOT" and rs[0]["session_id"].endswith("4wLqFFeWtofXEiF72")
+    assert rs[1]["client"] == "Ülkər Rəşidova" and rs[1]["session_id"].endswith("5XpkLFSE9SzFp4J9z")          # alias «Ülkər Rəşid» → eyni client_id
+    assert rs[1]["action"] == "BLOCKED" and "Brand DNA" in rs[1]["blockers"][0] and rs[1]["technical_link"] == "VERIFIED"   # DNA yoxdur: texniki link hazırdır, istehsalat bloklanıb
     from montaj.agency import dna
     names = dna.known_names()
     assert len(names) == len(set(names)) and {"Kənan Zərbiyev", "Rəşad Rəşidov", "Ülkər Rəşidova"} <= set(names)

@@ -10,8 +10,8 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
+from montaj.agency import clientmem, services, technical, workspace
 from montaj.agency import drive_flow as df
-from montaj.agency import services, technical, workspace
 
 CLIENTS = Path(__file__).resolve().parents[1] / "client_workspaces" / "clients.json"
 
@@ -53,6 +53,17 @@ def check(client: str, month: str | None = None) -> dict[str, Any]:
         if not str(w.get("link_status", "")).startswith("VERIFIED"):
             blockers.append("sessiya texniki bağlantısı təsdiqlənməyib (link_status VERIFIED deyil)")
     return {"client": client, "client_id": c.get("client_id"), "ready": not blockers, "blockers": blockers}
+
+
+def creative(client: str) -> dict[str, Any]:
+    """YARADICI hazırlıq (texniki hazırlıqdan AYRI): Brand/Editing DNA. Çatışması sessiya/texniki hazırlığı bloklamır,
+    lakin DNA tələb edən istehsalat tapşırıqları (package_tasks, Management routing) bloklanır."""
+    try:
+        dna_ = clientmem.load(client).get("registry_dna") or {}
+    except Exception:  # noqa: BLE001 — yaddaş faylı yoxdursa DNA yoxdur sayılır
+        dna_ = {}
+    missing = [k for k, lbl in (("brand", "Brand DNA"), ("editing", "Editing DNA")) if not (dna_.get(k) or "").strip()]
+    return {"client": client, "complete": not missing, "missing": missing, "missing_labels": [{"brand": "Brand DNA", "editing": "Editing DNA"}[k] for k in missing]}
 
 
 def all_clients(month: str | None = None) -> list[dict[str, Any]]:

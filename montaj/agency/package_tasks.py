@@ -55,6 +55,10 @@ def plan(scan_results: list[dict[str, Any]]) -> dict[str, Any]:
         if not rd["ready"]:
             blocked.append({"client": c, "shoot_date": iso, "why": "avtomatik icra bloklanıb: " + "; ".join(rd["blockers"])})
             continue
+        cr = readiness.creative(c)
+        if not cr["complete"]:
+            blocked.append({"client": c, "shoot_date": iso, "why": "yaradıcı məlumat çatışmır (" + ", ".join(cr["missing_labels"]) + ") — istehsalat tapşırığı bloklanıb"})
+            continue
         t = services.terms_for(c, month, reg)
         quota = t["quota"].get("reels")
         if quota is None:

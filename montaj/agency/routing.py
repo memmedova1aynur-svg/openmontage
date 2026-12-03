@@ -51,7 +51,11 @@ def route_assignments(text: str, title: str, now: dt.datetime | None = None) -> 
         if not a["approved"]:
             out.append({"task_id": a["task_id"], "client": a["client"], "action": "SKIPPED", "why": a["why_not"]})
             continue
-        out.append({"task_id": a["task_id"], "source_file_ids": a["ids"], **route(a["client"], now)})
+        r = {"task_id": a["task_id"], "source_file_ids": a["ids"], **route(a["client"], now)}
+        cr = readiness.creative(a["client"])
+        if r["action"] == "WAKE_ONE_SHOT" and not cr["complete"]:      # texniki bağlantı hazırdır, lakin istehsalat DNA tələb edir
+            r = {**{k: v for k, v in r.items() if k != "wake"}, "action": "BLOCKED", "blockers": ["yaradıcı məlumat çatışmır (" + ", ".join(cr["missing_labels"]) + "): istehsalat tapşırığı bloklanıb"], "technical_link": "VERIFIED"}
+        out.append(r)
     return out
 
 
