@@ -1,0 +1,9 @@
+{
+ "schema": "1.0",
+ "shared_exchange_folder_id": "1RNUo1C77V_JcJc59x2H35rCprb6u922h",
+ "shared_exchange_note": "ChatGPT-nin oxuyub yazdığı ortaq _exchange qovluğu ([TEXNİKİ] Yoxlama altında); real müştəri _exchange qovluqları ayrıdır",
+ "agent": "claude-exchange",
+ "auto_executed_task_types": ["TECH_CHECK"],
+ "never_auto_executed": ["MONTAGE", "EDIT", "DELIVER", "PUBLISH", "SHARE", "DELETE", "ANY_OTHER"],
+ "gate": "real müştəri istehsalatı qapısı BAĞLI; poller yalnız zərərsiz texniki yoxlama icra edir"
+}

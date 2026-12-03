@@ -4,11 +4,34 @@
  "shared_source_of_truth": "Google Drive (AGENCY 2027 qovluğu + müştəri _exchange qovluqları)",
  "direction": "push əsas, polling ehtiyat",
  "channels": {
-  "drive_file_exchange": {"status": "REAL_VERIFIED", "evidence": "tapşırıq/nəticə faylları Drive _exchange qovluğu ilə yazılıb-oxunub (texniki qovluqda, bax technical_check.json)"},
-  "push_one_shot_wake": {"status": "VERIFIED_FOR_ONE_SESSION", "mechanism": "create_trigger(persistent_session_id, run_once_at=indi+2dəq)", "evidence": "trig_01WLJA8r…: last_run SUCCEEDED (2026-12-03, Xalidə sınaq sessiyası); digər müştəri sessiyaları üçün yoxlanmayıb"},
-  "fire_trigger": {"status": "NOT_A_WAKE", "note": "mövcud sessiyanı oyatmır — YENİ sessiya yaradır; dispetçerdə istifadə olunmur"},
-  "cron_polling": {"status": "LIMITED", "note": "scheduled-task cron minimumu 1 saatdır (5/10/15 dəq rədd olunub); hər oyatma müştəri kontekstini (390k–900k token) yükləyir — bahalıdır, yalnız ehtiyat"},
-  "send_message_between_sessions": {"status": "DELIVERED_NOT_ACTED", "note": "çatdırılır, lakin qəbul edən müştəri sessiyası istifadəçi icazəsi olmadan hərəkət etmir"},
-  "chatgpt_agents_to_drive": {"status": "UNVERIFIED", "note": "ChatGPT agentlərinin sənədləri oxuyub hesabat yazması bu mühitdən yoxlanıla bilməz; istifadəçi tərəfində yoxlanmalıdır"}
+  "drive_file_exchange": {
+   "status": "REAL_VERIFIED",
+   "evidence": "tapşırıq/nəticə faylları Drive _exchange qovluğu ilə yazılıb-oxunub (texniki qovluqda, bax technical_check.json)"
+  },
+  "push_one_shot_wake": {
+   "status": "VERIFIED_FOR_ONE_SESSION",
+   "mechanism": "create_trigger(persistent_session_id, run_once_at=indi+2dəq)",
+   "evidence": "trig_01WLJA8r…: last_run SUCCEEDED (2026-12-03, Xalidə sınaq sessiyası); digər müştəri sessiyaları üçün yoxlanmayıb"
+  },
+  "fire_trigger": {
+   "status": "NOT_A_WAKE",
+   "note": "mövcud sessiyanı oyatmır — YENİ sessiya yaradır; dispetçerdə istifadə olunmur"
+  },
+  "cron_polling": {
+   "status": "LIMITED",
+   "note": "scheduled-task cron minimumu 1 saatdır (5/10/15 dəq rədd olunub); hər oyatma müştəri kontekstini (390k–900k token) yükləyir — bahalıdır, yalnız ehtiyat"
+  },
+  "send_message_between_sessions": {
+   "status": "DELIVERED_NOT_ACTED",
+   "note": "çatdırılır, lakin qəbul edən müştəri sessiyası istifadəçi icazəsi olmadan hərəkət etmir"
+  },
+  "chatgpt_agents_to_drive": {
+   "status": "PARTIAL_VERIFIED",
+   "evidence": "ChatGPT task_TECH-0001.json faylını ortaq _exchange qovluğuna yazdı; Claude oxudu və result yazdı (2026-12-03). ChatGPT-nin result_* oxuması təsdiqlənməyib."
+  },
+  "scheduled_poll_fresh_session": {
+   "status": "FAILED_VERIFIED",
+   "note": "fire edilmiş təzə sessiyada repo klonu yoxdur → poll icra olunmadı; trigger söndürülüb (trig_01DM18wUeDB1BsQMrm34wA5d)"
+  }
  }
 }
