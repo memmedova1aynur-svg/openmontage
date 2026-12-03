@@ -40,3 +40,11 @@
 - Real pilot tələbi istifadəçi tərəfindən ləğv edilib (2026-12-03); texniki yoxlamalar və hər videonun QC-si qüvvədədir.
 - Açıq: pv01–pv06 (provisional.json), dolu real Management hesabatı, `execution_enabled` bayrağının parserdə tətbiq olunmaması (istifadəçi qərarı), avtomatik icra bağlı.
 - Xəritə: `CLIENT_FOLDER_MAP.md`.
+
+## İstifadəçi qərarları və merge (2026-12-03)
+- pv01, pv02, pv05 təsdiqləndi; pv03, pv04, pv06 provisional qalır (`provisional.json`, qərar qeydləri ilə). Təhlükəsizlik qaydaları `precedence.SAFETY_FLOOR` ilə hər səviyyədən üstündür.
+- `execution_enabled` tətbiq olundu: false/yoxdur/etibarsız → heç bir tapşırıq icazəli deyil (`mgmt._gate`); köhnə testlər yeniləndi.
+- Real pilot ləğv edildi; hər videonun QC-si məcburidir. **Dolu real Management hesabatı hələ yoxlanmayıb** (yalnız sintetik texniki fixture); `management_format_verified_on_real_report` false.
+- Testlər: 250 Python (buraxılan 0; 9 bütövlük testi branch-lar fetch edildikdən sonra keçir) + 13 JS.
+- Avtomatik icra bayraqları false. Avtomatik başlama dizaynı: `AUTO_START_DESIGN.md` (aktiv deyil).
+- Merge: merge commit (squash yox), istifadəçinin açıq icazəsi ilə.

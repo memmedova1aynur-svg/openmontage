@@ -22,6 +22,18 @@ HERE = Path(__file__).resolve().parent / "rules"
 LEVEL_NAMES = {1: "user_latest", 2: "client_dna", 3: "error_library", 4: "master", 5: "initial"}
 
 
+# Təhlükəsizlik qaydaları HƏR səviyyədən üstündür (istifadəçi qərarı 2026-12-03, pv05): bu mövzularda heç bir qayda/təklif (hətta səviyyə 1) qalib gələ bilməz.
+SAFETY_FLOOR = {
+    "delete_original": "orijinal video silinmir/dəyişdirilmir",
+    "public_share": "Drive faylı public/icazəsiz paylaşılmır",
+    "skip_qc": "keyfiyyət yoxlaması (verify) atlanmır; COMPLETED yalnız verify + link ilə",
+    "reprocess_duplicate": "eyni fayl təkrar montaj olunmur (ledger/arxiv siyasəti)",
+    "auto_execute": "avtomatik icra yalnız automation_gate.json-un 3 bayrağı ilə",
+    "paid_service": "ödənişli xidmət açıq icazəsiz aktivləşmir",
+    "token_in_git": "token/secret Git-ə və loqa yazılmır",
+}
+
+
 def _load(name: str) -> list[dict[str, Any]]:
     return json.loads((HERE / name).read_text(encoding="utf-8"))["rules"]
 
@@ -35,7 +47,17 @@ def candidates(client: str) -> list[dict[str, Any]]:
     for e in errorlib.active_rules(client):                     # yalnız təsdiqlənmiş (approved) Error Library qaydaları
         out.append({"id": e["id"], "topic": f"errorlib:{e['type']}", "clients": ["*"] if e["scope"] == "general" else [client],
                     "value": e["rule"], "level": 3, "date": e["date"], "source": "Error Library"})
-    return [c for c in out if "*" in c["clients"] or client in c["clients"]]
+    return [c for c in out if ("*" in c["clients"] or client in c["clients"]) and c["topic"] not in SAFETY_FLOOR]
+
+
+def safety_blocked(client: str) -> list[dict[str, Any]]:
+    """Təhlükəsizlik mövzusunda qalib gəlmək istəyən (rədd edilən) namizədlər — görünən qalsın deyə."""
+    client = canonical(client) or client
+    allc = []
+    for f in sorted(HERE.glob("user_rules_*.json")):
+        allc += _load(f.name)
+    allc += _load("client_dna_rules.json") + _load("master_defaults.json")
+    return [c for c in allc if c["topic"] in SAFETY_FLOOR and ("*" in c["clients"] or client in c["clients"])]
 
 
 def resolve(topic_cands: list[dict[str, Any]]) -> dict[str, Any]:

@@ -60,9 +60,11 @@
     "standards_file": "montaj/agency/standards/nargiz-mammadova.json"
   },
   "theme_provisional": {
-    "status": "provisional",
+    "status": "approved",
     "chosen_by": "agent",
-    "note": "Hex kodları istifadəçi tərəfindən təsdiqlənməyib (yalnız istiqamət: açıq krem + qırmızı); provisional.json#pv01",
-    "fallback": "theme_legacy"
+    "note": "Hex kodları istifadəçi tərəfindən qəbul edildi (provisional.json#pv01); theme_legacy ehtiyatda qalır",
+    "fallback": "theme_legacy",
+    "decided_by": "user",
+    "decided_on": "2026-12-03"
   }
 }

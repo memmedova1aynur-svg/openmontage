@@ -82,9 +82,9 @@ def test_every_dna_client_has_workspace():
     assert len({v["client_id"] for v in reg.values()}) == len(reg)
 
 
-def _doc(items_json, date="2026-12-02", extra=""):
+def _doc(items_json, date="2026-12-02", extra="", enabled="true"):
     return ("2026-12-02 — Management\n\nASSIGNMENTS\\_JSON\n\n"
-            '{"schema\\_version":"1.0","date":"' + date + '","execution\\_enabled":false,"assignments":' + items_json + "}"
+            '{"schema\\_version":"1.0","date":"' + date + '","execution\\_enabled":' + enabled + ',"assignments":' + items_json + "}"
             "\n\nEND\\_ASSIGNMENTS\\_JSON\n" + extra)
 
 
@@ -125,6 +125,8 @@ def test_legacy_table_format_still_works():
 
     tbl = "| Müştəri | Tapşırıq ID | Mənbə fayl ID | Status |\n|--|--|--|--|\n| Səidə Əliyeva | CP-9 | " + F1 + " | PENDING |\n"
     r = mgmt.assignments(tbl, "2026-12-02 — Management")
+    assert r and not r[0]["approved"] and "execution_enabled" in r[0]["why_not"]          # bayraq yoxdur → icazə yoxdur (2026-12-03 qaydası)
+    r = mgmt.assignments(tbl + "\nexecution_enabled: true\n", "2026-12-02 — Management")
     assert r and r[0]["approved"] and r[0]["ids"] == [F1]
 
 
@@ -175,3 +177,29 @@ def test_report_rows_one_per_task_and_delivery_plan(monkeypatch):
     assert automation.delivery_plan(3_000_000)["method"] == "connector_single"
     monkeypatch.setattr(gdrive_auth.TokenManager, "configured", lambda self: True)
     assert automation.delivery_plan(44_633_670)["method"] == "drive_api_resumable"
+
+
+def test_execution_enabled_flag_enforced_false_missing_invalid():
+    """İstifadəçi qaydası (2026-12-03): bayraq false / yoxdur / etibarsız olduqda heç bir tapşırıq icazəli sayılmır; yalnız açıq JSON true."""
+    import json
+
+    from montaj.agency import mgmt
+
+    ok = {"task_id": "CP-1", "client_id": "CL-x", "client_name": "Xəyyam Həsənov", "source_file_ids": [F1], "upload_verified": True,
+          "prior_edit_checked": True, "authorization": "APPROVED", "priority": "P1", "editing_instructions": "x", "status": "PENDING", "output_url": ""}
+    items = json.dumps([ok]).replace("[", "\\[").replace("]", "\\]")
+    title = "2026-12-02 — Management"
+    assert mgmt.assignments(_doc(items), title)[0]["approved"] is True
+    for bad in ("false", '"true"', "1", "null", '"yes"'):                       # false və etibarsız tiplər (sətir/ədəd/null)
+        r = mgmt.assignments(_doc(items, enabled=bad), title)
+        assert r and r[0]["approved"] is False and "execution_enabled" in r[0]["why_not"], bad
+    missing = _doc(items).replace('"execution\\_enabled":true,', "")           # bayraq tamamilə yoxdur
+    r = mgmt.assignments(missing, title)
+    assert r and r[0]["approved"] is False
+    # bayraq bağlı hesabatla scan/queue heç nə icra olunacaq kimi qaytarmır
+    from montaj.agency import queue, tasks
+
+    files = [{"id": F1, "parentId": "P", "createdTime": "2026-12-01T18:42:35Z", "modifiedTime": "2026-12-01T18:42:35Z", "fileSize": "44633670", "mimeType": "video/mp4"}]
+    folders = {"P": {"title": "Xəyyam 26.11.26", "parent": None}}
+    closed = tasks.scan(files, folders, list(tasks.dna.PROFILE_OF), None, mgmt.assignments(_doc(items, enabled="false"), title))
+    assert queue.plan(closed)["tasks"] == []

@@ -104,6 +104,16 @@ def parse_report(text: str, doc_title: str) -> dict[str, Any]:
     return out
 
 
+_TABLE_FLAG = re.compile(r"execution[\\_\s-]*enabled\s*[:=]\s*true\b", re.IGNORECASE)   # köhnə cədvəl formatında açıq bayraq sətri
+
+
+def _gate(items: list[dict[str, Any]], enabled: bool) -> list[dict[str, Any]]:
+    """İSTİFADƏÇİ QAYDASI (2026-12-03): hesabatda `execution_enabled` açıq `true` deyilsə (false / yoxdur / etibarsız tip) HEÇ BİR tapşırıq icazəli sayılmır."""
+    if enabled:
+        return items
+    return [{**x, "approved": False, "why_not": x.get("why_not") or "hesabatda execution_enabled=true yoxdur (false/yoxdur/etibarsız) — icra qadağandır"} for x in items]
+
+
 def _json_assignment(a: dict[str, Any], names: list[str]) -> dict[str, Any]:
     client = canonical(a.get("client_name") or "")
     if client not in names:
@@ -130,9 +140,10 @@ def assignments(text: str, doc_title: str) -> list[dict[str, Any]]:
         if rep["errors"]:
             return []   # səhv formatlı hesabatdan heç nə icazəli sayılmır
         names = list(dna.PROFILE_OF)
-        return [_json_assignment(a, names) for a in rep["items"] if isinstance(a, dict)]
+        return _gate([_json_assignment(a, names) for a in rep["items"] if isinstance(a, dict)], rep["meta"].get("execution_enabled") is True)
     out = []
     names = list(dna.PROFILE_OF)
+    enabled = bool(_TABLE_FLAG.search(text))
     for r in parse_table(text):
         client = canonical(r.get("client", ""))
         if client not in names:
@@ -141,7 +152,7 @@ def assignments(text: str, doc_title: str) -> list[dict[str, Any]]:
         ok = bool(client and r["file_ids"] and r["status"] in AUTHORIZING)
         out.append({"client": client, "ids": r["file_ids"], "status": r["status"], "task_id": r.get("task_id"), "approved": ok,
                     "why_not": None if ok else ("müştəri tanınmadı" if not client else "konkret fayl ID yoxdur" if not r["file_ids"] else f"status {r['status']} icazə vermir")})
-    return out
+    return _gate(out, enabled)
 
 
 parse_assignments = assignments   # ad: istifadəçi/Management sənədində `parse_assignments`

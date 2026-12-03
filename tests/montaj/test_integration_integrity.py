@@ -68,7 +68,19 @@ def test_user_confirmed_client_rules_never_decrease():
 
 def test_agent_chosen_parameters_are_marked_provisional():
     ng = json.loads((dna.EXPERTS / "nargiz-mammadova.json").read_text(encoding="utf-8"))
-    assert ng["theme_provisional"]["status"] == "provisional" and ng["theme_legacy"]                                    # köhnə theme itmir
+    assert ng["theme_provisional"]["status"] == "approved" and ng["theme_legacy"]                                       # pv01 təsdiqləndi (2026-12-03); köhnə theme itmir
     b = dna.brief("Nərgiz Məmmədova")
-    assert any(p["id"] == "pv01" and p["status"] == "provisional" for p in b["provisional"])
-    assert all(p["status"] == "provisional" and p["needs"] for p in dna.provisional())
+    assert any(p["id"] == "pv01" and p["status"] == "approved" for p in b["provisional"])
+    prov = {p["id"]: p for p in dna.provisional()}
+    assert {i for i, p in prov.items() if p["status"] == "provisional"} == {"pv03", "pv04", "pv06"}                       # qalanlar hələ provisional
+    assert all(p["needs"] for p in prov.values()) and all(prov[i].get("decided_by") == "user" for i in ("pv01", "pv02", "pv05"))
+    assert len(prov) == 6                                                                                               # heç bir qeyd silinməyib
+
+
+def test_safety_floor_outranks_every_rule_level():
+    from montaj.agency import precedence
+
+    assert {"delete_original", "public_share", "skip_qc", "auto_execute"} <= set(precedence.SAFETY_FLOOR)
+    for client in ("Nərgiz Məmmədova", "Səidə Əliyeva"):
+        assert not any(c["topic"] in precedence.SAFETY_FLOOR for c in precedence.candidates(client))
+        assert not any(t in precedence.SAFETY_FLOOR for t in precedence.effective(client))

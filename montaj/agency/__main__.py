@@ -44,7 +44,7 @@ def main(argv: list[str] | None = None) -> int:
     mm.add_argument("sub", choices=["summary", "show", "conflicts"])
     mm.add_argument("--client")
     au = sub.add_parser("automation")
-    au.add_argument("sub", choices=["ingest", "board", "next", "route", "complete", "revision", "sessions", "report", "oauth", "delivery", "compare"])
+    au.add_argument("sub", choices=["ingest", "board", "next", "route", "complete", "revision", "sessions", "report", "oauth", "delivery", "compare", "dispatch-plan"])
     au.add_argument("--files")
     au.add_argument("--report", action="append")
     au.add_argument("--assignments")
@@ -93,6 +93,11 @@ def main(argv: list[str] | None = None) -> int:
     gf.add_argument("--status", default="WAITING APPROVAL")
     gf.add_argument("--qc", help="JSON: {passed:bool, unverified:[…]}")
     a = ap.parse_args(argv)
+    if a.cmd == "automation" and a.sub == "dispatch-plan":
+        from montaj.agency import dispatch
+
+        print(json.dumps(dispatch.plan(clients=[a.client] if a.client else None), ensure_ascii=False, indent=1))
+        return 0
     if a.cmd == "gflow":
         from montaj.agency import drive_flow as df
         from montaj.agency import taskmodel

@@ -21,12 +21,11 @@ def test_filled_format_parses_with_drive_escapes_when_execution_enabled():
     assert not a[1]["approved"] and "upload_verified" in a[1]["why_not"]          # yükləmə təsdiqlənməyib → icazəsiz
 
 
-def test_execution_enabled_flag_is_exposed_but_not_enforced_by_parser():
-    """AÇIQ MƏSƏLƏ (istifadəçi qərarı lazımdır): parser `execution_enabled`-ı oxuyur (meta), amma `assignments()` onu tətbiq etmir.
-    Real hesabatlar tapşırıqsızdır, ona görə təsiri yoxdur; avtomatik icra qapısı (automation_gate.json) ayrıca bağlıdır."""
-    rep = mgmt.parse_report(RAW.replace("EXEC", "false"), TITLE)
-    assert rep["meta"]["execution_enabled"] is False
-    assert automation.queue.can_enable() is False
+def test_dry_run_report_authorizes_nothing():
+    """execution_enabled=false → heç bir tapşırıq icazəli deyil (2026-12-03 qaydası tətbiq olunur)."""
+    a = mgmt.assignments(RAW.replace("EXEC", "false"), TITLE)
+    assert a and not any(x["approved"] for x in a) and "execution_enabled" in a[0]["why_not"]
+    assert mgmt.parse_report(RAW.replace("EXEC", "false"), TITLE)["meta"]["execution_enabled"] is False
 
 
 def test_wrong_date_or_title_rejected():

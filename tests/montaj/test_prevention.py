@@ -159,7 +159,9 @@ def test_management_parser_on_real_drive_roundtrip_readback():
     """Fixture = Drive-a yazılıb konnektorla GERİ OXUNMUŞ sənədin mətni (real Doc→markdown çevrilməsi, qaçırılmış simvollar daxil)."""
     from montaj.agency import mgmt
 
-    txt = FIX.read_text(encoding="utf-8")
+    raw = FIX.read_text(encoding="utf-8")
+    assert not any(x["approved"] for x in mgmt.assignments(raw, "2026-12-02 — Management"))     # bayraq yoxdur → heç nə icazəli deyil
+    txt = raw + "\nexecution_enabled: true\n"
     a = {x["task_id"]: x for x in mgmt.assignments(txt, "2026-12-02 — Management")}
     assert a["MG-TEST-1"]["approved"] and a["MG-TEST-1"]["ids"] == ["1wtrbwGxhUdAnAs2GctFcoyyCfchkwX5b"] and a["MG-TEST-1"]["client"] == "Səidə Əliyeva"
     assert not a["MG-TEST-2"]["approved"] and a["MG-TEST-2"]["client"] == "Aygün Süleymanova" and "fayl ID" in a["MG-TEST-2"]["why_not"]   # qovluq ID icazə deyil; alias → düzgün ad
@@ -171,7 +173,7 @@ def test_control_center_management_creative_production_handoff():
     """Konkret fayl ID + müştəri + tapşırıq + status + nəticə linki ilə Management → Creative Production ötürməsi (dry-run növbə daxil)."""
     from montaj.agency import mgmt, queue, reports, tasks
 
-    mtxt = FIX.read_text(encoding="utf-8")
+    mtxt = FIX.read_text(encoding="utf-8") + "\nexecution_enabled: true\n"
     asg = mgmt.assignments(mtxt, "2026-12-02 — Management")
     fid = "1wtrbwGxhUdAnAs2GctFcoyyCfchkwX5b"
     folders = {"P": {"title": "Seide 29.11.26", "parent": None}}
