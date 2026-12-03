@@ -15,7 +15,7 @@ import datetime as dt
 from collections.abc import Callable
 from typing import Any
 
-from montaj.agency import archive, identity, queue, workspace
+from montaj.agency import archive, identity, lifecycle, queue, workspace
 from montaj.agency import drive_exchange as dx
 from montaj.agency import drive_flow as df
 
@@ -140,6 +140,8 @@ def publish_checked(client: str, task: dict[str, Any], *, meta_fn: Callable[[str
     ok, why = identity.check_task(client, task, meta_fn(sid) if sid else None, now)
     if not ok:
         raise df.FlowError(f"tapşırıq növbəyə qoyulmadı: {why}")
+    if lifecycle.has_video_for_source(client, sid):
+        raise df.FlowError("tapşırıq növbəyə qoyulmadı: bu mənbədən artıq video hazırlanıb (səbəbsiz təkrar montaj yoxdur; düzəliş üçün request_revision)")
     return dx.publish_task(client, task)
 
 

@@ -229,15 +229,16 @@ def download_for_task(client: str, task_id: str, *, force: bool = False) -> dict
 
 
 # ---------------------------------------------------------------- yükləmə
-def upload_result(client: str, task_id: str, src: Path, *, mime: str = "video/mp4") -> dict[str, Any]:
+def upload_result(client: str, task_id: str | None, src: Path, *, mime: str = "video/mp4", dest_folder: str | None = None, name: str | None = None,
+                  check_task: bool = True) -> dict[str, Any]:
     """Hazır montajı müştərinin təhvil qovluğuna yükləyir: yazma yoxlaması → təkrar yoxlaması → yükləmə → ölçü+MD5 → reyestr."""
     c = _client(client)
     src = Path(src)
     if not src.is_file() or src.stat().st_size <= 0:
         raise FlowError("yüklənəcək fayl yoxdur/boşdur")
-    if not any(x["task_id"] == task_id for x in _queue(c)):
+    if check_task and not any(x["task_id"] == task_id for x in _queue(c)):
         raise FlowError("tapşırıq bu müştərinin növbəsində yoxdur")
-    folder = delivery_folder(c)
+    folder = dest_folder or delivery_folder(c)
     if not folder:
         raise FlowError("bu müştəri üçün təsdiqlənmiş təhvil qovluğu yoxdur (register_delivery_folder)")
     md5 = gt.md5_of(src)
@@ -245,7 +246,8 @@ def upload_result(client: str, task_id: str, src: Path, *, mime: str = "video/mp
     led = _ledger(c)
     if key in led["uploads"]:
         return {**led["uploads"][key], "duplicate": "ledger"}
-    remote = _find_remote(folder, src.name, md5)
+    want = name or src.name
+    remote = _find_remote(folder, want, md5)
     if remote and remote.get("md5Checksum") == md5:
         entry = {"id": remote["id"], "md5": md5, "size": src.stat().st_size, "link": remote.get("webViewLink", ""), "task_id": task_id, "at": time.strftime("%Y-%m-%d %H:%M")}
         with _lock(c):
@@ -256,7 +258,7 @@ def upload_result(client: str, task_id: str, src: Path, *, mime: str = "video/mp
     w = check_write(folder)
     if not w["ok"]:
         raise FlowError("yazma icazəsi yoxdur: " + w["reason"])
-    name = src.name if not remote else f"{src.stem}_{md5[:8]}{src.suffix}"   # ad məşğuldursa üzərinə yazma — yeni ad
+    name = want if not remote else f"{Path(want).stem}_{md5[:8]}{Path(want).suffix}"   # ad məşğuldursa üzərinə yazma — yeni ad
     try:
         up = gt.upload(src, folder, name=name, mime=mime)
     except gt.TransferError as e:

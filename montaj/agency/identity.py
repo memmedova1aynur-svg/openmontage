@@ -124,3 +124,22 @@ def check_task(client: str, task: dict[str, Any], meta: dict[str, Any] | None = 
     if meta is None:
         return False, "Drive metadatası yoxlanmayıb"
     return source_ready(meta, s, now)
+
+
+def sync(client: str, shoot_date: str, folder_id: str, files: list[dict[str, Any]], registered_by: str) -> dict[str, Any]:
+    """Eyni (müştəri, qovluq, tarix) çəkilişinə yeni fayllar əlavə edir (append-only); çəkiliş yoxdursa qeydiyyatdan keçirir. shoot_id sabit qalır."""
+    c = _client(client)
+    mine = _all()[c]
+    cur = next((s for s in mine.values() if s["folder_id"] == folder_id and s["shoot_date"] == shoot_date), None)
+    if not cur:
+        return register(c, shoot_date, folder_id, files, registered_by)
+    known = {f["id"] for f in cur["files"]}
+    new = [f for f in files if f["id"] not in known]
+    for oc, shoots in _all().items():
+        for x in shoots.values():
+            if x is not cur and {f["id"] for f in new} & {f["id"] for f in x["files"]}:
+                raise IdentityError(f"fayl ID(lər)i başqa çəkilişə aiddir ({oc}/{x['shoot_id']})")
+    if new:
+        cur["files"] += [{"id": f["id"], "name": f.get("name", "")} for f in new]
+        workspace.save(c, SHOOTS, mine)
+    return {"registered": False, "shoot_id": cur["shoot_id"], "added_files": len(new)}

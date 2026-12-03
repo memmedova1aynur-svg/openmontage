@@ -62,3 +62,6 @@ Təhlükəsizlik: (a) gate 3 bayraq; (b) yalnız `link_status=VERIFIED` sessiya 
 
 ## Əlavə təhlükəsizlik (kodla, `dispatch.decide`)
 Təkrar montaj (nəticə/eyni mənbə), yanlış müştəri, yarımçıq yükləmə, paralel icra (bir müştəri = bir aktiv iş, ümumi ≤3), uğursuz sessiya (iddia 3 saatdan çox nəticəsiz → STALE_CLAIM eskalasiya; 3 dürtmədən sonra iddia yoxdursa FAILED_TO_START), təkrar trigger (45 dəq cooldown, 90 dəq başlama gözləmə, ≤3 cəhd). Eskalasiyalar avtomatik təkrar EDİLMİR.
+
+
+**Çəkiliş həyat dövrü (aşkarlama, tarixli montaj qovluğu, baxış/düzəliş/təsdiq):** `SHOOT_LIFECYCLE.md`. Aşkarlama tapşırıq yaratmır; dispetçerin oyatma qaydaları dəyişmir.

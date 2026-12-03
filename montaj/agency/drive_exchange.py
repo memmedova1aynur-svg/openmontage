@@ -164,7 +164,8 @@ def verify_destination(client: str, file_id: str, md5: str) -> dict[str, Any]:
         raise df.FlowError("müştərinin təhvil qovluğu qeyd olunmayıb")
     if not m or m.get("trashed"):
         raise df.FlowError("nəticə faylı Drive-da tapılmadı")
-    if folder not in (m.get("parents") or []):
+    allowed = {folder} | {v["pending"] for v in workspace.load(c, "montage_folders.json", {}).values() if v.get("pending")}
+    if not allowed & set(m.get("parents") or []):
         raise df.FlowError("nəticə faylı bu müştərinin təhvil qovluğunda DEYİL — yanlış müştəriyə yönləndirilib")
     if m.get("md5Checksum") != md5:
         raise df.FlowError("nəticə faylının MD5-i uyğun gəlmir")

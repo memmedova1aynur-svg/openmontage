@@ -94,7 +94,45 @@ def main(argv: list[str] | None = None) -> int:
     gf.add_argument("--md5", default="")
     gf.add_argument("--status", default="WAITING APPROVAL")
     gf.add_argument("--qc", help="JSON: {passed:bool, unverified:[…]}")
+    lc = sub.add_parser("lifecycle", help="çəkiliş aşkarlanması, montaj qovluğu, baxış/düzəliş/təsdiq (Drive)")
+    lc.add_argument("sub", choices=["scan", "provision-montage", "submit", "list", "revise", "approve", "behind"])
+    lc.add_argument("--client")
+    lc.add_argument("--date", help="ISO tarix YYYY-MM-DD")
+    lc.add_argument("--task")
+    lc.add_argument("--file")
+    lc.add_argument("--qc", help="JSON: {passed:bool}")
+    lc.add_argument("--video", nargs="+", help="video_id-lər və ya: all")
+    lc.add_argument("--note", default="")
+    lc.add_argument("--by", default="")
+    lc.add_argument("--category", default="VIDEO RULE")
+    lc.add_argument("--confirmation", default="", help="istifadəçinin təsdiq sözləri (approve üçün məcburi)")
+    lc.add_argument("--dry", action="store_true", help="scan: qeydiyyat etmə")
     a = ap.parse_args(argv)
+    if a.cmd == "lifecycle":
+        from montaj.agency import drive_flow as df
+        from montaj.agency import lifecycle
+
+        ops = lifecycle.RealOps()
+        try:
+            if a.sub == "scan":
+                res = lifecycle.scan(ops, register=not a.dry)
+            elif a.sub == "provision-montage":
+                res = lifecycle.provision_montage(ops, a.client, a.date)
+            elif a.sub == "submit":
+                res = lifecycle.submit_version(ops, a.client, a.task, Path(a.file), json.loads(a.qc or "{}"))
+            elif a.sub == "list":
+                res = lifecycle.review_list(a.client)
+            elif a.sub == "revise":
+                res = lifecycle.request_revision(ops, a.client, a.video[0], a.note, a.by, a.category)
+            elif a.sub == "approve":
+                res = lifecycle.approve(ops, a.client, "all" if a.video == ["all"] else a.video, approved_by=a.by, confirmation=a.confirmation)
+            else:
+                res = lifecycle.behind_the_scenes(ops, a.client, a.date, Path(a.file))
+        except (df.FlowError, ValueError) as e:
+            print(f"XƏTA: {e}", file=sys.stderr)
+            return 2
+        print(json.dumps(res, ensure_ascii=False, indent=1, default=str))
+        return 0
     if a.cmd == "automation" and a.sub == "dispatch-plan":
         from montaj.agency import dispatch
 
