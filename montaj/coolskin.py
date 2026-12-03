@@ -58,11 +58,12 @@ def write_luts(out: Path) -> tuple[Path, Path]:
 
 
 def filter_chain(out: Path) -> str:
+    """Təsdiqlənmiş versiya (Həll 1 v15): qlobal ton çevirmə + ağ neytrallaşdırma. skin_neutral LUT dodaqları
+    qeyri-təbii edir (v14 rədd edildi) — işlədilmir."""
     pw, ps = out / "white_neutral.cube", out / "skin_neutral.cube"
     if not (pw.is_file() and ps.is_file()):
         pw, ps = write_luts(out)
-    return ("colorbalance=rs=-0.004:bs=0.002:rm=-0.018:gm=-0.004:bm=0.022:rh=-0.010:bh=0.010,"
-            f"lut3d={pw},lut3d={ps},colorbalance=rm=-0.012:bm=0.012")
+    return f"hue=h=-5:s=0.88,lut3d={pw}"
 
 
 if __name__ == "__main__":

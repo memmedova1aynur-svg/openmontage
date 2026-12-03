@@ -63,7 +63,7 @@ qeyri-kommersiya yox. Planda `volume`/`vol` yazma — `"auto"` (danışıqdan �
 **SFX.** Videoya və vizual elementə uyğun seçilir; hər SFX bir elementə bağlıdır; element silinirsə SFX də silinir; köhnə versiyadan qalan SFX olmur.
 
 **Rəng.** `look: auto`. Şablon, müştəriyə bağlı sabit filtr, saturation artımı, üz/dəri emalı yoxdur. Brend rəngi yalnız altyazı və qrafikaya aiddir.
-**Rəng — sarılıq/narıncılıq YOX (istifadəçi təsdiqi, 2026-12-01).** Korreksiyadan sonra üz sarı-narıncı olmamalıdır ("sarı işıqda çəkilmiş kimi" — dəfələrlə rədd edilib); ton neytral, azca soyuq, ağ paltar təmiz ağ. Hər korreksiyanın sonunda `montaj/coolskin.py` filtri tətbiq olunur və üz ölçülür: hue ≈ 18–20°, doyma ≤ 0.40 (0.45+ = sarı/narıncı — düzəlt). Kölgə göyərməsin (qara fon neytral qalsın).
+**Rəng — sarılıq/narıncılıq YOX (istifadəçi təsdiqi, 2026-12-01).** Korreksiyadan sonra üz sarı-narıncı olmamalıdır ("sarı işıqda çəkilmiş kimi" — dəfələrlə rədd edilib); ton neytral, azca soyuq, ağ paltar təmiz ağ. Yalnız dəri tonunu seçib solğunlaşdıran LUT İŞLƏTMƏ (Həll 1 v14: üz boz, pomada qeyri-təbii — rədd edildi); bütün rəngləri bərabər çevir: `hue=h=-5:s=0.88` + ağ üçün white_neutral LUT (Həll 1 v15, Reel 1 ilə uyğun). Hər korreksiyanın sonunda və üz ölçülür: hue ≈ 18–20°, doyma ≤ 0.40 (0.45+ = sarı/narıncı — düzəlt). Kölgə göyərməsin (qara fon neytral qalsın).
 
 **Çıxış.** Instagram üçün 1080x1920 (4K göndərilmir), H.264, −14 LUFS, pik ≤−1.5 dBTP. Zəmanət ("sıfır keyfiyyət itkisi", ölçülməmiş vaxt) verilmir.
 
