@@ -1,0 +1,306 @@
+{
+ "client": "_ümumi (bütün müştərilər)",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT8J7Km3msahdZAEeRs",
+   "note": "Montajda sürət limitləməsi (yalnız son səhifə)"
+  },
+  {
+   "type": "session",
+   "ref": "session_01QtEJT93ZW9eUN7yQAdJncX",
+   "note": "Müştəri videolarının gündəlik montajı (son istifadəçi mesajları 12-01)"
+  },
+  {
+   "type": "session",
+   "ref": "session_01QtEJT5uZTPa3pBk3vCKQxB",
+   "note": "Müştəri videolarının gündəlik montajı (ikinci)"
+  },
+  {
+   "type": "branch",
+   "ref": "claude/nice-heisenberg-agm5wc",
+   "note": "coolskin qaydası + final_qa + sinxron qaydası (main-də YOXDUR)"
+  },
+  {
+   "type": "branch",
+   "ref": "claude/rehime-niyazli-video-xdv9i9",
+   "note": "QAYDALAR 2a (main-də YOXDUR)"
+  },
+  {
+   "type": "branch",
+   "ref": "claude/montaj-sistem-v2",
+   "note": "13 müştəri stil skill-i (mint-trainer L, kids-quiz-comedy XB, cobalt-mentor A, olive-calm-explainer AG, kindergarten-simple AH, navy-teacher-editorial, rose-editorial SM, turquoise-expert S, cinematic-editorial X, own-brand-studio, colorblock-office, purple-brand-placeholder, warm-light-greeting) — main-də YOXDUR"
+  },
+  {
+   "type": "user",
+   "ref": "Phase 3 göstərişi 2026-12-02",
+   "note": "istifadəçi mesajı"
+  }
+ ],
+ "access": {
+  "mode": "qismən",
+  "note": "Ümumi sessiyaların çoxu yalnız son səhifə oxunub; 'Creative Video Editing Intelligence' və 'Bu 3skili qur' oxunmayıb"
+ },
+ "experience": {
+  "videos_edited": [],
+  "videos_not_edited": [],
+  "archive_unverified": []
+ },
+ "approved_style": {
+  "captions": [],
+  "music": [],
+  "color": [],
+  "transitions": [],
+  "effects_sfx": [],
+  "hook_cta": [],
+  "framing": [],
+  "audio": [],
+  "delivery": [],
+  "other": []
+ },
+ "corrections": [
+  {
+   "date": "2026-12-01",
+   "quote": "Rəng korreksiyası et deyəndə üzə daha çox sarılıq, narıncılıq vermiş olursan. Yəni biraz soyuq olsun, soyuq tonlar istəyirəm.",
+   "kind": "rəng",
+   "rule": "Üz sarı/narıncı olmasın; neytral, azca soyuq; ağ köynək ağ qalsın",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "gündəlik montaj sessiyaları + branch nice-heisenberg (coolskin)"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "keçidlər arası A rol və B rol arasında belə qəribəlik var... Daha dinamik, axıcı, baxılan montaj... Mahnı isə sakitdir",
+   "kind": "keçid",
+   "rule": "A/B-rol keçidləri hiss olunmasın; montaj daha dinamik; musiqi sakit yox",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "gündəlik montaj sessiyaları"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "bu səfər də səslə görüntü üst-üstə düşmür. Niyə belə oldu ki?",
+   "kind": "digər",
+   "rule": "Audio/video sinxronu: hissələr kadra qədər eyni uzunluqda (nice-heisenberg qaydası)",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "gündəlik montaj sessiyaları"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "Cümlələr hamısı yerindədir, heç nəyi dəyişdirmə... Sadəcə daha dinamik",
+   "kind": "digər",
+   "rule": "Təsdiqlənmiş hissələrə (rəng, kəsim, kadraj) toxunma; yalnız istənəni dəyiş",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "gündəlik montaj sessiyaları"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "ilk sualı veririk... Orada 2 dəfə kadr dəyişir. O yaxşı görüntü deyil... birbaşa bir rol gəlsin",
+   "kind": "keçid",
+   "rule": "Hook-da ardıcıl iki kadr dəyişməsi yox",
+   "confidence": "reported",
+   "scope": "general",
+   "source": "gündəlik montaj sessiyaları"
+  },
+  {
+   "date": "2026-11-25",
+   "quote": "Bu, yalnız Xəyyam üçün deyil, bütün müştərilər üçün ümumi sistem standartı olmalıdır (4–5 dəq/video).",
+   "kind": "digər",
+   "rule": "Video başına 4–5 dəq hədəf; təkrar analiz/lazımsız render yox; sınaqdan keçməyən dəyişiklik main-ə birləşməsin",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "Montajda sürət limitləməsi"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "Bütün müştərilər: üzün sarı və narıncı görünməsinin qarşısını al. Təbii dəri rəngini qoru.",
+   "kind": "rəng",
+   "rule": "Üz sarı/narıncı olmasın; təbii dəri rəngi",
+   "confidence": "user_confirmed",
+   "scope": "all",
+   "source": "istifadəçi, Phase 3 §3"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "Pauzaları danışığın məna və ritminə görə kəs. Son sözləri kəsmə. Səs və görüntü sinxronunu yoxla.",
+   "kind": "kəsim",
+   "rule": "Pauza məna/ritmə görə; son söz kəsilmir; sinxron yoxlanır",
+   "confidence": "user_confirmed",
+   "scope": "all",
+   "source": "istifadəçi, Phase 3 §3"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "Standart olaraq bir keyfiyyətli yekun montaj hazırla. Alternativ variantları yalnız ehtiyac olduqda yarat.",
+   "kind": "digər",
+   "rule": "Bir keyfiyyətli yekun montaj; alternativ yalnız ehtiyac olduqda",
+   "confidence": "user_confirmed",
+   "scope": "all",
+   "source": "istifadəçi, Phase 3 §3"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "4–5 dəqiqəlik montaj müddəti optimallaşdırma hədəfidir, məcburi keyfiyyət məhdudiyyəti deyil.",
+   "kind": "digər",
+   "rule": "4–5 dəq hədəf, məcburi deyil",
+   "confidence": "user_confirmed",
+   "scope": "all",
+   "source": "istifadəçi, Phase 3 §3"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "Birdəfəlik video düzəlişini avtomatik olaraq bütün müştərilər üçün daimi qaydaya çevirmə.",
+   "kind": "digər",
+   "rule": "scope=video qayda avtomatik daimi olmur (precedence.promote)",
+   "confidence": "user_confirmed",
+   "scope": "all",
+   "source": "istifadəçi, Phase 3 §3"
+  }
+ ],
+ "recurring_errors": [
+  "Rəng korreksiyası üzü sarı/narıncı edir (12-01: 'çox videoda')",
+  "Səs/görüntü sinxronu pozulur",
+  "A/B-rol keçidləri qəribə",
+  "Arxa fon çox tünd, kölgələr dərin; kadr əyri",
+  "Musiqi çox sakit, montaj sıxıcı",
+  "Son sözün kəsilməsi; ASR yazılış səhvləri (bütün müştərilər)"
+ ],
+ "skills_files": [],
+ "registry_dna": null,
+ "conflicts": [
+  {
+   "topic": "rəng: sarılıq/soyuq ton",
+   "status": "resolved",
+   "a": {
+    "source": "nice-heisenberg branch + 12-01 istifadəçi sözü",
+    "value": "coolskin filtri, üz hue ≈18–20°, sarı/narıncı yox"
+   },
+   "b": {
+    "source": "main: MONTAJ_QAYDALARI/IS_AXINI 'Görüntü keyfiyyəti'",
+    "value": "look: auto, sabit filtr yoxdur; sarılıq qaydası YAZILMAYIB"
+   },
+   "note": "Main-də boşluq: istifadəçi göstərişi (12-01) hələ main qaydalarında yoxdur. Branch merge-i və ya qaydaya əlavə istifadəçi qərarı ilə",
+   "resolution": "u006 qüvvədədir; coolskin.py + final_qa integration branch-a daxil edildi",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u006"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
+  },
+  {
+   "topic": "pauza həddi",
+   "status": "resolved",
+   "a": {
+    "source": "Error Library g001 / IS_AXINI (2026-11-25)",
+    "value": "saniyə həddi ilə mexaniki kəsim yoxdur"
+   },
+   "b": {
+    "source": "müştəri metodları: Xəyyam 0,55 s; Sura 0,45; Aynur H. 0,35; Günel 0,28; Xəyyam sıxma 0,31→0,2",
+    "value": "müştəri-səviyyəli saniyə hədləri"
+   },
+   "note": "Ümumi qayda ↔ müştəri metodları; müştəri təsdiqli metodları saxlanır, ümumi qayda ilə uzlaşma istifadəçinin qərarıdır",
+   "resolution": "u007: məna və ritm; müştəri hədləri yalnız namizəddir",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u007",
+    "m007"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
+  },
+  {
+   "topic": "keçid (dissolve)",
+   "status": "resolved",
+   "a": {
+    "source": "branch rehime-niyazli QAYDALAR 2a",
+    "value": "dissolve auto 0,3 hər real kəsimdə məcburi"
+   },
+   "b": {
+    "source": "main MONTAJ_QAYDALARI §4",
+    "value": "danışıq kəsimində dissolve yoxdur, sakitlikdə kəsim + 12 ms"
+   },
+   "note": "Rəhimə branch qaydası main-ə daxil olmayıb; Rəhimə üçün 'smooth' istəyi təsdiqlidir",
+   "resolution": "Rəhimə üçün c004 (client DNA) > Master m002; digər müştərilərdə Master qalır",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "c004",
+    "m002"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
+  },
+  {
+   "topic": "güzgü (hflip)",
+   "status": "resolved",
+   "a": {
+    "source": "Xəyyam 2026-11-28 'hər videoda məcburi'; Aygün/Günel/Sura sessiyaları: mirror/hflip",
+    "value": "hflip/mirror tətbiq olunur"
+   },
+   "b": {
+    "source": "main §3 + Rəhimə 2026-11-01",
+    "value": "yalnız istifadəçi istəyəndə"
+   },
+   "note": "Müştəri-səviyyəli: xam çəkiliş güzgü rejimində olduqda mirror; istifadəçi hər müştəri üçün təsdiqləməlidir",
+   "resolution": "Təsdiqli müştərilərdə (Xəyyam, Aygün, Günel) mirror; qalanlarda Master m001",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "c001",
+    "c002",
+    "c003",
+    "m001"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
+  },
+  {
+   "topic": "iş axını",
+   "status": "resolved",
+   "a": {
+    "source": "main §1.3 (3 variant) + 2026-11-25 Sura briefi (3–5 storyboard, seçənə qədər render yox)",
+    "value": "çoxlu storyboard + önizləmə"
+   },
+   "b": {
+    "source": "Montajda sürət limitləməsi 2026-11-25",
+    "value": "video başına 4–5 dəq (50–60 video/gün hədəfi)"
+   },
+   "note": "Hədəf ölçülməyib (Q1–Q3 açıq); 3 variant tələbi ilə uyğunlaşdırma istifadəçi qərarı",
+   "resolution": "u010: bir keyfiyyətli yekun montaj; u011: 4–5 dəq hədəfdir, məcburi deyil",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u010",
+    "u011"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
+  },
+  {
+   "topic": "fon bulanıqlığı/qaraltma",
+   "status": "resolved",
+   "a": {
+    "source": "Rəhimə 2026-11-28/29, Aynur H. 2026-12-01 (istifadəçi)",
+    "value": "blur 'peşəkar deyil, bilinir'; qaraltma yalnız güc 0,2 və davamlı"
+   },
+   "b": {
+    "source": "profil rahime-11 notu (2026-11-01)",
+    "value": "blur 5 + qaraltma 0,35"
+   },
+   "note": "Sonrakı istifadəçi sözü üstündür: blur yox, qaraltma yalnız istəyəndə",
+   "resolution": "c007 + m003: blur yox; qaraltma yalnız istəyəndə",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "c007",
+    "m003"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
+  }
+ ],
+ "open_items": [
+  "main-də olmayan branch-ların (nice-heisenberg, rehime-niyazli, xeyyam-hasanov, montaj-sistem-v2, ayguen-profile, affectionate-goldberg) merge-i yalnız istifadəçi qərarı ilə"
+ ],
+ "notes": []
+}

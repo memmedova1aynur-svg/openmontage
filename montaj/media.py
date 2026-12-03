@@ -88,8 +88,9 @@ def make_proxy(src: Path, dst: Path, has_video: bool, has_audio: bool, hdr: bool
     tmp = dst.with_suffix(".tmp" + dst.suffix)
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(src)]
     if hdr:
-        tm = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,"
-              "zscale=t=bt709:m=bt709:r=tv,")
+        # proksi yalnız analiz/önizləmə üçündür: əvvəl kiçilt, sonra rəng çevir (4K-da 3-4x sürətli)
+        tm = ("scale='min(1280,iw)':-2,zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,"
+              "tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,")
     else:
         tm = ""
     if has_video:

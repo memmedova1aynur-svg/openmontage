@@ -1,0 +1,45 @@
+{
+ "_note": "Avtomatik montaj növbəsinə daxil olma. auto_queue=false → namizəd HOLD olur; istifadəçinin BİRBAŞA tapşırığı bunu keçir. Profillər SİLİNMİR.",
+ "clients": {
+  "Kənan Zərbiyev": {
+   "auto_queue": false,
+   "reason": "Registry v1-də yoxdur; profil statusu 'active' təsdiqlənməyib",
+   "profile": "kenan-zarbiyev"
+  },
+  "Psixosən": {
+   "auto_queue": false,
+   "reason": "Registry v1-də yoxdur; profil statusu 'inactive' təsdiqlənməyib",
+   "profile": "psixosen"
+  },
+  "Rəşad Rəşidov": {
+   "auto_queue": false,
+   "reason": "Registry v1-də yoxdur; profil statusu 'active' təsdiqlənməyib",
+   "profile": "rashad-rashidov"
+  },
+  "Sevinc Məhsimova": {
+   "auto_queue": false,
+   "reason": "Registry v1-də yoxdur; profil statusu 'active' təsdiqlənməyib",
+   "profile": "sevinc-mahsimova"
+  },
+  "Ülkər Rəşidova": {
+   "auto_queue": false,
+   "reason": "Registry v1-də yoxdur; profil statusu 'paused' təsdiqlənməyib",
+   "profile": "ulker-rashidova"
+  },
+  "Aygün Süleymanova": {
+   "auto_queue": true,
+   "reason": "Real profil bərpa olundu (təsdiqlənmiş krem+zeytun rəngləri); Management təyinatı hələ də lazımdır",
+   "profile": "aygun-suleymanova"
+  },
+  "Aynur Məmmədova — Personal Brand": {
+   "auto_queue": false,
+   "reason": "İlkin profil (02.12.2026): rəng/şrift təsdiqlənməyib",
+   "profile": "aynur-mammadova-personal"
+  },
+  "Company Brand": {
+   "auto_queue": false,
+   "reason": "Gələcək agentlik brendi: ad və rənglər təsdiqlənməyib",
+   "profile": "company-brand"
+  }
+ }
+}

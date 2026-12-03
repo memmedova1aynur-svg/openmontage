@@ -97,6 +97,13 @@ def cmd_new(a: argparse.Namespace) -> None:
     options = {"format": a.format or [], "goal": a.goal or [], "style": a.style or [], "extras": a.extras or [],
                "duration": a.duration, "cutMode": a.cut, "aspect": a.aspect, "language": "az", "useAi": False}
     prof = expert_profile(a.client) if a.client else None
+    if a.client:  # Error Prevention: müştərinin təsdiqli qaydaları, Error Library və yoxlamalar yeni montajdan əvvəl avtomatik oxunur (best-effort)
+        try:
+            from montaj.agency import prevention
+
+            print(prevention.summary(a.client))
+        except Exception as _e:  # noqa: BLE001
+            print(f"(qaydalar oxunmadı: {_e})")
     if prof and glossary_terms(prof):
         options["hotwords"] = " ".join(glossary_terms(prof))  # Whisper-ə müştərinin terminləri
     proj = store.load(pid)
@@ -718,6 +725,13 @@ def glossary_terms(prof: dict[str, Any]) -> list[str]:
 def profile_path(name: str) -> Path | None:
     import unicodedata
 
+    try:  # alias → düzgün ad
+        from montaj.agency.names import canonical
+
+        name = canonical(name) or name
+    except ImportError:
+        pass
+
     def norm(x: str) -> str:
         x = x.lower().translate(str.maketrans("əöüğışç", "eougisc"))
         return "".join(ch for ch in unicodedata.normalize("NFKD", x) if ch.isalnum())
@@ -736,6 +750,12 @@ def expert_profile(name: str) -> dict[str, Any] | None:
         x = x.lower().translate(str.maketrans("əöüğışç", "eougisc"))
         return "".join(ch for ch in unicodedata.normalize("NFKD", x) if ch.isalnum())
     d = Path(__file__).resolve().parent.parent / "templates" / "expert-reels" / "experts"
+    try:  # alias (köhnə/səhv yazılış) → düzgün müştəri adı
+        from montaj.agency.names import canonical
+
+        name = canonical(name) or name
+    except ImportError:
+        pass
     want = norm(name)
     for f in sorted(d.glob("*.json")):
         if f.name.startswith("_"):

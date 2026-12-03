@@ -26,6 +26,21 @@ def analysis_path(project_dir: Path, mid: str) -> Path:
     return project_dir / "analysis" / f"{mid}.json"
 
 
+def _global_cache_path(project_dir: Path, m: dict[str, Any], language: str, hotwords: str | None) -> Path | None:
+    """Faylın barmaq izi (ölçü + ilk/son 1 MiB) + model + dil + lüğət → qlobal keş açarı. Fayl yoxdursa (şəkil və s.) keş yoxdur."""
+    import hashlib
+
+    from montaj.config import data_dir
+
+    src = project_dir / m["file"]
+    if not src.is_file() or m.get("isImage"):
+        return None
+    from montaj.master.handoff import fingerprint
+
+    k = hashlib.sha1(f"{fingerprint(src)}|{transcribe.DEFAULT_MODEL}|{language}|{hotwords or ''}|v1".encode()).hexdigest()[:24]
+    return data_dir() / "analysis_cache" / f"{k}.json"
+
+
 def analyze_media(project_dir: Path, m: dict[str, Any], language: str = "az",
                   progress=None, hotwords: str | None = None) -> dict[str, Any]:
     """Transkript (varsa) + səssizlik. Nəticə diskdə keşlənir."""
@@ -39,6 +54,13 @@ def analyze_media(project_dir: Path, m: dict[str, Any], language: str = "az",
         # mənbə və analiz parametrləri dəyişməyibsə — təkrar transkripsiya yoxdur
         if cached.get("key") == key:
             return cached
+    gpath = _global_cache_path(project_dir, m, language, hotwords)   # layihələr arası keş: eyni fayl başqa layihədə təkrar analiz olunmur
+    if gpath and gpath.is_file():
+        g = json.loads(gpath.read_text(encoding="utf-8"))
+        g["mediaId"], g["key"], g["reusedFromGlobalCache"] = m["id"], key, True
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(g, ensure_ascii=False), encoding="utf-8")
+        return g
     res: dict[str, Any] = {"mediaId": m["id"], "key": key, "duration": m["duration"], "words": [], "silences": [],
                            "transcribed": False, "language": None}
     if m.get("isImage"):
@@ -51,12 +73,17 @@ def analyze_media(project_dir: Path, m: dict[str, Any], language: str = "az",
         if transcribe.available()["installed"]:
             try:
                 t = transcribe.transcribe(src, 0.0, float(m["duration"]), language, hotwords)
+                if hotwords:  # ə/e, ğ/x/q kimi ASR qarışıqlıqları: müştəri lüğətindəki yazılışa (yalnız hərf-qarışıqlığı fərqi)
+                    t["words"], _snapped = transcribe.snap_glossary(t["words"], hotwords.split())
                 res.update(words=t["words"], transcribed=True, language=t["language"],
                            languageProbability=t["languageProbability"], text=t["text"], model=t["model"])
             except Exception as e:  # noqa: BLE001
                 res["transcribeError"] = str(e)[-300:]
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(res, ensure_ascii=False), encoding="utf-8")
+    if gpath and res.get("transcribed", True):
+        gpath.parent.mkdir(parents=True, exist_ok=True)
+        gpath.write_text(json.dumps(res, ensure_ascii=False), encoding="utf-8")
     return res
 
 

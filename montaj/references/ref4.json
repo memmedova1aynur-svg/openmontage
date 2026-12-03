@@ -1,0 +1,57 @@
+{
+ "name": "ref4",
+ "schema": 1,
+ "source": {
+  "file_name": "1Ef1U5a-uGCmandqrNsjSmouzA4Lsdchm.mp4",
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 51.6
+ },
+ "rhythm": {
+  "cuts": 11,
+  "shots": 9,
+  "avg_shot_s": 5.72,
+  "median_shot_s": 3.2,
+  "longest_shot_s": 13.1,
+  "shots_under_1s_pct": 0,
+  "cuts_in_first_3s": 2,
+  "cuts_per_third": [
+   6,
+   2,
+   3
+  ],
+  "cuts_per_10s": 2.1
+ },
+ "cut_times": [
+  0.03,
+  1.77,
+  4.03,
+  9.97,
+  12.33,
+  12.37,
+  20.63,
+  23.83,
+  36.93,
+  36.97,
+  39.13
+ ],
+ "audio": {
+  "loudness_lufs": -13.9,
+  "loudness_range_lu": 2.5,
+  "silence_s": 1.2
+ },
+ "decisions": {
+  "hook_method": "Qaranlıq siluetdən işığa açılış (reveal), ardınca açar söz SATIŞ qızıl 3D böyük + 'lazımdır' əyri yazı",
+  "typography": "Qızıl/neon 3D açar söz, kiçik əyri qövslü köməkçi cümlə, dairəvi neon yazı (sizcə mən elə danışıram?), qırmızı TV/ekran içində yazı",
+  "transitions": "Hərəkət bulanıqlığı (motion blur) flaş keçidi, ani yaxın plana kəsim, qara fona tam kadr keçid",
+  "broll_use": "Qara fonda qırmızı TV/ekran animasiya kartları (tam kadr, ekspert görünmür); real B-roll yox",
+  "composition": "Geniş plan (oturur, bütün gövdə) və yaxın plan arası dəyişir; fon dekor yazılı divar; Instagram etiketi sabit",
+  "sound": "-13.9 LUFS",
+  "retention": "Kəsim üçdə-birlər üzrə bərabər (6/2/3); plan ölçüsü dəyişimi + tam kadr animasiya",
+  "ad_principles": "Tətbiq sahəsi: yalnız istifadəçinin öz marketinq videoları (müştəri profilinə bağlı deyil). Marketinq/satış/xidmət mövzusu; açar söz animasiyası + sözə bağlı yazı"
+ },
+ "inferred_by_agent": true,
+ "approved_by_user": true,
+ "note": "Ölçülər avtomatikdir. `decisions` agentin kontakt şəklinə baxıb çıxardığı FƏRZİYYƏDİR; istifadəçi təsdiq edənə qədər qayda deyil."
+}

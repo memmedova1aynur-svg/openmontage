@@ -72,7 +72,9 @@ def test_single_rule_file_is_entry_point():
     for must in ("framefix", "hook-design", "caption-typography", "broll-function", "look: auto", "--remember", '"auto"',
                  "3 storyboard", "variants <pid>", "fikir bitəndən sonra", "montaj.kits", "montaj.refstyle", "atelier", "--rejected"):
         assert must in rules
-    assert "tighten" not in rules and "standart 1 variant" not in rules
+    # `tighten.py` Xəyyam resepti skriptidir (montaj/recipes/xeyyam_pipeline, integration branch-dan) — köhnə silinmiş alət deyil
+    assert (root / "montaj" / "recipes" / "xeyyam_pipeline" / "tighten.py").exists()
+    assert "tighten" not in rules.replace("tighten.py", "") and "standart 1 variant" not in rules
     # köhnə qayda faylları silinib, istinad qalmayıb
     for gone in ("SESSIYA_TELIMATI", "YENI_SESSIYA_PROMPTU", "KURS_SESSIYA_PROMPTU", "BUDCE_YOLU", "KINO_DILI"):
         assert not (root / "montaj" / f"{gone}.md").exists()

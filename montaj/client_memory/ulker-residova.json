@@ -1,0 +1,44 @@
+{
+ "client": "Ülkər Rəşidova",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT5XpkLFSE9SzFp4J9z",
+   "note": "29.11 sessiya yalnız adla açılıb; agent 'nə istəyirsiniz?' deyib; montaj YOXDUR (tam oxunub)"
+  }
+ ],
+ "access": {
+  "mode": "tam"
+ },
+ "experience": {
+  "videos_edited": [],
+  "videos_not_edited": [],
+  "archive_unverified": [
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] Bu sessiyada heç bir material/tapşırıq verilməyib"
+  ]
+ },
+ "approved_style": {
+  "captions": [],
+  "music": [],
+  "color": [],
+  "transitions": [],
+  "effects_sfx": [],
+  "hook_cta": [],
+  "framing": [],
+  "audio": [],
+  "delivery": [],
+  "other": []
+ },
+ "corrections": [],
+ "recurring_errors": [],
+ "skills_files": [],
+ "registry_dna": null,
+ "conflicts": [],
+ "open_items": [
+  "Müştərinin tapşırığı və materialı hələ gəlməyib"
+ ],
+ "notes": [
+  "Təsdiqlənmiş montaj təcrübəsi və üslub yoxdur — yalnız profil faylı (repo məlumatı, istifadəçi təsdiqi deyil)"
+ ]
+}

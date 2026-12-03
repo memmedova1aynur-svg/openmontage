@@ -1,0 +1,177 @@
+{
+ "client": "Sura Malik",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT4rrCzaYpDGAKuNbx1",
+   "note": "Sura Malik (26.11.26 qovluğu, 14 Reels)"
+  },
+  {
+   "type": "session",
+   "ref": "session_01QtEJT6rKGFcxquo6R9GxtZ",
+   "note": "Sura Malik Təlim (7 dərs videosu)"
+  },
+  {
+   "type": "session",
+   "ref": "session_01QtEJT5Sgw669ZPfbLmyC8p",
+   "note": "Sura 2 video"
+  },
+  {
+   "type": "session",
+   "ref": "session_01QtEJT6xScaHARYGt7sCoXJ",
+   "note": "brif, Drive linki boş"
+  },
+  {
+   "type": "session",
+   "ref": "session_01QtEJT7gSUuSQEGyVPbE1Ro",
+   "note": "laktasiya kursu, Drive kvotası"
+  },
+  {
+   "type": "profile",
+   "ref": "templates/expert-reels/experts/sura-malik.json",
+   "note": "profil: 10 history qeydi"
+  },
+  {
+   "type": "user",
+   "ref": "Phase 3 göstərişi 2026-12-02",
+   "note": "istifadəçi mesajı"
+  }
+ ],
+ "access": {
+  "mode": "qismən",
+  "note": "Əsas sessiyanın çox hissəsi və təlim sessiyasının əvvəli oxunmayıb; üslub qaydalarının çoxu agent qərarıdır (istifadəçi təsdiqi dəqiq deyil)"
+ },
+ "experience": {
+  "videos_edited": [
+   {
+    "name": "Sura 2 video (~1:54, cəza mövzusu)",
+    "date": "2026-11-25",
+    "state": "təhvil verilib (A/B/C altyazı variantı, rəng C, Mixkit); seçim cavabı oxunmayıb"
+   },
+   {
+    "name": "14 Reels (26.11.26 qovluğu)",
+    "date": "2026-11-30",
+    "state": "düzəliş gözləyir; 1080x1920, -14 LUFS"
+   },
+   {
+    "name": "7 təlim dərsi 1920x1080 (5:13–8:54)",
+    "date": "2026-11-30",
+    "state": "düzəliş gözləyir"
+   },
+   {
+    "name": "profil history: sura-01…09 + sura-ana-sudu (sınaq, 'çox qəşəngdi')",
+    "date": null,
+    "state": "profildə qeyd olunub"
+   }
+  ],
+  "videos_not_edited": [],
+  "archive_unverified": [
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] Laktasiya kursu böyük videoları (3 Noy): Drive kvotası, montaj olmayıb",
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] Montaj brifi (25 Noy): Drive linki '<LİNK>' boş qalıb",
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] 6361FE55 (reytinq): rəqəmlər dəyişdiyi üçün buraxılıb",
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] 95F303EE (danışıq yox)"
+  ]
+ },
+ "approved_style": {
+  "captions": [
+   "Reels: açıq çəhrayı qutuda ağ yazı oxunmur (kontrast 1,33) → qutu tündləşdirildi; təlim dərslərində altyazı YOX (agent qərarı)"
+  ],
+  "music": [
+   "Reels/Sura 2: Mixkit, danışıqdan ~16 LU aşağı; təlim dərsləri: musiqi yox"
+  ],
+  "color": [
+   "profilə görə standart rəng C; HDR → SDR"
+  ],
+  "transitions": [],
+  "effects_sfx": [
+   "Reels-də yalnız hook kartı; vurğu kartları üzü/IG zonasını örtdüyü üçün çıxarıldı",
+   "dəstlər: milkglass, glasscaps, viewfinder, editorial, pblur, notification, frame"
+  ],
+  "hook_cta": [
+   "Hər Reels-də hook kartı; kamera vizörü yalnız mövzuya uyğun hook-da; karuselə CTA 'Göndərin' + 'MÜƏLLİM'"
+  ],
+  "framing": [
+   "Reels: güzgü çevirmə hamısına tətbiq edilib (sessiya qeydi); təlim: reframe/güzgü yox, giriş yazısı yalnız danışmağa başlayanda"
+  ],
+  "audio": [],
+  "delivery": [],
+  "other": [
+   "Kəsim: 0,45 s-dən uzun pauzalar kəsilir (Sura 2); 3–5 storyboard, seçənə qədər render yox, profilə yazmaq yalnız təsdiqdən sonra"
+  ]
+ },
+ "corrections": [
+  {
+   "date": "2026-11-25",
+   "quote": "Mən seçənə qədər render etmə. Seçimdən sonra tam render bir dəfə, preflight və verify ilə.",
+   "kind": "digər",
+   "rule": "Storyboard variantları → seçim → tək tam render",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT4rrCzaYpDGAKuNbx1"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "Suranın səhifəsində laktasiya mövzularını... arxa plana qoyacağıq... mövzumuz daha çox bağça həyatı, 0-6 yaş uşaq inkişafıdır.",
+   "kind": "məzmun",
+   "rule": "Yeni mövqe: 0–6 yaş inkişaf, bağça, müəllim təlimləri",
+   "confidence": "reported",
+   "scope": "client",
+   "source": "session_01QtEJT4rrCzaYpDGAKuNbx1"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "Sura: bağça həyatı, 0–6 yaş inkişafı və mütəxəssis hazırlığı istiqamətini nəzərə al. Laktasiya biliklərini silmə.",
+   "kind": "məzmun",
+   "rule": "Mövqe: bağça həyatı, 0–6 yaş, mütəxəssis hazırlığı; laktasiya bilikləri saxlanır",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "istifadəçi, Phase 3 §3"
+  }
+ ],
+ "recurring_errors": [
+  "ASR Azərbaycan sözlərini səhv tanıyır (DEHB, müşafatlandırmaq)",
+  "Kəsim söz fraqmentinin ortasına düşür",
+  "Kartlar üzü və IG hesab adı zonasını örtür",
+  "Uzun videolarda render yaddaşı (13 GB)",
+  "Drive böyük fayl kvotası"
+ ],
+ "skills_files": [
+  "templates/expert-reels/experts/sura-malik.json",
+  "branch claude/sura-malik-video-editing-2nixiy (HDR sürət düzəlişləri)",
+  "instagram-clients/sura-malik/voice.md (yerli, Drive-da yoxdur)"
+ ],
+ "registry_dna": {
+  "brand": "Laktasiya və uşaq inkişafı üzrə təlimçi.",
+  "editing": "İsti, etibarlı ekspert tonu; real təlim kadrları, təbii rəng, aydın altyazı."
+ },
+ "conflicts": [
+  {
+   "topic": "mövqe / auditoriya",
+   "status": "resolved",
+   "a": {
+    "source": "Registry v1",
+    "value": "Laktasiya və uşaq inkişafı üzrə təlimçi"
+   },
+   "b": {
+    "source": "istifadəçi 2026-12-01 (Sura sessiyası)",
+    "value": "laktasiya arxa plana; mövzu bağça həyatı, 0–6 yaş inkişaf, müəllim təlimləri"
+   },
+   "note": "Registry köhnəlmiş ola bilər — istifadəçi təsdiqləməlidir",
+   "resolution": "Sura: bağça həyatı + 0–6 yaş + mütəxəssis hazırlığı; laktasiya bilikləri saxlanır (Registry v1 köhnəlib)",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u003",
+    "r001"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
+  }
+ ],
+ "open_items": [
+  "1–14 üçün istifadəçi düzəliş siyahısı gözlənilir",
+  "Karusel: IG hesab adı və 'Təsdiq' gözlənilir",
+  "Drive linki ('<LİNK>') göndərilməyib"
+ ],
+ "notes": []
+}

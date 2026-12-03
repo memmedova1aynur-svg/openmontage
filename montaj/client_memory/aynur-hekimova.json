@@ -1,0 +1,178 @@
+{
+ "client": "Aynur Həkimova",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT7ugwnVzwiayqpbi5X",
+   "note": "Aynur Həkimova (25.11–01.12)"
+  },
+  {
+   "type": "profile",
+   "ref": "templates/expert-reels/experts/aynur-hakimova.json",
+   "note": "profil: history boşdur — real montajlar yazılmayıb"
+  },
+  {
+   "type": "branch",
+   "ref": "claude/aynur-hakimova-video-sr276l",
+   "note": "render: wbPreserve və s."
+  },
+  {
+   "type": "user",
+   "ref": "Phase 3 göstərişi 2026-12-02",
+   "note": "istifadəçi mesajı"
+  }
+ ],
+ "access": {
+  "mode": "qismən",
+  "note": "Yalnız ~11-29 21:44 → 12-01 17:16 oxunub"
+ },
+ "experience": {
+  "videos_edited": [
+   {
+    "name": "Divan çəkilişi, tam video (7:51)",
+    "date": "2026-11-29",
+    "state": "təhvil verilib"
+   },
+   {
+    "name": "Divan çəkilişindən 8 reel (48–72 s)",
+    "date": "2026-11-30",
+    "state": "təhvil verilib"
+   },
+   {
+    "name": "'Ali təhsil varsa, niyə dayə kimi işləməlidir?' (komment cavabı) v1–v4 (54–68 s)",
+    "date": "2026-12-01",
+    "state": "düzəliş gözləyir (v4 17:16)"
+   }
+  ],
+  "videos_not_edited": [],
+  "archive_unverified": [
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] sessiyanın 11-29-dan əvvəlki hissəsi oxunmayıb"
+  ]
+ },
+ "approved_style": {
+  "captions": [
+   "Montserrat; reellərdə tünd yaşıl qutu; tam videoda krem-yaşıl qutu"
+  ],
+  "music": [
+   "Reellərdə yumşaq fon musiqisi ('Close Up'); uzun tam çəkilişdə musiqi yox"
+  ],
+  "color": [
+   "Ağ balansı soyudulur (8000K / 7800K), dəri qırmızılığı azaldılır"
+  ],
+  "transitions": [],
+  "effects_sfx": [
+   "Kənar tündləşməsi/vinyetka minimum; fon bulanıqlaşdırılmadı"
+  ],
+  "hook_cta": [
+   "Komment cavabı Reels: yuxarıda IG şərh kartı hook rolunda, komenti oxuduğu hissə kəsilir"
+  ],
+  "framing": [
+   "Yaxın kadr; əyrilik düzəlişi (1,5°); 9:16"
+  ],
+  "audio": [
+   "−14,1…−14,7 LUFS, pik ~−2,0 dBTP"
+  ],
+  "delivery": [],
+  "other": []
+ },
+ "corrections": [
+  {
+   "date": "2026-11-29",
+   "quote": "Video niyə qırmızıdır?",
+   "kind": "rəng",
+   "rule": "Ağ balansını yoxla; dəri R/G ~1,44–1,49",
+   "confidence": "reported",
+   "scope": "client",
+   "source": "session_01QtEJT7ugwnVzwiayqpbi5X"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "Sarılığı, narıncılığı çıxart... soyuq tonda... Arxanın tündlüyü də çox tünd olub",
+   "kind": "rəng",
+   "rule": "Soyuq/neytral ton; kölgə/vinyetka minimum",
+   "confidence": "reported",
+   "scope": "general",
+   "source": "session_01QtEJT7ugwnVzwiayqpbi5X"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "Arxa fon çox bulanıqdır və hiss olunur... Saçın kənarları yaxşı görünmür.",
+   "kind": "effekt",
+   "rule": "Fon bulanıqlığı yalnız artefaktsız olarsa",
+   "confidence": "reported",
+   "scope": "general",
+   "source": "session_01QtEJT7ugwnVzwiayqpbi5X"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "Komenti oxuduğu hissəni kəsək, birbaşa cavab verdiyi hissəni qoyaq",
+   "kind": "məzmun",
+   "rule": "Komment kartı + birbaşa cavab",
+   "confidence": "reported",
+   "scope": "client",
+   "source": "session_01QtEJT7ugwnVzwiayqpbi5X"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "A, O, U kimi etdiyi yerlərə ehtiyac yoxdur, fasilələri falan. Daha peşəkar bir Reels",
+   "kind": "kəsim",
+   "rule": "Tərəddüd səsləri və fasilələr sıxılır",
+   "confidence": "reported",
+   "scope": "client",
+   "source": "session_01QtEJT7ugwnVzwiayqpbi5X"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "Aynur Həkimova: dinamik və sıx montaj.",
+   "kind": "kəsim",
+   "rule": "Dinamik, sıx montaj",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "istifadəçi, Phase 3 §3"
+  }
+ ],
+ "recurring_errors": [
+  "Əyri kadr",
+  "İsti/qırmızı-sarı ton",
+  "Həddindən tünd arxa fon",
+  "Bulanıq fon + saç kənarı artefaktı"
+ ],
+ "skills_files": [
+  "branch claude/aynur-hakimova-video-sr276l",
+  "Drive qovluğu 'Aynur x 24.11.26' (1S-CnA8…) — Control Center ilə təsdiqli"
+ ],
+ "registry_dna": {
+  "brand": "Bağça rəhbərliyi.",
+  "editing": "Rəhbər portreti, real iş prosesi, təmkinli kəsim."
+ },
+ "conflicts": [
+  {
+   "topic": "kəsim ritmi",
+   "status": "resolved",
+   "a": {
+    "source": "Registry v1",
+    "value": "təmkinli kəsim"
+   },
+   "b": {
+    "source": "istifadəçi 2026-12-01",
+    "value": "sıx, daha dinamik, peşəkar Reels; A/O/U və fasilələr çıxarılsın"
+   },
+   "note": "Təsdiqli son istifadəçi göstərişi üstündür; registry-ni yeniləmək lazımdır",
+   "resolution": "Dinamik və sıx montaj (u004) Registry-nin 'təmkinli'sini əvəz edir",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u004",
+    "r002"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
+  }
+ ],
+ "open_items": [
+  "v4 təsdiqi gözlənilir; montaj yalnız səs ölçmələrinə görə, qulaqla dinlənməyib"
+ ],
+ "notes": [
+  "Profilin history sahəsi boşdur, halbuki ən azı 17 reel təhvil verilib → yaddaş boşluğu (bu faylla doldurulur)"
+ ]
+}

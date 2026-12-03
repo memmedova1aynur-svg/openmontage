@@ -1,0 +1,167 @@
+{
+ "_note": "AGENCY 2027 — Instagram Client Registry (Drive sənədi 1K7HX9gT…, 2026-12-02, 21 profil). Reyestrdə olmaq montaj İCAZƏSİ DEYİL. service_scope: confirmed = xidmət həcmi/istiqaməti təsdiqli; unconfirmed = fəaliyyət istiqaməti təsdiqlənməyib → tapşırıq YÖNLƏNDİRİLMİR; shoot_montage_only = yalnız çəkiliş/montaj (Nilufər). Validə daimi müştəri deyil. Xidmət həcmi təxmin edilmir. 'confirmed' = sənəddə 'təsdiqlənməyib' siyahısında olmamaq (konkret xidmət paketi sənəddə yazılmayıb).",
+ "allowed_types_by_scope": {
+  "shoot_montage_only": [
+   "MONTAJ",
+   "KORREKSIYA",
+   "BTS_FUNNY"
+  ]
+ },
+ "not_permanent": [
+  "Validə"
+ ],
+ "profiles": [
+  {
+   "n": 1,
+   "name": "Şəxsi brend",
+   "instagram": "https://www.instagram.com/1aynurmemmedova/",
+   "workspace_client": "Aynur Məmmədova — Personal Brand",
+   "service_scope": "confirmed",
+   "name_confirmed": "istifadəçi 2026-12-02: «Şəxsi brend» = «Aynur Məmmədova — Personal Brand» (eyni layihə)"
+  },
+  {
+   "n": 2,
+   "name": "Sura Malik",
+   "instagram": "https://www.instagram.com/sura.mmalik/",
+   "workspace_client": "Sura Malik",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 3,
+   "name": "Nərgiz Məmmədova",
+   "instagram": "https://www.instagram.com/englishwithnargiz_/",
+   "workspace_client": "Nərgiz Məmmədova",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 4,
+   "name": "Aytən Cəlilova",
+   "instagram": "https://www.instagram.com/aytan.calilova/",
+   "workspace_client": "Aytən Cəlilova",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 5,
+   "name": "Aygün Süleymanova",
+   "instagram": "https://www.instagram.com/aygun.suleymanova._/",
+   "workspace_client": "Aygün Süleymanova",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 6,
+   "name": "Xəyyam Həsənov",
+   "instagram": "https://www.instagram.com/xeyyam.hasan/",
+   "workspace_client": "Xəyyam Həsənov",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 7,
+   "name": "Xalidə Baycan",
+   "instagram": "https://www.instagram.com/xalide.baycan/",
+   "workspace_client": "Xalidə Baycan",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 8,
+   "name": "Aynur Həkimova",
+   "instagram": "https://www.instagram.com/aynur.hekimova/",
+   "workspace_client": "Aynur Həkimova",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 9,
+   "name": "Günel Dəmirova",
+   "instagram": "https://www.instagram.com/gunel.damirova/",
+   "workspace_client": "Günel Dəmirova",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 10,
+   "name": "Pikment",
+   "instagram": "https://www.instagram.com/pikment.az/",
+   "workspace_client": "Pikment",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 11,
+   "name": "DataClone",
+   "instagram": "https://www.instagram.com/data.clone/",
+   "workspace_client": "DataClone",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 12,
+   "name": "Lamiyə İsmayılova",
+   "instagram": "https://www.instagram.com/lamiya__ismayilova/",
+   "workspace_client": "Lamiyə İsmayılova",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 13,
+   "name": "Rəhimə Niyazlı",
+   "instagram": "https://www.instagram.com/rehimeniyazli/",
+   "workspace_client": "Rəhimə Niyazlı",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 14,
+   "name": "Ülkər Rəşid",
+   "instagram": "https://www.instagram.com/ulkerrashid/",
+   "workspace_client": "Ülkər Rəşidova",
+   "service_scope": "unconfirmed"
+  },
+  {
+   "n": 15,
+   "name": "Rəşad Rəşidov",
+   "instagram": "https://www.instagram.com/rashadrashhidov/",
+   "workspace_client": null,
+   "service_scope": "unconfirmed"
+  },
+  {
+   "n": 16,
+   "name": "Kənan Zərbiyev",
+   "instagram": "https://www.instagram.com/kanan.zarbiyev/",
+   "workspace_client": null,
+   "service_scope": "unconfirmed"
+  },
+  {
+   "n": 17,
+   "name": "Murad Elxan",
+   "instagram": "https://www.instagram.com/murad.elkhan/",
+   "workspace_client": "Murad Elxan",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 18,
+   "name": "Psixosən",
+   "instagram": "https://www.instagram.com/psixosen/",
+   "workspace_client": null,
+   "service_scope": "unconfirmed"
+  },
+  {
+   "n": 19,
+   "name": "Sevinc Məhsimova",
+   "instagram": "https://www.instagram.com/sevincmehsimova/",
+   "workspace_client": null,
+   "service_scope": "unconfirmed"
+  },
+  {
+   "n": 20,
+   "name": "Səidə Əliyeva",
+   "instagram": "https://www.instagram.com/_seideeliyeva/",
+   "workspace_client": "Səidə Əliyeva",
+   "service_scope": "confirmed"
+  },
+  {
+   "n": 21,
+   "name": "Nilufər Mehdiyeva",
+   "instagram": "https://www.instagram.com/nilufermehdiyeva/",
+   "workspace_client": "Nilufər Mehdiyeva",
+   "service_scope": "shoot_montage_only"
+  }
+ ],
+ "_decisions": [
+  "2026-12-02: xidmət həcmi təsdiqlənməmiş müştərilər (Ülkər, Rəşad, Kənan, Psixosən, Sevinc) BLOCKED qalır (istifadəçi).",
+  "2026-12-02: Company Brand layihəsinə toxunulmur (istifadəçi)."
+ ]
+}

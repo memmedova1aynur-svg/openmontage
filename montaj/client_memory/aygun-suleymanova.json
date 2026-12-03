@@ -1,0 +1,175 @@
+{
+ "client": "Aygün Süleymanova",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT4vjs4mCv5VCbVZNDj",
+   "note": "Aygün Süleymanova (25–30.11): istifadəçi mesajları tam oxunub"
+  },
+  {
+   "type": "session",
+   "ref": "session_01QtEJT7z67B5aU7zkMx8KdP",
+   "note": "köhnə arxivli sessiya (24–25.11), qismən"
+  },
+  {
+   "type": "profile",
+   "ref": "templates/expert-reels/experts/aygun-suleymanova.json",
+   "note": "profil bərpa olundu (branch ayguen-profile)"
+  },
+  {
+   "type": "user",
+   "ref": "Phase 3 göstərişi 2026-12-02",
+   "note": "istifadəçi mesajı"
+  }
+ ],
+ "access": {
+  "mode": "tam (bu sessiya, istifadəçi mesajları)"
+ },
+ "experience": {
+  "videos_edited": [
+   {
+    "name": "Video 11 (429C86FE, ~57,9 s)",
+    "date": "2026-11-29",
+    "state": "düzəliş gözləyir (sinxron təsdiqi yox)"
+   },
+   {
+    "name": "köhnə sessiya: Aygün 09 Aktiv xatırlama v2 (36 s), video 4 v2 və b.",
+    "date": "2026-11-24/25",
+    "state": "təhvil verilib (qismən məlumat)"
+   }
+  ],
+  "videos_not_edited": [],
+  "archive_unverified": [
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] Drive qovluğundakı digər 15 xam fayl (03C15641, 11BC7486, 1EB8FB92, 2529A27F, 46BB6B42, 6657FBF3, 90BA7991, A7883A87, C0699B09, C2543F85, D67FCB18, D768D719, E64E0BC3, F5BFB523, FB4DE539)",
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] Təkrar cütlər: D67FCB18/C2543F85, D768D719/E64E0BC3"
+  ]
+ },
+ "approved_style": {
+  "captions": [],
+  "music": [],
+  "color": [
+   "Krem + zeytun yaşılı (istifadəçi seçimi); video rəngi: qaraltma YOX; olduğu kimi və ya doğru korreksiya; look: null; yazı arxasında qaranlıq veil yox; yazı tünd zeytun"
+  ],
+  "transitions": [],
+  "effects_sfx": [],
+  "hook_cta": [],
+  "framing": [
+   "Masa kadrın yalnız aşağı ~15 %-i; rakurs/əyrilik düzəlsin (köhnə profil: rotate yox — ziddiyyət)"
+  ],
+  "audio": [],
+  "delivery": [],
+  "other": [
+   "Güzgü: hamısı sonda çevrilir (mirrorAll); yavaşlatma YOX; təkrar mövzuda yalnız yaxşı variant"
+  ]
+ },
+ "corrections": [
+  {
+   "date": "2026-11-25",
+   "quote": "Bütün videoları ən sonda çevirərsən güzgü effekti ilə çəkilib",
+   "kind": "kadraj",
+   "rule": "mirrorAll",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT4vjs4mCv5VCbVZNDj"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Video yarım çıxdı. Rakursu ayarlamamışsan... Eğriliği düzeltməmişsən. Renk koreksiyasını doğru etməmişsən. Qaraltmışsan sanki",
+   "kind": "rəng",
+   "rule": "Qaraltma yox; rakurs/əyrilik düzəlt; tam video",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT4vjs4mCv5VCbVZNDj"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Yavaşlatma etmə - səs ilə danışıq yəni görüntü üst üstə düşsün",
+   "kind": "digər",
+   "rule": "Yavaşlatma yox; yalnız səs 0,2 s irəli",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT4vjs4mCv5VCbVZNDj"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Bu mövzu 2dəfə çəkilibsə video 11-i sil",
+   "kind": "məzmun",
+   "rule": "Təkrar mövzuda yalnız biri (agent 11-i saxlayıb 1-i çıxardı — niyyət təsdiqi gözlənilir)",
+   "confidence": "reported",
+   "scope": "client",
+   "source": "session_01QtEJT4vjs4mCv5VCbVZNDj"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "Aygün: əvvəlki təsdiqlənmiş krem və zeytun profilini qoru. Kadr əyriliyini lazım olduqda təbii şəkildə düzəlt.",
+   "kind": "kadraj",
+   "rule": "Krem+zeytun profili saxlanır; əyrilik lazım olduqda təbii düzəlir",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "istifadəçi, Phase 3 §3"
+  }
+ ],
+ "recurring_errors": [
+  "Səs/görüntü sinxronu (video 11, 3 cəhd)",
+  "Rakurs/əyrilik və qaraltma",
+  "Video qeyri-tam (11 s)"
+ ],
+ "skills_files": [
+  "templates/expert-reels/experts/aygun-suleymanova.json (branch ayguen-profile-video-edit-0sksqo)",
+  "branch claude/google-drive-folder-qxldd7"
+ ],
+ "registry_dna": {
+  "brand": "Psixologiya tələbəsi.",
+  "editing": "Səmimi refleksiya; klinik ekspertlik iddiası yox."
+ },
+ "conflicts": [
+  {
+   "topic": "fəaliyyət təsviri",
+   "status": "resolved",
+   "a": {
+    "source": "Registry v1",
+    "value": "Psixologiya tələbəsi; klinik ekspertlik iddiası yox"
+   },
+   "b": {
+    "source": "branch ayguen-profile (29.11) / magical-planck (23.11)",
+    "value": "'Öyrənmə, yaddaş və öz-özünü təşkil üzrə praktik məsləhətlər' / 'Psixoloq və təlimçi'"
+   },
+   "note": "Üç mənbə üç təsvir verir; titul yalnız danışıqdan/istifadəçidən (profil qaydası) — istifadəçi təsdiqi lazımdır",
+   "resolution": "Təsdiqli profil təsviri (level 2) Registry-ni (level 5) əvəz edir; titul yalnız danışıqdan/istifadəçidən",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "c-profile",
+    "r-registry"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
+  },
+  {
+   "topic": "əyrilik/rotate",
+   "status": "resolved",
+   "a": {
+    "source": "profil cautions (branch 29.11): 'rotate tətbiq olunmur: divar düzdür, framefix ölçməsi yanlışdır'",
+    "value": "rotate yox"
+   },
+   "b": {
+    "source": "istifadəçi 2026-11-29 (Aygün sessiyası)",
+    "value": "'Eğriliği düzeltməmişsən... rakursu ayarlamamışsan'"
+   },
+   "note": "Eyni gün iki əks göstəriş: istifadəçi sonuncu sözdür, amma profil qaydası rotate-i qadağan edir — açıq qalır, istifadəçi aydınlaşdırsın",
+   "resolution": "Əyrilik lazım olduqda ölçülərək təbii düzəlir (u005) — 'rotate yox' profil qaydasını əvəz edir",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u005",
+    "c008"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
+  }
+ ],
+ "open_items": [
+  "Video 11 sinxron təsdiqi",
+  "15 xam fayl montajı gözləyir"
+ ],
+ "notes": []
+}

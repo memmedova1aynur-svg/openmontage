@@ -1,0 +1,196 @@
+{
+ "client": "Nərgiz Məmmədova",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT4Vws97L9SRRDvT3AG",
+   "note": "Nərgiz Məmmədova (28–30.11)"
+  },
+  {
+   "type": "session",
+   "ref": "session_01QtEJT5k3U43t3KRoHuxXG1",
+   "note": "Nərgiz köhnə: çox-müştərili sistem quruculuğu, Nərgizə aid montaj yoxdur"
+  },
+  {
+   "type": "profile",
+   "ref": "templates/expert-reels/experts/nargiz-mammadova.json",
+   "note": "profil: 1 history (27.10)"
+  },
+  {
+   "type": "file",
+   "ref": "montaj/agency/standards/nargiz-mammadova.json",
+   "note": "iki AYRI standart (registry kimliyi ↔ montaj profili)"
+  },
+  {
+   "type": "user",
+   "ref": "Phase 3 göstərişi 2026-12-02",
+   "note": "istifadəçi mesajı"
+  }
+ ],
+ "access": {
+  "mode": "qismən",
+  "note": "28.11-dən əvvəlki hissə oxunmayıb"
+ },
+ "experience": {
+  "videos_edited": [
+   {
+    "name": "General təlimi birləşmiş reklam v1–v6",
+    "date": "2026-11-28/29",
+    "state": "təsdiqlənib ('Əla, təsdiqləndi')"
+   },
+   {
+    "name": "Cambridge təlimi, Cambridge fayda, Sınaq dərsi, Tələbə sizi tapmayacaq, Bitməyən öyrənmə, Kitab tövsiyələri (6 video, 03–08)",
+    "date": "2026-11-29/30",
+    "state": "təhvil verilib (istifadəçi baxıb qeyd yazacaq)"
+   },
+   {
+    "name": "İngilis dili dərsi reklamı V1–V3",
+    "date": "2026-11-29",
+    "state": "qismən rədd: 'heç bəyənmədim' → dubllar daxil, CapCut-da özü kəsəcək"
+   }
+  ],
+  "videos_not_edited": [],
+  "archive_unverified": [
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] WhatsApp ekran görüntüsü videosu: 'mən deyəndə edərsən'",
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] Karusel qapaq/iç səhifələr düzəliş gözləyir"
+  ]
+ },
+ "approved_style": {
+  "captions": [
+   "Reklamda peşəkar altyazı, sadə/açıq (çox tünd deyil); qırmızı kənar ikonlar çıxarılsın"
+  ],
+  "music": [
+   "Reklamda musiqi qalsın, səsi yüksək olmasın"
+  ],
+  "color": [],
+  "transitions": [
+   "Smooth keçidlər, axıcı reklam"
+  ],
+  "effects_sfx": [
+   "Açıq yaxanı örtən kart (qısa qalır; aşağıdan sürüşmə deyil)"
+  ],
+  "hook_cta": [
+   "WhatsApp çağırışı; '12 illik müəllim, 5 illik təlimçi'; caption: ilk sətir həll, 'WhatsApp-a yazın', 3 hashtag"
+  ],
+  "framing": [
+   "Yer/ayaq görünməsin; ştativ əyriliyi tam düzəlsin; çox yaxınlaşdırma yox"
+  ],
+  "audio": [],
+  "delivery": [],
+  "other": [
+   "Güzgü çəkilişi çevrilir; keyfiyyət yüksək ('keyfiyyəti yüksəlt' 29.11-də dəfələrlə)"
+  ]
+ },
+ "corrections": [
+  {
+   "date": "2026-11-28",
+   "quote": "Videoya yenə də axıcı deyil... alt yazı çox sadədir, onu biraz peşəkar hala gətir. Çünki bu reklam videosudur",
+   "kind": "altyazı",
+   "rule": "Reklamda peşəkar altyazı",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT4Vws97L9SRRDvT3AG"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "İstədiyim kart kimi bir şey qoymaq ki, sinənin açıqlığı görünməsin",
+   "kind": "effekt",
+   "rule": "Açıq yaxa kartla örtülür",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT4Vws97L9SRRDvT3AG"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Musiqinin səsi biraz yüksəkdir. Əvvəlki rakurs daha yaxşı idi. Kameranı sanki çox yaxınlaşdırmısan",
+   "kind": "musiqi",
+   "rule": "Musiqi azalt; həddindən çox zoom yox",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT4Vws97L9SRRDvT3AG"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Alt yazını biraz daha sadələşdir. Çox tünddür. Keyfiyyət aşağıdır... əyriliyi düzəltsən də hələ də qalıb",
+   "kind": "altyazı",
+   "rule": "Altyazı açıq/sadə; əyriliyi tam düzəlt; keyfiyyət",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT4Vws97L9SRRDvT3AG"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Nərgizin bu videosunu heç bəyənmədim. Təkrar çəkilən dublları da əlavə et videoya. CapCut'da özüm kəsəcəm",
+   "kind": "məzmun",
+   "rule": "İstifadəçi CapCut-da kəsəcəksə bütün dublları saxla",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT4Vws97L9SRRDvT3AG"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Nərgizin şəkli olmasın.",
+   "kind": "məzmun",
+   "rule": "Karusel qapağında Nərgizin şəkli yox",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT4Vws97L9SRRDvT3AG"
+  },
+  {
+   "date": "2026-12-02",
+   "quote": "Nərgiz: vizual kimlik açıq krem və qırmızı istiqamətindədir. Montaj profilinin digər işlək parametrlərini qoru.",
+   "kind": "rəng",
+   "rule": "Vizual kimlik: açıq krem + qırmızı; qalan profil parametrləri saxlanır",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "istifadəçi, Phase 3 §3"
+  }
+ ],
+ "recurring_errors": [
+  "Keyfiyyət aşağı (zoom/upscale) — 29.11-də 4+ dəfə",
+  "Yarımçıq/təkrar cümlə kəsimləri",
+  "Əyri kadr",
+  "Altyazı çox tünd",
+  "Qırmızı ikonlar",
+  "Yaxa açıqlığı və aşağı yer görünməsi"
+ ],
+ "skills_files": [
+  "templates/expert-reels/experts/nargiz-mammadova.json",
+  "montaj/agency/standards/nargiz-mammadova.json",
+  "branch claude/montaj-sistem-v2: navy-teacher-editorial skill (main-də yoxdur)"
+ ],
+ "registry_dna": {
+  "brand": "İngilis dili mentoru.",
+  "editing": "Açıq krem və qırmızı, premium sadə cover, dinamik nümunələr."
+ },
+ "conflicts": [
+  {
+   "topic": "rəng kimliyi",
+   "status": "resolved",
+   "a": {
+    "source": "Registry v1 (ilkin standart)",
+    "value": "Açıq krem və qırmızı, premium sadə cover"
+   },
+   "b": {
+    "source": "təsdiqli montaj profili + 29.11 'qırmızı kənar ikonları çıxart' (istifadəçi)",
+    "value": "tünd lacivərt, açıq mavi, krem, məhdud qızılı; qırmızı kənar ikonlar istənilmir"
+   },
+   "note": "İki standart AYRI saxlanır (standards/nargiz-mammadova.json). Qırmızı bir müştəri sözü ilə kənar ikonda rədd edilib, registry isə qırmızını identitet kimi verir — istifadəçi seçməlidir, avtomatik dəyişmə yoxdur",
+   "resolution": "Vizual kimlik açıq krem + qırmızı (u001); montaj profilinin digər parametrləri qalır; theme kodları çalar kimi türədilib",
+   "resolved_by": "precedence (Phase 3 §2)",
+   "rule_ids": [
+    "u001",
+    "r004"
+   ],
+   "veto": "istifadəçi geri qaytara bilər",
+   "resolved_on": "2026-12-02"
+  }
+ ],
+ "open_items": [
+  "7 videonun istifadəçi qeydləri",
+  "Karusel iç səhifələri/qapaq",
+  "WhatsApp ekran videosu"
+ ],
+ "notes": []
+}

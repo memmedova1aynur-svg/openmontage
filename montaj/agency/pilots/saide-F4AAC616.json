@@ -1,0 +1,83 @@
+{
+ "file_id": "1wtrbwGxhUdAnAs2GctFcoyyCfchkwX5b",
+ "client": "Səidə Əliyeva",
+ "size": 44633670,
+ "classification": {
+  "cls": "NEW_VERIFIED",
+  "executable": false,
+  "checks": {
+   "upload_complete": true,
+   "client_confirmed": true,
+   "not_previously_edited": true
+  },
+  "failed": [],
+  "why": "yoxlamalar keçdi; icazə gözlənilir"
+ },
+ "folder_resolution": "confirmed_map",
+ "tools": {
+  "ffmpeg": true,
+  "node": true,
+  "ffprobe": true,
+  "whisper": true
+ },
+ "disk_free_gb": 57.8,
+ "access": {
+  "drive_api_token": false,
+  "connector_download_ok": false,
+  "public_link_used": false,
+  "streaming_resumable_client": true
+ },
+ "effective_rules": {
+  "av_sync": "səs və görüntü sinxronu hər təhvildən əvvəl yoxlanır",
+  "deliverable": "standart: BİR keyfiyyətli yekun montaj; alternativ variantlar yalnız ehtiyac olduqda",
+  "face_color": "üz sarı/narıncı görünməsin; təbii dəri rəngi qorunur",
+  "last_words": "son sözlər kəsilmir (quyruq payı + ölçülmüş yoxlama)",
+  "pauses": "pauzalar danışığın məna və ritminə görə kəsilir (saniyə həddi yalnız namizəd tapır, qərar deyil)",
+  "speed_target": "4–5 dəq/video optimallaşdırma HƏDƏFİDİR, məcburi keyfiyyət məhdudiyyəti deyil"
+ },
+ "prevention_checks": [
+  "p001",
+  "p002",
+  "p003",
+  "p004",
+  "p005",
+  "p006",
+  "p007",
+  "p008",
+  "p009",
+  "p010",
+  "p011"
+ ],
+ "technically_ready": false,
+ "blockers": [
+  "icazə yoxdur: sinif NEW_VERIFIED — real montaj üçün istifadəçinin konkret fayl ID-si ilə ayrıca göstərişi lazımdır",
+  "fayla giriş yolu yoxdur: konnektor 44.6 MB faylı endirmir (limit 10 MB), Drive API tokeni yoxdur"
+ ],
+ "originals": "toxunulmaz (yalnız oxuma kopyası; Drive-da dəyişiklik yoxdur)",
+ "next": "istifadəçinin ayrıca icazəsi + fayla giriş",
+ "file_name": "F4AAC616-424C-43FF-ABAD-45CE41EF5A2E.mp4",
+ "drive_view": "https://drive.google.com/file/d/1wtrbwGxhUdAnAs2GctFcoyyCfchkwX5b/view?usp=drivesdk",
+ "prepared": "2026-12-02",
+ "transfer_tests": {
+  "synthetic_44_6MB_mock_drive_api": "download resume + upload resumable PASS (tests/montaj/test_gdrive_transfer.py)",
+  "synthetic_42MB_real_drive_via_connector_chunks": "8 parça yükləmə + endirmə + sha256 birləşmə PASS",
+  "real_44_6MB_original_via_connector": "RƏDD: konnektor 10 MB-dan böyük faylı endirmir",
+  "drive_api_oauth": "token yoxdur (CLOUDSDK_AUTH_ACCESS_TOKEN saxta 14 simvol; Drive API 401)"
+ },
+ "real_montage_steps_after_permission": [
+  "1. istifadəçi icazəsi + konkret fayl ID (direct_ids)",
+  "2. gdrive_transfer.download (Drive API token) → yerli oxunuş kopyası; ölçü 44633670 + MD5 yoxlanır",
+  "3. session new --client 'Səidə Əliyeva' (qaydalar avtomatik oxunur) → framefix → voice-clean → transkript → music → bir keyfiyyətli plan → render → verify + final_qa",
+  "4. coolskin/üz rəngi, A/V sinxron, son söz, əyrilik yoxlamaları (prevention p001–p009)",
+  "5. nəticə: gdrive_transfer.upload (parçalı/ resumable) + records.record + Daily Report"
+ ],
+ "env_smoke_test_synthetic_2026-12-02": {
+  "note": "Real pilot DEYİL — sintetik 12,5 s klip (müştəri materialı yox) ilə mühit yoxlaması",
+  "new": "4 s",
+  "storyboard_quick_with_whisper_large-v3-turbo": "20 s, 35 söz tanındı",
+  "apply+render": "10 s, 1080x1920, −14,0 LUFS, 14,1 MB",
+  "verify": "qara/donmuş kadr 0, səs sıçrayışı yox, texniki uyğun",
+  "final_qa": "default model 'medium' CPU-da >200 s (12 s klip!) → pilotda `HF_HUB_OFFLINE=1 python -m montaj.final_qa <mp4> --model large-v3-turbo` (30 s) işlədilir"
+ },
+ "blockers_update": "OAuth sorğusu istifadəçi tərəfindən rədd edildi; refresh-token axını (gdrive_auth.py) hazırdır, mühit parametrləri gözlənilir (OAUTH_QURULUM.md)"
+}

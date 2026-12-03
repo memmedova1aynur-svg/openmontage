@@ -1,0 +1,15 @@
+{
+ "_note": "Müştəriyə xas TƏSDİQLƏNMİŞ Editing DNA parametrləri (level 2) — client_memory/profil/branch mənbələrindən. Yalnız ziddiyyət yarada bilən mövzular.",
+ "rules": [
+  {"id": "c001", "topic": "mirror", "clients": ["Xəyyam Həsənov"], "value": "mirror=true hər videoda", "level": 2, "date": "2026-11-29", "source": "Xəyyam metodu (user: 'mükəmməl, bütün videolara eyni metod')", "confidence": "user_confirmed"},
+  {"id": "c002", "topic": "mirror", "clients": ["Aygün Süleymanova"], "value": "mirrorAll: hamısı sonda çevrilir", "level": 2, "date": "2026-11-25", "source": "Aygün sessiyası (istifadəçi)", "confidence": "user_confirmed"},
+  {"id": "c003", "topic": "mirror", "clients": ["Günel Dəmirova"], "value": "xam videolar güzgü çəkilişidir → hflip", "level": 2, "date": "2026-11-29", "source": "Günel sessiyası", "confidence": "reported"},
+  {"id": "c004", "topic": "dissolve_cuts", "clients": ["Rəhimə Niyazlı"], "value": "hər real kəsimdə hamar keçid (dissolve ~0,3 s) + səs fade 0,08 s; ani keçid qəbul edilmir", "level": 2, "date": "2026-11-28", "source": "Rəhimə sessiyası (istifadəçi)", "confidence": "user_confirmed"},
+  {"id": "c005", "topic": "pauses", "clients": ["Xəyyam Həsənov"], "value": "yalnız >0,55 s fasilələr kəsilir; sıxma 0,31→0,2 s", "level": 2, "date": "2026-11-29", "source": "Xəyyam metodu", "confidence": "user_confirmed"},
+  {"id": "c006", "topic": "color_grade", "clients": ["Xəyyam Həsənov"], "value": "'yumşaq' variant: shadows 0,1, contrast 1,05, depth 0,4, sharpen 0,4, brightness −0,04, saturation 0,97", "level": 2, "date": "2026-11-29", "source": "Xəyyam metodu (istifadəçi seçdi)", "confidence": "user_confirmed"},
+  {"id": "c007", "topic": "background_blur", "clients": ["Rəhimə Niyazlı", "Aynur Həkimova"], "value": "fon blur yoxdur ('peşəkar deyil, bilinir')", "level": 2, "date": "2026-12-01", "source": "Rəhimə/Aynur H. sessiyaları (istifadəçi)", "confidence": "user_confirmed"},
+  {"id": "c008", "topic": "straighten", "clients": ["Aygün Süleymanova"], "value": "rotate tətbiq olunmur (divar düzdür, framefix ölçməsi yanlışdır)", "level": 2, "date": "2026-11-29", "source": "Aygün profil cautions (branch 29.11)", "confidence": "reported"},
+  {"id": "c009", "topic": "deliverable", "clients": ["Sura Malik"], "value": "3–5 storyboard, seçənə qədər render yox", "level": 2, "date": "2026-11-25", "source": "Sura briefi (istifadəçi)", "confidence": "user_confirmed"},
+  {"id": "c010", "topic": "broll_animation", "clients": ["Xalidə Baycan"], "value": "B-roll yoxdur; yumşaq uşaq-inkişaf temalı animasiya qalır", "level": 2, "date": "2026-12-01", "source": "Xalidə sessiyası (istifadəçi)", "confidence": "user_confirmed"}
+ ]
+}

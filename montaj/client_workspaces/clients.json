@@ -1,0 +1,269 @@
+{
+ "_note": "Müştəri → daimi iş mühiti: client_id, profil, yaddaş faylı, MÖVCUD Claude Code söhbəti (session_id). Söhbətlər birləşdirilmir. Siyahı 2026-12-02 list_sessions (ilk 50) əsasında; tapılmayanlar null.",
+ "clients": {
+  "Sura Malik": {
+   "client_id": "CL-sura-malik",
+   "slug": "sura-malik",
+   "profile": "sura-malik",
+   "memory": "montaj/client_memory/sura-malik.json",
+   "session_id": "session_01QtEJT4rrCzaYpDGAKuNbx1",
+   "session_title": "Sura Malik",
+   "session_permission_mode": "default",
+   "session_connection": "disconnected",
+   "session_branch": "claude/quirky-babbage-n94fwk",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+  },
+  "Rəhimə Niyazlı": {
+   "client_id": "CL-rehime-niyazli",
+   "slug": "rehime-niyazli",
+   "profile": "rahime-niyazli",
+   "memory": "montaj/client_memory/rehime-niyazli.json",
+   "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
+   "session_title": "Rəhimə Niyazlı video montajı",
+   "session_permission_mode": "default",
+   "session_connection": "connected",
+   "session_branch": "claude/rehime-niyazli-video-xdv9i9",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq."
+  },
+  "Aynur Həkimova": {
+   "client_id": "CL-aynur-hekimova",
+   "slug": "aynur-hekimova",
+   "profile": "aynur-hakimova",
+   "memory": "montaj/client_memory/aynur-hekimova.json",
+   "session_id": "session_01QtEJT7ugwnVzwiayqpbi5X",
+   "session_title": "Aynur Həkimova",
+   "session_permission_mode": "default",
+   "session_connection": "disconnected",
+   "session_branch": "claude/aynur-hakimova-video-sr276l",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+  },
+  "Nərgiz Məmmədova": {
+   "client_id": "CL-nergiz-memmedova",
+   "slug": "nergiz-memmedova",
+   "profile": "nargiz-mammadova",
+   "memory": "montaj/client_memory/nergiz-memmedova.json",
+   "session_id": "session_01QtEJT4Vws97L9SRRDvT3AG",
+   "session_title": "Nərgiz Məmmədova",
+   "session_permission_mode": "default",
+   "session_connection": "disconnected",
+   "session_branch": "claude/nergiz-mammadova-video-edit-948g68",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+  },
+  "Səidə Əliyeva": {
+   "client_id": "CL-seide-eliyeva",
+   "slug": "seide-eliyeva",
+   "profile": "saide-aliyeva",
+   "memory": "montaj/client_memory/seide-eliyeva.json",
+   "session_id": "session_01QtEJT7Cg84PBTzJFWkojCY",
+   "session_title": "Səidə Əliyeva",
+   "session_permission_mode": "default",
+   "session_connection": "connected",
+   "session_branch": "claude/clever-babbage-6u8gtt",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "2026-12-02: istifadəçi Accept edits-ə keçirdi (get_session ilə təsdiqləndi: default, connected). Ayrıca sınaq edilməyib."
+  },
+  "Aytən Cəlilova": {
+   "client_id": "CL-ayten-celilova",
+   "slug": "ayten-celilova",
+   "profile": "aytan-calilova",
+   "memory": "montaj/client_memory/ayten-celilova.json",
+   "session_id": "session_01QtEJT8dqUyat3AMSSMQ2Lz",
+   "session_title": "Aytən Cəlilova",
+   "session_permission_mode": "default",
+   "session_connection": "disconnected",
+   "session_branch": "claude/nice-heisenberg-agm5wc",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+  },
+  "Lamiyə İsmayılova": {
+   "client_id": "CL-lamiye-ismayilova",
+   "slug": "lamiye-ismayilova",
+   "profile": "lamiye",
+   "memory": "montaj/client_memory/lamiye-ismayilova.json",
+   "session_id": "session_01QtEJT4djvKkd8AXsub1kCP",
+   "session_title": "Lamiyə ismayılova",
+   "session_permission_mode": "default",
+   "session_connection": "connected",
+   "session_branch": "claude/ecstatic-volta-2am8z0",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq."
+  },
+  "Xəyyam Həsənov": {
+   "client_id": "CL-xeyyam-hesenov",
+   "slug": "xeyyam-hesenov",
+   "profile": "xeyyam-hasanov",
+   "memory": "montaj/client_memory/xeyyam-hesenov.json",
+   "session_id": "session_01QtEJT8rnbm4fBb4Z1S1FXk",
+   "session_title": "Xəyyam Həsənov",
+   "session_permission_mode": "default",
+   "session_connection": "connected",
+   "session_branch": "claude/xeyyam-hasanov-video-wcis97",
+   "link_status": "VERIFIED",
+   "link_note": "2026-12-02: ikitərəfli sınaq uğurlu (mesaj çatdı, istifadəçi telefonda təsdiq verdi, 'ok' cavabı gəldi)."
+  },
+  "Aygün Süleymanova": {
+   "client_id": "CL-aygun-suleymanova",
+   "slug": "aygun-suleymanova",
+   "profile": "aygun-suleymanova",
+   "memory": "montaj/client_memory/aygun-suleymanova.json",
+   "session_id": "session_01QtEJT4vjs4mCv5VCbVZNDj",
+   "session_title": "Aygün Süleymanova",
+   "session_permission_mode": "default",
+   "session_connection": "disconnected",
+   "session_branch": "claude/ayguen-profile-video-edit-0sksqo",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+  },
+  "Xalidə Baycan": {
+   "client_id": "CL-xalide-baycan",
+   "slug": "xalide-baycan",
+   "profile": "xalide-baycan",
+   "memory": "montaj/client_memory/xalide-baycan.json",
+   "session_id": "session_01QtEJT4g5KAwvW1fg6B5zpG",
+   "session_title": "Xalidə Baycan",
+   "session_permission_mode": "default",
+   "session_connection": "disconnected",
+   "session_branch": "claude/eloquent-faraday-ctl1yj",
+   "link_status": "VERIFIED",
+   "link_note": "2026-12-02: dayanmış (disconnected) sessiya mesajla avtomatik oyandı; istifadəçi telefonda təsdiq verdi; 'ok' cavabı 22:53-də gəldi — ikitərəfli sınaq uğurlu.",
+   "wake_test": "2026-12-02 22:16 oyandı (~8 san), 22:53 cavab alındı"
+  },
+  "Nilufər Mehdiyeva": {
+   "client_id": "CL-nilufer-mehdiyeva",
+   "slug": "nilufer-mehdiyeva",
+   "profile": "nilufer-mehdiyeva",
+   "memory": "montaj/client_memory/nilufer-mehdiyeva.json",
+   "session_id": "session_01QtEJT64hNRbDvCBVaH4Qhj",
+   "session_title": "Nilufər Mehdiyeva",
+   "session_permission_mode": "default",
+   "session_connection": "connected",
+   "session_branch": "claude/beautiful-cori-a6zmes",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq."
+  },
+  "DataClone": {
+   "client_id": "CL-dataclone",
+   "slug": "dataclone",
+   "profile": "data-clone-academy",
+   "memory": "montaj/client_memory/dataclone.json",
+   "session_id": "session_01QtEJT7J64NAYediVYvtfAa",
+   "session_title": "Data Clone",
+   "session_permission_mode": "default",
+   "session_connection": "connected",
+   "session_branch": "claude/epic-lovelace-6wvewn",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq."
+  },
+  "Günel Dəmirova": {
+   "client_id": "CL-gunel-demirova",
+   "slug": "gunel-demirova",
+   "profile": "gunel-damirova",
+   "memory": "montaj/client_memory/gunel-demirova.json",
+   "session_id": "session_01QtEJT6HxqyFLLUuTvQLgjm",
+   "session_title": "Günel Dəmirova",
+   "session_permission_mode": "default",
+   "session_connection": "disconnected",
+   "session_branch": "claude/loving-ptolemy-am088o",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+  },
+  "Murad Elxan": {
+   "client_id": "CL-murad-elxan",
+   "slug": "murad-elxan",
+   "profile": "murad-mirzayev",
+   "memory": "montaj/client_memory/murad-elxan.json",
+   "session_id": "session_01QtEJT4wLqFFeWtofXEiF72",
+   "session_title": "Murad Mirzəyev",
+   "session_permission_mode": "default",
+   "session_connection": "connected",
+   "session_branch": "claude/determined-cerf-ej2g94",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq."
+  },
+  "Pikment": {
+   "client_id": "CL-pikment",
+   "slug": "pikment",
+   "profile": "pikment",
+   "memory": "montaj/client_memory/pikment.json",
+   "session_id": "session_01QtEJT6SSajYY9Pv68TqwD7",
+   "session_title": "Pikment",
+   "session_permission_mode": "default",
+   "session_connection": "connected",
+   "session_branch": "claude/open-generative-ai-repo-enqar8",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq."
+  },
+  "Aynur Məmmədova — Personal Brand": {
+   "client_id": "CL-aynur-memmedova-personal",
+   "slug": "aynur-memmedova-personal-brand",
+   "profile": "aynur-mammadova-personal",
+   "memory": "montaj/client_memory/aynur-memmedova-personal-brand.json",
+   "session_id": "session_01QtEJT8gdApSiV7ykNnXGbp",
+   "session_title": "Aynur Məmmədova (ARXİV statusunda)"
+  },
+  "Company Brand": {
+   "client_id": "CL-company-brand",
+   "slug": "company-brand",
+   "profile": "company-brand",
+   "memory": "montaj/client_memory/company-brand.json",
+   "session_id": null,
+   "session_title": null
+  },
+  "Ülkər Rəşidova": {
+   "client_id": "CL-ulker-residova",
+   "slug": "ulker-residova",
+   "profile": null,
+   "memory": "montaj/client_memory/ulker-residova.json",
+   "session_id": "session_01QtEJT5XpkLFSE9SzFp4J9z",
+   "session_title": "Ülkər",
+   "session_permission_mode": "default",
+   "session_connection": "disconnected",
+   "session_branch": "claude/jolly-einstein-5ab5nz",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+  }
+ },
+ "other_sessions": [
+  {
+   "title": "Sura Malik Təlim",
+   "session_id": "session_01QtEJT6rKGFcxquo6R9GxtZ",
+   "permission_mode": "auto",
+   "note": "Sura Malik-ın AYRI təlim söhbəti (karusel/mətn); müştəri montaj sessiyası ilə birləşdirilmir; Auto rejim → UNVERIFIED"
+  },
+  {
+   "title": "Nərgiz köhnə",
+   "session_id": "session_01QtEJT5k3U43t3KRoHuxXG1",
+   "permission_mode": "default",
+   "note": "Köhnə Nərgiz sessiyası (başqa environment); reyestrdə əsas sessiya deyil, silinmir/dəyişmir"
+  },
+  {
+   "title": "Kənan Zərbiyev",
+   "session_id": "session_01QtEJT7MyDc4wnTDGWNJZ6E",
+   "permission_mode": "default",
+   "note": "DNA/registry-də müştəri YOXDUR; tapşırıq yönləndirilmir"
+  },
+  {
+   "title": "Rəşad",
+   "session_id": "session_01QtEJT5coPYahBvLUsGVwtu",
+   "permission_mode": null,
+   "note": "registry-də yoxdur; rejim sorğulanmayıb"
+  },
+  {
+   "title": "Psixosən",
+   "session_id": "session_01QtEJT7Atxpb45BB3ukp21M",
+   "permission_mode": null,
+   "note": "registry-də yoxdur; rejim sorğulanmayıb"
+  },
+  {
+   "title": "Aynur Məmmədova",
+   "session_id": "session_01QtEJT8gdApSiV7ykNnXGbp",
+   "permission_mode": null,
+   "note": "ARXİV statusunda (Personal Brand üçün qeyd olunub); unarchive edilmir"
+  }
+ ],
+ "_observed": "2026-12-02 yalnız oxuma (list_sessions/get_session); heç bir sessiyaya əlavə mesaj göndərilməyib, icazə dəyişilməyib, yeni sessiya yaradılmayıb."
+}

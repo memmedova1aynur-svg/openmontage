@@ -1,0 +1,120 @@
+{
+ "client": "Xalidə Baycan",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT4g5KAwvW1fg6B5zpG",
+   "note": "Xalidə Baycan (29.11–01.12)"
+  },
+  {
+   "type": "profile",
+   "ref": "templates/expert-reels/experts/xalide-baycan.json",
+   "note": "profil: 8 history (28.10)"
+  }
+ ],
+ "access": {
+  "mode": "qismən",
+  "note": "11-29 → 12-01 oxunub; bəzi 12-01 mesajlarının sessiyası dəqiq deyil"
+ },
+ "experience": {
+  "videos_edited": [
+   {
+    "name": "8 video (3 reklam + 5 maarifləndirici, 43–93 s)",
+    "date": "2026-11-30",
+    "state": "təhvil verilib"
+   },
+   {
+    "name": "Montessori reklamı: PRO → DİNAMİK → KREATİV/FINAL (41 s)",
+    "date": "2026-12-01",
+    "state": "düzəliş gözləyir"
+   }
+  ],
+  "videos_not_edited": [
+   "Digər 7 video istifadəçi göstərişi ilə dayandırıldı: 'Hələ digərlərinə dəyməz. Sadəcə reklam videolarını editləyirik'"
+  ],
+  "archive_unverified": []
+ },
+ "approved_style": {
+  "captions": [
+   "Söz-söz altyazı, deyilən söz firuzəyi; reklamda Inter Display Black iri; PRO-da Lora serif başlıq"
+  ],
+  "music": [],
+  "color": [
+   "Reklamda krem + tünd yaşıl-qara əsas; çəhrayı/sarı/parlaq firuzəyi rədd ('uşaqcadır')"
+  ],
+  "transitions": [
+   "Dinamik reklam: kadr hər 2–4 s"
+  ],
+  "effects_sfx": [
+   "12-01: B-roll yox; animasiya qalsın, yumşaq uşaq-inkişaf temalı; SFX yumşaq"
+  ],
+  "hook_cta": [
+   "Açılış 'MONTESSORİ METODU'; sonluq 'BİZƏ YAZIN'; yuxarıda təlim adı/ad yazısı çıxarıldı"
+  ],
+  "framing": [],
+  "audio": [
+   "−14 LUFS, pik ≤−2,9 dBTP; başlanğıc sükutu ≤0,08 s"
+  ],
+  "delivery": [],
+  "other": []
+ },
+ "corrections": [
+  {
+   "date": "2026-11-30",
+   "quote": "Rənglər çox belə uşaqcadır. Peşəkar reklam istəyirəm...",
+   "kind": "rəng",
+   "rule": "Reklamda 2 əsas ton",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT4g5KAwvW1fg6B5zpG"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "Videonu daha dinamik etməyini istəyirəm. Yavaş gedir, baxılmayacaq... Yuxarıda təlimin adının və ya Xalidə Baycan yazmağının yeri yoxdur.",
+   "kind": "məzmun",
+   "rule": "Sürətli ritm; üst ad yazısı yoxdur",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT4g5KAwvW1fg6B5zpG"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "Bir dənə başdan sona bax... qazanacağınız biliklər hissəsini 2 dəfə deyir.",
+   "kind": "kəsim",
+   "rule": "Təkrar cümlələr çıxarılır; təhvildən əvvəl tam baxış",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT4g5KAwvW1fg6B5zpG"
+  },
+  {
+   "date": "2026-12-01",
+   "quote": "B-roll qoyma",
+   "kind": "kadraj",
+   "rule": "B-roll yoxdur",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT4g5KAwvW1fg6B5zpG"
+  }
+ ],
+ "recurring_errors": [
+  "Reklamın yavaş/sönük olması",
+  "Çox rəngli dizayn",
+  "Başlanğıcda sükut 0,28 s",
+  "Təkrar deyilən cümlələr",
+  "Səs piki −0,6 dBTP"
+ ],
+ "skills_files": [
+  "templates/expert-reels/experts/xalide-baycan.json"
+ ],
+ "registry_dna": {
+  "brand": "Praktik bağça metodisti.",
+  "editing": "Real fəaliyyət və materiallar, praktik kadrlar."
+ },
+ "conflicts": [],
+ "open_items": [
+  "12-01 16:46/16:55 sorğusunun nəticəsi oxunmayıb",
+  "7 video gözləyir"
+ ],
+ "notes": []
+}

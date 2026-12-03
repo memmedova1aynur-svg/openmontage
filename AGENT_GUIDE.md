@@ -20,6 +20,7 @@ When the user sends a Google Drive video/folder link together with a montaj requ
 **only `montaj/MONTAJ_QAYDALARI.md`** — it is the single, binding rule file (workflow, mandatory per-video rules, plan template).
 Do not read other montaj rule files first; on any conflict that file wins. `montaj/IS_AXINI.md` is a command reference only.
 The workflow runs the panel's own code headlessly via `python -m montaj.session` and never enables paid services.
+The Master Editing & Production layer (Error Library, content repurposing, metadata for the Content Planner, 01–10 delivery folders, final report, processed-file ledger) is §6 of the same file and runs via `python -m montaj.master`; skill: `master-editing`. AGENCY 2027 integration (Control Center protocol, client DNA, Daily Reports, task dedupe) is §7 of the same file, run via `python -m montaj.agency`.
 
 ## Reference Video Entry Point
 

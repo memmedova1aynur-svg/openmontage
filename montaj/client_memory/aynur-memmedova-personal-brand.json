@@ -1,0 +1,68 @@
+{
+ "client": "Aynur Məmmədova — Personal Brand",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT8gdApSiV7ykNnXGbp",
+   "note": "29.11 'Aynur MƏMMƏDOVA' + LLM skil + Qəhvə Evi ssenarisi; video montajı istənməyib"
+  },
+  {
+   "type": "session",
+   "ref": "session_01QtEJT5uSkYwBAFYRRVbLti",
+   "note": "köhnə 'Aynur videoları montaj' (11–18 Noy): Drive icazəsi səbəbilə montaj başlamayıb; hansı Aynur olduğu təsdiqlənməyib"
+  },
+  {
+   "type": "branch",
+   "ref": "branch claude/affectionate-goldberg-pueov4",
+   "note": "az-reels-ssenari skill (main-də YOXDUR)"
+  }
+ ],
+ "access": {
+  "mode": "qismən"
+ },
+ "experience": {
+  "videos_edited": [],
+  "videos_not_edited": [],
+  "archive_unverified": [
+   "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] Montaj heç vaxt edilməyib (yalnız Qəhvə Evi 30 s Reels SSENARİSİ)"
+  ]
+ },
+ "approved_style": {
+  "captions": [],
+  "music": [],
+  "color": [],
+  "transitions": [],
+  "effects_sfx": [],
+  "hook_cta": [],
+  "framing": [],
+  "audio": [],
+  "delivery": [],
+  "other": []
+ },
+ "corrections": [
+  {
+   "date": "2026-11-30",
+   "quote": "Bok gibi olmuş. Bu peşəkar deyil axı Aİ-dir",
+   "kind": "məzmun",
+   "rule": "Ssenari: real biznes detalı olmadan yazma; uydurma iddia və klişe hook yox",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT8gdApSiV7ykNnXGbp"
+  }
+ ],
+ "recurring_errors": [],
+ "skills_files": [
+  ".claude/skills/az-reels-ssenari (branch affectionate-goldberg-pueov4)",
+  ".claude/skills/freellmapi (eyni branch)"
+ ],
+ "registry_dna": {
+  "brand": "Brend menecer, kreativ direktor.",
+  "editing": "Editorial, BTS, real iş prosesi, portfolio; gülməli kadrlar orijinal səslə."
+ },
+ "conflicts": [],
+ "open_items": [],
+ "notes": [
+  "Aynur Həkimova ilə QARIŞDIRMA: ayrı müştəri"
+ ]
+}

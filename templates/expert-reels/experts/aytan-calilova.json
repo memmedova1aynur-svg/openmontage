@@ -20,7 +20,16 @@
   "RƏNG: buz mavisi / solğun mavi fon istifadə edilmir (istifadəçi rədd edib, 2026-10-26). Tünd göy fon və kartlar, açıq mavi vurğu.",
   "Ağ/açıq köynəkdə yalnız-kontur altyazı oxunmur: qutu və ya chip.",
   "Telefonla (Edit) çəkilən videolar güzgü ola bilər: əvvəl/sonra kadrı göstər, təsdiqdən sonra çevir.",
-  "Kafe/restoran çəkilişlərində arxa səs təmizlənir; göy köynəkli otaq çəkilişlərində təmizləmə yoxdur."
+  "Kafe/restoran çəkilişlərində arxa səs təmizlənir; göy köynəkli otaq çəkilişlərində təmizləmə yoxdur.",
+  "Buz mavisi / solğun mavi fon istifadə edilmir (istifadəçi rədd edib).",
+  "Arxa fon xahiş olmadan bulanıqlaşdırılmır.",
+  "Eyni məkan və geyimdə ardıcıl videolarda altyazı və vurğu üslubu dəyişdirilir.",
+  "Hər kart və animasiyaya uyğun səs effekti (zoom-larda yox), danışığın altında - storyboardda göstərilir.",
+  "Aytənin telefonla (Edit) çəkdiyi videolar güzgü (mirror) ola bilər: əvvəl/sonra kadrı göstər, təsdiqdən sonra çevir.",
+  "Kafe/restoran məkanında çəkilişlər: arxa fon səsi (çəngəl-bıçaq, musiqi) denoise.sh (DeepFilterNet) ilə təmizlənir; pauzalar tighten.py ilə ~0.25 s-ə qədər qısaldılır (istifadəçi 2026-10-27 istədi).",
+  "Hər videonu təhvildən əvvəl hazır faylın səsini yenidən mətnə çevirib skriptlə müqayisə et (təkrar cümlə, yarımçıq söz); bir partiyadakı videolar ayrı skin/altyazı ilə fərqləndirilir.",
+  "Mikrofonla çəkilir: səs təmizləmə yalnız ehtiyac olanda (kafe, çəngəl-bıçaq). Göy köynəkli otaq çəkilişlərində təmizləmə yoxdur.",
+  "Rəng korreksiyası: üz sarı/narıncı olmamalıdır (\"sarı işıqda çəkilmiş kimi\" — istifadəçi dəfələrlə rədd edib). Neytral, azca soyuq ton; ağ köynək təmiz ağ. montaj/coolskin.py filtri; üz hue ≈18–20°, doyma ≤0.40. Təsdiqlənib: Həll 1 v10 (2026-12-01)."
  ],
  "theme_source": "approved in delivered videos",
  "theme": {
@@ -230,6 +239,34 @@
     "studio skins: navy / paper / grid / split"
    ],
    "notes": "6285 story (profile, numbers, balance), 6211 certificates (certs, forget, checks), 6212 focus (juggle, questions, shorten list), 6214 sales consultation ad (checks, funnel, SATIŞ call card). All flipped (mic side = earlier mirrored batch). User feedback: scenes were static until the trigger word -> living stage + camera push; all four looked alike -> per-video skins; repeats/clipped syllables -> unclip.py + full re-transcription check; no voice cleanup for lavalier sound."
+  },
+  {
+   "video": "Reklam v6: Öyrənməyi Öyrən (yumşaq keçidlər)",
+   "date": "2026-11-26",
+   "engine": "montaj",
+   "type": 3,
+   "approach": "M04",
+   "variant": "C · Dinamik (yekun v5): yumşaq keçidlər, yaxın kadraj",
+   "look": "auto",
+   "captions": "box",
+   "tone": "#13213F",
+   "anim": "pop",
+   "kit": "classic",
+   "hook": "typography-card"
+  }
+ ],
+ "approved": [
+  {
+   "kit": "classic",
+   "video": "Reklam v6: Öyrənməyi Öyrən (yumşaq keçidlər)",
+   "date": "2026-11-26"
+  }
+ ],
+ "rejected": [
+  {
+   "kit": "glasscaps",
+   "video": "Reklam v6: Öyrənməyi Öyrən (yumşaq keçidlər)",
+   "date": "2026-11-26"
   }
  ]
 }

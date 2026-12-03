@@ -1,0 +1,63 @@
+{
+ "name": "ref1",
+ "schema": 1,
+ "source": {
+  "file_name": "1kbY52zufriKpDVJQidL7M3fF_6REDzlG.mp4",
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 51.0
+ },
+ "rhythm": {
+  "cuts": 17,
+  "shots": 14,
+  "avg_shot_s": 3.63,
+  "median_shot_s": 1.12,
+  "longest_shot_s": 28.53,
+  "shots_under_1s_pct": 50,
+  "cuts_in_first_3s": 4,
+  "cuts_per_third": [
+   16,
+   1,
+   0
+  ],
+  "cuts_per_10s": 3.3
+ },
+ "cut_times": [
+  2.07,
+  2.1,
+  2.2,
+  2.3,
+  5.67,
+  5.7,
+  5.8,
+  5.83,
+  8.7,
+  8.77,
+  13.17,
+  13.23,
+  16.27,
+  16.3,
+  16.47,
+  16.57,
+  22.47
+ ],
+ "audio": {
+  "loudness_lufs": -13.9,
+  "loudness_range_lu": 2.0,
+  "silence_s": 1.4
+ },
+ "decisions": {
+  "hook_method": "İlk 3 s-də 4 kəsim: ekspert + sözə bağlı 3D/folqa mövzu sözü (BRENDİNG) kadrı doldurur, söz həm səslənir həm ekranda böyük görünür",
+  "typography": "Sözlə sinxron kinetik yazı: açar söz böyük teksturalı/3D (qızıl, daş, şüşə), köməkçi cümlə kiçik qövslü/əyri; yazı gövdə və əl hərəkətinə yerləşir, üz açıq qalır",
+  "transitions": "Dəyişən fon/element girişi sərt kəsim yox, element sözün üstündə doğulur; ara-sıra yaxın plana (punch-in) və yarım-kadr yan kəsim; sonda qara Instagram son kartı",
+  "broll_use": "B-roll yoxdur; əvəzinə qrafik animasiya ekspertin üstündə (cümləyə bağlı)",
+  "composition": "Tək kamera, mərkəz, rəngli işıqlı fon (isti narıncı); daimi @beyinix.az Instagram etiketi sağ yuxarı",
+  "sound": "Səs ~-13.9 LUFS, aşağı dinamik fərq (2 LU)",
+  "retention": "Kəsim yalnız ilk üçdə birdə sıx (16/17); sonra danışıq uzun plan — retensiya yazı-animasiya ilə qorunur",
+  "ad_principles": "Tətbiq sahəsi: yalnız istifadəçinin öz marketinq videoları (müştəri profilinə bağlı deyil). Marketinq/satış/xidmət mövzusu; açar söz animasiyası + sözə bağlı yazı"
+ },
+ "inferred_by_agent": true,
+ "approved_by_user": true,
+ "note": "Ölçülər avtomatikdir. `decisions` agentin kontakt şəklinə baxıb çıxardığı FƏRZİYYƏDİR; istifadəçi təsdiq edənə qədər qayda deyil."
+}

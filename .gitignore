@@ -122,3 +122,7 @@ instagram-clients/*
 
 # earshot CLI (installed by .claude/skills/earshot/scripts/install.sh)
 .venv-earshot/
+
+# Drive iş axını: yerli kilid və endirilən fayllar (git-də saxlanmır)
+montaj/client_workspaces/*/.lock
+montaj/client_workspaces/*/inbox/

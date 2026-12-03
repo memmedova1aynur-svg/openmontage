@@ -1,0 +1,172 @@
+{
+ "client": "Günel Dəmirova",
+ "updated": "2026-12-02",
+ "sources": [
+  {
+   "type": "session",
+   "ref": "session_01QtEJT6HxqyFLLUuTvQLgjm",
+   "note": "Günel Dəmirova (29.11–01.12); montaj-uslubu.md/voice.md mətni oxunub"
+  },
+  {
+   "type": "profile",
+   "ref": "templates/expert-reels/experts/gunel-damirova.json",
+   "note": "profil: history boşdur"
+  },
+  {
+   "type": "file",
+   "ref": "instagram-clients/gunel-demirova/montaj-uslubu.md",
+   "note": "sessiya qeydinə görə repoda; main-də yoxlanmayıb"
+  }
+ ],
+ "access": {
+  "mode": "qismən",
+  "note": "29.11 12:23–21:30 arası istifadəçi mesajlarının çoxu oxunmayıb"
+ },
+ "experience": {
+  "videos_edited": [
+   {
+    "name": "Reklam 7480DD38 (4 dərslik nağıl terapiyası)",
+    "date": "2026-11-29",
+    "state": "təsdiqlənib (paylaşım 5 Dek)"
+   },
+   {
+    "name": "Kino→canlı AFD4C3D5",
+    "date": "2026-11-29",
+    "state": "təsdiqlənib (2 Dek)"
+   },
+   {
+    "name": "Müqayisə 68E37F8F",
+    "date": "2026-11-29",
+    "state": "təsdiqlənib (1 Dek)"
+   },
+   {
+    "name": "Dəftər/təbii 58157A00",
+    "date": "2026-11-29",
+    "state": "təsdiqlənib (7 Dek)"
+   },
+   {
+    "name": "B-roll 5CA6C66A",
+    "date": "2026-11-29",
+    "state": "təsdiqlənib"
+   },
+   {
+    "name": "Yol xəritəsi 84EE0283",
+    "date": "2026-11-29",
+    "state": "təsdiqlənib (6 Dek)"
+   }
+  ],
+  "videos_not_edited": [
+   "Gunel x 29.11.26 (30 Noy): 05EC16CE (38 s), B9DF5161 (43 s), 28B14D2B (76 s), 0DAB6714 (43 s) — endirilib/mətnə çevrilib, montaj YOXDUR; istifadəçi: 'Hələ ki heç nə etmə'"
+  ],
+  "archive_unverified": []
+ },
+ "approved_style": {
+  "captions": [
+   "Söz-söz dəqiq; əsas sözlər sarı marker; Montserrat Bold ağ+kölgə; təbii söhbətdə kart altyazı (krem kart, tünd mətn); dəftər stili bəyənilmədi"
+  ],
+  "music": [
+   "Mixkit kids dinamik; danışıqda −21 dB + ducking"
+  ],
+  "color": [
+   "Təbii: qradasiyasız, yalnız yüngül kəskinlik (unsharp ~0,14); 'Reklamın rəng korreksiyasını bəyəndim'; doyma/kontrast artırma, kino qaranlığı, vinyetka, dən bəyənilmədi"
+  ],
+  "transitions": [
+   "Axıcı kəsim (sükut ≥0,28 s kəsilir); yol xəritəsində keçid səsi ('mükəmməl')"
+  ],
+  "effects_sfx": [
+   "pop/whoosh (kino-canlı), zəng səsi; müqayisə sütunları, müəllim lövhəsi 'əla'; ikon/ox baş/üz üstünə düşməsin"
+  ],
+  "hook_cta": [
+   "Reel öz hook-unu daşıyır; CTA caption-da, link yox, emojisiz, 3 heşteq"
+  ],
+  "framing": [
+   "Bütün xam videolar güzgü çəkilişidir (hflip); böyütmə ≤~1,2× (1,4–1,5× 'çox yaxınlaşdırmısan')"
+  ],
+  "audio": [
+   "highpass 120–170 Hz, afftdn, külək anlarında <300 Hz ~80 % azalt; loudnorm −14 LUFS"
+  ],
+  "delivery": [
+   "Master crf 12–16 (~200 MB) telefondan yüklənmir → ayrıca IG versiyası 22–48 MB"
+  ],
+  "other": []
+ },
+ "corrections": [
+  {
+   "date": "2026-11-29",
+   "quote": "Reklamın rəng korreksiyasını bəyəndim-digərlərinidə elə et",
+   "kind": "rəng",
+   "rule": "Bütün videolarda reklamdakı təbii rəng",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT6HxqyFLLUuTvQLgjm"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Məncə çox yaxınlaşdırmısan",
+   "kind": "kadraj",
+   "rule": "Böyütmə ≤~1,2×",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT6HxqyFLLUuTvQLgjm"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Bu videoda alt yazı kartlı olsun",
+   "kind": "altyazı",
+   "rule": "Təbii söhbətdə kart altyazı",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT6HxqyFLLUuTvQLgjm"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Məsələn dediyi yerdə külək səsi gəlir 1-2 sn. Onu düzəlt",
+   "kind": "digər",
+   "rule": "Külək anları avtomatik aşkarlanıb azaldılır",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT6HxqyFLLUuTvQLgjm"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Paylaşmaq olmur",
+   "kind": "digər",
+   "rule": "Hər videoya ayrıca IG versiyası (≤48 MB)",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT6HxqyFLLUuTvQLgjm"
+  },
+  {
+   "date": "2026-11-29",
+   "quote": "Əla. Captionları saxlamağa ehtiyac yoxdu",
+   "kind": "məzmun",
+   "rule": "Caption-lar uzunmüddətli yaddaşa yazılmır",
+   "confidence": "user_confirmed",
+   "scope": "general",
+   "source": "session_01QtEJT6HxqyFLLUuTvQLgjm"
+  }
+ ],
+ "recurring_errors": [
+  "Həddindən çox yaxın zoom",
+  "Rəngi 'canlandırmaq' / kino qaranlığı",
+  "İkonların üzə/başa toxunması",
+  "Külək/xışıltı",
+  "Böyük master fayl telefondan yüklənmir",
+  "Video nömrələrinin qarışması"
+ ],
+ "skills_files": [
+  "instagram-clients/gunel-demirova/montaj-uslubu.md, voice.md",
+  "montaj_engine_gunel.zip (konteynerdə)",
+  "Drive: 'Günel Dəmirova — profil'"
+ ],
+ "registry_dna": {
+  "brand": "Nağıl terapiyası.",
+  "editing": "Hekayəçilik, kitab və real material detalları."
+ },
+ "conflicts": [],
+ "open_items": [
+  "4 yeni video istifadəçi komandası gözləyir",
+  "Mavi köynək 3 Dek kino videosu ilə eyni paltar — planlamada ayır"
+ ],
+ "notes": []
+}

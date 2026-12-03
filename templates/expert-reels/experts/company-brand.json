@@ -1,0 +1,29 @@
+{
+ "name": "Company Brand",
+ "status": "initial",
+ "activity": "Gələcək agentlik brendi; portfolio və aylıq xidmətlər.",
+ "audience": null,
+ "identity": "Showreel, case study, real istehsal; ad və rənglər təsdiqlənməyib.",
+ "fonts": null,
+ "palette": {
+  "confirmed": {},
+  "note": "təsdiqlənməyib"
+ },
+ "video_types": [
+  "Agency Showreel",
+  "case study",
+  "real istehsal"
+ ],
+ "cautions": [
+  "Ad və rənglər təsdiqlənməyib — uydurma",
+  "Auditoriya, xidmət və CTA mövcud briflə yoxlanmalıdır"
+ ],
+ "theme_source": "YOXDUR — rəng/şrift təsdiqlənməyib; yeni rəng, şrift və rebrend təsdiqsiz tətbiq olunmur",
+ "style": {},
+ "history": [],
+ "agency": {
+  "source": "AGENCY 2027 Brand & Editing DNA Registry v1 (02.12.2026) — ilkin iş standartı",
+  "approved": false,
+  "editing_dna": "Showreel, case study, real istehsal; ad və rənglər təsdiqlənməyib."
+ }
+}

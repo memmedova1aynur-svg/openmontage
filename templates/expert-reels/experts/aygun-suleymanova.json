@@ -1,0 +1,51 @@
+{
+  "name": "Aygün Süleymanova",
+  "status": "active",
+  "activity": "Öyrənmə, yaddaş və öz-özünü təşkil üzrə praktik məsləhətlər (videolardakı danışığa əsasən; titul təsdiqlənməyib).",
+  "audience": "Şagird, tələbə və öz vaxtını/öyrənməsini idarə etmək istəyən gənclər və yetkinlər.",
+  "identity": "Sakit, isti, praktik: masa arxasında kameraya birbaşa danışan ekspert.",
+  "palette": {
+    "confirmed": {
+      "olive_deep": "#2F3A22",
+      "olive": "#4A5A33",
+      "cream": "#F3EBD8"
+    },
+    "proposed_from_footage": {
+      "warm_wood": "#B8825F"
+    }
+  },
+  "video_types": "ekspert danışığı (kameraya birbaşa), qısa praktik məsləhətlər",
+  "cautions": [
+    "Titul/vəzifə yalnız danışıqdan və ya istifadəçidən gələndə yazılır.",
+    "Bütün videolar güzgü effekti ilə çəkilib: yekun renderdə video kadrları çevrilir (mirrorAll), yazı və qrafika çevrilmir.",
+    "Kadraj (istifadəçi göstərişi, bütün videolar): masa kadrın yalnız aşağı ~15%-ində görünür, qalanı kəsilir; yanlardan kəsilmə problem deyil. Baş üstü boşluq ≤40%. Fırlatma (rotate) tətbiq olunmur: divar düzdür, framefix-in əyrilik ölçməsi yanlışdır.",
+    "Rəng: olduğu kimi saxlanır (look: null), yazı arxasına qaranlıq qradiyent (veil) qoyulmur; yazı tünd zeytun rəngindədir."
+  ],
+  "mirrorAll": true,
+  "theme_source": "krem + zeytun yaşılı ailəsi (istifadəçi seçimi); Instagram səhifəsi verilmədiyi üçün vurğu rəngi çəkiliş mühitindəki taxta masa tonundan götürülüb",
+  "theme": {
+    "primary": "#4A5A33",
+    "primaryDeep": "#2F3A22",
+    "accent": "#F3EBD8",
+    "accentSoft": "#B8825F",
+    "text": "#F3EBD8",
+    "onAccent": "#2F3A22",
+    "cardAlpha": 0.94
+  },
+  "style": {},
+  "history": [],
+  "agency": {
+    "source": "Profil: branch claude/ayguen-profile-video-edit-0sksqo (ad5a8d9, 4381092; 2026-11-29) — istifadəçi seçimləri; registry v1 ilə müqayisə: montaj/client_memory/aygun-suleymanova.json",
+    "registry_editing_dna": "Səmimi refleksiya; klinik ekspertlik iddiası yox.",
+    "registry_brand_dna": "Psixologiya tələbəsi; öyrənmə psixologiyası, motivasiya.",
+    "note": "Əvvəl 02.12.2026-da bu faylın yerinə branch-dan xəbərsiz 'ilkin' profil yaradılmışdı (rəng təsdiqlənməyib yazılmışdı) — YANLIŞ idi; indi mövcud real profil bərpa olundu. Registry ilə fərqlər (fəaliyyət təsviri) client_memory-də ziddiyyət kimi açıqdır."
+  },
+  "framing_policy": {
+    "straighten": "lazım olduqda təbii şəkildə (ölçülmüş əyrilik); süni/həddindən artıq yox",
+    "profile": "krem + zeytun təsdiqlənmiş profil qorunur",
+    "source": "istifadəçi, Phase 3 (2026-12-02)"
+  },
+  "aliases": [
+    "Aygün İsmayılova"
+  ]
+}
