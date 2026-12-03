@@ -21,7 +21,10 @@
   "Aynur Həkimova": {
    "session_id": "session_01QtEJT7ugwnVzwiayqpbi5X",
    "nonce": "HS-A3",
-   "status": "DELIVERED_AWAITING_REPLY"
+   "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+   "reply": "HS-OK Aynur Həkimova HS-A3",
+   "reply_at": "2026-12-03T12:07:43+00:00",
+   "nonce_match": true
   },
   "Nərgiz Məmmədova": {
    "session_id": "session_01QtEJT4Vws97L9SRRDvT3AG",
