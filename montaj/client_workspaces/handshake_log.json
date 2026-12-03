@@ -1,0 +1,49 @@
+{
+ "sent_on": "2026-12-03T12:06:36+00:00",
+ "group": "A",
+ "type": "read-only handshake (montaj deyil)",
+ "expected_reply": "HS-OK <Müştəri> HS-A<n>",
+ "rule": "VERIFIED yalnız cavab gəldikdən və istifadəçi təsdiqindən sonra yazılır; indi hamısı DELIVERED_AWAITING_REPLY",
+ "sessions": {
+  "Sura Malik": {
+   "session_id": "session_01QtEJT4rrCzaYpDGAKuNbx1",
+   "nonce": "HS-A1",
+   "status": "DELIVERED_AWAITING_REPLY"
+  },
+  "Rəhimə Niyazlı": {
+   "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
+   "nonce": "HS-A2",
+   "status": "DELIVERED_AWAITING_REPLY"
+  },
+  "Aynur Həkimova": {
+   "session_id": "session_01QtEJT7ugwnVzwiayqpbi5X",
+   "nonce": "HS-A3",
+   "status": "DELIVERED_AWAITING_REPLY"
+  },
+  "Nərgiz Məmmədova": {
+   "session_id": "session_01QtEJT4Vws97L9SRRDvT3AG",
+   "nonce": "HS-A4",
+   "status": "DELIVERED_AWAITING_REPLY"
+  },
+  "Aytən Cəlilova": {
+   "session_id": "session_01QtEJT8dqUyat3AMSSMQ2Lz",
+   "nonce": "HS-A5",
+   "status": "DELIVERED_AWAITING_REPLY"
+  },
+  "Aygün Süleymanova": {
+   "session_id": "session_01QtEJT4vjs4mCv5VCbVZNDj",
+   "nonce": "HS-A6",
+   "status": "DELIVERED_AWAITING_REPLY"
+  },
+  "Günel Dəmirova": {
+   "session_id": "session_01QtEJT6HxqyFLLUuTvQLgjm",
+   "nonce": "HS-A7",
+   "status": "DELIVERED_AWAITING_REPLY"
+  },
+  "DataClone": {
+   "session_id": "session_01QtEJT7J64NAYediVYvtfAa",
+   "nonce": "HS-A8",
+   "status": "DELIVERED_AWAITING_REPLY"
+  }
+ }
+}
