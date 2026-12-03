@@ -44,7 +44,10 @@
   "Günel Dəmirova": {
    "session_id": "session_01QtEJT6HxqyFLLUuTvQLgjm",
    "nonce": "HS-A7",
-   "status": "DELIVERED_AWAITING_REPLY"
+   "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+   "reply": "HS-OK Günel Dəmirova HS-A7",
+   "reply_at": "2026-12-03T12:08:23+00:00",
+   "nonce_match": true
   },
   "DataClone": {
    "session_id": "session_01QtEJT7J64NAYediVYvtfAa",
