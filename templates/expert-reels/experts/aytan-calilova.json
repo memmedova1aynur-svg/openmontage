@@ -26,7 +26,8 @@
   "Kafe/restoran məkanında çəkilişlər: arxa fon səsi (çəngəl-bıçaq, musiqi) denoise.sh (DeepFilterNet) ilə təmizlənir; pauzalar tighten.py ilə ~0.25 s-ə qədər qısaldılır (istifadəçi 2026-10-27 istədi).",
   "Hər videonu təhvildən əvvəl hazır faylın səsini yenidən mətnə çevirib skriptlə müqayisə et (təkrar cümlə, yarımçıq söz); bir partiyadakı videolar ayrı skin/altyazı ilə fərqləndirilir.",
   "Mikrofonla çəkilir: səs təmizləmə yalnız ehtiyac olanda (kafe, çəngəl-bıçaq). Göy köynəkli otaq çəkilişlərində təmizləmə yoxdur.",
-  "Rəng korreksiyası: üz sarı/narıncı olmamalıdır (\"sarı işıqda çəkilmiş kimi\" — istifadəçi dəfələrlə rədd edib). Neytral, azca soyuq ton; ağ köynək təmiz ağ. montaj/coolskin.py filtri; üz hue ≈18–20°, doyma ≤0.40. Təsdiqlənib: Həll 1 v10 (2026-12-01)."
+  "Rəng korreksiyası: üz sarı/narıncı olmamalıdır (\"sarı işıqda çəkilmiş kimi\" — istifadəçi dəfələrlə rədd edib). Neytral, azca soyuq ton; ağ köynək təmiz ağ. montaj/coolskin.py filtri; üz hue ≈18–20°, doyma ≤0.40. Təsdiqlənib: Həll 1 v10 (2026-12-01).",
+  "Danışıq videoları üçün təsdiqlənmiş sistem: MONTAJ_QAYDALARI.md §6 (fasiləsiz kəsim, 2 kadrlıq keçid + plan növbəsi, titrəməsiz zoom, hue -5/s 0.88 rəng, karaoke altyazı, hook kartı, final_qa). Həll 1 v15, 2026-12-03."
  ],
  "theme_source": "approved in delivered videos",
  "theme": {

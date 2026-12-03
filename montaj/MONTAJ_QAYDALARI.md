@@ -98,3 +98,15 @@ Bunlar qaydadan azad etmir: §2-dəki qaydalar məcburidir, kod isə ayrıca iş
 ```
 `variation` `storyboard` çıxışındakı təklifdən götürülür. Qrafika `y`-ləri preflight-da interfeys zonasına görə avtomatik düzəlir.
 Azərbaycan dili: `ə ğ ı İ ö ü ş ç` şriftdə olmalıdır; `i→İ`, `ı→I` (`lib/az_text`); rəqəmlər `1 200`, `4,5`.
+
+## 6. Danışıq videosu — təsdiqlənmiş üslub (Aytən Cəlilova, Həll 1 v15, 2026-12-03)
+İstifadəçi bəyəndi: "montaja bayıldım". Növbəti danışıq videoları bu sistemlə qurulur:
+- **Fasilə yoxdur:** ≥0,22 s sükut kəsilir, hər tərəfdə 0,05 s saxlanır (enerji ≤ −48 dB); kəsik kənarında səs ≤ −46 dB — deyilsə nöqtəni sakit yerə çək. Söz kəsilmir.
+- **Keçid hiss edilmir:** hər kəsikdə 2 kadrlıq (0,067 s) xfade + acrossfade; plan növbəsi ümumi 1,00 ↔ yaxın 1,08; hər hissədə yavaş itələmə +3% (smoothstep). Sərt atlama, dissolve-ghosting yoxdur.
+- **Titrəmə yoxdur:** zoompan 3× ölçüdə (3240×5760) hesablanıb 1080×1920-ə endirilir.
+- **Sinxron:** hər hissədə video `-frames:v N`, səs dəqiq `N/30` s; kadr sərhədləri qlobal vaxt xəttinə bağlı.
+- **Kadraj:** yer/döşəmə görünmür (oturaqda `crop=810:1440:171:260`), baş üstündə qrafika üçün yer.
+- **Rəng:** `hue=h=-5:s=0.88` + white_neutral (montaj/coolskin.py); üz ≈ 17° / 0,40; dəri-seçici LUT yox.
+- **İzlətmə:** ilk 4 s hook-sual kartı; karaoke altyazı (Montserrat, tünd göy, aktiv söz açıq mavi); düşüncə buludları; 1 B-roll (ilk izah cümləsində); sonda təlimin adı «Öyrənməyi öyrən».
+- **Musiqi:** yüngül ritmli (Mixkit "Raising Me Higher" tipli), danışığın altında.
+- **Təhvildən əvvəl məcburi:** `python -m montaj.final_qa <mp4> --script ... --captions ... --allow-cuts ...` — "TƏHVİLƏ HAZIRDIR" olmadan göndərmə.
