@@ -91,8 +91,8 @@
       "session_permission_mode": "default",
       "session_connection": "connected",
       "session_branch": "claude/ecstatic-volta-2am8z0",
-      "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-      "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq.",
+      "link_status": "VERIFIED",
+      "link_note": "2026-12-03: HS-C2 nonce cavabı düzgün gəldi (cross-session bildiriş); istifadəçi göstərişi: yalnız düzgün nonce cavabı gələnlər VERIFIED.",
       "identity_status": "CONFIRMED",
       "identity_note": "istifadəçi təsdiqi 2026-12-03 (Qrup B-2): sessiya «Lamiyə İsmayılova» müştərisinə aiddir; hazırlıq promptu yerləşdirilib. Link ayrıca əl sıxma ilə yoxlanır. Yaradıcı məlumat (DNA/qiymət/kvota) çatışmazlıqları ayrıca qalır."
     },
@@ -246,8 +246,8 @@
       "memory": "montaj/client_memory/kenan-zerbiyev.json",
       "session_id": "session_01QtEJT7MyDc4wnTDGWNJZ6E",
       "session_title": "Kənan Zərbiyev",
-      "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-      "link_note": "mövcud boş sessiya (29.11 yalnız adla açılıb); other_sessions-dan; bağlantı sınanmayıb",
+      "link_status": "VERIFIED",
+      "link_note": "2026-12-03: HS-C3 nonce cavabı düzgün gəldi (cross-session bildiriş); istifadəçi göstərişi: yalnız düzgün nonce cavabı gələnlər VERIFIED.",
       "identity_status": "CONFIRMED",
       "identity_note": "istifadəçi təsdiqi 2026-12-03 (Qrup B-2): sessiya «Kənan Zərbiyev» müştərisinə aiddir; hazırlıq promptu yerləşdirilib. Link ayrıca əl sıxma ilə yoxlanır. Yaradıcı məlumat (DNA/qiymət/kvota) çatışmazlıqları ayrıca qalır."
     },

@@ -132,13 +132,23 @@
         "session_id": "session_01QtEJT4djvKkd8AXsub1kCP",
         "nonce": "HS-C2",
         "expected_reply": "HS-OK Lamiyə İsmayılova HS-C2",
-        "status": "DELIVERED_AWAITING_REPLY"
+        "status": "VERIFIED",
+        "reply": "HS-OK Lamiyə İsmayılova HS-C2",
+        "nonce_match": true,
+        "reply_at": "2026-12-03T14:23:48+00:00",
+        "verified_at": "2026-12-03T14:23:59+00:00",
+        "note": "Düzgün nonce cavabı → VERIFIED."
       },
       "Kənan Zərbiyev": {
         "session_id": "session_01QtEJT7MyDc4wnTDGWNJZ6E",
         "nonce": "HS-C3",
         "expected_reply": "HS-OK Kənan Zərbiyev HS-C3",
-        "status": "DELIVERED_AWAITING_REPLY"
+        "status": "VERIFIED",
+        "reply": "HS-OK Kənan Zərbiyev HS-C3",
+        "nonce_match": true,
+        "reply_at": "2026-12-03T14:23:59+00:00",
+        "verified_at": "2026-12-03T14:24:02+00:00",
+        "note": "Düzgün nonce cavabı → VERIFIED."
       },
       "Rəşad Rəşidov": {
         "session_id": "session_01QtEJT5coPYahBvLUsGVwtu",

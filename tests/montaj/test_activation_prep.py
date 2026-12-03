@@ -22,23 +22,23 @@ def reg(monkeypatch, tmp_path):
 
 def test_no_client_is_ready_today_and_reasons_are_specific(reg):
     res = {r["client"]: r for r in readiness.all_clients()}
-    assert {k for k, r in res.items() if r["ready"]} == {"Xəyyam Həsənov", "Xalidə Baycan", "Rəhimə Niyazlı", "Aynur Həkimova", "Günel Dəmirova", "Sura Malik", "Nərgiz Məmmədova", "Aytən Cəlilova", "Aygün Süleymanova", "DataClone", "Murad Elxan", "Ülkər Rəşidova", "Səidə Əliyeva"}   # yalnız sınaqdan keçib VERIFIED olanlar
+    assert {k for k, r in res.items() if r["ready"]} == {"Xəyyam Həsənov", "Xalidə Baycan", "Rəhimə Niyazlı", "Aynur Həkimova", "Günel Dəmirova", "Sura Malik", "Nərgiz Məmmədova", "Aytən Cəlilova", "Aygün Süleymanova", "DataClone", "Murad Elxan", "Ülkər Rəşidova", "Səidə Əliyeva", "Lamiyə İsmayılova", "Kənan Zərbiyev"}   # yalnız sınaqdan keçib VERIFIED olanlar
     assert res["Murad Elxan"]["ready"] and not res["Murad Elxan"]["blockers"]            # kimlik (istifadəçi) + link (HS-B1) təsdiqləndi 2026-12-03
     assert any("Validə" in k or r["blockers"] for k, r in res.items() if "Validə" in k)
     for n in ("Pikment", "Aynur Məmmədova — Personal Brand"):
         assert any("paket" in b or "qaydalar" in b for b in res[n]["blockers"])
     for n in ("Kənan Zərbiyev", "Rəşad Rəşidov"):
         assert not any("qovluğu" in b for b in res[n]["blockers"])                        # qovluqlar 2026-12-03 yaradılıb və qeyd olunub
-        assert not res[n]["ready"]                                                        # identity/link hələ təsdiqlənməyib
     v = next(r for k, r in res.items() if "Validə" in k)
     assert any("status" in b or "ACTIVE" in b or "INACTIVE" in b for b in v["blockers"])
 
 
 def test_ready_only_when_everything_confirmed(reg, monkeypatch):
     c = "Lamiyə İsmayılova"
-    assert not readiness.check(c)["ready"]
     w = dict(readiness._ws(c))
     monkeypatch.setattr(readiness, "_ws", lambda _c: w)
+    w.update(link_status="UNVERIFIED — TƏSDİQ GÖZLƏNİLİR", identity_status="EMPTY_SHELL_UNCONFIRMED")      # vəziyyətdən asılı olmayan başlanğıc
+    assert not readiness.check(c)["ready"]
     w.update(link_status="VERIFIED", identity_status="CONFIRMED")
     assert readiness.check(c)["ready"], readiness.check(c)
     w["session_id"] = next(iter(technical.load()["sessions"]))

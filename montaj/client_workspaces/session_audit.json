@@ -79,11 +79,12 @@
     "Lamiyə İsmayılova": {
       "session_id": "session_01QtEJT4djvKkd8AXsub1kCP",
       "session_title": "Lamiyə ismayılova",
-      "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+      "registry_link_status": "VERIFIED",
       "audit_status": "EMPTY_SHELL",
       "evidence": "title only; first message was just the name",
       "issues": "blank session",
-      "auto_verified": false
+      "auto_verified": false,
+      "note_after_handshake": "2026-12-03: HS-C2 düzgün cavab → VERIFIED; identity istifadəçi təsdiqi ilə CONFIRMED"
     },
     "Xəyyam Həsənov": {
       "session_id": "session_01QtEJT8rnbm4fBb4Z1S1FXk",
@@ -196,7 +197,8 @@
       "audit_status": "EMPTY_SHELL",
       "evidence": "title uyğun; agent «nə etmək istəyirsiniz?» soruşub; montaj/müştəri məlumatı yoxdur",
       "auto_verified": false,
-      "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+      "registry_link_status": "VERIFIED",
+      "note_after_handshake": "2026-12-03: HS-C3 düzgün cavab → VERIFIED; identity istifadəçi təsdiqi ilə CONFIRMED"
     },
     "Rəşad Rəşidov": {
       "session_id": "session_01QtEJT5coPYahBvLUsGVwtu",

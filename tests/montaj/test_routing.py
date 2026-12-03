@@ -3,7 +3,7 @@
 import datetime as dt
 import json
 
-from montaj.agency import routing
+from montaj.agency import readiness, routing
 
 NOW = dt.datetime(2026, 12, 5, 6, 0, tzinfo=dt.timezone.utc)
 FID = "1AbCdEfGhIjKlMnOpQrStUvWxYz012345"
@@ -26,11 +26,14 @@ def test_verified_client_routes_to_its_own_session_only():
     assert "fire_trigger" in r["wake"]["never_use"]
 
 
-def test_unverified_or_ambiguous_clients_are_blocked_not_misrouted():
-    rs = routing.route_assignments(report([item("Lamiyə İsmayılova"), item("Nilufər Mehdiyeva", tid="M2"), item("Kənan Zərbiyev", tid="M3"), item("Rəşad Rəşidov", tid="M4")]), "2026-12-05 — Management", NOW)
-    assert [r["action"] for r in rs] == ["BLOCKED"] * 4
-    assert all(any("link_status" in b for b in rs[i]["blockers"]) and not any("identifikasiyası" in b for b in rs[i]["blockers"]) for i in (2, 3))      # Kənan/Rəşad tanınır, kimlik təsdiqlənib; yeganə texniki blok link əl sıxması
-    assert all(r["client"] in ("Lamiyə İsmayılova", "Nilufər Mehdiyeva", "Kənan Zərbiyev", "Rəşad Rəşidov") for r in rs)
+def test_unverified_or_ambiguous_clients_are_blocked_not_misrouted(monkeypatch):
+    real = readiness._ws
+    pending = {"Nilufər Mehdiyeva", "Rəşad Rəşidov"}                                   # vəziyyətdən asılı olmayaraq: əl sıxması gözləyənlər
+    monkeypatch.setattr(readiness, "_ws", lambda c: {**real(c), "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"} if c in pending else real(c))
+    rs = routing.route_assignments(report([item("Nilufər Mehdiyeva", tid="M2"), item("Rəşad Rəşidov", tid="M4"), item("Kənan Zərbiyev", tid="M3")]), "2026-12-05 — Management", NOW)
+    assert [r["action"] for r in rs] == ["BLOCKED"] * 3
+    assert all(any("link_status" in b for b in rs[i]["blockers"]) and not any("identifikasiyası" in b for b in rs[i]["blockers"]) for i in (0, 1))      # kimlik təsdiqlənib; texniki blok yalnız link
+    assert not any("link_status" in b for b in rs[2]["blockers"]) and "Brand DNA" in rs[2]["blockers"][0]                                             # Kənan: link VERIFIED, lakin DNA yoxdur → istehsalat bloklanıb
 
 
 def test_murad_and_ulker_route_to_own_session_after_handshake_and_name_map_has_no_duplicates():
