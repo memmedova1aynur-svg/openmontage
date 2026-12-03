@@ -95,7 +95,7 @@ def main(argv: list[str] | None = None) -> int:
     gf.add_argument("--status", default="WAITING APPROVAL")
     gf.add_argument("--qc", help="JSON: {passed:bool, unverified:[…]}")
     lc = sub.add_parser("lifecycle", help="çəkiliş aşkarlanması, montaj qovluğu, baxış/düzəliş/təsdiq (Drive)")
-    lc.add_argument("sub", choices=["scan", "provision-montage", "submit", "list", "revise", "approve", "behind"])
+    lc.add_argument("sub", choices=["scan", "provision-montage", "submit", "list", "revise", "approve", "behind", "reopen", "plan-tasks"])
     lc.add_argument("--client")
     lc.add_argument("--date", help="ISO tarix YYYY-MM-DD")
     lc.add_argument("--task")
@@ -107,7 +107,70 @@ def main(argv: list[str] | None = None) -> int:
     lc.add_argument("--category", default="VIDEO RULE")
     lc.add_argument("--confirmation", default="", help="istifadəçinin təsdiq sözləri (approve üçün məcburi)")
     lc.add_argument("--dry", action="store_true", help="scan: qeydiyyat etmə")
+    sv = sub.add_parser("services", help="AGENCY 2027 paket/qiymət/əlavə xidmət idarəetməsi və Drive dərci")
+    sv.add_argument("sub", choices=["show", "terms", "add-client", "change-package", "set-price", "addon-on", "addon-off", "pause", "resume", "commitment-add", "commitment-end",
+                                    "verify", "export", "publish", "check-drive", "allowed"])
+    sv.add_argument("--client")
+    sv.add_argument("--month")
+    sv.add_argument("--package")
+    sv.add_argument("--segment", default="CONTENT_PRODUCTION")
+    sv.add_argument("--client-id")
+    sv.add_argument("--price", help="AZN tam ədəd; 'none' = fərdi qiyməti götür")
+    sv.add_argument("--addon")
+    sv.add_argument("--service")
+    sv.add_argument("--text")
+    sv.add_argument("--by", default="")
+    sv.add_argument("--confirmation", default="")
+    sv.add_argument("--note", default="")
+    sv.add_argument("--out")
+    sv.add_argument("--dry", action="store_true")
     a = ap.parse_args(argv)
+    if a.cmd == "services":
+        from montaj.agency import registry_drive as rd
+        from montaj.agency import services as sv_
+
+        try:
+            kw = {"by": a.by, "confirmation": a.confirmation, "effective_month": a.month, "note": a.note}
+            if a.sub == "show":
+                d = sv_.load()
+                res = {n: {k: v for k, v in sv_.terms_for(n, a.month or sv_.current_month(), d).items() if k in ("segment", "package", "status", "price_azn", "addons")} for n in d["clients"]}
+            elif a.sub == "terms":
+                res = sv_.terms_for(a.client, a.month or sv_.current_month())
+            elif a.sub == "allowed":
+                res = dict(zip(("allowed", "why"), sv_.is_service_allowed(a.client, a.service, a.month), strict=True))
+            elif a.sub == "add-client":
+                res = sv_.add_client(a.client, segment=a.segment, package=a.package, by=a.by, client_id=a.client_id, effective_month=a.month, note=a.note)
+            elif a.sub == "change-package":
+                res = sv_.change_package(a.client, a.package, **kw)
+            elif a.sub == "set-price":
+                res = sv_.set_price(a.client, None if a.price == "none" else int(a.price), **kw)
+            elif a.sub in ("addon-on", "addon-off"):
+                res = sv_.set_addon(a.client, a.addon, a.sub == "addon-on", **kw)
+            elif a.sub == "pause":
+                res = sv_.pause(a.client, **kw)
+            elif a.sub == "resume":
+                res = sv_.resume(a.client, **kw)
+            elif a.sub == "commitment-add":
+                res = sv_.add_commitment(a.client, a.text, by=a.by, note=a.note)
+            elif a.sub == "commitment-end":
+                res = sv_.end_commitment(a.client, a.text, by=a.by, confirmation=a.confirmation)
+            elif a.sub == "verify":
+                res = {"problems": sv_.verify_integrity()}
+            elif a.sub == "export":
+                out = Path(a.out or ".")
+                out.mkdir(parents=True, exist_ok=True)
+                for name, rows in rd.build(sv_.load(), a.month or sv_.current_month()).items():
+                    (out / f"{name}.csv").write_text(rd.to_csv(rows), encoding="utf-8")
+                res = {"exported_to": str(out)}
+            elif a.sub == "check-drive":
+                res = rd.check_readonly(rd.RealSheets())
+            else:
+                res = rd.publish(rd.RealSheets(), sv_.load(), a.month or sv_.current_month(), dry=a.dry)
+        except (sv_.ServiceError, ValueError, KeyError) as e:
+            print(f"XƏTA: {e}", file=sys.stderr)
+            return 2
+        print(json.dumps(res, ensure_ascii=False, indent=1, default=str))
+        return 0
     if a.cmd == "lifecycle":
         from montaj.agency import drive_flow as df
         from montaj.agency import lifecycle
@@ -126,8 +189,14 @@ def main(argv: list[str] | None = None) -> int:
                 res = lifecycle.request_revision(ops, a.client, a.video[0], a.note, a.by, a.category)
             elif a.sub == "approve":
                 res = lifecycle.approve(ops, a.client, "all" if a.video == ["all"] else a.video, approved_by=a.by, confirmation=a.confirmation)
+            elif a.sub == "reopen":
+                res = lifecycle.reopen(ops, a.client, a.video[0], a.note, a.by, a.category)
+            elif a.sub == "plan-tasks":
+                from montaj.agency import package_tasks
+
+                res = package_tasks.plan(lifecycle.scan(ops, register=False))
             else:
-                res = lifecycle.behind_the_scenes(ops, a.client, a.date, Path(a.file))
+                res = lifecycle.behind_the_scenes(ops, a.client, a.date, Path(a.file), note=a.note)
         except (df.FlowError, ValueError) as e:
             print(f"XƏTA: {e}", file=sys.stderr)
             return 2

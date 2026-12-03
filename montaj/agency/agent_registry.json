@@ -1,0 +1,33 @@
+{
+ "schema_version": "1.0",
+ "updated": "2026-12-03",
+ "note": "Mövcud beş ChatGPT agentin VAHİD reyestrdən istifadə etməsi üçün məlumat strukturu. Agent adları/rolları istifadəçi tərəfindən təsdiqlənməyib — təxmin edilmir: confirmed=false olan sahələr istifadəçi doldurmalıdır. Yalnız Management, Strategy və Creative Production rolları MONTAJ_QAYDALARI §7-də təsdiqlənib.",
+ "single_source_of_truth": {
+  "canonical": "montaj/agency/service_registry.json (repo; yazma yalnız Master Editing sistemi, istifadəçi təsdiqi ilə)",
+  "drive_folder_id": "1P_90c2rXLnUSFp0boNQMZwUYDbvawREV",
+  "documents": [
+   "AGENCY 2027 — Master Client Registry",
+   "AGENCY 2027 — Service Package Rules",
+   "AGENCY 2027 — Add-on Services",
+   "AGENCY 2027 — Change History"
+  ],
+  "format": "Google Sheet (CSV sütunları sabitdir; schema_version dəyişməyibsə sütun adları dəyişmir)"
+ },
+ "agents": [
+  {"slot": "AGT-1", "name": null, "role_hint": "Management", "confirmed": false, "reads": ["Master Client Registry", "Service Package Rules", "Add-on Services", "Change History"], "can_write_registry": false, "may_request_changes": true},
+  {"slot": "AGT-2", "name": null, "role_hint": "Strategy", "confirmed": false, "reads": ["Master Client Registry", "Service Package Rules", "Add-on Services"], "can_write_registry": false, "may_request_changes": true},
+  {"slot": "AGT-3", "name": null, "role_hint": "Creative Production", "confirmed": false, "reads": ["Master Client Registry", "Service Package Rules", "Add-on Services", "Change History"], "can_write_registry": false, "may_request_changes": true},
+  {"slot": "AGT-4", "name": null, "role_hint": "Analytics & Growth (sənəd adından; təsdiqlənməyib)", "confirmed": false, "reads": ["Master Client Registry", "Service Package Rules"], "can_write_registry": false, "may_request_changes": true},
+  {"slot": "AGT-5", "name": null, "role_hint": "Publishing/Approval (sənəd adından; təsdiqlənməyib)", "confirmed": false, "reads": ["Master Client Registry", "Service Package Rules", "Add-on Services"], "can_write_registry": false, "may_request_changes": true}
+ ],
+ "integration_rules": [
+  "Agentlər reyestri YALNIZ oxuyur; birbaşa redaktə etmirlər (sənədlər Master Editing sistemi tərəfindən dərc olunur).",
+  "Dəyişiklik istəyi (paket, qiymət, əlavə xidmət, dayandırma) istifadəçiyə təqdim olunur; tətbiq yalnız istifadəçinin açıq təsdiqi ilə (services.* funksiyaları by/confirmation tələb edir).",
+  "Müştəri üzrə hər qərar `client_id` ilə verilir (ad deyil); client_id və Drive qovluq xəritəsi dəyişdirilmir.",
+  "Aylıq şərtlər `Change History`-dən hesablanır: effektiv ay üçün sonuncu qüvvədə olan dəyişiklik; keçmiş aylar dəyişmir.",
+  "Paketdən kənar xidmət (əlavə xidmət) istifadəçi təsdiqi olmadan təklif/icra olunmur; standart paketə daxil olmayanlar: hazır kontent mövzuları, danışıq ssenariləri, kreativ reklam, gündəlik story, DM və satış idarəetməsi.",
+  "Mövcud müştəri öhdəlikləri paket dəyişikliyi və ya dayandırma ilə avtomatik ləğv olunmur (`commitments`).",
+  "Müştəriyə göndərmə və sosial paylaşım yalnız istifadəçinin açıq icazəsi ilə.",
+  "Sənədlər arasında ziddiyyət olarsa: kanonik repo reyestri, sonra istifadəçinin son təsdiqi üstündür; agent fərqi `Change History`-də qeyd etmək üçün istifadəçiyə bildirir."
+ ]
+}

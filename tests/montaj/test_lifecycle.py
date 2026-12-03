@@ -222,3 +222,28 @@ def test_publish_checked_refuses_second_montage_of_same_source(env):
     meta = {"parents": ["SF1"], "size": "1", "md5Checksum": "m", "mimeType": "video/mp4", "modifiedTime": OLD, "createdTime": OLD}
     with pytest.raises(df.FlowError, match="artıq video hazırlanıb"):
         dispatch.publish_checked(C, {"task_id": "T-2", "client": C, "source_file_id": "a" * 25}, meta_fn=lambda i: meta, now=NOW)
+
+
+def test_reopen_approved_video_keeps_history_and_requires_user(env):
+    ops, tmp = env
+    ops.shoots = [folder("Rəhimə Niyazlı – Çəkiliş 03.12.26")]
+    ops.kids["SF1"] = [vid("a" * 25)]
+    lifecycle.scan(ops, now=NOW)
+    df.enqueue(C, taskmodel.make(task_id="T-1", client=C, source_file_id="a" * 25, origin="direct", by="user"))
+    src = tmp / "f.mp4"
+    src.write_bytes(b"x")
+    lifecycle.submit_version(ops, C, "T-1", src, {"passed": True})
+    with pytest.raises(df.FlowError, match="Təsdiqlənmiş"):
+        lifecycle.reopen(ops, C, "T-1", "yenidən", "Aynur")                                  # hələ təsdiqlənməyib
+    lifecycle.approve(ops, C, ["T-1"], approved_by="Aynur", confirmation="təsdiq")
+    with pytest.raises(df.FlowError, match="istifadəçinin"):
+        lifecycle.reopen(ops, C, "T-1", "yenidən", "auto")
+    lifecycle.reopen(ops, C, "T-1", "musiqi dəyişsin", "Aynur", "CLIENT RULE")
+    m = workspace.load(C, lifecycle.MONTAGE_FOLDERS, {})["2026-12-03"]
+    v = workspace.load(C, lifecycle.APPROVALS, {})["videos"]["T-1"]
+    assert v["status"] == "REVISING" and ops.items[v["versions"][0]["file_id"]]["parents"] == [m["revising"]]
+    assert v["approvals"][0]["reopened_at"] and v["feedback"][-1]["reopened_from_approved"] and v["feedback"][-1]["category"] == "CLIENT RULE"
+    assert lifecycle.submit_version(ops, C, "T-1", src, {"passed": True})["version"] == 2            # yeni versiya, köhnə qalır
+    b = lifecycle.behind_the_scenes(ops, C, "2026-12-03", src, source_file_id="a" * 25, note="gülməli kadr")
+    rec = workspace.load(C, lifecycle.APPROVALS, {})["behind"][0]
+    assert b["original_audio"] and rec["original_audio"] and rec["source_file_id"] == "a" * 25 and ops.items[b["id"]]["parents"] == [m["behind"]]

@@ -318,9 +318,41 @@ def approve(ops: Ops, client: str, video_ids: list[str] | str, *, approved_by: s
     return {"approved": [p[0] for p in plan], "sent_to_client": False, "published": False}
 
 
-def behind_the_scenes(ops: Ops, client: str, iso_date: str, src: Path) -> dict[str, Any]:
-    """Xam «kamera arxası»/bloopers KOPYASI (orijinal toxunulmaz) → «Kamera arxası» (xam audio, effektsiz)."""
+def reopen(ops: Ops, client: str, video_id: str, note: str, requested_by: str, category: str = "VIDEO RULE") -> dict[str, Any]:
+    """Təsdiqlənmiş videonu yenidən düzəlişə açır (istifadəçi qərarı): fayl «Təsdiqlənmiş videolar»-dan «Düzəliş edilən»-ə köçür, təsdiq qeydi və versiyalar qalır."""
+    c = df._client(client)
+    if category not in fb.CATEGORIES:
+        raise df.FlowError("kateqoriya: " + ", ".join(fb.CATEGORIES))
+    if not note.strip() or _norm(requested_by) in NON_USER or not requested_by.strip():
+        raise df.FlowError("yenidən açma yalnız istifadəçinin açıq sözləri ilə (requested_by + note)")
+    led = _led(c)
+    v = led["videos"].get(video_id)
+    if not v or v["status"] != APPROVED:
+        raise df.FlowError("yalnız «Təsdiqlənmiş» video yenidən açıla bilər")
+    m = workspace.load(c, MONTAGE_FOLDERS, {})[v["shoot_date"]]
+    cur = v["versions"][-1]
+    meta = ops.file_meta(cur["file_id"])
+    if not meta or m["approved"] not in (meta.get("parents") or []):
+        raise df.FlowError("fayl «Təsdiqlənmiş videolar»-da tapılmadı — yenidən açma dayandırıldı")
+    ops.move(cur["file_id"], m["revising"], m["approved"])
+    with df._lock(c):
+        led = _led(c)
+        v = led["videos"][video_id]
+        v["status"] = REVISING
+        v["approvals"][-1]["reopened_at"] = _now()
+        v["feedback"].append({"at": _now(), "by": requested_by, "category": category, "note": note, "on_version": cur["n"], "reopened_from_approved": True})
+        _save(c, led)
+    return {"video_id": video_id, "status": REVISING, "reopened": True}
+
+
+def behind_the_scenes(ops: Ops, client: str, iso_date: str, src: Path, *, source_file_id: str | None = None, note: str = "") -> dict[str, Any]:
+    """Maraqlı/gülməli kadrlar ORİJİNAL SƏSLƏ (kopya; xam fayl dəyişmir/silinmir/köçürülmür) → «Kamera arxası». Qeyd ledger-də saxlanır."""
     c = df._client(client)
     m = workspace.load(c, MONTAGE_FOLDERS, {}).get(iso_date) or provision_montage(ops, c, iso_date)
     up = ops.upload(c, m["behind"], Path(src), Path(src).name, None)
-    return {"id": up["id"], "link": up.get("link", ""), "folder": "Kamera arxası"}
+    with df._lock(c):
+        led = _led(c)
+        led.setdefault("behind", []).append({"file_id": up["id"], "md5": up["md5"], "source_file_id": source_file_id, "shoot_date": iso_date, "original_audio": True,
+                                             "note": note, "at": _now()})
+        _save(c, led)
+    return {"id": up["id"], "link": up.get("link", ""), "folder": "Kamera arxası", "original_audio": True}
