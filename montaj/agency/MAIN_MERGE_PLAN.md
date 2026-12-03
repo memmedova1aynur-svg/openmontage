@@ -33,3 +33,10 @@
 - `origin/main` = `678dfcb` (irəliləməyib), merge-tree toqquşmasız. Avtomatik icra qapısı BAĞLI (3 bayraq false), `.claude/settings.json` dəyişməyib.
 - Açıq qalanlar: real pilot qərarı (Phase 6-da ləğv sayılıb — istifadəçi merge təsdiqində açıq yazmalıdır), dolu Management formatı, provisional pv01–pv06, müştəri söhbətlərinin `link_status`-u (çoxu UNVERIFIED), Drive-da mövcud mənbə qovluqlarına yazma (yalnız tətbiqin yaratdığı Edited Reels qovluqlarına yazılır).
 - Merge YALNIZ istifadəçinin açıq təsdiqi ilə, merge commit (squash yox).
+
+## Yekun hazırlıq (2026-12-03) — merge İCRA OLUNMAYIB
+- Testlər: 231 Python keçdi / 9 buraxıldı, 13 JS keçdi; +3 sintetik Management testi keçdi (real istehsal yoxlaması DEYİL; `management_format_verified_on_real_report` false qalır).
+- Ayrı Claude Code sessiyası (təmiz konteyner, eyni mühit) Drive `_exchange` kanalından nəticəni oxuyub doğruladı.
+- Real pilot tələbi istifadəçi tərəfindən ləğv edilib (2026-12-03); texniki yoxlamalar və hər videonun QC-si qüvvədədir.
+- Açıq: pv01–pv06 (provisional.json), dolu real Management hesabatı, `execution_enabled` bayrağının parserdə tətbiq olunmaması (istifadəçi qərarı), avtomatik icra bağlı.
+- Xəritə: `CLIENT_FOLDER_MAP.md`.
