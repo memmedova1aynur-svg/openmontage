@@ -78,7 +78,7 @@ def main(argv: list[str] | None = None) -> int:
     pg.add_argument("--folders", help="JSON: {id:{title,parent}}")
     pg.add_argument("--out", required=True)
     gf = sub.add_parser("gflow", help="Drive OAuth iş axını (endirmə/yükləmə/növbə mübadiləsi)")
-    gf.add_argument("sub", choices=["auth", "check-write", "register-folder", "enqueue", "claim", "download", "upload", "submit"])
+    gf.add_argument("sub", choices=["auth", "check-write", "register-folder", "enqueue", "claim", "download", "upload", "submit", "provision", "write-test", "x-publish", "x-open", "x-claim", "x-result", "x-fetch"])
     gf.add_argument("--client")
     gf.add_argument("--task")
     gf.add_argument("--agent", default="agent")
@@ -113,6 +113,23 @@ def main(argv: list[str] | None = None) -> int:
                 res = df.download_for_task(a.client, a.task)
             elif a.sub == "upload":
                 res = df.upload_result(a.client, a.task, Path(a.file))
+            elif a.sub in ("provision", "x-publish", "x-open", "x-claim", "x-result", "x-fetch"):
+                from montaj.agency import drive_exchange as dx
+
+                if a.sub == "provision":
+                    res = dx.provision(a.client, a.confirmed_by)
+                elif a.sub == "x-publish":
+                    res = dx.publish_task(a.client, taskmodel.make(task_id=a.task, client=a.client, source_file_id=a.source_id, task_type=a.type, priority=a.priority, origin="direct", by=a.agent))
+                elif a.sub == "x-open":
+                    res = dx.open_tasks(a.client)
+                elif a.sub == "x-claim":
+                    res = {"won": dx.claim_remote(a.client, a.task, a.agent)}
+                elif a.sub == "x-result":
+                    res = dx.post_result(a.client, a.task, a.agent, file_id=a.file, md5=a.md5)
+                else:
+                    res = dx.fetch_result(a.client, a.task) or {"result": None}
+            elif a.sub == "write-test":
+                res = df.write_test(a.client)
             else:
                 res = df.submit_result(a.client, a.task, a.agent, link=a.link, md5=a.md5, status=a.status, qc=json.loads(a.qc) if a.qc else None)
         except (df.FlowError, ValueError) as e:

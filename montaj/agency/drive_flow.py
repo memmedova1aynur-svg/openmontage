@@ -119,7 +119,7 @@ def _find_remote(folder_id: str, name: str, md5: str) -> dict[str, Any] | None:
 
 
 # ---------------------------------------------------------------- təhvil qovluğu (izolyasiya)
-def register_delivery_folder(client: str, folder_id: str, confirmed_by: str) -> None:
+def register_delivery_folder(client: str, folder_id: str, confirmed_by: str, exchange_id: str | None = None) -> None:
     """Müştərinin təhvil qovluğu. Başqa müştərinin təsdiqli qovluğu/mənbə qovluğu qəbul edilmir."""
     c = _client(client)
     if not confirmed_by.strip():
@@ -128,10 +128,14 @@ def register_delivery_folder(client: str, folder_id: str, confirmed_by: str) -> 
     if fm and canonical(fm["client"]) != c:
         raise FlowError(f"bu qovluq başqa müştəriyə aiddir ({fm['client']})")
     for other in workspace.registry():
-        if other != c and workspace.load(other, FOLDERS, {}).get("delivery") == folder_id:
+        if other != c and folder_id in (workspace.load(other, FOLDERS, {}).get("delivery"), workspace.load(other, FOLDERS, {}).get("exchange")):
             raise FlowError(f"bu qovluq artıq başqa müştərinin təhvil qovluğudur ({other})")
     with _lock(c):
-        workspace.save(c, FOLDERS, {"delivery": folder_id, "confirmed_by": confirmed_by})
+        cur = workspace.load(c, FOLDERS, {})
+        cur.update({"delivery": folder_id, "confirmed_by": confirmed_by})
+        if exchange_id:
+            cur["exchange"] = exchange_id
+        workspace.save(c, FOLDERS, cur)
 
 
 def delivery_folder(client: str) -> str | None:
@@ -264,3 +268,35 @@ def upload_result(client: str, task_id: str, src: Path, *, mime: str = "video/mp
         workspace.save(c, LEDGER, led)
     return {**entry, "duplicate": None}
 
+
+
+def write_test(client: str) -> dict[str, Any]:
+    """Təhvil qovluğuna real yazma yoxlaması: kiçik, sabit məzmunlu mətn faylı (təkrar çağırışda yenidən yazılmır)."""
+    c = _client(client)
+    folder = delivery_folder(c)
+    if not folder:
+        raise FlowError("təhvil qovluğu qeyd olunmayıb")
+    tmp = workspace._dir(c) / "inbox" / "openmontage_write_test.txt"
+    tmp.parent.mkdir(parents=True, exist_ok=True)
+    tmp.write_text(f"OpenMontage Drive yazma yoxlaması — müştəri: {c}. Bu fayl silinə bilər; montaj deyil.\n", encoding="utf-8")
+    md5 = gt.md5_of(tmp)
+    key = f"{folder}|{md5}"
+    led = _ledger(c)
+    if key in led["uploads"]:
+        return {**led["uploads"][key], "duplicate": "ledger"}
+    remote = _find_remote(folder, tmp.name, md5)
+    if remote and remote.get("md5Checksum") == md5:
+        return {"id": remote["id"], "md5": md5, "link": remote.get("webViewLink", ""), "duplicate": "drive"}
+    w = check_write(folder)
+    if not w["ok"]:
+        raise FlowError("yazma icazəsi yoxdur: " + w["reason"])
+    try:
+        up = gt.upload(tmp, folder, name=tmp.name, mime="text/plain")
+    except gt.TransferError as e:
+        raise FlowError(str(e)) from None
+    entry = {"id": up["id"], "md5": up["md5"] or md5, "size": up["size"], "link": up["link"], "task_id": "WRITE-TEST", "at": time.strftime("%Y-%m-%d %H:%M")}
+    with _lock(c):
+        led = _ledger(c)
+        led["uploads"][key] = entry
+        workspace.save(c, LEDGER, led)
+    return {**entry, "duplicate": None}
