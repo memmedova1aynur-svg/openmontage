@@ -98,7 +98,11 @@
         "session_id": "session_01QtEJT5XpkLFSE9SzFp4J9z",
         "nonce": "HS-B2",
         "expected_reply": "HS-OK Ülkər Rəşidova HS-B2",
-        "status": "DELIVERED_AWAITING_REPLY"
+        "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+        "reply": "HS-OK Ülkər Rəşidova HS-B2",
+        "nonce_match": true,
+        "reply_at": "2026-12-03T13:51:27+00:00",
+        "note": "Düzgün nonce cavabı gəldi (cross-session bildiriş). Link VERIFIED yazılmadı: istifadəçi təsdiqi gözlənilir. Identity (NAME_UNCONFIRMED) ayrıca blokdur."
       }
     }
   }
