@@ -111,5 +111,43 @@
         "verified_at": "2026-12-03T13:52:40+00:00"
       }
     }
+  },
+  "group_B2": {
+    "sent_on": "2026-12-03T14:18:30+00:00",
+    "type": "read-only handshake (montaj deyil)",
+    "rule": "VERIFIED yalnız düzgün nonce cavabı gəldikdən sonra (istifadəçi göstərişi 2026-12-03)",
+    "sessions": {
+      "Səidə Əliyeva": {
+        "session_id": "session_01QtEJT7Cg84PBTzJFWkojCY",
+        "nonce": "HS-C1",
+        "expected_reply": "HS-OK Səidə Əliyeva HS-C1",
+        "status": "DELIVERED_DECLINED_AWAITING_USER_CONFIRMATION_IN_SESSION",
+        "note": "2026-12-03 14:18: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi («təsdiq etsəniz, cavab göndərərəm»). VERIFIED DEYİL. İstifadəçi həmin sessiyada təsdiq yazmalıdır."
+      },
+      "Lamiyə İsmayılova": {
+        "session_id": "session_01QtEJT4djvKkd8AXsub1kCP",
+        "nonce": "HS-C2",
+        "expected_reply": "HS-OK Lamiyə İsmayılova HS-C2",
+        "status": "DELIVERED_AWAITING_REPLY"
+      },
+      "Kənan Zərbiyev": {
+        "session_id": "session_01QtEJT7MyDc4wnTDGWNJZ6E",
+        "nonce": "HS-C3",
+        "expected_reply": "HS-OK Kənan Zərbiyev HS-C3",
+        "status": "DELIVERED_AWAITING_REPLY"
+      },
+      "Rəşad Rəşidov": {
+        "session_id": "session_01QtEJT5coPYahBvLUsGVwtu",
+        "nonce": "HS-C4",
+        "expected_reply": "HS-OK Rəşad Rəşidov HS-C4",
+        "status": "DELIVERED_AWAITING_REPLY"
+      },
+      "Nilufər Mehdiyeva": {
+        "session_id": "session_01QtEJT64hNRbDvCBVaH4Qhj",
+        "nonce": "HS-C5",
+        "expected_reply": "HS-OK Nilufər Mehdiyeva HS-C5",
+        "status": "DELIVERED_AWAITING_REPLY"
+      }
+    }
   }
 }
