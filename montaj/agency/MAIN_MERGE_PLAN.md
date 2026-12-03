@@ -25,3 +25,11 @@
 - **Ön şərt 1 (real pilot):** istifadəçi Phase 6-da «real pilot tələb olunmur» dedi → ön şərt LƏĞV edilmiş sayılır, amma qərar sənədləşməlidir (istifadəçi merge təsdiqində bunu açıq təsdiq etsin). Ön şərt 2 (Drive OAuth): açıq, merge-i bloklamır, yalnız real fayl ötürməsini. Ön şərt 3 (Management formatı): real v1 (boş növbə) oxundu; DOLU tapşırıqlı real hesabat yoxdur → parser PR təsvirində «boş növbə ilə təsdiqlənib» yazılır. Ön şərt 4 (provisional): `provisional.json` pv01–pv06 hələ provisional.
 - **PR təsvir qaralaması:** (a) 9 branch + 13 skill birləşir; (b) yeni: master/agency/client_workspaces/feedback/automation/perf/mode; (c) avtomatik icra qapısı bağlı, `.claude/settings.json` dəyişməyib; (d) test sübutu 221+13; (e) rollback `git revert -m 1 <merge>`; (f) açıq risklər: OAuth, dolu Management formatı, provisional.
 - **Merge YALNIZ istifadəçinin açıq təsdiqi ilə.** Merge üsulu: merge commit (squash yox).
+
+---
+## Vəziyyət yeniləməsi (2026-12-03) — Drive OAuth inteqrasiyası, HAZIRLIQ, merge İCRA OLUNMAYIB
+- **Ön şərt 2 (Drive OAuth): tamamlandı** — refresh token yenilənir, `drive.readonly`+`drive.file` təsdiqli; endirmə (MD5), yükləmə (ölçü+MD5), təkrarın qarşısı, müştəri izolyasiyası (`drive_flow.py`), Drive-əsaslı sessiyalararası növbə/nəticə (`drive_exchange.py`) real Drive-da yoxlanıb (`DRIVE_FLOW.md`).
+- Hər təsdiqli müştəri üçün `Creative Production Output/<müştəri>/Edited Reels` və `_exchange` qovluqları yaradılıb/qeyd olunub (`client_workspaces/<slug>/drive_folders.json`); Company Brand və Ülkər Rəşidova (xidmət həcmi təsdiqlənməyib) atlanıb.
+- `origin/main` = `678dfcb` (irəliləməyib), merge-tree toqquşmasız. Avtomatik icra qapısı BAĞLI (3 bayraq false), `.claude/settings.json` dəyişməyib.
+- Açıq qalanlar: real pilot qərarı (Phase 6-da ləğv sayılıb — istifadəçi merge təsdiqində açıq yazmalıdır), dolu Management formatı, provisional pv01–pv06, müştəri söhbətlərinin `link_status`-u (çoxu UNVERIFIED), Drive-da mövcud mənbə qovluqlarına yazma (yalnız tətbiqin yaratdığı Edited Reels qovluqlarına yazılır).
+- Merge YALNIZ istifadəçinin açıq təsdiqi ilə, merge commit (squash yox).
