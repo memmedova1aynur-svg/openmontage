@@ -116,7 +116,7 @@ def test_agent_registry_names_and_unverified_integration():
 
 def test_exchange_channels_do_not_overclaim():
     d = json.loads((AG / "exchange_channels.json").read_text(encoding="utf-8"))["channels"]
-    assert d["fire_trigger"]["status"] == "NOT_A_WAKE" and d["chatgpt_agents_to_drive"]["status"] == "UNVERIFIED"
+    assert d["fire_trigger"]["status"] == "NOT_A_WAKE" and d["chatgpt_agents_to_drive"]["status"] == "PARTIAL_VERIFIED" and "result_" in d["chatgpt_agents_to_drive"]["evidence"] and d["scheduled_poll_fresh_session"]["status"] == "FAILED_VERIFIED"
     assert d["push_one_shot_wake"]["status"] == "VERIFIED_FOR_ONE_SESSION"
 
 
