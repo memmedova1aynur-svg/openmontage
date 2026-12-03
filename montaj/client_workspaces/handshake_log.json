@@ -8,8 +8,11 @@
   "Sura Malik": {
    "session_id": "session_01QtEJT4rrCzaYpDGAKuNbx1",
    "nonce": "HS-A1",
-   "status": "DECLINED_BY_SESSION_AWAITING_USER_SAY",
-   "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi"
+   "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+   "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi",
+   "reply": "HS-OK Sura Malik HS-A1",
+   "reply_at": "2026-12-03T12:35:50+00:00",
+   "nonce_match": true
   },
   "Rəhimə Niyazlı": {
    "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
