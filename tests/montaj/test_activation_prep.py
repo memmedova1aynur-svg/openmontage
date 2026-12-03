@@ -23,12 +23,14 @@ def reg(monkeypatch, tmp_path):
 def test_no_client_is_ready_today_and_reasons_are_specific(reg):
     res = {r["client"]: r for r in readiness.all_clients()}
     assert {k for k, r in res.items() if r["ready"]} == {"Xəyyam Həsənov", "Xalidə Baycan", "Rəhimə Niyazlı", "Aynur Həkimova", "Günel Dəmirova", "Sura Malik", "Nərgiz Məmmədova", "Aytən Cəlilova", "Aygün Süleymanova", "DataClone"}   # yalnız sınaqdan keçib VERIFIED olanlar
-    assert any("identifikasiyası" in b for b in res["Murad Elxan"]["blockers"])
+    assert not any("identifikasiyası" in b for b in res["Murad Elxan"]["blockers"])      # istifadəçi təsdiqlədi 2026-12-03
+    assert any("link" in b.lower() or "VERIFIED" in b for b in res["Murad Elxan"]["blockers"])   # lakin link hələ təsdiqlənməyib
     assert any("Validə" in k or r["blockers"] for k, r in res.items() if "Validə" in k)
-    for n in ("Nilufər Mehdiyeva", "Pikment", "Aynur Məmmədova — Personal Brand"):
+    for n in ("Pikment", "Aynur Məmmədova — Personal Brand"):
         assert any("paket" in b or "qaydalar" in b for b in res[n]["blockers"])
     for n in ("Kənan Zərbiyev", "Rəşad Rəşidov", "Ülkər Rəşidova"):
-        assert any("qovluğu" in b for b in res[n]["blockers"])                            # Drive xəritəsi yoxdur — uydurulmur
+        assert not any("qovluğu" in b for b in res[n]["blockers"])                        # qovluqlar 2026-12-03 yaradılıb və qeyd olunub
+        assert not res[n]["ready"]                                                        # identity/link hələ təsdiqlənməyib
     v = next(r for k, r in res.items() if "Validə" in k)
     assert any("status" in b or "ACTIVE" in b or "INACTIVE" in b for b in v["blockers"])
 

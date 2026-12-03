@@ -36,3 +36,16 @@ Giriş «Müştəri – Çəkiliş DD.MM.YY», çıxış «Müştəri – Montaj
 - Dispetçer scope: `scope.py` (silmə/paylaşma/sosial/müştəriyə göndərmə/təsdiq/reyestr yazma qadağan; yazma yalnız müştərinin qeydiyyatlı qovluqlarına).
 - Texniki sınaq təcridi: `technical.json`, `technical_check.json`.
 - ChatGPT üçün ID/format: `CHATGPT_INTEGRATION.md`.
+
+## İstifadəçi qərarları — 2026-12-03 (sonrakı)
+- **Murad Mirzəyev = Murad Elxan** (eyni şəxs; identity CONFIRMED). Link hələ təsdiqlənməyib (əl sıxma gözlənilir).
+- **Səidə, Lamiyə** sessiyaları boşdur (istifadəçi təsdiqi); identity EMPTY_SHELL, link UNVERIFIED.
+- **Müştəri qovluqları yaradıldı** (Creative Production Output altında `Edited Reels` + `_exchange`, qeydiyyata alındı):
+  - Kənan Zərbiyev — client `1Lx2RVNuUGDtmLGOj3x7p5cGSqxxcF4J3`, Edited Reels `13DZeHCDKXt5VRKsJSImVn3tBCK_6WlHy`, _exchange `1DbD6IqhOvvWyAqxUfs0i71ewXNh572vt`
+  - Rəşad Rəşidov — client `1kqHACwFbuXVKcLEmeXYx9UtE5NWS2-XI`, Edited Reels `1qq2mODL555yEZs7tWp1Tu_3XWxRL_IZK`, _exchange `1U16mu1XEARxzbAgod7or6ty4uzDIhMsJ`
+  - Ülkər Rəşidova — client `1meTNtf4rUVlFNyN_XRzv9eJv0XPRXbYc`, Edited Reels `17LM2mIV5dZpA4GOrgMwyK6mmFrQtvLaE`, _exchange `1bHRH1rXBJGXMpX0vU8RNJXC_5b-6_5a8`
+  - Üçü də hələ icraya hazır deyil (identity/link təsdiqlənməyib).
+- **Nilufər Mehdiyeva**: paket `INDIVIDUAL_NILUFER` — ayda 2 çəkiliş + montaj. Instagram səhifəsi agentlikdə deyil; mövzu/content strategiyası hazırlanmır (idealarını özü hazırlayır). Qiymət və Reels sayı verilməyib (təxmin edilmir; Reels kvotası təyin olunanadək montaj tapşırıqları bloklanır).
+- **Aynur Məmmədova — Personal Brand**: Instagram Claude-a bağlıdır; planlar sonra müzakirə olunacaq (dəyişiklik yoxdur).
+- **Company Brand / gələcək marketinq agentliyi**: HOLD, qərar yoxdur, birləşdirmə yoxdur.
+- **Validə**: daimi müştəri deyil, sistemə əlavə EDİLMİR (INACTIVE qalır). Bir yarımçıq uşaq oyuncaq/bitki reklamı ayrıca təhvil veriləcək.

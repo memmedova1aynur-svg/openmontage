@@ -30,8 +30,10 @@ def test_seed_matches_user_spec():
     assert "Fərdi Editing DNA" in S.package_services(d, "BRAND_MANAGEMENT") and "Fərdi Brand DNA" not in S.package_services(d, "INSTAGRAM_MANAGEMENT")
     assert not any(S.terms_for(n, "2026-12", d)["package"] in ("INSTAGRAM_MANAGEMENT", "BRAND_MANAGEMENT") for n in d["clients"])                # 500/750-də aktiv müştəri yoxdur
     assert S.terms_for("Validə", "2026-12", d)["status"] == "INACTIVE" and S.terms_for("Validə", "2026-12", d)["segment"] == "INACTIVE"
-    for n in ("Nilufər Mehdiyeva", "Pikment"):
-        assert S.terms_for(n, "2026-12", d)["package"] == "INDIVIDUAL" and S.terms_for(n, "2026-12", d)["services"] == []              # qaydalar ayrıca; təxmin yox
+    assert S.terms_for("Pikment", "2026-12", d)["package"] == "INDIVIDUAL" and S.terms_for("Pikment", "2026-12", d)["services"] == []   # qaydalar ayrıca; təxmin yox
+    nt = S.terms_for("Nilufər Mehdiyeva", "2026-12", d)                                                                          # istifadəçi qaydası 2026-12-03
+    assert nt["package"] == "INDIVIDUAL_NILUFER" and nt["services"] == ["Ayda 2 çəkiliş", "Montaj"] and nt["price_azn"] is None and nt["quota"] == {"shoots": 2}
+    assert "Montaj" in nt["services"] and not any("strategiya" in s.lower() for s in nt["services"]) and nt["commitments"]
     for n in ("Aynur Məmmədova — Personal Brand", "Marketinq agentliyi (gələcək)"):
         assert S.terms_for(n, "2026-12", d)["segment"] == "INTERNAL"
     assert S.verify_integrity(d) == []
@@ -80,7 +82,7 @@ def test_cannot_change_past_months_or_without_user_confirmation(reg, monkeypatch
     for bad in ({"by": "auto", "confirmation": "ok"}, {"by": "dispatcher", "confirmation": "ok"}, {"by": "Aynur", "confirmation": " "}):
         with pytest.raises(S.ServiceError):
             S.change_package("Sura Malik", "BRAND_MANAGEMENT", **bad)
-    assert len(S.load()["history"]) == 21
+    assert len(S.load()["history"]) == 23
 
 
 def test_addon_needs_user_and_pause_resume_keep_commitments(reg, monkeypatch):
@@ -148,7 +150,7 @@ def test_publish_creates_once_updates_in_place_and_history_is_append_only(reg, m
     assert [x["action"] for x in second if x["action"] == "UPDATED"] and len(sh.files) == 4
     hid = next(k for k, v in sh.files.items() if v["name"].endswith("Change History"))
     rows = R.parse_csv(sh.files[hid]["csv"])
-    assert len(rows) == 1 + 22 and rows[-1][4] == "PRICE_SET"
+    assert len(rows) == 1 + 24 and rows[-1][4] == "PRICE_SET"
     sh.files[hid]["csv"] = sh.files[hid]["csv"].replace("PRICE_SET", "TAMPERED")             # tarixçə kənardan dəyişdirilib
     S.set_price("Sura Malik", 260, **USER)
     out = {x["name"].split("— ")[1]: x for x in R.publish(sh, S.load(), "2026-12")}
@@ -169,7 +171,7 @@ def test_master_sheet_has_folder_mapping_without_guessing():
     aynur = dict(zip(head, next(r for r in rows if r[1] == "Aynur Həkimova"), strict=True))
     assert aynur["client_id"] == "CL-aynur-hekimova" and aynur["təsdiqli_mənbə_qovluq_ID"] and aynur["təhvil_qovluq_ID"]
     kenan = dict(zip(head, next(r for r in rows if r[1] == "Kənan Zərbiyev"), strict=True))
-    assert kenan["təsdiqli_mənbə_qovluq_ID"] == "" and kenan["təhvil_qovluq_ID"] == ""
+    assert kenan["təsdiqli_mənbə_qovluq_ID"] == "" and kenan["təhvil_qovluq_ID"] == "13DZeHCDKXt5VRKsJSImVn3tBCK_6WlHy"     # mənbə uydurulmur; təhvil qovluğu 2026-12-03 yaradılıb
 
 
 def test_agent_registry_structure():

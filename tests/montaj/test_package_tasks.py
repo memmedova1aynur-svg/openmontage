@@ -50,7 +50,7 @@ def test_plan_active_content_client_gate_closed_creates_nothing(env, verified):
 
 
 def test_blocked_for_individual_paused_and_inactive_and_quota(env, verified):
-    assert "Montaj" in package_tasks.plan([ready("Nilufər Mehdiyeva", 1, "SF2")])["blocked"][0]["why"]            # fərdi paket: qaydalar təyin olunmayıb
+    assert "kvota" in package_tasks.plan([ready("Nilufər Mehdiyeva", 1, "SF2")])["blocked"][0]["why"]            # Nilufər: 2 çəkiliş+montaj var, Reels sayı verilməyib — təxmin yox
     services.pause(C, by="Aynur", confirmation="dayandır")
     assert "PAUSED" in package_tasks.plan([ready(C, 1)])["blocked"][0]["why"]
     services.resume(C, by="Aynur", confirmation="davam")
