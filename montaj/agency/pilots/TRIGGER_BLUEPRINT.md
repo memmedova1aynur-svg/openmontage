@@ -11,7 +11,7 @@ Təzə sessiyada Drive konnektoru AVTOMATİK gəlmir — `connectors: ["Google D
 - Nəticə: yalnız hesabat; real montaj hər tapşırıq üçün istifadəçi icazəsi ilə.
 
 ## Qapı (automation_gate.json — HAMISI true olmayınca trigger yaradılmır)
-1. `pilot_approved_by_user` — Səidə real pilotunu istifadəçi təsdiqləyib
+1. Pilot tələbi — `real_pilot_performed` (icra olunub) VƏ YA `real_pilot_waived_by_user` (istifadəçi 2026-12-02-də ləğv etdi; real pilot KEÇİRİLMƏYİB)
 2. `management_format_verified_on_real_report` — parser REAL Management hesabatında yoxlanıb (hələ real hesabat yoxdur)
 3. `user_enabled_automation` — istifadəçi açıq icazə verib
 Növbədə YALNIZ icazəli konkret fayl ID-ləri; 290 arxiv video heç vaxt; yeni yüklənmiş fayl 3 yoxlamadan + əvvəlki montaj sübutu yoxlamasından keçməlidir.

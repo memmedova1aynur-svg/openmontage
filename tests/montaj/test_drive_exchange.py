@@ -202,3 +202,16 @@ def test_claim_of_unknown_task_creates_nothing(drive):
     with pytest.raises(F.FlowError, match="yoxdur"):
         X.claim_remote(A, "T-none", "agent-1")
     assert len(Drive.items) == n
+
+
+def test_task_states_and_fire_markers_visible_across_sessions(drive, monkeypatch):
+    X.provision(A, "istifadəçi", root=ROOT)
+    X.publish_task(A, taskmodel.make(task_id="T-S", client=A, source_file_id="S" * 30, priority="P1"))
+    assert X.task_states(A)[0] == {"task": X.task_states(A)[0]["task"], "claims": [], "result": False, "fires": []}
+    assert X.post_fire(A, "T-S")["fire_no"] == 1 and X.post_fire(A, "T-S")["fire_no"] == 2
+    X.claim_remote(A, "T-S", "chat-B")
+    state = dict(F.workspace.load(A, F.FOLDERS, {}))
+    _session(monkeypatch, drive, "sessionB")                       # başqa mühit eyni Drive vəziyyətini görür
+    F.workspace.save(A, F.FOLDERS, state)
+    s = X.task_states(A)[0]
+    assert len(s["fires"]) == 2 and len(s["claims"]) == 1 and s["claims"][0]["agent"] == "chat-B" and s["result"] is False

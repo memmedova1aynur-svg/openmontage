@@ -108,6 +108,36 @@ def open_tasks(client: str) -> list[dict[str, Any]]:
     return sorted(out, key=lambda t: (df.PRIO.get(t.get("priority"), 9), t["task_id"]))
 
 
+def task_states(client: str) -> list[dict[str, Any]]:
+    """Hər tapşırıq üçün Drive vəziyyəti: iddialar (agent, vaxt), nəticə varmı, dürtmə (fire) qeydləri. Dispetçerin qərarı yalnız bundan asılıdır."""
+    ex = exchange_folder(client)
+    files = _q(ex)["files"]
+    out = []
+    for f in files:
+        if not f["name"].startswith("task_"):
+            continue
+        tid = f["name"][5:-5]
+        out.append({"task": _read(f["id"]),
+                    "claims": [{"agent": x["name"].split("__")[1], "createdTime": x["createdTime"]} for x in files if x["name"].startswith(f"claim_{tid}__")],
+                    "result": any(x["name"] == f"result_{tid}.json" for x in files),
+                    "fires": sorted(x["createdTime"] for x in files if x["name"].startswith(f"fire_{tid}__"))})
+    return sorted(out, key=lambda st: (df.PRIO.get(st["task"].get("priority"), 9), st["task"]["task_id"]))
+
+
+def post_fire(client: str, task_id: str) -> dict[str, Any]:
+    """Dürtmə qeydi (təkrar trigger/cəhd limiti üçün). Yalnız yeni fayl; sirr yoxdur."""
+    ex = exchange_folder(client)
+    n = len(_by_prefix(ex, f"fire_{task_id}__")) + 1
+    _create_json(ex, f"fire_{task_id}__{n}__{secrets.token_hex(3)}.json", {"task_id": task_id, "n": n, "t": time.time()})
+    return {"fire_no": n}
+
+
+def source_meta(file_id: str) -> dict[str, Any] | None:
+    r = gt._retry(lambda: requests.get(f"{gt.API}/drive/v3/files/{file_id}", headers=gt._headers(), timeout=30,
+                                       params={"fields": "id,size,mimeType,md5Checksum,parents,modifiedTime,createdTime,trashed", "supportsAllDrives": "true"}))
+    return r.json() if r.status_code == 200 else None
+
+
 def claim_remote(client: str, task_id: str, agent: str) -> bool:
     ex = exchange_folder(client)
     if not any(f["name"] == f"task_{task_id}.json" for f in _by_prefix(ex, f"task_{task_id}")):

@@ -78,8 +78,10 @@ def main(argv: list[str] | None = None) -> int:
     pg.add_argument("--folders", help="JSON: {id:{title,parent}}")
     pg.add_argument("--out", required=True)
     gf = sub.add_parser("gflow", help="Drive OAuth iş axını (endirmə/yükləmə/növbə mübadiləsi)")
-    gf.add_argument("sub", choices=["auth", "check-write", "register-folder", "enqueue", "claim", "download", "upload", "submit", "provision", "write-test", "x-publish", "x-open", "x-claim", "x-result", "x-fetch"])
+    gf.add_argument("sub", choices=["auth", "check-write", "register-folder", "enqueue", "claim", "download", "upload", "submit", "provision", "write-test", "x-publish", "x-open", "x-claim", "x-result", "x-fetch", "shoot-register"])
     gf.add_argument("--client")
+    gf.add_argument("--date", help="çəkiliş tarixi YYYY-MM-DD (shoot-register)")
+    gf.add_argument("--files", nargs="+", help="Drive fayl ID-ləri (shoot-register)")
     gf.add_argument("--task")
     gf.add_argument("--agent", default="agent")
     gf.add_argument("--folder")
@@ -124,7 +126,9 @@ def main(argv: list[str] | None = None) -> int:
                 if a.sub == "provision":
                     res = dx.provision(a.client, a.confirmed_by)
                 elif a.sub == "x-publish":
-                    res = dx.publish_task(a.client, taskmodel.make(task_id=a.task, client=a.client, source_file_id=a.source_id, task_type=a.type, priority=a.priority, origin="direct", by=a.agent))
+                    from montaj.agency import dispatch
+
+                    res = dispatch.publish_checked(a.client, taskmodel.make(task_id=a.task, client=a.client, source_file_id=a.source_id, task_type=a.type, priority=a.priority, origin="direct", by=a.agent))
                 elif a.sub == "x-open":
                     res = dx.open_tasks(a.client)
                 elif a.sub == "x-claim":
@@ -133,6 +137,10 @@ def main(argv: list[str] | None = None) -> int:
                     res = dx.post_result(a.client, a.task, a.agent, file_id=a.file, md5=a.md5)
                 else:
                     res = dx.fetch_result(a.client, a.task) or {"result": None}
+            elif a.sub == "shoot-register":
+                from montaj.agency import identity
+
+                res = identity.register(a.client, a.date, a.folder, [{"id": i} for i in (a.files or [])], a.confirmed_by)
             elif a.sub == "write-test":
                 res = df.write_test(a.client)
             else:

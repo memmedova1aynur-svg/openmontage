@@ -35,3 +35,30 @@ Təhlükəsizlik: (a) gate 3 bayraq; (b) yalnız `link_status=VERIFIED` sessiya 
 2. Pilot sessiyalar: Xəyyam və Xalidə üçün poke-only task yarat → bir texniki dürtmə (montaj YOX) → `x-open` icrasını yoxla.
 3. Dispetçer task-ı yarat (disabled başlasın) → `dispatch-plan` nəticəsini bir neçə gün izlə → yalnız sonra `enabled=true`.
 4. Qalan müştəri sessiyalarını bir-bir VERIFIED et.
+
+
+---
+# YENİLƏNMƏ 2026-12-03 — faktiki sınaqlar (bu bölmə yuxarıdakı fərziyyələri DÜZƏLDİR)
+
+## Sınaq nəticələri (hamısı real, montajsız)
+| Sual | Nəticə |
+|---|---|
+| Təmiz sessiyada `fire_trigger` var? | **Bəli** (ToolSearch ilə tapıldı). Amma default icazə rejimində hər çağırış təsdiq gözləyir (`extra_allowed_tools` yalnız çağıran sessiyanın özündə əvvəlcədən təsdiqlənmiş alətləri ötürür) → nəzarətsiz dispetçer üçün icazə rejimi əvvəlcədən həll olunmalıdır. |
+| `fire_trigger` mövcud müştəri sessiyasını oyadır? | **XEYR.** Cron-suz trigger `persistent_session_id`-yə bağlı olsa belə, `fire_trigger` YENİ sessiya yaradır (`origin=force_run_trigger`, kontekst 42k). Bu, istifadəçinin «hər dəfə yeni sessiya istəmirəm» tələbini pozur → **bu yol atıldı**. |
+| Mövcud sessiyanı oyatmağın işləyən yolu | **`create_trigger(persistent_session_id=<sessiya>, run_once_at=<indi+2dəq>)`** (birdəfəlik). Sınaq: Xalidə sessiyası (eyni sessiya, 668k kontekst) planlanandan ~55 saniyə sonra oyandı və `POKE-OK NX-91c2` yazdı. Trigger özü `run_once_fired` olub söndü. |
+| Cron intervalı | Minimum **1 saat** (`*/5` → «minimum interval is 1 hour»). 5/10/15 dəq təkrarlanan yoxlama MÜMKÜN DEYİL. Birdəfəlik trigger-in belə minimum intervalı yoxdur (dəqiqəlik dəqiqlik). |
+
+## Yenilənmiş arxitektura: PUSH (yoxlama/polling YOXDUR)
+1. Management tapşırığı təsdiqləyir → `gflow x-publish` (**identifikasiya yoxlaması məcburi**: client_id + çəkiliş tarixi ≥ 2026-12-01 + qovluq ID + fayl ID + tam yüklənmə) → tapşırıq Drive `_exchange`-ə düşür.
+2. Dərhal ardınca publisher bir birdəfəlik trigger yaradır (`dispatch.wake_spec`) → ~1–2 dəq-də MÜŞTƏRİNİN MÖVCUD sessiyası oyanır. Boş vaxtda sıfır xərc.
+3. Oyanan sessiya Drive-dan yoxlayır (`x-open`), götürür (`x-claim`), montaj → `verify` → `gflow upload` → `x-result`.
+4. Təhlükəsizlik şəbəkəsi (ixtiyari, ayrıca qərar): gündəlik/saatlıq `dispatch-plan` süpürgəsi — yalnız itmiş dürtmələri (iddiasız tapşırıq, STALE_CLAIM, FAILED_TO_START) hesabat edir. Cron minimumu 1 saatdır.
+
+## Claude Max istifadəsinə təsir (ölçülmüş dəyərlər əsasında)
+- Müştəri sessiyalarının konteksti 390k–900k token (Nərgiz 899k/1M). Hər oyanma bütün kontekstin keşini oxuyur: isti keşdə ~0,25 $ (list), 1 saatdan çox yuxuda qalıbsa keş yenidən yazılır — yəni səssiz oyanma belə bahalıdır. Bu səbəbdən 16 sessiyanı saatlıq yoxlamaq (384 oyanma/gün) qəbuledilməzdir; PUSH modeli yalnız real tapşırıq olanda oyadır.
+- Fresh dispetçer sessiyası (saatlıq): ~0,34 $/yoxlama (list) ≈ 8 $/gün boş yoxlama üçün; PUSH-da 0.
+- Əlavə ödənişli xidmət tələb olunmur.
+- Risk: Nərgiz sessiyası kontekstin ~90%-dədir — növbəti montaj avto-compact ilə başlaya bilər.
+
+## Əlavə təhlükəsizlik (kodla, `dispatch.decide`)
+Təkrar montaj (nəticə/eyni mənbə), yanlış müştəri, yarımçıq yükləmə, paralel icra (bir müştəri = bir aktiv iş, ümumi ≤3), uğursuz sessiya (iddia 3 saatdan çox nəticəsiz → STALE_CLAIM eskalasiya; 3 dürtmədən sonra iddia yoxdursa FAILED_TO_START), təkrar trigger (45 dəq cooldown, 90 dəq başlama gözləmə, ≤3 cəhd). Eskalasiyalar avtomatik təkrar EDİLMİR.

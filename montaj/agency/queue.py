@@ -21,9 +21,16 @@ def gate() -> dict[str, bool]:
     return {k: bool(v) for k, v in json.loads(GATE.read_text(encoding="utf-8")).items() if not k.startswith("_")}
 
 
+def pilot_requirement_satisfied(g: dict[str, bool] | None = None) -> bool:
+    """Pilot tələbi: real pilot İCRA OLUNUB və ya istifadəçi tərəfindən LƏĞV EDİLİB. Waiver `real_pilot_performed`-i heç vaxt true etmir."""
+    g = g or gate()
+    return bool(g.get("real_pilot_performed") or g.get("real_pilot_waived_by_user"))
+
+
 def can_enable() -> bool:
-    """Avtomatik montaj/trigger yalnız 3 şərt birlikdə: real pilot istifadəçi tərəfindən təsdiqlənib + Management formatı REAL hesabatda yoxlanıb + istifadəçi açıb."""
-    return all(gate().values())
+    """Avtomatik başlama yalnız 3 ayrı şərtlə: pilot tələbi ödənib (icra/ləğv) + Management formatı REAL hesabatda yoxlanıb + istifadəçi avtomatik icranı açıb."""
+    g = gate()
+    return pilot_requirement_satisfied(g) and bool(g.get("management_format_verified_on_real_report")) and bool(g.get("user_enabled_automation"))
 
 
 def plan(scan_rows: list[dict[str, Any]], limit: int = archive.MAX_PER_RUN) -> dict[str, Any]:
