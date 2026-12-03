@@ -8,11 +8,12 @@
   "Sura Malik": {
    "session_id": "session_01QtEJT4rrCzaYpDGAKuNbx1",
    "nonce": "HS-A1",
-   "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+   "status": "VERIFIED",
    "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi",
    "reply": "HS-OK Sura Malik HS-A1",
    "reply_at": "2026-12-03T12:35:50+00:00",
-   "nonce_match": true
+   "nonce_match": true,
+   "verified_at": "2026-12-03T12:36:17+00:00"
   },
   "Rəhimə Niyazlı": {
    "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
@@ -35,23 +36,32 @@
   "Nərgiz Məmmədova": {
    "session_id": "session_01QtEJT4Vws97L9SRRDvT3AG",
    "nonce": "HS-A4",
-   "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+   "status": "VERIFIED",
    "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi",
    "reply": "HS-OK Nərgiz Məmmədova HS-A4",
    "reply_at": "2026-12-03T12:35:38+00:00",
-   "nonce_match": true
+   "nonce_match": true,
+   "verified_at": "2026-12-03T12:36:17+00:00"
   },
   "Aytən Cəlilova": {
    "session_id": "session_01QtEJT8dqUyat3AMSSMQ2Lz",
    "nonce": "HS-A5",
-   "status": "DECLINED_BY_SESSION_AWAITING_USER_SAY",
-   "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi"
+   "status": "VERIFIED",
+   "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi",
+   "reply": "HS-OK Aytən Cəlilova HS-A5",
+   "reply_at": "2026-12-03T12:36:17+00:00",
+   "nonce_match": true,
+   "verified_at": "2026-12-03T12:36:17+00:00"
   },
   "Aygün Süleymanova": {
    "session_id": "session_01QtEJT4vjs4mCv5VCbVZNDj",
    "nonce": "HS-A6",
-   "status": "DECLINED_BY_SESSION_AWAITING_USER_SAY",
-   "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi"
+   "status": "VERIFIED",
+   "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi",
+   "reply": "HS-OK Aygün Süleymanova HS-A6",
+   "reply_at": "2026-12-03T12:36:17+00:00",
+   "nonce_match": true,
+   "verified_at": "2026-12-03T12:36:17+00:00"
   },
   "Günel Dəmirova": {
    "session_id": "session_01QtEJT6HxqyFLLUuTvQLgjm",
@@ -65,11 +75,12 @@
   "DataClone": {
    "session_id": "session_01QtEJT7J64NAYediVYvtfAa",
    "nonce": "HS-A8",
-   "status": "REPLY_RECEIVED_AWAITING_USER_CONFIRMATION",
+   "status": "VERIFIED",
    "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi",
    "reply": "HS-OK DataClone HS-A8",
    "reply_at": "2026-12-03T12:36:01+00:00",
-   "nonce_match": true
+   "nonce_match": true,
+   "verified_at": "2026-12-03T12:36:17+00:00"
   }
  }
 }

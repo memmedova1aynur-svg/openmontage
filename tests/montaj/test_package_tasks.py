@@ -70,5 +70,5 @@ def test_gate_open_creates_checked_tasks_once_and_never_duplicates(env, verified
 
 
 def test_unverified_identity_blocks_automation_with_reasons(env):
-    p = package_tasks.plan([ready("Sura Malik", 2, "SF9")])                                                  # real reyestr: sessiya link_status VERIFIED deyil
+    p = package_tasks.plan([ready("Lamiyə İsmayılova", 2, "SF9")])                                                  # real reyestr: sessiya link_status VERIFIED deyil
     assert p["would_create"] == [] and "link_status" in p["blocked"][0]["why"] and "avtomatik icra bloklanıb" in p["blocked"][0]["why"]

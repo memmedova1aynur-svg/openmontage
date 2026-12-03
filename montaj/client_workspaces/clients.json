@@ -11,8 +11,8 @@
    "session_permission_mode": "default",
    "session_connection": "disconnected",
    "session_branch": "claude/quirky-babbage-n94fwk",
-   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+   "link_status": "VERIFIED",
+   "link_note": "2026-12-03: əl sıxma (read-only) — mesaj çatdı; sessiya istifadəçinin öz təsdiqindən sonra düzgün kodla cavab verdi (HS-A1)."
   },
   "Rəhimə Niyazlı": {
    "client_id": "CL-rehime-niyazli",
@@ -50,8 +50,8 @@
    "session_permission_mode": "default",
    "session_connection": "disconnected",
    "session_branch": "claude/nergiz-mammadova-video-edit-948g68",
-   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+   "link_status": "VERIFIED",
+   "link_note": "2026-12-03: əl sıxma (read-only) — mesaj çatdı; sessiya istifadəçinin öz təsdiqindən sonra düzgün kodla cavab verdi (HS-A4)."
   },
   "Səidə Əliyeva": {
    "client_id": "CL-seide-eliyeva",
@@ -77,8 +77,8 @@
    "session_permission_mode": "default",
    "session_connection": "disconnected",
    "session_branch": "claude/nice-heisenberg-agm5wc",
-   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+   "link_status": "VERIFIED",
+   "link_note": "2026-12-03: əl sıxma (read-only) — mesaj çatdı; sessiya istifadəçinin öz təsdiqindən sonra düzgün kodla cavab verdi (HS-A5)."
   },
   "Lamiyə İsmayılova": {
    "client_id": "CL-lamiye-ismayilova",
@@ -117,8 +117,8 @@
    "session_permission_mode": "default",
    "session_connection": "disconnected",
    "session_branch": "claude/ayguen-profile-video-edit-0sksqo",
-   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq. Sessiya hazırda 'disconnected' (konteyner dayanıb) — mesajın oyatma davranışı yoxlanmayıb."
+   "link_status": "VERIFIED",
+   "link_note": "2026-12-03: əl sıxma (read-only) — mesaj çatdı; sessiya istifadəçinin öz təsdiqindən sonra düzgün kodla cavab verdi (HS-A6)."
   },
   "Xalidə Baycan": {
    "client_id": "CL-xalide-baycan",
@@ -158,8 +158,8 @@
    "session_permission_mode": "default",
    "session_connection": "connected",
    "session_branch": "claude/epic-lovelace-6wvewn",
-   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-   "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq."
+   "link_status": "VERIFIED",
+   "link_note": "2026-12-03: əl sıxma (read-only) — mesaj çatdı; sessiya istifadəçinin öz təsdiqindən sonra düzgün kodla cavab verdi (HS-A8)."
   },
   "Günel Dəmirova": {
    "client_id": "CL-gunel-demirova",

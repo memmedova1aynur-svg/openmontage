@@ -27,7 +27,7 @@ def test_verified_client_routes_to_its_own_session_only():
 
 
 def test_unverified_or_ambiguous_clients_are_blocked_not_misrouted():
-    rs = routing.route_assignments(report([item("Sura Malik"), item("Murad Elxan", tid="M2"), item("Kənan Zərbiyev", tid="M3")]), "2026-12-05 — Management", NOW)
+    rs = routing.route_assignments(report([item("Lamiyə İsmayılova"), item("Murad Elxan", tid="M2"), item("Kənan Zərbiyev", tid="M3")]), "2026-12-05 — Management", NOW)
     assert [r["action"] for r in rs] == ["BLOCKED", "BLOCKED", "SKIPPED"]
     assert any("identifikasiyası" in b for b in rs[1]["blockers"])
     assert rs[2]["why"] == "müştəri tanınmadı"                                           # Kənan Management/DNA adlar siyahısında yoxdur — səhv yönləndirilmir, atlanır

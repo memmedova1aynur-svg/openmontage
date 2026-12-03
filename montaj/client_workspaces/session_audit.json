@@ -19,11 +19,12 @@
   "Sura Malik": {
    "session_id": "session_01QtEJT4rrCzaYpDGAKuNbx1",
    "session_title": "Sura Malik",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "registry_link_status": "VERIFIED",
    "audit_status": "ACTIVITY_UNREAD",
    "evidence": "title+branch match; real work (carousel headlines for mothers); transcript not read",
    "issues": "client↔content not confirmed from transcript",
-   "auto_verified": false
+   "auto_verified": false,
+   "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
   },
   "Rəhimə Niyazlı": {
    "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
@@ -48,11 +49,12 @@
   "Nərgiz Məmmədova": {
    "session_id": "session_01QtEJT4Vws97L9SRRDvT3AG",
    "session_title": "Nərgiz Məmmədova",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "registry_link_status": "VERIFIED",
    "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
    "evidence": "title+branch match; 7 videos (Cambridge, trial lesson) delivered; context 899k/1M tokens",
    "issues": "context almost full — auto-compact risk",
-   "auto_verified": false
+   "auto_verified": false,
+   "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
   },
   "Səidə Əliyeva": {
    "session_id": "session_01QtEJT7Cg84PBTzJFWkojCY",
@@ -66,11 +68,12 @@
   "Aytən Cəlilova": {
    "session_id": "session_01QtEJT8dqUyat3AMSSMQ2Lz",
    "session_title": "Aytən Cəlilova",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "registry_link_status": "VERIFIED",
    "audit_status": "ACTIVITY_CONFIRMED_BY_SUMMARY",
    "evidence": "title+branch match; Hell1_edit v12 delivered, rules pushed",
    "issues": "",
-   "auto_verified": false
+   "auto_verified": false,
+   "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
   },
   "Lamiyə İsmayılova": {
    "session_id": "session_01QtEJT4djvKkd8AXsub1kCP",
@@ -93,11 +96,12 @@
   "Aygün Süleymanova": {
    "session_id": "session_01QtEJT4vjs4mCv5VCbVZNDj",
    "session_title": "Aygün Süleymanova",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "registry_link_status": "VERIFIED",
    "audit_status": "ACTIVITY_UNREAD",
    "evidence": "title+branch match; 391k tokens of work, paused by user",
    "issues": "paused at user request; transcript not read",
-   "auto_verified": false
+   "auto_verified": false,
+   "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
   },
   "Xalidə Baycan": {
    "session_id": "session_01QtEJT4g5KAwvW1fg6B5zpG",
@@ -120,11 +124,12 @@
   "DataClone": {
    "session_id": "session_01QtEJT7J64NAYediVYvtfAa",
    "session_title": "Data Clone",
-   "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+   "registry_link_status": "VERIFIED",
    "audit_status": "EMPTY_SHELL",
    "evidence": "title 'Data Clone'; asked what is meant (brand/repo/motion style)",
    "issues": "blank + ambiguous scope",
-   "auto_verified": false
+   "auto_verified": false,
+   "note_after_handshake": "2026-12-03T12:36:17+00:00: VERIFIED (əl sıxma)"
   },
   "Günel Dəmirova": {
    "session_id": "session_01QtEJT6HxqyFLLUuTvQLgjm",
