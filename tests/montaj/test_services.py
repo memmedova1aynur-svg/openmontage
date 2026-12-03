@@ -44,7 +44,7 @@ def test_existing_client_ids_and_workspace_mapping_preserved():
     for n, c in d["clients"].items():
         if n in ws and c["client_id"]:
             assert ws[n]["client_id"] == c["client_id"]
-    assert ws["Kənan Zərbiyev"]["client_id"] == "CL-kenan-zerbiyev" and ws["Rəşad Rəşidov"]["link_status"].startswith("UNVERIFIED")      # yeni sessiya avtomatik VERIFIED olmur
+    assert ws["Kənan Zərbiyev"]["client_id"] == "CL-kenan-zerbiyev" and ws["Pikment"]["link_status"].startswith("UNVERIFIED")      # əl sıxması olmayan sessiya avtomatik VERIFIED olmur
     assert ws["Aynur Həkimova"]["session_id"] and "Validə" not in ws
 
 

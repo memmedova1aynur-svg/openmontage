@@ -146,8 +146,8 @@
       "session_permission_mode": "default",
       "session_connection": "connected",
       "session_branch": "claude/beautiful-cori-a6zmes",
-      "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-      "link_note": "Rejim default (Accept edits): Xəyyam nümunəsinə görə hazır olmalıdır, amma ayrıca sınaq edilməyib; cavab üçün telefonda təsdiq pəncərəsi çıxacaq.",
+      "link_status": "VERIFIED",
+      "link_note": "2026-12-03: HS-C5 nonce cavabı düzgün gəldi (cross-session bildiriş); istifadəçi göstərişi: yalnız düzgün nonce cavabı gələnlər VERIFIED.",
       "identity_status": "CONFIRMED",
       "identity_note": "istifadəçi təsdiqi 2026-12-03 (Qrup B-2): sessiya «Nilufər Mehdiyeva» müştərisinə aiddir; hazırlıq promptu yerləşdirilib. Link ayrıca əl sıxma ilə yoxlanır. Yaradıcı məlumat (DNA/qiymət/kvota) çatışmazlıqları ayrıca qalır."
     },
@@ -258,8 +258,8 @@
       "memory": "montaj/client_memory/resad-residov.json",
       "session_id": "session_01QtEJT5coPYahBvLUsGVwtu",
       "session_title": "Rəşad",
-      "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
-      "link_note": "başlıq yalnız «Rəşad»; boş sessiya; müştəri uyğunluğu təsdiq gözləyir",
+      "link_status": "VERIFIED",
+      "link_note": "2026-12-03: HS-C4 nonce cavabı düzgün gəldi (cross-session bildiriş); istifadəçi göstərişi: yalnız düzgün nonce cavabı gələnlər VERIFIED.",
       "identity_status": "CONFIRMED",
       "identity_note": "istifadəçi təsdiqi 2026-12-03 (Qrup B-2): sessiya «Rəşad Rəşidov» müştərisinə aiddir; hazırlıq promptu yerləşdirilib. Link ayrıca əl sıxma ilə yoxlanır. Yaradıcı məlumat (DNA/qiymət/kvota) çatışmazlıqları ayrıca qalır."
     }

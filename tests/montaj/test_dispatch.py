@@ -22,7 +22,7 @@ def st(tid, src=None, *, claims=(), result=False, fires=()):
             "fires": sorted(_ago(m) for m in fires)}
 
 
-STATES = {"Xalidə Baycan": [st("T-1")], "Xəyyam Həsənov": [st("T-2"), st("T-3")], "Səidə Əliyeva": [st("T-4")]}
+STATES = {"Xalidə Baycan": [st("T-1")], "Xəyyam Həsənov": [st("T-2"), st("T-3")], "Pikment": [st("T-4")]}
 
 
 def _states(c):
@@ -40,7 +40,7 @@ def test_gate_closed_means_nothing_would_fire_but_preview_visible():
     p = _plan()
     assert p["automation_enabled"] is False and p["would_fire"] == []
     assert {x["client"] for x in p["preview_if_enabled"]} == set(VERIFIED)                  # yalnız VERIFIED sessiya
-    assert any(s["client"] == "Səidə Əliyeva" and "UNVERIFIED" in s["why"] for s in p["skipped"])   # təsdiqsiz sessiyaya dürtmə yoxdur
+    assert any(s["client"] == "Pikment" and "UNVERIFIED" in s["why"] for s in p["skipped"])   # təsdiqsiz sessiyaya dürtmə yoxdur
 
 
 def test_gate_open_limits_and_message_carries_no_task_data(monkeypatch):

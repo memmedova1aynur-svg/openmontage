@@ -117,11 +117,12 @@
     "Nilufər Mehdiyeva": {
       "session_id": "session_01QtEJT64hNRbDvCBVaH4Qhj",
       "session_title": "Nilufər Mehdiyeva",
-      "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR",
+      "registry_link_status": "VERIFIED",
       "audit_status": "EMPTY_SHELL",
       "evidence": "title only; asked what task to do",
       "issues": "blank session",
-      "auto_verified": false
+      "auto_verified": false,
+      "note_after_handshake": "2026-12-03: HS-C5 düzgün cavab → VERIFIED; identity istifadəçi təsdiqi ilə CONFIRMED"
     },
     "DataClone": {
       "session_id": "session_01QtEJT7J64NAYediVYvtfAa",
@@ -206,7 +207,8 @@
       "audit_status": "EMPTY_SHELL",
       "evidence": "başlıq yalnız «Rəşad»; agent salamlayıb, tapşırıq soruşub",
       "auto_verified": false,
-      "registry_link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+      "registry_link_status": "VERIFIED",
+      "note_after_handshake": "2026-12-03: HS-C4 düzgün cavab → VERIFIED; identity istifadəçi təsdiqi ilə CONFIRMED"
     }
   },
   "round2_audited_on": "2026-12-03",
