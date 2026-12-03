@@ -119,3 +119,8 @@ def test_exchange_channels_do_not_overclaim():
     d = json.loads((AG / "exchange_channels.json").read_text(encoding="utf-8"))["channels"]
     assert d["fire_trigger"]["status"] == "NOT_A_WAKE" and d["chatgpt_agents_to_drive"]["status"] == "UNVERIFIED"
     assert d["push_one_shot_wake"]["status"] == "VERIFIED_FOR_ONE_SESSION"
+
+
+def test_ulker_identity_is_not_defaulted_to_confirmed(reg):
+    r = readiness.check("Ülkər Rəşidova")
+    assert not r["ready"] and any("identifikasiyası" in b for b in r["blockers"])          # boş sahə susmaya görə CONFIRMED sayılmır
