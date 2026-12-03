@@ -8,7 +8,8 @@
   "Sura Malik": {
    "session_id": "session_01QtEJT4rrCzaYpDGAKuNbx1",
    "nonce": "HS-A1",
-   "status": "NO_REPLY_NOT_VERIFIED"
+   "status": "DECLINED_BY_SESSION_AWAITING_USER_SAY",
+   "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi"
   },
   "Rəhimə Niyazlı": {
    "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
@@ -31,17 +32,20 @@
   "Nərgiz Məmmədova": {
    "session_id": "session_01QtEJT4Vws97L9SRRDvT3AG",
    "nonce": "HS-A4",
-   "status": "NO_REPLY_NOT_VERIFIED"
+   "status": "DECLINED_BY_SESSION_AWAITING_USER_SAY",
+   "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi"
   },
   "Aytən Cəlilova": {
    "session_id": "session_01QtEJT8dqUyat3AMSSMQ2Lz",
    "nonce": "HS-A5",
-   "status": "NO_REPLY_NOT_VERIFIED"
+   "status": "DECLINED_BY_SESSION_AWAITING_USER_SAY",
+   "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi"
   },
   "Aygün Süleymanova": {
    "session_id": "session_01QtEJT4vjs4mCv5VCbVZNDj",
    "nonce": "HS-A6",
-   "status": "NO_REPLY_NOT_VERIFIED"
+   "status": "DECLINED_BY_SESSION_AWAITING_USER_SAY",
+   "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi"
   },
   "Günel Dəmirova": {
    "session_id": "session_01QtEJT6HxqyFLLUuTvQLgjm",
@@ -55,7 +59,8 @@
   "DataClone": {
    "session_id": "session_01QtEJT7J64NAYediVYvtfAa",
    "nonce": "HS-A8",
-   "status": "NO_REPLY_NOT_VERIFIED"
+   "status": "DECLINED_BY_SESSION_AWAITING_USER_SAY",
+   "evidence": "istifadəçi ekran görüntüsü 2026-12-03 16:31: sessiya mesajı aldı, lakin istifadəçi göstərişi olmadığı üçün cavab vermədi; «de, cavabı göndərim» dedi"
   }
  }
 }
