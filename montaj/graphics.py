@@ -172,7 +172,7 @@ def overlay_chain(c: dict[str, Any], k: int, n_states: int, a: float, b: float, 
         sgn = -1 if kind == "drop" else 1
         off = 0.11 * H
         ty = f"{sgn}*{k3}*{off:.2f}"
-        if k == n_states - 1 and dur > dout:
+        if k == n_states - 1 and dur > dout and an.get("out", "fade") != "none":
             mo = f"pow(min(1\\,max(0\\,(t-{b - dout:.4f})/{dout:.3f}))\\,2)"
             ty += f"+{sgn}*{mo}*{off:.2f}"
     px, py = pos(c)
