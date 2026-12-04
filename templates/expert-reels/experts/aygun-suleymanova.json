@@ -19,7 +19,8 @@
     "Titul/vəzifə yalnız danışıqdan və ya istifadəçidən gələndə yazılır.",
     "Bütün videolar güzgü effekti ilə çəkilib: yekun renderdə video kadrları çevrilir (mirrorAll), yazı və qrafika çevrilmir.",
     "Kadraj (istifadəçi göstərişi, bütün videolar): masa kadrın yalnız aşağı ~15%-ində görünür, qalanı kəsilir; yanlardan kəsilmə problem deyil. Baş üstü boşluq ≤40%. Fırlatma (rotate) tətbiq olunmur: divar düzdür, framefix-in əyrilik ölçməsi yanlışdır.",
-    "Rəng: olduğu kimi saxlanır (look: null), yazı arxasına qaranlıq qradiyent (veil) qoyulmur; yazı tünd zeytun rəngindədir."
+    "Rəng: olduğu kimi saxlanır (look: null), yazı arxasına qaranlıq qradiyent (veil) qoyulmur. Yazı rəngi fona görə: açıq pərdə fonunda tünd zeytun (#2F3A22), qara pərdə fonunda krem (#F3EBD8).",
+    "Çəkilişlər xam dubllardır: hər mövzu üçün ən təmiz dubl seçilir, yarımçıq/təkrar cümlələr, 0.7 s-dən uzun sükutlar çıxarılır; kəsimlərdə növbəli yüngül yaxınlaşma (1.10) ilə sıçrayış gizlədilir. Simsiz mikrofon səsi ~0.2 s gec gəlir: görüntü 0.2 s geri çəkilir, yavaşlatma edilmir."
   ],
   "mirrorAll": true,
   "theme_source": "krem + zeytun yaşılı ailəsi (istifadəçi seçimi); Instagram səhifəsi verilmədiyi üçün vurğu rəngi çəkiliş mühitindəki taxta masa tonundan götürülüb",
