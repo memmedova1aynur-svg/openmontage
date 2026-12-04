@@ -163,6 +163,13 @@ def overlay_chain(c: dict[str, Any], k: int, n_states: int, a: float, b: float, 
     k3 = f"pow(1-min(1\\,max(0\\,(t-{a:.4f})/{d:.3f}))\\,3)"
     tx = f"-{k3}*{0.08 * W:.2f}" if kind == "slide-left" else "0"
     ty = f"{k3}*{0.04 * H:.2f}" if kind == "slide-up" else "0"
+    if kind in ("drop", "rise"):  # yuxarıdan düşür / aşağıdan qalxır (uzaq məsafə) və eyni istiqamətdə çıxır
+        sgn = -1 if kind == "drop" else 1
+        off = 0.11 * H
+        ty = f"{sgn}*{k3}*{off:.2f}"
+        if k == n_states - 1 and dur > dout:
+            mo = f"pow(min(1\\,max(0\\,(t-{b - dout:.4f})/{dout:.3f}))\\,2)"
+            ty += f"+{sgn}*{mo}*{off:.2f}"
     px, py = pos(c)
     X, Y = px * W, py * H
     mx, my = (0.0, 0.0) if c.get("bleed") else (0.02 * W, 0.02 * H)  # element kadrdan çıxmasın; bleed (tam enli panel/zolaq) — kənarsız
