@@ -582,6 +582,21 @@ def build_command(project: dict[str, Any], media_root: Path, out: Path, workdir:
     from montaj import graphics as G
 
     gfx = [t for t in plan["text"] if G.is_graphic(t["clip"])]
+    band = project.get("band")
+    if isinstance(band, dict):
+        # "şüşə zolaq": kadrın aşağı hissəsi bulanıqlaşdırılır, üstünə rəng çəkilir, yuxarı kənarda nazik xətt
+        bt = _even(H * float(band.get("top", 0.85)))
+        bh = H - bt
+        sig = max(1.0, float(band.get("blur", 28)) * W / 1080)
+        tint = str(band.get("tint", "#0A2A23")).replace("#", "0x")
+        alpha = float(band.get("alpha", 0.78))
+        lh = max(1, int(round(float(band.get("line", 2)) * W / 1080)))
+        lcol = str(band.get("lineColor", "#FFFFFF")).replace("#", "0x")
+        filters.append(f"[{cur}]split[bnA][bnB];[bnB]crop={W}:{bh}:0:{bt},gblur=sigma={sig:.1f},"
+                       f"drawbox=x=0:y=0:w={W}:h={bh}:color={tint}@{alpha:.3f}:t=fill[bnC];"
+                       f"[bnA][bnC]overlay=0:{bt}[bnD];"
+                       f"[bnD]drawbox=x=0:y={bt}:w={W}:h={lh}:color={lcol}:t=fill[vband]")
+        cur = "vband"
     for i, t in enumerate(plan["text"]):
         c = t["clip"]
         if G.is_graphic(c):
