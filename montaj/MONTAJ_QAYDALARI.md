@@ -111,3 +111,7 @@ Azərbaycan dili: `ə ğ ı İ ö ü ş ç` şriftdə olmalıdır; `i→İ`, `ı
 - **İzlətmə:** ilk 4 s hook-sual kartı; karaoke altyazı (Montserrat, tünd göy, aktiv söz açıq mavi); düşüncə buludları; 1 B-roll (ilk izah cümləsində); sonda təlimin adı «Öyrənməyi öyrən».
 - **Musiqi:** yüngül ritmli (Mixkit "Raising Me Higher" tipli), danışığın altında.
 - **Təhvildən əvvəl məcburi:** `python -m montaj.final_qa <mp4> --script ... --captions ... --allow-cuts ...` — "TƏHVİLƏ HAZIRDIR" olmadan göndərmə.
+
+### Rəng — bir videoda iki çəkiliş (Reel 2 təcrübəsi, təsdiqlənib)
+- Bir videoda fərqli çəkilişlər varsa, hamısının üz tonunu müştərinin bəyəndiyi hissəyə uyğunlaşdır: ölç (dəri maskası), sonra `hue` və `s` ilə tən et. Bəyənilən hədəf: üz tonu ≈ 9–16°, doyma ≈ 0.34–0.38. Parlaqlığı azaltma.
+- Reel 2-nin son versiyası: `projects/ayten-celilova/reel2-edit/Reel2_edit_v8.mp4` (= final-8/3_Reel2.mp4). Müştəri "Reel 2" deyəndə bunu göndər.
