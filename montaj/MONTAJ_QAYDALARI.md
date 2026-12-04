@@ -106,7 +106,8 @@ Azərbaycan dili: `ə ğ ı İ ö ü ş ç` şriftdə olmalıdır; `i→İ`, `ı
 - **Titrəmə yoxdur:** zoompan 3× ölçüdə (3240×5760) hesablanıb 1080×1920-ə endirilir.
 - **Sinxron:** hər hissədə video `-frames:v N`, səs dəqiq `N/30` s; kadr sərhədləri qlobal vaxt xəttinə bağlı.
 - **Kadraj:** yer/döşəmə görünmür (oturaqda `crop=810:1440:171:260`), baş üstündə qrafika üçün yer.
-- **Rəng:** `hue=h=-5:s=0.88` + white_neutral (montaj/coolskin.py); üz ≈ 17° / 0,40; dəri-seçici LUT yox.
+- **Rəng:** SABİT düzəliş YOX — hər çəkiliş ölçülür və hədəfə gətirilir: üz tonu ≈15–17°, doyma ≈0,40–0,42, parlaqlıq ƏVVƏLKİDƏN AŞAĞI OLMAZ (Reel 2 v2: sabit −5° üzü çəhrayı-tünd etdi, rədd edildi). Nümunə: Həll 1 (üz 22°) → `hue=h=-5:s=0.88`; Reel 2 danışıq (üz 12°) → `eq=gamma=1.03,hue=h=4:s=0.92`. Ağ üçün white_neutral; dəri-seçici LUT yox.
+- **Kadr arxası suallar** (rejissor/SMM səsi): ElevenLabs Azərbaycan səsi ilə əvəz olunur (Amalya, voice_id DZaip8UahF0Qri1FxU8M, eleven_v4); orijinal səs həmin anda susdurulur.
 - **İzlətmə:** ilk 4 s hook-sual kartı; karaoke altyazı (Montserrat, tünd göy, aktiv söz açıq mavi); düşüncə buludları; 1 B-roll (ilk izah cümləsində); sonda təlimin adı «Öyrənməyi öyrən».
 - **Musiqi:** yüngül ritmli (Mixkit "Raising Me Higher" tipli), danışığın altında.
 - **Təhvildən əvvəl məcburi:** `python -m montaj.final_qa <mp4> --script ... --captions ... --allow-cuts ...` — "TƏHVİLƏ HAZIRDIR" olmadan göndərmə.
