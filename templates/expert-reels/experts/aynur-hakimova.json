@@ -16,7 +16,8 @@
   },
   "video_types": "ekspert danışığı, reklam, rəhbərlik mövzuları, sual-cavab, digər uyğun formatlar",
   "cautions": [
-    "Qızılı yalnız məhdud vurğu kimi."
+    "Qızılı yalnız məhdud vurğu kimi.",
+    "Çəkilişlər güzgü effekti ilə aparılır: bütün videolar yekun versiyada üfüqi güzgü kimi çevrilir (hflip). İstifadəçi təsdiqi: 2026-12-04."
   ],
   "theme_source": "built from the client's confirmed codes (role mapping is ours); primaryDeep is a derived darker shade",
   "theme": {
@@ -29,6 +30,8 @@
     "cardAlpha": 0.94,
     "emphasis": "#C3A15A"
   },
-  "style": {},
+  "style": {
+    "mirror": true
+  },
   "history": []
 }
