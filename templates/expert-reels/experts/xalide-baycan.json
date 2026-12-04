@@ -126,6 +126,19 @@
     "sh_answers tənqid və saxta tərif"
    ],
    "notes": "Type 1, M01+M03. Test/çəkiliş öncəsi hissə kəsildi, ayna çevrildi, pauzalar xam səsdən qısaldıldı, səs təmizlənmədi (mikrofon). Düzəliş: guard.py ilə qutular/alt yazılar baş və əllərdən çəkildi, səs təmizləndi (x7 plate->paper, x8 kənar sütunlar)."
+  },
+  {
+   "video": "Xalide-montessori-telim",
+   "date": "2026-12-03",
+   "engine": "montaj",
+   "type": 1,
+   "approach": "M01+M03",
+   "variant": "montessori-soft",
+   "look": "auto",
+   "captions": "box",
+   "tone": "#26283B",
+   "anim": "fade",
+   "kit": "atelier"
   }
  ],
  "theme": {
@@ -137,5 +150,12 @@
   "onAccent": "#FFFFFF",
   "cardAlpha": 0.94,
   "emphasis": "#FFD21A"
- }
+ },
+ "approved": [
+  {
+   "kit": "atelier",
+   "video": "Xalide-montessori-telim",
+   "date": "2026-12-03"
+  }
+ ]
 }
