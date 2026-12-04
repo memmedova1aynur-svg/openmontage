@@ -141,6 +141,17 @@
       if (clip.items && clip.items.length) {
         const n = shown(clip.items);
         clip.items.forEach((it, i) => {
+          if (clip.check) {  // çeklist: bütün sətirlər görünür; deyilən maddə ✓ ilə dolur, qalanları solğun halqa
+            const done = i < n, sz = fs * 0.62;
+            const row = node(doc, 'div', { display: 'flex', alignItems: 'center', gap: `${fs * 0.5}px`, margin: `${fs * 0.1}px 0` });
+            const mk = node(doc, 'div', { width: `${sz}px`, height: `${sz}px`, borderRadius: '50%', flex: '0 0 auto', boxSizing: 'border-box', display: 'flex', alignItems: 'center', justifyContent: 'center',
+              background: MASK ? 'transparent' : (done ? pinkA : 'transparent'), border: MASK ? 'none' : `${Math.max(2, fs * 0.06)}px solid ${done ? pinkA : 'rgba(74,36,52,0.28)'}` });
+            if (done && !MASK) { const NS = 'http://www.w3.org/2000/svg', sv = doc.createElementNS(NS, 'svg'); sv.setAttribute('width', sz * 0.62); sv.setAttribute('height', sz * 0.62); sv.setAttribute('viewBox', '0 0 24 24');
+              sv.innerHTML = '<path d="M5 12.5 L10 17.5 L19 7" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>'; mk.append(sv); }
+            row.append(mk);
+            row.append(txt({ fontSize: `${fs * 0.8}px`, fontWeight: '700', lineHeight: '1.1', opacity: done ? '1' : '0.42' }, it.text || ''));
+            col.append(row); return;
+          }
           const row = node(doc, 'div', { display: 'flex', alignItems: 'center', gap: `${fs * 0.4}px`, opacity: i < n ? '1' : '0', margin: `${fs * 0.08}px 0` });
           row.append(node(doc, 'div', { width: `${fs * 0.34}px`, height: `${fs * 0.34}px`, borderRadius: '50%', background: MASK ? 'transparent' : pinkA, flex: '0 0 auto' }));
           row.append(txt({ fontSize: `${fs * 0.78}px`, fontWeight: '700', lineHeight: '1.1' }, it.text || ''));
