@@ -113,7 +113,11 @@
     const panel = (css) => {
       const p = node(doc, 'div', { boxSizing: 'border-box', position: 'relative', ...css });
       if (MASK) { p.style.background = '#FFFFFF'; p.style.border = `${Math.max(1.5, H * 0.0016)}px solid #FFFFFF`; p.style.boxShadow = 'none'; p.style.backgroundImage = 'none'; }  // kənar qalınlığı saxlanır — düzülüş eyni
-      else {
+      else if (clip.flat) {  // backdrop-suz süd şüşəsi: daha qatı ağ-çəhrayı panel
+        p.style.background = 'linear-gradient(to bottom, rgba(255,255,255,0.94) 0%, rgba(253,240,245,0.90) 100%)';
+        p.style.border = `${Math.max(1.5, H * 0.0016)}px solid rgba(255,255,255,0.95)`;
+        p.style.boxShadow = `0 ${H * 0.008}px ${H * 0.026}px rgba(40,10,25,0.20), inset 0 1px 0 rgba(255,255,255,0.8)`;
+      } else {
         p.style.background = `linear-gradient(to bottom, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0) 45%), ${rgba(tint + '@' + ta, 'rgba(255,255,255,0.42)')}`;
         p.style.border = `${Math.max(1.5, H * 0.0016)}px solid rgba(255,255,255,0.78)`;
         p.style.boxShadow = `0 ${H * 0.008}px ${H * 0.026}px rgba(40,10,25,0.22), inset 0 1px 0 rgba(255,255,255,0.55)`;

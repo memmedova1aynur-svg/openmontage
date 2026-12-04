@@ -450,7 +450,7 @@ def build_command(project: dict[str, Any], media_root: Path, out: Path, workdir:
     media = media_map(project)
     mix = {**DEFAULT_MIX, **(project.get("mix") or {})}
     mirror_all = bool(project.get("mirrorAll"))
-    args: list[str] = ["ffmpeg", "-y", "-v", "error", "-progress", "pipe:1", "-nostats"]
+    args: list[str] = ["ffmpeg", "-y", "-v", "error", "-progress", "pipe:1", "-nostats", "-filter_complex_threads", "1"]
     filters: list[str] = []
     idx = 0
 
@@ -459,7 +459,7 @@ def build_command(project: dict[str, Any], media_root: Path, out: Path, workdir:
         if m.get("isImage"):
             args.extend(["-loop", "1", "-framerate", fps_str, "-t", f"{t + 0.1:.4f}", "-i", str(media_root / m["file"])])
         else:
-            args.extend(["-ss", f"{ss:.4f}", "-t", f"{t + 0.1:.4f}", "-i", str(media_root / m["file"])])
+            args.extend(["-threads", "2", "-ss", f"{ss:.4f}", "-t", f"{t + 0.1:.4f}", "-i", str(media_root / m["file"])])  # az dekoder axını — çoxlu kliplərdə yaddaş
         idx += 1
         return idx - 1
 
@@ -626,7 +626,7 @@ def build_command(project: dict[str, Any], media_root: Path, out: Path, workdir:
             c = dict(t["clip"], _start=t["start"])
             for k, ptime in enumerate(G.state_points(c)):
                 items.append((f"{c['id']}__{k}", c, ptime))
-                if c["type"] in G.GLASS_TYPES:  # şüşə: eyni düzülüşdə yalnız siluet (maska) — arxanı bulanıqlaşdırmaq üçün
+                if G.is_glass(c):  # şüşə: eyni düzülüşdə yalnız siluet (maska) — arxanı bulanıqlaşdırmaq üçün
                     items.append((f"{c['id']}__{k}__m", {**c, "_mask": True}, ptime))
             (caps if c["type"] == "caption" else others).append(c)
         rast = G.rasterize(items, W, H, theme, workdir)
@@ -642,7 +642,7 @@ def build_command(project: dict[str, Any], media_root: Path, out: Path, workdir:
                     a = c["_start"] + ptime
                     b = c["_start"] + (pts[k + 1] if k + 1 < len(pts) else dur)
                     info = rast[f"{c['id']}__{k}"]
-                    if c["type"] in G.GLASS_TYPES:  # backdrop: kadrın həmin bölgəsi bulanıqlaşdırılıb panelin altına qoyulur
+                    if G.is_glass(c):  # backdrop: kadrın həmin bölgəsi bulanıqlaşdırılıb panelin altına qoyulur
                         g = G.glass_prepare(c, info, rast[f"{c['id']}__{k}__m"], W, H, workdir, f"{c['id']}_{k}")
                         args.extend(["-loop", "1", "-framerate", fps_str, "-t", f"{b - a + 0.2:.4f}", "-i", g["mask"]])
                         gout = f"vgl{idx}"

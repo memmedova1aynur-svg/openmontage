@@ -23,7 +23,12 @@ DEFAULT_XY = {"caption": (0.5, 0.74), "title": (0.5, 0.14), "section": (0.5, 0.2
               "lower": (0.24, 0.82), "choice": (0.5, 0.45),
               "type": (0.5, 0.17), "note": (0.5, 0.17), "block": (0.5, 0.15), "bars": (0.5, 0.5), "veil": (0.5, 0.2), "frame": (0.5, 0.5), "slate": (0.5, 0.5), "viewfinder": (0.5, 0.5),
               "gcard": (0.5, 0.17), "gbanner": (0.5, 0.12), "gcaps": (0.5, 0.15), "pblur": (0.5, 0.21)}
-GLASS_TYPES = {"gcard", "gbanner", "gcaps", "pblur"}  # arxası render-də bulanıqlaşdırılan (backdrop) növlər  # graphics.js-dəki DEFAULT_XY ilə eyni
+GLASS_TYPES = {"gcard", "gbanner", "gcaps", "pblur"}
+
+
+def is_glass(c):  # flat:true — bulanıq backdrop yoxdur (yalnız süd rəngli panel), render yaddaşı az
+    return c.get("type") in GLASS_TYPES and not c.get("flat")
+  # arxası render-də bulanıqlaşdırılan (backdrop) növlər  # graphics.js-dəki DEFAULT_XY ilə eyni
 
 
 def pos(c: dict[str, Any]) -> tuple[float, float]:
@@ -83,7 +88,7 @@ def rasterize(items: list[tuple[str, dict[str, Any], float]], W: int, H: int, th
     fl = [{"family": fam, "weight": w, "path": str(p), "range": fonts.RANGES[sub]}
           for fam, w, sub, p in fonts.editor_font_files()] + fonts.extra_font_faces()
     cfg = {"W": W, "H": H, "theme": theme or {}, "fonts": fl,
-           "jobs": [{"name": n, "clip": _inline_images({**c, "pad": 0.034} if c.get("type") in GLASS_TYPES else c), "tl": tl + 0.001} for n, c, tl in items]}
+           "jobs": [{"name": n, "clip": _inline_images({**c, "pad": 0.034} if is_glass(c) else c), "tl": tl + 0.001} for n, c, tl in items]}
     jf = workdir / "raster_jobs.json"
     jf.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
     out = workdir / "raster"
