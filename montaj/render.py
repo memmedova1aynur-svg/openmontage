@@ -606,7 +606,16 @@ def build_command(project: dict[str, Any], media_root: Path, out: Path, workdir:
         color = (c.get("color") or "white").replace("#", "0x")
         bg = c.get("bg") or "black@0.55"
         boxopt = ("box=0:shadowcolor=black@0.7:shadowx=2:shadowy=2" if bg == "none"
-                  else f"box=1:boxcolor={bg.replace('#', '0x')}:boxborderw={max(6, size // 4)}")
+                  else f"box=1:boxcolor={bg.replace('#', '0x')}:boxborderw={max(6, int(size * float(c['pad'])) if c.get('pad') else size // 4)}")
+        card = c.get("card") if isinstance(c.get("card"), dict) and bg != "none" else None
+        if card:  # sabit ölçülü kart (yazının uzunluğundan asılı deyil): arxada drawbox, yazı ortada
+            cw, ch = int(W * float(card.get("w", 0.9))), int(H * float(card.get("h", 0.12)))
+            cyc = float(c.get("y") if c.get("y") is not None else 0.88)
+            cx0, cy0 = (W - cw) // 2, int(H * cyc - ch / 2)
+            filters.append(f"[{cur}]drawbox=x={cx0}:y={cy0}:w={cw}:h={ch}:color={bg.replace('#', '0x')}:t=fill:"
+                           f"enable='between(t,{t['start']:.3f},{t['end']:.3f})'[vc{i}]")
+            cur = f"vc{i}"
+            boxopt, xexpr, y = "box=0", "(w-text_w)/2", f"{cy0}+({ch}-text_h)/2"
         filters.append(
             f"[{cur}]drawtext=fontfile='{cfont}':textfile='{tf}':fontsize={size}:fontcolor={color}:"
             f"{boxopt}:line_spacing={size // 5}:"
