@@ -112,9 +112,8 @@ export const RaynTezlikle: React.FC<RaynTezlikleProps> = (props) => {
   // ── clapper ───────────────────────────────────────────────────────────────
   const angle = stickAngle(t, c);
   const dtF = 1 / RAYN_FPS;
-  const closing = t > T.anticipation && t <= tc + 0.001;
   // one faint smear copy half a frame back — reads as motion blur on the fast snap
-  const trail = closing && t > tc - 0.12 ? [stickAngle(t - dtF * 0.5, c)].filter((a) => Math.abs(a - angle) > 2) : [];
+  const trail: number[] = []; // set e.g. [stickAngle(t - dtF * 0.5, c)] for a motion smear
   const glint = interpolate(t, [0.35, 1.25], [0, 1], { ...clamp, easing: easeInOut });
   const stripGlow = p(t, T.anticipation, tc, Easing.in(Easing.quad));
 
