@@ -22,6 +22,7 @@ import { PikmentChooseAd, PikmentChooseAdProps } from "./PikmentChooseAd";
 import { PikmentServicesAd, PikmentServicesAdProps } from "./PikmentServicesAd";
 import { Pikment001Launch, Pikment001Props } from "./productions/Pikment001Launch";
 import { Pikment001V2, Pikment001V2Props } from "./productions/Pikment001V2";
+import { RaynClapperTest } from "./rayn/ClapperTest";
 import { RaynTezlikle, RaynTezlikleProps, raynCalculateMetadata, raynTezlikleDefaults } from "./productions/RaynTezlikle";
 
 // ---------------------------------------------------------------------------
@@ -437,6 +438,7 @@ export const Root: React.FC = () => {
         defaultProps={raynTezlikleDefaults satisfies RaynTezlikleProps}
         calculateMetadata={raynCalculateMetadata}
       />
+      <Composition id="RaynClapperTest" component={RaynClapperTest} durationInFrames={60} fps={30} width={1080} height={1920} />
     </>
   );
 };
