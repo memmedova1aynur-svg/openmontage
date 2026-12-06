@@ -22,6 +22,7 @@ import { PikmentChooseAd, PikmentChooseAdProps } from "./PikmentChooseAd";
 import { PikmentServicesAd, PikmentServicesAdProps } from "./PikmentServicesAd";
 import { Pikment001Launch, Pikment001Props } from "./productions/Pikment001Launch";
 import { Pikment001V2, Pikment001V2Props } from "./productions/Pikment001V2";
+import { RaynTezlikle, RaynTezlikleProps, raynCalculateMetadata, raynTezlikleDefaults } from "./productions/RaynTezlikle";
 
 // ---------------------------------------------------------------------------
 // Theme System — prevents every video from looking like dark fintech
@@ -425,6 +426,16 @@ export const Root: React.FC = () => {
         width={1080}
         height={1920}
         defaultProps={{ audioSrc: "pikment_launch/audio_v2.wav" } as Pikment001V2Props}
+      />
+      <Composition
+        id="RaynTezlikle"
+        component={RaynTezlikle}
+        durationInFrames={204}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={raynTezlikleDefaults satisfies RaynTezlikleProps}
+        calculateMetadata={raynCalculateMetadata}
       />
     </>
   );
