@@ -17,7 +17,7 @@ CONNECTOR_DOWNLOAD_LIMIT = 10 * 1024 * 1024
 
 def readiness(file_meta: dict[str, Any], folders: dict[str, dict[str, Any]], client: str, *, direct_ids: list[str] | None = None,
               reports: list[tuple[str, str]] | None = None, now: Any = None) -> dict[str, Any]:
-    names = list(tasks.dna.PROFILE_OF)
+    names = tasks.dna.known_names()
     res = tasks.resolve_folder(file_meta["parentId"], folders, names)
     states = tasks.id_states(reports or [])
     cl = archive.classify(file_meta, authorized=file_meta["id"] in (direct_ids or []), state=tasks.file_state(file_meta["id"], states),

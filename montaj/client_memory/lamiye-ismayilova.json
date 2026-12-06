@@ -1,6 +1,6 @@
 {
  "client": "Lamiyə İsmayılova",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "sources": [
   {
    "type": "session",
@@ -61,6 +61,15 @@
    "confidence": "user_confirmed",
    "scope": "client",
    "source": "istifadəçi, Phase 3 §3"
+  },
+  {
+   "date": "2026-12-03",
+   "quote": "Lamiyənin cari montajlarında yalnız real ara kadrlar istifadə edilməlidir, animasiya yox.",
+   "kind": "effekt",
+   "rule": "Cari montajlarda yalnız real ara kadrlar; animasiya (flat/sketç illüstrasiya daxil) YOX",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "istifadəçi, Qrup B-1 mesajı 2026-12-03"
   }
  ],
  "recurring_errors": [],
@@ -89,13 +98,19 @@
     "r003"
    ],
    "veto": "istifadəçi geri qaytara bilər",
-   "resolved_on": "2026-12-02"
+   "resolved_on": "2026-12-02",
+   "resolved_by_user_confirmation": {
+    "by": "istifadəçi",
+    "on": "2026-12-03",
+    "decision": "yalnız real ara kadrlar, animasiya yox"
+   }
   }
  ],
  "open_items": [
   "Müştərinin tapşırığı və materialı hələ gəlməyib"
  ],
  "notes": [
-  "Təsdiqlənmiş montaj təcrübəsi və üslub yoxdur — yalnız profil faylı (repo məlumatı, istifadəçi təsdiqi deyil)"
+  "Təsdiqlənmiş montaj təcrübəsi və üslub yoxdur — yalnız profil faylı (repo məlumatı, istifadəçi təsdiqi deyil)",
+  "2026-12-03: istifadəçi 'animasiya' ziddiyyətini açıq qərarla bağladı (yalnız real ara kadrlar). 27.10.2026 flat/sketç illüstrasiya seçimi TARİXİ qeyd kimi qalır, silinmir, lakin cari montajlara tətbiq olunmur."
  ]
 }

@@ -1,0 +1,18 @@
+{
+ "schema": "1.0",
+ "record_id": "T-DEMO-1-REP-04",
+ "record_type": "REPORT",
+ "task_id": "T-DEMO-1",
+ "client_id": "CL-sinaq",
+ "source": "sintetik",
+ "status": "REVIEW",
+ "priority": "NORMAL",
+ "department_from": "Management",
+ "department_to": "Strategy",
+ "result": {
+  "summary": "nəticə təsdiq gözləyir"
+ },
+ "approval": "NOT_REQUIRED",
+ "next_stage": "həftəlik hesabat",
+ "created": "2026-12-03T15:10:27"
+}

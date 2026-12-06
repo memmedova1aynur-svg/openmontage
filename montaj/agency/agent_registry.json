@@ -1,0 +1,169 @@
+{
+ "schema_version": "1.0",
+ "updated": "2026-12-03",
+ "note": "Beş ChatGPT agentin istifadəçi tərəfindən təsdiqlənmiş adları, Bakı vaxtı ilə iş saatları və funksiyaları. Adın reyestrə yazılması REAL İNTEQRASİYA deyil (integration_verified=false); faktiki mübadilə ayrıca yoxlanılır.",
+ "single_source_of_truth": {
+  "canonical": "montaj/agency/service_registry.json (repo; yazma yalnız Master Editing sistemi, istifadəçi təsdiqi ilə)",
+  "drive_folder_id": "1P_90c2rXLnUSFp0boNQMZwUYDbvawREV",
+  "documents": [
+   "AGENCY 2027 — Master Client Registry",
+   "AGENCY 2027 — Service Package Rules",
+   "AGENCY 2027 — Add-on Services",
+   "AGENCY 2027 — Change History"
+  ],
+  "format": "Google Sheet (CSV sütunları sabitdir; schema_version dəyişməyibsə sütun adları dəyişmir)"
+ },
+ "agents": [
+  {
+   "slot": "AGT-1",
+   "name": "AGENCY 2027 Intelligence",
+   "schedule_baku": "06:00",
+   "roles": [
+    "Research Agent",
+    "Instagram Auditor",
+    "Location Scout"
+   ],
+   "confirmed": true,
+   "confirmed_by": "istifadəçi göstərişi 2026-12-03",
+   "reads": [
+    "Master Client Registry",
+    "Service Package Rules",
+    "Add-on Services",
+    "Change History"
+   ],
+   "must_read_before_acting": [
+    "Master Client Registry",
+    "Service Package Rules"
+   ],
+   "acts_only_within_active_package": true,
+   "can_write_registry": false,
+   "may_request_changes": true,
+   "integration_verified": false,
+   "integration_note": "Ad reyestrə yazılıb; real məlumat mübadiləsi (agentin sənədləri oxuması / hesabat yazması) ayrıca yoxlanmayıb."
+  },
+  {
+   "slot": "AGT-2",
+   "name": "AGENCY 2027 Management",
+   "schedule_baku": "06:45",
+   "roles": [
+    "Agency Manager (müştəri reyestri, çəkiliş təqvimi, tapşırıqlar, prioritetlər, gecikmələr)"
+   ],
+   "confirmed": true,
+   "confirmed_by": "istifadəçi göstərişi 2026-12-03",
+   "reads": [
+    "Master Client Registry",
+    "Service Package Rules",
+    "Add-on Services",
+    "Change History"
+   ],
+   "must_read_before_acting": [
+    "Master Client Registry",
+    "Service Package Rules"
+   ],
+   "acts_only_within_active_package": true,
+   "can_write_registry": false,
+   "may_request_changes": true,
+   "integration_verified": false,
+   "integration_note": "Ad reyestrə yazılıb; real məlumat mübadiləsi (agentin sənədləri oxuması / hesabat yazması) ayrıca yoxlanmayıb.",
+   "coordination_role": "MONTAJ TAPŞIRIQLARININ ƏSAS KOORDİNASİYA NÖQTƏSİ: yalnız paket/limit/identifikasiya qaydalarına uyğun tapşırıq yaranmasını koordinasiya edir; qaydaları özü dəyişmir."
+  },
+  {
+   "slot": "AGT-3",
+   "name": "AGENCY 2027 Strategy",
+   "schedule_baku": "07:15",
+   "roles": [
+    "Brand Strategist",
+    "Content Strategist"
+   ],
+   "confirmed": true,
+   "confirmed_by": "istifadəçi göstərişi 2026-12-03",
+   "reads": [
+    "Master Client Registry",
+    "Service Package Rules",
+    "Add-on Services",
+    "Change History"
+   ],
+   "must_read_before_acting": [
+    "Master Client Registry",
+    "Service Package Rules"
+   ],
+   "acts_only_within_active_package": true,
+   "can_write_registry": false,
+   "may_request_changes": true,
+   "integration_verified": false,
+   "integration_note": "Ad reyestrə yazılıb; real məlumat mübadiləsi (agentin sənədləri oxuması / hesabat yazması) ayrıca yoxlanmayıb."
+  },
+  {
+   "slot": "AGT-4",
+   "name": "AGENCY 2027 Creative Production",
+   "schedule_baku": "08:00",
+   "roles": [
+    "Creative Director",
+    "Copywriter",
+    "Editing Director"
+   ],
+   "confirmed": true,
+   "confirmed_by": "istifadəçi göstərişi 2026-12-03",
+   "reads": [
+    "Master Client Registry",
+    "Service Package Rules",
+    "Add-on Services",
+    "Change History"
+   ],
+   "must_read_before_acting": [
+    "Master Client Registry",
+    "Service Package Rules"
+   ],
+   "acts_only_within_active_package": true,
+   "can_write_registry": false,
+   "may_request_changes": true,
+   "integration_verified": false,
+   "integration_note": "Ad reyestrə yazılıb; real məlumat mübadiləsi (agentin sənədləri oxuması / hesabat yazması) ayrıca yoxlanmayıb."
+  },
+  {
+   "slot": "AGT-5",
+   "name": "AGENCY 2027 Quality & Growth",
+   "schedule_baku": "09:30",
+   "roles": [
+    "Quality Controller",
+    "Content Planner",
+    "Analytics & Growth"
+   ],
+   "confirmed": true,
+   "confirmed_by": "istifadəçi göstərişi 2026-12-03",
+   "reads": [
+    "Master Client Registry",
+    "Service Package Rules",
+    "Add-on Services",
+    "Change History"
+   ],
+   "must_read_before_acting": [
+    "Master Client Registry",
+    "Service Package Rules"
+   ],
+   "acts_only_within_active_package": true,
+   "can_write_registry": false,
+   "may_request_changes": true,
+   "integration_verified": false,
+   "integration_note": "Ad reyestrə yazılıb; real məlumat mübadiləsi (agentin sənədləri oxuması / hesabat yazması) ayrıca yoxlanmayıb."
+  }
+ ],
+ "integration_rules": [
+  "Agentlər reyestri YALNIZ oxuyur; birbaşa redaktə etmirlər (sənədlər Master Editing sistemi tərəfindən dərc olunur).",
+  "Dəyişiklik istəyi (paket, qiymət, əlavə xidmət, dayandırma) istifadəçiyə təqdim olunur; tətbiq yalnız istifadəçinin açıq təsdiqi ilə (services.* funksiyaları by/confirmation tələb edir).",
+  "Müştəri üzrə hər qərar `client_id` ilə verilir (ad deyil); client_id və Drive qovluq xəritəsi dəyişdirilmir.",
+  "Aylıq şərtlər `Change History`-dən hesablanır: effektiv ay üçün sonuncu qüvvədə olan dəyişiklik; keçmiş aylar dəyişmir.",
+  "Paketdən kənar xidmət (əlavə xidmət) istifadəçi təsdiqi olmadan təklif/icra olunmur; standart paketə daxil olmayanlar: hazır kontent mövzuları, danışıq ssenariləri, kreativ reklam, gündəlik story, DM və satış idarəetməsi.",
+  "Mövcud müştəri öhdəlikləri paket dəyişikliyi və ya dayandırma ilə avtomatik ləğv olunmur (`commitments`).",
+  "Müştəriyə göndərmə və sosial paylaşım yalnız istifadəçinin açıq icazəsi ilə.",
+  "Sənədlər arasında ziddiyyət olarsa: kanonik repo reyestri, sonra istifadəçinin son təsdiqi üstündür; agent fərqi `Change History`-də qeyd etmək üçün istifadəçiyə bildirir.",
+  "Bütün agentlər hər işdən əvvəl Master Client Registry və Service Package Rules sənədlərini oxuyur və YALNIZ müştərinin aktiv paketinə uyğun fəaliyyət göstərir (paketdən kənar xidmət təklif/icra olunmur).",
+  "Agentlər müstəqil şəkildə paket, qiymət və müştəri statusunu DƏYİŞMİR; reyestr dəyişikliyi yalnız istifadəçinin açıq göstərişi ilə.",
+  "Məlumat mübadiləsi: Google Drive ortaq mənbə; push əsas istiqamət, polling ehtiyat (bax exchange_channels.json — dəstəklənməyən imkanlar işlək kimi göstərilmir)."
+ ],
+ "agency_name": {
+  "value": "İDEA Creative Agency",
+  "temporary": true,
+  "note": "müvəqqəti ad; daimi ad deyil"
+ }
+}

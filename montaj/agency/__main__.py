@@ -78,8 +78,10 @@ def main(argv: list[str] | None = None) -> int:
     pg.add_argument("--folders", help="JSON: {id:{title,parent}}")
     pg.add_argument("--out", required=True)
     gf = sub.add_parser("gflow", help="Drive OAuth iş axını (endirmə/yükləmə/növbə mübadiləsi)")
-    gf.add_argument("sub", choices=["auth", "check-write", "register-folder", "enqueue", "claim", "download", "upload", "submit", "provision", "write-test", "x-publish", "x-open", "x-claim", "x-result", "x-fetch"])
+    gf.add_argument("sub", choices=["auth", "check-write", "register-folder", "enqueue", "claim", "download", "upload", "submit", "provision", "write-test", "x-publish", "x-open", "x-claim", "x-result", "x-fetch", "shoot-register"])
     gf.add_argument("--client")
+    gf.add_argument("--date", help="çəkiliş tarixi YYYY-MM-DD (shoot-register)")
+    gf.add_argument("--files", nargs="+", help="Drive fayl ID-ləri (shoot-register)")
     gf.add_argument("--task")
     gf.add_argument("--agent", default="agent")
     gf.add_argument("--folder")
@@ -92,7 +94,125 @@ def main(argv: list[str] | None = None) -> int:
     gf.add_argument("--md5", default="")
     gf.add_argument("--status", default="WAITING APPROVAL")
     gf.add_argument("--qc", help="JSON: {passed:bool, unverified:[…]}")
+    lc = sub.add_parser("lifecycle", help="çəkiliş aşkarlanması, montaj qovluğu, baxış/düzəliş/təsdiq (Drive)")
+    lc.add_argument("sub", choices=["scan", "provision-montage", "submit", "list", "revise", "approve", "behind", "reopen", "plan-tasks"])
+    lc.add_argument("--client")
+    lc.add_argument("--date", help="ISO tarix YYYY-MM-DD")
+    lc.add_argument("--task")
+    lc.add_argument("--file")
+    lc.add_argument("--qc", help="JSON: {passed:bool}")
+    lc.add_argument("--video", nargs="+", help="video_id-lər və ya: all")
+    lc.add_argument("--note", default="")
+    lc.add_argument("--by", default="")
+    lc.add_argument("--category", default="VIDEO RULE")
+    lc.add_argument("--confirmation", default="", help="istifadəçinin təsdiq sözləri (approve üçün məcburi)")
+    lc.add_argument("--dry", action="store_true", help="scan: qeydiyyat etmə")
+    sv = sub.add_parser("services", help="AGENCY 2027 paket/qiymət/əlavə xidmət idarəetməsi və Drive dərci")
+    sv.add_argument("sub", choices=["show", "terms", "add-client", "change-package", "set-price", "addon-on", "addon-off", "pause", "resume", "commitment-add", "commitment-end",
+                                    "verify", "export", "publish", "check-drive", "allowed"])
+    sv.add_argument("--client")
+    sv.add_argument("--month")
+    sv.add_argument("--package")
+    sv.add_argument("--segment", default="CONTENT_PRODUCTION")
+    sv.add_argument("--client-id")
+    sv.add_argument("--price", help="AZN tam ədəd; 'none' = fərdi qiyməti götür")
+    sv.add_argument("--addon")
+    sv.add_argument("--service")
+    sv.add_argument("--text")
+    sv.add_argument("--by", default="")
+    sv.add_argument("--confirmation", default="")
+    sv.add_argument("--note", default="")
+    sv.add_argument("--out")
+    sv.add_argument("--dry", action="store_true")
+    rdp = sub.add_parser("readiness", help="müştəri üzrə avtomatik icraya hazırlıq (blokerlər); intake: giriş qovluğu")
+    rdp.add_argument("sub", choices=["all", "client", "intake"])
+    rdp.add_argument("--client")
     a = ap.parse_args(argv)
+    if a.cmd == "readiness":
+        import json as _j
+
+        from montaj.agency import intake as _in
+        from montaj.agency import readiness as _rd
+        out = _in.load() if a.sub == "intake" else (_rd.check(a.client) if a.sub == "client" else _rd.all_clients())
+        print(_j.dumps(out, ensure_ascii=False, indent=1))
+        return 0
+    if a.cmd == "services":
+        from montaj.agency import registry_drive as rd
+        from montaj.agency import services as sv_
+
+        try:
+            kw = {"by": a.by, "confirmation": a.confirmation, "effective_month": a.month, "note": a.note}
+            if a.sub == "show":
+                d = sv_.load()
+                res = {n: {k: v for k, v in sv_.terms_for(n, a.month or sv_.current_month(), d).items() if k in ("segment", "package", "status", "price_azn", "addons")} for n in d["clients"]}
+            elif a.sub == "terms":
+                res = sv_.terms_for(a.client, a.month or sv_.current_month())
+            elif a.sub == "allowed":
+                res = dict(zip(("allowed", "why"), sv_.is_service_allowed(a.client, a.service, a.month), strict=True))
+            elif a.sub == "add-client":
+                res = sv_.add_client(a.client, segment=a.segment, package=a.package, by=a.by, client_id=a.client_id, effective_month=a.month, note=a.note)
+            elif a.sub == "change-package":
+                res = sv_.change_package(a.client, a.package, **kw)
+            elif a.sub == "set-price":
+                res = sv_.set_price(a.client, None if a.price == "none" else int(a.price), **kw)
+            elif a.sub in ("addon-on", "addon-off"):
+                res = sv_.set_addon(a.client, a.addon, a.sub == "addon-on", **kw)
+            elif a.sub == "pause":
+                res = sv_.pause(a.client, **kw)
+            elif a.sub == "resume":
+                res = sv_.resume(a.client, **kw)
+            elif a.sub == "commitment-add":
+                res = sv_.add_commitment(a.client, a.text, by=a.by, note=a.note)
+            elif a.sub == "commitment-end":
+                res = sv_.end_commitment(a.client, a.text, by=a.by, confirmation=a.confirmation)
+            elif a.sub == "verify":
+                res = {"problems": sv_.verify_integrity()}
+            elif a.sub == "export":
+                out = Path(a.out or ".")
+                out.mkdir(parents=True, exist_ok=True)
+                for name, rows in rd.build(sv_.load(), a.month or sv_.current_month()).items():
+                    (out / f"{name}.csv").write_text(rd.to_csv(rows), encoding="utf-8")
+                res = {"exported_to": str(out)}
+            elif a.sub == "check-drive":
+                res = rd.check_readonly(rd.RealSheets())
+            else:
+                res = rd.publish(rd.RealSheets(), sv_.load(), a.month or sv_.current_month(), dry=a.dry)
+        except (sv_.ServiceError, ValueError, KeyError) as e:
+            print(f"XƏTA: {e}", file=sys.stderr)
+            return 2
+        print(json.dumps(res, ensure_ascii=False, indent=1, default=str))
+        return 0
+    if a.cmd == "lifecycle":
+        from montaj.agency import drive_flow as df
+        from montaj.agency import lifecycle
+
+        ops = lifecycle.RealOps()
+        try:
+            if a.sub == "scan":
+                res = lifecycle.scan(ops, register=not a.dry)
+            elif a.sub == "provision-montage":
+                res = lifecycle.provision_montage(ops, a.client, a.date)
+            elif a.sub == "submit":
+                res = lifecycle.submit_version(ops, a.client, a.task, Path(a.file), json.loads(a.qc or "{}"))
+            elif a.sub == "list":
+                res = lifecycle.review_list(a.client)
+            elif a.sub == "revise":
+                res = lifecycle.request_revision(ops, a.client, a.video[0], a.note, a.by, a.category)
+            elif a.sub == "approve":
+                res = lifecycle.approve(ops, a.client, "all" if a.video == ["all"] else a.video, approved_by=a.by, confirmation=a.confirmation)
+            elif a.sub == "reopen":
+                res = lifecycle.reopen(ops, a.client, a.video[0], a.note, a.by, a.category)
+            elif a.sub == "plan-tasks":
+                from montaj.agency import package_tasks
+
+                res = package_tasks.plan(lifecycle.scan(ops, register=False))
+            else:
+                res = lifecycle.behind_the_scenes(ops, a.client, a.date, Path(a.file), note=a.note)
+        except (df.FlowError, ValueError) as e:
+            print(f"XƏTA: {e}", file=sys.stderr)
+            return 2
+        print(json.dumps(res, ensure_ascii=False, indent=1, default=str))
+        return 0
     if a.cmd == "automation" and a.sub == "dispatch-plan":
         from montaj.agency import dispatch
 
@@ -124,7 +244,9 @@ def main(argv: list[str] | None = None) -> int:
                 if a.sub == "provision":
                     res = dx.provision(a.client, a.confirmed_by)
                 elif a.sub == "x-publish":
-                    res = dx.publish_task(a.client, taskmodel.make(task_id=a.task, client=a.client, source_file_id=a.source_id, task_type=a.type, priority=a.priority, origin="direct", by=a.agent))
+                    from montaj.agency import dispatch
+
+                    res = dispatch.publish_checked(a.client, taskmodel.make(task_id=a.task, client=a.client, source_file_id=a.source_id, task_type=a.type, priority=a.priority, origin="direct", by=a.agent))
                 elif a.sub == "x-open":
                     res = dx.open_tasks(a.client)
                 elif a.sub == "x-claim":
@@ -133,6 +255,10 @@ def main(argv: list[str] | None = None) -> int:
                     res = dx.post_result(a.client, a.task, a.agent, file_id=a.file, md5=a.md5)
                 else:
                     res = dx.fetch_result(a.client, a.task) or {"result": None}
+            elif a.sub == "shoot-register":
+                from montaj.agency import identity
+
+                res = identity.register(a.client, a.date, a.folder, [{"id": i} for i in (a.files or [])], a.confirmed_by)
             elif a.sub == "write-test":
                 res = df.write_test(a.client)
             else:

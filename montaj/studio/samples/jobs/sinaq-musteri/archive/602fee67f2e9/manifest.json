@@ -1,0 +1,40 @@
+{
+ "job_id": "602fee67f2e9",
+ "client": "Sınaq Müştəri",
+ "client_id": "CL-sinaq-musteri",
+ "shoot_date": "2026-12-05",
+ "mode": "synthetic",
+ "sources": [
+  {
+   "name": "main.mp4",
+   "md5": "52caf1ff06e60779f9ea6f0472fa28c8",
+   "sha256": "90b95f75d082b70cc53c21c3ada299d6e6879e863ad255146b8160889a4976f5",
+   "role": "main"
+  }
+ ],
+ "originals_unchanged": true,
+ "outputs": {
+  "final.mp4": "5ae944f15aef02df8c2ffd53ccddc9bff1877bfa71b37128fe298ad6b6d85b70",
+  "cover.png": "3a762832bdb8ac6295f1e7da1f4b66b7cfd91a533a0393576921cfb972171858"
+ },
+ "qc": {
+  "decision": "AWAITING_HUMAN_REVIEW",
+  "total": 62.0,
+  "auto_pct": 80.5
+ },
+ "stage_seconds": {
+  "classify": 0.13,
+  "transcribe": 0.0,
+  "clean": 0.12,
+  "cut": 8.71,
+  "subtitles": 2.39,
+  "audio": 0.38,
+  "export": 0.52,
+  "cover": 0.3,
+  "caption": 0.0,
+  "qc": 1.74
+ },
+ "uploaded_to_drive": false,
+ "published": false,
+ "synthetic": true
+}

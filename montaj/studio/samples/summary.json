@@ -1,0 +1,43 @@
+{
+ "job_status": "DONE",
+ "total_seconds": 14.33,
+ "timing": {
+  "classify": 0.13,
+  "transcribe": 0.0,
+  "clean": 0.12,
+  "cut": 8.71,
+  "subtitles": 2.39,
+  "audio": 0.38,
+  "export": 0.52,
+  "cover": 0.3,
+  "caption": 0.0,
+  "qc": 1.74,
+  "archive": 0.01
+ },
+ "qc": {
+  "decision": "AWAITING_HUMAN_REVIEW",
+  "auto_total_pct": 80.5,
+  "needs_human": [
+   "brand.tone_matches_brand",
+   "brand.no_rejected_patterns",
+   "hook.hook_clarity",
+   "cover.cover_matches_brand",
+   "caption.caption_tone",
+   "content_purpose.matches_task_brief"
+  ]
+ },
+ "design_verified": [
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "feed": {
+  "3x3": "QARIŞIQ",
+  "3x4": "QARIŞIQ",
+  "3x6": "QARIŞIQ"
+ },
+ "bts_raw": "bts-01_main_RAW.mp4",
+ "mentor_leaks": []
+}

@@ -1,0 +1,98 @@
+{
+ "schema": "1.0",
+ "client": "Murad Elxan",
+ "client_id": null,
+ "updated": "2026-12-03",
+ "sections": {
+  "brand": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Bağça biznesi və biznes mentorluğu."
+   },
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)"
+  },
+  "editing": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Biznes yönümlü ekspert kadrları, fakt əsaslı nümunələr."
+   },
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)"
+  },
+  "visual": {
+   "status": "DERIVED",
+   "data": {
+    "palette_confirmed_in_profile_file": {
+     "deep_navy": "#0B1D35",
+     "navy": "#163B63",
+     "sky": "#38A9E8",
+     "ice": "#DDF3FC"
+    }
+   },
+   "source": "templates/expert-reels/experts profil faylı (repo; rəng-şrift təsdiqi aydın deyil)"
+  },
+  "content": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "copywriting": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "feed": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  }
+ },
+ "approved_examples": [],
+ "rejected_examples": [],
+ "custom_rules": [],
+ "history": [
+  {
+   "n": 1,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "brand",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Bağça biznesi və biznes mentorluğu."
+   }
+  },
+  {
+   "n": 2,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Biznes yönümlü ekspert kadrları, fakt əsaslı nümunələr."
+   }
+  },
+  {
+   "n": 3,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "visual",
+   "status": "DERIVED",
+   "source": "templates/expert-reels/experts profil faylı (repo; rəng-şrift təsdiqi aydın deyil)",
+   "before": {},
+   "after": {
+    "palette_confirmed_in_profile_file": {
+     "deep_navy": "#0B1D35",
+     "navy": "#163B63",
+     "sky": "#38A9E8",
+     "ice": "#DDF3FC"
+    }
+   }
+  }
+ ]
+}

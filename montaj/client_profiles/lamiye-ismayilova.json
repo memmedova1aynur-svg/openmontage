@@ -1,0 +1,175 @@
+{
+ "schema": "1.0",
+ "client": "Lamiyə İsmayılova",
+ "client_id": null,
+ "updated": "2026-12-03",
+ "sections": {
+  "brand": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Uşaq inkişafı, sensor həssaslıq."
+   },
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)"
+  },
+  "editing": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Yalnız real ara kadrlar, animasiya yox, sənədli ritm.",
+    "approved_style": {
+     "captions": [
+      "box (soft green) / plate / paper (cırıq ağ kağız + sarı marker)"
+     ],
+     "effects_sfx": [
+      "istifadəçi seçdi: prompt-motion.com #9 parlaq flat cizgi üslubu; sözlərə uyğun sketç səhnələr; hazır verdiyi açılışa toxunma"
+     ]
+    }
+   },
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)"
+  },
+  "visual": {
+   "status": "DERIVED",
+   "data": {
+    "palette_confirmed_in_profile_file": {
+     "soft_mint": "#DCEFE4"
+    }
+   },
+   "source": "templates/expert-reels/experts profil faylı (repo; rəng-şrift təsdiqi aydın deyil)"
+  },
+  "content": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "copywriting": {
+   "status": "DERIVED",
+   "data": {
+    "hook_cta": [
+     "açılışda hamar saya '100' + əllə çəkilmiş halqa (statik '100' qutusu bəyənilmədi)"
+    ]
+   },
+   "source": "client_memory.approved_style.hook_cta"
+  },
+  "feed": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  }
+ },
+ "approved_examples": [],
+ "rejected_examples": [],
+ "custom_rules": [
+  {
+   "rule": "Standart: real B-roll, animasiya yox",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "istifadəçi, Phase 3 §3",
+   "date": "2026-12-03"
+  },
+  {
+   "rule": "Cari montajlarda yalnız real ara kadrlar; animasiya (flat/sketç illüstrasiya daxil) YOX",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "istifadəçi, Qrup B-1 mesajı 2026-12-03",
+   "date": "2026-12-03"
+  }
+ ],
+ "history": [
+  {
+   "n": 1,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "brand",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Uşaq inkişafı, sensor həssaslıq."
+   }
+  },
+  {
+   "n": 2,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Yalnız real ara kadrlar, animasiya yox, sənədli ritm."
+   }
+  },
+  {
+   "n": 3,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)",
+   "before": {
+    "summary": "Yalnız real ara kadrlar, animasiya yox, sənədli ritm."
+   },
+   "after": {
+    "summary": "Yalnız real ara kadrlar, animasiya yox, sənədli ritm.",
+    "approved_style": {
+     "captions": [
+      "box (soft green) / plate / paper (cırıq ağ kağız + sarı marker)"
+     ],
+     "effects_sfx": [
+      "istifadəçi seçdi: prompt-motion.com #9 parlaq flat cizgi üslubu; sözlərə uyğun sketç səhnələr; hazır verdiyi açılışa toxunma"
+     ]
+    }
+   }
+  },
+  {
+   "n": 4,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "copywriting",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style.hook_cta",
+   "before": {},
+   "after": {
+    "hook_cta": [
+     "açılışda hamar saya '100' + əllə çəkilmiş halqa (statik '100' qutusu bəyənilmədi)"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "visual",
+   "status": "DERIVED",
+   "source": "templates/expert-reels/experts profil faylı (repo; rəng-şrift təsdiqi aydın deyil)",
+   "before": {},
+   "after": {
+    "palette_confirmed_in_profile_file": {
+     "soft_mint": "#DCEFE4"
+    }
+   }
+  },
+  {
+   "n": 6,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Standart: real B-roll, animasiya yox",
+   "confirmed": true
+  },
+  {
+   "n": 7,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Cari montajlarda yalnız real ara kadrlar; animasiya (flat/sketç illüstrasiya daxil) YOX",
+   "confirmed": true
+  }
+ ]
+}

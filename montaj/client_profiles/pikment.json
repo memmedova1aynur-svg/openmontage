@@ -1,0 +1,127 @@
+{
+ "schema": "1.0",
+ "client": "Pikment",
+ "client_id": null,
+ "updated": "2026-12-03",
+ "sections": {
+  "brand": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Təhsil platforması."
+   },
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)"
+  },
+  "editing": {
+   "status": "DERIVED",
+   "data": {
+    "summary": "Mövcud kimliyi qoru; təxminən 50/50 Nilufər və ekspert kontenti, razılıqla.",
+    "approved_style": {
+     "music": [
+      "ElevenLabs pulsuz plan kommersiya üçün lisenziyalı DEYİL — ödənişli plana keçmədən dərc etmə"
+     ],
+     "transitions": [
+      "Brend qradiyentli zolaq aşağıdan yuxarı süpürərək səhnə dəyişir (v3)"
+     ],
+     "effects_sfx": [
+      "Ritmə uyğun SFX; 'TEZLİKLƏ' hərfləri ardıcıl; kartlar hər vuruşda"
+     ]
+    }
+   },
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)"
+  },
+  "visual": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "content": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "copywriting": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  },
+  "feed": {
+   "status": "PENDING",
+   "data": {},
+   "source": null
+  }
+ },
+ "approved_examples": [],
+ "rejected_examples": [],
+ "custom_rules": [
+  {
+   "rule": "Gradient sözlərdə descender kəsilməsin; gecikmə/ölü an yox",
+   "scope": "client",
+   "confirmed": true,
+   "by": "sistem (bootstrap)",
+   "source": "session_01QtEJT6SSajYY9Pv68TqwD7",
+   "date": "2026-12-03"
+  }
+ ],
+ "history": [
+  {
+   "n": 1,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "brand",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Təhsil platforması."
+   }
+  },
+  {
+   "n": 2,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "Registry v1 (ilkin; istifadəçi təsdiqi yoxdur)",
+   "before": {},
+   "after": {
+    "summary": "Mövcud kimliyi qoru; təxminən 50/50 Nilufər və ekspert kontenti, razılıqla."
+   }
+  },
+  {
+   "n": 3,
+   "date": "2026-12-03",
+   "kind": "SECTION_SET",
+   "by": "sistem (bootstrap)",
+   "section": "editing",
+   "status": "DERIVED",
+   "source": "client_memory.approved_style (profil tarixçəsi; istifadəçi təsdiqi aydın deyil)",
+   "before": {
+    "summary": "Mövcud kimliyi qoru; təxminən 50/50 Nilufər və ekspert kontenti, razılıqla."
+   },
+   "after": {
+    "summary": "Mövcud kimliyi qoru; təxminən 50/50 Nilufər və ekspert kontenti, razılıqla.",
+    "approved_style": {
+     "music": [
+      "ElevenLabs pulsuz plan kommersiya üçün lisenziyalı DEYİL — ödənişli plana keçmədən dərc etmə"
+     ],
+     "transitions": [
+      "Brend qradiyentli zolaq aşağıdan yuxarı süpürərək səhnə dəyişir (v3)"
+     ],
+     "effects_sfx": [
+      "Ritmə uyğun SFX; 'TEZLİKLƏ' hərfləri ardıcıl; kartlar hər vuruşda"
+     ]
+    }
+   }
+  },
+  {
+   "n": 4,
+   "date": "2026-12-03",
+   "kind": "RULE_ADDED",
+   "by": "sistem (bootstrap)",
+   "rule": "Gradient sözlərdə descender kəsilməsin; gecikmə/ölü an yox",
+   "confirmed": true
+  }
+ ]
+}

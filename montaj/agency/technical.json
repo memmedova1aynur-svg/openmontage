@@ -1,0 +1,20 @@
+{
+ "schema_version": "1.0",
+ "audited_on": "2026-12-03",
+ "rule": "Texniki sınaq sessiya/triggerləri real müştəri işindən TƏCRİD olunub: heç biri müştəri sessiyası/növbəsi kimi qəbul edilmir, dispetçer onları hədəf seçmir. Silinmir; yalnız aktiv deyil kimi qeyd olunur.",
+ "sessions": {
+  "session_01QtEJT8LWCP8VQFYTQ8kYqd": {"title": "[TEXNİKİ] dispetçer fire_trigger yoxlaması", "observed": "IDLE, completed; fire_trigger yeni sessiya yaratdığını göstərdi", "client_work": false},
+  "session_01QtEJT78zcoXdBgMJtBZXiM": {"title": "⚡ [TEXNİKİ SINAQ] Xalidə poke-only — montaj yoxdur", "observed": "force_run_trigger ilə yaranıb, IDLE, bir sətirlik cavab; montaj yoxdur", "client_work": false},
+  "session_01QtEJT5ZA8BpGZJErrca6op": {"title": "cross-session Drive exchange read-only yoxlama uşaq sessiyası", "observed": "təyin olunmuş read-only yoxlama; permission prompt-da qalıb", "client_work": false}
+ },
+ "triggers": {
+  "trig_01N8g4uzp58K4xtG2HVNbJvx": {"name": "[TEXNİKİ SINAQ] Xalidə poke-only", "observed_enabled": false, "ended_reason": ""},
+  "trig_01WLJA8r7GBUYejoZrd6mqEY": {"name": "[TEXNİKİ SINAQ] Xalidə one-shot oyatma", "observed_enabled": false, "ended_reason": "run_once_fired"},
+  "trig_01BctZXh3Yui3uKpgVScyUA1": {"name": "Final check cross-session result", "observed_enabled": false, "ended_reason": "run_once_fired"},
+  "trig_01L7QGMmbxzk6E2cNsd4gnHJ": {"name": "Check cross-session result", "observed_enabled": false, "ended_reason": "run_once_fired"}
+ },
+ "not_technical_do_not_touch": {
+  "trig_019UyVTipvviqqHHDLY3ZnX1": "«Səhər cədvəli» — istifadəçinin real gündəlik rutini (aktiv, hər gün 05:41 Bakı); sınaq deyil, toxunulmur",
+  "trig_015Tks4HFuM2h5NGFLQdsCTt": "«Nərgiz 3 video montajı» — 25.11 istifadəçi sifarişi, bir dəfə işləyib, deaktivdir; toxunulmur"
+ }
+}

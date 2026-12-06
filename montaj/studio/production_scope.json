@@ -1,0 +1,96 @@
+{
+ "schema": "1.0",
+ "authorized_by": "istifadəçi",
+ "authorized_on": "2026-12-03",
+ "authorization": "«AGENCY 2027 — PRODUCTION ACTIVATION & MASTER EDITING QUEUE» tapşırığı (2026-12-03): real istehsalat yalnız aşağıdakı aktiv müştərilər və icazəli əməliyyatlar üçün; pilot tələb olunmur (waiver 2026-12-02 qüvvədədir).",
+ "active_clients": [
+  "Günel Dəmirova",
+  "Səidə Əliyeva",
+  "Aytən Cəlilova",
+  "Xalidə Baycan",
+  "Aynur Həkimova",
+  "Nərgiz Məmmədova",
+  "Aygün Süleymanova",
+  "Sura Malik"
+ ],
+ "untouchable_clients": [
+  "Rəhimə Niyazlı",
+  "Xəyyam Həsənov",
+  "Lamiyə İsmayılova",
+  "Kənan Zərbiyev",
+  "Murad Elxan",
+  "Ülkər Rəşidova",
+  "Rəşad Rəşidov",
+  "DataClone",
+  "Pikment",
+  "Nilufər Mehdiyeva",
+  "Aynur Məmmədova — Personal Brand",
+  "Company Brand"
+ ],
+ "allowed_ops": [
+  "MONTAGE",
+  "MONTAGE_COMPLETE",
+  "QC",
+  "REVISION",
+  "BTS"
+ ],
+ "forbidden_ops": [
+  "PUBLISH",
+  "SHARE",
+  "DELETE",
+  "MOVE_ORIGINAL",
+  "OVERWRITE_APPROVED",
+  "PAID_SERVICE",
+  "MERGE_MAIN",
+  "OPEN_GATE_GLOBALLY"
+ ],
+ "final_status": "AWAITING_APPROVAL",
+ "raw_roots": {
+  "Günel Dəmirova": [
+   "1dIRy8TRTrR5Xcsuq079XN1QKoOyzkwdj"
+  ],
+  "Səidə Əliyeva": [
+   "1P8DegbANhE7eY5uO12gft-odd7F8FWFk"
+  ],
+  "Aytən Cəlilova": [
+   "12Am3UGnkSPlv-dLobOofe5cu1e-O88EX"
+  ],
+  "Xalidə Baycan": [
+   "1gfBnbgZIKeCOXSK1PxB0tPFx7Ki60ypH"
+  ],
+  "Aynur Həkimova": [
+   "1S-CnA8fCuct8EeqAUK2wHFKgPBAOyos8"
+  ],
+  "Nərgiz Məmmədova": [
+   "1QDMgbLsstRiw8O6FnISw4laN-fnK1UKB"
+  ],
+  "Aygün Süleymanova": [
+   "1NcWz-BGhXIdFn7vOkaY2aDFLmGBUWnm1"
+  ],
+  "Sura Malik": [
+   "1XQcFPBEOPahx9yAfnizo3umQUEeBRHDK"
+  ]
+ },
+ "protected_sources": {
+  "Günel Dəmirova": {
+   "prefixes": [
+    "7480DD38",
+    "AFD4C3D5",
+    "68E37F8F",
+    "58157A00",
+    "5CA6C66A",
+    "84EE0283"
+   ],
+   "reason": "təsdiqlənib/paylaşılıb (client_memory.experience)"
+  },
+  "Xalidə Baycan": {
+   "names": [
+    "Montessori reklamı"
+   ],
+   "reason": "təsdiqlənmiş və paylaşılmış reklam (istifadəçi 2026-12-03): mənbə fayl ID-si qeydə alınmayıb → bu reklamın mənbəyi dəqiqləşənə qədər Xalidə mənbələri MONTAGE-a verilmir"
+  }
+ },
+ "note": "Siyahıdakı müştəri ≠ hər faylı icra et. Hər tapşırıq konkret mənbə fayl ID-ləri, authorization=APPROVED, upload_verified=true, prior_edit_checked=true daşımalıdır; mənbə Drive-da müştərinin raw qovluğunun altında yoxlanır; qorunan/artıq işlənmiş mənbə rədd edilir; təsdiq statusu bilinməyən = ayrıca qeyd (təxmin yox).",
+ "drive_upload": false,
+ "delivery": "müştərinin öz sessiyasında (SendUserFile); Drive-a avtomatik yükləmə YOXDUR (2026-12-03 FINAL EDITING WORKFLOW)"
+}

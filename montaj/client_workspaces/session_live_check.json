@@ -1,0 +1,121 @@
+{
+ "checked_on": "2026-12-03",
+ "method": "list_sessions (read-only); heç bir mesaj göndərilməyib, yeni sessiya yaradılmayıb",
+ "result": "reyestrdəki bütün müştəri session_id-ləri mövcud canlı sessiyalara uyğundur; təkrar sessiya lazım deyil",
+ "sessions": {
+  "Sura Malik": {
+   "session_id": "session_01QtEJT4rrCzaYpDGAKuNbx1",
+   "url": "https://claude.ai/code/session_01QtEJT4rrCzaYpDGAKuNbx1",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Rəhimə Niyazlı": {
+   "session_id": "session_01QtEJT6RP5TPsNuozBkaen8",
+   "url": "https://claude.ai/code/session_01QtEJT6RP5TPsNuozBkaen8",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Aynur Həkimova": {
+   "session_id": "session_01QtEJT7ugwnVzwiayqpbi5X",
+   "url": "https://claude.ai/code/session_01QtEJT7ugwnVzwiayqpbi5X",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Nərgiz Məmmədova": {
+   "session_id": "session_01QtEJT4Vws97L9SRRDvT3AG",
+   "url": "https://claude.ai/code/session_01QtEJT4Vws97L9SRRDvT3AG",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Səidə Əliyeva": {
+   "session_id": "session_01QtEJT7Cg84PBTzJFWkojCY",
+   "url": "https://claude.ai/code/session_01QtEJT7Cg84PBTzJFWkojCY",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Aytən Cəlilova": {
+   "session_id": "session_01QtEJT8dqUyat3AMSSMQ2Lz",
+   "url": "https://claude.ai/code/session_01QtEJT8dqUyat3AMSSMQ2Lz",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Lamiyə İsmayılova": {
+   "session_id": "session_01QtEJT4djvKkd8AXsub1kCP",
+   "url": "https://claude.ai/code/session_01QtEJT4djvKkd8AXsub1kCP",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Xəyyam Həsənov": {
+   "session_id": "session_01QtEJT8rnbm4fBb4Z1S1FXk",
+   "url": "https://claude.ai/code/session_01QtEJT8rnbm4fBb4Z1S1FXk",
+   "live_status": "IDLE",
+   "link_status": "VERIFIED"
+  },
+  "Aygün Süleymanova": {
+   "session_id": "session_01QtEJT4vjs4mCv5VCbVZNDj",
+   "url": "https://claude.ai/code/session_01QtEJT4vjs4mCv5VCbVZNDj",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Xalidə Baycan": {
+   "session_id": "session_01QtEJT4g5KAwvW1fg6B5zpG",
+   "url": "https://claude.ai/code/session_01QtEJT4g5KAwvW1fg6B5zpG",
+   "live_status": "IDLE",
+   "link_status": "VERIFIED"
+  },
+  "Nilufər Mehdiyeva": {
+   "session_id": "session_01QtEJT64hNRbDvCBVaH4Qhj",
+   "url": "https://claude.ai/code/session_01QtEJT64hNRbDvCBVaH4Qhj",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "DataClone": {
+   "session_id": "session_01QtEJT7J64NAYediVYvtfAa",
+   "url": "https://claude.ai/code/session_01QtEJT7J64NAYediVYvtfAa",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Günel Dəmirova": {
+   "session_id": "session_01QtEJT6HxqyFLLUuTvQLgjm",
+   "url": "https://claude.ai/code/session_01QtEJT6HxqyFLLUuTvQLgjm",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Murad Elxan": {
+   "session_id": "session_01QtEJT4wLqFFeWtofXEiF72",
+   "url": "https://claude.ai/code/session_01QtEJT4wLqFFeWtofXEiF72",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Pikment": {
+   "session_id": "session_01QtEJT6SSajYY9Pv68TqwD7",
+   "url": "https://claude.ai/code/session_01QtEJT6SSajYY9Pv68TqwD7",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Aynur Məmmədova — Personal Brand": {
+   "session_id": "session_01QtEJT8gdApSiV7ykNnXGbp",
+   "url": "https://claude.ai/code/session_01QtEJT8gdApSiV7ykNnXGbp",
+   "live_status": "ARCHIVED",
+   "link_status": null
+  },
+  "Ülkər Rəşidova": {
+   "session_id": "session_01QtEJT5XpkLFSE9SzFp4J9z",
+   "url": "https://claude.ai/code/session_01QtEJT5XpkLFSE9SzFp4J9z",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Kənan Zərbiyev": {
+   "session_id": "session_01QtEJT7MyDc4wnTDGWNJZ6E",
+   "url": "https://claude.ai/code/session_01QtEJT7MyDc4wnTDGWNJZ6E",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  },
+  "Rəşad Rəşidov": {
+   "session_id": "session_01QtEJT5coPYahBvLUsGVwtu",
+   "url": "https://claude.ai/code/session_01QtEJT5coPYahBvLUsGVwtu",
+   "live_status": "IDLE",
+   "link_status": "UNVERIFIED — TƏSDİQ GÖZLƏNİLİR"
+  }
+ }
+}
