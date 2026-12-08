@@ -229,7 +229,7 @@
         if (clip.gradient) {  // keynote tərzi: yazının içində yuxarıdan aşağı rəng keçidi (məs. ağ → solğun çəhrayı), yumşaq kölgə
           mainEl.style.background = `linear-gradient(to bottom, ${clip.gradient[0]}, ${clip.gradient[1]})`;
           mainEl.style.webkitBackgroundClip = 'text'; mainEl.style.backgroundClip = 'text'; mainEl.style.color = 'transparent'; mainEl.style.webkitTextFillColor = 'transparent';
-          w.style.textShadow = 'none'; w.style.filter = 'drop-shadow(0 3px 12px rgba(60,10,30,0.42))';
+          w.style.textShadow = 'none'; w.style.filter = typeof clip.shadow === 'string' ? 'drop-shadow(0 2px 2px rgba(45,12,28,0.8)) drop-shadow(0 4px 14px rgba(45,12,28,0.55))' : 'drop-shadow(0 3px 12px rgba(60,10,30,0.42))';
         }
         w.append(mainEl);
       }
