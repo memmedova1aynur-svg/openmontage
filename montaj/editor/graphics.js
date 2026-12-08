@@ -204,7 +204,7 @@
     if (type === 'type') {  // üslub dəsti: redaksiya tipoqrafiyası — kartsız böyük yazı, kicker, incə xətt, nömrəli sətirlər
       const fam = clip.font === 'serif' ? '"Lora", "DejaVu Serif", Georgia, serif' : font;
       const w = node(doc, 'div', { ...base, fontFamily: fam, width: `${VW * (clip.w ?? 0.9)}px`, textAlign: clip.align || 'left', lineHeight: '1.02',
-        textShadow: clip.shadow === false ? 'none' : '0 1px 2px rgba(0,0,0,0.35), 0 4px 18px rgba(0,0,0,0.28)' });
+        textShadow: clip.shadow === false ? 'none' : (typeof clip.shadow === 'string' ? clip.shadow : '0 1px 2px rgba(0,0,0,0.35), 0 4px 18px rgba(0,0,0,0.28)') });
       if (clip.kicker) w.append(node(doc, 'div', { fontFamily: font, fontSize: `${fs * 0.27}px`, fontWeight: '600', letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: `${fs * 0.16}px`, lineHeight: '1.2' }, clip.kicker));
       if (clip.rule !== false && clip.kicker) w.append(node(doc, 'div', { width: `${fs * 0.9}px`, height: `${Math.max(2, fs * 0.03)}px`, background: color, margin: clip.align === 'center' ? `0 auto ${fs * 0.22}px auto` : `0 0 ${fs * 0.22}px 0`, opacity: '0.9' }));
       if (clip.italic) w.style.fontStyle = 'italic';
