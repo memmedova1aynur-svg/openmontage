@@ -31,7 +31,10 @@
     "emphasis": "#C3A15A"
   },
   "style": {
-    "mirror": true
+    "mirror": true,
+    "preset": "templates/expert-reels/scripts/talking-reel/style.json",
+    "summary": "Danışan reel: güzgü, s=0.72 dinamik kadr, ağ Montserrat altyazı tünd-yaşıl bulanıq şüşə zolaqda, Mixkit 'Close Up' yumşaq musiqi, 60–70 s, doldurucular və fasilələr çıxarılır, söz kəsilmir.",
+    "captions_post": "Azərbaycanca: hook, qısa mətn, bir sual, 3 heşteq; yalnız videoda deyilən faktlar."
   },
   "history": []
 }

@@ -1,0 +1,13 @@
+{
+ "name": "aynur-glass-band",
+ "note": "Qrup 1 və Qrup 2 reellərinin təsdiqlənmiş üslubu (2026-12). rotate mənbəyə görə dəyişir: narıncı divan/üçbucaq fonu 3.4, qara pərdə fonu 2.2.",
+ "reel_cfg": {
+  "rotate": 3.4,
+  "adjust": {"sharpen": 0.14, "temperature": 7600, "tint": -0.03, "wbPreserve": true, "shadows": 0.25, "saturation": 1.05, "contrast": 1.03},
+  "s": 0.72, "mirror": true, "dynamic": true,
+  "cap_size": 0.034, "cap_chars": 18, "cap_hold": true,
+  "cap_band": {"top": 0.85, "blur": 28, "tint": "#0A2A23", "alpha": 0.78, "line": 2}
+ },
+ "rotate_by_background": {"orange_sofa_triangle": 3.4, "black_curtain": 2.2},
+ "target_length_s": [60, 70]
+}

@@ -1,0 +1,84 @@
+{
+ "approach": "M01",
+ "title": "",
+ "variation": {
+  "tone": "krem/sage, tünd yaşıl",
+  "primary": "#103C32",
+  "primaryDeep": "#0A2A23",
+  "captions": "box",
+  "anim": "pop"
+ },
+ "corrections": [
+  {
+   "from": "əllimin",
+   "to": "müəllimin"
+  },
+  {
+   "from": "tərbiyyəçini",
+   "to": "tərbiyəçini"
+  },
+  {
+   "from": "baxçaya",
+   "to": "bağçaya"
+  },
+  {
+   "from": "buyudur",
+   "to": "budur"
+  },
+  {
+   "from": "xanımı",
+   "to": "xanımın"
+  },
+  {
+   "from": "baxçada",
+   "to": "bağçada"
+  },
+  {
+   "from": "tərbiyyəçi",
+   "to": "tərbiyəçi"
+  },
+  {
+   "from": "təbiyyəçi",
+   "to": "tərbiyəçi"
+  },
+  {
+   "from": "rəhbərlərinin",
+   "to": "rəhbərlərin"
+  },
+  {
+   "from": "daya",
+   "to": "dayə"
+  }
+ ],
+ "captions": {
+  "enabled": true,
+  "style": {
+   "bg": "#103C32@0.85",
+   "color": "#FFFFFF",
+   "font": "Montserrat",
+   "weight": 600,
+   "size": 0.042
+  }
+ },
+ "graphics": [],
+ "sfx": [],
+ "music": [
+  {
+   "start": 0.0,
+   "volume": "auto",
+   "fadeIn": 1.2,
+   "fadeOut": 2.0,
+   "duck": true,
+   "file": "${MUSIC}"
+  }
+ ],
+ "look": "auto",
+ "music_source": {
+  "id": "mixkit-1167",
+  "name": "Close Up",
+  "author": "Michael Ramir C.",
+  "license": "Mixkit Stock Music Free License",
+  "url": "https://mixkit.co/free-stock-music/corporate-music/",
+  "note": "mp3 repoda saxlanmır; ~/montaj-data/assets/music/mixkit-1167.mp3 və ya REEL_MUSIC"
+ }
+}
