@@ -284,6 +284,11 @@
     if (type === 'caption') {
       const wrap = node(doc, 'div', { ...base, maxWidth: `${H * (clip.maxW ?? 0.52)}px`, padding: `${fs * 0.15}px ${fs * 0.3}px`,
         borderRadius: `${fs * (clip.radius ?? 0.3)}px`, background: rgba(clip.bg, 'transparent'), textAlign: clip.align === 'left' ? 'left' : 'center' });
+      if (clip.glass) {  // şəffaf (şüşə) kart: incə açıq kənar + yazıya yumşaq kölgə ki, açıq fonda da oxunsun
+        wrap.style.border = `${Math.max(1.5, fs * 0.03)}px solid rgba(255,255,255,0.55)`;
+        wrap.style.boxShadow = `0 ${fs * 0.08}px ${fs * 0.4}px rgba(0,0,0,0.12)`;
+        wrap.style.textShadow = `0 ${fs * 0.04}px ${fs * 0.18}px rgba(0,0,0,0.55)`;
+      }
       const words = clip.words && clip.words.length ? clip.words : String(clip.text || '').split(/\s+/).map((w) => ({ w, s: 0, e: 0 }));
       const stroke = clip.bg && clip.bg !== 'none' ? null : (clip.stroke || 'rgba(0,0,0,0.85)');
       words.forEach((w, i) => {
