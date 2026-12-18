@@ -48,6 +48,9 @@ Video başdan sona izləyicini saxlamalı, dinamik olmalıdır — mexaniki "hə
 
 **Kəsim və pauza.** Yalnız təkrar, alınmayan cəhd və kənar söhbət çıxır. Söz və heca kəsilmir. Vurğu yaradan və ya fikri anlamağa vaxt
 verən pauza qalır; saniyə həddi ilə mexaniki kəsim yoxdur. Arxa səs kəsiləndə/təmizlənəndə ekspertin səsi dəyişmir (`voice-clean`).
+Hər cümlənin **ən yaxşı dublu** seçilir. Kadr arxasından gələn danışıq (operatorun/istifadəçinin göstərişləri, "bir dənə də" və s.) heç vaxt videoda
+qalmır — dubl sərhədlərində bunu dinləyib yoxla. İstifadəçi "daha dinamik" istəyibsə (məs. Sura Malik), sözlər arasındakı ≥0.1 s fasilə və nəfəslər
+də kəsilir (söz sonu qorunur).
 
 **Zoom və keçidlər (MƏCBURİ — icra statusu §4; icra olunana qədər də qayda qüvvədədir, §4-dəki əvəzi tətbiq olunur).** Zoom yalnız hamar və yumşaq olur: planda `zooms` standart olaraq hamardır (smoothstep yaxınlaşma + qısa hamar geri çəkilmə, `scale` ≤1.12), `multicam` calm da hamardır. `smooth:false` (sıçrayış) işlədilmir.
 Kəsimdə keçid hiss edilməməlidir: kəsim cümlə sərhədində, səsin ən sakit yerində, 12 ms səs keçidi, lazım olsa J/L-cut. Sərt sıçrayış yoxdur.
