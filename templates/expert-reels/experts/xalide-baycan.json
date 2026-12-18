@@ -139,6 +139,13 @@
    "tone": "#26283B",
    "anim": "fade",
    "kit": "atelier"
+  },
+  {
+   "date": "2026-12-10",
+   "video": "5 danışıq videosu (açıq dərs, valideyn foto, oyuncaq, Montessori mühiti, keçid) + guşə videoları",
+   "engine": "montaj",
+   "style": "simple_style",
+   "notes": "Hamısı təsdiqləndi və paylaşıldı."
   }
  ],
  "theme": {
@@ -157,5 +164,31 @@
    "video": "Xalide-montessori-telim",
    "date": "2026-12-03"
   }
- ]
+ ],
+ "simple_style": {
+  "date": "2026-12-10",
+  "note": "Təsdiqlənmiş sadə/təbii montaj üslubu (5 danışıq videosu, dekabr 2026). İstifadəçi başqa üslub deməsə, bu üslub əsasdır.",
+  "rules": [
+   "Başlıq, SFX, zoom yoxdur. Sadə ağ altyazı.",
+   "Rəng korreksiyası yoxdur; yalnız yüngül sharpen (0.15).",
+   "Musiqi çox zəif, fonda.",
+   "Kadr: Xalidə mərkəzdə, döşəmə görünməsin, başın üstündə çox boşluq qalmasın.",
+   "Sözlər heç vaxt yarıda kəsilməsin: hər kəsimi mənbə ilə müqayisə et (kəsimdən əvvəl/sonra whisper yoxlaması).",
+   "Filler, fasilə, kadrarxası, təkrar hissələr kəsilsin; video dinamik olsun.",
+   "Hook: videonun içindən ən güclü cümlə seçilib əvvələ gətirilir (istifadəçi xüsusi bəyəndi).",
+   "Bütün çəkilişlər güzgü effekti ilə gəlir: yalnız istifadəçi deyəndə çevrilir. B-roll çevrilmir (render b-roll-u flip etmir; mətnli b-roll-u əvvəlcədən çevirmə).",
+   "Fon dəyişikliyi yalnız istək olanda.",
+   "Ekranda yalnız danışan Xalidə uzun müddət qalmasın: mövzuya uyğun b-roll qoy.",
+   "B-roll: yaxın, net, 4K mənbədən dikey kəsim; mövzuya birbaşa uyğun (səliqəli taxta rəflər, Montessori otağı, uşaq materialla işləyir). Uzaqdan çəkilmiş, yaxınlaşdırılıb keyfiyyəti itmiş, fokussuz və ya əlaqəsiz görüntü olmasın.",
+   "Bəyənilməyən b-roll: qlobus, qələmlər, kitab rəfləri, çox yaxın rəf, ipli/hamaklı otaq.",
+   "Stok mənbə: Pexels (Apify memo23/pexels-scraper ilə, ~$0.0005/nəticə), Mixkit (Playwright ilə). AI generasiya istifadə olunmasın.",
+   "Hazır videonu Instagram üçün: 1080x1920, yüksək bitreyt; mənbə yumşaqdırsa unsharp+cas yüngül kəskinləşdirmə.",
+   "Düzəlişləri bütöv re-render əvəzinə birbaşa final üzərində tez et; hər video hazır olan kimi göndər."
+  ],
+  "captions": [
+   "Instagram captionu: güclü ilk sətir (videonun əsas fikri, aydın ifadə), qısa izah, 🔸 maddələr, bir sual + 'Şərhdə yazın 👇', 3 heşteq.",
+   "Peşəkar, aydın dil; mənası qaranlıq ifadələr olmasın.",
+   "Xalidə öz təlimlərinə istinad edir (məs. 'Oyun terapiyası təlimlərimizdə öyrədirik ki...')."
+  ]
+ }
 }
