@@ -12,9 +12,9 @@
   "Nağıl və praktik nümayişdə intonasiya, jest və mənalı pauzalar qorunur.",
   "B-roll: real stok (Mixkit, şaquli üstün); bayram/Yeni il və yazısı/loqosu olan kliplər olmaz; mövzuya birbaşa uyğun. Əl ilə çəkilmiş fiqurlar bəyənilmədi.",
   "Üslub Aytən Cəlilovanınkindən fərqli olmalıdır: krem kartlar, ağ kartlar yox.",
-  "CTA/son kartlar başın üstünə düşməməlidir (sinə səviyyəsi).",
   "Güzgü çəkilişləri ola bilər: əvvəl/sonra kadrı göstər, təsdiqdən sonra çevir.",
-  "Zəif/tez deyilən sözləri və eyni cümlənin fərqli çəkilişlərini müqayisə et; aydın olanı götür. Proqram adı: 'Bağça işi proqramı'."
+  "Zəif/tez deyilən sözləri və eyni cümlənin fərqli çəkilişlərini müqayisə et; aydın olanı götür. Proqram adı: 'Bağça işi proqramı'.",
+  "CTA/son kartlar başın üstünə düşməməlidir (sinə səviyyəsi); kart görünəndə altyazı göstərilmir."
  ],
  "theme_source": "colour family confirmed by the user (burnt orange / orange-cream); exact hex chosen by us",
  "theme": {
@@ -27,7 +27,19 @@
   "cardAlpha": 0.94,
   "emphasis": "#E0662A"
  },
- "style": {},
+ "style": {
+  "təsdiqlənib": "2026-11/12: video 2 (Gözəl bağça: Montserrat kartsız üst yazı, qəhvəyi altyazı qutusu, fon dim 0.2) — 'həddindən artıq bəyəndim, mükəmməldir'; video 3 (Diplom kifayət deyil: krem/narıncı kartlar, krem altyazı qutusu, təbii fon) — təsdiqləndi.",
+  "rəng": "look:auto + yalnız sharpen 0.65; əlavə gamma/kontrast/denoise/şablon yox (bozumtul/mumlu üz rədd edildi).",
+  "kadr": "Sabit kamera, bir açar (izləmə/zoom sıçrayışı yox). Əyrilik fondakı şaquli xətlərlə ölçülüb düzəldilir (checks.measure_tilt), yekunda ≈0°. Üz kadr hündürlüyünün ~41–46%-də, yanlarda boşluq; uzaq çəkilişdə 1.3–1.5x yaxınlaşma qəbul edilib.",
+  "fon": "Standart təbii. Bulanıqlaşdırma rədd edildi (əl/qol ətrafında maska görünür). Qaraltma yalnız istəyəndə, 0.2 gücündə və BÜTÜN videoya bərabər (sonda/əvvəldə qəfil yox olmasın).",
+  "üst_yazı": "Montserrat. Başa/üzə qətiyyən düşmür (kart alt kənarı ilə baş arası boşluq), ≤2 sətir (yaxud 3 qısa), Instagram yuxarı zonasından aşağı. Ayırıcı nöqtə həmişə növbəti sətrin əvvəlində. Kartlar krem/narıncı; ağ kart yox, qəhvəyi az. Kölgə/veil yox. B-roll, 3D ikon/sticker və animasiya səhnəsi bəyənilmədi.",
+  "cta": "Son çağırış kartı sinə səviyyəsində (başın üstündə yox) və kart görünəndə altyazı yoxdur.",
+  "altyazı": "y≈0.80, eni ≤36% (yanlardan çıxmır), qutulu (qəhvəyi #3F200D və ya krem), aktiv söz narıncı. Mətn yekun səsə görə yoxlanır (captionqa); şübhəli söz istifadəçiyə soruşulur.",
+  "kəsim": "Hər cümlədə SON təkrar, yalnız tam cümlə; sərhədlər ölçülmüş sakitlikdə (kənar 'Da/Əm' səsi qalmır, söz sonu -dir/-li kəsilmir). Kəsimlərdə dissolve 0.3 s + səs fade 0.08 s. Sonuncu sözdən sonra ≥0.5 s sakit quyruq; son kadr danışıq bitəndən çox sonra qalmır (~0.5 s). Reklam ≤60 s.",
+  "musiqi": "Var, Mixkit; danışıqdan ~12 LU aşağı (under 12); başlanğıcı sakit trek seçilmir; hər videoda fərqli trek. Nitqə afade/söndürmə qoyulmur, yalnız musiqi sönür.",
+  "müxtəliflik": "Eyni səhifədə paylaşılır: hər video fərqli üslubda (kart tipi, altyazı qutusu rəngi, yazı girişi, musiqi), rəng ailəsi isə eyni (yanıq narıncı/krem).",
+  "caption": "Job A (videonun öz hook-u var); ilk sətir ≤125 simvol; bir çağırış — ASCII açar söz (TELIM, KOMANDA, PROQRAM, METODIST); 5 hashtag; əlaqə/qiymət/tarix uydurulmur."
+ },
  "history": [
   {
    "video": "inbox-9 / rahime-1",
