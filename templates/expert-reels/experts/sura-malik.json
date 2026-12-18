@@ -1,178 +1,220 @@
 {
- "name": "Sura Malik",
- "status": "active",
- "activity": "Uşaq inkişafı, laktasiya və analıq mütəxəssisi: ana və körpə, süd vermə, analıq məktəbi / analıq təlimləri.",
- "palette": {
-  "family": "yumşaq çəhrayı, gül qurusu, pudra, isti krem, ağ",
-  "note": "Çəhrayı və krem tonların hər ikisi uyğundur (istifadəçi, 2026-11-01). Bəzən tünd çəhrayı da ola bilər."
- },
- "video_types": "ekspert danışığı, təlim dərsi, reklam, sual-cavab, digər uyğun materiallar",
- "cautions": [
-  "Tibbi və peşəkar məlumat danışıqda deyildiyindən daha qəti formada verilmir.",
-  "İstifadəçi (2026-10-30): sözləri QƏTİYYƏN kəsmə; zəif eşidilən söz sonlarını da saxla. Pauzaları qısaltma (tighten.py işlətmə) - boşluqları istifadəçi CapCut-da musiqi qoyarkən özü kəsir. Yalnız təkrar cəhdləri və lazımsız hissələri çıxar; kəsim sərhədlərini səs enerjisinə görə geniş qoy.",
-  "Çəhrayı tonlar.",
-  "İlk video nümunədir: istifadəçi baxıb təsdiqləyəndən sonra qalanları soruşmadan eyni üslubda et.",
-  "Fon bulanıqlaşdırılmır (istifadəçi bəyənmədi, 2026-10-30). Fonda insan keçirsə: həmin cümlə lazımsız/təkrardırsa çıxar, deyilsə saxla.",
-  "Rakurs: Suranı ortala, əyriliyi düzəlt (şaquli xətlərə görə), başın üstündəki artıq boşluğu kəs (crop ~1.25 + yüngül unsharp). Yazılar hicabın üstündə qalsın.",
-  "sura-01 nümunəsi təsdiqləndi (2026-10-30): qalan videoları soruşmadan et; hər video quruluşca fərqli olsun, insan montajı kimi.",
-  "Render-lər tək-tək getməlidir: Whisper + Remotion eyni anda 15 GB-ı aşır (2026-10-30). Checklist stikerləri çənəyə düşməsin deyə top >= 1000 və ya caption_shift istifadə et."
- ],
- "theme_source": "pink theme chosen by us from the colour family and approved by the user on sura-01 (2026-10-30); brand colour = colour family (user rule 2026-10-31): nearby shades are fine, no 'unconfirmed code' warning",
- "theme": {
-  "primary": "#C9577D",
-  "primaryDeep": "#9E3D5E",
-  "accent": "#F7C6D4",
-  "accentSoft": "#FFF0F4",
-  "text": "#FFFFFF",
-  "onAccent": "#9E3D5E",
-  "cardAlpha": 0.94,
-  "emphasis": "#FFD3E0"
- },
- "style": {
-  "continuity": "Videolar bir-birinin davamı kimi olsun: eyni rəng ailəsi (çəhrayı/krem), oxşar ruh. Kopya olmasın — ton, altyazı üslubu, kart və effekt ardıcıllığı video-video dəyişə bilər; tamamilə fərqli üslub yox (istifadəçi, 2026-11-01).",
-  "mood": "ana-körpə mövzusu: yumşaq, isti, sakit; kəskin/aqressiv effekt yox"
- },
- "history": [
-  {
-   "video": "sura-01: Uşaq qucağa öyrəşərmi?",
-   "file": "projects/sura-01/renders/final_ig.mp4",
-   "style": {
-    "captions": "box",
-    "pills": "top-card",
-    "backdrop": "dots",
-    "pipShape": "circle",
-    "pipCorner": "br",
-    "pops": "dark"
-   },
-   "theme_primary": "#C9577D",
-   "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; rotate -1.26, crop 864:1536:145:344; mərkəzi ikonlar; keçən insanlar olan 2 artıq cümlə kəsildi"
+  "name": "Sura Malik",
+  "status": "active",
+  "activity": "Uşaq inkişafı, laktasiya və analıq mütəxəssisi: ana və körpə, süd vermə, analıq məktəbi / analıq təlimləri.",
+  "palette": {
+    "family": "yumşaq çəhrayı, gül qurusu, pudra, isti krem, ağ",
+    "note": "Çəhrayı və krem tonların hər ikisi uyğundur (istifadəçi, 2026-11-01). Bəzən tünd çəhrayı da ola bilər."
   },
-  {
-   "video": "sura-02: Ağlayan uşağı sakitləşdirmək",
-   "file": "projects/sura-02/renders/final_ig.mp4",
-   "style": {
-    "captions": "chip",
-    "pills": "side-tag",
-    "backdrop": "dots",
-    "pipShape": "circle",
-    "pipCorner": "br",
-    "pops": "light"
-   },
-   "theme_primary": "#B5476E",
-   "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; qbox + poll, yan ikonlar, TİP 1-3"
+  "video_types": "ekspert danışığı, təlim dərsi, reklam, sual-cavab, digər uyğun materiallar",
+  "cautions": [
+    "Tibbi və peşəkar məlumat danışıqda deyildiyindən daha qəti formada verilmir.",
+    "İstifadəçi (2026-10-30): sözləri QƏTİYYƏN kəsmə; zəif eşidilən söz sonlarını da saxla. Pauzaları qısaltma (tighten.py işlətmə) - boşluqları istifadəçi CapCut-da musiqi qoyarkən özü kəsir. Yalnız təkrar cəhdləri və lazımsız hissələri çıxar; kəsim sərhədlərini səs enerjisinə görə geniş qoy.",
+    "Çəhrayı tonlar.",
+    "İlk video nümunədir: istifadəçi baxıb təsdiqləyəndən sonra qalanları soruşmadan eyni üslubda et.",
+    "Fon bulanıqlaşdırılmır (istifadəçi bəyənmədi, 2026-10-30). Fonda insan keçirsə: həmin cümlə lazımsız/təkrardırsa çıxar, deyilsə saxla.",
+    "Rakurs: Suranı ortala, əyriliyi düzəlt (şaquli xətlərə görə), başın üstündəki artıq boşluğu kəs (crop ~1.25 + yüngül unsharp). Yazılar hicabın üstündə qalsın.",
+    "sura-01 nümunəsi təsdiqləndi (2026-10-30): qalan videoları soruşmadan et; hər video quruluşca fərqli olsun, insan montajı kimi.",
+    "Render-lər tək-tək getməlidir: Whisper + Remotion eyni anda 15 GB-ı aşır (2026-10-30). Checklist stikerləri çənəyə düşməsin deyə top >= 1000 və ya caption_shift istifadə et."
+  ],
+  "theme_source": "pink theme chosen by us from the colour family and approved by the user on sura-01 (2026-10-30); brand colour = colour family (user rule 2026-10-31): nearby shades are fine, no 'unconfirmed code' warning",
+  "theme": {
+    "primary": "#C9577D",
+    "primaryDeep": "#9E3D5E",
+    "accent": "#F7C6D4",
+    "accentSoft": "#FFF0F4",
+    "text": "#FFFFFF",
+    "onAccent": "#9E3D5E",
+    "cardAlpha": 0.94,
+    "emphasis": "#FFD3E0"
   },
-  {
-   "video": "sura-03: 2 yaşında danışmayan uşaq",
-   "file": "projects/sura-03/renders/final_ig.mp4",
-   "style": {
-    "captions": "chip",
-    "pills": "top-card",
-    "backdrop": "dots",
-    "pipShape": "circle",
-    "pipCorner": "br",
-    "pops": "light"
-   },
-   "theme_primary": "#A85C74",
-   "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; sitat kartları, AMMA pill, SƏBƏB tip-ləri, SOS checklist, CTA 'Mütəxəssisə görünün'"
+  "style": {
+    "continuity": "Videolar bir-birinin davamı kimi olsun: eyni rəng ailəsi (çəhrayı/krem), oxşar ruh. Kopya olmasın — ton, altyazı üslubu, kart və effekt ardıcıllığı video-video dəyişə bilər; tamamilə fərqli üslub yox (istifadəçi, 2026-11-01).",
+    "mood": "ana-körpə mövzusu: yumşaq, isti, sakit; kəskin/aqressiv effekt yox"
   },
-  {
-   "video": "sura-04: Qatı qidaya keçid",
-   "file": "projects/sura-04/renders/final_ig.mp4",
-   "style": {
-    "captions": "stroke",
-    "pills": "top-card",
-    "backdrop": "dots",
-    "pipShape": "circle",
-    "pipCorner": "br",
-    "pops": "dark"
-   },
-   "theme_primary": "#D0638A",
-   "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; qbox, 4–6 ay pill, TİP 1-4 (dadımlıq, tərəvəz, 3 gün, meyvə), reaksiya checklist"
-  },
-  {
-   "video": "sura-05: Qorxu ilə qərar verən ana",
-   "file": "projects/sura-05/renders/final_ig.mp4",
-   "style": {
-    "captions": "stroke",
-    "pills": "top-card",
-    "backdrop": "dots",
-    "pipShape": "circle",
-    "pipCorner": "br",
-    "pops": "type"
-   },
-   "theme_primary": "#8E3B5A",
-   "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; stroke/type, mif xətləri"
-  },
-  {
-   "video": "sura-06: Uşağı hər səhvdə cəzalandırmaq? (4 s sual)",
-   "file": "projects/sura-06/renders/final_ig.mp4",
-   "style": {
-    "captions": "box",
-    "pills": "top-card",
-    "backdrop": "dots",
-    "pipShape": "circle",
-    "pipCorner": "br",
-    "pops": "dark"
-   },
-   "theme_primary": "#C9577D",
-   "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; poll + şərh səhnəsi"
-  },
-  {
-   "video": "sura-07: Soyuq əl ≠ üşümək",
-   "file": "projects/sura-07/renders/final_ig.mp4",
-   "style": {
-    "captions": "chip",
-    "pills": "side-tag",
-    "backdrop": "dots",
-    "pipShape": "circle",
-    "pipCorner": "br",
-    "pops": "type"
-   },
-   "theme_primary": "#C76B8E",
-   "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; sitat pop-lar, HƏQİQƏT pill, 'Buradan yoxla' checklist, 20–22 °C pill"
-  },
-  {
-   "video": "sura-08: Laktasiya məsləhətçiliyi təlimi (reklam)",
-   "file": "projects/sura-08/renders/final_ig.mp4",
-   "style": {
-    "captions": "stroke",
-    "pills": "side-tag",
-    "backdrop": "dots",
-    "pipShape": "circle",
-    "pipCorner": "br",
-    "pops": "light"
-   },
-   "theme_primary": "#C2507A",
-   "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; 'Öyrənəcəksən' checklist top 1000 + caption_shift, İLK ADDIM pill"
-  },
-  {
-   "video": "sura-09: Yatan uşağı oyadaqmı?",
-   "file": "projects/sura-09/renders/final_ig.mp4",
-   "style": {
-    "captions": "box",
-    "pills": "side-tag",
-    "backdrop": "dots",
-    "pipShape": "circle",
-    "pipCorner": "br",
-    "pops": "type"
-   },
-   "theme_primary": "#B04A6F",
-   "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; SARILIQ VARSA / HƏR ŞEY QAYDASINDADIRSA pill-ləri, 'Oyatmaq lazımdır' checklist"
-  },
-  {
-   "video": "sura-ana-sudu (sınaq): Ana südünün faydası — 'Bir damcının səyahəti' (3D animasiya, danışıqsız)",
-   "file": "projects/cell-journey-sura-ana-sudu/final_ig.mp4",
-   "template": "templates/cell-journey (story: stories/sura-ana-sudu.json)",
-   "style": {
-    "type": "3d-animation",
-    "look": "B: isti-yumşaq (krem fon, pastel çəhrayı), damar səhnəsi tünd gül",
-    "font": "Lora italic + Inter",
-    "music": "earshot CC0 notları: kalimba/arfa/selesta/pad, 100 BPM",
-    "sfx": "yumşaq (damcı, whoosh, ding, parıltı), --no-duck"
-   },
-   "theme_primary": "#C9577D",
-   "approved": "2026-11-24",
-   "notes": "İstifadəçi bəyəndi: 'çox qəşəngdi'. Damcı → damar → qalxan → neyronlar → ürək. Tibbi mətnlər sınaq üçün yumşaq yazılıb (antikor, beyin inkişafı) — real yayımdan əvvəl Sura təsdiqləsin; titul dəqiqləşdirilsin. Bu üslub maarifləndirici animasiyalar üçün təsdiqlənmiş istiqamətdir."
+  "history": [
+    {
+      "video": "sura-01: Uşaq qucağa öyrəşərmi?",
+      "file": "projects/sura-01/renders/final_ig.mp4",
+      "style": {
+        "captions": "box",
+        "pills": "top-card",
+        "backdrop": "dots",
+        "pipShape": "circle",
+        "pipCorner": "br",
+        "pops": "dark"
+      },
+      "theme_primary": "#C9577D",
+      "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; rotate -1.26, crop 864:1536:145:344; mərkəzi ikonlar; keçən insanlar olan 2 artıq cümlə kəsildi"
+    },
+    {
+      "video": "sura-02: Ağlayan uşağı sakitləşdirmək",
+      "file": "projects/sura-02/renders/final_ig.mp4",
+      "style": {
+        "captions": "chip",
+        "pills": "side-tag",
+        "backdrop": "dots",
+        "pipShape": "circle",
+        "pipCorner": "br",
+        "pops": "light"
+      },
+      "theme_primary": "#B5476E",
+      "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; qbox + poll, yan ikonlar, TİP 1-3"
+    },
+    {
+      "video": "sura-03: 2 yaşında danışmayan uşaq",
+      "file": "projects/sura-03/renders/final_ig.mp4",
+      "style": {
+        "captions": "chip",
+        "pills": "top-card",
+        "backdrop": "dots",
+        "pipShape": "circle",
+        "pipCorner": "br",
+        "pops": "light"
+      },
+      "theme_primary": "#A85C74",
+      "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; sitat kartları, AMMA pill, SƏBƏB tip-ləri, SOS checklist, CTA 'Mütəxəssisə görünün'"
+    },
+    {
+      "video": "sura-04: Qatı qidaya keçid",
+      "file": "projects/sura-04/renders/final_ig.mp4",
+      "style": {
+        "captions": "stroke",
+        "pills": "top-card",
+        "backdrop": "dots",
+        "pipShape": "circle",
+        "pipCorner": "br",
+        "pops": "dark"
+      },
+      "theme_primary": "#D0638A",
+      "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; qbox, 4–6 ay pill, TİP 1-4 (dadımlıq, tərəvəz, 3 gün, meyvə), reaksiya checklist"
+    },
+    {
+      "video": "sura-05: Qorxu ilə qərar verən ana",
+      "file": "projects/sura-05/renders/final_ig.mp4",
+      "style": {
+        "captions": "stroke",
+        "pills": "top-card",
+        "backdrop": "dots",
+        "pipShape": "circle",
+        "pipCorner": "br",
+        "pops": "type"
+      },
+      "theme_primary": "#8E3B5A",
+      "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; stroke/type, mif xətləri"
+    },
+    {
+      "video": "sura-06: Uşağı hər səhvdə cəzalandırmaq? (4 s sual)",
+      "file": "projects/sura-06/renders/final_ig.mp4",
+      "style": {
+        "captions": "box",
+        "pills": "top-card",
+        "backdrop": "dots",
+        "pipShape": "circle",
+        "pipCorner": "br",
+        "pops": "dark"
+      },
+      "theme_primary": "#C9577D",
+      "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; poll + şərh səhnəsi"
+    },
+    {
+      "video": "sura-07: Soyuq əl ≠ üşümək",
+      "file": "projects/sura-07/renders/final_ig.mp4",
+      "style": {
+        "captions": "chip",
+        "pills": "side-tag",
+        "backdrop": "dots",
+        "pipShape": "circle",
+        "pipCorner": "br",
+        "pops": "type"
+      },
+      "theme_primary": "#C76B8E",
+      "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; sitat pop-lar, HƏQİQƏT pill, 'Buradan yoxla' checklist, 20–22 °C pill"
+    },
+    {
+      "video": "sura-08: Laktasiya məsləhətçiliyi təlimi (reklam)",
+      "file": "projects/sura-08/renders/final_ig.mp4",
+      "style": {
+        "captions": "stroke",
+        "pills": "side-tag",
+        "backdrop": "dots",
+        "pipShape": "circle",
+        "pipCorner": "br",
+        "pops": "light"
+      },
+      "theme_primary": "#C2507A",
+      "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; 'Öyrənəcəksən' checklist top 1000 + caption_shift, İLK ADDIM pill"
+    },
+    {
+      "video": "sura-09: Yatan uşağı oyadaqmı?",
+      "file": "projects/sura-09/renders/final_ig.mp4",
+      "style": {
+        "captions": "box",
+        "pills": "side-tag",
+        "backdrop": "dots",
+        "pipShape": "circle",
+        "pipCorner": "br",
+        "pops": "type"
+      },
+      "theme_primary": "#B04A6F",
+      "notes": "güzgü -> hflip; söz kəsilmədi, boşluqlar saxlandı; blur yox; SARILIQ VARSA / HƏR ŞEY QAYDASINDADIRSA pill-ləri, 'Oyatmaq lazımdır' checklist"
+    },
+    {
+      "video": "sura-ana-sudu (sınaq): Ana südünün faydası — 'Bir damcının səyahəti' (3D animasiya, danışıqsız)",
+      "file": "projects/cell-journey-sura-ana-sudu/final_ig.mp4",
+      "template": "templates/cell-journey (story: stories/sura-ana-sudu.json)",
+      "style": {
+        "type": "3d-animation",
+        "look": "B: isti-yumşaq (krem fon, pastel çəhrayı), damar səhnəsi tünd gül",
+        "font": "Lora italic + Inter",
+        "music": "earshot CC0 notları: kalimba/arfa/selesta/pad, 100 BPM",
+        "sfx": "yumşaq (damcı, whoosh, ding, parıltı), --no-duck"
+      },
+      "theme_primary": "#C9577D",
+      "approved": "2026-11-24",
+      "notes": "İstifadəçi bəyəndi: 'çox qəşəngdi'. Damcı → damar → qalxan → neyronlar → ürək. Tibbi mətnlər sınaq üçün yumşaq yazılıb (antikor, beyin inkişafı) — real yayımdan əvvəl Sura təsdiqləsin; titul dəqiqləşdirilsin. Bu üslub maarifləndirici animasiyalar üçün təsdiqlənmiş istiqamətdir."
+    }
+  ],
+  "instagram_grid": {
+    "note": "Profil grid-i 3 sütunlu sistemdir. Yerlər Instagram-da sonradan dəyişdirilə bilər, ona görə hər paylaşım mövzusuna görə öz sütununun stilində hazırlanır.",
+    "columns": {
+      "sol": {
+        "style": "bordo fon #A03042 (tünd #822434), ağ başlıq",
+        "topics": [
+          "0–6 yaş uşaq inkişafı",
+          "Erkən təhsil",
+          "Müasir Analar Məktəbi",
+          "Laktasiya və hamiləlik məsləhətçisi hazırlığı",
+          "Bağça sahəsində peşəkar inkişaf",
+          "Mentorluq",
+          "Reklamlar: açıq dərs, təlim, kurs elanları"
+        ]
+      },
+      "orta": {
+        "style": "krem fon #FDF5F4, başlıq qızılgül #CB5A66",
+        "topics": [
+          "Hamiləliyə və doğuşa hazırlıq",
+          "Analıq",
+          "Ana südü, körpə baxımı, əlavə qidalanma",
+          "Uşaq davranışları və emosiyaları",
+          "Oyun və öyrənmə"
+        ]
+      },
+      "sag": {
+        "style": "Suranın real kadrı + çəhrayı-somon blok #F3B6B6, ağ başlıq, vurğu #CB5A66",
+        "topics": [
+          "Ekspert çıxışları",
+          "Maarifləndirici videolar",
+          "Sual-cavab, praktik tövsiyələr",
+          "Peşəkar təcrübə, şəxsi brend"
+        ]
+      }
+    },
+    "cover": {
+      "size": "1080x1920, başlıq ortadakı 4:5 zonada (y 285–1635)",
+      "fonts": "Playfair Display (başlıq), Montserrat SemiBold (kiçik yazılar, böyük hərf)",
+      "templates": "L1–L5 sol, M1–M5 orta, R1–R5 sağ (15 şablon, istifadəçi təsdiqləyib 18.12.2026)",
+      "rule": "Sağ sütunda yazı üzə düşmür, sinə hissəsində qalır; kadr subtitrsiz xam videodan, mirror ilə"
+    }
   }
- ]
 }
