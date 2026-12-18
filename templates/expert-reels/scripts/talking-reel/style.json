@@ -1,13 +1,30 @@
 {
- "name": "aynur-glass-band",
- "note": "Qrup 1 və Qrup 2 reellərinin təsdiqlənmiş üslubu (2026-12). rotate mənbəyə görə dəyişir: narıncı divan/üçbucaq fonu 3.4, qara pərdə fonu 2.2.",
+ "name": "aynur-clean-cool",
+ "note": "Təsdiqlənmiş son üslub (2026-12, Qrup 1: reel 49–55). Söhbət videosu: çox editlənmiş görünməsin, sadə ağ altyazı, hər videoda kiçik fərq (cap_style.base + alt zolağın rəngi). Köhnə yaşıl şüşə zolaq üslubu təkrarlanmır.",
  "reel_cfg": {
-  "rotate": 3.4,
-  "adjust": {"sharpen": 0.14, "temperature": 7600, "tint": -0.03, "wbPreserve": true, "shadows": 0.25, "saturation": 1.05, "contrast": 1.03},
-  "s": 0.72, "mirror": true, "dynamic": true,
-  "cap_size": 0.034, "cap_chars": 18, "cap_hold": true,
-  "cap_band": {"top": 0.85, "blur": 28, "tint": "#0A2A23", "alpha": 0.78, "line": 2}
+  "rotate": 2.2,
+  "mirror": true,
+  "dynamic": true,
+  "adjust": {"sharpen": 0.35, "temperature": 8400, "wbPreserve": true},
+  "frame_mode": "seat", "s": 0.61, "face_y": 0.41, "cx_shift": 0.035,
+  "cap_chars": 22, "cap_hold": true,
+  "cap_band": {"top": 0.86, "blur": 1, "alpha": 1.0, "tint": "#0C0C0C", "line": 1, "lineColor": "#0C0C0C"},
+  "cap_style": {"base": "outline"}
  },
  "rotate_by_background": {"orange_sofa_triangle": 3.4, "black_curtain": 2.2},
+ "framing": "Oturduğu yerdən kəsilir, tam ortada. Qolun yanında döşəmə görünməməlidir, amma çox yaxın da olmasın: s 0.61 / face_y 0.41 təsdiqləndi (0.55 çox yaxın, 0.64-də döşəmə görünürdü). Alt zolaq döşəməni örtür.",
+ "color": "Orijinal tonlar, isti/sarı/narıncı yox. Soyuq ton (temperature 8400, wbPreserve) + bir az kəskinlik (sharpen 0.35). Başqa heç nə dəyişmir.",
+ "band_variants": "Hər video fərqli alt zolaq: tint/line/lineColor və ink dəyişir. Line gizlətmək üçün lineColor = tint. Nümunələr: qara #0C0C0C (xətsiz, ağ yazı); tünd yaşıl #0A2A23 + 3px sage #DDE5D7 xətt; krem #F7F5EC (xətsiz, ink #103C32); qrafit #1C1C1E + 2px qızılı #C3A15A; ağ #FFFFFF (ink #111111); sage #DDE5D7 (ink #0A2A23); qara + 2px ağ xətt.",
+ "cap_style_bases": "outline | soft | box | active | left — ardıcıl videolarda təkrarlanmasın. Əlavələr: hook (ilk 3 s yuxarıda sual, serif:true italik), label (yuxarıda ağ pill), frame (künc nişanları). Hər videoda ən çox biri.",
+ "cuts": [
+  "Fasilələr, 'ə/ı' doldurucuları, səhv və yarımçıq sözlər, təkrar verilən suallar çıxarılır; söz kəsilmir.",
+  "Kəsim yalnız ≈ -20 dB (nisbi) və aşağı çuxurda (10 ms dB profili).",
+  "fixp.py: söz içindəki mikro-boşluqları (<0.30 s) birləşdir — avtomatik seçim samitləri kəsirdi.",
+  "ext.py: hər kəsimdə söz sonu səs sönənə qədər saxlanılır ('sözlər çox tez kəsilir' şikayəti).",
+  "Başdan sona yoxla; yarımçıq söz qalmasın."
+ ],
+ "intro": "Giriş sualı uzun/yavaşdırsa: speedin.sh ilə ilk sual hissəsi 1.2x (səs tonu dəyişmir).",
+ "quality": "Əvvəl önizləmə 540×960 göndərilir, bəyənilən 1080×1920 (crf 17, bt709, aac 192k) göndərilir.",
+ "captions_post": "Qısa: 1 cümlə (videonun əsas fikri), 1 sual, 3 heşteq. Videonu təkrar danışan uzun post YAZMA. Yalnız videoda deyilən faktlar.",
  "target_length_s": [60, 70]
 }

@@ -196,6 +196,12 @@ def post(c, keep, keepi, words):
         fx, fy, _ = faces[bi] or (0.5, 0.5, 0.3)
         cx = min(max(fx + s_win * (0.5 - fr[0]), s_win / 2), 1 - s_win / 2)
         cy = min(max(fy + s_win * (0.5 - fr[1]), s_win / 2), 1 - s_win / 2)
+        if c.get("frame_mode") == "seat":  # oturduğu yerə qədər, tam ortada: rotate-zoom nəzərə alınır, cx = üz ilə kadr ortasının ortası
+            import math as _m
+            rr = _m.radians(abs(float(c.get("rotate", 0)))); zz = _m.cos(rr) + (16 / 9) * _m.sin(rr)
+            fxz, fyz = 0.5 + (fx - 0.5) * zz, 0.5 + (fy - 0.5) * zz
+            cx = min(max((fxz + 0.5) / 2 + float(c.get("cx_shift", 0.035)), s_win / 2), 1 - s_win / 2)
+            cy = min(max(fyz + s_win * (0.5 - float(c.get("face_y", 0.36))), s_win / 2), 1 - s_win / 2)
         if c.get("bottom_from_face") is not None:  # aşağı kənar üzdən sabit məsafədə (qolların altı) — ayaqlar görünməsin
             cy = min(max(fy + float(c["bottom_from_face"]) - s_win / 2, s_win / 2), 1 - s_win / 2)
         v["frame"] = {"aspect": "source", "baseW": 1, "baseH": 1, "warnings": [], "autoFix": True, "mode": "manual",
@@ -269,6 +275,39 @@ def post(c, keep, keepi, words):
                 x.pop("card", None); x.update(bg="none", color="#FFFFFF", x=0.5, y=round(yc, 4), position="custom")
     else:
         m.pop("band", None)
+    cs = c.get("cap_style")
+    if cs:  # sadə ağ altyazı, hər videoda kiçik fərq (base) + istəyə görə hook / etiket / çərçivə
+        SAGE = "#DDE5D7"
+        BASES = {
+            "outline": {"plain": True, "size": 0.036, "y": 0.85},
+            "soft": {"plain": True, "size": 0.034, "weight": 700, "stroke": "rgba(0,0,0,0.28)", "y": 0.80},
+            "box": {"plain": True, "size": 0.033, "bg": "#000000@0.36", "radius": 0.28, "y": 0.85},
+            "active": {"size": 0.036, "activeColor": SAGE, "y": 0.85},
+            "left": {"plain": True, "size": 0.035, "align": "left", "underline": True, "activeColor": SAGE, "x": 0.08, "y": 0.83},
+        }
+        P = dict(BASES[cs.get("base", "outline")])
+        if c.get("cap_band"):
+            P["y"] = round((1 + float(c["cap_band"].get("top", 0.85))) / 2, 4)
+            P.pop("bg", None)
+            if cs.get("ink"):
+                P.update(color=cs["ink"], stroke="transparent", activeColor=cs["ink"])
+        caps = [x for x in m["clips"] if x["track"] == "c1"]
+        for x, bl in zip(caps, blocks):
+            st = x["start"]
+            x.update({"type": "caption", "x": 0.5, **P},
+                     words=[{"w": w, "s": round(max(0.0, s - st), 3), "e": round(max(0.0, e - st), 3)} for w, s, e in bl])
+        if cs.get("hook"):
+            hook = {"id": "hook", "track": "c1", "type": "type", "start": 0, "srcIn": 0, "srcOut": float(cs.get("hook_s", 3)),
+                    "text": cs["hook"], "x": 0.5, "y": 0.14, "size": 0.042, "weight": 800, "color": "#FFFFFF",
+                    "anim": {"in": "fade", "out": "fade"}}
+            if cs.get("serif"):
+                hook.update(font="serif", italic=True, size=0.046, weight=600)
+            m["clips"].append(hook)
+        if cs.get("label"):
+            m["clips"].append({"id": "label", "track": "c1", "type": "section", "start": 0, "srcIn": 0, "srcOut": round(total, 3),
+                               "text": cs["label"], "x": 0.5, "y": 0.065, "bg": "#FFFFFF", "color": "#103C32"})
+        if cs.get("frame"):
+            m["clips"].append({"id": "frame", "track": "c1", "type": "frame", "start": 0, "srcIn": 0, "srcOut": round(total, 3), "bleed": True})
     m["background"] = {}
     json.dump(m, open(pf, "w"), ensure_ascii=False, indent=1)
     print(f"build: {len(vids)} hissə, {total:.1f} s, pəncərə {s_win:.2f}, {len(blocks)} altyazı")

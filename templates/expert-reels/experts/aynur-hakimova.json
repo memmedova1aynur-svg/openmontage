@@ -1,40 +1,40 @@
 {
-  "name": "Aynur Həkimova",
-  "status": "active",
-  "activity": "Rəhbərlik və liderlik üzrə təlimçi; təhsil rəhbərləri, sahibkarlar və bağça sahəsində çalışan mütəxəssislərlə işləyir.",
-  "audience": "Təhsil rəhbərləri, sahibkarlar, bağça sahəsində çalışan mütəxəssislər.",
-  "identity": "Premium Leadership Academy × Business Education Editorial",
-  "fonts": "Montserrat ExtraBold/Bold (başlıq) + Medium/Regular (mətn)",
-  "palette": {
-    "confirmed": {
-      "dark_green": "#103C32",
-      "warm_cream": "#F7F5EC",
-      "sage": "#DDE5D7",
-      "white": "#FFFFFF",
-      "gold_limited_accent": "#C3A15A"
-    }
-  },
-  "video_types": "ekspert danışığı, reklam, rəhbərlik mövzuları, sual-cavab, digər uyğun formatlar",
-  "cautions": [
-    "Qızılı yalnız məhdud vurğu kimi.",
-    "Çəkilişlər güzgü effekti ilə aparılır: bütün videolar yekun versiyada üfüqi güzgü kimi çevrilir (hflip). İstifadəçi təsdiqi: 2026-12-04."
-  ],
-  "theme_source": "built from the client's confirmed codes (role mapping is ours); primaryDeep is a derived darker shade",
-  "theme": {
-    "primary": "#103C32",
-    "primaryDeep": "#0A2A23",
-    "accent": "#DDE5D7",
-    "accentSoft": "#F7F5EC",
-    "text": "#FFFFFF",
-    "onAccent": "#103C32",
-    "cardAlpha": 0.94,
-    "emphasis": "#C3A15A"
-  },
-  "style": {
-    "mirror": true,
-    "preset": "templates/expert-reels/scripts/talking-reel/style.json",
-    "summary": "Danışan reel: güzgü, s=0.72 dinamik kadr, ağ Montserrat altyazı tünd-yaşıl bulanıq şüşə zolaqda, Mixkit 'Close Up' yumşaq musiqi, 60–70 s, doldurucular və fasilələr çıxarılır, söz kəsilmir.",
-    "captions_post": "Azərbaycanca: hook, qısa mətn, bir sual, 3 heşteq; yalnız videoda deyilən faktlar."
-  },
-  "history": []
+ "name": "Aynur Həkimova",
+ "status": "active",
+ "activity": "Rəhbərlik və liderlik üzrə təlimçi; təhsil rəhbərləri, sahibkarlar və bağça sahəsində çalışan mütəxəssislərlə işləyir.",
+ "audience": "Təhsil rəhbərləri, sahibkarlar, bağça sahəsində çalışan mütəxəssislər.",
+ "identity": "Premium Leadership Academy × Business Education Editorial",
+ "fonts": "Montserrat ExtraBold/Bold (başlıq) + Medium/Regular (mətn)",
+ "palette": {
+  "confirmed": {
+   "dark_green": "#103C32",
+   "warm_cream": "#F7F5EC",
+   "sage": "#DDE5D7",
+   "white": "#FFFFFF",
+   "gold_limited_accent": "#C3A15A"
+  }
+ },
+ "video_types": "ekspert danışığı, reklam, rəhbərlik mövzuları, sual-cavab, digər uyğun formatlar",
+ "cautions": [
+  "Qızılı yalnız məhdud vurğu kimi.",
+  "Çəkilişlər güzgü effekti ilə aparılır: bütün videolar yekun versiyada üfüqi güzgü kimi çevrilir (hflip). İstifadəçi təsdiqi: 2026-12-04."
+ ],
+ "theme_source": "built from the client's confirmed codes (role mapping is ours); primaryDeep is a derived darker shade",
+ "theme": {
+  "primary": "#103C32",
+  "primaryDeep": "#0A2A23",
+  "accent": "#DDE5D7",
+  "accentSoft": "#F7F5EC",
+  "text": "#FFFFFF",
+  "onAccent": "#103C32",
+  "cardAlpha": 0.94,
+  "emphasis": "#C3A15A"
+ },
+ "style": {
+  "mirror": true,
+  "preset": "templates/expert-reels/scripts/talking-reel/style.json",
+  "summary": "Söhbət videosu, sadə ağ altyazı (çox editlənmiş görünməsin). Güzgü (hflip) həmişə. Kadraj: oturduğu yerdən, tam ortada, frame_mode seat, s 0.61, face_y 0.41 — qolun yanında döşəmə görünməsin, çox yaxın da olmasın. Rəng: orijinal, soyuq ton (temperature 8400, wbPreserve), sharpen 0.35; isti/sarı ton yox. Aşağıda alt zolaq (hər videoda fərqli rəng), altyazı üslubu hər videoda kiçik fərqlə (cap_style). Kəsim: fasilə, 'ə/ı', səhv/yarımçıq söz çıxır; fixp.py + ext.py ilə söz sonları qorunur. Uzun giriş sualı speedin.sh ilə 1.2x. 60–70 s, Mixkit 'Close Up' yumşaq musiqi. Əvvəl 540×960 önizləmə, bəyənilən 1080×1920.",
+  "captions_post": "Azərbaycanca, QISA: 1 cümlə əsas fikir, 1 sual, 3 heşteq; videonu təkrar danışan uzun post yox; yalnız videoda deyilən faktlar."
+ },
+ "history": []
 }

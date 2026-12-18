@@ -3,14 +3,16 @@
 Uzun müsahibədən 60–70 s-lik Instagram reeli: güclü hissələr birləşdirilir, fasilə və "ə/ı" kimi
 doldurucular çıxarılır, söz kəsilmir. Müştəri materialı, transkript və musiqi faylı repoda saxlanmır.
 
-## Üslub (style.json → `reel_cfg`)
-- Güzgü (hflip) həmişə açıq, kadr pəncərəsi `s=0.72`, dinamik (dynamic) kadraj, hissələr arasında eyni kadr.
-- Rəng: sharpen .14, temperature 7600, tint -0.03, shadows .25, saturation 1.05, contrast 1.03.
+## Üslub (style.json → `reel_cfg`, son təsdiq 2026-12)
+- Güzgü (hflip) həmişə açıq. Söhbət videosu: sadə ağ altyazı, çox editlənmiş görünmür.
+- Kadraj: `frame_mode: "seat"`, `s 0.61`, `face_y 0.41` — oturduğu yerdən, ortada; döşəmə görünmür, çox yaxın deyil.
+- Rəng: orijinal tonlar + soyuq (`temperature 8400`, `wbPreserve`) + `sharpen 0.35`. İsti/sarı ton yox.
+- Alt zolaq (`cap_band`, top 0.86) — hər videoda fərqli rəng; `cap_style.base` (outline/soft/box/active/left) hər videoda fərqli;
+  istəyə görə `hook` (ilk 3 s sual), `label`, `frame`. Variantlar style.json-dadır.
 - `rotate`: narıncı divan/üçbucaq fonu 3.4, qara pərdə fonu 2.2.
-- Altyazı: ağ Montserrat, `cap_size 0.034`, sətirdə ≤18 simvol, `cap_hold`; aşağıda bulanıq,
-  tünd-yaşıl (#0A2A23, 0.78) "şüşə zolaq" (`cap_band`, yuxarı sərhəddə 2 px ağ xətt; `montaj/render.py`).
 - Musiqi: Mixkit "Close Up" (mixkit-1167), yumşaq, ducking ilə (plan.json). mp3 `~/montaj-data/assets/music/mixkit-1167.mp3`
   və ya `REEL_MUSIC` mühit dəyişəni; yoxdursa mixkit.co-dan yenidən yüklə.
+- Post caption: qısa — 1 cümlə, 1 sual, 3 heşteq.
 
 ## Axın
 1. Mövzu blokları seç (söz vaxtları ilə): `mk.mk("rNN", "w2.json", mid, pid, out, [((s,e),"altyazı"), ...], rotate=2.2)`.
@@ -22,7 +24,9 @@ doldurucular çıxarılır, söz kəsilmir. Müştəri materialı, transkript v�
    - `pr.py <r> a:b ...` — dB profili; yalnız ≈ -20 dB (nisbi) və aşağı çuxurda kəs.
    - `chk.py <r> <pid>` — hissə kənarlarında səs səviyyəsi (> -18 dB xəbərdarlıq).
    - `setp.py <r> P.json` — təsdiqlənmiş hissələri (pieces) cfg-yə yaz.
+   - `fixp.py <r>` (bir dəfə) — söz içindəki mikro-boşluqları birləşdir; sonra `ext.py <r>` — söz sonları səs sönənə qədər.
 4. `python3 reel.py rNN/cfg.json build` → `render` → `send_reels/<out>.mp4`.
+5. Giriş sualı yavaşdırsa: `speedin.sh in.mp4 out.mp4 <T> 1.2` (T = ilk sual hissələrinin cəmi).
 
 Qeyd: verify-in "kəsim sözün içinə düşür" xəbərdarlığı köhnə transkriptdən gəlir, tez-tez yanlışdır — dB ilə yoxla.
 Bitişik bloklarda mk ehtiyatı üst-üstə düşə bilər → `pieces` ilə əl ilə düzəlt.
