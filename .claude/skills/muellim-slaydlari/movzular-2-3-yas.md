@@ -176,8 +176,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 22. Gizlədilən nədir ?
 - [x] 23. Halqalar
 - [x] 24. Domino (meyvələr)
-- [ ] 25. Dadından tanı (oyun)
-- [ ] 26. Mənim sarı cücələrim
+- [x] 25. Dadından tanı (oyun)
+- [x] 26. Mənim sarı cücələrim
 - [ ] 27. Tap gətir
 - [ ] 28. Ayıları çaya qonaq edək
 - [ ] 29. Heyvan balaları (oyuncaq)
