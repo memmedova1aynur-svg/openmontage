@@ -26,8 +26,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 18. Halqadan keç
 - [x] 19. Topu tut
 - [x] 20. Halqanı tut
-- [ ] 21. 30.sm ölçüdə olan əşyanı əlində daşıyaraq yeriyir.
-- [ ] 22. İki ayaqla irəli hoppanma
+- [x] 21. 30.sm ölçüdə olan əşyanı əlində daşıyaraq yeriyir.
+- [x] 22. İki ayaqla irəli hoppanma
 - [ ] 23. Qövsün altından topu diyilətmə
 - [ ] 24. Halqalar arasi yeriş
 - [ ] 25. Ayaq və Əllə iməkləmək
@@ -99,8 +99,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 18. Pişik və balaları
 - [x] 19. Payızda təbiət
 - [x] 20. "İt və keçi"
-- [ ] 21. "Meyvələr"
-- [ ] 22. “Dadından tanı “oyunu
+- [x] 21. "Meyvələr"
+- [x] 22. “Dadından tanı “oyunu
 - [ ] 23. İti adlandır (didaktik oyun)
 - [ ] 24. "Tülkü və çaqqal"
 - [ ] 25. Səma və buludların müşahidəsi
@@ -172,8 +172,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 18. Kubiklərin bir-birinin yanına düzülməsi.
 - [x] 19. Böyük və kiçik
 - [x] 20. Saplara bağlanmış şarlar.
-- [ ] 21. Əşyaları böyük və kiçikliyinə görə ayırmaq.
-- [ ] 22. Gizlədilən nədir ?
+- [x] 21. Əşyaları böyük və kiçikliyinə görə ayırmaq.
+- [x] 22. Gizlədilən nədir ?
 - [ ] 23. Halqalar
 - [ ] 24. Domino (meyvələr)
 - [ ] 25. Dadından tanı (oyun)
@@ -210,8 +210,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 18. Yolkanın bəzədilməsi (applikasiya)
 - [x] 19. Hasar tikmək
 - [x] 20. Qar
-- [ ] 21. Qar topası
-- [ ] 22. Şam ağacı (applikasiya)
+- [x] 21. Qar topası
+- [x] 22. Şam ağacı (applikasiya)
 - [ ] 23. Qaraj qurmaq
 - [ ] 24. Akvariumda üzən balıqlar
 - [ ] 25. Rəngli yumurtalar
