@@ -204,8 +204,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [ ] 12. Niyyət üzrə (gil işi)
 - [ ] 13. Niyyət üzrə (rəsm)
 - [x] 14. Dovşanı kökə qonaq edək
-- [ ] 15. Dəniz
-- [ ] 16. Gəlinciklər üçün peçenye hazırlayaq
+- [x] 15. Dəniz
+- [x] 16. Gəlinciklər üçün peçenye hazırlayaq
 - [ ] 17. Yolka oyuncaqları
 - [ ] 18. Yolkanın bəzədilməsi (applikasiya)
 - [ ] 19. Hasar tikmək
