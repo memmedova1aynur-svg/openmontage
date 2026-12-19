@@ -70,8 +70,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 62. Ensiz cığırın üstü ilə yürüş
 - [x] 63. Növbə ilə xətlərin üstündən hoppanmaq.
 - [x] 64. Hər iki əllə topu diyirlətmə.
-- [ ] 65. Gimnastika skamyası üzərində sürünmə.
-- [ ] 66. Bir-birinin ardınca düzülmə.
+- [x] 65. Gimnastika skamyası üzərində sürünmə.
+- [x] 66. Bir-birinin ardınca düzülmə.
 - [ ] 67. Tapşırıqlarla (dayanmaq, çöməlmək) yeriş
 - [ ] 68. Asta tempdə qaçış
 - [ ] 69. Gimnastika skamyasının üzəri ilə yeriş
