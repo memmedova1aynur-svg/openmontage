@@ -46,8 +46,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 38. Yarımdairə düzülmə
 - [x] 39. Müxtəlif istiqamətə yeriş.
 - [x] 40. Cərgədə qaçış
-- [ ] 41. Müvazinət tapşırıqları
-- [ ] 42. Yerindən iki ayaqla uzununa hoppanma.
+- [x] 41. Müvazinət tapşırıqları
+- [x] 42. Yerindən iki ayaqla uzununa hoppanma.
 - [ ] 43. Skamyanın üzəri ilə sürünmə.
 - [ ] 44. Dairə üzrə yeriş.
 - [ ] 45. Müxtəlif istiqamətə qaçış
