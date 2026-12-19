@@ -114,8 +114,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 33. Yolka oyuncaqları
 - [x] 34. "Lovğa tülkü" nağılı
 - [x] 35. Qış fəsli ilə tanışlıq
-- [ ] 36. “Qış” şeiri
-- [ ] 37. Quşlar bizim dostumuzdur
+- [x] 36. “Qış” şeiri
+- [x] 37. Quşlar bizim dostumuzdur
 - [ ] 38. Qışlayan quşlar
 - [ ] 39. Tərəvəzlərlə tanışlıq
 - [ ] 40. Kök və cuğundur
