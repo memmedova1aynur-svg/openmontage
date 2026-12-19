@@ -96,8 +96,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 14. Külək necədir?
 - [x] 15. "Yağış" hekayəsi
 - [x] 16. Yemək dəstindən istifadə
-- [ ] 18. Pişik və balaları
-- [ ] 19. Payızda təbiət
+- [x] 18. Pişik və balaları
+- [x] 19. Payızda təbiət
 - [ ] 20. "İt və keçi"
 - [ ] 21. "Meyvələr"
 - [ ] 22. “Dadından tanı “oyunu
