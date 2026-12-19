@@ -130,8 +130,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 49. Barmaqlar (əyləncə)
 - [x] 50. Bədən üzvlərim
 - [x] 51. Yaz gəlir
-- [ ] 52. Xoruz,toyuq və cücələri
-- [ ] 53. Novruz bayramı
+- [x] 52. Xoruz,toyuq və cücələri
+- [x] 53. Novruz bayramı
 - [ ] 54. “Bahardır” şeir
 - [ ] 55. “Səliqəli olmaq lazımdır” (hekayə)
 - [ ] 56. Mən rəngləri tanıyıram-şeiri
