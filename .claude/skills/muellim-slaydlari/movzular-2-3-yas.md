@@ -64,8 +64,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 56. İlanvari qaçış.
 - [x] 57. Topu döşəməyə, divara vurmaq.
 - [x] 58. Qövsün altından sürünmə.
-- [ ] 59. Cüt-cüt düzülmə.
-- [ ] 60. Əllər müxtəlif vəziyyətdə yeriş.
+- [x] 59. Cüt-cüt düzülmə.
+- [x] 60. Əllər müxtəlif vəziyyətdə yeriş.
 - [ ] 61. Sürətli və asta yeriş
 - [ ] 62. Ensiz cığırın üstü ilə yürüş
 - [ ] 63. Növbə ilə xətlərin üstündən hoppanmaq.
