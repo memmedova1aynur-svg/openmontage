@@ -20,21 +20,44 @@ Bu qaydaları istifadəçi 2026-11 — 2026-12 aylarında verib və təsdiqləyi
 2. **"Aha / düzəlt göndər" deyəndə**, qur → özün vizual yoxla → göndər.
 3. **Bir neçə material gələndə**, hər materialı **ayrı mesajla, sırası ilə** göndər (1/7, 2/7…). Bir materialın bütün versiyaları göndərilib qurtarandan sonra növbətiyə keç. Qruplaşdırıb az sayda mesajla göndərmə.
 
-## Sıfırdan dərs hazırlamaq (mövzu və ya prompt ilə)
-- İstifadəçi yalnız mövzu verə bilər, məsələn "Rənglər, 3–4 yaş". Eyni dizaynla, eyni quruluşla, PPTX + PDF hazırla.
-- Yaş qrupu verilməyibsə, bir dəfə soruş. Müddət verilməyibsə, 20–25 dəqiqə götür.
-- Şəkil yaradılmır. Hər şey native fiqurlarla çəkilir. İstifadəçi öz şəklini göndərsə, kəsik deyilsə və aydındırsa, onu işlət.
-- **Quruluş:**
-  - üz qabığı;
-  - plan (4 mərhələ);
-  - Müəllim üçün: məqsəd və materiallar;
-  - Motivasiya (oyunla, sirrlə);
-  - Dərketmə, içində dialoq sualları;
-  - Tətbiqetmə: 2–3 tapşırıq və hərəkətli didaktik oyun;
-  - Yekun: "Nə öyrəndik?" və refleksiya;
-  - "Afərin!".
-  - Cəmi 14–16 slayd.
-- Məzmun yaşa uyğun olmalı və mövzu diapazonunda qalmalıdır. Hər slaydın qeydlər hissəsində müəllimin nə deyəcəyi və cavablar yazılır.
+## Sıfırdan dərs hazırlamaq — istifadəçinin standart promptu (2026-12-19)
+İstifadəçi yalnız **mövzu və yaş qrupu** yazır, məsələn "Kvadrat və dairənin fərqi, 4–5 yaş". Material bu prompta görə hazırlanır:
+- **Format:** PDF məşğələ materialı, **A4 üfüqi** (11.69×8.27 in), **12 səhifə**. Eyni faylın PPTX-i də verilir.
+- **Dizayn:**
+  - açıq krem fon `FFF8EE`, pastel rənglər, yumru künclü ağ kartlar;
+  - iri başlıqlar (32 pt);
+  - hər səhifədə mövzuya uyğun, fərqli rəngli 3D illüstrasiyalar;
+  - hər səhifənin aşağısında "Mövzu · yaş" və səhifə nömrəsi;
+  - bütün səhifələr vahid üslubda.
+- **Səhifələr:**
+  1. Üz qabığı və böyük illüstrasiya.
+  2. Plan və mərhələlər, məqsəd və materiallar.
+  3. Motivasiya: sehrli qutu, oyun və ya tapmaca.
+  4. Dərketmə: şəkil və sadə izah.
+  5. Dialoq: düşündürücü suallar.
+  6. Mövzunun davamı, məsələn müqayisə cədvəli.
+  7. Möhkəmləndirmə və gündəlik həyatla əlaqə.
+  8. Didaktik tapşırıq 1: uyğunlaşdır, seç, yerləşdir.
+  9. Didaktik tapşırıq 2: müşahidə, müqayisə, tətbiq.
+  10. Hərəkətli didaktik oyun.
+  11. Yekun: "Nə öyrəndik?" və refleksiya.
+  12. "Afərin!" — təşviq.
+- **Pedaqogika:**
+  - yaşa uyğun, qısa cümlələr;
+  - nitq, təfəkkür, diqqət, yaddaş, yaradıcılıq inkişaf etdirilir;
+  - 3–11-ci səhifələrdə alt zolaqda **"Müəllim: …"** və **"Uşaq: …"** yazılır, cavablar müəllim zolağında olur;
+  - təkrar olmur, hər səhifəyə yeni məzmun verilir.
+- **Nümunə şablon:** `scripts/numune-kvadrat-daire-a4.js` ("Kvadrat və dairə", istifadəçi bəyəndi). Yeni mövzu üçün kopyala, məzmunu dəyiş, quruluşu saxla.
+
+## İllüstrasiyalar
+- İstifadəçi GPT-dəki kimi 3D şəkil istəyir. Ödənişli xidmət, limit və kredit xərcləmək olmaz.
+- **Canva** (istifadəçinin ödənişli hesabı) qoşulub, amma "generate-image" və "create-design" alətləri komanda admini tərəfindən bağlıdır. Hesab Canva Education komandasındadır, istifadəçi "Member" roludur. Admin Settings → Permissions → Magic and AI bölməsində açmayınca Canva ilə şəkil yaratmaq olmur. Açılıbsa, Canva-ya keç: əvvəlcə bir sınaq şəkli göstər.
+- **Hazırkı yol — pulsuz:** Microsoft **Fluent Emoji 3D** (MIT lisenziyası), 256 px PNG, şəffaf fon.
+  - Yükləmək: `https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/<Ad>/3D/<ad>_3d.png`. İnsanlar üçün: `<Ad>/Default/3D/<ad>_3d_default.png`.
+  - Məsələn: `Girl`, `Boy`, `Child`, `Teacher`, `Wrapped gift`, `Light bulb`, `Puzzle piece`, `Trophy`, `Glowing star`, `Sparkles`, `Party popper`, `Window`, `Package`, `Mantelpiece clock`, `Cookie`, `Coin`, `House`, `Check mark button`, `Cross mark`.
+  - Ölçü: ≤2,8 in göstər, keyfiyyət qorunur.
+  - 3D "circle" emojisi kürə kimi görünür. Həndəsi anlayışlar (fiqur, künc, say) **native düz fiqurlarla** çəkilir, 3D şəkillər səhnə və bəzək üçündür.
+- Pollinations kimi pulsuz AI saytları limitə düşür, etibarlı deyil. Burada GPU yoxdur.
 
 ## Nə hazırlanır
 - **Uşaq dərs slaydları:**
