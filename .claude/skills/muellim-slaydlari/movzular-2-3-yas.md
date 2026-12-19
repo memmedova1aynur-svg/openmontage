@@ -82,8 +82,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 ## 2. Ətraf mühitlə tanışlıq və nitq inkişafı (70)
 - [x] 1. Mənim bağçam
 - [x] 2. Mənim qrupum
-- [ ] 3. Tərbiyəçi və dayə ilə tanışlıq.
-- [ ] 4. Qrup otağında olan əşyalarla tanışlıq.
+- [x] 3. Tərbiyəçi və dayə ilə tanışlıq.
+- [x] 4. Qrup otağında olan əşyalarla tanışlıq.
 - [ ] 5. Səma necədir?
 - [ ] 6. Kuklanın oyuncaqları
 - [ ] 7. Geyimlərim
