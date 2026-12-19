@@ -74,8 +74,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 66. Bir-birinin ardınca düzülmə.
 - [x] 67. Tapşırıqlarla (dayanmaq, çöməlmək) yeriş
 - [x] 68. Asta tempdə qaçış
-- [ ] 69. Gimnastika skamyasının üzəri ilə yeriş
-- [ ] 70. Topla tapşırıqlar
+- [x] 69. Gimnastika skamyasının üzəri ilə yeriş
+- [x] 70. Topla tapşırıqlar
 - [ ] 71. Qövsün və digər əşyaların altından sürünmə.
 - [ ] 72. Müvazinət tapşırıqları
 
