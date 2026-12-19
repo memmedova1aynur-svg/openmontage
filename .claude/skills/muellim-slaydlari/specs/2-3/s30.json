@@ -1,0 +1,301 @@
+{
+ "n": 30,
+ "section": "Sensor tərbiyə",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "title": "Qəribə torba",
+ "slug": "s30-qeribe-torba-2-3-yas",
+ "cover": {
+  "line1": "Qəribə",
+  "line2": "torba",
+  "size": 48,
+  "sub": "Kirpi Tikan sirli torba gətirib!",
+  "icons": [
+   "Hedgehog",
+   "Handbag",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Feather",
+   "Rock",
+   "Sponge",
+   "Chestnut"
+  ],
+  "deco": "Sparkles"
+ },
+ "plan": {
+  "icons": [
+   "Hedgehog",
+   "Light bulb",
+   "Hand with fingers splayed",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Kirpinin qəribə torbası"
+   ],
+   [
+    "Əllərimiz hiss edir",
+    "Yumşaq — bərk, hamar — tikanlı",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Torbadan tap",
+    "Cütünü tap",
+    "Oyun: \"Kirpi və yarpaqlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq torbaya əlini salıb əşyanı baxmadan, toxunaraq tanıyır və adlandırır; yumşaq — bərk, hamar — kələ-kötür (tikanlı) hissləri fərqləndirir; \"yumşaq\", \"bərk\", \"hamar\", \"tikanlı\" sözlərini deyir; toxunma hissiyyatı inkişaf edir.",
+  "materials": "parça torba (içi görünməyən), tanış əşyalar: oyuncaq ayı (yumşaq), kub (bərk), top (hamar), masaj topu və ya şabalıd qabığı (tikanlı — iti olmayan), lələk, süngər, çay daşı (böyük); eyni əşyaların ikinci nüsxəsi (cüt tapmaq üçün); oyuncaq kirpi və ya şəkli.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Mətn sadələşdirilmiş variantdır — kitabdakı orijinal oyun fərqli olarsa, orijinalı kitabdan oxuyun. Təhlükəsizlik: torbada iti, kəsici, çox kiçik əşya OLMAMALIDIR (boğulma riski); daş və şabalıd böyük olsun; əşyaları ağıza almırıq; torbanı başa keçirmirik."
+ },
+ "motivation": {
+  "title": "Kirpinin qəribə torbası!",
+  "sub": "Torbada nə var? Görünmür!",
+  "scene": [
+   "Hedgehog",
+   "Handbag",
+   "Sparkles"
+  ],
+  "bubble": "Fıs-fıs! Salam, balalar! Mən Kirpi Tikanam. Meşədən qəribə torba gətirmişəm. İçində nə var — baxmadan tapa bilərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Fıs-fıs!\" — kirpi kimi deyirik."
+   ],
+   [
+    "Torbanı silkələyirik",
+    "Səs gəlir — tıq-tıq!"
+   ],
+   [
+    "Torbaya əl salırıq",
+    "Baxmırıq — əllə tapırıq!"
+   ]
+  ],
+  "teacher": "torbanı silkələyir, sirli səslə danışır.",
+  "child": "torbanı dinləyir, \"nə var?\" deyir.",
+  "notes": "Torbanı uşağın qulağına yaxınlaşdırıb silkələyin — maraq yaranır. \"Sirr\" sözündən istifadə edin."
+ },
+ "concept": {
+  "title": "Əllərimiz hiss edir",
+  "sub": "Baxmadan — toxunub tanıyırıq.",
+  "visual": [
+   [
+    "Teddy bear",
+    "Yumşaq"
+   ],
+   [
+    "Package",
+    "Bərk"
+   ],
+   [
+    "Rock",
+    "Hamar"
+   ],
+   [
+    "Hedgehog",
+    "Tikanlı"
+   ]
+  ],
+  "facts": [
+   "Gözlər görür, əllər hiss edir",
+   "Torbaya baxmırıq — əllə tapırıq"
+  ],
+  "teacher": "hər əşyanı uşağın ovucuna verir, hissi adlandırır.",
+  "child": "toxunur, sözü təkrar edir: \"yumşaq!\", \"bərk!\"",
+  "notes": "Əsas sözlər: YUMŞAQ, BƏRK, HAMAR, TİKANLI. Söz + jest: yumşaq — əllə sığallayırıq; bərk — barmaqla tıqqıldadırıq; tikanlı — barmaq ucuyla ehtiyatla toxunuruq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "Hedgehog"
+   ],
+   [
+    "Ayı yumşaqdır, yoxsa bərk?",
+    "Teddy bear"
+   ],
+   [
+    "Daş necədir?",
+    "Rock"
+   ],
+   [
+    "Nə ilə toxunuruq?",
+    "Hand with fingers splayed"
+   ]
+  ],
+  "teacher": "sual verir, əşyaları göstərir.",
+  "child": "bir sözlə cavab verir, toxunur.",
+  "notes": "Cavablar: 1) Kirpi. 2) Yumşaq. 3) Bərk, hamar. 4) Əllə. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Yumşaq — bərk, hamar — tikanlı",
+  "sub": "Cüt-cüt toxunuruq.",
+  "cols": [
+   [
+    "Feather",
+    "Lələk",
+    "Yumşaq, yüngül — qıdıqlayır."
+   ],
+   [
+    "Sponge",
+    "Süngər",
+    "Yumşaq — sıxırıq, açılır."
+   ],
+   [
+    "Hedgehog",
+    "Masaj topu",
+    "Kirpi kimi tikanlı — ehtiyatla!"
+   ]
+  ],
+  "teacher": "lələklə uşağın ovucunu qıdıqlayır, süngəri sıxdırır.",
+  "child": "gülür, sıxır, ehtiyatla toxunur.",
+  "notes": "Lələk qıdıqlaması uşaqları çox güldürür. Süngəri sıxıb buraxmaq — \"açıldı!\" Tikanlı əşyaya yalnız ehtiyatla, barmaq ucuyla toxunuruq."
+ },
+ "life": {
+  "title": "Evdə nələrə toxunuruq?",
+  "sub": "Hər şeyin hissi var.",
+  "items": [
+   [
+    "Bed",
+    "Yastıq — yumşaq"
+   ],
+   [
+    "Chair",
+    "Stul — bərk"
+   ],
+   [
+    "Cat face",
+    "Pişik — yumşaq tük"
+   ],
+   [
+    "Cactus",
+    "Kaktus — tikanlı, toxunmuruq!"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yastıq yumşaqdır.\"",
+  "child": "şəklə baxır, sözü deyir.",
+  "notes": "Kaktusa və tikanlı bitkilərə toxunmamağı xatırladın: \"Tikanlı — ay-ay! Toxunmuruq!\""
+ },
+ "task1": {
+  "title": "Torbadan tap",
+  "sub": "Baxmadan — əllə tap.",
+  "corner": "Handbag",
+  "cards": [
+   [
+    "Hand with fingers splayed",
+    "Əlini sal",
+    "Torbaya baxmırıq."
+   ],
+   [
+    "Teddy bear",
+    "Hiss et, de",
+    "\"Yumşaqdır — ayıdır!\""
+   ],
+   [
+    "Clapping hands",
+    "Çıxar, bax",
+    "\"Düz tapdım!\""
+   ]
+  ],
+  "teacher": "torbanı uşağa uzadır: \"Yumşaq bir şey tap!\"",
+  "child": "əlini torbaya salır, əşyanı hiss edir, adını və hissini deyir, çıxarıb yoxlayır.",
+  "notes": "Əvvəlcə torbada 2 çox fərqli əşya olsun (ayı və kub). Sonra 3–4. Uşaq səhv etsə, əşyanı çıxarıb birlikdə toxunun."
+ },
+ "task2": {
+  "title": "Cütünü tap",
+  "sub": "Göstərdiyim kimisini torbadan tap.",
+  "cards": [
+   [
+    "Rock",
+    "Bax: daş",
+    "Müəllim göstərir."
+   ],
+   [
+    "Hand with fingers splayed",
+    "Torbada axtar",
+    "Eynisini əllə tap."
+   ],
+   [
+    "Sparkles",
+    "Cüt oldu!",
+    "Daş — daş!"
+   ]
+  ],
+  "teacher": "stolda bir əşya göstərir, eynisi torbadadır.",
+  "child": "torbadan əllə eyni əşyanı tapıb çıxarır, yan-yana qoyur.",
+  "notes": "Bu tapşırıq çətindir — görmə ilə toxunmanı birləşdirir. Bacaran uşaqlara verin; digərləri birinci tapşırığı təkrar etsin."
+ },
+ "game": {
+  "title": "Oyun: \"Kirpi və yarpaqlar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "Hedgehog",
+   "Leaf fluttering in wind",
+   "Handbag",
+   "Sparkles"
+  ],
+  "caption": "Uşaqlar — kirpilər, yerdə \"yarpaqlar\" (kağız)",
+  "steps": [
+   [
+    "\"Kirpilər gəzir!\"",
+    "Çömbəlib yavaş gəzirik: \"fıs-fıs\"."
+   ],
+   [
+    "\"Yarpaq yığ!\"",
+    "Bir \"yarpaq\" götürüb kürəyə qoyuruq."
+   ],
+   [
+    "\"Kirpilər yuvaya!\"",
+    "Torbaya yarpaq qoyub otururuq."
+   ]
+  ],
+  "rule": "yavaş gəzirik, bir-birimizə toxunmuruq.",
+  "teacher": "siqnalları deyir, torbanı tutur.",
+  "child": "kirpi kimi gəzir, \"yarpaq\" yığır, torbaya qoyur.",
+  "notes": "Kağız yarpaqları müxtəlif fakturalı edə bilərsiniz (hamar, kələ-kötür kağız). Hamı qalib!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Torbaya baxmadan əl saldıq",
+    "Handbag"
+   ],
+   [
+    "Yumşaq — bərk",
+    "Teddy bear",
+    "Package"
+   ],
+   [
+    "Hamar — tikanlı",
+    "Rock",
+    "Hedgehog"
+   ],
+   [
+    "Cütünü tapdıq",
+    "Hand with fingers splayed"
+   ]
+  ],
+  "question": "Torbada yumşaq nə idi?",
+  "teacher": "hər şəkli göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"ayı!\", \"lələk!\" deyir.",
+  "notes": "Refleksiya: \"Sənin əlin nəyi tapdı?\" Valideynlərə tövsiyə: evdə parça torbaya oyuncaqlar qoyub \"qəribə torba\" oynasınlar."
+ },
+ "final": {
+  "line1": "Baxmadan —",
+  "line2": "əllə tapdıq!",
+  "chant": "\"Qəribə torba, nə var içində? Yumşaq, bərk — tapdım əlimlə!\"",
+  "hero": "Hedgehog",
+  "row": [
+   "Handbag",
+   "Feather",
+   "Clapping hands"
+  ],
+  "notes": "Kirpi Tikan deyir: \"Fıs-fıs! Siz sehrli əllərə sahibsiniz! Sağ olun!\""
+ }
+}

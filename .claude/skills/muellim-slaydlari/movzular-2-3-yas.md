@@ -180,8 +180,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 26. Mənim sarı cücələrim
 - [x] 27. Tap gətir
 - [x] 28. Ayıları çaya qonaq edək
-- [ ] 29. Heyvan balaları (oyuncaq)
-- [ ] 30. Qəribə torba
+- [x] 29. Heyvan balaları (oyuncaq)
+- [x] 30. Qəribə torba
 - [ ] 31. Rəngli papaqlar
 - [ ] 32. Gizlədilən nədir?
 - [ ] 33. Oxşar əşyaların seçilməsi.
