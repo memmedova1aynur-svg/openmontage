@@ -160,8 +160,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 6. Qabların ağzını ört
 - [x] 7. Ölçü anlayışları
 - [x] 8. Bayraqları gətir
-- [ ] 9. Fiqurları yuvaya qoy
-- [ ] 10. Oxşar rəngli şarları seç
+- [x] 9. Fiqurları yuvaya qoy
+- [x] 10. Oxşar rəngli şarları seç
 - [ ] 11. Kubları bir-birinin üzərinə qoy
 - [ ] 12. Parlaq rənglərə görə əşyaları göstər.
 - [ ] 13. Məkana bələdlilik
