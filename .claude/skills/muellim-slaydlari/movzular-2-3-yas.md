@@ -172,8 +172,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 18. Kubiklərin bir-birinin yanına düzülməsi.
 - [x] 19. Böyük və kiçik
 - [x] 20. Saplara bağlanmış şarlar.
-- [ ] 21. Əşyaları böyük və kiçikliyinə görə ayırmaq.
-- [ ] 22. Gizlədilən nədir ?
+- [x] 21. Əşyaları böyük və kiçikliyinə görə ayırmaq.
+- [x] 22. Gizlədilən nədir ?
 - [ ] 23. Halqalar
 - [ ] 24. Domino (meyvələr)
 - [ ] 25. Dadından tanı (oyun)
