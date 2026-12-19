@@ -120,8 +120,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 39. Tərəvəzlərlə tanışlıq
 - [x] 40. Kök və cuğundur
 - [x] 41. “Səsindən tanı” oyunu
-- [ ] 42. Daha uşaq deyiləm şeiri
-- [ ] 43. Qış geyimləri
+- [x] 42. Daha uşaq deyiləm şeiri
+- [x] 43. Qış geyimləri
 - [ ] 44. “Qar” şeirinin oxunması
 - [ ] 45. Məişət əşyaları
 - [ ] 46. Tərəvəzlərdən salat hazırlayaq
