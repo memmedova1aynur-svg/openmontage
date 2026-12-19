@@ -182,8 +182,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 28. Ayıları çaya qonaq edək
 - [x] 29. Heyvan balaları (oyuncaq)
 - [x] 30. Qəribə torba
-- [ ] 31. Rəngli papaqlar
-- [ ] 32. Gizlədilən nədir?
+- [x] 31. Rəngli papaqlar
+- [x] 32. Gizlədilən nədir?
 - [ ] 33. Oxşar əşyaların seçilməsi.
 - [ ] 34. Domino (tərəvəzlər)
 - [ ] 35. Böyük ,kiçik anlayışları
