@@ -190,8 +190,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 36. "Bir" və "Çox" anlayışları
 
 ## 4. Təsviri fəaliyyət (36)
-- [ ] 1. Rəngbərəng karandaşlar (rəsm)
-- [ ] 2. Rəngbərəng karandaşlar (gil işi)
+- [x] 1. Rəngbərəng karandaşlar (rəsm)
+- [x] 2. Rəngbərəng karandaşlar (gil işi)
 - [ ] 3. Qırmızı və sarı şarlar
 - [ ] 4. Böyük və kiçik halqalar
 - [ ] 5. Yarpağı rənglə
