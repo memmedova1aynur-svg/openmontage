@@ -156,8 +156,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 2. Şarları diyirlət
 - [x] 3. Tap gətir
 - [x] 4. Bu rəngdə şarı diyirlət
-- [ ] 5. Bir və çox anlayışları
-- [ ] 6. Qabların ağzını ört
+- [x] 5. Bir və çox anlayışları
+- [x] 6. Qabların ağzını ört
 - [ ] 7. Ölçü anlayışları
 - [ ] 8. Bayraqları gətir
 - [ ] 9. Fiqurları yuvaya qoy
