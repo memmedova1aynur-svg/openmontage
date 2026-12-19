@@ -144,3 +144,18 @@ Bu qaydaları istifadəçi 2026-11 — 2026-12 aylarında verib və təsdiqləyi
   - Nümunə: `scripts/numune-2-3-yas-ritmle-yeris.js`.
   - Ayaq izini özün çəkmə, pis görünür. `walking` ikonu və rəngli dairələr ("daşlar") işlət.
 - **Fayl adı:** `NN-movzu-2-3-yas.pdf/.pptx`. Hər mövzunu ayrı mesajla göndər.
+
+## Avtomatik seriya istehsalı (2026-12-19, istifadəçi qərarı)
+- İstifadəçi metodistdir, bağçanın proqramı kimi hazırlayır. **Musiqi üçün material yoxdur**, onu musiqi müəllimi keçir.
+- **Yalnız PDF göndərilir.** PPTX lazım olanda sonra istənəcək. Hər mövzunun spec faylı repoda saxlanılır, PPTX istənəndə yenidən qurulur.
+- **İstifadəçidən soruşma**, növbəti mövzuya özün keç. Saatlıq planlı tapşırıq bu söhbətə yazır: "növbəti 5 mövzunu hazırla".
+- **Bir mövzunun axını:**
+  1. `movzular-2-3-yas.md` faylında ilk `[ ]` mövzunu tap.
+  2. `specs/2-3/<kod>.json` yaz (h = Hərəkət, e = Ətraf mühit, s = Sensor, t = Təsviri; nümunə `h02.json`). İkon adları yalnız `fluent-names.txt`-dən götürülür.
+  3. `scripts/build.sh spec.json <outdir>` işlət.
+  4. Kontakt vərəqinə özün bax: daşma, üst-üstə düşmə, "MISSING ICONS" olmamalıdır.
+  5. PDF-i `NN-slug.pdf` adı ilə `SendUserFile` (status proactive, display attach) ilə göndər.
+  6. `[x]` qoy, commit və push et.
+- **Məzmun:** hər mövzu fərqli olmalıdır, əvvəlki mövzunun oyununu və tapşırığını təkrarlama. Yaşa uyğun, qısa cümlələr. Hər səhifədə müəllim və uşaq rolu yazılır.
+- **"Niyyət üzrə" mövzuları** sərbəst mövzudur. Planın mövsümünə uyğun mövzu seç və başlıqda "(niyyət üzrə)" yaz.
+- **Bitəndə:** 2–3 yaş bitəndə planlı tapşırığı söndür və istifadəçiyə yekun hesabatı yaz. Növbəti yaş qrupuna yalnız istifadəçi deyəndə keçilir.

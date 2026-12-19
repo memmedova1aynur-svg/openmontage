@@ -2,12 +2,12 @@
 
 Mənbə: istifadəçinin göndərdiyi perspektiv plan (Körpələr qrupu, 2–3 yaş). Kurikulum standartları lazım deyil.
 Qayda: sənəddəki sıra ilə, hər mövzu ayrıca 12 səhifəlik A4 üfüqi PDF + PPTX. Bir yaş qrupu bitəndən sonra, istifadəçi deyəndə növbəti yaş qrupuna keçilir.
-Musiqi məşğələlərinin mövzusu sənəddə yoxdur. Sənəddə Ətraf mühit 17 və 58 nömrələri yoxdur.
+Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə Ətraf mühit 17 və 58 nömrələri yoxdur.
 "Niyyət üzrə" (sərbəst seçim) mövzuları üçün istifadəçidən mövzu soruşulur və ya ötürülür.
 
 ## 1. Hərəkətlərin inkişafı (72)
 - [x] 1. Ritmlə yeriş
-- [ ] 2. Dağınıq halda qaçış
+- [x] 2. Dağınıq halda qaçış
 - [ ] 3. Topu diyirlətmək
 - [ ] 4. Yerində hoppanma
 - [ ] 5. İki xətt arasından addımlama
