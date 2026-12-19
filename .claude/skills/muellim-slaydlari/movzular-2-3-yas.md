@@ -52,8 +52,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 44. Dairə üzrə yeriş.
 - [x] 45. Müxtəlif istiqamətə qaçış
 - [x] 46. Müvazinət tapşırıqları
-- [ ] 47. Əşyalar ətrafında və arası ilə yeriş, ensiz, kiçik əşyaların üstündən addımlama
-- [ ] 48. Topu yuxarı və bir-birinə atma.
+- [x] 47. Əşyalar ətrafında və arası ilə yeriş, ensiz, kiçik əşyaların üstündən addımlama
+- [x] 48. Topu yuxarı və bir-birinə atma.
 - [ ] 49. Qövsün altından (40sm.) sürünmə.
 - [ ] 50. Dairədə düzülmə.
 - [ ] 51. İlanvari yeriş
