@@ -98,8 +98,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 16. Yemək dəstindən istifadə
 - [x] 18. Pişik və balaları
 - [x] 19. Payızda təbiət
-- [ ] 20. "İt və keçi"
-- [ ] 21. "Meyvələr"
+- [x] 20. "İt və keçi"
+- [x] 21. "Meyvələr"
 - [ ] 22. “Dadından tanı “oyunu
 - [ ] 23. İti adlandır (didaktik oyun)
 - [ ] 24. "Tülkü və çaqqal"
