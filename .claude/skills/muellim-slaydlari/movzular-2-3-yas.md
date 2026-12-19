@@ -8,8 +8,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 ## 1. Hərəkətlərin inkişafı (72)
 - [x] 1. Ritmlə yeriş
 - [x] 2. Dağınıq halda qaçış
-- [ ] 3. Topu diyirlətmək
-- [ ] 4. Yerində hoppanma
+- [x] 3. Topu diyirlətmək
+- [x] 4. Yerində hoppanma
 - [ ] 5. İki xətt arasından addımlama
 - [ ] 6. Qalxıb-oturmaq
 - [ ] 7. 3-4 metr məsafədə qaçış
