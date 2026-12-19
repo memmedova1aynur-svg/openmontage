@@ -20,8 +20,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 12. İpin altından sürünmə
 - [x] 13. Sərbəst düzülmə
 - [x] 14. Pəncə üstü bir-birinin ardınca qaçış
-- [ ] 15. topu kim tez götürər
-- [ ] 16. Bayrağın yanına kim tez çatar
+- [x] 15. topu kim tez götürər
+- [x] 16. Bayrağın yanına kim tez çatar
 - [ ] 17. Qatarla səyahət
 - [ ] 18. Halqadan keç
 - [ ] 19. Topu tut
@@ -94,8 +94,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 12. Güllərə qulluq edək
 - [x] 13. Payız fəsli ilə tanışlıq
 - [x] 14. Külək necədir?
-- [ ] 15. "Yağış" hekayəsi
-- [ ] 16. Yemək dəstindən istifadə
+- [x] 15. "Yağış" hekayəsi
+- [x] 16. Yemək dəstindən istifadə
 - [ ] 18. Pişik və balaları
 - [ ] 19. Payızda təbiət
 - [ ] 20. "İt və keçi"
@@ -166,8 +166,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 12. Parlaq rənglərə görə əşyaları göstər.
 - [x] 13. Məkana bələdlilik
 - [x] 14. Rəngli toplar
-- [ ] 15. Topları səbətə yığ
-- [ ] 16. Bayraqlarla oyun
+- [x] 15. Topları səbətə yığ
+- [x] 16. Bayraqlarla oyun
 - [ ] 17. İki oxşar əşyanın seçilməsi
 - [ ] 18. Kubiklərin bir-birinin yanına düzülməsi.
 - [ ] 19. Böyük və kiçik
@@ -204,8 +204,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 12. Niyyət üzrə (gil işi)
 - [x] 13. Niyyət üzrə (rəsm)
 - [x] 14. Dovşanı kökə qonaq edək
-- [ ] 15. Dəniz
-- [ ] 16. Gəlinciklər üçün peçenye hazırlayaq
+- [x] 15. Dəniz
+- [x] 16. Gəlinciklər üçün peçenye hazırlayaq
 - [ ] 17. Yolka oyuncaqları
 - [ ] 18. Yolkanın bəzədilməsi (applikasiya)
 - [ ] 19. Hasar tikmək
