@@ -92,8 +92,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 10. Dayənin əməyi ilə Tanışlıq
 - [x] 11. İlkin ünsiyyət bacarıqları.(salam ,sağ ol )
 - [x] 12. Güllərə qulluq edək
-- [ ] 13. Payız fəsli ilə tanışlıq
-- [ ] 14. Külək necədir?
+- [x] 13. Payız fəsli ilə tanışlıq
+- [x] 14. Külək necədir?
 - [ ] 15. "Yağış" hekayəsi
 - [ ] 16. Yemək dəstindən istifadə
 - [ ] 18. Pişik və balaları
