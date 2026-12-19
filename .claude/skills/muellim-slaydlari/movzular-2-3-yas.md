@@ -13,9 +13,9 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 5. İki xətt arasından addımlama
 - [x] 6. Qalxıb-oturmaq
 - [x] 7. 3-4 metr məsafədə qaçış
-- [ ] 8. Topu iki əllə bir-birinə diyirlətmə.
-- [ ] 9. Sərbəst yeriş
-- [ ] 10. Bir-birinin ardınca dağınıq yeriş.
+- [x] 8. Topu iki əllə bir-birinə diyirlətmə.
+- [x] 9. Sərbəst yeriş
+- [x] 10. Bir-birinin ardınca dağınıq yeriş.
 - [ ] 11. İrəli,geri,yanlara və yerində hoppanma.
 - [ ] 12. İpin altından sürünmə
 - [ ] 13. Sərbəst düzülmə
@@ -87,9 +87,9 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 5. Səma necədir?
 - [x] 6. Kuklanın oyuncaqları
 - [x] 7. Geyimlərim
-- [ ] 8. Qrup otağında olan mebellərlə tanışlıq
-- [ ] 9. Bağça daxilində gəzinti.
-- [ ] 10. Dayənin əməyi ilə Tanışlıq
+- [x] 8. Qrup otağında olan mebellərlə tanışlıq
+- [x] 9. Bağça daxilində gəzinti.
+- [x] 10. Dayənin əməyi ilə Tanışlıq
 - [ ] 11. İlkin ünsiyyət bacarıqları.(salam ,sağ ol )
 - [ ] 12. Güllərə qulluq edək
 - [ ] 13. Payız fəsli ilə tanışlıq
@@ -159,9 +159,9 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 5. Bir və çox anlayışları
 - [x] 6. Qabların ağzını ört
 - [x] 7. Ölçü anlayışları
-- [ ] 8. Bayraqları gətir
-- [ ] 9. Fiqurları yuvaya qoy
-- [ ] 10. Oxşar rəngli şarları seç
+- [x] 8. Bayraqları gətir
+- [x] 9. Fiqurları yuvaya qoy
+- [x] 10. Oxşar rəngli şarları seç
 - [ ] 11. Kubları bir-birinin üzərinə qoy
 - [ ] 12. Parlaq rənglərə görə əşyaları göstər.
 - [ ] 13. Məkana bələdlilik
@@ -197,9 +197,9 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 5. Yarpağı rənglə
 - [x] 6. Rəngli toplar
 - [x] 7. Yağış
-- [ ] 8. Niyyət üzrə (gil işi)
-- [ ] 9. Niyyət üzrə (rəsm)
-- [ ] 10. Top
+- [x] 8. Niyyət üzrə (gil işi)
+- [x] 9. Niyyət üzrə (rəsm)
+- [x] 10. Top
 - [ ] 11. Yol
 - [ ] 12. Niyyət üzrə (gil işi)
 - [ ] 13. Niyyət üzrə (rəsm)
