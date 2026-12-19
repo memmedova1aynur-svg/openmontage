@@ -28,8 +28,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 20. Halqanı tut
 - [x] 21. 30.sm ölçüdə olan əşyanı əlində daşıyaraq yeriyir.
 - [x] 22. İki ayaqla irəli hoppanma
-- [ ] 23. Qövsün altından topu diyilətmə
-- [ ] 24. Halqalar arasi yeriş
+- [x] 23. Qövsün altından topu diyilətmə
+- [x] 24. Halqalar arasi yeriş
 - [ ] 25. Ayaq və Əllə iməkləmək
 - [ ] 26. Əl-ələ tutaraq yeriş
 - [ ] 27. Hündürlükdən tullanma.
@@ -101,8 +101,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 20. "İt və keçi"
 - [x] 21. "Meyvələr"
 - [x] 22. “Dadından tanı “oyunu
-- [ ] 23. İti adlandır (didaktik oyun)
-- [ ] 24. "Tülkü və çaqqal"
+- [x] 23. İti adlandır (didaktik oyun)
+- [x] 24. "Tülkü və çaqqal"
 - [ ] 25. Səma və buludların müşahidəsi
 - [ ] 26. Keçim (əyləncə)
 - [ ] 27. Akvariumda nə yaşayır
@@ -174,8 +174,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 20. Saplara bağlanmış şarlar.
 - [x] 21. Əşyaları böyük və kiçikliyinə görə ayırmaq.
 - [x] 22. Gizlədilən nədir ?
-- [ ] 23. Halqalar
-- [ ] 24. Domino (meyvələr)
+- [x] 23. Halqalar
+- [x] 24. Domino (meyvələr)
 - [ ] 25. Dadından tanı (oyun)
 - [ ] 26. Mənim sarı cücələrim
 - [ ] 27. Tap gətir
@@ -212,8 +212,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 20. Qar
 - [x] 21. Qar topası
 - [x] 22. Şam ağacı (applikasiya)
-- [ ] 23. Qaraj qurmaq
-- [ ] 24. Akvariumda üzən balıqlar
+- [x] 23. Qaraj qurmaq
+- [x] 24. Akvariumda üzən balıqlar
 - [ ] 25. Rəngli yumurtalar
 - [ ] 26. Almaları öz rəngində olan səbətə yığaq
 - [ ] 27. Körpü tikmək
