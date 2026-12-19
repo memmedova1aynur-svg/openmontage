@@ -42,8 +42,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 34. Gimnastika skamyası üzəri ilə yeriş.
 - [x] 35. Yerindən uzununa hoppanma.
 - [x] 36. İstiqaməti gözləməklə topu diyirlətmə.
-- [ ] 37. Maili taxta lövhənin üzəri ilə sürünmə.
-- [ ] 38. Yarımdairə düzülmə
+- [x] 37. Maili taxta lövhənin üzəri ilə sürünmə.
+- [x] 38. Yarımdairə düzülmə
 - [ ] 39. Müxtəlif istiqamətə yeriş.
 - [ ] 40. Cərgədə qaçış
 - [ ] 41. Müvazinət tapşırıqları
