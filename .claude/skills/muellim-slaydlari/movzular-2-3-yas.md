@@ -206,8 +206,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 14. Dovşanı kökə qonaq edək
 - [x] 15. Dəniz
 - [x] 16. Gəlinciklər üçün peçenye hazırlayaq
-- [ ] 17. Yolka oyuncaqları
-- [ ] 18. Yolkanın bəzədilməsi (applikasiya)
+- [x] 17. Yolka oyuncaqları
+- [x] 18. Yolkanın bəzədilməsi (applikasiya)
 - [ ] 19. Hasar tikmək
 - [ ] 20. Qar
 - [ ] 21. Qar topası
