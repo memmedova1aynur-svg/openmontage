@@ -16,8 +16,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 8. Topu iki əllə bir-birinə diyirlətmə.
 - [x] 9. Sərbəst yeriş
 - [x] 10. Bir-birinin ardınca dağınıq yeriş.
-- [ ] 11. İrəli,geri,yanlara və yerində hoppanma.
-- [ ] 12. İpin altından sürünmə
+- [x] 11. İrəli,geri,yanlara və yerində hoppanma.
+- [x] 12. İpin altından sürünmə
 - [ ] 13. Sərbəst düzülmə
 - [ ] 14. Pəncə üstü bir-birinin ardınca qaçış
 - [ ] 15. topu kim tez götürər
@@ -90,8 +90,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 8. Qrup otağında olan mebellərlə tanışlıq
 - [x] 9. Bağça daxilində gəzinti.
 - [x] 10. Dayənin əməyi ilə Tanışlıq
-- [ ] 11. İlkin ünsiyyət bacarıqları.(salam ,sağ ol )
-- [ ] 12. Güllərə qulluq edək
+- [x] 11. İlkin ünsiyyət bacarıqları.(salam ,sağ ol )
+- [x] 12. Güllərə qulluq edək
 - [ ] 13. Payız fəsli ilə tanışlıq
 - [ ] 14. Külək necədir?
 - [ ] 15. "Yağış" hekayəsi
@@ -162,8 +162,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 8. Bayraqları gətir
 - [x] 9. Fiqurları yuvaya qoy
 - [x] 10. Oxşar rəngli şarları seç
-- [ ] 11. Kubları bir-birinin üzərinə qoy
-- [ ] 12. Parlaq rənglərə görə əşyaları göstər.
+- [x] 11. Kubları bir-birinin üzərinə qoy
+- [x] 12. Parlaq rənglərə görə əşyaları göstər.
 - [ ] 13. Məkana bələdlilik
 - [ ] 14. Rəngli toplar
 - [ ] 15. Topları səbətə yığ
@@ -200,8 +200,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 8. Niyyət üzrə (gil işi)
 - [x] 9. Niyyət üzrə (rəsm)
 - [x] 10. Top
-- [ ] 11. Yol
-- [ ] 12. Niyyət üzrə (gil işi)
+- [x] 11. Yol
+- [x] 12. Niyyət üzrə (gil işi)
 - [ ] 13. Niyyət üzrə (rəsm)
 - [ ] 14. Dovşanı kökə qonaq edək
 - [ ] 15. Dəniz

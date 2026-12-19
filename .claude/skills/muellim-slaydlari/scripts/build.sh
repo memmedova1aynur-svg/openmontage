@@ -12,7 +12,7 @@ node "$HERE/icons.js" "$SPEC" | while IFS= read -r name; do
   sn=$(echo "$name" | tr 'A-Z' 'a-z' | sed -E 's/[^a-z0-9]+/_/g; s/^_|_$//g'); [ -s "$FL/$sn.png" ] && continue
   enc=$(echo "$name" | sed 's/ /%20/g'); fn=$(echo "$name" | tr 'A-Z' 'a-z' | sed 's/ /_/g')
   base="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/$enc"
-  curl -sf --retry 4 --retry-all-errors -o "$FL/$sn.png" "$base/3D/${fn}_3d.png" || curl -sf --retry 4 --retry-all-errors -o "$FL/$sn.png" "$base/Default/3D/${fn}_3d_default.png" || { rm -f "$FL/$sn.png"; echo "icon not found: $name" >&2; }
+  curl -sf --max-time 20 --retry 3 --retry-all-errors -o "$FL/$sn.png" "$base/3D/${fn}_3d.png" || curl -sf --max-time 20 --retry 3 --retry-all-errors -o "$FL/$sn.png" "$base/Default/3D/${fn}_3d_default.png" || { rm -f "$FL/$sn.png"; echo "icon not found: $name" >&2; }
 done
 FLUENT_DIR="$FL" node "$HERE/gen.js" "$SPEC" "$OUT"
 SLUG=$(node -e "console.log(require('$SPEC').slug)")
