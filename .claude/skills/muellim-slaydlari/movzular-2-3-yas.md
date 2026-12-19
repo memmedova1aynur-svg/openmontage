@@ -108,8 +108,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 27. Akvariumda nə yaşayır
 - [x] 28. Şəxsi gigiyena qaydaları
 - [x] 29. Qaşıq və fincandan istifadə
-- [ ] 30. Elementar təhlükəsizlik qaydaları.
-- [ ] 31. Akvariumda nə yaşayır
+- [x] 30. Elementar təhlükəsizlik qaydaları.
+- [x] 31. Akvariumda nə yaşayır
 - [ ] 32. Balığın nəyi var
 - [ ] 33. Yolka oyuncaqları
 - [ ] 34. "Lovğa tülkü" nağılı
