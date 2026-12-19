@@ -214,8 +214,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 22. Şam ağacı (applikasiya)
 - [x] 23. Qaraj qurmaq
 - [x] 24. Akvariumda üzən balıqlar
-- [ ] 25. Rəngli yumurtalar
-- [ ] 26. Almaları öz rəngində olan səbətə yığaq
+- [x] 25. Rəngli yumurtalar
+- [x] 26. Almaları öz rəngində olan səbətə yığaq
 - [ ] 27. Körpü tikmək
 - [ ] 28. Tumurcuqlanmış ağac
 - [ ] 29. Niyyət üzrə (gil işi)
