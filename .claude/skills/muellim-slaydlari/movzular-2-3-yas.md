@@ -68,8 +68,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 60. Əllər müxtəlif vəziyyətdə yeriş.
 - [x] 61. Sürətli və asta yeriş
 - [x] 62. Ensiz cığırın üstü ilə yürüş
-- [ ] 63. Növbə ilə xətlərin üstündən hoppanmaq.
-- [ ] 64. Hər iki əllə topu diyirlətmə.
+- [x] 63. Növbə ilə xətlərin üstündən hoppanmaq.
+- [x] 64. Hər iki əllə topu diyirlətmə.
 - [ ] 65. Gimnastika skamyası üzərində sürünmə.
 - [ ] 66. Bir-birinin ardınca düzülmə.
 - [ ] 67. Tapşırıqlarla (dayanmaq, çöməlmək) yeriş
