@@ -196,10 +196,10 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 4. Böyük və kiçik halqalar
 - [x] 5. Yarpağı rənglə
 - [x] 6. Rəngli toplar
-- [ ] 7. Yağış
+- [x] 7. Yağış
 - [ ] 8. Niyyət üzrə (gil işi)
 - [ ] 9. Niyyət üzrə (rəsm)
-- [ ] 10. Top
+- [x] 10. Top
 - [ ] 11. Yol
 - [ ] 12. Niyyət üzrə (gil işi)
 - [ ] 13. Niyyət üzrə (rəsm)
