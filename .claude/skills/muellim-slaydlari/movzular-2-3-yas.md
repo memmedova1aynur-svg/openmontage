@@ -154,8 +154,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 ## 3. Sensor tərbiyə (36)
 - [x] 1. Şarlarla tanışlıq
 - [x] 2. Şarları diyirlət
-- [ ] 3. Tap gətir
-- [ ] 4. Bu rəngdə şarı diyirlət
+- [x] 3. Tap gətir
+- [x] 4. Bu rəngdə şarı diyirlət
 - [ ] 5. Bir və çox anlayışları
 - [ ] 6. Qabların ağzını ört
 - [ ] 7. Ölçü anlayışları
