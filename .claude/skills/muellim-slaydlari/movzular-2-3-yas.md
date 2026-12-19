@@ -142,8 +142,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 62. Gül güllükdə
 - [x] 63. Avtomobil
 - [x] 64. Hansı nəqliyyat növü suda üzür?
-- [ ] 65. Aşpaz peşəsi ilə tanışlıq
-- [ ] 66. Həkimin işi ilə tanışlıq
+- [x] 65. Aşpaz peşəsi ilə tanışlıq
+- [x] 66. Həkimin işi ilə tanışlıq
 - [ ] 67. Qumla tanışlıq
 - [ ] 68. Çaqqal və xoruz
 - [ ] 69. Ana yurdumuz-şeiri Ə.Musa
