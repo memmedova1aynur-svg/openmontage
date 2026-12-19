@@ -138,8 +138,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 57. Ev heyvanları
 - [x] 59. “Dovşanın ad günü”
 - [x] 60. “Ayı və bal arısı“ nağılı
-- [ ] 61. Lalə hekayəsi
-- [ ] 62. Gül güllükdə
+- [x] 61. Lalə hekayəsi
+- [x] 62. Gül güllükdə
 - [ ] 63. Avtomobil
 - [ ] 64. Hansı nəqliyyat növü suda üzür?
 - [ ] 65. Aşpaz peşəsi ilə tanışlıq
