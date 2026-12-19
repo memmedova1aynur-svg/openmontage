@@ -94,8 +94,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 12. Güllərə qulluq edək
 - [x] 13. Payız fəsli ilə tanışlıq
 - [x] 14. Külək necədir?
-- [ ] 15. "Yağış" hekayəsi
-- [ ] 16. Yemək dəstindən istifadə
+- [x] 15. "Yağış" hekayəsi
+- [x] 16. Yemək dəstindən istifadə
 - [ ] 18. Pişik və balaları
 - [ ] 19. Payızda təbiət
 - [ ] 20. "İt və keçi"
