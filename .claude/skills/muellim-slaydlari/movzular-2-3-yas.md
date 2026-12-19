@@ -76,8 +76,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 68. Asta tempdə qaçış
 - [x] 69. Gimnastika skamyasının üzəri ilə yeriş
 - [x] 70. Topla tapşırıqlar
-- [ ] 71. Qövsün və digər əşyaların altından sürünmə.
-- [ ] 72. Müvazinət tapşırıqları
+- [x] 71. Qövsün və digər əşyaların altından sürünmə.
+- [x] 72. Müvazinət tapşırıqları
 
 ## 2. Ətraf mühitlə tanışlıq və nitq inkişafı (70)
 - [ ] 1. Mənim bağçam
