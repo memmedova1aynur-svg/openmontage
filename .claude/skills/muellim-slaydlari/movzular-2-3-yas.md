@@ -194,8 +194,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 2. Rəngbərəng karandaşlar (gil işi)
 - [x] 3. Qırmızı və sarı şarlar
 - [x] 4. Böyük və kiçik halqalar
-- [ ] 5. Yarpağı rənglə
-- [ ] 6. Rəngli toplar
+- [x] 5. Yarpağı rənglə
+- [x] 6. Rəngli toplar
 - [ ] 7. Yağış
 - [ ] 8. Niyyət üzrə (gil işi)
 - [ ] 9. Niyyət üzrə (rəsm)
