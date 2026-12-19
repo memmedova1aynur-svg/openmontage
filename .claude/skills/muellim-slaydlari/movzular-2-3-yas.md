@@ -84,8 +84,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 2. Mənim qrupum
 - [x] 3. Tərbiyəçi və dayə ilə tanışlıq.
 - [x] 4. Qrup otağında olan əşyalarla tanışlıq.
-- [ ] 5. Səma necədir?
-- [ ] 6. Kuklanın oyuncaqları
+- [x] 5. Səma necədir?
+- [x] 6. Kuklanın oyuncaqları
 - [ ] 7. Geyimlərim
 - [ ] 8. Qrup otağında olan mebellərlə tanışlıq
 - [ ] 9. Bağça daxilində gəzinti.
