@@ -148,8 +148,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 68. Çaqqal və xoruz
 - [x] 69. Ana yurdumuz-şeiri Ə.Musa
 - [x] 70. “Heyvanlar harda yaşayir” oyun
-- [ ] 71. Günəşi müşahidə edək
-- [ ] 72. Təbiət bizim dostumuzdur
+- [x] 71. Günəşi müşahidə edək
+- [x] 72. Təbiət bizim dostumuzdur
 
 ## 3. Sensor tərbiyə (36)
 - [ ] 1. Şarlarla tanışlıq
