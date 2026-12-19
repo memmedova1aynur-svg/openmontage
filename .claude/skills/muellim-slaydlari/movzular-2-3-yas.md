@@ -174,8 +174,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 20. Saplara bağlanmış şarlar.
 - [x] 21. Əşyaları böyük və kiçikliyinə görə ayırmaq.
 - [x] 22. Gizlədilən nədir ?
-- [ ] 23. Halqalar
-- [ ] 24. Domino (meyvələr)
+- [x] 23. Halqalar
+- [x] 24. Domino (meyvələr)
 - [ ] 25. Dadından tanı (oyun)
 - [ ] 26. Mənim sarı cücələrim
 - [ ] 27. Tap gətir
