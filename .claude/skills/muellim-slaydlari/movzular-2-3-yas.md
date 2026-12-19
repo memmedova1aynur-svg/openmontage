@@ -112,8 +112,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 31. Akvariumda nə yaşayır
 - [x] 32. Balığın nəyi var
 - [x] 33. Yolka oyuncaqları
-- [ ] 34. "Lovğa tülkü" nağılı
-- [ ] 35. Qış fəsli ilə tanışlıq
+- [x] 34. "Lovğa tülkü" nağılı
+- [x] 35. Qış fəsli ilə tanışlıq
 - [ ] 36. “Qış” şeiri
 - [ ] 37. Quşlar bizim dostumuzdur
 - [ ] 38. Qışlayan quşlar
