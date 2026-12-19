@@ -136,8 +136,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 55. “Səliqəli olmaq lazımdır” (hekayə)
 - [x] 56. Mən rəngləri tanıyıram-şeiri
 - [x] 57. Ev heyvanları
-- [ ] 59. “Dovşanın ad günü”
-- [ ] 60. “Ayı və bal arısı“ nağılı
+- [x] 59. “Dovşanın ad günü”
+- [x] 60. “Ayı və bal arısı“ nağılı
 - [ ] 61. Lalə hekayəsi
 - [ ] 62. Gül güllükdə
 - [ ] 63. Avtomobil
