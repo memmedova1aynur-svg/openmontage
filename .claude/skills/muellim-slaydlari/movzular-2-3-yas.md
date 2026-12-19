@@ -22,8 +22,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 14. Pəncə üstü bir-birinin ardınca qaçış
 - [x] 15. topu kim tez götürər
 - [x] 16. Bayrağın yanına kim tez çatar
-- [ ] 17. Qatarla səyahət
-- [ ] 18. Halqadan keç
+- [x] 17. Qatarla səyahət
+- [x] 18. Halqadan keç
 - [ ] 19. Topu tut
 - [ ] 20. Halqanı tut
 - [ ] 21. 30.sm ölçüdə olan əşyanı əlində daşıyaraq yeriyir.
@@ -96,7 +96,7 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 14. Külək necədir?
 - [x] 15. "Yağış" hekayəsi
 - [x] 16. Yemək dəstindən istifadə
-- [ ] 18. Pişik və balaları
+- [x] 18. Pişik və balaları
 - [ ] 19. Payızda təbiət
 - [ ] 20. "İt və keçi"
 - [ ] 21. "Meyvələr"
@@ -168,8 +168,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 14. Rəngli toplar
 - [x] 15. Topları səbətə yığ
 - [x] 16. Bayraqlarla oyun
-- [ ] 17. İki oxşar əşyanın seçilməsi
-- [ ] 18. Kubiklərin bir-birinin yanına düzülməsi.
+- [x] 17. İki oxşar əşyanın seçilməsi
+- [x] 18. Kubiklərin bir-birinin yanına düzülməsi.
 - [ ] 19. Böyük və kiçik
 - [ ] 20. Saplara bağlanmış şarlar.
 - [ ] 21. Əşyaları böyük və kiçikliyinə görə ayırmaq.
@@ -206,8 +206,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 14. Dovşanı kökə qonaq edək
 - [x] 15. Dəniz
 - [x] 16. Gəlinciklər üçün peçenye hazırlayaq
-- [ ] 17. Yolka oyuncaqları
-- [ ] 18. Yolkanın bəzədilməsi (applikasiya)
+- [x] 17. Yolka oyuncaqları
+- [x] 18. Yolkanın bəzədilməsi (applikasiya)
 - [ ] 19. Hasar tikmək
 - [ ] 20. Qar
 - [ ] 21. Qar topası
