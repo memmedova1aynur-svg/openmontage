@@ -60,8 +60,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 52. Düzünə və ilanvari yeriş.
 - [x] 53. Maili taxtanın üzəri ilə yeriş.
 - [x] 54. Xəttin üzərində bir ayaqla tullanma.
-- [ ] 55. Topla tapşırıqlar
-- [ ] 56. İlanvari qaçış.
+- [x] 55. Topla tapşırıqlar
+- [x] 56. İlanvari qaçış.
 - [ ] 57. Topu döşəməyə, divara vurmaq.
 - [ ] 58. Qövsün altından sürünmə.
 - [ ] 59. Cüt-cüt düzülmə.
