@@ -38,8 +38,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 30. 3-4 əşya arasından ilanvari yeriş.
 - [x] 31. Müəyyən istiqamətdə cüt-cüt yeriş.
 - [x] 32. Əşyalar arasından qaçış
-- [ ] 33. Böyüklərin köməyi ilə pilləkənlə qalxıb -düşmək.
-- [ ] 34. Gimnastika skamyası üzəri ilə yeriş.
+- [x] 33. Böyüklərin köməyi ilə pilləkənlə qalxıb -düşmək.
+- [x] 34. Gimnastika skamyası üzəri ilə yeriş.
 - [ ] 35. Yerindən uzununa hoppanma.
 - [ ] 36. İstiqaməti gözləməklə topu diyirlətmə.
 - [ ] 37. Maili taxta lövhənin üzəri ilə sürünmə.
