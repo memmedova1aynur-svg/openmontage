@@ -118,8 +118,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 37. Quşlar bizim dostumuzdur
 - [x] 38. Qışlayan quşlar
 - [x] 39. Tərəvəzlərlə tanışlıq
-- [ ] 40. Kök və cuğundur
-- [ ] 41. “Səsindən tanı” oyunu
+- [x] 40. Kök və cuğundur
+- [x] 41. “Səsindən tanı” oyunu
 - [ ] 42. Daha uşaq deyiləm şeiri
 - [ ] 43. Qış geyimləri
 - [ ] 44. “Qar” şeirinin oxunması
