@@ -7,4 +7,4 @@ slug=$(node -e "console.log(require('$D/$S').slug)"); n=$(node -e "console.log(S
 for i in 1 2; do out=$(bash "$D/scripts/build.sh" "$D/$S" $O 2>&1); echo "$out" | grep -q MISSING || break; done
 echo "$out" | grep -E "MISSING|not found" || true
 cd $O; rm -f q-*.png; pdftoppm -r 40 -png $slug.pdf q; montage q-*.png -tile 4x3 -geometry +4+4 sheet.png
-f=$SP/out/$n-${slug#*-}.pdf; cp $slug.pdf $f; echo "$f"
+p=$(basename $S .json); p=${p%%[0-9]*}; case $p in e) pre="Etraf-";; s) pre="Sensor-";; t) pre="Tesviri-";; *) pre="";; esac; f=$SP/out/$pre$n-${slug#*-}.pdf; cp $slug.pdf $f; echo "$f"

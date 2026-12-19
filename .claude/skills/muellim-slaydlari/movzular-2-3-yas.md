@@ -80,34 +80,34 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 72. Müvazinət tapşırıqları
 
 ## 2. Ətraf mühitlə tanışlıq və nitq inkişafı (70)
-- [ ] 1. Mənim bağçam
-- [ ] 2. Mənim qrupum
+- [x] 1. Mənim bağçam
+- [x] 2. Mənim qrupum
 - [ ] 3. Tərbiyəçi və dayə ilə tanışlıq.
 - [ ] 4. Qrup otağında olan əşyalarla tanışlıq.
-- [x] 5. Səma necədir?
-- [x] 6. Kuklanın oyuncaqları
-- [x] 7. Geyimlərim
-- [x] 8. Qrup otağında olan mebellərlə tanışlıq
-- [x] 9. Bağça daxilində gəzinti.
-- [x] 10. Dayənin əməyi ilə Tanışlıq
-- [x] 11. İlkin ünsiyyət bacarıqları.(salam ,sağ ol )
-- [x] 12. Güllərə qulluq edək
-- [x] 13. Payız fəsli ilə tanışlıq
-- [x] 14. Külək necədir?
-- [x] 15. "Yağış" hekayəsi
-- [x] 16. Yemək dəstindən istifadə
-- [x] 18. Pişik və balaları
-- [x] 19. Payızda təbiət
-- [x] 20. "İt və keçi"
-- [x] 21. "Meyvələr"
-- [x] 22. “Dadından tanı “oyunu
-- [x] 23. İti adlandır (didaktik oyun)
-- [x] 24. "Tülkü və çaqqal"
-- [x] 25. Səma və buludların müşahidəsi
-- [x] 26. Keçim (əyləncə)
-- [x] 27. Akvariumda nə yaşayır
-- [x] 28. Şəxsi gigiyena qaydaları
-- [x] 29. Qaşıq və fincandan istifadə
+- [ ] 5. Səma necədir?
+- [ ] 6. Kuklanın oyuncaqları
+- [ ] 7. Geyimlərim
+- [ ] 8. Qrup otağında olan mebellərlə tanışlıq
+- [ ] 9. Bağça daxilində gəzinti.
+- [ ] 10. Dayənin əməyi ilə Tanışlıq
+- [ ] 11. İlkin ünsiyyət bacarıqları.(salam ,sağ ol )
+- [ ] 12. Güllərə qulluq edək
+- [ ] 13. Payız fəsli ilə tanışlıq
+- [ ] 14. Külək necədir?
+- [ ] 15. "Yağış" hekayəsi
+- [ ] 16. Yemək dəstindən istifadə
+- [ ] 18. Pişik və balaları
+- [ ] 19. Payızda təbiət
+- [ ] 20. "İt və keçi"
+- [ ] 21. "Meyvələr"
+- [ ] 22. “Dadından tanı “oyunu
+- [ ] 23. İti adlandır (didaktik oyun)
+- [ ] 24. "Tülkü və çaqqal"
+- [ ] 25. Səma və buludların müşahidəsi
+- [ ] 26. Keçim (əyləncə)
+- [ ] 27. Akvariumda nə yaşayır
+- [ ] 28. Şəxsi gigiyena qaydaları
+- [ ] 29. Qaşıq və fincandan istifadə
 - [ ] 30. Elementar təhlükəsizlik qaydaları.
 - [ ] 31. Akvariumda nə yaşayır
 - [ ] 32. Balığın nəyi var
@@ -156,31 +156,31 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [ ] 2. Şarları diyirlət
 - [ ] 3. Tap gətir
 - [ ] 4. Bu rəngdə şarı diyirlət
-- [x] 5. Bir və çox anlayışları
-- [x] 6. Qabların ağzını ört
-- [x] 7. Ölçü anlayışları
-- [x] 8. Bayraqları gətir
-- [x] 9. Fiqurları yuvaya qoy
-- [x] 10. Oxşar rəngli şarları seç
-- [x] 11. Kubları bir-birinin üzərinə qoy
-- [x] 12. Parlaq rənglərə görə əşyaları göstər.
-- [x] 13. Məkana bələdlilik
-- [x] 14. Rəngli toplar
-- [x] 15. Topları səbətə yığ
-- [x] 16. Bayraqlarla oyun
-- [x] 17. İki oxşar əşyanın seçilməsi
-- [x] 18. Kubiklərin bir-birinin yanına düzülməsi.
-- [x] 19. Böyük və kiçik
-- [x] 20. Saplara bağlanmış şarlar.
-- [x] 21. Əşyaları böyük və kiçikliyinə görə ayırmaq.
-- [x] 22. Gizlədilən nədir ?
-- [x] 23. Halqalar
-- [x] 24. Domino (meyvələr)
-- [x] 25. Dadından tanı (oyun)
-- [x] 26. Mənim sarı cücələrim
-- [x] 27. Tap gətir
-- [x] 28. Ayıları çaya qonaq edək
-- [x] 29. Heyvan balaları (oyuncaq)
+- [ ] 5. Bir və çox anlayışları
+- [ ] 6. Qabların ağzını ört
+- [ ] 7. Ölçü anlayışları
+- [ ] 8. Bayraqları gətir
+- [ ] 9. Fiqurları yuvaya qoy
+- [ ] 10. Oxşar rəngli şarları seç
+- [ ] 11. Kubları bir-birinin üzərinə qoy
+- [ ] 12. Parlaq rənglərə görə əşyaları göstər.
+- [ ] 13. Məkana bələdlilik
+- [ ] 14. Rəngli toplar
+- [ ] 15. Topları səbətə yığ
+- [ ] 16. Bayraqlarla oyun
+- [ ] 17. İki oxşar əşyanın seçilməsi
+- [ ] 18. Kubiklərin bir-birinin yanına düzülməsi.
+- [ ] 19. Böyük və kiçik
+- [ ] 20. Saplara bağlanmış şarlar.
+- [ ] 21. Əşyaları böyük və kiçikliyinə görə ayırmaq.
+- [ ] 22. Gizlədilən nədir ?
+- [ ] 23. Halqalar
+- [ ] 24. Domino (meyvələr)
+- [ ] 25. Dadından tanı (oyun)
+- [ ] 26. Mənim sarı cücələrim
+- [ ] 27. Tap gətir
+- [ ] 28. Ayıları çaya qonaq edək
+- [ ] 29. Heyvan balaları (oyuncaq)
 - [ ] 30. Qəribə torba
 - [ ] 31. Rəngli papaqlar
 - [ ] 32. Gizlədilən nədir?
@@ -194,31 +194,31 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [ ] 2. Rəngbərəng karandaşlar (gil işi)
 - [ ] 3. Qırmızı və sarı şarlar
 - [ ] 4. Böyük və kiçik halqalar
-- [x] 5. Yarpağı rənglə
-- [x] 6. Rəngli toplar
-- [x] 7. Yağış
-- [x] 8. Niyyət üzrə (gil işi)
-- [x] 9. Niyyət üzrə (rəsm)
-- [x] 10. Top
-- [x] 11. Yol
-- [x] 12. Niyyət üzrə (gil işi)
-- [x] 13. Niyyət üzrə (rəsm)
-- [x] 14. Dovşanı kökə qonaq edək
-- [x] 15. Dəniz
-- [x] 16. Gəlinciklər üçün peçenye hazırlayaq
-- [x] 17. Yolka oyuncaqları
-- [x] 18. Yolkanın bəzədilməsi (applikasiya)
-- [x] 19. Hasar tikmək
-- [x] 20. Qar
-- [x] 21. Qar topası
-- [x] 22. Şam ağacı (applikasiya)
-- [x] 23. Qaraj qurmaq
-- [x] 24. Akvariumda üzən balıqlar
-- [x] 25. Rəngli yumurtalar
-- [x] 26. Almaları öz rəngində olan səbətə yığaq
-- [x] 27. Körpü tikmək
-- [x] 28. Tumurcuqlanmış ağac
-- [x] 29. Niyyət üzrə (gil işi)
+- [ ] 5. Yarpağı rənglə
+- [ ] 6. Rəngli toplar
+- [ ] 7. Yağış
+- [ ] 8. Niyyət üzrə (gil işi)
+- [ ] 9. Niyyət üzrə (rəsm)
+- [ ] 10. Top
+- [ ] 11. Yol
+- [ ] 12. Niyyət üzrə (gil işi)
+- [ ] 13. Niyyət üzrə (rəsm)
+- [ ] 14. Dovşanı kökə qonaq edək
+- [ ] 15. Dəniz
+- [ ] 16. Gəlinciklər üçün peçenye hazırlayaq
+- [ ] 17. Yolka oyuncaqları
+- [ ] 18. Yolkanın bəzədilməsi (applikasiya)
+- [ ] 19. Hasar tikmək
+- [ ] 20. Qar
+- [ ] 21. Qar topası
+- [ ] 22. Şam ağacı (applikasiya)
+- [ ] 23. Qaraj qurmaq
+- [ ] 24. Akvariumda üzən balıqlar
+- [ ] 25. Rəngli yumurtalar
+- [ ] 26. Almaları öz rəngində olan səbətə yığaq
+- [ ] 27. Körpü tikmək
+- [ ] 28. Tumurcuqlanmış ağac
+- [ ] 29. Niyyət üzrə (gil işi)
 - [ ] 30. Çəmənlikdə göbələklər
 - [ ] 31. Qüllə qurmaq
 - [ ] 32. Ot, çəmən
