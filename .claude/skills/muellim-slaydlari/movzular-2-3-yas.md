@@ -100,8 +100,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 19. Payızda təbiət
 - [x] 20. "İt və keçi"
 - [x] 21. "Meyvələr"
-- [ ] 22. “Dadından tanı “oyunu
-- [ ] 23. İti adlandır (didaktik oyun)
+- [x] 22. “Dadından tanı “oyunu
+- [x] 23. İti adlandır (didaktik oyun)
 - [ ] 24. "Tülkü və çaqqal"
 - [ ] 25. Səma və buludların müşahidəsi
 - [ ] 26. Keçim (əyləncə)
