@@ -221,8 +221,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [ ] 29. Niyyət üzrə (gil işi)
 - [x] 30. Çəmənlikdə göbələklər
 - [x] 31. Qüllə qurmaq
-- [ ] 32. Ot, çəmən
-- [ ] 33. Çiyələk
+- [x] 32. Ot, çəmən
+- [x] 33. Çiyələk
 - [ ] 34. Niyyət üzrə (quraşdırma)
 - [ ] 35. Niyyət üzrə (applikasiya)
 - [ ] 36. Niyyət üzrə (gil işi)
