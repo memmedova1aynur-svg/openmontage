@@ -106,8 +106,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 25. Səma və buludların müşahidəsi
 - [x] 26. Keçim (əyləncə)
 - [x] 27. Akvariumda nə yaşayır
-- [ ] 28. Şəxsi gigiyena qaydaları
-- [ ] 29. Qaşıq və fincandan istifadə
+- [x] 28. Şəxsi gigiyena qaydaları
+- [x] 29. Qaşıq və fincandan istifadə
 - [ ] 30. Elementar təhlükəsizlik qaydaları.
 - [ ] 31. Akvariumda nə yaşayır
 - [ ] 32. Balığın nəyi var
