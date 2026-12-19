@@ -216,8 +216,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 24. Akvariumda üzən balıqlar
 - [x] 25. Rəngli yumurtalar
 - [x] 26. Almaları öz rəngində olan səbətə yığaq
-- [ ] 27. Körpü tikmək
-- [ ] 28. Tumurcuqlanmış ağac
+- [x] 27. Körpü tikmək
+- [x] 28. Tumurcuqlanmış ağac
 - [ ] 29. Niyyət üzrə (gil işi)
 - [ ] 30. Çəmənlikdə göbələklər
 - [ ] 31. Qüllə qurmaq
