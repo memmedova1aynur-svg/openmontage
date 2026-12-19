@@ -20,6 +20,22 @@ Bu qaydaları istifadəçi 2026-11 — 2026-12 aylarında verib və təsdiqləyi
 2. **"Aha / düzəlt göndər" deyəndə**, qur → özün vizual yoxla → göndər.
 3. **Bir neçə material gələndə**, hər materialı **ayrı mesajla, sırası ilə** göndər (1/7, 2/7…). Bir materialın bütün versiyaları göndərilib qurtarandan sonra növbətiyə keç. Qruplaşdırıb az sayda mesajla göndərmə.
 
+## Sıfırdan dərs hazırlamaq (mövzu və ya prompt ilə)
+- İstifadəçi yalnız mövzu verə bilər, məsələn "Rənglər, 3–4 yaş". Eyni dizaynla, eyni quruluşla, PPTX + PDF hazırla.
+- Yaş qrupu verilməyibsə, bir dəfə soruş. Müddət verilməyibsə, 20–25 dəqiqə götür.
+- Şəkil yaradılmır. Hər şey native fiqurlarla çəkilir. İstifadəçi öz şəklini göndərsə, kəsik deyilsə və aydındırsa, onu işlət.
+- **Quruluş:**
+  - üz qabığı;
+  - plan (4 mərhələ);
+  - Müəllim üçün: məqsəd və materiallar;
+  - Motivasiya (oyunla, sirrlə);
+  - Dərketmə, içində dialoq sualları;
+  - Tətbiqetmə: 2–3 tapşırıq və hərəkətli didaktik oyun;
+  - Yekun: "Nə öyrəndik?" və refleksiya;
+  - "Afərin!".
+  - Cəmi 14–16 slayd.
+- Məzmun yaşa uyğun olmalı və mövzu diapazonunda qalmalıdır. Hər slaydın qeydlər hissəsində müəllimin nə deyəcəyi və cavablar yazılır.
+
 ## Nə hazırlanır
 - **Uşaq dərs slaydları:**
   - `<slug>-slaydlar.pptx`: 16:9 PowerPoint.
