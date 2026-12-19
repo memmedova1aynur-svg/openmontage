@@ -160,3 +160,4 @@ Bu qaydaları istifadəçi 2026-11 — 2026-12 aylarında verib və təsdiqləyi
 - **"Niyyət üzrə" mövzuları** sərbəst mövzudur. Planın mövsümünə uyğun mövzu seç və başlıqda "(niyyət üzrə)" yaz.
 - **Bitəndə:** 2–3 yaş bitəndə planlı tapşırığı söndür və istifadəçiyə yekun hesabatı yaz. Növbəti yaş qrupuna yalnız istifadəçi deyəndə keçilir.
 - Planlı tapşırıq: `trig_01FoGiKG3fK2rVnx7DuuS8Fs`. Hər saat :39-da bu söhbətə yazır, hər dəfə 10 mövzu hazırlanır.
+- İstifadəçi istəyi (2026-12-19): "Hər 5 dəqiqədə bir mövzu" — söhbət aktiv olanda mövzuları dayanmadan bir-bir hazırla: spec → `scripts/run1.sh specs/2-3/hNN.json` → kontakt vərəqinə bax → PDF-i göndər → dərhal növbəti. Saatlıq tapşırıq ehtiyat kimi qalır.

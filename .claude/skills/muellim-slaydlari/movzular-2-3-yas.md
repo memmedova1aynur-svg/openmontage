@@ -10,9 +10,9 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 2. Dağınıq halda qaçış
 - [x] 3. Topu diyirlətmək
 - [x] 4. Yerində hoppanma
-- [ ] 5. İki xətt arasından addımlama
-- [ ] 6. Qalxıb-oturmaq
-- [ ] 7. 3-4 metr məsafədə qaçış
+- [x] 5. İki xətt arasından addımlama
+- [x] 6. Qalxıb-oturmaq
+- [x] 7. 3-4 metr məsafədə qaçış
 - [ ] 8. Topu iki əllə bir-birinə diyirlətmə.
 - [ ] 9. Sərbəst yeriş
 - [ ] 10. Bir-birinin ardınca dağınıq yeriş.
@@ -84,9 +84,9 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [ ] 2. Mənim qrupum
 - [ ] 3. Tərbiyəçi və dayə ilə tanışlıq.
 - [ ] 4. Qrup otağında olan əşyalarla tanışlıq.
-- [ ] 5. Səma necədir?
-- [ ] 6. Kuklanın oyuncaqları
-- [ ] 7. Geyimlərim
+- [x] 5. Səma necədir?
+- [x] 6. Kuklanın oyuncaqları
+- [x] 7. Geyimlərim
 - [ ] 8. Qrup otağında olan mebellərlə tanışlıq
 - [ ] 9. Bağça daxilində gəzinti.
 - [ ] 10. Dayənin əməyi ilə Tanışlıq
@@ -156,9 +156,9 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [ ] 2. Şarları diyirlət
 - [ ] 3. Tap gətir
 - [ ] 4. Bu rəngdə şarı diyirlət
-- [ ] 5. Bir və çox anlayışları
-- [ ] 6. Qabların ağzını ört
-- [ ] 7. Ölçü anlayışları
+- [x] 5. Bir və çox anlayışları
+- [x] 6. Qabların ağzını ört
+- [x] 7. Ölçü anlayışları
 - [ ] 8. Bayraqları gətir
 - [ ] 9. Fiqurları yuvaya qoy
 - [ ] 10. Oxşar rəngli şarları seç
@@ -194,9 +194,9 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [ ] 2. Rəngbərəng karandaşlar (gil işi)
 - [ ] 3. Qırmızı və sarı şarlar
 - [ ] 4. Böyük və kiçik halqalar
-- [ ] 5. Yarpağı rənglə
-- [ ] 6. Rəngli toplar
-- [ ] 7. Yağış
+- [x] 5. Yarpağı rənglə
+- [x] 6. Rəngli toplar
+- [x] 7. Yağış
 - [ ] 8. Niyyət üzrə (gil işi)
 - [ ] 9. Niyyət üzrə (rəsm)
 - [ ] 10. Top
