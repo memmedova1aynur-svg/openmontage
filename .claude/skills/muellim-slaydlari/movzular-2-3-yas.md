@@ -144,8 +144,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 64. Hansı nəqliyyat növü suda üzür?
 - [x] 65. Aşpaz peşəsi ilə tanışlıq
 - [x] 66. Həkimin işi ilə tanışlıq
-- [ ] 67. Qumla tanışlıq
-- [ ] 68. Çaqqal və xoruz
+- [x] 67. Qumla tanışlıq
+- [x] 68. Çaqqal və xoruz
 - [ ] 69. Ana yurdumuz-şeiri Ə.Musa
 - [ ] 70. “Heyvanlar harda yaşayir” oyun
 - [ ] 71. Günəşi müşahidə edək
