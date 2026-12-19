@@ -110,8 +110,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 29. Qaşıq və fincandan istifadə
 - [x] 30. Elementar təhlükəsizlik qaydaları.
 - [x] 31. Akvariumda nə yaşayır
-- [ ] 32. Balığın nəyi var
-- [ ] 33. Yolka oyuncaqları
+- [x] 32. Balığın nəyi var
+- [x] 33. Yolka oyuncaqları
 - [ ] 34. "Lovğa tülkü" nağılı
 - [ ] 35. Qış fəsli ilə tanışlıq
 - [ ] 36. “Qış” şeiri
