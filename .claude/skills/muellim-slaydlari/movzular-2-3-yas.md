@@ -90,8 +90,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 8. Qrup otağında olan mebellərlə tanışlıq
 - [x] 9. Bağça daxilində gəzinti.
 - [x] 10. Dayənin əməyi ilə Tanışlıq
-- [ ] 11. İlkin ünsiyyət bacarıqları.(salam ,sağ ol )
-- [ ] 12. Güllərə qulluq edək
+- [x] 11. İlkin ünsiyyət bacarıqları.(salam ,sağ ol )
+- [x] 12. Güllərə qulluq edək
 - [ ] 13. Payız fəsli ilə tanışlıq
 - [ ] 14. Külək necədir?
 - [ ] 15. "Yağış" hekayəsi
