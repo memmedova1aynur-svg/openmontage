@@ -210,8 +210,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 18. Yolkanın bəzədilməsi (applikasiya)
 - [x] 19. Hasar tikmək
 - [x] 20. Qar
-- [ ] 21. Qar topası
-- [ ] 22. Şam ağacı (applikasiya)
+- [x] 21. Qar topası
+- [x] 22. Şam ağacı (applikasiya)
 - [ ] 23. Qaraj qurmaq
 - [ ] 24. Akvariumda üzən balıqlar
 - [ ] 25. Rəngli yumurtalar
