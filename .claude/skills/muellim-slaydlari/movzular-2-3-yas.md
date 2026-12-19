@@ -184,8 +184,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 30. Qəribə torba
 - [x] 31. Rəngli papaqlar
 - [x] 32. Gizlədilən nədir?
-- [ ] 33. Oxşar əşyaların seçilməsi.
-- [ ] 34. Domino (tərəvəzlər)
+- [x] 33. Oxşar əşyaların seçilməsi.
+- [x] 34. Domino (tərəvəzlər)
 - [ ] 35. Böyük ,kiçik anlayışları
 - [ ] 36. "Bir" və "Çox" anlayışları
 
