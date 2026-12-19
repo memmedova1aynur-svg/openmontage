@@ -152,8 +152,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 72. Təbiət bizim dostumuzdur
 
 ## 3. Sensor tərbiyə (36)
-- [ ] 1. Şarlarla tanışlıq
-- [ ] 2. Şarları diyirlət
+- [x] 1. Şarlarla tanışlıq
+- [x] 2. Şarları diyirlət
 - [ ] 3. Tap gətir
 - [ ] 4. Bu rəngdə şarı diyirlət
 - [ ] 5. Bir və çox anlayışları
