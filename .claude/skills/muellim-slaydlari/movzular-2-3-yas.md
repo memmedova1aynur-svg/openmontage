@@ -178,8 +178,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 24. Domino (meyvələr)
 - [x] 25. Dadından tanı (oyun)
 - [x] 26. Mənim sarı cücələrim
-- [ ] 27. Tap gətir
-- [ ] 28. Ayıları çaya qonaq edək
+- [x] 27. Tap gətir
+- [x] 28. Ayıları çaya qonaq edək
 - [ ] 29. Heyvan balaları (oyuncaq)
 - [ ] 30. Qəribə torba
 - [ ] 31. Rəngli papaqlar
