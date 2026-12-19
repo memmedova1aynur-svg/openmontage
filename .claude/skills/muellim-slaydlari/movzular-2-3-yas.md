@@ -102,8 +102,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 21. "Meyvələr"
 - [x] 22. “Dadından tanı “oyunu
 - [x] 23. İti adlandır (didaktik oyun)
-- [ ] 24. "Tülkü və çaqqal"
-- [ ] 25. Səma və buludların müşahidəsi
+- [x] 24. "Tülkü və çaqqal"
+- [x] 25. Səma və buludların müşahidəsi
 - [ ] 26. Keçim (əyləncə)
 - [ ] 27. Akvariumda nə yaşayır
 - [ ] 28. Şəxsi gigiyena qaydaları
