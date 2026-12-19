@@ -122,8 +122,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 41. “Səsindən tanı” oyunu
 - [x] 42. Daha uşaq deyiləm şeiri
 - [x] 43. Qış geyimləri
-- [ ] 44. “Qar” şeirinin oxunması
-- [ ] 45. Məişət əşyaları
+- [x] 44. “Qar” şeirinin oxunması
+- [x] 45. Məişət əşyaları
 - [ ] 46. Tərəvəzlərdən salat hazırlayaq
 - [ ] 47. “Günəş nə boydadı “ hekayəsi M.Namaz
 - [ ] 48. Keçi və balalar
