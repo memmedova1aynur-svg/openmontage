@@ -134,8 +134,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 53. Novruz bayramı
 - [x] 54. “Bahardır” şeir
 - [x] 55. “Səliqəli olmaq lazımdır” (hekayə)
-- [ ] 56. Mən rəngləri tanıyıram-şeiri
-- [ ] 57. Ev heyvanları
+- [x] 56. Mən rəngləri tanıyıram-şeiri
+- [x] 57. Ev heyvanları
 - [ ] 59. “Dovşanın ad günü”
 - [ ] 60. “Ayı və bal arısı“ nağılı
 - [ ] 61. Lalə hekayəsi

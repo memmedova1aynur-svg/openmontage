@@ -6,7 +6,7 @@ const OUT = process.argv[3] || '.';
 const FL = process.env.FLUENT_DIR || path.join(__dirname, 'fl');
 const p = new P(); p.defineLayout({ name: 'A4L', width: 11.69, height: 8.27 }); p.layout = 'A4L';
 const C = { bg: 'FFF8EE', navy: '1B3F65', muted: '7D6E5C', border: 'EADFCB', white: 'FFFFFF', mot: 'FFA62B', der: '3FA968', tet: '3D8BD9', yek: '8E5BC7', coral: 'E5675C', pblue: 'E3EEFB', pora: 'FFEBD2', pgreen: 'E3F4E8', ppur: 'EFE6F9', ppink: 'FCEBE9' };
-const PAST = [C.pblue, C.pgreen, C.pora, C.ppur]; const ACC = [C.tet, C.der, C.mot, C.yek];
+const PAST = [C.pblue, C.pgreen, C.pora, C.ppur]; const ACC0 = [C.tet, C.der, C.mot, C.yek]; const ACC = spec.neutralLabels ? [C.navy, C.navy, C.navy, C.navy] : ACC0;
 const F = 'Inter', S = p.ShapeType, W = 11.69, H = 8.27;
 const TOPIC = `${spec.title} · ${spec.age}`;
 let n = 0; const missing = new Set();
@@ -67,7 +67,7 @@ const L = spec;
 { const d = L.concept, s = page('Dərketmə', C.der, d.title, d.sub, d.notes); corner(s, d.corner);
   const k = d.visual.length, w = 10.59; card(s, 0.55, 2.15, w, 2.75); const cw = w / k;
   d.visual.forEach((v, i) => { const x = 0.55 + i * cw; icon(s, v[0], x + (cw - 1.55) / 2, 2.3, 1.55); T(s, v[1], x + 0.1, 3.95, cw - 0.2, 0.75, { fontSize: 17, bold: true, align: 'center', color: ACC[i % 4] }); });
-  d.facts.slice(0, 2).forEach((f, i) => { const x = 0.55 + i * 5.39, col = [C.der, C.coral][i]; card(s, x, 5.1, 5.2, 1.5); s.addShape(S.rect, { x, y: 5.3, w: 0.12, h: 1.1, fill: { color: col }, line: { color: col, width: 0 } }); T(s, f, x + 0.35, 5.1, 4.7, 1.5, { fontSize: 19, bold: true, color: col }); });
+  d.facts.slice(0, 2).forEach((f, i) => { const x = 0.55 + i * 5.39, col = [C.der, C.coral][i]; card(s, x, 5.1, 5.2, 1.5); s.addShape(S.rect, { x, y: 5.3, w: 0.12, h: 1.1, fill: { color: col }, line: { color: col, width: 0 } }); T(s, f, x + 0.35, 5.1, 4.7, 1.5, { fontSize: 19, bold: true, color: L.neutralLabels ? C.navy : col }); });
   roles(s, d); }
 // 5 Dialoq
 { const d = L.dialog, s = page('Dərketmə · Dialoq', C.der, d.title || 'Gəlin, danışaq!', d.sub || 'Qısa suallar, qısa cavablar.', d.notes); corner(s, 'Thinking face');
