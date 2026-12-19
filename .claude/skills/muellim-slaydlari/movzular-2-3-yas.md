@@ -140,8 +140,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 60. “Ayı və bal arısı“ nağılı
 - [x] 61. Lalə hekayəsi
 - [x] 62. Gül güllükdə
-- [ ] 63. Avtomobil
-- [ ] 64. Hansı nəqliyyat növü suda üzür?
+- [x] 63. Avtomobil
+- [x] 64. Hansı nəqliyyat növü suda üzür?
 - [ ] 65. Aşpaz peşəsi ilə tanışlıq
 - [ ] 66. Həkimin işi ilə tanışlıq
 - [ ] 67. Qumla tanışlıq
