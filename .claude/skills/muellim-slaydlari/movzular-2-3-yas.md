@@ -208,8 +208,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 16. Gəlinciklər üçün peçenye hazırlayaq
 - [x] 17. Yolka oyuncaqları
 - [x] 18. Yolkanın bəzədilməsi (applikasiya)
-- [ ] 19. Hasar tikmək
-- [ ] 20. Qar
+- [x] 19. Hasar tikmək
+- [x] 20. Qar
 - [ ] 21. Qar topası
 - [ ] 22. Şam ağacı (applikasiya)
 - [ ] 23. Qaraj qurmaq
