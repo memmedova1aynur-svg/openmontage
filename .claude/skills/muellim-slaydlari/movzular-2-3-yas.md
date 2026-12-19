@@ -162,8 +162,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 8. Bayraqları gətir
 - [x] 9. Fiqurları yuvaya qoy
 - [x] 10. Oxşar rəngli şarları seç
-- [ ] 11. Kubları bir-birinin üzərinə qoy
-- [ ] 12. Parlaq rənglərə görə əşyaları göstər.
+- [x] 11. Kubları bir-birinin üzərinə qoy
+- [x] 12. Parlaq rənglərə görə əşyaları göstər.
 - [ ] 13. Məkana bələdlilik
 - [ ] 14. Rəngli toplar
 - [ ] 15. Topları səbətə yığ
