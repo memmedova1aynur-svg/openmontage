@@ -125,3 +125,22 @@ Bu qaydaları istifadəçi 2026-11 — 2026-12 aylarında verib və təsdiqləyi
   - `pdftoppm -r 40..60` + `montage` ilə hər slayda özün bax: daşma, üst-üstə düşmə, kəsik, kartdan çıxan element olmasın.
   - `pdftotext | grep` ilə səhv sözləri yoxla.
 - **Göndərmə:** `SendUserFile`, qısa Azərbaycanca başlıqla. Sonra nə dəyişdiyini və istifadəçinin nəyi yoxlamalı olduğunu qısa yaz.
+
+## Perspektiv plan üzrə seriya (2026-12-19-dan)
+- İstifadəçi perspektiv planın bütün mövzularını sıra ilə hazırlatdırır. Başlanğıc 2–3 yaş qrupudur.
+- Siyahı və gediş `movzular-2-3-yas.md` faylındadır. Hər mövzu göndəriləndən sonra `[x]` qoy, commit və push et.
+- Sıra sənəddəki kimidir:
+  1. Hərəkətlərin inkişafı (72);
+  2. Ətraf mühitlə tanışlıq və nitq inkişafı;
+  3. Sensor tərbiyə;
+  4. Təsviri fəaliyyət.
+- **2–3 yaş üçün uyğunlaşdırma:**
+  - məşğələ 15 dəqiqədir;
+  - cümlələr çox qısadır, cavablar 1–2 sözlük olur;
+  - oyuncaq personaj işlət (ayıcıq, dovşan);
+  - hərəkət və təkrar çox olsun;
+  - riyazi anlayışlar yalnız "bir–çox", "böyük–kiçik" səviyyəsində olur.
+- **Hərəkət məşğələləri** üçün materialı oyun-hekayə kimi qur.
+  - Nümunə: `scripts/numune-2-3-yas-ritmle-yeris.js`.
+  - Ayaq izini özün çəkmə, pis görünür. `walking` ikonu və rəngli dairələr ("daşlar") işlət.
+- **Fayl adı:** `NN-movzu-2-3-yas.pdf/.pptx`. Hər mövzunu ayrı mesajla göndər.

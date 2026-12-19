@@ -1,0 +1,228 @@
+# 2–3 yaş · Perspektiv plan 2024–2025 — mövzular və gediş
+
+Mənbə: istifadəçinin göndərdiyi perspektiv plan (Körpələr qrupu, 2–3 yaş). Kurikulum standartları lazım deyil.
+Qayda: sənəddəki sıra ilə, hər mövzu ayrıca 12 səhifəlik A4 üfüqi PDF + PPTX. Bir yaş qrupu bitəndən sonra, istifadəçi deyəndə növbəti yaş qrupuna keçilir.
+Musiqi məşğələlərinin mövzusu sənəddə yoxdur. Sənəddə Ətraf mühit 17 və 58 nömrələri yoxdur.
+"Niyyət üzrə" (sərbəst seçim) mövzuları üçün istifadəçidən mövzu soruşulur və ya ötürülür.
+
+## 1. Hərəkətlərin inkişafı (72)
+- [x] 1. Ritmlə yeriş
+- [ ] 2. Dağınıq halda qaçış
+- [ ] 3. Topu diyirlətmək
+- [ ] 4. Yerində hoppanma
+- [ ] 5. İki xətt arasından addımlama
+- [ ] 6. Qalxıb-oturmaq
+- [ ] 7. 3-4 metr məsafədə qaçış
+- [ ] 8. Topu iki əllə bir-birinə diyirlətmə.
+- [ ] 9. Sərbəst yeriş
+- [ ] 10. Bir-birinin ardınca dağınıq yeriş.
+- [ ] 11. İrəli,geri,yanlara və yerində hoppanma.
+- [ ] 12. İpin altından sürünmə
+- [ ] 13. Sərbəst düzülmə
+- [ ] 14. Pəncə üstü bir-birinin ardınca qaçış
+- [ ] 15. topu kim tez götürər
+- [ ] 16. Bayrağın yanına kim tez çatar
+- [ ] 17. Qatarla səyahət
+- [ ] 18. Halqadan keç
+- [ ] 19. Topu tut
+- [ ] 20. Halqanı tut
+- [ ] 21. 30.sm ölçüdə olan əşyanı əlində daşıyaraq yeriyir.
+- [ ] 22. İki ayaqla irəli hoppanma
+- [ ] 23. Qövsün altından topu diyilətmə
+- [ ] 24. Halqalar arasi yeriş
+- [ ] 25. Ayaq və Əllə iməkləmək
+- [ ] 26. Əl-ələ tutaraq yeriş
+- [ ] 27. Hündürlükdən tullanma.
+- [ ] 28. Topu hədəfə diyirlətmə
+- [ ] 29. Yerindən uzununa tullanma.
+- [ ] 30. 3-4 əşya arasından ilanvari yeriş.
+- [ ] 31. Müəyyən istiqamətdə cüt-cüt yeriş.
+- [ ] 32. Əşyalar arasından qaçış
+- [ ] 33. Böyüklərin köməyi ilə pilləkənlə qalxıb -düşmək.
+- [ ] 34. Gimnastika skamyası üzəri ilə yeriş.
+- [ ] 35. Yerindən uzununa hoppanma.
+- [ ] 36. İstiqaməti gözləməklə topu diyirlətmə.
+- [ ] 37. Maili taxta lövhənin üzəri ilə sürünmə.
+- [ ] 38. Yarımdairə düzülmə
+- [ ] 39. Müxtəlif istiqamətə yeriş.
+- [ ] 40. Cərgədə qaçış
+- [ ] 41. Müvazinət tapşırıqları
+- [ ] 42. Yerindən iki ayaqla uzununa hoppanma.
+- [ ] 43. Skamyanın üzəri ilə sürünmə.
+- [ ] 44. Dairə üzrə yeriş.
+- [ ] 45. Müxtəlif istiqamətə qaçış
+- [ ] 46. Müvazinət tapşırıqları
+- [ ] 47. Əşyalar ətrafında və arası ilə yeriş, ensiz, kiçik əşyaların üstündən addımlama
+- [ ] 48. Topu yuxarı və bir-birinə atma.
+- [ ] 49. Qövsün altından (40sm.) sürünmə.
+- [ ] 50. Dairədə düzülmə.
+- [ ] 51. İlanvari yeriş
+- [ ] 52. Düzünə və ilanvari yeriş.
+- [ ] 53. Maili taxtanın üzəri ilə yeriş.
+- [ ] 54. Xəttin üzərində bir ayaqla tullanma.
+- [ ] 55. Topla tapşırıqlar
+- [ ] 56. İlanvari qaçış.
+- [ ] 57. Topu döşəməyə, divara vurmaq.
+- [ ] 58. Qövsün altından sürünmə.
+- [ ] 59. Cüt-cüt düzülmə.
+- [ ] 60. Əllər müxtəlif vəziyyətdə yeriş.
+- [ ] 61. Sürətli və asta yeriş
+- [ ] 62. Ensiz cığırın üstü ilə yürüş
+- [ ] 63. Növbə ilə xətlərin üstündən hoppanmaq.
+- [ ] 64. Hər iki əllə topu diyirlətmə.
+- [ ] 65. Gimnastika skamyası üzərində sürünmə.
+- [ ] 66. Bir-birinin ardınca düzülmə.
+- [ ] 67. Tapşırıqlarla (dayanmaq, çöməlmək) yeriş
+- [ ] 68. Asta tempdə qaçış
+- [ ] 69. Gimnastika skamyasının üzəri ilə yeriş
+- [ ] 70. Topla tapşırıqlar
+- [ ] 71. Qövsün və digər əşyaların altından sürünmə.
+- [ ] 72. Müvazinət tapşırıqları
+
+## 2. Ətraf mühitlə tanışlıq və nitq inkişafı (70)
+- [ ] 1. Mənim bağçam
+- [ ] 2. Mənim qrupum
+- [ ] 3. Tərbiyəçi və dayə ilə tanışlıq.
+- [ ] 4. Qrup otağında olan əşyalarla tanışlıq.
+- [ ] 5. Səma necədir?
+- [ ] 6. Kuklanın oyuncaqları
+- [ ] 7. Geyimlərim
+- [ ] 8. Qrup otağında olan mebellərlə tanışlıq
+- [ ] 9. Bağça daxilində gəzinti.
+- [ ] 10. Dayənin əməyi ilə Tanışlıq
+- [ ] 11. İlkin ünsiyyət bacarıqları.(salam ,sağ ol )
+- [ ] 12. Güllərə qulluq edək
+- [ ] 13. Payız fəsli ilə tanışlıq
+- [ ] 14. Külək necədir?
+- [ ] 15. "Yağış" hekayəsi
+- [ ] 16. Yemək dəstindən istifadə
+- [ ] 18. Pişik və balaları
+- [ ] 19. Payızda təbiət
+- [ ] 20. "İt və keçi"
+- [ ] 21. "Meyvələr"
+- [ ] 22. “Dadından tanı “oyunu
+- [ ] 23. İti adlandır (didaktik oyun)
+- [ ] 24. "Tülkü və çaqqal"
+- [ ] 25. Səma və buludların müşahidəsi
+- [ ] 26. Keçim (əyləncə)
+- [ ] 27. Akvariumda nə yaşayır
+- [ ] 28. Şəxsi gigiyena qaydaları
+- [ ] 29. Qaşıq və fincandan istifadə
+- [ ] 30. Elementar təhlükəsizlik qaydaları.
+- [ ] 31. Akvariumda nə yaşayır
+- [ ] 32. Balığın nəyi var
+- [ ] 33. Yolka oyuncaqları
+- [ ] 34. "Lovğa tülkü" nağılı
+- [ ] 35. Qış fəsli ilə tanışlıq
+- [ ] 36. “Qış” şeiri
+- [ ] 37. Quşlar bizim dostumuzdur
+- [ ] 38. Qışlayan quşlar
+- [ ] 39. Tərəvəzlərlə tanışlıq
+- [ ] 40. Kök və cuğundur
+- [ ] 41. “Səsindən tanı” oyunu
+- [ ] 42. Daha uşaq deyiləm şeiri
+- [ ] 43. Qış geyimləri
+- [ ] 44. “Qar” şeirinin oxunması
+- [ ] 45. Məişət əşyaları
+- [ ] 46. Tərəvəzlərdən salat hazırlayaq
+- [ ] 47. “Günəş nə boydadı “ hekayəsi M.Namaz
+- [ ] 48. Keçi və balalar
+- [ ] 49. Barmaqlar (əyləncə)
+- [ ] 50. Bədən üzvlərim
+- [ ] 51. Yaz gəlir
+- [ ] 52. Xoruz,toyuq və cücələri
+- [ ] 53. Novruz bayramı
+- [ ] 54. “Bahardır” şeir
+- [ ] 55. “Səliqəli olmaq lazımdır” (hekayə)
+- [ ] 56. Mən rəngləri tanıyıram-şeiri
+- [ ] 57. Ev heyvanları
+- [ ] 59. “Dovşanın ad günü”
+- [ ] 60. “Ayı və bal arısı“ nağılı
+- [ ] 61. Lalə hekayəsi
+- [ ] 62. Gül güllükdə
+- [ ] 63. Avtomobil
+- [ ] 64. Hansı nəqliyyat növü suda üzür?
+- [ ] 65. Aşpaz peşəsi ilə tanışlıq
+- [ ] 66. Həkimin işi ilə tanışlıq
+- [ ] 67. Qumla tanışlıq
+- [ ] 68. Çaqqal və xoruz
+- [ ] 69. Ana yurdumuz-şeiri Ə.Musa
+- [ ] 70. “Heyvanlar harda yaşayir” oyun
+- [ ] 71. Günəşi müşahidə edək
+- [ ] 72. Təbiət bizim dostumuzdur
+
+## 3. Sensor tərbiyə (36)
+- [ ] 1. Şarlarla tanışlıq
+- [ ] 2. Şarları diyirlət
+- [ ] 3. Tap gətir
+- [ ] 4. Bu rəngdə şarı diyirlət
+- [ ] 5. Bir və çox anlayışları
+- [ ] 6. Qabların ağzını ört
+- [ ] 7. Ölçü anlayışları
+- [ ] 8. Bayraqları gətir
+- [ ] 9. Fiqurları yuvaya qoy
+- [ ] 10. Oxşar rəngli şarları seç
+- [ ] 11. Kubları bir-birinin üzərinə qoy
+- [ ] 12. Parlaq rənglərə görə əşyaları göstər.
+- [ ] 13. Məkana bələdlilik
+- [ ] 14. Rəngli toplar
+- [ ] 15. Topları səbətə yığ
+- [ ] 16. Bayraqlarla oyun
+- [ ] 17. İki oxşar əşyanın seçilməsi
+- [ ] 18. Kubiklərin bir-birinin yanına düzülməsi.
+- [ ] 19. Böyük və kiçik
+- [ ] 20. Saplara bağlanmış şarlar.
+- [ ] 21. Əşyaları böyük və kiçikliyinə görə ayırmaq.
+- [ ] 22. Gizlədilən nədir ?
+- [ ] 23. Halqalar
+- [ ] 24. Domino (meyvələr)
+- [ ] 25. Dadından tanı (oyun)
+- [ ] 26. Mənim sarı cücələrim
+- [ ] 27. Tap gətir
+- [ ] 28. Ayıları çaya qonaq edək
+- [ ] 29. Heyvan balaları (oyuncaq)
+- [ ] 30. Qəribə torba
+- [ ] 31. Rəngli papaqlar
+- [ ] 32. Gizlədilən nədir?
+- [ ] 33. Oxşar əşyaların seçilməsi.
+- [ ] 34. Domino (tərəvəzlər)
+- [ ] 35. Böyük ,kiçik anlayışları
+- [ ] 36. "Bir" və "Çox" anlayışları
+
+## 4. Təsviri fəaliyyət (36)
+- [ ] 1. Rəngbərəng karandaşlar (rəsm)
+- [ ] 2. Rəngbərəng karandaşlar (gil işi)
+- [ ] 3. Qırmızı və sarı şarlar
+- [ ] 4. Böyük və kiçik halqalar
+- [ ] 5. Yarpağı rənglə
+- [ ] 6. Rəngli toplar
+- [ ] 7. Yağış
+- [ ] 8. Niyyət üzrə (gil işi)
+- [ ] 9. Niyyət üzrə (rəsm)
+- [ ] 10. Top
+- [ ] 11. Yol
+- [ ] 12. Niyyət üzrə (gil işi)
+- [ ] 13. Niyyət üzrə (rəsm)
+- [ ] 14. Dovşanı kökə qonaq edək
+- [ ] 15. Dəniz
+- [ ] 16. Gəlinciklər üçün peçenye hazırlayaq
+- [ ] 17. Yolka oyuncaqları
+- [ ] 18. Yolkanın bəzədilməsi (applikasiya)
+- [ ] 19. Hasar tikmək
+- [ ] 20. Qar
+- [ ] 21. Qar topası
+- [ ] 22. Şam ağacı (applikasiya)
+- [ ] 23. Qaraj qurmaq
+- [ ] 24. Akvariumda üzən balıqlar
+- [ ] 25. Rəngli yumurtalar
+- [ ] 26. Almaları öz rəngində olan səbətə yığaq
+- [ ] 27. Körpü tikmək
+- [ ] 28. Tumurcuqlanmış ağac
+- [ ] 29. Niyyət üzrə (gil işi)
+- [ ] 30. Çəmənlikdə göbələklər
+- [ ] 31. Qüllə qurmaq
+- [ ] 32. Ot, çəmən
+- [ ] 33. Çiyələk
+- [ ] 34. Niyyət üzrə (quraşdırma)
+- [ ] 35. Niyyət üzrə (applikasiya)
+- [ ] 36. Niyyət üzrə (gil işi)
