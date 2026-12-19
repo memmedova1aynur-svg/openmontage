@@ -40,8 +40,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 32. Əşyalar arasından qaçış
 - [x] 33. Böyüklərin köməyi ilə pilləkənlə qalxıb -düşmək.
 - [x] 34. Gimnastika skamyası üzəri ilə yeriş.
-- [ ] 35. Yerindən uzununa hoppanma.
-- [ ] 36. İstiqaməti gözləməklə topu diyirlətmə.
+- [x] 35. Yerindən uzununa hoppanma.
+- [x] 36. İstiqaməti gözləməklə topu diyirlətmə.
 - [ ] 37. Maili taxta lövhənin üzəri ilə sürünmə.
 - [ ] 38. Yarımdairə düzülmə
 - [ ] 39. Müxtəlif istiqamətə yeriş.
