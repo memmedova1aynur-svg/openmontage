@@ -192,8 +192,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 ## 4. Təsviri fəaliyyət (36)
 - [x] 1. Rəngbərəng karandaşlar (rəsm)
 - [x] 2. Rəngbərəng karandaşlar (gil işi)
-- [ ] 3. Qırmızı və sarı şarlar
-- [ ] 4. Böyük və kiçik halqalar
+- [x] 3. Qırmızı və sarı şarlar
+- [x] 4. Böyük və kiçik halqalar
 - [ ] 5. Yarpağı rənglə
 - [ ] 6. Rəngli toplar
 - [ ] 7. Yağış
