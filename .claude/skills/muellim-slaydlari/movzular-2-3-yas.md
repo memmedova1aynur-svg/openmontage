@@ -146,8 +146,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 66. Həkimin işi ilə tanışlıq
 - [x] 67. Qumla tanışlıq
 - [x] 68. Çaqqal və xoruz
-- [ ] 69. Ana yurdumuz-şeiri Ə.Musa
-- [ ] 70. “Heyvanlar harda yaşayir” oyun
+- [x] 69. Ana yurdumuz-şeiri Ə.Musa
+- [x] 70. “Heyvanlar harda yaşayir” oyun
 - [ ] 71. Günəşi müşahidə edək
 - [ ] 72. Təbiət bizim dostumuzdur
 
