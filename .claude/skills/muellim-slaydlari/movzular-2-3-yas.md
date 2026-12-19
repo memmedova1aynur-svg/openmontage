@@ -170,8 +170,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 16. Bayraqlarla oyun
 - [x] 17. İki oxşar əşyanın seçilməsi
 - [x] 18. Kubiklərin bir-birinin yanına düzülməsi.
-- [ ] 19. Böyük və kiçik
-- [ ] 20. Saplara bağlanmış şarlar.
+- [x] 19. Böyük və kiçik
+- [x] 20. Saplara bağlanmış şarlar.
 - [ ] 21. Əşyaları böyük və kiçikliyinə görə ayırmaq.
 - [ ] 22. Gizlədilən nədir ?
 - [ ] 23. Halqalar
