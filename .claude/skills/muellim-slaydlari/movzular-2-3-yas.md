@@ -164,8 +164,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 10. Oxşar rəngli şarları seç
 - [x] 11. Kubları bir-birinin üzərinə qoy
 - [x] 12. Parlaq rənglərə görə əşyaları göstər.
-- [ ] 13. Məkana bələdlilik
-- [ ] 14. Rəngli toplar
+- [x] 13. Məkana bələdlilik
+- [x] 14. Rəngli toplar
 - [ ] 15. Topları səbətə yığ
 - [ ] 16. Bayraqlarla oyun
 - [ ] 17. İki oxşar əşyanın seçilməsi
