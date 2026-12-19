@@ -219,8 +219,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 27. Körpü tikmək
 - [x] 28. Tumurcuqlanmış ağac
 - [ ] 29. Niyyət üzrə (gil işi)
-- [ ] 30. Çəmənlikdə göbələklər
-- [ ] 31. Qüllə qurmaq
+- [x] 30. Çəmənlikdə göbələklər
+- [x] 31. Qüllə qurmaq
 - [ ] 32. Ot, çəmən
 - [ ] 33. Çiyələk
 - [ ] 34. Niyyət üzrə (quraşdırma)
