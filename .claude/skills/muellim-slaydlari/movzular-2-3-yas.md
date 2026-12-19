@@ -126,8 +126,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 45. Məişət əşyaları
 - [x] 46. Tərəvəzlərdən salat hazırlayaq
 - [x] 47. “Günəş nə boydadı “ hekayəsi M.Namaz
-- [ ] 48. Keçi və balalar
-- [ ] 49. Barmaqlar (əyləncə)
+- [x] 48. Keçi və balalar
+- [x] 49. Barmaqlar (əyləncə)
 - [ ] 50. Bədən üzvlərim
 - [ ] 51. Yaz gəlir
 - [ ] 52. Xoruz,toyuq və cücələri
