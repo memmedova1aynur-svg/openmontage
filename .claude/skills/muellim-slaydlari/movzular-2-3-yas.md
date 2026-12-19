@@ -186,8 +186,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 32. Gizlədilən nədir?
 - [x] 33. Oxşar əşyaların seçilməsi.
 - [x] 34. Domino (tərəvəzlər)
-- [ ] 35. Böyük ,kiçik anlayışları
-- [ ] 36. "Bir" və "Çox" anlayışları
+- [x] 35. Böyük ,kiçik anlayışları
+- [x] 36. "Bir" və "Çox" anlayışları
 
 ## 4. Təsviri fəaliyyət (36)
 - [ ] 1. Rəngbərəng karandaşlar (rəsm)
