@@ -34,8 +34,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 26. Əl-ələ tutaraq yeriş
 - [x] 27. Hündürlükdən tullanma.
 - [x] 28. Topu hədəfə diyirlətmə
-- [ ] 29. Yerindən uzununa tullanma.
-- [ ] 30. 3-4 əşya arasından ilanvari yeriş.
+- [x] 29. Yerindən uzununa tullanma.
+- [x] 30. 3-4 əşya arasından ilanvari yeriş.
 - [ ] 31. Müəyyən istiqamətdə cüt-cüt yeriş.
 - [ ] 32. Əşyalar arasından qaçış
 - [ ] 33. Böyüklərin köməyi ilə pilləkənlə qalxıb -düşmək.
@@ -107,7 +107,7 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 26. Keçim (əyləncə)
 - [x] 27. Akvariumda nə yaşayır
 - [x] 28. Şəxsi gigiyena qaydaları
-- [ ] 29. Qaşıq və fincandan istifadə
+- [x] 29. Qaşıq və fincandan istifadə
 - [ ] 30. Elementar təhlükəsizlik qaydaları.
 - [ ] 31. Akvariumda nə yaşayır
 - [ ] 32. Balığın nəyi var
@@ -180,7 +180,7 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 26. Mənim sarı cücələrim
 - [x] 27. Tap gətir
 - [x] 28. Ayıları çaya qonaq edək
-- [ ] 29. Heyvan balaları (oyuncaq)
+- [x] 29. Heyvan balaları (oyuncaq)
 - [ ] 30. Qəribə torba
 - [ ] 31. Rəngli papaqlar
 - [ ] 32. Gizlədilən nədir?
@@ -218,7 +218,7 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 26. Almaları öz rəngində olan səbətə yığaq
 - [x] 27. Körpü tikmək
 - [x] 28. Tumurcuqlanmış ağac
-- [ ] 29. Niyyət üzrə (gil işi)
+- [x] 29. Niyyət üzrə (gil işi)
 - [ ] 30. Çəmənlikdə göbələklər
 - [ ] 31. Qüllə qurmaq
 - [ ] 32. Ot, çəmən
