@@ -62,8 +62,8 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 54. Xəttin üzərində bir ayaqla tullanma.
 - [x] 55. Topla tapşırıqlar
 - [x] 56. İlanvari qaçış.
-- [ ] 57. Topu döşəməyə, divara vurmaq.
-- [ ] 58. Qövsün altından sürünmə.
+- [x] 57. Topu döşəməyə, divara vurmaq.
+- [x] 58. Qövsün altından sürünmə.
 - [ ] 59. Cüt-cüt düzülmə.
 - [ ] 60. Əllər müxtəlif vəziyyətdə yeriş.
 - [ ] 61. Sürətli və asta yeriş
