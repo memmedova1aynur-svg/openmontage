@@ -69,8 +69,10 @@ def fit(R, x0, y0, W, H):
         if inside(R, x0 + (cx - x0) * m, y0 + (cy - y0) * m, W, H): hi = m
         else: lo = m
     return x0 + (cx - x0) * hi, y0 + (cy - y0) * hi
-def params(src, segs, card=False, flip=True, persp_deg=0, H_fix=None, eye_y=None, avoid_post=False):
+def params(src, segs, card=False, flip=True, persp_deg=0, H_fix=None, eye_y=None, avoid_post=False, angle=None):
     lm, ang = analyse(src, segs, flip)
+    if angle is not None:   # real şaquli (rəf dirəyi) ilə ölçülmüş bucaq
+        ang = float(angle); lm = [dict(l, tilt=None) if l else l for l in lm]
     angs = []
     for l in lm:   # hər hissənin öz bucağı (kamera tərpənə bilər); 0.4°-dən kiçik fərq = video bucağı
         a_ = l['tilt'] if l and l.get('tilt') is not None else ang
