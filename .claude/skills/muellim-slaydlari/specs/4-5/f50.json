@@ -1,0 +1,299 @@
+{
+ "n": 50,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Konuslar arasında sürətli və yavaş qaçış",
+ "slug": "f50-konuslar-arasinda-suretli-yavas-qacis-4-5-yas",
+ "cover": {
+  "line1": "Cücə Sarıcıq",
+  "line2": "anasına qaçır!",
+  "size": 38,
+  "sub": "Ana toyuq çağırır: qıq-qıq!",
+  "icons": [
+   "baby_chick",
+   "chicken",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "nest_with_eggs",
+   "cone",
+   "whistle",
+   "red_heart"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "baby_chick",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sarıcıq anasını axtarır"
+   ],
+   [
+    "İsinmə: \"Cücələr\"",
+    "Yavaş və sürətli",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Düz xətt boyu qaçış",
+    "Konuslar arasında",
+    "Oyun: \"Cücələr yuvaya\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 12–15 m düz qaçır, konusların arasından keçir, yavaş və sürətli qaçışı fərqləndirir, siqnalda dayanır; ana sevgisini bilir.",
+  "materials": "oyuncaq cücə, 5 konus, 2 halqa (yuva), fit, yerə qoyulmuş qırmızı lent (finiş xətti).",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Start və yuva arası 12–15 m; finişdən sonra 3 m boş yer qalsın. Uşaqlar 3–4 nəfərlik qruplarla qaçır."
+ },
+ "motivation": {
+  "title": "Sarıcıq yolunu itirib!",
+  "sub": "Ana toyuq onu uzaqdan çağırır.",
+  "scene": [
+   "baby_chick",
+   "chicken",
+   "nest_with_eggs"
+  ],
+  "bubble": "Qıq-qıq! Anam hardadır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sarıcıq: \"Cip-cip, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Anam çağırır, tez çatmalıyam.\""
+   ],
+   [
+    "İsinirik",
+    "\"Cücələr\": yerində yüngül qaçış, qanad çalmaq."
+   ]
+  ],
+  "teacher": "cücəni göstərir, onun adından danışır, isinməni aparır.",
+  "child": "\"cip-cip\" deyir, cücə kimi isinir.",
+  "notes": "İsinmə \"Cücələr\": qolları qanad kimi çalırıq, yerində yavaş qaçırıq, çömbəlib \"dən dimdikləyirik\", başı sağa-sola çeviririk."
+ },
+ "concept": {
+  "title": "Qaçışın üç sirri",
+  "sub": "Yavaş, orta, sürətli.",
+  "visual": [
+   [
+    "person_walking",
+    "Yavaş qaçış"
+   ],
+   [
+    "person_running",
+    "Sürətli qaçış"
+   ],
+   [
+    "cone",
+    "Konusdan keç"
+   ],
+   [
+    "whistle",
+    "Fitdə dayan"
+   ]
+  ],
+  "facts": [
+   "Dirsəklər bükülü, qollar yelləyir",
+   "Ayaq ucunda yumşaq qaçırıq"
+  ],
+  "teacher": "xətt boyu yavaş, sonra sürətli qaçaraq göstərir.",
+  "child": "müəllimlə birlikdə iki sürətlə qaçır.",
+  "notes": "Müəllim: \"Yavaş qaçış — cücə bağçada gəzir. Sürətli qaçış — ana çağırır! Fit çalanda dayanırıq.\" Dayanarkən addımları kiçildirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Cücə kimi axtarır?",
+    "chicken"
+   ],
+   [
+    "Hansı qaçış sürətlidir?",
+    "person_running"
+   ],
+   [
+    "Fit səsi nə deməkdir?",
+    "whistle"
+   ],
+   [
+    "Yuvada kim var?",
+    "nest_with_eggs"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Anasını. 2) Bu qaçış sürətlidir. 3) Dayan! 4) Yumurta və cücələr."
+ },
+ "more": {
+  "title": "Təhlükəsiz qaçış",
+  "sub": "Qaçarkən üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Baxış",
+    "Qabağa bax, toqquşma."
+   ],
+   [
+    "running_shoe",
+    "Ayaqqabı",
+    "Bağlıdır, düyünlüdür."
+   ],
+   [
+    "person_standing",
+    "Dayanma",
+    "Fitdə yavaşla."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, birlikdə yavaşlayır.",
+  "child": "qabağa baxır, siqnalda yavaşlayıb dayanır.",
+  "notes": "Qaçışdan sonra uşaqlar dərhal oturmur, bir az yeriyib nəfəsi bərpa edirlər. İsti havada su içmək üçün fasilə veririk."
+ },
+ "life": {
+  "title": "Ana toyuq nə edir?",
+  "sub": "Hər ana balasını qoruyur.",
+  "items": [
+   [
+    "chicken",
+    "Ana toyuq"
+   ],
+   [
+    "baby_chick",
+    "Cücə"
+   ],
+   [
+    "nest_with_eggs",
+    "Yuva"
+   ],
+   [
+    "egg",
+    "Yumurta"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ana toyuq cücəsinə nə edir?\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Tərbiyəvi an: hər ana balasını sevir, uşaq da anasının sözünə baxır."
+ },
+ "task1": {
+  "title": "Düz xətt boyu qaçış!",
+  "sub": "Start xəttində hazırlaş.",
+  "corner": "baby_chick",
+  "cards": [
+   [
+    "person_walking",
+    "Yavaş",
+    "Xətt boyu yavaş qaç."
+   ],
+   [
+    "person_running",
+    "Sürətli",
+    "Fitlə sürətli qaç."
+   ],
+   [
+    "red_heart",
+    "Anaya çat",
+    "Qırmızı xəttdə dayan."
+   ]
+  ],
+  "teacher": "start xəttini göstərir, fit çalır.",
+  "child": "xətt boyu yavaş, sonra sürətli qaçır, finişdə dayanır.",
+  "notes": "3 uşaq eyni anda çıxır. Hər uşaq 2 dəfə qaçır. Finişdən sonra yerində yürüş edərək nəfəsi sakitləşdiririk."
+ },
+ "task2": {
+  "title": "Konusların arasından!",
+  "sub": "İlan kimi dolaş.",
+  "cards": [
+   [
+    "cone",
+    "Konus 1",
+    "Sağdan keç."
+   ],
+   [
+    "cone",
+    "Konus 2",
+    "Soldan keç."
+   ],
+   [
+    "nest_with_eggs",
+    "Yuvaya çat",
+    "Halqaya daxil ol."
+   ]
+  ],
+  "teacher": "konusları 1,5 m aralıqla düzür, marşrutu göstərir.",
+  "child": "konusların arasından növbə ilə keçir, yuvaya çatır.",
+  "notes": "Əvvəl yavaş keçirik, sonra sürətləndiririk. Konusları aşan uşağa: \"Bir də, yavaş-yavaş.\" deyirik. Tərifləyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Cücələr yuvaya\"",
+  "sub": "Siqnala diqqət · 4–5 dəqiqə",
+  "scene": [
+   "baby_chick",
+   "chicken",
+   "hoop",
+   "nest_with_eggs"
+  ],
+  "caption": "Halqa — yuva, müəllim — ana toyuq",
+  "steps": [
+   [
+    "Cücələr gəzir",
+    "Meydançada yavaş qaçırlar."
+   ],
+   [
+    "\"Qıq-qıq!\"",
+    "Ana çağırır, yuvaya qaç!"
+   ],
+   [
+    "Ana getdi",
+    "Yenə gəzirik."
+   ]
+  ],
+  "rule": "siqnaldan əvvəl yuvaya qaçmırıq, halqanın içində toqquşmuruq.",
+  "teacher": "ana toyuq olur, \"Qıq-qıq!\" deyir.",
+  "child": "cücə kimi qaçır, siqnalda yuvasına gəlir.",
+  "notes": "Yuva sayı uşaq sayından azdırsa, 2 uşaq bir yuvaya girir. Oyunu 3 dəfə təkrar edin. Heç kim oyundan çıxmır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yavaş qaçdıq",
+    "person_walking"
+   ],
+   [
+    "Sürətli qaçdıq",
+    "person_running"
+   ],
+   [
+    "Konusları dolaşdıq",
+    "cone"
+   ],
+   [
+    "Yuvaya çatdıq",
+    "nest_with_eggs"
+   ]
+  ],
+  "question": "Sən ən çox hansı qaçışı sevdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, qaçışı göstərir.",
+  "notes": "Sakitləşdirmə: \"Cücələr yuxuya gedir\" — uşaqlar yavaş yeriyir, çömbəlir, başı dizlərə qoyur, burundan sakit nəfəs alırlar (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən sürətli",
+  "line2": "cücəsən!",
+  "chant": "\"Cip-cip, qaç-qaç — anamın yanına çatdım!\"",
+  "hero": "baby_chick",
+  "row": [
+   "chicken",
+   "cone",
+   "clapping_hands"
+  ],
+  "notes": "Sarıcıq: \"Anamı tapdım! Sağ olun, mənə kömək etdiniz.\""
+ }
+}

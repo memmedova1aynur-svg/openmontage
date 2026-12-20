@@ -1,0 +1,302 @@
+{
+ "n": 41,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Meyvələr və giləmeyvələr",
+ "slug": "e41-meyveler-ve-gilemeyveler-4-5-yas",
+ "cover": {
+  "line1": "Meyvələr və",
+  "line2": "giləmeyvələr",
+  "size": 40,
+  "sub": "Dələ Fındıq səbət yığır!",
+  "icons": [
+   "squirrel_45",
+   "fruit_basket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "pear",
+   "strawberry",
+   "grapes"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "squirrel_45",
+   "light_bulb",
+   "fruit_basket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dələ Fındıq səbət gətirir"
+   ],
+   [
+    "Meyvə nədir?",
+    "Giləmeyvə nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Səbətə yığaq",
+    "Dadını tapaq",
+    "Oyun: \"Meyvə bağı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq meyvələri (alma, armud, üzüm) və giləmeyvələri (çiyələk, qaragilə) adlandırır, ağacda və kolda bitdiyini ayırır; rəngini, dadını (şirin, turş) deyir; \"Mənim sevdiyim meyvə ...\" cümləsini qurur.",
+  "materials": "oyuncaq dələ, meyvə mulyajları və ya şəkilləri (alma, armud, üzüm, çiyələk, qaragilə, limon), iki səbət, ağac və kol şəkli.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Həftənin mövzusu: «Kirpi və alma» (xalq nağılı, b21). Gigiyena: meyvəni yuyub yeyirik, əl yuyuruq. Allergiyası olan uşağa real meyvə vermirik; çəyirdək və kiçik dənələri ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Dələ Fındıq səbət gətirib",
+  "sub": "Səbətdə nə var?",
+  "scene": [
+   "squirrel_45",
+   "fruit_basket",
+   "sparkles"
+  ],
+  "bubble": "Səbətdə nə var?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Fındıq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Səbəti göstərir",
+    "\"Bağdan yığdım!\""
+   ],
+   [
+    "Soruşur",
+    "\"Bunlar nədir?\""
+   ]
+  ],
+  "teacher": "dələni və səbəti göstərir, maraq oyadır.",
+  "child": "səbətə baxır, bildiyi meyvəni deyir.",
+  "notes": "Müəllim: \"Fındıq bağdan və kollardan çox dadlı şeylər yığıb. Gəlin, baxaq və danışaq.\""
+ },
+ "concept": {
+  "title": "Meyvə və giləmeyvə",
+  "sub": "Hansı harada bitir?",
+  "corner": "fruit_basket",
+  "visual": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "strawberry",
+    "Çiyələk"
+   ],
+   [
+    "blueberries",
+    "Qaragilə"
+   ]
+  ],
+  "facts": [
+   "Alma, armud ağacda bitir",
+   "Çiyələk, qaragilə kolda bitir"
+  ],
+  "teacher": "meyvəni göstərir: \"Bu, harada bitir?\"",
+  "child": "adlandırır, bitdiyi yeri göstərir.",
+  "notes": "Əsas sözlər: MEYVƏ, GİLƏMEYVƏ, ŞİRİN, TURŞ. Giləmeyvə kiçik olur. Cümlə: \"Alma ağacda bitir.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Alma harada bitir?",
+    "summer_apple_tree"
+   ],
+   [
+    "Çiyələk hansı rəngdədir?",
+    "strawberry"
+   ],
+   [
+    "Hansı meyvə turşdur?",
+    "lemon"
+   ],
+   [
+    "Sən hansı meyvəni sevirsən?",
+    "grapes"
+   ]
+  ],
+  "teacher": "sual verir, cavabı cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ağacda. 2) Qırmızı. 3) Limon. 4) Uşaq deyir: \"Mən üzümü sevirəm.\""
+ },
+ "more": {
+  "title": "Meyvələrin rəngi",
+  "sub": "Rəng və görünüş.",
+  "cols": [
+   [
+    "red_apple",
+    "Qırmızı",
+    "Alma, çiyələk."
+   ],
+   [
+    "lemon",
+    "Sarı",
+    "Limon, armud."
+   ],
+   [
+    "grapes",
+    "Bənövşəyi",
+    "Tünd üzüm, qaragilə."
+   ]
+  ],
+  "teacher": "rəng qrupunu göstərir: \"Bu rəngdə nə var?\"",
+  "child": "eyni rəngdə meyvəni tapır.",
+  "notes": "Cümlə: \"Alma qırmızıdır.\" Rəngləri halqalara qoyub qruplaşdırmaq olar."
+ },
+ "life": {
+  "title": "Meyvədən nə hazırlayırıq?",
+  "sub": "Dadlı şeylər.",
+  "items": [
+   [
+    "jam_jar",
+    "Mürəbbə"
+   ],
+   [
+    "cup_with_straw",
+    "Şirə"
+   ],
+   [
+    "birthday_cake",
+    "Tort"
+   ],
+   [
+    "fruit_basket",
+    "Kompot"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Meyvədən çox şey olur.\"",
+  "child": "şəkli adlandırır, sevdiyini deyir.",
+  "notes": "Uşaq deyir: \"Mən alma şirəsini sevirəm.\" Meyvəni yuyub yeyirik."
+ },
+ "task1": {
+  "title": "Səbətə yığaq",
+  "sub": "Hansı səbətə?",
+  "corner": "fruit_basket",
+  "cards": [
+   [
+    "red_apple",
+    "Meyvə səbəti",
+    "Alma, armud."
+   ],
+   [
+    "strawberry",
+    "Giləmeyvə səbəti",
+    "Çiyələk, qaragilə."
+   ],
+   [
+    "wastebasket",
+    "Zibil qutusu",
+    "Qabığı atırıq."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Hansı səbətə qoyaq?\"",
+  "child": "şəkli səbətə qoyur, izah edir.",
+  "notes": "Uşaq deyir: \"Çiyələk giləmeyvədir, kiçikdir.\" Sonda qabıq üçün zibil qutusunu xatırladırıq."
+ },
+ "task2": {
+  "title": "Dadı tap",
+  "sub": "Şirin, yoxsa turş?",
+  "cards": [
+   [
+    "lemon",
+    "Turşdur",
+    "Üzünü büzürük."
+   ],
+   [
+    "grapes",
+    "Şirindir",
+    "Üzüm, armud."
+   ],
+   [
+    "green_apple",
+    "Turş-şirin",
+    "Yaşıl alma."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Dadı necədir?\"",
+  "child": "dadı deyir, mimika ilə göstərir.",
+  "notes": "Dadlıq yalnız yuyulmuş meyvə ilə, valideyn razılığı və allergiya yoxlanışından sonra. Cümlə: \"Limon turşdur.\""
+ },
+ "game": {
+  "title": "Oyun: \"Meyvə bağı\"",
+  "sub": "Kim tez yığır? · 4–5 dəqiqə",
+  "scene": [
+   "summer_apple_tree",
+   "red_apple",
+   "strawberry",
+   "fruit_basket"
+  ],
+  "caption": "Ağac və kol şəkli, yerdə meyvələr",
+  "steps": [
+   [
+    "Meyvə götür",
+    "Şəkli ya mulyajı."
+   ],
+   [
+    "Harada bitir?",
+    "Ağac və ya kol."
+   ],
+   [
+    "Səbətə qoy",
+    "\"Alma ağacdadır!\""
+   ]
+  ],
+  "rule": "itələmirik, hər uşaq bir meyvə götürür.",
+  "teacher": "meyvə seçməyi göstərir, yerini soruşur.",
+  "child": "meyvə seçir, yerinə qoyur, adlandırır.",
+  "notes": "Ağac və kol üçün iki sahə. 3 raund. Sonda Fındıq deyir: \"Sağ olun, bağ dolub!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Alma, armud ağacda bitir",
+    "red_apple",
+    "pear"
+   ],
+   [
+    "Çiyələk, qaragilə kolda bitir",
+    "strawberry",
+    "blueberries"
+   ],
+   [
+    "Meyvə şirin və ya turş olur",
+    "lemon"
+   ],
+   [
+    "Meyvəni yuyub yeyirik",
+    "water_tap"
+   ]
+  ],
+  "question": "Sən hansı meyvəni sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Alma harada bitir? Çiyələk haradadır? Meyvəni necə yeyirik?\""
+ },
+ "final": {
+  "line1": "Meyvə yeyək,",
+  "line2": "sağlam olaq!",
+  "chant": "\"Alma, armud, çiyələk — yuyub yeyirik, sağlam böyüyürük!\"",
+  "hero": "fruit_basket",
+  "row": [
+   "red_apple",
+   "strawberry",
+   "grapes"
+  ],
+  "notes": "Fındıq sevinir: \"Çox sağ olun! Səbətim dostlarla dadlıdır.\""
+ }
+}

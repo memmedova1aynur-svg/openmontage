@@ -1,0 +1,299 @@
+{
+ "n": 62,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Neft borusunda sürünmə",
+ "slug": "f62-neft-borusunda-surunme-4-5-yas",
+ "cover": {
+  "line1": "Boru içində",
+  "line2": "sürünürük!",
+  "size": 38,
+  "sub": "Qarışqa Zirək neft borusunu yoxlayır!",
+  "icons": [
+   "ant",
+   "crawl_tunnel",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "arch_gate",
+   "gym_mat",
+   "oil_derrick",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "ant",
+   "light_bulb",
+   "crawl_tunnel",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zirək gəlir"
+   ],
+   [
+    "İsinmə: \"Qarışqalar\"",
+    "Dörd ayaqla duruş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Mat üstündə sürünürük",
+    "Tunel və qövs",
+    "Oyun: \"Boru yoxlanışı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dörd ayaq üstə (əl-diz) sürünür, qövs və tunelin altından keçir; \"əl, diz, baş aşağı\" sözlərini bilir.",
+  "materials": "oyuncaq qarışqa, 3–4 gimnastika matı, 2 qövs, 1 tunel, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Tunelin hündürlüyü 50–60 sm, uzunluğu 1–1,5 m; matlar sürüşməsin; yerdə kənar əşya olmasın."
+ },
+ "motivation": {
+  "title": "Zirək neft borusuna baxır!",
+  "sub": "Qarışqa dörd ayaqla gedir.",
+  "scene": [
+   "ant",
+   "oil_derrick",
+   "sparkles"
+  ],
+  "bubble": "Salam! Borunu yoxlamağa kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Zirək: \"Mən boruların ustasıyam.\""
+   ],
+   [
+    "Boruları göstərir",
+    "\"Boruların içindən sürünürük.\""
+   ],
+   [
+    "İsinirik",
+    "\"Qarışqalar\": əl-dizin üstündə dayan."
+   ]
+  ],
+  "teacher": "qarışqanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "qarışqa kimi əl-diz üstə dayanır, isinir.",
+  "notes": "İsinmə: dörd ayaq üstə dayanıb kürəyi çəkirik (pişik duruşu), başı qaldırırıq, sonra yerində 5–6 \"addım\" edirik."
+ },
+ "concept": {
+  "title": "Necə sürünürük?",
+  "sub": "Əl və diz növbə ilə.",
+  "visual": [
+   [
+    "hand_with_fingers_splayed",
+    "Əl"
+   ],
+   [
+    "person_kneeling",
+    "Diz"
+   ],
+   [
+    "eyes",
+    "Baş qalxıq"
+   ],
+   [
+    "crawl_tunnel",
+    "Tunel"
+   ]
+  ],
+  "facts": [
+   "Sağ əl, sol diz, sonra tərsinə",
+   "Başı qaldırıb irəli baxırıq"
+  ],
+  "teacher": "əl-dizlə sürünməni göstərir, hər hissəyə toxunur.",
+  "child": "hərəkəti göstərir, \"əl, diz\" deyir.",
+  "notes": "Müəllim: \"Qarnımız yerə dəyməsin, kürək düz.\" Dirsəklər və dizlər yerə sərt dəyməsin; mat altında."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Zirək necə gedir?",
+    "ant"
+   ],
+   [
+    "Əlimiz nə edir?",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "Başı necə tuturuq?",
+    "eyes"
+   ],
+   [
+    "Tunel necədir?",
+    "crawl_tunnel"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Dörd ayaqla. 2) Yerə söykənir. 3) Qaldırırıq, irəli baxırıq. 4) Uzun, içi boşdur."
+ },
+ "more": {
+  "title": "Qarışqa qaydaları",
+  "sub": "Sürünməyin üç sirri.",
+  "cols": [
+   [
+    "hand_with_fingers_splayed",
+    "Əllər",
+    "Yerə açıq."
+   ],
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Növbə ilə."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Rahat al-ver."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydaları təkrar edir.",
+  "notes": "Sürünməni tələsmədən edirik, yanımdakı uşağa toxunmuruq. Geri dönüş yalnız yan tərəfdən."
+ },
+ "life": {
+  "title": "Boruda kimlər işləyir?",
+  "sub": "Neft borusunun adamları.",
+  "items": [
+   [
+    "oil_derrick",
+    "Quyu"
+   ],
+   [
+    "construction_worker",
+    "Usta"
+   ],
+   [
+    "rescue_workers_helmet",
+    "Dəbilqə"
+   ],
+   [
+    "oil_tanker",
+    "Tanker"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ustalar nə ilə qoruyur?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: ustaların işi çətindir, dəbilqə başı qoruyur."
+ },
+ "task1": {
+  "title": "Mat üstündə sürün!",
+  "sub": "Əl və diz hərəkəti.",
+  "corner": "ant",
+  "cards": [
+   [
+    "gym_mat",
+    "Mat",
+    "Əl-diz sürün."
+   ],
+   [
+    "right_arrow",
+    "İrəli",
+    "3 mat uzunluğu."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "hər uşaqla yanaşı hərəkət edir.",
+  "child": "əl-dizlə matın sonuna çatır.",
+  "notes": "Uşaqlar növbə ilə, 2 nəfər yan-yana. 2 dəfə təkrar."
+ },
+ "task2": {
+  "title": "Qövs və tunel!",
+  "sub": "Başını aşağı sal.",
+  "cards": [
+   [
+    "arch_gate",
+    "Qövs",
+    "Altından keç."
+   ],
+   [
+    "crawl_tunnel",
+    "Tunel",
+    "İçindən sürün."
+   ],
+   [
+    "gym_mat",
+    "Mat",
+    "Matla qayıt."
+   ]
+  ],
+  "teacher": "qövsü və tunelu düzür, ətrafında durur.",
+  "child": "qövsdən və tuneldən keçib matla qayıdır.",
+  "notes": "Tunelin ağzında növbə gözləyirik, itələmirik. Qorxan uşağı məcbur etmirik, əl uzadırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Boru yoxlanışı\"",
+  "sub": "Sürünmə və sayma · 4 dəqiqə",
+  "scene": [
+   "ant",
+   "crawl_tunnel",
+   "arch_gate",
+   "oil_derrick"
+  ],
+  "caption": "Yol: mat, qövs, tunel",
+  "steps": [
+   [
+    "Yola çıxırıq",
+    "Matla sürünürük."
+   ],
+   [
+    "Qövsdən keçirik",
+    "Başı aşağı."
+   ],
+   [
+    "Tunel sonu",
+    "Çıxıb 5-ə qədər sayırıq."
+   ]
+  ],
+  "rule": "dayananda yanındakını gözləyirik, tələsmirik.",
+  "teacher": "qarışqa Zirək olur, yolu göstərir.",
+  "child": "sürünür, hər maneədə \"keçdim\" deyir.",
+  "notes": "Hər uşaq 2 dəfə keçir. Sürətə yox, düzgün sürünməyə fikir veririk."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dörd ayaqla süründük",
+    "ant"
+   ],
+   [
+    "Qövsdən keçdik",
+    "arch_gate"
+   ],
+   [
+    "Tunelə girdik",
+    "crawl_tunnel"
+   ],
+   [
+    "Neftçiləri tanıdıq",
+    "oil_derrick"
+   ]
+  ],
+  "question": "Hansı yol çətin idi?",
+  "teacher": "hər fikri göstərir.",
+  "child": "hərəkətlə göstərir.",
+  "notes": "Sakitləşmə: \"Qarışqa yuvada\" — uşaqlar matda çömbəlir, sakit nəfəs alır (30 san.)."
+ },
+ "final": {
+  "line1": "Sən zirək",
+  "line2": "qarışqasan!",
+  "chant": "\"Əl-diz, əl-diz — boru içindən!\"",
+  "hero": "ant",
+  "row": [
+   "crawl_tunnel",
+   "arch_gate",
+   "clapping_hands"
+  ],
+  "notes": "Zirək: \"Boru təmizdir! Sabah yenə gələcəyəm.\""
+ }
+}

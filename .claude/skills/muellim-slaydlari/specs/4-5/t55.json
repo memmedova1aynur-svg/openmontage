@@ -1,0 +1,302 @@
+{
+ "n": 55,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Qayıqlar\" (kəsib-yapışdırma)",
+ "slug": "t55-qayiqlar-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Kağız",
+  "line2": "qayıqlar",
+  "size": 50,
+  "sub": "Ördək Vaq-vaq qayıq istəyir!",
+  "icons": [
+   "duck",
+   "sailboat",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "triangle_shape",
+   "blue_square",
+   "water_wave",
+   "scissors"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "duck",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ördəyin qayığı"
+   ],
+   [
+    "Qayıq necədir?",
+    "Qayığı necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və yelkən",
+    "Dəniz və dalğa",
+    "Oyun: \"Qayıqlar üzür\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq rəngli kağızdan qayığın gövdəsini (düzbucaqlı) və yelkənini (üçbucaq) kəsib yapışdırır, mavi dalğa zolağı əlavə edir; \"qayıq\", \"yelkən\", \"dalğa\" sözlərini işlədir; 3 qayığı sayır.",
+  "materials": "rəngli kağız (qırmızı, sarı, mavi), uşaq qayçısı, yapışqan çubuq, albom vərəqi, salfet; oyuncaq ördək, qayıq şəkilləri.",
+  "notes": "Həftənin mövzusu: «Milli bayramlarımız / Nəqliyyat». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Qayıq suda üzür; gövdə düzbucaqlı, yelkən üçbucaqdır. Təhlükəsizlik: qayçını küt ucu ilə və oturub işlədirik, əlimizdə gəzdirmirik; yapışqanı ağıza almırıq; kağız qırıntılarını qutuya yığırıq."
+ },
+ "motivation": {
+  "title": "Ördəyin qayığı",
+  "sub": "Ördək suda üzür!",
+  "scene": [
+   "duck",
+   "sailboat",
+   "sparkles"
+  ],
+  "bubble": "Vaq-vaq! Mən Ördək Vaq-vaqam. Gölməçədə üzürəm, amma dostlarım qayıqla üzmək istəyir! Qayıq düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ördək kimi \"vaq-vaq\" deyirik."
+   ],
+   [
+    "Qayıq yoxdur",
+    "Ördək düşünür."
+   ],
+   [
+    "Qayıq düzəldək!",
+    "Kəsib yapışdıraq."
+   ]
+  ],
+  "teacher": "ördək oyuncağını və boş su şəklini göstərir.",
+  "child": "ördəyə baxır, \"qayıq düzəldək\" deyir.",
+  "notes": "Müəllim: \"Qayıq suyun üstündə üzür. Bu gün kağızdan qayıq düzəldəcəyik.\""
+ },
+ "concept": {
+  "title": "Qayıq necədir?",
+  "sub": "Gövdə və yelkən.",
+  "visual": [
+   [
+    "sailboat",
+    "Qayıq"
+   ],
+   [
+    "red_square",
+    "Gövdə — düzbucaqlı"
+   ],
+   [
+    "triangle_shape",
+    "Yelkən — üçbucaq"
+   ],
+   [
+    "water_wave",
+    "Dalğa — su"
+   ]
+  ],
+  "facts": [
+   "Yelkən üçbucaqdır",
+   "Qayıq suda üzür"
+  ],
+  "teacher": "qayıq şəklini göstərir, hissələri adlandırır.",
+  "child": "göstərir: \"yelkən\", \"gövdə\".",
+  "notes": "Əsas sözlər: QAYIQ, GÖVDƏ, YELKƏN, DALĞA, SU, ÜÇBUCAQ.",
+  "corner": "sailboat"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "sailboat"
+   ],
+   [
+    "Yelkən hansı fiqurdur?",
+    "triangle_shape"
+   ],
+   [
+    "Qayıq harada üzür?",
+    "water_wave"
+   ],
+   [
+    "Kim qayıq istəyir?",
+    "duck"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qayıq. 2) Üçbucaq. 3) Suda. 4) Ördək Vaq-vaq."
+ },
+ "more": {
+  "title": "Qayığı necə düzəldirik?",
+  "sub": "Gövdə → yelkən → dalğa.",
+  "cols": [
+   [
+    "red_square",
+    "1. Gövdə",
+    "Düzbucaqlını yapışdır."
+   ],
+   [
+    "triangle_shape",
+    "2. Yelkən",
+    "Üçbucağı yuxarıya."
+   ],
+   [
+    "water_wave",
+    "3. Dalğa",
+    "Mavi zolaq altda."
+   ]
+  ],
+  "teacher": "addım-addım göstərir.",
+  "child": "\"kəs\", \"sür\", \"yapışdır\" deyir.",
+  "notes": "Üçbucağı kəsəndə küncləri göstərin: \"üç künc\". Yapışqanı nazik sürün."
+ },
+ "life": {
+  "title": "Su nəqliyyatı",
+  "sub": "Nə ilə üzürük?",
+  "items": [
+   [
+    "sailboat",
+    "Yelkənli qayıq"
+   ],
+   [
+    "motor_boat",
+    "Motorlu qayıq"
+   ],
+   [
+    "canoe",
+    "Kanoe"
+   ],
+   [
+    "passenger_ship",
+    "Gəmi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qayıq kiçikdir, gəmi böyükdür.\"",
+  "child": "adını deyir.",
+  "notes": "Hansının böyük, hansının kiçik olduğunu müqayisə edin."
+ },
+ "task1": {
+  "title": "Gövdə və yelkən",
+  "sub": "Düzbucaqlı və üçbucaq.",
+  "corner": "triangle_shape",
+  "cards": [
+   [
+    "red_square",
+    "Qırmızı gövdə",
+    "Düzbucaqlı kəs."
+   ],
+   [
+    "triangle_shape",
+    "Sarı yelkən",
+    "Üçbucaq kəs."
+   ],
+   [
+    "glue_stick",
+    "Yapışdır",
+    "Gövdə altda, yelkən üstdə."
+   ]
+  ],
+  "teacher": "kəsməyi və yapışdırmağı göstərir.",
+  "child": "gövdəni və yelkəni kəsir, yapışdırır.",
+  "notes": "Kağızı qabaqcadan çəkilmiş xətt üzrə kəsmək olar. Qayçı ilə ehtiyat!"
+ },
+ "task2": {
+  "title": "Dəniz və dalğa",
+  "sub": "Qayıqlar sürüşür.",
+  "cards": [
+   [
+    "blue_square",
+    "Mavi zolaq",
+    "Vərəqin altına."
+   ],
+   [
+    "water_wave",
+    "Dalğa",
+    "Dalğalı xətt."
+   ],
+   [
+    "duck",
+    "Ördəyə göstər",
+    "3 qayıq!"
+   ]
+  ],
+  "teacher": "nümunəni göstərir, kağızları paylayır.",
+  "child": "1–3 qayıq yapışdırır, sayır.",
+  "notes": "Qayıqların hamısı mavi zolağın üstündə olsun. Qırıntıları qutuya yığırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Qayıqlar üzür\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "duck",
+   "sailboat",
+   "motor_boat",
+   "sparkles"
+  ],
+  "caption": "Yerdə mavi lent — su, uşaqlar qayıqdır",
+  "steps": [
+   [
+    "\"Qayıqlar üzür\"",
+    "Qolları açıb yavaş gedirik."
+   ],
+   [
+    "\"Dalğa!\"",
+    "Yellənirik."
+   ],
+   [
+    "\"Liman!\"",
+    "Dayanırıq."
+   ]
+  ],
+  "rule": "suyun (lentin) kənarında qalırıq.",
+  "teacher": "mavi lent qoyur, əmrlər verir.",
+  "child": "qayıq kimi üzür, dalğada yellənir.",
+  "notes": "Sürəti dəyişin: yavaş, sonra bir az sürətli. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qayığın gövdəsi düzbucaqlıdır",
+    "red_square"
+   ],
+   [
+    "Yelkən üçbucaqdır",
+    "triangle_shape"
+   ],
+   [
+    "Qayıq suda üzür",
+    "sailboat",
+    "water_wave"
+   ],
+   [
+    "Ördək çox sevindi",
+    "duck"
+   ]
+  ],
+  "question": "Neçə qayığın var?",
+  "teacher": "qayıqları sərgiyə qoyur.",
+  "child": "qayıqlarını göstərir, sayır.",
+  "notes": "Sərgi: \"Göldə qayıqlar\". Üçbucaq fiqurunu bir daha göstərin."
+ },
+ "final": {
+  "line1": "Kəs, yapışdır —",
+  "line2": "qayıq üzür!",
+  "chant": "\"Qayıq üzür, dalğa gəlir, ördək sevinir, gülür!\"",
+  "hero": "sailboat",
+  "row": [
+   "duck",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Ördək Vaq-vaq: \"Vaq-vaq! Qayıqlar gözəldir! Sağ olun!\""
+ }
+}

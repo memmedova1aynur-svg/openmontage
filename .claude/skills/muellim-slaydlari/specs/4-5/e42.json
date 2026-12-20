@@ -1,0 +1,301 @@
+{
+ "n": 42,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Meyvələri tanıyaq",
+ "slug": "e42-meyveleri-taniyaq-4-5-yas",
+ "cover": {
+  "line1": "Meyvələri",
+  "line2": "tanıyaq",
+  "size": 50,
+  "sub": "Meymun Şən meyvə kisəsi gətirib!",
+  "icons": [
+   "monkey",
+   "banana",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tangerine",
+   "peach",
+   "watermelon",
+   "pomegranate"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "monkey",
+   "light_bulb",
+   "banana",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Meymun Şən kisə gətirir"
+   ],
+   [
+    "Meyvəni necə tanıyırıq?",
+    "Böyük və kiçik",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Möcüzəli kisə",
+    "Meyvə kartları",
+    "Oyun: \"Kim tez tapır?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq meyvələri (banan, naringi, şaftalı, qarpız, nar) rəngi, forması və toxunuşu ilə tanıyır; \"yumru, uzun, hamar\" sözlərini işlədir; 3–4 sözlük təsvir qurur: \"Banan sarı və uzundur.\"",
+  "materials": "oyuncaq meymun, parça kisə, meyvə mulyajları (banan, naringi, şaftalı, nar, qarpız dilimi) və ya şəkilləri, kartlar, boşqab.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Həftənin mövzusu: «Meyvələr». Gigiyena: real meyvəni yuyub yeyirik; allergiyası olan uşağa vermirik. Kisədə kəskin və kiçik əşya yoxdur, yalnız mulyaj. Meyvəni yerə atmırıq."
+ },
+ "motivation": {
+  "title": "Meymun Şən kisə gətirib",
+  "sub": "Kisədə nə var?",
+  "scene": [
+   "monkey",
+   "package",
+   "banana"
+  ],
+  "bubble": "Kisədə nə var?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şən: \"Salam, dostlar!\""
+   ],
+   [
+    "Kisəni göstərir",
+    "\"Burada meyvələr var.\""
+   ],
+   [
+    "Tapmaq lazımdır",
+    "\"Baxmadan tapın!\""
+   ]
+  ],
+  "teacher": "meymunu və kisəni göstərir, intriqa yaradır.",
+  "child": "kisəyə maraqla baxır, təxmin edir.",
+  "notes": "Müəllim: \"Şən meyvələri kisəyə qoyub. Gözlə yox, əllə və sözlə tapacağıq.\""
+ },
+ "concept": {
+  "title": "Meyvəni necə tanıyırıq?",
+  "sub": "Rəng, forma, toxunuş.",
+  "corner": "banana",
+  "visual": [
+   [
+    "banana",
+    "Sarı, uzun"
+   ],
+   [
+    "tangerine",
+    "Narıncı, yumru"
+   ],
+   [
+    "watermelon",
+    "Yaşıl, böyük"
+   ],
+   [
+    "pomegranate",
+    "Qırmızı, dənəli"
+   ]
+  ],
+  "facts": [
+   "Meyvəni gözlə görürük, əllə tuturuq",
+   "Rənginə və formasına görə tanıyırıq"
+  ],
+  "teacher": "meyvəni göstərir, rəngini və formasını soruşur.",
+  "child": "rəngi və formanı deyir.",
+  "notes": "Əsas sözlər: YUMRU, UZUN, HAMAR, BÖYÜK, KİÇİK. Cümlə: \"Naringi narıncıdır və yumrudur.\" Narın içində qırmızı dənələr var."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Banan hansı rəngdədir?",
+    "banana"
+   ],
+   [
+    "Naringi necə formadadır?",
+    "tangerine"
+   ],
+   [
+    "Qarpız böyükdür, yoxsa kiçik?",
+    "watermelon"
+   ],
+   [
+    "Narın içində nə var?",
+    "pomegranate"
+   ]
+  ],
+  "teacher": "sual verir, təsviri cümləyə çevirir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Sarı. 2) Yumru. 3) Böyük. 4) Qırmızı dənələr."
+ },
+ "more": {
+  "title": "Böyük və kiçik",
+  "sub": "Müqayisə edək.",
+  "cols": [
+   [
+    "watermelon",
+    "Böyük",
+    "Qarpız ən böyükdür."
+   ],
+   [
+    "peach",
+    "Orta",
+    "Şaftalı ortadır."
+   ],
+   [
+    "cherries",
+    "Kiçik",
+    "Gilas kiçikdir."
+   ]
+  ],
+  "teacher": "üç meyvəni göstərir: \"Hansı böyükdür?\"",
+  "child": "ölçünü müqayisə edir.",
+  "notes": "Cümlə: \"Qarpız şaftalıdan böyükdür.\" Ölçüyə görə düzmək: böyükdən kiçiyə."
+ },
+ "life": {
+  "title": "Meyvələr harada?",
+  "sub": "Hər şeyin öz yeri var.",
+  "items": [
+   [
+    "shopping_bags",
+    "Mağazada"
+   ],
+   [
+    "summer_apple_tree",
+    "Bağda"
+   ],
+   [
+    "refrigerator",
+    "Soyuducuda"
+   ],
+   [
+    "dining_table",
+    "Süfrədə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Meyvəni harada görürük?\"",
+  "child": "şəkli adlandırır, cümlə qurur.",
+  "notes": "Uşaq deyir: \"Mən meyvəni bazarda görmüşəm.\" Meyvəni yuyub süfrəyə qoyuruq."
+ },
+ "task1": {
+  "title": "Möcüzəli kisə",
+  "sub": "Əllə tap, sonra de.",
+  "corner": "package",
+  "cards": [
+   [
+    "open_hands",
+    "Tut",
+    "Əlini kisəyə sal."
+   ],
+   [
+    "thinking_face",
+    "Fikirləş",
+    "Yumrudur, hamardır?"
+   ],
+   [
+    "banana",
+    "De",
+    "\"Bu banandır!\""
+   ]
+  ],
+  "teacher": "kisəni gətirir, uşağa növbə verir.",
+  "child": "əli ilə tutur, təsvir edir, adını deyir.",
+  "notes": "Kisədə yalnız mulyaj. Uşaq əvvəl təsvir edir: \"Uzundur, hamardır\". Sonra adını deyir."
+ },
+ "task2": {
+  "title": "Meyvə kartları",
+  "sub": "Eyni cütü tap.",
+  "cards": [
+   [
+    "tangerine",
+    "Naringi",
+    "Narıncıdır."
+   ],
+   [
+    "peach",
+    "Şaftalı",
+    "Yumşaq, tüklüdür."
+   ],
+   [
+    "cherries",
+    "Gilas",
+    "Kiçik və qırmızıdır."
+   ]
+  ],
+  "teacher": "kartları göstərir, təsvir edir.",
+  "child": "kartı mulyajla cütləşdirir.",
+  "notes": "Uşaq deyir: \"Bu gilasdır, kiçikdir.\" Cüt uyğun gələndə birlikdə əl çalırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Kim tez tapır?\"",
+  "sub": "Adını de, götür! · 4–5 dəqiqə",
+  "scene": [
+   "monkey",
+   "banana",
+   "peach",
+   "watermelon"
+  ],
+  "caption": "Boşqabda meyvələr, kənarda kartlar",
+  "steps": [
+   [
+    "Təsviri dinlə",
+    "Müəllim təsvir edir."
+   ],
+   [
+    "Meyvəni tap",
+    "Boşqabdan götür."
+   ],
+   [
+    "Adını de",
+    "\"Bu şaftalıdır!\""
+   ]
+  ],
+  "rule": "növbə ilə götürürük, meyvəni yerə atmırıq.",
+  "teacher": "meyvəni təsvir edir: \"Sarıdır, uzundur.\"",
+  "child": "təsvirə uyğun meyvəni tapır, adını deyir.",
+  "notes": "3–4 raund. Şən hər düzgün cavabdan sonra \"Çox sağ ol!\" deyir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Meyvəni rəngi və forması ilə tanıyırıq",
+    "banana"
+   ],
+   [
+    "Qarpız böyükdür, gilas kiçik",
+    "watermelon",
+    "cherries"
+   ],
+   [
+    "Naringi yumrudur",
+    "tangerine"
+   ],
+   [
+    "Meyvəni yuyub yeyirik",
+    "water_tap"
+   ]
+  ],
+  "question": "Sən hansı meyvəni tanıdın?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Banan necədir? Qarpız nə qədər böyükdür? Naringi hansı formadadır?\""
+ },
+ "final": {
+  "line1": "Biz meyvələri",
+  "line2": "tanıyırıq!",
+  "chant": "\"Rəng, forma, toxunuş — meyvəni tanıyıram, danışıram!\"",
+  "hero": "monkey",
+  "row": [
+   "banana",
+   "peach",
+   "tangerine"
+  ],
+  "notes": "Şən sevinir: \"Çox sağ olun! Siz meyvə mütəxəssisləri oldunuz!\""
+ }
+}

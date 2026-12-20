@@ -1,0 +1,300 @@
+{
+ "n": 37,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qar toplarını atırıq və tuturuq",
+ "slug": "f37-qar-topu-yigimi-topla-tapshiriqlar-4-5-yas",
+ "cover": {
+  "line1": "Atırıq, tuturuq,",
+  "line2": "səbətə salırıq!",
+  "size": 38,
+  "sub": "Ağ ayı balası Pamuq qar topları gətirib!",
+  "icons": [
+   "polar_bear",
+   "snowman",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "basket_of_balls",
+   "kids_basket_hoop",
+   "sled",
+   "snowflake"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "polar_bear",
+   "light_bulb",
+   "basket_of_balls",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pamuq qar topları gətirir"
+   ],
+   [
+    "İsinmə: \"Qar yağır\"",
+    "Topla nə edirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yuxarı at, tut",
+    "Topu səbətə at",
+    "Oyun: \"Qar topu yığımı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yumşaq topu iki əllə yuxarı atıb tutur, 2 m məsafədən səbətə atır; \"at, tut, yuvarla\" sözlərini başa düşür; qış oyunlarını sevir.",
+  "materials": "oyuncaq ayı balası, hər uşağa yumşaq top, 4 səbət, 4 halqa, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Toplar yumşaq olsun; atan uşaqların qabağında kimsə dayanmasın, səbətlər divar tərəfdə qoyulsun."
+ },
+ "motivation": {
+  "title": "Pamuq qar topları gətirdi!",
+  "sub": "Yumşaq topları atırıq və tuturuq.",
+  "scene": [
+   "polar_bear",
+   "snowman",
+   "snowflake"
+  ],
+  "bubble": "Ay-hay! Qar topları hazırdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pamuq: \"Salam, dostlar!\""
+   ],
+   [
+    "Topları göstəririk",
+    "\"Bunlar yumşaq qar toplarıdır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Qar yağır\": barmaqlar aşağı enir."
+   ]
+  ],
+  "teacher": "ayı balasını göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Pamuğa salam verir, isinir.",
+  "notes": "İsinmə \"Qar yağır\": əllər yuxarıdan yavaş-yavaş enir, çiyinləri çəkirik, çömbəlib \"qar topu yuvarlayırıq\", yerində addımlayırıq, başı sağa-sola çeviririk."
+ },
+ "concept": {
+  "title": "Topla nə edirik?",
+  "sub": "Atırıq, tuturuq, yuvarladırıq.",
+  "visual": [
+   [
+    "up_arrow",
+    "At"
+   ],
+   [
+    "open_hands",
+    "Tut"
+   ],
+   [
+    "soccer_ball",
+    "Yuvarlat"
+   ],
+   [
+    "kids_basket_hoop",
+    "Səbətə at"
+   ]
+  ],
+  "facts": [
+   "Topa həmişə baxırıq",
+   "Barmaqlar açıq, dirsəklər bükülü"
+  ],
+  "teacher": "topu göstərir, hər hərəkəti yavaş edir və adını deyir.",
+  "child": "sözü təkrar edir, topla hərəkəti göstərir.",
+  "notes": "Müəllim: \"At — yuxarı. Tut — iki əllə. Yuvarlat — yerlə.\" Tutarkən qollar bir az irəli, topu sinəyə yığırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Topu necə tuturuq?",
+    "open_hands"
+   ],
+   [
+    "Topu hara atırıq?",
+    "kids_basket_hoop"
+   ],
+   [
+    "Pamuq hansı heyvandır?",
+    "polar_bear"
+   ],
+   [
+    "Qışda nə yağır?",
+    "snowflake"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) İki əllə. 2) Səbətə. 3) Ağ ayı. 4) Qar yağır."
+ },
+ "more": {
+  "title": "Atma qaydaları",
+  "sub": "Üç kiçik sirr.",
+  "cols": [
+   [
+    "open_hands",
+    "Əllər",
+    "Barmaqlar açıq."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "Topa baxırıq."
+   ],
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Bir az bükülü."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, \"yay kimi\" yaylanır.",
+  "child": "əllərini açır, dizlərini bükür.",
+  "notes": "Topu yalnız yuxarıya və səbətə atırıq, uşağa yox. Topu sinəyə yaxın tutub saxlayırıq."
+ },
+ "life": {
+  "title": "Qışda nə oynayırıq?",
+  "sub": "Qış oyunları sağlamlıq gətirir.",
+  "items": [
+   [
+    "sled",
+    "Çana"
+   ],
+   [
+    "snowman",
+    "Qar adamı"
+   ],
+   [
+    "ice_skate",
+    "Konki"
+   ],
+   [
+    "winter_hat",
+    "Isti papaq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda hara çıxırıq?\"",
+  "child": "şəklə baxır, adını deyir, sevdiyini göstərir.",
+  "notes": "Tərbiyəvi an: qışda isti geyinirik, çölə papaq və əlcəklə çıxırıq."
+ },
+ "task1": {
+  "title": "Yuxarı at, tut!",
+  "sub": "Pamuğun topunu tut.",
+  "corner": "polar_bear",
+  "cards": [
+   [
+    "up_arrow",
+    "At",
+    "Topu sinədən yuxarı at."
+   ],
+   [
+    "open_hands",
+    "Tut",
+    "İki əllə tut."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "3 dəfə çalış."
+   ]
+  ],
+  "teacher": "hər uşağa top verir, atışı göstərir.",
+  "child": "topu yuxarı atıb tutur.",
+  "notes": "Hər uşaq 3 dəfə cəhd edir; yüksəklik başdan bir az yuxarı. Tutmayanda topu götürüb yenidən başlayır. Tərifləyirik, danlamırıq."
+ },
+ "task2": {
+  "title": "Səbətə at!",
+  "sub": "Topu dəqiq at.",
+  "cards": [
+   [
+    "kids_basket_hoop",
+    "Səbət",
+    "2 m məsafədən dur."
+   ],
+   [
+    "basket_of_balls",
+    "Topu götür",
+    "İki əllə sinədən at."
+   ],
+   [
+    "sparkles",
+    "Düşdü!",
+    "Bir də at."
+   ]
+  ],
+  "teacher": "səbəti göstərir, məsafəni işarələyir.",
+  "child": "topu iki əllə səbətə atır.",
+  "notes": "Məsafə 2 m, səbət yerdə. Uşaq 3 top atır. Düşməsə: \"Bir az yuxarı at.\" Növbə gözləyənlər sıra ilə dayanır."
+ },
+ "game": {
+  "title": "Oyun: \"Qar topu yığımı\"",
+  "sub": "Atma və qaçma · 4 dəqiqə",
+  "scene": [
+   "polar_bear",
+   "basket_of_balls",
+   "kids_basket_hoop",
+   "snowman"
+  ],
+  "caption": "Səbət — Pamuğun anbarıdır",
+  "steps": [
+   [
+    "Qar yağır",
+    "Toplar yerə səpilir."
+   ],
+   [
+    "Fit səsi!",
+    "Bir top götür, səbətə at."
+   ],
+   [
+    "Anbar doldu",
+    "Pamuq sevinir."
+   ]
+  ],
+  "rule": "topu yalnız səbətə atırıq, qaçanda toqquşmuruq.",
+  "teacher": "topları səpir, fit çalır, Pamuğun adından təşəkkür edir.",
+  "child": "top yığır, səbətə atır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Hər dəfə səbət bir addım uzaq qoyula bilər (2,5 m-ə qədər)."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu atıb tutduq",
+    "soccer_ball",
+    "open_hands"
+   ],
+   [
+    "Topu səbətə atdıq",
+    "kids_basket_hoop"
+   ],
+   [
+    "Qar topları yığdıq",
+    "snowflake"
+   ],
+   [
+    "Pamuğa kömək etdik",
+    "polar_bear"
+   ]
+  ],
+  "question": "Topla ən çox nəyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Qar yavaş yağır\" — əllər yuxarıdan aşağı enir, burundan nəfəs alıb ağızdan veririk (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən məharətli",
+  "line2": "topçusan!",
+  "chant": "\"At, tut, səbətə — Pamuq xoşbəxt!\"",
+  "hero": "polar_bear",
+  "row": [
+   "basket_of_balls",
+   "snowflake",
+   "clapping_hands"
+  ],
+  "notes": "Pamuq: \"Təşəkkür, dostlar! Sabah yenə qar topu yığmağa gələcəyəm.\""
+ }
+}

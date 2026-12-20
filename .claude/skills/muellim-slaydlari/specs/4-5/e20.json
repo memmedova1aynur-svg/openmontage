@@ -1,0 +1,300 @@
+{
+ "n": 20,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Süfrəmizin şahı çörək",
+ "slug": "e20-sufremizin-sahi-corek-4-5-yas",
+ "cover": {
+  "line1": "Süfrəmizin",
+  "line2": "şahı çörək",
+  "size": 44,
+  "sub": "Ayıcıq Pəncə çörək bişirmək istəyir!",
+  "icons": [
+   "tandoor_bread",
+   "teddy_bear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bread_basket",
+   "dough_bowl",
+   "flatbread",
+   "flour_sack"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "tandoor_bread",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq Pəncə gəlir"
+   ],
+   [
+    "Çörək necə bişir?",
+    "Çörək növləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Xəmir yoğuraq",
+    "Çörəyə hörmət",
+    "Oyun: \"Çörəkçi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq çörəyin undan, sudan və duzdan hazırlandığını bilir; çörək növlərini (tandır çörəyi, lavaş, bulka) tanıyır; çörəyə hörmət qaydalarını (yerə atmırıq, israf etmirik) deyir.",
+  "materials": "oyuncaq ayıcıq, un, su, duz (nümayiş üçün), kiçik qab, çörək növləri şəkli, süfrə, oyun xəmiri, kağız çörək.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Xəmirlə işdən əvvəl və sonra əllər yuyulur. Xəmiri ağıza almırıq, unu üfləmirik. Əgər uşaqlarda allergiya varsa, oyun xəmirindən istifadə edin."
+ },
+ "motivation": {
+  "title": "Ayıcıq Pəncə ac qalıb",
+  "sub": "Süfrədə nə yoxdur?",
+  "scene": [
+   "teddy_bear",
+   "tandoor_bread",
+   "dining_table"
+  ],
+  "bubble": "Çörək hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pəncə: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Süfrəyə baxır",
+    "\"Çörək yoxdur, necə yeyim?\""
+   ],
+   [
+    "Kömək istəyir",
+    "\"Çörəyi necə bişirək?\""
+   ]
+  ],
+  "teacher": "boş süfrəni göstərir, ayıcığı yanına gətirir.",
+  "child": "\"çörək\" sözünü deyir, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Çörək süfrənin şahıdır. Onsuz süfrə tam olmur. Gəlin, Pəncəyə çörək hazırlamağı öyrədək.\""
+ },
+ "concept": {
+  "title": "Çörək necə bişir?",
+  "sub": "Dörd addım.",
+  "visual": [
+   [
+    "flour_sack",
+    "Un"
+   ],
+   [
+    "dough_bowl",
+    "Xəmir"
+   ],
+   [
+    "tandoor_bread",
+    "Tandır"
+   ],
+   [
+    "bread",
+    "Çörək"
+   ]
+  ],
+  "facts": [
+   "Çörək undan, sudan və duzdan olur",
+   "Çörəyi istidə bişirirlər"
+  ],
+  "teacher": "şəkilləri ardıcıl göstərir, hər addımı izah edir.",
+  "child": "addımı təkrar edir.",
+  "notes": "Əsas sözlər: ÇÖRƏK, XƏMİR, TANDIR, UN. Ardıcıllıq: un, xəmir, tandır, çörək. Uşaq: \"Əvvəl un, sonra xəmir.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Çörək nədən olur?",
+    "flour_sack"
+   ],
+   [
+    "Xəmir hansı qabdadır?",
+    "dough_bowl"
+   ],
+   [
+    "Çörəyi harada bişirirlər?",
+    "tandoor_bread"
+   ],
+   [
+    "Çörəyə niyə hörmət edirik?",
+    "bread"
+   ]
+  ],
+  "teacher": "sual verir, uşağın cavabını cümləyə tamamlayır.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Undan. 2) Qabda. 3) Tandırda, sobada. 4) Çünki onu zəhmətlə hazırlayırlar."
+ },
+ "more": {
+  "title": "Çörək növləri",
+  "sub": "Fərqli çörəklər.",
+  "cols": [
+   [
+    "tandoor_bread",
+    "Tandır çörəyi",
+    "Yumşaq və isti."
+   ],
+   [
+    "flatbread",
+    "Lavaş",
+    "Yastı və nazik."
+   ],
+   [
+    "baguette_bread",
+    "Uzun çörək",
+    "Dilimləyirlər."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Fərq nədir?\"",
+  "child": "çörəyi adlandırır, formasını deyir.",
+  "notes": "Müqayisə: lavaş nazikdir, tandır çörəyi yumşaqdır. Uşaq: \"Mənim sevdiyim çörək ...\""
+ },
+ "life": {
+  "title": "Çörəkxanada",
+  "sub": "Kim nə edir?",
+  "items": [
+   [
+    "cook",
+    "Çörəkçi"
+   ],
+   [
+    "wheat_ears",
+    "Buğda"
+   ],
+   [
+    "flour_sack",
+    "Un"
+   ],
+   [
+    "tandoor_bread",
+    "Çörək"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Çörəkçi nə edir?\"",
+  "child": "adlandırır, cümlə qurur.",
+  "notes": "Çörəkçi xəmir yoğurur və bişirir. Buğdadan un əldə edilir. Çörək süfrəyə gəlir. Hər uşaq bir cümlə deyir."
+ },
+ "task1": {
+  "title": "Xəmir yoğuraq",
+  "sub": "Əl hərəkətləri.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "dough_bowl",
+    "Yoğur",
+    "Əllə bas."
+   ],
+   [
+    "flatbread",
+    "Aç",
+    "Yastı et."
+   ],
+   [
+    "tandoor_bread",
+    "Bişir",
+    "Tandıra qoy."
+   ]
+  ],
+  "teacher": "oyun xəmirini göstərir: \"Əvvəl yoğururuq.\"",
+  "child": "xəmiri yoğurur, açır, forma verir.",
+  "notes": "Oyun xəmiri və ya plastilinlə. Uşaq: \"Mən xəmir yoğurdum.\" İşdən sonra əllər yuyulur."
+ },
+ "task2": {
+  "title": "Çörəyə hörmət",
+  "sub": "Düz, ya yox?",
+  "cards": [
+   [
+    "bread",
+    "Çörəyi yeyirik",
+    "Düzdür."
+   ],
+   [
+    "wastebasket",
+    "Çörəyi atırıq",
+    "Düz deyil."
+   ],
+   [
+    "bread_basket",
+    "Çörəyi saxlayırıq",
+    "Düzdür."
+   ]
+  ],
+  "teacher": "vəziyyət göstərir: \"Düz edir, ya yox?\"",
+  "child": "seçir, \"düz\" və ya \"düz deyil\" deyir.",
+  "notes": "Qaydalar: çörəyi yerə atmırıq, artıq götürmürük, qırıntıları toplayırıq. Uşaq: \"Çörəyə hörmət edirik.\""
+ },
+ "game": {
+  "title": "Oyun: \"Çörəkçi\"",
+  "sub": "Bişir, düz! · 4 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "dough_bowl",
+   "tandoor_bread",
+   "bread_basket"
+  ],
+  "caption": "Uşaqlar çörəkçi olur, kağız çörəklər səbətə",
+  "steps": [
+   [
+    "Xəmiri yoğur",
+    "Əllərlə yoğurma hərəkəti."
+   ],
+   [
+    "Çörəyi yastılat",
+    "Çörək formasını göstər."
+   ],
+   [
+    "Səbətə qoy",
+    "Kağız çörəyi qoy."
+   ]
+  ],
+  "rule": "itələmirik, çörəyi yerə atmırıq.",
+  "teacher": "komandanı verir, hərəkəti göstərir.",
+  "child": "hərəkəti təqlid edir, çörəyi səbətə qoyur.",
+  "notes": "3 dəfə təkrar. Pəncə: \"Xoş gəldin, çörəkçi! İndi süfrə tamdır!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Çörək undan olur",
+    "flour_sack",
+    "dough_bowl"
+   ],
+   [
+    "Tandırda bişir",
+    "tandoor_bread"
+   ],
+   [
+    "Çörək növləri çoxdur",
+    "flatbread"
+   ],
+   [
+    "Çörəyə hörmət edirik",
+    "bread_basket"
+   ]
+  ],
+  "question": "Çörək olmasa nə olar?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Çörək nədən olur? Hörməti necə göstəririk?\" Pəncə: \"Çörək həqiqətən şahdır!\""
+ },
+ "final": {
+  "line1": "Çörək süfrənin",
+  "line2": "şahıdır!",
+  "chant": "\"Un, su, duz — çörək olur, süfrəmizin şahı olur!\"",
+  "hero": "tandoor_bread",
+  "row": [
+   "teddy_bear",
+   "bread_basket",
+   "clapping_hands"
+  ],
+  "notes": "Pəncə: \"Sağ olun, indi qarnım doydu!\""
+ }
+}

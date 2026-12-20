@@ -1,0 +1,302 @@
+{
+ "n": 59,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Canlı təbiət",
+ "slug": "e59-canli-tebiet-4-5-yas",
+ "cover": {
+  "line1": "Canlı",
+  "line2": "təbiət",
+  "size": 50,
+  "sub": "Kirpi Tikan canlıları axtarır!",
+  "icons": [
+   "hedgehog",
+   "seedling",
+   "rabbit",
+   "girl"
+  ],
+  "row": [
+   "fish",
+   "bird",
+   "butterfly",
+   "sunflower"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "seedling",
+   "droplet",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tikan meşəyə baxır"
+   ],
+   [
+    "Canlılar kimlərdir?",
+    "Canlıya nə lazımdır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kim böyüyür?",
+    "Kim nə yeyir?",
+    "Oyun: \"Canlılar oyunu\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq canlı təbiətin 4 qrupunu (bitki, heyvan, quş, insan) göstərir; canlıların böyüdüyünü, yediyini, nəfəs aldığını deyir; canlıya su, qida və işığın lazım olduğunu bilir; \"Canlılar böyüyür\" cümləsini qurur.",
+  "materials": "oyuncaq kirpi, bitki, heyvan, quş şəkilləri, dibçəkdə bitki, uşaq şəkilləri (böyüyən), cücərti şəkli, qida şəkilləri (kök, bal, sümük, toxum).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Oyunda hərəkətlər sakit olur, uşaqlar toqquşmur. Mövzu sonrakı \"Cansız təbiət\" ilə müqayisə üçün əsasdır."
+ },
+ "motivation": {
+  "title": "Kirpi Tikan meşədədir!",
+  "sub": "Kim yaşayır burada?",
+  "scene": [
+   "hedgehog",
+   "deciduous_tree",
+   "rabbit"
+  ],
+  "bubble": "Burada kimlər var?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tikan: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Meşəyə baxır",
+    "\"Mən çox canlı gördüm.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, canlıları tanıyaq!\""
+   ]
+  ],
+  "teacher": "kirpini və meşə şəklini göstərir, pıçıltı ilə danışır.",
+  "child": "şəkilə baxıb canlıları adlandırır.",
+  "notes": "Müəllim: \"Tikan meşədə ağaclar, dovşan, quşlar görüb. Bunlar canlıdır. Gəlin, canlı təbiəti tanıyaq.\""
+ },
+ "concept": {
+  "title": "Canlı təbiət",
+  "sub": "Böyüyür, yeyir, nəfəs alır.",
+  "visual": [
+   [
+    "seedling",
+    "Bitki"
+   ],
+   [
+    "rabbit",
+    "Heyvan"
+   ],
+   [
+    "sparrow_45",
+    "Quş"
+   ],
+   [
+    "girl",
+    "İnsan"
+   ]
+  ],
+  "facts": [
+   "Canlılar böyüyür",
+   "Canlılar yeyir, içir"
+  ],
+  "teacher": "hər qrupu göstərir, bir cümlə deyir.",
+  "child": "qrupun adını təkrar edir, nümunə deyir.",
+  "notes": "Əsas sözlər: CANLI, BİTKİ, HEYVAN, QUŞ. Cümlə: \"Dovşan canlıdır, çünki böyüyür.\" Bitki də canlıdır — su içir, böyüyür."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kim canlıdır?",
+    "rabbit"
+   ],
+   [
+    "Bitki canlıdır?",
+    "seedling"
+   ],
+   [
+    "Quş nə edir?",
+    "bird"
+   ],
+   [
+    "Canlıya nə lazımdır?",
+    "droplet"
+   ]
+  ],
+  "teacher": "sual verir, uşağı səbəbi deməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Dovşan, quş. 2) Bəli, böyüyür. 3) Uçur, yem yeyir. 4) Su, qida, işıq."
+ },
+ "more": {
+  "title": "Canlıya nə lazımdır?",
+  "sub": "Hamıya lazımdır.",
+  "cols": [
+   [
+    "droplet",
+    "Su",
+    "Hamı içir."
+   ],
+   [
+    "sun",
+    "İşıq",
+    "Bitkiyə lazımdır."
+   ],
+   [
+    "red_apple",
+    "Qida",
+    "Hamı yeyir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Canlı bunsuz yaşaya bilərmi?\"",
+  "child": "hər şəkli adlandırır, kimə lazım olduğunu deyir.",
+  "notes": "Uşaq deyir: \"Bitki su içir.\" İşıq bitkiyə, qida heyvana lazımdır."
+ },
+ "life": {
+  "title": "Kim harada yaşayır?",
+  "sub": "Canlıların evi.",
+  "items": [
+   [
+    "fish",
+    "Balıq suda"
+   ],
+   [
+    "bird",
+    "Quş havada"
+   ],
+   [
+    "ant",
+    "Qarışqa torpaqda"
+   ],
+   [
+    "rabbit",
+    "Dovşan çəmənlikdə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu harada yaşayır?\"",
+  "child": "canlını adlandırır, yaşayış yerini deyir.",
+  "notes": "Uşaq deyir: \"Balıq suda yaşayır.\" Yer anlayışları: suda, havada, torpaqda."
+ },
+ "task1": {
+  "title": "Kim böyüyür?",
+  "sub": "Hamısı böyüyür.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "seedling",
+    "Cücərti",
+    "Ağac olur."
+   ],
+   [
+    "baby_chick",
+    "Cücə",
+    "Toyuq olur."
+   ],
+   [
+    "child",
+    "Uşaq",
+    "Böyük olur."
+   ]
+  ],
+  "teacher": "balaca və böyük şəkilləri göstərir: \"Kim böyüyür?\"",
+  "child": "balanı və böyüyü cütləşdirir.",
+  "notes": "Uşaq deyir: \"Cücərti böyüyüb ağac olur.\" Canlılar böyüyür, cansızlar böyümür."
+ },
+ "task2": {
+  "title": "Kim nə yeyir?",
+  "sub": "Qidanı tap.",
+  "cards": [
+   [
+    "carrot",
+    "Kök",
+    "Dovşanın yeməyi."
+   ],
+   [
+    "bone",
+    "Sümük",
+    "İtin yeməyi."
+   ],
+   [
+    "honey_pot",
+    "Bal",
+    "Ayının sevimlisi."
+   ]
+  ],
+  "teacher": "qida şəkillərini göstərir: \"Bunu kim yeyir?\"",
+  "child": "qidanı heyvana uyğun seçir.",
+  "notes": "Uşaq deyir: \"Dovşan kök yeyir.\" Heyvana qida yalnız böyüklər verir."
+ },
+ "game": {
+  "title": "Oyun: \"Canlılar oyunu\"",
+  "sub": "Kimi çağırdılar? · 3–4 dəqiqə",
+  "scene": [
+   "fish",
+   "bird",
+   "rabbit",
+   "seedling"
+  ],
+  "caption": "Uşaqlar çağırılan canlı kimi hərəkət edir",
+  "steps": [
+   [
+    "\"Quş!\"",
+    "Qollar qanad kimi yellənir."
+   ],
+   [
+    "\"Balıq!\"",
+    "Əllər dalğa kimi gedir."
+   ],
+   [
+    "\"Ağac!\"",
+    "Qollar budaq kimi qalxır."
+   ]
+  ],
+  "rule": "yerində hərəkət edirik, toqquşmuruq.",
+  "teacher": "canlının adını çağırır, nümunə göstərir.",
+  "child": "canlı kimi hərəkət edir.",
+  "notes": "Əlavə: \"Dovşan!\" — yerində sıçrayırıq (yavaş). \"Daş!\" deyəndə hərəkətsiz dururuq — cansız. Bu keçid sonrakı mövzuya hazırlıqdır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bitki, heyvan, quş canlıdır",
+    "seedling",
+    "rabbit"
+   ],
+   [
+    "Canlılar böyüyür",
+    "child"
+   ],
+   [
+    "Canlıya su və qida lazımdır",
+    "droplet",
+    "red_apple"
+   ],
+   [
+    "Hər canlının evi var",
+    "fish",
+    "bird"
+   ]
+  ],
+  "question": "Sən hansı canlını sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Canlılar nə edir? Bitki canlıdırmı?\" Tikan sağollaşır: \"Canlıları qoruyun, uşaqlar!\""
+ },
+ "final": {
+  "line1": "Canlılar",
+  "line2": "təbiətin gözəlliyidir!",
+  "chant": "\"Bitki, heyvan, quş, insan — canlıdır, böyüyür, yaşayır!\"",
+  "hero": "hedgehog",
+  "row": [
+   "seedling",
+   "rabbit",
+   "sparrow_45"
+  ],
+  "notes": "Tikan sevinir: \"Canlıları tanıdınız! Afərin!\""
+ }
+}

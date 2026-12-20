@@ -1,0 +1,299 @@
+{
+ "n": 54,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Dördəlli sürünmə və qövsün altından keçmə",
+ "slug": "f54-dordelli-surunme-qovsun-altindan-4-5-yas",
+ "cover": {
+  "line1": "Alabəzək Xalcan",
+  "line2": "səməni bağında!",
+  "size": 36,
+  "sub": "Böcək səməniyə su aparır, sürünür.",
+  "icons": [
+   "ladybug",
+   "semeni",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "crawl_tunnel",
+   "arch_gate",
+   "gym_mat",
+   "watering_can"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "ladybug",
+   "light_bulb",
+   "arch_gate",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xalcan səməniyə baxır"
+   ],
+   [
+    "İsinmə: \"Böcəklər oyanır\"",
+    "Sürünmənin qaydaları",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dördəlli sürünmə",
+    "Qövsün altından",
+    "Oyun: \"Böcəklər və səməni\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dördəlli 4–5 m sürünür, qövsün (hündürlük 50 sm) altından başını vurmadan keçir, qarnı üstə döşəkdə irəliləyir; səməni becərmənin Novruzdakı yerini bilir.",
+  "materials": "oyuncaq alabəzək, 3 qövs, sürünmə tuneli, gimnastika döşəyi, kiçik suvarma qabı, səməni şəkli, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Qövslərin üstü təhlükəsizdir, qövs yerə bərkidilir. Uşaqlar tək-tək keçir. Dirsək və dizlər yumşaq döşəkdə qorunur."
+ },
+ "motivation": {
+  "title": "Xalcan səməniyə su aparır!",
+  "sub": "Yol dar və alçaqdır.",
+  "scene": [
+   "ladybug",
+   "semeni",
+   "watering_can"
+  ],
+  "bubble": "Səməni boy atsın, mən su gətirirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Xalcan: \"Salam, dostlar!\""
+   ],
+   [
+    "Səməni göstərir",
+    "\"Novruz üçün səməni əkmişik.\""
+   ],
+   [
+    "İsinirik",
+    "\"Böcəklər oyanır\": əl-ayaq yellət."
+   ]
+  ],
+  "teacher": "böcəyi göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Xalcana salam verir, böcək kimi isinir.",
+  "notes": "İsinmə \"Böcəklər oyanır\": arxası üstə uzanıb əl-ayağı yelləyirik, yan-yana çevrilirik, dördəlli duruş, kürəyi qabardırıq."
+ },
+ "concept": {
+  "title": "Necə sürünürük?",
+  "sub": "Əl, diz, qarın.",
+  "visual": [
+   [
+    "child_crawling",
+    "Dördəlli"
+   ],
+   [
+    "person_kneeling",
+    "Dizlər"
+   ],
+   [
+    "arch_gate",
+    "Qövs altı"
+   ],
+   [
+    "gym_mat",
+    "Döşək"
+   ]
+  ],
+  "facts": [
+   "Sağ əl — sol diz, sol əl — sağ diz",
+   "Başı aşağı, kürəyi düz saxlayırıq"
+  ],
+  "teacher": "döşəkdə dördəlli sürünür, hər hərəkəti göstərir.",
+  "child": "müəllimin ardınca əl-diz üstə sürünür.",
+  "notes": "Müəllim: \"Əllər çiyin altında, dizlər çanaq altında. Növbə ilə: sağ əl — sol diz.\" Qövs altında başı aşağı salırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Xalcan nə aparır?",
+    "watering_can"
+   ],
+   [
+    "Səməni nədir?",
+    "semeni"
+   ],
+   [
+    "Qövsün altından necə keçirik?",
+    "arch_gate"
+   ],
+   [
+    "Qövsün altında başı hara salırıq?",
+    "eyes"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Su. 2) Novruz bitkisi. 3) Sürünərək. 4) Aşağı."
+ },
+ "more": {
+  "title": "Sürünmə qaydaları",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "person_standing",
+    "Kürək",
+    "Düz, əyilməyən."
+   ],
+   [
+    "eyes",
+    "Baş",
+    "Aşağı, qövsə toxunma."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Əllər",
+    "Açıq, yerdə."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, birlikdə sürünür.",
+  "child": "kürəyini düz saxlayır, qövsdən keçir.",
+  "notes": "Qövsün hündürlüyü uşaq boyuna uyğun olmalıdır (50 sm). Sürünən uşağın başı qövsə vurmasın deyə yavaş irəliləyirik."
+ },
+ "life": {
+  "title": "Səməni necə bitir?",
+  "sub": "Səməni — Novruz rəmzidir.",
+  "items": [
+   [
+    "seedling",
+    "Cücərti"
+   ],
+   [
+    "watering_can",
+    "Su"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "semeni",
+    "Səməni"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bitki nəyə möhtacdır?\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Tərbiyəvi an: bitkiyə qulluq edirik, hər gün sulayırıq, onları qoparmırıq."
+ },
+ "task1": {
+  "title": "Dördəlli sürünmə!",
+  "sub": "Döşəkdə başla.",
+  "corner": "ladybug",
+  "cards": [
+   [
+    "child_crawling",
+    "Başla",
+    "Əl-diz üstə dur."
+   ],
+   [
+    "gym_mat",
+    "Sürün",
+    "4 m irəli get."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "döşəkləri düzür, sürünməni göstərir.",
+  "child": "əl-diz üstə döşəkdə 4 m sürünür.",
+  "notes": "Uşaqlar növbə ilə gedir. Dirsək və dizlər xəsarət almasın deyə döşək yumşaq olmalıdır. Hər uşaq 2 dəfə sürünür."
+ },
+ "task2": {
+  "title": "Qövsün altından!",
+  "sub": "Başı aşağı sal.",
+  "cards": [
+   [
+    "arch_gate",
+    "Qövs 1",
+    "Sürünərək keç."
+   ],
+   [
+    "crawl_tunnel",
+    "Tunel",
+    "Dar yerdə sürün."
+   ],
+   [
+    "semeni",
+    "Səməni",
+    "Sonda sula."
+   ]
+  ],
+  "teacher": "qövsləri və tuneli düzür, hər uşağın yanında olur.",
+  "child": "qövsün altından və tunelin içindən sürünür.",
+  "notes": "Uşaq qövsə toxunsa, təkrar keçir, danlamırıq. Qövslər arası 1 m. Tunelin içində uşaq saxlanmır. Hər uşaq 2 dəfə keçir."
+ },
+ "game": {
+  "title": "Oyun: \"Böcəklər və səməni\"",
+  "sub": "Sürünmə · 4–5 dəqiqə",
+  "scene": [
+   "ladybug",
+   "arch_gate",
+   "watering_can",
+   "semeni"
+  ],
+  "caption": "Qövslər — dağlar, səməni — hədəf",
+  "steps": [
+   [
+    "Su götür",
+    "Suvarma qabını götür."
+   ],
+   [
+    "Yolu keç",
+    "Qövsün altından sürün."
+   ],
+   [
+    "Səməni sula",
+    "Qabı səməniyə qoy."
+   ]
+  ],
+  "rule": "itələmirik, növbə gözləyirik.",
+  "teacher": "Xalcanın adından təşviq edir, fit çalır.",
+  "child": "böcək kimi sürünür, səməniyə su aparır.",
+  "notes": "Qab boş olur (oyuncaq), su tökmürük. Hər uşaq 2 dəfə iştirak edir. Yorulan uşaq istirahət edib sonra qoşulur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dördəlli süründük",
+    "child_crawling"
+   ],
+   [
+    "Qövsün altından keçdik",
+    "arch_gate"
+   ],
+   [
+    "Tunelə girdik",
+    "crawl_tunnel"
+   ],
+   [
+    "Səməni suladıq",
+    "semeni"
+   ]
+  ],
+  "question": "Sürünərkən nəyə diqqət edirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, sürünməni göstərir.",
+  "notes": "Sakitləşdirmə: \"Səməni yatır\" — uşaqlar döşəkdə arxası üstə uzanır, əlləri qarında, burundan sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "böcəksən!",
+  "chant": "\"Sürün-sürün, su apar — səməni yaşıllaşsın!\"",
+  "hero": "ladybug",
+  "row": [
+   "semeni",
+   "arch_gate",
+   "clapping_hands"
+  ],
+  "notes": "Xalcan: \"Səməni yaşıllaşdı! Bayramınız mübarək, uşaqlar!\""
+ }
+}

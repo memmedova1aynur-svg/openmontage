@@ -1,0 +1,305 @@
+{
+ "n": 8,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Məkan anlayışı: üstündə, altında, ortasında, yanında",
+ "slug": "r08-mekan-ustunde-altinda-ortasinda-yaninda-4-5-yas",
+ "cover": {
+  "line1": "Üstündə, altında,",
+  "line2": "ortasında, yanında",
+  "size": 36,
+  "sub": "Ördək Şappıldı yağışda!",
+  "icons": [
+   "duck",
+   "umbrella",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "table",
+   "basket",
+   "puddle_rain",
+   "rainbow"
+  ],
+  "deco": "droplet"
+ },
+ "plan": {
+  "icons": [
+   "duck",
+   "light_bulb",
+   "umbrella",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ördək Şappıldı yağışda"
+   ],
+   [
+    "Üstündə, altında",
+    "Ortasında, yanında",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ördəyi yerləşdir",
+    "Ortasında, yanında",
+    "Oyun: \"Dairə və çətir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq \"üstündə\", \"altında\", \"ortasında\", \"yanında\" sözlərini başa düşür; oyuncağı deyilən yerə qoyur; əşyanın yerini 3–5 sözlük cümlə ilə deyir: \"Ördək çətirin altındadır.\"",
+  "materials": "oyuncaq ördək, çətir, stol, səbət, xalça, gölməçə şəkli, yerə qoyulan 3 halqa (dairə), göy qurşağı şəkli.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Hər sözə hərəkət: üstündə — ovuc yuxarıda, altında — ovuc aşağıda, ortasında — əl çevrənin içində, yanında — iki əl yaxın. Təhlükəsizlik: çətiri açanda ətrafa baxırıq, halqalara tələsmirik."
+ },
+ "motivation": {
+  "title": "Ördək Şappıldı yağışda!",
+  "sub": "Çətirin altına qaçdı.",
+  "scene": [
+   "duck",
+   "umbrella",
+   "puddle_rain"
+  ],
+  "bubble": "Şappıl-şappıl! Mən hardayam?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Şappıldı!\""
+   ],
+   [
+    "Yağışa baxırıq",
+    "Gölməçə var."
+   ],
+   [
+    "Yerini deyirik",
+    "Çətirin altında!"
+   ]
+  ],
+  "teacher": "ördəyi çətirin altına qoyur, \"yağış yağır\" deyir.",
+  "child": "ördəyin yerini göstərir, deyir.",
+  "notes": "Müəllim: \"Ördək yağışı sevir, amma tüklərini qurutmaq istəyir. O, çətirin altında gizlənib. Bəs gölməçənin ortasında nə var? Gəlin, ördəyin yerini deyək.\""
+ },
+ "concept": {
+  "title": "Dörd söz — dörd yer",
+  "sub": "Ördək haradadır?",
+  "corner": "duck",
+  "visual": [
+   [
+    "up_arrow",
+    "Üstündə"
+   ],
+   [
+    "down_arrow",
+    "Altında"
+   ],
+   [
+    "bullseye",
+    "Ortasında"
+   ],
+   [
+    "left_right_arrow",
+    "Yanında"
+   ]
+  ],
+  "facts": [
+   "Ortasında — tən ortada",
+   "Yanında — çox yaxınlıqda"
+  ],
+  "teacher": "ördəyi stolun üstünə, altına, xalçanın ortasına, yanına qoyur.",
+  "child": "jest göstərir və söz deyir.",
+  "notes": "Əsas sözlər: ÜSTÜNDƏ, ALTINDA, ORTASINDA, YANINDA, HARADA? Jestlər: üstündə — ovuc yuxarı; altında — ovuc aşağı; ortasında — barmaqla mərkəz; yanında — əllər yaxın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ördək çətirin harasındadır?",
+    "umbrella"
+   ],
+   [
+    "Stolun üstündə nə var?",
+    "table"
+   ],
+   [
+    "Gölməçənin ortasında nə var?",
+    "puddle_rain"
+   ],
+   [
+    "Səbətin yanında nə var?",
+    "basket"
+   ]
+  ],
+  "teacher": "yerləşdirilmiş oyuncaqları göstərib soruşur.",
+  "child": "qısa cümlə ilə cavab verir.",
+  "notes": "Cavablar müəllimin qoyduğu yerə görədir: məsələn, ördək çətirin altındadır; stolun üstündə kitab var; gölməçənin ortasında yarpaq var; səbətin yanında top var."
+ },
+ "more": {
+  "title": "Ördək haradadır?",
+  "sub": "Üç yer, üç söz.",
+  "cols": [
+   [
+    "table",
+    "Stol",
+    "Ördək üstündədir."
+   ],
+   [
+    "umbrella",
+    "Çətir",
+    "Ördək altındadır."
+   ],
+   [
+    "basket",
+    "Səbət",
+    "Ördək yanındadır."
+   ]
+  ],
+  "teacher": "ördəyi hər əşyanın yanına, üstünə, altına qoyur.",
+  "child": "yerini deyir: \"Ördək ... altındadır.\"",
+  "notes": "Həmin yerləri ardıcıl göstərin. Sonra yerləri dəyişdirin və uşağa yenidən soruşun. Çətiri açıb yerə qoyun, açıq çətiri uşağın başına tutmayın."
+ },
+ "life": {
+  "title": "Qrupda yer",
+  "sub": "Qrupda harada?",
+  "items": [
+   [
+    "table",
+    "Stol"
+   ],
+   [
+    "chair",
+    "Stul"
+   ],
+   [
+    "rug",
+    "Xalça"
+   ],
+   [
+    "potted_plant",
+    "Gül dibçəyi"
+   ]
+  ],
+  "teacher": "qrupda əşyanı göstərir, yerini soruşur.",
+  "child": "tapır, deyir: \"... üstündədir\", \"... yanındadır\".",
+  "notes": "Cavablar qrupa görədir: məsələn, gül pəncərənin yanındadır, xalça stolun altındadır, stulun üstündə yastıq var. Uşaq özü misal desin."
+ },
+ "task1": {
+  "title": "Ördəyi yerləşdir",
+  "sub": "Tapşırığı dinlə, qoy.",
+  "corner": "duck",
+  "cards": [
+   [
+    "umbrella",
+    "Çətirin altına",
+    "Ördəyi qoy."
+   ],
+   [
+    "table",
+    "Stolun üstünə",
+    "Ördəyi qoy."
+   ],
+   [
+    "basket",
+    "Səbətin yanına",
+    "Ördəyi qoy."
+   ]
+  ],
+  "teacher": "tapşırıq verir: \"Ördəyi çətirin altına qoy.\"",
+  "child": "qoyur, deyir: \"Ördək çətirin altındadır.\"",
+  "notes": "Hər uşağa bir tapşırıq verin. Səhv olanda: \"Altında, yoxsa üstündə? Gəl, birlikdə baxaq.\" Uşaq cavabını tam cümlə ilə desin."
+ },
+ "task2": {
+  "title": "Ortasında, yanında",
+  "sub": "Halqanın içində və yanında.",
+  "corner": "rainbow",
+  "cards": [
+   [
+    "hoop",
+    "Halqanın ortasına",
+    "Topu qoy."
+   ],
+   [
+    "hoop",
+    "Halqanın yanına",
+    "Topu qoy."
+   ],
+   [
+    "rug",
+    "Xalçanın ortasına",
+    "Ördəyi qoy."
+   ]
+  ],
+  "teacher": "üç halqa və top verir, tapşırıq deyir.",
+  "child": "topu qoyur, \"Top halqanın ortasındadır\" deyir.",
+  "notes": "Halqanı yerə qoyun. Uşaq topu halqanın ortasına, sonra yanına qoyur. Cavablar real qoyulmuş yerə görədir. Topu atmırıq, əlimizlə qoyuruq."
+ },
+ "game": {
+  "title": "Oyun: \"Dairə və çətir\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "duck",
+   "hoop",
+   "umbrella",
+   "child"
+  ],
+  "caption": "Uşaqlar — ördək balaları",
+  "steps": [
+   [
+    "Yağış yağır",
+    "Ördəklər sakit gəzir."
+   ],
+   [
+    "Siqnal",
+    "\"Dairənin ortasında!\""
+   ],
+   [
+    "Yerini deyirik",
+    "\"Mən ortasındayam!\""
+   ]
+  ],
+  "rule": "halqaya tələsmirik, itələmirik, sakit giririk.",
+  "teacher": "yer deyir: \"dairənin yanında\", \"ortasında\".",
+  "child": "deyilən yerə keçir, deyir.",
+  "notes": "Yerə iki halqa qoyun. Siqnallar: halqanın ortasında dayanın, halqanın yanında durun. Hər dəfə soruşun: \"Ördək haradadır?\" Sonda göy qurşağı çıxır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Üstündə — yuxarıda",
+    "up_arrow",
+    "table"
+   ],
+   [
+    "Altında — aşağıda",
+    "down_arrow",
+    "umbrella"
+   ],
+   [
+    "Ortasında — tən ortada",
+    "bullseye",
+    "hoop"
+   ],
+   [
+    "Yanında — yaxınlıqda",
+    "left_right_arrow",
+    "basket"
+   ]
+  ],
+  "question": "Ördək yağışda harada gizləndi?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, ovucu ilə göstərir.",
+  "notes": "Cavab: çətirin altında. Refleksiya: \"Ördəyi hara qoyduq?\" Valideynlərə: evdə \"Çəkməni qapının yanına qoy\", \"Qaşığı stolun üstünə qoy\" desinlər."
+ },
+ "final": {
+  "line1": "Hər yeri bilirəm,",
+  "line2": "ördəyi tapıram!",
+  "chant": "\"Üstündə, altında, ortasında, yanında — yeri bilirəm hamının!\"",
+  "hero": "duck",
+  "row": [
+   "umbrella",
+   "rainbow",
+   "droplet"
+  ],
+  "notes": "Ördək Şappıldı deyir: \"Şappıl-şappıl! Sağ olun, yerimi düz dediniz!\""
+ }
+}

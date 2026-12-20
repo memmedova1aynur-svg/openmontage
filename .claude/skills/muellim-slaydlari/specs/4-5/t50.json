@@ -1,0 +1,301 @@
+{
+ "n": 50,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Günəbaxan gülü\" (gil işi)",
+ "slug": "t50-gunebaxan-gulu-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Gildən",
+  "line2": "günəbaxan",
+  "size": 48,
+  "sub": "Arı Vız-vız günəbaxan axtarır!",
+  "icons": [
+   "honeybee",
+   "sunflower",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "clay_ball",
+   "sunflower",
+   "yellow_circle",
+   "brown_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "honeybee",
+   "light_bulb",
+   "clay_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Arının axtarışı"
+   ],
+   [
+    "Günəbaxan necədir?",
+    "Gülü necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Mərkəz və ləçəklər",
+    "Sap və yarpaq",
+    "Oyun: \"Arı gül tapır\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən qəhvəyi kürə (mərkəz) yuvarlayıb basır, ətrafına sarı damcı ləçəklər düzür, yaşıl sap və yarpaq əlavə edir; \"mərkəz\", \"ləçək\", \"sap\" sözlərini işlədir; ləçəkləri 5-ə qədər sayır.",
+  "materials": "qəhvəyi, sarı, yaşıl plastilin, lövhə, stek, nəm salfet; oyuncaq arı, günəbaxan şəkli (və ya toxumları).",
+  "notes": "Həftənin mövzusu: «Anamın bayramı / Bahar çiçəkləri». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Hər uşaq 5 ləçək düzür. Təhlükəsizlik: plastilini və toxumları ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Arının axtarışı",
+  "sub": "Günəbaxan hardadır?",
+  "scene": [
+   "honeybee",
+   "sunflower",
+   "sparkles"
+  ],
+  "bubble": "Vız-vız! Mən Arı Vızıltıyam. Günəbaxan gülü axtarıram, amma tapa bilmirəm! Mənə düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qanad kimi qolları yelləyirik."
+   ],
+   [
+    "Arı axtarır",
+    "Hər yerə baxırıq."
+   ],
+   [
+    "Gül düzəldək!",
+    "Gildən günəbaxan."
+   ]
+  ],
+  "teacher": "arı oyuncağını və boş vazanı göstərir.",
+  "child": "arıya baxır, \"düzəldək\" deyir.",
+  "notes": "Müəllim: \"Günəbaxan günəşə tərəf baxır. Gülü gildən düzəldəcəyik.\""
+ },
+ "concept": {
+  "title": "Günəbaxan necədir?",
+  "sub": "Mərkəz və sarı ləçəklər.",
+  "visual": [
+   [
+    "sunflower",
+    "Günəbaxan"
+   ],
+   [
+    "brown_circle",
+    "Mərkəz — qəhvəyi"
+   ],
+   [
+    "yellow_circle",
+    "Ləçək — sarı"
+   ],
+   [
+    "herb",
+    "Sap və yarpaq — yaşıl"
+   ]
+  ],
+  "facts": [
+   "Mərkəz dəyirmidir",
+   "Ləçəklər mərkəzin ətrafındadır"
+  ],
+  "teacher": "günəbaxan şəklini göstərir, hissələri adlandırır.",
+  "child": "göstərir: \"mərkəz\", \"ləçək\".",
+  "notes": "Əsas sözlər: GÜNƏBAXAN, MƏRKƏZ, LƏÇƏK, SAP, YARPAQ. Günəbaxan günəşə baxır.",
+  "corner": "sunflower"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "sunflower"
+   ],
+   [
+    "Mərkəz hansı rəngdədir?",
+    "brown_circle"
+   ],
+   [
+    "Ləçək hansı rəngdədir?",
+    "yellow_circle"
+   ],
+   [
+    "Kim gül axtarır?",
+    "honeybee"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Günəbaxan. 2) Qəhvəyi. 3) Sarı. 4) Arı Vızıltı."
+ },
+ "more": {
+  "title": "Gülü necə düzəldirik?",
+  "sub": "Kürə → ləçək → sap.",
+  "cols": [
+   [
+    "brown_circle",
+    "1. Mərkəz",
+    "Qəhvəyi kürə, bas."
+   ],
+   [
+    "yellow_circle",
+    "2. Ləçəklər",
+    "Sarı damcılar, ətrafa."
+   ],
+   [
+    "herb",
+    "3. Sap",
+    "Yaşıl çubuq, yarpaq."
+   ]
+  ],
+  "teacher": "addım-addım göstərir.",
+  "child": "\"yuvarla\", \"bas\", \"düz\" hərəkətlərini təkrar edir.",
+  "notes": "Ləçəyi əvvəl kiçik kürə, sonra damcı edirik. Hər ləçək mərkəzə yapışsın."
+ },
+ "life": {
+  "title": "Günəbaxan və dostları",
+  "sub": "Bağda kim var?",
+  "items": [
+   [
+    "sunflower",
+    "Günəbaxan"
+   ],
+   [
+    "honeybee",
+    "Arı — bal gətirir"
+   ],
+   [
+    "sun",
+    "Günəş — işıq verir"
+   ],
+   [
+    "seedling",
+    "Cücərti — böyüyür"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Arı gülə qonur.\"",
+  "child": "adını deyir.",
+  "notes": "Arı gülün şirəsini toplayır, bal edir."
+ },
+ "task1": {
+  "title": "Mərkəz və ləçəklər",
+  "sub": "Qəhvəyi və sarı.",
+  "corner": "sunflower",
+  "cards": [
+   [
+    "clay_ball",
+    "Qəhvəyi kürə",
+    "Ovucda yuvarla."
+   ],
+   [
+    "yellow_circle",
+    "Sarı damcılar",
+    "Bir, iki, üç, dörd, beş."
+   ],
+   [
+    "sparkles",
+    "Gül açdı!",
+    "Ləçəkləri düz."
+   ]
+  ],
+  "teacher": "mərkəzi basıb ləçək düzməyi göstərir.",
+  "child": "mərkəzi düzəldir, 5 ləçək düzür.",
+  "notes": "Ləçəklər arasında boşluq olmasın. Kiçik parçaları ağıza almırıq!"
+ },
+ "task2": {
+  "title": "Sap və yarpaq",
+  "sub": "Gülü ayağa qoy.",
+  "cards": [
+   [
+    "herb",
+    "Yaşıl çubuq",
+    "Uzun sap yuvarla."
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq",
+    "Yastı basıb düz."
+   ],
+   [
+    "honeybee",
+    "Arıya ver",
+    "Gül hazırdır!"
+   ]
+  ],
+  "teacher": "materialları paylayır.",
+  "child": "sap və yarpaq əlavə edir, gülü lövhəyə qoyur.",
+  "notes": "Stekin küt ucu ilə yarpağın damarını cızmaq olar. Gülü lövhəyə yapışdırın."
+ },
+ "game": {
+  "title": "Oyun: \"Arı gül tapır\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "honeybee",
+   "sunflower",
+   "meadow_flowers",
+   "sparkles"
+  ],
+  "caption": "Yerdə gül şəkilləri, uşaqlar — arılar",
+  "steps": [
+   [
+    "\"Arılar uçur\"",
+    "Qolları yelləyib yeriyirik."
+   ],
+   [
+    "\"Günəbaxan!\"",
+    "Sarı güllə dayanırıq."
+   ],
+   [
+    "\"Say!\"",
+    "Ləçəkləri sayırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, bir-birimizə toxunmuruq.",
+  "teacher": "günəbaxan və başqa gül şəkillərini qaldırır.",
+  "child": "arı kimi uçur, günəbaxanı tapır.",
+  "notes": "Müəllim hər dəfə fərqli gül göstərir. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Günəbaxan mərkəz və ləçəkdən ibarətdir",
+    "sunflower"
+   ],
+   [
+    "Qəhvəyi mərkəz düzəltdik",
+    "brown_circle"
+   ],
+   [
+    "Sarı ləçəkləri düzdük",
+    "yellow_circle"
+   ],
+   [
+    "Arı çox sevindi",
+    "honeybee"
+   ]
+  ],
+  "question": "Gülündə neçə ləçək var?",
+  "teacher": "gülləri sərgiyə qoyur.",
+  "child": "gülünü göstərir, ləçəkləri sayır.",
+  "notes": "Sərgi: \"Günəbaxan tarlası\". Hamı gülünü sayır."
+ },
+ "final": {
+  "line1": "Bas, düz —",
+  "line2": "günəbaxan hazır!",
+  "chant": "\"Günəbaxan, günəbaxan, günəşə baxan!\"",
+  "hero": "sunflower",
+  "row": [
+   "honeybee",
+   "clay_ball",
+   "clapping_hands"
+  ],
+  "notes": "Arı Vızıltı: \"Vız-vız! Nə gözəl gül! Sağ olun!\""
+ }
+}

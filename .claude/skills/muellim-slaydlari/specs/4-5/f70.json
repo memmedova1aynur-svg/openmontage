@@ -1,0 +1,299 @@
+{
+ "n": 70,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Soxulcan bağda sürünür",
+ "slug": "f70-soxulcan-bagda-surunur-4-5-yas",
+ "cover": {
+  "line1": "Soxulcan Qıvrım",
+  "line2": "bağda sürünür!",
+  "size": 36,
+  "sub": "Qarın üstə sürünmə və dartınma!",
+  "icons": [
+   "worm",
+   "gym_bench",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "gym_mat",
+   "seedling",
+   "watering_can",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "worm",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qıvrım gəlir"
+   ],
+   [
+    "İsinmə: \"Torpağı yumşalt\"",
+    "Qarın üstə uzanma",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Mat üstündə sürünürük",
+    "Skamyada dartınırıq",
+    "Oyun: \"Bağçada kök\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qarnı üstə uzanıb dirsək və dizlə sürünür, skamyada əlləri ilə dartınır; \"qarın, dirsək, dartın\" sözlərini bilir.",
+  "materials": "oyuncaq soxulcan, 3 mat, 2 alçaq skamya, kiçik torba, qeyri-iti əşyalar, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Möhkəmləndirmə: dörd ayaqla sürünmədən fərqli olaraq qarın üstə. Matlar yastıdır, uzunluğu 2–3 m; kənarda 1 m boş yer."
+ },
+ "motivation": {
+  "title": "Qıvrım bağbana kömək edir!",
+  "sub": "Soxulcan torpağı yumşaldır.",
+  "scene": [
+   "worm",
+   "seedling",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən torpağı yumşaldıram!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qıvrım: \"Bağbanın dostuyam.\""
+   ],
+   [
+    "Torpağı göstərir",
+    "\"Torpaq yumşaq olsa, bitki böyüyür.\""
+   ],
+   [
+    "İsinirik",
+    "\"Torpağı yumşalt\": əllərlə yerə toxun."
+   ]
+  ],
+  "teacher": "soxulcanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "soxulcanla salamlaşır, əlləri ilə \"torpağı\" yumşaldır.",
+  "notes": "İsinmə: çömbəlib əllərlə torpağı yumşaltmaq kimi hərəkət, bədəni qıvırmaq, qollarla yer qazmaq, sonra uzanıb ayaqlara qalxmaq."
+ },
+ "concept": {
+  "title": "Qarın üstə sürünmə",
+  "sub": "Dirsək və diz kömək edir.",
+  "visual": [
+   [
+    "worm",
+    "Soxulcan"
+   ],
+   [
+    "person_kneeling",
+    "Diz"
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Dirsək-əl"
+   ],
+   [
+    "gym_bench",
+    "Skamya"
+   ]
+  ],
+  "facts": [
+   "Qarın yerə yaxın",
+   "Dirsək və dizlə itələyirik"
+  ],
+  "teacher": "mat üstündə qarın üstə sürünməni göstərir.",
+  "child": "müəllimdən sonra təkrar edir.",
+  "notes": "Müəllim: \"Qollar önə, dirsəklə irəli, dizlə itələ.\" Baş qalxıq, boyun gərgin deyil. Matlar sürüşməsin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Soxulcan necə sürünür?",
+    "worm"
+   ],
+   [
+    "Bədənimiz hara toxunur?",
+    "gym_mat"
+   ],
+   [
+    "Qollar nə edir?",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "Bağda nə yetişir?",
+    "seedling"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qarnı üstə. 2) Yerə. 3) İrəli çəkir. 4) Bitki, tərəvəz."
+ },
+ "more": {
+  "title": "Qıvrım qaydaları",
+  "sub": "Sürünməyin üç sirri.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dirsək-diz",
+    "Növbə ilə."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "İrəli."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit al-ver."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydaları təkrar edir.",
+  "notes": "Mat boyu 2–3 m. Sürünərkən başa dirəniş yoxdur; kimsə sürünəndə yolu bağlamırıq."
+ },
+ "life": {
+  "title": "Bağban nə edir?",
+  "sub": "Bitki əkir, suvarır.",
+  "items": [
+   [
+    "seedling",
+    "Cücərti"
+   ],
+   [
+    "watering_can",
+    "Suvarma"
+   ],
+   [
+    "trowel",
+    "Bel"
+   ],
+   [
+    "bucket",
+    "Vedrə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bağbana nə lazımdır?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: bağbanın zəhmətinə hörmət edirik, bitkini tapdalamırıq."
+ },
+ "task1": {
+  "title": "Matda qarın üstə!",
+  "sub": "Soxulcan kimi sürün.",
+  "corner": "worm",
+  "cards": [
+   [
+    "gym_mat",
+    "Mat",
+    "Qarın üstə uzan."
+   ],
+   [
+    "right_arrow",
+    "İrəli",
+    "Dirsəklə sürün."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "mat sərir, ilk sürünməni göstərir.",
+  "child": "qarın üstə mat boyu sürünür.",
+  "notes": "Hər uşaq 2 dəfə sürünür. Yoruldumsa, uzanıb 3 nəfəs alıram."
+ },
+ "task2": {
+  "title": "Skamyada dartın!",
+  "sub": "Əllə irəli çək.",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamya",
+    "Qarnın üstə uzan."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Əllər",
+    "Skamyanı tut."
+   ],
+   [
+    "gym_mat",
+    "Mat",
+    "Altda mat."
+   ]
+  ],
+  "teacher": "skamya kənarında dayanır, əllərin yerini göstərir.",
+  "child": "skamyada qarın üstə uzanıb əlləri ilə dartınır.",
+  "notes": "Skamya yerdən 10–15 sm. Uşaq yalnız əli ilə çəkir, ayaqlar sərbəst. Müəllim yanındadır."
+ },
+ "game": {
+  "title": "Oyun: \"Bağçada kök\"",
+  "sub": "Sürünmə · 4 dəqiqə",
+  "scene": [
+   "worm",
+   "seedling",
+   "gym_mat",
+   "gym_bench"
+  ],
+  "caption": "Mat — torpaq, skamya — çit",
+  "steps": [
+   [
+    "Torpağa uzan",
+    "Matla sürün."
+   ],
+   [
+    "Çitin altından",
+    "Skamyada dartın."
+   ],
+   [
+    "Köki götür",
+    "Kökü torbaya qoy."
+   ]
+  ],
+  "rule": "itələmirik, öz yolumuzda sürünürük.",
+  "teacher": "Qıvrım olub \"kök!\" deyir.",
+  "child": "sürünüb \"kök\" gətirir.",
+  "notes": "Kök yerinə yumşaq oyuncaq. Hər uşaq 2 dəfə, torbaya 1 oyuncaq qoyur, birlikdə 5-ə qədər sayırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qarın üstə süründük",
+    "worm"
+   ],
+   [
+    "Skamyada dartındıq",
+    "gym_bench"
+   ],
+   [
+    "Torpağı yumşaltdıq",
+    "seedling"
+   ],
+   [
+    "Bağbana kömək etdik",
+    "watering_can"
+   ]
+  ],
+  "question": "Hansı yer çətin idi?",
+  "teacher": "hər fikri göstərir.",
+  "child": "hərəkətlə göstərir.",
+  "notes": "Sakitləşmə: \"Soxulcan torpaqda yatır\" — uşaqlar matda arxası üstə uzanır, gözləri yumur, dərin nəfəs (30 san.)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "soxulcansan!",
+  "chant": "\"Qarın, dirsək, dartın — bağda kök!\"",
+  "hero": "worm",
+  "row": [
+   "seedling",
+   "gym_mat",
+   "clapping_hands"
+  ],
+  "notes": "Qıvrım: \"Bağ təmizdir! Sabah yenə torpağı yumşaldaq.\""
+ }
+}

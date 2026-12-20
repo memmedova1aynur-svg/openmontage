@@ -1,0 +1,301 @@
+{
+ "n": 12,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Dulusçuluq\" (R.Məmmədov, müntəxabat)",
+ "slug": "b12-dulusculuq-memmedov-4-5-yas",
+ "cover": {
+  "line1": "\"Dulusçuluq\"",
+  "line2": "sənəti",
+  "size": 44,
+  "sub": "R.Məmmədov · Pişik Qaraca küzə axtarır!",
+  "icons": [
+   "black_cat",
+   "kuze_jug",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "clay_lump",
+   "wheel",
+   "fire",
+   "open_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "black_cat",
+   "open_book",
+   "kuze_jug",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pişik Qaraca küzə axtarır"
+   ],
+   [
+    "Mətni dinləyirik",
+    "Dulusçu kimdir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gildən nə olur?",
+    "Gilin yolu",
+    "Oyun: \"Gil və küzə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq mətni dinləyib mövzunu (dulusçuluq) deyir; dulusçunun gildən qab düzəltdiyini bilir; gilin yolunu (gil, çarx, soba, qab) ardıcıllıqla göstərir; əl əməyinə hörmət edir.",
+  "materials": "R.Məmmədovun \"Dulusçuluq\" mətni olan kitab, oyuncaq pişik, gil qab (küzə, küp) və ya şəkilləri, bir parça plastilin (gil əvəzi), dulus çarxı şəkli.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Mətni kitabdan ifadəli oxuyun; burada mətn verilmir. Qısa izah: dulusçuluq — gildən qab düzəltmək sənətidir; qab sobada bişirilir. Sözlük işi: dulusçu, gil, küzə, çarx. Həftənin teması: \"Peşələr\", \"Böyüyəndə mən\". Təhlükəsizlik: plastilini ağıza almırıq, soba yalnız böyüklər üçündür."
+ },
+ "motivation": {
+  "title": "Pişik Qaraca küzə axtarır",
+  "sub": "Süd üçün qab lazımdır.",
+  "scene": [
+   "black_cat",
+   "glass_of_milk",
+   "sparkles"
+  ],
+  "bubble": "Süd tökməyə qab hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qaraca!\""
+   ],
+   [
+    "Pişik soruşur",
+    "\"Küzəni kim düzəldir?\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, bu haqda mətni dinləyək!\""
+   ]
+  ],
+  "teacher": "oyuncaq pişiyi göstərir, onun adından danışır.",
+  "child": "pişiyi salamlayır, sığallayır.",
+  "notes": "Müəllim: \"Qaraca süd içmək istəyir, amma qabı yoxdur. Qab gildən düzəlir. Onu dulusçu düzəldir. Gəlin, dulusçuluq haqqında dinləyək!\""
+ },
+ "concept": {
+  "title": "Mətn: \"Dulusçuluq\"",
+  "sub": "R.Məmmədov. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Mətni dinləyirik"
+   ],
+   [
+    "clay_lump",
+    "Gil"
+   ],
+   [
+    "wheel",
+    "Dulus çarxı"
+   ],
+   [
+    "kuze_jug",
+    "Küzə"
+   ]
+  ],
+  "facts": [
+   "Dulusçu gildən qab düzəldir",
+   "Qab sobada bişirilir"
+  ],
+  "teacher": "mətni kitabdan ifadəli oxuyur, sonra şəkilləri göstərir.",
+  "child": "sakit dinləyir, gil və küzə şəklini göstərir.",
+  "notes": "Mətni 2 dəfə oxuyun, ikinci oxunuşda şəkillərə baxın. Müəllim: \"Dulusçu nədən qab düzəldir? Qab necə bərkiyir?\" Əzbərləmək tələb olunmur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Mətn nə haqqındadır?",
+    "open_book"
+   ],
+   [
+    "Dulusçu nədən qab düzəldir?",
+    "clay_lump"
+   ],
+   [
+    "Gil hansı alətlə döndərilir?",
+    "wheel"
+   ],
+   [
+    "Qabı nə ilə bişirirlər?",
+    "fire"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, şəkli göstərir.",
+  "notes": "Cavablar: 1) Dulusçuluq haqqında. 2) Gildən. 3) Çarxla. 4) Soba, od. Cavabı tam cümlə ilə təkrar edin: \"Dulusçu gildən qab düzəldir.\""
+ },
+ "more": {
+  "title": "Dulusçu nə edir?",
+  "sub": "Gildən qaba doğru.",
+  "cols": [
+   [
+    "clay_lump",
+    "Gil",
+    "Yumşaq və nəm olur."
+   ],
+   [
+    "wheel",
+    "Çarx",
+    "Gil fırlanır, forma alır."
+   ],
+   [
+    "kuze_jug",
+    "Küzə",
+    "Soba bişirir, bərkiyir."
+   ]
+  ],
+  "teacher": "hər mərhələni əllə göstərir: \"Gil — yumşaq.\"",
+  "child": "\"gil\", \"çarx\", \"küzə\" deyir, əlləri ilə göstərir.",
+  "notes": "Söz + jest: gil — əllər sıxır; çarx — barmaqla dairə; küzə — əllər küzə forması. Sözlük: dulusçu, gil, çarx, küzə. Ətraf: gil əlimizi çirkləndirir, sonra əl yuyuruq."
+ },
+ "life": {
+  "title": "Gildən nə düzəlir?",
+  "sub": "Dulusçunun işləri.",
+  "items": [
+   [
+    "kuze_jug",
+    "Küzə"
+   ],
+   [
+    "jar",
+    "Küp"
+   ],
+   [
+    "teapot",
+    "Çaydan"
+   ],
+   [
+    "bowl_with_spoon",
+    "Kasa"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Küzə gildən düzəlir.\"",
+  "child": "şəkli adlandırır: \"Bu küpdür.\"",
+  "notes": "Həftənin teması: \"Peşələr\", \"Böyüyəndə mən\". Tərbiyəvi an: qab-qacağı sakit tuturuq; el ustalarına hörmət edirik; \"Dulusçu olmaq istəyən varmı?\""
+ },
+ "task1": {
+  "title": "Gilin yolu",
+  "sub": "Əvvəl nə, sonra nə?",
+  "corner": "clay_lump",
+  "cards": [
+   [
+    "clay_lump",
+    "1. Gil",
+    "Dulusçu gili yoğurur."
+   ],
+   [
+    "wheel",
+    "2. Çarx",
+    "Gil çarxda forma alır."
+   ],
+   [
+    "fire",
+    "3. Soba",
+    "Qab sobada bişir."
+   ]
+  ],
+  "teacher": "kartları qarışıq qoyur: \"Birinci hansıdır?\"",
+  "child": "kartları 1, 2, 3 sırası ilə düzür.",
+  "notes": "\"Soba\" yalnız dulusçunun və böyüklərin işidir; uşaqlar yaxınlaşmır. Uşaq sıranı sözlə təkrar edir: \"Əvvəl gil, sonra çarx, sonra soba.\""
+ },
+ "task2": {
+  "title": "Dulusçu olaq",
+  "sub": "Plastilindən kiçik qab.",
+  "corner": "open_hands",
+  "cards": [
+   [
+    "plasticine",
+    "Plastilin",
+    "Gil əvəzinə."
+   ],
+   [
+    "open_hands",
+    "Yoğuruq",
+    "Yumru düzəldirik."
+   ],
+   [
+    "jar",
+    "Qab",
+    "Barmaqla içini oyuruq."
+   ]
+  ],
+  "teacher": "plastilindən qabın necə düzəldildiyini göstərir.",
+  "child": "plastilini yoğurur, kiçik qab düzəldir.",
+  "notes": "Plastilin ağıza alınmır, iş sonrası əl yuyulur. Addımlar: yumru düzəlt, barmaqla ortasını bas, kənarı hamarla. Hər uşaq işini göstərir: \"Mənim qabım var.\""
+ },
+ "game": {
+  "title": "Oyun: \"Gil və küzə\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "clay_lump",
+   "wheel",
+   "kuze_jug",
+   "black_cat"
+  ],
+  "caption": "Uşaqlar — gil parçaları",
+  "steps": [
+   [
+    "\"Gil yerdədir!\"",
+    "Çömbəlib yumru olur."
+   ],
+   [
+    "\"Çarx fırlanır!\"",
+    "Yerində yavaş fırlanıb qalxırıq."
+   ],
+   [
+    "\"Küzə hazırdır!\"",
+    "Əllər küzə kimi, dayanırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, fırlananda yavaş qalxırıq.",
+  "teacher": "mərhələləri deyir, özü göstərir.",
+  "child": "hərəkəti ardıcıl edir.",
+  "notes": "3 dəfə təkrar edin. Fırlanma yalnız yerində, 1 dəfə. Başı gicəllənən uşaq dayanıb oturur. Sonda Qaraca deyir: \"Mənə yaxşı küzə hazırladınız, sağ olun!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Dulusçuluq\" mətnini dinlədik",
+    "open_book"
+   ],
+   [
+    "Dulusçu gildən qab düzəldir",
+    "clay_lump",
+    "kuze_jug"
+   ],
+   [
+    "Gil çarxda forma alır, sobada bişir",
+    "wheel"
+   ],
+   [
+    "Plastilindən qab düzəltdik",
+    "plasticine"
+   ]
+  ],
+  "question": "Dulusçu nədən qab düzəldir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, gilin yolunu göstərir.",
+  "notes": "Refleksiya: \"Dulusçunun işi nə üçün vacibdir?\" Valideynlərə: evdə gil qab-qacağa birlikdə baxsınlar, el ustalarının işindən danışsınlar."
+ },
+ "final": {
+  "line1": "Əl əməyi",
+  "line2": "gözəldir!",
+  "chant": "\"Gil, çarx, soba — küzə hazırdır!\"",
+  "hero": "kuze_jug",
+  "row": [
+   "black_cat",
+   "clay_lump",
+   "clapping_hands"
+  ],
+  "notes": "Qaraca uşaqlara təşəkkür edir: \"Süd üçün küzəm var! Sağ olun!\""
+ }
+}

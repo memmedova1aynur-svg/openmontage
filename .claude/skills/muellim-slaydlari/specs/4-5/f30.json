@@ -1,0 +1,300 @@
+{
+ "n": 30,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qaranquşun köç yolu",
+ "slug": "f30-qaranqusun-koc-yolu-4-5-yas",
+ "cover": {
+  "line1": "Qaranquşla",
+  "line2": "isti ölkəyə!",
+  "size": 38,
+  "sub": "Qaranquş Qanadlı yola düşür!",
+  "icons": [
+   "swallow_bird_45",
+   "crawl_tunnel",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "gym_mat",
+   "arch_gate",
+   "sun",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "swallow_bird_45",
+   "light_bulb",
+   "crawl_tunnel",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qanadlı yola çıxır"
+   ],
+   [
+    "İsinmə: \"Qaranquşlar\"",
+    "Dörd ayaq üstə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qövsün altından",
+    "Tuneldən keçmək",
+    "Oyun: \"Köç yolu\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dörd ayaq üstə və qarın üstə sürünür, qövsün altından başını vurmadan keçir; köçəri quşların isti ölkəyə getdiyini bilir.",
+  "materials": "oyuncaq qaranquş, 2 döşəkcik, qövs (40–50 sm), uşaq tuneli, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Döşəkciklər ardıcıl, qövs sabit, tunel 1,5–2 m uzunluqdadır. Dizlər və dirsəklər üçün yumşaq döşək; tunelin içində əşya yoxdur."
+ },
+ "motivation": {
+  "title": "Qaranquş köçür!",
+  "sub": "Payızda isti ölkəyə gedir.",
+  "scene": [
+   "swallow_bird_45",
+   "wild_geese_flying",
+   "sparkles"
+  ],
+  "bubble": "Çivit-çivit! Yola çıxırıq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qanadlı: \"Çivit, salam!\""
+   ],
+   [
+    "Yola çıxır",
+    "\"Soyuq gəlir, isti ölkəyə uçuram.\""
+   ],
+   [
+    "İsinirik",
+    "\"Qaranquşlar\": qanad çal, ayaq ucunda dur."
+   ]
+  ],
+  "teacher": "qaranquşu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "qaranquşa salam verir, qanad çalır.",
+  "notes": "İsinmə: qanad çalırıq, çömbəlib qalxırıq, əllər yerdə, ayaqları növbə ilə geri uzadırıq (4 dəfə), çiyinləri fırladırıq."
+ },
+ "concept": {
+  "title": "Sürünmənin iki yolu",
+  "sub": "Dörd ayaq üstə və qarın üstə.",
+  "visual": [
+   [
+    "child_crawling",
+    "Dörd ayaq üstə"
+   ],
+   [
+    "gym_mat",
+    "Döşəkcik"
+   ],
+   [
+    "arch_gate",
+    "Qövsün altı"
+   ],
+   [
+    "crawl_tunnel",
+    "Tunel"
+   ]
+  ],
+  "facts": [
+   "Başı aşağı salırıq, vurmuruq",
+   "Əllər və dizlər növbə ilə gedir"
+  ],
+  "teacher": "sürünməni göstərir.",
+  "child": "döşəkcikdə sürünməni təkrar edir.",
+  "notes": "Müəllim: \"Sağ əl — sol diz, sol əl — sağ diz. Başı qaldırıb irəli baxırıq. Qövsün altında başı aşağı salırıq.\" Qarın üstə sürünəndə dirsəklərə söykənirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qaranquş niyə köçür?",
+    "snowflake"
+   ],
+   [
+    "Qaranquş hara uçur?",
+    "sun"
+   ],
+   [
+    "Qövsün altında başı necə edirik?",
+    "arch_gate"
+   ],
+   [
+    "Tuneldən necə keçirik?",
+    "crawl_tunnel"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Soyuq olur, yem azalır. 2) İsti ölkəyə. 3) Aşağı salırıq. 4) Dörd ayaq üstə sürünürük."
+ },
+ "more": {
+  "title": "Sürünmə qaydaları",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "hand_with_fingers_splayed",
+    "Əllər",
+    "Yerə açıq."
+   ],
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Növbə ilə."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "İrəli, yola."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, nümunə olur.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Yerdəki hərəkətdə əl və dizləri təmiz saxlayırıq, döşəkdən kənara çıxmırıq."
+ },
+ "life": {
+  "title": "Köçəri quşlar",
+  "sub": "Payızda uçub gedirlər.",
+  "items": [
+   [
+    "swallow_bird_45",
+    "Qaranquş"
+   ],
+   [
+    "stork_45",
+    "Leylək"
+   ],
+   [
+    "crane_bird",
+    "Durna"
+   ],
+   [
+    "wild_geese_flying",
+    "Qazlar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu quşlar hara gedir?\"",
+  "child": "quşun adını deyir.",
+  "notes": "Tərbiyəvi an: köçəri quşlar yazda geri qayıdır. Quş yuvalarını qoruyuruq."
+ },
+ "task1": {
+  "title": "Qövsün altından!",
+  "sub": "Başı aşağı sal.",
+  "corner": "swallow_bird_45",
+  "cards": [
+   [
+    "child_crawling",
+    "Dörd ayaq üstə",
+    "Döşəkcikdə sürün."
+   ],
+   [
+    "arch_gate",
+    "Qövsün altı",
+    "Başı vurma."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "qövsü düzür, sürünməni göstərir.",
+  "child": "dörd ayaq üstə qövsün altından keçir.",
+  "notes": "Qövs uşağın başından 10–15 sm yüksək olsun. Hər uşaq 2 dəfə sürünür."
+ },
+ "task2": {
+  "title": "Tuneldən keç!",
+  "sub": "Qarın üstə və dörd ayaq.",
+  "cards": [
+   [
+    "gym_mat",
+    "Qarın üstə",
+    "Dirsəklərlə sürün."
+   ],
+   [
+    "crawl_tunnel",
+    "Tunelə gir",
+    "Başı qaldır, irəli bax."
+   ],
+   [
+    "sun",
+    "İsti ölkə",
+    "Çıxışda dayan."
+   ]
+  ],
+  "teacher": "tunelin çıxışında durur, uşağı səsləyir.",
+  "child": "tuneldən sürünüb çıxır.",
+  "notes": "Tunel qısa və işıqlıdır. Qorxan uşağa yoldaşı o biri başdan əl uzadır."
+ },
+ "game": {
+  "title": "Oyun: \"Köç yolu\"",
+  "sub": "Cəldlik · 4–5 dəqiqə",
+  "scene": [
+   "swallow_bird_45",
+   "crawl_tunnel",
+   "arch_gate",
+   "sun"
+  ],
+  "caption": "Dağ və meşə — qövs və tunel",
+  "steps": [
+   [
+    "Qaranquşlar yola çıxır",
+    "Döşəkcikdə sürünürük."
+   ],
+   [
+    "Maneələr",
+    "Qövsün altından, tuneldən."
+   ],
+   [
+    "İsti ölkəyə çatdıq",
+    "Çıxışda qanad çalırıq."
+   ]
+  ],
+  "rule": "hər uşaq növbəsini gözləyir, itələmir.",
+  "teacher": "yolu göstərir, növbəni idarə edir.",
+  "child": "növbə ilə sürünüb isti ölkəyə çatır.",
+  "notes": "Hər 3 uşaq bir dəstədir. 3 dəfə təkrar edin, dəstələr növbə ilə gedir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dörd ayaq üstə süründük",
+    "child_crawling"
+   ],
+   [
+    "Qövsün altından keçdik",
+    "arch_gate"
+   ],
+   [
+    "Tuneldən çıxdıq",
+    "crawl_tunnel"
+   ],
+   [
+    "Köçəri quşları tanıdıq",
+    "swallow_bird_45",
+    "crane_bird"
+   ]
+  ],
+  "question": "Qaranquş payızda hara uçur?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Cavab: isti ölkəyə. Sakitləşdirmə: \"Qaranquşlar isti ölkədə\" — uşaqlar döşəkcikdə arxası üstə uzanır, qollar yanlarda, 4 yavaş nəfəs."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "qaranquşsan!",
+  "chant": "\"Çivit-çivit, sürün, keç — isti ölkəyə çat!\"",
+  "hero": "swallow_bird_45",
+  "row": [
+   "crawl_tunnel",
+   "arch_gate",
+   "clapping_hands"
+  ],
+  "notes": "Qanadlı: \"İsti ölkəyə çatdıq! Yazda geri qayıdacağıq.\""
+ }
+}

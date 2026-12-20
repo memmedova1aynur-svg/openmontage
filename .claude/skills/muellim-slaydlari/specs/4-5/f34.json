@@ -1,0 +1,300 @@
+{
+ "n": 34,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Buz əriyənədək qaçış",
+ "slug": "f34-buz-eriyenedek-qacis-4-5-yas",
+ "cover": {
+  "line1": "Dovşanla",
+  "line2": "qarda qaç!",
+  "size": 40,
+  "sub": "Dovşan Ağquyruq buz tapıb!",
+  "icons": [
+   "rabbit",
+   "ice",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowflake",
+   "sun",
+   "cone",
+   "clapping_hands"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "cone",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağquyruq buz tapıb"
+   ],
+   [
+    "İsinmə: \"Dovşanlar\"",
+    "Ziqzaq qaçış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Konuslar arasında",
+    "Buz topunu daşımaq",
+    "Oyun: \"Buz əriyir\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq konuslar arasında ziqzaqla yüngül qaçır, əlində yüngül əşya ilə qaçır, siqnalla dayanır; günəşin buzu əritdiyini bilir.",
+  "materials": "oyuncaq dovşan, 4 konus, ağ yumşaq toplar (\"buz\"), sarı halqa (\"günəş\"), fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Məsafə 10–12 m, konuslar arası 1,5 m. Toplar yumşaqdır. Qaçışdan sonra mütləq dincəlirik."
+ },
+ "motivation": {
+  "title": "Ağquyruq buz tapıb!",
+  "sub": "Buz günəşdə əriyir.",
+  "scene": [
+   "rabbit",
+   "ice",
+   "sun"
+  ],
+  "bubble": "Buz əriyir! Köməyə gəlin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağquyruq: \"Salam, dostlar!\""
+   ],
+   [
+    "Buzu göstərir",
+    "\"Günəş çıxır, buz əriyir.\""
+   ],
+   [
+    "İsinirik",
+    "\"Dovşanlar\": qulaq düz, yerində yüngül hoppan."
+   ]
+  ],
+  "teacher": "dovşanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Ağquyruğa salam verir, dovşan kimi isinir.",
+  "notes": "İsinmə: əlləri başın üstündə qulaq kimi qaldırıb yerində yüngül hoppanırıq, ayaq ucunda yırğalanırıq, qolları silkələyirik."
+ },
+ "concept": {
+  "title": "Ziqzaq qaçış",
+  "sub": "Dovşan necə qaçır?",
+  "visual": [
+   [
+    "cone",
+    "Konusa yaxınlaş"
+   ],
+   [
+    "left_arrow",
+    "Sola dön"
+   ],
+   [
+    "right_arrow",
+    "Sağa dön"
+   ],
+   [
+    "person_running",
+    "Davam et"
+   ]
+  ],
+  "facts": [
+   "Konusa toxunmadan yan keçirik",
+   "Qaçarkən baxış irəlidə olur"
+  ],
+  "teacher": "ziqzaq yolunu yavaş qaçıb göstərir.",
+  "child": "yolu yeriyərək təkrar edir.",
+  "notes": "Müəllim: \"Konusa yaxınlaşırıq, yavaşca sola, sonra sağa dönürük. Dönəndə yavaşlayırıq, kiçik addımlar atırıq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ağquyruq kimdir?",
+    "rabbit"
+   ],
+   [
+    "Buz niyə əriyir?",
+    "sun"
+   ],
+   [
+    "Konusa toxunuruq?",
+    "cone"
+   ],
+   [
+    "Siqnaldan sonra nə edirik?",
+    "whistle"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Dovşan. 2) Günəş isidir. 3) Yox, yan keçirik. 4) Siqnala görə dayanırıq."
+ },
+ "more": {
+  "title": "Çevik qaçış",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "running_shoe",
+    "Ayaq",
+    "Yüngül addım."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "İrəli bax."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Burundan al."
+   ]
+  ],
+  "teacher": "hər sirri göstərir.",
+  "child": "sirri təkrar edir.",
+  "notes": "Qaçışda yoldaşı ötməyə tələsmirik, öz sürətimizlə qaçırıq."
+ },
+ "life": {
+  "title": "Buz niyə əriyir?",
+  "sub": "Günəş isidir.",
+  "items": [
+   [
+    "ice",
+    "Buz"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "droplet",
+    "Su"
+   ],
+   [
+    "icicles",
+    "Buz sallaqları"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Günəş çıxanda buza nə olur?\"",
+  "child": "şəklin adını deyir.",
+  "notes": "Tərbiyəvi an: buz isinəndə suya çevrilir. Qışda buz üstündə qaçmırıq."
+ },
+ "task1": {
+  "title": "Konuslar arasında!",
+  "sub": "Ziqzaq qaç.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "cone",
+    "Konuslar",
+    "4 konus var."
+   ],
+   [
+    "person_running",
+    "Ziqzaq qaç",
+    "Sağ-sol dön."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "konusları düzür, ziqzaq yolunu göstərir.",
+  "child": "konuslar arasında ziqzaq qaçır.",
+  "notes": "Konuslar arası 1,5 m, yol 10 m. Hər uşaq 2 dəfə qaçır. Qaçışdan sonra yavaş addımla dincəlirik."
+ },
+ "task2": {
+  "title": "Buz topunu daşı!",
+  "sub": "Günəşə çatdır.",
+  "cards": [
+   [
+    "ice",
+    "Buz topu",
+    "Ağ topu götür."
+   ],
+   [
+    "person_running",
+    "Qaç",
+    "Konusları dolan."
+   ],
+   [
+    "sun",
+    "Günəşə qoy",
+    "Sarı halqaya."
+   ]
+  ],
+  "teacher": "toplar və sarı halqanı düzür.",
+  "child": "topu ovucunda daşıyıb halqaya qoyur.",
+  "notes": "Top ovucda daşınır. Sarı halqa — günəşdir. Topu yavaşca qoyuruq. 3 top — 3 dəfə qaçış."
+ },
+ "game": {
+  "title": "Oyun: \"Buz əriyir\"",
+  "sub": "Dayan və qaç · 4–5 dəqiqə",
+  "scene": [
+   "rabbit",
+   "ice",
+   "sun",
+   "whistle"
+  ],
+  "caption": "\"Buz!\" — donuruq, \"Günəş!\" — qaçırıq",
+  "steps": [
+   [
+    "Dovşanlar qaçır",
+    "Meydançada qaçırıq."
+   ],
+   [
+    "\"Buz!\"",
+    "Heykəl kimi donuruq."
+   ],
+   [
+    "\"Günəş!\"",
+    "Buz əriyir, yenə qaçırıq."
+   ]
+  ],
+  "rule": "toqquşmuruq, yoldaşı itələmirik.",
+  "teacher": "\"Buz!\" və \"Günəş!\" siqnallarını verir.",
+  "child": "siqnala görə qaçır və ya donur.",
+  "notes": "Meydança 8×8 m. 4–5 dəfə təkrar edin; fasilələrdə 3 dərin nəfəs."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Konuslar arasında qaçdıq",
+    "cone"
+   ],
+   [
+    "Buz topunu daşıdıq",
+    "ice"
+   ],
+   [
+    "Siqnalla dayandıq",
+    "whistle"
+   ],
+   [
+    "Buzun əriməsini öyrəndik",
+    "sun",
+    "droplet"
+   ]
+  ],
+  "question": "Buz niyə əriyir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Cavab: günəş isidir, buz suya çevrilir. Sakitləşdirmə: \"Dovşan yuxuya gedir\" — uşaqlar yavaş addımla gəzir, oturur, dizlərini qucaqlayır, 4 sakit nəfəs."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "dovşansan!",
+  "chant": "\"Hop-hop, qaç-qaç — buz əriyir!\"",
+  "hero": "rabbit",
+  "row": [
+   "cone",
+   "ice",
+   "clapping_hands"
+  ],
+  "notes": "Ağquyruq: \"Çox çevik qaçdınız! Sağ olun, dostlar.\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 22,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Təbiəti qoruyaq",
+ "slug": "e22-tebieti-qoruyaq-4-5-yas",
+ "cover": {
+  "line1": "Təbiəti",
+  "line2": "qoruyaq",
+  "size": 52,
+  "sub": "Tısbağa Yavaş təmiz çay istəyir!",
+  "icons": [
+   "turtle",
+   "national_park",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "droplet",
+   "seedling",
+   "bird_feeder",
+   "wastebasket"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "light_bulb",
+   "seedling",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tısbağa Yavaş narahatdır"
+   ],
+   [
+    "Zibil təbiətə zərərdir",
+    "Quşlara yem",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Zibili ayır",
+    "Quşlara kömək",
+    "Oyun: \"Təmiz çəmən\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq təbiətə zərər verən hərəkətləri (zibil atmaq, ağac qırmaq) və qoruyan hərəkətləri (zibili səbətə atmaq, quşlara yem vermək, ağac əkmək) fərqləndirir; \"Mən təbiəti qoruyuram\" cümləsini qurur.",
+  "materials": "oyuncaq tısbağa, təmiz və çirkli çay şəkilləri, zibil səbəti, kağız zibillər, quş yemi (toxum), quş yemliyi şəkli, əlcək.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Zibilə əlcəklə toxunulur, sonra əllər yuyulur. Kağız zibil istifadə edin, real zibil gətirməyin. Toxumu ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Tısbağa Yavaş kədərlidir",
+  "sub": "Çay çirklidir.",
+  "scene": [
+   "turtle",
+   "puddle_rain",
+   "plastic_bottle"
+  ],
+  "bubble": "Çay çirklənib...",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yavaş: \"Salam, uşaqlar...\""
+   ],
+   [
+    "Nə olub?",
+    "\"Çayda şüşə və kağız var.\""
+   ],
+   [
+    "Kömək istəyir",
+    "\"Təbiəti necə qoruyaq?\""
+   ]
+  ],
+  "teacher": "tısbağanı və çirkli çay şəklini göstərir.",
+  "child": "şəklə baxır, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Yavaşın çayı çirklənib. Heyvanlar su içə bilmir. Gəlin, təbiəti qoruyaq.\""
+ },
+ "concept": {
+  "title": "Təbiətə dost olaq",
+  "sub": "Nə edirik?",
+  "visual": [
+   [
+    "wastebasket",
+    "Zibil səbətə"
+   ],
+   [
+    "bird_feeder",
+    "Quşa yem"
+   ],
+   [
+    "seedling",
+    "Ağac əkirik"
+   ],
+   [
+    "water_tap",
+    "Suya qənaət"
+   ]
+  ],
+  "facts": [
+   "Zibili yerə atmırıq, səbətə atırıq",
+   "Quşlara və heyvanlara kömək edirik"
+  ],
+  "teacher": "şəkilləri göstərir, qaydanı izah edir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Əsas sözlər: TƏBİƏT, ZİBİL, QORUMAQ, KÖMƏK. Müqayisə: təmiz çay – çirkli çay. Uşaq: \"Biz zibili səbətə atırıq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Zibili hara atırıq?",
+    "wastebasket"
+   ],
+   [
+    "Quşlara nə veririk?",
+    "bird_feeder"
+   ],
+   [
+    "Ağacı nə üçün əkirik?",
+    "seedling"
+   ],
+   [
+    "Suyu necə qoruyuruq?",
+    "water_tap"
+   ]
+  ],
+  "teacher": "sual verir, uşağı səbəb deməyə yönəldir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Səbətə. 2) Toxum, yem. 3) Təmiz hava, kölgə üçün. 4) Kranı bağlayırıq."
+ },
+ "more": {
+  "title": "Düz və səhv",
+  "sub": "Hansı yaxşıdır?",
+  "cols": [
+   [
+    "wastebasket",
+    "Düz",
+    "Zibili səbətə atırıq."
+   ],
+   [
+    "plastic_bottle",
+    "Səhv",
+    "Şüşəni yerə atırıq."
+   ],
+   [
+    "seedling",
+    "Düz",
+    "Ağac əkirik."
+   ]
+  ],
+  "teacher": "vəziyyətləri göstərir: \"Bu düzdür, yoxsa səhv?\"",
+  "child": "seçir, səbəbi deyir.",
+  "notes": "Düz: səbət, əkmək, su qənaəti. Səhv: zibil atmaq, budaq qırmaq. Uşaq: \"Düz deyil, çünki təbiət ağrıyır.\""
+ },
+ "life": {
+  "title": "Təbiətin dostları",
+  "sub": "Kim kömək edir?",
+  "items": [
+   [
+    "girl",
+    "Qız"
+   ],
+   [
+    "boy",
+    "Oğlan"
+   ],
+   [
+    "bird",
+    "Quş"
+   ],
+   [
+    "turtle",
+    "Tısbağa"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kim təbiəti qoruyur?\"",
+  "child": "adlandırır, necə qoruduğunu deyir.",
+  "notes": "Uşaqlar zibili səbətə atır, ağac əkir. Quşlar toxum yayır. Tısbağa suyu sevir. Cümlə: \"Mən təbiəti qoruyuram.\""
+ },
+ "task1": {
+  "title": "Zibili ayır",
+  "sub": "Hara atırıq?",
+  "corner": "turtle",
+  "cards": [
+   [
+    "plastic_bottle",
+    "Plastik şüşə",
+    "Zibil qutusuna."
+   ],
+   [
+    "fallen_leaf",
+    "Yarpaq",
+    "Təbiətə."
+   ],
+   [
+    "wastebasket",
+    "Zibil qutusu",
+    "Kağızları at."
+   ]
+  ],
+  "teacher": "kağız zibili göstərir: \"Bu hara aiddir?\"",
+  "child": "zibili götürüb düzgün yerə qoyur.",
+  "notes": "Əlcək geyinilir. Kağız zibil istifadə olunur. Uşaq: \"Mən zibili səbətə atdım.\" Hər uşaq 2 kağız atır."
+ },
+ "task2": {
+  "title": "Quşlara kömək",
+  "sub": "Yemlik düzək.",
+  "cards": [
+   [
+    "bird_feeder",
+    "Yemlik",
+    "Quşlar yeyir."
+   ],
+   [
+    "sparrow",
+    "Sərçə",
+    "Gəlir."
+   ],
+   [
+    "wheat_ears",
+    "Yem",
+    "Toxum qoy."
+   ]
+  ],
+  "teacher": "yemliyi göstərir: \"Quşlara nə qoyuruq?\"",
+  "child": "toxumu yemliyə qoyur.",
+  "notes": "Yemliyə toxum qoyulur, pəncərənin yanında asılır. Uşaq: \"Quşlar yem yeyir.\" Hər gün növbətçi yem qoyur."
+ },
+ "game": {
+  "title": "Oyun: \"Təmiz çəmən\"",
+  "sub": "Zibili yığ! · 4 dəqiqə",
+  "scene": [
+   "national_park",
+   "wastebasket",
+   "turtle",
+   "plastic_bottle"
+  ],
+  "caption": "Çəmənliyə kağız zibillər səpilib",
+  "steps": [
+   [
+    "Zibili tap",
+    "Gəzib kağızları tapırıq."
+   ],
+   [
+    "Səbətə qoy",
+    "Hər kağızı səbətə qoyuruq."
+   ],
+   [
+    "Sayırıq",
+    "Birlikdə sayırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, hər kəs 1–2 kağız yığır.",
+  "teacher": "zibili səpir, kömək edir.",
+  "child": "kağızı tapır, səbətə qoyur.",
+  "notes": "Əvvəl 5 kağız, sonra 8 kağız. Yavaş: \"Çəmən təmizdir, sağ olun!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Zibili səbətə atırıq",
+    "wastebasket",
+    "plastic_bottle"
+   ],
+   [
+    "Quşlara yem veririk",
+    "bird_feeder"
+   ],
+   [
+    "Ağac əkirik",
+    "seedling"
+   ],
+   [
+    "Suya qənaət edirik",
+    "water_tap"
+   ]
+  ],
+  "question": "Sən təbiətə necə kömək edəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Zibili hara atırıq? Quşlara nə veririk?\" Yavaş: \"Çay təmizdir, sizə sağ olun!\""
+ },
+ "final": {
+  "line1": "Biz təbiəti",
+  "line2": "qoruyuruq!",
+  "chant": "\"Zibil səbətdə, ağac yerdə, təbiət təmiz olsun!\"",
+  "hero": "turtle",
+  "row": [
+   "seedling",
+   "bird_feeder",
+   "clapping_hands"
+  ],
+  "notes": "Yavaş sevinir: \"Su təmizdir, mən xoşbəxtəm!\""
+ }
+}

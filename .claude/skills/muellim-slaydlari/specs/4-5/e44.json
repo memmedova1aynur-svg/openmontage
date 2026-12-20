@@ -1,0 +1,302 @@
+{
+ "n": 44,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Elektrik əşyaları",
+ "slug": "e44-elektrik-esyalari-4-5-yas",
+ "cover": {
+  "line1": "Elektrik",
+  "line2": "əşyaları",
+  "size": 50,
+  "sub": "Robot Volt evdə köməkçilərə baxır!",
+  "icons": [
+   "robot",
+   "light_bulb",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "refrigerator",
+   "iron",
+   "vacuum_cleaner",
+   "electric_kettle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "robot",
+   "light_bulb",
+   "electric_plug",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Robot Volt ev gəzir"
+   ],
+   [
+    "Elektrik nədir?",
+    "Ev köməkçiləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Rozetka təhlükəlidir",
+    "Kim nə işlədir?",
+    "Oyun: \"Düz-yanlış\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq elektrik əşyalarını (soyuducu, ütü, tozsoran, çaydan, lampa) adlandırır və nə üçün lazım olduğunu deyir; rozetkaya, ütüyə, isti çaydana toxunmağın təhlükəli olduğunu bilir; \"Ütü paltarı hamarlayır\" kimi 3–4 sözlük cümlə qurur.",
+  "materials": "oyuncaq robot, elektrik əşyalarının şəkilləri (soyuducu, ütü, tozsoran, çaydan, paltaryuyan, fen, lampa), rozetka və fiş şəkli, qırmızı və yaşıl dairələr.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Həftənin mövzusu: «Ev əşyaları». Real elektrik cihazı və rozetka ilə iş aparılmır, yalnız şəkil və oyuncaq. Qaydalar: rozetkaya əl və əşya soxmuruq; ütüyə, isti çaydana və fenə böyüksüz toxunmuruq; yaş əllə cihaza əl vurmuruq; fişi şnurdan dartmırıq."
+ },
+ "motivation": {
+  "title": "Robot Volt evə gəlib",
+  "sub": "Evdə kim işləyir?",
+  "scene": [
+   "robot",
+   "light_bulb",
+   "electric_plug"
+  ],
+  "bubble": "Mən elektrikdən işləyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Volt: \"Bip-bip! Salam!\""
+   ],
+   [
+    "Özünü təqdim edir",
+    "\"Mən elektrikdən işləyirəm.\""
+   ],
+   [
+    "Evi gəzirik",
+    "\"Evdə də köməkçilər var.\""
+   ]
+  ],
+  "teacher": "robotu göstərir, robot səsi ilə danışır.",
+  "child": "robota salam verir, evdə nə gördüyünü deyir.",
+  "notes": "Müəllim: \"Volt elektrikdən işləyir. Evimizdə də elektrik köməkçiləri var: soyuducu, tozsoran, ütü. Gəlin, tanış olaq.\""
+ },
+ "concept": {
+  "title": "Ev köməkçiləri",
+  "sub": "Elektrik işlədir.",
+  "corner": "light_bulb",
+  "visual": [
+   [
+    "refrigerator",
+    "Soyuducu"
+   ],
+   [
+    "vacuum_cleaner",
+    "Tozsoran"
+   ],
+   [
+    "iron",
+    "Ütü"
+   ],
+   [
+    "electric_kettle",
+    "Çaydan"
+   ]
+  ],
+  "facts": [
+   "Elektrik əşyaları işimizi asanlaşdırır",
+   "Onlar elektrikdən işləyir"
+  ],
+  "teacher": "şəkli göstərir: \"Bu nə edir?\"",
+  "child": "adlandırır, işini jestlə göstərir.",
+  "notes": "Əsas sözlər: ELEKTRİK, SOYUDUCU, TOZSORAN, ÜTÜ, ROZETKA. Soyuducu yeməyi soyuq saxlayır, tozsoran tozu çəkir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yeməyi harada saxlayırıq?",
+    "refrigerator"
+   ],
+   [
+    "Tozu nə ilə təmizləyirik?",
+    "vacuum_cleaner"
+   ],
+   [
+    "Paltarı nə hamarlayır?",
+    "iron"
+   ],
+   [
+    "Qaranlıqda nə yandırırıq?",
+    "light_bulb"
+   ]
+  ],
+  "teacher": "sual verir, cavabı cümlə ilə təkrarlayır.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Soyuducuda. 2) Tozsoranla. 3) Ütü. 4) Lampanı, işığı."
+ },
+ "more": {
+  "title": "Köməkçilər nə edir?",
+  "sub": "Hər birinin işi var.",
+  "cols": [
+   [
+    "washing_machine",
+    "Paltaryuyan",
+    "Paltarı yuyur."
+   ],
+   [
+    "hair_dryer",
+    "Fen",
+    "Saçı qurudur."
+   ],
+   [
+    "microwave",
+    "Mikrodalğa",
+    "Yeməyi isidir."
+   ]
+  ],
+  "teacher": "hər cihazı göstərir: \"Bunu böyüklər işlədir.\"",
+  "child": "cihazın adını və işini deyir.",
+  "notes": "Cümlə: \"Fen saçı qurudur.\" Cihazları böyüklər işlədir, uşaq yalnız şəklə baxır."
+ },
+ "life": {
+  "title": "Təhlükəsiz davranaq",
+  "sub": "Nələrə toxunmuruq?",
+  "items": [
+   [
+    "electric_plug",
+    "Rozetka"
+   ],
+   [
+    "iron",
+    "İsti ütü"
+   ],
+   [
+    "electric_kettle",
+    "İsti çaydan"
+   ],
+   [
+    "warning",
+    "Böyüyə deyirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlara toxunmuruq.\"",
+  "child": "şəkli adlandırır, \"toxunmuram\" deyir.",
+  "notes": "Uşaq deyir: \"Rozetkaya toxunmuram.\" Hər qaydadan sonra \"qadağan\" jesti edirik."
+ },
+ "task1": {
+  "title": "Rozetka təhlükəlidir!",
+  "sub": "Toxunmuruq.",
+  "corner": "electric_plug",
+  "cards": [
+   [
+    "electric_plug",
+    "Rozetka",
+    "Əlimizi vurmuruq."
+   ],
+   [
+    "prohibited",
+    "Qadağan",
+    "Əşya soxmuruq."
+   ],
+   [
+    "person_raising_hand",
+    "Böyüyə de",
+    "Kömək istə."
+   ]
+  ],
+  "teacher": "qaydanı göstərir, \"Nə etməliyik?\" soruşur.",
+  "child": "düzgün hərəkəti deyir.",
+  "notes": "Uşaq deyir: \"Rozetkaya əl vurmuram, çünki təhlükəlidir.\" Rozetka qoruyucu qapaqlı olmalıdır."
+ },
+ "task2": {
+  "title": "Kim nə işlədir?",
+  "sub": "Şəkli cütləşdir.",
+  "cards": [
+   [
+    "iron",
+    "Paltar",
+    "Ütü hamarlayır."
+   ],
+   [
+    "hair_dryer",
+    "Saç",
+    "Fen qurudur."
+   ],
+   [
+    "refrigerator",
+    "Yemək",
+    "Soyuducu saxlayır."
+   ]
+  ],
+  "teacher": "iki şəkil göstərir: \"Hansı cütdür?\"",
+  "child": "cihazı işinə uyğun seçir.",
+  "notes": "Uşaq deyir: \"Soyuducu yeməyi saxlayır.\" Cütləri xətlə birləşdirmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Düz-yanlış\"",
+  "sub": "Yaşıl, yoxsa qırmızı? · 4–5 dəqiqə",
+  "scene": [
+   "robot",
+   "green_circle",
+   "red_circle",
+   "electric_plug"
+  ],
+  "caption": "Yaşıl — düzdür, qırmızı — olmaz",
+  "steps": [
+   [
+    "Vəziyyəti dinlə",
+    "Müəllim deyir."
+   ],
+   [
+    "Fikirləş",
+    "Düzdür, yoxsa olmaz?"
+   ],
+   [
+    "Dairə qaldır",
+    "Yaşıl və ya qırmızı."
+   ]
+  ],
+  "rule": "qırmızı — təhlükəlidir, böyüyə deyirik.",
+  "teacher": "vəziyyət deyir, dairə seçməyi xahiş edir.",
+  "child": "dairəni qaldırır, səbəbi deyir.",
+  "notes": "Nümunələr: lampanı açırıq — yaşıl. Rozetkaya əl vururuq — qırmızı. Soyuducudan süd götürürük — yaşıl. İsti ütüyə toxunuruq — qırmızı. Volt: \"Düzgün!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Elektrik əşyaları işimizi asanlaşdırır",
+    "refrigerator",
+    "vacuum_cleaner"
+   ],
+   [
+    "Ütü, fen, çaydan isti olur",
+    "iron",
+    "electric_kettle"
+   ],
+   [
+    "Rozetkaya toxunmuruq",
+    "electric_plug"
+   ],
+   [
+    "Lazım olsa, böyüyə deyirik",
+    "person_raising_hand"
+   ]
+  ],
+  "question": "Evdə hansı elektrik əşyası var?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Soyuducu nə edir? Rozetkaya toxunmaq olar? Nə etməliyik?\""
+ },
+ "final": {
+  "line1": "Biz elektriklə",
+  "line2": "ehtiyatlıyıq!",
+  "chant": "\"Rozetkaya toxunmuram — ehtiyatlı olmaq lazımdır!\"",
+  "hero": "robot",
+  "row": [
+   "light_bulb",
+   "iron",
+   "electric_plug"
+  ],
+  "notes": "Volt deyir: \"Bip-bip! Siz çox ehtiyatlı uşaqlarsınız. Sağ olun!\""
+ }
+}

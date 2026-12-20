@@ -1,0 +1,302 @@
+{
+ "n": 54,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Bayram xonçası\" (gil işi)",
+ "slug": "t54-bayram-xoncasi-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Gildən",
+  "line2": "xonça",
+  "size": 56,
+  "sub": "Pişik Mırmır xonça hazırlayır!",
+  "icons": [
+   "cat",
+   "xoncha_tray_45",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "clay_ball",
+   "egg",
+   "pakhlava",
+   "shekerbura"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "cat",
+   "light_bulb",
+   "clay_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pişiyin xonçası"
+   ],
+   [
+    "Xonça nədir?",
+    "Xonçanı necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Altlıq və yumurta",
+    "Paxlava və şəkərbura",
+    "Oyun: \"Pişik xonça aparır\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yastı dairəvi altlıq, oval yumurta, romb paxlava və yarımay şəkərbura düzəldib xonçaya düzür; \"xonça\", \"altlıq\", \"paxlava\" sözlərini işlədir; 5-ə qədər sayır.",
+  "materials": "rəngli plastilin (qəhvəyi, sarı, qırmızı, yaşıl), lövhə, stek, nəm salfet; oyuncaq pişik, xonça və şirniyyat şəkilləri.",
+  "notes": "Həftənin mövzusu: «Milli bayramlarımız». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Xonça Novruzda bəzədilən bayram nimətləri qabıdır. Təhlükəsizlik: plastilini və kiçik parçaları ağıza, burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; plastilin yeməli deyil; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Pişiyin xonçası",
+  "sub": "Qonaqlara nə aparaq?",
+  "scene": [
+   "cat",
+   "xoncha_tray_45",
+   "sparkles"
+  ],
+  "bubble": "Miyau! Mən Pişik Mırmıram. Qonşuya bayram xonçası aparmaq istəyirəm, amma xonçam yoxdur! Düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pişik kimi miyoldayırıq."
+   ],
+   [
+    "Xonça yoxdur",
+    "Pişik kədərlidir."
+   ],
+   [
+    "Xonça düzəldək!",
+    "Gildən bayram xonçası."
+   ]
+  ],
+  "teacher": "pişik oyuncağını və boş altlığı göstərir.",
+  "child": "pişiyə baxır, \"düzəldək\" deyir.",
+  "notes": "Müəllim: \"Novruzda xonçaya yumurta, paxlava, şəkərbura qoyub qonşuya aparırlar.\""
+ },
+ "concept": {
+  "title": "Xonça nədir?",
+  "sub": "Yastı qab və bayram nemətləri.",
+  "visual": [
+   [
+    "xoncha_tray_45",
+    "Xonça — altlıq"
+   ],
+   [
+    "egg",
+    "Yumurta — oval"
+   ],
+   [
+    "pakhlava",
+    "Paxlava — romb"
+   ],
+   [
+    "shekerbura",
+    "Şəkərbura — yarımay"
+   ]
+  ],
+  "facts": [
+   "Xonça dairəvi qabdır",
+   "Üstünə nemət düzülür"
+  ],
+  "teacher": "xonça şəklini göstərir, hissələri adlandırır.",
+  "child": "göstərir: \"xonça\", \"yumurta\".",
+  "notes": "Əsas sözlər: XONÇA, ALTLIQ, YUMURTA, PAXLAVA, ŞƏKƏRBURA, BAYRAM.",
+  "corner": "xoncha_tray_45"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "xoncha_tray_45"
+   ],
+   [
+    "Yumurta hansı şəkildədir?",
+    "egg"
+   ],
+   [
+    "Paxlava hansı şəkildədir?",
+    "pakhlava"
+   ],
+   [
+    "Kim xonça aparır?",
+    "cat"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Xonça. 2) Oval. 3) Romb. 4) Pişik Mırmır."
+ },
+ "more": {
+  "title": "Xonçanı necə düzəldirik?",
+  "sub": "Altlıq → nemət → düz.",
+  "cols": [
+   [
+    "clay_lump",
+    "1. Altlıq",
+    "Yumru yastı bas."
+   ],
+   [
+    "egg",
+    "2. Yumurta",
+    "Oval yuvarla."
+   ],
+   [
+    "pakhlava",
+    "3. Şirniyyat",
+    "Romb və yarımay."
+   ]
+  ],
+  "teacher": "addım-addım göstərir.",
+  "child": "\"yuvarla\", \"bas\", \"düz\" deyir və edir.",
+  "notes": "Paxlavanı basıb dörd küncdən formaya salırıq. Yumurtaya stekla naxış çəkmək olar."
+ },
+ "life": {
+  "title": "Bayramda nə aparırıq?",
+  "sub": "Qonşuya xoş sözlə.",
+  "items": [
+   [
+    "xoncha_tray_45",
+    "Xonça aparırıq"
+   ],
+   [
+    "people_holding_hands",
+    "Qonşu ilə görüşürük"
+   ],
+   [
+    "smiling_face",
+    "Təbrik edirik"
+   ],
+   [
+    "semeni_plate",
+    "Səməni qoyuruq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayramda qonşuya xonça aparırıq.\"",
+  "child": "adını deyir.",
+  "notes": "Təbrik sözlərini birlikdə deyin: \"Bayramınız mübarək!\""
+ },
+ "task1": {
+  "title": "Altlıq və yumurta",
+  "sub": "Yastı və oval.",
+  "corner": "egg",
+  "cards": [
+   [
+    "clay_lump",
+    "Qəhvəyi plastilin",
+    "Yastı dairə bas."
+   ],
+   [
+    "egg",
+    "Oval yumurta",
+    "Rəngli, 2 ədəd."
+   ],
+   [
+    "thumbs_up",
+    "Say",
+    "Bir, iki."
+   ]
+  ],
+  "teacher": "altlıq və yumurta düzəltməyi göstərir.",
+  "child": "altlıq düzəldir, 2 yumurta yuvarlayır.",
+  "notes": "Altlıq lövhədə düzgün oturmalıdır. Kiçik parçaları ağıza almırıq!"
+ },
+ "task2": {
+  "title": "Paxlava və şəkərbura",
+  "sub": "Romb və yarımay.",
+  "cards": [
+   [
+    "pakhlava",
+    "Paxlava",
+    "Sarı, romb."
+   ],
+   [
+    "shekerbura",
+    "Şəkərbura",
+    "Qırmızı yarımay."
+   ],
+   [
+    "xoncha_tray_45",
+    "Xonçaya düz",
+    "Altlığa düz."
+   ]
+  ],
+  "teacher": "materialları paylayır.",
+  "child": "paxlava və şəkərbura düzəldir, xonçaya düzür.",
+  "notes": "Hamısı 5-ə qədər sayılır. Gil nemətlər yeməli deyil — baxırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Pişik xonça aparır\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "cat",
+   "xoncha_tray_45",
+   "egg",
+   "sparkles"
+  ],
+  "caption": "Qonşu evi — qırmızı çətir, uşaqlar yol gedir",
+  "steps": [
+   [
+    "\"Pişik yeriyir\"",
+    "Yumşaq addımlayırıq."
+   ],
+   [
+    "\"Xonçanı tut\"",
+    "Xəyali xonçanı iki əllə tut."
+   ],
+   [
+    "\"Qonşuya ver\"",
+    "Təbrik edib təhvil veririk."
+   ]
+  ],
+  "rule": "qaçmırıq, xonçanı yerə qoymuruq.",
+  "teacher": "qonşu rolunu oynayır.",
+  "child": "pişik kimi yeriyir, təbrik edir.",
+  "notes": "Hər uşaq növbə ilə xonça aparır. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Xonça dairəvi altlıqdır",
+    "xoncha_tray_45"
+   ],
+   [
+    "Yumurta oval, paxlava romb",
+    "egg",
+    "pakhlava"
+   ],
+   [
+    "Şəkərbura yarımaydır",
+    "shekerbura"
+   ],
+   [
+    "Pişik xonçanı qonşuya apardı",
+    "cat"
+   ]
+  ],
+  "question": "Xonçanda neçə nemət var?",
+  "teacher": "xonçaları sərgiyə qoyur.",
+  "child": "xonçasını göstərir, nemətləri sayır.",
+  "notes": "Sərgi: \"Bayram xonçaları\". Əllərin yuyulmasını yoxlayın."
+ },
+ "final": {
+  "line1": "Bas, düz —",
+  "line2": "xonça hazır!",
+  "chant": "\"Xonça düzdük, bayram gəldi, hamıya xoş gün gəldi!\"",
+  "hero": "xoncha_tray_45",
+  "row": [
+   "cat",
+   "clay_ball",
+   "clapping_hands"
+  ],
+  "notes": "Pişik Mırmır: \"Miyau! Qonşu çox sevinəcək! Sağ olun!\""
+ }
+}

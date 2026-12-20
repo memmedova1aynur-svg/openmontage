@@ -1,0 +1,301 @@
+{
+ "n": 63,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Nənənin toxuduğu xalçanın bəzədilməsi\" (kəsib-yapışdırma)",
+ "slug": "t63-nenenin-xalcasi-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Nənənin",
+  "line2": "xalçası",
+  "size": 44,
+  "sub": "Qarışqa Zirək xalçanı bəzəyir!",
+  "icons": [
+   "ant",
+   "carpet_xalca",
+   "old_woman",
+   "girl"
+  ],
+  "row": [
+   "red_square",
+   "blue_square",
+   "triangle_shape",
+   "buta_motif"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "ant",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qarışqa Zirək xalçaya baxır"
+   ],
+   [
+    "Xalçada nə var?",
+    "Naxışları necə yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Fiqurları kəs",
+    "Xalçanı bəzə",
+    "Oyun: \"Naxışı tap\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq rəngli kağız fiqurları (kvadrat, üçbucaq, dairə) uşaq qayçısı ilə kəsir, xalçanın ortasına və kənarına yapışdırır; \"xalça\", \"naxış\", \"kənar\", \"orta\" sözlərini işlədir.",
+  "materials": "xalça forması kəsilmiş kartonlar (dikdörtgen), rəngli kağız zolaqları və hazır fiqurlar, uşaq qayçısı, yapışqan, fırça, salfet; kiçik xalça nümunəsi, oyuncaq qarışqa.",
+  "notes": "Həftənin mövzusu: «Milli naxışlar. Xalça». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: qayçını yalnız oturub, uclarını aşağı tutaraq istifadə edirik, qayçı ilə gəzmirik; yapışqanı ağıza almırıq, gözə toxunmuruq; kağız qırıntıları yerə düşməsin; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Qarışqa Zirək xalçaya baxır",
+  "sub": "Nənənin xalçasında nə var?",
+  "scene": [
+   "ant",
+   "carpet_xalca",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Zirəyəm. Nənənin xalçası çox gözəldir, amma kiçik xalçam boşdur!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Zirəyə əl yelləyirik."
+   ],
+   [
+    "Xalçaya baxırıq",
+    "Rəngləri və naxışları göstəririk."
+   ],
+   [
+    "Xalça bəzəyək!",
+    "Zirəyə kömək edirik."
+   ]
+  ],
+  "teacher": "qarışqanı və xalça nümunəsini göstərir.",
+  "child": "xalçaya baxır, \"kömək edək\" deyir.",
+  "notes": "Müəllim: \"Nənələr xalçanı əlləri ilə toxuyurlar. Xalçada gözəl naxışlar olur.\""
+ },
+ "concept": {
+  "title": "Xalçada nə var?",
+  "sub": "Rəng və naxış.",
+  "visual": [
+   [
+    "carpet_xalca",
+    "Xalça"
+   ],
+   [
+    "red_square",
+    "Kvadrat naxış"
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq naxış"
+   ],
+   [
+    "buta_motif",
+    "Buta naxışı"
+   ]
+  ],
+  "facts": [
+   "Xalçanın kənarı var",
+   "Ortada böyük naxış var"
+  ],
+  "teacher": "xalça nümunəsində kənarı və ortanı göstərir.",
+  "child": "göstərir: \"kənar\", \"orta\".",
+  "notes": "Əsas sözlər: XALÇA, NAXIŞ, KƏNAR, ORTA, BUTA. Fiqurların adlarını təkrarlayın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "carpet_xalca"
+   ],
+   [
+    "Xalçanı kim toxuyur?",
+    "old_woman"
+   ],
+   [
+    "Bu fiqur hansıdır?",
+    "triangle_shape"
+   ],
+   [
+    "Naxışı nə ilə yapışdırırıq?",
+    "glue_stick"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Xalça. 2) Nənə. 3) Üçbucaq. 4) Yapışqanla."
+ },
+ "more": {
+  "title": "Naxışları necə yapışdırırıq?",
+  "sub": "Kənar → orta → bəzək.",
+  "cols": [
+   [
+    "paper_strips",
+    "1. Kənar",
+    "Zolaqları kənara yapışdır."
+   ],
+   [
+    "red_square",
+    "2. Orta",
+    "Ortada böyük fiqur yapışdır."
+   ],
+   [
+    "triangle_shape",
+    "3. Bəzək",
+    "Kiçik fiqurları ətrafa qoy."
+   ]
+  ],
+  "teacher": "nümunədə addım-addım göstərir, hər hissəni adlandırır.",
+  "child": "barmağı ilə yerini göstərir.",
+  "notes": "Əvvəlcə fiqurlar yerinə qoyulur, sonra yapışdırılır. Yapışqan azacıq sürtülür. \"Kənar — ətrafda, orta — mərkəzdə.\""
+ },
+ "life": {
+  "title": "Xalçada daha nə var?",
+  "sub": "Xalçanın rəngləri.",
+  "items": [
+   [
+    "red_square",
+    "Qırmızı"
+   ],
+   [
+    "blue_square",
+    "Mavi"
+   ],
+   [
+    "yellow_square",
+    "Sarı"
+   ],
+   [
+    "green_square",
+    "Yaşıl"
+   ]
+  ],
+  "teacher": "kvadratları göstərir: \"Xalçada hansı rəng var?\"",
+  "child": "rəngin adını deyir.",
+  "notes": "Rəngli kvadratlarla xalçadan nümunə düzün. Uşaq eyni rəngi nümunədə tapsın."
+ },
+ "task1": {
+  "title": "Fiqurları kəs",
+  "sub": "Zolaq → kvadrat.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı",
+    "Böyük barmaq yuxarıda."
+   ],
+   [
+    "paper_strips",
+    "Zolaq kəs",
+    "Düz xətt boyu."
+   ],
+   [
+    "red_square",
+    "Kvadrat",
+    "Zolaqdan kəsirik."
+   ]
+  ],
+  "teacher": "düz xətt boyu kəsməyi göstərir: \"Qayçı yavaş gedir.\"",
+  "child": "zolaq kəsir, kvadrat hazırlayır.",
+  "notes": "Zolaqları əvvəlcədən xətt çəkib hazırlayın. Çətinlik çəkənə hazır fiqurlar verin. Qayçı ilə gəzmirik."
+ },
+ "task2": {
+  "title": "Xalçanı bəzə",
+  "sub": "Kənar və orta.",
+  "cards": [
+   [
+    "paper_strips",
+    "Kənar zolaqları",
+    "Dörd tərəfə yapışdır."
+   ],
+   [
+    "red_square",
+    "Ortada fiqur",
+    "Böyük və rəngli."
+   ],
+   [
+    "buta_motif",
+    "Kiçik naxışlar",
+    "Ətrafa yapışdır."
+   ]
+  ],
+  "teacher": "nümunəni göstərir, yapışqanı və fiqurları paylayır.",
+  "child": "xalçanı bəzəyir, naxışlara ad verir.",
+  "notes": "Kim bacarırsa, buta fiquru kəssin. İşdən sonra rəng və fiqurları saymaq olar: \"Neçə fiqur var?\" (1–5)."
+ },
+ "game": {
+  "title": "Oyun: \"Naxışı tap\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "carpet_xalca",
+   "red_square",
+   "triangle_shape",
+   "sparkles"
+  ],
+  "caption": "Yerdə naxış kartları, uşaqlar — qarışqalar",
+  "steps": [
+   [
+    "\"Qarışqalar gəzir\"",
+    "Kiçik addımlarla gedirik."
+   ],
+   [
+    "\"Naxışı tap!\"",
+    "Müəllimin göstərdiyi kartı tap."
+   ],
+   [
+    "\"Xalçaya qoy\"",
+    "Kartı xalça nümunəsinin yanına qoy."
+   ]
+  ],
+  "rule": "hər dəfə bir kart götürürük.",
+  "teacher": "naxış kartlarını yerə səpir, birini göstərir.",
+  "child": "eyni kartı tapıb xalçanın yanına qoyur.",
+  "notes": "Kartlar: kvadrat, üçbucaq, dairə, buta. Sonda birlikdə sayın: \"Bir, iki, üç, dörd.\" Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Xalçanın kənarı və ortası var",
+    "carpet_xalca"
+   ],
+   [
+    "Naxışlar fiqurlardan düzəlir",
+    "triangle_shape"
+   ],
+   [
+    "Qayçı ilə ehtiyatlı işlədik",
+    "scissors"
+   ],
+   [
+    "Zirək xalçanı bəyəndi",
+    "ant",
+    "clapping_hands"
+   ]
+  ],
+  "question": "Sənin xalçanda hansı naxışlar var?",
+  "teacher": "xalçaları sərgiyə asır.",
+  "child": "xalçasını göstərir, naxışları sayır.",
+  "notes": "Sərgi: \"Nənənin xalçaları\". Uşaq kənarı və ortanı göstərsin."
+ },
+ "final": {
+  "line1": "Kənar, orta —",
+  "line2": "xalça hazır!",
+  "chant": "\"Xalça toxu, nənə, naxış qoy gözəl, rəngarəng olsun hər tərəf!\"",
+  "hero": "carpet_xalca",
+  "row": [
+   "ant",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Qarışqa Zirək: \"Mənim xalçam çox rəngarəngdir, sağ olun!\""
+ }
+}

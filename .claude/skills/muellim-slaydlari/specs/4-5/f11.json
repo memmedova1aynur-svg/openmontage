@@ -1,0 +1,300 @@
+{
+ "n": 11,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Dar yolda və bir ayaq üstündə müvazinət",
+ "slug": "f11-pinqvin-ailesi-muvazinet-4-5-yas",
+ "cover": {
+  "line1": "Pinqvin ailəsi",
+  "line2": "tarazlıq saxlayır!",
+  "size": 34,
+  "sub": "Pinqvin Pinqo ailəsi ilə buzun üstündə!",
+  "icons": [
+   "penguin",
+   "ice",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "egg",
+   "people_holding_hands",
+   "gym_bench",
+   "clapping_hands"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "balance_beam",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pinqo ailəsini təqdim edir"
+   ],
+   [
+    "İsinmə: \"Buz üstündə\"",
+    "Bir ayaq üstündə dayan",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Skamyada yerimək",
+    "Yumurta ilə",
+    "Oyun: \"Ailə buz üstündə\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dar yolda (skamya, 15–20 sm) qolları yana açıb yeriyir, bir ayaq üstündə 3–4 saniyə dayanır, yüngül \"yumurta\" daşıyır; ailə üzvlərinin qayğısı haqqında danışır.",
+  "materials": "oyuncaq pinqvin, gimnastika skamyası, 4 \"yumurta\" (yüngül kisəcik), mat, 3 halqa, ailə şəkli.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Skamyanın ətrafında mat. Uşaq düşərsə, ehtiyatla oturur. Qum kisəcikləri yüngül (100 q). Ailə mövzusunda mehriban söhbət."
+ },
+ "motivation": {
+  "title": "Pinqo ailəsini təqdim edir!",
+  "sub": "Ata, ana və bala.",
+  "scene": [
+   "penguin",
+   "egg",
+   "ice"
+  ],
+  "bubble": "Bizim ailə birlikdə tarazlıq saxlayır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pinqo: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Ailəsini tanıdır",
+    "\"Ata yumurtanı ayaqlarında saxlayır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Buz üstündə\": ayaq-ayağın qabağına."
+   ]
+  ],
+  "teacher": "pinqvini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Pinqonun ailəsi ilə tanış olur, isinir.",
+  "notes": "İsinmə \"Buz üstündə\": ayaq ucunda kiçik addımlarla yeriyirik, qollar yana, ayaqları növbə ilə qaldırıb 2 saniyə saxlayırıq."
+ },
+ "concept": {
+  "title": "Bir ayaq üstündə dayan",
+  "sub": "Pinqvin kimi.",
+  "visual": [
+   [
+    "person_standing",
+    "Bir ayaq"
+   ],
+   [
+    "gym_bench",
+    "Dar yol"
+   ],
+   [
+    "egg",
+    "Yumurta"
+   ],
+   [
+    "raised_hand",
+    "Qollar yana"
+   ]
+  ],
+  "facts": [
+   "Baxış qabağa",
+   "Dizi bir az bük"
+  ],
+  "teacher": "bir ayaq üstündə dayanıb göstərir.",
+  "child": "baxır, hərəkəti təkrar edir.",
+  "notes": "Başlanğıc: ayaqlar birgə, qollar yanda. Hərəkət: bir ayağı yavaş qaldır, 3 saniyə saxla. Dəyişdir. Nəfəs sakit, qaldıran ayaq dizdən bükülü olsun."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pinqo kimdir?",
+    "penguin"
+   ],
+   [
+    "Ailədə kimlər var?",
+    "people_holding_hands"
+   ],
+   [
+    "Yumurtanı kim daşıyır?",
+    "egg"
+   ],
+   [
+    "Hara baxırıq?",
+    "eyes"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Pinqvin. 2) Ata, ana, bala. 3) Ata pinqvin. 4) Qabağa."
+ },
+ "more": {
+  "title": "Müvazinət qaydaları",
+  "sub": "Ailə kimi birlikdə.",
+  "cols": [
+   [
+    "raised_hand",
+    "Qollar",
+    "Yana açıq."
+   ],
+   [
+    "footprints",
+    "Ayaqlar",
+    "Ayaq-ayağın qabağına."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "Qabağa baxır."
+   ]
+  ],
+  "teacher": "qaydaları göstərir.",
+  "child": "qollarını açıb göstərir.",
+  "notes": "Bir uşaq skamyadan düşsə, digərləri gülmür, kömək edirlər."
+ },
+ "life": {
+  "title": "Mənim ailəm",
+  "sub": "Ailə bir-birinə qayğı göstərir.",
+  "items": [
+   [
+    "man",
+    "Ata"
+   ],
+   [
+    "woman",
+    "Ana"
+   ],
+   [
+    "girl",
+    "Bacı"
+   ],
+   [
+    "boy",
+    "Qardaş"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sənin ailəndə kimlər var?\"",
+  "child": "şəklə baxır, ailə üzvlərini deyir.",
+  "notes": "Tərbiyəvi an: ailə üzvlərini sevirik, bir-birimizə kömək edirik. Hər uşağın ailəsinə hörmət."
+ },
+ "task1": {
+  "title": "Dar yolda yeriş",
+  "sub": "Skamyada addımlar.",
+  "corner": "penguin",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamya",
+    "Başlanğıcda dur."
+   ],
+   [
+    "footprints",
+    "Yeri",
+    "Ayaq-ayağın qabağına."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Matın üstünə çıx."
+   ]
+  ],
+  "teacher": "skamyanın yanında dayanıb nümunə verir.",
+  "child": "skamyada 5 addım yeriyir.",
+  "notes": "Skamya 15–20 sm hündürlükdə. Hər uşaq 2 dəfə keçir. Sayırıq: \"Bir, iki, üç, dörd, beş!\""
+ },
+ "task2": {
+  "title": "Yumurta ilə",
+  "sub": "Pinqvin kimi daşıyırıq.",
+  "cards": [
+   [
+    "egg",
+    "Yumurta",
+    "Ayaqların üstünə qoy."
+   ],
+   [
+    "penguin",
+    "Pinqvin",
+    "Kiçik addımlarla yeri."
+   ],
+   [
+    "house",
+    "Yuvaya çat",
+    "Yumurtanı yuvaya qoy."
+   ]
+  ],
+  "teacher": "göstərir, \"yavaş-yavaş\" deyir.",
+  "child": "yumurtanı ayaqları arasında və ya əlində daşıyır.",
+  "notes": "Yumurta yüngül kisəcikdir. Düşərsə, danlanmır, yenidən başlayır. 3–4 addım."
+ },
+ "game": {
+  "title": "Oyun: \"Ailə buz üstündə\"",
+  "sub": "Sakit və diqqətli · 4 dəqiqə",
+  "scene": [
+   "penguin",
+   "ice",
+   "egg",
+   "people_holding_hands"
+  ],
+  "caption": "Mat — buz, skamya — körpü, halqa — yuva",
+  "steps": [
+   [
+    "Ailə qur",
+    "3 uşaq bir ailə olur."
+   ],
+   [
+    "Körpüdən keç",
+    "Hamı skamyadan keçir."
+   ],
+   [
+    "Yuvaya çat",
+    "Halqada dayan."
+   ]
+  ],
+  "rule": "bir-birimizə kömək edirik, itələmirik.",
+  "teacher": "Pinqo adından təşəkkür edir.",
+  "child": "ailəsi ilə skamyadan keçir.",
+  "notes": "Oyun 3 dövrə. Hər ailədə 3 uşaq: ata, ana, bala rolları dəyişir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bir ayaq üstündə dayandıq",
+    "person_standing"
+   ],
+   [
+    "Skamyada yeridik",
+    "gym_bench"
+   ],
+   [
+    "Yumurta daşıdıq",
+    "egg",
+    "penguin"
+   ],
+   [
+    "Ailəmizi andıq",
+    "people_holding_hands"
+   ]
+  ],
+  "question": "Ailəndə kim sənə kömək edir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, ailəsi barədə danışır.",
+  "notes": "Sakitləşdirmə: \"Pinqvin ailəsi isinir\" — uşaqlar dairədə sıx durub qolları sinədə çarpazlayır, 3 dəfə sakit nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən tarazsan,",
+  "line2": "pinqvin kimi!",
+  "chant": "\"Yavaş-yavaş, bir ayaq, ailəmizlə birlikdə!\"",
+  "hero": "penguin",
+  "row": [
+   "egg",
+   "people_holding_hands",
+   "clapping_hands"
+  ],
+  "notes": "Pinqo: \"Ailəm sizinlə çox xoşbəxtdir! Sağ olun.\""
+ }
+}

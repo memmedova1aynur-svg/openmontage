@@ -1,0 +1,302 @@
+{
+ "n": 48,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Qayıq düzəltmək\" (quraşdırma)",
+ "slug": "t48-qayiq-duzeltmek-4-5-yas",
+ "cover": {
+  "line1": "Qayıq",
+  "line2": "düzəldək",
+  "size": 50,
+  "sub": "Dovşan Boz göldə üzmək istəyir!",
+  "icons": [
+   "rabbit",
+   "sailboat",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "building_blocks",
+   "wooden_stick",
+   "colored_paper",
+   "water_wave"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "building_blocks",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan Boz göldə üzmək istəyir"
+   ],
+   [
+    "Qayıq nədən ibarətdir?",
+    "Qayığı necə yığırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qayığın gövdəsini yığ",
+    "Dirək və yelkən əlavə et",
+    "Oyun: \"Dalğa və qayıq\""
+   ],
+   [
+    "Qayıqlar limanı",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kublardan qayıq gövdəsi quraşdırır, çubuq dirək və kağız yelkən əlavə edir; \"qayıq\", \"yelkən\", \"dirək\", \"dalğa\" sözlərini işlədir.",
+  "materials": "kublar və uzun lövhəciklər, plastilin, taxta çubuqlar (dirək), rəngli kağızdan üçbucaq yelkənlər; oyuncaq dovşan, mavi parça (göl), qayıq şəkilləri.",
+  "notes": "Həftənin mövzusu: «Nəqliyyat vasitələri / Yol hərəkəti qaydaları». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: çubuq və kublar ağıza alınmır, çubuq tutarkən gözə və üzə toxunmuruq; suyun kənarında yalnız böyüklə; oyun zamanı itələşmirik."
+ },
+ "motivation": {
+  "teacher": "oyuncaq dovşanı və mavi parça ilə gölü göstərir.",
+  "child": "dovşana baxır, \"qayıq düzəldək\" deyir.",
+  "notes": "Müəllim: \"Dovşan Boz gölə gəlib. Üzmək istəyir, amma qayığı yoxdur. Ona qayıq düzəldək!\"",
+  "title": "Dovşan qayıq axtarır",
+  "sub": "Göl mavidir.",
+  "scene": [
+   "rabbit",
+   "water_wave",
+   "sailboat"
+  ],
+  "bubble": "Mən Dovşan Bozam! Göldə üzmək istəyirəm. Mənə qayıq düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dovşana əl yelləyirik."
+   ],
+   [
+    "Göl dalğalanır",
+    "Əllərimizi dalğa edirik."
+   ],
+   [
+    "Qayıq düzəldək",
+    "Kublardan yığırıq."
+   ]
+  ]
+ },
+ "concept": {
+  "teacher": "qayıq şəklini göstərir, hissələrini adlandırır.",
+  "child": "göstərir: \"gövdə\", \"dirək\", \"yelkən\".",
+  "notes": "Əsas sözlər: QAYIQ, GÖVDƏ, DİRƏK, YELKƏN, DALĞA. Yelkən küləklə hərəkət edir. Gövdə suya batmır.",
+  "title": "Qayıq necədir?",
+  "sub": "Gövdə, dirək, yelkən.",
+  "visual": [
+   [
+    "sailboat",
+    "Yelkənli qayıq"
+   ],
+   [
+    "building_blocks",
+    "Gövdə"
+   ],
+   [
+    "wooden_stick",
+    "Dirək — çubuq"
+   ],
+   [
+    "triangular_flag",
+    "Yelkən — üçbucaq"
+   ]
+  ],
+  "facts": [
+   "Gövdə suyun üstündədir",
+   "Yelkən üçbucaqdır"
+  ],
+  "corner": "sailboat"
+ },
+ "dialog": {
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qayıq. 2) Üçbucaq. 3) Suda. 4) Dovşan Boz.",
+  "q": [
+   [
+    "Bu nədir?",
+    "sailboat"
+   ],
+   [
+    "Yelkən hansı fiqurdur?",
+    "triangle_shape"
+   ],
+   [
+    "Qayıq harada üzür?",
+    "water_wave"
+   ],
+   [
+    "Kim üzmək istəyir?",
+    "rabbit"
+   ]
+  ]
+ },
+ "more": {
+  "teacher": "hissələri göstərir, qoyma sırasını deyir.",
+  "child": "sıranı barmağı ilə göstərir.",
+  "notes": "Sıra: əvvəl gövdə (3–4 kub yan-yana), sonra ortada dirək (plastilinlə bərkidilir), sonra yelkən. Gövdə uzun, dirək hündür olsun.",
+  "title": "Qayığı necə yığırıq?",
+  "sub": "Gövdə → dirək → yelkən.",
+  "cols": [
+   [
+    "building_blocks",
+    "1. Gövdə",
+    "Kubları yan-yana."
+   ],
+   [
+    "wooden_stick",
+    "2. Dirək",
+    "Ortada, düz."
+   ],
+   [
+    "triangular_flag",
+    "3. Yelkən",
+    "Dirəyə yapışdır."
+   ]
+  ]
+ },
+ "life": {
+  "teacher": "şəkilləri göstərir: \"Suda nə üzür?\"",
+  "child": "adını deyir.",
+  "notes": "Söhbət: \"Suda qayıq, gəmi, ördək üzür. Daş batır.\" Uşaqlar sual-cavab edir.",
+  "title": "Suda nə üzür?",
+  "sub": "Su nəqliyyatı.",
+  "items": [
+   [
+    "canoe",
+    "Kanoe"
+   ],
+   [
+    "motor_boat",
+    "Motorlu qayıq"
+   ],
+   [
+    "passenger_ship",
+    "Gəmi"
+   ],
+   [
+    "duck",
+    "Ördək"
+   ]
+  ]
+ },
+ "task1": {
+  "teacher": "kubları sıralayır, gövdənin necə yığıldığını göstərir.",
+  "child": "3–4 kubu yan-yana qoyur, saya.",
+  "notes": "Kublar bir-birinə sıx dayansın. Plastilin ilə birləşdirmək olar. Uşaq kubların sayını deyir: \"Dörd kub — uzun qayıq\".",
+  "title": "Gövdəni yığ",
+  "sub": "Kublar yan-yana.",
+  "corner": "building_blocks",
+  "cards": [
+   [
+    "building_blocks",
+    "3–4 kub",
+    "Yan-yana düz."
+   ],
+   [
+    "plasticine",
+    "Plastilin",
+    "Bərk tut."
+   ],
+   [
+    "canoe",
+    "Qayıq formasında",
+    "Ucunu daralt."
+   ]
+  ]
+ },
+ "task2": {
+  "teacher": "dirək və yelkən əlavə etməyi göstərir.",
+  "child": "dirəyi qoyur, yelkən yapışdırır.",
+  "notes": "Dirək üçün çubuğu plastilin topuna sancırıq. Üçbucaq yelkəni çubuğa yapışdırırıq. Uşaq yelkənin rəngini seçir.",
+  "title": "Dirək və yelkən",
+  "sub": "Yuxarı qalxır.",
+  "cards": [
+   [
+    "wooden_stick",
+    "Dirək",
+    "Plastilinə sancılır."
+   ],
+   [
+    "triangular_flag",
+    "Yelkən",
+    "Üçbucaq kağız."
+   ],
+   [
+    "sailboat",
+    "Qayıq hazır",
+    "Dovşana göstər."
+   ]
+  ]
+ },
+ "game": {
+  "teacher": "mavi parçanı yellədir: balaca və böyük dalğa.",
+  "child": "qayıq kimi yellənir, \"dalğa\" deyir.",
+  "notes": "\"Sakit dalğa\" — yavaş yellənirik. \"Böyük dalğa\" — daha geniş, amma yerimizdə dururuq. \"Liman\" deyəndə dayanırıq.",
+  "title": "Oyun: \"Dalğa və qayıq\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "rabbit",
+   "sailboat",
+   "water_wave",
+   "anchor"
+  ],
+  "caption": "Uşaqlar — qayıqlar, mavi parça — dalğa",
+  "steps": [
+   [
+    "\"Sakit dalğa\"",
+    "Yavaş yellənirik."
+   ],
+   [
+    "\"Böyük dalğa\"",
+    "Daha geniş yellənirik."
+   ],
+   [
+    "\"Liman!\"",
+    "Dayanıb əllə yellədirik."
+   ]
+  ],
+  "rule": "yerimizdə yellənirik, itələşmirik."
+ },
+ "summary": {
+  "teacher": "qayıqları \"liman\"da düzür.",
+  "child": "qayığını göstərir, hissələrini deyir.",
+  "notes": "Sərgi: \"Qayıqlar limanı\". Hər uşaq: \"Mənim qayığım mavi yelkənlidir.\" Növbəti dərsdə yeni mövzu ilə tanış olacağıq.",
+  "rows": [
+   [
+    "Qayığın gövdəsi, dirəyi, yelkəni var",
+    "sailboat"
+   ],
+   [
+    "Yelkən üçbucaqdır",
+    "triangle_shape"
+   ],
+   [
+    "Qayıq suda üzür",
+    "water_wave"
+   ],
+   [
+    "Dovşan Boz üzür",
+    "rabbit",
+    "canoe"
+   ]
+  ],
+  "question": "Sənin qayığında neçə kub var?"
+ },
+ "final": {
+  "line1": "Gövdə, dirək —",
+  "line2": "qayıq hazır!",
+  "chant": "\"Dalğa yellər, yelkən şişər, qayıq üzər, dost sevinər!\"",
+  "hero": "sailboat",
+  "row": [
+   "rabbit",
+   "building_blocks",
+   "clapping_hands"
+  ],
+  "notes": "Dovşan Boz: \"Çox sağ olun! İndi göldə üzürəm!\""
+ }
+}

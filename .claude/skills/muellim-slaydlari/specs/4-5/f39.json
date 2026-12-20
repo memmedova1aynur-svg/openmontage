@@ -1,0 +1,299 @@
+{
+ "n": 39,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qarcıq və Şaxta babanın hədiyyələri",
+ "slug": "f39-qarcigin-hediyyeleri-akrobatik-4-5-yas",
+ "cover": {
+  "line1": "Yuvarlanırıq,",
+  "line2": "çevik oluruq!",
+  "size": 38,
+  "sub": "Qar adamı Qarcıq hədiyyə çuvalını itirib!",
+  "icons": [
+   "snowman",
+   "santa_claus",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "gym_mat",
+   "wrapped_gift",
+   "christmas_tree",
+   "snowflake"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "snowman",
+   "light_bulb",
+   "gym_mat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qarcıq kömək istəyir"
+   ],
+   [
+    "İsinmə: \"Qar adamı\"",
+    "Hansı hərəkətlər var?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kürəcik və yan yuvarlanma",
+    "Ayı yerişi",
+    "Oyun: \"Hədiyyə yolu\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq döşəkdə yerində kürəcik şəklində yığılır, yanları üstə yuvarlanır, ayı kimi dörd ayaqla yeriyir; \"kürəcik, yuvarlan, uzan\" sözlərini bilir.",
+  "materials": "oyuncaq qar adamı, 4 gimnastika döşəyi, 6 hədiyyə qutusu (yüngül), fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Yuvarlanma yalnız döşəkdə, yan-yana; başın üstündən keçən dönmə yoxdur. Yuvarlananın yanı boş qalsın, ağır sıçrayış etmirik."
+ },
+ "motivation": {
+  "title": "Qarcıq hədiyyələri itirib!",
+  "sub": "Şaxta babanın çuvalı yolda açılıb.",
+  "scene": [
+   "snowman",
+   "wrapped_gift",
+   "santa_claus"
+  ],
+  "bubble": "Hədiyyələr dağılıb! Kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qarcıq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Yolu göstəririk",
+    "\"Hədiyyələr döşəyin o başındadır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Qar adamı\": böyüyüb kiçilirik."
+   ]
+  ],
+  "teacher": "qar adamını göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Qarcığa kömək edəcəyini deyir, isinir.",
+  "notes": "İsinmə \"Qar adamı\": çömbəlib kiçik top oluruq, ayağa qalxıb əlləri yuxarı uzadırıq (böyük qar adamı), çiyinləri çəkirik, qolları yellədirik."
+ },
+ "concept": {
+  "title": "Hansı hərəkətlər var?",
+  "sub": "Bədənimiz yumşaq və çevikdir.",
+  "visual": [
+   [
+    "person_cartwheeling",
+    "Yuvarlan"
+   ],
+   [
+    "person_kneeling",
+    "Kürəcik"
+   ],
+   [
+    "person_standing",
+    "Uzan"
+   ],
+   [
+    "gym_mat",
+    "Döşək"
+   ]
+  ],
+  "facts": [
+   "Çənəni sinəyə yaxın tutub yığılırıq",
+   "Yuvarlanma yalnız döşəkdə olur"
+  ],
+  "teacher": "döşəkdə yavaş göstərir: kürəcik, sonra yan yuvarlanma.",
+  "child": "kürəcik şəklində yığılır, müəllimi təkrar edir.",
+  "notes": "Müəllim: \"Kürəcik — dizlər sinədə. Uzan — qollar başın üstündə.\" Yan yuvarlanmada bədən düz çubuq kimidir, ayaqlar birlikdə."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qarcıq nə axtarır?",
+    "wrapped_gift"
+   ],
+   [
+    "Kürəcikdə dizlər harada olur?",
+    "person_kneeling"
+   ],
+   [
+    "Yuvarlanmaq harada olur?",
+    "gym_mat"
+   ],
+   [
+    "Hədiyyəni kim gətirir?",
+    "santa_claus"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Hədiyyələri. 2) Sinəyə yaxın. 3) Döşəkdə. 4) Şaxta baba."
+ },
+ "more": {
+  "title": "Təhlükəsiz yuvarlanma",
+  "sub": "Üç yumşaq qayda.",
+  "cols": [
+   [
+    "gym_mat",
+    "Döşək",
+    "Yalnız döşəkdə."
+   ],
+   [
+    "person_standing",
+    "Düz bədən",
+    "Çubuq kimi."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit, qorxmadan."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, \"çubuq\" şəklində uzanır.",
+  "child": "uzanıb çubuq olur.",
+  "notes": "Döşəklər arasında 1 m məsafə. Boynu və başı sıxmırıq, çiyin üstü yuvarlanmırıq. Qorxan uşağa qısa məsafədən başlayırıq."
+ },
+ "life": {
+  "title": "Qışda nə gözəldir?",
+  "sub": "Qış bayramı şən olur.",
+  "items": [
+   [
+    "christmas_tree",
+    "Yolka"
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə"
+   ],
+   [
+    "snowflake",
+    "Qar dənəsi"
+   ],
+   [
+    "santa_claus",
+    "Şaxta baba"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda nə sevirsən?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: hədiyyəni paylaşırıq, dostlarımıza yaxşı sözlər deyirik."
+ },
+ "task1": {
+  "title": "Kürəcik və yuvarlan!",
+  "sub": "Qar adamı kimi yumşaq ol.",
+  "corner": "snowman",
+  "cards": [
+   [
+    "person_kneeling",
+    "Kürəcik",
+    "Dizlərini sinəyə yığ."
+   ],
+   [
+    "person_cartwheeling",
+    "Yuvarlan",
+    "Yan-yana, düz bədənlə."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "2 dəfə çalış."
+   ]
+  ],
+  "teacher": "döşəkdə göstərir, uşağın yanında dayanır.",
+  "child": "kürəcik olur, döşəkdə yan yuvarlanır.",
+  "notes": "Hər uşaq 2 dəfə yuvarlanır. Yuvarlanma məsafəsi 2 m. Yuxarı baxmağı unutmuruq, qollar başın üstündə uzanır."
+ },
+ "task2": {
+  "title": "Ayı yerişi!",
+  "sub": "Hədiyyəyə doğru get.",
+  "cards": [
+   [
+    "bear",
+    "Ayı",
+    "Əl və ayaqlarla yeri."
+   ],
+   [
+    "gym_mat",
+    "Döşək",
+    "3 m yol."
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə",
+    "Qutunu götür."
+   ]
+  ],
+  "teacher": "ayı yerişini göstərir, hədiyyələri düzür.",
+  "child": "dörd ayaqla yeriyib hədiyyəni götürür.",
+  "notes": "Başı yuxarı, dizlər azacıq bükülü. Qutu yüngül olsun (kartondan). Hədiyyəni qucaqlayıb ayağa qalxırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Hədiyyə yolu\"",
+  "sub": "Yuvarlanma və yeriş · 4 dəqiqə",
+  "scene": [
+   "snowman",
+   "wrapped_gift",
+   "gym_mat",
+   "christmas_tree"
+  ],
+  "caption": "Döşəklər — hədiyyəyə gedən yoldur",
+  "steps": [
+   [
+    "Yolun başında",
+    "Qutunu götür."
+   ],
+   [
+    "Döşəkdə yuvarlan",
+    "Yan yuvarlanıb irəli."
+   ],
+   [
+    "Yolkanın yanında",
+    "Qutunu qoy."
+   ]
+  ],
+  "rule": "döşəkdən kənara çıxmırıq, növbəni gözləyirik.",
+  "teacher": "fit çalır, hər uşağı tərifləyir.",
+  "child": "hədiyyəni yola gətirir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Yolu əvvəlcə 2 döşək, sonra 3 döşək edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kürəcik olduq",
+    "person_kneeling"
+   ],
+   [
+    "Döşəkdə yuvarlandıq",
+    "person_cartwheeling"
+   ],
+   [
+    "Ayı kimi yeridik",
+    "bear"
+   ],
+   [
+    "Qarcığa kömək etdik",
+    "snowman"
+   ]
+  ],
+  "question": "Hansı hərəkət daha maraqlı idi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Qar adamı əriyir\" — uşaqlar döşəkdə yavaş-yavaş çökür, gözləri yumur, sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "qar adamısan!",
+  "chant": "\"Kürəcik, yuvarlan, uzan — hədiyyəni apar!\"",
+  "hero": "snowman",
+  "row": [
+   "wrapped_gift",
+   "gym_mat",
+   "clapping_hands"
+  ],
+  "notes": "Qarcıq: \"Hədiyyələr tapıldı! Şaxta baba çox sevinəcək.\""
+ }
+}

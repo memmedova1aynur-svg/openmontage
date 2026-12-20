@@ -1,0 +1,301 @@
+{
+ "n": 29,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Geyimlərimiz\" (rəsm)",
+ "slug": "t29-geyimlerimiz-resm-4-5-yas",
+ "cover": {
+  "line1": "Geyimlərimiz",
+  "line2": "(rəsm)",
+  "size": 42,
+  "sub": "Kukla Nərmin soyuqdan üşüyür!",
+  "icons": [
+   "doll",
+   "coat",
+   "scarf",
+   "girl"
+  ],
+  "row": [
+   "t_shirt",
+   "jeans",
+   "winter_hat",
+   "gloves"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "doll",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kukla Nərmin üşüyür"
+   ],
+   [
+    "Hansı geyim?",
+    "Geyimi necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Papağı çək",
+    "Paltonu bəzə",
+    "Oyun: \"Geyin, Nərmin\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qış geyimini (papaq, şərf, palto) sadə fiqurlarla çəkir; fiqurun içini rəngləyir və naxışlarla (xal, zolaq) bəzəyir; \"palto\", \"papaq\", \"şərf\", \"əlcək\" sözlərini işlədir.",
+  "materials": "albom vərəqləri (kuklanın siluet şəkli), karandaşlar, fırça və guaş, su qabı, salfet; oyuncaq kukla, uşaq paltosu, papaq, şərf, əlcək.",
+  "notes": "Həftənin mövzusu: «Qışlayan və köçəri quşlar / «Ana quşun yuxusu»». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Soyuq havada quşlar köçür, biz isti geyinirik. Kuklanın siluetini əvvəlcədən vərəqdə hazırlayın. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Kukla Nərmin üşüyür",
+  "sub": "Çöldə soyuqdur.",
+  "scene": [
+   "doll",
+   "coat",
+   "sparkles"
+  ],
+  "bubble": "Mən Kukla Nərminəm. Çöldə soyuqdur! Mənə isti paltar çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Nərminə əl yelləyirik."
+   ],
+   [
+    "Nərmin üşüyür",
+    "Titrəyirik, \"brr\" deyirik."
+   ],
+   [
+    "Paltar çəkək",
+    "İsti geyim çəkirik."
+   ]
+  ],
+  "teacher": "kuklanı və yay paltarını göstərir: \"Üşüyür.\"",
+  "child": "\"brr\" deyir, kuklaya baxır.",
+  "notes": "Müəllim: \"Qışda isti geyinirik: palto, papaq, şərf, əlcək.\""
+ },
+ "concept": {
+  "title": "Qışda nə geyinirik?",
+  "sub": "Geyim — bədənimizi qoruyur.",
+  "visual": [
+   [
+    "coat",
+    "Palto"
+   ],
+   [
+    "winter_hat",
+    "Papaq"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ],
+   [
+    "gloves",
+    "Əlcək"
+   ]
+  ],
+  "facts": [
+   "Qışda isti geyinirik",
+   "Yayda nazik geyinirik"
+  ],
+  "teacher": "geyimləri göstərib adlandırır.",
+  "child": "göstərir: \"papaq\", \"şərf\".",
+  "notes": "Əsas sözlər: PALTO, PAPAQ, ŞƏRF, ƏLCƏK, GEYİM. Başın, boynun və əllərin qorunmasını xatırladın.",
+  "corner": "sparkles"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "coat"
+   ],
+   [
+    "Papağı hara qoyuruq?",
+    "winter_hat"
+   ],
+   [
+    "Əlcəyi nəyə geyinirik?",
+    "gloves"
+   ],
+   [
+    "Yayda nə geyinirik?",
+    "t_shirt"
+   ]
+  ],
+  "teacher": "geyimləri göstərib soruşur.",
+  "child": "2–3 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Palto. 2) Başa. 3) Ələ. 4) Köynək, şort. Başqa cavablar da qəbul edilir."
+ },
+ "more": {
+  "title": "Geyimi necə çəkirik?",
+  "sub": "Fiqur → rəng → naxış.",
+  "cols": [
+   [
+    "blue_square",
+    "1. Fiqur",
+    "Kvadrat — palto."
+   ],
+   [
+    "crayon",
+    "2. Rəng",
+    "İçini rəngləyirik."
+   ],
+   [
+    "sparkles",
+    "3. Naxış",
+    "Xal, zolaq."
+   ]
+  ],
+  "teacher": "lövhədə paltonu çəkir, rəngləyir.",
+  "child": "barmağı ilə havada kvadrat çəkir.",
+  "notes": "Palto: kvadrat + iki uzun düzbucaq (qol). Düymələri xal kimi çəkin."
+ },
+ "life": {
+  "title": "Daha hansı geyimlər var?",
+  "sub": "Geyim mağazası.",
+  "items": [
+   [
+    "dress",
+    "Don"
+   ],
+   [
+    "t_shirt",
+    "Köynək"
+   ],
+   [
+    "jeans",
+    "Şalvar"
+   ],
+   [
+    "socks",
+    "Corab"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Corabı ayaqlara geyinirik.\"",
+  "child": "adını deyir, rəngini göstərir.",
+  "notes": "Soruşun: \"Bu geyimi nə vaxt geyinirik?\" İsti və soyuq havanı ayırın."
+ },
+ "task1": {
+  "title": "Papağı çək",
+  "sub": "Yarımdairə və yun top.",
+  "corner": "winter_hat",
+  "cards": [
+   [
+    "crayon",
+    "Karandaş tut",
+    "Üç barmaqla."
+   ],
+   [
+    "winter_hat",
+    "Papaq çək",
+    "Yarımdairə."
+   ],
+   [
+    "sparkles",
+    "Pom-pom",
+    "Üstə dairə."
+   ]
+  ],
+  "teacher": "vərəqdə papağı çəkib göstərir.",
+  "child": "papağı çəkir, rəngləyir.",
+  "notes": "Papağın yanına dalğalı xətlərdən yun naxışı da çəkmək olar."
+ },
+ "task2": {
+  "title": "Paltonu bəzə",
+  "sub": "Düymə, zolaq, cib.",
+  "cards": [
+   [
+    "coat",
+    "Palto çək",
+    "Kuklanın üstünə."
+   ],
+   [
+    "blue_circle",
+    "Düymələr",
+    "Yuxarıdan aşağı."
+   ],
+   [
+    "scarf",
+    "Şərf əlavə et",
+    "Zolaqlı olsun."
+   ]
+  ],
+  "teacher": "nümunəni göstərir, rəngləri paylayır.",
+  "child": "paltonu çəkir, 3 düymə qoyub sayır.",
+  "notes": "Düymələri 3-ə qədər sayın. Naxışda iki rəngi növbələşdirmək olar (qırmızı–ağ)."
+ },
+ "game": {
+  "title": "Oyun: \"Geyin, Nərmin\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "doll",
+   "coat",
+   "winter_hat",
+   "scarf"
+  ],
+  "caption": "Geyim şəkilləri yerdə, uşaqlar — köməkçilər",
+  "steps": [
+   [
+    "\"Soyuqdur!\"",
+    "Qolları ilə özünü qucaqlayır."
+   ],
+   [
+    "\"Papağı tap!\"",
+    "Papaq şəklini götür."
+   ],
+   [
+    "\"Nərminə geyin\"",
+    "Kuklanın yanına qoy."
+   ]
+  ],
+  "rule": "bir dəfəyə bir geyim götürürük.",
+  "teacher": "geyim şəkillərini yerə düzür.",
+  "child": "geyimi tapır, kuklanın yanına qoyur.",
+  "notes": "Sonda sayın: \"Nərmin neçə geyim geyindi?\" 4-ə qədər. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qışda isti geyinirik",
+    "coat"
+   ],
+   [
+    "Papaq, şərf, əlcək var",
+    "winter_hat"
+   ],
+   [
+    "Geyimi bəzədik",
+    "paintbrush"
+   ],
+   [
+    "Nərmin artıq üşümür",
+    "doll"
+   ]
+  ],
+  "question": "Sən kuklaya nə çəkdin?",
+  "teacher": "rəsmləri sərgiyə qoyur.",
+  "child": "rəsmini göstərir, geyimin adını deyir.",
+  "notes": "Sərgi: \"İsti geyimlər\". Evdə də isti geyinmənin vacibliyini xatırladın."
+ },
+ "final": {
+  "line1": "Palto, şərf —",
+  "line2": "isti qış!",
+  "chant": "\"Papaq başda, əlcək əldə, şərf boyunda — qış qorxmuruq!\"",
+  "hero": "coat",
+  "row": [
+   "doll",
+   "scarf",
+   "clapping_hands"
+  ],
+  "notes": "Kukla Nərmin: \"Mən artıq isti geyindim, sağ olun!\""
+ }
+}

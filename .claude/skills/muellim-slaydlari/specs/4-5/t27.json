@@ -1,0 +1,301 @@
+{
+ "n": 27,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Rəngli quş\" (kəsib-yapışdırma)",
+ "slug": "t27-rengli-qus-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Rəngli",
+  "line2": "quş",
+  "size": 56,
+  "sub": "Sərçə Çikçik rəngli köynək geyinib!",
+  "icons": [
+   "sparrow",
+   "bird",
+   "colored_paper",
+   "girl"
+  ],
+  "row": [
+   "blue_circle",
+   "red_circle",
+   "yellow_circle",
+   "green_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "sparrow",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sərçə Çikçik gəlir"
+   ],
+   [
+    "Quşun hissələri",
+    "Quşu necə yığırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qanad kəs",
+    "Quşu yapışdır",
+    "Oyun: \"Quşlar uçur\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hazır fiqurlardan (dairə, oval, üçbucaq, yarımdairə) quşu yığıb yapışdırır; bir düz kəsik edir (qanad zolağı); \"gövdə\", \"baş\", \"dimdik\", \"qanad\" sözlərini işlədir.",
+  "materials": "rəngli kağızdan müəllimin kəsdiyi dairə (baş), oval (gövdə), kiçik üçbucaq (dimdik), yarımdairə (qanad), açıq göy karton fon, yapışqan qələm, küt uclu uşaq qayçısı, salfet; oyuncaq sərçə.",
+  "notes": "Həftənin mövzusu: «Ev quşları və çöl quşları / «Quşlar»». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Fiqurları müəllim əvvəlcədən kəsir; uşaq yalnız bir enli zolaqdan quyruq kəsir. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Sərçə Çikçik gəlir",
+  "sub": "Bağçaya quş qonub.",
+  "scene": [
+   "sparrow",
+   "colored_paper",
+   "sparkles"
+  ],
+  "bubble": "Çik-çik! Mən Sərçə Çikçikəm. Mənə rəngli paltar tikərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Çik-çik\" deyirik."
+   ],
+   [
+    "Çikçik soyuyur",
+    "Qanadlarını titrədir."
+   ],
+   [
+    "Quş düzəldək",
+    "Kağızdan yapışdıraq."
+   ]
+  ],
+  "teacher": "oyuncaq sərçəni göstərir, \"çik-çik\" deyir.",
+  "child": "quşa baxır, səsini təqlid edir.",
+  "notes": "Müəllim: \"Sərçə bizim yanımızda qışda da qalan quşdur.\" (Sərçə qışlayan quşdur.)"
+ },
+ "concept": {
+  "title": "Quşun hissələri",
+  "sub": "Baş, gövdə, qanad.",
+  "visual": [
+   [
+    "sparrow",
+    "Quş"
+   ],
+   [
+    "yellow_circle",
+    "Baş — dairə"
+   ],
+   [
+    "orange_circle",
+    "Gövdə — oval"
+   ],
+   [
+    "feather",
+    "Qanad"
+   ]
+  ],
+  "facts": [
+   "Dimdik üçbucaq kimidir",
+   "Quşun iki qanadı var"
+  ],
+  "teacher": "oyuncaq quşun hissələrini göstərir.",
+  "child": "göstərir: \"baş\", \"qanad\".",
+  "notes": "Əsas sözlər: QUŞ, BAŞ, GÖVDƏ, DİMDİK, QANAD, QUYRUQ. Quşun 2 ayağı və 2 qanadı var.",
+  "corner": "sparkles"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "sparrow"
+   ],
+   [
+    "Quşun neçə qanadı var?",
+    "feather"
+   ],
+   [
+    "Quş necə səs çıxarır?",
+    "speech_balloon"
+   ],
+   [
+    "Quş harada yaşayır?",
+    "birdhouse"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Sərçə, quş. 2) İki. 3) Çik-çik. 4) Yuvada, ağacda."
+ },
+ "more": {
+  "title": "Quşu necə yığırıq?",
+  "sub": "Gövdə → baş → qanad.",
+  "cols": [
+   [
+    "orange_circle",
+    "1. Gövdə",
+    "Böyük ovalı yapışdır."
+   ],
+   [
+    "yellow_circle",
+    "2. Baş",
+    "Dairəni yuxarıya."
+   ],
+   [
+    "paper_semicircle",
+    "3. Qanad",
+    "Yarımdairəni yana."
+   ]
+  ],
+  "teacher": "fiqurları lövhədə yığıb göstərir.",
+  "child": "barmağı ilə havada fiqurların yerini göstərir.",
+  "notes": "\"Yapışqan qələmi fiqurun arxasına sürtürük, sonra basırıq.\" Dimdiyi üçbucaq kimi sonda qoyun."
+ },
+ "life": {
+  "title": "Başqa quşlar",
+  "sub": "Rəngli quşlar.",
+  "items": [
+   [
+    "dove",
+    "Göyərçin"
+   ],
+   [
+    "rooster",
+    "Xoruz"
+   ],
+   [
+    "duck",
+    "Ördək"
+   ],
+   [
+    "swan",
+    "Qu quşu"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Quşların hamısının qanadı var.\"",
+  "child": "adını deyir, rəngini göstərir.",
+  "notes": "Soruşun: \"Hansı quş uça bilir?\" Xoruz və ördək az uçur — izah edin."
+ },
+ "task1": {
+  "title": "Qanad kəs",
+  "sub": "Zolaq → quyruq.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı tut",
+    "Ucu aşağı."
+   ],
+   [
+    "paper_strips",
+    "Zolağı kəs",
+    "Bir düz kəsik."
+   ],
+   [
+    "feather",
+    "Quyruq oldu!",
+    "Quşa yapışdırırıq."
+   ]
+  ],
+  "teacher": "qayçını düzgün tutmağı göstərir.",
+  "child": "enli zolaqdan bir kəsik edir.",
+  "notes": "Uşaq xəttin üstündə kəsir. Qayçını yalnız əlində tutur, gəzmir."
+ },
+ "task2": {
+  "title": "Quşu yapışdır",
+  "sub": "Fiqurları yerinə qoy.",
+  "cards": [
+   [
+    "orange_circle",
+    "Gövdə",
+    "Fonun ortasında."
+   ],
+   [
+    "yellow_circle",
+    "Baş",
+    "Gövdənin üstündə."
+   ],
+   [
+    "sparrow",
+    "Çikçikə ver",
+    "Quş hazırdır!"
+   ]
+  ],
+  "teacher": "fiqurları paylayır, nümunə göstərir.",
+  "child": "fiqurları yapışdırır, quşu adlandırır.",
+  "notes": "Əvvəlcə kağızı yerinə qoyub yoxlayın, sonra yapışdırın. Gözü qara nöqtə ilə qeyd edin."
+ },
+ "game": {
+  "title": "Oyun: \"Quşlar uçur\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "sparrow",
+   "dove",
+   "birdhouse",
+   "wing"
+  ],
+  "caption": "Uşaqlar — quşlar, yuva — halqa",
+  "steps": [
+   [
+    "\"Quşlar uçur\"",
+    "Qollarla qanad çalırıq."
+   ],
+   [
+    "\"Çik-çik!\"",
+    "Səs çıxarırıq."
+   ],
+   [
+    "\"Yuvaya!\"",
+    "Yuvaya otururuq."
+   ]
+  ],
+  "rule": "uçanda yanaşı uşağa toxunmuruq.",
+  "teacher": "yerdə yuva yerləri (halqa) qoyur, \"uçuş\" əmri verir.",
+  "child": "qanad çalıb yeriyir, əmrdə yuvaya oturur.",
+  "notes": "Hər dəfə yuva sayını azaltmayın — hamıya yer olsun. \"Yuvada nə qədər quş var?\" deyə sayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Quşun başı, gövdəsi, qanadı var",
+    "sparrow"
+   ],
+   [
+    "Fiqurlardan quş yığdıq",
+    "colored_paper"
+   ],
+   [
+    "Bir düz kəsik etdik",
+    "scissors"
+   ],
+   [
+    "Sərçə qışda da bizimlədir",
+    "snowflake"
+   ]
+  ],
+  "question": "Sənin quşun hansı rəngdədir?",
+  "teacher": "quşları fonda sərgiyə yığır.",
+  "child": "quşunu göstərir, rəngini deyir.",
+  "notes": "Sərgi: \"Rəngli quşlar sürüsü\". Növbəti dərsdə quşu başqa materialdan düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Baş, qanad —",
+  "line2": "quş hazır!",
+  "chant": "\"Çik-çik, çik-çik, qanad çal, quş uçdu göyə, sağ ol, qal!\"",
+  "hero": "sparrow",
+  "row": [
+   "colored_paper",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Sərçə Çikçik: \"Çik-çik! Çox gözəl paltarım var, sağ olun!\""
+ }
+}

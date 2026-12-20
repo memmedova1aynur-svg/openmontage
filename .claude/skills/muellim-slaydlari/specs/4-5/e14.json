@@ -1,0 +1,295 @@
+{
+ "n": 14,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Payıza səyahət",
+ "slug": "e14-payiza-seyahet-4-5-yas",
+ "cover": {
+  "line1": "Payıza",
+  "line2": "səyahət",
+  "size": 50,
+  "sub": "Kirpi Tikan bizi payız bağına aparır!",
+  "icons": [
+   "hedgehog",
+   "summer_apple_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "pear",
+   "grapes",
+   "basket"
+  ],
+  "deco": "fallen_leaf"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "basket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpi Tikan çağırır"
+   ],
+   [
+    "Bağa səyahət",
+    "Meyvə və tərəvəz",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Səbətə yığaq",
+    "Payız hekayəsi",
+    "Oyun: \"Kirpi və alma\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq payız bağında nə yetişdiyini (alma, armud, üzüm, nar, kök) deyir; meyvə və tərəvəzi fərqləndirir; səyahəti ardıcıl danışır: \"əvvəl... sonra...\".",
+  "materials": "oyuncaq kirpi, meyvə və tərəvəz şəkilləri (və ya dummi), iki səbət, \"yol\" üçün rəngli lent, kağız yarpaqlar, bağ şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Yuyulmamış meyvəni yemirik. Yolda cüt-cüt gedirik, itələmirik. Payız həftəsinin \"Payız\" şeiri ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Kirpi Tikan bizi çağırır!",
+  "sub": "Bağda nələr var?",
+  "scene": [
+   "hedgehog",
+   "summer_apple_tree",
+   "red_apple"
+  ],
+  "bubble": "Gedək bağa!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tikan: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Dəvət",
+    "\"Bağda alma yetişib.\""
+   ],
+   [
+    "Yola çıxırıq",
+    "\"Cüt-cüt gedirik!\""
+   ]
+  ],
+  "teacher": "kirpini göstərir, yol lentini açır.",
+  "child": "kirpiyə salam verir, \"gedirik\" deyir.",
+  "notes": "Müəllim: \"Bu gün payız bağına səyahətə çıxırıq. Kirpi Tikan yolu bilir. Hamı hazırdır?\""
+ },
+ "concept": {
+  "title": "Payız bağında",
+  "sub": "Nə yetişib?",
+  "visual": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "grapes",
+    "Üzüm"
+   ],
+   [
+    "pomegranate",
+    "Nar"
+   ]
+  ],
+  "facts": [
+   "Payızda meyvələr yetişir",
+   "Meyvəni yumadan yemirik"
+  ],
+  "teacher": "meyvələri göstərir: \"Bu nədir? Hansı rəngdədir?\"",
+  "child": "adını və rəngini deyir.",
+  "notes": "Əsas sözlər: BAĞ, MEYVƏ, YETİŞMƏK, YIĞMAQ. Müqayisə: alma yumru, armud uzunsovdur. 5-ə qədər say: \"Səbətdə neçə alma var?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kirpi bizi hara apardı?",
+    "summer_apple_tree"
+   ],
+   [
+    "Bağda nələr yetişib?",
+    "grapes"
+   ],
+   [
+    "Meyvəni necə yeyirik?",
+    "soap"
+   ],
+   [
+    "Sənin sevdiyin meyvə?",
+    "peach"
+   ]
+  ],
+  "teacher": "sual verir, uşağı \"əvvəl, sonra\" ilə danışmağa yönəldir.",
+  "child": "2–4 sözlük cümlə ilə cavab verir.",
+  "notes": "Cavablar: 1) Payız bağına. 2) Alma, armud, üzüm, nar. 3) Əvvəl yuyuruq, sonra yeyirik. 4) Uşağın seçimi."
+ },
+ "more": {
+  "title": "Meyvə və tərəvəz",
+  "sub": "Fərqləndirək.",
+  "cols": [
+   [
+    "red_apple",
+    "Meyvə",
+    "Ağacda yetişir."
+   ],
+   [
+    "carrot",
+    "Tərəvəz",
+    "Bağçada, yerdə bitir."
+   ]
+  ],
+  "teacher": "şəkilləri iki səbətə ayırdır: \"Bu hara aiddir?\"",
+  "child": "şəkli seçir, səbət adını deyir.",
+  "notes": "Meyvə: alma, armud, üzüm. Tərəvəz: kök, pomidor, kələm. Uşaq: \"Kök tərəvəzdir, çünki yerdə bitir.\""
+ },
+ "life": {
+  "title": "Bağda kim var?",
+  "sub": "Payız həyatı.",
+  "items": [
+   [
+    "man_farmer",
+    "Bağban"
+   ],
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "hedgehog",
+    "Kirpi"
+   ],
+   [
+    "squirrel",
+    "Sincab"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bağda kim nə edir?\"",
+  "child": "adlandırır, cümlə qurur.",
+  "notes": "Bağban meyvə yığır. Arı gül axtarır. Kirpi alma tapır. Sincab qoz toplayır. Hər uşaq bir cümlə deyir."
+ },
+ "task1": {
+  "title": "Səbətə yığaq",
+  "sub": "Sağ səbət, sol səbət.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "red_apple",
+    "Alma",
+    "Meyvə səbətinə."
+   ],
+   [
+    "tomato",
+    "Pomidor",
+    "Tərəvəz səbətinə."
+   ],
+   [
+    "pear",
+    "Armud",
+    "Meyvə səbətinə."
+   ]
+  ],
+  "teacher": "iki səbət qoyur, şəkil verir: \"Hara qoyaq?\"",
+  "child": "şəkli seçib düzgün səbətə qoyur.",
+  "notes": "Hər uşaq 2 şəkil qoyur. Sayırıq: \"Meyvə səbətində neçə şəkil var?\" (5-ə qədər)."
+ },
+ "task2": {
+  "title": "Payız hekayəsi",
+  "sub": "Əvvəl, sonra.",
+  "cards": [
+   [
+    "hedgehog",
+    "Yola çıxdıq",
+    "Əvvəl."
+   ],
+   [
+    "summer_apple_tree",
+    "Bağa çatdıq",
+    "Sonra."
+   ],
+   [
+    "basket",
+    "Səbət doldu",
+    "Sonda."
+   ]
+  ],
+  "teacher": "3 şəkli ardıcıl düzür: \"Əvvəl nə oldu?\"",
+  "child": "şəkillərə baxıb hekayəni danışır.",
+  "notes": "Uşaq: \"Əvvəl yola çıxdıq. Sonra bağa çatdıq. Sonda səbət doldu.\" Müəllim köməkçi suallar verir."
+ },
+ "game": {
+  "title": "Oyun: \"Kirpi və alma\"",
+  "sub": "Almanı tap! · 4 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "red_apple",
+   "summer_apple_tree",
+   "basket"
+  ],
+  "caption": "Kağız almalar otaqda gizlədilib",
+  "steps": [
+   [
+    "Almanı axtar",
+    "Yavaş gəzib tapırıq."
+   ],
+   [
+    "Səbətə qoy",
+    "\"Mən alma tapdım.\""
+   ],
+   [
+    "Sayırıq",
+    "Birlikdə: 1, 2, 3..."
+   ]
+  ],
+  "rule": "qaçmırıq, tapdığımız almanı bir dənə götürürük.",
+  "teacher": "almaları gizlədir, uşaqlara kömək edir.",
+  "child": "almanı tapır, səbətə qoyur, sayır.",
+  "notes": "İlk dəfə 3, ikinci dəfə 5 alma gizlədin. Kirpi: \"Sağ olun, qışa ehtiyatım var!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Payızda bağda meyvə yetişir",
+    "summer_apple_tree",
+    "red_apple"
+   ],
+   [
+    "Meyvə ağacda bitir",
+    "pear"
+   ],
+   [
+    "Tərəvəz yerdə bitir",
+    "carrot"
+   ],
+   [
+    "Meyvəni yuyub yeyirik",
+    "soap"
+   ]
+  ],
+  "question": "Payız bağında sən nə yığardın?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Bağa necə getdik? Meyvə ilə tərəvəz fərqi nədir?\" Kirpi: \"Çox maraqlı səyahət idi!\""
+ },
+ "final": {
+  "line1": "Payıza səyahət",
+  "line2": "bitdi!",
+  "chant": "\"Alma, armud, üzüm, nar — payız bağı bizə var!\"",
+  "hero": "hedgehog",
+  "row": [
+   "red_apple",
+   "grapes",
+   "clapping_hands"
+  ],
+  "notes": "Tikan: \"Yenə gəlin, bağda sizi gözləyirəm!\""
+ }
+}

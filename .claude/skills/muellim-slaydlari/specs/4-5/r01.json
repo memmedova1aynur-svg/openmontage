@@ -1,0 +1,305 @@
+{
+ "n": 1,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Rənglər dünyası",
+ "slug": "r01-rengler-dunyasi-4-5-yas",
+ "cover": {
+  "line1": "Rənglər",
+  "line2": "dünyası",
+  "size": 50,
+  "sub": "Ayıcıq Boncuq yay çəmənindədir!",
+  "icons": [
+   "teddy_bear",
+   "sun",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "yellow_circle",
+   "green_circle",
+   "blue_circle"
+  ],
+  "deco": "rainbow"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "artist_palette",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Boncuq çəmənə çıxır"
+   ],
+   [
+    "Rəngləri tanıyırıq",
+    "Əşyanın rəngi",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Rəngə görə seç",
+    "Rəngli səbətlər",
+    "Oyun: \"Rəngli dairələr\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qırmızı, sarı, yaşıl və mavi rəngləri tanıyır və adlandırır; əşyanı rənginə görə seçir; \"Alma qırmızıdır\" kimi 2–4 sözlük cümlə qurur.",
+  "materials": "oyuncaq ayıcıq, dörd rəngdə dairə (qırmızı, sarı, yaşıl, mavi), oyuncaq alma, banan, xıyar, mavi kitab, dörd rəngli səbət, yerə qoyulan rəngli dairələr.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Hər dəfə söz + göstərmə: müəllim rəngli kartı qaldırır, uşaqlar rəngin adını deyir. Təhlükəsizlik: oyuncaq meyvələri ağıza almırıq; oyunda qaçmırıq, rəngli dairəyə sakit yeriyirik."
+ },
+ "motivation": {
+  "title": "Ayıcıq Boncuq çəməndə!",
+  "sub": "Boncuq rəngləri axtarır.",
+  "scene": [
+   "teddy_bear",
+   "sun",
+   "meadow_flowers"
+  ],
+  "bubble": "Rəngləri mənə göstərin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Boncuq!\""
+   ],
+   [
+    "Çəmənə baxırıq",
+    "Günəşə, otlara, güllərə."
+   ],
+   [
+    "Rəngləri axtarırıq",
+    "\"Günəş sarıdır!\""
+   ]
+  ],
+  "teacher": "ayıcığı çəmən şəkli yanında oturdur, Boncuq adından danışır.",
+  "child": "salamlaşır, gördüyü rəngləri deyir.",
+  "notes": "Müəllim: \"Boncuq yay çəmənini çox sevir. Orada çoxlu rəng var! Günəş hansı rəngdədir? Ot hansı rəngdədir?\""
+ },
+ "concept": {
+  "title": "Dörd rəng",
+  "sub": "Rəngli dairələrə baxırıq.",
+  "corner": "teddy_bear",
+  "visual": [
+   [
+    "red_circle",
+    "Qırmızı"
+   ],
+   [
+    "yellow_circle",
+    "Sarı"
+   ],
+   [
+    "green_circle",
+    "Yaşıl"
+   ],
+   [
+    "blue_circle",
+    "Mavi"
+   ]
+  ],
+  "facts": [
+   "Alma qırmızıdır",
+   "Günəş sarıdır"
+  ],
+  "teacher": "hər rəngli dairəni qaldırır, adını deyir, rəngli əşya göstərir.",
+  "child": "rəngin adını təkrar edir, eyni rəngli əşyanı tapır.",
+  "notes": "Əsas sözlər: QIRMIZI, SARI, YAŞIL, MAVİ. Hər rəngə bir əşya: qırmızı — alma, sarı — banan, yaşıl — xıyar, mavi — kitab."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Günəş hansı rəngdədir?",
+    "sun"
+   ],
+   [
+    "Alma hansı rəngdədir?",
+    "red_apple"
+   ],
+   [
+    "Xıyar hansı rəngdədir?",
+    "cucumber"
+   ],
+   [
+    "Göy qurşağında hansı rənglər var?",
+    "rainbow"
+   ]
+  ],
+  "teacher": "əşyanı göstərib soruşur, cavabı gözləyir.",
+  "child": "rəngin adını deyir, qısa cümlə qurur.",
+  "notes": "Cavablar: 1) Sarı. 2) Qırmızı. 3) Yaşıl. 4) Qırmızı, sarı, yaşıl, mavi və başqa rənglər. Uşaq tək söz deyirsə, cümləyə tamamlayın: \"Günəş sarıdır.\""
+ },
+ "more": {
+  "title": "Yay meyvə-tərəvəzləri",
+  "sub": "Hər birinin öz rəngi var.",
+  "cols": [
+   [
+    "strawberry",
+    "Çiyələk",
+    "Qırmızı rəngdədir."
+   ],
+   [
+    "banana",
+    "Banan",
+    "Sarı rəngdədir."
+   ],
+   [
+    "cucumber",
+    "Xıyar",
+    "Yaşıl rəngdədir."
+   ]
+  ],
+  "teacher": "oyuncaq meyvələri göstərir, rəngini soruşur.",
+  "child": "adını və rəngini deyir.",
+  "notes": "Yay təəssüratları: yayda meyvələr rəngarəngdir. Meyvələri yumadan yemirik. Oyuncaq meyvələri ağıza almırıq."
+ },
+ "life": {
+  "title": "Qrupda rənglər",
+  "sub": "Hansı əşya hansı rəngdədir?",
+  "items": [
+   [
+    "red_apple",
+    "Qırmızı alma"
+   ],
+   [
+    "lemon",
+    "Sarı limon"
+   ],
+   [
+    "green_apple",
+    "Yaşıl alma"
+   ],
+   [
+    "blue_book",
+    "Mavi kitab"
+   ]
+  ],
+  "teacher": "qrupda rəngli əşyalar göstərir: \"Bu nə rəngdir?\"",
+  "child": "əşyanı tapır, rəngini deyir.",
+  "notes": "Rəngləri qrupa görə dəyişin: qırmızı karandaş, sarı kub, yaşıl yarpaq, mavi top. Hər uşaq bir əşya tapıb \"Bu ... rəngdədir\" deyir."
+ },
+ "task1": {
+  "title": "Rənginə görə seç",
+  "sub": "Eyni rəngi tap.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "red_circle",
+    "Qırmızı dairə",
+    "Qırmızı əşyanı seç."
+   ],
+   [
+    "yellow_circle",
+    "Sarı dairə",
+    "Sarı əşyanı seç."
+   ],
+   [
+    "green_circle",
+    "Yaşıl dairə",
+    "Yaşıl əşyanı seç."
+   ]
+  ],
+  "teacher": "dairəni göstərir: \"Eyni rəngli əşyanı tap.\"",
+  "child": "əşyanı götürür, dairənin yanına qoyur, deyir: \"Bu yaşıldır.\"",
+  "notes": "Səhv edəndə: \"Bu hansı rəngdir? Dairə hansı rəngdədir? Gəl, yanaşı qoyaq.\" Hər uşağa bir rəng verin, sonra dəyişin."
+ },
+ "task2": {
+  "title": "Rəngli səbətlər",
+  "sub": "Hər əşya öz səbətinə.",
+  "corner": "basket",
+  "cards": [
+   [
+    "red_circle",
+    "Qırmızı səbət",
+    "Qırmızı əşyalar."
+   ],
+   [
+    "yellow_circle",
+    "Sarı səbət",
+    "Sarı əşyalar."
+   ],
+   [
+    "blue_circle",
+    "Mavi səbət",
+    "Mavi əşyalar."
+   ]
+  ],
+  "teacher": "qarışıq əşyalar verir, səbətləri göstərir.",
+  "child": "əşyanı rənginə uyğun səbətə qoyur.",
+  "notes": "Hər səbətə 2 əşya düşür. Uşaq səhv qoyursa soruşun: \"Bu əşya hansı rəngdədir? Səbət hansı rəngdədir?\" Əşyaları atmırıq, ehtiyatla qoyuruq."
+ },
+ "game": {
+  "title": "Oyun: \"Rəngli dairələr\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "red_circle",
+   "yellow_circle",
+   "child"
+  ],
+  "caption": "Uşaqlar rəngli dairələrin yanında",
+  "steps": [
+   [
+    "Gəzirik",
+    "Musiqi çalanda sakit gəzirik."
+   ],
+   [
+    "\"Sarı!\"",
+    "Sarı dairənin yanında dayanırıq."
+   ],
+   [
+    "Yenidən gəzirik",
+    "Yeni rəngi gözləyirik."
+   ]
+  ],
+  "rule": "qaçmırıq, dairəyə sakit yeriyirik, itələmirik.",
+  "teacher": "musiqini dayandırır və rəngin adını deyir.",
+  "child": "həmin rəngli dairənin yanında dayanır, rəngi təkrar edir.",
+  "notes": "Rəngləri növbə ilə çağırın: sarı, qırmızı, yaşıl, mavi. Sonda Boncuq deyir: \"Siz bütün rəngləri bilirsiniz!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qırmızı, sarı, yaşıl, mavi",
+    "red_circle",
+    "blue_circle"
+   ],
+   [
+    "Alma qırmızıdır",
+    "red_apple",
+    "red_circle"
+   ],
+   [
+    "Günəş sarıdır",
+    "sun",
+    "yellow_circle"
+   ],
+   [
+    "Rəngə görə seçdik",
+    "basket",
+    "green_circle"
+   ]
+  ],
+  "question": "Xıyar hansı rəngdədir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "rəngi deyir, əşya göstərir.",
+  "notes": "Cavab: yaşıl. Refleksiya: \"Boncuq çəmənində hansı rəngləri gördük?\" Valideynlərə: evdə \"Qırmızı nədir?\", \"Sarı nə var?\" oyunu oynasınlar."
+ },
+ "final": {
+  "line1": "Rəngləri",
+  "line2": "tanıyıram!",
+  "chant": "\"Qırmızı, sarı, yaşıl, mavi — rəngləri tanıyıram, çox gözəldir!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "rainbow",
+   "sun",
+   "meadow_flowers"
+  ],
+  "notes": "Ayıcıq Boncuq deyir: \"Sağ olun! Çəmənim indi daha rəngarəngdir!\""
+ }
+}

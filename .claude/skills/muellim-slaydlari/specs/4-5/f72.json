@@ -1,0 +1,299 @@
+{
+ "n": 72,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Uşaq günü paradı",
+ "slug": "f72-usaq-gunu-paradi-4-5-yas",
+ "cover": {
+  "line1": "1 İyun",
+  "line2": "uşaq paradı!",
+  "size": 38,
+  "sub": "Pinqvin Pingo uşaqları paradda düzür!",
+  "icons": [
+   "penguin",
+   "balloon",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "kids_in_line",
+   "toy_train",
+   "party_popper",
+   "clapping_hands"
+  ],
+  "deco": "party_popper"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "kids_in_line",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pingo gəlir"
+   ],
+   [
+    "İsinmə: \"Parad marşı\"",
+    "Cütlük və qatar",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Cütlüklə düzülürük",
+    "Qatar və dairə",
+    "Oyun: \"Balon paradı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq cütlüklə, qatar (arxa-arxaya) və dairə şəklində düzülür, siqnala əməl edir; \"cüt, qatar, dairə\" sözlərini bilir.",
+  "materials": "oyuncaq pinqvin, 8 balon (şişirdilmiş, bağlı), 4 konus, yerdə dairə, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Möhkəmləndirmə: cərgə-sütun işindən fərqli olaraq cütlük, qatar və balon dairəsi. Balonlar bağlıdır; partlayan balon parçalarını ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Pingo uşaq gününə gəlib!",
+  "sub": "1 İyun uşaqların bayramıdır.",
+  "scene": [
+   "penguin",
+   "balloon",
+   "party_popper"
+  ],
+  "bubble": "Salam! Bu gün bizim bayramımızdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pingo: \"1 İyun uşaqlar günüdür.\""
+   ],
+   [
+    "Balonları göstərir",
+    "\"Balonlarla parada çıxırıq.\""
+   ],
+   [
+    "İsinirik",
+    "\"Parad marşı\": cüt-cüt addımlayırıq."
+   ]
+  ],
+  "teacher": "pinqvini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "pinqvinlə salamlaşır, parad marşı atır.",
+  "notes": "İsinmə: yerində marş, cütlüklə əl-ələ yerimək, balonu yuxarı atmaq, qolları yellətmək, çiyinləri fırlatmaq."
+ },
+ "concept": {
+  "title": "Üç düzülüş",
+  "sub": "Cüt, qatar, dairə.",
+  "visual": [
+   [
+    "people_holding_hands",
+    "Cütlük"
+   ],
+   [
+    "toy_train",
+    "Qatar"
+   ],
+   [
+    "kids_in_circle",
+    "Dairə"
+   ],
+   [
+    "balloon",
+    "Balon"
+   ]
+  ],
+  "facts": [
+   "Yoldaşın əlindən tuturuq",
+   "Nəfəs sakit"
+  ],
+  "teacher": "hər düzülüşü uşaqlarla göstərir.",
+  "child": "yerini tapır, düzülüşü göstərir.",
+  "notes": "Müəllim: \"Cütlükdə iki uşaq əl-ələ, qatarda hamı arxa-arxaya, dairədə hamı bir-birinin üzünə baxır.\" Hər düzülüşü məşq edirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Cütlükdə neçə uşaq var?",
+    "people_holding_hands"
+   ],
+   [
+    "Qatar necə düzülür?",
+    "toy_train"
+   ],
+   [
+    "Dairədə kimlərə baxırıq?",
+    "kids_in_circle"
+   ],
+   [
+    "Bayramda nə var?",
+    "balloon"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) İki. 2) Arxa-arxaya. 3) Bir-birinə. 4) Balon, şənlik."
+ },
+ "more": {
+  "title": "Pingo qaydaları",
+  "sub": "Paradın üç sirri.",
+  "cols": [
+   [
+    "handshake",
+    "Cütlük",
+    "Yoldaşı tut."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "İrəli."
+   ],
+   [
+    "whistle",
+    "Siqnal",
+    "Fitdə dayan."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydaları təkrar edir.",
+  "notes": "Parad yavaş addımla gedir, qaçmırıq. Balonları yalnız əlimizdə tuturuq, başqasının üzünə vurmuruq."
+ },
+ "life": {
+  "title": "Uşaq günü",
+  "sub": "Hər uşağın bayramı.",
+  "items": [
+   [
+    "birthday_cake",
+    "Tort"
+   ],
+   [
+    "balloon",
+    "Balon"
+   ],
+   [
+    "party_popper",
+    "Bayram"
+   ],
+   [
+    "people_hugging",
+    "Dostlar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayramda nə edirik?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: bütün uşaqlar bir-birini sevir, dostlarla oynayırıq."
+ },
+ "task1": {
+  "title": "Cütlük və qatar!",
+  "sub": "Yoldaşını tap.",
+  "corner": "penguin",
+  "cards": [
+   [
+    "people_holding_hands",
+    "Cütlük",
+    "Yoldaşın əlini tut."
+   ],
+   [
+    "toy_train",
+    "Qatar",
+    "Arxa-arxaya düz."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "cütlükləri qurur, qatarın başına durur.",
+  "child": "yoldaş tapıb cütlük, sonra qatar olur.",
+  "notes": "Cütlükdə 2, qatarda 4–5 uşaq. Qatar yavaş gedir, qabaqdakını itələmirik."
+ },
+ "task2": {
+  "title": "Balon dairəsi!",
+  "sub": "Dairədə dön.",
+  "cards": [
+   [
+    "kids_in_circle",
+    "Dairə",
+    "Əl-ələ."
+   ],
+   [
+    "balloon",
+    "Balon",
+    "Balonu ötür."
+   ],
+   [
+    "left_right_arrow",
+    "Sağa-sola",
+    "Yavaş dön."
+   ]
+  ],
+  "teacher": "dairəni qurur, balonu göstərir.",
+  "child": "dairədə balonu qonşuya verir, sağa-sola dönür.",
+  "notes": "Balon yüngül, yavaş ötürülür. Balon yerə düşsə, götürüb davam edirik. Fitlə dayanırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Balon paradı\"",
+  "sub": "Düzülmə · 4 dəqiqə",
+  "scene": [
+   "penguin",
+   "balloon",
+   "toy_train",
+   "kids_in_circle"
+  ],
+  "caption": "Konuslar — parad yolu",
+  "steps": [
+   [
+    "Cütlüklə yürüş",
+    "Balonla gəzirik."
+   ],
+   [
+    "\"Qatar!\"",
+    "Arxa-arxaya düzül."
+   ],
+   [
+    "\"Dairə!\"",
+    "Əl-ələ dairə qur."
+   ]
+  ],
+  "rule": "qaçmırıq, siqnalı gözləyirik, balonu yoldaşa veririk.",
+  "teacher": "Pingo olub parada başçılıq edir.",
+  "child": "siqnalla düzülür, balonu saxlayır.",
+  "notes": "Siqnallar növbə ilə: cütlük, qatar, dairə. Sonda hamı birlikdə 5-ə qədər sayır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Cütlüklə yeridik",
+    "people_holding_hands"
+   ],
+   [
+    "Qatar olduq",
+    "toy_train"
+   ],
+   [
+    "Dairə qurduq",
+    "kids_in_circle"
+   ],
+   [
+    "Balonla oynadıq",
+    "balloon"
+   ]
+  ],
+  "question": "Hansı düzülüş daha əyləncəli idi?",
+  "teacher": "hər fikri göstərir.",
+  "child": "hərəkətlə göstərir.",
+  "notes": "Sakitləşmə: \"Balonlar göyə uçur\" — uşaqlar dairədə oturub əlləri yuxarı qaldırır, dərin nəfəs alıb sakit enir (30 san.)."
+ },
+ "final": {
+  "line1": "Sən şən",
+  "line2": "paradçısan!",
+  "chant": "\"Cüt, qatar, dairə — uşaq bayramı!\"",
+  "hero": "penguin",
+  "row": [
+   "balloon",
+   "kids_in_line",
+   "clapping_hands"
+  ],
+  "notes": "Pingo: \"Uşaq günümüz şən keçdi! Sabah yenə parad edərik.\""
+ }
+}

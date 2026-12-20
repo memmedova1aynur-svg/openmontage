@@ -1,0 +1,301 @@
+{
+ "n": 35,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Salfetdən qar adamı\" (kəsib-yapışdırma)",
+ "slug": "t35-salfetden-qar-adami-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Salfetdən",
+  "line2": "qar adamı",
+  "size": 44,
+  "sub": "Ağ ayı Ağbaş qar adamı düzəldir!",
+  "icons": [
+   "snowman",
+   "polar_bear",
+   "paper_napkin",
+   "girl"
+  ],
+  "row": [
+   "white_circle",
+   "orange_circle",
+   "blue_circle",
+   "snowflake"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "polar_bear",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağ ayı Ağbaş gəlir"
+   ],
+   [
+    "Qar adamı necədir?",
+    "Salfeti necə cırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Üç dairə",
+    "Burun və şərf",
+    "Oyun: \"Qar adamı əriyir\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ağ salfeti əli ilə cırıb yığıntılara çevirir; üç ölçüdə dairə (böyük, orta, kiçik) üzərində yapışdırır; zolaqdan şərf kəsir (1 düz kəsik); \"qar adamı\", \"salfet\", \"böyük\", \"kiçik\" sözlərini işlədir.",
+  "materials": "tünd göy karton fon (üstündə üç dairə konturu), ağ salfetlər, qırmızı zolaq (şərf), narıncı üçbucaq (burun), qara dairəciklər, yapışqan qələm, küt uclu uşaq qayçısı; oyuncaq ağ ayı.",
+  "notes": "Həftənin mövzusu: «Biz qışı sevirik / Buz niyə əriyir?». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Salfeti uşaq barmaqları ilə cırır — barmaq motorikası üçün yaxşıdır; qayçı yalnız şərf üçün lazımdır. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Ağ ayı Ağbaş gəlir",
+  "sub": "Qış gəlib!",
+  "scene": [
+   "polar_bear",
+   "snowman",
+   "sparkles"
+  ],
+  "bubble": "Mən Ağ ayı Ağbaşam! Qar çoxdur. Qar adamı düzəltməyə kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağ ayıya əl yelləyirik."
+   ],
+   [
+    "Qar yağır",
+    "Barmaqlarla qar təsvir edirik."
+   ],
+   [
+    "Qar adamı düzəldək",
+    "Salfetdən düzəldək."
+   ]
+  ],
+  "teacher": "ağ ayını və qar adamı şəklini göstərir.",
+  "child": "qar adamına baxır, \"düzəldək\" deyir.",
+  "notes": "Müəllim: \"Qardan adam düzəldəndə üç böyük kürə lazımdır.\""
+ },
+ "concept": {
+  "title": "Qar adamı necədir?",
+  "sub": "Üç dairə: böyük, orta, kiçik.",
+  "visual": [
+   [
+    "snowman",
+    "Qar adamı"
+   ],
+   [
+    "white_circle",
+    "Böyük — aşağı"
+   ],
+   [
+    "white_circle",
+    "Orta — ortada"
+   ],
+   [
+    "white_circle",
+    "Kiçik — yuxarı"
+   ]
+  ],
+  "facts": [
+   "Üç dairədən ibarətdir",
+   "Böyük dairə aşağıdadır"
+  ],
+  "teacher": "dairələri ölçüyə görə göstərir.",
+  "child": "göstərir: \"böyük\", \"kiçik\".",
+  "notes": "Əsas sözlər: QAR ADAMI, SALFET, BÖYÜK, ORTA, KİÇİK, BURUN, ŞƏRF. Qar adamı narıncı yerkökü burunludur.",
+  "corner": "sparkles"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "snowman"
+   ],
+   [
+    "Neçə dairə var?",
+    "keycap_3"
+   ],
+   [
+    "Ən böyük dairə harada?",
+    "down_arrow"
+   ],
+   [
+    "Qar adamının burnu nədir?",
+    "carrot"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qar adamı. 2) Üç. 3) Aşağıda. 4) Yerkökü."
+ },
+ "more": {
+  "title": "Salfeti necə cırırıq?",
+  "sub": "Cır → yığ → yapışdır.",
+  "cols": [
+   [
+    "paper_napkin",
+    "1. Cır",
+    "Kiçik parçalara."
+   ],
+   [
+    "clay_ball",
+    "2. Yığ",
+    "Kiçik topa."
+   ],
+   [
+    "glue_stick",
+    "3. Yapışdır",
+    "Dairənin içinə."
+   ]
+  ],
+  "teacher": "salfeti cırıb dairədə yapışdırır.",
+  "child": "barmaqları ilə salfeti cırır.",
+  "notes": "Salfet topunu çox sıxmayın. Dairə konturundan çıxmasın."
+ },
+ "life": {
+  "title": "Qışda daha nə var?",
+  "sub": "Qış əşyaları.",
+  "items": [
+   [
+    "snowflake",
+    "Qar dənəsi"
+   ],
+   [
+    "sled",
+    "Kirşə"
+   ],
+   [
+    "winter_hat",
+    "Papaq"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Şərf boynu qoruyur.\"",
+  "child": "adını deyir, nə üçün lazım olduğunu söyləyir.",
+  "notes": "Soruşun: \"Qışda nə geyinirik?\" Əvvəlki dərsi xatırladın."
+ },
+ "task1": {
+  "title": "Üç dairə",
+  "sub": "Böyük, orta, kiçik.",
+  "corner": "snowman",
+  "cards": [
+   [
+    "paper_napkin",
+    "Salfeti cır",
+    "Barmaqla."
+   ],
+   [
+    "white_circle",
+    "Böyük dairə",
+    "Aşağıda."
+   ],
+   [
+    "white_circle",
+    "Orta, kiçik",
+    "Üstdə."
+   ]
+  ],
+  "teacher": "üç dairəni salfetlə doldurmağı göstərir.",
+  "child": "dairələri salfet topları ilə doldurur.",
+  "notes": "Əvvəlcə böyük dairə, sonra orta, sonra kiçik. Hər dairə bütövləşsin."
+ },
+ "task2": {
+  "title": "Burun və şərf",
+  "sub": "Narıncı, qırmızı.",
+  "cards": [
+   [
+    "orange_circle",
+    "Burun",
+    "Narıncı üçbucaq."
+   ],
+   [
+    "scissors",
+    "Şərf kəs",
+    "Bir düz kəsik."
+   ],
+   [
+    "blue_circle",
+    "Göz və düymə",
+    "Qara dairəciklər."
+   ]
+  ],
+  "teacher": "qayçını düzgün tutmağı göstərir.",
+  "child": "bir zolaq kəsir, burun və gözü yapışdırır.",
+  "notes": "Şərf zolağını uşaq enli zolaqdan bir kəsiklə ayırır. Qar adamının üzünü sonda tamamlayın."
+ },
+ "game": {
+  "title": "Oyun: \"Qar adamı əriyir\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "snowman",
+   "polar_bear",
+   "sun",
+   "snowflake"
+  ],
+  "caption": "Uşaqlar — qar adamları",
+  "steps": [
+   [
+    "\"Qar adamı\"",
+    "Dik dayanırıq."
+   ],
+   [
+    "\"Günəş çıxdı\"",
+    "Yavaş-yavaş çökürük."
+   ],
+   [
+    "\"Qar yağdı\"",
+    "Yenə ayağa qalxırıq."
+   ]
+  ],
+  "rule": "çökəndə yavaş, bir-birinə toxunmadan.",
+  "teacher": "günəş şəklini göstərir və əmrlər verir.",
+  "child": "qar adamı kimi dayanıb əriyir.",
+  "notes": "Hərəkətin əksi: günəş çıxanda əriyir, qar gələndə böyüyür. Bu, buzun əriməsinə bağlı mövzudur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qar adamı üç dairədir",
+    "snowman"
+   ],
+   [
+    "Salfeti əl ilə cırdıq",
+    "paper_napkin"
+   ],
+   [
+    "Şərf kəsdik",
+    "scissors"
+   ],
+   [
+    "Günəş çıxanda qar əriyir",
+    "sun"
+   ]
+  ],
+  "question": "Sənin qar adamının nəyi var?",
+  "teacher": "qar adamlarını sərgiyə qoyur.",
+  "child": "qar adamını göstərir, hissələrini deyir.",
+  "notes": "Sərgi: \"Salfet qar adamları\". Ağ ayı: \"Çox gözəldir!\""
+ },
+ "final": {
+  "line1": "Üç dairə —",
+  "line2": "qar adamı hazır!",
+  "chant": "\"Böyük, orta, kiçik dairə — qar adamı oldu, yaşasın!\"",
+  "hero": "snowman",
+  "row": [
+   "polar_bear",
+   "paper_napkin",
+   "clapping_hands"
+  ],
+  "notes": "Ağ ayı Ağbaş: \"Qar adamımız çox gözəl oldu, sağ olun!\""
+ }
+}

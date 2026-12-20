@@ -1,0 +1,301 @@
+{
+ "n": 23,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yanıltmaclar (xalq yaradıcılığı)",
+ "slug": "b23-yaniltmaclar-4-5-yas",
+ "cover": {
+  "line1": "Yanıltmaclar",
+  "line2": "",
+  "size": 46,
+  "sub": "Dilimiz dolaşmasın, sözlər düzgün olsun!",
+  "icons": [
+   "frog",
+   "speech_balloon",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "fish",
+   "goldfish",
+   "crab",
+   "turtle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "speech_balloon",
+   "fish",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbağa Qurra dilini dolaşdırdı"
+   ],
+   [
+    "Yanıltmac nədir?",
+    "Yavaş və sürətli",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dilimizi məşq edirik",
+    "Sualtı sözlər",
+    "Oyun: \"Balıqlar üzür\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yanıltmacı dinləyir, yavaş və aydın təkrar edir; sözləri düzgün tələffüz etməyə çalışır; dilin və dodaqların hərəkətini tanıyır.",
+  "materials": "yanıltmaclar kitabı, oyuncaq qurbağa, dil və dodaq şəkilləri, balıq, xərçəng, tısbağa şəkilləri, qum saatı, güzgü.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 9 dəq, Yekun 4 dəq. Yanıltmacları kitabdan seçib oxuyun, qısa və asan olanlardan başlayın. Məşq üçün nümunə: \"Balıq balaca, bəhsi böyük\" (məşq cümləsi). Əvvəl yavaş, sonra bir az sürətli deyin. Sözlük işi: yanıltmac, tələffüz, yavaş, sürətli. Həftənin teması: \"Sualtı səltənət\", \"Akvariumda balıqlar\"."
+ },
+ "motivation": {
+  "title": "Qurbağa Qurra dilini dolaşdırdı",
+  "sub": "Söz deyə bilmir.",
+  "scene": [
+   "frog",
+   "speech_balloon",
+   "sparkles"
+  ],
+  "bubble": "Dilim dolaşdı!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qurra!\""
+   ],
+   [
+    "Qurra deyir",
+    "\"Dilim dolaşır!\""
+   ],
+   [
+    "Kömək edirik",
+    "\"Yanıltmac deyək!\""
+   ]
+  ],
+  "teacher": "oyuncaq qurbağanı göstərir, onun adından danışır.",
+  "child": "qurbağanı salamlayır, dilini göstərir.",
+  "notes": "Müəllim: \"Qurra bir sözü bir neçə dəfə deyəndə dili dolaşır. Bunu yanıltmac adlandırırıq. Gəlin, yanıltmac deyib dilimizi məşq edək.\""
+ },
+ "concept": {
+  "title": "Yanıltmac nədir?",
+  "sub": "Dinləyirik, təkrar edirik.",
+  "visual": [
+   [
+    "speech_balloon",
+    "Yanıltmac"
+   ],
+   [
+    "mouth",
+    "Dodaq"
+   ],
+   [
+    "tongue",
+    "Dil"
+   ],
+   [
+    "ear",
+    "Qulaq"
+   ]
+  ],
+  "facts": [
+   "Yanıltmac dili məşq etdirən xalq oyunudur",
+   "Əvvəl yavaş, sonra bir az sürətli deyirik"
+  ],
+  "teacher": "yanıltmacı kitabdan yavaş və aydın oxuyur.",
+  "child": "dinləyir, birlikdə yavaş təkrar edir.",
+  "notes": "Hər yanıltmacı 3 pillədə təkrar edin: pıçıltı ilə, yavaş, bir az sürətli. Müəllim: \"Dilimiz dolaşdı? Gəlin, yenə yavaş!\" Uşağı məcbur etməyin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yanıltmac nədir?",
+    "speech_balloon"
+   ],
+   [
+    "Sözü necə deyirik?",
+    "mouth"
+   ],
+   [
+    "Nə ilə dinləyirik?",
+    "ear"
+   ],
+   [
+    "Dilimiz dolaşsa nə edirik?",
+    "tongue"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Söz oyunu. 2) Aydın və yavaş. 3) Qulaqla. 4) Yenidən, yavaş deyirik."
+ },
+ "more": {
+  "title": "Danışarkən nə işləyir?",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "tongue",
+    "Dil",
+    "Səsi düzəldir."
+   ],
+   [
+    "mouth",
+    "Dodaq",
+    "Sözü açıq deyir."
+   ],
+   [
+    "ear",
+    "Qulaq",
+    "Eşidir, yoxlayır."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər üzvün hərəkətini nümayiş etdirir.",
+  "child": "dilini və dodaqlarını hərəkət etdirir.",
+  "notes": "Dil gimnastikası: dili yuxarı-aşağı, sağa-sola yellədirik, dodaqları təbəssümlə açıb bağlayırıq. Güzgüdən istifadə edin."
+ },
+ "life": {
+  "title": "Sualtı sözlər",
+  "sub": "Balıqlar haqqında sözlər.",
+  "items": [
+   [
+    "fish",
+    "Balıq"
+   ],
+   [
+    "goldfish",
+    "Qızıl balıq"
+   ],
+   [
+    "crab",
+    "Xərçəng"
+   ],
+   [
+    "turtle",
+    "Tısbağa"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu kimdir? Harada yaşayır?\"",
+  "child": "adlandırır: \"Bu — balıqdır. Suda yaşayır.\"",
+  "notes": "Həftənin teması: \"Sualtı səltənət\". Hər sözü bir dəfə yavaş, bir dəfə bir az sürətli deyin. Tısbağanın sudan quruya çıxa bildiyini də qeyd edin."
+ },
+ "task1": {
+  "title": "Yavaş — sürətli",
+  "sub": "Necə deyirik?",
+  "corner": "turtle",
+  "cards": [
+   [
+    "turtle",
+    "Yavaş",
+    "Tısbağa kimi."
+   ],
+   [
+    "rabbit",
+    "Sürətli",
+    "Dovşan kimi."
+   ],
+   [
+    "alarm_clock",
+    "Saat",
+    "Hər ikisini ölçürük."
+   ]
+  ],
+  "teacher": "sözü göstərir: \"Bunu yavaş, yoxsa sürətli deyək?\"",
+  "child": "sözü sürətinə görə deyir: \"Yavaş — ya-vaş.\"",
+  "notes": "Yanıltmacı yavaş (tısbağa) və bir az sürətli (dovşan) deyin. Uşaqlar kartı seçib o sürətlə təkrar edir. Çox sürətlə deməyə məcbur etməyin."
+ },
+ "task2": {
+  "title": "Dilimizi məşq edirik",
+  "sub": "Səsləri düzgün çıxarırıq.",
+  "cards": [
+   [
+    "fish",
+    "Ş səsi",
+    "Balıq, şəkər."
+   ],
+   [
+    "frog",
+    "Q səsi",
+    "Qurbağa, qurd."
+   ],
+   [
+    "crab",
+    "X səsi",
+    "Xərçəng, xalça."
+   ]
+  ],
+  "teacher": "sözü göstərir: \"Bu səsi necə deyirik?\"",
+  "child": "səsi uzadır: \"Şşş-balıq.\"",
+  "notes": "Hər səsi 2–3 dəfə təkrar edin. Uşaq dilini rahat saxlayır, səsi ağzını açaraq deyir. Səhv edən uşağı tərifləyin və təkrar edin."
+ },
+ "game": {
+  "title": "Oyun: \"Balıqlar üzür\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "fish",
+   "goldfish",
+   "crab",
+   "turtle"
+  ],
+  "caption": "Uşaqlar — balıqlar, mavi parça — dəniz",
+  "steps": [
+   [
+    "\"Balıqlar üzür!\"",
+    "Qollar dalğa kimi, yavaş gəzirik."
+   ],
+   [
+    "\"Yanıltmac!\"",
+    "Müəllimlə birlikdə yavaş deyirik."
+   ],
+   [
+    "\"Dəniz dibinə!\"",
+    "Çömbəlib donuruq."
+   ]
+  ],
+  "rule": "qaçmırıq, sözləri aydın deyirik.",
+  "teacher": "mavi parçanı açır, siqnal verir.",
+  "child": "balıq kimi \"üzür\", siqnalda yanıltmacı təkrar edir.",
+  "notes": "Mavi parçanı döşəməyə sərin. 3 dəfə təkrar edin, hər dəfə fərqli yanıltmac seçin. Yanıltmacı yavaş deyib sonra bir az sürətləndirin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yanıltmacları dinlədik",
+    "speech_balloon"
+   ],
+   [
+    "Dil və dodaqlar işlədi",
+    "tongue",
+    "mouth"
+   ],
+   [
+    "Yavaş və sürətli dedik",
+    "turtle",
+    "rabbit"
+   ],
+   [
+    "Sualtı sözləri öyrəndik",
+    "fish"
+   ]
+  ],
+  "question": "Yanıltmac dilimizə nə verir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, bir yanıltmac deyir.",
+  "notes": "Refleksiya: \"Yanıltmac nədir? Necə deyirik? Dilimiz dolaşırdı?\" Valideynlərə: uşaqla birlikdə hər gün bir yanıltmac təkrar etsinlər, çox sürətlə demək tələb etməsinlər."
+ },
+ "final": {
+  "line1": "Düzgün",
+  "line2": "danışırıq!",
+  "chant": "\"Yavaş-yavaş, aydın-aydın — söz deyirik tələsmədən!\"",
+  "hero": "frog",
+  "row": [
+   "fish",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Qurbağa Qurra deyir: \"İndi dilim dolaşmır! Sağ olun, dostlar!\""
+ }
+}

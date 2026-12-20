@@ -1,0 +1,299 @@
+{
+ "n": 51,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Skamyada yeriş və bir ayaq üstündə dayanma",
+ "slug": "f51-skamyada-yeris-bir-ayaq-ustunde-dayanma-4-5-yas",
+ "cover": {
+  "line1": "Leylək Ağqanad",
+  "line2": "yazı gətirdi!",
+  "size": 36,
+  "sub": "Leylək bir ayaq üstündə dayanmağı bacarır.",
+  "icons": [
+   "stork",
+   "spring_blossom_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "gym_bench",
+   "sandbag",
+   "balance_beam",
+   "sun"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "stork",
+   "light_bulb",
+   "balance_beam",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Leylək yazı gətirir"
+   ],
+   [
+    "İsinmə: \"Leylək yürüşü\"",
+    "Tarazlıq qaydaları",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bir ayaq üstündə",
+    "Skamyada yeriş",
+    "Oyun: \"Leyləyin yuvası\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bir ayaq üstündə 5 saniyə dayanır, alçaq skamyada (hündürlük 15–20 sm) qolları yanlara açıb yeriyir, tarazlığını saxlayır; yazın gəlişini bilir.",
+  "materials": "oyuncaq leylək, 1–2 alçaq gimnastika skamyası, kisəciklər (sandbag), 4 halqa, yumşaq döşək, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Skamya yerə sabit qoyulur, ətrafında döşək olur. Müəllim uşağın yanında yeriyir, lazım olsa əlindən tutur."
+ },
+ "motivation": {
+  "title": "Leylək yazı gətirdi!",
+  "sub": "Leylək isti ölkələrdən qayıdıb.",
+  "scene": [
+   "stork",
+   "spring_blossom_tree",
+   "sun"
+  ],
+  "bubble": "Yaz gəldi! Mən bir ayaq üstündə dayanıram.",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağqanad: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Yazı müjdələyir",
+    "\"Havalar isinir, ağaclar çiçək açır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Leylək yürüşü\": dizləri yuxarı qaldır."
+   ]
+  ],
+  "teacher": "leyləyi göstərir, onun adından danışır, isinməni aparır.",
+  "child": "leyləyə salam verir, isinir.",
+  "notes": "İsinmə \"Leylək yürüşü\": yerində dizi yuxarı qaldıraraq yeriyirik, qollar yanlara açıqdır, hər 5 addımdan sonra dayanıb nəfəs alırıq."
+ },
+ "concept": {
+  "title": "Tarazlıq necə saxlanır?",
+  "sub": "Leylək kimi sakit dayan.",
+  "visual": [
+   [
+    "person_standing",
+    "Dik dur"
+   ],
+   [
+    "raised_hand",
+    "Qollar yanda"
+   ],
+   [
+    "eyes",
+    "Nöqtəyə bax"
+   ],
+   [
+    "foot",
+    "Bir ayaq"
+   ]
+  ],
+  "facts": [
+   "Gözlər irəlidə, bir nöqtədə",
+   "Qolları yanlara açıb tarazlığı tuturuq"
+  ],
+  "teacher": "bir ayaq üstündə dayanıb 5-ə qədər sayır.",
+  "child": "müəllimlə birlikdə dayanır, sayır.",
+  "notes": "Müəllim: \"Bir ayağı qaldır, dizdən bük. Əllər yanlara. Baxışı divardakı nöqtəyə yönəlt.\" Hər ayaq üzərində 5 saniyə. Yıxılan uşaq təkrar cəhd edir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Leylək bizə nə gətirdi?",
+    "stork"
+   ],
+   [
+    "Hansı ayaq üstündə dayandıq?",
+    "foot"
+   ],
+   [
+    "Qollar necə olur?",
+    "raised_hand"
+   ],
+   [
+    "Skamyada kim yeriyir?",
+    "gym_bench"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Yazı. 2) Sağ və sol ayaq. 3) Yanlara açıq. 4) Biz yeriyirik."
+ },
+ "more": {
+  "title": "Tarazlıq qaydaları",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "eyes",
+    "Baxış",
+    "Bir nöqtəyə."
+   ],
+   [
+    "flexed_biceps",
+    "Bədən",
+    "Gərgin və dik."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit, yavaş."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, birlikdə dayanır.",
+  "child": "nöqtəyə baxır, nəfəsini sakit saxlayır.",
+  "notes": "Skamyada yeriş: ilk dəfə müəllim əlindən tutur, ikinci dəfə tək. Sandbag başa yalnız güclü uşağa qoyulur, qalanlar əllərdə aparır."
+ },
+ "life": {
+  "title": "Yaz gələndə nə olur?",
+  "sub": "Təbiət oyanır.",
+  "items": [
+   [
+    "stork",
+    "Leylək gəlir"
+   ],
+   [
+    "spring_blossom_tree",
+    "Ağac çiçək açır"
+   ],
+   [
+    "sun",
+    "Günəş isidir"
+   ],
+   [
+    "butterfly",
+    "Kəpənək uçur"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yazda nə dəyişir?\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Tərbiyəvi an: quşlara zərər vermirik, onların yuvasına toxunmuruq."
+ },
+ "task1": {
+  "title": "Bir ayaq üstündə!",
+  "sub": "Halqada dayan.",
+  "corner": "stork",
+  "cards": [
+   [
+    "foot",
+    "Sağ ayaq",
+    "Sol ayağı qaldır, 5-ə qədər say."
+   ],
+   [
+    "foot",
+    "Sol ayaq",
+    "Sağ ayağı qaldır, 5-ə qədər say."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "halqaları düzür, sayı birlikdə deyir.",
+  "child": "halqada bir ayaq üstündə 5 saniyə dayanır.",
+  "notes": "Dayanış zamanı müəllim yaxında olur. Çətin olan uşağa divar və ya müəllimin əlini istifadə etməyə icazə veririk. Hər ayaq 2 dəfə."
+ },
+ "task2": {
+  "title": "Skamyada yeriş!",
+  "sub": "Qollar yanlara açıq.",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamya",
+    "Başdan sona yeri."
+   ],
+   [
+    "sandbag",
+    "Kisəcik",
+    "Əlində apar, yerə at."
+   ],
+   [
+    "stork",
+    "Leylək yuvası",
+    "Sonda halqaya düş."
+   ]
+  ],
+  "teacher": "skamyanın yanında durur, əlini yaxın tutur.",
+  "child": "skamyada irəli yeriyir, sonda yumşaq düşür.",
+  "notes": "Skamya 2–3 m uzunluqda, hündürlük 15–20 sm. Bir uşaq gedir, digərləri 2 m aralıqda gözləyir. Hər uşaq 2 dəfə keçir."
+ },
+ "game": {
+  "title": "Oyun: \"Leyləyin yuvası\"",
+  "sub": "Tarazlıq · 4–5 dəqiqə",
+  "scene": [
+   "stork",
+   "gym_bench",
+   "hoop",
+   "spring_blossom_tree"
+  ],
+  "caption": "Skamya — körpü, halqa — yuva",
+  "steps": [
+   [
+    "Körpüdən keç",
+    "Skamyada yeri."
+   ],
+   [
+    "Yuvada dayan",
+    "Halqada bir ayaq üstündə 3 saniyə."
+   ],
+   [
+    "Növbəti uşaq",
+    "Yer dəyişirik."
+   ]
+  ],
+  "rule": "itələmirik, növbə ilə gedirik.",
+  "teacher": "leylək olur, körpüdən kimin keçdiyini göstərir.",
+  "child": "skamyadan keçir, yuvada leylək kimi dayanır.",
+  "notes": "Oyunu 3–4 dəfə təkrar edin. Uşaqlar dayanarkən müəllim sayır: \"1, 2, 3\". Yıxılan uşaq yenidən cəhd edir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bir ayaq üstündə dayandıq",
+    "foot"
+   ],
+   [
+    "Skamyada yeridik",
+    "gym_bench"
+   ],
+   [
+    "Qolları yanlara açdıq",
+    "raised_hand"
+   ],
+   [
+    "Yazı qarşıladıq",
+    "stork"
+   ]
+  ],
+  "question": "Hansı tapşırıq daha çətin idi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, dayanışı göstərir.",
+  "notes": "Sakitləşdirmə: \"Leylək yuvada\" — uşaqlar oturur, əllər dizdə, gözlər yumulu, burundan yavaş nəfəs alırlar (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən tarazlı",
+  "line2": "leyləksən!",
+  "chant": "\"Bir ayaq, iki ayaq — tarazlıq saxlayıram!\"",
+  "hero": "stork",
+  "row": [
+   "gym_bench",
+   "sun",
+   "clapping_hands"
+  ],
+  "notes": "Ağqanad: \"Sizinlə yaz çox gözəl keçəcək. Sabah yenə gələcəyəm.\""
+ }
+}

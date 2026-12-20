@@ -1,0 +1,301 @@
+{
+ "n": 12,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Ailə üzvləri",
+ "slug": "e12-aile-uzvleri-4-5-yas",
+ "cover": {
+  "line1": "Ailə",
+  "line2": "üzvləri",
+  "size": 56,
+  "sub": "Dovşan Pırtıq qohumlarını tanıdır!",
+  "icons": [
+   "rabbit",
+   "people_holding_hands",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "man",
+   "woman",
+   "boy",
+   "girl"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "people_holding_hands",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan Pırtıq gəldi"
+   ],
+   [
+    "Qohumlarımız kimlərdir?",
+    "Kim kimdir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kiçik, böyük",
+    "Ailə sırası",
+    "Oyun: \"Ailəni tap\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ailə üzvlərini (ana, ata, nənə, baba, qardaş, bacı) bildiyi kimi, ən yaxın qohumlarını (əmi, dayı, bibi, xala) da adlandırır; böyük və kiçik ailə üzvlərini ayırır; \"Mənim əmim var\" kimi cümlə qurur.",
+  "materials": "oyuncaq dovşan (və ya şəkli), ailə üzvlərinin şəkilləri, qohum kartları (əmi, dayı, bibi, xala), ailə ağacı şəkli (sadə), rəngli yarpaqlar.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Hər uşağın ailəsinə hörmətlə yanaşırıq, qohumu olmayan uşağı narahat etmirik. Oyunda kartları cırmırıq. Bu həftə \"Analar və balalar\" hekayəsi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Dovşan Pırtıq gəldi!",
+  "sub": "O, qohumlarını qarışdırır.",
+  "scene": [
+   "rabbit",
+   "people_holding_hands",
+   "house_with_garden"
+  ],
+  "bubble": "Bu kimdir, bilmirəm...",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pırtıq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Pırtıq çaşıb",
+    "\"Bu əmimdir, ya dayım?\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, qohumları tanıyaq!\""
+   ]
+  ],
+  "teacher": "dovşanın qulaqlarını yelləyərək çaşqınlığını göstərir.",
+  "child": "Pırtıq üçün qohumlarının adlarını deyir.",
+  "notes": "Müəllim: \"Pırtığın çox qohumu var, amma onları qarışdırır. Gəlin, ona kömək edək — kim kimdir?\""
+ },
+ "concept": {
+  "title": "Qohumlarımız kimlərdir?",
+  "sub": "Yaxın adamlar çoxdur.",
+  "visual": [
+   [
+    "man",
+    "Əmi, dayı"
+   ],
+   [
+    "woman",
+    "Bibi, xala"
+   ],
+   [
+    "boy",
+    "Qardaş"
+   ],
+   [
+    "girl",
+    "Bacı"
+   ]
+  ],
+  "facts": [
+   "Atanın qardaşı — əmi, ananın qardaşı — dayı",
+   "Atanın bacısı — bibi, ananın bacısı — xala"
+  ],
+  "teacher": "şəkilləri göstərir, hər qohumu izah edir.",
+  "child": "qohumu adlandırır, ailəsindən danışır.",
+  "notes": "Əsas sözlər: ƏMİ, DAYI, BİBİ, XALA. Cümlə: \"Əmim atamın qardaşıdır.\" Qohumların adları uşağın ailəsinə görə dəyişir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Atanın qardaşı kimdir?",
+    "man"
+   ],
+   [
+    "Ananın bacısı kimdir?",
+    "woman"
+   ],
+   [
+    "Sənin neçə qardaşın var?",
+    "boy"
+   ],
+   [
+    "Qohumlarını sevirsənmi?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Əmi. 2) Xala. 3) Uşağın ailəsinə görə. 4) Bəli, çox sevirəm."
+ },
+ "more": {
+  "title": "Böyük və kiçik",
+  "sub": "Ailədə hamı eyni yaşda deyil.",
+  "cols": [
+   [
+    "old_man",
+    "Baba",
+    "Ən böyükdür."
+   ],
+   [
+    "man",
+    "Ata",
+    "Böyükdür."
+   ],
+   [
+    "baby",
+    "Körpə",
+    "Ən kiçikdir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kim daha böyükdür?\"",
+  "child": "böyük və kiçiyi seçir, deyir.",
+  "notes": "Cümlə nümunəsi: \"Baba atamdan böyükdür.\" Tərbiyəvi an: böyüklərə hörmət, kiçiklərə qayğı göstəririk."
+ },
+ "life": {
+  "title": "Ailə ilə bayram",
+  "sub": "Hamımız bir yerdəyik.",
+  "items": [
+   [
+    "dining_table",
+    "Süfrə arxasında"
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə veririk"
+   ],
+   [
+    "people_hugging",
+    "Qucaqlaşırıq"
+   ],
+   [
+    "birthday_cake",
+    "Ad günü"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ailə ilə nə vaxt yığışırıq?\"",
+  "child": "vəziyyəti seçir, ailə ilə nə etdiyini danışır.",
+  "notes": "Uşaq deyir: \"Biz bayramda qonaq gedirik.\" Müəllim qonaqlıqda nəzakətli davranışı xatırladır."
+ },
+ "task1": {
+  "title": "Kim kimdir?",
+  "sub": "Qohumu tap.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "man",
+    "Əmi",
+    "Atamın qardaşı."
+   ],
+   [
+    "woman",
+    "Xala",
+    "Anamın bacısı."
+   ],
+   [
+    "old_man",
+    "Baba",
+    "Atamın atası."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Bu kimdir?\"",
+  "child": "kartı seçir, qohumu adlandırır.",
+  "notes": "Uşaq cümlə qurur: \"Xalam anamın bacısıdır.\" Hər uşaq bir kartı seçir."
+ },
+ "task2": {
+  "title": "Ailə sırası",
+  "sub": "Kim kiçik, kim böyükdür?",
+  "cards": [
+   [
+    "baby",
+    "Körpə",
+    "Ən kiçik."
+   ],
+   [
+    "child",
+    "Uşaq",
+    "Böyüyür."
+   ],
+   [
+    "old_woman",
+    "Nənə",
+    "Ən böyük."
+   ]
+  ],
+  "teacher": "şəkilləri qarışıq qoyur: \"Kiçikdən böyüyə düzək.\"",
+  "child": "şəkilləri kiçikdən böyüyə düzür.",
+  "notes": "Uşaq cümlə qurur: \"Körpə ən kiçikdir.\" Səhv olanda birlikdə yenidən düzürük."
+ },
+ "game": {
+  "title": "Oyun: \"Ailəni tap\"",
+  "sub": "Hər kəs ailəsini tapsın! · 4–5 dəqiqə",
+  "scene": [
+   "rabbit",
+   "people_holding_hands",
+   "man",
+   "woman"
+  ],
+  "caption": "Kartlar masada, uşaqlar dairədə",
+  "steps": [
+   [
+    "Kart seçirik",
+    "Bir ailə üzvü kartı seçirik."
+   ],
+   [
+    "Rolu deyirik",
+    "\"Mən əmiyəm\" deyirik."
+   ],
+   [
+    "Qrup düzəldirik",
+    "Eyni ailədən olanlar yığışır."
+   ]
+  ],
+  "rule": "itələmirik, sakit yığışırıq.",
+  "teacher": "kartları paylayır, qrupları yoxlayır.",
+  "child": "rolunu deyir, ailəsini tapır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Pırtıq sevinir: \"Mən artıq hamını tanıyıram!\" Kartları qarışdırıb yeniləyin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əmi, dayı, bibi, xala qohumlarımızdır",
+    "man",
+    "woman"
+   ],
+   [
+    "Ailədə böyük və kiçik var",
+    "old_man",
+    "baby"
+   ],
+   [
+    "Qohumlarımızı sevirik",
+    "people_holding_hands"
+   ],
+   [
+    "Bayramda bir yerə yığışırıq",
+    "wrapped_gift"
+   ]
+  ],
+  "question": "Sənin hansı qohumun var?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Əmi kimdir? Xala kimdir? Ailədə kim ən kiçikdir?\" Evdə ailə ilə qohumların adlarını danışmağı tapşırın."
+ },
+ "final": {
+  "line1": "Ailəmiz",
+  "line2": "böyükdür!",
+  "chant": "\"Ana, ata, əmi, xala — hamımız bir ailəyik!\"",
+  "hero": "rabbit",
+  "row": [
+   "people_holding_hands",
+   "woman",
+   "clapping_hands"
+  ],
+  "notes": "Pırtıq sevinir: \"Sağ olun! Artıq qohumlarımı qarışdırmıram!\""
+ }
+}

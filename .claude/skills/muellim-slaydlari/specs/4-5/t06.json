@@ -1,0 +1,302 @@
+{
+ "n": 6,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Çəmənlikdə güllər\" (gil işi)",
+ "slug": "t06-cemenlikde-guller-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Çəmənlikdə",
+  "line2": "güllər",
+  "size": 44,
+  "sub": "Arı Zümzümə gül axtarır!",
+  "icons": [
+   "honeybee",
+   "tulip",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "blossom",
+   "herb",
+   "yellow_circle",
+   "green_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "honeybee",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Arı gül axtarır"
+   ],
+   [
+    "Gül necədir?",
+    "Gülü necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ortası və ləçəklər",
+    "Sap və yarpaq",
+    "Oyun: \"Arı gülə qonur\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən kiçik top və damcılar düzəldib gül ləçəkləri yaradır; ortasını, saplağı və yarpağı birləşdirir; \"ləçək\", \"sap\", \"yarpaq\" sözlərini işlədir; 5-ə qədər sayır.",
+  "materials": "sarı, çəhrayı, qırmızı, yaşıl plastilin, plastilin lövhəsi (yaşıl karton fon), nəm salfet; oyuncaq arı, süni gül.",
+  "notes": "Həftənin mövzusu: «Mənim Vətənim Azərbaycan». Motivasiya 4 dəq, Dərketmə 6 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Ləçəkləri bərk basmayın, yüngül yapışdırın. Çəmənlikdə gülləri dərmirik, yalnız baxırıq. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; lövhənin üstündə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Arı gül axtarır",
+  "sub": "Çəmənlikdə nə bitib?",
+  "scene": [
+   "honeybee",
+   "tulip",
+   "sparkles"
+  ],
+  "bubble": "Zzz! Mən Arı Zümzüməyəm. Çəmənlikdə gül yoxdur! Gül düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Arı kimi \"zzz\" deyirik."
+   ],
+   [
+    "Çəmən boşdur",
+    "Arı gül axtarır."
+   ],
+   [
+    "Gül düzəldək!",
+    "Plastilindən güllər."
+   ]
+  ],
+  "teacher": "arını göstərir, boş yaşıl fonu açır.",
+  "child": "\"zzz\" deyir, gül düzəltməyə hazırlaşır.",
+  "notes": "Müəllim: \"Arı güllərdən şirə yığır. Güllər çəmənliyi gözəlləşdirir.\" Vətənimizin çəmənliklərindən qısa danışın."
+ },
+ "concept": {
+  "title": "Gül necədir?",
+  "sub": "Ləçəkləri və saplağı var.",
+  "visual": [
+   [
+    "tulip",
+    "Gül"
+   ],
+   [
+    "yellow_circle",
+    "Ortası"
+   ],
+   [
+    "blossom",
+    "Ləçəklər"
+   ],
+   [
+    "herb",
+    "Sap və yarpaq"
+   ]
+  ],
+  "facts": [
+   "Gülün ləçəkləri var",
+   "Sap gülü saxlayır"
+  ],
+  "teacher": "gülün hissələrini göstərib adlandırır.",
+  "child": "ləçəyi, sapı, yarpağı göstərir.",
+  "notes": "Əsas sözlər: GÜL, LƏÇƏK, SAP, YARPAQ. Gülün iyini hiss edirik, amma dərmirik.",
+  "corner": "tulip"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "tulip"
+   ],
+   [
+    "Gülün ləçəkləri necədir?",
+    "blossom"
+   ],
+   [
+    "Arı nə axtarır?",
+    "honeybee"
+   ],
+   [
+    "Sap hansı rəngdədir?",
+    "green_circle"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Gül. 2) Rəngli, yumşaq. 3) Gül. 4) Yaşıl."
+ },
+ "more": {
+  "title": "Gülü necə düzəldirik?",
+  "sub": "Ortası → ləçək → sap.",
+  "cols": [
+   [
+    "yellow_circle",
+    "1. Ortası",
+    "Sarı topu yastıla."
+   ],
+   [
+    "blossom",
+    "2. Ləçəklər",
+    "5 kiçik damcı düz."
+   ],
+   [
+    "herb",
+    "3. Sap",
+    "Yaşıl çubuq və yarpaq."
+   ]
+  ],
+  "teacher": "gülü addım-addım düzəldir.",
+  "child": "havada kiçik top yuvarlayır.",
+  "notes": "Ləçək sayı: 5-ə qədər. Damcı: topun bir ucunu sıxıb uzadırıq."
+ },
+ "life": {
+  "title": "Çəmənlikdə kim var?",
+  "sub": "Güllər və dostları.",
+  "items": [
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "ladybug",
+    "Xallı böcək"
+   ],
+   [
+    "snail",
+    "İlbiz"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur: \"Bu kimdir?\"",
+  "child": "adını deyir, çiçəyin yanına qoyur.",
+  "notes": "Qısa cümlə: \"Arı gülə qondu.\" Çəmənlikdə heyvanlara toxunmuruq, baxırıq."
+ },
+ "task1": {
+  "title": "Ortası və ləçəklər",
+  "sub": "Top və damcı.",
+  "corner": "blossom",
+  "cards": [
+   [
+    "yellow_circle",
+    "Ortası",
+    "Sarı kiçik top."
+   ],
+   [
+    "blossom",
+    "Ləçək",
+    "Damcı formasında."
+   ],
+   [
+    "sparkles",
+    "Gül açdı!",
+    "Ləçəklər dövrə şəklində."
+   ]
+  ],
+  "teacher": "ortanı və ləçəkləri düzəldib yerləşdirir.",
+  "child": "sarı ortanı və 5 ləçək düzəldir.",
+  "notes": "Ləçəklər bərabər aralıqla dövrə şəklində yerləşsin. Çətin olsa, 3–4 ləçək kifayətdir."
+ },
+ "task2": {
+  "title": "Sap və yarpaq",
+  "sub": "Gül çəmənlikdə.",
+  "cards": [
+   [
+    "herb",
+    "Sap",
+    "Yaşıl uzun çubuq."
+   ],
+   [
+    "leafy_green",
+    "Yarpaq",
+    "Yastılanmış oval."
+   ],
+   [
+    "tulip",
+    "Çəmən gülü",
+    "Hamısını birləşdir."
+   ]
+  ],
+  "teacher": "nümunəni göstərir, saplağın yerini göstərir.",
+  "child": "sap və yarpaq düzəldib gülü tamamlayır, güllərini sayır.",
+  "notes": "Kim bacarırsa, 2–3 gül düzəltsin: \"Bir, iki, üç gül!\""
+ },
+ "game": {
+  "title": "Oyun: \"Arı gülə qonur\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "honeybee",
+   "tulip",
+   "blossom",
+   "sparkles"
+  ],
+  "caption": "Gül şəkilləri yerdə, uşaqlar — arılar",
+  "steps": [
+   [
+    "\"Arılar uçur\"",
+    "Qolları yelləyib yeriyirik."
+   ],
+   [
+    "\"Gül tap!\"",
+    "Bir gülün yanında dayan."
+   ],
+   [
+    "\"Say!\"",
+    "Güllər 1–5, sakitcə."
+   ]
+  ],
+  "rule": "gül şəklinə basmırıq, yavaş yeriyirik.",
+  "teacher": "yerə 5 gül şəkli düzür, \"Arılar uçur\" deyir.",
+  "child": "arı kimi gəzir, gül şəklinin yanında dayanır.",
+  "notes": "Hər gülün yanında nə qədər uşaq var, sayırıq. Sürüşməyən yer seçin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Gülün ləçəkləri var",
+    "tulip"
+   ],
+   [
+    "Ortanı və ləçəkləri düzəltdik",
+    "blossom"
+   ],
+   [
+    "Sapı və yarpağı yaşıl düzəltdik",
+    "herb"
+   ],
+   [
+    "Arı çiçəyə qondu",
+    "honeybee",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən neçə gül düzəltdin?",
+  "teacher": "işləri sərgiyə qoyur.",
+  "child": "güllərini göstərir və sayır.",
+  "notes": "Sərgi: \"Çəmənlikdə güllər\". Növbəti dərsdə kağızdan qərənfil düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Ləçək, sap —",
+  "line2": "gül açdı!",
+  "chant": "\"Zzz-zzz, arı uçur, gül açır, çəmən güldü!\"",
+  "hero": "tulip",
+  "row": [
+   "honeybee",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Arı Zümzümə: \"Zzz! Çəmənlik güllə dolub, sağ olun!\""
+ }
+}

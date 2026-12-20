@@ -1,0 +1,305 @@
+{
+ "n": 5,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "3 dairəsində say və sadə riyazi əməliyyatlar",
+ "slug": "r05-3-dairesinde-say-ve-sade-emeliyyatlar-4-5-yas",
+ "cover": {
+  "line1": "3 dairəsində",
+  "line2": "say, əməliyyat",
+  "size": 42,
+  "sub": "Zürafə Zəngi dostlarını sayır!",
+  "icons": [
+   "giraffe",
+   "elephant",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3",
+   "zebra"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "giraffe",
+   "light_bulb",
+   "elephant",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zəngi dostlarını gözləyir"
+   ],
+   [
+    "Bir, iki, üç",
+    "Əlavə etdik",
+    "Getdi, azaldı"
+   ],
+   [
+    "Heyvanlar gəlir",
+    "Biri getdi",
+    "Oyun: \"Çəmənə gələnlər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3 dairəsində sayır; əlavə olunanda say artır, çıxanda azalır; \"iki heyvan, bir də gəldi — neçə oldu?\" tipli sadə məsələni əşya ilə həll edir.",
+  "materials": "oyuncaq zürafə, fil və zebra (hərəsi 1 ədəd), çəmən üçün yaşıl parça, 1, 2, 3 rəqəmli kartlar, böyük dairə (halqa).",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Əlavə edəndə: əşyanı qoyur, birlikdə yenidən sayırıq. Çıxanda: əşyanı götürür, qalanı sayırıq. Həll həmişə əşya ilə göstərilir. Təhlükəsizlik: halqaya yavaş girib çıxırıq, itələmirik."
+ },
+ "motivation": {
+  "title": "Zürafə Zəngi çəməndə!",
+  "sub": "Dostları gələcək.",
+  "scene": [
+   "giraffe",
+   "elephant",
+   "zebra"
+  ],
+  "bubble": "Dostlarım hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Zəngi!\""
+   ],
+   [
+    "Çəmənə baxırıq",
+    "Kim gəlir?"
+   ],
+   [
+    "Birlikdə sayırıq",
+    "Bir, iki, üç!"
+   ]
+  ],
+  "teacher": "zürafəni yaşıl parçanın üstündə göstərir, dostlarını gözlədiyini deyir.",
+  "child": "salamlaşır, gələn heyvanın adını deyir.",
+  "notes": "Müəllim: \"Zəngi çox hündürdür, uzun boynu var. Bu gün çəmənə dostları gələcək. Birinci kim gəlir? Gəlin, sayaq.\""
+ },
+ "concept": {
+  "title": "Əlavə etdik, getdi",
+  "sub": "Say necə dəyişir?",
+  "corner": "giraffe",
+  "visual": [
+   [
+    "keycap_1",
+    "Bir"
+   ],
+   [
+    "keycap_2",
+    "İki"
+   ],
+   [
+    "keycap_3",
+    "Üç"
+   ],
+   [
+    "giraffe",
+    "Zəngi"
+   ]
+  ],
+  "facts": [
+   "Gəldi — say artır",
+   "Getdi — say azalır"
+  ],
+  "teacher": "çəmənə heyvanları bir-bir qoyur və sayır.",
+  "child": "yenidən sayır, say dəyişəndə deyir.",
+  "notes": "Əsas sözlər: GƏLDİ, GETDİ, NEÇƏ OLDU, NEÇƏ QALDI? Müəllim bir zürafə qoyur: bir; fil gəlir: neçə oldu? Zebra gəlir: neçə oldu? Sonra biri gedir: neçə qaldı?"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bir zürafə, bir fil. Hamısı neçə?",
+    "elephant"
+   ],
+   [
+    "İki heyvana zebra əlavə etdik. Neçə oldu?",
+    "zebra"
+   ],
+   [
+    "Üç heyvandan biri getdi. Neçə qaldı?",
+    "waving_hand"
+   ],
+   [
+    "Zəngi necə heyvandır?",
+    "giraffe"
+   ]
+  ],
+  "teacher": "hər məsələni oyuncaqla göstərib soruşur.",
+  "child": "oyuncaqları sayır, cavab verir.",
+  "notes": "Cavablar: 1) İki. 2) Üç. 3) İki. 4) Hündürdür, boynu uzundur. Cavabı uşaq oyuncaqla yoxlasın."
+ },
+ "more": {
+  "title": "Zəngi və dostları",
+  "sub": "Üç dost çəməndədir.",
+  "cols": [
+   [
+    "giraffe",
+    "Zürafə",
+    "Boynu uzundur."
+   ],
+   [
+    "elephant",
+    "Fil",
+    "Xortumu uzundur."
+   ],
+   [
+    "zebra",
+    "Zebra",
+    "Zolaqlıdır."
+   ]
+  ],
+  "teacher": "hər heyvanı göstərib bir xüsusiyyətini deyir.",
+  "child": "heyvanın adını və xüsusiyyətini deyir.",
+  "notes": "Faktlar: zürafənin boynu çox uzundur; filin uzun xortumu var; zebranın bədəni zolaqlıdır. Heyvanlara nəzakətlə yanaşırıq, onları incitmirik."
+ },
+ "life": {
+  "title": "Qrupda say",
+  "sub": "Gəlin, sayaq.",
+  "items": [
+   [
+    "chair",
+    "Stullar"
+   ],
+   [
+    "books",
+    "Kitablar"
+   ],
+   [
+    "teddy_bear",
+    "Oyuncaq ayı"
+   ],
+   [
+    "balloon",
+    "Şar"
+   ]
+  ],
+  "teacher": "qrupda 1–3 əşya göstərir, əlavə edir.",
+  "child": "sayır, əlavə edəndə yenidən sayır.",
+  "notes": "Qrupa görə seçin: 2 stul, 3 kitab, 1 ayı, 2 şar. Sonra: \"Bir stul da əlavə etdik. Neçə oldu?\" Say 3-ü keçməsin."
+ },
+ "task1": {
+  "title": "Heyvanlar gəlir",
+  "sub": "Əlavə edirik, sayırıq.",
+  "corner": "giraffe",
+  "cards": [
+   [
+    "giraffe",
+    "Bir zürafə",
+    "Çəmənə gəldi."
+   ],
+   [
+    "elephant",
+    "Bir fil",
+    "Ona qoşuldu."
+   ],
+   [
+    "thinking_face",
+    "Neçə oldu?",
+    "Say, cavab ver."
+   ]
+  ],
+  "teacher": "heyvanları bir-bir çəmənə qoyur, soruşur.",
+  "child": "sayır, deyir: \"İki heyvan.\"",
+  "notes": "Cavab: iki heyvan. Sonra zebranı əlavə edin: neçə oldu? Cavab: üç. Hər uşaq oyuncaqları özü qoyub saysın."
+ },
+ "task2": {
+  "title": "Biri getdi",
+  "sub": "Neçə qaldı?",
+  "corner": "elephant",
+  "cards": [
+   [
+    "keycap_3",
+    "Üç heyvan",
+    "Çəmənlikdədir."
+   ],
+   [
+    "waving_hand",
+    "Biri getdi",
+    "Əlvida dedi."
+   ],
+   [
+    "thinking_face",
+    "Neçə qaldı?",
+    "Say, cavab ver."
+   ]
+  ],
+  "teacher": "üç oyuncaq qoyur, birini götürür.",
+  "child": "qalanları sayır, cavab verir.",
+  "notes": "Cavab: iki heyvan qaldı. Sonra yenə biri getsin: neçə qaldı? Cavab: bir. Bütün heyvanlar sağ-salamat geri qayıdır — sevinirik."
+ },
+ "game": {
+  "title": "Oyun: \"Çəmənə gələnlər\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "giraffe",
+   "elephant",
+   "hoop",
+   "child"
+  ],
+  "caption": "Uşaqlar — çəməndəki heyvanlar",
+  "steps": [
+   [
+    "Çəmən",
+    "Dairənin içində iki uşaq durur."
+   ],
+   [
+    "\"Biri gəldi!\"",
+    "Bir uşaq dairəyə qoşulur."
+   ],
+   [
+    "Sayırıq",
+    "Hamı birlikdə sayır."
+   ]
+  ],
+  "rule": "dairəyə yavaş giririk, itələmirik.",
+  "teacher": "deyir: \"Biri gəldi\" və ya \"biri getdi\".",
+  "child": "dairəyə girir və ya çıxır, sayır.",
+  "notes": "Dairədə həmişə 1–3 uşaq olsun. Hər dəfə soruşun: \"Neçə uşaq oldu?\" Sonda hamı Zəngiyə əl çalır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bir, iki, üç",
+    "keycap_1",
+    "keycap_3"
+   ],
+   [
+    "Gəldi — say artır",
+    "giraffe",
+    "elephant"
+   ],
+   [
+    "Getdi — say azalır",
+    "zebra",
+    "waving_hand"
+   ],
+   [
+    "Heyvanları saydıq",
+    "giraffe",
+    "zebra"
+   ]
+  ],
+  "question": "Üç heyvandan biri getdi. Neçə qaldı?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, oyuncaqla göstərir.",
+  "notes": "Cavab: iki. Refleksiya: \"Zəngi çəməndə nə gördü?\" Valideynlərə: evdə 3-ə qədər əşyaları əlavə etməyi və götürməyi oynasınlar."
+ },
+ "final": {
+  "line1": "3-ə qədər sayıram,",
+  "line2": "əlavə edirəm!",
+  "chant": "\"Gəldi — artdı, getdi — azaldı, hamısını sayıram!\"",
+  "hero": "giraffe",
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3"
+  ],
+  "notes": "Zürafə Zəngi deyir: \"Sağ olun! Dostlarımı düzgün saydınız!\""
+ }
+}

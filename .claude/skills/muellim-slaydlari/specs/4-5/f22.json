@@ -1,0 +1,299 @@
+{
+ "n": 22,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qövsün altından və maili taxta ilə sürünmə",
+ "slug": "f22-qovsun-altindan-ve-maili-taxta-ile-surunme-4-5-yas",
+ "cover": {
+  "line1": "Təbiət üçün",
+  "line2": "sürünürük!",
+  "size": 38,
+  "sub": "Tısbağa Yavaş meşəni təmizləyir!",
+  "icons": [
+   "turtle",
+   "seedling",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "arch_gate",
+   "wastebasket",
+   "plastic_bottle",
+   "clapping_hands"
+  ],
+  "deco": "leafy_green"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "light_bulb",
+   "arch_gate",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tısbağa Yavaş meşəni təmizləyir"
+   ],
+   [
+    "İsinmə: \"Tısbağa yolu\"",
+    "Necə sürünürük?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qövsün altından",
+    "Maili taxta ilə",
+    "Oyun: \"Meşəni təmizləyək\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qövsün altından sürünür, yüngül maili taxta üzrə dörd ayaq üstə irəliləyir; təbiəti qorumağın vacibliyini bilir.",
+  "materials": "2 qövs, yüngül maili taxta (hündürlüyü 20 sm), mat, təmiz boş plastik butulkalar, zibil qabı, oyuncaq tısbağa, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Maili taxta yerdə sabit dayansın və matla örtülsün; butulkalar təmiz, qapaqsız və ağızlıqsız olsun, əşyaları ağıza almırıq; əl yuyuruq."
+ },
+ "motivation": {
+  "title": "Yavaş meşəni təmizləyir!",
+  "sub": "Təbiətə qulluq edirik.",
+  "scene": [
+   "turtle",
+   "seedling",
+   "plastic_bottle"
+  ],
+  "bubble": "Salam! Meşə təmiz qalsın, kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yavaş: \"Salam, dostlar!\""
+   ],
+   [
+    "Meşəni göstəririk",
+    "Yerdə butulkalar var."
+   ],
+   [
+    "İsinirik",
+    "\"Tısbağa yolu\": çömbəl, yavaş addımla."
+   ]
+  ],
+  "teacher": "tısbağanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "tısbağaya salam verir, yavaş addımlayır.",
+  "notes": "İsinmə \"Tısbağa yolu\": yavaş addımlayırıq, çömbəlib qabıq kimi yığılırıq, qalxıb qollarla yarpağı süpürürük."
+ },
+ "concept": {
+  "title": "Necə sürünürük?",
+  "sub": "Əl və dizlər yerdədir.",
+  "visual": [
+   [
+    "child_crawling",
+    "Sürünmə"
+   ],
+   [
+    "arch_gate",
+    "Qövs"
+   ],
+   [
+    "inclined_board",
+    "Maili taxta"
+   ],
+   [
+    "gym_mat",
+    "Mat"
+   ]
+  ],
+  "facts": [
+   "Əllər irəlidə, dizlər arxadadır",
+   "Taxtada yavaş, tələsmədən"
+  ],
+  "teacher": "qövsün altından keçməyi göstərir.",
+  "child": "müəllimlə birlikdə dörd ayaq üstə gedir.",
+  "notes": "Müəllim: \"Başı aşağı, əlləri irəli — qövsün altından keç. Taxta ilə yuxarı qalxanda hər iki əl taxtadadır.\" Taxta mailliyi 15–20 sm."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Tısbağa nə edir?",
+    "turtle"
+   ],
+   [
+    "Butulkaları hara qoyuruq?",
+    "wastebasket"
+   ],
+   [
+    "Qövsün altından necə keçirik?",
+    "arch_gate"
+   ],
+   [
+    "Meşəni necə qoruyuruq?",
+    "seedling"
+   ]
+  ],
+  "teacher": "sual verir, cavabı göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Meşəni təmizləyir. 2) Zibil qabına. 3) Başı aşağı. 4) Zibil atmırıq."
+ },
+ "more": {
+  "title": "Sürünmə qaydaları",
+  "sub": "Üç yavaş addım.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Yerdə."
+   ],
+   [
+    "open_hands",
+    "Əllər",
+    "İrəlidə."
+   ],
+   [
+    "eyes",
+    "Baş",
+    "Qabağa baxır."
+   ]
+  ],
+  "teacher": "qaydaları göstərir.",
+  "child": "qaydanı göstərir, təkrar edir.",
+  "notes": "Qövsün altından hər dəfə bir uşaq keçir. Sürünərkən başı yuxarı tutmuruq, çiyni sıxmırıq."
+ },
+ "life": {
+  "title": "Təbiəti necə qoruyuruq?",
+  "sub": "Kiçik işlər — böyük təmizlik.",
+  "items": [
+   [
+    "wastebasket",
+    "Zibil qabı"
+   ],
+   [
+    "seedling",
+    "Ağac əkmək"
+   ],
+   [
+    "droplet",
+    "Suyu qorumaq"
+   ],
+   [
+    "leafy_green",
+    "Yarpaqlar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar təbiətə nə edir?\"",
+  "child": "sevdiyini göstərir.",
+  "notes": "Tərbiyəvi an: zibili yerə atmırıq, zibil qabına atırıq; ağacı sındırmırıq."
+ },
+ "task1": {
+  "title": "Qövsün altından!",
+  "sub": "Başı aşağı sal.",
+  "corner": "turtle",
+  "cards": [
+   [
+    "arch_gate",
+    "Qövs",
+    "Altından sürün."
+   ],
+   [
+    "child_crawling",
+    "Sürün",
+    "Əl-diz ilə irəli get."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "qövsləri düzür, sürünməyi göstərir.",
+  "child": "qövsün altından sürünür.",
+  "notes": "Qövsün hündürlüyü uşağın boyundan 10 sm az olsun. Hər uşaq 2 dəfə keçir. Qövsü yıxmırıq."
+ },
+ "task2": {
+  "title": "Maili taxta ilə!",
+  "sub": "Taxtada yuxarı sürün.",
+  "cards": [
+   [
+    "inclined_board",
+    "Taxta",
+    "Yuxarı sürün."
+   ],
+   [
+    "plastic_bottle",
+    "Butulka",
+    "Götür."
+   ],
+   [
+    "wastebasket",
+    "Qab",
+    "Qaba at."
+   ]
+  ],
+  "teacher": "taxtanı mat üstündə qoyur, nümunə göstərir.",
+  "child": "taxta ilə sürünüb butulkanı qaba atır.",
+  "notes": "Taxta mailliyi azdır (15–20 sm). Matı taxta dibində qoyuruq. Butulkaları qaba qoyuruq. İşdən sonra əlləri yuyuruq."
+ },
+ "game": {
+  "title": "Oyun: \"Meşəni təmizləyək\"",
+  "sub": "Çeviklik · 3–4 dəqiqə",
+  "scene": [
+   "turtle",
+   "arch_gate",
+   "wastebasket",
+   "plastic_bottle"
+  ],
+  "caption": "Qövs — keçid, qab — yaşıl yer",
+  "steps": [
+   [
+    "Meşədə butulkalar var",
+    "Yerdə düzülüblər."
+   ],
+   [
+    "\"Yığmağa başla!\"",
+    "Sürünüb butulkanı götür."
+   ],
+   [
+    "Qaba atırıq",
+    "Meşə təmizdir!"
+   ]
+  ],
+  "rule": "bir-birini itələmirik, butulkanı ağıza almırıq.",
+  "teacher": "tısbağa olur, qabı tutur.",
+  "child": "sürünüb butulkaları yığır.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Hər uşaq 2–3 butulka yığır. Sonda birlikdə sayırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qövsün altından süründük",
+    "arch_gate"
+   ],
+   [
+    "Maili taxta ilə süründük",
+    "inclined_board"
+   ],
+   [
+    "Butulkaları yığdıq",
+    "plastic_bottle"
+   ],
+   [
+    "Təbiəti qorumağı öyrəndik",
+    "seedling"
+   ]
+  ],
+  "question": "Təbiəti necə qoruyuruq?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Tısbağa qabığına çəkilir\" — uşaqlar çömbəlib başı dizlərə qoyur, 3 dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən təbiəti",
+  "line2": "qoruyursan!",
+  "chant": "\"Yavaş-yavaş sürünürük, meşə təmiz qalır!\"",
+  "hero": "turtle",
+  "row": [
+   "seedling",
+   "wastebasket",
+   "clapping_hands"
+  ],
+  "notes": "Yavaş: \"Meşə təmizdir! Sağ olun, dostlar!\""
+ }
+}

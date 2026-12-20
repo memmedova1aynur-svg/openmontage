@@ -1,0 +1,299 @@
+{
+ "n": 48,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Svetofor İşıq və düzülmə siqnalları",
+ "slug": "f48-svetofor-isiqin-yolu-duzulme-4-5-yas",
+ "cover": {
+  "line1": "Rəngli işıqla",
+  "line2": "düzülürük!",
+  "size": 38,
+  "sub": "Svetofor İşıq düzülməni öyrədir!",
+  "icons": [
+   "vertical_traffic_light",
+   "police_officer",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "traffic_light_red",
+   "traffic_light_green",
+   "zebra_crossing",
+   "whistle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "vertical_traffic_light",
+   "light_bulb",
+   "kids_in_line",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "İşıq bizi çağırır"
+   ],
+   [
+    "İsinmə: \"Qırmızı, sarı, yaşıl\"",
+    "Siqnallar",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Sütunla düzülmə",
+    "Cüt-cüt keçid",
+    "Oyun: \"Svetofor\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq rəngli siqnala görə hərəkət edir (qırmızı — dur, yaşıl — get), sütunla düzülür, cüt-cüt yeriyir; \"sütun, cüt, dur, get\" sözlərini bilir.",
+  "materials": "oyuncaq svetofor, qırmızı və yaşıl dairələr (karton), ağ lent (piyada yolu), fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Hərəkətlə dayanıb gözləməyi növbələşdirin; yalnız qırmızı və yaşıl rəngdən istifadə edin (sarı — \"hazırlaş\"). Zal içində qaçış yoxdur."
+ },
+ "motivation": {
+  "title": "İşıq düzülməni öyrədir!",
+  "sub": "Hər rəngin öz sözü var.",
+  "scene": [
+   "vertical_traffic_light",
+   "zebra_crossing",
+   "police_officer"
+  ],
+  "bubble": "Qırmızı — dayan! Yaşıl — get!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "İşıq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Rəngləri göstəririk",
+    "\"Qırmızı dayanır, yaşıl gedir.\""
+   ],
+   [
+    "İsinirik",
+    "\"Qırmızı, sarı, yaşıl\": rəngə görə hərəkət."
+   ]
+  ],
+  "teacher": "svetoforu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "rəngləri təkrar edir, isinir.",
+  "notes": "İsinmə \"Qırmızı, sarı, yaşıl\": qırmızıda dayanırıq, sarıda yerində addımlayırıq, yaşılda yeriyirik. Qollar yanlara açılır-qapanır."
+ },
+ "concept": {
+  "title": "Necə düzülürük?",
+  "sub": "Sütun, cüt və piyada yolu.",
+  "visual": [
+   [
+    "kids_in_line",
+    "Sütun"
+   ],
+   [
+    "people_holding_hands",
+    "Cüt"
+   ],
+   [
+    "zebra_crossing",
+    "Piyada yolu"
+   ],
+   [
+    "traffic_light_red",
+    "Qırmızı"
+   ]
+  ],
+  "facts": [
+   "Qırmızıda dayanırıq, yaşılda gedirik",
+   "Sütunda qabaqdakı dostu izləyirik"
+  ],
+  "teacher": "rəngli dairələri göstərir, sütun qurur.",
+  "child": "rəngi görüb hərəkət edir.",
+  "notes": "Müəllim: \"Qırmızı — dayan. Yaşıl — get. Sütunda arxa-arxaya, cütdə yan-yana.\" Əvvəlcə yavaş, sonra sürətli rəng dəyişir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qırmızı işıq nə deyir?",
+    "traffic_light_red"
+   ],
+   [
+    "Yaşıl işıqda nə edirik?",
+    "traffic_light_green"
+   ],
+   [
+    "Yolu harada keçirik?",
+    "zebra_crossing"
+   ],
+   [
+    "Sütunda kimin arxasındasan?",
+    "kids_in_line"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Dayan. 2) Gedirik. 3) Piyada yolunda. 4) Dostumun arxasında."
+ },
+ "more": {
+  "title": "Yol qaydaları",
+  "sub": "Üç ağıllı qayda.",
+  "cols": [
+   [
+    "traffic_light_red",
+    "Qırmızı",
+    "Dayan, gözlə."
+   ],
+   [
+    "traffic_light_green",
+    "Yaşıl",
+    "Get, ətrafa bax."
+   ],
+   [
+    "people_holding_hands",
+    "Əl",
+    "Böyüyün əlini tut."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, nümunə olur.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Real yolda uşaq həmişə böyüyün əlindən tutur. Qaydanı oyunla öyrədirik, qorxutmuruq. Dayanıb gözləyən uşağı tərifləyirik."
+ },
+ "life": {
+  "title": "Yolda nə görürük?",
+  "sub": "Yol qaydaları bizi qoruyur.",
+  "items": [
+   [
+    "vertical_traffic_light",
+    "Svetofor"
+   ],
+   [
+    "zebra_crossing",
+    "Piyada yolu"
+   ],
+   [
+    "police_officer",
+    "Yol polisi"
+   ],
+   [
+    "bus_stop",
+    "Dayanacaq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yolda nələrə baxırıq?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: yolu yalnız piyada keçidindən və böyüklə keçirik."
+ },
+ "task1": {
+  "title": "Sütun və cüt!",
+  "sub": "Rəngə diqqət.",
+  "corner": "vertical_traffic_light",
+  "cards": [
+   [
+    "kids_in_line",
+    "Sütun",
+    "Dostun arxasında dur."
+   ],
+   [
+    "people_holding_hands",
+    "Cüt",
+    "Yan-yana dur."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Qırmızıda dayan."
+   ]
+  ],
+  "teacher": "rəngli dairələri göstərir, sütun qurur.",
+  "child": "sütunda və cütdə düzülür, rəngə görə dayanır.",
+  "notes": "Yaşıl — yeriyirik, qırmızı — donuruq. 4–5 dəfə dəyişirik. Hər uşaq sütunun başında bir dəfə olsun."
+ },
+ "task2": {
+  "title": "Piyada yolu!",
+  "sub": "Ağ xətti keç.",
+  "cards": [
+   [
+    "zebra_crossing",
+    "Piyada yolu",
+    "Xətlərlə keç."
+   ],
+   [
+    "traffic_light_green",
+    "Yaşıl",
+    "Yaşılda get."
+   ],
+   [
+    "traffic_light_red",
+    "Qırmızı",
+    "Qırmızıda dayan."
+   ]
+  ],
+  "teacher": "ağ lenti döşəyir, svetoforu göstərir.",
+  "child": "yaşılda piyada yolundan keçir, qırmızıda dayanır.",
+  "notes": "Piyada yolu 3 m. Keçidə 2 uşaq eyni anda daxil olur. Dayananları tərifləyirik. Hər uşaq bir dəfə svetofor rolunu oynasın."
+ },
+ "game": {
+  "title": "Oyun: \"Svetofor\"",
+  "sub": "Siqnal və düzülmə · 4 dəqiqə",
+  "scene": [
+   "vertical_traffic_light",
+   "police_officer",
+   "zebra_crossing",
+   "whistle"
+  ],
+  "caption": "Zal — şəhərdir, ağ lent — yoldur",
+  "steps": [
+   [
+    "Yaşıl işıq",
+    "Sütunla get."
+   ],
+   [
+    "Qırmızı işıq",
+    "Dayan və gözlə."
+   ],
+   [
+    "Cüt keçid",
+    "Cüt-cüt piyada yolundan keç."
+   ]
+  ],
+  "rule": "qırmızıda heç kim hərəkət etmir, itələmir.",
+  "teacher": "svetofor işığını göstərir, fit çalır.",
+  "child": "rəngə görə hərəkət edir, düzülür.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Hər dəfə svetoforu bir uşaq göstərir. Sarı işıq = \"hazırlaş\"."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sütun qurduq",
+    "kids_in_line"
+   ],
+   [
+    "Cüt dayandıq",
+    "people_holding_hands"
+   ],
+   [
+    "Rəngə görə hərəkət etdik",
+    "vertical_traffic_light"
+   ],
+   [
+    "Piyada yolundan keçdik",
+    "zebra_crossing"
+   ]
+  ],
+  "question": "Qırmızı işıqda nə edirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Yol boşaldı\" — uşaqlar sakit yeriyib yerlərində əyləşir, dərin nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən nizamlı",
+  "line2": "piyadasan!",
+  "chant": "\"Qırmızıda dayan, yaşılda get — təhlükəsiz yol!\"",
+  "hero": "vertical_traffic_light",
+  "row": [
+   "zebra_crossing",
+   "whistle",
+   "clapping_hands"
+  ],
+  "notes": "İşıq: \"Sizinlə çox xoşbəxtəm! Yolda həmişə qaydaya əməl edin.\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 53,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Bayram süfrəsi\" (rəsm)",
+ "slug": "t53-bayram-sufresi-resm-4-5-yas",
+ "cover": {
+  "line1": "Bayram",
+  "line2": "süfrəsi",
+  "size": 54,
+  "sub": "Kirpi Tikan bayram süfrəsi açır!",
+  "icons": [
+   "hedgehog",
+   "semeni_plate",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "pakhlava_45",
+   "shekerbura",
+   "egg",
+   "candle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpinin qonaqları"
+   ],
+   [
+    "Bayram süfrəsində nə var?",
+    "Süfrəni necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Süfrə və boşqab",
+    "Şirniyyat və səməni",
+    "Oyun: \"Süfrəyə nə qoyaq?\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq vərəqdə süfrə (düzbucaqlı) və boşqab (dairə) çəkir, üstünə səməni, paxlava, şəkərbura və boyalı yumurta çəkir; \"süfrə\", \"boşqab\", \"səməni\", \"paxlava\" sözlərini işlədir; boşqabdakı əşyaları 5-ə qədər sayır.",
+  "materials": "albom vərəqləri, rəngli karandaşlar və ya guaş (yaşıl, sarı, qırmızı, qəhvəyi), fırça, su qabı, salfet; oyuncaq kirpi, səməni və şirniyyat şəkilləri.",
+  "notes": "Həftənin mövzusu: «Milli bayramlarımız». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Novruz bayramı yaz bayramıdır, süfrəyə səməni, paxlava, şəkərbura, boyalı yumurta qoyulur. Şam yalnız müəllim tərəfindən göstərilir, yandırılmır. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Kirpinin qonaqları",
+  "sub": "Bayram yaxınlaşır!",
+  "scene": [
+   "hedgehog",
+   "semeni_plate",
+   "sparkles"
+  ],
+  "bubble": "Fır-fır! Mən Kirpi Tikanam. Qonaqlarım gəlir, süfrəm boşdur! Bayram süfrəsini çəkməyə kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kirpi kimi büzüşürük."
+   ],
+   [
+    "Süfrə boşdur",
+    "Qonaqlar gəlir."
+   ],
+   [
+    "Süfrə çəkək!",
+    "Bayram süfrəsi."
+   ]
+  ],
+  "teacher": "kirpini və boş süfrə vərəqini göstərir.",
+  "child": "kirpiyə baxır, \"çəkək\" deyir.",
+  "notes": "Müəllim: \"Novruz bayramı yazın gəlişi bayramıdır. Süfrəni səmənilə bəzəyirik.\""
+ },
+ "concept": {
+  "title": "Bayram süfrəsində nə var?",
+  "sub": "Səməni və şirniyyat.",
+  "visual": [
+   [
+    "semeni_plate",
+    "Səməni — yaşıl"
+   ],
+   [
+    "pakhlava_45",
+    "Paxlava — romb"
+   ],
+   [
+    "shekerbura",
+    "Şəkərbura — yarımay"
+   ],
+   [
+    "egg",
+    "Yumurta — oval"
+   ]
+  ],
+  "facts": [
+   "Süfrə düzbucaqlıdır",
+   "Boşqab dairəvidir"
+  ],
+  "teacher": "süfrə şəkillərini göstərir, rəngləri deyir.",
+  "child": "göstərir: \"səməni\", \"paxlava\".",
+  "notes": "Əsas sözlər: SÜFRƏ, BOŞQAB, SƏMƏNİ, PAXLAVA, ŞƏKƏRBURA, YUMURTA.",
+  "corner": "semeni_plate"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "semeni_plate"
+   ],
+   [
+    "Paxlava hansı şəkildədir?",
+    "pakhlava_45"
+   ],
+   [
+    "Yumurta necədir?",
+    "egg"
+   ],
+   [
+    "Kim süfrə açır?",
+    "hedgehog"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Səməni. 2) Romb (almaz). 3) Oval, boyalı. 4) Kirpi Tikan."
+ },
+ "more": {
+  "title": "Süfrəni necə çəkirik?",
+  "sub": "Süfrə → boşqab → şirniyyat.",
+  "cols": [
+   [
+    "brown_square",
+    "1. Süfrə",
+    "Düzbucaqlı, qəhvəyi."
+   ],
+   [
+    "white_circle",
+    "2. Boşqab",
+    "Dairə çək."
+   ],
+   [
+    "pakhlava_45",
+    "3. Şirniyyat",
+    "Romb və yarımay."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım çəkir.",
+  "child": "barmağı ilə havada dairə çəkir.",
+  "notes": "Boşqabı \"günəş\" kimi izah edin. Süfrə vərəqin ortasında olsun."
+ },
+ "life": {
+  "title": "Bayramda nə edirik?",
+  "sub": "Novruz günləri.",
+  "items": [
+   [
+    "semeni",
+    "Səməni göyərdirik"
+   ],
+   [
+    "people_holding_hands",
+    "Qonaq gedirik"
+   ],
+   [
+    "candle",
+    "Süfrəyə şam qoyuruq"
+   ],
+   [
+    "samovar",
+    "Çay içirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayramda hamı bir yerdə olur.\"",
+  "child": "adını deyir.",
+  "notes": "Ailənin Novruz adətlərini uşaqlar danışsın."
+ },
+ "task1": {
+  "title": "Süfrə və boşqab",
+  "sub": "Düzbucaqlı və dairə.",
+  "corner": "semeni_plate",
+  "cards": [
+   [
+    "brown_square",
+    "Qəhvəyi süfrə",
+    "Vərəqin altında."
+   ],
+   [
+    "white_circle",
+    "Boşqab",
+    "Ortada dairə."
+   ],
+   [
+    "semeni",
+    "Səməni",
+    "Yaşıl xətlər."
+   ]
+  ],
+  "teacher": "süfrə və boşqab çəkməyi göstərir.",
+  "child": "süfrə, boşqab və səməni çəkir.",
+  "notes": "Səməni qısa yaşıl xətlərlə çəkilir. Ağ yer qalmasın."
+ },
+ "task2": {
+  "title": "Şirniyyat və yumurta",
+  "sub": "Rənglər və şəkillər.",
+  "cards": [
+   [
+    "pakhlava_45",
+    "Paxlava",
+    "Sarı romb."
+   ],
+   [
+    "shekerbura",
+    "Şəkərbura",
+    "Yarımay."
+   ],
+   [
+    "egg",
+    "Yumurta",
+    "Rəngli oval."
+   ]
+  ],
+  "teacher": "nümunəni göstərir, rəngləri paylayır.",
+  "child": "boşqaba 1–5 şirniyyat çəkir, sayır.",
+  "notes": "Boşqabda əşyalar bir-birinə toxunmasın. Kirpi hər uşağın süfrəsinə baxır."
+ },
+ "game": {
+  "title": "Oyun: \"Süfrəyə nə qoyaq?\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "pakhlava_45",
+   "egg",
+   "sparkles"
+  ],
+  "caption": "Masada süfrə, yerdə şəkillər",
+  "steps": [
+   [
+    "\"Kirpi gəzir\"",
+    "Büzüşüb yavaş yeriyirik."
+   ],
+   [
+    "\"Şəkil tap!\"",
+    "Bir şəkil götür."
+   ],
+   [
+    "\"Süfrəyə qoy\"",
+    "Qoyub sayırıq."
+   ]
+  ],
+  "rule": "bir dəfəyə bir şəkil, yavaş yeriyirik.",
+  "teacher": "şirniyyat şəkillərini səpir, süfrəni tutur.",
+  "child": "kirpi kimi yeriyir, şəkli süfrəyə qoyur.",
+  "notes": "Sonda süfrədəki şəkilləri birlikdə sayırıq. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Süfrəni qəhvəyi çəkdik",
+    "brown_square"
+   ],
+   [
+    "Boşqab dairədir",
+    "white_circle"
+   ],
+   [
+    "Paxlava və şəkərbura bayram şirniyyatıdır",
+    "pakhlava_45",
+    "shekerbura"
+   ],
+   [
+    "Kirpi qonaqlarını gözləyir",
+    "hedgehog"
+   ]
+  ],
+  "question": "Boşqabında nə var?",
+  "teacher": "rəsmləri sərgiyə qoyur.",
+  "child": "rəsmini göstərir, əşyaları sayır.",
+  "notes": "Sərgi: \"Bayram süfrəmiz\". Sağlam qidanı da xatırladın."
+ },
+ "final": {
+  "line1": "Süfrə, boşqab —",
+  "line2": "bayram gəldi!",
+  "chant": "\"Novruz gəldi, bahar gəldi, süfrəmizə qonaq gəldi!\"",
+  "hero": "semeni_plate",
+  "row": [
+   "hedgehog",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Kirpi Tikan: \"Fır-fır! Qonaqlar gəlsin! Sağ olun!\""
+ }
+}

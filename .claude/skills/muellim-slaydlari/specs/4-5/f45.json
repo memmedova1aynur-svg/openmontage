@@ -1,0 +1,299 @@
+{
+ "n": 45,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Delfin Dalğa ilə dəniz topları",
+ "slug": "f45-delfin-dalganin-topu-topla-4-5-yas",
+ "cover": {
+  "line1": "Dənizdə topla",
+  "line2": "oynayırıq!",
+  "size": 38,
+  "sub": "Delfin Dalğa topla oynamağı sevir!",
+  "icons": [
+   "dolphin",
+   "beach_ball",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "goldfish",
+   "seaweed_coral",
+   "hoop",
+   "aquarium"
+  ],
+  "deco": "water_wave"
+ },
+ "plan": {
+  "icons": [
+   "dolphin",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dalğa oyuna çağırır"
+   ],
+   [
+    "İsinmə: \"Dalğalar\"",
+    "Topu yuvarladırıq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Topu yuvarlat",
+    "Cütlə ötür",
+    "Oyun: \"Balıqları akvariuma\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu yerlə 2–3 m yuvarladır, konusların arasından keçirir, cütlə iki əllə ötürür; \"yuvarlat, ötür, tut\" sözlərini bilir.",
+  "materials": "oyuncaq delfin, hər cüt üçün 1 yumşaq top, 6 konus, 2 halqa, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Toplar yumşaq olsun; cütlər arası məsafə 1,5–2 m; hər cütün öz yeri olsun ki, toplar qarışmasın."
+ },
+ "motivation": {
+  "title": "Dalğa oyuna çağırır!",
+  "sub": "Dəniz topları sizi gözləyir.",
+  "scene": [
+   "dolphin",
+   "beach_ball",
+   "water_wave"
+  ],
+  "bubble": "Çıv-çıv! Gəlin oynayaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dalğa: \"Salam, dostlar!\""
+   ],
+   [
+    "Topları göstəririk",
+    "\"Bu dəniz toplarıdır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Dalğalar\": qollarla dalğa edirik."
+   ]
+  ],
+  "teacher": "delfini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Dalğaya salam verir, isinir.",
+  "notes": "İsinmə \"Dalğalar\": qolları yanlara dalğa kimi yelləyirik, bədəni sağa-sola əyirik, çömbəlib qalxırıq (dalğa qalxır), yerində yüngül hoppanırıq."
+ },
+ "concept": {
+  "title": "Topu necə yuvarladırıq?",
+  "sub": "Yerlə, yavaş və dəqiq.",
+  "visual": [
+   [
+    "soccer_ball",
+    "Yuvarlat"
+   ],
+   [
+    "open_hands",
+    "Tut"
+   ],
+   [
+    "cone",
+    "Konus"
+   ],
+   [
+    "people_holding_hands",
+    "Cüt"
+   ]
+  ],
+  "facts": [
+   "Topu əllə itələyirik, ayaqla yox",
+   "Dostun əllərinə baxırıq"
+  ],
+  "teacher": "topu yavaş yuvarladır, dostuna ötürməyi göstərir.",
+  "child": "müəllimi təkrar edir.",
+  "notes": "Müəllim: \"Əyilib topu itələyirik, ovucla. Dostun ona doğru gözləyirik.\" Top tutanda iki əl yer üzərində açıq olur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dalğa kimdir?",
+    "dolphin"
+   ],
+   [
+    "Topu necə yuvarladırıq?",
+    "soccer_ball"
+   ],
+   [
+    "Dostun topu necə tutur?",
+    "open_hands"
+   ],
+   [
+    "Dənizdə kim yaşayır?",
+    "goldfish"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Delfin. 2) Yerlə, əllə. 3) İki əllə. 4) Balıqlar."
+ },
+ "more": {
+  "title": "Top qaydaları",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "open_hands",
+    "Əllər",
+    "Açıq tut."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "Topa bax."
+   ],
+   [
+    "people_holding_hands",
+    "Dost",
+    "Növbə ilə."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, birlikdə nümunə olur.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Topu yuvarladanda dostun hazır olduğuna baxırıq. Topu ayaqla vurmuruq, əllə yuvarladırıq. Top qaçarsa, qovmuruq, müəllimə deyirik."
+ },
+ "life": {
+  "title": "Dənizdə kimlər var?",
+  "sub": "Dəniz canlılarla doludur.",
+  "items": [
+   [
+    "goldfish",
+    "Balıq"
+   ],
+   [
+    "octopus",
+    "Ahtapot"
+   ],
+   [
+    "starfish",
+    "Dəniz ulduzu"
+   ],
+   [
+    "crab",
+    "Xərçəng"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dənizdə kimləri tanıyırsan?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: dənizi və çayı təmiz saxlayırıq, tullantını suya atmırıq."
+ },
+ "task1": {
+  "title": "Topu yuvarlat!",
+  "sub": "Konusların arasından.",
+  "corner": "dolphin",
+  "cards": [
+   [
+    "soccer_ball",
+    "Top",
+    "Yerlə yuvarlat."
+   ],
+   [
+    "cone",
+    "Konuslar",
+    "Aralarından keçir."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "3 dəfə et."
+   ]
+  ],
+  "teacher": "konusları düzür, yuvarlamağı göstərir.",
+  "child": "topu konusların arasından yuvarladır.",
+  "notes": "Konuslar arası 50 sm, məsafə 3 m. Hər uşaq 3 dəfə yuvarladır. Konusa dəyərsə, \"yenə cəhd edək\" deyirik."
+ },
+ "task2": {
+  "title": "Cütlə ötür!",
+  "sub": "Dostuna yuvarlat.",
+  "cards": [
+   [
+    "people_holding_hands",
+    "Cüt",
+    "Qarşı-qarşıya dur."
+   ],
+   [
+    "soccer_ball",
+    "Yuvarlat",
+    "Dostuna yuvarlat."
+   ],
+   [
+    "open_hands",
+    "Tut",
+    "İki əllə tut."
+   ]
+  ],
+  "teacher": "cütlər qurur, məsafəni işarələyir.",
+  "child": "dostuna yuvarladır və dostunun topunu tutur.",
+  "notes": "Cüt-cüt 1,5–2 m aralı otururlar (və ya dayanırlar). 5 dəfə yuvarladıb tuturlar. Tutmayana kömək edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Balıqları akvariuma\"",
+  "sub": "Top və dəqiqlik · 4 dəqiqə",
+  "scene": [
+   "dolphin",
+   "goldfish",
+   "hoop",
+   "aquarium"
+  ],
+  "caption": "Halqa — akvariumdur, toplar — balıqlardır",
+  "steps": [
+   [
+    "Balıqları yığ",
+    "Topları götür."
+   ],
+   [
+    "Akvariuma apar",
+    "Halqaya yuvarlat."
+   ],
+   [
+    "Dalğa sevinir",
+    "Əl çal."
+   ]
+  ],
+  "rule": "topu yalnız halqaya yuvarladırıq, başqasına atmırıq.",
+  "teacher": "fit çalır, halqaları yerləşdirir.",
+  "child": "topu halqaya yuvarladır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Hər dəfə halqanı bir addım uzağa qoya bilərsiniz (maksimum 3 m)."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu yuvarladıq",
+    "soccer_ball"
+   ],
+   [
+    "Konusları keçdik",
+    "cone"
+   ],
+   [
+    "Cütlə oynadıq",
+    "people_holding_hands"
+   ],
+   [
+    "Dalğaya kömək etdik",
+    "dolphin"
+   ]
+  ],
+  "question": "Dənizdə kimləri gördük?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Dalğa sakitləşir\" — qollar dalğa kimi yavaşca enir, dərin nəfəs (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən məharətli",
+  "line2": "topçusan!",
+  "chant": "\"Yuvarlat, tut, ötür — dəniz xoşbəxt!\"",
+  "hero": "dolphin",
+  "row": [
+   "beach_ball",
+   "goldfish",
+   "clapping_hands"
+  ],
+  "notes": "Dalğa: \"Çıv-çıv! Siz əla topçusunuz. Sabah yenə gəlin!\""
+ }
+}

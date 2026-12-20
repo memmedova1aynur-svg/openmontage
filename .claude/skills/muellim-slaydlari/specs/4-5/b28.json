@@ -1,0 +1,302 @@
+{
+ "n": 28,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Bayatılar",
+ "slug": "b28-bayatilar-4-5-yas",
+ "cover": {
+  "line1": "Bayatılar",
+  "line2": "",
+  "size": 46,
+  "sub": "Xalq yaradıcılığı · Bülbül Avaz bayatı oxuyur!",
+  "icons": [
+   "nightingale",
+   "tar_instrument",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "musical_notes",
+   "kamancha",
+   "nagara_drum"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "nightingale",
+   "open_book",
+   "musical_notes",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bülbülün nəğməsi"
+   ],
+   [
+    "Bayatıya qulaq asırıq",
+    "Bayatıda nə var?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ritmi tuturuq",
+    "Mövzunu tapırıq",
+    "Oyun: \"Bayatı ritmi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bayatını dinləyir, onun qısa xalq nəğməsi olduğunu bilir; bayatıda adı çəkilən sözləri (ana, bahar, quş) deyir; hecaları əl çalaraq sayır.",
+  "materials": "Azərbaycan bayatıları kitabı, oyuncaq bülbül, tar, kaman, nağara şəkilləri, əl çalmaq üçün ritm çubuqları (ixtiyari).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Bayatıların mətnini kitabdan ifadəli oxuyun (2–3 sadə bayatı seçin); burada mətn verilmir. Sözlük işi: bayatı, misra, avaz. Bayatı — xalq yaradıcılığıdır, 4 misradan ibarət olur. Təhlükəsizlik: ritm çubuqlarını yerə vurmuruq."
+ },
+ "motivation": {
+  "title": "Bülbül Avaz oxuyur",
+  "sub": "Bir nəğmə var: bayatı.",
+  "scene": [
+   "nightingale",
+   "musical_notes",
+   "sparkles"
+  ],
+  "bubble": "Avaz, avaz, nəğmə!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Avaz!\""
+   ],
+   [
+    "Bülbül oxuyur",
+    "\"Mən bayatı bilirəm!\""
+   ],
+   [
+    "Soruşur",
+    "\"Dinləmək istəyirsiniz?\""
+   ]
+  ],
+  "teacher": "bülbülü göstərir, onun adından danışır.",
+  "child": "bülbülü salamlayır, \"istəyirik!\" deyir.",
+  "notes": "Müəllim: \"Bayatı — xalqın qısa nəğməsidir. Bülbül Avaz bizə bayatı oxuyacaq.\""
+ },
+ "concept": {
+  "title": "Bayatı nədir?",
+  "sub": "Xalqın qısa nəğməsi.",
+  "visual": [
+   [
+    "open_book",
+    "Bayatı oxuyuruq"
+   ],
+   [
+    "musical_notes",
+    "Avazla"
+   ],
+   [
+    "clapping_hands",
+    "Əl çalırıq"
+   ],
+   [
+    "red_heart",
+    "Sevgi"
+   ]
+  ],
+  "facts": [
+   "Bayatı 4 misradır",
+   "Bayatını avazla deyirlər"
+  ],
+  "teacher": "bayatıları kitabdan ifadəli oxuyur.",
+  "child": "dinləyir, misraları barmaqla sayır.",
+  "notes": "Seçdiyiniz 2–3 sadə bayatını oxuyun. Hər misranı oxuyanda bir barmaq qaldırın. Müəllim: \"Bayatıda neçə misra var? Hansı sözlər səsləşir?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bayatı nədir?",
+    "open_book"
+   ],
+   [
+    "Bayatıda neçə misra var?",
+    "keycap_3"
+   ],
+   [
+    "Kim oxuyur?",
+    "nightingale"
+   ],
+   [
+    "Sən nəğmə sevirsən?",
+    "musical_notes"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Xalq nəğməsi. 2) Dörd misra (sual üçün uşaqlar barmaqla göstərirlər). 3) Bülbül, insanlar. 4) \"Bəli, sevirəm!\""
+ },
+ "more": {
+  "title": "Bayatıda nə var?",
+  "sub": "Mövzular müxtəlifdir.",
+  "cols": [
+   [
+    "nightingale",
+    "Quş",
+    "Bülbül oxuyur."
+   ],
+   [
+    "spring_blossom_tree",
+    "Bahar",
+    "Çiçək açır."
+   ],
+   [
+    "woman",
+    "Ana",
+    "Ana sevgisi."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayatı nə haqqında ola bilər?\"",
+  "child": "şəkli seçir, mövzunu deyir.",
+  "notes": "Oxuduğunuz bayatıların mövzusunu uşaqlarla müəyyən edin. Uşaqlar sevdiyi mövzuya uyğun şəkli göstərsinlər."
+ },
+ "life": {
+  "title": "Xalq çalğı alətləri",
+  "sub": "Bayatı hansı alətlə olur?",
+  "items": [
+   [
+    "tar_instrument",
+    "Tar"
+   ],
+   [
+    "kamancha",
+    "Kaman"
+   ],
+   [
+    "nagara_drum",
+    "Nağara"
+   ],
+   [
+    "tutek_flute",
+    "Tütək"
+   ]
+  ],
+  "teacher": "aləti göstərir: \"Bu nədir? Necə səslənir?\"",
+  "child": "adlandırır, səsini təqlid edir.",
+  "notes": "Səsləri dinləyin (qeyd və ya müəllimin göstərişi). Uşaqlar alətlərin səsini \"tin-tin\", \"bum-bum\" kimi təqlid edirlər."
+ },
+ "task1": {
+  "title": "Ritmi tuturuq",
+  "sub": "Hecaları əl çalaraq deyirik.",
+  "corner": "nightingale",
+  "cards": [
+   [
+    "clapping_hands",
+    "Əl çal",
+    "Hər heca bir çalma."
+   ],
+   [
+    "footprints",
+    "Ayaq vur",
+    "Yerimizdə yavaş."
+   ],
+   [
+    "nagara_drum",
+    "Nağara",
+    "Şəkildə vururuq."
+   ]
+  ],
+  "teacher": "sözü hecalara bölüb göstərir: \"A-na, ba-har\".",
+  "child": "sözü hecalara bölür, əl çalır.",
+  "notes": "Sözlər: ana, bahar, bülbül, çiçək. Əvvəl müəllim, sonra uşaqlar. Ayaq vurmaq yerimizdə, yavaş olsun."
+ },
+ "task2": {
+  "title": "Mövzunu tapırıq",
+  "sub": "Bayatı kim haqqındadır?",
+  "corner": null,
+  "cards": [
+   [
+    "woman",
+    "Ana",
+    "Ana haqqında."
+   ],
+   [
+    "azerbaijan_flag",
+    "Vətən",
+    "Vətən haqqında."
+   ],
+   [
+    "spring_blossom_tree",
+    "Bahar",
+    "Bahar haqqında."
+   ]
+  ],
+  "teacher": "bayatını oxuyur, mövzu şəklini soruşur.",
+  "child": "dinləyir, uyğun şəkli göstərir.",
+  "notes": "Kitabdan bir neçə qısa bayatı oxuyun. Hər dəfə uşaq mövzu şəklini göstərir. Cavab düz olmasa, bayatını yenidən oxuyun."
+ },
+ "game": {
+  "title": "Oyun: \"Bayatı ritmi\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "nightingale",
+   "drum",
+   "tar_instrument",
+   "musical_notes"
+  ],
+  "caption": "Uşaqlar — ritm ustaları",
+  "steps": [
+   [
+    "\"Əl çalırıq\"",
+    "Hər heca üçün bir alqış."
+   ],
+   [
+    "\"Yerimizdə addım\"",
+    "Yavaş-yavaş yerimizdə yeriyirik."
+   ],
+   [
+    "\"Dayanırıq!\"",
+    "Sonuncu misrada donuruq."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, bağırmırıq.",
+  "teacher": "ritmi göstərir, tempi dəyişir.",
+  "child": "ritmi təkrar edir, siqnalda donur.",
+  "notes": "Əvvəl yavaş, sonra tez tempdə edin. Hər turda yeni söz seçin (ana, bahar, çiçək). Sonda dərin nəfəs alıb sakitləşirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bayatıların nə olduğunu bildik",
+    "open_book"
+   ],
+   [
+    "Bayatının mövzularını tapdıq",
+    "nightingale",
+    "spring_blossom_tree"
+   ],
+   [
+    "Hecaları əl çalaraq saydıq",
+    "clapping_hands"
+   ],
+   [
+    "Xalq alətlərini tanıdıq",
+    "tar_instrument",
+    "kamancha"
+   ]
+  ],
+  "question": "Sənin ən çox xoşuna gələn nə oldu?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, sevdiyini deyir.",
+  "notes": "Refleksiya: \"Bayatı nədir? Neçə misradır?\" Valideynlərə: nənə-babadan bayatı soruşsunlar, uşaqla birlikdə dinləsinlər."
+ },
+ "final": {
+  "line1": "Bayatı —",
+  "line2": "xalq nəğməsi!",
+  "chant": "\"Bayatı, bayatı — gözəl xalq nəğməsi!\"",
+  "hero": "nightingale",
+  "row": [
+   "tar_instrument",
+   "musical_notes",
+   "clapping_hands"
+  ],
+  "notes": "Bülbül Avaz deyir: \"Afərin! Siz də gözəl bayatı dinləyicisisiniz!\""
+ }
+}

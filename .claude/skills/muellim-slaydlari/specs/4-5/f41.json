@@ -1,0 +1,299 @@
+{
+ "n": 41,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Dovşan Boncuq meyvə bağında",
+ "slug": "f41-dovsan-boncuqun-meyve-bagi-yeris-4-5-yas",
+ "cover": {
+  "line1": "Meyvə bağına",
+  "line2": "gedirik!",
+  "size": 38,
+  "sub": "Dovşan Boncuq alma yığmağa çağırır!",
+  "icons": [
+   "rabbit",
+   "summer_apple_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "fruit_basket",
+   "red_apple",
+   "pear",
+   "cone"
+  ],
+  "deco": "red_apple"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "fruit_basket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Boncuq bağa çağırır"
+   ],
+   [
+    "İsinmə: \"Bağ yolu\"",
+    "Necə yeriyirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Barmaq və daban üstündə",
+    "Konuslar arasında yeriş",
+    "Oyun: \"Meyvə yığımı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq düzgün duruşla yeriyir, barmaq ucunda və daban üstündə 4–5 addım atır, konusları dolanır; \"düz, barmaq, daban\" sözlərini bilir.",
+  "materials": "oyuncaq dovşan, 6 konus, 2 səbət, meyvə şəkilləri (alma, armud), fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Yol hamar və quru olsun; konuslar arası 1 m. Yeriş sürəti sakit, qaçmaq yoxdur."
+ },
+ "motivation": {
+  "title": "Boncuq bağa çağırır!",
+  "sub": "Bağda alma və armud yetişib.",
+  "scene": [
+   "rabbit",
+   "summer_apple_tree",
+   "red_apple"
+  ],
+  "bubble": "Gəlin, meyvə yığaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Boncuq: \"Salam, dostlar!\""
+   ],
+   [
+    "Bağı göstəririk",
+    "\"Bağda alma və armud var.\""
+   ],
+   [
+    "İsinirik",
+    "\"Bağ yolu\": düz yeriyirik."
+   ]
+  ],
+  "teacher": "dovşanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Boncuğa salam verir, isinir.",
+  "notes": "İsinmə \"Bağ yolu\": yerində addımlayırıq, əlləri yuxarı uzadıb alma dərməyə çalışırıq, çömbəlib meyvəni səbətə qoyuruq, çiyinləri çevirir, nəfəs alırıq."
+ },
+ "concept": {
+  "title": "Necə yeriyirik?",
+  "sub": "Düz, barmaq və daban.",
+  "visual": [
+   [
+    "person_walking",
+    "Düz yeriş"
+   ],
+   [
+    "footprints",
+    "Barmaq ucunda"
+   ],
+   [
+    "foot",
+    "Daban üstündə"
+   ],
+   [
+    "cone",
+    "Konus"
+   ]
+  ],
+  "facts": [
+   "Baş yuxarı, kürək düz",
+   "Qollar sərbəst yellənir"
+  ],
+  "teacher": "hər yeriş növünü göstərir, adını deyir.",
+  "child": "müəllimi təkrar edir, kiçik addımlarla yeriyir.",
+  "notes": "Müəllim: \"Barmaq ucunda — ayaq dikdir. Daban üstündə — barmaqlar yuxarı.\" Hər birini 4–5 addım edirik, yorulmadan."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bağda nə yetişib?",
+    "red_apple"
+   ],
+   [
+    "Düz yeriyəndə baş necə olur?",
+    "person_walking"
+   ],
+   [
+    "Barmaq üstündə hara qalxırıq?",
+    "footprints"
+   ],
+   [
+    "Meyvəni hara qoyuruq?",
+    "fruit_basket"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Alma və armud. 2) Yuxarı, düz. 3) Ucuna. 4) Səbətə."
+ },
+ "more": {
+  "title": "Gözəl yeriş",
+  "sub": "Üç yeriş sirri.",
+  "cols": [
+   [
+    "eyes",
+    "Baxış",
+    "İrəliyə bax."
+   ],
+   [
+    "person_walking",
+    "Qollar",
+    "Sərbəst yellən."
+   ],
+   [
+    "footprints",
+    "Addım",
+    "Kiçik və yumşaq."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, nümunə olur.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Sürüşməmək üçün ayaqqabı bağlı olsun. Barmaq üstündə yeriyəndə əl tutmaq lazım olsa, müəllim yaxın dayanır."
+ },
+ "life": {
+  "title": "Bağda nə var?",
+  "sub": "Meyvələr sağlamlıq verir.",
+  "items": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "cherries",
+    "Gilas"
+   ],
+   [
+    "fruit_basket",
+    "Meyvə səbəti"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Hansı meyvəni sevirsən?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: meyvəni yuyub yeyirik, sağlam qidalanırıq."
+ },
+ "task1": {
+  "title": "Barmaq və daban!",
+  "sub": "Bağ yolunda yeriyirik.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "footprints",
+    "Barmaq ucu",
+    "5 addım at."
+   ],
+   [
+    "foot",
+    "Daban",
+    "5 addım at."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Yenə təkrar et."
+   ]
+  ],
+  "teacher": "hər yerişi göstərir, siqnal verir.",
+  "child": "barmaq ucunda və daban üstündə yeriyir.",
+  "notes": "Hər yeriş 5 addım. Fit — dəyişirik. Yorulan uşaq adi yerişə keçə bilər."
+ },
+ "task2": {
+  "title": "Konuslar arasında!",
+  "sub": "Yolu dolan.",
+  "cards": [
+   [
+    "cone",
+    "Konus",
+    "Toxunmadan dolan."
+   ],
+   [
+    "person_walking",
+    "Düz yeriş",
+    "Başı yuxarı tut."
+   ],
+   [
+    "fruit_basket",
+    "Səbət",
+    "Meyvə şəklini apar."
+   ]
+  ],
+  "teacher": "konusları düzür, yolu göstərir.",
+  "child": "konusları dolanıb meyvə şəklini səbətə qoyur.",
+  "notes": "Konuslar arası 1 m, yol 6 m. Hər uşaq bir meyvə şəkli aparır. Başqa uşağı keçməyə qoyuruq, itələmirik."
+ },
+ "game": {
+  "title": "Oyun: \"Meyvə yığımı\"",
+  "sub": "Yeriş və diqqət · 4 dəqiqə",
+  "scene": [
+   "rabbit",
+   "summer_apple_tree",
+   "fruit_basket",
+   "red_apple"
+  ],
+  "caption": "Konuslar — ağacdır, səbət — yeni evdir",
+  "steps": [
+   [
+    "Ağacın yanına yeri",
+    "Bir meyvə götür."
+   ],
+   [
+    "Fit çalınır",
+    "Barmaq üstündə get."
+   ],
+   [
+    "Səbətə qoy",
+    "Əl çal, geri qayıt."
+   ]
+  ],
+  "rule": "qaçmırıq, yalnız yeriyirik.",
+  "teacher": "meyvələri düzür, fit çalır.",
+  "child": "meyvəni götürüb səbətə aparır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Hər dəfə yerişin növünü dəyişin: düz, barmaq üstündə, daban üstündə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Düz yeridik",
+    "person_walking"
+   ],
+   [
+    "Barmaq ucunda yeridik",
+    "footprints"
+   ],
+   [
+    "Konusları dolandıq",
+    "cone"
+   ],
+   [
+    "Meyvə yığdıq",
+    "fruit_basket"
+   ]
+  ],
+  "question": "Hansı meyvəni daha çox sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Armud ağacı\" — uşaqlar əllərini yuxarı qaldırıb ağac olur, sonra yavaşca aşağı salır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən gözəl",
+  "line2": "yeriyirsən!",
+  "chant": "\"Düz, barmaq, daban — bağa gedirik!\"",
+  "hero": "rabbit",
+  "row": [
+   "fruit_basket",
+   "red_apple",
+   "clapping_hands"
+  ],
+  "notes": "Boncuq: \"Çox sağ olun! Sabah yenə bağda meyvə yığacağıq.\""
+ }
+}

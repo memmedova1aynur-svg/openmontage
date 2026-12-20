@@ -1,0 +1,304 @@
+{
+ "n": 18,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "4 ədədi və rəqəmi",
+ "slug": "r18-4-ededi-ve-reqemi-4-5-yas",
+ "cover": {
+  "line1": "Rəqəm",
+  "line2": "4",
+  "size": 48,
+  "sub": "İt Aslan dörd heyvanı sayır!",
+  "icons": [
+   "dog",
+   "keycap_4",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cow",
+   "goat",
+   "ewe",
+   "horse"
+  ],
+  "deco": "paw_prints"
+ },
+ "plan": {
+  "icons": [
+   "dog",
+   "light_bulb",
+   "keycap_4",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Aslanın ferması"
+   ],
+   [
+    "Dörd nədir?",
+    "Rəqəm 4",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dörd heyvanı say",
+    "Dörd tap",
+    "Oyun: \"Dörd addım\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 4 daxilində sayır; dörd əşyanı sayıb sonuncu say sözü ilə cavab verir; 4 rəqəmini tanıyır; 4 əşyaya 4 rəqəmini uyğun qoyur.",
+  "materials": "oyuncaq it, dörd oyuncaq heyvan (inək, keçi, qoyun, at), rəqəm kartları 1–4, kubiklər, qutu, ferma şəkli.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. 4 daxilində sayırıq. Hər əşyaya toxunub bir-bir sayırıq. Söz + hərəkət: 4 — dörd barmağı qaldırırıq (baş barmaq bükülü). Təhlükəsizlik: kiçik əşyaları ağıza almırıq."
+ },
+ "motivation": {
+  "title": "İt Aslan fermada!",
+  "sub": "Heyvanlar həyətdə.",
+  "scene": [
+   "dog",
+   "barn",
+   "paw_prints"
+  ],
+  "bubble": "Neçə heyvan var?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Hav-hav, Aslan!\""
+   ],
+   [
+    "Heyvanlara baxırıq",
+    "İnək, keçi, qoyun, at."
+   ],
+   [
+    "Sayırıq",
+    "\"Bir, iki, üç, dörd!\""
+   ]
+  ],
+  "teacher": "iti göstərir, dörd heyvanı sıra ilə qoyur.",
+  "child": "heyvanlara baxır, onlarla sayır.",
+  "notes": "Müəllim: \"Aslan fermada heyvanları sayır. Gəlin, onunla sayaq.\" Heyvanlar: inək, keçi, qoyun, at — cəmi 4."
+ },
+ "concept": {
+  "title": "Dörd heyvan, rəqəm 4",
+  "sub": "Bir-bir sayırıq.",
+  "corner": "dog",
+  "visual": [
+   [
+    "cow",
+    "1 — inək"
+   ],
+   [
+    "goat",
+    "2 — keçi"
+   ],
+   [
+    "ewe",
+    "3 — qoyun"
+   ],
+   [
+    "horse",
+    "4 — at"
+   ]
+  ],
+  "facts": [
+   "Sonuncu say — cəmi: dörd",
+   "Rəqəm 4 — dörd əşya"
+  ],
+  "teacher": "heyvanlara toxunub sayır, sonda \"dörd\" deyir.",
+  "child": "onunla sayır, \"dörd\" deyir.",
+  "notes": "Əsas sözlər: DÖRD, NEÇƏ? Sayanda hər heyvana bir söz deyirik. Səhv: bir əşyanı iki dəfə saymaq. 4 rəqəmini havada çəkin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Fermada neçə heyvan var?",
+    "dog"
+   ],
+   [
+    "İnəkdən sonra kim gəlir?",
+    "cow"
+   ],
+   [
+    "Neçənci heyvan atdır?",
+    "horse"
+   ],
+   [
+    "4 rəqəmi neçə əşyadır?",
+    "keycap_4"
+   ]
+  ],
+  "teacher": "heyvanları sıralayıb soruşur.",
+  "child": "saymaqla cavab verir.",
+  "notes": "Cavablar (inək, keçi, qoyun, at sırası ilə): 1) Dörd; 2) Keçi; 3) Dördüncü; 4) Dörd."
+ },
+ "more": {
+  "title": "Dörd müxtəlif qrup",
+  "sub": "Hər qrupda dörd var.",
+  "cols": [
+   [
+    "keycap_4",
+    "Dörd",
+    "Rəqəm 4."
+   ],
+   [
+    "red_apple",
+    "Dörd alma",
+    "Qutuda dörd alma."
+   ],
+   [
+    "toy_cube",
+    "Dörd kub",
+    "Kubları bir-bir sayırıq."
+   ]
+  ],
+  "teacher": "hər qrupa dörd əşya qoyur.",
+  "child": "əşyaları sayır, \"dörd\" deyir.",
+  "notes": "Qrupları real əşyalardan hazırlayın: dörd alma, dörd kub — dəqiq dörd olsun. Sayarkən əşyaları soldan sağa düzün."
+ },
+ "life": {
+  "title": "Qrupda dörd",
+  "sub": "Dörd şey tap.",
+  "items": [
+   [
+    "chair",
+    "Dörd stul"
+   ],
+   [
+    "books",
+    "Dörd kitab"
+   ],
+   [
+    "doll",
+    "Dörd oyuncaq"
+   ],
+   [
+    "running_shoe",
+    "Dörd ayaqqabı"
+   ]
+  ],
+  "teacher": "qrupda dörd əşya seçib sayır.",
+  "child": "əşyaları sayır, \"dörd\" deyir.",
+  "notes": "Hər uşağa dörd əşya verin və saydırın. Cavab: dörd. Xəbərdarlıq: əşyaları bir-birinə atmırıq."
+ },
+ "task1": {
+  "title": "Dörd heyvanı say",
+  "sub": "Heyvanları səbətə qoy.",
+  "corner": "dog",
+  "cards": [
+   [
+    "cow",
+    "İnək",
+    "Səbətə qoy, say."
+   ],
+   [
+    "goat",
+    "Keçi",
+    "Səbətə qoy, say."
+   ],
+   [
+    "ewe",
+    "Qoyun",
+    "Səbətə qoy, say."
+   ]
+  ],
+  "teacher": "hər uşağa dörd heyvan verir: \"Səbətə qoy, say.\"",
+  "child": "hər heyvanı səbətə qoyur, \"dörd\" deyir.",
+  "notes": "Slaydda üç heyvan göstərilib, dördüncü heyvanı (at) müəllim verir. Cavab: dörd."
+ },
+ "task2": {
+  "title": "Dörd tap",
+  "sub": "Rəqəmə uyğun say.",
+  "cards": [
+   [
+    "keycap_4",
+    "Rəqəm 4",
+    "Dörd kub götür."
+   ],
+   [
+    "toy_cube",
+    "Kublar",
+    "Say, qoy."
+   ],
+   [
+    "speech_balloon",
+    "Söylə",
+    "\"Dörd kub.\""
+   ]
+  ],
+  "teacher": "rəqəm kartını göstərir: \"Dörd kub götür.\"",
+  "child": "dörd kub götürür, sayır.",
+  "notes": "Kub qutusunda 6 kub olsun. Uşaq düz götürəndə qutuda 2 qalır. Cavab: dörd."
+ },
+ "game": {
+  "title": "Oyun: \"Dörd addım\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "dog",
+   "paw_prints",
+   "keycap_4",
+   "child"
+  ],
+  "caption": "Uşaqlar — it balaları",
+  "steps": [
+   [
+    "\"Dörd addım!\"",
+    "Dörd addım ataraq sayırıq."
+   ],
+   [
+    "\"Dörd tullanış!\"",
+    "Yerində dörd dəfə sıçrayırıq."
+   ],
+   [
+    "\"Dörd əl çalma!\"",
+    "Dörd dəfə əl çalırıq."
+   ]
+  ],
+  "rule": "sayarkən yavaş hərəkət edirik, itələmirik.",
+  "teacher": "komanda verir, hərəkəti sayır.",
+  "child": "hərəkəti sayır, \"dörd\" deyir.",
+  "notes": "Hər komandada uşaqlar birlikdə sayır. Sonda uşaq komanda verir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "4 — dörd",
+    "keycap_4",
+    "dog"
+   ],
+   [
+    "Dörd heyvan",
+    "cow",
+    "horse"
+   ],
+   [
+    "Dörd kub",
+    "toy_cube",
+    "keycap_4"
+   ],
+   [
+    "Dörd addım",
+    "paw_prints",
+    "person_walking"
+   ]
+  ],
+  "question": "Fermada neçə heyvan var?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, 4 rəqəmini göstərir.",
+  "notes": "Cavab: dörd. Valideynlərə: evdə dörd əşyanı birlikdə saymaq, mətbəxdə dörd qaşıq saydırmaq."
+ },
+ "final": {
+  "line1": "Dördə qədər",
+  "line2": "sayıram!",
+  "chant": "\"Bir, iki, üç, dörd — hamını saydım!\"",
+  "hero": "dog",
+  "row": [
+   "keycap_4",
+   "cow",
+   "horse"
+  ],
+  "notes": "İt Aslan deyir: \"Hav-hav! Fermada dörd heyvan var, düz saydınız.\""
+ }
+}

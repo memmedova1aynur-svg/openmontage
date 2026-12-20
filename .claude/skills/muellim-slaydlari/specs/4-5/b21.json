@@ -1,0 +1,300 @@
+{
+ "n": 21,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Kirpi və alma\" (xalq nağılı)",
+ "slug": "b21-kirpi-ve-alma-4-5-yas",
+ "cover": {
+  "line1": "Kirpi və",
+  "line2": "alma",
+  "size": 54,
+  "sub": "Xalq nağılı · alma nə qədər şirindir!",
+  "icons": [
+   "hedgehog",
+   "red_apple",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "summer_apple_tree",
+   "basket",
+   "green_apple"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "open_book",
+   "red_apple",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dələ Fındıq alma tapıb"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Kirpi necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Alma haqqında",
+    "Meyvə səbəti",
+    "Oyun: \"Almaları yığırıq\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir, qəhrəmanları (kirpi, alma) adlandırır; kirpinin xarici görünüşünü təsvir edir; almanın rəngini və dadını deyir; meyvələrin faydasını anlayır.",
+  "materials": "\"Kirpi və alma\" nağılı olan kitab, oyuncaq dələ, kirpi şəkli, qırmızı və yaşıl alma modelləri, meyvə şəkilləri (alma, armud, ərik, üzüm), səbət.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 9 dəq, Yekun 4 dəq. Nağılı kitabdan ifadəli danışın; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: kirpi, tikan, alma, meyvə, şirin. Həftənin teması: \"Meyvələr və giləmeyvələr\", \"Meyvələri tanıyaq\"."
+ },
+ "motivation": {
+  "title": "Dələ Fındıq alma tapıb",
+  "sub": "Bu kimin almasıdır?",
+  "scene": [
+   "squirrel",
+   "red_apple",
+   "sparkles"
+  ],
+  "bubble": "Gör nə tapdım!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Fındıq!\""
+   ],
+   [
+    "Fındıq soruşur",
+    "\"Bu alma kimindir?\""
+   ],
+   [
+    "Cavabı axtarırıq",
+    "\"Nağıla qulaq asaq!\""
+   ]
+  ],
+  "teacher": "oyuncaq dələni və alma modelini göstərir.",
+  "child": "dələni salamlayır, almanı əlinə alır.",
+  "notes": "Müəllim: \"Fındıq meşədə alma tapıb. Bəs almanın nağılı varmış! Bu, \\\"Kirpi və alma\\\" nağılıdır. Gəlin, dinləyək.\""
+ },
+ "concept": {
+  "title": "Nağıl: kirpi və alma",
+  "sub": "Diqqətlə dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "hedgehog",
+    "Kirpi"
+   ],
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "summer_apple_tree",
+    "Alma ağacı"
+   ]
+  ],
+  "facts": [
+   "Nağılın qəhrəmanı kirpidir",
+   "Kirpinin bədənində tikanlar var"
+  ],
+  "teacher": "nağılı kitabdan ifadəli danışır, səsini dəyişir.",
+  "child": "dinləyir, kirpini və almanı şəkildə göstərir.",
+  "notes": "Nağılı 2 dəfə danışın: əvvəl dinləsinlər, sonra şəkillərlə. Hadisələri kitabdakı ardıcıllıqla xatırladın. Müəllim: \"Nağılda kirpi nə etdi?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağıl kim haqqındadır?",
+    "hedgehog"
+   ],
+   [
+    "Kirpinin bədəni necədir?",
+    "hedgehog"
+   ],
+   [
+    "Alma hansı rəngdədir?",
+    "red_apple"
+   ],
+   [
+    "Alma haradan gəlir?",
+    "summer_apple_tree"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kirpi haqqında. 2) Tikanlı. 3) Qırmızı və ya yaşıl. 4) Ağacdan. Nağıl hadisələrini kitabdakı mətnə görə yoxlayın."
+ },
+ "more": {
+  "title": "Kirpi və alma",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "hedgehog",
+    "Kirpi",
+    "Bədəni tikanlıdır."
+   ],
+   [
+    "red_apple",
+    "Alma",
+    "Şirin, sulu meyvə."
+   ],
+   [
+    "summer_apple_tree",
+    "Alma ağacı",
+    "Almalar ağacda bitir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kirpi necədir? Alma necədir?\"",
+  "child": "\"Tikanlı\", \"şirin\" deyir, jestlə göstərir.",
+  "notes": "Söz + jest: tikanlı — barmaqlar sivri; şirin — dil dodağın yanında; sulu — ovuclar açıq. Kirpiyə əl vurmuruq, o, tikanlıdır."
+ },
+ "life": {
+  "title": "Meyvələri tanıyaq",
+  "sub": "Hansı meyvədir?",
+  "items": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "apricot",
+    "Ərik"
+   ],
+   [
+    "grapes",
+    "Üzüm"
+   ]
+  ],
+  "teacher": "meyvəni göstərir: \"Bu nədir? Necədir?\"",
+  "child": "adlandırır: \"Bu — armuddur. O, şirindir.\"",
+  "notes": "Həftənin teması: \"Meyvələr və giləmeyvələr\". Uşaq sevdiyi meyvəni deyir. Meyvələri yuyub yeməyi xatırladın."
+ },
+ "task1": {
+  "title": "Alma necədir?",
+  "sub": "Rəngi və dadı de.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "red_apple",
+    "Qırmızı alma",
+    "Şirin və sulu."
+   ],
+   [
+    "green_apple",
+    "Yaşıl alma",
+    "Bir az turşdur."
+   ],
+   [
+    "hedgehog",
+    "Kirpi",
+    "Tikanlıdır, toxunmuruq."
+   ]
+  ],
+  "teacher": "almaları göstərir: \"Bu hansı rəngdir? Dadı necədir?\"",
+  "child": "rəngi və dadı deyir: \"Bu — qırmızı alma.\"",
+  "notes": "Əgər imkan varsa, həqiqi alma dilimləri göstərin (qrupda allergiya yoxdursa). Uşaqlar rəngi, formanı və dadı söyləyir."
+ },
+ "task2": {
+  "title": "Meyvə səbəti",
+  "sub": "Meyvələri səbətə yığırıq.",
+  "cards": [
+   [
+    "basket",
+    "Səbət",
+    "Meyvələri yığırıq."
+   ],
+   [
+    "pear",
+    "Armud",
+    "Almadan fərqlidir."
+   ],
+   [
+    "keycap_3",
+    "Üç",
+    "Üç alma sayırıq."
+   ]
+  ],
+  "teacher": "səbəti göstərir: \"Neçə alma qoyaq?\"",
+  "child": "almaları sayır: \"Bir, iki, üç.\"",
+  "notes": "Say 3-ə qədər olsun, sonra 4–5-ə genişləndirin. Uşaq almaları səbətə qoyub sayır. Hər uşaq bir dəfə növbə alır."
+ },
+ "game": {
+  "title": "Oyun: \"Almaları yığırıq\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "red_apple",
+   "basket",
+   "summer_apple_tree"
+  ],
+  "caption": "Uşaqlar — bağbanlar, kağız almalar — meyvə",
+  "steps": [
+   [
+    "\"Almalar dökülüb!\"",
+    "Yerdəki almaları tapırıq."
+   ],
+   [
+    "\"Səbətə qoy!\"",
+    "Almanı səbətə aparırıq."
+   ],
+   [
+    "\"Say!\"",
+    "Birlikdə sayırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, almaları dəstələyib götürürük.",
+  "teacher": "almaları səpir, səbəti göstərir.",
+  "child": "almanı götürüb səbətə qoyur, sayır.",
+  "notes": "Yumşaq oyuncaq almalardan və ya kağızdan istifadə edin. Hər uşaq 1–2 alma yığır. Sonda səbətdəki almaları birlikdə sayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Nağılı dinlədik",
+    "open_book"
+   ],
+   [
+    "Kirpi tikanlıdır",
+    "hedgehog"
+   ],
+   [
+    "Alma qırmızı və yaşıldır",
+    "red_apple",
+    "green_apple"
+   ],
+   [
+    "Meyvələr faydalıdır",
+    "grapes"
+   ]
+  ],
+  "question": "Kirpi necədir? Alma necədir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, bir meyvənin adını deyir.",
+  "notes": "Refleksiya: \"Nağıl kim haqqında idi? Alma necə idi?\" Valideynlərə: evdə uşaqla meyvə yuyub dadına baxın, rəngini və dadını söhbət edin."
+ },
+ "final": {
+  "line1": "Meyvələri",
+  "line2": "sevirik!",
+  "chant": "\"Qırmızı, yaşıl, şirin alma — meyvə yeyək, sağlam olaq!\"",
+  "hero": "hedgehog",
+  "row": [
+   "red_apple",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Dələ Fındıq deyir: \"İndi bilirəm, kirpi necədir! Sağ olun, dostlar!\""
+ }
+}

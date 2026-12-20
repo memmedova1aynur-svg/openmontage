@@ -1,0 +1,302 @@
+{
+ "n": 25,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Anamın bayramı\" (A.Babayev)",
+ "slug": "b25-anamin-bayrami-4-5-yas",
+ "cover": {
+  "line1": "\"Anamın",
+  "line2": "bayramı\"",
+  "size": 48,
+  "sub": "A.Babayev · Ayıcıq Pıtıq anasına hədiyyə axtarır!",
+  "icons": [
+   "teddy_bear",
+   "bouquet",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "red_heart",
+   "carnation",
+   "wrapped_gift"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "open_book",
+   "bouquet",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcığın hədiyyəsi"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Ana nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gül dəstəsi düzürük",
+    "Ana üçün xoş sözlər",
+    "Oyun: \"Anaya kömək\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun ana və ana bayramı haqqında olduğunu deyir; ananın evdə gördüyü işləri 2–4 sözlə sadalayır; anaya xoş sözlər deyir, hədiyyə hazırlamaq istəyir.",
+  "materials": "A.Babayevin \"Anamın bayramı\" şeiri olan kitab, oyuncaq ayıcıq, kağız və ya təbii gül (lalə, qərənfil), vaza, kiçik hədiyyə qutusu.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: ana, bayram, hədiyyə, qayğı. Təhlükəsizlik: gülün sapını ağıza almırıq, vazanı müəllim qoyur. Tərbiyəvi məqsəd: anaya hörmət və minnətdarlıq."
+ },
+ "motivation": {
+  "title": "Ayıcıq Pıtıq narahatdır",
+  "sub": "Sabah anasının bayramıdır.",
+  "scene": [
+   "teddy_bear",
+   "wrapped_gift",
+   "sparkles"
+  ],
+  "bubble": "Anama nə verim?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Pıtıq!\""
+   ],
+   [
+    "Ayıcıq soruşur",
+    "\"Hədiyyə nə olsun?\""
+   ],
+   [
+    "Biz kömək edirik",
+    "\"Gül və xoş söz!\""
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, onun adından narahat danışır.",
+  "child": "ayıcığı salamlayır, hədiyyə təklif edir.",
+  "notes": "Müəllim: \"Pıtığın anası ən əzizdir. Gəlin, Pıtığa şair A.Babayevin \"Anamın bayramı\" şeirini oxuyaq.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Anamın bayramı\"",
+  "sub": "A.Babayev. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "woman",
+    "Ana"
+   ],
+   [
+    "bouquet",
+    "Gül dəstəsi"
+   ],
+   [
+    "red_heart",
+    "Sevgi"
+   ]
+  ],
+  "facts": [
+   "Şeir ana haqqındadır",
+   "Anaya gül və xoş söz veririk"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, şəkilləri göstərir.",
+  "child": "dinləyir, şəkildə anani göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. İkinci oxunuşda uşaqlar \"ana\" sözü gələndə əllərini ürəyin üstünə qoysunlar. Müəllim: \"Şeirdə ana üçün nə var? Kitabda tapaq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir kim haqqındadır?",
+    "woman"
+   ],
+   [
+    "Ana evdə nə edir?",
+    "cooking"
+   ],
+   [
+    "Anana nə verərsən?",
+    "bouquet"
+   ],
+   [
+    "Ona nə deyərsən?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ana haqqında. 2) Yemək bişirir, paltar yuyur. 3) Gül, rəsm, hədiyyə. 4) \"Anam, səni sevirəm!\""
+ },
+ "more": {
+  "title": "Ana nə edir?",
+  "sub": "Evdə ananın işləri.",
+  "cols": [
+   [
+    "cooking",
+    "Bişirir",
+    "Dadlı yemək hazırlayır."
+   ],
+   [
+    "washing_machine",
+    "Yuyur",
+    "Paltarı təmiz edir."
+   ],
+   [
+    "people_hugging",
+    "Qucaqlayır",
+    "Bizi sevir, qayğı göstərir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ana səhər nə edir?\"",
+  "child": "hərəkətlə göstərir: bişirir, yuyur, qucaqlayır.",
+  "notes": "Hərəkətli söz: bişirir — qaşıqla qarışdırırıq; yuyur — əlləri ovuşdururuq; qucaqlayır — özümüzü qucaqlayırıq. Uşaqlar öz anasının işini deyirlər."
+ },
+ "life": {
+  "title": "Bayram hədiyyələri",
+  "sub": "Ana üçün nə hazırlayaq?",
+  "items": [
+   [
+    "bouquet",
+    "Gül dəstəsi"
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə"
+   ],
+   [
+    "birthday_cake",
+    "Tort"
+   ],
+   [
+    "red_heart",
+    "Ürək"
+   ]
+  ],
+  "teacher": "əşyanı göstərir: \"Bu nədir? Anaya verərik?\"",
+  "child": "adlandırır: \"Bu — gül dəstəsidir.\"",
+  "notes": "Hər uşaq ana üçün nə hazırlamaq istədiyini 2–4 sözlə deyir. Həftənin teması: yaz bayramı, ana."
+ },
+ "task1": {
+  "title": "Gül dəstəsi düzürük",
+  "sub": "Çiçəkləri vazaya qoyuruq.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "tulip",
+    "Lalə",
+    "Dəstəyə qoy."
+   ],
+   [
+    "carnation",
+    "Qərənfil",
+    "Vazaya qoy."
+   ],
+   [
+    "rose",
+    "Gül",
+    "Dəstəyə qoy."
+   ]
+  ],
+  "teacher": "çiçəkləri göstərir, vazanı masanın ortasına qoyur.",
+  "child": "çiçəyi götürür, adını deyir, vazaya qoyur.",
+  "notes": "Müəllim: \"Pıtıq anasına dəstə düzəcək. Kömək edək!\" Kağız çiçək işlətmək daha rahatdır. Çiçəkləri ağıza almırıq, sapı əzmirik."
+ },
+ "task2": {
+  "title": "Ana üçün xoş sözlər",
+  "sub": "Mehriban sözlər deyirik.",
+  "corner": null,
+  "cards": [
+   [
+    "red_heart",
+    "Sevirəm",
+    "\"Anam, səni sevirəm!\""
+   ],
+   [
+    "hugging_face",
+    "Sağ ol",
+    "\"Anam, sağ ol!\""
+   ],
+   [
+    "party_popper",
+    "Bayram",
+    "\"Bayramın mübarək!\""
+   ]
+  ],
+  "teacher": "şəkli göstərir, xoş sözü birlikdə deyir.",
+  "child": "xoş sözü təkrar edir, anasına deyəcəyini göstərir.",
+  "notes": "Uşaqlar sözü rolla deyirlər: biri ayıcıq, biri ana. Evdə sözləri anaya deməyi tapşırın."
+ },
+ "game": {
+  "title": "Oyun: \"Anaya kömək\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "broom",
+   "bouquet",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — ayıcığın köməkçiləri",
+  "steps": [
+   [
+    "\"Süpürürük!\"",
+    "Qolları sağa-sola yellədirik."
+   ],
+   [
+    "\"Gül yığırıq!\"",
+    "Əyilib yerdən \"gül\" götürürük."
+   ],
+   [
+    "\"Qucaqlayırıq!\"",
+    "Qolları sinəyə çarpazlayırıq."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, itələmirik.",
+  "teacher": "hərəkəti göstərir, sürəti dəyişir.",
+  "child": "hərəkəti təqlid edir, sonda ayıcığı alqışlayır.",
+  "notes": "Musiqi ilə 3 dəfə təkrar edin. Hər turda yeni \"iş\" əlavə edin (süfrə qurmaq, çiçək suvarmaq). Sonda uşaqlar nəfəs alıb sakitləşirlər."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Anamın bayramı\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Ananın işlərini sadaladıq",
+    "woman",
+    "cooking"
+   ],
+   [
+    "Gül dəstəsi düzdük",
+    "bouquet",
+    "tulip"
+   ],
+   [
+    "Anaya xoş sözlər dedik",
+    "red_heart"
+   ]
+  ],
+  "question": "Anana hansı xoş sözü deyərsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, anasına sözünü deyir.",
+  "notes": "Refleksiya: \"Şeir kim haqqında idi? Ana nə edir?\" Valideynlərə: uşaqla birlikdə anaya kiçik hədiyyə (rəsm, gül) hazırlasınlar."
+ },
+ "final": {
+  "line1": "Anam —",
+  "line2": "ən əziz!",
+  "chant": "\"Anam, anam, can anam — sənə gül, sənə bayram!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "bouquet",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Ayıcıq Pıtıq deyir: \"Sağ olun! İndi anama gözəl hədiyyəm var!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 39,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qar adamı (şəkil üzrə müsahibə)",
+ "slug": "e39-qar-adami-sekil-uzre-musahibe-4-5-yas",
+ "cover": {
+  "line1": "Qar adamı",
+  "line2": "şəkil üzrə söhbət",
+  "size": 40,
+  "sub": "Dovşan Pırpır qar adamı görüb!",
+  "icons": [
+   "snowman",
+   "rabbit",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowflake",
+   "carrot",
+   "scarf",
+   "snow_shovel"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "magnifying_glass_tilted_left",
+   "snowman",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan Pırpır qar adamı görür"
+   ],
+   [
+    "Şəklə baxırıq",
+    "Qar adamı necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Şəkli təsvir edək",
+    "Qar adamını düzək",
+    "Oyun: \"Nə itib?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şəklə baxıb suallara cavab verir; qar adamının hissələrini (baş, gövdə, göz, burun, şərf) adlandırır; 3–4 sözlük cümlə qurur (\"Qar adamının burnu kökdür\"); şəkil üzrə qısa danışır.",
+  "materials": "qar adamı şəkli (böyük), oyuncaq dovşan, kök, şərf, ağ kağız dairələr (böyük, orta, kiçik), pambıq.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Həftənin mövzusu: «Şaxta baba / Qış». Şəkil üzrə müsahibə: əvvəl ümumi baxış, sonra hissələr, sonda öz fikri. Təhlükəsizlik: qarı ağıza almırıq, soyuqda əlcəksiz uzun qalmırıq; kök və şərf real olsa, kiçik hissələri ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Dovşan Pırpır qar adamı görür",
+  "sub": "Meşədə nə var?",
+  "scene": [
+   "rabbit",
+   "snowman",
+   "snowflake"
+  ],
+  "bubble": "Bu kimdir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pırpır: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Şəkil gətirir",
+    "\"Baxın, qar adamı!\""
+   ],
+   [
+    "Soruşur",
+    "\"Siz də danışın!\""
+   ]
+  ],
+  "teacher": "dovşanı və şəkli göstərir, maraqla soruşur.",
+  "child": "şəklə baxır, nə gördüyünü deyir.",
+  "notes": "Müəllim: \"Pırpır çox təəccüblənib. Gəlin, şəklə diqqətlə baxaq və danışaq.\""
+ },
+ "concept": {
+  "title": "Şəklə baxırıq",
+  "sub": "Qar adamı necədir?",
+  "corner": "snowman",
+  "visual": [
+   [
+    "snowman",
+    "Qar adamı"
+   ],
+   [
+    "carrot",
+    "Kök burun"
+   ],
+   [
+    "top_hat",
+    "Papaq"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ]
+  ],
+  "facts": [
+   "Qar adamı üç qar topundan olur",
+   "Böyük top aşağıda, kiçik yuxarıdadır"
+  ],
+  "teacher": "şəkli göstərir, hissələri bir-bir soruşur.",
+  "child": "hissəni göstərir, adlandırır.",
+  "notes": "Əsas sözlər: BAŞ, GÖVDƏ, BURUN, ŞƏRF, PAPAQ. Cümlə modeli: \"Şəkildə qar adamı var.\" Müsahibə sualları: Kim var? Nə geyinib? Hava necədir?"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şəkildə kim var?",
+    "snowman"
+   ],
+   [
+    "Qar adamının burnu nədir?",
+    "carrot"
+   ],
+   [
+    "Boynunda nə var?",
+    "scarf"
+   ],
+   [
+    "Hava necədir?",
+    "cloud_with_snow"
+   ]
+  ],
+  "teacher": "sual verir, cavabı cümlə ilə təkrarlayır.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qar adamı var. 2) Kökdür. 3) Şərf var. 4) Qarlı və soyuqdur."
+ },
+ "more": {
+  "title": "Şəkli təsvir edək",
+  "sub": "Əvvəl nə, sonra nə?",
+  "cols": [
+   [
+    "snowflake",
+    "Hava",
+    "Qar yağır, soyuqdur."
+   ],
+   [
+    "snowman",
+    "Qar adamı",
+    "Ağdır, yumrudur."
+   ],
+   [
+    "child",
+    "Uşaqlar",
+    "Qar adamı düzəldirlər."
+   ]
+  ],
+  "teacher": "üç hissəni göstərir: \"Əvvəl havanı, sonra qar adamını deyirik.\"",
+  "child": "hər hissə üçün bir cümlə deyir.",
+  "notes": "Müsahibə planı: 1) Hava. 2) Qar adamı. 3) Uşaqlar. 4) Mənim fikrim: \"Mənə xoşdur, çünki...\""
+ },
+ "life": {
+  "title": "Qışda nə edirik?",
+  "sub": "Qarla oyunlar.",
+  "items": [
+   [
+    "sled",
+    "Kirşə sürürük"
+   ],
+   [
+    "skier",
+    "Xizək sürürük"
+   ],
+   [
+    "snowman",
+    "Qar adamı düzəldirik"
+   ],
+   [
+    "snow_shovel",
+    "Qar kürəyirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda biz qarla oynayırıq.\"",
+  "child": "\"Mən qışda ... edirəm\" deyir.",
+  "notes": "Qışda papaq, əlcək geyinirik, qarı yemirik. Uşaq təcrübəsindən danışır."
+ },
+ "task1": {
+  "title": "Qar adamını düzək",
+  "sub": "Dairələrdən yığırıq.",
+  "corner": "snowman",
+  "cards": [
+   [
+    "white_circle",
+    "Böyük",
+    "Aşağıya qoy."
+   ],
+   [
+    "white_circle",
+    "Orta",
+    "Ortaya qoy."
+   ],
+   [
+    "white_circle",
+    "Kiçik",
+    "Yuxarıya qoy."
+   ]
+  ],
+  "teacher": "dairələri paylayır, ölçünü soruşur.",
+  "child": "dairəni seçir, yerinə qoyur, ölçünü deyir.",
+  "notes": "Üç ağ kağız dairə lövhədə yığılır. Uşaq deyir: \"Böyük dairə aşağıdadır.\" Sonda pambıqla qar bəzəyirik."
+ },
+ "task2": {
+  "title": "Qar adamını bəzə",
+  "sub": "Nə lazımdır?",
+  "cards": [
+   [
+    "carrot",
+    "Burun",
+    "Kök qoy."
+   ],
+   [
+    "top_hat",
+    "Papaq",
+    "Başına qoy."
+   ],
+   [
+    "scarf",
+    "Şərf",
+    "Boynuna sar."
+   ]
+  ],
+  "teacher": "əşyaları göstərir, nə üçün lazım olduğunu soruşur.",
+  "child": "əşyanı yerinə qoyur, izah edir.",
+  "notes": "Uşaq deyir: \"Şərfi boynuna sarıram, çünki soyuqdur.\" Hissələri düzgün yerləşdirən təriflənir."
+ },
+ "game": {
+  "title": "Oyun: \"Nə itib?\"",
+  "sub": "Diqqətlə bax! · 4–5 dəqiqə",
+  "scene": [
+   "snowman",
+   "carrot",
+   "scarf",
+   "top_hat"
+  ],
+  "caption": "Şəkildə qar adamı, yanında əşyalar",
+  "steps": [
+   [
+    "Şəklə bax",
+    "Hər şeyi yadda saxla."
+   ],
+   [
+    "Gözləri yum",
+    "Müəllim əşyanı gizlədir."
+   ],
+   [
+    "Tap",
+    "\"Şərf yoxdur!\""
+   ]
+  ],
+  "rule": "gözləri yumuruq, baxmırıq; növbə ilə cavab veririk.",
+  "teacher": "əşyanı gizlədir, \"Nə itib?\" soruşur.",
+  "child": "gözünü açır, itən əşyanı tapıb adlandırır.",
+  "notes": "3 dəfə, hər dəfə fərqli əşya gizlədilir. Sonda Pırpır tapılan əşyanı qar adamına qaytarır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Şəkildə qar adamı var",
+    "snowman"
+   ],
+   [
+    "Burnu kökdür, boynunda şərf var",
+    "carrot",
+    "scarf"
+   ],
+   [
+    "Hava qarlı və soyuqdur",
+    "cloud_with_snow"
+   ],
+   [
+    "Qışda qarla oynayırıq",
+    "sled"
+   ]
+  ],
+  "question": "Sən şəkildə nə gördün?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "şəkil üzrə cümlə deyir.",
+  "notes": "Refleksiya: \"Şəkildə kim var? Nə geyinib? Hava necədir?\" Hər uşaq bir cümlə deməyə çalışır."
+ },
+ "final": {
+  "line1": "Biz diqqətlə",
+  "line2": "baxırıq!",
+  "chant": "\"Baxıram, görürəm, danışıram — qar adamı mənim dostumdur!\"",
+  "hero": "snowman",
+  "row": [
+   "snowflake",
+   "carrot",
+   "scarf"
+  ],
+  "notes": "Pırpır sevinir: \"Mən artıq qar adamından qorxmuram. Sağ olun, uşaqlar!\""
+ }
+}

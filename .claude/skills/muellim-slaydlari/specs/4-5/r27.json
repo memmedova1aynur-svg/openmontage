@@ -1,0 +1,304 @@
+{
+ "n": 27,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Əşyaların ölçüsünə görə müqayisəsi",
+ "slug": "r27-esyalarin-olcusune-gore-muqayisesi-4-5-yas",
+ "cover": {
+  "line1": "Böyük,",
+  "line2": "orta, kiçik",
+  "size": 44,
+  "sub": "Dovşan Pırpır xonça hazırlayır!",
+  "icons": [
+   "rabbit",
+   "xoncha_tray_45",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "pomegranate",
+   "red_apple",
+   "chestnut",
+   "semeni_plate"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "pomegranate",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pırpırın xonçası"
+   ],
+   [
+    "Böyük, orta, kiçik",
+    "Yan-yana qoyuruq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Böyükdən kiçiyə",
+    "Xonçanı yığ",
+    "Oyun: \"Böyük–kiçik addım\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3 əşyanı ölçüsünə görə müqayisə edir; \"böyük\", \"orta\", \"kiçik\" sözlərini işlədir; əşyaları böyükdən kiçiyə düzür.",
+  "materials": "oyuncaq dovşan, xonça (boşqab), nar, alma, qoz (və ya oyuncaq), səməni qabı, böyük, orta və kiçik ölçülü kartondan dairələr.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Müqayisə həmişə yan-yana qoymaqla aparılır. Eyni anda 3 əşya götürürük. Təhlükəsizlik: qoz və kiçik əşyaları ağıza almırıq; qoz allergiyası olan uşağa toxunmağı təklif etmirik; çömbələndə yıxılmırıq."
+ },
+ "motivation": {
+  "title": "Dovşan Pırpır gəldi!",
+  "sub": "Novruz bayramı yaxınlaşır.",
+  "scene": [
+   "rabbit",
+   "xoncha_tray_45",
+   "semeni_plate"
+  ],
+  "bubble": "Xonçaya nələr qoyaq?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Pırpır!\""
+   ],
+   [
+    "Xonçaya baxırıq",
+    "Nar, alma, qoz var."
+   ],
+   [
+    "Kömək edirik",
+    "\"Ölçülərini müqayisə edək!\""
+   ]
+  ],
+  "teacher": "dovşanı gətirir, xonçanı göstərir.",
+  "child": "xonçaya baxır, əşyaları adlandırır.",
+  "notes": "Müəllim: \"Novruz bayramı gəlir. Pırpır xonça hazırlayır. Əşyalar müxtəlif ölçülüdür. Hansı böyükdür, hansı kiçikdir? Gəlin, yan-yana qoyub baxaq.\""
+ },
+ "concept": {
+  "title": "Böyük, orta, kiçik",
+  "sub": "Üç əşyanı yan-yana qoyuruq.",
+  "corner": "rabbit",
+  "visual": [
+   [
+    "xoncha_tray_45",
+    "Xonça"
+   ],
+   [
+    "pomegranate",
+    "Nar — böyük"
+   ],
+   [
+    "red_apple",
+    "Alma — orta"
+   ],
+   [
+    "chestnut",
+    "Qoz — kiçik"
+   ]
+  ],
+  "facts": [
+   "Böyük, orta, kiçik",
+   "Yan-yana qoyub müqayisə edirik"
+  ],
+  "teacher": "nar, alma və qozu yan-yana qoyur, ölçüsünü deyir.",
+  "child": "əşyanı göstərir, ölçüsünü söyləyir.",
+  "notes": "Əsas sözlər: BÖYÜK, ORTA, KİÇİK. Müəllim hər əşyanı yan-yana qoyur: \"Nar almadan böyükdür. Alma qozdan böyükdür.\" Uşaq təkrar edir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hansı böyükdür: nar, yoxsa qoz?",
+    "pomegranate"
+   ],
+   [
+    "Hansı kiçikdir: alma, yoxsa nar?",
+    "red_apple"
+   ],
+   [
+    "Üç əşyada ən böyük hansıdır?",
+    "xoncha_tray_45"
+   ],
+   [
+    "Üç əşyada ən kiçik hansıdır?",
+    "chestnut"
+   ]
+  ],
+  "teacher": "əşyaları əlində tutub soruşur.",
+  "child": "qısa cümlə ilə cavab verir.",
+  "notes": "Cavablar: 1) Nar. 2) Alma. 3) Nar (nar, alma, qoz arasında). 4) Qoz. Uşaq çaşanda əşyaları yan-yana qoyub birlikdə baxın."
+ },
+ "more": {
+  "title": "Ölçü sözləri",
+  "sub": "Hər şeyin öz ölçüsü var.",
+  "cols": [
+   [
+    "watermelon",
+    "Böyük",
+    "Qarpız çox böyükdür."
+   ],
+   [
+    "tangerine",
+    "Orta",
+    "Naringi orta ölçülüdür."
+   ],
+   [
+    "cherries",
+    "Kiçik",
+    "Gilas kiçikdir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərib ölçüsünü söyləyir.",
+  "child": "ölçü sözünü təkrar edir.",
+  "notes": "Bu ölçülər müqayisəyə görədir: qarpız naringidən, naringi gilasdan böyükdür. Real meyvələrlə göstərmək daha yaxşıdır, qida təmiz olmalıdır."
+ },
+ "life": {
+  "title": "Novruz süfrəsi",
+  "sub": "Hansı böyük, hansı kiçikdir?",
+  "items": [
+   [
+    "semeni_plate",
+    "Səməni qabı"
+   ],
+   [
+    "shekerbura",
+    "Şəkərbura"
+   ],
+   [
+    "pakhlava_45",
+    "Paxlava"
+   ],
+   [
+    "qogal",
+    "Qoğal"
+   ]
+  ],
+  "teacher": "süfrə şəklinə baxıb müqayisə sualı verir.",
+  "child": "iki əşyanı müqayisə edir.",
+  "notes": "Cavablar şəkildə və ya real süfrədə uşağın seçdiyi əşyalara görədir. Cümlə nümunəsi: \"Səməni qabı şəkərburadan böyükdür.\""
+ },
+ "task1": {
+  "title": "Böyükdən kiçiyə",
+  "sub": "Üç əşyanı sıraya düz.",
+  "corner": "pomegranate",
+  "cards": [
+   [
+    "red_apple",
+    "Alma",
+    "Ölçüsünü söylə."
+   ],
+   [
+    "pomegranate",
+    "Nar",
+    "Ölçüsünü söylə."
+   ],
+   [
+    "chestnut",
+    "Qoz",
+    "Ölçüsünü söylə."
+   ]
+  ],
+  "teacher": "üç əşyanı qarışıq verir: \"Böyükdən kiçiyə düz.\"",
+  "child": "əşyaları düzür, sırasını deyir.",
+  "notes": "Düzgün sıra: nar, alma, qoz. Sonra tərsinə: kiçikdən böyüyə: qoz, alma, nar. Uşaq \"birinci, ikinci, üçüncü\" deyə bilər."
+ },
+ "task2": {
+  "title": "Xonçanı yığ",
+  "sub": "Ölçüyə görə seç.",
+  "cards": [
+   [
+    "xoncha_tray_45",
+    "Xonça",
+    "Böyük əşyanı dibə qoy."
+   ],
+   [
+    "pakhlava_45",
+    "Paxlava",
+    "Kiçik paxlavanı seç."
+   ],
+   [
+    "shekerbura",
+    "Şəkərbura",
+    "Böyüyü tap."
+   ]
+  ],
+  "teacher": "iki-üç ölçüdə kağız paxlava və şəkərbura verir.",
+  "child": "ölçüsünə görə seçir, xonçaya qoyur.",
+  "notes": "Hər cütdə bir böyük, bir kiçik bəzək kağızdan hazırlayın. Cavabı uşaq cümlə ilə desin: \"Bu böyükdür, bu kiçikdir.\""
+ },
+ "game": {
+  "title": "Oyun: \"Böyük–kiçik addım\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "rabbit",
+   "xoncha_tray_45",
+   "semeni_plate",
+   "child"
+  ],
+  "caption": "Uşaqlar ölçünü addımla göstərir",
+  "steps": [
+   [
+    "\"Böyük!\"",
+    "Əllər yuxarıda, iri addım."
+   ],
+   [
+    "\"Kiçik!\"",
+    "Yavaş-yavaş çömbəlirik."
+   ],
+   [
+    "\"Orta!\"",
+    "Əllər belimizdə, adi addım."
+   ]
+  ],
+  "rule": "çömbələndə əllərimiz dizdə olur, itələşmirik.",
+  "teacher": "sözləri qarışıq deyir, hərəkəti göstərir.",
+  "child": "sözü eşidir, uyğun hərəkət edir.",
+  "notes": "6–8 dəfə təkrar edin. Sürəti artırmayın. Sonda uşaq sözü deyir, digərləri hərəkət edir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Nar böyükdür",
+    "pomegranate",
+    "watermelon"
+   ],
+   [
+    "Alma ortadır",
+    "red_apple",
+    "tangerine"
+   ],
+   [
+    "Qoz kiçikdir",
+    "chestnut",
+    "cherries"
+   ],
+   [
+    "Xonçanı hazırladıq",
+    "xoncha_tray_45",
+    "rabbit"
+   ]
+  ],
+  "question": "Üç əşyanın hansı ən kiçikdir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əşyanı göstərir.",
+  "notes": "Cavab: qoz. Refleksiya: \"Nə ilə müqayisə etdik?\" Valideynlərə: evdə üç qabı böyükdən kiçiyə düzməyi xahiş edin."
+ },
+ "final": {
+  "line1": "Böyük, orta,",
+  "line2": "kiçiyi bilirəm!",
+  "chant": "\"Böyük — nar, orta — alma, kiçik — qoz!\"",
+  "hero": "rabbit",
+  "row": [
+   "xoncha_tray_45",
+   "pomegranate",
+   "chestnut"
+  ],
+  "notes": "Dovşan Pırpır deyir: \"Sağ olun, xonçam çox gözəl oldu!\""
+ }
+}

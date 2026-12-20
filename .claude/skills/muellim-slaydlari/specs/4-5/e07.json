@@ -1,0 +1,300 @@
+{
+ "n": 7,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Milli qəhrəmanlarımız",
+ "slug": "e07-milli-qehremanlarimiz-4-5-yas",
+ "cover": {
+  "line1": "Milli",
+  "line2": "qəhrəmanlarımız",
+  "size": 42,
+  "sub": "Şir Cəsur igidlik haqqında soruşur!",
+  "icons": [
+   "lion",
+   "azerbaijan_flag_45",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "soldier_azerbaijan",
+   "carnation",
+   "red_heart",
+   "flexed_biceps"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "lion",
+   "light_bulb",
+   "soldier_azerbaijan",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şir Cəsur gəldi"
+   ],
+   [
+    "Qəhrəman kimdir?",
+    "Qəhrəman necə olur?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Cəsur hərəkətlər",
+    "Düzdür, ya yox?",
+    "Oyun: \"Cəsurlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qəhrəmanın Vətənini və insanları qoruyan cəsur, mərd adam olduğunu bilir; qəhrəmanlıq xüsusiyyətlərini (cəsarət, dürüstlük, mehribanlıq) deyir; qəhrəmanlara hörmətlə yanaşır; \"Qəhrəmanlar Vətəni sevir\" cümləsini qurur.",
+  "materials": "oyuncaq aslan (və ya şəkli), bayraq, qərənfil şəkilləri, qəhrəman haqqında ümumi şəkillər (portret olmadan), cəsur və qorxaq hərəkət şəkilləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Mövzu sakit və hörmətlə təqdim olunur, qorxuducu təfərrüat verilmir. Oyunda hərəkətlər yumşaq olur. Bu həftə \"Şəhidlər\" (D.Musayeva) şeiri ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Şir Cəsur gəldi!",
+  "sub": "O, qəhrəmanlar haqqında soruşur.",
+  "scene": [
+   "lion",
+   "azerbaijan_flag_45",
+   "carnation"
+  ],
+  "bubble": "Qəhrəman kimdir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cəsur: \"Salam, dostlar!\""
+   ],
+   [
+    "Cəsur soruşur",
+    "\"Qəhrəman kimdir?\""
+   ],
+   [
+    "Tanıyaq",
+    "\"Gəlin, qəhrəmanlarımızı tanıyaq!\""
+   ]
+  ],
+  "teacher": "aslanı göstərir, bayraq və qərənfil şəkillərini yanına qoyur.",
+  "child": "aslana cavab verməyə çalışır.",
+  "notes": "Müəllim: \"Aslan ən cəsur heyvan sayılır, amma o da qəhrəmanlar haqqında bilmək istəyir. Gəlin, ona danışaq.\""
+ },
+ "concept": {
+  "title": "Qəhrəman kimdir?",
+  "sub": "Qəhrəman Vətəni qoruyur.",
+  "visual": [
+   [
+    "soldier_azerbaijan",
+    "Əsgər — Vətəni qoruyur"
+   ],
+   [
+    "firefighter",
+    "Yanğınsöndürən — insanı xilas edir"
+   ],
+   [
+    "flexed_biceps",
+    "Cəsur olur"
+   ],
+   [
+    "red_heart",
+    "Vətəni sevir"
+   ]
+  ],
+  "facts": [
+   "Milli qəhrəman — Vətən üçün böyük xidmət edən insandır",
+   "Qəhrəmanlara hörmət edirik"
+  ],
+  "teacher": "şəkilləri göstərir, qısa izah edir.",
+  "child": "qəhrəmanın əlamətini deyir.",
+  "notes": "Əsas sözlər: QƏHRƏMAN, CƏSUR, MƏRD, VƏTƏN. Müəllim region üzrə bir qəhrəmanı (adı ilə) ümumi şəkildə xatırlaya bilər."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qəhrəman necə olur?",
+    "flexed_biceps"
+   ],
+   [
+    "Əsgər nəyi qoruyur?",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Qəhrəmanlara hansı gülü gətiririk?",
+    "carnation"
+   ],
+   [
+    "Sən kimin kimi olmaq istəyirsən?",
+    "thinking_face"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Cəsur, mərd. 2) Vətəni. 3) Qərənfil. 4) Uşağın seçimi: \"Mən igid olmaq istəyirəm.\""
+ },
+ "more": {
+  "title": "Cəsur adam necə olur?",
+  "sub": "Cəsarət sözdə yox, əməldədir.",
+  "cols": [
+   [
+    "flexed_biceps",
+    "Cəsur",
+    "Çətin işdən qorxmur."
+   ],
+   [
+    "handshake",
+    "Mehriban",
+    "Zəifə kömək edir."
+   ],
+   [
+    "check_mark_button",
+    "Düzgün",
+    "Həmişə doğru danışır."
+   ]
+  ],
+  "teacher": "xüsusiyyəti göstərir: \"Cəsur adam nə edir?\"",
+  "child": "xüsusiyyəti adlandırır, nümunə deyir.",
+  "notes": "Uşaq cümlə qurur: \"Cəsur adam kömək edir.\" Tərbiyəvi an: cəsarət zorakılıq demək deyil."
+ },
+ "life": {
+  "title": "Qəhrəmanlara hörmət",
+  "sub": "Biz necə hörmət edirik?",
+  "items": [
+   [
+    "carnation",
+    "Gül gətiririk"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayrağa hörmət"
+   ],
+   [
+    "open_book",
+    "Haqqında oxuyuruq"
+   ],
+   [
+    "folded_hands",
+    "Dinləyirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qəhrəmanlara necə hörmət edirik?\"",
+  "child": "hörmət yolunu seçir, deyir.",
+  "notes": "Uşaq deyir: \"Mən qəhrəmanlar haqqında dinləyirəm.\" Müəllim vurğulayır: biz qəhrəmanları unutmuruq."
+ },
+ "task1": {
+  "title": "Cəsur hərəkətlər",
+  "sub": "Kim qəhrəmandır?",
+  "corner": "lion",
+  "cards": [
+   [
+    "firefighter",
+    "Yanğınsöndürən",
+    "İnsanı xilas edir."
+   ],
+   [
+    "soldier_azerbaijan",
+    "Əsgər",
+    "Vətəni qoruyur."
+   ],
+   [
+    "health_worker",
+    "Həkim",
+    "Xəstəyə kömək edir."
+   ]
+  ],
+  "teacher": "peşələri göstərir: \"Bu adam nə edir?\"",
+  "child": "peşəni adlandırır, nə etdiyini deyir.",
+  "notes": "Uşaq cümlə qurur: \"Həkim xəstələrə kömək edir.\" Qeyd: qəhrəmanlıq yalnız döyüşdə deyil, kömək etməkdədir."
+ },
+ "task2": {
+  "title": "Düzdür, ya yox?",
+  "sub": "Cəsarət nədir?",
+  "cards": [
+   [
+    "check_mark_button",
+    "Yoldaşa kömək",
+    "Cəsur hərəkətdir."
+   ],
+   [
+    "prohibited",
+    "Zəifi incitmək",
+    "Cəsarət deyil."
+   ],
+   [
+    "check_mark_button",
+    "Düz danışmaq",
+    "Cəsur hərəkətdir."
+   ]
+  ],
+  "teacher": "səhnəcik göstərir: \"Bu cəsur hərəkətdir?\"",
+  "child": "\"düzdür\" və ya \"düz deyil\" deyir, səbəbi izah edir.",
+  "notes": "Uşaq izah edir: \"Zəifi incitmək cəsarət deyil, çünki cəsur adam kömək edir.\" Düz hərəkəti birlikdə təkrar edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Cəsurlar\"",
+  "sub": "Cəsur hərəkəti göstər! · 4–5 dəqiqə",
+  "scene": [
+   "lion",
+   "flexed_biceps",
+   "azerbaijan_flag_45",
+   "carnation"
+  ],
+  "caption": "Uşaqlar dairədə, ortada Cəsur",
+  "steps": [
+   [
+    "Hərəkət deyirik",
+    "Müəllim bir vəziyyət deyir."
+   ],
+   [
+    "Cəsur seçirik",
+    "Kömək edən hərəkəti göstəririk."
+   ],
+   [
+    "Əl çalırıq",
+    "Düz hərəkətə əl çalırıq."
+   ]
+  ],
+  "rule": "yumşaq hərəkət edirik, zorakılıq oyunu yoxdur.",
+  "teacher": "vəziyyət deyir, düz hərəkəti təsdiqləyir.",
+  "child": "cəsur hərəkəti jestlə göstərir.",
+  "notes": "Vəziyyət nümunələri: yoldaş yıxıldı — qaldırırıq; kiçik uşaq ağlayır — təsəlli veririk. Silah oyunu qurmayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qəhrəman Vətəni qoruyur",
+    "soldier_azerbaijan"
+   ],
+   [
+    "Qəhrəman cəsur və mehribandır",
+    "flexed_biceps",
+    "handshake"
+   ],
+   [
+    "Qəhrəmanlara hörmət edirik",
+    "carnation"
+   ],
+   [
+    "Biz də Vətəni sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən Vətən üçün nə edə bilərsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Qəhrəman kimdir? Cəsur adam necə olur? Qəhrəmanlara necə hörmət edirik?\" Evdə ailə ilə qəhrəmanlar haqqında danışmağı tapşırın."
+ },
+ "final": {
+  "line1": "Qəhrəmanlarımızı",
+  "line2": "unutmuruq!",
+  "chant": "\"Qəhrəmanlar Vətəni qoruyur, biz onlara hörmət edirik!\"",
+  "hero": "lion",
+  "row": [
+   "azerbaijan_flag_45",
+   "carnation",
+   "clapping_hands"
+  ],
+  "notes": "Cəsur sevinir: \"Mən də mehriban və cəsur olacağam!\""
+ }
+}

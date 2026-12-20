@@ -1,0 +1,300 @@
+{
+ "n": 65,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Kəpənək",
+ "slug": "e65-kepenek-4-5-yas",
+ "cover": {
+  "line1": "Rəngli",
+  "line2": "kəpənək",
+  "size": 46,
+  "sub": "Qurbağa Zıp kəpənəyin sirrini öyrənmək istəyir!",
+  "icons": [
+   "butterfly",
+   "frog",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "caterpillar",
+   "cocoon",
+   "tulip",
+   "sun"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "butterfly",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbağa Zıp kəpənək görür"
+   ],
+   [
+    "Kəpənək necə doğulur?",
+    "Kəpənək nə yeyir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dəyişmə sırası",
+    "Qanadlar eynidir",
+    "Oyun: \"Tırtıldan kəpənəyə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kəpənəyin həyat mərhələlərini (yumurta, tırtıl, pup, kəpənək) bilir; kəpənəyin gül şirəsi ilə qidalandığını və qanadının cüt olduğunu deyir; \"Əvvəl ... sonra ...\" cümləsini qurur.",
+  "materials": "oyuncaq qurbağa, kəpənək, tırtıl, pup şəkilləri, gül şəkilləri, yarpaq, qanad formalı kağız (cüt), 3 şəkil kartı, rəngli karandaşlar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Kəpənəyi tutmuruq, qanadına toxunmuruq. Oyunda yerdə sürünəndə yoldaşa toxunmuruq. Bu həftə \"Kəpənək\" (Nəbi Xəzri) şeiri ilə əlaqələndirin; şeir kitabdan ifadəli oxunur."
+ },
+ "motivation": {
+  "title": "Qurbağa Zıp gəldi!",
+  "sub": "Çiçəkdə kəpənək görüb.",
+  "scene": [
+   "frog",
+   "butterfly",
+   "tulip"
+  ],
+  "bubble": "Dünən tırtıl idi, indi uçur!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Zıp: \"Qur-qur, salam!\""
+   ],
+   [
+    "Zıp soruşur",
+    "\"Kəpənək haradan gəlib?\""
+   ],
+   [
+    "Öyrənək",
+    "\"Gəlin, onun sirrini açaq!\""
+   ]
+  ],
+  "teacher": "qurbağanı və kəpənəyi göstərir, heyrətlə danışır.",
+  "child": "salam verir, kəpənəyin rənglərini və qanadını təsvir edir.",
+  "notes": "Müəllim: \"Zıp yarpaqda tırtıl görmüşdü. Bu gün isə orada rəngli kəpənək uçur. Bu necə olub?\""
+ },
+ "concept": {
+  "title": "Kəpənək necə doğulur?",
+  "sub": "Dörd mərhələ.",
+  "visual": [
+   [
+    "leafy_green",
+    "Yarpaqda yumurta"
+   ],
+   [
+    "caterpillar",
+    "Tırtıl"
+   ],
+   [
+    "cocoon",
+    "Pup"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ]
+  ],
+  "facts": [
+   "Tırtıl çox yarpaq yeyir",
+   "Pupdan gözəl kəpənək çıxır"
+  ],
+  "teacher": "şəkilləri sıra ilə göstərir, mərhələləri izah edir.",
+  "child": "mərhələni adlandırır, \"Əvvəl ... sonra ...\" deyir.",
+  "notes": "Əsas sözlər: TIRTIL, PUP, QANAD, YUMURTA. Cümlə: \"Tırtıl kəpənəyə çevrilir.\" Kəpənək dəyişir, ölmür."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kəpənək əvvəl kim olur?",
+    "caterpillar"
+   ],
+   [
+    "Tırtıl nə yeyir?",
+    "leafy_green"
+   ],
+   [
+    "Pup nədir?",
+    "cocoon"
+   ],
+   [
+    "Kəpənək nə ilə qidalanır?",
+    "tulip"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Tırtıl. 2) Yarpaq. 3) Tırtılın yatdığı yer. 4) Gül şirəsi ilə."
+ },
+ "more": {
+  "title": "Kəpənək nə yeyir?",
+  "sub": "Gül onun yeməyidir.",
+  "cols": [
+   [
+    "tulip",
+    "Gül",
+    "Şirəsini içir."
+   ],
+   [
+    "sun",
+    "Günəş",
+    "Qanadını isidir."
+   ],
+   [
+    "butterfly",
+    "Qanad",
+    "Rəngli və cütdür."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kəpənək gülə niyə qonur?\"",
+  "child": "qısa cümlə ilə cavab verir.",
+  "notes": "Müqayisə: tırtıl yarpaq yeyir, kəpənək gül şirəsi içir. Uşaq deyir: \"Kəpənək gülün şirəsini içir.\""
+ },
+ "life": {
+  "title": "Kəpənək dostları",
+  "sub": "Gül bağında kimlər var?",
+  "items": [
+   [
+    "tulip",
+    "Gül"
+   ],
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "ladybug",
+    "Böcək"
+   ],
+   [
+    "dragonfly",
+    "Yusufcuq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bağda kimlər uçur?\"",
+  "child": "adlandırır, rəngini və hərəkətini deyir.",
+  "notes": "Uşaq deyir: \"Arı bal yığır, kəpənək gülə qonur.\" Həşəratları tutmuruq, seyr edirik."
+ },
+ "task1": {
+  "title": "Dəyişmə sırası",
+  "sub": "Əvvəl, sonra.",
+  "corner": "frog",
+  "cards": [
+   [
+    "caterpillar",
+    "Tırtıl",
+    "Yarpaq yeyir."
+   ],
+   [
+    "cocoon",
+    "Pup",
+    "Yatır, dəyişir."
+   ],
+   [
+    "butterfly",
+    "Kəpənək",
+    "Uçur."
+   ]
+  ],
+  "teacher": "3 şəkli qarışdırıb xahiş edir: \"Sıraya düz.\"",
+  "child": "şəkilləri düzür, \"əvvəl, sonra, axırda\" deyir.",
+  "notes": "Uşaq deyir: \"Əvvəl tırtıl, sonra pup, axırda kəpənək.\" Sıranı qarışdırıb 2 dəfə təkrar edin."
+ },
+ "task2": {
+  "title": "Qanadlar eynidir",
+  "sub": "Sol və sağ.",
+  "cards": [
+   [
+    "butterfly",
+    "Cüt qanad",
+    "Sağ və sol bərabərdir."
+   ],
+   [
+    "red_circle",
+    "Qırmızı ləkə",
+    "Hər qanadda bir."
+   ],
+   [
+    "blue_circle",
+    "Mavi ləkə",
+    "Hər qanadda bir."
+   ]
+  ],
+  "teacher": "qanad kağızını göstərir: \"Sol qanad belədir, sağ necə olmalıdır?\"",
+  "child": "sağ qanadı sola oxşar bəzəyir, izah edir.",
+  "notes": "Uşaq deyir: \"Sol qanadda qırmızı ləkə var, sağda da qoyuram.\" Karandaşla bəzəyirik, kağızı qatlayıb yoxlayırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Tırtıldan kəpənəyə\"",
+  "sub": "Dəyiş və uç! · 3–4 dəqiqə",
+  "scene": [
+   "caterpillar",
+   "cocoon",
+   "butterfly",
+   "tulip"
+  ],
+  "caption": "Uşaqlar mərhələləri hərəkətlə göstərir",
+  "steps": [
+   [
+    "Tırtıl",
+    "Çömbəlib yavaş sürünürük."
+   ],
+   [
+    "Pup",
+    "Yerdə qıvrılıb yatırıq."
+   ],
+   [
+    "Kəpənək",
+    "Qalxıb qollarla uçuruq."
+   ]
+  ],
+  "rule": "yerdə dar sürünürük, yoldaşa toxunmuruq, yavaş qalxırıq.",
+  "teacher": "mərhələni deyir, hərəkəti göstərir.",
+  "child": "sıra ilə üç hərəkəti edir.",
+  "notes": "Oyunu 3 dəfə təkrar edin, hər dəfə sürəti dəyişin. Zıp sevinir: \"Mən də kəpənək olmaq istəyirəm!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əvvəl yumurta, sonra tırtıl",
+    "leafy_green",
+    "caterpillar"
+   ],
+   [
+    "Tırtıl pupa çevrilir",
+    "cocoon"
+   ],
+   [
+    "Pupdan kəpənək çıxır",
+    "butterfly"
+   ],
+   [
+    "Kəpənək gül şirəsi içir",
+    "tulip"
+   ]
+  ],
+  "question": "Kəpənək necə doğulur?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Kəpənək əvvəl kim idi? Pup nədir? Kəpənək nə içir?\" Evdə kəpənək rəsmi çəkməyi təklif edin."
+ },
+ "final": {
+  "line1": "Kəpənək —",
+  "line2": "gözəl uçuş!",
+  "chant": "\"Yumurta, tırtıl, pup, qanad — kəpənək çiçəyə qonur!\"",
+  "hero": "butterfly",
+  "row": [
+   "frog",
+   "tulip",
+   "clapping_hands"
+  ],
+  "notes": "Zıp sevinir: \"Mən kəpənəyin sirrini öyrəndim! Sağ olun, dostlar!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 10,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qoruqda maneələr arası qaçış",
+ "slug": "f10-maral-qoruqda-qacis-4-5-yas",
+ "cover": {
+  "line1": "Qoruqda",
+  "line2": "qaçırıq!",
+  "size": 42,
+  "sub": "Maral Bəxtiyar qoruqda heyvanları qoruyur!",
+  "icons": [
+   "deer",
+   "national_park",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "fox",
+   "squirrel",
+   "evergreen_tree",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "deer",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bəxtiyar qoruğa çağırır"
+   ],
+   [
+    "İsinmə: \"Meşə səhəri\"",
+    "Maneələr arası qaçış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ağacların arasından",
+    "Evə qaç",
+    "Oyun: \"Qoruqda heyvanlar\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq konuslar (ağaclar) arasından əyri xətlə 10–12 m qaçır, siqnalla dayanır; heyvanları qorumağın vacibliyini bilir.",
+  "materials": "oyuncaq maral, 6 konus (ağac), 4 halqa (heyvan evi), heyvan şəkilləri (dələ, tülkü, quş), fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Konuslar arası 1,5 m, zolaq 10–12 m. Qaçışdan sonra yavaş yeriş. Hər zolaqda 3–4 uşaq, toqquşmamaq üçün növbə ilə."
+ },
+ "motivation": {
+  "title": "Bəxtiyar qoruğu gəzdirir!",
+  "sub": "Qoruqda heyvanlar təhlükəsizdir.",
+  "scene": [
+   "deer",
+   "national_park",
+   "squirrel"
+  ],
+  "bubble": "Burada heyvanlar sülh içində yaşayır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bəxtiyar: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Qoruğu tanıyırıq",
+    "\"Burada heyvanlar qorunur.\""
+   ],
+   [
+    "İsinirik",
+    "\"Meşə səhəri\": ağaclar kimi uzan."
+   ]
+  ],
+  "teacher": "marali göstərir, onun adından danışır, isinməni aparır.",
+  "child": "maralla salamlaşır, isinir.",
+  "notes": "İsinmə \"Meşə səhəri\": qollar budaq kimi yuxarı, yerində yüngül qaçış, çiyinləri çevirib dərin nəfəs alırıq."
+ },
+ "concept": {
+  "title": "Maneələr arası qaçış",
+  "sub": "Əyri-üyrü qaçırıq.",
+  "visual": [
+   [
+    "cone",
+    "Ağac-konus"
+   ],
+   [
+    "person_running",
+    "Qaç"
+   ],
+   [
+    "right_arrow",
+    "Dön"
+   ],
+   [
+    "stop_sign",
+    "Dayan"
+   ]
+  ],
+  "facts": [
+   "Konusa toxunmuruq",
+   "Qollar bükülü, baxış qabağa"
+  ],
+  "teacher": "konuslar arasından qaçışı göstərir.",
+  "child": "baxır, birlikdə qaçır.",
+  "notes": "Başlanğıc: xəttdə dayan, bir ayaq irəlidə. Hərəkət: konusun sağından, solundan növbə ilə. Finişdə yavaşlayır, dayanır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bəxtiyar kimdir?",
+    "deer"
+   ],
+   [
+    "Qoruqda ağaclar nədir?",
+    "evergreen_tree"
+   ],
+   [
+    "Meşədə hansı heyvan yaşayır?",
+    "squirrel"
+   ],
+   [
+    "Heyvanları niyə qoruyuruq?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Maral. 2) Ağac. 3) Dələ, tülkü. 4) Çünki onlar yaşamaq istəyir."
+ },
+ "more": {
+  "title": "Qaçış qaydaları",
+  "sub": "Konuslara toxunmuruq.",
+  "cols": [
+   [
+    "footprints",
+    "Ayaqlar",
+    "Yüngül, ucu ilə."
+   ],
+   [
+    "raised_hand",
+    "Qollar",
+    "Bükülü, yellənir."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "Qabağa baxır."
+   ]
+  ],
+  "teacher": "qaydaları göstərir.",
+  "child": "qolları bükür, yerində yellənir.",
+  "notes": "Qaçışdan əvvəl və sonra qısa yeriş. Uşaq yorulsa, oturub dincəlir."
+ },
+ "life": {
+  "title": "Qoruq heyvanları",
+  "sub": "Biz onları qoruyuruq.",
+  "items": [
+   [
+    "deer",
+    "Maral"
+   ],
+   [
+    "fox",
+    "Tülkü"
+   ],
+   [
+    "squirrel",
+    "Dələ"
+   ],
+   [
+    "eagle",
+    "Qartal"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qoruqda kimlər yaşayır?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: təbiətə zərər vermirik, çöpü yerə atmırıq, heyvanları narahat etmirik."
+ },
+ "task1": {
+  "title": "Ağacların arasından!",
+  "sub": "Konuslardan keç.",
+  "corner": "deer",
+  "cards": [
+   [
+    "cone",
+    "Konus",
+    "Sağdan, soldan keç."
+   ],
+   [
+    "person_running",
+    "Qaç",
+    "Yüngül, tez-tez."
+   ],
+   [
+    "stop_sign",
+    "Dayan",
+    "Finişdə dur."
+   ]
+  ],
+  "teacher": "uşaqları xəttə düzür, siqnal verir.",
+  "child": "konuslar arası 10 m qaçır, finişdə dayanır.",
+  "notes": "Hər uşaq 2 dəfə qaçır. Gözləyənlər konusları sayır: \"Bir, iki, üç, dörd, beş, altı!\" (6 konus)."
+ },
+ "task2": {
+  "title": "Heyvanı evinə apar!",
+  "sub": "Şəkli evinə çatdır.",
+  "cards": [
+   [
+    "squirrel",
+    "Dələ",
+    "Ağaca qaç."
+   ],
+   [
+    "fox",
+    "Tülkü",
+    "Yuvaya qaç."
+   ],
+   [
+    "house",
+    "Ev",
+    "Halqaya dayan."
+   ]
+  ],
+  "teacher": "şəkillər göstərir, heyvan adını deyir.",
+  "child": "şəkli götürüb müvafiq halqaya qaçır.",
+  "notes": "Halqalar müxtəlif yerdə. Şəkil: dələ — ağac, tülkü — yuva. Hər uşaq 2 şəkil daşıyır."
+ },
+ "game": {
+  "title": "Oyun: \"Qoruqda heyvanlar\"",
+  "sub": "Fitə diqqət · 4 dəqiqə",
+  "scene": [
+   "deer",
+   "squirrel",
+   "hoop",
+   "evergreen_tree"
+  ],
+  "caption": "Halqalar — heyvan evləri, uşaqlar — qoruq heyvanları",
+  "steps": [
+   [
+    "Meşədə gəz",
+    "Heyvan kimi sərbəst qaç."
+   ],
+   [
+    "Fit!",
+    "Evə (halqaya) qaç."
+   ],
+   [
+    "Evdə dincəl",
+    "Otur və nəfəs al."
+   ]
+  ],
+  "rule": "halqaya çatıb dayanırıq, toqquşmuruq.",
+  "teacher": "fitlə siqnal verir, halqaları dəyişir.",
+  "child": "siqnalda evinə qaçır.",
+  "notes": "Oyun 3 dövrə. Hər dövrdə bir halqa azaldılır, uşaqlar cüt-cüt halqaya sığışır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Konuslar arası qaçdıq",
+    "cone"
+   ],
+   [
+    "Fitdə dayandıq",
+    "whistle"
+   ],
+   [
+    "Heyvanları evinə apardıq",
+    "squirrel",
+    "house"
+   ],
+   [
+    "Təbiəti qoruyuruq",
+    "deer",
+    "evergreen_tree"
+   ]
+  ],
+  "question": "Heyvanları necə qoruyuruq?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, cavab verir.",
+  "notes": "Sakitləşdirmə: \"Maral otlayır\" — uşaqlar yerdə oturub əllərini dizinə qoyur, 3 dəfə sakit nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "maralsan!",
+  "chant": "\"Ağacdan ağaca, çevik qaç, heyvanları qoru!\"",
+  "hero": "deer",
+  "row": [
+   "squirrel",
+   "evergreen_tree",
+   "clapping_hands"
+  ],
+  "notes": "Bəxtiyar: \"Qoruğu birlikdə qoruduq! Sağ olun, uşaqlar.\""
+ }
+}

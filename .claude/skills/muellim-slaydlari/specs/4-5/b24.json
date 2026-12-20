@@ -1,0 +1,299 @@
+{
+ "n": 24,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Svetofor\" (X.Əlibəyli, şeir)",
+ "slug": "b24-svetofor-4-5-yas",
+ "cover": {
+  "line1": "Svetofor",
+  "line2": "",
+  "size": 58,
+  "sub": "X.Əlibəyli · qırmızı, sarı, yaşıl",
+  "icons": [
+   "vertical_traffic_light",
+   "open_book",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "traffic_light_red",
+   "yellow_circle",
+   "traffic_light_green",
+   "zebra_crossing"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "toy_car",
+   "open_book",
+   "vertical_traffic_light",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Maşın Tez yolda dayanır"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Svetofor nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Rəngləri tanıyırıq",
+    "Piyada keçidi",
+    "Oyun: \"Svetofor\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, svetoforun işığını (qırmızı, sarı, yaşıl) tanıyır; qırmızıda dayanmağı, yaşılda keçməyi deyir; yolda təhlükəsizlik qaydalarına əməl edir.",
+  "materials": "X.Əlibəylinin \"Svetofor\" şeiri olan kitab, oyuncaq maşın, svetofor modeli, qırmızı, sarı, yaşıl dairələr, piyada keçidi (ağ zolaqlar), yol işarələri şəkilləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 9 dəq, Yekun 4 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: svetofor, piyada, keçid, dayanmaq. Həftənin teması: \"Nəqliyyat vasitələri\", \"Yol hərəkəti qaydaları\"."
+ },
+ "motivation": {
+  "title": "Maşın Tez yolda dayanır",
+  "sub": "Qırmızı işıq yanır.",
+  "scene": [
+   "toy_car",
+   "traffic_light_red",
+   "sparkles"
+  ],
+  "bubble": "Qırmızı! Dayanıram.",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tez!\""
+   ],
+   [
+    "Tez soruşur",
+    "\"Niyə dayanıram?\""
+   ],
+   [
+    "Cavabı axtarırıq",
+    "\"Şeirə qulaq asaq!\""
+   ]
+  ],
+  "teacher": "oyuncaq maşını göstərir, svetoforun qarşısında saxlayır.",
+  "child": "maşını salamlayır, svetoforu göstərir.",
+  "notes": "Müəllim: \"Maşın Tez yolda işıq görüb dayanıb. Bu, nə işıqdır? Gəlin, X.Əlibəylinin \\\"Svetofor\\\" şeirinə qulaq asaq.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Svetofor\"",
+  "sub": "X.Əlibəyli. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "vertical_traffic_light",
+    "Svetofor"
+   ],
+   [
+    "zebra_crossing",
+    "Keçid"
+   ],
+   [
+    "person_walking",
+    "Piyada"
+   ]
+  ],
+  "facts": [
+   "Svetoforun üç rəngi var",
+   "Piyada yolu svetoforla keçir"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, svetoforu göstərir.",
+  "child": "dinləyir, svetoforu və keçidi göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şəkillərdən svetoforu və keçidi tapdırın. Müəllim: \"Şeirdə nə deyilir? Hansı rəng dayandırır?\" Cavabları kitabdan yoxlayın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "vertical_traffic_light"
+   ],
+   [
+    "Qırmızı işıqda nə edirik?",
+    "traffic_light_red"
+   ],
+   [
+    "Yaşıl işıqda nə edirik?",
+    "traffic_light_green"
+   ],
+   [
+    "Yolu harada keçirik?",
+    "zebra_crossing"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Svetofor haqqında. 2) Dayanırıq. 3) Keçirik (əvvəl sağa-sola baxırıq). 4) Piyada keçidində."
+ },
+ "more": {
+  "title": "Svetoforun rəngləri",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "traffic_light_red",
+    "Qırmızı",
+    "Dayanırıq."
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "Gözləyirik."
+   ],
+   [
+    "traffic_light_green",
+    "Yaşıl",
+    "Keçirik, baxırıq."
+   ]
+  ],
+  "teacher": "rəngləri göstərir: \"Bu rəngdə nə edirik?\"",
+  "child": "rəngi deyir, hərəkəti göstərir (dayanır, gözləyir, keçir).",
+  "notes": "Söz + jest: qırmızı — əl irəli (dayan); sarı — əl yuxarı (gözlə); yaşıl — əl irəli (keç, amma əvvəl sağa-sola bax). Rənglərin yerini şəkildə göstərin."
+ },
+ "life": {
+  "title": "Küçədə təhlükəsizlik",
+  "sub": "Yolda nə edirik?",
+  "items": [
+   [
+    "zebra_crossing",
+    "Keçid"
+   ],
+   [
+    "children_crossing",
+    "Uşaqlar var"
+   ],
+   [
+    "bus_stop",
+    "Dayanacaq"
+   ],
+   [
+    "police_officer",
+    "Polis"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yolu harada keçirik?\"",
+  "child": "adlandırır: \"Keçiddən keçirik.\"",
+  "notes": "Həftənin teması: \"Yol hərəkəti qaydaları\". Təhlükəsizlik: böyüklə əl-ələ keçirik, yolda oynamırıq, maşına yaxın durmuruq."
+ },
+ "task1": {
+  "title": "Rəngi tap",
+  "sub": "Hansı rəngdə nə edirik?",
+  "corner": "traffic_light_red",
+  "cards": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Dayan!"
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "Gözlə!"
+   ],
+   [
+    "green_circle",
+    "Yaşıl",
+    "Keç!"
+   ]
+  ],
+  "teacher": "rəng dairəsini göstərir: \"Bu rəngdə nə edirik?\"",
+  "child": "rəngi deyir və hərəkəti göstərir.",
+  "notes": "Uşaq rəng dairəsini görəndə düzgün hərəkəti edir. Səhv edərsə, svetofor modelini göstərib birlikdə yoxlayın."
+ },
+ "task2": {
+  "title": "Piyada keçidi",
+  "sub": "Yolu necə keçirik?",
+  "cards": [
+   [
+    "zebra_crossing",
+    "Keçid",
+    "Ağ zolaqlar."
+   ],
+   [
+    "eyes",
+    "Baxırıq",
+    "Sağa və sola."
+   ],
+   [
+    "person_walking",
+    "Keçirik",
+    "Yavaş və sakit."
+   ]
+  ],
+  "teacher": "keçidi göstərir: \"Əvvəl nə edirik?\"",
+  "child": "sağa-sola baxır, yavaş keçir.",
+  "notes": "Döşəməyə ağ zolaqlar çəkin. Uşaqlar sıra ilə keçir: dayanır, baxır, keçir. Yaşıl işıqda belə sağa-sola baxmağı xatırladın."
+ },
+ "game": {
+  "title": "Oyun: \"Svetofor\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "vertical_traffic_light",
+   "toy_car",
+   "zebra_crossing",
+   "person_walking"
+  ],
+  "caption": "Uşaqlar — maşınlar və piyadalar",
+  "steps": [
+   [
+    "\"Yaşıl işıq!\"",
+    "Yavaş-yavaş gedirik."
+   ],
+   [
+    "\"Sarı işıq!\"",
+    "Yerimizdə gözləyirik."
+   ],
+   [
+    "\"Qırmızı işıq!\"",
+    "Dayanıb donuruq."
+   ]
+  ],
+  "rule": "qaçmırıq, rəng kartına diqqət edirik.",
+  "teacher": "rəng kartını göstərir, svetofor rolunu oynayır.",
+  "child": "kartın rənginə görə gedir, gözləyir, dayanır.",
+  "notes": "Əvvəlcə müəllim, sonra uşaqlar svetofor ola bilər. 3 dəfə təkrar edin. Uşaqlar piyada keçidindən yavaş keçir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Şeiri dinlədik",
+    "open_book"
+   ],
+   [
+    "Qırmızı — dayan, sarı — gözlə, yaşıl — keç",
+    "vertical_traffic_light"
+   ],
+   [
+    "Yolu keçiddən keçirik",
+    "zebra_crossing"
+   ],
+   [
+    "Yolda diqqətli oluruq",
+    "eyes"
+   ]
+  ],
+  "question": "Qırmızı işıqda nə edirik?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, svetoforun rənglərini deyir.",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Hansı rəngdə dayanırıq?\" Valideynlərə: uşaqla küçədə svetoforun rənglərini göstərin, yolu keçid olan yerdə keçməyi vərdiş etdirin."
+ },
+ "final": {
+  "line1": "Yolda",
+  "line2": "diqqətli oluruq!",
+  "chant": "\"Qırmızı — dayan, yaşıl — keç, yolda diqqətli ol!\"",
+  "hero": "vertical_traffic_light",
+  "row": [
+   "toy_car",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Maşın Tez deyir: \"İndi bilirəm, svetoforun rəngləri nə deməkdir! Sağ olun!\""
+ }
+}

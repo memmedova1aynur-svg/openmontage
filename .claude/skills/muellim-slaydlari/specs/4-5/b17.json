@@ -1,0 +1,299 @@
+{
+ "n": 17,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Motala, motal\" (saymacalar)",
+ "slug": "b17-motala-motal-4-5-yas",
+ "cover": {
+  "line1": "Motala,",
+  "line2": "motal",
+  "size": 52,
+  "sub": "Saymaca ilə sayırıq, oynayırıq!",
+  "icons": [
+   "hedgehog",
+   "open_hands",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3",
+   "keycap_5"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "open_hands",
+   "kids_in_circle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpi Tikan seçmək istəyir"
+   ],
+   [
+    "Saymaca nədir?",
+    "Barmaqla sayırıq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Birdən beşə qədər",
+    "Dairədə seçirik",
+    "Oyun: \"Kim seçilir?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq saymacanı dinləyir, onun sayma ilə oynandığını anlayır; 1–5 arasında barmaqla sayır; dairədə növbə gözləyir, seçilməyə dözümlü yanaşır.",
+  "materials": "\"Motala, motal\" saymaca kitabı, oyuncaq kirpi, say kartları (1–5), barmaq şəkilləri, dairə üçün ip, həftənin günləri təqvimi.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 9 dəq, Yekun 4 dəq. Saymacaların mətnini kitabdan oxuyun; burada mətn verilmir. Say 1–5 daxilində olsun. Sözlük işi: saymaca, dairə, növbə, seçmək. Həftənin teması: \"Biz qışı sevirik\", həftənin günləri."
+ },
+ "motivation": {
+  "title": "Kirpi Tikan seçmək istəyir",
+  "sub": "Oyuna kim başlasın?",
+  "scene": [
+   "hedgehog",
+   "kids_in_circle",
+   "sparkles"
+  ],
+  "bubble": "Kim başlasın?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tikan!\""
+   ],
+   [
+    "Tikan soruşur",
+    "\"Oyuna kim başlasın?\""
+   ],
+   [
+    "Həll edirik",
+    "\"Saymaca deyək!\""
+   ]
+  ],
+  "teacher": "oyuncaq kirpini göstərir, onun adından danışır.",
+  "child": "kirpini salamlayır, dairəyə yığışır.",
+  "notes": "Müəllim: \"Tikan oyuna başlamaq istəyir, amma hamı istəyir. Bir uşaq saymaca deyir və kimin başlayacağını seçir.\""
+ },
+ "concept": {
+  "title": "Saymaca: \"Motala, motal\"",
+  "sub": "Dinləyirik, təkrar edirik.",
+  "visual": [
+   [
+    "open_book",
+    "Saymacanı dinləyirik"
+   ],
+   [
+    "kids_in_circle",
+    "Dairə"
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Barmaqlar"
+   ],
+   [
+    "clapping_hands",
+    "Əl çalırıq"
+   ]
+  ],
+  "facts": [
+   "Saymaca sayma ilə oynanılan xalq oyunudur",
+   "Saymaca ilə növbə seçilir"
+  ],
+  "teacher": "saymacanı kitabdan ritmlə oxuyur, əl çalır.",
+  "child": "ritmlə əl çalır, tanış sözləri təkrar edir.",
+  "notes": "Saymacanı 2 dəfə oxuyun: ritmi əl çalmaqla və ya addımla göstərin. Uşaqlarla birlikdə yavaş təkrar edin. Müəllim: \"Saymaca bitdi, kim seçildi?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Saymaca nə üçündür?",
+    "kids_in_circle"
+   ],
+   [
+    "Barmaqla neçəyə qədər sayırıq?",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "Növbəni necə seçirik?",
+    "speech_balloon"
+   ],
+   [
+    "Seçilməyən nə edir?",
+    "two_hearts"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Növbə seçmək üçün. 2) Beşə qədər. 3) Saymaca ilə. 4) Növbəsini gözləyir, dostunu alqışlayır."
+ },
+ "more": {
+  "title": "Barmaqla sayırıq",
+  "sub": "Birdən beşə qədər.",
+  "cols": [
+   [
+    "index_pointing_up",
+    "Bir",
+    "Bir barmaq."
+   ],
+   [
+    "victory_hand",
+    "İki",
+    "İki barmaq."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Beş",
+    "Beş barmaq."
+   ]
+  ],
+  "teacher": "barmaqları göstərir, birlikdə sayır.",
+  "child": "barmaqlarını açıb sayır: \"Bir, iki, üç, dörd, beş.\"",
+  "notes": "Hər uşaq öz əlinin barmaqlarını sayır. Sonra yanındakının əlinə baxıb 5 barmağı yoxlayır. Say 5-dən çox olmasın."
+ },
+ "life": {
+  "title": "Həftənin günləri",
+  "sub": "Həftədə neçə gün var?",
+  "items": [
+   [
+    "calendar",
+    "Həftə"
+   ],
+   [
+    "sun",
+    "Gün"
+   ],
+   [
+    "crescent_moon",
+    "Gecə"
+   ],
+   [
+    "kids_in_circle",
+    "Dostlar"
+   ]
+  ],
+  "teacher": "təqvimi göstərir: \"Bu gün hansı gündür?\"",
+  "child": "təqvimdə günü göstərir, adını deyir.",
+  "notes": "Həftənin teması: \"Biz qışı sevirik\". Uşaqlarla bir həftənin günlərini ardıcıl xatırladın (bazar ertəsi, çərşənbə axşamı, çərşənbə, cümə axşamı, cümə, şənbə, bazar). Say 7-yə qədər müəllim tərəfindən aparılır."
+ },
+ "task1": {
+  "title": "Neçə barmaq?",
+  "sub": "Kartı barmaqla uyğunlaşdır.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "keycap_1",
+    "Bir",
+    "Bir barmaq göstər."
+   ],
+   [
+    "keycap_2",
+    "İki",
+    "İki barmaq göstər."
+   ],
+   [
+    "keycap_3",
+    "Üç",
+    "Üç barmaq göstər."
+   ]
+  ],
+  "teacher": "rəqəm kartını göstərir: \"Neçə barmaq?\"",
+  "child": "kartı görür, barmaqlarını göstərir.",
+  "notes": "Sonra kartlar 4 və 5 üçün genişlənir (yalnız müəllim əl ilə göstərir). Səhv edərsə, birlikdə sayırıq."
+ },
+ "task2": {
+  "title": "Dairədə seçirik",
+  "sub": "Növbəni gözləyirik.",
+  "cards": [
+   [
+    "kids_in_circle",
+    "Dairə",
+    "Hamı dairədə."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Saymaca",
+    "Hər söz — bir barmaq."
+   ],
+   [
+    "hedgehog",
+    "Tikan",
+    "Seçilən başlayır."
+   ]
+  ],
+  "teacher": "bir uşağı seçir, saymacanı deyir.",
+  "child": "dairədə durur, hər sözə bir barmağı göstərir.",
+  "notes": "Seçilməyənlər üçün: \"Növbə sonra sənin də olacaq\". Dostunu alqışlayırıq. Dairədə yer sıx olmasın."
+ },
+ "game": {
+  "title": "Oyun: \"Kim seçilir?\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "kids_in_circle",
+   "keycap_3",
+   "keycap_5"
+  ],
+  "caption": "Uşaqlar dairədə, kirpi mərkəzdə",
+  "steps": [
+   [
+    "Dairə qururuq",
+    "Əl-ələ tutub dairə olarıq."
+   ],
+   [
+    "Saymaca deyirik",
+    "Hər sözə bir addım atırıq."
+   ],
+   [
+    "Seçilən çıxır",
+    "Mərkəzə keçib oyuncağı alır."
+   ]
+  ],
+  "rule": "itələmirik, növbəni gözləyirik.",
+  "teacher": "saymacanı deyir, mərkəzə kirpini qoyur.",
+  "child": "dairədə addım atır, seçiləni alqışlayır.",
+  "notes": "Hər dəfə başqa saymaca oxuyun. Seçilən uşaq kirpini götürüb kiçik bir hərəkət göstərir (hoppanır, qollarını yelləyir)."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Saymacanı dinlədik",
+    "open_book"
+   ],
+   [
+    "Beşə qədər saydıq",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "Dairədə növbəni gözlədik",
+    "kids_in_circle"
+   ],
+   [
+    "Həftənin günlərini xatırladıq",
+    "calendar"
+   ]
+  ],
+  "question": "Saymaca nə üçündür?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, barmaqla 1–5 sayır.",
+  "notes": "Refleksiya: \"Saymaca ilə nə etdik? Kimi seçdik?\" Valideynlərə: evdə uşaqla barmaq saymağı və həftənin günlərini xatırlatmağı tövsiyə edin."
+ },
+ "final": {
+  "line1": "Sayırıq,",
+  "line2": "oynayırıq!",
+  "chant": "\"Bir, iki, üç, dörd, beş — saymaca ilə oynayaq!\"",
+  "hero": "hedgehog",
+  "row": [
+   "keycap_5",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Kirpi Tikan deyir: \"İndi bilirəm, növbəni necə seçirlər! Sağ olun!\""
+ }
+}

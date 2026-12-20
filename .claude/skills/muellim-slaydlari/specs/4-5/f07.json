@@ -1,0 +1,300 @@
+{
+ "n": 7,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yan yuvarlanma və qartal duruşu",
+ "slug": "f07-qartal-kimi-cesur-akrobatik-4-5-yas",
+ "cover": {
+  "line1": "Qartal kimi",
+  "line2": "cəsur olaq!",
+  "size": 38,
+  "sub": "Qartal Şahin cəsarət dərsi keçir!",
+  "icons": [
+   "eagle",
+   "mountain",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carnation",
+   "azerbaijan_flag_45",
+   "gym_mat",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "eagle",
+   "light_bulb",
+   "gym_mat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şahin dağdan enir"
+   ],
+   [
+    "İsinmə: \"Qanad çalma\"",
+    "Üç akrobatik hərəkət",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yan yuvarlanma",
+    "Qartal duruşu və qrup",
+    "Oyun: \"Qartal yuvası\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq matda yan yuvarlanır, çömbəlib kiçik \"top\" şəklində yellənir, bir ayaq üstündə qartal duruşunda 3 saniyə dayanır; cəsurluq haqqında danışır.",
+  "materials": "oyuncaq qartal, 3 yumşaq mat, 5 qərənfil şəkli, kiçik bayraq, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Matın uzunluğu 2 m. Uşaq başını yerə dayamır, ehtiyatla yan tərəfə yuvarlanır. Şəhid xatirəsi mövzusunda hörmətli və sadə danışırıq."
+ },
+ "motivation": {
+  "title": "Şahin cəsarət dərsi keçir!",
+  "sub": "Qəhrəmanlarımız cəsur olub.",
+  "scene": [
+   "eagle",
+   "mountain",
+   "carnation"
+  ],
+  "bubble": "Cəsur olmaq üçün güclü və diqqətli olmaq lazımdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şahin: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Cəsurluğu danışırıq",
+    "\"Qəhrəmanları qərənfillə yad edirik.\""
+   ],
+   [
+    "İsinirik",
+    "\"Qanad çalma\": qollar yana, yuxarı."
+   ]
+  ],
+  "teacher": "qartalı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Şahinlə salamlaşır, isinir.",
+  "notes": "İsinmə \"Qanad çalma\": qolları yana açırıq, çiyinləri yavaş fırladırıq, çömbəlib qalxırıq, nəfəs alıb verir."
+ },
+ "concept": {
+  "title": "Üç akrobatik hərəkət",
+  "sub": "Yavaş və ehtiyatla.",
+  "visual": [
+   [
+    "child_rolling",
+    "Yan yuvarlanma"
+   ],
+   [
+    "person_kneeling",
+    "Çömbəlmə"
+   ],
+   [
+    "person_standing",
+    "Qartal duruşu"
+   ],
+   [
+    "gym_mat",
+    "Mat"
+   ]
+  ],
+  "facts": [
+   "Çənəni sinəyə yaxın tuturuq",
+   "Mat üzərində, bir-bir"
+  ],
+  "teacher": "matda hər hərəkəti göstərir.",
+  "child": "baxır, mat yanında təkrar edir.",
+  "notes": "Yan yuvarlanma: mat üzərində uzan, qollar başın üstündə, bədəni düz saxla, yavaş yan tərəfə fırlan. Qartal duruşu: bir ayaq üstündə, qollar yana. Hər hərəkət ən çox 3 dəfə."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şahin kimdir?",
+    "eagle"
+   ],
+   [
+    "Qərənfil nəyin rəmzidir?",
+    "carnation"
+   ],
+   [
+    "Matda nə edirik?",
+    "child_rolling"
+   ],
+   [
+    "Bayrağı necə qoruyuruq?",
+    "azerbaijan_flag_45"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qartal. 2) Xatirənin, hörmətin. 3) Yan yuvarlanırıq. 4) Hörmət edirik."
+ },
+ "more": {
+  "title": "Cəsarət qaydaları",
+  "sub": "Cəsur uşaq ehtiyatlıdır.",
+  "cols": [
+   [
+    "raised_hand",
+    "Qollar",
+    "Başın üstündə düz."
+   ],
+   [
+    "person_standing",
+    "Bədən",
+    "Düz və möhkəm."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit və dərin."
+   ]
+  ],
+  "teacher": "qaydaları göstərir.",
+  "child": "durub düz duruşu göstərir.",
+  "notes": "Mat üstündə yalnız bir uşaq olur. Qorxan uşağı məcbur etmirik, yan-yana oturub izləyir."
+ },
+ "life": {
+  "title": "Qərənfil — xatirə gülü",
+  "sub": "Qəhrəmanlarımızı yad edirik.",
+  "items": [
+   [
+    "carnation",
+    "Qərənfil"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "red_heart",
+    "Hörmət"
+   ],
+   [
+    "flexed_biceps",
+    "Güc"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qəhrəmanlara hörmət necə edilir?\"",
+  "child": "şəklə baxır, fikir bildirir.",
+  "notes": "Tərbiyəvi an: Vətənimizi qoruyanları yad edirik. Mətn hörmətli, sadə, siyasi şərhsiz olsun."
+ },
+ "task1": {
+  "title": "Yan yuvarlanma",
+  "sub": "Matda yavaş fırlanırıq.",
+  "corner": "eagle",
+  "cards": [
+   [
+    "gym_mat",
+    "Mata uzan",
+    "Qollar başın üstündə."
+   ],
+   [
+    "child_rolling",
+    "Yuvarlan",
+    "Yavaş yana fırlan."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Qalx və əl çal."
+   ]
+  ],
+  "teacher": "mat yanında durub nümunə verir, ehtiyat edir.",
+  "child": "matda 2 dəfə yan yuvarlanır.",
+  "notes": "Uşaq saatın əqrəbi istiqamətində, sonra əks yönə. Başı yerə dayamır. Sayırıq: \"Bir, iki!\""
+ },
+ "task2": {
+  "title": "Qartal duruşu",
+  "sub": "Bir ayaq üstündə dayan.",
+  "cards": [
+   [
+    "person_standing",
+    "Qartal duruşu",
+    "Bir ayaq üstündə dur."
+   ],
+   [
+    "raised_hand",
+    "Qanad aç",
+    "Qollar yana, 3 saniyə."
+   ],
+   [
+    "person_kneeling",
+    "Çömbəl",
+    "Kiçik top ol."
+   ]
+  ],
+  "teacher": "sayır: \"Bir, iki, üç!\"",
+  "child": "bir ayaq üstündə 3 saniyə dayanır, sonra çömbəlir.",
+  "notes": "Tarazlığı itirən uşaq divara və ya müəllimə söykənir. Ayaqları növbə ilə dəyişirik."
+ },
+ "game": {
+  "title": "Oyun: \"Qartal yuvası\"",
+  "sub": "Mat üstündə · 4 dəqiqə",
+  "scene": [
+   "eagle",
+   "mountain",
+   "gym_mat",
+   "carnation"
+  ],
+  "caption": "Mat — yuva, qərənfil — cəsur qartal mükafatı",
+  "steps": [
+   [
+    "Uçuş",
+    "Qanad kimi qolları aç."
+   ],
+   [
+    "Yuvaya",
+    "Matın üstündə yan yuvarlan."
+   ],
+   [
+    "Mükafat",
+    "Qərənfil şəklini götür."
+   ]
+  ],
+  "rule": "növbə gözləyirik, matda bir uşaq olur.",
+  "teacher": "mükafat qərənfillərini paylayır.",
+  "child": "uçub yuvaya enir, qərənfil alır.",
+  "notes": "Hər uşağa 1 kağız qərənfil. Hamı birlikdə 5-ə qədər sayır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yan yuvarlandıq",
+    "child_rolling"
+   ],
+   [
+    "Qartal duruşunda dayandıq",
+    "person_standing"
+   ],
+   [
+    "Cəsur olmağı öyrəndik",
+    "flexed_biceps"
+   ],
+   [
+    "Qəhrəmanları yad etdik",
+    "carnation",
+    "azerbaijan_flag_45"
+   ]
+  ],
+  "question": "Cəsur uşaq necə olur?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, cavab verir.",
+  "notes": "Sakitləşdirmə: \"Qartal dağda\" — uşaqlar oturub qolları sinədə çarpazlayır, 3 dəfə sakit nəfəs alır, bir dəqiqə sükut saxlayır."
+ },
+ "final": {
+  "line1": "Sən cəsur",
+  "line2": "qartalsan!",
+  "chant": "\"Qanad aç, uç, cəsur ol, Vətəni sev!\"",
+  "hero": "eagle",
+  "row": [
+   "carnation",
+   "azerbaijan_flag_45",
+   "clapping_hands"
+  ],
+  "notes": "Şahin: \"Cəsarət dərsi bitdi! Sabah yenə görüşərik.\""
+ }
+}

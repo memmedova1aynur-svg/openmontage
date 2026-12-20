@@ -1,0 +1,304 @@
+{
+ "n": 16,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Zaman: səhər–günorta",
+ "slug": "r16-zaman-seher-gunorta-4-5-yas",
+ "cover": {
+  "line1": "Səhər",
+  "line2": "və günorta",
+  "size": 48,
+  "sub": "Ördək Qaqa gününü bölür!",
+  "icons": [
+   "duck",
+   "sunrise",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "toothbrush",
+   "bowl_with_spoon",
+   "sun",
+   "fork_and_knife_with_plate"
+  ],
+  "deco": "alarm_clock"
+ },
+ "plan": {
+  "icons": [
+   "duck",
+   "light_bulb",
+   "sunrise",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qaqa oyanır"
+   ],
+   [
+    "Səhər nədir?",
+    "Günorta nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Səhər işləri",
+    "Günorta işləri",
+    "Oyun: \"Günəş yüksəlir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq gün hissələrini (səhər, günorta) ayırır; \"səhər\", \"günorta\" sözlərini işlədir; hər vaxt üçün 2–3 iş deyir: \"Səhər dişimizi təmizləyirik.\"",
+  "materials": "oyuncaq ördək, səhər və günorta şəkilləri, diş fırçası, boşqab, qaşıq, saat, günəş şəkli, yastıq.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Səhər — gün başlayır, günorta — günəş yuxarıdadır. Söz + hərəkət: səhər — gözlərimizi ovuşdururuq, günorta — qollar yuxarı. Təhlükəsizlik: oyunda qaçmırıq; diş fırçasını ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Ördək Qaqa oyandı!",
+  "sub": "Günəş doğur, gün başlayır.",
+  "scene": [
+   "duck",
+   "sunrise",
+   "alarm_clock"
+  ],
+  "bubble": "Səhərin xeyir, uşaqlar!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Səhərin xeyir, Qaqa!\""
+   ],
+   [
+    "Günəşə baxırıq",
+    "Səhər günəş yeni doğur."
+   ],
+   [
+    "Soruşuruq",
+    "\"Səhər nə edirik?\""
+   ]
+  ],
+  "teacher": "ördəyi göstərir, günəş şəklini aşağıdan qaldırır.",
+  "child": "salam verir, günəşi göstərir.",
+  "notes": "Müəllim: \"Qaqa yuxudan oyandı. İndi səhərdir. Günəş yeni doğur. Biz də səhər oyanırıq.\""
+ },
+ "concept": {
+  "title": "Səhər və günorta",
+  "sub": "Günəş yüksəlir.",
+  "corner": "duck",
+  "visual": [
+   [
+    "sunrise",
+    "Səhər"
+   ],
+   [
+    "sun",
+    "Günorta"
+   ],
+   [
+    "toothbrush",
+    "Dişlər"
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Nahar"
+   ]
+  ],
+  "facts": [
+   "Səhər — gün yeni başlayır",
+   "Günorta — günəş yuxarıdadır"
+  ],
+  "teacher": "günəş şəklini aşağıdan yuxarı qaldırır, hər vaxtı deyir.",
+  "child": "\"səhər\", \"günorta\" deyir, günəşi göstərir.",
+  "notes": "Əsas sözlər: SƏHƏR, GÜNORTA, NƏ VAXT? Vaxtlar ardıcıldır: əvvəl səhər, sonra günorta. Hər vaxtı iş + söz + şəkillə birləşdirin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dişi nə vaxt yuyuruq?",
+    "toothbrush"
+   ],
+   [
+    "Səhər yeməyi nə vaxtdır?",
+    "bowl_with_spoon"
+   ],
+   [
+    "Günəş nə vaxt yuxarıdadır?",
+    "sun"
+   ],
+   [
+    "Nahar nə vaxtdır?",
+    "fork_and_knife_with_plate"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "2–4 sözlük cavab verir.",
+  "notes": "Cavablar: 1) Səhər; 2) Səhər; 3) Günorta; 4) Günorta. Uşaq səhv edəndə günəşin yerini göstərin."
+ },
+ "more": {
+  "title": "Qaqanın günü",
+  "sub": "Əvvəl səhər, sonra günorta.",
+  "cols": [
+   [
+    "alarm_clock",
+    "Oyanırıq",
+    "Səhər erkən oyanırıq."
+   ],
+   [
+    "bowl_with_spoon",
+    "Səhər yeməyi",
+    "Səhər çox xoş olur."
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Nahar",
+    "Günorta nahar edirik."
+   ]
+  ],
+  "teacher": "şəkilləri ardıcıl düzür, hər birini danışır.",
+  "child": "hansı vaxtda nə etdiyini deyir.",
+  "notes": "Ardıcıllıq: oyanmaq, səhər yeməyi, günorta nahar. Uşaq şəkilləri soldan sağa düzür."
+ },
+ "life": {
+  "title": "Bağçada səhər və günorta",
+  "sub": "Biz nə edirik?",
+  "items": [
+   [
+    "backpack",
+    "Bağçaya gəlirik"
+   ],
+   [
+    "hugging_face",
+    "Salamlaşırıq"
+   ],
+   [
+    "fork_and_knife",
+    "Nahar edirik"
+   ],
+   [
+    "pillow",
+    "Yatmağa hazırlaşırıq"
+   ]
+  ],
+  "teacher": "bağça gününü danışır: \"Səhər gəlirik. Günorta nahar edirik.\"",
+  "child": "hansı işin hansı vaxtda olduğunu deyir.",
+  "notes": "Qrupun real rejiminə görə danışın. Səhər — salamlaşma və oyun; günorta — nahar. Təxmini vaxt: nahar saat 12 radələrində."
+ },
+ "task1": {
+  "title": "Səhər, yoxsa günorta?",
+  "sub": "İşi vaxta qoş.",
+  "corner": "duck",
+  "cards": [
+   [
+    "toothbrush",
+    "Dişlər",
+    "Səhər, yoxsa günorta?"
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Nahar",
+    "Səhər, yoxsa günorta?"
+   ],
+   [
+    "bowl_with_spoon",
+    "Yemək",
+    "Səhər, yoxsa günorta?"
+   ]
+  ],
+  "teacher": "hər şəkli göstərib sual verir.",
+  "child": "şəkli səhər və ya günorta tərəfinə qoyur.",
+  "notes": "Cavablar: diş fırçası — səhər; nahar — günorta; səhər yeməyi (bowl) — səhər. Hər uşaq bir şəkil qoyur."
+ },
+ "task2": {
+  "title": "Günü düz",
+  "sub": "Şəkillər ardıcıl olsun.",
+  "cards": [
+   [
+    "alarm_clock",
+    "Birinci",
+    "Qaqa oyanır."
+   ],
+   [
+    "bowl_with_spoon",
+    "İkinci",
+    "Səhər yeməyi."
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Üçüncü",
+    "Günorta nahar."
+   ]
+  ],
+  "teacher": "qarışıq şəkillər verir: \"Gün necə keçdi?\"",
+  "child": "şəkilləri ardıcıl düzür, danışır.",
+  "notes": "Sıra: oyanma, səhər yeməyi, nahar. Uşaq üç şəkli düzür, hər birini 2–3 sözlə deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Günəş yüksəlir\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "sunrise",
+   "sun",
+   "duck",
+   "child"
+  ],
+  "caption": "Uşaqlar — günəş şüaları",
+  "steps": [
+   [
+    "\"Səhər!\"",
+    "Çömbəlib yavaş-yavaş qalxırıq."
+   ],
+   [
+    "\"Günorta!\"",
+    "Ayaq üstə, qollar yuxarı."
+   ],
+   [
+    "Qaqa yoxlayır",
+    "Düz edənə üzünü göstərir."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, bir-birimizə dəymirik.",
+  "teacher": "\"səhər\" və \"günorta\" komandası verir.",
+  "child": "komandaya görə hərəkət edir.",
+  "notes": "4 dəfə təkrar edin, komandanın ardıcıllığını dəyişin. Sonda uşaq komanda verir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Səhər — gün başlayır",
+    "sunrise",
+    "toothbrush"
+   ],
+   [
+    "Günorta — günəş yuxarıda",
+    "sun",
+    "fork_and_knife_with_plate"
+   ],
+   [
+    "Gün ardıcıl keçir",
+    "alarm_clock",
+    "bowl_with_spoon"
+   ],
+   [
+    "Qaqanın günü",
+    "duck",
+    "sun"
+   ]
+  ],
+  "question": "Səhər nə edirik, günorta nə edirik?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, şəkilləri göstərir.",
+  "notes": "Cavab: səhər — oyanırıq, diş yuyuruq; günorta — nahar edirik. Valideynlərə: evdə gün hissələrini söhbətdə işlətsinlər."
+ },
+ "final": {
+  "line1": "Səhəri də, günortanı da",
+  "line2": "bilirəm!",
+  "chant": "\"Səhər — diş yuyuruq, günorta — nahar edirik!\"",
+  "hero": "duck",
+  "row": [
+   "sunrise",
+   "sun",
+   "alarm_clock"
+  ],
+  "notes": "Ördək Qaqa deyir: \"Gününüz xeyir! Hər vaxtın öz işi var.\""
+ }
+}

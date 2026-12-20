@@ -1,0 +1,301 @@
+{
+ "n": 30,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Köçəri quşlar",
+ "slug": "e30-kocheri-quslar-4-5-yas",
+ "cover": {
+  "line1": "Köçəri",
+  "line2": "quşlar",
+  "size": 50,
+  "sub": "Leylək Ləklək isti ölkəyə yola düşür!",
+  "icons": [
+   "stork",
+   "swallow_bird",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "wild_geese_flying",
+   "crane_bird",
+   "flamingo",
+   "sun"
+  ],
+  "deco": "feather"
+ },
+ "plan": {
+  "icons": [
+   "stork",
+   "light_bulb",
+   "wild_geese_flying",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Leylək Ləklək gəldi"
+   ],
+   [
+    "Köçəri quşlar kimdir?",
+    "Quşlar niyə uçur?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Hara uçurlar?",
+    "Köçəri, yoxsa qışlayan?",
+    "Oyun: \"Leyləklər uçur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq köçəri quşların (leylək, qaranquş, durna, qaz) qışda isti ölkəyə uçduğunu, yazda geri qayıtdığını deyir; köçəri və qışlayan quşu fərqləndirir; \"Quşlar köçür, çünki ...\" cümləsini qurur.",
+  "materials": "oyuncaq leylək (və ya şəkli), köçəri və qışlayan quşların şəkilləri, fəsil şəkilləri (qış, yaz), xəritə şəkli, halqalar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Oyunda qanadları yan-yana dəymədən açırıq, yavaş uçuruq. Quşlara uzaqdan baxırıq. Bu həftə \"Ana quşun yuxusu\" hekayəsi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Leylək Ləklək gəldi!",
+  "sub": "Niyə yola düşür?",
+  "scene": [
+   "stork",
+   "sun",
+   "nest_with_eggs"
+  ],
+  "bubble": "Qəl-qəl! Qış gəlir, uçuram!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ləklək: \"Qəl-qəl, salam!\""
+   ],
+   [
+    "Nə edir?",
+    "\"İsti ölkəyə uçuram.\""
+   ],
+   [
+    "Sual",
+    "\"Niyə uçuram?\""
+   ]
+  ],
+  "teacher": "leyləyi göstərir, yuvanı və günəşi göstərir.",
+  "child": "leylək kimi qanad açır, sual verir.",
+  "notes": "Müəllim: \"Ləklək qışda uzaq, isti ölkəyə uçur. Gəlin, niyə uçduğunu öyrənək!\""
+ },
+ "concept": {
+  "title": "Köçəri quşlar kimdir?",
+  "sub": "Qışda uçub gedənlər.",
+  "visual": [
+   [
+    "stork",
+    "Leylək"
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş"
+   ],
+   [
+    "crane_bird",
+    "Durna"
+   ],
+   [
+    "wild_geese_flying",
+    "Qazlar"
+   ]
+  ],
+  "facts": [
+   "Köçəri quşlar qışda isti ölkəyə uçur",
+   "Yazda yuvalarına qayıdırlar"
+  ],
+  "teacher": "şəkli göstərir, adını deyir: \"Bu quş köçür.\"",
+  "child": "adı deyir, qanad açıb göstərir.",
+  "notes": "Əsas sözlər: KÖÇMƏK, ƏSMƏK, QAYITMAQ. Nümunə: \"Leylək yazda qayıdır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ləklək kimdir?",
+    "stork"
+   ],
+   [
+    "Köçəri quşlar niyə uçur?",
+    "snowflake"
+   ],
+   [
+    "Quşlar haraya uçur?",
+    "sun"
+   ],
+   [
+    "Hansı fəsildə qayıdırlar?",
+    "spring_blossom_tree"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümləyə yönəldir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Leylək. 2) Soyuqdur, yem azdır. 3) İsti ölkəyə. 4) Yazda."
+ },
+ "more": {
+  "title": "Quşlar necə uçur?",
+  "sub": "Uzun yol.",
+  "cols": [
+   [
+    "wild_geese_flying",
+    "Dəstə ilə",
+    "Qazlar cərgə ilə uçur."
+   ],
+   [
+    "right_arrow",
+    "İsti ölkəyə",
+    "Qışda uzağa uçurlar."
+   ],
+   [
+    "spring_blossom_tree",
+    "Yazda",
+    "Geri qayıdırlar."
+   ]
+  ],
+  "teacher": "şəkli göstərir, əli ilə uçuş cərgəsini çəkir.",
+  "child": "əli ilə quşların yolunu göstərir.",
+  "notes": "Sözlər: dəstə, cərgə, uzaq. Uşaqlar qolları ilə cərgə yaradır, amma toqquşmurlar."
+ },
+ "life": {
+  "title": "Köçəri quşun yuvası",
+  "sub": "Yuva yerində qalır.",
+  "items": [
+   [
+    "stork",
+    "Leylək"
+   ],
+   [
+    "nest_with_eggs",
+    "Yuva"
+   ],
+   [
+    "house",
+    "Evin damı"
+   ],
+   [
+    "spring_blossom_tree",
+    "Yaz"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Leylək yuvanı dama qurur.\"",
+  "child": "şəkli adlandırır, yazda gələcəyini deyir.",
+  "notes": "Uşaq: \"Leylək yazda gələcək.\" Yuvaya yaxınlaşmırıq, uzaqdan baxırıq."
+ },
+ "task1": {
+  "title": "Hara uçurlar?",
+  "sub": "Fəsillərə baxaq.",
+  "corner": "stork",
+  "cards": [
+   [
+    "snowflake",
+    "Qış",
+    "Cənuba uçurlar."
+   ],
+   [
+    "sun",
+    "İsti ölkə",
+    "Yem çoxdur."
+   ],
+   [
+    "spring_blossom_tree",
+    "Yaz",
+    "Geri qayıdırlar."
+   ]
+  ],
+  "teacher": "şəkilləri sıra ilə qoyur: \"Əvvəl nə olur?\"",
+  "child": "hadisələri düz ardıcıllıqla düzür.",
+  "notes": "Uşaq: \"Qışda quş isti yerə uçur.\" Üç şəkli ardıcıllıqla birlikdə düzün."
+ },
+ "task2": {
+  "title": "Köçəri, yoxsa qışlayan?",
+  "sub": "Quşu seç.",
+  "cards": [
+   [
+    "swallow_bird",
+    "Qaranquş",
+    "Köçəridir."
+   ],
+   [
+    "sparrow",
+    "Sərçə",
+    "Qışlayandır."
+   ],
+   [
+    "stork",
+    "Leylək",
+    "Köçəridir."
+   ]
+  ],
+  "teacher": "quşu göstərir: \"Bu qışda qalır?\"",
+  "child": "köçəri və ya qışlayan olduğunu deyir.",
+  "notes": "Uşaq: \"Sərçə qışda qalır.\" Dərsin əvvəlindəki e29 mövzusunu qısaca xatırladın."
+ },
+ "game": {
+  "title": "Oyun: \"Leyləklər uçur\"",
+  "sub": "Cənuba uç, yazda qayıt! · 4–5 dəqiqə",
+  "scene": [
+   "stork",
+   "wild_geese_flying",
+   "nest_with_eggs",
+   "sun"
+  ],
+  "caption": "Halqa — yuva, otağın o başı — isti ölkə",
+  "steps": [
+   [
+    "Cərgəyə düzül",
+    "Qanadlar yan-yana açıq."
+   ],
+   [
+    "Cənuba uç",
+    "Otağın o başına."
+   ],
+   [
+    "Yazda qayıt",
+    "Öz yuvana (halqaya)."
+   ]
+  ],
+  "rule": "yan-yana dəymirik, yavaş uçuruq.",
+  "teacher": "işarə verir: \"Qış!\", \"Yaz!\"",
+  "child": "cərgə ilə uçur, yuvasına qayıdır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Sonda Ləklək: \"Evə sağ-salamat gəldim!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Köçəri quşlar: leylək, qaranquş, durna, qaz",
+    "stork",
+    "swallow_bird"
+   ],
+   [
+    "Qışda isti ölkəyə uçurlar",
+    "sun"
+   ],
+   [
+    "Yazda geri qayıdırlar",
+    "nest_with_eggs"
+   ],
+   [
+    "Qışlayanlar: sərçə, göyərçin",
+    "sparrow",
+    "dove"
+   ]
+  ],
+  "question": "Köçəri quşlar niyə uçur?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Leylək nə vaxt uçur? Nə vaxt qayıdır?\" Yazda leylək görsələr, bizə danışmağı tapşırın."
+ },
+ "final": {
+  "line1": "Quşlar yazda",
+  "line2": "qayıdır!",
+  "chant": "\"Qışda uçur, yazda qayıdır — leylək, qaranquş, durna!\"",
+  "hero": "stork",
+  "row": [
+   "swallow_bird",
+   "nest_with_eggs",
+   "clapping_hands"
+  ],
+  "notes": "Ləklək sevinir: \"Qəl-qəl! Yazda yenə görüşərik!\""
+ }
+}

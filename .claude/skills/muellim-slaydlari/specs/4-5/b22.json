@@ -1,0 +1,300 @@
+{
+ "n": 22,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Tülkü tülkü tünbəki\" (nağıl)",
+ "slug": "b22-tulku-tulku-tunbeki-4-5-yas",
+ "cover": {
+  "line1": "Tülkü tülkü",
+  "line2": "tünbəki",
+  "size": 46,
+  "sub": "Nağıl · tülkü kimdir?",
+  "icons": [
+   "fox",
+   "open_book",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "paw_prints",
+   "deciduous_tree",
+   "teapot",
+   "spoon"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "fox",
+   "open_book",
+   "teapot",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tülkü Qırmızı qonaq çağırır"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Tülkü necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qab-qacaq tanıyırıq",
+    "Evdə təhlükəsizlik",
+    "Oyun: \"Tülkünün izi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir, tülkünü təsvir edir (qırmızı, qalın quyruqlu); evdə istifadə olunan qab-qacağın adlarını deyir; elektrik əşyalarına toxunmamağı öyrənir.",
+  "materials": "\"Tülkü tülkü tünbəki\" nağılı olan kitab, oyuncaq tülkü, qab-qacaq şəkilləri (qaşıq, çaydan, fincan, nəlbəki), uşaq qabları, tülkü izləri, elektrik çaynik şəkli.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 9 dəq, Yekun 4 dəq. Nağılı kitabdan ifadəli danışın; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: tülkü, quyruq, çaydan, fincan. Həftənin teması: \"Qab-qacaq\", \"Elektrik əşyaları\"."
+ },
+ "motivation": {
+  "title": "Tülkü Qırmızı qonaq çağırır",
+  "sub": "Stol hazırdır.",
+  "scene": [
+   "fox",
+   "teapot",
+   "sparkles"
+  ],
+  "bubble": "Gəlin, çay içək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qırmızı!\""
+   ],
+   [
+    "Qırmızı soruşur",
+    "\"Süfrəyə nə qoyaq?\""
+   ],
+   [
+    "Cavabı axtarırıq",
+    "\"Əvvəl nağıla qulaq asaq!\""
+   ]
+  ],
+  "teacher": "oyuncaq tülkünü göstərir, onun adından danışır.",
+  "child": "tülkünü salamlayır, süfrəyə qab qoyur.",
+  "notes": "Müəllim: \"Tülkü Qırmızı qonaq çağırır, amma əvvəl nağıl dinləmək istəyir. Gəlin, \\\"Tülkü tülkü tünbəki\\\" nağılını dinləyək.\""
+ },
+ "concept": {
+  "title": "Nağıl: tülkü tülkü tünbəki",
+  "sub": "Diqqətlə dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "fox",
+    "Tülkü"
+   ],
+   [
+    "paw_prints",
+    "İzlər"
+   ],
+   [
+    "deciduous_tree",
+    "Meşə"
+   ]
+  ],
+  "facts": [
+   "Nağılın qəhrəmanı tülküdür",
+   "Tülkü meşədə yaşayır"
+  ],
+  "teacher": "nağılı kitabdan ifadəli danışır, səsini dəyişir.",
+  "child": "dinləyir, tülkünü və meşəni şəkildə göstərir.",
+  "notes": "Nağılı 2 dəfə danışın: əvvəl dinləsinlər, sonra şəkillərlə. Hadisələri kitabdakı ardıcıllıqla xatırladın. Müəllim: \"Nağılda tülkü nə etdi?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağıl kim haqqındadır?",
+    "fox"
+   ],
+   [
+    "Tülkü harada yaşayır?",
+    "deciduous_tree"
+   ],
+   [
+    "Tülkünün quyruğu necədir?",
+    "fox"
+   ],
+   [
+    "Tülkü iz qoyur?",
+    "paw_prints"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Tülkü haqqında. 2) Meşədə. 3) Uzun və qalın. 4) \"Bəli, pəncə izi.\" Nağıl hadisələrini kitabdakı mətnə görə yoxlayın."
+ },
+ "more": {
+  "title": "Tülkü necədir?",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "fox",
+    "Tülkü",
+    "Qırmızıtük və cəlddir."
+   ],
+   [
+    "paw_prints",
+    "İz",
+    "Pəncələri iz qoyur."
+   ],
+   [
+    "deciduous_tree",
+    "Meşə",
+    "Tülkü orada yaşayır."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Tülkü necədir?\"",
+  "child": "\"Qalın quyruq\" deyir, əli ilə göstərir.",
+  "notes": "Söz + jest: quyruq — əl arxada yellənir; cəld — yerində yüngül addımlayır; iz — barmaq ucu masaya toxunur."
+ },
+ "life": {
+  "title": "Evdə qab-qacaq",
+  "sub": "Süfrə nə ilə qurulur?",
+  "items": [
+   [
+    "spoon",
+    "Qaşıq"
+   ],
+   [
+    "teapot",
+    "Çaydan"
+   ],
+   [
+    "frying_pan",
+    "Tava"
+   ],
+   [
+    "cooking_pot",
+    "Qazan"
+   ]
+  ],
+  "teacher": "qabı göstərir: \"Bu nədir? Nə üçündür?\"",
+  "child": "adlandırır: \"Bu — qaşıqdır. Şorba içirik.\"",
+  "notes": "Həftənin teması: \"Qab-qacaq\". Uşaq bildiyi qabı real göstərə bilər. Qab sözlərinin cəmini də işlədin (qaşıqlar, fincanlar)."
+ },
+ "task1": {
+  "title": "Süfrə qururuq",
+  "sub": "Qabı yerinə qoy.",
+  "corner": "fox",
+  "cards": [
+   [
+    "teapot",
+    "Çaydan",
+    "Çay dəmlənir."
+   ],
+   [
+    "teacup_without_handle",
+    "Fincan",
+    "Çay içirik."
+   ],
+   [
+    "saucer",
+    "Nəlbəki",
+    "Fincanın altına."
+   ]
+  ],
+  "teacher": "qabı göstərir: \"Bunu hara qoyaq?\"",
+  "child": "qabı masaya qoyur: \"Fincan — nəlbəkinin üstünə.\"",
+  "notes": "Qırılmayan uşaq qablarından istifadə edin. Uşaq hər qabın adını və yerini deyir. Səhv edərsə, birlikdə yoxlayın."
+ },
+ "task2": {
+  "title": "Elektrik əşyaları",
+  "sub": "Böyüklər istifadə edir.",
+  "cards": [
+   [
+    "electric_kettle",
+    "Çaynik",
+    "Elektriklə qaynayır."
+   ],
+   [
+    "refrigerator",
+    "Soyuducu",
+    "Yeməyi soyudur."
+   ],
+   [
+    "warning",
+    "Diqqət!",
+    "Əl vurmuruq."
+   ]
+  ],
+  "teacher": "əşyanı göstərir: \"Buna əl vururuq?\"",
+  "child": "\"Xeyr, əl vurmuruq\" deyir, əlini geri çəkir.",
+  "notes": "Təhlükəsizlik: elektrik əşyalarına, rozetkaya, isti çaynikə uşaqlar əl vurmur, böyüklərdən kömək istəyir. Bunu mütləq vurğulayın."
+ },
+ "game": {
+  "title": "Oyun: \"Tülkünün izi\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "fox",
+   "paw_prints",
+   "deciduous_tree",
+   "teapot"
+  ],
+  "caption": "Kağız izlər meşə yolunu göstərir",
+  "steps": [
+   [
+    "\"Tülkü gəzir!\"",
+    "İzlərin üstü ilə yavaş gedirik."
+   ],
+   [
+    "\"Qab tap!\"",
+    "İzin sonunda qab şəklini tapırıq."
+   ],
+   [
+    "\"Süfrəyə!\"",
+    "Qabı masaya qoyuruq."
+   ]
+  ],
+  "rule": "qaçmırıq, izləri bir-bir basırıq.",
+  "teacher": "izləri döşəyir, qab şəkillərini gizlədir.",
+  "child": "izlərlə gedir, qabı tapıb adını deyir.",
+  "notes": "İzlər döşəməyə yapışdırılsın ki, sürüşməsin. Hər dəfə başqa qab gizlədin. Sonda tülkü qonağı süfrəyə dəvət edir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Nağılı dinlədik",
+    "open_book"
+   ],
+   [
+    "Tülkü qırmızı və qalın quyruqludur",
+    "fox"
+   ],
+   [
+    "Qab-qacağı tanıdıq",
+    "spoon",
+    "teapot"
+   ],
+   [
+    "Elektrik əşyalarına toxunmuruq",
+    "warning"
+   ]
+  ],
+  "question": "Evdə hansı əşyalara əl vurmuruq?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, bir qabın adını deyir.",
+  "notes": "Refleksiya: \"Nağıl kim haqqında idi? Süfrəyə nə qoyduq?\" Valideynlərə: evdə uşaqla birlikdə süfrə düzün, elektrik əşyaları haqqında qaydaları xatırladın."
+ },
+ "final": {
+  "line1": "Süfrəni",
+  "line2": "birlikdə qururuq!",
+  "chant": "\"Qaşıq, fincan, çaydan — süfrə olsun şadlan!\"",
+  "hero": "fox",
+  "row": [
+   "teapot",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Tülkü Qırmızı deyir: \"İndi bilirəm, süfrəyə nə qoyulur! Sağ olun!\""
+ }
+}

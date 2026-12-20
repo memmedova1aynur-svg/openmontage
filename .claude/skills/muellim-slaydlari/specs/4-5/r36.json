@@ -1,0 +1,304 @@
+{
+ "n": 36,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Zaman anlayışlarının möhkəmləndirilməsi",
+ "slug": "r36-zaman-anlayislarinin-mohkemlendirilmesi-4-5-yas",
+ "cover": {
+  "line1": "Zaman",
+  "line2": "anlayışları",
+  "size": 46,
+  "sub": "Bayquş Bilgə günün hissələrini sayır!",
+  "icons": [
+   "owl",
+   "alarm_clock",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sunrise",
+   "sun",
+   "sunset",
+   "night_with_stars"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "light_bulb",
+   "alarm_clock",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bilgənin saatı"
+   ],
+   [
+    "Günün hissələri",
+    "Dünən, bu gün, sabah",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Günün hissəsini tap",
+    "Dünən, bu gün, sabah",
+    "Oyun: \"Bayquş yatır, oyanır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq günün hissələrini (səhər, günorta, axşam, gecə) sırası ilə deyir; \"dünən\", \"bu gün\", \"sabah\" sözlərini işlədir; gündəlik işləri vaxtına görə seçir.",
+  "materials": "oyuncaq bayquş, zəngli saat, səhər, günorta, axşam və gecə şəkilləri, işlərin şəkilləri (diş fırçası, nahar, yatmaq), təqvim, şar.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Bu mövzu 16 və 17-ci mövzuların möhkəmləndirilməsidir. 1 İyun uşaqlar günü və 28 May yaxınlaşır, onları qısa xatırlayın. Təhlükəsizlik: çömbəlib yatanda yıxılmırıq; oyunda qaçmırıq; saatın zəngini yüksək səslə qoymuruq."
+ },
+ "motivation": {
+  "title": "Bayquş Bilgə gəldi!",
+  "sub": "Bilgənin saatı var.",
+  "scene": [
+   "owl",
+   "alarm_clock",
+   "sunrise"
+  ],
+  "bubble": "İndi günün hansı vaxtıdır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Bilgə!\""
+   ],
+   [
+    "Saata baxırıq",
+    "Zəng çalır."
+   ],
+   [
+    "Düşünürük",
+    "\"Hansı vaxtdır?\""
+   ]
+  ],
+  "teacher": "bayquşu və saatı göstərir.",
+  "child": "saata baxır, vaxtı təxmin edir.",
+  "notes": "Müəllim: \"Bilgə gecə oyaq olur, gündüz yatır. Biz isə səhər oyanırıq. Bilgə günün hissələrini bilmək istəyir. Gəlin, ona kömək edək.\""
+ },
+ "concept": {
+  "title": "Günün hissələri",
+  "sub": "Gün dörd hissəyə bölünür.",
+  "corner": "owl",
+  "visual": [
+   [
+    "sunrise",
+    "Səhər"
+   ],
+   [
+    "sun",
+    "Günorta"
+   ],
+   [
+    "sunset",
+    "Axşam"
+   ],
+   [
+    "night_with_stars",
+    "Gecə"
+   ]
+  ],
+  "facts": [
+   "Səhər, günorta, axşam, gecə",
+   "Dünən, bu gün, sabah"
+  ],
+  "teacher": "günün hissələrini göstərib işlərini deyir.",
+  "child": "hissələri sırası ilə deyir.",
+  "notes": "Əsas sözlər: SƏHƏR, GÜNORTA, AXŞAM, GECƏ, DÜNƏN, BU GÜN, SABAH. Hər hissə üçün bir iş: səhər — diş fırçası, günorta — nahar, axşam — ailə, gecə — yuxu."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Səhər nə edirik?",
+    "toothbrush"
+   ],
+   [
+    "Günorta nə yeyirik?",
+    "bowl_with_spoon"
+   ],
+   [
+    "Gecə nə edirik?",
+    "bed"
+   ],
+   [
+    "Bu gün hansı gündür? Sabah?",
+    "calendar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Dişlərimizi fırçalayırıq. 2) Nahar edirik. 3) Yatırıq. 4) Bu gün — həftənin günü (təqvimə görə), sabah — növbəti gün."
+ },
+ "more": {
+  "title": "Dünən, bu gün, sabah",
+  "sub": "Zamanın üç sözü.",
+  "cols": [
+   [
+    "calendar",
+    "Dünən",
+    "Keçən gün."
+   ],
+   [
+    "sun",
+    "Bu gün",
+    "İndiki gün."
+   ],
+   [
+    "sunrise",
+    "Sabah",
+    "Gələn gün."
+   ]
+  ],
+  "teacher": "üç sözü təqvimlə göstərir.",
+  "child": "sözü və mənasını təkrar edir.",
+  "notes": "Nümunə: \"Dünən bağçaya gəldik. Bu gün də gəlirik. Sabah da gələcəyik.\" Uşaq öz həyatından nümunə desin."
+ },
+ "life": {
+  "title": "1 İyun gəlir",
+  "sub": "Uşaqlar günü tezliklə gəlir.",
+  "items": [
+   [
+    "balloon",
+    "Şarlar"
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə"
+   ],
+   [
+    "calendar",
+    "1 İyun"
+   ],
+   [
+    "kids_in_circle",
+    "Uşaqlar"
+   ]
+  ],
+  "teacher": "bayram şəklini göstərib gün haqqında danışır.",
+  "child": "bayramı gözlədiyini deyir.",
+  "notes": "1 İyun Beynəlxalq uşaqlar günüdür. Bu hələ gələcəkdir: \"gələn həftə\", \"tezliklə\". Uşaqlar bayramda nə etmək istədiyini söyləsin."
+ },
+ "task1": {
+  "title": "Günün hissəsini tap",
+  "sub": "İş hansı vaxtdır?",
+  "corner": "alarm_clock",
+  "cards": [
+   [
+    "toothbrush",
+    "Diş fırçalayırıq",
+    "Hansı vaxtdır?"
+   ],
+   [
+    "bowl_with_spoon",
+    "Nahar edirik",
+    "Hansı vaxtdır?"
+   ],
+   [
+    "bed",
+    "Yatırıq",
+    "Hansı vaxtdır?"
+   ]
+  ],
+  "teacher": "iş şəklini göstərir: \"Bu hansı vaxtdır?\"",
+  "child": "günün hissəsini deyir.",
+  "notes": "Cavablar: səhər, günorta, gecə. Uşaq cümlə qursun: \"Səhər dişimi fırçalayıram.\" Axşam üçün əlavə sual verin."
+ },
+ "task2": {
+  "title": "Dünən, bu gün, sabah",
+  "sub": "Hansı gündür?",
+  "cards": [
+   [
+    "calendar",
+    "Dünən",
+    "Nə etdik?"
+   ],
+   [
+    "sun",
+    "Bu gün",
+    "Nə edirik?"
+   ],
+   [
+    "sunrise",
+    "Sabah",
+    "Nə edəcəyik?"
+   ]
+  ],
+  "teacher": "üç sual verir, uşağa nümunə göstərir.",
+  "child": "hər suala qısa cavab verir.",
+  "notes": "Cavablar uşağın həyatına görədir. Nümunə: dünən oynadıq, bu gün rəsm çəkirik, sabah gəzəcəyik. Hər uşaq 1 cümlə desin."
+ },
+ "game": {
+  "title": "Oyun: \"Bayquş yatır, oyanır\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "owl",
+   "sun",
+   "night_with_stars",
+   "child"
+  ],
+  "caption": "Uşaqlar günün hissəsinə görə hərəkət edir",
+  "steps": [
+   [
+    "\"Səhər!\"",
+    "Qalxıb gimnastika edirik."
+   ],
+   [
+    "\"Günorta!\"",
+    "Yemək yeyirik kimi edirik."
+   ],
+   [
+    "\"Gecə!\"",
+    "Çömbəlib yatırıq."
+   ]
+  ],
+  "rule": "yavaş hərəkət edirik, itələşmirik.",
+  "teacher": "günün hissəsini deyir, hərəkəti göstərir.",
+  "child": "sözü eşidir, uyğun hərəkət edir.",
+  "notes": "\"Axşam\" üçün ailə ilə oturmaq hərəkətini əlavə edin. Hissələri qarışıq verin. Bayquş yatanda hamı sakit olur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Günün hissələrini dedik",
+    "sunrise",
+    "sunset"
+   ],
+   [
+    "Dünən, bu gün, sabah",
+    "calendar",
+    "sun"
+   ],
+   [
+    "İşləri vaxtına görə seçdik",
+    "toothbrush",
+    "bed"
+   ],
+   [
+    "Bilgəyə kömək etdik",
+    "owl",
+    "alarm_clock"
+   ]
+  ],
+  "question": "Gün neçə hissəyə bölünür?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, hissələri sayır.",
+  "notes": "Cavab: 4 hissəyə (səhər, günorta, axşam, gecə). Refleksiya: \"Bu gün səhər nə etdin?\" Valideynlərə: evdə gündəlik işləri günün hissələri ilə birlikdə danışmağı xahiş edin."
+ },
+ "final": {
+  "line1": "Zamanı",
+  "line2": "bilirəm!",
+  "chant": "\"Səhər, günorta, axşam, gecə — günün hissəsi dörd yerə!\"",
+  "hero": "owl",
+  "row": [
+   "sunrise",
+   "sun",
+   "night_with_stars"
+  ],
+  "notes": "Bayquş Bilgə deyir: \"Sağ olun, indi vaxtı bilirəm!\""
+ }
+}

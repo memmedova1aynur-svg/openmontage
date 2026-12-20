@@ -1,0 +1,299 @@
+{
+ "n": 59,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Daşlar və cığır üzərində müvazinət",
+ "slug": "f59-dag-keci-qayalar-muvazinet-4-5-yas",
+ "cover": {
+  "line1": "Dağ keçisi Qayaçı",
+  "line2": "daşlarla gedir!",
+  "size": 34,
+  "sub": "Canlı və cansız təbiət — keçi və qaya.",
+  "icons": [
+   "mountain_goat",
+   "mountain",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "rock",
+   "stones_pile",
+   "balance_beam",
+   "sandbag"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "mountain_goat",
+   "light_bulb",
+   "balance_beam",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qayaçı dağa çıxır"
+   ],
+   [
+    "İsinmə: \"Dağa tərəf\"",
+    "Tarazlıq qaydaları",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Daşlardan daşlara",
+    "Dağ cığırında yeriş",
+    "Oyun: \"Dağ keçiləri\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq halqa-daşlardan keçir, alçaq taxtada (hündürlük 15–20 sm) tarazlığı saxlayır, əşya (kisəcik) daşıyır; canlı və cansız təbiəti fərqləndirir.",
+  "materials": "oyuncaq dağ keçisi, 6 halqa (daşlar), 1 balans taxtası və ya skamya, kisəciklər, qaya və dağ şəkilləri, yumşaq döşək.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Taxta və halqalar sabit olur, yan-yana ağır əşyalar qoyulmur. Müəllim hər uşaq yanında olur, əli ilə dəstək verir."
+ },
+ "motivation": {
+  "title": "Qayaçı dağa çıxır!",
+  "sub": "Dağda daşlar çoxdur, ehtiyatla keçmək lazımdır.",
+  "scene": [
+   "mountain_goat",
+   "mountain",
+   "rock"
+  ],
+  "bubble": "Mə-ə! Mən daşların üstü ilə gedirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qayaçı: \"Mə-ə, salam!\""
+   ],
+   [
+    "Dağı göstərir",
+    "\"Burada daşlar və qayalar var.\""
+   ],
+   [
+    "İsinirik",
+    "\"Dağa tərəf\": dizləri qaldır, qollar yanlara."
+   ]
+  ],
+  "teacher": "keçini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Qayaçıya salam verir, dağda gəzir.",
+  "notes": "İsinmə \"Dağa tərəf\": yerində dizi yuxarı qaldıraraq yeriyirik, qollar yanlara açıq, ayaq ucuna qalxıb dağa baxırıq, sonra yavaş enirik."
+ },
+ "concept": {
+  "title": "Canlı və cansız",
+  "sub": "Keçi canlıdır, daş cansızdır.",
+  "visual": [
+   [
+    "mountain_goat",
+    "Canlı: keçi"
+   ],
+   [
+    "rock",
+    "Cansız: daş"
+   ],
+   [
+    "balance_beam",
+    "Cığır"
+   ],
+   [
+    "foot",
+    "Bir ayaq"
+   ]
+  ],
+  "facts": [
+   "Daşa ayağı tam qoyuruq",
+   "Qolları yanlara açıb tarazlıq saxlayırıq"
+  ],
+  "teacher": "daşlar üzərindən yeriyərək göstərir, canlı-cansızı soruşur.",
+  "child": "müəllimlə birlikdə daşlardan keçir, canlı-cansızı deyir.",
+  "notes": "Müəllim: \"Keçi yeyir, böyüyür — canlıdır. Daş yeməz, böyüməz — cansızdır.\" Daşlardan keçərkən ayağı halqanın içinə tam qoyuruq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qayaçı kimdir?",
+    "mountain_goat"
+   ],
+   [
+    "Daş canlıdırmı?",
+    "rock"
+   ],
+   [
+    "Dağda nə var?",
+    "mountain"
+   ],
+   [
+    "Taxtada necə yeriyirik?",
+    "balance_beam"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Dağ keçisi. 2) Xeyr, cansızdır. 3) Daş, qaya, kol. 4) Qollar yanlara açıq."
+ },
+ "more": {
+  "title": "Dağ keçisi qaydaları",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "eyes",
+    "Baxış",
+    "Növbəti daşa."
+   ],
+   [
+    "foot",
+    "Ayaq",
+    "Tam qoy."
+   ],
+   [
+    "raised_hand",
+    "Qollar",
+    "Yanlara aç."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, daşa dayanır.",
+  "child": "növbəti daşa baxır, ayağı tam qoyur.",
+  "notes": "Taxta yerdə uzanır və ya 15–20 sm hündürlüyündə olur. Əsas qayda: tələsmirik. Tarazlığı itirən uşaq yerə addım atır, yenidən başlayır."
+ },
+ "life": {
+  "title": "Təbiətdə nə var?",
+  "sub": "Canlı və cansız təbiət.",
+  "items": [
+   [
+    "mountain_goat",
+    "Keçi"
+   ],
+   [
+    "rock",
+    "Daş"
+   ],
+   [
+    "tulip",
+    "Gül"
+   ],
+   [
+    "cloud",
+    "Bulud"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu canlıdır, yoxsa cansız?\"",
+  "child": "şəkli seçir, canlı-cansızı deyir.",
+  "notes": "Tərbiyəvi an: təbiətə zərər vermirik, daşları atmırıq, heyvanlara hörmət edirik."
+ },
+ "task1": {
+  "title": "Daşdan daşa!",
+  "sub": "Halqada ayağını düz qoy.",
+  "corner": "mountain_goat",
+  "cards": [
+   [
+    "hoop",
+    "Daş 1",
+    "Ayağı tam qoy."
+   ],
+   [
+    "hoop",
+    "Daş 2",
+    "Növbəti daşa addımla."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "halqaları 40 sm aralıqla düzür, siqnal verir.",
+  "child": "halqa-daşlardan ehtiyatla addımlayır.",
+  "notes": "Halqalar arası 40 sm. 6 daşı keçmək kifayətdir. Uşaq tarazlığını itirərsə, müəllim əlini uzadır. Hər uşaq 2 dəfə keçir."
+ },
+ "task2": {
+  "title": "Dağ cığırı!",
+  "sub": "Taxtada yeri.",
+  "cards": [
+   [
+    "balance_beam",
+    "Cığır",
+    "Taxtada irəli yeri."
+   ],
+   [
+    "sandbag",
+    "Yük",
+    "Kisəciyi əlində apar."
+   ],
+   [
+    "mountain",
+    "Zirvə",
+    "Sonda dayan."
+   ]
+  ],
+  "teacher": "taxtanı düzür, uşağın yanında yeriyir.",
+  "child": "taxtada qolları yanlara açıb yeriyir, sonda kisəciyi qoyur.",
+  "notes": "Taxta 2–3 m uzunluqda. Əvvəl yeriş, sonra kisəcik ilə. Başın üstünə kisəcik qoymağı yalnız güclü uşağa təklif edirik. Hər uşaq 2 dəfə."
+ },
+ "game": {
+  "title": "Oyun: \"Dağ keçiləri\"",
+  "sub": "Tarazlıq · 4–5 dəqiqə",
+  "scene": [
+   "mountain_goat",
+   "rock",
+   "hoop",
+   "mountain"
+  ],
+  "caption": "Halqalar — daşlar, taxta — cığır",
+  "steps": [
+   [
+    "Daşlardan keç",
+    "Halqalarda addımla."
+   ],
+   [
+    "Cığıra çıx",
+    "Taxtada yeri."
+   ],
+   [
+    "Zirvədə dayan",
+    "Bir ayaq üstündə 3 saniyə."
+   ]
+  ],
+  "rule": "itələmirik, növbə ilə gedirik.",
+  "teacher": "dağ çobanı olur, siqnal verir.",
+  "child": "keçi kimi daşlardan və cığırdan keçir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Zirvədə 3 saniyə dayanma — bir ayaq üstündə, sonra yerə enir. Bütün uşaqlar sırasıyla iştirak edir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Daşlardan keçdik",
+    "rock"
+   ],
+   [
+    "Taxtada yeridik",
+    "balance_beam"
+   ],
+   [
+    "Bir ayaq üstündə dayandıq",
+    "foot"
+   ],
+   [
+    "Canlı-cansızı ayırdıq",
+    "mountain_goat"
+   ]
+  ],
+  "question": "Canlı təbiətə nələr aiddir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, tarazlığı göstərir.",
+  "notes": "Sakitləşdirmə: \"Dağda sakitlik\" — uşaqlar oturur, gözlər yumulu, burundan yavaş nəfəs alıb ağızdan verirlər (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "dağ keçisisən!",
+  "chant": "\"Daşdan daşa, sakit-sakit — tarazlıq mənimlədir!\"",
+  "hero": "mountain_goat",
+  "row": [
+   "rock",
+   "balance_beam",
+   "clapping_hands"
+  ],
+  "notes": "Qayaçı: \"Dağ yolunu keçdik! Sağ olun, uşaqlar.\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 4,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Albom düzəltmək\" (quraşdırma)",
+ "slug": "t04-albom-duzeltmek-qurasdirma-4-5-yas",
+ "cover": {
+  "line1": "Albom",
+  "line2": "düzəldək",
+  "size": 48,
+  "sub": "Pişik Mırmır şəkillərini yığmaq istəyir!",
+  "icons": [
+   "cat",
+   "open_book",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "colored_paper",
+   "glue_stick",
+   "paper_clip",
+   "framed_picture"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "cat",
+   "light_bulb",
+   "colored_paper",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pişik şəkillərini axtarır"
+   ],
+   [
+    "Albom nədir?",
+    "Albomu necə yığırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Vərəqləri yığ",
+    "Üz qabığını bəzə",
+    "Oyun: \"Şəkil hara?\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3–4 vərəqi qatlayıb üz qabığı ilə üst-üstə qoyur; vərəqləri böyüyün köməyi ilə birləşdirir; üz qabığını bəzəyir; \"vərəq\", \"qat\", \"üz qabığı\" sözlərini işlədir.",
+  "materials": "A4 vərəqlər (3–4), rəngli karton (üz qabığı), yun ip, yapışqan, rəngli kağız fiqurlar; oyuncaq pişik, hazır albom.",
+  "notes": "Həftənin mövzusu: «Davranış qaydaları». Motivasiya 4 dəq, Dərketmə 6 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Qatı barmaqla yüngül sığallayıb düzəldin; deşmə və ipi keçirməni yalnız müəllim edir. Təhlükəsizlik: ipi və kiçik əşyaları ağıza almırıq; yapışqanı dadmırıq."
+ },
+ "motivation": {
+  "title": "Pişik şəkillərini axtarır",
+  "sub": "Şəkillər dağınıqdır.",
+  "scene": [
+   "cat",
+   "framed_picture",
+   "sparkles"
+  ],
+  "bubble": "Miyav! Mən Pişik Mırmırım. Şəkillərim dağınıqdır. Albom düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pişik kimi \"miyav\" deyirik."
+   ],
+   [
+    "Şəkillər yerdədir",
+    "Dağınıq, itə bilər."
+   ],
+   [
+    "Albom düzəldək",
+    "Şəkillər albomda qalsın."
+   ]
+  ],
+  "teacher": "dağınıq şəkilləri göstərir.",
+  "child": "şəkilləri toplamağa kömək edir.",
+  "notes": "Müəllim: \"Albom — şəkillərin evidir. Orada şəkillər itmir.\" Şəkilləri sakitcə yığırıq."
+ },
+ "concept": {
+  "title": "Albom nədir?",
+  "sub": "Vərəqlər bir yerdədir.",
+  "visual": [
+   [
+    "open_book",
+    "Albom"
+   ],
+   [
+    "page_facing_up",
+    "Vərəq"
+   ],
+   [
+    "closed_book",
+    "Üz qabığı"
+   ],
+   [
+    "framed_picture",
+    "Şəkil"
+   ]
+  ],
+  "facts": [
+   "Albomda vərəqlər var",
+   "Şəkillər albomda saxlanır"
+  ],
+  "teacher": "albomu açıb vərəqləri və üz qabığını göstərir.",
+  "child": "vərəqi və üz qabığını göstərir.",
+  "notes": "Əsas sözlər: ALBOM, VƏRƏQ, ÜZ QABIĞI, QAT. Albomu yavaş açırıq, vərəqləri cırmırıq.",
+  "corner": "closed_book"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "open_book"
+   ],
+   [
+    "Albomun üzü necədir?",
+    "closed_book"
+   ],
+   [
+    "Albomda nə saxlayırıq?",
+    "framed_picture"
+   ],
+   [
+    "Kim albom istəyir?",
+    "cat"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Albom. 2) Üz qabığı. 3) Şəkillər. 4) Pişik Mırmır."
+ },
+ "more": {
+  "title": "Albomu necə yığırıq?",
+  "sub": "Qat → qoy → birləşdir.",
+  "cols": [
+   [
+    "page_facing_up",
+    "1. Qatla",
+    "Vərəqi ortadan ikiyə."
+   ],
+   [
+    "books",
+    "2. Üst-üstə qoy",
+    "Üz qabığı ən altda."
+   ],
+   [
+    "yarn",
+    "3. Birləşdir",
+    "Müəllim ipi keçirir."
+   ]
+  ],
+  "teacher": "vərəqi qatlayır, ucları üst-üstə qoyur.",
+  "child": "havada vərəqi qatlayır, qatı sığallayır.",
+  "notes": "Vərəqlərin sayı 3–4 olsun ki, albom qalın olmasın. Qatı ucları üst-üstə salıb düzəldirik."
+ },
+ "life": {
+  "title": "Albomda nə olur?",
+  "sub": "Şəkillər, rənglər...",
+  "items": [
+   [
+    "framed_picture",
+    "Şəkil"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "house",
+    "Ev"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Albomumuza bunları yapışdıra bilərik.\"",
+  "child": "bir şəkil seçib adını deyir.",
+  "notes": "Uşaq ən sevdiyi şəkli seçsin və səbəbini bir sözlə desin."
+ },
+ "task1": {
+  "title": "Vərəqləri yığ",
+  "sub": "Qat, qat, qat.",
+  "corner": "page_facing_up",
+  "cards": [
+   [
+    "page_facing_up",
+    "Vərəq",
+    "Ortadan ikiyə qatla."
+   ],
+   [
+    "paper_clip",
+    "Düz qoy",
+    "Qatları üst-üstə."
+   ],
+   [
+    "open_book",
+    "Albom oldu",
+    "Müəllim birləşdirir."
+   ]
+  ],
+  "teacher": "qatlamağı göstərir, vərəqləri birləşdirir.",
+  "child": "3 vərəqi qatlayır, düzür.",
+  "notes": "Qatlamaq çətindirsə, ağ kağızda xətt çəkin. Qat barmağın yanı ilə sığallanır."
+ },
+ "task2": {
+  "title": "Üz qabığını bəzə",
+  "sub": "Rəngli fiqurlar.",
+  "cards": [
+   [
+    "colored_paper",
+    "Rəng seç",
+    "Üz qabığı üçün."
+   ],
+   [
+    "glue_stick",
+    "Yapışdır",
+    "Fiqurları üstünə."
+   ],
+   [
+    "cat",
+    "Pişiyə göstər",
+    "Albom hazır!"
+   ]
+  ],
+  "teacher": "bəzək nümunəsini göstərir, yapışqan paylayır.",
+  "child": "üz qabığına 3–4 fiqur yapışdırır.",
+  "notes": "Kim istəyirsə, adının ilk hərfini yapışdırsın. Yapışqanı az sürtürük."
+ },
+ "game": {
+  "title": "Oyun: \"Şəkil hara?\"",
+  "sub": "Sakit oyun · 4 dəqiqə",
+  "scene": [
+   "cat",
+   "open_book",
+   "framed_picture",
+   "sparkles"
+  ],
+  "caption": "Şəkillər yerdə, albom stolun üstündə",
+  "steps": [
+   [
+    "\"Şəkli tap\"",
+    "Yerdən bir şəkil götür."
+   ],
+   [
+    "\"Hara qoyaq?\"",
+    "Albomun vərəqinə göstər."
+   ],
+   [
+    "\"Birlikdə sayırıq\"",
+    "Şəkillər 1–5."
+   ]
+  ],
+  "rule": "bir şəkil götürürük, albomu yavaş açırıq.",
+  "teacher": "şəkilləri yerə səpir, albomu tutur.",
+  "child": "şəkli götürüb albomun vərəqinə qoyur.",
+  "notes": "Şəkilləri 5-ə qədər sayırıq. Kim şəkli düz qoyursa, \"Afərin!\" deyirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Vərəqləri qatladıq",
+    "page_facing_up"
+   ],
+   [
+    "Üz qabığını bəzədik",
+    "colored_paper"
+   ],
+   [
+    "Albomu birləşdirdik",
+    "open_book"
+   ],
+   [
+    "Pişik şəkillərini yığdı",
+    "cat",
+    "framed_picture"
+   ]
+  ],
+  "question": "Sənin albomun neçə vərəqdir?",
+  "teacher": "albomları sərgiyə qoyur.",
+  "child": "albomunu göstərir, vərəqləri sayır.",
+  "notes": "Sərgi: \"Bizim albomlar\". Növbəti dərsdə günəşi rəsm edəcəyik."
+ },
+ "final": {
+  "line1": "Vərəq, qat —",
+  "line2": "albom hazırdır!",
+  "chant": "\"Qat, qat, qat, albom oldu, şəkil yerdə qalmadı!\"",
+  "hero": "open_book",
+  "row": [
+   "cat",
+   "paper_clip",
+   "clapping_hands"
+  ],
+  "notes": "Pişik Mırmır: \"Miyav! Şəkillərim indi albomda!\""
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "n": 23,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Kirpi\" (kəsib-yapışdırma)",
+ "slug": "t23-kirpi-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Kəsib",
+  "line2": "kirpi düzəldək",
+  "size": 40,
+  "sub": "Kirpi Tikancıq qışa hazırlaşır!",
+  "icons": [
+   "hedgehog",
+   "fallen_leaf",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "hedgehog",
+   "red_apple",
+   "fallen_leaf",
+   "scissors"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpi qışa hazırlaşır"
+   ],
+   [
+    "Kirpinin bədəni",
+    "Tikanlar nə üçündür?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Tikanları kəs",
+    "Kirpini yapışdır",
+    "Oyun: \"Kirpi büzüşür\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qəhvəyi kağız zolağın kənarında qısa kəsiklərlə tikan hazırlayır; oval gövdə, tikan və baş hissələrini düz yerdə yapışdırır; \"kirpi\", \"tikan\", \"burun\", \"göz\" sözlərini işlədir.",
+  "materials": "qəhvəyi, bej, qırmızı rəngli kağız, hazır oval gövdə, uşaq qayçısı, yapışqan qələm, salfet, gözlər üçün kiçik dairələr; oyuncaq kirpi, kirpi şəkli.",
+  "notes": "Həftənin mövzusu: «Peşələr / Böyüyəndə mən». Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Peşə bağlantısı: usta da kəsib-yapışdırır, işini səliqəli görür. Kirpi payızda yığım edir, qışda isə yatır (qış yuxusu). Tikan: qəhvəyi kağız zolaqda 4–5 qısa kəsik; kəsik zolağın yarısına qədər olsun. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Kirpi qışa hazırlaşır",
+  "sub": "Payızda yem yığır.",
+  "scene": [
+   "hedgehog",
+   "red_apple",
+   "sparkles"
+  ],
+  "bubble": "Fır-fır! Mən Kirpi Tikancıqam. Qışa hazırlaşıram, amma tikanlarım düşüb! Mənə kirpi düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kirpi kimi büzüşürük."
+   ],
+   [
+    "Kirpiyə baxırıq",
+    "Tikanları, burnu, gözü var."
+   ],
+   [
+    "Kəsib yapışdıraq!",
+    "Kirpi hazırlayaq."
+   ]
+  ],
+  "teacher": "kirpini və şəklini göstərir.",
+  "child": "kirpiyə baxır, \"tikan\" deyir.",
+  "notes": "Müəllim: \"Kirpi payızda yem yığır, qışda yatır. Tikanları onu qoruyur.\" Real kirpiyə əl vurmuruq."
+ },
+ "concept": {
+  "title": "Kirpinin bədəni",
+  "sub": "Tikanlı, kiçik, yuvarlaq.",
+  "visual": [
+   [
+    "hedgehog",
+    "Kirpi"
+   ],
+   [
+    "paper_strips",
+    "Tikanlar"
+   ],
+   [
+    "brown_circle",
+    "Gövdə"
+   ],
+   [
+    "nose",
+    "Burun"
+   ]
+  ],
+  "facts": [
+   "Tikanlar kirpini qoruyur",
+   "Qorxanda top kimi büzüşür"
+  ],
+  "teacher": "kirpi şəkli üzərində tikanları göstərir.",
+  "child": "tikanı, burunu, gözü göstərir.",
+  "notes": "Əsas sözlər: KİRPİ, TİKAN, GÖVDƏ, BURUN, GÖZ. Kirpi yaşayır meşədə, bağda; böcək, yarpaq altında yaşayır.",
+  "corner": "hedgehog"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kirpinin nəyi var?",
+    "paper_strips"
+   ],
+   [
+    "Kirpi nə edir?",
+    "hedgehog"
+   ],
+   [
+    "Burnu hardadır?",
+    "nose"
+   ],
+   [
+    "Kirpi nə yeyir?",
+    "red_apple"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Tikanları var. 2) Büzüşür, yatır. 3) Üzündə. 4) Meyvə, böcək, qurd."
+ },
+ "more": {
+  "title": "Kirpini necə düzəldirik?",
+  "sub": "Gövdə → tikan → üz.",
+  "cols": [
+   [
+    "brown_circle",
+    "1. Gövdə",
+    "Oval, qəhvəyi."
+   ],
+   [
+    "scissors",
+    "2. Tikanlar",
+    "Zolağı kəs, saçaq et."
+   ],
+   [
+    "eyes",
+    "3. Üz",
+    "Göz və burun."
+   ]
+  ],
+  "teacher": "hazır hissələri göstərir və yan-yana qoyur.",
+  "child": "hissələri göstərib adını deyir.",
+  "notes": "Tikanlar gövdənin üstünə, alt kənardan başlayaraq yapışdırılır. Burun ən axırda qoyulur."
+ },
+ "life": {
+  "title": "Meşədə kirpinin dostları",
+  "sub": "Payızda kim yığım edir?",
+  "items": [
+   [
+    "squirrel",
+    "Sincab"
+   ],
+   [
+    "fallen_leaf",
+    "Yarpaq"
+   ],
+   [
+    "mushroom",
+    "Göbələk"
+   ],
+   [
+    "red_apple",
+    "Alma"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kirpi alma sevir.\"",
+  "child": "adını deyir, kirpi üçün seçir.",
+  "notes": "Soruşun: \"Kirpi nə yeyir?\" Meşə heyvanlarına yemək vermirik — onların yeməyi təbiətdədir."
+ },
+ "task1": {
+  "title": "Tikanları kəs",
+  "sub": "Qısa kəsiklər.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı",
+    "Düzgün tut."
+   ],
+   [
+    "paper_strips",
+    "Zolaq",
+    "4–5 kəsik et."
+   ],
+   [
+    "sparkles",
+    "Tikan oldu",
+    "Saçaq kimi."
+   ]
+  ],
+  "teacher": "zolağı yarıya qədər kəsməyi göstərir.",
+  "child": "zolaqda 4–5 qısa kəsik edir.",
+  "notes": "Kəsiklər zolağın yarısına qədər olsun. Uşağın qayçısı küt uclu olsun. Qayçını ucu aşağı ötürürük."
+ },
+ "task2": {
+  "title": "Kirpini yapışdır",
+  "sub": "Gövdə, tikan, üz.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "brown_circle",
+    "Gövdə",
+    "Ortada yapışdır."
+   ],
+   [
+    "paper_strips",
+    "Tikanlar",
+    "Gövdənin üstünə."
+   ],
+   [
+    "eyes",
+    "Göz və burun",
+    "Önə yapışdır."
+   ]
+  ],
+  "teacher": "kirpini addım-addım yığır.",
+  "child": "gövdəyə tikanları və üzü yapışdırır.",
+  "notes": "Nümunə: gövdə — oval, tikanlar — dalğalı zolaq, göz — iki kiçik dairə. İstəyən alma da yapışdırır."
+ },
+ "game": {
+  "title": "Oyun: \"Kirpi büzüşür\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "fox",
+   "fallen_leaf",
+   "red_apple"
+  ],
+  "caption": "Uşaqlar — kirpilərdir",
+  "steps": [
+   [
+    "\"Kirpilər gəzir\"",
+    "Yarpaq axtarırıq."
+   ],
+   [
+    "\"Tülkü gəlir!\"",
+    "Çömbəlib büzüşürük."
+   ],
+   [
+    "\"Tülkü getdi\"",
+    "Ayağa qalxırıq."
+   ]
+  ],
+  "rule": "çömbələndə yoldaşa toxunmuruq, yıxılmırıq.",
+  "teacher": "tülkü olur, \"gəlir\" və \"getdi\" sözlərini deyir.",
+  "child": "kirpi kimi gəzir, çömbəlib büzüşür.",
+  "notes": "Qaçmırıq, yavaş gəzirik. 2 dəfə oynayın, sonda kirpiləri sayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kirpinin tikanları var",
+    "hedgehog"
+   ],
+   [
+    "Zolağı qısa kəsiklərlə kəsdik",
+    "scissors"
+   ],
+   [
+    "Gövdəyə tikan yapışdırdıq",
+    "paper_strips"
+   ],
+   [
+    "Kirpi qışda yatır",
+    "sleeping_face",
+    "hedgehog"
+   ]
+  ],
+  "question": "Sənin kirpinin neçə gözü var?",
+  "teacher": "işləri \"meşə\" lövhəsinə düzür.",
+  "child": "kirpisini göstərir, hissələrini deyir.",
+  "notes": "Sərgi: \"Kirpilər\". Növbəti dərsdə qurbağanı konstruktordan quraşdıracağıq."
+ },
+ "final": {
+  "line1": "Tikan, tikan —",
+  "line2": "kirpi hazırdır!",
+  "chant": "\"Fır-fır, fır-fır, kirpi gəzir, tikanı var, çox gözəl!\"",
+  "hero": "hedgehog",
+  "row": [
+   "hedgehog",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Kirpi Tikancıq: \"Fır-fır! Tikanlarım yerindədir, sağ olun!\""
+ }
+}

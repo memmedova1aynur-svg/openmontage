@@ -1,0 +1,301 @@
+{
+ "n": 25,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Oyuncaqlar paradında yeriş",
+ "slug": "f25-oyuncaqlar-paradinda-yeris-4-5-yas",
+ "cover": {
+  "line1": "Ayıcıq Mişa ilə",
+  "line2": "parad yerişi!",
+  "size": 36,
+  "sub": "Oyuncaqlar bağçada parad keçirir!",
+  "icons": [
+   "teddy_bear_45",
+   "toy_train",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "rocking_horse",
+   "doll_toy",
+   "building_blocks",
+   "drum"
+  ],
+  "deco": "star"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear_45",
+   "light_bulb",
+   "footprints",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Mişa paradı elan edir"
+   ],
+   [
+    "İsinmə: \"Oyuncaqlar oyanır\"",
+    "Yerişin növləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Barmaq ucunda və dabanda",
+    "Dizləri qaldırıb, yanlara",
+    "Oyun: \"Oyuncaq paradı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dik duraraq barmaq ucunda, dabanda, dizləri qaldırıb və yanlara yeriyir; qolları sərbəst yelləyir, qaydaya əməl edir.",
+  "materials": "oyuncaq ayıcıq, yerə iki xətt (lent), 5 konus, fit, təbil.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Yeriş yolu 6–8 m, uşaqlar arası 1 m; yerdə sürüşkən əşya olmasın, uşaqlar idman ayaqqabısında olsun."
+ },
+ "motivation": {
+  "title": "Mişa paradı elan edir!",
+  "sub": "Oyuncaqlar yeriş öyrənir.",
+  "scene": [
+   "teddy_bear_45",
+   "rocking_horse",
+   "sparkles"
+  ],
+  "bubble": "Salam! Parad başlayır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Mişa: \"Salam, dostlar!\""
+   ],
+   [
+    "Paradı elan edir",
+    "\"Oyuncaqlar yeriş edəcək!\""
+   ],
+   [
+    "İsinirik",
+    "\"Oyuncaqlar oyanır\": dartın, qolları yelləyin."
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "ayıcığa salam verir, oyuncaq kimi isinir.",
+  "notes": "İsinmə \"Oyuncaqlar oyanır\": uşaqlar çömbəlib \"yatır\", yavaş-yavaş qalxıb dartınır, qolları yuxarı qaldırır, yerində 8 addım atır, çiyinləri fırladır."
+ },
+ "concept": {
+  "title": "Yerişin dörd növü",
+  "sub": "Mişa hamısını göstərir.",
+  "visual": [
+   [
+    "footprints",
+    "Barmaq ucunda"
+   ],
+   [
+    "foot",
+    "Dabanda"
+   ],
+   [
+    "up_arrow",
+    "Dizləri qaldır"
+   ],
+   [
+    "left_right_arrow",
+    "Yanlara"
+   ]
+  ],
+  "facts": [
+   "Belimiz dik, baxışımız irəlidədir",
+   "Qolları sərbəst yelləyirik"
+  ],
+  "teacher": "hər yerişi göstərir, adını deyir.",
+  "child": "təkrar edir, yerində yeriyir.",
+  "notes": "Müəllim: \"Barmaq ucunda — boy uzanır. Dabanda — barmaqlar yuxarı. Dizləri qaldırırıq — leylək kimi. Yanlara — ayaqları çarpazlamırıq.\" Əvvəl yerində, sonra yolda."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Mişa nə elan etdi?",
+    "teddy_bear_45"
+   ],
+   [
+    "Barmaq ucunda necə yeriyirik?",
+    "footprints"
+   ],
+   [
+    "Dizləri qaldıranda kimə bənzəyirik?",
+    "stork_45"
+   ],
+   [
+    "Yeriyəndə qollar nə edir?",
+    "raised_hand"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Parad. 2) Boyumuzu uzadırıq. 3) Leyləyə. 4) Sərbəst yellənir."
+ },
+ "more": {
+  "title": "Parad qaydaları",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "person_standing",
+    "Bədən",
+    "Dik, çiyinlər geridə."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "İrəliyə, ayağa yox."
+   ],
+   [
+    "person_walking",
+    "Addım",
+    "Yüngül və səssiz."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, nümunə olur.",
+  "child": "qaydanı təkrar edir, dik yeriyir.",
+  "notes": "Duruşu yoxlayın: baş dik, çənə düz, qarın içəri. Kiçik addımlar atırıq."
+ },
+ "life": {
+  "title": "Oyuncaqlarımıza qulluq",
+  "sub": "Oyuncaqlar bizim dostumuzdur.",
+  "items": [
+   [
+    "teddy_bear_45",
+    "Ayıcığı qucaqlayırıq"
+   ],
+   [
+    "building_blocks",
+    "Kubları yığırıq"
+   ],
+   [
+    "toy_car",
+    "Maşını yerinə qoyuruq"
+   ],
+   [
+    "doll_toy",
+    "Kuklanı yatırırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Oyuncaqları harada saxlayırıq?\"",
+  "child": "oyuncağın adını deyir, yerinə qoyur.",
+  "notes": "Tərbiyəvi an: oyuncaqları atmırıq, oyundan sonra yerinə qoyuruq, bir-birimizlə bölüşürük."
+ },
+ "task1": {
+  "title": "Barmaq ucunda, dabanda!",
+  "sub": "Xətt boyunca yeriyək.",
+  "corner": "teddy_bear_45",
+  "cards": [
+   [
+    "footprints",
+    "Barmaq ucunda",
+    "Boyun uzansın, 6 addım."
+   ],
+   [
+    "foot",
+    "Dabanda",
+    "Barmaqlar yuxarıda, 6 addım."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "yerə iki xətt çəkir, hər yerişi göstərir.",
+  "child": "xətlər arasında barmaq ucunda, sonra dabanda yeriyir.",
+  "notes": "Hər uşaq hər yerişi 2 dəfə yeriyir. Tarazlığı itirən uşağa əl uzadın, yenidən başlayır."
+ },
+ "task2": {
+  "title": "Dizləri qaldır, yana get!",
+  "sub": "Konusların arasında.",
+  "cards": [
+   [
+    "up_arrow",
+    "Dizləri qaldır",
+    "Leylək kimi, 5 addım."
+   ],
+   [
+    "left_right_arrow",
+    "Yanlara",
+    "Sağa 4, sola 4 addım."
+   ],
+   [
+    "cone",
+    "Konusa çat",
+    "Dayan, əl qaldır."
+   ]
+  ],
+  "teacher": "konusları düzür, siqnal verir.",
+  "child": "konuslar arasında yeriyir, sonda dayanır.",
+  "notes": "Yanlara addımda ayaqlar çarpazlaşmır. Fit çalınanda dayanırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Oyuncaq paradı\"",
+  "sub": "Qulaq as, yeri · 4–5 dəqiqə",
+  "scene": [
+   "teddy_bear_45",
+   "drum",
+   "cone",
+   "clapping_hands"
+  ],
+  "caption": "Təbil — parad, fit — dayan",
+  "steps": [
+   [
+    "Təbil çalınır",
+    "Mişa kimi yeriyirik."
+   ],
+   [
+    "Müəllim sözü deyir",
+    "\"Barmaq ucunda!\", \"Dabanda!\""
+   ],
+   [
+    "Fit çalınır",
+    "Heykəl kimi donuruq."
+   ]
+  ],
+  "rule": "bir-birimizi itələmirik, dairə boyu gedirik.",
+  "teacher": "təbili vurur, yeriş növünü deyir.",
+  "child": "sözə uyğun yeriyir, fitdə dayanır.",
+  "notes": "Oyunu 3 dəfə təkrar edin, hər dəfə sürəti dəyişin. Qaçmırıq, yalnız yeriyirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Barmaq ucunda yeridik",
+    "footprints"
+   ],
+   [
+    "Dabanda yeridik",
+    "foot"
+   ],
+   [
+    "Dizləri qaldırdıq",
+    "up_arrow",
+    "stork_45"
+   ],
+   [
+    "Paradda iştirak etdik",
+    "teddy_bear_45",
+    "drum"
+   ]
+  ],
+  "question": "Hansı yeriş sənə daha çox xoşdur?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Oyuncaqlar yatır\" — uşaqlar yavaş addımla dairədə gəzir, yerə oturur, əllər dizdə, 4 dərin nəfəs."
+ },
+ "final": {
+  "line1": "Sən parad",
+  "line2": "qəhrəmanısan!",
+  "chant": "\"Bir-iki, bir-iki, hamı yeriyir!\"",
+  "hero": "teddy_bear_45",
+  "row": [
+   "footprints",
+   "drum",
+   "clapping_hands"
+  ],
+  "notes": "Mişa: \"Çox gözəl yeridiniz! Sabah yenə parad edəcəyik.\""
+ }
+}

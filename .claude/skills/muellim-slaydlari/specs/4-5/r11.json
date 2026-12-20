@@ -1,0 +1,305 @@
+{
+ "n": 11,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Həndəsi fiqurlar: dairə",
+ "slug": "r11-hendesi-fiqurlar-daire-4-5-yas",
+ "cover": {
+  "line1": "Dairə",
+  "line2": "fiquru",
+  "size": 54,
+  "sub": "Tısbağa Tosqun dairə axtarır!",
+  "icons": [
+   "turtle",
+   "sun",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "wheel",
+   "coin",
+   "alarm_clock"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "light_bulb",
+   "red_circle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tosqun dairə axtarır"
+   ],
+   [
+    "Dairə nədir?",
+    "Dairənin xüsusiyyəti",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dairəni tap",
+    "Dairəni çək",
+    "Oyun: \"Fırlanan dairə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dairənin adını bilir, əşyalar arasında dairəvi olanları tapır; dairənin künc və tillərinin olmadığını deyir; dairəni barmaqla çəkir.",
+  "materials": "oyuncaq tısbağa, qırmızı dairə (kartondan), kvadrat (müqayisə üçün 1 ədəd), təkər, sikkə, boşqab, divar saatı şəkli, kağız, yoğun karandaş.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Dairə: künci yoxdur, tili yoxdur, hamar yumru xətlə bağlanıb. Təhlükəsizlik: kiçik əşyaları (sikkə, düymə) ağıza almırıq, yerdəki əşyalara büdrəmirik, dairədə əl-ələ tutanda yavaş yeriyirik."
+ },
+ "motivation": {
+  "title": "Tısbağa Tosqun gəlib!",
+  "sub": "Sürətli deyil, amma axtarır.",
+  "scene": [
+   "turtle",
+   "red_circle",
+   "sun"
+  ],
+  "bubble": "Dairə hardadır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tosqun!\""
+   ],
+   [
+    "Ətrafa baxırıq",
+    "Günəş, təkər, saat."
+   ],
+   [
+    "Axtarırıq",
+    "Hansı yumrudur?"
+   ]
+  ],
+  "teacher": "tısbağanı dairə kartının yanında göstərir.",
+  "child": "baxır, yumru əşyaları göstərir.",
+  "notes": "Müəllim: \"Tısbağa Tosqunun bədəni yumrudur. O, dairəni çox sevir. Ətrafımızda yumru əşyalar çoxdur. Günəş, təkər... Gəlin, tapaq.\""
+ },
+ "concept": {
+  "title": "Dairə",
+  "sub": "Yumru, hamar, künc yoxdur.",
+  "corner": "turtle",
+  "visual": [
+   [
+    "red_circle",
+    "Dairə"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "wheel",
+    "Təkər"
+   ],
+   [
+    "coin",
+    "Sikkə"
+   ]
+  ],
+  "facts": [
+   "Dairənin küncü yoxdur",
+   "Dairə hamar yumrudur"
+  ],
+  "teacher": "dairə kartını göstərir, barmaqla kənarını gəzdirir.",
+  "child": "barmağını kənardan gəzdirir: \"Künc yoxdur.\"",
+  "notes": "Əsas sözlər: DAİRƏ, YUMRU, KÜNC. Kvadratla müqayisə edin: kvadratın dörd küncü var, dairənin yoxdur. Dairə yuvarlana bilər."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Günəş hansı fiqura oxşayır?",
+    "sun"
+   ],
+   [
+    "Təkər hansı fiqura oxşayır?",
+    "wheel"
+   ],
+   [
+    "Saatın üzü hansı fiqura oxşayır?",
+    "alarm_clock"
+   ],
+   [
+    "Dairənin küncü varmı?",
+    "red_circle"
+   ]
+  ],
+  "teacher": "əşyaları göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Dairəyə. 2) Dairəyə. 3) Dairəyə. 4) Yox, dairənin küncü yoxdur. Uşaq əli ilə dairə çəksin."
+ },
+ "more": {
+  "title": "Dairəvi əşyalar",
+  "sub": "Yumru olanlara baxaq.",
+  "cols": [
+   [
+    "wheel",
+    "Təkər",
+    "Dairəyə oxşayır."
+   ],
+   [
+    "coin",
+    "Sikkə",
+    "Dairəyə oxşayır."
+   ],
+   [
+    "alarm_clock",
+    "Saat",
+    "Üzü dairədir."
+   ]
+  ],
+  "teacher": "əşyaları göstərib kənarını gəzdirir.",
+  "child": "göstərir: \"Bu dairədir\".",
+  "notes": "Real əşyalar: təkər, sikkə, saat, boşqab. Bu əşyaların düz üzü dairəyə oxşayır. Sikkəni ağıza almırıq, ucunu sıxmırıq."
+ },
+ "life": {
+  "title": "Qrupda dairə",
+  "sub": "Yumru əşyaları tap.",
+  "items": [
+   [
+    "saucer",
+    "Boşqab"
+   ],
+   [
+    "alarm_clock",
+    "Saat"
+   ],
+   [
+    "wheel",
+    "Təkər"
+   ],
+   [
+    "blue_square",
+    "Kvadrat"
+   ]
+  ],
+  "teacher": "qrupda göstərir: \"Bu dairədir?\"",
+  "child": "tapır, \"dairədir\" və ya \"deyil\" deyir.",
+  "notes": "Cavablar: boşqab — dairə, saat — dairə, təkər — dairə, kvadrat — dairə deyil, çünki küncləri var. Uşaqlar qrupda dairəvi əşyalar tapsın."
+ },
+ "task1": {
+  "title": "Dairəni tap",
+  "sub": "Hansı dairədir?",
+  "corner": "turtle",
+  "cards": [
+   [
+    "red_circle",
+    "Dairə",
+    "Bu dairədir?"
+   ],
+   [
+    "blue_square",
+    "Kvadrat",
+    "Bu dairədir?"
+   ],
+   [
+    "sun",
+    "Günəş",
+    "Özün seç, söylə."
+   ]
+  ],
+  "teacher": "fiquru göstərir, kənarını gəzdirir.",
+  "child": "bəli və ya yox deyir, səbəbini söyləyir.",
+  "notes": "Cavablar: dairə — bəli; kvadrat — yox, küncü var; günəş — bəli, yumrudur. Uşaq barmağı ilə kənarı gəzərək yoxlayır."
+ },
+ "task2": {
+  "title": "Dairəni çək",
+  "sub": "Barmaqla, sonra karandaşla.",
+  "corner": "writing_hand",
+  "cards": [
+   [
+    "index_pointing_up",
+    "Havada çək",
+    "Böyük dairə."
+   ],
+   [
+    "writing_hand",
+    "Kağızda çək",
+    "Yumru xətt."
+   ],
+   [
+    "pencil",
+    "Bəzə",
+    "Dairəni rəngləyirik."
+   ]
+  ],
+  "teacher": "havada böyük dairə çəkir.",
+  "child": "havada və kağızda dairə çəkir.",
+  "notes": "Əvvəl havada, sonra stol üzərində barmaqla, ən sonda kağızda çəkin. Dairə tam bağlanmasa — \"Başla, yenə başladığın yerə gəl\" deyin."
+ },
+ "game": {
+  "title": "Oyun: \"Fırlanan dairə\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "turtle",
+   "kids_in_circle",
+   "red_circle",
+   "child"
+  ],
+  "caption": "Uşaqlar — dairə qururlar",
+  "steps": [
+   [
+    "Əl-ələ tuturuq",
+    "Dairə qururuq."
+   ],
+   [
+    "Fırlanırıq",
+    "Yavaş-yavaş sağa."
+   ],
+   [
+    "Dayanırıq",
+    "\"Dairə dayandı!\""
+   ]
+  ],
+  "rule": "əlimizi sıxmırıq, yavaş fırlanırıq.",
+  "teacher": "siqnal verir: \"fırlan\", \"dayan\".",
+  "child": "əl-ələ tutur, dairə qurur.",
+  "notes": "Dairə 6–8 uşaqdan ibarət olsun. Əvvəl sağa, sonra sola fırlanın. Sonda dairəni kiçildib genişləndirin. Soruşun: \"Bu hansı fiqurdur?\" — Dairə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dairə — yumrudur",
+    "red_circle",
+    "sun"
+   ],
+   [
+    "Künc yoxdur",
+    "red_circle",
+    "turtle"
+   ],
+   [
+    "Dairəvi əşyalar",
+    "wheel",
+    "coin"
+   ],
+   [
+    "Dairəni çəkdik",
+    "writing_hand",
+    "pencil"
+   ]
+  ],
+  "question": "Dairənin küncü varmı?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, barmaqla dairə çəkir.",
+  "notes": "Cavab: yox, dairənin küncü yoxdur. Refleksiya: \"Tosqun hansı fiquru tapdı?\" Valideynlərə: evdə boşqab, saat, təkər kimi dairəvi əşyalar tapsınlar."
+ },
+ "final": {
+  "line1": "Dairəni",
+  "line2": "tanıyıram!",
+  "chant": "\"Dairə yumrudur, küncü yoxdur, əşyalarda tapıram!\"",
+  "hero": "turtle",
+  "row": [
+   "red_circle",
+   "sun",
+   "wheel"
+  ],
+  "notes": "Tısbağa Tosqun deyir: \"Sağ olun! Çox dairə tapdım!\""
+ }
+}

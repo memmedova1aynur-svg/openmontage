@@ -1,0 +1,299 @@
+{
+ "n": 67,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Bizim Liderimiz",
+ "slug": "e67-bizim-liderimiz-4-5-yas",
+ "cover": {
+  "line1": "Bizim",
+  "line2": "Liderimiz",
+  "size": 48,
+  "sub": "Aslan Cəsur Vətənimizi sevir!",
+  "icons": [
+   "azerbaijan_flag_45",
+   "lion",
+   "girl_national_dress",
+   "boy_national_dress"
+  ],
+  "row": [
+   "carnation",
+   "books",
+   "school",
+   "red_heart"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "lion",
+   "light_bulb",
+   "azerbaijan_flag_45",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Aslan Cəsur sual verir"
+   ],
+   [
+    "Lider kimdir?",
+    "Lider nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Hörmət göstəririk",
+    "Vətən üçün nə edirik?",
+    "Oyun: \"Bayraq estafeti\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq liderin ölkəni idarə edən və xalqı qoruyan şəxs olduğunu bilir; Azərbaycanın Prezidentinin İlham Əliyev olduğunu deyir; bayraq və himnə hörmət qaydalarını bilir; \"Mən Vətənimi sevirəm, çünki ...\" cümləsini qurur.",
+  "materials": "oyuncaq aslan, dövlət bayrağı (kiçik), kitab, məktəb, xəstəxana, gül şəkilləri, himn səsi (müəllimin oxuması), 3 şəkil kartı, bayraq üçün rəngli kağız.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Mövzu hörmətlə və sadə dillə izah olunur, siyasi şərh verilmir. Şəxs şəkli əvəzinə bayraq, kitab, gül kimi simvollardan istifadə edin. Bu həftə \"Rəhbərin heykəli\" (R.Yusifoğlu) şeiri ilə əlaqələndirin; şeir kitabdan oxunur."
+ },
+ "motivation": {
+  "title": "Aslan Cəsur gəldi!",
+  "sub": "O, Vətəni qoruyan insanları soruşur.",
+  "scene": [
+   "lion",
+   "azerbaijan_flag_45",
+   "sparkles"
+  ],
+  "bubble": "Ölkəmizi kim idarə edir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cəsur: \"Salam, dostlar!\""
+   ],
+   [
+    "Cəsur soruşur",
+    "\"Ölkəmizin başçısı kimdir?\""
+   ],
+   [
+    "Öyrənək",
+    "\"Gəlin, Liderimizi tanıyaq!\""
+   ]
+  ],
+  "teacher": "aslanı və bayrağı göstərir, ciddi və hörmətlə danışır.",
+  "child": "salam verir, bayrağı adlandırır, Vətəni sevdiyini deyir.",
+  "notes": "Müəllim: \"Hər ölkənin başçısı olur. O, xalqın qayğısına qalır. Bizim ölkəmizin başçısı Prezidentdir.\""
+ },
+ "concept": {
+  "title": "Lider kimdir?",
+  "sub": "Ölkənin başçısı.",
+  "visual": [
+   [
+    "azerbaijan_flag_45",
+    "Dövlətimiz"
+   ],
+   [
+    "school",
+    "Məktəblər"
+   ],
+   [
+    "hospital",
+    "Xəstəxanalar"
+   ],
+   [
+    "houses",
+    "Evlərimiz"
+   ]
+  ],
+  "facts": [
+   "Prezident İlham Əliyevdir",
+   "Lider xalqı və uşaqları sevir"
+  ],
+  "teacher": "şəkilləri göstərir, qısa və hörmətlə izah edir.",
+  "child": "şəkli adlandırır, \"Prezident ölkəni idarə edir\" deyir.",
+  "notes": "Əsas sözlər: LİDER, PREZİDENT, DÖVLƏT, XALQ. Ulu öndər Heydər Əliyev müstəqil Azərbaycanın görkəmli dövlət xadimidir. Heç bir şəxs şəkli tələb olunmur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bayrağımız hansıdır?",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Ölkəni kim idarə edir?",
+    "handshake"
+   ],
+   [
+    "Uşaqlar harada oxuyur?",
+    "school"
+   ],
+   [
+    "Biz Vətəni necə sevirik?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Üçrəngli bayraq. 2) Prezident. 3) Məktəbdə. 4) Yaxşı oxuyuruq, bayrağa hörmət edirik."
+ },
+ "more": {
+  "title": "Lider nə edir?",
+  "sub": "Xalqın qayğısına qalır.",
+  "cols": [
+   [
+    "school",
+    "Məktəb",
+    "Uşaqlar oxusun."
+   ],
+   [
+    "hospital",
+    "Xəstəxana",
+    "Xəstələr sağalsın."
+   ],
+   [
+    "houses",
+    "Evlər",
+    "Hamı rahat yaşasın."
+   ]
+  ],
+  "teacher": "şəkillərə işarə edir: \"Bunlar nə üçündür?\"",
+  "child": "şəkildə nəyin olduğunu deyir, bir cümlə qurur.",
+  "notes": "Müqayisə: məktəbdə oxuyuruq, xəstəxanada müalicə olunuruq. Uşaq deyir: \"Məktəb uşaqlar üçündür.\""
+ },
+ "life": {
+  "title": "Lider kimləri sevir?",
+  "sub": "Hamını sevir.",
+  "items": [
+   [
+    "kids_in_circle",
+    "Uşaqları"
+   ],
+   [
+    "old_woman",
+    "Nənələri"
+   ],
+   [
+    "woman_teacher",
+    "Müəllimləri"
+   ],
+   [
+    "soldier_azerbaijan",
+    "Əsgərləri"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Vətəni kimlər qoruyur və bəzəyir?\"",
+  "child": "şəkli adlandırır, \"Mən də ... sevirəm\" deyir.",
+  "notes": "Uşaq deyir: \"Mən Vətənimi, bayrağımı və ailəmi sevirəm.\" Böyüklərə hörməti vurğulayın."
+ },
+ "task1": {
+  "title": "Hörmət göstəririk",
+  "sub": "Bayrağa və himnə.",
+  "corner": "lion",
+  "cards": [
+   [
+    "azerbaijan_flag_45",
+    "Bayraq",
+    "Ayağa durub baxırıq."
+   ],
+   [
+    "musical_notes",
+    "Himn",
+    "Sakit dinləyirik."
+   ],
+   [
+    "carnation",
+    "Gül",
+    "Abidə önünə qoyuruq."
+   ]
+  ],
+  "teacher": "bayrağı qaldırır, himn zamanı necə dayanmaq lazım olduğunu göstərir.",
+  "child": "dik dayanır, sakit dinləyir.",
+  "notes": "Uşaq deyir: \"Himn səslənəndə dik dururuq.\" Bayrağı yerə qoymuruq, ayağımızla basmırıq."
+ },
+ "task2": {
+  "title": "Vətən üçün nə edirik?",
+  "sub": "Uşaq da kömək edir.",
+  "cards": [
+   [
+    "books",
+    "Oxuyuruq",
+    "Yaxşı oxuyuruq."
+   ],
+   [
+    "seedling",
+    "Əkirik",
+    "Ağac əkirik."
+   ],
+   [
+    "red_heart",
+    "Sevirik",
+    "Vətəni və dostları."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Biz Vətənə necə kömək edirik?\"",
+  "child": "kartı seçir, \"Mən ...\" cümləsi qurur.",
+  "notes": "Uşaq deyir: \"Mən Vətənimi sevirəm, çünki orada yaşayıram.\" Hər kəs öz niyyətini bir sözlə deyə bilər."
+ },
+ "game": {
+  "title": "Oyun: \"Bayraq estafeti\"",
+  "sub": "Bayrağı ötür! · 3–4 dəqiqə",
+  "scene": [
+   "small_flag",
+   "kids_in_line",
+   "azerbaijan_flag_45",
+   "lion"
+  ],
+  "caption": "İki sıra, kiçik bayraq əldən-ələ keçir",
+  "steps": [
+   [
+    "Sıra",
+    "Uşaqlar sıra ilə dayanır."
+   ],
+   [
+    "Ötürmə",
+    "Bayrağı əldən-ələ veririk."
+   ],
+   [
+    "Son",
+    "Axırıncı bayrağı qutuya qoyur."
+   ]
+  ],
+  "rule": "yeriyirik, qaçmırıq, bayrağı yerə salmırıq.",
+  "teacher": "işarə verir, bayrağın hörmətlə ötürüldüyünü yoxlayır.",
+  "child": "bayrağı ehtiyatla ötürür, \"Vətənimiz\" deyir.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Bayraq düşsə, birlikdə hörmətlə qaldırırıq. Cəsur: \"Bayrağımız yüksəkdə dalğalanır!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Lider ölkəni idarə edir",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "O, xalqı və uşaqları sevir",
+    "red_heart"
+   ],
+   [
+    "Bayraq və himnə hörmət edirik",
+    "musical_notes"
+   ],
+   [
+    "Yaxşı oxuyub Vətəni sevirik",
+    "books"
+   ]
+  ],
+  "question": "Sən Vətənini necə sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Bayrağımızın rəngləri hansıdır? Himn zamanı necə dayanırıq? Vətənə necə kömək edirik?\""
+ },
+ "final": {
+  "line1": "Vətənimizi",
+  "line2": "sevirik!",
+  "chant": "\"Bayraq, himn, kitab, gül — Vətənimizə hörmət edirik!\"",
+  "hero": "azerbaijan_flag_45",
+  "row": [
+   "lion",
+   "carnation",
+   "clapping_hands"
+  ],
+  "notes": "Cəsur sevinir: \"Mən Vətənimi daha çox sevirəm! Sağ olun, dostlar!\""
+ }
+}

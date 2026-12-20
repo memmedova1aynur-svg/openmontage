@@ -1,0 +1,304 @@
+{
+ "n": 17,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Zaman: həftənin günləri",
+ "slug": "r17-zaman-heftenin-gunleri-4-5-yas",
+ "cover": {
+  "line1": "Həftənin",
+  "line2": "günləri",
+  "size": 48,
+  "sub": "Qar adamı Qarcıq günləri gözləyir!",
+  "icons": [
+   "snowman",
+   "calendar",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "backpack",
+   "school",
+   "house",
+   "sun"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "snowman",
+   "light_bulb",
+   "calendar",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qarcığın təqvimi"
+   ],
+   [
+    "Günlərin adları",
+    "Bağça günləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Günləri düz",
+    "Hansı gündür?",
+    "Oyun: \"Gün qatarı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq həftənin günlərinin adlarını ardıcıl deyir; bağça günlərini (bazar ertəsindən cümə gününə) və istirahət günlərini (şənbə, bazar) ayırır; \"Bu gün ...\" cümləsi qurur.",
+  "materials": "oyuncaq qar adamı, həftənin günləri kartları, təqvim, bağça çantası və ev şəkli, rəngli lentlər.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Günlər: bazar ertəsi, çərşənbə axşamı, çərşənbə, cümə axşamı, cümə, şənbə, bazar. Bağça günləri 5, istirahət 2. Təhlükəsizlik: oyunda qaçmırıq, sıranı itələmirik."
+ },
+ "motivation": {
+  "title": "Qarcıq günləri gözləyir!",
+  "sub": "Hər günün adı var.",
+  "scene": [
+   "snowman",
+   "calendar",
+   "snowflake"
+  ],
+  "bubble": "Bu gün hansı gündür?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qarcıq!\""
+   ],
+   [
+    "Təqvimə baxırıq",
+    "Günlər sıra ilə gəlir."
+   ],
+   [
+    "Soruşuruq",
+    "\"Bu gün hansı gündür?\""
+   ]
+  ],
+  "teacher": "qar adamını və təqvimi göstərir.",
+  "child": "təqvimə baxır, günü deyir.",
+  "notes": "Müəllim: \"Qarcıq hər gün bağçaya baxır. Günlərin adı var. Bu gün hansı gündür?\" Günü müəllim özü deyir."
+ },
+ "concept": {
+  "title": "Həftənin günləri",
+  "sub": "Günlər sıra ilə gəlir.",
+  "corner": "snowman",
+  "visual": [
+   [
+    "school",
+    "Bağça günləri"
+   ],
+   [
+    "house",
+    "İstirahət"
+   ],
+   [
+    "calendar",
+    "Təqvim"
+   ],
+   [
+    "backpack",
+    "Çanta"
+   ]
+  ],
+  "facts": [
+   "Bazar ertəsindən cümə gününə — bağça",
+   "Şənbə, bazar — istirahət"
+  ],
+  "teacher": "günləri sıra ilə deyir, hər birinə əl vurur.",
+  "child": "günləri müəllimlə təkrar edir.",
+  "notes": "Əsas sözlər: BU GÜN, DÜNƏN, SABAH. Günləri qısa tələffüzlə deyin. Hər bağça gününə bir kart qoyun: 5 kart, sonra 2 istirahət kartı."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bağça günləri neçədir?",
+    "school"
+   ],
+   [
+    "Şənbə hansı gündür?",
+    "house"
+   ],
+   [
+    "Həftənin birinci günü hansıdır?",
+    "calendar"
+   ],
+   [
+    "Bu gün hansı gündür?",
+    "backpack"
+   ]
+  ],
+  "teacher": "təqvimi göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Beş; 2) İstirahət günü; 3) Bazar ertəsi; 4) müəllimin təqvimə görə dediyi gün."
+ },
+ "more": {
+  "title": "Bağça və ev",
+  "sub": "Günlərimiz müxtəlifdir.",
+  "cols": [
+   [
+    "school",
+    "Bazar ertəsi",
+    "Bağçaya gəlirik."
+   ],
+   [
+    "school",
+    "Cümə",
+    "Bağçanın son günü."
+   ],
+   [
+    "house",
+    "Şənbə",
+    "Evdə istirahət edirik."
+   ]
+  ],
+  "teacher": "kartları göstərir, günü və yeri deyir.",
+  "child": "günün adını və yerini deyir.",
+  "notes": "Bağçada 5 gün keçiririk: bazar ertəsi, çərşənbə axşamı, çərşənbə, cümə axşamı, cümə. Şənbə və bazar evdə istirahət günləridir."
+ },
+ "life": {
+  "title": "Mənim həftəm",
+  "sub": "Hansı gün nə edirik?",
+  "items": [
+   [
+    "backpack",
+    "Bağçaya gedirik"
+   ],
+   [
+    "books",
+    "Kitab oxuyuruq"
+   ],
+   [
+    "house",
+    "Evdə dincəlirik"
+   ],
+   [
+    "people_holding_hands",
+    "Ailə ilə gəzirik"
+   ]
+  ],
+  "teacher": "uşaqdan soruşur: \"Şənbə günü nə edirsən?\"",
+  "child": "gününü qısa cümləyə qurur.",
+  "notes": "Cavablar uşağın həyatına görədir. Məsələn: şənbə günü ailə ilə gəzirik. Hamıya söz verin."
+ },
+ "task1": {
+  "title": "Günləri düz",
+  "sub": "Kartları sıra ilə qoy.",
+  "corner": "snowman",
+  "cards": [
+   [
+    "calendar",
+    "Birinci",
+    "Bazar ertəsi."
+   ],
+   [
+    "calendar",
+    "Sonra",
+    "Çərşənbə axşamı."
+   ],
+   [
+    "calendar",
+    "Sonra",
+    "Çərşənbə."
+   ]
+  ],
+  "teacher": "üç gün kartını qarışıq verir.",
+  "child": "kartları sıra ilə düzür, günləri deyir.",
+  "notes": "Cavab sırası: bazar ertəsi, çərşənbə axşamı, çərşənbə. Sonra cümə axşamı və cümə kartı əlavə edilir (cəmi 5)."
+ },
+ "task2": {
+  "title": "Hansı gündür?",
+  "sub": "Nə yoxdur?",
+  "cards": [
+   [
+    "school",
+    "Bazar ertəsi",
+    "Bağçaya gəlirik."
+   ],
+   [
+    "house",
+    "Şənbə",
+    "Evdə istirahət."
+   ],
+   [
+    "speech_balloon",
+    "Söylə",
+    "\"Bu gün ... dir.\""
+   ]
+  ],
+  "teacher": "bir kartı gizlədir: \"Hansı gün itdi?\"",
+  "child": "itən günü tapır, deyir.",
+  "notes": "Üç kartdan birini gizlədin, uşaq deyir. Cavablar real kartlara görədir. Hər uşaq bir dəfə cavab verir."
+ },
+ "game": {
+  "title": "Oyun: \"Gün qatarı\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "snowman",
+   "train",
+   "calendar",
+   "child"
+  ],
+  "caption": "Hər uşaq — bir günün adı",
+  "steps": [
+   [
+    "Qatar düzülür",
+    "Beş uşaq bağça günləri olur."
+   ],
+   [
+    "\"Qatar gedir!\"",
+    "Sıra ilə yavaş yeriyirik."
+   ],
+   [
+    "\"Dayan!\"",
+    "Günün adını deyib dayanırıq."
+   ]
+  ],
+  "rule": "sıra ilə yeriyirik, itələmirik.",
+  "teacher": "qatar siqnalı verir, günləri soruşur.",
+  "child": "günün adını deyir, sıraya düzülür.",
+  "notes": "Qalan uşaqlar şənbə və bazar olur. 3 dəfə təkrar edin, uşaqların yerini dəyişin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Günlərin adları var",
+    "calendar",
+    "snowman"
+   ],
+   [
+    "Bağça günləri — 5",
+    "school",
+    "backpack"
+   ],
+   [
+    "İstirahət günləri — 2",
+    "house",
+    "sun"
+   ],
+   [
+    "Günləri düzdük",
+    "calendar",
+    "train"
+   ]
+  ],
+  "question": "Bağça günlərinin birincisi hansıdır?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, günləri göstərir.",
+  "notes": "Cavab: bazar ertəsi. Valideynlərə: hər gün səhər \"Bu gün hansı gündür?\" soruşsunlar."
+ },
+ "final": {
+  "line1": "Həftənin günlərini",
+  "line2": "bilirəm!",
+  "chant": "\"Bazar ertəsi, çərşənbə axşamı — hamısı sıra ilə!\"",
+  "hero": "snowman",
+  "row": [
+   "calendar",
+   "school",
+   "house"
+  ],
+  "notes": "Qar adamı Qarcıq deyir: \"Sağ olun! Hər gün bir yenilik gətirir.\""
+ }
+}

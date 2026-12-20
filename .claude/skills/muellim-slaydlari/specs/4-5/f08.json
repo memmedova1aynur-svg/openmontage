@@ -1,0 +1,300 @@
+{
+ "n": 8,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Sütunla, dairədə və cütlərlə düzülmə",
+ "slug": "f08-durna-qatari-duzulme-4-5-yas",
+ "cover": {
+  "line1": "Durnalar kimi",
+  "line2": "düzülək!",
+  "size": 38,
+  "sub": "Durna Qırmızıbaş uşaqları düzür!",
+  "icons": [
+   "crane_bird",
+   "wild_geese_flying",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "small_flag",
+   "carnation",
+   "kids_in_line",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "crane_bird",
+   "light_bulb",
+   "kids_in_line",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Durna uşaqları çağırır"
+   ],
+   [
+    "İsinmə: \"Durnalar qatarı\"",
+    "Üç düzülüş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Sütun, sıra, dairə",
+    "Cüt-cüt",
+    "Oyun: \"Bayram paradı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq siqnalla bir sütun, bir sıra, dairə və cütlərlə düzülür, yerini bilir, qonşusuna toxunmur; bayram yürüşü haqqında danışır.",
+  "materials": "oyuncaq durna, 8 kiçik bayraq, yerə çəkilmiş xətt və dairə, rəngli lent, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Sütun üçün yerə uzun xətt, dairə üçün ip dairəsi. Bayraqlar yüngül plastikdir. Uşaqlar bayraqla qaçmır."
+ },
+ "motivation": {
+  "title": "Durna uşaqları düzür!",
+  "sub": "Durnalar qatarla uçur.",
+  "scene": [
+   "crane_bird",
+   "wild_geese_flying",
+   "small_flag"
+  ],
+  "bubble": "Qur-qur! Qatarla uçmaq çox gözəldir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Durna: \"Qur-qur, salam!\""
+   ],
+   [
+    "Qatarı göstəririk",
+    "\"Durnalar bir-birinin arxasında uçur.\""
+   ],
+   [
+    "İsinirik",
+    "\"Durnalar qatarı\": ardıcıl addımla."
+   ]
+  ],
+  "teacher": "durnanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "durnanı dinləyir, qatarla yeriyir.",
+  "notes": "İsinmə: uşaqlar bir-birinin arxasında, qollar yana açıq, 8 addım irəli, dayan, geriyə dön, 8 addım."
+ },
+ "concept": {
+  "title": "Üç düzülüş",
+  "sub": "Hər kəsin öz yeri var.",
+  "visual": [
+   [
+    "kids_in_line",
+    "Sütun"
+   ],
+   [
+    "people_holding_hands",
+    "Cüt-cüt"
+   ],
+   [
+    "kids_in_circle",
+    "Dairə"
+   ],
+   [
+    "whistle",
+    "Siqnal"
+   ]
+  ],
+  "facts": [
+   "Qonşuya toxunmuruq",
+   "Siqnalı dinləyirik"
+  ],
+  "teacher": "düzülüşləri göstərir, adlarını deyir.",
+  "child": "baxır, düzülüşü təkrar edir.",
+  "notes": "Sütun: biri-birinin arxasında. Dairə: əl-ələ tutmadan, qol uzunluğu məsafə. Cüt: yan-yana. Siqnal: bir fit — sütun, iki fit — cüt, üç fit — dairə."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Durna necə uçur?",
+    "wild_geese_flying"
+   ],
+   [
+    "Qatarda hara baxırıq?",
+    "eyes"
+   ],
+   [
+    "Dairədə kimlərlə dururuq?",
+    "kids_in_circle"
+   ],
+   [
+    "Bayram günü nə tuturuq?",
+    "small_flag"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qatarla. 2) Qabağa baxırıq. 3) Dostlarımızla. 4) Bayraq tuturuq."
+ },
+ "more": {
+  "title": "Düzülmə qaydaları",
+  "sub": "Birlikdə gözəl düzülürük.",
+  "cols": [
+   [
+    "ear",
+    "Qulaq",
+    "Siqnalı eşit."
+   ],
+   [
+    "footprints",
+    "Ayaq",
+    "Öz yerində dur."
+   ],
+   [
+    "eyes",
+    "Göz",
+    "Qabağa baxır."
+   ]
+  ],
+  "teacher": "qaydaları göstərir.",
+  "child": "qulağına, ayağına, gözünə toxunur.",
+  "notes": "Uşaqlar tələsmir, itələşmir. Hər uşaq 2 addım aralı durur."
+ },
+ "life": {
+  "title": "Bayram günü",
+  "sub": "Bayramda hamı düzülür.",
+  "items": [
+   [
+    "small_flag",
+    "Bayraq"
+   ],
+   [
+    "carnation",
+    "Gül"
+   ],
+   [
+    "kids_in_line",
+    "Yürüş"
+   ],
+   [
+    "drum",
+    "Nağara"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayramda nə edirik?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: bayraqda hörmətlə dayanırıq, onu yerə atmırıq."
+ },
+ "task1": {
+  "title": "Sütun və sıra",
+  "sub": "Xətt boyunca düzül.",
+  "corner": "crane_bird",
+  "cards": [
+   [
+    "kids_in_line",
+    "Sütun",
+    "Biri-birinin arxasında."
+   ],
+   [
+    "whistle",
+    "Siqnal",
+    "Fit — dayan."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "xətti göstərir, sayır: \"Bir, iki, üç...\"",
+  "child": "xətdə öz yerini tapıb düzülür.",
+  "notes": "Sütunda 6–8 uşaq. Hər uşaq öz yerini yadda saxlayır. 3 dəfə təkrar edirik."
+ },
+ "task2": {
+  "title": "Cüt-cüt və dairə",
+  "sub": "Dostunu tap.",
+  "cards": [
+   [
+    "people_holding_hands",
+    "Cüt tap",
+    "Yanındakı ilə cütləş."
+   ],
+   [
+    "kids_in_circle",
+    "Dairə",
+    "Dairədə qol uzunluğu."
+   ],
+   [
+    "small_flag",
+    "Bayraq",
+    "Bayrağı yuxarı qaldır."
+   ]
+  ],
+  "teacher": "cüt və dairə düzülüşünü göstərir.",
+  "child": "cüt-cüt düzülür, dairə qurur.",
+  "notes": "Dairənin diametri 3–4 m. Bayraqlar yalnız dairə tamam olanda verilir. Uşaqlar bayraqla qaçmır."
+ },
+ "game": {
+  "title": "Oyun: \"Bayram paradı\"",
+  "sub": "Siqnala diqqət · 4 dəqiqə",
+  "scene": [
+   "crane_bird",
+   "kids_in_line",
+   "small_flag",
+   "carnation"
+  ],
+  "caption": "Durna — rəhbər, uşaqlar — bayram yürüşü",
+  "steps": [
+   [
+    "Düzül",
+    "Sütunda bayraq götür."
+   ],
+   [
+    "Yürü",
+    "Durnanın ardınca addımla."
+   ],
+   [
+    "Dairəyə",
+    "Dairə qur, bayrağı qaldır."
+   ]
+  ],
+  "rule": "qabaqdakını ötmürük, siqnalı gözləyirik.",
+  "teacher": "durna adından yürüşü aparır, fit çalır.",
+  "child": "durnanın ardınca yeriyir, düzülüşü dəyişir.",
+  "notes": "Oyun 3 dövrə. Hər dəfə yeni uşaq durna olur və qabaqda gedir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sütunla düzüldük",
+    "kids_in_line"
+   ],
+   [
+    "Cüt-cüt düzüldük",
+    "people_holding_hands"
+   ],
+   [
+    "Dairə qurduq",
+    "kids_in_circle"
+   ],
+   [
+    "Bayrağa hörmət etdik",
+    "small_flag",
+    "carnation"
+   ]
+  ],
+  "question": "Düzülmək niyə vacibdir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, fikir bildirir.",
+  "notes": "Sakitləşdirmə: \"Durna uçdu\" — uşaqlar dairədə durub qolları yavaş aşağı salır, 3 dəfə dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən gözəl",
+  "line2": "düzülürsən!",
+  "chant": "\"Qur-qur, sıra-sıra, birlikdə yürüyək!\"",
+  "hero": "crane_bird",
+  "row": [
+   "small_flag",
+   "kids_in_line",
+   "clapping_hands"
+  ],
+  "notes": "Durna: \"Gözəl düzüldünüz! Uçuşumuz uğurlu oldu.\""
+ }
+}

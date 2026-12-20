@@ -1,0 +1,301 @@
+{
+ "n": 68,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "Kibrit qutularından qatar düzəltmək (quraşdırma)",
+ "slug": "t68-kibrit-qutularindan-qatar-4-5-yas",
+ "cover": {
+  "line1": "Kibrit qutusundan",
+  "line2": "qatar",
+  "size": 44,
+  "sub": "Kirpi Tikanlı qatar düzəldir!",
+  "icons": [
+   "hedgehog",
+   "toy_train",
+   "matchbox",
+   "boy"
+  ],
+  "row": [
+   "railway_car",
+   "wheel",
+   "colored_paper",
+   "glue_stick"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "matchbox",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tikanlı stansiyada gözləyir"
+   ],
+   [
+    "Qatar nədən ibarətdir?",
+    "Necə quraşdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Vaqonları düz",
+    "Qatarı bəzə",
+    "Oyun: \"Qatar stansiyaya\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq boş kibrit qutularından lokomotiv və 3–4 vaqondan ibarət qatar düzür, rəngli kağızla bəzəyir; \"lokomotiv\", \"vaqon\", \"təkər\", \"stansiya\" sözlərini işlədir.",
+  "materials": "boş kibrit qutuları (içi tam boş, kibrit çöpü yoxdur), rəngli kağız, yapışqan, bağlama düyməsi və ya kartondan təkərlər, yun sap; oyuncaq qatar, oyuncaq kirpi.",
+  "notes": "Həftənin mövzusu: «Bizim Liderimiz; Ordumuz». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: yalnız boş, təmiz qutular verilir, kibrit çöpü və kibrit yoxdur; yapışqanı və kiçik təkərləri ağıza almırıq; oyunda itələmirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Tikanlı stansiyada gözləyir",
+  "sub": "Qatar necə gedir?",
+  "scene": [
+   "hedgehog",
+   "toy_train",
+   "sparkles"
+  ],
+  "bubble": "Tux-tux! Mən Tikanlıyam. Qatarla səyahət etmək istəyirəm, amma qatarım yoxdur!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kirpiyə əl yelləyirik."
+   ],
+   [
+    "Qatar səsi",
+    "\"Tux-tux\" deyirik."
+   ],
+   [
+    "Qatar düzəldək!",
+    "Kirpiyə kömək edirik."
+   ]
+  ],
+  "teacher": "kirpini və oyuncaq qatarı göstərir.",
+  "child": "\"tux-tux\" deyir, \"düzəldək\" deyir.",
+  "notes": "Müəllim: \"Qatar relslərlə gedir. Qatar insanları və yükü bir şəhərdən başqasına aparır.\""
+ },
+ "concept": {
+  "title": "Qatar nədən ibarətdir?",
+  "sub": "Lokomotiv və vaqonlar.",
+  "visual": [
+   [
+    "steam_locomotive",
+    "Lokomotiv"
+   ],
+   [
+    "railway_car",
+    "Vaqon"
+   ],
+   [
+    "wheel",
+    "Təkər"
+   ],
+   [
+    "railway_track",
+    "Rels"
+   ]
+  ],
+  "facts": [
+   "Lokomotiv qabaqdadır",
+   "Vaqonlar ardınca gedir"
+  ],
+  "teacher": "oyuncaq qatarda lokomotivi və vaqonları göstərir.",
+  "child": "göstərir: \"lokomotiv\", \"vaqon\".",
+  "notes": "Əsas sözlər: QATAR, LOKOMOTİV, VAQON, TƏKƏR, REL, STANSİYA. Vaqonları birlikdə sayın (1–5)."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "toy_train"
+   ],
+   [
+    "Qatarın qabağında nə var?",
+    "steam_locomotive"
+   ],
+   [
+    "Qatar harada dayanır?",
+    "station"
+   ],
+   [
+    "Kibrit qutusundan nə düzəldirik?",
+    "matchbox"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qatar. 2) Lokomotiv. 3) Stansiyada. 4) Qatar."
+ },
+ "more": {
+  "title": "Necə quraşdırırıq?",
+  "sub": "Qutu → təkər → bağla.",
+  "cols": [
+   [
+    "matchbox",
+    "1. Qutu",
+    "Qutuları yan-yana düz."
+   ],
+   [
+    "wheel",
+    "2. Təkər",
+    "Hər qutuya iki təkər yapışdır."
+   ],
+   [
+    "railway_car",
+    "3. Bağla",
+    "Vaqonları sapla birləşdir."
+   ]
+  ],
+  "teacher": "quraşdırmanı addım-addım göstərir, hər hissəni adlandırır.",
+  "child": "qutuları düzür, sıra ilə göstərir.",
+  "notes": "Birinci qutu lokomotiv olsun, ona boru üçün kiçik qutu qoyun. Vaqonları düzərkən sıranı deyin: \"Birinci, ikinci, üçüncü.\""
+ },
+ "life": {
+  "title": "Nəqliyyatda daha nə var?",
+  "sub": "Quru nəqliyyatı.",
+  "items": [
+   [
+    "train",
+    "Qatar"
+   ],
+   [
+    "bus",
+    "Avtobus"
+   ],
+   [
+    "tram",
+    "Tramvay"
+   ],
+   [
+    "automobile",
+    "Maşın"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qatar relslə gedir.\"",
+  "child": "adını deyir.",
+  "notes": "Qatarı digər nəqliyyatla müqayisə edin: \"Hansı relslə gedir?\" (qatar, tramvay)."
+ },
+ "task1": {
+  "title": "Vaqonları düz",
+  "sub": "Bir, iki, üç, dörd.",
+  "corner": "railway_car",
+  "cards": [
+   [
+    "matchbox",
+    "Qutu",
+    "Boş və təmiz."
+   ],
+   [
+    "wheel",
+    "Təkərlər",
+    "İki yan tərəfə."
+   ],
+   [
+    "railway_car",
+    "Vaqon",
+    "Növbəti vaqona bağla."
+   ]
+  ],
+  "teacher": "vaqon düzür: \"Birinci vaqon, ikinci vaqon.\"",
+  "child": "3–4 qutudan vaqonlar düzür, sayır.",
+  "notes": "Təkərləri müəllim əvvəlcədən hazırlayır və ya uşaq yapışdırır. Sayı 3–4 saxlayın. Hər vaqona rəng verin."
+ },
+ "task2": {
+  "title": "Qatarı bəzə",
+  "sub": "Lokomotiv və naxış.",
+  "cards": [
+   [
+    "colored_paper",
+    "Rəngli kağız",
+    "Qutunun üstünə yapışdır."
+   ],
+   [
+    "steam_locomotive",
+    "Lokomotiv",
+    "Qabaq qutu — lokomotiv."
+   ],
+   [
+    "sparkles",
+    "Qatar hazır!",
+    "Bütün vaqonları düz."
+   ]
+  ],
+  "teacher": "lokomotivə pəncərə və boru yapışdırır.",
+  "child": "qatarı bəzəyir, rənglərini deyir.",
+  "notes": "Kim bacarırsa, yük vaqonu da düzəltsin. İş bitəndə qatarı stansiyaya (masaya) düzün."
+ },
+ "game": {
+  "title": "Oyun: \"Qatar stansiyaya\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "toy_train",
+   "hedgehog",
+   "station",
+   "railway_track"
+  ],
+  "caption": "Uşaqlar — vaqonlar, yerdə lent — rels",
+  "steps": [
+   [
+    "\"Qatar yola düşür\"",
+    "Əlləri çiyinlərə qoyub gedirik."
+   ],
+   [
+    "\"Tux-tux!\"",
+    "Lentin üstü ilə addımlayırıq."
+   ],
+   [
+    "\"Stansiya!\"",
+    "Dayanırıq və vaqonları sayırıq."
+   ]
+  ],
+  "rule": "qabaqdakını itələmirik, məsafə saxlayırıq.",
+  "teacher": "lentdən rels düzür, qatarın başında gedir.",
+  "child": "qatar kimi gedir, stansiyada dayanır.",
+  "notes": "Məsafə 4–5 metr. Hər dəfə lokomotivi dəyişin. Sonda: \"Neçə vaqon getdi?\" Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qatar lokomotiv və vaqonlardan ibarətdir",
+    "toy_train"
+   ],
+   [
+    "Qutulardan vaqonlar düzdük",
+    "matchbox"
+   ],
+   [
+    "Qatar relslə gedir",
+    "railway_track"
+   ],
+   [
+    "Tikanlı qatarı bəyəndi",
+    "hedgehog",
+    "clapping_hands"
+   ]
+  ],
+  "question": "Sənin qatarında neçə vaqon var?",
+  "teacher": "qatarları sərgiyə qoyur.",
+  "child": "qatarını göstərir, vaqonları sayır.",
+  "notes": "Sərgi: \"Qatarlar stansiyada\". Uşaq lokomotivi və vaqonları göstərsin."
+ },
+ "final": {
+  "line1": "Lokomotiv, vaqon —",
+  "line2": "qatar hazır!",
+  "chant": "\"Tux-tux, tux-tux, qatar yola düşdü, vaqonlar ardınca getdi!\"",
+  "hero": "toy_train",
+  "row": [
+   "hedgehog",
+   "matchbox",
+   "clapping_hands"
+  ],
+  "notes": "Kirpi Tikanlı: \"Mənim qatarım çox uzundur, sağ olun!\""
+ }
+}

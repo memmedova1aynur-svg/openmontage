@@ -1,0 +1,302 @@
+{
+ "n": 1,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Yay təəssüratları\" (rəsm, niyyət üzrə)",
+ "slug": "t01-yay-teessuratlari-resm-4-5-yas",
+ "cover": {
+  "line1": "Yay",
+  "line2": "təəssüratları",
+  "size": 40,
+  "sub": "Ayıcıq Mişa yay xatirələrini çəkir!",
+  "icons": [
+   "teddy_bear",
+   "sun",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "watermelon",
+   "butterfly",
+   "sailboat",
+   "meadow_flowers"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq yaydan danışır"
+   ],
+   [
+    "Yayda nələr var?",
+    "Rəsmi necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Fikrini seç",
+    "Yay rəsmini çək",
+    "Oyun: \"Yayda nə edirik?\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yay təəssüratlarından birini seçib özü fikirləşdiyi rəsmi çəkir; əsas əşyanı böyük çəkir, ətrafını rənglə tamamlayır; \"Mən ... çəkdim\" cümləsini qurur.",
+  "materials": "albom vərəqləri, rəngli karandaşlar və ya guaş, fırça, su qabı, salfet; oyuncaq ayıcıq, yay şəkilləri (dəniz, günəş, qarpız, kəpənək).",
+  "notes": "Həftənin mövzusu: «Yay». Motivasiya 4 dəq, Dərketmə 6 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Niyyət üzrə rəsmdə mövzunu uşağa təlqin etməyin: o, öz yay xatirəsini seçir. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Ayıcıq yaydan danışır",
+  "sub": "Yayda nələr oldu?",
+  "scene": [
+   "teddy_bear",
+   "sun",
+   "sparkles"
+  ],
+  "bubble": "Mən Ayıcıq Mişayam. Yayı çox sevdim! Siz yayda nə gördünüz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ayıcıq kimi əl yellədirik."
+   ],
+   [
+    "Yayı xatırlayırıq",
+    "Günəş, dəniz, güllər."
+   ],
+   [
+    "Rəsm çəkək!",
+    "Öz yayımızı çəkək."
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, yay şəkillərini stolun üstünə qoyur.",
+  "child": "yayda gördüyünü deyir: \"Dəniz gördüm.\"",
+  "notes": "Müəllim: \"Yayda hava isti olur, günəş parlayır, biz gəzməyə çıxırıq.\" Hər uşağa danışmağa imkan verin."
+ },
+ "concept": {
+  "title": "Yayda nələr var?",
+  "sub": "Yay isti və işıqlı fəsildir.",
+  "visual": [
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "watermelon",
+    "Qarpız"
+   ],
+   [
+    "beach_with_umbrella",
+    "Dəniz"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ]
+  ],
+  "facts": [
+   "Yayda hava isti olur",
+   "Yayda çox meyvə yetişir"
+  ],
+  "teacher": "şəkilləri göstərib adlandırır.",
+  "child": "şəkli tapıb adını deyir.",
+  "notes": "Əsas sözlər: YAY, GÜNƏŞ, DƏNİZ, İSTİ. Uşaqlar 2–3 sözlük cümlə qursun: \"Yayda günəş var.\"",
+  "corner": "sun"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu hansı fəsildir?",
+    "sun"
+   ],
+   [
+    "Yayda hava necə olur?",
+    "hot_face"
+   ],
+   [
+    "Dənizdə nə ilə üzürük?",
+    "sailboat"
+   ],
+   [
+    "Yayda hansı meyvəni yedin?",
+    "strawberry"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Yay. 2) İsti. 3) Qayıqla. 4) Qarpız, çiyələk (uşağın cavabı)."
+ },
+ "more": {
+  "title": "Rəsmi necə çəkirik?",
+  "sub": "Böyük → ətraf → rəng.",
+  "cols": [
+   [
+    "crayon",
+    "1. Əsas şey",
+    "Ən vacib şeyi böyük çək."
+   ],
+   [
+    "meadow_flowers",
+    "2. Ətrafı",
+    "Çiçək, ot, bulud əlavə et."
+   ],
+   [
+    "artist_palette",
+    "3. Rənglə",
+    "Hər şeyi öz rənginə boya."
+   ]
+  ],
+  "teacher": "lövhədə kiçik nümunə çəkir: böyük günəş, ətrafında çiçəklər.",
+  "child": "barmağı ilə havada böyük dairə çəkir.",
+  "notes": "Əsas şeyin böyük olması rəsmi aydın edir. Rəngləri qarışdırmadan, yavaş-yavaş rəngləməyi xatırladın."
+ },
+ "life": {
+  "title": "Yay şəkilləri",
+  "sub": "Hansını çəkmək istəyirsən?",
+  "items": [
+   [
+    "beach_with_umbrella",
+    "Dəniz"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "watermelon",
+    "Qarpız"
+   ],
+   [
+    "sailboat",
+    "Qayıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur: \"Hansını çəkmək istəyirsən?\"",
+  "child": "bir şəkil seçib adını deyir.",
+  "notes": "Şəkillər yalnız ilham üçündür — uşaq özü fikirləşdiyini də çəkə bilər."
+ },
+ "task1": {
+  "title": "Fikirləş və seç",
+  "sub": "Nə çəkəcəyəm?",
+  "corner": "thinking_face",
+  "cards": [
+   [
+    "thinking_face",
+    "Fikirləş",
+    "Yayda nəyi sevdim?"
+   ],
+   [
+    "speech_balloon",
+    "Danış",
+    "\"Mən ... çəkəcəyəm.\""
+   ],
+   [
+    "paintbrush",
+    "Rəngi seç",
+    "Hansı rənglər lazımdır?"
+   ]
+  ],
+  "teacher": "hər uşaqdan soruşur: \"Nə çəkəcəksən?\"",
+  "child": "fikrini cümlə ilə deyir.",
+  "notes": "Fikri olmayan uşağa 2 şəkil təklif edin, o seçsin. Qoy uşaq ilk özü danışsın."
+ },
+ "task2": {
+  "title": "Yay rəsmini çək",
+  "sub": "Sevdiyin yay xatirəsi.",
+  "cards": [
+   [
+    "crayon",
+    "Əsas şey",
+    "Vərəqin ortasında, böyük."
+   ],
+   [
+    "meadow_flowers",
+    "Ətrafı çək",
+    "Ot, günəş, bulud."
+   ],
+   [
+    "artist_palette",
+    "Rəngləyirik",
+    "Ağ yer qalmasın."
+   ]
+  ],
+  "teacher": "gəzib uşaqlara kömək edir, əsas şeyi böyük çəkməyi xatırladır.",
+  "child": "yay rəsmini çəkir, rəngləyir.",
+  "notes": "Uşaq tələsmirsə, qoy yavaş çəksin. Rəsmin altında 1 cümləlik izah: \"Bu — mənim dənizim.\""
+ },
+ "game": {
+  "title": "Oyun: \"Yayda nə edirik?\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "beach_ball",
+   "sun",
+   "sailboat"
+  ],
+  "caption": "Uşaqlar yay hərəkətlərini göstərir",
+  "steps": [
+   [
+    "\"Yay hərəkəti\"",
+    "Üzmək, top atmaq göstər."
+   ],
+   [
+    "\"Tap!\"",
+    "Yoldaşlar hərəkəti tapır."
+   ],
+   [
+    "\"Növbə dəyişir\"",
+    "Yeni uşaq göstərir."
+   ]
+  ],
+  "rule": "danışmırıq, yalnız hərəkətlə göstəririk.",
+  "teacher": "ilk hərəkəti göstərir, növbəni verir.",
+  "child": "hərəkətlə yay işini göstərir, yoldaşı tapır.",
+  "notes": "Hərəkətlər: üzmək, top oynamaq, çiçək iyləmək, dondurma yemək. Hər uşaq bir dəfə göstərsin. Sürüşməyən yer seçin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yayı xatırladıq",
+    "sun"
+   ],
+   [
+    "Əsas şeyi böyük çəkdik",
+    "crayon"
+   ],
+   [
+    "Rənglərdən istifadə etdik",
+    "artist_palette"
+   ],
+   [
+    "Ayıcıq Mişa rəsmlərə baxdı",
+    "teddy_bear",
+    "clapping_hands"
+   ]
+  ],
+  "question": "Sən yayda nəyi çəkdin?",
+  "teacher": "rəsmləri sərgiyə qoyur, hər uşağı tərifləyir.",
+  "child": "rəsmini göstərib 1–2 cümlə ilə danışır.",
+  "notes": "Sərgi: \"Bizim yayımız\". Növbəti dərsdə plastilindən dovşan düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Yayı çəkdik —",
+  "line2": "rəsmlər hazırdır!",
+  "chant": "\"Günəş, dəniz, çiçəklər — yay xatirəmiz rəngli rəsmlər!\"",
+  "hero": "sun_with_face",
+  "row": [
+   "teddy_bear",
+   "crayon",
+   "clapping_hands"
+  ],
+  "notes": "Ayıcıq Mişa: \"Sağ olun! Yayım indi rəsmlərdə yaşayır.\""
+ }
+}

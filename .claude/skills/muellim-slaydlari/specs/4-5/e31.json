@@ -1,0 +1,301 @@
+{
+ "n": 31,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yeni il gəlir",
+ "slug": "e31-yeni-il-gelir-4-5-yas",
+ "cover": {
+  "line1": "Yeni il",
+  "line2": "gəlir!",
+  "size": 54,
+  "sub": "Ayıcıq Tosqun yolkanı bəzəyir!",
+  "icons": [
+   "christmas_tree",
+   "teddy_bear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "santa_claus",
+   "wrapped_gift",
+   "glowing_star",
+   "snowflake"
+  ],
+  "deco": "party_popper"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "christmas_tree",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq Tosqun gəldi"
+   ],
+   [
+    "Yeni il nədir?",
+    "Yolkanın bəzəyi",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yolkanı bəzəyək",
+    "Hədiyyəni tap",
+    "Oyun: \"Hədiyyə axtarışı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Yeni ilin 1 yanvarda başladığını bilir; bayram atributlarını (yolka, hədiyyə, ulduz, Şaxta baba) adlandırır; yolkanı bəzəməyin və bir-birini təbrik etməyin qaydalarını deyir; \"Yeni iliniz mübarək!\" ifadəsini işlədir.",
+  "materials": "oyuncaq ayıcıq (və ya şəkli), kiçik süni yolka, plastik və kağız bəzəklər, hədiyyə qutusu, Şaxta baba şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Şüşə bəzək əvəzinə yalnız plastik və kağız bəzək istifadə edin; işıq girlyandı rozetkaya qoşulmur, uşaqlar ona toxunmur. Bu həftə yolka bəzəmə tapşırığı ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Ayıcıq Tosqun gəldi!",
+  "sub": "Bayram yaxınlaşır!",
+  "scene": [
+   "teddy_bear",
+   "christmas_tree",
+   "sparkles"
+  ],
+  "bubble": "Yeni il gəlir! Yolka hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tosqun: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Nə olub?",
+    "\"Yolkanı bəzəmək istəyirəm.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, bəzəyək!\""
+   ]
+  ],
+  "teacher": "ayıcığı və yolkanı göstərir, bayram əhval-ruhiyyəsi yaradır.",
+  "child": "ayıcığa kömək etmək istəyir.",
+  "notes": "Müəllim: \"Tosqun Yeni ili sevir, amma nə lazım olduğunu bilmir. Gəlin, ona öyrədək!\""
+ },
+ "concept": {
+  "title": "Yeni il simvolları",
+  "sub": "Bayramda nə var?",
+  "visual": [
+   [
+    "christmas_tree",
+    "Yolka"
+   ],
+   [
+    "santa_claus",
+    "Şaxta baba"
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə"
+   ],
+   [
+    "glowing_star",
+    "Ulduz"
+   ]
+  ],
+  "facts": [
+   "Yeni il 1 yanvarda başlayır",
+   "Yolka bəzəyir, bir-birimizi təbrik edirik"
+  ],
+  "teacher": "şəkli göstərir, adını deyir, sevincini bölüşür.",
+  "child": "adı deyir, bayramda nə etdiyini söyləyir.",
+  "notes": "Əsas sözlər: YENİ İL, YOLKA, HƏDİYYƏ, TƏBRİK. Nümunə: \"Yolkanı bəzəyirik.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yeni il nə vaxt başlayır?",
+    "calendar"
+   ],
+   [
+    "Yolkanı necə bəzəyirik?",
+    "christmas_tree"
+   ],
+   [
+    "Hədiyyəni kim gətirir?",
+    "santa_claus"
+   ],
+   [
+    "Yeni ildə nə arzulayırıq?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümləyə yönəldir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) 1 yanvarda. 2) Ulduz, şar, zınqırovla. 3) Şaxta baba. 4) Sağlamlıq, sevinc."
+ },
+ "more": {
+  "title": "Yolkanın bəzəyi",
+  "sub": "Hər bəzəyin yeri var.",
+  "cols": [
+   [
+    "glowing_star",
+    "Ulduz",
+    "Yolkanın başına."
+   ],
+   [
+    "bell",
+    "Zınqırov",
+    "Zil-zil səslənir."
+   ],
+   [
+    "balloon",
+    "Şar",
+    "Rəngli və yüngül."
+   ]
+  ],
+  "teacher": "bəzəkləri göstərir, hər birini yolkaya necə asdığını göstərir.",
+  "child": "bəzəyi adlandırır, rəngini deyir.",
+  "notes": "Yalnız plastik və kağız bəzək. Kiçik hissələri ağıza almırıq. Şarı zorla şişirmirik."
+ },
+ "life": {
+  "title": "Bayramda kim var?",
+  "sub": "Hamı sevinir.",
+  "items": [
+   [
+    "child",
+    "Uşaqlar"
+   ],
+   [
+    "woman",
+    "Ana"
+   ],
+   [
+    "man",
+    "Ata"
+   ],
+   [
+    "santa_claus",
+    "Şaxta baba"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ailə bayramı birlikdə keçirir.\"",
+  "child": "şəkli adlandırır.",
+  "notes": "Uşaq: \"Mən anamı təbrik edirəm.\" Real şəxsləri deyil, yalnız personajları göstərin."
+ },
+ "task1": {
+  "title": "Yolkanı bəzəyək",
+  "sub": "Addım-addım.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "glowing_star",
+    "Ulduz",
+    "Zirvəyə qoy."
+   ],
+   [
+    "bell",
+    "Zınqırov",
+    "Budağa as."
+   ],
+   [
+    "balloon",
+    "Şar",
+    "Aşağı budağa."
+   ]
+  ],
+  "teacher": "kiçik yolkanı qoyur, bəzəkləri paylayır.",
+  "child": "növbə ilə bəzəyi asır, adlandırır.",
+  "notes": "Uşaq: \"Mən ulduzu qoydum.\" Hər uşaq bir bəzək asır, yolkanı itələmir."
+ },
+ "task2": {
+  "title": "Hədiyyəni tap",
+  "sub": "Təbrik və hədiyyə.",
+  "cards": [
+   [
+    "wrapped_gift",
+    "Hədiyyə",
+    "Yolka altında."
+   ],
+   [
+    "handshake",
+    "Təbrik",
+    "\"Mübarək!\""
+   ],
+   [
+    "party_popper",
+    "Sevinc",
+    "Əl çalırıq."
+   ]
+  ],
+  "teacher": "hədiyyə qutusunu göstərir: \"Kimə verək?\"",
+  "child": "\"mübarək olsun\" deyir.",
+  "notes": "Uşaq: \"Yeni iliniz mübarək!\" Hədiyyə qutusunda yalnız yumşaq oyuncaq və ya kağız olsun."
+ },
+ "game": {
+  "title": "Oyun: \"Hədiyyə axtarışı\"",
+  "sub": "Tap və bölüş! · 4–5 dəqiqə",
+  "scene": [
+   "santa_claus",
+   "wrapped_gift",
+   "christmas_tree",
+   "teddy_bear"
+  ],
+  "caption": "Yolkanın ətrafında gizlədilmiş qutular",
+  "steps": [
+   [
+    "Gözlərimizi yumuruq",
+    "Şaxta baba qutunu gizlədir."
+   ],
+   [
+    "Axtarırıq",
+    "Ağır-ağır yeriyirik."
+   ],
+   [
+    "Bölüşürük",
+    "Hədiyyəni hamıya veririk."
+   ]
+  ],
+  "rule": "itələşmirik, hədiyyəni bölüşürük.",
+  "teacher": "qutuları gizlədir, uşaqlara istiqamət verir.",
+  "child": "hədiyyəni tapır, dostlarına verir.",
+  "notes": "Qutuda bəzək və ya ağacdan hazırlanmış oyuncaqlar olsun. 3 qutu gizlədin. Sonda Tosqun: \"Sağ olun, dostlar!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yeni il 1 yanvarda başlayır",
+    "calendar"
+   ],
+   [
+    "Yolkanı bəzəyirik",
+    "christmas_tree",
+    "glowing_star"
+   ],
+   [
+    "Şaxta baba hədiyyə gətirir",
+    "santa_claus",
+    "wrapped_gift"
+   ],
+   [
+    "Bir-birimizi təbrik edirik",
+    "party_popper"
+   ]
+  ],
+  "question": "Sən Yeni ildə nə arzulayırsan?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Yeni il nə vaxtdır? Yolkanı necə bəzəyirik?\" Evdə yolkanı ailə ilə bəzəməyi tapşırın."
+ },
+ "final": {
+  "line1": "Yeni iliniz",
+  "line2": "mübarək!",
+  "chant": "\"Yolka bəzədik, hədiyyə tapdıq — Yeni iliniz mübarək!\"",
+  "hero": "christmas_tree",
+  "row": [
+   "wrapped_gift",
+   "glowing_star",
+   "clapping_hands"
+  ],
+  "notes": "Tosqun sevinir: \"Əla yolka! Yeni iliniz mübarək!\""
+ }
+}

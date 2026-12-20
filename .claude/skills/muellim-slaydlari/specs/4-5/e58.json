@@ -1,0 +1,301 @@
+{
+ "n": 58,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Tərəvəzlər",
+ "slug": "e58-terevezler-4-5-yas",
+ "cover": {
+  "line1": "Tərəvəzlər",
+  "line2": "",
+  "size": 46,
+  "sub": "Hamster Dolu tərəvəz bazarına gedir!",
+  "icons": [
+   "hamster",
+   "vegetable_basket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tomato",
+   "cucumber",
+   "carrot",
+   "potato"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hamster",
+   "vegetable_basket",
+   "green_salad",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dolu bazara gedir"
+   ],
+   [
+    "Tərəvəzlərin adları",
+    "Tərəvəz necə böyüyür?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Rəngini tap",
+    "Hansı torpağın altında?",
+    "Oyun: \"Tərəvəz bazarı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 5–6 tərəvəzin adını deyir (pomidor, xiyar, kök, kartof, soğan, kələm); rəngini və formasını söyləyir; tərəvəzin faydalı olduğunu bilir; \"Mənə 2 pomidor ver\" cümləsini qurur (1–5 daxilində).",
+  "materials": "oyuncaq hamster, real və ya plastik tərəvəzlər, tərəvəz şəkilləri, kiçik səbət, bazar piştaxtası (masa), oyuncaq pul, qiymət kartları.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Real tərəvəzdən dad vermək üçün yuyulmuş kiçik dilim istifadə edin (allergiyanı yoxlayın). Qayçı və bıçaq uşaqlara verilmir."
+ },
+ "motivation": {
+  "title": "Hamster Dolu bazara gedir!",
+  "sub": "Nə alacaq?",
+  "scene": [
+   "hamster",
+   "vegetable_basket",
+   "tomato"
+  ],
+  "bubble": "Mənə tərəvəz lazımdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dolu: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Səbət göstərir",
+    "\"Səbətim boşdur.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, bazara gedək!\""
+   ]
+  ],
+  "teacher": "hamsteri və boş səbəti göstərir.",
+  "child": "hamstere kömək etmək istəyir, tərəvəz adı deyir.",
+  "notes": "Müəllim: \"Dolu tərəvəz sevir, amma səbəti boşdur. Gəlin, bazarda tərəvəzləri tapaq.\""
+ },
+ "concept": {
+  "title": "Tərəvəzlər",
+  "sub": "Bağda yetişir.",
+  "visual": [
+   [
+    "tomato",
+    "Pomidor"
+   ],
+   [
+    "cucumber",
+    "Xiyar"
+   ],
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "potato",
+    "Kartof"
+   ]
+  ],
+  "facts": [
+   "Tərəvəz bağda böyüyür",
+   "Tərəvəz bizə vitamin verir"
+  ],
+  "teacher": "tərəvəzləri göstərir, adı və rəngi deyir.",
+  "child": "adını təkrar edir, rəngini deyir.",
+  "notes": "Əsas sözlər: TƏRƏVƏZ, POMİDOR, XİYAR, KARTOF. Cümlə: \"Pomidor qırmızıdır.\" Əvvəl tərəvəzləri yuyuruq, sonra yeyirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pomidor hansı rəngdədir?",
+    "tomato"
+   ],
+   [
+    "Xiyar necədir?",
+    "cucumber"
+   ],
+   [
+    "Kök nə rəngdir?",
+    "carrot"
+   ],
+   [
+    "Tərəvəzi niyə yeyirik?",
+    "green_salad"
+   ]
+  ],
+  "teacher": "sual verir, uşağı rəngi və səbəbi deməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qırmızı. 2) Yaşıl, uzundur. 3) Narıncı. 4) Faydalıdır, vitamin var."
+ },
+ "more": {
+  "title": "Tərəvəzdən nə bişirilir?",
+  "sub": "Dadlı xörəklər.",
+  "cols": [
+   [
+    "green_salad",
+    "Salat",
+    "Çiy yeyirik."
+   ],
+   [
+    "cooking_pot",
+    "Şorba",
+    "Bişirib yeyirik."
+   ],
+   [
+    "dolma",
+    "Dolma",
+    "Bişirilir."
+   ]
+  ],
+  "teacher": "xörək şəkillərini göstərir: \"Hansı tərəvəzdən?\"",
+  "child": "xörəyi adlandırır, sevdiyini deyir.",
+  "notes": "Uşaq deyir: \"Salatda xiyar və pomidor var.\" Əllər yuyulur, tərəvəz yuyulur."
+ },
+ "life": {
+  "title": "Bu hansı tərəvəzdir?",
+  "sub": "Adlarını deyək.",
+  "items": [
+   [
+    "eggplant",
+    "Badımcan"
+   ],
+   [
+    "onion",
+    "Soğan"
+   ],
+   [
+    "bell_pepper",
+    "Bibər"
+   ],
+   [
+    "cabbage_45",
+    "Kələm"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu nə tərəvəzdir?\"",
+  "child": "tərəvəzi adlandırır, rəngini deyir.",
+  "notes": "Uşaq deyir: \"Badımcan bənövşəyidir.\" Soğan göz yaşardır, amma faydalıdır."
+ },
+ "task1": {
+  "title": "Rəngini tap",
+  "sub": "Hansı rəngdədir?",
+  "corner": "hamster",
+  "cards": [
+   [
+    "tomato",
+    "Qırmızı",
+    "Pomidor."
+   ],
+   [
+    "cucumber",
+    "Yaşıl",
+    "Xiyar."
+   ],
+   [
+    "carrot",
+    "Narıncı",
+    "Kök."
+   ]
+  ],
+  "teacher": "rəng kartı göstərir: \"Bu hansı tərəvəzdir?\"",
+  "child": "rəngə uyğun tərəvəzi seçir.",
+  "notes": "Uşaq deyir: \"Kök narıncıdır.\" Rəngləri qarışdırıb təkrar edin."
+ },
+ "task2": {
+  "title": "Hansı torpağın altında?",
+  "sub": "Yerin altında və üstündə.",
+  "cards": [
+   [
+    "potato",
+    "Kartof",
+    "Torpağın altında."
+   ],
+   [
+    "carrot",
+    "Kök",
+    "Torpağın altında."
+   ],
+   [
+    "tomato",
+    "Pomidor",
+    "Budaqda böyüyür."
+   ]
+  ],
+  "teacher": "torpaq şəkli göstərir: \"Bu harada böyüyür?\"",
+  "child": "tərəvəzi yerinə qoyur.",
+  "notes": "Uşaq deyir: \"Kartof torpağın altında böyüyür.\" Torpaq şəklini lövhədə iki hissəyə bölün."
+ },
+ "game": {
+  "title": "Oyun: \"Tərəvəz bazarı\"",
+  "sub": "Satıcı və alıcı! · 3–4 dəqiqə",
+  "scene": [
+   "vegetable_basket",
+   "tomato",
+   "cucumber",
+   "carrot"
+  ],
+  "caption": "Masada tərəvəzlər, uşaqlar satıcı və alıcı",
+  "steps": [
+   [
+    "Salam veririk",
+    "\"Salam, buyurun!\""
+   ],
+   [
+    "Nə alırıq?",
+    "\"Mənə 2 pomidor ver.\""
+   ],
+   [
+    "Sağ ol deyirik",
+    "\"Sağ olun!\""
+   ]
+  ],
+  "rule": "növbə gözləyirik, tərəvəzi atmırıq.",
+  "teacher": "bazarı idarə edir, sayı yoxlayır.",
+  "child": "alıcı kimi sifariş verir, satıcı kimi tərəvəz verir.",
+  "notes": "Say 1–5 daxilindədir. Rolları dəyişin. Dolu sevinir: \"Səbətim dolu, sağ olun!\" 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Tərəvəzlər bağda böyüyür",
+    "vegetable_basket"
+   ],
+   [
+    "Pomidor qırmızı, xiyar yaşıl",
+    "tomato",
+    "cucumber"
+   ],
+   [
+    "Kök və kartof torpağın altındadır",
+    "carrot",
+    "potato"
+   ],
+   [
+    "Tərəvəz faydalıdır",
+    "green_salad"
+   ]
+  ],
+  "question": "Sən hansı tərəvəzi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Hansı tərəvəzləri bilirik? Hansı torpağın altında böyüyür?\" Dolu sağollaşır: \"Hər gün tərəvəz yeyin!\""
+ },
+ "final": {
+  "line1": "Tərəvəz yeyək,",
+  "line2": "sağlam olaq!",
+  "chant": "\"Pomidor, xiyar, kök, kartof — tərəvəz çox faydalıdır!\"",
+  "hero": "vegetable_basket",
+  "row": [
+   "tomato",
+   "cucumber",
+   "carrot"
+  ],
+  "notes": "Dolu sevinir: \"Səbətim tərəvəzlə doludur!\""
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "n": 42,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Meyvələr və tərəvəzlər\" (gil işi)",
+ "slug": "t42-meyveler-ve-terevezler-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Meyvələr və",
+  "line2": "tərəvəzlər",
+  "size": 44,
+  "sub": "Ayıcıq Dombul bazar qurur!",
+  "icons": [
+   "teddy_bear",
+   "fruit_basket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "carrot",
+   "tomato",
+   "pear"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq Dombul bazar qurur"
+   ],
+   [
+    "Meyvə və tərəvəz fərqi",
+    "Plastilini necə yoğururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Alma və kök düzəlt",
+    "Öz seçdiyin meyvəni düzəlt",
+    "Oyun: \"Bazar\""
+   ],
+   [
+    "Bazar sərgisi",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilini yuvarlayıb (alma), uzadıb (kök) formalaşdırır; meyvə və tərəvəzi ayırır; \"yuvarlaq\", \"uzun\", \"meyvə\", \"tərəvəz\" sözlərini işlədir.",
+  "materials": "plastilin (qırmızı, narıncı, yaşıl, sarı), lövhəcik, yoğurma çubuqları, salfet; oyuncaq ayıcıq, iki səbət (meyvə və tərəvəz), meyvə-tərəvəz şəkilləri.",
+  "notes": "Həftənin mövzusu: «Meyvələr və giləmeyvələr / Meyvələri tanıyaq». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: plastilin ağıza alınmır, gözə və buruna toxunulmur; gil əşyalar \"yeməli\" deyil; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "teacher": "ayıcıq oyuncağını göstərir, boş piştaxtaya işarə edir.",
+  "child": "ayıcığa baxır, \"düzəldək\" deyir.",
+  "notes": "Müəllim: \"Ayıcıq Dombul bazar açıb, amma piştaxtası boşdur. Ona meyvə və tərəvəz lazımdır.\"",
+  "title": "Ayıcıq bazar qurur",
+  "sub": "Piştaxta boşdur.",
+  "scene": [
+   "teddy_bear",
+   "fruit_basket",
+   "sparkles"
+  ],
+  "bubble": "Mən Ayıcıq Dombulam! Bazarım boşdur. Mənə meyvə və tərəvəz düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ayıcığa əl yelləyirik."
+   ],
+   [
+    "Piştaxta boşdur",
+    "Əllərimizi açırıq."
+   ],
+   [
+    "Gildən düzəldək",
+    "Plastilinlə işləyirik."
+   ]
+  ]
+ },
+ "concept": {
+  "teacher": "meyvə və tərəvəz şəkillərini göstərir.",
+  "child": "göstərir və adını deyir.",
+  "notes": "Əsas sözlər: MEYVƏ, TƏRƏVƏZ, ALMA, KÖK, YUVARLAQ, UZUN. Meyvə ağacda, tərəvəz yerdə və ya bağda bitir.",
+  "title": "Meyvə, yoxsa tərəvəz?",
+  "sub": "İki səbət.",
+  "visual": [
+   [
+    "red_apple",
+    "Alma — meyvə"
+   ],
+   [
+    "carrot",
+    "Kök — tərəvəz"
+   ],
+   [
+    "pear",
+    "Armud — meyvə"
+   ],
+   [
+    "tomato",
+    "Pomidor — tərəvəz"
+   ]
+  ],
+  "facts": [
+   "Alma yuvarlaqdır",
+   "Kök uzundur"
+  ],
+  "corner": "fruit_basket"
+ },
+ "dialog": {
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Alma — meyvə. 2) Kök. 3) Qırmızıdır. 4) Meyvə səbətində.",
+  "q": [
+   [
+    "Bu nədir?",
+    "red_apple"
+   ],
+   [
+    "Uzun tərəvəz hansıdır?",
+    "carrot"
+   ],
+   [
+    "Pomidor hansı rəngdədir?",
+    "tomato"
+   ],
+   [
+    "Armud hansı səbətdədir?",
+    "pear"
+   ]
+  ]
+ },
+ "more": {
+  "teacher": "plastilini yuvarlayıb və uzadıb göstərir.",
+  "child": "əlləri ilə yuvarlayır, uzadır.",
+  "notes": "Əllə yuvarlamaq = alma, uzatmaq = kök. Barmaqla kiçik yarpaq çıxarırıq. Plastilin soyuqdursa əllə isidin.",
+  "title": "Plastilinlə nə edirik?",
+  "sub": "Yuvarla, uzat, bas.",
+  "cols": [
+   [
+    "clay_ball",
+    "1. Yuvarla",
+    "Alma, pomidor."
+   ],
+   [
+    "carrot",
+    "2. Uzat",
+    "Kök, xiyar."
+   ],
+   [
+    "leafy_green",
+    "3. Bas",
+    "Yarpaq, quyruq."
+   ]
+  ]
+ },
+ "life": {
+  "teacher": "şəkilləri göstərir: \"Bazarda daha nə var?\"",
+  "child": "adını deyir, rəngini göstərir.",
+  "notes": "Söhbət: \"Meyvə şirin olur, tərəvəzi çox vaxt bişirib yeyirik.\"",
+  "title": "Bazarda nə var?",
+  "sub": "Meyvə və tərəvəz.",
+  "items": [
+   [
+    "banana",
+    "Banan"
+   ],
+   [
+    "cucumber",
+    "Xiyar"
+   ],
+   [
+    "strawberry",
+    "Çiyələk"
+   ],
+   [
+    "potato",
+    "Kartof"
+   ]
+  ]
+ },
+ "task1": {
+  "teacher": "alma düzəltməyi göstərir.",
+  "child": "plastilini yuvarlayır, almanı düzəldir.",
+  "notes": "Plastilini ovuclar arasında dairəvi hərəkətlə yuvarlayın. Üstündən barmaqla basıb çökəklik açın, sapı əlavə edin.",
+  "title": "Alma düzəlt",
+  "sub": "Yuvarla və bas.",
+  "corner": "red_apple",
+  "cards": [
+   [
+    "plasticine",
+    "Qırmızı gil",
+    "Ovuclarda yuvarla."
+   ],
+   [
+    "red_apple",
+    "Alma",
+    "Üstündən bas."
+   ],
+   [
+    "leafy_green",
+    "Sap, yarpaq",
+    "Yaşıldan düzəlt."
+   ]
+  ]
+ },
+ "task2": {
+  "teacher": "kök düzəltməyi göstərir.",
+  "child": "kök düzəldir, sonra istədiyini seçir.",
+  "notes": "Kökü uzadanda barmaqları irəli-geri aparırıq. Uşaq öz seçdiyi tərəvəz və ya meyvəni düzəltsin, adını desin.",
+  "title": "Kök və seçdiyin",
+  "sub": "Uzat, formaya sal.",
+  "cards": [
+   [
+    "carrot",
+    "Kök",
+    "Narıncı, uzun."
+   ],
+   [
+    "tomato",
+    "Öz seçimin",
+    "Yuvarlaq və ya uzun."
+   ],
+   [
+    "vegetable_basket",
+    "Bazara ver",
+    "Səbətə qoy."
+   ]
+  ]
+ },
+ "game": {
+  "teacher": "piştaxtanı və səbətləri hazırlayır.",
+  "child": "\"alıcı\" və \"satıcı\" olur, əşyanı adlandırır.",
+  "notes": "İki uşaq növbə ilə satıcı olur: \"Mənə bir alma verin!\" — \"Buyurun!\" Meyvələr bir səbətə, tərəvəzlər o biri səbətə gedir.",
+  "title": "Oyun: \"Bazar\"",
+  "sub": "Rollu oyun · 3 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "fruit_basket",
+   "vegetable_basket",
+   "coin"
+  ],
+  "caption": "Ayıcıq — satıcı, uşaqlar — alıcılar",
+  "steps": [
+   [
+    "\"Salam, alıcı!\"",
+    "Satıcıya salam veririk."
+   ],
+   [
+    "\"Mənə ... verin\"",
+    "Meyvənin adını deyirik."
+   ],
+   [
+    "\"Sağ ol!\"",
+    "Səbətə qoyub sağ olun deyirik."
+   ]
+  ],
+  "rule": "sıra ilə danışırıq, növbə gözləyirik."
+ },
+ "summary": {
+  "teacher": "gil işləri \"bazar\" masasına düzür.",
+  "child": "işini göstərir, adını deyir.",
+  "notes": "Sərgi: \"Bizim bazar\". Növbəti dərsdə qab-qacaq haqqında danışacağıq.",
+  "rows": [
+   [
+    "Alma yuvarlaqdır, kök uzundur",
+    "red_apple",
+    "carrot"
+   ],
+   [
+    "Meyvəni və tərəvəzi ayırdıq",
+    "fruit_basket",
+    "vegetable_basket"
+   ],
+   [
+    "Plastilini ağıza almırıq",
+    "prohibited"
+   ],
+   [
+    "Ayıcığın bazarı doldu",
+    "teddy_bear"
+   ]
+  ],
+  "question": "Sən nə düzəltdin?"
+ },
+ "final": {
+  "line1": "Yuvarla, uzat —",
+  "line2": "bazar hazır!",
+  "chant": "\"Alma yuvarlaq, kök uzun — bazarımız gül kimi!\"",
+  "hero": "fruit_basket",
+  "row": [
+   "teddy_bear",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Ayıcıq Dombul: \"Ay sağ olun! Bazarım doldu!\""
+ }
+}

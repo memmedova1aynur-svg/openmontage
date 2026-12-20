@@ -1,0 +1,302 @@
+{
+ "n": 59,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Vitaminlərlə zəngin tərəvəzlər\" (kəsib-yapışdırma)",
+ "slug": "t59-vitaminli-terevezler-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Vitaminli",
+  "line2": "tərəvəzlər",
+  "size": 46,
+  "sub": "Hamster Dolu səbətini doldurur!",
+  "icons": [
+   "hamster",
+   "vegetable_basket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "tomato",
+   "cucumber",
+   "scissors"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hamster",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dolunun səbəti"
+   ],
+   [
+    "Tərəvəz bizə nə verir?",
+    "Necə kəsib yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kök və pomidor",
+    "Xıyar və səbət",
+    "Oyun: \"Dolu tərəvəz yığır\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq rəngli kağızdan tərəvəz formaları (üçbucaq — kök, dairə — pomidor, oval — xıyar) kəsib səbət şəklinə yapışdırır; \"tərəvəz\", \"vitamin\", \"kök\", \"pomidor\", \"xıyar\" sözlərini işlədir; tərəvəzləri 5-ə qədər sayır.",
+  "materials": "rəngli kağız (narıncı, qırmızı, yaşıl), uşaq qayçısı, yapışqan çubuq, səbət çəkilmiş vərəq, salfet; oyuncaq hamster, tərəvəz şəkilləri və ya maketlər.",
+  "notes": "Həftənin mövzusu: «Tərəvəzlər». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Tərəvəzlər sağlam böyüməyə kömək edir; vitamin sözünü sadə deyin. Təhlükəsizlik: qayçını küt ucu ilə və oturub işlədirik, əlimizdə gəzdirmirik; yapışqanı ağıza almırıq; tərəvəz maketlərini ağıza almırıq; kağız qırıntılarını qutuya yığırıq."
+ },
+ "motivation": {
+  "title": "Dolunun səbəti",
+  "sub": "Səbət boşdur!",
+  "scene": [
+   "hamster",
+   "vegetable_basket",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Hamster Doluyam. Mənim səbətim boşdur, amma sağlam tərəvəzlər istəyirəm! Tərəvəz yapışdırarsınız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Hamster kimi yanaqları şişirdirik."
+   ],
+   [
+    "Səbət boşdur",
+    "Tərəvəz yoxdur."
+   ],
+   [
+    "Tərəvəz kəsək!",
+    "Səbəti dolduraq."
+   ]
+  ],
+  "teacher": "hamster oyuncağını və boş səbət şəklini göstərir.",
+  "child": "hamstera baxır, \"tərəvəz yapışdıraq\" deyir.",
+  "notes": "Müəllim: \"Tərəvəzlərdə vitaminlər var. Onlar bizi sağlam və gümrah edir.\""
+ },
+ "concept": {
+  "title": "Tərəvəz bizə nə verir?",
+  "sub": "Sağlamlıq və güc.",
+  "visual": [
+   [
+    "carrot",
+    "Kök — üçbucaq"
+   ],
+   [
+    "tomato",
+    "Pomidor — dairə"
+   ],
+   [
+    "cucumber",
+    "Xıyar — uzun oval"
+   ],
+   [
+    "green_salad",
+    "Salat"
+   ]
+  ],
+  "facts": [
+   "Tərəvəzlər sağlamlıq verir",
+   "Hər tərəvəzin öz forması var"
+  ],
+  "teacher": "tərəvəz şəkillərini göstərir, formanı deyir.",
+  "child": "göstərir: \"kök\", \"pomidor\".",
+  "notes": "Əsas sözlər: TƏRƏVƏZ, VİTAMİN, KÖK, POMİDOR, XIYAR, SƏBƏT.",
+  "corner": "vegetable_basket"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "carrot"
+   ],
+   [
+    "Pomidor hansı şəkildədir?",
+    "tomato"
+   ],
+   [
+    "Xıyar hansı rəngdədir?",
+    "cucumber"
+   ],
+   [
+    "Kim tərəvəz istəyir?",
+    "hamster"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Kök. 2) Dairə (yumru). 3) Yaşıl. 4) Hamster Dolu."
+ },
+ "more": {
+  "title": "Necə kəsib yapışdırırıq?",
+  "sub": "Kəs → düz → yapışdır.",
+  "cols": [
+   [
+    "scissors",
+    "1. Kəs",
+    "Fiquru kəs."
+   ],
+   [
+    "vegetable_basket",
+    "2. Düz",
+    "Səbətə yerləşdir."
+   ],
+   [
+    "glue_stick",
+    "3. Yapışdır",
+    "Yapışqanı sür, bas."
+   ]
+  ],
+  "teacher": "addım-addım göstərir.",
+  "child": "\"kəs\", \"düz\", \"bas\" deyir və edir.",
+  "notes": "Əvvəl fiquru səbətə qoyuruq, sonra yapışdırırıq. Yapışqan nazik olsun."
+ },
+ "life": {
+  "title": "Tərəvəz bağçası",
+  "sub": "Nə bitir?",
+  "items": [
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "cabbage",
+    "Kələm"
+   ],
+   [
+    "onion",
+    "Soğan"
+   ],
+   [
+    "potato",
+    "Kartof"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Tərəvəz yeməyi sevirsən?\"",
+  "child": "adını deyir.",
+  "notes": "Evdə hansı tərəvəzlərin yeyildiyini soruşun."
+ },
+ "task1": {
+  "title": "Kök və pomidor",
+  "sub": "Üçbucaq və dairə.",
+  "corner": "carrot",
+  "cards": [
+   [
+    "carrot",
+    "Narıncı üçbucaq",
+    "Kök üçün kəs."
+   ],
+   [
+    "tomato",
+    "Qırmızı dairə",
+    "Pomidor üçün kəs."
+   ],
+   [
+    "glue_stick",
+    "Yapışdır",
+    "Səbətin içinə."
+   ]
+  ],
+  "teacher": "formaları kəsməyi göstərir.",
+  "child": "kök və pomidor kəsir, yapışdırır.",
+  "notes": "Formaları qabaqcadan çəkilmiş xətt üzrə kəsmək olar. Qayçı ilə ehtiyat!"
+ },
+ "task2": {
+  "title": "Xıyar və səbət",
+  "sub": "Yaşıl oval.",
+  "cards": [
+   [
+    "cucumber",
+    "Yaşıl oval",
+    "Xıyar üçün kəs."
+   ],
+   [
+    "vegetable_basket",
+    "Səbət",
+    "Hamısını doldur."
+   ],
+   [
+    "hamster",
+    "Hamsterə ver",
+    "5 tərəvəz!"
+   ]
+  ],
+  "teacher": "nümunəni göstərir, kağızları paylayır.",
+  "child": "1–5 tərəvəz kəsib yapışdırır, sayır.",
+  "notes": "Tərəvəzlər səbətin içində qalsın. Qırıntıları qutuya yığırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Dolu tərəvəz yığır\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "hamster",
+   "carrot",
+   "tomato",
+   "sparkles"
+  ],
+  "caption": "Yerdə tərəvəz şəkilləri, masada səbət",
+  "steps": [
+   [
+    "\"Hamster gəzir\"",
+    "Əyilib yavaş yeriyirik."
+   ],
+   [
+    "\"Tərəvəz tap!\"",
+    "Bir şəkil götür."
+   ],
+   [
+    "\"Səbətə qoy\"",
+    "Adını deyib qoyuruq."
+   ]
+  ],
+  "rule": "bir dəfəyə bir tərəvəz, qaçmırıq.",
+  "teacher": "tərəvəz şəkillərini səpir, səbəti tutur.",
+  "child": "hamster kimi yeriyir, tərəvəz yığır.",
+  "notes": "Sonda tərəvəzləri birlikdə sayırıq: 1–5. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Tərəvəzlər sağlamlıq verir",
+    "vegetable_basket"
+   ],
+   [
+    "Kök üçbucaq, pomidor dairədir",
+    "carrot",
+    "tomato"
+   ],
+   [
+    "Qayçı ilə kəsdik",
+    "scissors"
+   ],
+   [
+    "Hamster səbətini doldurdu",
+    "hamster"
+   ]
+  ],
+  "question": "Səbətində neçə tərəvəz var?",
+  "teacher": "işləri sərgiyə qoyur.",
+  "child": "səbətini göstərir, tərəvəzləri sayır.",
+  "notes": "Sərgi: \"Sağlam səbət\". Hər gün tərəvəz yeməyi xatırladın."
+ },
+ "final": {
+  "line1": "Kəs, yapışdır —",
+  "line2": "səbət doldu!",
+  "chant": "\"Kök, pomidor, xıyar — sağlam olmaq istəyirsənsə, yeyəcəksən!\"",
+  "hero": "vegetable_basket",
+  "row": [
+   "hamster",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Hamster Dolu: \"Səbətim doldu! Sağ olun!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 26,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Həftənin günləri və günün hissələri",
+ "slug": "e26-heftenin-gunleri-ve-gunun-hisseleri-4-5-yas",
+ "cover": {
+  "line1": "Həftənin günləri",
+  "line2": "və günün hissələri",
+  "size": 38,
+  "sub": "Xoruz Sübh günü səhər açır!",
+  "icons": [
+   "rooster",
+   "sunrise",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sunrise",
+   "sun",
+   "sunset",
+   "night_with_stars"
+  ],
+  "deco": "alarm_clock"
+ },
+ "plan": {
+  "icons": [
+   "rooster",
+   "light_bulb",
+   "sun",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xoruz Sübh banlayır"
+   ],
+   [
+    "Günün hissələri",
+    "Həftənin günləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gün nə vaxtdır?",
+    "Günlərin sırası",
+    "Oyun: \"Gün dövrəsi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq günün hissələrini (səhər, günorta, axşam, gecə) və hər birində nə etdiyimizi deyir; həftənin günlərini ardıcıllıqla adlandırır; \"Bu gün ... günüdür\" cümləsini qurur.",
+  "materials": "oyuncaq xoruz (və ya şəkli), günün 4 hissəsinin şəkilləri, həftə təqvimi, 7 rəngli zolaq, gündəlik əməl şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Oyunda yavaş hərəkət edirik, itələşmirik. Bu həftə \"Qoğal nağılı\" gil işi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Xoruz Sübh banlayır!",
+  "sub": "Gün nə vaxtdır?",
+  "scene": [
+   "rooster",
+   "sunrise",
+   "alarm_clock"
+  ],
+  "bubble": "Ququlu-qu! Səhərdir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sübh: \"Ququlu-qu, salam!\""
+   ],
+   [
+    "Günəş doğur",
+    "\"Yeni gün başladı!\""
+   ],
+   [
+    "Sual",
+    "\"Günün hissələrini bilirsiniz?\""
+   ]
+  ],
+  "teacher": "xoruzu göstərir, banlayır, pəncərəyə işarə edir.",
+  "child": "xoruzla birlikdə \"ququlu-qu\" deyir.",
+  "notes": "Müəllim: \"Xoruz Sübh hər səhər banlayır. Gəlin, günün hissələrini və həftənin günlərini öyrənək.\""
+ },
+ "concept": {
+  "title": "Günün hissələri",
+  "sub": "Dörd hissə var.",
+  "visual": [
+   [
+    "sunrise",
+    "Səhər"
+   ],
+   [
+    "sun",
+    "Günorta"
+   ],
+   [
+    "sunset",
+    "Axşam"
+   ],
+   [
+    "night_with_stars",
+    "Gecə"
+   ]
+  ],
+  "facts": [
+   "Gün 4 hissədən ibarətdir",
+   "Hər hissədə öz işimiz var"
+  ],
+  "teacher": "şəkilləri sırayla göstərir, günəşin yerini izah edir.",
+  "child": "adı deyir, nə etdiyini söyləyir.",
+  "notes": "Əsas sözlər: SƏHƏR, GÜNORTA, AXŞAM, GECƏ. Nümunə: \"Səhər bağçaya gəlirik.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Xoruz nə vaxt banlayır?",
+    "rooster"
+   ],
+   [
+    "Səhər nə edirik?",
+    "toothbrush"
+   ],
+   [
+    "Gecə nə edirik?",
+    "zzz"
+   ],
+   [
+    "Həftədə neçə gün var?",
+    "calendar"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Səhər. 2) Dişimizi fırçalayırıq, bağçaya gəlirik. 3) Yatırıq. 4) Yeddi gün."
+ },
+ "more": {
+  "title": "Həftənin günləri",
+  "sub": "Yeddi gün, yeddi ad.",
+  "cols": [
+   [
+    "calendar",
+    "Birinci gün",
+    "Bazar ertəsi."
+   ],
+   [
+    "school",
+    "İş günləri",
+    "Bazar ertəsindən cümədək."
+   ],
+   [
+    "house",
+    "İstirahət",
+    "Şənbə və bazar."
+   ]
+  ],
+  "teacher": "günlərin adını sıra ilə deyir, rəngli zolaqları düzür.",
+  "child": "günlərin adını təkrar edir.",
+  "notes": "Günlər: bazar ertəsi, çərşənbə axşamı, çərşənbə, cümə axşamı, cümə, şənbə, bazar. Hər gün adını xorla deyirik."
+ },
+ "life": {
+  "title": "Gün necə keçir?",
+  "sub": "Gündəlik ardıcıllıq.",
+  "items": [
+   [
+    "toothbrush",
+    "Səhər"
+   ],
+   [
+    "fork_and_knife",
+    "Günorta"
+   ],
+   [
+    "books",
+    "Axşam"
+   ],
+   [
+    "bed",
+    "Gecə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Günorta nahar vaxtıdır.\"",
+  "child": "hər şəkli günün hissəsi ilə əlaqələndirir.",
+  "notes": "Uşaq deyir: \"Mən səhər ... edirəm.\" Gündəlik rejimi qrupda xatırladın."
+ },
+ "task1": {
+  "title": "Gün nə vaxtdır?",
+  "sub": "Əməli vaxtına qoy.",
+  "corner": "rooster",
+  "cards": [
+   [
+    "toothbrush",
+    "Səhər",
+    "Dişləri fırçala."
+   ],
+   [
+    "fork_and_knife",
+    "Günorta",
+    "Nahar vaxtı."
+   ],
+   [
+    "bed",
+    "Gecə",
+    "Yatmaq vaxtı."
+   ]
+  ],
+  "teacher": "əməl şəklini göstərir: \"Bunu nə vaxt edirik?\"",
+  "child": "günün düz hissəsini seçir.",
+  "notes": "Uşaq izah edir: \"Gecə yatırıq, çünki qaranlıqdır.\" Cavabı tam cümləylə təkrarlatdırın."
+ },
+ "task2": {
+  "title": "Günlərin sırası",
+  "sub": "Hansı gün birinci?",
+  "cards": [
+   [
+    "keycap_1",
+    "Bazar ertəsi",
+    "Birinci gün."
+   ],
+   [
+    "keycap_2",
+    "Çərşənbə axşamı",
+    "2-ci gün."
+   ],
+   [
+    "keycap_3",
+    "Çərşənbə",
+    "Üçüncü gün."
+   ]
+  ],
+  "teacher": "rəngli zolaqları sıra ilə düzür, sıranı pozur: \"Hansı gün gəlir?\"",
+  "child": "növbəti günü deyir.",
+  "notes": "Yalnız ilk üç günlə işləyirik, qalanını qruplaşdırmadan müəllim deyir. Uşaq: \"Bazar ertəsindən sonra çərşənbə axşamı gəlir.\""
+ },
+ "game": {
+  "title": "Oyun: \"Gün dövrəsi\"",
+  "sub": "Hərəkətlə göstər! · 4–5 dəqiqə",
+  "scene": [
+   "sunrise",
+   "sun",
+   "sunset",
+   "night_with_stars"
+  ],
+  "caption": "Dörd künc — günün dörd hissəsi",
+  "steps": [
+   [
+    "Kart seç",
+    "Səhər, günorta, axşam, gecə."
+   ],
+   [
+    "Hərəkət göstər",
+    "Yuyunuruq, yeyirik, oxuyuruq, yatırıq."
+   ],
+   [
+    "Düz künc",
+    "Hissənin küncünə gedirik."
+   ]
+  ],
+  "rule": "yavaş hərəkət edirik, itələşmirik.",
+  "teacher": "kartı göstərir, küncləri yoxlayır.",
+  "child": "hərəkəti göstərir, düz künc tapır.",
+  "notes": "Hər küncdə günün hissəsinin şəkli asılıb. Oyunu 3 dəfə təkrar edin. Xoruz sonda banlayır: \"Yeni gün başladı!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Gün: səhər, günorta, axşam, gecə",
+    "sunrise",
+    "night_with_stars"
+   ],
+   [
+    "Həftədə 7 gün var",
+    "calendar"
+   ],
+   [
+    "Günlərin sırası dəyişmir",
+    "keycap_1",
+    "keycap_2"
+   ],
+   [
+    "Gecə yatırıq",
+    "bed"
+   ]
+  ],
+  "question": "Bu gün hansı gündür?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Günün hissələrini say. Bazar ertəsindən sonra hansı gün gəlir?\" Evdə gün sırasını valideynlə xatırlamağı tapşırın."
+ },
+ "final": {
+  "line1": "Biz günləri",
+  "line2": "tanıyırıq!",
+  "chant": "\"Səhər, günorta, axşam, gecə — yeddi gün bir həftə!\"",
+  "hero": "rooster",
+  "row": [
+   "sunrise",
+   "calendar",
+   "clapping_hands"
+  ],
+  "notes": "Sübh sevinir: \"Ququlu-qu! Afərin, siz vaxtı bilirsiniz!\""
+ }
+}

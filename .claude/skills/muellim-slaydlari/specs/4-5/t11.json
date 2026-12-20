@@ -1,0 +1,302 @@
+{
+ "n": 11,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Ailə üzvləri\" (kəsib-yapışdırma)",
+ "slug": "t11-aile-uzvleri-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Ailə",
+  "line2": "üzvləri",
+  "size": 48,
+  "sub": "Ördəkcik Vak ailəsini kağızdan düzəldir!",
+  "icons": [
+   "duckling",
+   "house",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "man",
+   "woman",
+   "old_man",
+   "old_woman"
+  ],
+  "deco": "red_heart"
+ },
+ "plan": {
+  "icons": [
+   "duckling",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ördəkcik ailəsini təqdim edir"
+   ],
+   [
+    "Ailədə kim var?",
+    "Necə kəsib yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Fiqurları kəs",
+    "Ailəni yapışdır",
+    "Oyun: \"Ailə ev qurur\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hazır xətli kağız fiqurları (dairə-baş, üçbucaq və düzbucaq-geyim) kəsib ailə üzvlərini düzəldir; ana, ata, nənə, baba sözlərini işlədir; böyük–kiçik müqayisə edir.",
+  "materials": "rəngli kağızdan hazır fiqurlar: dairələr (baş), üçbucaq və düzbucaq (geyim), uşaq qayçısı, yapışqan, fon vərəqi, salfet; oyuncaq ördək balası.",
+  "notes": "Həftənin mövzusu: «Mənim ailəm». Motivasiya 4 dəq, Dərketmə 6 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Uşağı öz ailəsi haqqında danışmağa məcbur etməyin; ailələr müxtəlif ola bilər. Təhlükəsizlik: qayçını oturub, ucu aşağıda tuturuq, yoldaşa uzatmırıq; yapışqanı dadmırıq; kağız parçalarını ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Ördəkcik ailəsini təqdim edir",
+  "sub": "Ailədə kim var?",
+  "scene": [
+   "duckling",
+   "house",
+   "red_heart"
+  ],
+  "bubble": "Vak-vak! Mən Ördəkcik Vakam. Mənim ailəm böyükdür! Sizin ailəniz necədir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ördək kimi \"vak-vak\"."
+   ],
+   [
+    "Ailə evdədir",
+    "Ev ailənin yuvasıdır."
+   ],
+   [
+    "Ailəni düzəldək",
+    "Kağızdan ailə yığaq."
+   ]
+  ],
+  "teacher": "ördəkciyi və ev şəklini göstərir.",
+  "child": "ailəsində kimin olduğunu deyir: \"Anam, atam...\"",
+  "notes": "Müəllim: \"Ailə — anam, atam, nənəm, babam, qardaşım, bacım.\" Hər uşaq istədiyi qədər danışsın."
+ },
+ "concept": {
+  "title": "Ailədə kim var?",
+  "sub": "Böyüklər və kiçiklər.",
+  "visual": [
+   [
+    "woman",
+    "Ana"
+   ],
+   [
+    "man",
+    "Ata"
+   ],
+   [
+    "old_woman",
+    "Nənə"
+   ],
+   [
+    "old_man",
+    "Baba"
+   ]
+  ],
+  "facts": [
+   "Ailə bir yerdə yaşayır",
+   "Biz bir-birimizi sevirik"
+  ],
+  "teacher": "ailə üzvlərini göstərib adlandırır.",
+  "child": "göstərir: \"ana\", \"ata\", \"nənə\", \"baba\".",
+  "notes": "Əsas sözlər: ANA, ATA, NƏNƏ, BABA, QARDAŞ, BACI. Böyük–kiçik: \"Baba böyük, uşaq kiçikdir.\"",
+  "corner": "house"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "woman"
+   ],
+   [
+    "Ailənin ən kiçiyi kimdir?",
+    "baby"
+   ],
+   [
+    "Baba kimdir?",
+    "old_man"
+   ],
+   [
+    "Kim ailə düzəldir?",
+    "duckling"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Ana. 2) Körpə, uşaq. 3) Ailənin böyüyü. 4) Ördəkcik Vak."
+ },
+ "more": {
+  "title": "Ailəni necə düzəldirik?",
+  "sub": "Baş + geyim = ailə üzvü.",
+  "cols": [
+   [
+    "orange_circle",
+    "1. Baş",
+    "Dairə, rəngli saç."
+   ],
+   [
+    "triangle_shape",
+    "2. Geyim",
+    "Üçbucaq və ya düzbucaq."
+   ],
+   [
+    "glue_stick",
+    "3. Yapışdır",
+    "Fonun üstünə yan-yana."
+   ]
+  ],
+  "teacher": "dairə və üçbucaqdan ana fiquru yığır.",
+  "child": "havada dairə və üçbucaq çəkir.",
+  "notes": "Ana — üçbucaq paltar, ata — düzbucaq. Böyük fiqurlar böyüklər, kiçik fiqurlar uşaqlar üçündür."
+ },
+ "life": {
+  "title": "Ailə nə edir?",
+  "sub": "Birlikdə yaxşıdır.",
+  "items": [
+   [
+    "people_hugging",
+    "Qucaqlaşır"
+   ],
+   [
+    "dining_table",
+    "Süfrə arxasında"
+   ],
+   [
+    "house",
+    "Evdə"
+   ],
+   [
+    "red_heart",
+    "Sevir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur: \"Ailə nə edir?\"",
+  "child": "bir cümlə ilə cavab verir: \"Ailə evdədir.\"",
+  "notes": "Ailədə hamı bir-birinə kömək edir. Birlikdə yemək və oyunu vurğulayın."
+ },
+ "task1": {
+  "title": "Fiqurları kəs",
+  "sub": "Baş və geyim.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı",
+    "Xətti izlə."
+   ],
+   [
+    "orange_circle",
+    "Dairə — baş",
+    "Kiçik və yumru."
+   ],
+   [
+    "triangle_shape",
+    "Geyim",
+    "Üçbucaq, düzbucaq."
+   ]
+  ],
+  "teacher": "xətlərlə kəsməyi göstərir.",
+  "child": "3–4 fiquru kəsir.",
+  "notes": "Fiqurlar hazır xətlənmişdir. Kəsilənləri qabda yığın."
+ },
+ "task2": {
+  "title": "Ailəni yapışdır",
+  "sub": "Yan-yana, böyükdən kiçiyə.",
+  "cards": [
+   [
+    "glue_stick",
+    "Yapışqan",
+    "Arxasına azca sürt."
+   ],
+   [
+    "man",
+    "Böyüklər",
+    "Hündür fiqurlar."
+   ],
+   [
+    "girl",
+    "Uşaqlar",
+    "Kiçik fiqurlar."
+   ]
+  ],
+  "teacher": "ailə fiqurlarının yerləşməsini göstərir.",
+  "child": "ailə üzvlərini yapışdırır, sayır (1–5).",
+  "notes": "Ailə üzvlərinin sayı 3–5 olsun. Uşaq öz ailəsinə uyğun düzəltsin; üz cizgilərini karandaşla əlavə edə bilər."
+ },
+ "game": {
+  "title": "Oyun: \"Ailə ev qurur\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "duckling",
+   "house",
+   "man",
+   "woman"
+  ],
+  "caption": "Uşaqlar ailə rolunu oynayır",
+  "steps": [
+   [
+    "\"Ailə evə yığışır\"",
+    "Əl-ələ tutub dairə qururuq."
+   ],
+   [
+    "\"Kim kimdir?\"",
+    "Rolunu de: ana, ata, uşaq."
+   ],
+   [
+    "\"Qucaqlaşırıq\"",
+    "Yüngülcə sarılırıq."
+   ]
+  ],
+  "rule": "hamı bir-birinə mehriban davranır.",
+  "teacher": "oyunu başladır, rolları paylayır.",
+  "child": "ailə üzvü rolunu oynayır, adını deyir.",
+  "notes": "Dairə qurarkən bir-birini sıxmırıq. Rollar: ana, ata, nənə, baba, uşaq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ailədə ana, ata, nənə, baba var",
+    "people_holding_hands"
+   ],
+   [
+    "Dairə və üçbucaqdan fiqur kəsdik",
+    "scissors"
+   ],
+   [
+    "Ailəni yapışdırdıq",
+    "glue_stick"
+   ],
+   [
+    "Ördəkcik ailəsini tapdı",
+    "duckling",
+    "house"
+   ]
+  ],
+  "question": "Sənin ailən neçə nəfərdir?",
+  "teacher": "ailələri sərgiyə qoyur.",
+  "child": "ailəsini göstərir, üzvləri sayır.",
+  "notes": "Sərgi: \"Bizim ailələrimiz\". Növbəti dərsdə kağız fanar düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Ana, ata, uşaq —",
+  "line2": "ailə hazırdır!",
+  "chant": "\"Ana, ata, nənə, baba — ailəmiz bir yerdə, sağ olsun!\"",
+  "hero": "house",
+  "row": [
+   "duckling",
+   "scissors",
+   "red_heart"
+  ],
+  "notes": "Ördəkcik Vak: \"Vak-vak! Mənim ailəm də sizinki kimi gözəldir!\""
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "n": 17,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Bayraqla yürüş: dikəlib yeriş",
+ "slug": "f17-bayraqla-yurus-dikelib-yeris-4-5-yas",
+ "cover": {
+  "line1": "Bayraqla",
+  "line2": "yürüş edirik!",
+  "size": 38,
+  "sub": "Leylək Qaqa bayraq gətirib!",
+  "icons": [
+   "stork",
+   "azerbaijan_flag",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "small_flag",
+   "person_walking",
+   "cone",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "stork",
+   "light_bulb",
+   "small_flag",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Leylək Qaqa bayraqla gəlir"
+   ],
+   [
+    "İsinmə: \"Dik yeriş\"",
+    "Necə yeriyirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Barmaq ucunda və dabanda",
+    "Dizi qaldırıb yeriş",
+    "Oyun: \"Bayraq yürüşü\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dik duruşla, qollarını yelləyərək yeriyir, barmaq ucunda və dabanda addımlayır; bayrağa hörmət göstərir.",
+  "materials": "kiçik bayraqlar (hər uşağa bir), 6 konus, oyuncaq leylək, nağara və ya fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Bayraq oyuncaq deyil: yerə atmırıq, qaldırıb düzgün tuturuq; yeriş zamanı irəliyə baxırıq; kiçik bayraqların çubuqları küt olsun."
+ },
+ "motivation": {
+  "title": "Qaqa bayraq gətirib!",
+  "sub": "Bayraq Vətənin rəmzidir.",
+  "scene": [
+   "stork",
+   "azerbaijan_flag",
+   "small_flag"
+  ],
+  "bubble": "Salam! Bayraq yürüşünə qoşulun!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qaqa: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Bayrağı göstəririk",
+    "Üç rəngli: mavi, qırmızı, yaşıl."
+   ],
+   [
+    "İsinirik",
+    "\"Dik yeriş\": qolları yelləyib addımla."
+   ]
+  ],
+  "teacher": "leylək adından danışır, bayrağı hörmətlə göstərir.",
+  "child": "bayrağa baxır, dik yeriyir.",
+  "notes": "İsinmə \"Dik yeriş\": başı yuxarı, çiyinlər geri, qollar dalğalı yellənir, yerində 8 addım atırıq."
+ },
+ "concept": {
+  "title": "Necə yeriyirik?",
+  "sub": "Dik duruş, aydın addım.",
+  "visual": [
+   [
+    "person_walking",
+    "Dik yeriş"
+   ],
+   [
+    "foot",
+    "Barmaq ucu"
+   ],
+   [
+    "footprints",
+    "Daban"
+   ],
+   [
+    "small_flag",
+    "Bayraq"
+   ]
+  ],
+  "facts": [
+   "Başı dik, qollar yellənir",
+   "Yeriyəndə nəfəsi sakit tuturuq"
+  ],
+  "teacher": "dik duruşla yeriş göstərir.",
+  "child": "müəllimlə birlikdə yeriyir.",
+  "notes": "Müəllim: \"Barmaq ucunda — hündürləşirik. Dabanda — ayaq barmaqları yuxarıda.\" Hər yeriş növünü 5–6 addım nümayiş edirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Leylək nə gətirib?",
+    "stork"
+   ],
+   [
+    "Bayrağın rəngləri hansılardır?",
+    "azerbaijan_flag"
+   ],
+   [
+    "Dik yeriş necədir?",
+    "person_walking"
+   ],
+   [
+    "Bayrağı necə tuturuq?",
+    "small_flag"
+   ]
+  ],
+  "teacher": "sual verir, cavabı göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Bayraq. 2) Mavi, qırmızı, yaşıl. 3) Başı yuxarı. 4) Dik, ehtiyatla."
+ },
+ "more": {
+  "title": "Yürüşün üç qaydası",
+  "sub": "Bayraqla ədəblə yeriyirik.",
+  "cols": [
+   [
+    "small_flag",
+    "Bayraq",
+    "Dik, ehtiyatla."
+   ],
+   [
+    "footprints",
+    "Addım",
+    "Eyni sürətlə."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "İrəliyə."
+   ]
+  ],
+  "teacher": "qaydaları göstərir.",
+  "child": "qaydaları təkrar edir.",
+  "notes": "Bayraq çubuğunu yerə vurmuruq, bir-birimizə toxundurmuruq. Yürüşü səssiz və qaydalı aparırıq."
+ },
+ "life": {
+  "title": "Bayraq harada olur?",
+  "sub": "Bayrağa hörmətlə baxırıq.",
+  "items": [
+   [
+    "school",
+    "Məktəb"
+   ],
+   [
+    "house",
+    "Ev"
+   ],
+   [
+    "classical_building",
+    "İdarə"
+   ],
+   [
+    "crossed_flags",
+    "Bayram"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayraq harada görürük?\"",
+  "child": "sevdiyi yeri göstərir.",
+  "notes": "Tərbiyəvi an: bayrağa hörmətlə baxırıq, onu yerə atmırıq, ehtiyatla tuturuq."
+ },
+ "task1": {
+  "title": "Barmaq ucunda və dabanda!",
+  "sub": "Konusların yanında dur.",
+  "corner": "stork",
+  "cards": [
+   [
+    "person_walking",
+    "Barmaq ucu",
+    "Hündürləş, yeri."
+   ],
+   [
+    "footprints",
+    "Daban",
+    "Dabanda yeri."
+   ],
+   [
+    "cone",
+    "Konuslar",
+    "Konusa çat."
+   ]
+  ],
+  "teacher": "konusları düzür, siqnal verir.",
+  "child": "barmaq ucunda və dabanda konusa çatır.",
+  "notes": "Konuslar arası 3 m. Hər uşaq iki dəfə yeriyir. Siqnal: bir fit — barmaq ucu, iki fit — daban."
+ },
+ "task2": {
+  "title": "Dizi qaldır, bayraq yüksəlsin!",
+  "sub": "Bayrağı yuxarı tut.",
+  "cards": [
+   [
+    "small_flag",
+    "Bayraq",
+    "Bayrağı yuxarı qaldır."
+   ],
+   [
+    "person_walking",
+    "Diz",
+    "Dizi yuxarı qaldır."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "dizi qaldırıb yeriməyi göstərir.",
+  "child": "bayrağı tutub dizi qaldırıb yeriyir.",
+  "notes": "Dizi belə qaldırırıq: sağ diz, sonra sol diz. Bayraq bir əldə, o biri qol yellənir. 6–8 addım təkrar edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Bayraq yürüşü\"",
+  "sub": "Yeriş · 3–4 dəqiqə",
+  "scene": [
+   "stork",
+   "small_flag",
+   "person_walking",
+   "cone"
+  ],
+  "caption": "Konuslar — yol, leylək — rəhbər",
+  "steps": [
+   [
+    "Yürüşə düzülürük",
+    "Sütunla dururuq."
+   ],
+   [
+    "Rəhbər yeriyir",
+    "Hamı arxasınca addımlayır."
+   ],
+   [
+    "Yürüş bitdi",
+    "Bayrağı qaldırırıq."
+   ]
+  ],
+  "rule": "irəlidəki uşağı itələmirik.",
+  "teacher": "rəhbər olur, nağara çalır.",
+  "child": "yürüşdə addımlayır.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Hər dəfə başqa uşaq rəhbər olur, ritmi o seçir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dik yeridik",
+    "person_walking"
+   ],
+   [
+    "Barmaq ucunda yeridik",
+    "footprints"
+   ],
+   [
+    "Dabanda yeridik",
+    "footprints"
+   ],
+   [
+    "Bayraqla yürüşdük",
+    "small_flag"
+   ]
+  ],
+  "question": "Bayrağımızın rəngləri hansılardır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Bayraq dalğalanır\" — uşaqlar qolları yan tərəfə açır, yavaş yellədir, 3 dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən dik",
+  "line2": "yeriyirsən!",
+  "chant": "\"Dik yeriyirik, bayrağı qoruyuruq!\"",
+  "hero": "azerbaijan_flag",
+  "row": [
+   "stork",
+   "small_flag",
+   "clapping_hands"
+  ],
+  "notes": "Qaqa: \"Yürüş əla keçdi! Sağ olun, dostlar!\""
+ }
+}

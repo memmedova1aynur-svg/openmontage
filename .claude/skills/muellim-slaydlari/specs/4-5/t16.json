@@ -1,0 +1,303 @@
+{
+ "n": 16,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Bal arısı\" (quraşdırma)",
+ "slug": "t16-bal-arisi-qurasdirma-4-5-yas",
+ "cover": {
+  "line1": "Bal",
+  "line2": "arısı",
+  "size": 50,
+  "sub": "Arı Şirin pətək düzəldir!",
+  "icons": [
+   "honeybee",
+   "beehive",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "honeybee",
+   "sunflower",
+   "honey_pot",
+   "building_blocks"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "honeybee",
+   "light_bulb",
+   "building_blocks",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Arı Şirin kömək istəyir"
+   ],
+   [
+    "Arı necə görünür?",
+    "Arı nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Arının gövdəsi",
+    "Qanad və pətək",
+    "Oyun: \"Arılar çiçəkdə\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq sarı və qara kubları növbə ilə düzərək arının gövdəsini quraşdırır; qanadları yapışdırır; \"arı\", \"pətək\", \"bal\", \"çiçək\" sözlərini işlədir; kubları 5-ə qədər sayır.",
+  "materials": "sarı və qara plastik və ya taxta kublar, sarı kağız pətək fonu, kağız qanadlar (ağ), yapışqan lent, rəngli şəkillər; oyuncaq arı, kiçik bal qabı, çiçək şəkli.",
+  "notes": "Həftənin mövzusu: «Yağış, külək və göy qurşağı». Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Arının gövdəsi 5 kubdan ibarətdir: sarı, qara, sarı, qara, sarı. Zolaq ardıcıllığını təkrar edin. Pətək üçün uşaqlar 3–4 kub yan-yana qoyur. Təhlükəsizlik: kubları atmırıq, arı şəklini hövsələ ilə yapışdırırıq; real arıya əl uzatmırıq, çünki sancır; kiçik detalları ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Arı Şirin kömək istəyir",
+  "sub": "Çiçəkdən pətəyə bal gətirir.",
+  "scene": [
+   "honeybee",
+   "sunflower",
+   "sparkles"
+  ],
+  "bubble": "Vız-vız! Mən Arı Şirinəm. Pətəyim dağılıb! Mənə arı və pətək düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qolları qanad kimi çalırıq."
+   ],
+   [
+    "Arı çiçəyə qonur",
+    "Sarı çiçəkdən nektar yığır."
+   ],
+   [
+    "Quraşdıraq!",
+    "Arı və pətək."
+   ]
+  ],
+  "teacher": "arını və çiçək şəklini göstərir.",
+  "child": "arıya baxır: \"vız-vız\" deyir.",
+  "notes": "Müəllim: \"Arılar çiçəkdən şirə yığır, pətəkdə bal düzəldir.\" Real arıya yaxınlaşmırıq — sancır."
+ },
+ "concept": {
+  "title": "Arı necə görünür?",
+  "sub": "Sarı-qara zolaqlı.",
+  "visual": [
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "yellow_square",
+    "Sarı zolaq"
+   ],
+   [
+    "black_square",
+    "Qara zolaq"
+   ],
+   [
+    "wing",
+    "Qanad"
+   ]
+  ],
+  "facts": [
+   "Arının zolaqlı gövdəsi var",
+   "Arı çiçəkdən bal yığır"
+  ],
+  "teacher": "arının hissələrini göstərir: baş, gövdə, qanad.",
+  "child": "hissələri göstərir.",
+  "notes": "Əsas sözlər: ARI, PƏTƏK, BAL, ÇİÇƏK, QANAD, ZOLAQ. Zolaq növbəsi: sarı, qara, sarı, qara.",
+  "corner": "honeybee"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Arı nə yığır?",
+    "sunflower"
+   ],
+   [
+    "Arı harada yaşayır?",
+    "beehive"
+   ],
+   [
+    "Arının neçə qanadı var?",
+    "wing"
+   ],
+   [
+    "Balı kim düzəldir?",
+    "honey_pot"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Çiçəkdən şirə (nektar). 2) Pətəkdə. 3) Qanadları var. 4) Arı."
+ },
+ "more": {
+  "title": "Arıdan pətəyə",
+  "sub": "Üç hissə: gövdə, qanad, ev.",
+  "cols": [
+   [
+    "building_blocks",
+    "1. Gövdə",
+    "Sarı-qara kublar."
+   ],
+   [
+    "wing",
+    "2. Qanad",
+    "Ağ, yanlarda."
+   ],
+   [
+    "beehive",
+    "3. Pətək",
+    "Kublardan ev."
+   ]
+  ],
+  "teacher": "üç hissəni göstərir, adlandırır.",
+  "child": "hissələri göstərib adını deyir.",
+  "notes": "Gövdə kubları yan-yana düzülür. Qanadlar — iki ağ kağız. Pətək üçün kubları üst-üstə qoyun."
+ },
+ "life": {
+  "title": "Çiçək bağında kim var?",
+  "sub": "Arının dostları.",
+  "items": [
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "ladybug",
+    "Qırmızı böcək"
+   ],
+   [
+    "blossom",
+    "Çiçək"
+   ],
+   [
+    "sunflower",
+    "Günəbaxan"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kəpənək də çiçəyə qonur.\"",
+  "child": "adını deyir, birini göstərir.",
+  "notes": "Bağda çiçəklərə baxın, əl vurmayın. Arı və kəpənək yazda və yayda çiçəkdə görünür."
+ },
+ "task1": {
+  "title": "Arının gövdəsi",
+  "sub": "Sarı, qara, sarı...",
+  "corner": "building_blocks",
+  "cards": [
+   [
+    "yellow_square",
+    "Sarı kub",
+    "Birinci kub."
+   ],
+   [
+    "black_square",
+    "Qara kub",
+    "İkincisi."
+   ],
+   [
+    "honeybee",
+    "5 kub",
+    "Say və qur."
+   ]
+  ],
+  "teacher": "kubları növbə ilə düzür: \"sarı, qara...\"",
+  "child": "5 kubu növbə ilə düzür, sayır.",
+  "notes": "Arının gövdəsini düzəndə soruşun: \"Növbəti hansı rəngdir?\" Bu, ardıcıllıq bacarığıdır."
+ },
+ "task2": {
+  "title": "Qanad və pətək",
+  "sub": "Arı uçmağa hazırdır.",
+  "corner": "wing",
+  "cards": [
+   [
+    "wing",
+    "Qanad",
+    "Yan tərəfə yapışdır."
+   ],
+   [
+    "beehive",
+    "Pətək",
+    "3–4 kubdan."
+   ],
+   [
+    "honey_pot",
+    "Bal",
+    "Pətəyin yanına qoy."
+   ]
+  ],
+  "teacher": "qanadı yapışdırmağı göstərir.",
+  "child": "qanadları yapışdırır, arını pətəyə aparır.",
+  "notes": "Arını pətəyin yanına qoyun, uşaq \"vız-vız\" deyib uçurtsun."
+ },
+ "game": {
+  "title": "Oyun: \"Arılar çiçəkdə\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "honeybee",
+   "sunflower",
+   "beehive",
+   "blossom"
+  ],
+  "caption": "Yerdə çiçək şəkilləri, bir tərəfdə pətək",
+  "steps": [
+   [
+    "\"Arılar çıxır\"",
+    "Qanad çalıb yavaş gedirik."
+   ],
+   [
+    "\"Çiçəkdə dayan\"",
+    "Çiçəyin yanında dayanırıq."
+   ],
+   [
+    "\"Pətəyə qayıt\"",
+    "Pətəyin yanına gəlirik."
+   ]
+  ],
+  "rule": "yoldaşla toqquşmuruq, yavaş addımlayırıq.",
+  "teacher": "pətək olur, \"çıx\" və \"qayıt\" sözlərini deyir.",
+  "child": "arı kimi gedir, çiçəkdə dayanıb qayıdır.",
+  "notes": "Çiçək sayını 3–4 edin. Sonda \"pətəkdə neçə arı var?\" soruşun, birlikdə sayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Arının sarı-qara zolaqları var",
+    "honeybee"
+   ],
+   [
+    "Arı çiçəkdən şirə yığır",
+    "sunflower"
+   ],
+   [
+    "Pətək arının evidir",
+    "beehive"
+   ],
+   [
+    "Arını kublardan quraşdırdıq",
+    "building_blocks",
+    "honey_pot"
+   ]
+  ],
+  "question": "Arının gövdəsində neçə kub var?",
+  "teacher": "işləri \"arı bağı\" lövhəsinə düzür.",
+  "child": "arısını göstərir, kubları sayır.",
+  "notes": "Sərgi: \"Arı bağı\". Növbəti dərsdə bayrağımızı çəkəcəyik."
+ },
+ "final": {
+  "line1": "Vız-vız, vız-vız —",
+  "line2": "arı hazırdır!",
+  "chant": "\"Vız-vız, arı uçur, çiçəkdən bal yığır!\"",
+  "hero": "honeybee",
+  "row": [
+   "beehive",
+   "building_blocks",
+   "clapping_hands"
+  ],
+  "notes": "Arı Şirin: \"Vız-vız! Pətəyim düzəldi, sağ olun!\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 8,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "27 Sentyabr Anım Günü",
+ "slug": "e08-27-sentyabr-anim-gunu-4-5-yas",
+ "cover": {
+  "line1": "27 Sentyabr",
+  "line2": "Anım Günü",
+  "size": 44,
+  "sub": "Göyərçin Sevinc sakitlik gətirir.",
+  "icons": [
+   "dove",
+   "carnation",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "candle",
+   "azerbaijan_flag_45",
+   "red_heart",
+   "folded_hands"
+  ],
+  "deco": "candle"
+ },
+ "plan": {
+  "icons": [
+   "dove",
+   "light_bulb",
+   "carnation",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Göyərçin Sevinc gəldi"
+   ],
+   [
+    "27 Sentyabr nə günüdür?",
+    "Şəhidləri anırıq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qərənfil qoyuruq",
+    "Hörmətimizi göstər",
+    "Oyun: \"Sükut dəqiqəsi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 27 Sentyabrın Anım Günü olduğunu, bu gün Vətən uğrunda canını verənləri yad etdiyimizi bilir; hörmət əlamətlərini (sükut, qərənfil, bayraq) deyir; \"Biz şəhidləri unutmuruq\" cümləsini qurur.",
+  "materials": "oyuncaq göyərçin (və ya şəkli), bayraq, qərənfil (kağızdan), şam şəkli, yaşıl-qırmızı-göy lent, sakit musiqi (qısa).",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Mövzu çox sakit və hörmətlə təqdim olunur; müharibə təfərrüatları verilmir. Ailəsində itki olan uşaqlara həssas yanaşın. Bu həftə \"Şəhidlər\" (D.Musayeva) şeiri ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Göyərçin Sevinc gəldi!",
+  "sub": "O, qərənfil gətirib.",
+  "scene": [
+   "dove",
+   "carnation",
+   "candle"
+  ],
+  "bubble": "Bu gün xüsusi gündür.",
+  "steps": [
+   [
+    "Sakitcə salamlaşırıq",
+    "Sevinc: \"Salam, dostlar!\""
+   ],
+   [
+    "Sevinc göstərir",
+    "\"Bu qərənfil əzizdir.\""
+   ],
+   [
+    "Anaq",
+    "\"Bu gün hörmət günüdür.\""
+   ]
+  ],
+  "teacher": "göyərçini sakit səslə təqdim edir, qərənfili göstərir.",
+  "child": "sakit dayanır, qərənfilə baxır.",
+  "notes": "Müəllim: \"Göyərçin sülh quşudur. Sevinc bu gün qərənfil gətirib, çünki bu gün Vətən üçün canını verənləri yada salırıq.\""
+ },
+ "concept": {
+  "title": "27 Sentyabr — Anım Günü",
+  "sub": "Yad edirik, unutmuruq.",
+  "visual": [
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "carnation",
+    "Qərənfil"
+   ],
+   [
+    "candle",
+    "Şam"
+   ],
+   [
+    "folded_hands",
+    "Sükut"
+   ]
+  ],
+  "facts": [
+   "Hər il 27 sentyabrda şəhidləri anırıq",
+   "Saat 12:00-da bir dəqiqə sükut edirik"
+  ],
+  "teacher": "şəkilləri göstərir, sakit səslə izah edir.",
+  "child": "şəkli adlandırır, hörmətlə dayanır.",
+  "notes": "Əsas sözlər: ANIM, ŞƏHİD, SÜKUT, QƏRƏNFİL. Cümlə: \"Biz şəhidləri yad edirik.\" Şəhid — Vətən uğrunda həyatını verən insandır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu gün hansı gündür?",
+    "calendar"
+   ],
+   [
+    "Kimləri yad edirik?",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Hansı gülü gətiririk?",
+    "carnation"
+   ],
+   [
+    "Sükut zamanı necə dayanırıq?",
+    "person_standing"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Anım Günü. 2) Şəhidlərimizi. 3) Qərənfil. 4) Sakit, ayaq üstə."
+ },
+ "more": {
+  "title": "Biz necə hörmət edirik?",
+  "sub": "Hörmət əməldə görünür.",
+  "cols": [
+   [
+    "carnation",
+    "Qərənfil qoyuruq",
+    "Abidənin yanına."
+   ],
+   [
+    "hourglass_done",
+    "Bir dəqiqə sükut",
+    "Susub dayanırıq."
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayrağa baxırıq",
+    "Sakit və düz dururuq."
+   ]
+  ],
+  "teacher": "hörmət yollarını göstərir: \"Biz nə edirik?\"",
+  "child": "hörmət hərəkətini deyir, göstərir.",
+  "notes": "Uşaq cümlə qurur: \"Mən sükut edirəm.\" Müəllim vurğulayır: bu gün qışqırmırıq, sakit oluruq."
+ },
+ "life": {
+  "title": "Ailəyə və yurda sevgi",
+  "sub": "Biz sevgi ilə yaşayırıq.",
+  "items": [
+   [
+    "house_with_garden",
+    "Evimiz"
+   ],
+   [
+    "people_hugging",
+    "Ailəmiz"
+   ],
+   [
+    "dove",
+    "Sülh istəyirik"
+   ],
+   [
+    "red_heart",
+    "Vətəni sevirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Biz nə üçün yaşayırıq?\"",
+  "child": "şəkli adlandırır, sevdiyini deyir.",
+  "notes": "Müəllim: \"Biz sülh və sevgi istəyirik.\" Uşaq cümlə qurur: \"Mən ailəmi və Vətəni sevirəm.\""
+ },
+ "task1": {
+  "title": "Qərənfil qoyuruq",
+  "sub": "Abidəyə gül qoy.",
+  "corner": "dove",
+  "cards": [
+   [
+    "carnation",
+    "Qərənfil",
+    "Gül götür."
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq",
+    "Sakit dayan."
+   ],
+   [
+    "folded_hands",
+    "Sükut",
+    "Bir anlıq sus."
+   ]
+  ],
+  "teacher": "kağız qərənfil paylayır, sakit hərəkəti göstərir.",
+  "child": "növbə ilə qərənfili lövhənin yanına qoyur.",
+  "notes": "Hər uşaq bir qərənfil qoyur. Uşaq deyir: \"Mən qərənfil qoyuram, çünki hörmət edirəm.\" Hərəkət sakit olur."
+ },
+ "task2": {
+  "title": "Hörmətimizi göstər",
+  "sub": "Nə vaxt sakit oluruq?",
+  "cards": [
+   [
+    "check_mark_button",
+    "Sükut zamanı",
+    "Susuruq."
+   ],
+   [
+    "prohibited",
+    "Gülüşmək",
+    "Düz deyil."
+   ],
+   [
+    "check_mark_button",
+    "Qərənfil qoymaq",
+    "Düzdür."
+   ]
+  ],
+  "teacher": "nümunələri göstərir: \"Bu hörmət əlamətidir?\"",
+  "child": "\"düzdür\" və ya \"düz deyil\" deyir, səbəbi izah edir.",
+  "notes": "Uşaq izah edir: \"Sükut zamanı susuruq, çünki yad edirik.\" Müəllim məhəbbətlə, sakit səslə danışır."
+ },
+ "game": {
+  "title": "Oyun: \"Sükut dəqiqəsi\"",
+  "sub": "Sakit dayan, hörmət et! · 3–4 dəqiqə",
+  "scene": [
+   "dove",
+   "candle",
+   "carnation",
+   "azerbaijan_flag_45"
+  ],
+  "caption": "Uşaqlar yarımdairədə, qabaqda bayraq",
+  "steps": [
+   [
+    "Sıra düzülür",
+    "Sakit və düz dururuq."
+   ],
+   [
+    "Sükut edirik",
+    "Müəllim 20 saniyə susur."
+   ],
+   [
+    "Qərənfil qoyuruq",
+    "Bayrağın yanına qoyuruq."
+   ]
+  ],
+  "rule": "səs salmırıq, gülüşmürük.",
+  "teacher": "vaxtı yoxlayır, sonda sakitcə təşəkkür edir.",
+  "child": "sakit dayanır, qərənfil qoyur.",
+  "notes": "Sükut müddəti qısa (20–30 san.) olsun, tədricən artırın. Uşaq narahat olarsa, ona yaxınlaşıb sakit söz deyin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "27 Sentyabr — Anım Günüdür",
+    "calendar",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Şəhidləri yad edirik",
+    "carnation"
+   ],
+   [
+    "Bir dəqiqə sükut edirik",
+    "hourglass_done"
+   ],
+   [
+    "Vətəni və ailəni sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən bu gün nəyi öyrəndin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Bu gün hansı gündür? Hansı gülü gətiririk? Sükut zamanı nə edirik?\" Evdə ailə ilə şəhidlərimiz haqqında sakitcə danışmağı tapşırın."
+ },
+ "final": {
+  "line1": "Biz yad edirik,",
+  "line2": "unutmuruq!",
+  "chant": "\"Qərənfil gətiririk, hörmət edirik, unutmuruq!\"",
+  "hero": "dove",
+  "row": [
+   "carnation",
+   "candle",
+   "clapping_hands"
+  ],
+  "notes": "Sevinc sakitcə: \"Sağ olun, uşaqlar. Siz çox ürəyi təmizsiniz.\""
+ }
+}

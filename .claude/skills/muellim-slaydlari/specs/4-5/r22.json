@@ -1,0 +1,304 @@
+{
+ "n": 22,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Nə qədərdir? Neçə?",
+ "slug": "r22-ne-qeder-nece-4-5-yas",
+ "cover": {
+  "line1": "Nə qədər?",
+  "line2": "Neçə?",
+  "size": 48,
+  "sub": "Fil Fillik çay süfrəsi qurur!",
+  "icons": [
+   "elephant",
+   "teapot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "teacup_without_handle",
+   "saucer",
+   "spoon",
+   "glass_of_milk"
+  ],
+  "deco": "hot_beverage"
+ },
+ "plan": {
+  "icons": [
+   "elephant",
+   "light_bulb",
+   "teapot",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Fillikin süfrəsi"
+   ],
+   [
+    "\"Neçə?\" nə vaxt deyirik",
+    "\"Nə qədər?\" nə vaxt deyirik",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Neçə fincan?",
+    "Nə qədər süd?",
+    "Oyun: \"Neçə?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq \"neçə?\" sualını sayıla bilən əşyalara (fincan, qaşıq), \"nə qədər?\" sualını sayılmayan əşyalara (süd, su) verir; 1–5 daxilində sayıb cavab verir.",
+  "materials": "oyuncaq fil, çay dəsti, 5-ə qədər fincan və qaşıq, süd və su qabı, şəffaf stəkanlar, rəqəm kartları 1–5.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Sayıla bilən əşyalar: \"Neçə?\", sayılmayanlar: \"Nə qədər?\". Cavab: 1–5 daxilində. Təhlükəsizlik: isti çay yoxdur, oyuncaq çay istifadə edirik; şüşə qab verməyin."
+ },
+ "motivation": {
+  "title": "Fil Fillik qonaq çağırır!",
+  "sub": "Çay süfrəsi qururuq.",
+  "scene": [
+   "elephant",
+   "teapot",
+   "teacup_without_handle"
+  ],
+  "bubble": "Neçə fincan lazımdır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Fillik!\""
+   ],
+   [
+    "Süfrəyə baxırıq",
+    "Fincanlar, qaşıqlar var."
+   ],
+   [
+    "Sayırıq",
+    "\"Neçə fincan lazımdır?\""
+   ]
+  ],
+  "teacher": "fili göstərir, süfrəyə üç fincan qoyur.",
+  "child": "fincanları sayır, sual verir.",
+  "notes": "Müəllim: \"Fillik qonaq çağırdı. Qonaqlar üçdür: ayıcıq, dovşan, siçan. Neçə fincan lazımdır?\" Cavab: üç."
+ },
+ "concept": {
+  "title": "Neçə? Nə qədər?",
+  "sub": "İki ayrı sual.",
+  "corner": "elephant",
+  "visual": [
+   [
+    "keycap_3",
+    "Neçə fincan?"
+   ],
+   [
+    "keycap_2",
+    "Neçə qaşıq?"
+   ],
+   [
+    "glass_of_milk",
+    "Nə qədər süd?"
+   ],
+   [
+    "teapot",
+    "Çaydan"
+   ]
+  ],
+  "facts": [
+   "Sayırıq: neçə? Bir, iki, üç",
+   "Sayılmır: nə qədər? Çox, az"
+  ],
+  "teacher": "üç fincan sayır, sonra stəkandakı südü göstərir.",
+  "child": "\"neçə?\" və \"nə qədər?\" suallarını ayırır.",
+  "notes": "Əsas sözlər: NEÇƏ? NƏ QƏDƏR? Süd sayılmır: biz \"çoxdur\" və ya \"azdır\" deyirik. Sayılanlarda — sayı deyirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Süfrədə neçə fincan var?",
+    "teacup_without_handle"
+   ],
+   [
+    "Neçə qaşıq lazımdır?",
+    "spoon"
+   ],
+   [
+    "Stəkanda nə qədər süd var?",
+    "glass_of_milk"
+   ],
+   [
+    "Çaydanda nə qədər su var?",
+    "teapot"
+   ]
+  ],
+  "teacher": "əşyaları göstərib soruşur.",
+  "child": "saymaqla və ya \"çox/az\" deyə cavab verir.",
+  "notes": "Cavablar süfrəyə görədir: fincan — 3; qaşıq — 3; süd — çoxdur/azdır; su — çoxdur/azdır."
+ },
+ "more": {
+  "title": "Neçə, yoxsa nə qədər?",
+  "sub": "Hər əşya üçün düzgün sual.",
+  "cols": [
+   [
+    "saucer",
+    "Boşqab",
+    "Neçə boşqab?"
+   ],
+   [
+    "glass_of_milk",
+    "Süd",
+    "Nə qədər süd?"
+   ],
+   [
+    "spoon",
+    "Qaşıq",
+    "Neçə qaşıq?"
+   ]
+  ],
+  "teacher": "əşyanı göstərib sual seçdirir.",
+  "child": "\"neçə\" və ya \"nə qədər\" seçir.",
+  "notes": "Cavablar: boşqab — neçə; süd — nə qədər; qaşıq — neçə. Əşyaları real göstərin, 5-dən çox olmasın."
+ },
+ "life": {
+  "title": "Süfrədə neçə?",
+  "sub": "Qrupda sayırıq.",
+  "items": [
+   [
+    "spoon",
+    "Qaşıqlar"
+   ],
+   [
+    "teacup_without_handle",
+    "Fincanlar"
+   ],
+   [
+    "saucer",
+    "Boşqablar"
+   ],
+   [
+    "fork_and_knife",
+    "Çəngəllər"
+   ]
+  ],
+  "teacher": "qrup stolunda əşyaları sayır: \"Neçə qaşıq var?\"",
+  "child": "əşyaları sayır, cavab verir.",
+  "notes": "Cavablar stoldakı əşyaların sayına görədir (5-dən çox olmasın). Yalnız plastik və ya təhlükəsiz qablardan istifadə edin."
+ },
+ "task1": {
+  "title": "Neçə fincan?",
+  "sub": "Hər qonağa bir fincan.",
+  "corner": "elephant",
+  "cards": [
+   [
+    "keycap_1",
+    "Bir qonaq",
+    "Neçə fincan?"
+   ],
+   [
+    "keycap_2",
+    "İki qonaq",
+    "Neçə fincan?"
+   ],
+   [
+    "keycap_3",
+    "Üç qonaq",
+    "Neçə fincan?"
+   ]
+  ],
+  "teacher": "qonaq oyuncaqlarını göstərib soruşur.",
+  "child": "fincanları qoyur, sayır.",
+  "notes": "Cavablar: bir qonaq — 1; iki qonaq — 2; üç qonaq — 3 fincan. Hər qonağa bir fincan."
+ },
+ "task2": {
+  "title": "Nə qədər süd?",
+  "sub": "Çox, yoxsa az?",
+  "cards": [
+   [
+    "glass_of_milk",
+    "Dolu stəkan",
+    "Nə qədər?"
+   ],
+   [
+    "glass_of_milk",
+    "Yarı stəkan",
+    "Nə qədər?"
+   ],
+   [
+    "speech_balloon",
+    "Söylə",
+    "\"Bu — çoxdur.\""
+   ]
+  ],
+  "teacher": "iki stəkanı göstərir: dolu və az süd olan.",
+  "child": "stəkanları müqayisə edib deyir.",
+  "notes": "Cavablar: dolu stəkanda çox, az olanda az süd var. Süd əvəzinə su və ya ağ rəngli maye istifadə edin."
+ },
+ "game": {
+  "title": "Oyun: \"Neçə?\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "elephant",
+   "teapot",
+   "keycap_3",
+   "child"
+  ],
+  "caption": "Uşaqlar — qonaqlar",
+  "steps": [
+   [
+    "Çaydan gəlir",
+    "Fil \"neçə?\" soruşur."
+   ],
+   [
+    "Sayıb göstərir",
+    "Uşaqlar barmaqla göstərir."
+   ],
+   [
+    "Əl çalırıq",
+    "Say qədər əl çalırıq."
+   ]
+  ],
+  "rule": "yavaş danışırıq, itələmirik.",
+  "teacher": "\"Neçə?\" soruşur, sayı göstərir.",
+  "child": "sayır, barmaqla və əl çalmaqla göstərir.",
+  "notes": "Say 1–5 daxilində olsun. 5 dəfə təkrar edin: 1, 3, 2, 5, 4. Uşaqlar sayır, müəllim sual verir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Neçə?\" — sayırıq",
+    "keycap_3",
+    "teacup_without_handle"
+   ],
+   [
+    "\"Nə qədər?\" — çox, az",
+    "glass_of_milk",
+    "teapot"
+   ],
+   [
+    "Qonaqlar üçün fincan",
+    "elephant",
+    "teacup_without_handle"
+   ],
+   [
+    "Süfrəni düzdük",
+    "spoon",
+    "saucer"
+   ]
+  ],
+  "question": "Neçə qaşıq, nə qədər süd?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əşyaları göstərir.",
+  "notes": "Cavablar süfrədəki əşyalara görədir. Valideynlərə: yemək zamanı \"neçə?\" və \"nə qədər?\" suallarını verib cavab alsınlar."
+ },
+ "final": {
+  "line1": "Neçə? Nə qədər?",
+  "line2": "Fərqini bilirəm!",
+  "chant": "\"Neçə? — sayırıq, nə qədər? — çox, az!\"",
+  "hero": "elephant",
+  "row": [
+   "teapot",
+   "teacup_without_handle",
+   "glass_of_milk"
+  ],
+  "notes": "Fil Fillik deyir: \"Sağ olun! Süfrəmiz hazırdır.\""
+ }
+}

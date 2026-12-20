@@ -1,0 +1,304 @@
+{
+ "n": 21,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Təbiət mənzərəsi\" (rəsm)",
+ "slug": "t21-tebiet-menzeresi-resm-4-5-yas",
+ "cover": {
+  "line1": "Təbiət",
+  "line2": "mənzərəsi",
+  "size": 46,
+  "sub": "Maral Nazlı təbiəti şəkildə görmək istəyir!",
+  "icons": [
+   "deer",
+   "mountain",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "deciduous_tree",
+   "sun",
+   "cloud",
+   "meadow_flowers"
+  ],
+  "deco": "rainbow"
+ },
+ "plan": {
+  "icons": [
+   "deer",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Maral təbiəti sevir"
+   ],
+   [
+    "Mənzərədə nə var?",
+    "Yuxarıda, aşağıda, ortada",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Göy və yer",
+    "Dağ, ağac, günəş",
+    "Oyun: \"Maralın yolu\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq vərəqi göy (yuxarı) və yer (aşağı) hissəyə bölüb boyayır; dağ, ağac və günəşi uyğun yerdə çəkir; \"mənzərə\", \"dağ\", \"çəmən\", \"günəş\" sözlərini işlədir; təbiəti qorumağın vacibliyini deyir.",
+  "materials": "albom vərəqləri, mavi, yaşıl, qəhvəyi, sarı guaş və ya karandaş, orta və nazik fırça, su qabı, salfet, önlük; oyuncaq maral, təbiət şəkli.",
+  "notes": "Həftənin mövzusu: «Ağaclar və kollar / Təbiəti qoruyaq». Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Mənzərə qaydası: yuxarıda göy və günəş, ortada dağ, aşağıda çəmən və ağac. Təbiəti qorumaq: ağacın budağını qırmırıq, zibili yerə atmırıq. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Maral təbiəti sevir",
+  "sub": "Dağ, meşə, çəmən.",
+  "scene": [
+   "deer",
+   "mountain",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Maral Nazlıyam. Meşəmizdə ağaclar, dağlar, çiçəklər çoxdur! Çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Maral kimi yavaş gedirik."
+   ],
+   [
+    "Təbiətə baxırıq",
+    "Dağ, ağac, günəş."
+   ],
+   [
+    "Mənzərə çəkək!",
+    "Maral şəkil gözləyir."
+   ]
+  ],
+  "teacher": "maralı və təbiət şəklini göstərir.",
+  "child": "şəklə baxır, \"dağ, ağac\" deyir.",
+  "notes": "Müəllim: \"Təbiətdə ağaclar, çiçəklər, dağlar var. Biz onu qoruyuruq.\" Soruşun: \"Sən haradan keçmisən — dağdan, meşədən?\""
+ },
+ "concept": {
+  "title": "Mənzərədə nə var?",
+  "sub": "Göy, dağ, ağac, çəmən.",
+  "visual": [
+   [
+    "sun",
+    "Günəş — göydə"
+   ],
+   [
+    "mountain",
+    "Dağ — ortada"
+   ],
+   [
+    "deciduous_tree",
+    "Ağac — yaxında"
+   ],
+   [
+    "meadow_flowers",
+    "Çəmən — aşağıda"
+   ]
+  ],
+  "facts": [
+   "Yuxarıda göy və günəş",
+   "Aşağıda çəmən və ağac"
+  ],
+  "teacher": "mənzərə şəklini göstərib hissələri adlandırır.",
+  "child": "şəkildə hissələri göstərir.",
+  "notes": "Əsas sözlər: MƏNZƏRƏ, DAĞ, AĞAC, ÇƏMƏN, GÖY, GÜNƏŞ. Məkan: yuxarıda — göy, ortada — dağ, aşağıda — çəmən.",
+  "corner": "mountain"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Günəş harada?",
+    "sun"
+   ],
+   [
+    "Dağ harada?",
+    "mountain"
+   ],
+   [
+    "Ağac nədir?",
+    "deciduous_tree"
+   ],
+   [
+    "Çəmənlikdə nə bitir?",
+    "meadow_flowers"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Göydə. 2) Ortada (uzaqda). 3) Ağac. 4) Çiçək, ot."
+ },
+ "more": {
+  "title": "Mənzərəni necə çəkirik?",
+  "sub": "Göy və yer → dağ → ağac.",
+  "cols": [
+   [
+    "cloud",
+    "1. Göy",
+    "Yuxarıda mavi."
+   ],
+   [
+    "mountain",
+    "2. Dağ",
+    "Ortada qəhvəyi."
+   ],
+   [
+    "deciduous_tree",
+    "3. Ağac",
+    "Aşağıda yaşıl."
+   ]
+  ],
+  "teacher": "mənzərəni üç mərhələdə göstərir.",
+  "child": "barmağı ilə vərəqdə bölməni göstərir.",
+  "notes": "Vərəqi ortadan xətlə iki hissəyə bölün: yuxarı — göy, aşağı — yer. Bu, məkan anlayışlarını möhkəmləndirir."
+ },
+ "life": {
+  "title": "Təbiəti necə qoruyuruq?",
+  "sub": "Kiçik, amma vacib qaydalar.",
+  "items": [
+   [
+    "seedling",
+    "Ağac əkirik"
+   ],
+   [
+    "wastebasket",
+    "Zibili qutuya atırıq"
+   ],
+   [
+    "water_tap",
+    "Suyu qənaət edirik"
+   ],
+   [
+    "prohibited",
+    "Budağı qırmırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Zibili qutuya atırıq.\"",
+  "child": "birini seçib deyir.",
+  "notes": "Soruşun: \"Təbiəti qorumaq üçün nə edirsən?\" Uşaqlar özləri cavab versin."
+ },
+ "task1": {
+  "title": "Göy və yer",
+  "sub": "Mavi yuxarıda, yaşıl aşağıda.",
+  "corner": "cloud",
+  "cards": [
+   [
+    "paintbrush",
+    "Mavi fırça",
+    "Yuxarıda boya."
+   ],
+   [
+    "meadow_flowers",
+    "Yaşıl çəmən",
+    "Aşağıda boya."
+   ],
+   [
+    "sun",
+    "Günəş",
+    "Göydə sarı dairə."
+   ]
+  ],
+  "teacher": "vərəqi iki hissəyə bölür, göy və yer göstərir.",
+  "child": "göy və çəməni boyayır, günəş çəkir.",
+  "notes": "Boya qurusun (2 dəq): bu vaxt dağ və ağac adlarını təkrar edin."
+ },
+ "task2": {
+  "title": "Dağ və ağac",
+  "sub": "Mənzərə tamamdır.",
+  "corner": "mountain",
+  "cards": [
+   [
+    "mountain",
+    "Dağ",
+    "Ortada qəhvəyi üçbucaq."
+   ],
+   [
+    "deciduous_tree",
+    "Ağac",
+    "Aşağıda gövdə, yaşıl tac."
+   ],
+   [
+    "meadow_flowers",
+    "Çiçəklər",
+    "Çəmənə xırda nöqtələr."
+   ]
+  ],
+  "teacher": "dağı və ağacı yerində çəkir.",
+  "child": "dağ və ağac çəkir, bəzəyir.",
+  "notes": "Uşaq maral üçün yol çəkə bilər. Kim bacarırsa, 2–3 ağac çəksin."
+ },
+ "game": {
+  "title": "Oyun: \"Maralın yolu\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "deer",
+   "mountain",
+   "water_wave",
+   "meadow_flowers"
+  ],
+  "caption": "Yerdə yaşıl, mavi, qəhvəyi lentlər",
+  "steps": [
+   [
+    "\"Çəmən\"",
+    "Yaşıl lent üstü ilə yeriyirik."
+   ],
+   [
+    "\"Çay\"",
+    "Mavi lentin üstündən keçirik."
+   ],
+   [
+    "\"Dağ\"",
+    "Alçaq pilləyə qalxıb enirik."
+   ]
+  ],
+  "rule": "keçən zaman ehtiyatlıyıq, bir-birini itələmirik.",
+  "teacher": "yolu göstərir, lentləri düzür.",
+  "child": "maral kimi yavaş yeriyir, lentlərdən keçir.",
+  "notes": "Çay üçün lent yerdə yastı olsun; pillə 10–15 sm-dən hündür olmasın. Sonda yolu birlikdə təkrar edin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Mənzərədə göy, dağ, çəmən var",
+    "mountain"
+   ],
+   [
+    "Göyü yuxarıda, yeri aşağıda çəkdik",
+    "cloud",
+    "meadow_flowers"
+   ],
+   [
+    "Ağac və dağ çəkdik",
+    "deciduous_tree"
+   ],
+   [
+    "Təbiəti qoruyuruq",
+    "seedling",
+    "deer"
+   ]
+  ],
+  "question": "Sənin mənzərəndə nələr var?",
+  "teacher": "rəsmləri \"Təbiət\" sərgisinə düzür.",
+  "child": "rəsmini göstərir, hissələri deyir.",
+  "notes": "Sərgi: \"Gözəl təbiət\". Növbəti dərsdə səbətdə meyvələri plastilindən düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Göy, dağ, çəmən —",
+  "line2": "mənzərə hazır!",
+  "chant": "\"Dağlar, çəmən, ağaclar — gözəl təbiət, sevgilər!\"",
+  "hero": "mountain",
+  "row": [
+   "deer",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Maral Nazlı: \"Təbiətimiz gözəldir, sağ olun!\""
+ }
+}

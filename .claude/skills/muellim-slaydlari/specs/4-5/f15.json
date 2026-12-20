@@ -1,0 +1,299 @@
+{
+ "n": 15,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yuvarlanma və yarı körpü",
+ "slug": "f15-yuvarlanma-ve-yari-korpu-4-5-yas",
+ "cover": {
+  "line1": "Damcılar",
+  "line2": "yuvarlanır!",
+  "size": 38,
+  "sub": "Qurbağa Qurri yağışı sevir!",
+  "icons": [
+   "frog",
+   "rainbow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "droplet",
+   "puddle_rain",
+   "gym_mat",
+   "clapping_hands"
+  ],
+  "deco": "cloud_with_rain"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "gym_mat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbağa Qurri yağışda"
+   ],
+   [
+    "İsinmə: \"Yağış damcıları\"",
+    "Necə yuvarlanırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yan yuvarlanma",
+    "Yarı körpü",
+    "Oyun: \"Qurrinin gölməçəsi\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq matda yan tərəfə yuvarlanır, dizləri bükülü arxası üstə \"yarı körpü\" vəziyyəti alır; yağış və göy qurşağı mövzusunu xatırlayır.",
+  "materials": "hər uşağa bir mat, oyuncaq qurbağa, göy rəngli lent, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Matların aralığı 1,5 m; boyun və baş yerə dəyməsin; yuvarlanma yavaş və düzdür, başı sinəyə yaxın tuturuq; zorlamırıq."
+ },
+ "motivation": {
+  "title": "Qurri yağışda oynayır!",
+  "sub": "Damlalar yerə düşür.",
+  "scene": [
+   "frog",
+   "cloud_with_rain",
+   "rainbow"
+  ],
+  "bubble": "Kvak-kvak! Yağış damcıları kimi yuvarlanaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qurri: \"Kvak-kvak, salam!\""
+   ],
+   [
+    "Yağışı göstəririk",
+    "Damcılar — tap-tap-tap."
+   ],
+   [
+    "İsinirik",
+    "\"Damcılar\": barmaqlarla yağış çal."
+   ]
+  ],
+  "teacher": "qurbağanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "qurbağaya salam verir, damcı kimi isinir.",
+  "notes": "İsinmə \"Yağış damcıları\": barmaqlar yuxarıdan aşağı tap-tap edir, çiyinlər yellənir, çömbəlib qalxırıq, bədəni yellədirik."
+ },
+ "concept": {
+  "title": "Necə yuvarlanırıq?",
+  "sub": "Bədən bir damcı kimi.",
+  "visual": [
+   [
+    "droplet",
+    "Damcı"
+   ],
+   [
+    "child_rolling",
+    "Yan yuvarlanma"
+   ],
+   [
+    "gym_mat",
+    "Mat"
+   ],
+   [
+    "rainbow",
+    "Körpü"
+   ]
+  ],
+  "facts": [
+   "Əllər başın üstündədir, ayaqlar düzdür",
+   "Yuvarlananda sakit nəfəs alırıq"
+  ],
+  "teacher": "matda uzanıb yavaş yuvarlanmanı göstərir.",
+  "child": "müəllimlə birlikdə uzanıb yan keçir.",
+  "notes": "Müəllim: \"Uzan, əlləri yuxarı qaldır, bədəni düz tut. Bir tərəfə — damcı kimi yuvarlan.\" Yarı körpü: arxası üstə, dizlər bükülü, çanağı azca qaldırırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qurri nəyi sevir?",
+    "frog"
+   ],
+   [
+    "Damcı necə yuvarlanır?",
+    "droplet"
+   ],
+   [
+    "Yağışdan sonra nə çıxır?",
+    "rainbow"
+   ],
+   [
+    "Mat nə üçündür?",
+    "gym_mat"
+   ]
+  ],
+  "teacher": "sual verir, cavabı hərəkətlə göstərməyi təklif edir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yağışı. 2) Yan tərəfə, düz. 3) Göy qurşağı. 4) Yumşaq yatmaq üçün."
+ },
+ "more": {
+  "title": "Damcı sirləri",
+  "sub": "Üç sakit qayda.",
+  "cols": [
+   [
+    "person_standing",
+    "Bədən",
+    "Düz, damcı kimi."
+   ],
+   [
+    "open_hands",
+    "Əllər",
+    "Başın üstündə."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Yavaş, sakit."
+   ]
+  ],
+  "teacher": "hər sirri göstərir.",
+  "child": "sirri göstərir, təkrar edir.",
+  "notes": "Mat üstündə yalnız bir uşaq. Gözü fırlanana qədər 2 dəfədən çox yuvarlanmırıq."
+ },
+ "life": {
+  "title": "Yağışdan sonra nə var?",
+  "sub": "Yağış təbiəti yuyur.",
+  "items": [
+   [
+    "puddle_rain",
+    "Gölməçə"
+   ],
+   [
+    "rainbow",
+    "Göy qurşağı"
+   ],
+   [
+    "umbrella",
+    "Çətir"
+   ],
+   [
+    "frog",
+    "Qurbağa"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yağışdan sonra nə görürük?\"",
+  "child": "adını deyir, sevdiyini göstərir.",
+  "notes": "Tərbiyəvi an: gölməçəyə girmirik, çətir və geyimlə evə gedirik."
+ },
+ "task1": {
+  "title": "Damcı kimi yuvarlan!",
+  "sub": "Matın başında uzan.",
+  "corner": "droplet",
+  "cards": [
+   [
+    "child_rolling",
+    "Yuvarlan",
+    "Yan tərəfə, yavaş."
+   ],
+   [
+    "gym_mat",
+    "Mat",
+    "Matdan çıxma."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "mat başında göstərir, uşağı izləyir.",
+  "child": "matda yan tərəfə yuvarlanır.",
+  "notes": "Hər uşaq 2 dəfə sağa, 2 dəfə sola yuvarlanır. Yuvarlananda ayaqları birləşik tuturuq."
+ },
+ "task2": {
+  "title": "Körpü qur!",
+  "sub": "Arxanı üstə uzan.",
+  "cards": [
+   [
+    "gym_mat",
+    "Uzan",
+    "Arxası üstə."
+   ],
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Bükülü, ayaqlar yerdə."
+   ],
+   [
+    "rainbow",
+    "Körpü",
+    "Çanağı azca qaldır."
+   ]
+  ],
+  "teacher": "yarı körpünü addım-addım göstərir.",
+  "child": "körpü vəziyyətində 3 saniyə qalır.",
+  "notes": "Yarı körpü: çiyinlər yerdə, çanaq yuxarı. Boyun yerdə rahat qalır. 3 saniyədən çox saxlamırıq. Ağrı olsa dayanırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Qurrinin gölməçəsi\"",
+  "sub": "Çeviklik · 3–4 dəqiqə",
+  "scene": [
+   "frog",
+   "puddle_rain",
+   "rainbow",
+   "gym_mat"
+  ],
+  "caption": "Matlar — gölməçələr, lent — göy qurşağı",
+  "steps": [
+   [
+    "Yağış başlayır",
+    "Damcı kimi yuvarlan."
+   ],
+   [
+    "\"Gölməçə!\"",
+    "Matın üstünə çat."
+   ],
+   [
+    "Göy qurşağı çıxdı",
+    "Körpü qur, 3 say."
+   ]
+  ],
+  "rule": "matdan çıxmırıq, dostumuzu itələmirik.",
+  "teacher": "qurbağa olur, siqnal verir.",
+  "child": "damcı olur, gölməçəyə yuvarlanır.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Siqnal: bir fit — yuvarlan, iki fit — körpü."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Damcı kimi yuvarlandıq",
+    "child_rolling"
+   ],
+   [
+    "Körpü qurduq",
+    "rainbow"
+   ],
+   [
+    "Gölməçəyə çatdıq",
+    "puddle_rain"
+   ],
+   [
+    "Yağışı tanıdıq",
+    "cloud_with_rain"
+   ]
+  ],
+  "question": "Hansı hərəkət xoşuna gəldi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Yağış kəsildi\" — uşaqlar matda arxası üstə uzanır, əlləri qarna qoyur, 3 dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "damcısan!",
+  "chant": "\"Tap-tap-tap — yuvarlanırıq, göy qurşağı çıxsın!\"",
+  "hero": "rainbow",
+  "row": [
+   "frog",
+   "droplet",
+   "clapping_hands"
+  ],
+  "notes": "Qurri: \"Kvak! Göy qurşağı çıxdı, sağ olun!\""
+ }
+}

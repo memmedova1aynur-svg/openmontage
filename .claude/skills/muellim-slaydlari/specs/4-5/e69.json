@@ -1,0 +1,300 @@
+{
+ "n": 69,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yay fəsli",
+ "slug": "e69-yay-fesli-4-5-yas",
+ "cover": {
+  "line1": "İsti",
+  "line2": "yay fəsli",
+  "size": 48,
+  "sub": "Fil Zəngi yayın hansı fəsil olduğunu axtarır!",
+  "icons": [
+   "sun",
+   "elephant",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "watermelon",
+   "shorts",
+   "billed_cap",
+   "beach_ball"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "elephant",
+   "light_bulb",
+   "sun",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Fil Zəngi istidən yorulur"
+   ],
+   [
+    "Yayın əlamətləri",
+    "Yayda nə geyinirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yay geyimini seç",
+    "Yayda qaydalar",
+    "Oyun: \"Günəş və kölgə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yayın isti və günəşli fəsil olduğunu bilir; yay aylarını (iyun, iyul, avqust) sıralayır; yay geyimini seçir; günəşdən qorunma qaydalarını (papaq, su, kölgə) deyir; \"Yayda hava ...\" cümləsini qurur.",
+  "materials": "oyuncaq fil, yay şəkilləri (günəş, dəniz, meyvələr), yay və qış geyimi şəkilləri, papaq, su şüşəsi, çətir, kölgə üçün 3 halqa, 3 şəkil kartı.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Yayda papaq taxırıq, çoxlu su içirik, günorta günəşdə uzun qalmırıq. Oyunda qaçmırıq, halqalara basmırıq. Bu həftə yay fəsli ilə əlaqəli \"Bağban nə edir\" mövzusunu xatırladın."
+ },
+ "motivation": {
+  "title": "Fil Zəngi gəldi!",
+  "sub": "Çox istidir!",
+  "scene": [
+   "elephant",
+   "sun",
+   "watermelon"
+  ],
+  "bubble": "Mənə isti gəlir! Bu hansı fəsildir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Zəngi: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Zəngi soruşur",
+    "\"Bu qədər isti nədir?\""
+   ],
+   [
+    "Öyrənək",
+    "\"Gəlin, yay fəslini tanıyaq!\""
+   ]
+  ],
+  "teacher": "fili və günəşi göstərir, \"yelpik\" ilə özünü sərinlədir.",
+  "child": "salam verir, havanın isti olduğunu deyir.",
+  "notes": "Müəllim: \"Zəngi çox təri tökür. Çölə çıxanda hava çox istidir. Bu, yay fəslidir.\""
+ },
+ "concept": {
+  "title": "Yayın əlamətləri",
+  "sub": "İsti, günəşli, uzun gün.",
+  "visual": [
+   [
+    "sun",
+    "İsti günəş"
+   ],
+   [
+    "watermelon",
+    "Şirin meyvə"
+   ],
+   [
+    "beach_with_umbrella",
+    "Dəniz"
+   ],
+   [
+    "shorts",
+    "Yüngül geyim"
+   ]
+  ],
+  "facts": [
+   "Yay ilin ən isti fəslidir",
+   "Yayın ayları: iyun, iyul, avqust"
+  ],
+  "teacher": "şəkilləri göstərir, yayın əlamətini izah edir.",
+  "child": "adlandırır, \"Yayda hava isti olur\" deyir.",
+  "notes": "Əsas sözlər: YAY, İSTİ, KÖLGƏ, DƏNİZ. Cümlə: \"Yayda günəş çox parlayır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yayda hava necə olur?",
+    "sun"
+   ],
+   [
+    "Yayın aylarını say.",
+    "calendar"
+   ],
+   [
+    "Yayda hansı meyvə var?",
+    "watermelon"
+   ],
+   [
+    "Kölgədə niyə oturmaq yaxşıdır?",
+    "umbrella"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) İsti. 2) İyun, iyul, avqust. 3) Qarpız, gilas, ərik. 4) Günəş isitmir."
+ },
+ "more": {
+  "title": "Yayda təbiət",
+  "sub": "Hər yerdə həyat var.",
+  "cols": [
+   [
+    "sunflower",
+    "Günəbaxan",
+    "Günəşə baxır."
+   ],
+   [
+    "honeybee",
+    "Arı",
+    "Bal yığır."
+   ],
+   [
+    "cricket",
+    "Cırcırama",
+    "Axşam oxuyur."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yayda kimlər var?\"",
+  "child": "adlandırır, nə etdiyini deyir.",
+  "notes": "Müqayisə: yazda çiçək açır, yayda meyvə yetişir. Uşaq deyir: \"Yayda günəbaxan günəşə baxır.\""
+ },
+ "life": {
+  "title": "Yay meyvələri",
+  "sub": "Şirin və sərin.",
+  "items": [
+   [
+    "watermelon",
+    "Qarpız"
+   ],
+   [
+    "cherries",
+    "Gilas"
+   ],
+   [
+    "apricot",
+    "Ərik"
+   ],
+   [
+    "peach",
+    "Şaftalı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar yayda yetişir.\"",
+  "child": "meyvənin adını deyir, rəngini və dadını təsvir edir.",
+  "notes": "Uşaq deyir: \"Qarpız yaşıl, içi qırmızıdır.\" Meyvələri yuyub yeyirik. Çəyirdəyi ağıza almırıq."
+ },
+ "task1": {
+  "title": "Yay geyimini seç",
+  "sub": "Nə geyirik?",
+  "corner": "elephant",
+  "cards": [
+   [
+    "shorts",
+    "Şort",
+    "Yüngül, sərin."
+   ],
+   [
+    "t_shirt",
+    "Köynək",
+    "Qısa qollu."
+   ],
+   [
+    "billed_cap",
+    "Kepka",
+    "Başı qoruyur."
+   ]
+  ],
+  "teacher": "yay və qış geyimini qarışdırır: \"Yaya nə lazımdır?\"",
+  "child": "yay geyimini seçir, \"Yayda ...\" deyir.",
+  "notes": "Uşaq deyir: \"Yayda şort geyirəm, kepka taxıram.\" Qış geyimi (şarf, əlcək) kənara qoyulur."
+ },
+ "task2": {
+  "title": "Yayda qaydalar",
+  "sub": "Özümüzü qoruyuruq.",
+  "cards": [
+   [
+    "plastic_bottle",
+    "Su",
+    "Tez-tez içirik."
+   ],
+   [
+    "billed_cap",
+    "Papaq",
+    "Başı örtürük."
+   ],
+   [
+    "umbrella",
+    "Kölgə",
+    "Günortadan qaçırıq."
+   ]
+  ],
+  "teacher": "vəziyyəti göstərir: \"Hava çox istidir, nə edək?\"",
+  "child": "düz qaydanı seçir, izah edir.",
+  "notes": "Uşaq deyir: \"Mən su içirəm, çünki istidir.\" Sonda kölgədə dərindən nəfəs alırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Günəş və kölgə\"",
+  "sub": "Kölgəyə tələs! · 3–4 dəqiqə",
+  "scene": [
+   "sun",
+   "umbrella",
+   "elephant",
+   "billed_cap"
+  ],
+  "caption": "Yerdə 3 halqa — \"kölgə\"",
+  "steps": [
+   [
+    "Gəzirik",
+    "Günəşdə yavaş yeriyirik."
+   ],
+   [
+    "\"Çox isti!\"",
+    "Siqnalla halqaya yaxınlaşırıq."
+   ],
+   [
+    "Kölgə",
+    "Halqada \"sərin\" deyib dayanırıq."
+   ]
+  ],
+  "rule": "yeriyirik, qaçmırıq, halqada çox uşaq olmur (2 nəfər).",
+  "teacher": "siqnal verir, halqadakı sayı yoxlayır.",
+  "child": "siqnalı eşidib kölgəyə gedir.",
+  "notes": "Oyunu 3 dəfə təkrar edin, halqa sayını azaldın. Zəngi sevinir: \"Kölgədə çox sərindir!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yay isti və günəşli fəsildir",
+    "sun"
+   ],
+   [
+    "Yayın ayları iyun, iyul, avqustdur",
+    "calendar"
+   ],
+   [
+    "Yayda qarpız və gilas yetişir",
+    "watermelon",
+    "cherries"
+   ],
+   [
+    "Papaq taxır, su içirik",
+    "billed_cap"
+   ]
+  ],
+  "question": "Sən yayda nə etməyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Yayda hava necədir? Nə geyirik? Nə içirik?\" Evdə yayın bir əlamətini şəkildə göstərməyi təklif edin."
+ },
+ "final": {
+  "line1": "Yay gəldi,",
+  "line2": "şənlik gəldi!",
+  "chant": "\"İsti günəş, şirin meyvə, papaq və su — yay gözəldir!\"",
+  "hero": "sun",
+  "row": [
+   "elephant",
+   "watermelon",
+   "clapping_hands"
+  ],
+  "notes": "Zəngi sevinir: \"Mən yayı sevirəm! Sağ olun, dostlar!\""
+ }
+}

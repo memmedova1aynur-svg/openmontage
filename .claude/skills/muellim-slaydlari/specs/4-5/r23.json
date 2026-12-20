@@ -1,0 +1,304 @@
+{
+ "n": 23,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "5 rəqəminin əmələ gəlməsi",
+ "slug": "r23-5-reqeminin-emele-gelmesi-4-5-yas",
+ "cover": {
+  "line1": "Rəqəm",
+  "line2": "5",
+  "size": 48,
+  "sub": "Dəniz ulduzu Ulduzcan beşə qədər sayır!",
+  "icons": [
+   "starfish",
+   "keycap_5",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "fish",
+   "seahorse",
+   "crab",
+   "seaweed_coral"
+  ],
+  "deco": "water_wave"
+ },
+ "plan": {
+  "icons": [
+   "starfish",
+   "light_bulb",
+   "keycap_5",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ulduzcanın qolları"
+   ],
+   [
+    "4 və 1 olur 5",
+    "Rəqəm 5",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Beşi say",
+    "Beşi düzəlt",
+    "Oyun: \"Beş qol\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 5 daxilində sayır; 4 əşyaya 1 əşya əlavə etməklə 5-in alındığını görür; 5 rəqəmini tanıyır və 5 əşyaya uyğun qoyur; \"beş\" sözünü işlədir.",
+  "materials": "oyuncaq dəniz ulduzu, kağızdan 5 balıq, rəqəm kartları 1–5, kubiklər, qum və qabıqlar şəkli, qab.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Beş: dörd və bir daha. Söz + hərəkət: 5 — bir əlin 5 barmağı. Çox dəniz ulduzunun 5 qolu olur. Təhlükəsizlik: qabıq və kubikləri ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Ulduzcan sahildə!",
+  "sub": "Dəniz ulduzu qolları sayır.",
+  "scene": [
+   "starfish",
+   "fish",
+   "water_wave"
+  ],
+  "bubble": "Neçə qolum var?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ulduzcan!\""
+   ],
+   [
+    "Qollara baxırıq",
+    "Qolları bir-bir sayırıq."
+   ],
+   [
+    "Sayırıq",
+    "\"Bir, iki, üç, dörd, beş!\""
+   ]
+  ],
+  "teacher": "ulduzu göstərir, qollarına bir-bir toxunur.",
+  "child": "qolları sayır, \"beş\" deyir.",
+  "notes": "Müəllim: \"Ulduzcan qollarını sayır. Biz də onunla sayaq.\" Oyuncaq ulduzun 5 qolu olmalıdır."
+ },
+ "concept": {
+  "title": "Beş necə alınır?",
+  "sub": "Dördə bir əlavə edirik.",
+  "corner": "starfish",
+  "visual": [
+   [
+    "keycap_4",
+    "4 balıq"
+   ],
+   [
+    "keycap_1",
+    "+ 1 balıq"
+   ],
+   [
+    "keycap_5",
+    "= 5 balıq"
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "5 barmaq"
+   ]
+  ],
+  "facts": [
+   "4 və 1 daha — 5",
+   "Rəqəm 5 — beş əşya"
+  ],
+  "teacher": "dörd balığa bir balıq əlavə edib sayır: \"Beş oldu!\"",
+  "child": "əlavə edir, sayır, \"beş\" deyir.",
+  "notes": "Əsas sözlər: BEŞ, ƏLAVƏ. Beş barmaq — bir əl. Hər dəfə sayanda toxunun. Cavabı slaydda yazmırıq, uşaq özü sayır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bir əlimizdə neçə barmaq var?",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "Dörd balığa bir balıq əlavə etsək?",
+    "fish"
+   ],
+   [
+    "Ulduzcanın neçə qolu var?",
+    "starfish"
+   ],
+   [
+    "5 rəqəmi neçə əşyadır?",
+    "keycap_5"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "saymaqla cavab verir.",
+  "notes": "Cavablar: 1) Beş; 2) Beş; 3) Beş; 4) Beş."
+ },
+ "more": {
+  "title": "Dəniz sakinləri",
+  "sub": "Beşə qədər sayırıq.",
+  "cols": [
+   [
+    "fish",
+    "Balıqlar",
+    "Beş balıq yüzür."
+   ],
+   [
+    "seahorse",
+    "Dəniz atı",
+    "Bir-bir sayırıq."
+   ],
+   [
+    "crab",
+    "Xərçəng",
+    "Qabıq üstündə dayanır."
+   ]
+  ],
+  "teacher": "beş dəniz sakinini sıra ilə qoyur, birlikdə sayır.",
+  "child": "əşyaları sayır, beşi tapır.",
+  "notes": "Beş sakin: balıq, dəniz atı, xərçəng, ulduz, ilbiz. Slaydda üçü göstərilib. Birlikdə beşi sayın."
+ },
+ "life": {
+  "title": "Qrupda beş",
+  "sub": "Beş əşya tap.",
+  "items": [
+   [
+    "toy_cube",
+    "Beş kub"
+   ],
+   [
+    "pencil",
+    "Beş karandaş"
+   ],
+   [
+    "red_apple",
+    "Beş alma"
+   ],
+   [
+    "balloon",
+    "Beş şar"
+   ]
+  ],
+  "teacher": "qrupda beş əşya seçib sayır.",
+  "child": "əşyaları sayır, \"beş\" deyir.",
+  "notes": "Hər uşağa dəqiq beş əşya verin və saydırın. Cavab: beş. Çox əşya vermək olmaz."
+ },
+ "task1": {
+  "title": "Beşi say",
+  "sub": "Balıqları qaba qoy.",
+  "corner": "starfish",
+  "cards": [
+   [
+    "fish",
+    "Balıqlar",
+    "Beşini say."
+   ],
+   [
+    "keycap_5",
+    "Rəqəm 5",
+    "Beş balıq."
+   ],
+   [
+    "speech_balloon",
+    "Söylə",
+    "\"Beş balıq.\""
+   ]
+  ],
+  "teacher": "qarışıq balıqlardan beşini saymağı tapşırır.",
+  "child": "beş balıq sayır, qaba qoyur.",
+  "notes": "Beş balıq dəqiq sayılmalıdır. Uşaq səhv edəndə balıqları yenidən sıralayıb birlikdə sayın."
+ },
+ "task2": {
+  "title": "Beşi düzəlt",
+  "sub": "Dördə bir əlavə et.",
+  "cards": [
+   [
+    "toy_cube",
+    "4 kub",
+    "Sayırıq."
+   ],
+   [
+    "keycap_1",
+    "Bir kub",
+    "Əlavə edirik."
+   ],
+   [
+    "keycap_5",
+    "Neçə oldu?",
+    "Beş."
+   ]
+  ],
+  "teacher": "dörd kub verir: \"Bir kub əlavə et.\"",
+  "child": "kub əlavə edir, sayır.",
+  "notes": "Dörd kub + bir kub = beş kub. Hər uşaq beş kubu sıralayıb \"beş\" deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Beş qol\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "starfish",
+   "water_wave",
+   "keycap_5",
+   "child"
+  ],
+  "caption": "Uşaqlar — dəniz ulduzları",
+  "steps": [
+   [
+    "Ulduz olurq",
+    "Qol-ayaqlarımızı açırıq."
+   ],
+   [
+    "Sayırıq",
+    "Müəllim beş sayır."
+   ],
+   [
+    "Beş hərəkət",
+    "Beş dəfə sıçrayırıq."
+   ]
+  ],
+  "rule": "yavaş hərəkət edirik, itələmirik.",
+  "teacher": "\"beş\" sayır, hərəkəti göstərir.",
+  "child": "sayır, hərəkət edir.",
+  "notes": "Beşi birlikdə sayın. 3 dəfə təkrar edin: beş dəfə əl çalırıq, beş dəfə oturub qalxırıq (yavaş), beş dəfə baş əyirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Beş — 4 və 1",
+    "keycap_4",
+    "keycap_1"
+   ],
+   [
+    "Rəqəm 5",
+    "keycap_5",
+    "starfish"
+   ],
+   [
+    "Bir əl — 5 barmaq",
+    "hand_with_fingers_splayed",
+    "keycap_5"
+   ],
+   [
+    "Beş balıq",
+    "fish",
+    "water_wave"
+   ]
+  ],
+  "question": "Dörd balığa bir balıq əlavə etsək neçə olur?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, barmaqla göstərir.",
+  "notes": "Cavab: beş. Valideynlərə: evdə beş əşyanı birlikdə saymaq, barmaqlarla beşi göstərmək."
+ },
+ "final": {
+  "line1": "Beşə qədər",
+  "line2": "sayıram!",
+  "chant": "\"Bir, iki, üç, dörd, beş — hamısı yerli-yerində!\"",
+  "hero": "starfish",
+  "row": [
+   "keycap_5",
+   "fish",
+   "hand_with_fingers_splayed"
+  ],
+  "notes": "Dəniz ulduzu Ulduzcan deyir: \"Sağ olun! Beşə qədər düz saydınız.\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 41,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Ağacda meyvələr\" (rəsm)",
+ "slug": "t41-agacda-meyveler-resm-4-5-yas",
+ "cover": {
+  "line1": "Ağacda",
+  "line2": "meyvələr",
+  "size": 50,
+  "sub": "Kirpi Pıqqıldı meyvə ağacı axtarır!",
+  "icons": [
+   "hedgehog",
+   "summer_apple_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "pear",
+   "plum",
+   "cherries"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpi Pıqqıldı meyvə axtarır"
+   ],
+   [
+    "Meyvə ağacı necədir?",
+    "Ağacı necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və budaqları çək",
+    "Yarpaq və meyvələri çək",
+    "Oyun: \"Meyvə səbətdə\""
+   ],
+   [
+    "Meyvə bağı sərgisi",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ağacı gövdə, budaq və çətirdən ibarət çəkir; ağaca 3–5 meyvə çəkib sayır; \"gövdə\", \"budaq\", \"yarpaq\", \"meyvə\" sözlərini işlədir.",
+  "materials": "albom vərəqləri, qəhvəyi, yaşıl, qırmızı, sarı guaş və ya karandaşlar, fırça, su qabı, salfet; oyuncaq kirpi, meyvə maketləri (alma, armud), səbət.",
+  "notes": "Həftənin mövzusu: «Kirpi və alma / Meyvələr». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: fırça və karandaş ağıza alınmır, guaş yeyilmir; önlük geyinirik; meyvəni yuyub böyüklə yeyirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "teacher": "oyuncaq kirpini və boş səbəti göstərir.",
+  "child": "kirpiyə baxır, \"ağac çəkək\" deyir.",
+  "notes": "Müəllim: \"Kirpi Pıqqıldının səbəti boşdur. O, ağacdan meyvə yığmaq istəyir. Amma ağac yoxdur.\"",
+  "title": "Kirpi meyvə axtarır",
+  "sub": "Səbət boşdur.",
+  "scene": [
+   "hedgehog",
+   "basket",
+   "sparkles"
+  ],
+  "bubble": "Fır-fır! Mən Kirpi Pıqqıldıyam. Səbətim boşdur, ağac çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kirpi kimi \"fır-fır\" deyirik."
+   ],
+   [
+    "Səbət boşdur",
+    "Əllərimizi açırıq."
+   ],
+   [
+    "Ağac çəkək!",
+    "Kirpiyə kömək edək."
+   ]
+  ]
+ },
+ "concept": {
+  "teacher": "meyvə ağacı şəklini göstərir, hissələrini adlandırır.",
+  "child": "göstərir: \"gövdə\", \"budaq\", \"meyvə\".",
+  "notes": "Əsas sözlər: AĞAC, GÖVDƏ, BUDAQ, YARPAQ, MEYVƏ. Qəhvəyi gövdə yerdən qalxır, budaqlar yuxarı ayrılır.",
+  "title": "Meyvə ağacı necədir?",
+  "sub": "Gövdə, budaq, yarpaq.",
+  "visual": [
+   [
+    "summer_apple_tree",
+    "Meyvə ağacı"
+   ],
+   [
+    "wood",
+    "Gövdə — qalın"
+   ],
+   [
+    "leafy_green",
+    "Yarpaq — yaşıl"
+   ],
+   [
+    "red_apple",
+    "Meyvə — alma"
+   ]
+  ],
+  "facts": [
+   "Gövdə qalın, budaq nazik",
+   "Meyvə yarpaqların arasında"
+  ],
+  "corner": "summer_apple_tree"
+ },
+ "dialog": {
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Alma. 2) Armud. 3) Gövdə, budaq. 4) Kirpi.",
+  "q": [
+   [
+    "Bu hansı meyvədir?",
+    "red_apple"
+   ],
+   [
+    "Bu meyvənin adı nədir?",
+    "pear"
+   ],
+   [
+    "Meyvə ağacın nəyində bitir?",
+    "summer_apple_tree"
+   ],
+   [
+    "Kim meyvə yığır?",
+    "hedgehog"
+   ]
+  ]
+ },
+ "more": {
+  "teacher": "lövhədə addım-addım çəkir, hər hissəni adlandırır.",
+  "child": "barmağı ilə havada gövdə çəkir.",
+  "notes": "Gövdə aşağıdan yuxarı, budaq çəngəl kimi ayrılır. Çətiri bulud kimi çəkirik. Meyvələr yarpaqların arasında kiçik dairələrdir.",
+  "title": "Ağacı necə çəkirik?",
+  "sub": "Gövdə → budaq → çətir.",
+  "cols": [
+   [
+    "wood",
+    "1. Gövdə",
+    "Qəhvəyi, aşağıdan yuxarı."
+   ],
+   [
+    "leafy_green",
+    "2. Çətir",
+    "Yaşıl, bulud kimi."
+   ],
+   [
+    "red_apple",
+    "3. Meyvə",
+    "Çətirdə dairələr."
+   ]
+  ]
+ },
+ "life": {
+  "teacher": "şəkilləri göstərir: \"Başqa meyvələr də var.\"",
+  "child": "adını deyir, rəngini göstərir.",
+  "notes": "Söhbət: \"Kirpi nağılında alma yarpağın üstündə daşınır.\" Meyvənin rəngini soruşun.",
+  "title": "Başqa meyvələr",
+  "sub": "Bağda nə bitir?",
+  "items": [
+   [
+    "plum",
+    "Gavalı"
+   ],
+   [
+    "cherries",
+    "Gilas"
+   ],
+   [
+    "peach",
+    "Şaftalı"
+   ],
+   [
+    "apricot",
+    "Ərik"
+   ]
+  ]
+ },
+ "task1": {
+  "teacher": "fırçanı necə tutmağı göstərir.",
+  "child": "qəhvəyi ilə gövdə, budaq çəkir.",
+  "notes": "Gövdəni vərəqin aşağısından başlayırıq. Budaqlar çəngəl kimi ayrılır. Gövdə çox nazik olmasın — ağacı güclü edək.",
+  "title": "Gövdə və budaqlar",
+  "sub": "Qəhvəyi fırça.",
+  "corner": "wood",
+  "cards": [
+   [
+    "paintbrush",
+    "Fırça",
+    "Üç barmaqla tut."
+   ],
+   [
+    "wood",
+    "Gövdə",
+    "Aşağıdan yuxarı."
+   ],
+   [
+    "leafy_green",
+    "Budaq",
+    "Çəngəl kimi."
+   ]
+  ]
+ },
+ "task2": {
+  "teacher": "nümunəni göstərir, boyaları paylayır.",
+  "child": "yarpaq və 3–5 meyvə çəkir, sayır.",
+  "notes": "Yarpaqlar yaşıl nöqtələrdir. Meyvə sayını uşaq özü seçsin (3, 4 və ya 5), sonra birlikdə sayın. Kim bacarırsa müxtəlif meyvə çəksin.",
+  "title": "Yarpaq və meyvələr",
+  "sub": "Bir, iki, üç, dörd...",
+  "cards": [
+   [
+    "leafy_green",
+    "Yaşıl yarpaq",
+    "Çətiri doldur."
+   ],
+   [
+    "red_apple",
+    "3–5 meyvə",
+    "Dairələr çək."
+   ],
+   [
+    "basket",
+    "Say",
+    "Meyvələri say."
+   ]
+  ]
+ },
+ "game": {
+  "teacher": "meyvə şəkillərini yerə səpir, səbəti tutur.",
+  "child": "bir şəkil götürüb səbətə qoyur, adını deyir.",
+  "notes": "Kirpi səbəti: hər uşaq bir meyvə götürür, adını deyib səbətə qoyur. Sonda birlikdə sayırıq.",
+  "title": "Oyun: \"Meyvə səbətdə\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "red_apple",
+   "basket",
+   "pear"
+  ],
+  "caption": "Meyvə şəkilləri yerdə, kirpi səbəti tutur",
+  "steps": [
+   [
+    "\"Meyvə tap!\"",
+    "Bir şəkil götürürük."
+   ],
+   [
+    "\"Adını de!\"",
+    "Meyvənin adını deyirik."
+   ],
+   [
+    "\"Səbətə qoy\"",
+    "Səbətə qoyub sayırıq."
+   ]
+  ],
+  "rule": "bir dəfəyə bir meyvə götürürük."
+ },
+ "summary": {
+  "teacher": "rəsmləri \"meyvə bağı\" sərgisinə qoyur.",
+  "child": "rəsmini göstərir, meyvələri sayır.",
+  "notes": "Sərgi: \"Bizim meyvə bağı\". Növbəti dərsdə meyvələri gildən düzəldəcəyik.",
+  "rows": [
+   [
+    "Ağacın gövdəsi, budağı və yarpağı var",
+    "summer_apple_tree"
+   ],
+   [
+    "Meyvələri çəkib saydıq",
+    "red_apple"
+   ],
+   [
+    "Meyvəni yuyub yeyirik",
+    "water_tap"
+   ],
+   [
+    "Kirpinin səbəti doldu",
+    "hedgehog",
+    "basket"
+   ]
+  ],
+  "question": "Sən ağaca neçə meyvə çəkdin?"
+ },
+ "final": {
+  "line1": "Gövdə, budaq —",
+  "line2": "bağ hazır!",
+  "chant": "\"Ağacda alma, armud, gavalı — bağımız dolu, çox sağ ol!\"",
+  "hero": "summer_apple_tree",
+  "row": [
+   "hedgehog",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Kirpi Pıqqıldı: \"Fır-fır! Səbətim doldu, sağ olun!\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 5,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Topu yuvarlatma, atma və tutma",
+ "slug": "f05-gunes-topu-topla-hereket-4-5-yas",
+ "cover": {
+  "line1": "Günəş topu",
+  "line2": "bizimlədir!",
+  "size": 38,
+  "sub": "Ceyran Gülnar Günəş topunu gətirib!",
+  "icons": [
+   "gazelle",
+   "sun",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "beach_ball",
+   "azerbaijan_flag_45",
+   "kids_in_circle",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "gazelle",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Gülnar top gətirir"
+   ],
+   [
+    "İsinmə: \"Günəş şüaları\"",
+    "Topla üç hərəkət",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yuvarlat, at, tut",
+    "Cütlərlə oyun",
+    "Oyun: \"Günəş topu\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu yerdə yuvarladır, iki əllə yuxarı atıb tutmağa çalışır, cüt-cüt ötürür; vətənimizin rənglərini tanıyır.",
+  "materials": "oyuncaq ceyran, 8–10 yumşaq rezin top (sarı), 4 səbət, bayraq şəkli, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Toplar yumşaq və orta ölçüdə (diametri 15–20 sm). Atış məsafəsi 1–1,5 m. Uşaqlar topun arxasınca qaçarkən toqquşmasın."
+ },
+ "motivation": {
+  "title": "Gülnar Günəş topunu gətirdi!",
+  "sub": "Günəş bizi isidir, top da Günəş kimi sarıdır.",
+  "scene": [
+   "gazelle",
+   "sun",
+   "beach_ball"
+  ],
+  "bubble": "Salam! Bu top Günəş kimi parlayır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Gülnar: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Topu göstərir",
+    "\"Bu top Günəş kimi sarıdır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Günəş şüaları\": qollar yuxarı, barmaqlar açıq."
+   ]
+  ],
+  "teacher": "ceyranı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Gülnarla salamlaşır, topa baxır, isinir.",
+  "notes": "İsinmə \"Günəş şüaları\": qolları yana və yuxarı açırıq, yerində fırlanırıq, çiyinləri sakit çevirib dərin nəfəs alırıq."
+ },
+ "concept": {
+  "title": "Topla üç hərəkət",
+  "sub": "Yuvarla, at, tut.",
+  "visual": [
+   [
+    "beach_ball",
+    "Yuvarlat"
+   ],
+   [
+    "up_arrow",
+    "Yuxarı at"
+   ],
+   [
+    "open_hands",
+    "Tut"
+   ],
+   [
+    "people_holding_hands",
+    "Cütlə ötür"
+   ]
+  ],
+  "facts": [
+   "İki əllə tuturuq",
+   "Gözümüz topdadır"
+  ],
+  "teacher": "topla hər hərəkəti göstərir.",
+  "child": "baxır, birlikdə təkrar edir.",
+  "notes": "Başlanğıc: ayaqlar çiyin genişliyində, top sinə hizasında. Hərəkət: iki əllə yuxarı at, dizlər yüngül bükülü. Tutanda qolları bükürük. Nəfəs: atanda ver, tutanda al."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Gülnar kimdir?",
+    "gazelle"
+   ],
+   [
+    "Top nəyə bənzəyir?",
+    "sun"
+   ],
+   [
+    "Topu necə tuturuq?",
+    "open_hands"
+   ],
+   [
+    "Vətənin bayrağı necədir?",
+    "azerbaijan_flag_45"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ceyran. 2) Günəşə. 3) İki əllə. 4) Mavi, qırmızı, yaşıl. Bayraq haqqında hörmətlə danışırıq."
+ },
+ "more": {
+  "title": "Top qaydaları",
+  "sub": "Topla oynamağın üç sirri.",
+  "cols": [
+   [
+    "eyes",
+    "Gözlər",
+    "Topa baxır."
+   ],
+   [
+    "open_hands",
+    "Əllər",
+    "Yumşaq tutur."
+   ],
+   [
+    "footprints",
+    "Ayaqlar",
+    "Yerində möhkəm."
+   ]
+  ],
+  "teacher": "qaydaları göstərir.",
+  "child": "əllərini hazırlayır, topa baxır.",
+  "notes": "Topu başqasının üzünə atmırıq, yalnız cütünün sinəsinə."
+ },
+ "life": {
+  "title": "Vətənimiz Azərbaycan",
+  "sub": "Günəşli, gözəl diyarımız.",
+  "items": [
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "mountain",
+    "Dağlar"
+   ],
+   [
+    "gazelle",
+    "Ceyran"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Vətənimizdə nə var?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: Vətənimizi sevirik, onun bayrağına hörmət edirik. Siyasi şərhsiz, sadə danışırıq."
+ },
+ "task1": {
+  "title": "Yuvarlat və at!",
+  "sub": "Topla tanış olaq.",
+  "corner": "gazelle",
+  "cards": [
+   [
+    "beach_ball",
+    "Yuvarlat",
+    "Topu düz yerlə yuvarla."
+   ],
+   [
+    "up_arrow",
+    "Yuxarı at",
+    "Qarşıya qədər."
+   ],
+   [
+    "open_hands",
+    "Tut",
+    "İki əllə tut."
+   ]
+  ],
+  "teacher": "hər uşağa top verir, əvvəl göstərir.",
+  "child": "topu yuvarladır, yuxarı atıb tutur.",
+  "notes": "Topu başdan yüksək atmırıq. Tutmayan uşaq üçün top yerə düşsə, qaçıb götürür. 3–4 dəfə təkrar edirik."
+ },
+ "task2": {
+  "title": "Cütlə ötürmə",
+  "sub": "Dostuna ötür.",
+  "cards": [
+   [
+    "people_holding_hands",
+    "Cüt tap",
+    "Dostunun qarşısında dur."
+   ],
+   [
+    "beach_ball",
+    "Ötür",
+    "Topu yuvarlat."
+   ],
+   [
+    "handshake",
+    "Təşəkkür",
+    "\"Sağ ol\" de."
+   ]
+  ],
+  "teacher": "cütləri düzür, məsafəni göstərir.",
+  "child": "dostuna topu yuvarladır, tutub geri qaytarır.",
+  "notes": "Cütlər arası 1–1,5 m. 4–5 ötürmə. Sayırıq: \"Bir, iki, üç, dörd, beş!\""
+ },
+ "game": {
+  "title": "Oyun: \"Günəş topu\"",
+  "sub": "Dairədə oyun · 4 dəqiqə",
+  "scene": [
+   "gazelle",
+   "beach_ball",
+   "kids_in_circle",
+   "sun"
+  ],
+  "caption": "Dairə — Günəşin ətrafı, top — Günəş topu",
+  "steps": [
+   [
+    "Dairə qur",
+    "Əl-ələ tutub dairə düz."
+   ],
+   [
+    "Topu yuvarlat",
+    "Topu qonşuya yuvarla."
+   ],
+   [
+    "\"Günəş getdi!\"",
+    "Topu ortaya qoy, otur."
+   ]
+  ],
+  "rule": "topu dostumuza yumşaq verir, yıxılmırıq.",
+  "teacher": "dairənin ortasında dayanıb siqnal verir.",
+  "child": "topu dairədə ötürür, siqnalda oturur.",
+  "notes": "Oyun 3 dövrə. Dairəyə 8 uşaq, 2 qrupa bölünür."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu yuvarladıq",
+    "beach_ball"
+   ],
+   [
+    "Topu atıb tutduq",
+    "open_hands"
+   ],
+   [
+    "Cütlə ötürdük",
+    "people_holding_hands"
+   ],
+   [
+    "Vətənimizi andıq",
+    "azerbaijan_flag_45",
+    "sun"
+   ]
+  ],
+  "question": "Günəş bizə nə verir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, cavab verir.",
+  "notes": "Sakitləşdirmə: \"Günəş batır\" — uşaqlar yerdə otururlar, qolları yuxarı qaldırıb yavaş endirir, 3 dəfə dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "ceyransan!",
+  "chant": "\"Günəş topu, yuvarla, at, tut, hamıya paylaş!\"",
+  "hero": "gazelle",
+  "row": [
+   "beach_ball",
+   "sun",
+   "clapping_hands"
+  ],
+  "notes": "Gülnar: \"Günəş topunu birlikdə oynadıq! Sağ olun!\""
+ }
+}

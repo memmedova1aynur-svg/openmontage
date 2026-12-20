@@ -1,0 +1,300 @@
+{
+ "n": 10,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Heyvanları qoruyaq",
+ "slug": "e10-heyvanlari-qoruyaq-4-5-yas",
+ "cover": {
+  "line1": "Heyvanları",
+  "line2": "qoruyaq",
+  "size": 50,
+  "sub": "Ceyran Nazlı kömək istəyir!",
+  "icons": [
+   "gazelle",
+   "bird_feeder",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "birdhouse",
+   "droplet",
+   "national_park",
+   "red_heart"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "gazelle",
+   "light_bulb",
+   "bird_feeder",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ceyran Nazlı gəldi"
+   ],
+   [
+    "Heyvanlara necə kömək edirik?",
+    "Qırmızı kitab",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Quşlara yem",
+    "Düzdür, ya yox?",
+    "Oyun: \"Ceyranı qoruyaq\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq heyvanlara qayğının sadə yollarını (yem vermək, su qoymaq, yuvanı dağıtmamaq, daş atmamaq) deyir; bəzi heyvanların az qaldığını (ceyran) və qorunduğunu bilir; \"Biz heyvanları qoruyuruq\" cümləsini qurur.",
+  "materials": "oyuncaq ceyran (və ya şəkli), quş yemliyi, dən, quş evi şəkli, milli park şəkli, qaydaları göstərən kartlar, kiçik qab.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Vəhşi və naməlum heyvanlara əl vurmuruq, yaxınlaşmırıq. Yemi yalnız müəllim ilə verir, sonra əl yuyuruq. Bu həftə \"Xoruz\" (xalq nağılı) ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Ceyran Nazlı gəldi!",
+  "sub": "O, çox narahatdır.",
+  "scene": [
+   "gazelle",
+   "national_park",
+   "droplet"
+  ],
+  "bubble": "Meşəm kiçilir...",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Nazlı: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Nazlı narahatdır",
+    "\"Bizim sayımız azalıb.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, heyvanları qoruyaq!\""
+   ]
+  ],
+  "teacher": "ceyranı göstərir, mehriban və yumşaq səslə danışır.",
+  "child": "Nazlıya təsəlli verir, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Ceyranlar Şirvan milli parkında qorunur. Nazlı bilmək istəyir, biz heyvanlara necə kömək edə bilərik?\""
+ },
+ "concept": {
+  "title": "Heyvanlara qayğı",
+  "sub": "Hər kömək vacibdir.",
+  "visual": [
+   [
+    "bird_feeder",
+    "Quşlara yem"
+   ],
+   [
+    "droplet",
+    "Su qoyuruq"
+   ],
+   [
+    "birdhouse",
+    "Quş evi asırıq"
+   ],
+   [
+    "national_park",
+    "Milli park"
+   ]
+  ],
+  "facts": [
+   "Bəzi heyvanlar azalıb, onları qoruyuruq",
+   "Heyvanların yuvasına toxunmuruq"
+  ],
+  "teacher": "şəkilləri göstərir, qısa izah edir.",
+  "child": "şəkli adlandırır, qayğı hərəkətini deyir.",
+  "notes": "Əsas sözlər: QORUMAQ, YEM, YUVA, MİLLİ PARK. \"Qırmızı kitab\" — nadir canlıların siyahısıdır. Cümlə: \"Biz quşlara yem veririk.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ceyran kimdir?",
+    "gazelle"
+   ],
+   [
+    "Quşlara nə veririk?",
+    "bird_feeder"
+   ],
+   [
+    "Yuvaya toxunmaq olarmı?",
+    "nest_with_eggs"
+   ],
+   [
+    "Heyvana daş atmaq olarmı?",
+    "prohibited"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Heyvandır. 2) Dən. 3) Yox. 4) Yox, onlara zərər vermirik."
+ },
+ "more": {
+  "title": "Quşlara kömək",
+  "sub": "Quşlar yemsiz qala bilər.",
+  "cols": [
+   [
+    "bird_feeder",
+    "Yemlik",
+    "Dən tökürük."
+   ],
+   [
+    "sparrow",
+    "Sərçə",
+    "Çörək qırıntısı sevir."
+   ],
+   [
+    "droplet",
+    "Su",
+    "Təmiz su qoyuruq."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sərçəyə nə verək?\"",
+  "child": "yemi seçir, quşa nə verdiyini deyir.",
+  "notes": "Tərbiyəvi an: quşlara yalnız dən, çörək qırıntısı veririk, bir də təmiz su. Uşaq: \"Mən quşlara su qoyuram.\""
+ },
+ "life": {
+  "title": "Heyvan dostları",
+  "sub": "Heyvanlara kim kömək edir?",
+  "items": [
+   [
+    "man_farmer",
+    "Fermer"
+   ],
+   [
+    "health_worker",
+    "Baytar"
+   ],
+   [
+    "girl",
+    "Qız"
+   ],
+   [
+    "boy",
+    "Oğlan"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Heyvanlara kim baxır?\"",
+  "child": "şəkli adlandırır, nə etdiyini deyir.",
+  "notes": "Qeyd: baytar xəstə heyvanı müalicə edir. Uşaq: \"Mən heyvanlara qayğı göstərirəm.\""
+ },
+ "task1": {
+  "title": "Quşlara yem",
+  "sub": "Yemliyi doldur.",
+  "corner": "gazelle",
+  "cards": [
+   [
+    "bird_feeder",
+    "Yemlik",
+    "Yeri təmizlə."
+   ],
+   [
+    "peanuts",
+    "Dən",
+    "Azca tök."
+   ],
+   [
+    "droplet",
+    "Su",
+    "Su qoy."
+   ]
+  ],
+  "teacher": "yemlik, dən göstərir: \"Quşlar acdır. Nə edək?\"",
+  "child": "addımı edir, sözlə izah edir.",
+  "notes": "Real yemlik hazırlamaq üçün kiçik qabdan istifadə edin. Əldə dən qalıbsa yuyuruq. Uşaq: \"Mən dən töküram.\""
+ },
+ "task2": {
+  "title": "Düzdür, ya yox?",
+  "sub": "Heyvana necə baxırıq?",
+  "cards": [
+   [
+    "check_mark_button",
+    "Yem vermək",
+    "Düzdür."
+   ],
+   [
+    "prohibited",
+    "Yuvanı dağıtmaq",
+    "Düz deyil."
+   ],
+   [
+    "prohibited",
+    "Daş atmaq",
+    "Düz deyil."
+   ]
+  ],
+  "teacher": "səhnəcik göstərir: \"Bu düzdürmü?\"",
+  "child": "\"düzdür\" və ya \"düz deyil\" deyir, səbəbi izah edir.",
+  "notes": "Uşaq izah edir: \"Yuvanı dağıtmaq olmaz, çünki quş balaları yaşayır.\" Düz hərəkəti birlikdə təkrar edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Ceyranı qoruyaq\"",
+  "sub": "Ceyranı təhlükəsiz yerə apar! · 4–5 dəqiqə",
+  "scene": [
+   "gazelle",
+   "national_park",
+   "bird_feeder",
+   "birdhouse"
+  ],
+  "caption": "Halqalar — milli park, uşaqlar — ceyranlar",
+  "steps": [
+   [
+    "Ceyranlar gəzir",
+    "Otağın ortasında gəzirik."
+   ],
+   [
+    "\"Təhlükə!\"",
+    "Halqaya — parka qaçırıq."
+   ],
+   [
+    "Qorunuruq",
+    "Halqada sakit dayanırıq."
+   ]
+  ],
+  "rule": "yoldaşı itələmirik, halqaya toxunmuruq.",
+  "teacher": "işarə verir, halqaların yerini dəyişir.",
+  "child": "parka addımla gedir, sakit dayanır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Halqaları yerdə sabit qoyun. Sonda Nazlı: \"Mən təhlükəsizəm!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Heyvanlara yem və su veririk",
+    "bird_feeder",
+    "droplet"
+   ],
+   [
+    "Yuvaya toxunmuruq",
+    "nest_with_eggs"
+   ],
+   [
+    "Nadir heyvanları qoruyuruq",
+    "gazelle"
+   ],
+   [
+    "Heyvanlara zərər vermirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən heyvanlara necə kömək edəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Quşlara nə veririk? Yuvaya toxunmaq olarmı? Ceyranı necə qoruyuruq?\" Evdə quşlar üçün su qoymağı tapşırın."
+ },
+ "final": {
+  "line1": "Biz heyvanları",
+  "line2": "qoruyuruq!",
+  "chant": "\"Yem veririk, su qoyuruq, heyvanlara zərər vermirik!\"",
+  "hero": "gazelle",
+  "row": [
+   "bird_feeder",
+   "birdhouse",
+   "clapping_hands"
+  ],
+  "notes": "Nazlı sevinir: \"Sağ olun! Siz heyvanların dostlarısınız!\""
+ }
+}

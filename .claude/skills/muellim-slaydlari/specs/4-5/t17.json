@@ -1,0 +1,303 @@
+{
+ "n": 17,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Üçrəngli bayrağım\" (rəsm)",
+ "slug": "t17-ucrengli-bayragim-resm-4-5-yas",
+ "cover": {
+  "line1": "Üçrəngli",
+  "line2": "bayrağım",
+  "size": 46,
+  "sub": "Leylək Qanadlı bayraq gətirir!",
+  "icons": [
+   "stork_45",
+   "azerbaijan_flag_45",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "blue_square",
+   "red_square",
+   "green_square",
+   "crescent_moon"
+  ],
+  "deco": "star"
+ },
+ "plan": {
+  "icons": [
+   "stork_45",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Leylək bayraq gətirir"
+   ],
+   [
+    "Bayraq necədir?",
+    "Rənglərin yeri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Üç zolaq çəkirik",
+    "Aypara və ulduz",
+    "Oyun: \"Rəngli lentlər\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq vərəqi üç zolağa bölüb yuxarıdan aşağı göy, qırmızı, yaşıl rənglə boyayır; ağ aypara və ulduz çəkir; \"bayraq\", \"göy\", \"qırmızı\", \"yaşıl\" sözlərini işlədir; bayrağa hörmətlə yanaşır.",
+  "materials": "albom vərəqləri, mavi (göy), qırmızı, yaşıl karandaş və ya guaş, ağ karandaş, fırça, su qabı, xətkeş, salfet; oyuncaq leylək, Azərbaycan bayrağı, bayraq şəkli.",
+  "notes": "Həftənin mövzusu: «Zəfər tarixi / Dövlət bayrağı». Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Noyabrın 9-u Azərbaycan Respublikasının Dövlət Bayrağı Günüdür. Bayraqda yuxarıdan aşağı: göy, qırmızı, yaşıl zolaqlar; qırmızı zolaqda ağ aypara və səkkizguşəli ulduz. Bayrağa hörmətlə baxırıq, onu yerə atmırıq. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Leylək bayraq gətirir",
+  "sub": "Bayraq Günü gəlir.",
+  "scene": [
+   "stork_45",
+   "azerbaijan_flag_45",
+   "sparkles"
+  ],
+  "bubble": "Qaq-qaq! Mən Leylək Qanadlıyam. Qanadımda Azərbaycan bayrağı gətirmişəm! Çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Leylək kimi qanad açırıq."
+   ],
+   [
+    "Bayrağa baxırıq",
+    "Üç rəng var."
+   ],
+   [
+    "Bayraq çəkək!",
+    "Leylək gözləyir."
+   ]
+  ],
+  "teacher": "leyləyi və bayrağı göstərir.",
+  "child": "bayrağa baxır, rəngini deyir.",
+  "notes": "Müəllim: \"Noyabrın 9-u Bayraq Günüdür. Bayrağımız Vətənimizin rəmzidir.\" Bayrağı hörmətlə, ucadan tutun."
+ },
+ "concept": {
+  "title": "Bayraq necədir?",
+  "sub": "Yuxarıdan aşağı üç rəng.",
+  "visual": [
+   [
+    "blue_square",
+    "Göy — yuxarıda"
+   ],
+   [
+    "red_square",
+    "Qırmızı — ortada"
+   ],
+   [
+    "green_square",
+    "Yaşıl — aşağıda"
+   ],
+   [
+    "crescent_moon",
+    "Aypara və ulduz"
+   ]
+  ],
+  "facts": [
+   "Üç zolaq var: göy, qırmızı, yaşıl",
+   "Qırmızıda ağ aypara və ulduz"
+  ],
+  "teacher": "bayrağın zolaqlarını barmaqla göstərir.",
+  "child": "rəngləri yuxarıdan aşağı göstərir.",
+  "notes": "Əsas sözlər: BAYRAQ, GÖY, QIRMIZI, YAŞIL, AYPARA, ULDUZ. Sıra: göy — yuxarıda, qırmızı — ortada, yaşıl — aşağıda.",
+  "corner": "azerbaijan_flag_45"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Yuxarıda hansı rəngdir?",
+    "blue_square"
+   ],
+   [
+    "Ortada hansı rəngdir?",
+    "red_square"
+   ],
+   [
+    "Aşağıda hansı rəngdir?",
+    "green_square"
+   ]
+  ],
+  "teacher": "bayrağı göstərib soruşur.",
+  "child": "1–3 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Azərbaycan bayrağı. 2) Göy. 3) Qırmızı. 4) Yaşıl."
+ },
+ "more": {
+  "title": "Bayrağı necə çəkirik?",
+  "sub": "Zolaq → rəng → aypara.",
+  "cols": [
+   [
+    "straight_ruler",
+    "1. Üç zolaq",
+    "Vərəqi üçə böl."
+   ],
+   [
+    "paintbrush",
+    "2. Rənglər",
+    "Göy, qırmızı, yaşıl."
+   ],
+   [
+    "crescent_moon",
+    "3. Aypara",
+    "Qırmızıda ağ."
+   ]
+  ],
+  "teacher": "vərəqi üç hissəyə bölür, hər rəngi göstərir.",
+  "child": "barmağı ilə havada zolaq çəkir.",
+  "notes": "Zolaqları xətkeşlə müəllim əvvəlcədən ayırır. Uşaq rəngi hər zolağın içinə sürtmədən vurur."
+ },
+ "life": {
+  "title": "Bayrağı harada görürük?",
+  "sub": "Hər yerdə hörmətlə.",
+  "items": [
+   [
+    "school",
+    "Məktəb"
+   ],
+   [
+    "house",
+    "Bina"
+   ],
+   [
+    "small_flag",
+    "Kiçik bayraq"
+   ],
+   [
+    "crossed_flags",
+    "Bayraqlar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayraq məktəbdə də olur.\"",
+  "child": "adını deyir, birini göstərir.",
+  "notes": "Soruşun: \"Bayrağı harada görmüsən?\" Bayrağa yaxınlaşanda sakit dururuq."
+ },
+ "task1": {
+  "title": "Üç zolaq çəkirik",
+  "sub": "Göy, qırmızı, yaşıl.",
+  "corner": "azerbaijan_flag_45",
+  "cards": [
+   [
+    "blue_square",
+    "Göy zolaq",
+    "Yuxarıda çək."
+   ],
+   [
+    "red_square",
+    "Qırmızı zolaq",
+    "Ortada."
+   ],
+   [
+    "green_square",
+    "Yaşıl zolaq",
+    "Aşağıda."
+   ]
+  ],
+  "teacher": "zolaqların sırasını göstərir.",
+  "child": "hər zolağı öz rəngi ilə boyayır.",
+  "notes": "Rənglər bir-birinə qarışmasın deyə hər rəngi qurudun. Zolaqlar bərabər olsun."
+ },
+ "task2": {
+  "title": "Aypara və ulduz",
+  "sub": "Ağ ilə qırmızıda.",
+  "corner": "crescent_moon",
+  "cards": [
+   [
+    "white_circle",
+    "Ağ karandaş",
+    "Qırmızıda çək."
+   ],
+   [
+    "crescent_moon",
+    "Aypara",
+    "Əyri xətt."
+   ],
+   [
+    "star",
+    "Ulduz",
+    "Aypara yanında."
+   ]
+  ],
+  "teacher": "ağ ilə aypara və ulduz çəkir.",
+  "child": "ağ karandaşla aypara və ulduz çəkir.",
+  "notes": "Əgər çətindirsə, ağ vərəqdən hazır aypara və ulduz kəsib yapışdırın. Sonda bayraq qurusun."
+ },
+ "game": {
+  "title": "Oyun: \"Rəngli lentlər\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "stork_45",
+   "azerbaijan_flag_45",
+   "blue_circle",
+   "red_circle"
+  ],
+  "caption": "Üç sıra: göy, qırmızı, yaşıl lent",
+  "steps": [
+   [
+    "\"Lentlərlə rəqs\"",
+    "Yavaş musiqiyə yellənirik."
+   ],
+   [
+    "\"Dayan!\"",
+    "Müəllim rəngi deyir."
+   ],
+   [
+    "\"Sıraya düz\"",
+    "Həmin rəng üzrə düzülürük."
+   ]
+  ],
+  "rule": "lenti atmırıq, yoldaşa toxunmuruq.",
+  "teacher": "leylək olur, rəngi və \"dayan\" sözünü deyir.",
+  "child": "lenti yellədir, deyilən rəng sırasına düzülür.",
+  "notes": "Uşaqlara 3 rəngli lent verin. Sonda hər sırada neçə uşaq olduğunu sayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bayrağın üç rəngi var",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Yuxarıda göy, ortada qırmızı, aşağıda yaşıl",
+    "blue_square",
+    "green_square"
+   ],
+   [
+    "Qırmızıda ağ aypara və ulduz var",
+    "crescent_moon"
+   ],
+   [
+    "Bayrağa hörmətlə baxırıq",
+    "small_flag"
+   ]
+  ],
+  "question": "Sən bayrağı necə çəkdin?",
+  "teacher": "rəsmləri \"Bayraq bayramı\" sərgisinə düzür.",
+  "child": "rəsmini göstərir, rəngləri sıra ilə deyir.",
+  "notes": "Sərgi: \"Bayraq bayramı\". Növbəti dərsdə bayrağı plastilindən düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Göy, qırmızı, yaşıl —",
+  "line2": "bayrağım hazır!",
+  "chant": "\"Bayrağım üçrəngli, Vətənim sevgili!\"",
+  "hero": "azerbaijan_flag_45",
+  "row": [
+   "stork_45",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Leylək Qanadlı: \"Qaq-qaq! Bayrağımız ucadır, sağ olun!\""
+ }
+}

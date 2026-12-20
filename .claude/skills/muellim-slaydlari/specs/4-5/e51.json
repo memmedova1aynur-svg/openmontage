@@ -1,0 +1,295 @@
+{
+ "n": 51,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yaz gəlir",
+ "slug": "e51-yaz-gelir-4-5-yas",
+ "cover": {
+  "line1": "Yaz",
+  "line2": "gəlir",
+  "size": 50,
+  "sub": "Leylək Ağqanad yazı xəbər verir!",
+  "icons": [
+   "stork_45",
+   "spring_blossom_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowdrop",
+   "tulip",
+   "butterfly",
+   "sun"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "stork_45",
+   "sun",
+   "seedling",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Leylək xəbər gətirir"
+   ],
+   [
+    "Yazın əlamətləri",
+    "Təbiət oyanır",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yaz nişanəsini tap",
+    "Nə dəyişdi?",
+    "Oyun: \"Qar əriyir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yazın əlamətlərini deyir (qar əriyir, günəş qızır, ağaclar çiçək açır, quşlar gəlir); qış və yaz təbiətini müqayisə edir; \"Yazda ... olur\" cümləsini qurur.",
+  "materials": "oyuncaq leylək (və ya şəkli), qış və yaz mənzərəsi şəkilləri, bənövşə, lalə, qar çiçəyi şəkilləri, quş və kəpənək şəkilləri, mavi parça (su), ağ kağız parçaları (qar).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Oyunda uşaqlar sərbəst məsafə saxlayır. Bu həftə \"Yaz gəldi\" şeiri (T.Elçin) ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Leylək uçub gəlib!",
+  "sub": "O, nə xəbər gətirib?",
+  "scene": [
+   "stork_45",
+   "sun",
+   "snowdrop"
+  ],
+  "bubble": "Yaz gəlir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Leylək: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Xəbər",
+    "\"Mən isti ölkədən gəldim.\""
+   ],
+   [
+    "Yaz gəlir",
+    "\"Gəlin, yazı axtaraq!\""
+   ]
+  ],
+  "teacher": "leyləyi göstərir, qanad kimi qollarını yelləyir.",
+  "child": "leylək kimi \"uçur\", yazı axtarmaq istəyir.",
+  "notes": "Müəllim: \"Leylək yazda isti ölkələrdən qayıdır. O deyir: yaz yaxındır! Gəlin, yazın nişanələrini tapaq.\""
+ },
+ "concept": {
+  "title": "Yazın əlamətləri",
+  "sub": "Təbiət oyanır.",
+  "visual": [
+   [
+    "sun",
+    "Günəş qızır"
+   ],
+   [
+    "snowdrop",
+    "Çiçək açır"
+   ],
+   [
+    "spring_blossom_tree",
+    "Ağac çiçəkləyir"
+   ],
+   [
+    "swallow_bird_45",
+    "Quş gəlir"
+   ]
+  ],
+  "facts": [
+   "Yazda qar əriyir",
+   "Yazda hava istiləşir"
+  ],
+  "teacher": "şəkilləri göstərir, hər əlaməti bir cümlə ilə deyir.",
+  "child": "əlaməti təkrar edir, şəkli göstərir.",
+  "notes": "Əsas sözlər: YAZ, QAR ƏRİYİR, ÇİÇƏK, İSTİ. Cümlə: \"Yazda günəş qızır.\" Yaz aylarını xatırladın: mart, aprel, may."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yazda qar nə olur?",
+    "droplet"
+   ],
+   [
+    "Yazda ağaclar nə edir?",
+    "spring_blossom_tree"
+   ],
+   [
+    "Yazda hansı quşlar gəlir?",
+    "stork_45"
+   ],
+   [
+    "Yazda nə geyinirik?",
+    "t_shirt"
+   ]
+  ],
+  "teacher": "sual verir, uşağı şəkil üzrə cavab verməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Əriyir. 2) Çiçək açır. 3) Leylək, qaranquş. 4) Yüngül geyim."
+ },
+ "more": {
+  "title": "Qış və yaz",
+  "sub": "Nə dəyişdi?",
+  "cols": [
+   [
+    "snowman",
+    "Qışda",
+    "Qar var, soyuqdur."
+   ],
+   [
+    "spring_blossom_tree",
+    "Yazda",
+    "Çiçək var, isti olur."
+   ]
+  ],
+  "teacher": "iki şəkli yanaşı qoyur: \"Nə dəyişib?\"",
+  "child": "fərqləri deyir: qar, çiçək, günəş.",
+  "notes": "Müqayisə: qışda qar, yazda çiçək. Uşaq deyir: \"Qışda soyuq idi, yazda isti olur.\""
+ },
+ "life": {
+  "title": "Yazda kim oyanır?",
+  "sub": "Heyvanlar və bitkilər.",
+  "items": [
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "hedgehog",
+    "Kirpi"
+   ],
+   [
+    "seedling",
+    "Cücərti"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yazda kim oyanır?\"",
+  "child": "adlandırır, nə etdiyini deyir.",
+  "notes": "Uşaq deyir: \"Kirpi yuxudan oyanır.\" Arı çiçəyə qonur, kəpənək uçur, toxum cücərir."
+ },
+ "task1": {
+  "title": "Yaz nişanəsini tap",
+  "sub": "Hansı yaza aiddir?",
+  "corner": "stork_45",
+  "cards": [
+   [
+    "snowdrop",
+    "Qar çiçəyi",
+    "Yazın ilk çiçəyi."
+   ],
+   [
+    "sun",
+    "Günəş",
+    "Qızdırır."
+   ],
+   [
+    "droplet",
+    "Su damcısı",
+    "Qar əriyir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu yazın nişanəsidir?\"",
+  "child": "düzgün şəkli seçir, izah edir.",
+  "notes": "Qarışıq şəkillər qoyun (qar adamı, çətir). Uşaq deyir: \"Qar çiçəyi yazda açır.\""
+ },
+ "task2": {
+  "title": "Nə dəyişdi?",
+  "sub": "Qışdan yaza.",
+  "cards": [
+   [
+    "snowflake",
+    "Qar",
+    "Əriyir."
+   ],
+   [
+    "puddle_rain",
+    "Su",
+    "Axır."
+   ],
+   [
+    "seedling",
+    "Cücərti",
+    "Böyüyür."
+   ]
+  ],
+  "teacher": "əvvəl ağ kağız, sonra mavi parça qoyur: \"Qar nə oldu?\"",
+  "child": "ardıcıllığı göstərir: qar, su, cücərti.",
+  "notes": "Uşaq deyir: \"Qar əridi, su oldu, cücərti böyüdü.\" Mavi parçanı su kimi göstərin."
+ },
+ "game": {
+  "title": "Oyun: \"Qar əriyir\"",
+  "sub": "Qardan çiçəyə! · 3–4 dəqiqə",
+  "scene": [
+   "snowflake",
+   "sun",
+   "tulip",
+   "stork_45"
+  ],
+  "caption": "Uşaqlar qar dənəcikləri, müəllim günəşdir",
+  "steps": [
+   [
+    "Qar dənəcikləri",
+    "Qucaqlaşıb büzüşürük."
+   ],
+   [
+    "Günəş doğur",
+    "\"Günəş qızır!\" deyilir."
+   ],
+   [
+    "Çiçək açır",
+    "Yavaş-yavaş qalxırıq."
+   ]
+  ],
+  "rule": "yerə yavaş otururuq, itələmirik.",
+  "teacher": "günəşi göstərir, \"Qızır!\" deyir.",
+  "child": "qar dənəciyi kimi əriyir, çiçək kimi qalxır.",
+  "notes": "Sonda uşaqlar əllərini yuxarı qaldırıb \"Yaz gəldi!\" deyirlər. Oyunu rolları dəyişərək 2–3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yazda qar əriyir",
+    "snowflake",
+    "droplet"
+   ],
+   [
+    "Günəş qızır, hava istiləşir",
+    "sun"
+   ],
+   [
+    "Ağaclar çiçək açır",
+    "spring_blossom_tree"
+   ],
+   [
+    "Quşlar geri qayıdır",
+    "stork_45"
+   ]
+  ],
+  "question": "Yazda ən çox nəyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Yazın nişanələri hansılardır? Leylək hardan gəlib?\" Leylək sağollaşır: \"Yazı sevin, uşaqlar!\""
+ },
+ "final": {
+  "line1": "Yaz gəldi,",
+  "line2": "sevinək!",
+  "chant": "\"Qar əriyir, günəş gülür, yaz gəlir, hamı sevinir!\"",
+  "hero": "stork_45",
+  "row": [
+   "snowdrop",
+   "tulip",
+   "sun"
+  ],
+  "notes": "Leylək sevinir: \"Yazı tapdınız! Sağ olun, uşaqlar!\""
+ }
+}

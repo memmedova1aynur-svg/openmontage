@@ -1,0 +1,304 @@
+{
+ "n": 25,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Həndəsi fiqurlar: üçbucaq",
+ "slug": "r25-hendesi-fiqurlar-ucbucaq-4-5-yas",
+ "cover": {
+  "line1": "Üçbucaq",
+  "line2": "fiquru",
+  "size": 48,
+  "sub": "Ayıcıq Mişi anasına bayraqcıq hazırlayır!",
+  "icons": [
+   "teddy_bear",
+   "triangle_shape",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "triangular_flag",
+   "red_circle",
+   "blue_square",
+   "tent"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "triangle_shape",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Mişi nə hazırlayır?"
+   ],
+   [
+    "Üçbucaq nədir?",
+    "Tərəf və künc",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Üçbucağı tap",
+    "Bayraqcıq hazırla",
+    "Oyun: \"Fiqur tap\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq üçbucağı tanıyır və adını deyir; üçbucağın 3 tərəfi və 3 küncü olduğunu göstərir; üçbucağı dairə və kvadratdan fərqləndirir; ətrafda üçbucaqlı əşya tapır.",
+  "materials": "oyuncaq ayıcıq, kartondan üçbucaq, dairə və kvadrat, rəngli kağızdan hazır üçbucaqlar, yapışqan, nazik çubuqlar (və ya kağız zolaqlar), bayraqcıq şəkilləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Hər fiqur əl ilə yoxlanılır: barmaq küncləri və tərəfləri gəzir. Sayma 1–4 dairəsində olur. Təhlükəsizlik: yapışqanı ağıza almırıq; çubuğun ucu uşağa tərəf tutulmur; oyunda itələşmirik."
+ },
+ "motivation": {
+  "title": "Ayıcıq Mişi gəldi!",
+  "sub": "Anaların bayramı yaxınlaşır.",
+  "scene": [
+   "teddy_bear",
+   "triangular_flag",
+   "sparkles"
+  ],
+  "bubble": "Anama bayraqcıq düzəldəcəyəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Mişi!\""
+   ],
+   [
+    "Bayraqcığa baxırıq",
+    "Forması necədir?"
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, formanı öyrənək!\""
+   ]
+  ],
+  "teacher": "ayıcığı gətirir, kartondan üçbucaq bayraqcıq göstərir.",
+  "child": "bayraqcığa baxır, formasını təsvir edir.",
+  "notes": "Müəllim: \"Mişi anasına bayram hədiyyəsi hazırlayır. Bayraqcığın forması necədir? Dairə kimi yumrudur? Yox, künclüdür. Bu fiqurun adı üçbucaqdır.\""
+ },
+ "concept": {
+  "title": "Üçbucaq",
+  "sub": "Küncləri barmaqla gəzirik.",
+  "corner": "teddy_bear",
+  "visual": [
+   [
+    "triangle_shape",
+    "Üçbucaq"
+   ],
+   [
+    "red_circle",
+    "Dairə"
+   ],
+   [
+    "blue_square",
+    "Kvadrat"
+   ],
+   [
+    "triangular_flag",
+    "Bayraqcıq"
+   ]
+  ],
+  "facts": [
+   "Üçbucağın 3 tərəfi var",
+   "Üçbucağın 3 küncü var"
+  ],
+  "teacher": "üçbucağı göstərir, barmağı ilə tərəfləri və küncləri gəzir.",
+  "child": "üçbucağın küncünü barmaqla tapır, \"üçbucaq\" deyir.",
+  "notes": "Əsas sözlər: ÜÇBUCAQ, TƏRƏF, KÜNC. Uşaqlar tərəfləri bir-bir sayır: 1, 2, 3. Küncləri də sayır: 1, 2, 3. Dairənin küncü yoxdur, kvadratın 4 küncü var."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bayraqcıq hansı fiqurdur?",
+    "triangular_flag"
+   ],
+   [
+    "Dairənin küncü varmı?",
+    "red_circle"
+   ],
+   [
+    "Üçbucağın neçə tərəfi var?",
+    "triangle_shape"
+   ],
+   [
+    "Evin damı nəyə oxşayır?",
+    "house"
+   ]
+  ],
+  "teacher": "fiqurları və bayraqcığı göstərərək soruşur.",
+  "child": "qısa cavab verir, barmaqla göstərir.",
+  "notes": "Cavablar: 1) Üçbucaq. 2) Yox, dairənin küncü yoxdur. 3) Üç tərəfi var. 4) Üçbucağa oxşayır."
+ },
+ "more": {
+  "title": "Üç fiqur",
+  "sub": "Fərqi tapırıq.",
+  "cols": [
+   [
+    "triangle_shape",
+    "Üçbucaq",
+    "3 tərəf, 3 künc."
+   ],
+   [
+    "blue_square",
+    "Kvadrat",
+    "4 tərəf, 4 künc."
+   ],
+   [
+    "red_circle",
+    "Dairə",
+    "Künc yoxdur, yumrudur."
+   ]
+  ],
+  "teacher": "üç fiquru yan-yana qoyur, küncləri birlikdə sayır.",
+  "child": "fiqurun adını deyir, künclərini sayır.",
+  "notes": "Qrup səviyyəsi 1–4 dairəsində olduğu üçün 4-ə qədər sayırıq. Uşaqlar fiquru əllə yoxlasın: dairə yuvarlanır, üçbucaq və kvadrat yerində qalır."
+ },
+ "life": {
+  "title": "Ətrafda üçbucaq",
+  "sub": "Hansı əşyalar üçbucağa oxşayır?",
+  "items": [
+   [
+    "house",
+    "Evin damı"
+   ],
+   [
+    "triangular_flag",
+    "Bayraqcıq"
+   ],
+   [
+    "tent",
+    "Çadır"
+   ],
+   [
+    "evergreen_tree",
+    "Küknar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu əşya üçbucağa oxşayır?\"",
+  "child": "əşyanı göstərib \"üçbucaq\" deyir.",
+  "notes": "Qrupda üçbucaqlı əşya axtarırıq: məsələn, pəncərə pərdəsinin bəzəyi, bayraqcıq, tikinti kubunun üçbucaqlı hissəsi. Cavablar qrupun əşyalarına görədir."
+ },
+ "task1": {
+  "title": "Üçbucağı tap",
+  "sub": "Fiqurları yoxla, ayır.",
+  "corner": "triangle_shape",
+  "cards": [
+   [
+    "triangle_shape",
+    "Üçbucaq",
+    "Küncləri barmaqla göstər."
+   ],
+   [
+    "blue_square",
+    "Kvadrat",
+    "Üçbucaqdan nə ilə fərqlənir?"
+   ],
+   [
+    "red_circle",
+    "Dairə",
+    "Küncü varmı?"
+   ]
+  ],
+  "teacher": "qarışıq fiqurları verir: \"Üçbucağı tap!\"",
+  "child": "üçbucağı seçir, küncləri sayır.",
+  "notes": "Cavablar: üçbucaqda 3 künc var, kvadratda 4 künc var, dairədə künc yoxdur. Çaşan uşağa fiquru əlinə verib küncləri saydırın."
+ },
+ "task2": {
+  "title": "Bayraqcıq hazırla",
+  "sub": "Anaya hədiyyə üçün.",
+  "cards": [
+   [
+    "colored_paper",
+    "Hazır üçbucaq",
+    "Rəngli üçbucağı götür."
+   ],
+   [
+    "glue_stick",
+    "Yapışdır",
+    "Çubuğa yapışdır."
+   ],
+   [
+    "triangular_flag",
+    "Bayraqcıq",
+    "Anaya hədiyyədir."
+   ]
+  ],
+  "teacher": "hazır üçbucaqları verir, yapışdırmağı göstərir.",
+  "child": "üçbucağı çubuğa yapışdırır, bayraqcığı göstərir.",
+  "notes": "Hər uşaq bir bayraqcıq hazırlayır. Yekunda soruşun: \"Bayraqcığın neçə küncü var?\" Cavab: 3."
+ },
+ "game": {
+  "title": "Oyun: \"Fiqur tap\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "triangle_shape",
+   "red_circle",
+   "blue_square",
+   "child"
+  ],
+  "caption": "Uşaqlar fiquru bədənləri ilə göstərir",
+  "steps": [
+   [
+    "Fiqur göstərilir",
+    "Müəllim kartı qaldırır."
+   ],
+   [
+    "Hərəkət edirik",
+    "Üçbucaq — əllər başın üstündə birləşir."
+   ],
+   [
+    "Dairə, kvadrat",
+    "Dairə — əllər dairə, kvadrat — əllər düz."
+   ]
+  ],
+  "rule": "itələşmirik, öz yerimizdə dururuq.",
+  "teacher": "kartı qaldırır, düzgün hərəkəti birlikdə yoxlayır.",
+  "child": "fiquru görür, əlləri ilə göstərir.",
+  "notes": "6–7 dəfə təkrar edin, fiqurları qarışdırın. Sonda uşaq müəllim rolunu alır və kartı o qaldırır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Üçbucağın 3 tərəfi var",
+    "triangle_shape",
+    "keycap_3"
+   ],
+   [
+    "Üçbucağın 3 küncü var",
+    "triangle_shape",
+    "eyes"
+   ],
+   [
+    "Üçbucaq kvadratdan fərqlidir",
+    "triangle_shape",
+    "blue_square"
+   ],
+   [
+    "Bayraqcıq hazırladıq",
+    "triangular_flag",
+    "teddy_bear"
+   ]
+  ],
+  "question": "Üçbucağın neçə küncü var?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, barmaqla küncləri göstərir.",
+  "notes": "Refleksiya: \"Bu gün hansı fiquru öyrəndik?\" Cavab: üçbucaq, 3 künc. Valideynlərə: evdə üçbucaqlı əşya tapmağı xahiş edin."
+ },
+ "final": {
+  "line1": "Üçbucağı",
+  "line2": "tanıyıram!",
+  "chant": "\"Üç tərəf, üç künc — mən üçbucağam, tanıdınmı?\"",
+  "hero": "teddy_bear",
+  "row": [
+   "triangular_flag",
+   "tent",
+   "house"
+  ],
+  "notes": "Ayıcıq Mişi deyir: \"Sağ olun! Anam bayraqcığı çox sevəcək!\""
+ }
+}

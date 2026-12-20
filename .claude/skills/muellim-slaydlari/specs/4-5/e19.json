@@ -1,0 +1,300 @@
+{
+ "n": 19,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Taxıl elin sərvətidir!",
+ "slug": "e19-taxil-elin-servetidir-4-5-yas",
+ "cover": {
+  "line1": "Taxıl elin",
+  "line2": "sərvətidir!",
+  "size": 44,
+  "sub": "Sərçə Cik buğda tarlasına uçub!",
+  "icons": [
+   "wheat_ears",
+   "sparrow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tractor",
+   "combine_harvester",
+   "flour_sack",
+   "bread"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "sparrow",
+   "light_bulb",
+   "wheat_ears",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sərçə Cik tarlada"
+   ],
+   [
+    "Buğda necə bitir?",
+    "Taxıl nə olur?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yolu düz",
+    "Taxıl məhsulları",
+    "Oyun: \"Tarlada işçilər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq taxılın (buğda) tarlada bitdiyini, kombaynla biçildiyini, undan çörək bişirildiyini bilir; yolu 4 mərhələ ilə (əkin, biçin, un, çörək) ardıcıl deyir; \"Taxıl elin sərvətidir\" cümləsini deyir.",
+  "materials": "oyuncaq sərçə, buğda sünbülü (real və ya şəkil), traktor və kombayn şəkilləri, un (qabda), çörək, 4 mərhələ şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Unu və dənləri ağıza aparmırıq, tozunu içə çəkmirik. Sünbülün ucu itidir, ehtiyatla tutulur. Bu həftə \"Zəhmətsiz çörək yemək olmaz\" nağılı ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Sərçə Cik tarlada",
+  "sub": "Buğda dənləri hardadır?",
+  "scene": [
+   "sparrow",
+   "wheat_ears",
+   "tractor"
+  ],
+  "bubble": "Dən axtarıram!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cik: \"Cik-cik, salam!\""
+   ],
+   [
+    "Tarlaya baxır",
+    "\"Hər yerdə sarı sünbüllər.\""
+   ],
+   [
+    "Sual verir",
+    "\"Bu nədir? Çörək haradandır?\""
+   ]
+  ],
+  "teacher": "sərçəni sünbülün yanına qoyur, əlində sünbülü göstərir.",
+  "child": "sünbülə baxır, \"buğda\" sözünü deyir.",
+  "notes": "Müəllim: \"Cik tarlada çoxlu sünbül gördü. Gəlin, öyrənək: sünbüldən çörəyə yol necədir?\""
+ },
+ "concept": {
+  "title": "Sünbüldən çörəyə",
+  "sub": "Dörd mərhələ.",
+  "visual": [
+   [
+    "tractor",
+    "Əkirlər"
+   ],
+   [
+    "wheat_ears",
+    "Bitir"
+   ],
+   [
+    "combine_harvester",
+    "Biçirlər"
+   ],
+   [
+    "bread",
+    "Çörək olur"
+   ]
+  ],
+  "facts": [
+   "Tarlada buğda becərilir",
+   "Buğdadan un, undan çörək olur"
+  ],
+  "teacher": "mərhələləri ardıcıl göstərir: \"Əvvəl nə edirlər?\"",
+  "child": "mərhələni təkrar edir.",
+  "notes": "Əsas sözlər: TAXIL, BUĞDA, SÜNBÜL, UN. Ardıcıllıq: əkirlər, bitir, biçirlər, un və çörək olur. Uşaq: \"Əvvəl əkirlər, sonra biçirlər.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Buğda harada bitir?",
+    "wheat_ears"
+   ],
+   [
+    "Taxılı nə ilə biçirlər?",
+    "combine_harvester"
+   ],
+   [
+    "Buğdadan nə olur?",
+    "flour_sack"
+   ],
+   [
+    "Un nədən olur?",
+    "sheaf_of_rice"
+   ]
+  ],
+  "teacher": "sual verir, uşağı cümlə ilə cavaba yönəldir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Tarlada. 2) Kombaynla. 3) Un. 4) Buğda sünbülündən (dənindən)."
+ },
+ "more": {
+  "title": "Taxıl məhsulları",
+  "sub": "Un, çörək, düyü.",
+  "cols": [
+   [
+    "flour_sack",
+    "Un",
+    "Buğdadan olur."
+   ],
+   [
+    "bread",
+    "Çörək",
+    "Undan bişir."
+   ],
+   [
+    "ear_of_corn",
+    "Qarğıdalı",
+    "Başqa taxıl."
+   ]
+  ],
+  "teacher": "məhsulları göstərir: \"Bu nədir, nədən olur?\"",
+  "child": "adını deyir, buğdadan olduğunu göstərir.",
+  "notes": "Müqayisə: un ağ və toz kimidir, çörək yumşaq və isti. Qarğıdalı da taxıl bitkisidir. Əlavə: makaron, bulka da undan olur."
+ },
+ "life": {
+  "title": "Tarlada kim işləyir?",
+  "sub": "Zəhmət çörək verir.",
+  "items": [
+   [
+    "man_farmer",
+    "Əkinçi"
+   ],
+   [
+    "tractor",
+    "Traktor"
+   ],
+   [
+    "combine_harvester",
+    "Kombayn"
+   ],
+   [
+    "cook",
+    "Çörəkçi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Tarlada kim nə edir?\"",
+  "child": "adlandırır, işi cümlə ilə deyir.",
+  "notes": "Əkinçi əkir, traktor torpağı şumlayır, kombayn biçir, çörəkçi çörək bişirir. Hamıya sağ ol deyirik."
+ },
+ "task1": {
+  "title": "Yolu düz",
+  "sub": "Sünbüldən çörəyə.",
+  "corner": "sparrow",
+  "cards": [
+   [
+    "wheat_ears",
+    "Sünbül",
+    "Birinci."
+   ],
+   [
+    "flour_sack",
+    "Un",
+    "İkinci."
+   ],
+   [
+    "bread",
+    "Çörək",
+    "Üçüncü."
+   ]
+  ],
+  "teacher": "şəkilləri qarışıq verir: \"Əvvəl hansıdır?\"",
+  "child": "şəkilləri düzgün sırayla düzür.",
+  "notes": "Hər uşaq 3 şəkli düzür, sonra 4 şəklə keçir. Cümlə: \"Buğdadan un olur, undan çörək olur.\""
+ },
+ "task2": {
+  "title": "Taxıl məhsulları",
+  "sub": "Nə undandır?",
+  "cards": [
+   [
+    "bread",
+    "Çörək",
+    "Undandır."
+   ],
+   [
+    "qogal",
+    "Qoğal",
+    "Undandır."
+   ],
+   [
+    "red_apple",
+    "Alma",
+    "Undan deyil."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu undandır, yoxsa yox?\"",
+  "child": "seçir, səbəbi deyir.",
+  "notes": "Uşaq: \"Çörək undandır, alma ağacdadır.\" Əlavə: makaron, peçenye. Sayırıq: \"Neçə undan məhsul seçdik?\" (4-ə qədər)."
+ },
+ "game": {
+  "title": "Oyun: \"Tarlada işçilər\"",
+  "sub": "Əkirik, biçirik! · 4 dəqiqə",
+  "scene": [
+   "tractor",
+   "wheat_ears",
+   "sparrow",
+   "bread"
+  ],
+  "caption": "Uşaqlar əkinçi və kombayn olur",
+  "steps": [
+   [
+    "Əkirik",
+    "Əyilib toxum səpirik."
+   ],
+   [
+    "Böyüyür",
+    "Əlləri yuxarı qaldırırıq."
+   ],
+   [
+    "Biçirik",
+    "Əllə biçmə hərəkəti."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, bir-birinə toxunmuruq.",
+  "teacher": "komandanı verir, hərəkəti göstərir.",
+  "child": "hərəkəti təqlid edir, sözlərlə deyir.",
+  "notes": "3 dəfə təkrar. Cik: \"Siz çox zəhmətkeşsiniz, çörək üçün sağ olun!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Buğda tarlada bitir",
+    "wheat_ears",
+    "tractor"
+   ],
+   [
+    "Kombaynla biçilir",
+    "combine_harvester"
+   ],
+   [
+    "Buğdadan un olur",
+    "flour_sack"
+   ],
+   [
+    "Undan çörək bişirilir",
+    "bread"
+   ]
+  ],
+  "question": "Çörəyə niyə hörmət edirik?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Əvvəl nə edirlər? Çörək haradan gəlir?\" Cik: \"Taxıl elin sərvətidir!\""
+ },
+ "final": {
+  "line1": "Taxıl elin",
+  "line2": "sərvətidir!",
+  "chant": "\"Əkirik, biçirik, çörək bişiririk — taxıl elin sərvətidir!\"",
+  "hero": "wheat_ears",
+  "row": [
+   "sparrow",
+   "bread",
+   "clapping_hands"
+  ],
+  "notes": "Cik: \"Sağ olun, bu gün çox şey öyrəndim!\""
+ }
+}

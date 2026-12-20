@@ -1,0 +1,300 @@
+{
+ "n": 15,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yağışın yağması və külək",
+ "slug": "e15-yagisin-yagmasi-ve-kulek-4-5-yas",
+ "cover": {
+  "line1": "Yağış və",
+  "line2": "külək",
+  "size": 50,
+  "sub": "Ördək Qaqa gölməçədə oynamaq istəyir!",
+  "icons": [
+   "cloud_with_rain",
+   "duckling",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "umbrella",
+   "puddle_rain",
+   "pinwheel_toy",
+   "droplet"
+  ],
+  "deco": "wind_face"
+ },
+ "plan": {
+  "icons": [
+   "duckling",
+   "light_bulb",
+   "pinwheel_toy",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ördək Qaqa gəlir"
+   ],
+   [
+    "Yağış necə yağır?",
+    "Külək nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Külək oyuncağı",
+    "Nə yağır? Nə əsir?",
+    "Oyun: \"Yağış və külək\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yağışın buluddan yağdığını, küləyin havanın hərəkəti olduğunu deyir; yağışlı və küləkli havada nə geyindiyini bilir; \"Külək əsir, yağış yağır\" cümlələrini qurur.",
+  "materials": "oyuncaq ördək balası, bulud və yağış damlası şəkilləri, çətir, kiçik fırfıra, nazik lent, su dolu stəkan, kağız zolaqlar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Gölməçəyə girməyin, sudan sonra əlləri qurulayırıq. Üfürəndə yavaş nəfəs alırıq. Fırfıranın ucu itidir, uşaq ağzına aparmasın."
+ },
+ "motivation": {
+  "title": "Ördək Qaqa pəncərədədir",
+  "sub": "Çöldə nə var?",
+  "scene": [
+   "duckling",
+   "cloud_with_rain",
+   "umbrella"
+  ],
+  "bubble": "Yağış yağır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qaqa: \"Quak-quak, salam!\""
+   ],
+   [
+    "Çölə baxır",
+    "\"Buludlar qaradır.\""
+   ],
+   [
+    "Sual verir",
+    "\"Yağış haradan gəlir?\""
+   ]
+  ],
+  "teacher": "ördəyi pəncərəyə yaxınlaşdırır, çətiri göstərir.",
+  "child": "çöldəki havanı təsvir edir.",
+  "notes": "Müəllim: \"Qaqa yağışı və küləyi çox sevir. Gəlin, onun sualına cavab tapaq.\""
+ },
+ "concept": {
+  "title": "Yağış necə yağır?",
+  "sub": "Buluddan yerə.",
+  "visual": [
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "cloud",
+    "Bulud"
+   ],
+   [
+    "cloud_with_rain",
+    "Yağış"
+   ],
+   [
+    "puddle_rain",
+    "Gölməçə"
+   ]
+  ],
+  "facts": [
+   "Bulud su damlalarından ibarətdir",
+   "Damlalar ağırlaşır, yağış yağır"
+  ],
+  "teacher": "şəkilləri ardıcıl göstərir, hər mərhələni izah edir.",
+  "child": "ardıcıllığı \"əvvəl... sonra...\" ilə təkrar edir.",
+  "notes": "Əsas sözlər: BULUD, YAĞIŞ, DAMLA, GÖLMƏÇƏ. Sadə izah: günəş suyu qızdırır, bulud yaranır, damlalar yerə düşür."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yağış haradan yağır?",
+    "cloud_with_rain"
+   ],
+   [
+    "Yağışlı havada nə götürürük?",
+    "umbrella"
+   ],
+   [
+    "Külək nəyi yelləyir?",
+    "leaf_fluttering_in_wind"
+   ],
+   [
+    "Küləkdə nə uçur?",
+    "kite"
+   ]
+  ],
+  "teacher": "sual verir, uşağın cavabını cümləyə tamamlayır.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Buluddan. 2) Çətir. 3) Yarpaqları, ağacı. 4) Uçurtma, yarpaq."
+ },
+ "more": {
+  "title": "Külək nədir?",
+  "sub": "Hava hərəkət edir.",
+  "cols": [
+   [
+    "wind_face",
+    "Külək",
+    "Havanın hərəkətidir."
+   ],
+   [
+    "pinwheel_toy",
+    "Fırfıra",
+    "Külək fırladır."
+   ],
+   [
+    "kite",
+    "Uçurtma",
+    "Küləklə yüksəlir."
+   ]
+  ],
+  "teacher": "fırfıranı üfləyir, yarpaq və kağız zolaqları yelləyir.",
+  "child": "üfürür, fırfıranın fırlandığını göstərir.",
+  "notes": "Külək yüngülü yellədir, güclü külək ağacı əyir. Müqayisə: zəif külək, güclü külək. Jest: əllə \"külək əsir\"."
+ },
+ "life": {
+  "title": "Havaya uyğun geyim",
+  "sub": "Nə geyinirik?",
+  "items": [
+   [
+    "umbrella",
+    "Çətir"
+   ],
+   [
+    "coat",
+    "Palto"
+   ],
+   [
+    "hiking_boot",
+    "Çəkmə"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yağışda nə lazımdır?\"",
+  "child": "geyimi adlandırır, nə üçün lazım olduğunu deyir.",
+  "notes": "Cavablar: çətir yağışdan qoruyur, çəkmə ayağı islatmır, palto və şərf soyuqda isidir."
+ },
+ "task1": {
+  "title": "Külək oyuncağı",
+  "sub": "Üfür, fırlansın!",
+  "corner": "duckling",
+  "cards": [
+   [
+    "pinwheel_toy",
+    "Fırfıra",
+    "Yavaş üfür."
+   ],
+   [
+    "feather",
+    "Lələk",
+    "Uçub-düşür."
+   ],
+   [
+    "rock",
+    "Daş",
+    "Yerindən tərpənmir."
+   ]
+  ],
+  "teacher": "hər əşyaya üfləməyi göstərir: \"Nə hərəkət edir?\"",
+  "child": "üfləyir, nəticəni deyir.",
+  "notes": "Təcrübə: yüngül əşya küləklə hərəkət edir, ağır daş etmir. Uşaq: \"Lələk uçdu, daş qaldı.\" Tək yavaş üfləyirik."
+ },
+ "task2": {
+  "title": "Nə yağır? Nə əsir?",
+  "sub": "Yağış və külək.",
+  "cards": [
+   [
+    "cloud_with_rain",
+    "Yağış yağır",
+    "Çətir lazımdır."
+   ],
+   [
+    "wind_face",
+    "Külək əsir",
+    "Fırfıra fırlanır."
+   ],
+   [
+    "sun",
+    "Günəş çıxır",
+    "Hava açıqdır."
+   ]
+  ],
+  "teacher": "havanı göstərən şəkli çəkir: \"Çöldə nə var?\"",
+  "child": "şəkli seçib uyğun cümlə qurur.",
+  "notes": "Sadə cümlələr: \"Yağış yağır. Külək əsir. Günəş çıxıb.\" Hər uşaq bir cümlə deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Yağış və külək\"",
+  "sub": "Damla ol! · 4 dəqiqə",
+  "scene": [
+   "cloud_with_rain",
+   "umbrella",
+   "wind_face",
+   "duckling"
+  ],
+  "caption": "Uşaqlar damla və yarpaq olur",
+  "steps": [
+   [
+    "Yağış damlaları",
+    "Barmaqları masaya vururuq."
+   ],
+   [
+    "\"Külək!\"",
+    "Yarpaq kimi yellənirik."
+   ],
+   [
+    "\"Çətir!\"",
+    "Əlləri başın üstünə qoyuruq."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, bir-birinə toxunmuruq.",
+  "teacher": "komanda verir, hərəkəti göstərir.",
+  "child": "komandaya uyğun hərəkət edir.",
+  "notes": "4 komanda ilə başlayın, sonra sürəti artırın. Qaqa: \"Quak! Çətirim yerindədir!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yağış buluddan yağır",
+    "cloud_with_rain",
+    "droplet"
+   ],
+   [
+    "Külək havanın hərəkətidir",
+    "wind_face"
+   ],
+   [
+    "Yağışda çətir götürürük",
+    "umbrella"
+   ],
+   [
+    "Külək fırfıranı fırladır",
+    "pinwheel_toy"
+   ]
+  ],
+  "question": "Yağışlı havada nə edərdin?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Yağış haradan yağır? Külək nə edir?\" Qaqa: \"Artıq hər şeyi bilirəm!\""
+ },
+ "final": {
+  "line1": "Yağış və küləyi",
+  "line2": "tanıdıq!",
+  "chant": "\"Yağış damla-damla, külək yelləyir, çətir bizi saxlayır!\"",
+  "hero": "duckling",
+  "row": [
+   "umbrella",
+   "pinwheel_toy",
+   "clapping_hands"
+  ],
+  "notes": "Qaqa sevinir: \"Gölməçə sevinclidir, çətir də!\""
+ }
+}

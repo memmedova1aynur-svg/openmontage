@@ -1,0 +1,304 @@
+{
+ "n": 35,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Məkan anlayışlarının möhkəmləndirilməsi",
+ "slug": "r35-mekan-anlayislarinin-mohkemlendirilmesi-4-5-yas",
+ "cover": {
+  "line1": "Harada?",
+  "line2": "Necə?",
+  "size": 50,
+  "sub": "Quzu Ağca bağda gəzir!",
+  "icons": [
+   "ewe",
+   "summer_apple_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "watering_can",
+   "bucket",
+   "garden_fence",
+   "potted_plant"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "ewe",
+   "light_bulb",
+   "summer_apple_tree",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağcanın bağı"
+   ],
+   [
+    "Üstündə, altında",
+    "Sağ, sol, qabaq, arxa",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Əşyanı qoy",
+    "Əlini göstər",
+    "Oyun: \"Bağban və quzu\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq məkan anlayışlarını (üstündə, altında, yanında, ortasında, sağ, sol, qabaq, arxa) düzgün işlədir; əşyanın yerini 3–4 sözlük cümlə ilə deyir; verilən tapşırığa görə əşyanı yerləşdirir.",
+  "materials": "oyuncaq quzu, oyuncaq və ya kağızdan ağac (konus da ola bilər), suvarma qabı, vedrə, hasar şəkli, gül dibçəyi, rəngli lentlər.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Bu mövzu 7 və 8-ci mövzuların möhkəmləndirilməsidir. Sağ və sol əl üçün uşağın sağ biləyinə rəngli lent bağlayın. Təhlükəsizlik: ağacın üstünə çıxmırıq; suvarma qabını doldurmuruq; oyunda yavaş gedirik."
+ },
+ "motivation": {
+  "title": "Quzu Ağca gəldi!",
+  "sub": "Ağca bağbanın köməkçisidir.",
+  "scene": [
+   "ewe",
+   "summer_apple_tree",
+   "watering_can"
+  ],
+  "bubble": "Əşyalarımı yerinə qoyaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağca!\""
+   ],
+   [
+    "Bağa baxırıq",
+    "Ağac, vedrə, suvarma qabı."
+   ],
+   [
+    "Kömək edirik",
+    "\"Hər şeyi yerinə qoyaq!\""
+   ]
+  ],
+  "teacher": "quzunu gətirir, bağ şəklini göstərir.",
+  "child": "əşyaları tapır, yerini göstərir.",
+  "notes": "Müəllim: \"Ağca bağbana kömək edir. Bağbanın əşyaları qarışıb. Harada olduğunu düzgün deməliyik: üstündə, altında, yanında, sağda, solda.\""
+ },
+ "concept": {
+  "title": "Hər şeyin yeri var",
+  "sub": "Ağacın ətrafında.",
+  "corner": "ewe",
+  "visual": [
+   [
+    "summer_apple_tree",
+    "Ağac"
+   ],
+   [
+    "bucket",
+    "Altında"
+   ],
+   [
+    "watering_can",
+    "Yanında"
+   ],
+   [
+    "ewe",
+    "Ağca"
+   ]
+  ],
+  "facts": [
+   "Üstündə, altında, yanında, ortasında",
+   "Sağ, sol, qabaq, arxa"
+  ],
+  "teacher": "əşyaları ağacın ətrafında yerləşdirir, yerini deyir.",
+  "child": "yeri deyir, əli ilə göstərir.",
+  "notes": "Əsas sözlər: ÜSTÜNDƏ, ALTINDA, YANINDA, ORTASINDA, SAĞ, SOL, QABAQ, ARXA. Əl jestləri: sağ əl — sağda; sol əl — solda. Hər sözü hərəkətlə birləşdirin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Vedrə ağacın harasındadır?",
+    "bucket"
+   ],
+   [
+    "Quş budağın üstündədir, yoxsa altında?",
+    "bird"
+   ],
+   [
+    "Sağ əlini göstər.",
+    "raised_hand"
+   ],
+   [
+    "Ağca ağacın qabağındadır, yoxsa arxasında?",
+    "ewe"
+   ]
+  ],
+  "teacher": "əşyaları qoyub soruşur.",
+  "child": "yeri cümlə ilə deyir.",
+  "notes": "Cavablar müəllimin qoyduğu yerə görədir: məsələn, vedrə ağacın altındadır; quş budağın üstündədir; sağ əl; Ağca ağacın arxasındadır."
+ },
+ "more": {
+  "title": "Yer sözləri",
+  "sub": "Hər sözün yeri.",
+  "cols": [
+   [
+    "bird",
+    "Üstündə",
+    "Quş budağın üstündədir."
+   ],
+   [
+    "bucket",
+    "Altında",
+    "Vedrə ağacın altındadır."
+   ],
+   [
+    "watering_can",
+    "Yanında",
+    "Suvarma qabı yanındadır."
+   ]
+  ],
+  "teacher": "hər yeri əşya ilə göstərir.",
+  "child": "sözü və yeri təkrar edir.",
+  "notes": "Sözləri hərəkətlə birləşdirin: üstündə — əl yuxarıda; altında — əl aşağıda; yanında — əl yan tərəfdə."
+ },
+ "life": {
+  "title": "Bağda kim harada?",
+  "sub": "Bağın əşyaları.",
+  "items": [
+   [
+    "garden_fence",
+    "Hasar"
+   ],
+   [
+    "potted_plant",
+    "Gül dibçəyi"
+   ],
+   [
+    "house_with_garden",
+    "Bağ evi"
+   ],
+   [
+    "trowel",
+    "Bel"
+   ]
+  ],
+  "teacher": "şəkildə yeri soruşur: \"Hasar harada?\"",
+  "child": "qısa cümlə ilə deyir.",
+  "notes": "Cavablar şəklə və ya qrupun əşyalarına görədir. Cümlə nümunəsi: \"Gül dibçəyi hasarın yanındadır.\" Hər uşaq bir cümlə desin."
+ },
+ "task1": {
+  "title": "Əşyanı qoy",
+  "sub": "Tapşırığa qulaq as.",
+  "corner": "ewe",
+  "cards": [
+   [
+    "ewe",
+    "Quzunu qoy",
+    "Ağacın sağına."
+   ],
+   [
+    "bucket",
+    "Vedrəni qoy",
+    "Ağacın altına."
+   ],
+   [
+    "watering_can",
+    "Suvarma qabını qoy",
+    "Quzunun yanına."
+   ]
+  ],
+  "teacher": "tapşırıq verir, yoxlayır.",
+  "child": "əşyanı qoyur, yerini deyir.",
+  "notes": "Ağac əvəzinə konus, qutu və ya kağız ağac istifadə edin. Uşaq səhv edəndə sağ biləyi lentlə yoxlayın. Hər uşağa bir tapşırıq."
+ },
+ "task2": {
+  "title": "Əlini göstər",
+  "sub": "Sağ, sol, qabaq, arxa.",
+  "cards": [
+   [
+    "raised_hand",
+    "Sağ əl",
+    "Sağ əlini qaldır."
+   ],
+   [
+    "left_arrow",
+    "Sol tərəf",
+    "Sola bax, göstər."
+   ],
+   [
+    "footprints",
+    "İrəli, geri",
+    "2 addım irəli, 1 addım geri."
+   ]
+  ],
+  "teacher": "tapşırıqları qarışıq verir, birlikdə yoxlayır.",
+  "child": "hərəkəti yerinə yetirir.",
+  "notes": "Hərəkətlər sırası: sağ əl yuxarı, sol əl yuxarı, iki addım irəli, bir addım geri. Hər dəfə uşağa yer sözlərini cümlə ilə təkrar etdirin."
+ },
+ "game": {
+  "title": "Oyun: \"Bağban və quzu\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "ewe",
+   "summer_apple_tree",
+   "watering_can",
+   "child"
+  ],
+  "caption": "Uşaqlar bağbanın əmrini yerinə yetirir",
+  "steps": [
+   [
+    "\"Ağacın arxasına keç!\"",
+    "Uşaq arxaya gedir."
+   ],
+   [
+    "\"Ortasında dur!\"",
+    "Dairənin ortasına keçir."
+   ],
+   [
+    "\"Sağa dön!\"",
+    "Sağ tərəfə dönür."
+   ]
+  ],
+  "rule": "yavaş gəzirik, tələsmirik, itələşmirik.",
+  "teacher": "əmr verir, düzgün icranı tərifləyir.",
+  "child": "əmri eşidir, yerinə yetirir.",
+  "notes": "Ağac yerinə konus və ya stul istifadə edin. 6–8 əmri qarışıq verin. Sonda uşaq bağban olub əmr versin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Üstündə, altında",
+    "summer_apple_tree",
+    "bucket"
+   ],
+   [
+    "Yanında, ortasında",
+    "watering_can",
+    "garden_fence"
+   ],
+   [
+    "Sağ, sol",
+    "raised_hand",
+    "left_arrow"
+   ],
+   [
+    "Qabaq, arxa",
+    "footprints",
+    "ewe"
+   ]
+  ],
+  "question": "Vedrə ağacın altındadır, yoxsa üstündə?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, yerini göstərir.",
+  "notes": "Cavab müəllimin qoyduğu vedrəyə görədir (məsələn: altındadır). Refleksiya: \"Hansı yer sözlərini öyrəndik?\" Valideynlərə: evdə \"Qaşığı stolun üstünə qoy\" kimi tapşırıqlar verməyi xahiş edin."
+ },
+ "final": {
+  "line1": "Yer sözlərini",
+  "line2": "bilirəm!",
+  "chant": "\"Üstündə, altında, yanında — hər şey öz yerində!\"",
+  "hero": "ewe",
+  "row": [
+   "summer_apple_tree",
+   "bucket",
+   "watering_can"
+  ],
+  "notes": "Quzu Ağca deyir: \"Sağ olun, bağ qaydasındadır!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 32,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Yolka üçün oyuncaqlar düzəltmək\" (quraşdırma)",
+ "slug": "t32-yolka-ucun-oyuncaqlar-qurasdirma-4-5-yas",
+ "cover": {
+  "line1": "Yolka üçün",
+  "line2": "oyuncaqlar",
+  "size": 44,
+  "sub": "Dələ Fındıq yolka oyuncağı düzəldir!",
+  "icons": [
+   "squirrel",
+   "christmas_tree",
+   "paper_strips",
+   "girl"
+  ],
+  "row": [
+   "pine_cone",
+   "star",
+   "thread",
+   "glue_stick"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "paper_strips",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dələ Fındıq gəlir"
+   ],
+   [
+    "Oyuncaq nədən olur?",
+    "Halqa zənciri necə düzəlir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Halqa düzəlt",
+    "Zənciri birləşdir",
+    "Oyun: \"Yolkaya asaq\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kağız zolaqları halqa şəklində yapışdırıb zəncir düzəldir; hər halqanı əvvəlkinə keçirir; yolkaya asır; \"zolaq\", \"halqa\", \"zəncir\", \"oyuncaq\" sözlərini işlədir; 5-ə qədər sayır.",
+  "materials": "rəngli kağız zolaqlar (hər uşağa 5 ədəd: 2×15 sm), yapışqan qələm, yaşıl ip və ya lent, qoza və ya kağız ulduz, yolka maketi, salfet; oyuncaq dələ.",
+  "notes": "Həftənin mövzusu: «Yeni il gəlir / Qışın əlamətləri». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Zolaqları əvvəlcədən kəsin. Asma üçün lent uzunluğu 30 sm olsun. Təhlükəsizlik: kiçik hissələri (qoza, muncuq, düymə) ağıza, buruna, qulağa salmırıq; yapışqanı ağıza almırıq; oyun zamanı qaçmırıq, yerdə əşya qoymuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Dələ Fındıq gəlir",
+  "sub": "Yolka bəzək gözləyir.",
+  "scene": [
+   "squirrel",
+   "christmas_tree",
+   "sparkles"
+  ],
+  "bubble": "Mən Dələ Fındıqam. Yolkamıza oyuncaq lazımdır! Düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dələyə əl yelləyirik."
+   ],
+   [
+    "Yolka gözləyir",
+    "Oyuncaq yoxdur."
+   ],
+   [
+    "Oyuncaq düzəldək",
+    "Kağızdan halqa."
+   ]
+  ],
+  "teacher": "dələni və boş yolkanı göstərir.",
+  "child": "dələyə baxır, \"düzəldək\" deyir.",
+  "notes": "Müəllim: \"Oyuncaqları özümüz düzəldə bilərik. Kağızdan, qozadan.\""
+ },
+ "concept": {
+  "title": "Oyuncaq nədən olur?",
+  "sub": "Kağız, ip, qoza.",
+  "visual": [
+   [
+    "paper_strips",
+    "Kağız zolaq"
+   ],
+   [
+    "thread",
+    "İp"
+   ],
+   [
+    "pine_cone",
+    "Qoza"
+   ],
+   [
+    "star",
+    "Ulduz"
+   ]
+  ],
+  "facts": [
+   "Zolağı halqaya çeviririk",
+   "Halqalardan zəncir olur"
+  ],
+  "teacher": "materialları göstərir.",
+  "child": "göstərir: \"zolaq\", \"ip\".",
+  "notes": "Əsas sözlər: ZOLAQ, HALQA, ZƏNCİR, İP, OYUNCAQ. Halqa — dairə kimidir, ortası boşdur.",
+  "corner": "sparkles"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "paper_strips"
+   ],
+   [
+    "Halqa hansı formadadır?",
+    "blue_circle"
+   ],
+   [
+    "Zəncir neçə halqadan ibarətdir?",
+    "keycap_5"
+   ],
+   [
+    "Oyuncağı hara asırıq?",
+    "christmas_tree"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Kağız zolaq. 2) Dairə, dəyirmi. 3) Beş (bizdə). 4) Yolkaya."
+ },
+ "more": {
+  "title": "Halqa zənciri necə düzəlir?",
+  "sub": "Zolaq → halqa → zəncir.",
+  "cols": [
+   [
+    "paper_strips",
+    "1. Zolaq",
+    "Uclarını birləşdir."
+   ],
+   [
+    "blue_circle",
+    "2. Halqa",
+    "Yapışdırıb bas."
+   ],
+   [
+    "thread",
+    "3. Zəncir",
+    "Növbəti halqaya keçir."
+   ]
+  ],
+  "teacher": "addım-addım zənciri düzəldir.",
+  "child": "barmaqları ilə halqa təsvir edir.",
+  "notes": "Birinci halqanı bağlayıb ikincinin içindən keçirin, sonra yapışdırın. Yapışqan qurusun."
+ },
+ "life": {
+  "title": "Daha nə düzəldirik?",
+  "sub": "Başqa oyuncaqlar.",
+  "items": [
+   [
+    "star",
+    "Ulduz"
+   ],
+   [
+    "pine_cone",
+    "Qoza"
+   ],
+   [
+    "balloon",
+    "Şar"
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qozadan da oyuncaq olur.\"",
+  "child": "adını deyir, sevdiyini göstərir.",
+  "notes": "Soruşun: \"Evdə hansı yolka oyuncağınız var?\""
+ },
+ "task1": {
+  "title": "Halqa düzəlt",
+  "sub": "Zolaq və yapışqan.",
+  "corner": "paper_strips",
+  "cards": [
+   [
+    "paper_strips",
+    "Zolağı götür",
+    "Bir rəng."
+   ],
+   [
+    "glue_stick",
+    "Yapışqan sürt",
+    "Bir ucuna."
+   ],
+   [
+    "blue_circle",
+    "Halqa et",
+    "Uclarını bas."
+   ]
+  ],
+  "teacher": "zolaqdan halqa düzəldir.",
+  "child": "bir halqa düzəldir.",
+  "notes": "Yapışdırdıqdan sonra 10 saniyə sıxın. Qurumasını gözləyin."
+ },
+ "task2": {
+  "title": "Zənciri birləşdir",
+  "sub": "Beş halqa.",
+  "cards": [
+   [
+    "keycap_2",
+    "İkinci halqa",
+    "Birincidən keçir."
+   ],
+   [
+    "thread",
+    "Zənciri uzat",
+    "5-ə qədər say."
+   ],
+   [
+    "christmas_tree",
+    "Yolkaya as",
+    "Zənciri tək asırıq."
+   ]
+  ],
+  "teacher": "halqaları keçirib yapışdırmağı göstərir.",
+  "child": "3–5 halqadan zəncir düzəldir, sayır.",
+  "notes": "Kimin bacarığı azdırsa, 3 halqa ilə dayansın. Zənciri yolkaya müəllim asır."
+ },
+ "game": {
+  "title": "Oyun: \"Yolkaya asaq\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "squirrel",
+   "christmas_tree",
+   "paper_strips",
+   "star"
+  ],
+  "caption": "Yolka maketi, oyuncaq səbətdə",
+  "steps": [
+   [
+    "\"Oyuncağı götür\"",
+    "Səbətdən bir oyuncaq."
+   ],
+   [
+    "\"Yolkaya yaxınlaş\"",
+    "Sakit addımla."
+   ],
+   [
+    "\"Aşağı as\"",
+    "Alt budağa as."
+   ]
+  ],
+  "rule": "bir dəfəyə bir oyuncaq asırıq, itələmirik.",
+  "teacher": "oyuncaq səbətini və yolka maketini hazırlayır.",
+  "child": "oyuncağı götürür, yolkaya asır.",
+  "notes": "Növbə ilə. Sonda birlikdə sayın: \"Yolkada neçə oyuncaq var?\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kağızdan halqa düzəltdik",
+    "paper_strips"
+   ],
+   [
+    "Halqalardan zəncir etdik",
+    "thread"
+   ],
+   [
+    "Oyuncaqları yolkaya asdıq",
+    "christmas_tree"
+   ],
+   [
+    "Dələ Fındıq sevindi",
+    "squirrel"
+   ]
+  ],
+  "question": "Sənin zəncirində neçə halqa var?",
+  "teacher": "zəncirləri yolkaya asır.",
+  "child": "zəncirini göstərir, halqaları sayır.",
+  "notes": "Yolka maketi sərgi kimi qalır. Bayramda ailəyə xatırlatma: kağız oyuncaq ev bəzəyi ola bilər."
+ },
+ "final": {
+  "line1": "Halqa, zəncir —",
+  "line2": "yolka bəzənib!",
+  "chant": "\"Halqa-halqa, zəncir oldu, yolka bəzək geyindi!\"",
+  "hero": "christmas_tree",
+  "row": [
+   "squirrel",
+   "paper_strips",
+   "clapping_hands"
+  ],
+  "notes": "Dələ Fındıq: \"Yolkamız çox gözəl oldu, sağ olun!\""
+ }
+}

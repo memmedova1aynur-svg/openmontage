@@ -1,0 +1,300 @@
+{
+ "n": 1,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yay çəmənliyində müxtəlif yeriş",
+ "slug": "f01-yay-comenliyinde-yeris-4-5-yas",
+ "cover": {
+  "line1": "Yay çəmənliyində",
+  "line2": "gəzirik!",
+  "size": 36,
+  "sub": "Ayıcıq Mişa yay gəzintisinə çıxır!",
+  "icons": [
+   "teddy_bear",
+   "meadow_flowers",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "butterfly",
+   "sun",
+   "footprints",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "footprints",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Mişa gəzintiyə çağırır"
+   ],
+   [
+    "İsinmə: \"Yay səhəri\"",
+    "Üç cür yeriş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ayaq ucunda, dizi qaldırıb",
+    "Daban üstündə",
+    "Oyun: \"Kəpənək çəmənliyi\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq düz, ayaq ucunda, dizi qaldıraraq və daban üstündə yeriyir; qolları sərbəst yelləyir, duruşu düz saxlayır; yay fəsli haqqında danışır.",
+  "materials": "oyuncaq ayıcıq, 6 konus və ya rəngli lent, 2 sıra yerə düzülmüş kağız çiçəklər, kəpənək şəkilləri, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Yerə kağız çiçəklər qoyulur, uşaqlar onları tapdalamır. Yeriş zolağı 8–10 m, uşaqlar arası 2 m."
+ },
+ "motivation": {
+  "title": "Mişa çəmənliyə gəldi!",
+  "sub": "Yayda hava isti, çəmən çiçək içindədir.",
+  "scene": [
+   "teddy_bear",
+   "meadow_flowers",
+   "sun"
+  ],
+  "bubble": "Salam! Yayda hamı çəmənə çıxır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Mişa: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Yayı xatırlayırıq",
+    "\"Günəş, çiçək, kəpənək var.\""
+   ],
+   [
+    "İsinirik",
+    "\"Yay səhəri\": qollar yuxarı, ayaq ucunda."
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Mişa ilə salamlaşır, yayı təsvir edir, isinir.",
+  "notes": "İsinmə \"Yay səhəri\": ayaq ucunda dayanıb günəşə uzanırıq, qolları yana açırıq, yerində 10 addım atırıq, dərin nəfəs alıb veririk."
+ },
+ "concept": {
+  "title": "Üç cür yeriş",
+  "sub": "Baxıb təkrar edirik.",
+  "visual": [
+   [
+    "person_walking",
+    "Düz yeriş"
+   ],
+   [
+    "up_arrow",
+    "Ayaq ucunda"
+   ],
+   [
+    "person_standing",
+    "Dizi qaldır"
+   ],
+   [
+    "footprints",
+    "Daban üstündə"
+   ]
+  ],
+  "facts": [
+   "Baş yuxarı, kürək düzdür",
+   "Qollar yellənir, nəfəs sakitdir"
+  ],
+  "teacher": "hər yerişi göstərir, adını deyir.",
+  "child": "hər yerişi baxıb təkrar edir.",
+  "notes": "Başlanğıc: ayaqlar birgə, qollar bədən boyu. Hərəkət: sağ ayaq, sol qol irəli. Nəfəs: 4 addımda bir dəfə dərin nəfəs. Daban üstündə yeriş ayaq ucları yuxarı olmaqla 5–6 addımdan çox olmasın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Mişa hara gəlib?",
+    "meadow_flowers"
+   ],
+   [
+    "Yayda göydə nə var?",
+    "sun"
+   ],
+   [
+    "Çəmənlikdə nə uçur?",
+    "butterfly"
+   ],
+   [
+    "Ayaq ucunda necə yeriyirik?",
+    "up_arrow"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı təkrar edir.",
+  "child": "3–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Çəmənliyə. 2) Günəş var. 3) Kəpənək uçur. 4) Ucuna qalxıb, ehtiyatla."
+ },
+ "more": {
+  "title": "Yeriş qaydaları",
+  "sub": "Gözəl yerişin üç sirri.",
+  "cols": [
+   [
+    "eyes",
+    "Gözlər",
+    "Qabağa baxır."
+   ],
+   [
+    "person_standing",
+    "Kürək",
+    "Düz, boyun uzun."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit alıb verir."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, nümunə olur.",
+  "child": "durub düz duruşu yoxlayır.",
+  "notes": "Düz duruş üçün: \"başın üstündə görünməz kitab var\". Uşaqlara bir-birini itələməməyi xatırladın."
+ },
+ "life": {
+  "title": "Yayda nə edirik?",
+  "sub": "Yay — istilər, oyunlar və meyvələr.",
+  "items": [
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "beach_ball",
+    "Top oyunu"
+   ],
+   [
+    "watermelon",
+    "Qarpız"
+   ],
+   [
+    "sunglasses",
+    "Gün eynəyi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yayda nə edirik?\"",
+  "child": "şəklə baxır, adını deyir, sevdiyini göstərir.",
+  "notes": "Tərbiyəvi an: yayda papaq taxırıq, su içirik, günəşdə uzun qalmırıq."
+ },
+ "task1": {
+  "title": "Ayaq ucunda və dizi qaldırıb",
+  "sub": "Ardınca gedirik.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "up_arrow",
+    "Ayaq ucunda",
+    "Çiçəklər yatıb, səssiz keç."
+   ],
+   [
+    "person_walking",
+    "Dizi qaldır",
+    "Hündür otdan keç."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "konuslar arası yolu göstərir, hər yerişin nümunəsini verir.",
+  "child": "ayaq ucunda 6 addım, dizi qaldıraraq 6 addım yeriyir.",
+  "notes": "Ayaq ucunda yeriş zamanı qollar yanda tarazlıq saxlayır. Uşaqlar 2 dəfə keçir. Sayırıq: \"Bir, iki, üç...\""
+ },
+ "task2": {
+  "title": "Daban üstündə və düz yeriş",
+  "sub": "Daş yolu ilə evə dönürük.",
+  "cards": [
+   [
+    "footprints",
+    "Daban üstündə",
+    "Ayaq ucları yuxarı, 5 addım."
+   ],
+   [
+    "person_walking",
+    "Düz yeriş",
+    "Qollar yellənir."
+   ],
+   [
+    "house",
+    "Evə çat",
+    "Yerə otur."
+   ]
+  ],
+  "teacher": "əvvəl göstərir, sonra sözlə yönəldir.",
+  "child": "iki cür yerişlə yolu keçir.",
+  "notes": "Daban üstündə yeriş çətin olarsa, uşaq divara əl yetirə bilər. Tələsmirik, tərifləyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Kəpənək çəmənliyi\"",
+  "sub": "Siqnala diqqət · 4 dəqiqə",
+  "scene": [
+   "butterfly",
+   "meadow_flowers",
+   "teddy_bear",
+   "sun"
+  ],
+  "caption": "Uşaqlar kəpənəkdir, Mişa isə çəmənliyin gözətçisi",
+  "steps": [
+   [
+    "Kəpənəklər yürüyür",
+    "Çəmənlikdə yavaş-yavaş yeriyirlər."
+   ],
+   [
+    "\"Günəş çıxdı!\"",
+    "Ayaq ucunda dayan, qanad aç."
+   ],
+   [
+    "\"Külək əsdi!\"",
+    "Dizi qaldırıb evə get."
+   ]
+  ],
+  "rule": "bir-birinə toxunmuruq, çiçəkləri əzmirik.",
+  "teacher": "Mişa adından siqnal verir, fitlə rəhbərlik edir.",
+  "child": "kəpənək kimi yeriyir, siqnala reaksiya verir.",
+  "notes": "Oyun 3 dövrə. Siqnallar: bir fit — ayaq ucunda, iki fit — dizi qaldırıb, uzun fit — evə (halqaya)."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ayaq ucunda yeridik",
+    "up_arrow"
+   ],
+   [
+    "Dizi qaldırıb yeridik",
+    "person_walking"
+   ],
+   [
+    "Daban üstündə yeridik",
+    "footprints"
+   ],
+   [
+    "Yayı xatırladıq",
+    "sun",
+    "butterfly"
+   ]
+  ],
+  "question": "Yayda ən çox nəyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, cavabını deyir.",
+  "notes": "Sakitləşdirmə: \"Kəpənək qonur\" — uşaqlar yavaş addımlarla yeriyib çömbəlir, qolları yan-yana qoyub 3 dəfə burundan nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən gözəl",
+  "line2": "gəzərsən!",
+  "chant": "\"Addım-addım, ayaq ucunda, yay çəməninə doğru!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "meadow_flowers",
+   "sun",
+   "clapping_hands"
+  ],
+  "notes": "Mişa: \"Çəmənliyimiz çox gözəldir! Sabah yenə gəzməyə gələcəyəm.\""
+ }
+}

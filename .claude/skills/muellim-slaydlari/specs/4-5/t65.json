@@ -1,0 +1,301 @@
+{
+ "n": 65,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Rəngli kəpənəklər\" (rəsm)",
+ "slug": "t65-rengli-kepenekler-resm-4-5-yas",
+ "cover": {
+  "line1": "Rəngli",
+  "line2": "kəpənəklər",
+  "size": 44,
+  "sub": "Tısbağa Tosqa kəpənək axtarır!",
+  "icons": [
+   "turtle",
+   "butterfly",
+   "blossom",
+   "boy"
+  ],
+  "row": [
+   "butterfly",
+   "tulip",
+   "sun",
+   "ladybug"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tosqa çəmənliyə çıxır"
+   ],
+   [
+    "Kəpənək necədir?",
+    "Necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qanadları çək",
+    "Rəngləri seç",
+    "Oyun: \"Kəpənək çiçəyə qonur\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qatlanmış vərəqin bir tərəfinə rəngli boya salıb kəpənək çəkir; kəpənəyin iki qanadını, gövdəsini və bığını göstərir; \"qanad\", \"bığ\", \"rəngli\" sözlərini işlədir.",
+  "materials": "albom vərəqləri, guaş və ya rəngli karandaşlar, fırça, su qabı, salfet; kəpənək şəkli, çiçək şəkilləri, oyuncaq tısbağa, rəngli şərflər.",
+  "notes": "Həftənin mövzusu: «Kəpənək; Mağazada». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: boyanı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; kəpənəyi tutmuruq, yalnız baxırıq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Tosqa kəpənək axtarır",
+  "sub": "Çəmənlikdə kim uçur?",
+  "scene": [
+   "turtle",
+   "butterfly",
+   "sparkles"
+  ],
+  "bubble": "Mən Tosqayam. Çəmənlikdə rəngli kəpənəklər uçur. Onları çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tosqaya əl yelləyirik."
+   ],
+   [
+    "Kəpənək uçur",
+    "Əllərimiz qanad olur."
+   ],
+   [
+    "Kəpənək çəkək!",
+    "Tosqaya şəkil hədiyyə edək."
+   ]
+  ],
+  "teacher": "tısbağanı və kəpənək şəklini göstərir.",
+  "child": "qollarını qanad kimi yelləyir, \"çəkək\" deyir.",
+  "notes": "Müəllim: \"Yazda çəmənliyə kəpənəklər uçub gəlir.\""
+ },
+ "concept": {
+  "title": "Kəpənək necədir?",
+  "sub": "İki qanadı və bığı var.",
+  "visual": [
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "blossom",
+    "Çiçək"
+   ],
+   [
+    "paintbrush",
+    "Fırça"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ]
+  ],
+  "facts": [
+   "İki qanadı eynidir",
+   "Başında iki bığ var"
+  ],
+  "teacher": "kəpənək şəklində qanadı və bığı göstərir.",
+  "child": "göstərir: \"qanad\", \"bığ\".",
+  "notes": "Əsas sözlər: KƏPƏNƏK, QANAD, BIĞ, ÇİÇƏK. Sol və sağ qanadın eyni olduğunu birlikdə yoxlayın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "butterfly"
+   ],
+   [
+    "Kəpənəyin neçə qanadı var?",
+    "keycap_2"
+   ],
+   [
+    "Kəpənək hara qonur?",
+    "blossom"
+   ],
+   [
+    "Kim kəpənək axtarır?",
+    "turtle"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Kəpənək. 2) İki qanadı var. 3) Çiçəyə. 4) Tısbağa Tosqa."
+ },
+ "more": {
+  "title": "Necə çəkirik?",
+  "sub": "Qat → boya → aç.",
+  "cols": [
+   [
+    "page_facing_up",
+    "1. Qat",
+    "Vərəqi ortadan qatla."
+   ],
+   [
+    "paintbrush",
+    "2. Boya",
+    "Bir tərəfə rəngli damcılar."
+   ],
+   [
+    "butterfly",
+    "3. Aç",
+    "Qatla, bas, sonra aç."
+   ]
+  ],
+  "teacher": "vərəqi qatlayıb göstərir, hər addımı adlandırır.",
+  "child": "vərəqi qatlayır, barmağı ilə basır.",
+  "notes": "Boya çox qalın olmasın. Açanda iki qanad eyni olur — \"sehr kimi!\". Qurudan sonra gövdə və bığ çəkilir."
+ },
+ "life": {
+  "title": "Çəmənlikdə daha nə var?",
+  "sub": "Yaz çəmənliyi.",
+  "items": [
+   [
+    "tulip",
+    "Lalə"
+   ],
+   [
+    "ladybug",
+    "Parabüzən"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "herb",
+    "Ot"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Parabüzən də çəmənlikdə yaşayır.\"",
+  "child": "adını deyir, rəngini göstərir.",
+  "notes": "Soruşun: \"Kəpənək hansı çiçəyə qonur?\" Çəmənlikdə kəpənəyi tutmuruq."
+ },
+ "task1": {
+  "title": "Qanadları çək",
+  "sub": "Bir tərəf — iki qanad.",
+  "corner": "butterfly",
+  "cards": [
+   [
+    "page_facing_up",
+    "Qatlanmış vərəq",
+    "Qat yeri ortada."
+   ],
+   [
+    "paintbrush",
+    "Boya damcısı",
+    "Fırça ilə nöqtələr."
+   ],
+   [
+    "sparkles",
+    "Qanad oldu!",
+    "Qatla və bas."
+   ]
+  ],
+  "teacher": "vərəqin bir tərəfinə boya vurur, qatlayıb açır: \"Gör nə oldu!\"",
+  "child": "boya vurur, qatlayır, açır.",
+  "notes": "Hər uşağa 2–3 rəng verin. Çox boya sürtməsin. Quruyana qədər gözləyin."
+ },
+ "task2": {
+  "title": "Rəngləri seç",
+  "sub": "Bığ, gövdə, naxış.",
+  "cards": [
+   [
+    "crayon",
+    "Gövdə",
+    "Ortada uzun xətt."
+   ],
+   [
+    "butterfly",
+    "Bığ",
+    "Başda iki xətt."
+   ],
+   [
+    "artist_palette",
+    "Naxış",
+    "Qanadlarda nöqtələr."
+   ]
+  ],
+  "teacher": "nümunəni göstərir, rəngləri paylayır.",
+  "child": "gövdə və bığ çəkir, rəngləri adlandırır.",
+  "notes": "Kim bacarırsa, ikinci kəpənək də çəksin. Rəngləri müqayisə edin: \"Sənin kəpənəyin hansı rəngdədir?\""
+ },
+ "game": {
+  "title": "Oyun: \"Kəpənək çiçəyə qonur\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "butterfly",
+   "tulip",
+   "blossom",
+   "sun"
+  ],
+  "caption": "Yerdə rəngli çiçək kartları, uşaqlar — kəpənəklər",
+  "steps": [
+   [
+    "\"Kəpənəklər uçur\"",
+    "Qollar qanad, yüngül gedirik."
+   ],
+   [
+    "\"Çiçək!\"",
+    "Müəllimin göstərdiyi rəngi tap."
+   ],
+   [
+    "\"Qon!\"",
+    "Çiçəyin yanında dayanırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, yüngülcə addımlayırıq.",
+  "teacher": "yerə çiçək kartlarını qoyur, rəng deyir.",
+  "child": "kəpənək kimi uçur, rəngi tapıb dayanır.",
+  "notes": "Məsafə 3–4 metr. Rənglər: qırmızı, sarı, mavi. Sonda: \"Neçə kəpənək qondu?\" Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kəpənəyin iki qanadı var",
+    "butterfly"
+   ],
+   [
+    "Qanadlar eyni olur",
+    "paintbrush"
+   ],
+   [
+    "Kəpənəyi tutmuruq, baxırıq",
+    "prohibited"
+   ],
+   [
+    "Tosqa kəpənəkləri bəyəndi",
+    "turtle",
+    "blossom"
+   ]
+  ],
+  "question": "Sənin kəpənəyin hansı rəngdədir?",
+  "teacher": "rəsmləri sərgiyə qoyur.",
+  "child": "rəsmini göstərir, rəngi deyir.",
+  "notes": "Sərgi: \"Rəngli kəpənəklər\". Uşaq qanadlarının eyni olduğunu göstərsin."
+ },
+ "final": {
+  "line1": "Qanad, qanad —",
+  "line2": "rəngli uçuş!",
+  "chant": "\"Kəpənək, kəpənək, rəngin çox gözəl, qonursan çiçəyə, açılır bahar!\"",
+  "hero": "butterfly",
+  "row": [
+   "turtle",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Tısbağa Tosqa: \"Mən kəpənəkləri çox sevirəm, sağ olun!\""
+ }
+}

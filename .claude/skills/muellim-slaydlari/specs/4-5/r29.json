@@ -1,0 +1,304 @@
+{
+ "n": 29,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Böyüdücü şüşə və maqnit",
+ "slug": "r29-boyuducu-suse-ve-maqnit-4-5-yas",
+ "cover": {
+  "line1": "Lupa",
+  "line2": "ilə baxırıq",
+  "size": 46,
+  "sub": "Qarışqa Zirək kiçik şeyləri axtarır!",
+  "icons": [
+   "ant",
+   "magnifying_glass_tilted_left",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "magnet",
+   "tulip",
+   "feather",
+   "rock"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "ant",
+   "light_bulb",
+   "magnifying_glass_tilted_left",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zirəyin lupası"
+   ],
+   [
+    "Lupa nə edir?",
+    "Maqnit və lupa",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Lupa ilə bax",
+    "Maqnitlə yoxla",
+    "Oyun: \"Qarışqa izi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq böyüdücü şüşə (lupa) ilə kiçik əşyalara baxır və onun əşyanı böyük göstərdiyini deyir; maqnitlə əşyaları yoxlayır; gördüyünü 2–4 sözlük cümlə ilə söyləyir.",
+  "materials": "oyuncaq qarışqa, uşaq böyüdücü şüşəsi (lupa), maqnit, lələk, gül ləçəyi, daş, kağız qısqaclar, taxta çubuq, yarpaq.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Lupa ilə yalnız yaxın məsafədə, əşyanı qarşıya tutub baxırıq. Təhlükəsizlik: lupanı günəşə tutmuruq, gözə yaxınlaşdırmırıq; canlı qarışqa və həşəratları incitmirik; maqniti və kiçik qısqacları ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Qarışqa Zirək gəldi!",
+  "sub": "Zirəyin lupası var.",
+  "scene": [
+   "ant",
+   "magnifying_glass_tilted_left",
+   "tulip"
+  ],
+  "bubble": "Kiçik şeyləri görürsünüzmü?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Zirək!\""
+   ],
+   [
+    "Lupaya baxırıq",
+    "Şüşə yumrudur."
+   ],
+   [
+    "Axtarırıq",
+    "Gəlin, kiçik şeyləri tapaq."
+   ]
+  ],
+  "teacher": "qarışıq gətirir, lupanı göstərir.",
+  "child": "lupaya baxır, nə üçün olduğunu təxmin edir.",
+  "notes": "Müəllim: \"Zirək kiçik şeyləri görmək istəyir. Bunun üçün böyüdücü şüşə lazımdır. Ona lupa da deyirlər. Gəlin, bu gün lupa ilə və maqnitlə tədqiqat aparaq.\""
+ },
+ "concept": {
+  "title": "Lupa və maqnit",
+  "sub": "İki köməkçi alət.",
+  "corner": "ant",
+  "visual": [
+   [
+    "magnifying_glass_tilted_left",
+    "Lupa"
+   ],
+   [
+    "tulip",
+    "Gül"
+   ],
+   [
+    "magnet",
+    "Maqnit"
+   ],
+   [
+    "paper_clip",
+    "Qısqac"
+   ]
+  ],
+  "facts": [
+   "Lupa kiçik əşyanı böyük göstərir",
+   "Maqnit dəmir əşyanı çəkir"
+  ],
+  "teacher": "lupa ilə gülün ləçəyinə baxır, sonra maqnitlə qısqacı çəkir.",
+  "child": "baxır, gördüyünü deyir.",
+  "notes": "Əsas sözlər: LUPA, BÖYÜK GÖRÜNÜR, MAQNİT. Lupanı əşyaya yaxın tutun, sonra yavaş-yavaş qaldırın: şəkil böyüyür. Uşaq özü yoxlasın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Lupa ilə baxanda əşya necə görünür?",
+    "magnifying_glass_tilted_left"
+   ],
+   [
+    "Gülün ləçəyini lupa ilə görürük?",
+    "tulip"
+   ],
+   [
+    "Maqnit qısqacı çəkir?",
+    "magnet"
+   ],
+   [
+    "Maqnit yarpağı çəkir?",
+    "leaf_fluttering_in_wind"
+   ]
+  ],
+  "teacher": "sual verir, əşyaları lupa və maqnitlə yoxlayır.",
+  "child": "təxmin edir, yoxlayır, cavab verir.",
+  "notes": "Cavablar: 1) Böyük. 2) Bəli, ləçək damarları görünür. 3) Bəli. 4) Xeyr, çəkmir. Hər sualdan əvvəl uşaq təxmin etsin."
+ },
+ "more": {
+  "title": "Alətlər",
+  "sub": "Hər alətin işi var.",
+  "cols": [
+   [
+    "magnifying_glass_tilted_left",
+    "Lupa",
+    "Kiçik şeyi böyük göstərir."
+   ],
+   [
+    "magnet",
+    "Maqnit",
+    "Qısqacı çəkir."
+   ],
+   [
+    "ant",
+    "Qarışqa",
+    "Ona lupa ilə baxırıq."
+   ]
+  ],
+  "teacher": "alətləri göstərib işini deyir.",
+  "child": "alətin adını və işini deyir.",
+  "notes": "Qarışqa şəklinə lupa ilə baxın: ayaqlar, bığlar görünür. Real həşərata toxunmuruq; lazım olsa, böyük şəkil göstərin."
+ },
+ "life": {
+  "title": "Lupa ilə nə görürük?",
+  "sub": "Yaxından baxırıq.",
+  "items": [
+   [
+    "tulip",
+    "Gül ləçəyi"
+   ],
+   [
+    "feather",
+    "Lələk"
+   ],
+   [
+    "rock",
+    "Daş"
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq"
+   ]
+  ],
+  "teacher": "hər əşyanı lupa ilə göstərir.",
+  "child": "gördüyünü 2–3 sözlə deyir.",
+  "notes": "Gözlənilən cavablar: ləçəkdə cizgilər, lələkdə nazik tüklər, daşda kələ-kötür səth, yarpaqda damarlar. Uşaq öz sözləri ilə də deyə bilər."
+ },
+ "task1": {
+  "title": "Lupa ilə bax",
+  "sub": "Əşyaya yaxından bax.",
+  "corner": "magnifying_glass_tilted_left",
+  "cards": [
+   [
+    "tulip",
+    "Gül",
+    "Ləçəklərə bax."
+   ],
+   [
+    "feather",
+    "Lələk",
+    "Nazik tükləri gör."
+   ],
+   [
+    "rock",
+    "Daş",
+    "Səthi necədir?"
+   ]
+  ],
+  "teacher": "lupanı əşyanın üstünə gətirməyi göstərir.",
+  "child": "lupa ilə baxır, gördüyünü deyir.",
+  "notes": "Hər uşaq bir əşyaya baxır. Sual: \"Lupa ilə nə fərqli görürsən?\" Cavab: daha böyük, daha aydın. Növbə ilə lupanı verin."
+ },
+ "task2": {
+  "title": "Maqnitlə yoxla",
+  "sub": "Qısqacları tap.",
+  "cards": [
+   [
+    "paper_clip",
+    "Qısqaclar",
+    "Maqnit çəkir?"
+   ],
+   [
+    "wooden_stick",
+    "Çubuq",
+    "Maqnit çəkir?"
+   ],
+   [
+    "fish",
+    "Qısqaclı balıq",
+    "Neçə qısqac çəkdin?"
+   ]
+  ],
+  "teacher": "qarışıq əşyalar verir, qısqacları çəkməyi göstərir.",
+  "child": "yoxlayır, çəkdiyini sayır.",
+  "notes": "Qarışıq qutuya 3 qısqac və 2 taxta çubuq qoyun. Cavab: maqnit 3 qısqac çəkdi, çubuqlar qaldı."
+ },
+ "game": {
+  "title": "Oyun: \"Qarışqa izi\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "ant",
+   "magnifying_glass_tilted_left",
+   "footprints",
+   "child"
+  ],
+  "caption": "Uşaqlar qarışqa kimi sıra ilə gedir",
+  "steps": [
+   [
+    "Yola düşürük",
+    "Qarışqalar sıra ilə gəzir."
+   ],
+   [
+    "\"Lupa!\"",
+    "Hamı donub qalır."
+   ],
+   [
+    "\"Lupa getdi!\"",
+    "Yenə gəzməyə davam edirik."
+   ]
+  ],
+  "rule": "qaçmırıq, öndəkini itələmirik.",
+  "teacher": "lupa ilə baxan rolunda dayanıb siqnal verir.",
+  "child": "siqnala görə hərəkət edir.",
+  "notes": "4–5 dəfə təkrar edin. Sonda kim lupa olmaq istəyir? Soruşun. Hərəkət yavaş olsun."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Lupa kiçiyi böyük göstərir",
+    "magnifying_glass_tilted_left",
+    "tulip"
+   ],
+   [
+    "Maqnit qısqacı çəkir",
+    "magnet",
+    "paper_clip"
+   ],
+   [
+    "Maqnit yarpağı çəkmir",
+    "magnet",
+    "leaf_fluttering_in_wind"
+   ],
+   [
+    "Qarışqaya kömək etdik",
+    "ant",
+    "footprints"
+   ]
+  ],
+  "question": "Lupa nə üçün lazımdır?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, lupanı göstərir.",
+  "notes": "Cavab: kiçik şeyləri böyük görmək üçün. Refleksiya: \"Maqnit nəyi çəkdi?\" Valideynlərə: evdə lupa ilə yarpağa baxmağı xahiş edin."
+ },
+ "final": {
+  "line1": "Lupa və maqnit —",
+  "line2": "mənim köməkçilərim!",
+  "chant": "\"Lupa böyüdür, maqnit çəkir — tədqiqatçı bunu bilir!\"",
+  "hero": "ant",
+  "row": [
+   "magnifying_glass_tilted_left",
+   "magnet",
+   "tulip"
+  ],
+  "notes": "Qarışqa Zirək deyir: \"Sağ olun, çox şey gördük!\""
+ }
+}

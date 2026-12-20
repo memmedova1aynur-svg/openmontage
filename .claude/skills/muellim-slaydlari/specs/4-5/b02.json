@@ -1,0 +1,301 @@
+{
+ "n": 2,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Nə tökərsən aşına, o çıxar qaşığına\" (hekayə)",
+ "slug": "b02-ne-tokersen-asina-hekaye-4-5-yas",
+ "cover": {
+  "line1": "\"Nə tökərsən",
+  "line2": "aşına...\"",
+  "size": 40,
+  "sub": "Ayıcıq Mişa ilə süfrədə yaxşı əməl öyrənirik!",
+  "icons": [
+   "teddy_bear",
+   "bowl_with_spoon",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "spoon",
+   "dining_table",
+   "handshake",
+   "two_hearts"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "bowl_with_spoon",
+   "handshake",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq Mişa acdır"
+   ],
+   [
+    "Hekayəni dinləyirik",
+    "Atalar sözü nə deyir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yaxşılıq — yaxşılıq",
+    "Süfrə hazırlayaq",
+    "Oyun: \"Mişaya süfrə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni dinləyib hadisəni 2–3 sözlə xatırlayır; atalar sözünün mənasını sadə sözlərlə deyir (yaxşılıq edən yaxşılıq görər); süfrədə nəzakətli davranışı göstərir.",
+  "materials": "hekayə olan kitab, oyuncaq ayıcıq, kasa, qaşıq, salfet, süfrə, \"yaxşı əməl\" və \"pis əməl\" şəkilləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Hekayəni kitabdan ifadəli oxuyun; mətn burada verilmir. Atalar sözünün mənası: nə edərsən, qarşılığını o cür görərsən. Sözlük işi: aş, qaşıq, nəzakət. Həftənin teması: \"Davranış qaydaları\", \"Masada davranış qaydaları\". Təhlükəsizlik: qab-qacağı sakit daşıyırıq, qırıla bilən qabı müəllim verir."
+ },
+ "motivation": {
+  "title": "Ayıcıq Mişa acdır",
+  "sub": "Süfrəyə necə oturaq?",
+  "scene": [
+   "teddy_bear",
+   "bowl_with_spoon",
+   "sparkles"
+  ],
+  "bubble": "Qarnım ac, kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Mişa!\""
+   ],
+   [
+    "Mişa soruşur",
+    "\"Süfrədə necə davranım?\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, hekayəni dinləyək!\""
+   ]
+  ],
+  "teacher": "oyuncaq ayıcığı süfrəyə oturdur, onun adından danışır.",
+  "child": "ayıcığı salamlayır, \"Əl yu, sonra otur\" deyir.",
+  "notes": "Müəllim: \"Mişa süfrəyə tələsir. Bir hekayə var: orada da kimsə süfrədə nə etdi, qarşılığını gördü. Gəlin, dinləyək!\""
+ },
+ "concept": {
+  "title": "Hekayə və atalar sözü",
+  "sub": "Dinləyirik, sonra düşünürük.",
+  "visual": [
+   [
+    "open_book",
+    "Hekayəni dinləyirik"
+   ],
+   [
+    "bowl_with_spoon",
+    "Aş və qaşıq"
+   ],
+   [
+    "handshake",
+    "Yaxşılıq"
+   ],
+   [
+    "two_hearts",
+    "Qarşılığı sevgi"
+   ]
+  ],
+  "facts": [
+   "Hekayə atalar sözü ilə bağlıdır",
+   "Yaxşılığa yaxşılıq cavab olur"
+  ],
+  "teacher": "hekayəni kitabdan oxuyur, sonra atalar sözünü deyir.",
+  "child": "dinləyir, şəkilləri göstərir.",
+  "notes": "Hekayəni 2 dəfə oxuyun. Sonra atalar sözünü uşaqlarla xorla deyin. Müəllim: \"Yaxşılıq edəndə nə olur? Pis iş görəndə nə olur?\" Kitabdakı hadisəni uşaq öz sözləri ilə desin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hekayədə kim var idi?",
+    "open_book"
+   ],
+   [
+    "Süfrəyə oturmazdan əvvəl nə edirik?",
+    "soap"
+   ],
+   [
+    "Yaxşılıq edəndə nə olur?",
+    "two_hearts"
+   ],
+   [
+    "Yeməkdən sonra nə deyirik?",
+    "folded_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kitabdakı personajlar (uşaq deyir). 2) Əlimizi yuyuruq. 3) Bizə də yaxşılıq edirlər. 4) \"Sağ ol\", \"əllərinə sağlıq\". Səhv cavabı nəzakətlə düzəldin."
+ },
+ "more": {
+  "title": "Süfrədə qaydalar",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "soap",
+    "Əl yuyuruq",
+    "Təmiz əllə otururuq."
+   ],
+   [
+    "paper_napkin",
+    "Salfet",
+    "Ağzımızı silirik."
+   ],
+   [
+    "folded_hands",
+    "Sağ ol",
+    "Yeməkdən sonra deyirik."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir və hərəkətlə təkrar edir.",
+  "child": "\"əl yuyuruq\", \"salfet\", \"sağ ol\" deyir.",
+  "notes": "Söz + jest: əl yuyuruq — ovuclar ovuşur; salfet — barmaqla ağız silinir. Sözlük: süfrə, aş, nəzakət. Yeməyi tökmürük, qaşığı əlimizdə oynatmırıq."
+ },
+ "life": {
+  "title": "Yaxşı əməl, yaxşı cavab",
+  "sub": "Biz necə yaxşılıq edirik?",
+  "items": [
+   [
+    "handshake",
+    "Kömək edirəm"
+   ],
+   [
+    "two_hearts",
+    "Mehriban olaram"
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Yeməyi bölürəm"
+   ],
+   [
+    "folded_hands",
+    "Sağ ol deyirəm"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kömək edirəm — mənə də kömək edirlər.\"",
+  "child": "şəkli adlandırır: \"Mən yeməyi bölürəm.\"",
+  "notes": "Həftənin teması: \"Davranış qaydaları\". Tərbiyəvi an: uşaqdan soruşun: \"Dostun qaşığı düşdü, sən nə edərsən?\" Cavab: götürüb verərəm."
+ },
+ "task1": {
+  "title": "Yaxşı və pis əməl",
+  "sub": "Hansı əməl yaxşıdır?",
+  "corner": "thumbs_up",
+  "cards": [
+   [
+    "handshake",
+    "Kömək",
+    "Dostumuza kömək edirik."
+   ],
+   [
+    "prohibited",
+    "Tökmək olmaz",
+    "Yeməyi tökmürük."
+   ],
+   [
+    "smiling_face",
+    "Gülüş",
+    "Yaxşı iş sevindirir."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Bu, yaxşı əməldir, yoxsa pis?\"",
+  "child": "\"Yaxşı\" və ya \"pis\" deyir, əlini qaldırır.",
+  "notes": "Yaxşı əməl — sağ əldə yaşıl dairə, pis əməl — sol əldə qırmızı dairə (kağızdan). Hər seçimdə qısa səbəb: \"Çünki kömək edir.\""
+ },
+ "task2": {
+  "title": "Süfrəni düzək",
+  "sub": "Hər şey öz yerində.",
+  "corner": "dining_table",
+  "cards": [
+   [
+    "bowl_with_spoon",
+    "Kasa",
+    "Süfrənin ortasında."
+   ],
+   [
+    "spoon",
+    "Qaşıq",
+    "Kasanın sağında."
+   ],
+   [
+    "paper_napkin",
+    "Salfet",
+    "Kasanın altında."
+   ]
+  ],
+  "teacher": "süfrəni göstərir, kartları qoyur: \"Qaşıq hara qoyulur?\"",
+  "child": "əşyanı süfrədə yerinə qoyur: \"Qaşıq sağdadır.\"",
+  "notes": "Əşyalar plastik və ya kağız olsun, qırılan qab verməyin. Əvvəl müəllim göstərir, sonra uşaq. Məkan sözləri: sağda, ortada, altında."
+ },
+ "game": {
+  "title": "Oyun: \"Mişaya süfrə\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "dining_table",
+   "spoon",
+   "bowl_with_spoon"
+  ],
+  "caption": "Uşaqlar — köməkçilər",
+  "steps": [
+   [
+    "\"Qaşıq gətir!\"",
+    "Qaşığı götürüb yavaş gedirik."
+   ],
+   [
+    "\"Süfrəyə qoy!\"",
+    "Əşyanı süfrədə yerinə qoyuruq."
+   ],
+   [
+    "\"Sağ ol, Mişa!\"",
+    "Mişa uşağa sağ ol deyir."
+   ]
+  ],
+  "rule": "qaçmırıq, əşyaları yavaş daşıyırıq.",
+  "teacher": "əşya adını deyir, ayıcığı süfrəyə çağırır.",
+  "child": "əşyanı gətirir, süfrəyə qoyur.",
+  "notes": "Hər uşaq bir əşya gətirsin. Sonda Mişa deyir: \"Süfrə gözəl oldu, sizə də yaxşılıq olsun!\" Kiçik əşyalar ağıza alınmır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Hekayəni dinlədik",
+    "open_book"
+   ],
+   [
+    "Yaxşılıq edənə yaxşılıq olur",
+    "handshake",
+    "two_hearts"
+   ],
+   [
+    "Süfrədə təmiz əllə otururuq",
+    "soap"
+   ],
+   [
+    "Mişa üçün süfrə düzdük",
+    "dining_table"
+   ]
+  ],
+  "question": "Yaxşılıq edəndə nə olur?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, yaxşı əməl şəklini göstərir.",
+  "notes": "Refleksiya: \"Bu gün hansı yaxşı əməli öyrəndin?\" Valideynlərə: süfrədə uşağın \"sağ ol\" deməsini təşviq etsinlər, atalar sözünü birlikdə təkrar etsinlər."
+ },
+ "final": {
+  "line1": "Yaxşılıq et,",
+  "line2": "yaxşılıq gör!",
+  "chant": "\"Əlimi yuyuram, sağ ol deyirəm, yaxşılıq edirəm!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "handshake",
+   "bowl_with_spoon",
+   "clapping_hands"
+  ],
+  "notes": "Mişa uşaqlara təşəkkür edir: \"Süfrədə necə davranmağı öyrəndim! Sağ olun!\""
+ }
+}

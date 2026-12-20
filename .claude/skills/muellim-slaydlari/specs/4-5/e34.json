@@ -1,0 +1,301 @@
+{
+ "n": 34,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Buz niyə əriyir?",
+ "slug": "e34-buz-niye-eriyir-4-5-yas",
+ "cover": {
+  "line1": "Buz niyə",
+  "line2": "əriyir?",
+  "size": 50,
+  "sub": "Pinqvin Pingi buzunun əridiyini görüb!",
+  "icons": [
+   "ice",
+   "penguin",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "droplet",
+   "sun",
+   "thermometer",
+   "snowflake"
+  ],
+  "deco": "icicles"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "ice",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pinqvin Pingi gəldi"
+   ],
+   [
+    "Buz nədir?",
+    "Təcrübə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Buz əriyir",
+    "İsti, yoxsa soyuq?",
+    "Oyun: \"Buz heykəl\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq buzun donmuş su olduğunu bilir; buzun isti yerdə əridiyini, suyun soyuqda donduğunu təcrübə ilə görür və \"Buz əriyir, çünki isti var\" cümləsini qurur; qar və buz əriyəndə su olduğunu deyir.",
+  "materials": "oyuncaq pinqvin (və ya şəkli), 2 şəffaf qab, buz parçaları, qaşıq, salfet, termometr şəkli, günəş və qar şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Buz parçalarını yalnız müəllim gətirir, uşaqlar əlcəklə toxunur və ağıza almır; qaynar su istifadə olunmur. Təcrübədən sonra əllər yuyulur. Bu həftə \"Qış əyləncələri\" ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Pinqvin Pingi gəldi!",
+  "sub": "Buzum hara getdi?",
+  "scene": [
+   "penguin",
+   "ice",
+   "droplet"
+  ],
+  "bubble": "Buzum su oldu! Niyə?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pingi: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Nə olub?",
+    "\"Buzum su olub.\""
+   ],
+   [
+    "Sual",
+    "\"Buz niyə əriyir?\""
+   ]
+  ],
+  "teacher": "pinqvini və buz parçasını göstərir, su damcısına işarə edir.",
+  "child": "pinqvinə baxır, nə olduğunu sezir.",
+  "notes": "Müəllim: \"Pingi buzu sevir, amma buz itib. Gəlin, təcrübə edib səbəbini tapaq!\""
+ },
+ "concept": {
+  "title": "Buz nədir?",
+  "sub": "Su soyuqda donur.",
+  "visual": [
+   [
+    "snowflake",
+    "Qar"
+   ],
+   [
+    "ice",
+    "Buz"
+   ],
+   [
+    "sun",
+    "İsti"
+   ],
+   [
+    "droplet",
+    "Su"
+   ]
+  ],
+  "facts": [
+   "Buz donmuş sudur",
+   "İsti yerdə buz əriyir"
+  ],
+  "teacher": "buzu və suyu göstərir, eyni şey olduğunu izah edir.",
+  "child": "buzu və suyu adlandırır, hiss edir.",
+  "notes": "Əsas sözlər: BUZ, SU, ƏRİMƏK, DONMAQ. Nümunə: \"Buz əriyib su oldu.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Buz nədir?",
+    "ice"
+   ],
+   [
+    "İsti yerdə buza nə olur?",
+    "sun"
+   ],
+   [
+    "Buz əriyəndə nə olur?",
+    "droplet"
+   ],
+   [
+    "Soyuqda su nə olur?",
+    "snowflake"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümləyə yönəldir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Donmuş su. 2) Əriyir. 3) Su olur. 4) Buz olur."
+ },
+ "more": {
+  "title": "Təcrübə",
+  "sub": "İki qab, iki yer.",
+  "cols": [
+   [
+    "ice",
+    "1-ci qab",
+    "Otaqda, isti yerdə."
+   ],
+   [
+    "snowflake",
+    "2-ci qab",
+    "Pəncərə yanında, soyuqda."
+   ],
+   [
+    "hourglass_not_done",
+    "Gözləyirik",
+    "Nə baş verir?"
+   ]
+  ],
+  "teacher": "iki qaba buz qoyur, yerlərini göstərir.",
+  "child": "qablara baxır, fikrini deyir.",
+  "notes": "Qabları batareyadan və fəal istilik mənbəyindən uzaq qoyun. Dərsin sonunda nəticəni yoxlayın."
+ },
+ "life": {
+  "title": "Əriyənlər",
+  "sub": "Hansılar əriyir?",
+  "items": [
+   [
+    "snowman",
+    "Qar adamı"
+   ],
+   [
+    "icicles",
+    "Buz salxımı"
+   ],
+   [
+    "ice",
+    "Buz"
+   ],
+   [
+    "puddle_rain",
+    "Gölməçə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Günəşdə hansı əriyir?\"",
+  "child": "şəkli adlandırır, əriməsini deyir.",
+  "notes": "Uşaq: \"Qar adamı günəşdə əriyir.\" Əriyəndən sonra yerdə gölməçə qalır."
+ },
+ "task1": {
+  "title": "Buz əriyir",
+  "sub": "Addım-addım.",
+  "corner": "penguin",
+  "cards": [
+   [
+    "ice",
+    "Buz",
+    "Əlimizdə əriyir."
+   ],
+   [
+    "droplet",
+    "Damcı",
+    "Su damlayır."
+   ],
+   [
+    "puddle_rain",
+    "Gölməçə",
+    "Su yığılır."
+   ]
+  ],
+  "teacher": "buzu əlcəklə tutdurur, su damcılarını göstərir.",
+  "child": "əriməni izləyir, sözlə təsvir edir.",
+  "notes": "Uşaq: \"Buz əridi, su oldu.\" Hər uşaq buza 5–10 saniyə dəyir, əlcək geyinir."
+ },
+ "task2": {
+  "title": "İsti, yoxsa soyuq?",
+  "sub": "Nə baş verir?",
+  "cards": [
+   [
+    "sun",
+    "İsti",
+    "Buz əriyir."
+   ],
+   [
+    "snowflake",
+    "Soyuq",
+    "Su donur."
+   ],
+   [
+    "thermometer",
+    "Termometr",
+    "Hərarəti deyir."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"İsti olanda nə baş verir?\"",
+  "child": "səbəbi deyir.",
+  "notes": "Uşaq: \"Soyuqda su buz olur.\" Təcrübənin nəticəsini birlikdə müzakirə edin."
+ },
+ "game": {
+  "title": "Oyun: \"Buz heykəl\"",
+  "sub": "Don və əri! · 4–5 dəqiqə",
+  "scene": [
+   "penguin",
+   "ice",
+   "sun",
+   "droplet"
+  ],
+  "caption": "Soyuq — don, isti — əri",
+  "steps": [
+   [
+    "\"Soyuq!\"",
+    "Buz kimi donub dayanırıq."
+   ],
+   [
+    "\"İsti!\"",
+    "Yavaş-yavaş çömələrik."
+   ],
+   [
+    "Yenidən",
+    "Rolu dəyişirik."
+   ]
+  ],
+  "rule": "yavaş çömələrik, yıxılmırıq.",
+  "teacher": "\"soyuq\" və \"isti\" komandası verir, hərəkətlərə nəzarət edir.",
+  "child": "komanda ilə don və ya çömələ.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Sonda Pingi: \"Mən başa düşdüm: isti buzu əridir!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Buz donmuş sudur",
+    "ice",
+    "droplet"
+   ],
+   [
+    "İsti yerdə buz əriyir",
+    "sun"
+   ],
+   [
+    "Soyuqda su donur",
+    "snowflake"
+   ],
+   [
+    "Qar adamı əriyir, su olur",
+    "snowman",
+    "puddle_rain"
+   ]
+  ],
+  "question": "Buz niyə əriyir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Buz nədir? İsti olanda nə olur?\" Evdə buz kubunu isti yerdə izləməyi böyüklə tapşırın."
+ },
+ "final": {
+  "line1": "Buz əriyir,",
+  "line2": "su olur!",
+  "chant": "\"İsti — buz əriyir, soyuq — su donur!\"",
+  "hero": "penguin",
+  "row": [
+   "ice",
+   "droplet",
+   "clapping_hands"
+  ],
+  "notes": "Pingi sevinir: \"Mən anladım! Təşəkkür edirəm!\""
+ }
+}

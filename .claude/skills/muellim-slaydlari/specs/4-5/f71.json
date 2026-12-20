@@ -1,0 +1,299 @@
+{
+ "n": 71,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Bayram sirkində akrobatlar",
+ "slug": "f71-bayram-sirkinde-akrobatlar-4-5-yas",
+ "cover": {
+  "line1": "28 May bayram",
+  "line2": "sirki!",
+  "size": 38,
+  "sub": "Təlxək Şənlik akrobatları çağırır!",
+  "icons": [
+   "clown_face",
+   "circus_tent",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "azerbaijan_flag_45",
+   "gym_mat",
+   "gym_ribbon",
+   "clapping_hands"
+  ],
+  "deco": "party_popper"
+ },
+ "plan": {
+  "icons": [
+   "clown_face",
+   "light_bulb",
+   "circus_tent",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şənlik gəlir"
+   ],
+   [
+    "İsinmə: \"Sirk marşı\"",
+    "Gün işığı duruşu",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Mum və qaranquş",
+    "Yelləncək",
+    "Oyun: \"Bayram sirki\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq matda \"mum\" və \"qaranquş\" duruşunu edir, arxa üstə yellənir, ribbonla hərəkəti uyğunlaşdırır; \"mum, qaranquş, yelləncək\" sözlərini bilir.",
+  "materials": "oyuncaq təlxək, 4 mat, ribbon (hər uşağa), bayraq, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Möhkəmləndirmə: xalçada yuvarlanmadan fərqli olaraq duruş və yelləncək. Matlar arası 1,5 m, ribbon 1 m uzunluqda. 28 May — Müstəqillik Günü: mətn qısa, hörmətli."
+ },
+ "motivation": {
+  "title": "Şənlik bayram sirkinə çağırır!",
+  "sub": "28 May bayramı sevincdir.",
+  "scene": [
+   "clown_face",
+   "azerbaijan_flag_45",
+   "party_popper"
+  ],
+  "bubble": "Salam! Bu gün bayram sirkimiz var!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şənlik: \"28 May bayramımızdır.\""
+   ],
+   [
+    "Bayrağı göstərir",
+    "\"Bayrağımızı sevirik.\""
+   ],
+   [
+    "İsinirik",
+    "\"Sirk marşı\": dizləri qaldırıb gəzirik."
+   ]
+  ],
+  "teacher": "təlxəyi göstərir, onun adından danışır, isinməni aparır.",
+  "child": "təlxəklə salamlaşır, marş addımları atır.",
+  "notes": "İsinmə: yerində dizləri qaldıraraq marş, ribbonu hava dairəsi ilə çevirmək, çiyinləri yuxarı-aşağı, dərin nəfəs."
+ },
+ "concept": {
+  "title": "Üç sirk duruşu",
+  "sub": "Mum, qaranquş, yelləncək.",
+  "visual": [
+   [
+    "person_standing",
+    "Mum"
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş"
+   ],
+   [
+    "rocking_horse",
+    "Yelləncək"
+   ],
+   [
+    "gym_ribbon",
+    "Ribbon"
+   ]
+  ],
+  "facts": [
+   "Hər duruş 3–5 saniyə",
+   "Nəfəs sakit"
+  ],
+  "teacher": "hər duruşu göstərir, sözünü deyir.",
+  "child": "duruşu təkrar edir.",
+  "notes": "Müəllim: \"Mum — ayaqlar bir yerdə, qollar yanda, ayağa dik. Qaranquş — bir ayaq geri, qollar yana. Yelləncək — arxa üstə dizləri qucaqla, yan-yana yellən.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Mum necə dayanır?",
+    "person_standing"
+   ],
+   [
+    "Qaranquş necə uçur?",
+    "swallow_bird"
+   ],
+   [
+    "Yelləncəkdə nə edirik?",
+    "rocking_horse"
+   ],
+   [
+    "Bayram nə bayramıdır?",
+    "azerbaijan_flag_45"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Düz, dik. 2) Qollar yana. 3) Dizləri qucaqlayıb yellənirik. 4) 28 May, Müstəqillik Günü."
+ },
+ "more": {
+  "title": "Şənlik qaydaları",
+  "sub": "Akrobatın üç sirri.",
+  "cols": [
+   [
+    "gym_mat",
+    "Mat",
+    "Yalnız matda."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "Bir nöqtəyə."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit al-ver."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydaları təkrar edir.",
+  "notes": "Hər duruşu yavaş edirik, itələmirik. Ribbonu yalnız yanda yellədirik, yoldaşın üzünə yaxın tutmuruq."
+ },
+ "life": {
+  "title": "28 May bayramı",
+  "sub": "Müstəqillik Günü.",
+  "items": [
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "party_popper",
+    "Bayram"
+   ],
+   [
+    "blossom",
+    "Gül"
+   ],
+   [
+    "people_holding_hands",
+    "Uşaqlar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayramda nə var?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: bayrağa hörmət edirik, bayramda xoşbəxtlik arzulayırıq. Mətn sadə və siyasi şərhsizdir."
+ },
+ "task1": {
+  "title": "Mum və qaranquş!",
+  "sub": "Bir ayaq üstə.",
+  "corner": "clown_face",
+  "cards": [
+   [
+    "person_standing",
+    "Mum",
+    "3–5 saniyə dur."
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş",
+    "Qollar yana, bir ayaq geri."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "hər duruşu göstərir, sayır.",
+  "child": "mum və qaranquş duruşunu edir.",
+  "notes": "Qaranquşda ayaq çox yuxarı qalxmır (10–15 sm). Titrəyən uşağa əl uzadırıq."
+ },
+ "task2": {
+  "title": "Yelləncək və ribbon!",
+  "sub": "Yellən, çevir.",
+  "cards": [
+   [
+    "rocking_horse",
+    "Yelləncək",
+    "Arxa üstə yellən."
+   ],
+   [
+    "gym_ribbon",
+    "Ribbon",
+    "Dairə çevir."
+   ],
+   [
+    "person_standing",
+    "Qalx",
+    "Əllə dayanaraq qalx."
+   ]
+  ],
+  "teacher": "hərəkəti addım-addım izah edir.",
+  "child": "arxa üstə uzanıb yellənir, qalxıb ribbonla dairə edir.",
+  "notes": "Yelləncək sakit, 5-ə qədər sayırıq. Ribbonla öz ətrafımızda dairə edirik, yoldaşa toxunmuruq."
+ },
+ "game": {
+  "title": "Oyun: \"Bayram sirki\"",
+  "sub": "Çeviklik · 4 dəqiqə",
+  "scene": [
+   "clown_face",
+   "circus_tent",
+   "gym_mat",
+   "azerbaijan_flag_45"
+  ],
+  "caption": "Matlar — sirk meydançası",
+  "steps": [
+   [
+    "Marşla çıxırıq",
+    "Dizləri qaldır."
+   ],
+   [
+    "Hərəkət göstər",
+    "Mum, qaranquş, yelləncək."
+   ],
+   [
+    "Bayraq salamı",
+    "Əl qaldır."
+   ]
+  ],
+  "rule": "öz matımızda qalırıq, növbə ilə göstəririk.",
+  "teacher": "Şənlik olub hərəkəti elan edir.",
+  "child": "hərəkəti göstərib \"afərin\" alır.",
+  "notes": "Hər uşaq bir hərəkəti seçib göstərir. Oyun 2 dəfə, sonda hamı birlikdə 5-ə qədər sayır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Mum olduq",
+    "person_standing"
+   ],
+   [
+    "Qaranquş olduq",
+    "swallow_bird"
+   ],
+   [
+    "Yelləndik",
+    "rocking_horse"
+   ],
+   [
+    "Bayramı qeyd etdik",
+    "azerbaijan_flag_45"
+   ]
+  ],
+  "question": "Hansı duruş daha çox xoşuna gəldi?",
+  "teacher": "hər fikri göstərir.",
+  "child": "hərəkətlə göstərir.",
+  "notes": "Sakitləşmə: \"Sirk bağlanır\" — uşaqlar matda oturub ribbonu sinəsinə qoyur, 3 dərin nəfəs (30 san.)."
+ },
+ "final": {
+  "line1": "Sən dəqiq",
+  "line2": "akrobatsan!",
+  "chant": "\"Mum, qaranquş, yelləncək — bayram sirkimiz!\"",
+  "hero": "clown_face",
+  "row": [
+   "azerbaijan_flag_45",
+   "gym_mat",
+   "clapping_hands"
+  ],
+  "notes": "Şənlik: \"Bayram çox gözəl keçdi! Sabah yenə sirk açarıq.\""
+ }
+}

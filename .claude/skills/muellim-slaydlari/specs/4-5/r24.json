@@ -1,0 +1,304 @@
+{
+ "n": 24,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "5 dairəsində sadə riyazi əməliyyatlar",
+ "slug": "r24-5-dairesinde-sade-riyazi-emeliyyatlar-4-5-yas",
+ "cover": {
+  "line1": "Beş",
+  "line2": "dairəsində",
+  "size": 48,
+  "sub": "Dovşan Tez avtobus sürür!",
+  "icons": [
+   "rabbit",
+   "bus",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_2",
+   "keycap_3",
+   "keycap_5",
+   "bus_stop"
+  ],
+  "deco": "traffic_light_green"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "bus",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tezin avtobusu"
+   ],
+   [
+    "Minirlər",
+    "Düşürlər",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Neçə oldu?",
+    "Neçə qaldı?",
+    "Oyun: \"Dayanacaq\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 5 dairəsində əşya əlavə edir (3+2, 4+1, 2+2) və çıxır (5−2, 5−1, 4−2); nəticəni saymaqla tapır; \"mindi\", \"düşdü\", \"neçə oldu?\" sözlərini işlədir.",
+  "materials": "oyuncaq dovşan, kartondan avtobus, oyuncaq sərnişinlər, rəqəm kartları 1–5, kubiklər, dayanacaq şəkli.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Hər əməlin nəticəsi 5-dən çox olmasın. Sərnişinləri oyuncaqla göstəririk, saydırırıq. Təhlükəsizlik: avtobusda ayağa durmuruq (hekayədə); oyunda qaçmırıq, itələmirik."
+ },
+ "motivation": {
+  "title": "Dovşan Tez sürücüdür!",
+  "sub": "Avtobus dayanacağa gəldi.",
+  "scene": [
+   "rabbit",
+   "bus",
+   "bus_stop"
+  ],
+  "bubble": "Neçə sərnişin oldu?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tez!\""
+   ],
+   [
+    "Dayanacağa baxırıq",
+    "Üç sərnişin avtobusdadır."
+   ],
+   [
+    "Əlavə edirik",
+    "İki sərnişin də mindi."
+   ]
+  ],
+  "teacher": "avtobusu və dovşanı göstərir, üç oyuncaq sərnişin qoyur.",
+  "child": "sərnişinləri sayır, \"neçə oldu?\" cavab verir.",
+  "notes": "Müəllim: \"Tez avtobus sürür. Avtobusda üç sərnişin var. Dayanacaqda iki sərnişin də mindi. İndi neçə sərnişin var?\" Cavab: beş."
+ },
+ "concept": {
+  "title": "Minirlər, düşürlər",
+  "sub": "Əlavə edirik, çıxırıq.",
+  "corner": "rabbit",
+  "visual": [
+   [
+    "keycap_3",
+    "3 sərnişin"
+   ],
+   [
+    "keycap_2",
+    "+ 2 mindi"
+   ],
+   [
+    "keycap_5",
+    "= 5 oldu"
+   ],
+   [
+    "bus_stop",
+    "Dayanacaq"
+   ]
+  ],
+  "facts": [
+   "Mindi — daha çox olur",
+   "Düşdü — daha az qalır"
+  ],
+  "teacher": "sərnişinləri avtobusa qoyur, əlavə edir, sonra çıxarır.",
+  "child": "sərnişinləri sayır, nəticəni deyir.",
+  "notes": "Əsas sözlər: MİNDİ, DÜŞDÜ, NEÇƏ OLDU? Nümunələr: 3+2=5, 4+1=5, 5−2=3, 5−1=4. Cavabı slaydda yazmırıq, uşaq özü sayır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Üç sərnişinə iki sərnişin mindi. Neçə oldu?",
+    "bus"
+   ],
+   [
+    "Dörd sərnişinə bir sərnişin mindi. Neçə oldu?",
+    "bus_stop"
+   ],
+   [
+    "Beş sərnişindən ikisi düşdü. Neçə qaldı?",
+    "rabbit"
+   ],
+   [
+    "Beş sərnişindən biri düşdü. Neçə qaldı?",
+    "keycap_5"
+   ]
+  ],
+  "teacher": "oyuncaq sərnişinlərlə hekayə danışır.",
+  "child": "saymaqla cavab verir.",
+  "notes": "Cavablar: 1) Beş; 2) Beş; 3) Üç; 4) Dörd. Uşaq səhv edəndə sərnişinləri bir-bir sayıb yoxlayın."
+ },
+ "more": {
+  "title": "Üç dayanacaq",
+  "sub": "Hər dayanacaqda dəyişir.",
+  "cols": [
+   [
+    "bus_stop",
+    "Birinci",
+    "Üç sərnişin mindi."
+   ],
+   [
+    "bus_stop",
+    "İkinci",
+    "İki sərnişin düşdü."
+   ],
+   [
+    "bus_stop",
+    "Üçüncü",
+    "Bir sərnişin mindi."
+   ]
+  ],
+  "teacher": "hər dayanacaqda sərnişinləri qoyur və götürür.",
+  "child": "sayır, sonda neçə sərnişin qaldığını deyir.",
+  "notes": "Hekayə: avtobus boşdur; 3 sərnişin mindi; 2 düşdü; 1 mindi. Cavab: sonda iki sərnişin var. Hər mərhələdə sərnişinləri oyuncaqla göstərin."
+ },
+ "life": {
+  "title": "Qrupda əməl",
+  "sub": "Əşyaları sayırıq.",
+  "items": [
+   [
+    "toy_car",
+    "Maşınlar"
+   ],
+   [
+    "toy_cube",
+    "Kublar"
+   ],
+   [
+    "doll",
+    "Kuklalar"
+   ],
+   [
+    "red_apple",
+    "Almalar"
+   ]
+  ],
+  "teacher": "əşyalarla sual verir: \"Üç maşın və iki maşın — neçə oldu?\"",
+  "child": "əşyaları əlavə edir, çıxır.",
+  "notes": "Cavablar qrupdakı əşyaların sayına görədir, nəticə 5-dən çox olmasın. Hər uşaq bir misal həll edir."
+ },
+ "task1": {
+  "title": "Neçə oldu?",
+  "sub": "Sərnişinlər minir.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "bus",
+    "Avtobusda 3",
+    "İki sərnişin mindi."
+   ],
+   [
+    "keycap_5",
+    "Neçə oldu?",
+    "Say."
+   ],
+   [
+    "speech_balloon",
+    "Söylə",
+    "\"Üç və iki — beş.\""
+   ]
+  ],
+  "teacher": "üç sərnişin qoyur: \"İki sərnişin mindi.\"",
+  "child": "əlavə edir, sayır, cavab verir.",
+  "notes": "Cavab: beş. Sonra 4+1 misalı verin. Uşaq səhv edəndə sərnişinləri birlikdə saymaq lazımdır."
+ },
+ "task2": {
+  "title": "Neçə qaldı?",
+  "sub": "Sərnişinlər düşür.",
+  "cards": [
+   [
+    "bus_stop",
+    "Avtobusda 5",
+    "İki sərnişin düşdü."
+   ],
+   [
+    "keycap_3",
+    "Neçə qaldı?",
+    "Say."
+   ],
+   [
+    "speech_balloon",
+    "Söylə",
+    "\"Beş, ikisi düşdü — üç.\""
+   ]
+  ],
+  "teacher": "beş sərnişin qoyur: \"İki sərnişin düşdü.\"",
+  "child": "sərnişin götürür, qalanı sayır.",
+  "notes": "Cavab: üç. Sonra 5−1=4 və 4−2=2 misalı. Uşaq götürülən sərnişini yenidən saymasın."
+ },
+ "game": {
+  "title": "Oyun: \"Dayanacaq\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "rabbit",
+   "bus",
+   "bus_stop",
+   "child"
+  ],
+  "caption": "Uşaqlar — sərnişinlər",
+  "steps": [
+   [
+    "Avtobus gəlir",
+    "Üç uşaq avtobusa minir."
+   ],
+   [
+    "\"Dayanacaq!\"",
+    "İki uşaq da minir — beş olur."
+   ],
+   [
+    "\"Dayanacaq!\"",
+    "İki uşaq düşür — üç qalır."
+   ]
+  ],
+  "rule": "yavaş gedirik, itələmirik.",
+  "teacher": "hekayə danışır, soruşur: \"Neçə sərnişin var?\"",
+  "child": "avtobusdakıları sayır, cavab verir.",
+  "notes": "Avtobus — yerdə lentlə çəkilmiş dairə. Beşdən çox uşaq daxil olmasın. 3–4 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Mindilər — çoxaldı",
+    "bus",
+    "keycap_5"
+   ],
+   [
+    "Düşdülər — azaldı",
+    "bus_stop",
+    "keycap_3"
+   ],
+   [
+    "Beş dairəsində",
+    "keycap_5",
+    "rabbit"
+   ],
+   [
+    "Sərnişinləri saydıq",
+    "bus",
+    "toy_car"
+   ]
+  ],
+  "question": "Üç sərnişinə iki sərnişin mindi. Neçə oldu?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, barmaqla göstərir.",
+  "notes": "Cavab: beş. Valideynlərə: evdə 5 daxilində oyuncaqlarla \"mindi\", \"düşdü\" oyunu oynasınlar."
+ },
+ "final": {
+  "line1": "Beş dairəsində",
+  "line2": "hesablayıram!",
+  "chant": "\"Mindi — çoxaldı, düşdü — azaldı!\"",
+  "hero": "rabbit",
+  "row": [
+   "bus",
+   "bus_stop",
+   "keycap_5"
+  ],
+  "notes": "Dovşan Tez deyir: \"Sağ olun! Sərnişinləri düz saydınız.\""
+ }
+}

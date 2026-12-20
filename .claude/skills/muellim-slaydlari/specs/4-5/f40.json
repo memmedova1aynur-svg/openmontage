@@ -1,0 +1,299 @@
+{
+ "n": 40,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Pinqvin Pinqinin sıra və dairə yürüşü",
+ "slug": "f40-pinqvin-pinqinin-yurusu-duzulme-4-5-yas",
+ "cover": {
+  "line1": "Sıra düzülürük,",
+  "line2": "dairə qururuq!",
+  "size": 38,
+  "sub": "Pinqvin Pinqi buz yolunda yürüş edir!",
+  "icons": [
+   "penguin",
+   "santa_claus",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "kids_in_line",
+   "kids_in_circle",
+   "cone",
+   "whistle"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "kids_in_line",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pinqi yürüşə çağırır"
+   ],
+   [
+    "İsinmə: \"Pinqvin addımı\"",
+    "Sıra və dairə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Sıra və cütlər",
+    "Dairə qurmaq",
+    "Oyun: \"Pinqvin yürüşü\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq siqnalla sıraya düzülür, cüt-cüt dayanır, əl-ələ dairə qurur; \"sıra, cüt, dairə\" sözlərini bilir, dostunun arxasında dayanır.",
+  "materials": "oyuncaq pinqvin, 6 konus, fit, yerə çəkilmiş xətt və ya ip dairə.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Düzülmə dayanıb gözləməklə yorur, buna görə hərəkətlə növbələşdirin; uşaqlar bir-birini itələməsin."
+ },
+ "motivation": {
+  "title": "Pinqi yürüşə çağırır!",
+  "sub": "Pinqvinlər sıra ilə gedir.",
+  "scene": [
+   "penguin",
+   "snowflake",
+   "whistle"
+  ],
+  "bubble": "Gəlin, birlikdə düzülək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pinqi: \"Salam, dostlar!\""
+   ],
+   [
+    "Yürüşü göstəririk",
+    "\"Pinqvinlər bir-birinin arxasında gedir.\""
+   ],
+   [
+    "İsinirik",
+    "\"Pinqvin addımı\": qollar yanda, kiçik addımlar."
+   ]
+  ],
+  "teacher": "pinqvini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Pinqiyə salam verir, isinir.",
+  "notes": "İsinmə \"Pinqvin addımı\": qollar yanda, kiçik addımlarla ləngərlənirik, yerində dayanıb qanadları açırıq, çiyinləri qaldırıb salırıq, səssiz yeriyirik."
+ },
+ "concept": {
+  "title": "Necə düzülürük?",
+  "sub": "Sıra, cüt və dairə.",
+  "visual": [
+   [
+    "kids_in_line",
+    "Sıra"
+   ],
+   [
+    "people_holding_hands",
+    "Cüt"
+   ],
+   [
+    "kids_in_circle",
+    "Dairə"
+   ],
+   [
+    "whistle",
+    "Fit"
+   ]
+  ],
+  "facts": [
+   "Dostun arxasında dayanırıq",
+   "Qolun uzunluğu qədər məsafə"
+  ],
+  "teacher": "fit çalır, sıra, cüt və dairə qurmanı göstərir.",
+  "child": "müəllimlə birlikdə düzülür.",
+  "notes": "Müəllim: \"Sıra — biri o birinin arxasında. Cüt — yan-yana ikiniz. Dairə — əl-ələ.\" Bir fit — sıra, iki fit — dairə."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pinqvinlər necə gedir?",
+    "penguin"
+   ],
+   [
+    "Sırada kimin arxasındasan?",
+    "kids_in_line"
+   ],
+   [
+    "Dairəni necə qururuq?",
+    "kids_in_circle"
+   ],
+   [
+    "Fit çalınanda nə edirik?",
+    "whistle"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Sıra ilə. 2) Dostumun arxasındayam. 3) Əl-ələ. 4) Dayanıb dinləyirik."
+ },
+ "more": {
+  "title": "Düzülmə qaydaları",
+  "sub": "Üç ağıllı qayda.",
+  "cols": [
+   [
+    "ear",
+    "Qulaq",
+    "Fiti dinlə."
+   ],
+   [
+    "footprints",
+    "Ayaqlar",
+    "Öz yerində dur."
+   ],
+   [
+    "people_holding_hands",
+    "Əllər",
+    "Əl-ələ tut."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, nümunə olur.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Uşaqları itələmirik, öz yerimizi tuturuq. Düzülməyə gec gələn uşağı danlamırıq, sakitcə yerini göstəririk."
+ },
+ "life": {
+  "title": "Harada sıra qururuq?",
+  "sub": "Sıra hər yerdə lazımdır.",
+  "items": [
+   [
+    "school",
+    "Bağça qapısı"
+   ],
+   [
+    "bus_stop",
+    "Avtobus dayanacağı"
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Yeməkxana"
+   ],
+   [
+    "playground_slide",
+    "Meydança"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Harada növbə gözləyirik?\"",
+  "child": "şəklə baxır, adını deyir, sıra ilə dayanır.",
+  "notes": "Tərbiyəvi an: sırada səbirli olmaq, dostunu itələməmək."
+ },
+ "task1": {
+  "title": "Sıra və cüt!",
+  "sub": "Pinqvin arxasında dur.",
+  "corner": "penguin",
+  "cards": [
+   [
+    "kids_in_line",
+    "Sıra",
+    "Siqnalla düzül."
+   ],
+   [
+    "people_holding_hands",
+    "Cüt",
+    "Dostunla yan-yana dur."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Qolun uzunluğu qədər."
+   ]
+  ],
+  "teacher": "fit çalır, konuslarla xətt çəkir.",
+  "child": "sıraya düzülür, cüt tapır.",
+  "notes": "Bir fit — sıra, iki fit — cüt. Sıranın başında konus qoyun. Hər dəfə sıranın başında başqa uşaq dayanır."
+ },
+ "task2": {
+  "title": "Dairə qur!",
+  "sub": "Əl-ələ dayan.",
+  "cards": [
+   [
+    "kids_in_circle",
+    "Dairə",
+    "Əl-ələ tut."
+   ],
+   [
+    "cone",
+    "Konus",
+    "Dairənin mərkəzi."
+   ],
+   [
+    "left_right_arrow",
+    "Genişlən",
+    "Geri çəkil."
+   ]
+  ],
+  "teacher": "dairənin mərkəzinə konus qoyur, dairəni birlikdə qurur.",
+  "child": "əl-ələ dairə qurur, genişlənib daralır.",
+  "notes": "Dairə qurandan sonra \"genişləndik, daraldıq\": 3 addım geri, 3 addım irəli. Əllər yumşaq tutulur, sıxmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Pinqvin yürüşü\"",
+  "sub": "Düzülmə və yeriş · 4 dəqiqə",
+  "scene": [
+   "penguin",
+   "cone",
+   "whistle",
+   "snowflake"
+  ],
+  "caption": "Konuslar — buz dağlarıdır",
+  "steps": [
+   [
+    "Pinqvinlər gəzir",
+    "Meydançada sərbəst yeriyirlər."
+   ],
+   [
+    "Fit çalınır",
+    "Sıraya düzül."
+   ],
+   [
+    "Yürüş başlayır",
+    "Konusları dolanırıq."
+   ]
+  ],
+  "rule": "qabaqdakı dostu itələmirik, konuslara toxunmuruq.",
+  "teacher": "fit çalır, yürüşü başladır.",
+  "child": "siqnalla düzülür, yürüş edir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Hər dəfə sıranın başında başqa uşaq dayanır. Sonda dairə yaradıb dayanırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sıra qurduq",
+    "kids_in_line"
+   ],
+   [
+    "Cüt-cüt dayandıq",
+    "people_holding_hands"
+   ],
+   [
+    "Dairə qurduq",
+    "kids_in_circle"
+   ],
+   [
+    "Pinqiyə kömək etdik",
+    "penguin"
+   ]
+  ],
+  "question": "Sırada kimin arxasında dayandın?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Pinqvinlər yatır\" — uşaqlar dairədə oturur, sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən nizamlı",
+  "line2": "pinqvinsən!",
+  "chant": "\"Sıra, cüt, dairə — yürüş edirik!\"",
+  "hero": "penguin",
+  "row": [
+   "kids_in_line",
+   "whistle",
+   "clapping_hands"
+  ],
+  "notes": "Pinqi: \"Sizin yürüşünüz çox gözəl idi! Hamınıza afərin.\""
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "n": 13,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Topu atmaq, tutmaq və yuvarlamaq",
+ "slug": "f13-topu-atmaq-tutmaq-yuvarlamaq-4-5-yas",
+ "cover": {
+  "line1": "Payız topları",
+  "line2": "tuturuq!",
+  "size": 38,
+  "sub": "Kirpi Tikan payız almalarını yığır!",
+  "icons": [
+   "hedgehog",
+   "autumn_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "basket",
+   "fallen_leaf",
+   "clapping_hands"
+  ],
+  "deco": "maple_leaf"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "basket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpi Tikan payız bağında"
+   ],
+   [
+    "İsinmə: \"Yarpaq yığımı\"",
+    "Topu necə tuturuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Atmaq və tutmaq",
+    "Yuvarlamaq və hədəf",
+    "Oyun: \"Kirpinin alma səbəti\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu iki əllə döşdən atır, tutur və yerlə yuvarlayır; \"at, tut, yuvarla\" sözlərini başa düşür; payız meyvələrini xatırlayır.",
+  "materials": "hər uşağa bir yumşaq top, 4 səbət, 2 konus, oyuncaq kirpi, payız yarpaqları (şəkil), fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Uşaqlar arasında 2 m məsafə olsun; yumşaq və yüngül top seçin; top yerə düşsə, yalnız siqnaldan sonra gedib götürürük."
+ },
+ "motivation": {
+  "title": "Kirpi Tikan bağda!",
+  "sub": "Payızda almalar yerə düşür.",
+  "scene": [
+   "hedgehog",
+   "autumn_tree",
+   "red_apple"
+  ],
+  "bubble": "Salam! Almalarımı yığmağa kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tikan: \"Salam, dostlar!\""
+   ],
+   [
+    "Payız bağını göstəririk",
+    "Ağacdan yarpaqlar və almalar düşür."
+   ],
+   [
+    "İsinirik",
+    "\"Yarpaq yığımı\": əyil, yığ, qalx."
+   ]
+  ],
+  "teacher": "kirpini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "kirpiyə salam verir, yarpaq yığır kimi isinir.",
+  "notes": "İsinmə \"Yarpaq yığımı\": əyilib yarpaq yığırıq, qalxıb qollarla külək kimi yellənirik, yerində yüngül addımlayırıq, çiyinləri fırladırıq."
+ },
+ "concept": {
+  "title": "Topu necə tuturuq?",
+  "sub": "Əllər səbət kimi açılır.",
+  "visual": [
+   [
+    "basketball",
+    "At"
+   ],
+   [
+    "raised_hand",
+    "Tut"
+   ],
+   [
+    "basket",
+    "Əl səbət"
+   ],
+   [
+    "beach_ball",
+    "Yuvarla"
+   ]
+  ],
+  "facts": [
+   "Topa baxırıq, əlləri açırıq",
+   "Atanda nəfəs veririk, tutanda dayanırıq"
+  ],
+  "teacher": "topu döşdən atır, əlləri \"səbət\" kimi tutur.",
+  "child": "müəllimlə birlikdə hərəkəti təkrar edir.",
+  "notes": "Müəllim: \"At — topu döşdən irəli ver. Tut — əlləri açıb qarşıla. Yuvarla — yerlə sürüşdür.\" Əvvəlcə topsuz, əlləri hərəkətlə göstəririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kirpi nəyi yığır?",
+    "hedgehog"
+   ],
+   [
+    "Topu hansı əllə tuturuq?",
+    "raised_hand"
+   ],
+   [
+    "Almalar haradan düşür?",
+    "autumn_tree"
+   ],
+   [
+    "Topu necə yuvarlayırıq?",
+    "beach_ball"
+   ]
+  ],
+  "teacher": "sual verir, hər uşağa cavab vermək üçün vaxt verir.",
+  "child": "3–5 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Almaları. 2) İki əllə. 3) Ağacdan. 4) Yerlə, yavaş."
+ },
+ "more": {
+  "title": "Tutmağın üç sirri",
+  "sub": "Top səbətə düşür.",
+  "cols": [
+   [
+    "eyes",
+    "Gözlər",
+    "Topa baxır."
+   ],
+   [
+    "open_hands",
+    "Əllər",
+    "Səbət kimi açıq."
+   ],
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Azca bükülü."
+   ]
+  ],
+  "teacher": "hər sirri göstərir, topu yavaş atır.",
+  "child": "açıq əllərlə tutmağa çalışır.",
+  "notes": "Topu uşağa 1–2 m məsafədən, döş hündürlüyündən yavaş atırıq. Uğursuz olsa, \"yenə cəhd edək\" deyirik."
+ },
+ "life": {
+  "title": "Payızda nə yığırıq?",
+  "sub": "Payızda bağda iş çoxdur.",
+  "items": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "grapes",
+    "Üzüm"
+   ],
+   [
+    "pomegranate",
+    "Nar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar payızda nədir?\"",
+  "child": "adını deyir, sevdiyi meyvəni göstərir.",
+  "notes": "Tərbiyəvi an: meyvələri yeməzdən əvvəl yuyuruq, ağacları sındırmırıq."
+ },
+ "task1": {
+  "title": "At və tut!",
+  "sub": "Cütlə qarşı-qarşıya dur.",
+  "corner": "basketball",
+  "cards": [
+   [
+    "basketball",
+    "At",
+    "Topu iki əllə döşdən at."
+   ],
+   [
+    "raised_hand",
+    "Tut",
+    "Əlləri aç və tut."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "uşaqları cütlərə bölür, 2 m məsafə qoyur, fit verir.",
+  "child": "cütü ilə topu atıb tutur.",
+  "notes": "Fit: bir fit — at, iki fit — tut. Hər uşaq 4–5 atış edir. Tutmayan uşağa \"yenə edək\" deyirik."
+ },
+ "task2": {
+  "title": "Yuvarla və hədəfə vur!",
+  "sub": "Konuslar arasından keç.",
+  "cards": [
+   [
+    "beach_ball",
+    "Yuvarla",
+    "Topu yerlə sürüşdür."
+   ],
+   [
+    "cone",
+    "Konuslar",
+    "İki konus arası."
+   ],
+   [
+    "basket",
+    "Səbət",
+    "Topu səbətə sal."
+   ]
+  ],
+  "teacher": "konusları düzür, yuvarlamağı göstərir.",
+  "child": "topu konuslar arasından səbətə yuvarlayır.",
+  "notes": "Səbət 2 m məsafədə olsun. Hər uşaq 3 dəfə yuvarlayır. Topu yerlə gedirik, qaçmırıq — toqquşma olmasın."
+ },
+ "game": {
+  "title": "Oyun: \"Kirpinin alma səbəti\"",
+  "sub": "Dəqiqlik · 3–4 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "basket",
+   "red_apple",
+   "autumn_tree"
+  ],
+  "caption": "Toplar — almalar, səbət — Tikanın evi",
+  "steps": [
+   [
+    "Almalar yerdədir",
+    "Topları səbətin yanına düzürük."
+   ],
+   [
+    "\"Alma at!\"",
+    "Topu səbətə at və ya yuvarla."
+   ],
+   [
+    "Səbət dolur",
+    "Kirpi: \"Çox sağ olun!\""
+   ]
+  ],
+  "rule": "topu yalnız səbətə atırıq, kimsəyə atmırıq.",
+  "teacher": "kirpi olur, səbəti tutur, sayır.",
+  "child": "topu səbətə atır, sayır.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Səbətdəki topları birlikdə yüksək səslə sayırıq (5-ə qədər)."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu atdıq",
+    "basketball"
+   ],
+   [
+    "Topu tutduq",
+    "raised_hand"
+   ],
+   [
+    "Topu yuvarladıq",
+    "beach_ball"
+   ],
+   [
+    "Almaları yığdıq",
+    "red_apple"
+   ]
+  ],
+  "question": "Ən çox hansı hərəkət xoşuna gəldi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Kirpi qışa hazırlaşır\" — uşaqlar yerdə oturur, əlləri dizlərə qoyur, 3 dəfə dərin nəfəs alıb-verir."
+ },
+ "final": {
+  "line1": "Sən dəqiq",
+  "line2": "atıcısan!",
+  "chant": "\"At, tut, yuvarla — alma səbətə düşsün!\"",
+  "hero": "hedgehog",
+  "row": [
+   "basket",
+   "red_apple",
+   "clapping_hands"
+  ],
+  "notes": "Tikan: \"Almalarım üçün sağ olun! Qışa hazırıq.\""
+ }
+}

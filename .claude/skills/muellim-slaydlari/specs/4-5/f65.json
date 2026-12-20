@@ -1,0 +1,299 @@
+{
+ "n": 65,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Kəpənəyin yerişi",
+ "slug": "f65-kepenek-yerisi-4-5-yas",
+ "cover": {
+  "line1": "Kəpənək kimi",
+  "line2": "yeriyirik!",
+  "size": 38,
+  "sub": "Kəpənək Lalə çiçəkləri axtarır!",
+  "icons": [
+   "butterfly",
+   "tulip",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "footprints",
+   "cone",
+   "sunflower",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "butterfly",
+   "light_bulb",
+   "footprints",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Lalə gəlir"
+   ],
+   [
+    "İsinmə: \"Qanadlar\"",
+    "Barmaq uclarında",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Barmaq və dabanda yeriş",
+    "Yan addımla",
+    "Oyun: \"Çiçək yolu\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq barmaq uclarında, dabanda və yan addımla yeriyir, dik durur, qollarını sərbəst yelləyir; \"barmaq, daban, yan\" sözlərini bilir.",
+  "materials": "oyuncaq kəpənək, 8 iz kağızı, 6 konus, rəngli çiçək kartları, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Yol 6–8 m, iz kağızları döşəməyə yapışdırılır; ayaqyalın və ya yumşaq ayaqqabıda gedirik."
+ },
+ "motivation": {
+  "title": "Lalə çiçək axtarır!",
+  "sub": "Kəpənək yüngül addımlayır.",
+  "scene": [
+   "butterfly",
+   "tulip",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mənə çiçəklərə yol göstərin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Lalə: \"Mən çiçəklərə uçuram.\""
+   ],
+   [
+    "Çiçək yolu",
+    "\"İzlərlə gedirik.\""
+   ],
+   [
+    "İsinirik",
+    "\"Qanadlar\": qolları yelləyirik."
+   ]
+  ],
+  "teacher": "kəpənəyi göstərir, onun adından danışır, isinməni aparır.",
+  "child": "qanadlarını yelləyir, kəpənəklə gedir.",
+  "notes": "İsinmə: qolları qanad kimi yavaş-yavaş yelləyirik, barmaq uclarında qalxıb enirik, çiyinləri çevirir, dərindən nəfəs alırıq."
+ },
+ "concept": {
+  "title": "Üç yeriş",
+  "sub": "Barmaq, daban, yan addım.",
+  "visual": [
+   [
+    "footprints",
+    "Barmaq"
+   ],
+   [
+    "foot",
+    "Daban"
+   ],
+   [
+    "left_right_arrow",
+    "Yan addım"
+   ],
+   [
+    "tulip",
+    "Çiçək"
+   ]
+  ],
+  "facts": [
+   "Bədən düz, baxış irəli",
+   "Qollar sərbəst yellənir"
+  ],
+  "teacher": "hər yerişi göstərir, sözünü deyir.",
+  "child": "yerişi təkrar edir.",
+  "notes": "Müəllim: \"Barmaq uclarında — kəpənək kimi yüngül. Dabanda — barmaqlar yuxarı. Yan addım — ayaqları bir-birinə toxundurmadan.\" Hər yerişi 5 addım edirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kəpənək necə gedir?",
+    "butterfly"
+   ],
+   [
+    "Barmaq uclarında nə olur?",
+    "footprints"
+   ],
+   [
+    "Yan addım hara gedir?",
+    "left_right_arrow"
+   ],
+   [
+    "Yolun sonunda nə var?",
+    "tulip"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yüngül. 2) Boy uzanır. 3) Sağa, sola. 4) Çiçək."
+ },
+ "more": {
+  "title": "Lalə qaydaları",
+  "sub": "Yerişin üç sirri.",
+  "cols": [
+   [
+    "person_standing",
+    "Duruş",
+    "Düz bədən."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "İrəli."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Qollar",
+    "Sərbəst yelləyir."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydaları təkrar edir.",
+  "notes": "Yeriş məsafəsi 6–8 m. Uşaqlar arasında 2 m aralıq: kimsə yıxılsa, toqquşma olmur."
+ },
+ "life": {
+  "title": "Mağazada çiçək",
+  "sub": "Çiçəyi harada alırıq?",
+  "items": [
+   [
+    "shopping_bags",
+    "Mağaza"
+   ],
+   [
+    "bouquet",
+    "Buket"
+   ],
+   [
+    "tulip",
+    "Lalə"
+   ],
+   [
+    "sunflower",
+    "Günəbaxan"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Çiçəyi harada alırıq?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: çiçəyi qoparmırıq, bağda baxırıq, mağazada alırıq."
+ },
+ "task1": {
+  "title": "Barmaq uclarında!",
+  "sub": "İzlərlə yüngül yeriş.",
+  "corner": "butterfly",
+  "cards": [
+   [
+    "footprints",
+    "Barmaq",
+    "Barmaq uclarında."
+   ],
+   [
+    "foot",
+    "Daban",
+    "Dabanda yeri."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "izləri göstərir, hər yerişi nümayiş etdirir.",
+  "child": "izlərlə barmaq və dabanda gedir.",
+  "notes": "Hər yerişdə 5 addım, yenə təkrar. Yoruldumsa, dayanıb dincəlirəm."
+ },
+ "task2": {
+  "title": "Yan addım!",
+  "sub": "Konuslar arasında.",
+  "cards": [
+   [
+    "cone",
+    "Konus",
+    "Yanında dayan."
+   ],
+   [
+    "left_right_arrow",
+    "Yan addım",
+    "Sağa, sonra sola."
+   ],
+   [
+    "tulip",
+    "Çiçək",
+    "Çiçək götür."
+   ]
+  ],
+  "teacher": "konusları düzür, yan addımı göstərir.",
+  "child": "konusların yanından yan addımla gedib çiçək götürür.",
+  "notes": "Çiçək kartları konusun yanındadır. Yan addımda ayaqlar çarpazlanmır."
+ },
+ "game": {
+  "title": "Oyun: \"Çiçək yolu\"",
+  "sub": "Yeriş · 4 dəqiqə",
+  "scene": [
+   "butterfly",
+   "tulip",
+   "footprints",
+   "sunflower"
+  ],
+  "caption": "İzlər — çiçək yolu",
+  "steps": [
+   [
+    "Yola çıxırıq",
+    "İzlərlə barmaq uclarında."
+   ],
+   [
+    "Dabanda keçirik",
+    "Daşlı yer."
+   ],
+   [
+    "Çiçəyə çatdıq",
+    "Yan addımla çiçəyə."
+   ]
+  ],
+  "rule": "qaçmırıq, izlərdən kənara çıxmırıq.",
+  "teacher": "Lalə olub \"çiçəyə doğru\" deyir.",
+  "child": "yolu keçir, çiçəyi götürüb sayır.",
+  "notes": "Hər uşaq 2 çiçək yığır. Sonda birlikdə 5-ə qədər sayırıq. Oyun 2 dəfə təkrarlanır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Barmaqda getdik",
+    "footprints"
+   ],
+   [
+    "Dabanda getdik",
+    "foot"
+   ],
+   [
+    "Yan addım etdik",
+    "left_right_arrow"
+   ],
+   [
+    "Çiçək yığdıq",
+    "tulip"
+   ]
+  ],
+  "question": "Hansı yeriş daha çox xoşuna gəldi?",
+  "teacher": "hər fikri göstərir.",
+  "child": "hərəkətlə göstərir.",
+  "notes": "Sakitləşmə: \"Kəpənək çiçəkdə oturur\" — uşaqlar yerdə oturur, qollar qanad kimi yavaş enir, dərin nəfəs (30 san.)."
+ },
+ "final": {
+  "line1": "Sən yüngül",
+  "line2": "kəpənəksən!",
+  "chant": "\"Barmaq, daban, yan — çiçəyə çatdıq!\"",
+  "hero": "butterfly",
+  "row": [
+   "tulip",
+   "footprints",
+   "clapping_hands"
+  ],
+  "notes": "Lalə: \"Çiçəklər çox sevindi! Sabah yenə gəlirəm.\""
+ }
+}

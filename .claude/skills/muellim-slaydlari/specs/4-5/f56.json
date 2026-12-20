@@ -1,0 +1,299 @@
+{
+ "n": 56,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Sütunla, cərgə ilə və dairədə düzülmə",
+ "slug": "f56-sutun-cerge-daire-duzulme-4-5-yas",
+ "cover": {
+  "line1": "Ördək Çıpıq",
+  "line2": "gəmiləri düzür!",
+  "size": 36,
+  "sub": "Limanda gəmilər sıraya düzülür.",
+  "icons": [
+   "duck",
+   "motor_boat",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "kids_in_line",
+   "kids_in_circle",
+   "small_flag",
+   "whistle"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "duck",
+   "light_bulb",
+   "kids_in_line",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çıpıq limanda"
+   ],
+   [
+    "İsinmə: \"Gəmilər\"",
+    "Sütun, cərgə, dairə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Sütunla düzülmə",
+    "Cərgə və dairə",
+    "Oyun: \"Gəmilər limana\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq siqnalla sütuna, cərgəyə və dairəyə düzülür, qonşu ilə məsafə saxlayır, sağa və sola dönür; sıra ilə hərəkət etməyi öyrənir.",
+  "materials": "oyuncaq ördək, kiçik bayraqlar, 12 konus, ip (dairə üçün), fit, şəkilli kartlar (sütun, cərgə, dairə).",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Dairə üçün yerə ip və ya kiçik konuslar düzülür. Uşaqlar arası 50 sm-dir (qolu uzadılan məsafə). Siqnallar qısa və aydın olur."
+ },
+ "motivation": {
+  "title": "Çıpıq gəmiləri düzür!",
+  "sub": "Limanda hər gəmi öz yerində olmalıdır.",
+  "scene": [
+   "duck",
+   "motor_boat",
+   "small_flag"
+  ],
+  "bubble": "Qaq-qaq! Gəmilər sıraya düzülsün!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Çıpıq: \"Qaq, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Gəmilər qarışıb, düzmək lazımdır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Gəmilər\": qolları yelləyib üzürük."
+   ]
+  ],
+  "teacher": "ördəyi göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Çıpığa salam verir, gəmi kimi isinir.",
+  "notes": "İsinmə \"Gəmilər\": yerində yüngül yellənirik, \"üzərək\" bir-birimizin arxasınca gəzirik, \"siqnal\" — fit, dayanırıq."
+ },
+ "concept": {
+  "title": "Sütun, cərgə, dairə",
+  "sub": "Hər düzülüşün öz adı var.",
+  "visual": [
+   [
+    "kids_in_line",
+    "Sütun: biri-birinin arxasında"
+   ],
+   [
+    "people_holding_hands",
+    "Cərgə: yan-yana"
+   ],
+   [
+    "kids_in_circle",
+    "Dairə"
+   ],
+   [
+    "whistle",
+    "Fit — siqnal"
+   ]
+  ],
+  "facts": [
+   "Qonşuya toxunmuruq",
+   "Siqnala diqqətlə qulaq asırıq"
+  ],
+  "teacher": "uşaqlarla hər düzülüşü göstərir.",
+  "child": "müəllimin göstərdiyi kimi düzülür.",
+  "notes": "Müəllim: \"Sütun — mən başdayam, siz arxamca. Cərgə — yan-yana, qol uzaqlığında. Dairə — hamı ortaya baxır.\" Hər düzülüşdə sayırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Çıpıq kimdir?",
+    "duck"
+   ],
+   [
+    "Sütunda necə dururuq?",
+    "kids_in_line"
+   ],
+   [
+    "Dairədə hara baxırıq?",
+    "kids_in_circle"
+   ],
+   [
+    "Fit nə deməkdir?",
+    "whistle"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Ördək. 2) Biri-birinin arxasında. 3) Ortaya. 4) Diqqət, düzülün."
+ },
+ "more": {
+  "title": "Düzülmə qaydaları",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "people_holding_hands",
+    "Məsafə",
+    "Qol uzaqlığı."
+   ],
+   [
+    "ear",
+    "Siqnal",
+    "Diqqətlə dinlə."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "Öndəkinin kürəyinə."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, birlikdə düzülür.",
+  "child": "məsafə saxlayır, siqnalı dinləyir.",
+  "notes": "Düzülməni yavaş-yavaş tətbiq edirik: əvvəl 6 uşaq, sonra hamı. Sağ-sol qarışdıran uşağa qırmızı lent (sağ əl) taxıla bilər."
+ },
+ "life": {
+  "title": "Növbə harada olur?",
+  "sub": "Hər yerdə sıra gözləyirik.",
+  "items": [
+   [
+    "school",
+    "Bağça"
+   ],
+   [
+    "bus_stop",
+    "Dayanacaq"
+   ],
+   [
+    "shopping_cart",
+    "Mağaza"
+   ],
+   [
+    "bus",
+    "Avtobus"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Burada sıra ilə nə edirik?\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Tərbiyəvi an: sıra gözləyirik, itələmirik, bir-birimizi gözləyirik."
+ },
+ "task1": {
+  "title": "Sütunla düzülmə!",
+  "sub": "Çıpığın arxasına keç.",
+  "corner": "duck",
+  "cards": [
+   [
+    "kids_in_line",
+    "Sütun",
+    "Ardıcıl dur."
+   ],
+   [
+    "whistle",
+    "Fit",
+    "Siqnalı dinlə."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "sütunun başında durur, siqnal verir.",
+  "child": "siqnalla sütuna düzülür, öndəkinə toxunmur.",
+  "notes": "Əvvəlcə kiçik qrup düzülür, sonra hamı. Sütunda irəli yeriyirik, sonra dayanıb dönürük. Hər düzülüş 2 dəfə təkrarlanır."
+ },
+ "task2": {
+  "title": "Cərgə və dairə!",
+  "sub": "Qol uzaqlığında dayan.",
+  "cards": [
+   [
+    "people_holding_hands",
+    "Cərgə",
+    "Yan-yana dur."
+   ],
+   [
+    "kids_in_circle",
+    "Dairə",
+    "Konusların ətrafında."
+   ],
+   [
+    "small_flag",
+    "Bayraq",
+    "Siqnalda bayraq qaldır."
+   ]
+  ],
+  "teacher": "konusları dairə şəklində qoyur, siqnal verir.",
+  "child": "cərgəyə, sonra dairəyə düzülür.",
+  "notes": "Konuslar dairə üçün işarədir. Hər uşaq bir konusun yanında dayanır. Müəllim dairənin mərkəzində durur. Sayma: \"1, 2, 3...\" — uşaqlar sayını deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Gəmilər limana\"",
+  "sub": "Düzülmə · 4–5 dəqiqə",
+  "scene": [
+   "duck",
+   "motor_boat",
+   "kids_in_line",
+   "small_flag"
+  ],
+  "caption": "Konuslar — liman, bayraq — işarə",
+  "steps": [
+   [
+    "Gəmilər üzür",
+    "Sərbəst hərəkət edirik."
+   ],
+   [
+    "\"Liman!\"",
+    "Fit çalanda sütuna düzül."
+   ],
+   [
+    "Növbəti siqnal",
+    "Cərgə və ya dairə."
+   ]
+  ],
+  "rule": "itələmirik, siqnalı gözləyirik.",
+  "teacher": "kapitan olur, siqnal verir.",
+  "child": "gəmi kimi hərəkət edir, siqnalda düzülür.",
+  "notes": "Siqnalları dəyişirik: bir fit — sütun, iki fit — cərgə, uzun fit — dairə. Oyunu 4–5 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sütuna düzüldük",
+    "kids_in_line"
+   ],
+   [
+    "Cərgəyə düzüldük",
+    "people_holding_hands"
+   ],
+   [
+    "Dairə qurduq",
+    "kids_in_circle"
+   ],
+   [
+    "Siqnala baxdıq",
+    "whistle"
+   ]
+  ],
+  "question": "Hansı düzülüş daha asan idi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, düzülüşü göstərir.",
+  "notes": "Sakitləşdirmə: \"Gəmilər limanda\" — uşaqlar dairədə sakitcə yürüş edir, sonra dayanır, əlləri yuxarı qaldırıb endirir, burundan nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən nizamlı",
+  "line2": "gəmisən!",
+  "chant": "\"Sütun, cərgə, dairə — mən sırada!\"",
+  "hero": "duck",
+  "row": [
+   "motor_boat",
+   "kids_in_line",
+   "clapping_hands"
+  ],
+  "notes": "Çıpıq: \"Gəmilərim limanda sıralandı! Sağ olun, uşaqlar.\""
+ }
+}

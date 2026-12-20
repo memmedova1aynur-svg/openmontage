@@ -1,0 +1,304 @@
+{
+ "n": 20,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "3–4 əşyanın müqayisəsi",
+ "slug": "r20-3-4-esyanin-muqayisesi-4-5-yas",
+ "cover": {
+  "line1": "Üç–dörd",
+  "line2": "əşya",
+  "size": 48,
+  "sub": "Ağ ayı Ağbaş şərfləri düzür!",
+  "icons": [
+   "polar_bear",
+   "scarf",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowman",
+   "winter_hat",
+   "gloves",
+   "snowflake"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "polar_bear",
+   "light_bulb",
+   "scarf",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağbaşın şərfləri"
+   ],
+   [
+    "Üç şərfi müqayisə",
+    "Dörd qarı müqayisə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Uzundan qısaya düz",
+    "Böyükdən kiçiyə düz",
+    "Oyun: \"Qar adamlarının sırası\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3–4 əşyanı uzunluğuna və ölçüsünə görə müqayisə edir; \"ən uzun\", \"ən qısa\", \"ən böyük\", \"ən kiçik\" sözlərini işlədir; əşyaları ardıcıl düzür.",
+  "materials": "oyuncaq ağ ayı, uzunluğu fərqli 3 şərf, fərqli ölçülü 4 qar adamı (kağızdan), 4 papaq, ölçü sırası lentləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Hər müqayisədə əşyaları eyni xətdən başlayıb yan-yana qoyuruq. Söz + hərəkət: ən uzun — qollar geniş, ən qısa — barmaqlar yaxın. Təhlükəsizlik: şərfi boyuna dolamırıq; oyunda itələmirik."
+ },
+ "motivation": {
+  "title": "Ağ ayı Ağbaş gəldi!",
+  "sub": "Qışda şərflər lazımdır.",
+  "scene": [
+   "polar_bear",
+   "scarf",
+   "snowflake"
+  ],
+  "bubble": "Hansı şərf ən uzundur?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağbaş!\""
+   ],
+   [
+    "Şərflərə baxırıq",
+    "Üç şərf fərqli uzunluqdadır."
+   ],
+   [
+    "Müqayisə edirik",
+    "\"Ən uzun hansıdır?\""
+   ]
+  ],
+  "teacher": "ayını göstərir, üç şərfi yan-yana qoyur.",
+  "child": "şərflərə baxır, uzunu və qısanı göstərir.",
+  "notes": "Müəllim: \"Ağbaşın üç şərfi var. Hamısı eyni deyil. Bir-bir müqayisə edək.\""
+ },
+ "concept": {
+  "title": "Üç şərfi müqayisə edək",
+  "sub": "Eyni xəttdən başlayırıq.",
+  "corner": "polar_bear",
+  "visual": [
+   [
+    "scarf",
+    "Ən uzun"
+   ],
+   [
+    "scarf",
+    "Orta"
+   ],
+   [
+    "scarf",
+    "Ən qısa"
+   ],
+   [
+    "polar_bear",
+    "Ağbaş"
+   ]
+  ],
+  "facts": [
+   "Uzun — qısadan uzundur",
+   "Üç əşyanın ən uzunu, ən qısası var"
+  ],
+  "teacher": "üç şərfi eyni xətdən başladıb yan-yana qoyur.",
+  "child": "şərfləri göstərir, \"uzun\", \"qısa\" deyir.",
+  "notes": "Əsas sözlər: ƏN UZUN, ƏN QISA, ORTA. Şərflər fərqli uzunluqda olsun (məsələn, uzun, orta, qısa). Uşaq barmaqla ucları göstərir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ən uzun şərf hansıdır?",
+    "scarf"
+   ],
+   [
+    "Ən qısa şərf hansıdır?",
+    "scarf"
+   ],
+   [
+    "Hansı qar adamı ən böyükdür?",
+    "snowman"
+   ],
+   [
+    "Hansı papaq ən kiçikdir?",
+    "winter_hat"
+   ]
+  ],
+  "teacher": "əşyaları göstərib soruşur.",
+  "child": "əşyanı göstərir, cavab verir.",
+  "notes": "Cavablar müəllimin düzdüyü əşyalara görədir: uzun şərf, qısa şərf, böyük qar adamı, kiçik papaq."
+ },
+ "more": {
+  "title": "Dörd qar adamı",
+  "sub": "Böyükdən kiçiyə.",
+  "cols": [
+   [
+    "snowman",
+    "Ən böyük",
+    "Hamıdan hündür."
+   ],
+   [
+    "snowman",
+    "Orta",
+    "Böyükdən kiçik."
+   ],
+   [
+    "snowman",
+    "Kiçik",
+    "Ortadan kiçik."
+   ]
+  ],
+  "teacher": "dörd qar adamını ölçülərinə görə düzür.",
+  "child": "sıranı deyir, göstərir.",
+  "notes": "Dörd qar adamı: ən böyük, orta, kiçik, ən kiçik. Slaydda üç göstərilir, dördüncünü müəllim əlavə edir. Sıra: böyükdən kiçiyə."
+ },
+ "life": {
+  "title": "Qışda nələr var?",
+  "sub": "Müqayisə edirik.",
+  "items": [
+   [
+    "winter_hat",
+    "Papaq"
+   ],
+   [
+    "gloves",
+    "Əlcək"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ],
+   [
+    "coat",
+    "Palto"
+   ]
+  ],
+  "teacher": "dörd qış paltarını göstərib soruşur: \"Hansı daha uzundur?\"",
+  "child": "paltarları müqayisə edir.",
+  "notes": "Cavablar real paltarlara görədir; palto şərfdən uzundur, əlcək papaqdan kiçikdir. Dörd əşya seçin."
+ },
+ "task1": {
+  "title": "Uzundan qısaya düz",
+  "sub": "Şərfləri düz.",
+  "corner": "polar_bear",
+  "cards": [
+   [
+    "scarf",
+    "Ən uzun",
+    "Birinci qoy."
+   ],
+   [
+    "scarf",
+    "Orta",
+    "İkinci qoy."
+   ],
+   [
+    "scarf",
+    "Ən qısa",
+    "Üçüncü qoy."
+   ]
+  ],
+  "teacher": "qarışıq şərfləri verir: \"Uzundan qısaya düz.\"",
+  "child": "şərfləri düzür, ən uzunu və qısanı göstərir.",
+  "notes": "Cavab sırası: ən uzun, orta, ən qısa. Uşaq səhv edəndə ucları eyni xəttə gətirib yenidən müqayisə edin."
+ },
+ "task2": {
+  "title": "Böyükdən kiçiyə düz",
+  "sub": "Qar adamları.",
+  "cards": [
+   [
+    "snowman",
+    "Ən böyük",
+    "Əvvəl qoy."
+   ],
+   [
+    "snowman",
+    "Kiçik",
+    "Sonra qoy."
+   ],
+   [
+    "snowman",
+    "Ən kiçik",
+    "Axırda qoy."
+   ]
+  ],
+  "teacher": "dörd qar adamı verir.",
+  "child": "ölçüsünə görə düzür, deyir.",
+  "notes": "Dörd qar adamı verilir, slaydda üçü göstərilib. Sıra: böyükdən kiçiyə. Hər uşaq bir sırada qoyur."
+ },
+ "game": {
+  "title": "Oyun: \"Qar adamlarının sırası\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "polar_bear",
+   "snowman",
+   "snowflake",
+   "child"
+  ],
+  "caption": "Uşaqlar — qar adamları",
+  "steps": [
+   [
+    "Sıraya düzülürük",
+    "Dörd uşaq boyuna görə düzülür."
+   ],
+   [
+    "\"Ən hündür!\"",
+    "Ən hündür uşaq qolunu qaldırır."
+   ],
+   [
+    "\"Ən alçaq!\"",
+    "Ən alçaq uşaq çömbəlir."
+   ]
+  ],
+  "rule": "yerimizi yavaş dəyişirik, itələmirik.",
+  "teacher": "komanda verir, soruşur: \"Kim ən hündürdür?\"",
+  "child": "sıraya düzülür, uşaqları müqayisə edir.",
+  "notes": "Dörd uşaq seçin, 3 dəfə təkrar edin, uşaqların yerini dəyişin. Uşaqlar bir-birinə gülməsin, yalnız ölçünü müqayisə etsin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Üç şərfi müqayisə etdik",
+    "scarf",
+    "polar_bear"
+   ],
+   [
+    "Dörd qar adamını düzdük",
+    "snowman",
+    "snowflake"
+   ],
+   [
+    "Ən uzun, ən qısa",
+    "scarf",
+    "gloves"
+   ],
+   [
+    "Boyla düzüldük",
+    "child",
+    "snowman"
+   ]
+  ],
+  "question": "Üç şərfin ən uzunu hansıdır?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, şərfi göstərir.",
+  "notes": "Cavab müəllimin düzdüyü ən uzun şərfdir. Valideynlərə: evdə üç-dörd əşyanı uzunluğuna görə düzdürsünlər."
+ },
+ "final": {
+  "line1": "Üç–dörd əşyanı",
+  "line2": "müqayisə edirəm!",
+  "chant": "\"Ən uzun, ən qısa — hamısı yerli-yerində!\"",
+  "hero": "polar_bear",
+  "row": [
+   "scarf",
+   "snowman",
+   "winter_hat"
+  ],
+  "notes": "Ağ ayı Ağbaş deyir: \"Sağ olun! Şərflərim indi səliqəlidir.\""
+ }
+}

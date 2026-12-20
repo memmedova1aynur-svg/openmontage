@@ -1,0 +1,301 @@
+{
+ "n": 5,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Xoruz\" nağılı (Azərbaycan xalq nağılı)",
+ "slug": "b05-xoruz-xalq-nagili-4-5-yas",
+ "cover": {
+  "line1": "\"Xoruz\"",
+  "line2": "nağılı",
+  "size": 44,
+  "sub": "Azərbaycan xalq nağılı · Xoruz Ələmdarla tanış olaq!",
+  "icons": [
+   "rooster",
+   "open_book",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "chicken",
+   "baby_chick",
+   "egg",
+   "wheat_ears"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rooster",
+   "open_book",
+   "chicken_coop",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xoruz səhər banlayır"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Xoruz necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Quşun hissələri",
+    "Quş ailəsi",
+    "Oyun: \"Xoruz banlayır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq xalq nağılını dinləyib qəhrəmanı adlandırır; xoruzun xarici görünüşünü (tac, quyruq, qanad) təsvir edir; ev quşlarını (xoruz, toyuq, cücə) ayırır, onların qayğısına qalmağı deyir.",
+  "materials": "\"Xoruz\" xalq nağılı olan kitab, oyuncaq xoruz, xoruz, toyuq, cücə şəkilləri, lələk, buğda dənləri (müəllim əlində), kartondan yuva.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Nağılı kitabdan ifadəli oxuyun; süjeti burada uydurmayın, kitabdakı hadisələrə görə yoxlayın. Sözlük işi: xoruz, tac, quyruq, banlamaq. Həftənin teması: \"Heyvanlar aləmi\", \"Heyvanları qoruyaq\". Təhlükəsizlik: quşlara əl vurduqdan sonra əl yuyuruq."
+ },
+ "motivation": {
+  "title": "Xoruz Ələmdar banlayır",
+  "sub": "Səhər açıldı!",
+  "scene": [
+   "rooster",
+   "sunrise",
+   "sparkles"
+  ],
+  "bubble": "Qu-qu-qu-qu! Oyanın!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Sabahın xeyir, Ələmdar!\""
+   ],
+   [
+    "Xoruz banlayır",
+    "\"Qu-qu-qu-qu!\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, nağıla qulaq asaq!\""
+   ]
+  ],
+  "teacher": "oyuncaq xoruzu göstərir, onun səsi ilə banlayır.",
+  "child": "xoruzu salamlayır, \"qu-qu-qu-qu\" deyir.",
+  "notes": "Müəllim: \"Xoruz hər səhər kəndi oyadır. Onun haqqında xalq nağılı var. Gəlin, diqqətlə dinləyək, nə baş verdi?\""
+ },
+ "concept": {
+  "title": "Nağıl: \"Xoruz\"",
+  "sub": "Xalq nağılı. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "rooster",
+    "Xoruz"
+   ],
+   [
+    "chicken_coop",
+    "Quş evi"
+   ],
+   [
+    "wheat_ears",
+    "Dən"
+   ]
+  ],
+  "facts": [
+   "\"Xoruz\" xalq nağılıdır",
+   "Xoruz ev quşudur"
+  ],
+  "teacher": "nağılı kitabdan ifadəli oxuyur, səsini dəyişir.",
+  "child": "dinləyir, xoruz şəklini göstərir.",
+  "notes": "Nağılı 2 dəfə oxuyun: əvvəl dinləsinlər, sonra şəkillərlə. Hadisələri kitabdakı ardıcıllıqla xatırladın. Müəllim: \"Nağılda xoruza nə oldu?\" Uşaq öz sözləri ilə desin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağıl kim haqqındadır?",
+    "rooster"
+   ],
+   [
+    "Xoruz səhər nə edir?",
+    "sunrise"
+   ],
+   [
+    "Xoruz nə yeyir?",
+    "wheat_ears"
+   ],
+   [
+    "Xoruzun balası kimdir?",
+    "baby_chick"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, şəkli göstərir.",
+  "notes": "Cavablar: 1) Xoruz haqqında. 2) Banlayır, hamını oyadır. 3) Dən yeyir. 4) Cücə. Nağıldakı hadisəni uşaq kitabdan xatırlayıb deyir; müəllim kitabla yoxlayır."
+ },
+ "more": {
+  "title": "Xoruz necədir?",
+  "sub": "Gəlin, diqqətlə baxaq.",
+  "cols": [
+   [
+    "rooster",
+    "Qırmızı tac",
+    "Başında tacı var."
+   ],
+   [
+    "feather",
+    "Rəngli lələk",
+    "Quyruğu gözəldir."
+   ],
+   [
+    "wing",
+    "Qanad",
+    "Qanad çalır."
+   ]
+  ],
+  "teacher": "xoruzun hissələrini göstərir: \"Bu — tac.\"",
+  "child": "\"tac\", \"lələk\", \"qanad\" deyir.",
+  "notes": "Söz + jest: tac — əl başın üstündə; qanad — qollar yanda çalınır; banlamaq — \"qu-qu-qu\". Xoruz dən yeyir, səhər banlayır."
+ },
+ "life": {
+  "title": "Quş ailəsi",
+  "sub": "Ev quşları.",
+  "items": [
+   [
+    "rooster",
+    "Xoruz"
+   ],
+   [
+    "chicken",
+    "Toyuq"
+   ],
+   [
+    "baby_chick",
+    "Cücə"
+   ],
+   [
+    "egg",
+    "Yumurta"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Toyuq yumurta qoyur.\"",
+  "child": "şəkli adlandırır: \"Bu cücədir.\"",
+  "notes": "Həftənin teması: \"Heyvanlar aləmi\", \"Heyvanları qoruyaq\". Tərbiyəvi an: quşlara dən və su veririk, onları qorxutmuruq, qovmuruq."
+ },
+ "task1": {
+  "title": "Quşun hissələri",
+  "sub": "Kim nəyə baxır?",
+  "corner": "rooster",
+  "cards": [
+   [
+    "feather",
+    "Lələk",
+    "Yüngül və rəngarəng."
+   ],
+   [
+    "wing",
+    "Qanad",
+    "Quş qanadı ilə uçur."
+   ],
+   [
+    "wheat_ears",
+    "Dən",
+    "Xoruz dən yeyir."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Bu nədir?\"",
+  "child": "kartı xoruz şəklinin yanında düzür və adını deyir.",
+  "notes": "Əvvəl müəllim bir hissəni göstərir, sonra uşaq. Lələyi yoxlayın: təmiz və yumşaq olmalıdır, ağıza alınmır."
+ },
+ "task2": {
+  "title": "Ana, ata, bala",
+  "sub": "Quş ailəsini tanıyırıq.",
+  "corner": "chicken_coop",
+  "cards": [
+   [
+    "rooster",
+    "Xoruz",
+    "Ailənin atası."
+   ],
+   [
+    "chicken",
+    "Toyuq",
+    "Ailənin anası."
+   ],
+   [
+    "baby_chick",
+    "Cücə",
+    "Ailənin balası."
+   ]
+  ],
+  "teacher": "quş şəkillərini qarışıq qoyur: \"Kim kimdir?\"",
+  "child": "quşu seçib \"Bu — toyuq, ana\" deyir.",
+  "notes": "Uşaq xoruzu və toyuğu ayırır: tac və quyruq fərqinə diqqət çəkin. Sonra cücəni ailəyə qoşur."
+ },
+ "game": {
+  "title": "Oyun: \"Xoruz banlayır\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "rooster",
+   "chicken",
+   "baby_chick",
+   "nest_with_eggs"
+  ],
+  "caption": "Uşaqlar — cücələr",
+  "steps": [
+   [
+    "\"Qu-qu-qu-qu!\"",
+    "Cücələr yuvadan qalxır."
+   ],
+   [
+    "\"Dən səpildi!\"",
+    "Çömbəlib dən yeyirik."
+   ],
+   [
+    "\"Şahin gəldi!\"",
+    "Yuvada gizlənib otururuq."
+   ]
+  ],
+  "rule": "qaçmırıq, yuvadan çıxanda yavaş gedirik.",
+  "teacher": "xoruz rolunda banlayır və komanda verir.",
+  "child": "siqnala görə hərəkət edir.",
+  "notes": "3 dəfə təkrar edin. Yuvalar yerdə kartondan olsun. Çömbələndə yavaş oturun. Sonda Ələmdar deyir: \"Hamınız mənim cücələrimsiniz, sağ olun!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Xoruz\" nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Xoruz tacı və quyruğu ilə tanınır",
+    "rooster"
+   ],
+   [
+    "Toyuq, xoruz, cücə bir ailədir",
+    "chicken",
+    "baby_chick"
+   ],
+   [
+    "Quşlara qayğı göstəririk",
+    "wheat_ears"
+   ]
+  ],
+  "question": "Nağıl kim haqqında idi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, xoruzu əlləri ilə göstərir.",
+  "notes": "Refleksiya: \"Xoruz bizə nə verir? Quşlara necə baxırıq?\" Valideynlərə: nağılı evdə uşaqla birlikdə xatırlasınlar, kənddə və ya şəkildə ev quşlarına baxsınlar."
+ },
+ "final": {
+  "line1": "Səhər kimi",
+  "line2": "oyaq ol!",
+  "chant": "\"Xoruz banladı, səhər açıldı, hamı oyandı!\"",
+  "hero": "rooster",
+  "row": [
+   "chicken",
+   "baby_chick",
+   "clapping_hands"
+  ],
+  "notes": "Ələmdar uşaqlara təşəkkür edir: \"Nağılı çox yaxşı dinlədiniz! Sağ olun!\""
+ }
+}

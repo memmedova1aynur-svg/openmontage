@@ -1,0 +1,301 @@
+{
+ "n": 25,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Oyuncaqlarım\" (rəsm)",
+ "slug": "t25-oyuncaqlarim-resm-4-5-yas",
+ "cover": {
+  "line1": "Oyuncaqlarım",
+  "line2": "(rəsm)",
+  "size": 44,
+  "sub": "Ayıcıq Mişa oyuncaq qutusunu itirib!",
+  "icons": [
+   "teddy_bear",
+   "beach_ball",
+   "toy_car",
+   "girl"
+  ],
+  "row": [
+   "toy_cube",
+   "rocking_horse",
+   "balloon",
+   "doll"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "crayon",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq Mişanın oyuncaqları"
+   ],
+   [
+    "Oyuncaqlar necə çəkilir?",
+    "Forma: dairə, kvadrat",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Topu çək",
+    "Sevdiyin oyuncağı çək",
+    "Oyun: \"Mişanın qutusu\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq oyuncağı sadə fiqurlardan (dairə, kvadrat, üçbucaq) çəkir; fiqurun içini rəngləyir; \"top\", \"kub\", \"dairə\", \"oyuncaq\" sözlərini işlədir; 2–3 oyuncaq çəkib sayır.",
+  "materials": "albom vərəqləri, karandaşlar, rəngli fırçalar və guaş, su qabı, salfet; oyuncaq ayıcıq, top, kub, piramida, kiçik maşın, oyuncaq qutusu.",
+  "notes": "Həftənin mövzusu: «Aylar və həftələr / «Mən də mən də»». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Oyuncaqları əvvəlcədən masaya düzün: uşaq gözü ilə görüb çəksin. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Mişa oyuncaqlarını axtarır",
+  "sub": "Qutu boşdur!",
+  "scene": [
+   "teddy_bear",
+   "toy_cube",
+   "sparkles"
+  ],
+  "bubble": "Mən Ayıcıq Mişayam. Oyuncaqlarım yoxa çıxıb! Mənə çəkib verərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Mişaya əl yelləyirik."
+   ],
+   [
+    "Qutu boşdur",
+    "Mişa kədərlidir."
+   ],
+   [
+    "Çəkib verək!",
+    "Oyuncaq çəkəcəyik."
+   ]
+  ],
+  "teacher": "boş oyuncaq qutusunu və ayıcığı göstərir.",
+  "child": "Mişaya baxır, \"çəkək\" deyir.",
+  "notes": "Müəllim: \"Mişanın oyuncaqları kimi sizin də sevimli oyuncaqlarınız var. Nə oyuncağınız var?\""
+ },
+ "concept": {
+  "title": "Oyuncaq hansı formadadır?",
+  "sub": "Top, kub, piramida.",
+  "visual": [
+   [
+    "beach_ball",
+    "Top — dairə"
+   ],
+   [
+    "toy_cube",
+    "Kub — kvadrat"
+   ],
+   [
+    "toy_pyramid",
+    "Piramida — üçbucaq"
+   ],
+   [
+    "toy_car",
+    "Maşın"
+   ]
+  ],
+  "facts": [
+   "Top dəyirmidir, küncü yoxdur",
+   "Kvadratın dörd küncü var"
+  ],
+  "teacher": "topu, kubu və piramidanı göstərir.",
+  "child": "göstərir: \"top\", \"kub\".",
+  "notes": "Əsas sözlər: OYUNCAQ, TOP, KUB, DAİRƏ, KVADRAT. Hər oyuncağı əlinə verin, uşaq əli ilə forma çəksin.",
+  "corner": "teddy_bear"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "beach_ball"
+   ],
+   [
+    "Top hansı formadadır?",
+    "blue_circle"
+   ],
+   [
+    "Kubun neçə küncü var?",
+    "toy_cube"
+   ],
+   [
+    "Mişa nə axtarır?",
+    "teddy_bear"
+   ]
+  ],
+  "teacher": "oyuncaqları göstərib soruşur.",
+  "child": "2–3 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Top. 2) Dairə, dəyirmi. 3) Dörd (kvadratın küncləri). 4) Oyuncaqlarını."
+ },
+ "more": {
+  "title": "Topu necə çəkirik?",
+  "sub": "Dairə → rəng → naxış.",
+  "cols": [
+   [
+    "blue_circle",
+    "1. Dairə",
+    "Havada, sonra vərəqdə."
+   ],
+   [
+    "crayon",
+    "2. Rəng",
+    "Heç yer ağ qalmasın."
+   ],
+   [
+    "sparkles",
+    "3. Naxış",
+    "Zolaq və ya xal."
+   ]
+  ],
+  "teacher": "lövhədə dairə çəkir, rəngləyir, naxış qoyur.",
+  "child": "barmağı ilə havada dairə çəkir.",
+  "notes": "\"Dairə qapanmalıdır — qapı kimi.\" Əli dairə üzrə yavaş döndürün."
+ },
+ "life": {
+  "title": "Daha hansı oyuncaqlar var?",
+  "sub": "Qutuda nələr var?",
+  "items": [
+   [
+    "doll",
+    "Kukla"
+   ],
+   [
+    "rocking_horse",
+    "At"
+   ],
+   [
+    "toy_train",
+    "Qatar"
+   ],
+   [
+    "balloon",
+    "Şar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qatar relslə gedir.\"",
+  "child": "adını deyir, sevdiyini göstərir.",
+  "notes": "Soruşun: \"Evdə hansı oyuncağın var?\" Hər uşaq bir cümlə desin."
+ },
+ "task1": {
+  "title": "Topu çək",
+  "sub": "Dairə çəkirik, rəngləyirik.",
+  "corner": "beach_ball",
+  "cards": [
+   [
+    "crayon",
+    "Karandaş tut",
+    "Üç barmaqla."
+   ],
+   [
+    "blue_circle",
+    "Dairə çək",
+    "Böyük və dəyirmi."
+   ],
+   [
+    "sparkles",
+    "Naxış qoy",
+    "Zolaq və xal."
+   ]
+  ],
+  "teacher": "vərəqdə bir top çəkib göstərir.",
+  "child": "böyük dairə çəkir, rəngləyir.",
+  "notes": "Dairə qapanmasa, qorxmayın: \"Yenə cəhd edək.\" Rəngləmə bir istiqamətdə olsun."
+ },
+ "task2": {
+  "title": "Sevdiyin oyuncağı çək",
+  "sub": "Maşın, kub, kukla...",
+  "cards": [
+   [
+    "toy_car",
+    "Oyuncağı seç",
+    "Masadan götür."
+   ],
+   [
+    "paintbrush",
+    "Çək",
+    "Fiqurlardan."
+   ],
+   [
+    "teddy_bear",
+    "Mişaya ver",
+    "Qutu dolsun!"
+   ]
+  ],
+  "teacher": "nümunələri göstərir, rəngləri paylayır.",
+  "child": "2–3 oyuncaq çəkir, sayır.",
+  "notes": "Maşın = düzbucaqlı + 2 dairə. Kim bacarırsa, oyuncağın adını yazı ilə yox, şifahi desin."
+ },
+ "game": {
+  "title": "Oyun: \"Mişanın qutusu\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "beach_ball",
+   "toy_cube",
+   "basket"
+  ],
+  "caption": "İki qutu: dairə və kvadrat",
+  "steps": [
+   [
+    "\"Mişa deyir: top!\"",
+    "Dairə qutusuna gedirik."
+   ],
+   [
+    "\"Mişa deyir: kub!\"",
+    "Kvadrat qutusuna gedirik."
+   ],
+   [
+    "\"Qutuya qoy\"",
+    "Oyuncağı qutuya qoyuruq."
+   ]
+  ],
+  "rule": "yalnız sürətli yerimək — qaçmırıq.",
+  "teacher": "oyuncaqları və iki qutunu hazırlayır.",
+  "child": "oyuncağı götürür, düzgün qutuya qoyur.",
+  "notes": "Sonda sayın: \"Dairə qutusunda nə qədər oyuncaq var?\" Yaxşı gedərsə, \"üçbucaq\" də əlavə edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Oyuncaqlar müxtəlif formadadır",
+    "toy_cube"
+   ],
+   [
+    "Top — dairədir",
+    "beach_ball"
+   ],
+   [
+    "Oyuncağımı çəkdim",
+    "crayon"
+   ],
+   [
+    "Oyuncaqları yığmaq lazımdır",
+    "basket"
+   ]
+  ],
+  "question": "Sən hansı oyuncağı çəkdin?",
+  "teacher": "rəsmləri sərgiyə asır.",
+  "child": "rəsmini göstərir, oyuncağın adını deyir.",
+  "notes": "Sərgi: \"Oyuncaq dünyası\". Mişa hər rəsmə \"sağ ol\" deyir."
+ },
+ "final": {
+  "line1": "Dairə, kvadrat —",
+  "line2": "oyuncaq hazır!",
+  "chant": "\"Top yuvarlaq, kub dördkünc, oyuncaq çox — oynayaq bir az!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "beach_ball",
+   "crayon",
+   "clapping_hands"
+  ],
+  "notes": "Ayıcıq Mişa: \"Oyuncaqlarım tapıldı, sağ olun!\""
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "n": 66,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Dovşan mağazaya qaçır",
+ "slug": "f66-dovsan-magazaya-qacir-4-5-yas",
+ "cover": {
+  "line1": "Dovşan Boz",
+  "line2": "mağazaya qaçır!",
+  "size": 36,
+  "sub": "Qısa qaçış, dayanma, dönmə!",
+  "icons": [
+   "rabbit",
+   "shopping_cart",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "running_shoe",
+   "cone",
+   "basket",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan gəlir"
+   ],
+   [
+    "İsinmə: \"Dovşan hopu\"",
+    "Yüngül qaçış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Düz xətt üzrə qaçış",
+    "Konuslar arası",
+    "Oyun: \"Mağazaya tələsirik\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 10–15 m yüngül qaçır, siqnalda dayanır, konuslardan yan keçir; \"qaç, dayan, dön\" sözlərini bilir.",
+  "materials": "oyuncaq dovşan, 6 konus, 2 səbət, hər uşağa şəkilli alış-veriş kartı, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Meydança 12–15 m, divara 3 m qalır; uşaqlar 2–3 nəfərlik qrupla qaçır; ayaqqabı bağlıdır."
+ },
+ "motivation": {
+  "title": "Boz mağazaya tələsir!",
+  "sub": "Dovşan tez qaçır.",
+  "scene": [
+   "rabbit",
+   "shopping_cart",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən kök almağa gedirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Boz: \"Mağaza uzaqdır, qaçıram.\""
+   ],
+   [
+    "Siyahını göstərir",
+    "\"Kök, alma, çörək.\""
+   ],
+   [
+    "İsinirik",
+    "\"Dovşan hopu\": yerində yüngül hopp."
+   ]
+  ],
+  "teacher": "dovşanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "dovşan kimi hoppanır, isinir.",
+  "notes": "İsinmə: yerində yüngül hopp, dizləri qaldırıb yerimək, ayaq biləyini fırlatmaq, əlləri yuxarı uzatmaq, dərin nəfəs."
+ },
+ "concept": {
+  "title": "Necə qaçırıq?",
+  "sub": "Yüngül, dəqiq, nəfəslə.",
+  "visual": [
+   [
+    "person_running",
+    "Qaç"
+   ],
+   [
+    "stop_sign",
+    "Dayan"
+   ],
+   [
+    "right_arrow_curving_up",
+    "Dön"
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs"
+   ]
+  ],
+  "facts": [
+   "Dirsəklər bükülü, qollar yellənir",
+   "Burundan al, ağızdan ver"
+  ],
+  "teacher": "qaçışı göstərir, hər hissəni izah edir.",
+  "child": "qaçışı təkrar edir.",
+  "notes": "Müəllim: \"Barmaq üstündə yüngül qaçırıq, ayaq döşəməyə yumşaq düşür. Fit — dayan.\" Dayanma ani yox, 2–3 addımla olur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dovşan hara qaçır?",
+    "shopping_cart"
+   ],
+   [
+    "Fit nə deməkdir?",
+    "whistle"
+   ],
+   [
+    "Qaçanda qollar necədir?",
+    "person_running"
+   ],
+   [
+    "Dayananda nə edirik?",
+    "stop_sign"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Mağazaya. 2) Dayan. 3) Bükülü, yellənir. 4) Yerində durub nəfəs alırıq."
+ },
+ "more": {
+  "title": "Boz qaydaları",
+  "sub": "Qaçışın üç sirri.",
+  "cols": [
+   [
+    "person_running",
+    "Addım",
+    "Yüngül."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "İrəli."
+   ],
+   [
+    "whistle",
+    "Siqnal",
+    "Fitdə dayan."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydaları təkrar edir.",
+  "notes": "Hər qaçışdan sonra dincəlirik. Susayanda su içirik. Qaçış zamanı kimsəyə toxunmuruq."
+ },
+ "life": {
+  "title": "Mağazada nə var?",
+  "sub": "Alış-veriş adamları.",
+  "items": [
+   [
+    "shopping_cart",
+    "Araba"
+   ],
+   [
+    "bread",
+    "Çörək"
+   ],
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "red_apple",
+    "Alma"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Mağazada nə alırıq?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: mağazada qaçmırıq, böyüklə gedirik, alınanı təşəkkürlə qəbul edirik."
+ },
+ "task1": {
+  "title": "Düz xətt üzrə qaç!",
+  "sub": "Start xəttindən.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "person_running",
+    "Qaç",
+    "10 m qaç."
+   ],
+   [
+    "stop_sign",
+    "Dayan",
+    "Fitdə dayan."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "start verir, fit çalır.",
+  "child": "xətt üzrə qaçır, fitdə dayanır.",
+  "notes": "Hər qrup növbə ilə, 2 uşaq yanaşı qaçır. Dayananda 2–3 addım ehtiyatla."
+ },
+ "task2": {
+  "title": "Konuslar arası!",
+  "sub": "Yan keçərək qaç.",
+  "cards": [
+   [
+    "cone",
+    "Konus",
+    "Yan keç."
+   ],
+   [
+    "right_arrow_curving_up",
+    "Dön",
+    "Yavaş dön."
+   ],
+   [
+    "basket",
+    "Səbət",
+    "Kartı səbətə at."
+   ]
+  ],
+  "teacher": "konusları düzür, yolu göstərir.",
+  "child": "konusların yanından keçib kartı səbətə atır.",
+  "notes": "Konuslar arası 2 m. Dönmədə yavaşlayırıq. Kart səbətə atılır, yerə düşsə, götürüb davam edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Mağazaya tələsirik\"",
+  "sub": "Qaçış · 4 dəqiqə",
+  "scene": [
+   "rabbit",
+   "shopping_cart",
+   "cone",
+   "basket"
+  ],
+  "caption": "Konus — mağaza, səbət — ev",
+  "steps": [
+   [
+    "Siyahını alırıq",
+    "Kartı götür."
+   ],
+   [
+    "Mağazaya qaç",
+    "Konusa çat."
+   ],
+   [
+    "Qayıdırıq",
+    "Səbətə kartı at."
+   ]
+  ],
+  "rule": "yarış yox, hamı eyni yolla gedir, itələmirik.",
+  "teacher": "Boz olub fit çalır.",
+  "child": "qaçır, kartı alıb gətirir.",
+  "notes": "Hər uşaq 2 dəfə gedib-gəlir. Sonda səbətdəki kartları birlikdə sayırıq (5-ə qədər)."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Düz qaçdıq",
+    "person_running"
+   ],
+   [
+    "Dayandıq",
+    "stop_sign"
+   ],
+   [
+    "Konuslardan keçdik",
+    "cone"
+   ],
+   [
+    "Alış-veriş etdik",
+    "shopping_cart"
+   ]
+  ],
+  "question": "Mağazada nə aldıq?",
+  "teacher": "hər fikri göstərir.",
+  "child": "hərəkətlə göstərir.",
+  "notes": "Sakitləşmə: \"Dovşan evdə dincəlir\" — uşaqlar gəzə-gəzə nəfəslərini sakitləşdirir, sonra oturub dərindən nəfəs alır (30 san.)."
+ },
+ "final": {
+  "line1": "Sən sürətli",
+  "line2": "dovşansan!",
+  "chant": "\"Qaç, dayan, dön — mağazaya çatdıq!\"",
+  "hero": "rabbit",
+  "row": [
+   "shopping_cart",
+   "person_running",
+   "clapping_hands"
+  ],
+  "notes": "Boz: \"Hamı yorulsa da gülür! Sabah yenə qaçarıq.\""
+ }
+}

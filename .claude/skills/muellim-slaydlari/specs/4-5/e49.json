@@ -1,0 +1,301 @@
+{
+ "n": 49,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "İlin fəsilləri",
+ "slug": "e49-ilin-fesilleri-4-5-yas",
+ "cover": {
+  "line1": "İlin",
+  "line2": "fəsilləri",
+  "size": 46,
+  "sub": "Bayquş Müdrik fəsillər haqqında danışır!",
+  "icons": [
+   "owl",
+   "autumn_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "spring_blossom_tree",
+   "summer_apple_tree",
+   "autumn_tree",
+   "winter_snow_tree"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "calendar",
+   "umbrella",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bayquş Müdrik gəlir"
+   ],
+   [
+    "İldə 4 fəsil var",
+    "Fəsillərin əlamətləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Fəsli tap",
+    "Geyim seç",
+    "Oyun: \"Fəsillər fırlanır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ilin 4 fəslini ardıcıllıqla adlandırır (yaz, yay, payız, qış); hər fəslin 1–2 əlamətini deyir; fəslə uyğun geyimi seçir; \"Qışda qar yağır\" kimi 2–4 sözlük cümlə qurur.",
+  "materials": "oyuncaq bayquş (və ya şəkli), 4 fəsil şəkli, fəsil geyimləri şəkilləri, dairəvi fəsil çarxı, rəngli karton vərəqlər, qar dənəciyi və yarpaq kəsikləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Oyunda uşaqlar bir-birinə toxunmur, yerdə əşya qalmır. Bu həftə \"Anamın bayramı\" şeiri ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Bayquş Müdrik gəlib!",
+  "sub": "O, uşaqlara sual verir.",
+  "scene": [
+   "owl",
+   "calendar",
+   "sun"
+  ],
+  "bubble": "İl neçə fəsildir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Müdrik: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Sual verir",
+    "\"Bu gün hava necədir?\""
+   ],
+   [
+    "Birlikdə axtarırıq",
+    "\"Gəlin, fəsilləri tapaq!\""
+   ]
+  ],
+  "teacher": "bayquşu göstərir, sakit səslə danışır.",
+  "child": "salamlaşır, pəncərədən havaya baxıb cavab verir.",
+  "notes": "Müəllim: \"Müdrik bilmək istəyir: il neçə hissəyə bölünür? Gəlin, ona kömək edək.\""
+ },
+ "concept": {
+  "title": "İlin 4 fəsli var",
+  "sub": "Yaz, yay, payız, qış.",
+  "visual": [
+   [
+    "spring_blossom_tree",
+    "Yaz"
+   ],
+   [
+    "summer_apple_tree",
+    "Yay"
+   ],
+   [
+    "autumn_tree",
+    "Payız"
+   ],
+   [
+    "winter_snow_tree",
+    "Qış"
+   ]
+  ],
+  "facts": [
+   "İldə 4 fəsil var",
+   "Fəsillər ardıcıl gəlir"
+  ],
+  "teacher": "fəsil şəkillərini ardıcıl düzür, hər birini adlandırır.",
+  "child": "fəsli adı ilə təkrar edir, barmaqla göstərir.",
+  "notes": "Əsas sözlər: YAZ, YAY, PAYIZ, QIŞ. Cümlə: \"Yazdan sonra yay gəlir.\" Uşaqlar fəsilləri xorla sayır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "İldə neçə fəsil var?",
+    "calendar"
+   ],
+   [
+    "Qışda nə yağır?",
+    "snowflake"
+   ],
+   [
+    "Yayda hava necə olur?",
+    "sun"
+   ],
+   [
+    "Payızda yarpaqlar nə olur?",
+    "fallen_leaf"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümlə ilə cavab verməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) 4 fəsil. 2) Qar yağır. 3) İsti olur. 4) Sarı olur, tökülür."
+ },
+ "more": {
+  "title": "Fəsillərdə geyim",
+  "sub": "Havaya görə geyinirik.",
+  "cols": [
+   [
+    "t_shirt",
+    "Yayda",
+    "Nazik köynək geyinirik."
+   ],
+   [
+    "umbrella",
+    "Payızda",
+    "Çətir götürürük."
+   ],
+   [
+    "coat",
+    "Qışda",
+    "Qalın palto geyinirik."
+   ]
+  ],
+  "teacher": "geyim şəkillərini göstərir: \"Havaya görə geyinirik.\"",
+  "child": "geyimi adlandırır, hansı fəsilə aid olduğunu deyir.",
+  "notes": "Müqayisə: yayda isti, qışda soyuq. Uşaq deyir: \"Qışda mən palto geyinirəm.\""
+ },
+ "life": {
+  "title": "Fəsillərdə nə olur?",
+  "sub": "Hər fəslin öz əlaməti var.",
+  "items": [
+   [
+    "blossom",
+    "Yazda çiçək"
+   ],
+   [
+    "watermelon",
+    "Yayda qarpız"
+   ],
+   [
+    "fallen_leaf",
+    "Payızda yarpaq"
+   ],
+   [
+    "snowman",
+    "Qışda qar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu hansı fəsildir?\"",
+  "child": "şəkli adlandırır, fəsli deyir.",
+  "notes": "Uşaq deyir: \"Mənim sevdiyim fəsil ... Çünki ...\""
+ },
+ "task1": {
+  "title": "Fəsli tap",
+  "sub": "Şəkil hansı fəsildir?",
+  "corner": "owl",
+  "cards": [
+   [
+    "snowman",
+    "Qar adamı",
+    "Qış fəslidir."
+   ],
+   [
+    "watermelon",
+    "Qarpız",
+    "Yay fəslidir."
+   ],
+   [
+    "fallen_leaf",
+    "Sarı yarpaq",
+    "Payız fəslidir."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu hansı fəsildir?\"",
+  "child": "fəsli deyir, səbəbi izah edir.",
+  "notes": "Uşaq izah edir: \"Qar adamı qışda olur, çünki qar yağır.\" Səhv olarsa, birlikdə düzəldirik."
+ },
+ "task2": {
+  "title": "Geyim seç",
+  "sub": "Hansı fəslə uyğundur?",
+  "cards": [
+   [
+    "scarf",
+    "Şərf",
+    "Qışa uyğundur."
+   ],
+   [
+    "sunglasses",
+    "Eynək",
+    "Yaya uyğundur."
+   ],
+   [
+    "umbrella",
+    "Çətir",
+    "Payıza uyğundur."
+   ]
+  ],
+  "teacher": "kuklaya geyim seçməyi tapşırır.",
+  "child": "geyimi seçir, kuklaya \"geyindirir\".",
+  "notes": "Uşaq deyir: \"Şərf qışda lazımdır.\" Əşyaları ağıza almırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Fəsillər fırlanır\"",
+  "sub": "Fəsli eşit, hərəkət et! · 3–4 dəqiqə",
+  "scene": [
+   "autumn_tree",
+   "snowflake",
+   "sun",
+   "blossom"
+  ],
+  "caption": "Yerdə 4 fəsil şəkli, uşaqlar dairədə",
+  "steps": [
+   [
+    "Dairə qururuq",
+    "Əl-ələ fırlanırıq."
+   ],
+   [
+    "Fəsil deyilir",
+    "\"Qış!\" — əllərimizi qucaqlayırıq."
+   ],
+   [
+    "Yeni fəsil",
+    "\"Yay!\" — günəş kimi açılırıq."
+   ]
+  ],
+  "rule": "itələmirik, yavaş fırlanırıq.",
+  "teacher": "fəsli çağırır, şəkli qaldırır.",
+  "child": "fəsli eşidib hərəkətlə göstərir.",
+  "notes": "Hərəkətlər: yaz — əyilib gül iyləyirik, yay — qollar yuxarı, payız — yarpaq kimi fırlanırıq, qış — titrəyirik. 4–5 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İldə 4 fəsil var",
+    "calendar"
+   ],
+   [
+    "Yaz, yay, payız, qış",
+    "spring_blossom_tree",
+    "winter_snow_tree"
+   ],
+   [
+    "Havaya görə geyinirik",
+    "coat"
+   ],
+   [
+    "Hər fəslin əlaməti var",
+    "snowflake",
+    "sun"
+   ]
+  ],
+  "question": "Sənin ən çox sevdiyin fəsil hansıdır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Yazdan sonra hansı fəsil gəlir? Qışda nə geyinirik?\" Müdrik ayrılır: \"Sağ olun, bilikli uşaqlar!\""
+ },
+ "final": {
+  "line1": "Biz fəsilləri",
+  "line2": "tanıyırıq!",
+  "chant": "\"Yaz, yay, payız, qış — il 4 fəsildir, nə gözəldir!\"",
+  "hero": "owl",
+  "row": [
+   "spring_blossom_tree",
+   "sun",
+   "snowflake"
+  ],
+  "notes": "Müdrik sevinir: \"Fəsilləri tanıyan uşaqlar çox ağıllıdır!\""
+ }
+}

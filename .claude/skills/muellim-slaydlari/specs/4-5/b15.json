@@ -1,0 +1,301 @@
+{
+ "n": 15,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Ana quşun yuxusu\" (N.Süleymanov, hekayə)",
+ "slug": "b15-ana-qusun-yuxusu-4-5-yas",
+ "cover": {
+  "line1": "Ana quşun",
+  "line2": "yuxusu",
+  "size": 44,
+  "sub": "N.Süleymanov · yuva, ana və bala",
+  "icons": [
+   "stork",
+   "open_book",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "nest_with_eggs",
+   "baby_chick",
+   "crescent_moon",
+   "red_heart"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "stork",
+   "open_book",
+   "nest_with_eggs",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Leylək Leyli yuvanı axtarır"
+   ],
+   [
+    "Hekayəni dinləyirik",
+    "Ana və bala",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kim hara uçur?",
+    "Gecə və yuxu",
+    "Oyun: \"Quşlar yuvaya\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni dinləyir, ana quşu və balalarını göstərir; qışlayan və köçəri quşları fərqləndirir; ana qayğısını qiymətləndirir.",
+  "materials": "N.Süleymanovun \"Ana quşun yuxusu\" hekayəsi olan kitab, oyuncaq leylək, quş və yuva şəkilləri (leylək, sərçə, qaz), yastıq, kiçik yorğan, ay şəkli.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 9 dəq, Yekun 4 dəq. Hekayənin mətnini kitabdan ifadəli oxuyun; burada süjet verilmir. Cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: yuva, ana, bala, köçmək. Həftənin teması: \"Qışlayan quşlar\", \"Köçəri quşlar\"."
+ },
+ "motivation": {
+  "title": "Leylək Leyli yuva axtarır",
+  "sub": "O, yorğundur.",
+  "scene": [
+   "stork",
+   "nest_with_eggs",
+   "sparkles"
+  ],
+  "bubble": "Yuvam harada?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Leyli!\""
+   ],
+   [
+    "Leyli soruşur",
+    "\"Ana quş nə edir?\""
+   ],
+   [
+    "Dinləməyə hazırıq",
+    "\"Hekayəyə qulaq asaq!\""
+   ]
+  ],
+  "teacher": "oyuncaq leyləyi göstərir, onun adından danışır.",
+  "child": "leyləyi salamlayır, yuva şəklini göstərir.",
+  "notes": "Müəllim: \"Leyli ana quşların necə yaşadığını bilmək istəyir. Gəlin, ona N.Süleymanovun hekayəsini oxuyaq.\""
+ },
+ "concept": {
+  "title": "Hekayə: ana quşun yuxusu",
+  "sub": "N.Süleymanov. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Hekayəni dinləyirik"
+   ],
+   [
+    "bird",
+    "Ana quş"
+   ],
+   [
+    "baby_chick",
+    "Bala"
+   ],
+   [
+    "zzz",
+    "Yuxu"
+   ]
+  ],
+  "facts": [
+   "Hekayə ana quş və balaları haqqındadır",
+   "Ana balasını sevir və qoruyur"
+  ],
+  "teacher": "hekayəni kitabdan yavaş, ifadəli oxuyur.",
+  "child": "dinləyir, ana quşu və balanı göstərir.",
+  "notes": "Hekayəni 2 dəfə oxuyun: səsinizi gecə yuxusu yerində yavaşıdın. Hadisələri kitabdakı ardıcıllıqla xatırladın. Müəllim: \"Ana quş balasını necə qoruyur?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hekayə kim haqqındadır?",
+    "bird"
+   ],
+   [
+    "Ana quşun balası kimdir?",
+    "baby_chick"
+   ],
+   [
+    "Quşlar harada yatır?",
+    "nest_with_eggs"
+   ],
+   [
+    "Ana balasını sevir?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ana quş haqqında. 2) Bala quş, cücə. 3) Yuvada. 4) \"Bəli, sevir.\" Hekayəyə aid sualları kitabdakı mətnə görə yoxlayın."
+ },
+ "more": {
+  "title": "Quşlar necə yaşayır?",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "stork",
+    "Köçəri quş",
+    "Qışda isti ölkəyə uçur."
+   ],
+   [
+    "sparrow",
+    "Qışlayan quş",
+    "Qışda burada qalır."
+   ],
+   [
+    "nest_with_eggs",
+    "Yuva",
+    "Balalar orada böyüyür."
+   ]
+  ],
+  "teacher": "quşları göstərir: \"Bu qışda qalır, yoxsa uçur?\"",
+  "child": "\"Uçur\" və ya \"Qalır\" deyir, jestlə göstərir.",
+  "notes": "Söz + jest: uçur — qollar qanad; qalır — əllər yanağın yanında, \"soyuqdur\". Leylək köçəri, sərçə qışlayan quşdur."
+ },
+ "life": {
+  "title": "Ana və bala",
+  "sub": "Kimin balası kimdir?",
+  "items": [
+   [
+    "bird",
+    "Ana quş"
+   ],
+   [
+    "baby_chick",
+    "Cücə"
+   ],
+   [
+    "nest_with_eggs",
+    "Yuva"
+   ],
+   [
+    "red_heart",
+    "Sevgi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ana balasına nə edir?\"",
+  "child": "adlandırır: \"Ana balasını qoruyur.\"",
+  "notes": "Tərbiyəvi an: anamıza \"Sağ ol!\" deyirik, onu incitmirik. Uşaq anasına necə kömək etdiyini deyə bilər."
+ },
+ "task1": {
+  "title": "Kim hara uçur?",
+  "sub": "Quşu yerinə qoy.",
+  "corner": "stork",
+  "cards": [
+   [
+    "stork",
+    "Leylək",
+    "Qışda uçub gedir."
+   ],
+   [
+    "sparrow",
+    "Sərçə",
+    "Qışda burada qalır."
+   ],
+   [
+    "wild_geese_flying",
+    "Qazlar",
+    "Köçüb gedir."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Bu quş qışda hara gedir?\"",
+  "child": "quşu \"qalır\" və \"uçur\" qrupuna qoyur.",
+  "notes": "Lövhənin iki tərəfində ev şəkli (qalır) və uzaq ölkə şəkli (uçur) olsun. Uşaq quşu düzgün tərəfə qoyub izah edir."
+ },
+ "task2": {
+  "title": "Gecə və yuxu",
+  "sub": "Hamı yatır.",
+  "cards": [
+   [
+    "crescent_moon",
+    "Gecə",
+    "Ay çıxır."
+   ],
+   [
+    "night_with_stars",
+    "Ulduzlar",
+    "Göydə parlayır."
+   ],
+   [
+    "zzz",
+    "Yuxu",
+    "Sakit yatırıq."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Gecə nə olur?\"",
+  "child": "\"Gecə yatırıq\" deyir, yuxu jestini göstərir.",
+  "notes": "Uşaqlara yuxudan əvvəl nə etdiklərini soruşun (dişləri təmizləmək, nağıl dinləmək). Səsiniz sakit olsun."
+ },
+ "game": {
+  "title": "Oyun: \"Quşlar yuvaya\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "stork",
+   "nest_with_eggs",
+   "sparrow",
+   "crescent_moon"
+  ],
+  "caption": "Uşaqlar — quşlar, halqalar — yuvalar",
+  "steps": [
+   [
+    "\"Quşlar uçur!\"",
+    "Qollar qanad, yavaş gəzirik."
+   ],
+   [
+    "\"Gecə düşdü!\"",
+    "Yuvaya gedib çömbəlirik."
+   ],
+   [
+    "\"Sabah oldu!\"",
+    "Qalxıb yenidən \"uçuruq\"."
+   ]
+  ],
+  "rule": "qaçmırıq, yuvaya sakit gedirik.",
+  "teacher": "siqnal verir, ay şəklini göstərir.",
+  "child": "quş kimi \"uçur\", gecə siqnalında yuvaya gedir.",
+  "notes": "Halqalar yerdə dağınıq olsun. 3 dəfə təkrar edin. \"Gecə\" zamanı uşaqlar gözlərini yumub 3 saniyə sakit durur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Hekayəni dinlədik",
+    "open_book"
+   ],
+   [
+    "Ana quş balasını sevir",
+    "bird",
+    "baby_chick"
+   ],
+   [
+    "Leylək köçəri, sərçə qışlayan",
+    "stork",
+    "sparrow"
+   ],
+   [
+    "Gecə hamı yatır",
+    "crescent_moon"
+   ]
+  ],
+  "question": "Ana quş balasını necə qoruyur?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, hekayədən bir hadisəni deyir.",
+  "notes": "Refleksiya: \"Hekayədə kim var idi? Hansı quş qışda uçur?\" Valideynlərə: evdə uşaqla anaya həsr olunmuş bir mahnı və ya sakit söhbət edin."
+ },
+ "final": {
+  "line1": "Anamızı",
+  "line2": "sevirik!",
+  "chant": "\"Ana quş balasını qoruyar, biz də anamızı sevərik!\"",
+  "hero": "stork",
+  "row": [
+   "nest_with_eggs",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Leylək Leyli deyir: \"İndi bilirəm, ana balasını necə qoruyur! Sağ olun!\""
+ }
+}

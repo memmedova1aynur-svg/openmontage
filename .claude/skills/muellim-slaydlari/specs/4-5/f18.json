@@ -1,0 +1,299 @@
+{
+ "n": 18,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Dağ yolunda qaçış",
+ "slug": "f18-dag-yolunda-qacis-4-5-yas",
+ "cover": {
+  "line1": "Dağ yolunda",
+  "line2": "qaçırıq!",
+  "size": 38,
+  "sub": "Ceyran Gülüş Şuşa dağlarında qaçır!",
+  "icons": [
+   "gazelle",
+   "mountain",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "person_running",
+   "cone",
+   "azerbaijan_flag",
+   "clapping_hands"
+  ],
+  "deco": "sunrise_over_mountains"
+ },
+ "plan": {
+  "icons": [
+   "gazelle",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ceyran Gülüş dağlardan gəlir"
+   ],
+   [
+    "İsinmə: \"Dağ yolu\"",
+    "Necə qaçırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yavaş və sürətli qaçış",
+    "Dönüşlü qaçış",
+    "Oyun: \"Ceyranlar və dağ yolu\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dayanmadan 20–30 saniyə yüngül qaçır, sürəti dəyişir, konuslar arası dönür; qaçanda qolu yelləyir; Şuşanı və dağları tanıyır.",
+  "materials": "6–8 konus, kiçik bayraq, oyuncaq ceyran, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Qaçış məsafəsi 8–10 m; yer sürüşkən olmasın, ayaqqabı bağlı olsun; hər qaçışdan sonra dincəlmə; yorulanı oturdun."
+ },
+ "motivation": {
+  "title": "Ceyran Gülüş dağlardan gəlib!",
+  "sub": "Şuşa dağlarında qaçırıq.",
+  "scene": [
+   "gazelle",
+   "mountain",
+   "azerbaijan_flag"
+  ],
+  "bubble": "Salam! Dağ yolunda qaçmağı bacarırsınız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Gülüş: \"Salam, dostlar!\""
+   ],
+   [
+    "Dağı göstəririk",
+    "Şuşa uca dağlarla əhatəlidir."
+   ],
+   [
+    "İsinirik",
+    "\"Dağ yolu\": yerində yüngül qaç, dizi qaldır."
+   ]
+  ],
+  "teacher": "ceyranı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "ceyrana salam verir, yerində yüngül qaçır.",
+  "notes": "İsinmə \"Dağ yolu\": yerində yüngül qaçırıq, dizi azca qaldırırıq, qollar bükülü, ayaq biləklərini fırladırıq."
+ },
+ "concept": {
+  "title": "Necə qaçırıq?",
+  "sub": "Yüngül, nəfəs sakit.",
+  "visual": [
+   [
+    "person_running",
+    "Qaçış"
+   ],
+   [
+    "footprints",
+    "Yüngül addım"
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs"
+   ],
+   [
+    "cone",
+    "Dönüş"
+   ]
+  ],
+  "facts": [
+   "Qollar bükülü, irəli-geri yellənir",
+   "Burundan nəfəs alıb ağızdan veririk"
+  ],
+  "teacher": "yüngül qaçışı göstərir.",
+  "child": "müəllimlə birlikdə qaçır.",
+  "notes": "Müəllim: \"Qollar bükülü, ayaqlar yüngül. Ceyran kimi yüngül addımla qaçırıq, nəfəsi sakit tuturuq.\" Əvvəlcə yerində, sonra irəli."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ceyran haradan gəlib?",
+    "gazelle"
+   ],
+   [
+    "Şuşa harada yerləşir?",
+    "mountain"
+   ],
+   [
+    "Qaçanda qollar necə olur?",
+    "person_running"
+   ],
+   [
+    "Nəfəsi necə alırıq?",
+    "face_exhaling"
+   ]
+  ],
+  "teacher": "sual verir, cavabı göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Dağlardan. 2) Dağlıq yerdə. 3) Bükülü, yellənir. 4) Sakit, burunla."
+ },
+ "more": {
+  "title": "Ceyran qaydaları",
+  "sub": "Qaçışın üç sirri.",
+  "cols": [
+   [
+    "person_running",
+    "Qollar",
+    "Bükülü, yellənir."
+   ],
+   [
+    "footprints",
+    "Ayaqlar",
+    "Yüngül, səssiz."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit, dərin."
+   ]
+  ],
+  "teacher": "hər sirri göstərir.",
+  "child": "sirri göstərir, təkrar edir.",
+  "notes": "Qaçışda bir-birini keçmirik, öz zolağını tuturuq. Dayanma siqnalında dərhal yavaşlayırıq."
+ },
+ "life": {
+  "title": "Şuşada nə var?",
+  "sub": "Dağlar, bulaqlar və tarix.",
+  "items": [
+   [
+    "mountain",
+    "Dağlar"
+   ],
+   [
+    "mountain_goat",
+    "Dağ keçisi"
+   ],
+   [
+    "droplet",
+    "Bulaq"
+   ],
+   [
+    "azerbaijan_flag",
+    "Bayraq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dağlarda kimlər yaşayır?\"",
+  "child": "sevdiyi şəkli göstərir.",
+  "notes": "Tərbiyəvi an: Şuşa Azərbaycanın gözəl guşəsidir. Təbiəti qoruyuruq, hörmətlə danışırıq."
+ },
+ "task1": {
+  "title": "Yavaş və sürətli!",
+  "sub": "Konusa qədər qaç.",
+  "corner": "gazelle",
+  "cards": [
+   [
+    "person_running",
+    "Yavaş",
+    "Yüngül qaç."
+   ],
+   [
+    "person_running",
+    "Sürətli",
+    "Tez, amma düz."
+   ],
+   [
+    "cone",
+    "Konus",
+    "Konusa çat."
+   ]
+  ],
+  "teacher": "konusları düzür, sürəti fitlə göstərir.",
+  "child": "fitə uyğun yavaş və sürətli qaçır.",
+  "notes": "Fit: bir fit — yavaş, iki fit — sürətli. Hər qaçışdan sonra nəfəs alırıq. 3 dəfə təkrar edirik."
+ },
+ "task2": {
+  "title": "Dağ yolunda dönüş!",
+  "sub": "Konusların ətrafına dön.",
+  "cards": [
+   [
+    "cone",
+    "Konus",
+    "Konusun ətrafına dön."
+   ],
+   [
+    "person_running",
+    "Dönüş",
+    "Yavaşlayıb dön."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "dönüşü göstərir, konusları düzür.",
+  "child": "konusların ətrafında dönüb qaçır.",
+  "notes": "Konuslar 2 m aralı. Dönüşdə yavaşlayırıq, yıxılmamaq üçün konusu itələmirik. Hər uşaq 2 dəfə keçir."
+ },
+ "game": {
+  "title": "Oyun: \"Ceyranlar və dağ yolu\"",
+  "sub": "Qaçış · 3–4 dəqiqə",
+  "scene": [
+   "gazelle",
+   "mountain",
+   "person_running",
+   "cone"
+  ],
+  "caption": "Konuslar — qayalar, bayraq — zirvə",
+  "steps": [
+   [
+    "Ceyranlar yuvada",
+    "Konusun arxasında dururlar."
+   ],
+   [
+    "\"Dağa qaç!\"",
+    "Qayaların arasından qaç."
+   ],
+   [
+    "Zirvəyə çatdıq",
+    "Bayrağı gör, dayan."
+   ]
+  ],
+  "rule": "bir-birimizi keçmirik, konusları yıxmırıq.",
+  "teacher": "ceyran olur, siqnal verir.",
+  "child": "ceyran kimi dağa qaçır.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Qaçışlar arasında nəfəs dincəlməsi 20 saniyə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yavaş qaçdıq",
+    "person_running"
+   ],
+   [
+    "Sürətli qaçdıq",
+    "person_running"
+   ],
+   [
+    "Dönüşlər etdik",
+    "cone"
+   ],
+   [
+    "Şuşanı tanıdıq",
+    "mountain"
+   ]
+  ],
+  "question": "Ceyran kimi qaçmaq xoşuna gəldi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Ceyran su içir\" — uşaqlar yavaş addımlayır, sonra oturur, 3 dərin nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "ceyransan!",
+  "chant": "\"Qaç, ceyran, qaç — dağ yolu uzundur!\"",
+  "hero": "gazelle",
+  "row": [
+   "mountain",
+   "person_running",
+   "clapping_hands"
+  ],
+  "notes": "Gülüş: \"Əla qaçdınız! Dağlar sizi gözləyir.\""
+ }
+}

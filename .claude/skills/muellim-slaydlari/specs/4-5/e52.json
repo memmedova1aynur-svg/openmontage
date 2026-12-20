@@ -1,0 +1,301 @@
+{
+ "n": 52,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yaz fəsli (şəkil üzrə müsahibə)",
+ "slug": "e52-yaz-fesli-sekil-uzre-musahibe-4-5-yas",
+ "cover": {
+  "line1": "Yaz fəsli",
+  "line2": "şəkil üzrə",
+  "size": 42,
+  "sub": "Dələ Cəld şəkli diqqətlə izləyir!",
+  "icons": [
+   "squirrel_45",
+   "framed_picture",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "spring_blossom_tree",
+   "butterfly",
+   "tulip",
+   "sun"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "squirrel_45",
+   "framed_picture",
+   "magnifying_glass_tilted_left",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dələ şəkil gətirir"
+   ],
+   [
+    "Şəkilə baxırıq",
+    "Kim? Nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Nə yoxdur?",
+    "Hekayə qur",
+    "Oyun: \"Şəkildə nə dəyişdi?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yaz mənzərəsi şəklinə baxıb obyektləri adlandırır; \"Şəkildə ... var\" cümləsini qurur; sual-cavab vasitəsilə 3–4 cümləlik qısa hekayə danışır.",
+  "materials": "böyük yaz mənzərəsi şəkli (ağaclar, çiçəklər, kəpənək, quşlar, uşaqlar, göl), oyuncaq dələ, böyüdücü şüşə (oyuncaq), kiçik əşya şəkilləri, uşaq üçün çərçivə.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Şəkil uşaq gözü səviyyəsində asılır. Cavab verməkdə çətinlik çəkən uşağa dəstəkləyici sual verin. Əvvəlki \"Yaz gəlir\" mövzusunu möhkəmləndirir."
+ },
+ "motivation": {
+  "title": "Dələ Cəld şəkil gətirib!",
+  "sub": "Şəkildə nə var?",
+  "scene": [
+   "squirrel_45",
+   "framed_picture",
+   "spring_blossom_tree"
+  ],
+  "bubble": "Gəlin, baxaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cəld: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Şəkil",
+    "\"Mən çox gözəl şəkil tapdım.\""
+   ],
+   [
+    "Baxırıq",
+    "\"Gəlin, birlikdə baxaq!\""
+   ]
+  ],
+  "teacher": "şəkli asır, dələni çiyninə qoyur, maraqla danışır.",
+  "child": "şəkilə yaxınlaşır, nə gördüyünü deyir.",
+  "notes": "Müəllim: \"Cəld bu şəkli meşədə tapıb. Orada çox şey var. Gəlin, görək, kim daha çox şey tapacaq.\""
+ },
+ "concept": {
+  "title": "Şəkildə nə var?",
+  "sub": "Diqqətlə baxırıq.",
+  "visual": [
+   [
+    "spring_blossom_tree",
+    "Ağac"
+   ],
+   [
+    "tulip",
+    "Çiçək"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ]
+  ],
+  "facts": [
+   "Şəkildə yaz mənzərəsi var",
+   "Ağaclar çiçək açıb"
+  ],
+  "teacher": "şəkildəki obyektləri göstərir, ilk cümləni özü deyir.",
+  "child": "göstərir, \"Şəkildə ... var\" deyir.",
+  "notes": "Əsas sözlər: ŞƏKİL, MƏNZƏRƏ, ÇİÇƏK, KƏPƏNƏK. Müəllim yuxarıdan aşağıya baxmağı öyrədir: göy, ağac, çiçək, yer."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şəkildə hansı fəsildir?",
+    "spring_blossom_tree"
+   ],
+   [
+    "Kəpənək nə edir?",
+    "butterfly"
+   ],
+   [
+    "Günəş necədir?",
+    "sun"
+   ],
+   [
+    "Uşaqlar nə edir?",
+    "girl"
+   ]
+  ],
+  "teacher": "sual verir, uşağı şəkilə baxıb cavab verməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yaz fəslidir. 2) Çiçəyə qonur. 3) Parlaq, istidir. 4) Gül yığır, oynayır."
+ },
+ "more": {
+  "title": "Kim? Nə edir?",
+  "sub": "Şəkildəkilərin hərəkətləri.",
+  "cols": [
+   [
+    "butterfly",
+    "Kəpənək",
+    "Çiçəyə qonur."
+   ],
+   [
+    "girl",
+    "Qız",
+    "Gül iyləyir."
+   ],
+   [
+    "boy",
+    "Oğlan",
+    "Topla oynayır."
+   ]
+  ],
+  "teacher": "hər obyektə işarə edir: \"Bu kimdir? Nə edir?\"",
+  "child": "2–3 sözlük cümlə qurur.",
+  "notes": "Nümunə: \"Kəpənək uçur.\" \"Qız gülü iyləyir.\" Uşaqlar hərəkəti jestlə də göstərir."
+ },
+ "life": {
+  "title": "Şəkildə kim var?",
+  "sub": "Yazın qonaqları.",
+  "items": [
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "swallow_bird_45",
+    "Qaranquş"
+   ],
+   [
+    "frog",
+    "Qurbağa"
+   ],
+   [
+    "ladybug",
+    "Mədəni böcək"
+   ]
+  ],
+  "teacher": "kiçik şəkilləri göstərir: \"Bunlar yazda görünür.\"",
+  "child": "adlandırır, harada olduğunu deyir.",
+  "notes": "Uşaq deyir: \"Arı çiçəyin üstündədir.\" Yerləşməni göstəririk: üstündə, yanında, altında."
+ },
+ "task1": {
+  "title": "Nə yoxdur?",
+  "sub": "Çatmayan hissəni tap.",
+  "corner": "squirrel_45",
+  "cards": [
+   [
+    "spring_blossom_tree",
+    "Ağac",
+    "Çiçəyi yoxdur."
+   ],
+   [
+    "butterfly",
+    "Kəpənək",
+    "Qanadı yoxdur."
+   ],
+   [
+    "sun",
+    "Günəş",
+    "Şüaları yoxdur."
+   ]
+  ],
+  "teacher": "qismən çəkilmiş şəkilləri göstərir: \"Nə çatmır?\"",
+  "child": "çatmayan hissəni deyir, göstərir.",
+  "notes": "Uşaq deyir: \"Ağacın çiçəyi yoxdur.\" Şəkilləri əvvəlcədən hazırlayın."
+ },
+ "task2": {
+  "title": "Hekayə qur",
+  "sub": "Şəkil üzrə danış.",
+  "cards": [
+   [
+    "spring_blossom_tree",
+    "Əvvəl",
+    "Yaz gəldi."
+   ],
+   [
+    "butterfly",
+    "Sonra",
+    "Kəpənək uçdu."
+   ],
+   [
+    "tulip",
+    "Axırda",
+    "Çiçək açdı."
+   ]
+  ],
+  "teacher": "üç şəkli ardıcıl düzür: \"Əvvəl nə oldu?\"",
+  "child": "hər şəkil üzrə bir cümlə deyir.",
+  "notes": "Nümunə hekayə: \"Yaz gəldi. Kəpənək uçdu. Çiçək açdı.\" Uşaqlar növbə ilə danışır."
+ },
+ "game": {
+  "title": "Oyun: \"Şəkildə nə dəyişdi?\"",
+  "sub": "Gözünü yum, aç! · 3–4 dəqiqə",
+  "scene": [
+   "framed_picture",
+   "butterfly",
+   "tulip",
+   "magnifying_glass_tilted_left"
+  ],
+  "caption": "Şəkildə bir obyekt gizlədilir",
+  "steps": [
+   [
+    "Baxırıq",
+    "Şəkli diqqətlə izləyirik."
+   ],
+   [
+    "Gözümüzü yumuruq",
+    "Müəllim bir şeyi gizlədir."
+   ],
+   [
+    "Tapırıq",
+    "\"Kəpənək yoxdur!\""
+   ]
+  ],
+  "rule": "pıçıldamırıq, növbə ilə cavab veririk.",
+  "teacher": "obyekti gizlədir, \"Nə dəyişdi?\" deyir.",
+  "child": "gözünü açıb itkini tapır, cümlə ilə deyir.",
+  "notes": "Hər turda bir obyekt gizlədin (kəpənək, çiçək, günəş). Düzgün cavab verənə Dələ Cəld alqış edir. 3–4 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Şəklə diqqətlə baxırıq",
+    "framed_picture",
+    "magnifying_glass_tilted_left"
+   ],
+   [
+    "Şəkildə ... var deyirik",
+    "speech_balloon"
+   ],
+   [
+    "Kim nə edir deyirik",
+    "girl",
+    "butterfly"
+   ],
+   [
+    "Yaz mənzərəsini təsvir edirik",
+    "spring_blossom_tree"
+   ]
+  ],
+  "question": "Sən şəkildə nə gördün?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Şəkildə nələr var? Kəpənək nə edir? Hansı fəsildir?\" Cəld sağollaşır: \"Siz çox diqqətli uşaqlarsınız!\""
+ },
+ "final": {
+  "line1": "Biz diqqətli",
+  "line2": "baxırıq!",
+  "chant": "\"Şəkildə yaz var, çiçək var, kəpənək var — biz hamısını gördük!\"",
+  "hero": "squirrel_45",
+  "row": [
+   "tulip",
+   "butterfly",
+   "sun"
+  ],
+  "notes": "Cəld sevinir: \"Mən də indi bilirəm: yaz gözəldir!\""
+ }
+}

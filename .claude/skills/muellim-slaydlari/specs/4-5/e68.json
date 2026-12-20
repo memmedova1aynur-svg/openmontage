@@ -1,0 +1,300 @@
+{
+ "n": 68,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Ordumuz",
+ "slug": "e68-ordumuz-4-5-yas",
+ "cover": {
+  "line1": "Bizim",
+  "line2": "ordumuz",
+  "size": 48,
+  "sub": "Qoç Qoçaq Vətəni qoruyanları tanıyır!",
+  "icons": [
+   "soldier_azerbaijan",
+   "ram",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "military_helmet",
+   "helicopter",
+   "sailing_boat",
+   "azerbaijan_flag_45"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "ram",
+   "light_bulb",
+   "soldier_azerbaijan",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qoç Qoçaq əsgəri görür"
+   ],
+   [
+    "Ordu nədir?",
+    "Ordu nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Əsgər necə geyinir?",
+    "Ordu növləri",
+    "Oyun: \"Əsgər, pilot, dənizçi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ordunun Vətəni qoruyan insanlar olduğunu bilir; əsgər, pilot və dənizçinin işini və geyimini ayırır; quru, hava və dəniz xidmətini fərqləndirir; \"Əsgər Vətəni qoruyur\" cümləsini qurur.",
+  "materials": "oyuncaq qoç, əsgər, helikopter, gəmi şəkilləri, dəbilqə, çəkmə, bayraq şəkilləri, 3 şəkil kartı, rəngli lentlər (dənizçi hərəkətləri üçün).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Mövzu sülh və Vətəni qorumaq baxımından izah olunur, silah, döyüş və zorakılıq göstərilmir. Oyunda hərəkətlər yavaş edilir. Bu həftə 26 iyun Silahlı Qüvvələr Günü barədə qısa xatırlatma verin."
+ },
+ "motivation": {
+  "title": "Qoç Qoçaq gəldi!",
+  "sub": "Əsgər dostunu görüb.",
+  "scene": [
+   "ram",
+   "soldier_azerbaijan",
+   "azerbaijan_flag_45"
+  ],
+  "bubble": "Əsgər Vətəni qoruyur!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qoçaq: \"Mee, salam!\""
+   ],
+   [
+    "Qoçaq soruşur",
+    "\"Bu kimdir? Nə üçün dəbilqə taxıb?\""
+   ],
+   [
+    "Öyrənək",
+    "\"Gəlin, ordumuzu tanıyaq!\""
+   ]
+  ],
+  "teacher": "qoçu və əsgər şəklini göstərir, hörmətlə danışır.",
+  "child": "salam verir, əsgərin geyimini təsvir edir.",
+  "notes": "Müəllim: \"Qoçaq uzaqdan əsgər gördü. Əsgər Vətənimizi qoruyur. Gəlin, ona hörmət göstərək.\""
+ },
+ "concept": {
+  "title": "Ordu nədir?",
+  "sub": "Vətəni qoruyanlar.",
+  "visual": [
+   [
+    "soldier_azerbaijan",
+    "Əsgər"
+   ],
+   [
+    "helicopter",
+    "Pilot"
+   ],
+   [
+    "sailing_boat",
+    "Dənizçi"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ]
+  ],
+  "facts": [
+   "Ordu Vətəni qoruyur",
+   "Əsgər cəsur və intizamlıdır"
+  ],
+  "teacher": "şəkilləri göstərir, hər kəsin işini izah edir.",
+  "child": "şəkli adlandırır, \"Əsgər Vətəni qoruyur\" deyir.",
+  "notes": "Əsas sözlər: ORDU, ƏSGƏR, PİLOT, VƏTƏN. Hər il 26 iyunda Silahlı Qüvvələr Günü qeyd olunur. Cümlə: \"Əsgər cəsurdur.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Vətəni kim qoruyur?",
+    "soldier_azerbaijan"
+   ],
+   [
+    "Göydə kim uçur?",
+    "helicopter"
+   ],
+   [
+    "Suda kim üzür?",
+    "sailing_boat"
+   ],
+   [
+    "Əsgər başına nə taxır?",
+    "military_helmet"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Əsgər. 2) Pilot. 3) Dənizçi. 4) Dəbilqə."
+ },
+ "more": {
+  "title": "Əsgərin günü",
+  "sub": "Nizam və güc.",
+  "cols": [
+   [
+    "sunrise",
+    "Səhər",
+    "Vaxtında oyanır."
+   ],
+   [
+    "person_running",
+    "İdman",
+    "Güclü olur."
+   ],
+   [
+    "check_mark_button",
+    "Qayda",
+    "Komandirə qulaq asır."
+   ]
+  ],
+  "teacher": "şəkillərə işarə edir: \"Əsgər günü necə keçirir?\"",
+  "child": "şəkildə nəyin olduğunu deyir, cümlə qurur.",
+  "notes": "Müqayisə: bizim də sabah idman və qaydamız var. Uşaq deyir: \"Əsgər güclüdür, çünki idman edir.\""
+ },
+ "life": {
+  "title": "Vətəni kim qoruyur?",
+  "sub": "Quruda, göydə, suda.",
+  "items": [
+   [
+    "soldier_azerbaijan",
+    "Əsgər"
+   ],
+   [
+    "helicopter",
+    "Pilot"
+   ],
+   [
+    "sailing_boat",
+    "Dənizçi"
+   ],
+   [
+    "parachute",
+    "Paraşütçü"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kim harada xidmət edir?\"",
+  "child": "şəkli adlandırır, yeri deyir.",
+  "notes": "Uşaq deyir: \"Pilot göydə uçur. Dənizçi suda üzür.\" Əsgərlərə hörmət və minnətdarlıq tərbiyə edin."
+ },
+ "task1": {
+  "title": "Əsgər necə geyinir?",
+  "sub": "Hər şeyin yeri var.",
+  "corner": "ram",
+  "cards": [
+   [
+    "military_helmet",
+    "Dəbilqə",
+    "Başı qoruyur."
+   ],
+   [
+    "hiking_boot",
+    "Çəkmə",
+    "Ayağı qoruyur."
+   ],
+   [
+    "backpack",
+    "Çanta",
+    "Əşyaları daşıyır."
+   ]
+  ],
+  "teacher": "geyimi göstərir: \"Bu nə üçündür?\"",
+  "child": "geyimi seçir, \"Dəbilqə başı qoruyur\" deyir.",
+  "notes": "Uşaq deyir: \"Əsgər çəkmə və dəbilqə taxır.\" Əlavə sual: \"Sən yağışda nə geyinirsən?\""
+ },
+ "task2": {
+  "title": "Ordu növləri",
+  "sub": "Quru, hava, dəniz.",
+  "cards": [
+   [
+    "soldier_azerbaijan",
+    "Quru",
+    "Torpaqda xidmət edir."
+   ],
+   [
+    "airplane",
+    "Hava",
+    "Göydə xidmət edir."
+   ],
+   [
+    "ship",
+    "Dəniz",
+    "Suda xidmət edir."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Əsgər harada xidmət edir?\"",
+  "child": "düz yeri seçir, cümlə qurur.",
+  "notes": "Uşaq deyir: \"Pilot hava ordusundadır.\" Karta uyğun hərəkəti birlikdə göstərin."
+ },
+ "game": {
+  "title": "Oyun: \"Əsgər, pilot, dənizçi\"",
+  "sub": "Şəkli gör, göstər! · 3–4 dəqiqə",
+  "scene": [
+   "soldier_azerbaijan",
+   "helicopter",
+   "sailing_boat",
+   "ram"
+  ],
+  "caption": "Müəllimin şəkli — uşaqların hərəkəti",
+  "steps": [
+   [
+    "Əsgər",
+    "Yerində dik addımlayırıq."
+   ],
+   [
+    "Pilot",
+    "Qolları qanad kimi açırıq."
+   ],
+   [
+    "Dənizçi",
+    "Avar çəkirik."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, qaçmırıq, toxunmuruq.",
+  "teacher": "şəkli göstərir, düz hərəkəti yoxlayır.",
+  "child": "şəkli görüb hərəkəti edir.",
+  "notes": "Oyunu 3 dəfə təkrar edin, sürəti dəyişin. Qoçaq: \"Mee! Mən böyüyəndə pilot olacağam!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ordu Vətəni qoruyur",
+    "soldier_azerbaijan"
+   ],
+   [
+    "Pilot göydə, dənizçi suda xidmət edir",
+    "helicopter",
+    "sailing_boat"
+   ],
+   [
+    "Əsgər dəbilqə taxır",
+    "military_helmet"
+   ],
+   [
+    "Əsgərə hörmət edirik",
+    "azerbaijan_flag_45"
+   ]
+  ],
+  "question": "Sən böyüyəndə kim olmaq istəyirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Əsgər nə edir? Pilot harada uçur? Dənizçi harada üzür?\" Ailənin hərbi xidmət etmiş üzvlərindən danışmağı təklif edin."
+ },
+ "final": {
+  "line1": "Ordumuza",
+  "line2": "şərəf!",
+  "chant": "\"Əsgər, pilot, dənizçi — Vətənimizi qoruyur!\"",
+  "hero": "soldier_azerbaijan",
+  "row": [
+   "ram",
+   "azerbaijan_flag_45",
+   "clapping_hands"
+  ],
+  "notes": "Qoçaq sevinir: \"Mən ordumuzla fəxr edirəm! Sağ olun, dostlar!\""
+ }
+}

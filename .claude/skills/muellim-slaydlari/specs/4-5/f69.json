@@ -1,0 +1,299 @@
+{
+ "n": 69,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Bağbanın alma topları",
+ "slug": "f69-bagbanin-alma-toplari-4-5-yas",
+ "cover": {
+  "line1": "Bağbanın alma",
+  "line2": "topları!",
+  "size": 38,
+  "sub": "Kirpi Tikan alma yığır!",
+  "icons": [
+   "hedgehog",
+   "summer_apple_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "basket_of_balls",
+   "kids_basket_hoop",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "basket_of_balls",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tikan gəlir"
+   ],
+   [
+    "İsinmə: \"Ağacı silkələ\"",
+    "Cüt-cüt top",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Topu yoldaşa at",
+    "Səbətə at",
+    "Oyun: \"Bağda alma yığımı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu cütdə yoldaşına atır-tutur, səbətə atır, topu sinədən göndərir; \"at, tut, səbət\" sözlərini bilir.",
+  "materials": "oyuncaq kirpi, 6 yumşaq alma-top (qırmızı/yaşıl), 3 səbət, yerdə xətt, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Cütlük arası 1,5 m, səbət 60–80 sm hündürlükdə; yumşaq toplar. Möhkəmləndirmə: əvvəlki top oyunundan fərqli olaraq cütdə və səbətə qurulur."
+ },
+ "motivation": {
+  "title": "Tikan bağda alma yığır!",
+  "sub": "Bağban topları cütdə ötürür.",
+  "scene": [
+   "hedgehog",
+   "summer_apple_tree",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mənə alma yığmağa kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tikan: \"Bağbana kömək edirəm.\""
+   ],
+   [
+    "Almaları göstərir",
+    "\"Bunlar alma-toplardır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Ağacı silkələ\": əllərlə yuxarı uzan."
+   ]
+  ],
+  "teacher": "kirpini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "kirpi ilə salamlaşır, əlləri yuxarı uzadır.",
+  "notes": "İsinmə: ayaq üstə əllərlə \"alma dərmək\" üçün yuxarı uzanırıq, çömbəlib yerdən yığırıq, çiyin və bilək çevirmə, dərin nəfəs."
+ },
+ "concept": {
+  "title": "Topu necə ötürürük?",
+  "sub": "Sinədən yoldaşa.",
+  "visual": [
+   [
+    "basketball",
+    "Top"
+   ],
+   [
+    "handshake",
+    "Cüt"
+   ],
+   [
+    "right_arrow",
+    "Göndər"
+   ],
+   [
+    "kids_basket_hoop",
+    "Səbət"
+   ]
+  ],
+  "facts": [
+   "Topu sinədən itələyirik",
+   "Yoldaşın əllərinə baxırıq"
+  ],
+  "teacher": "cütdə topu ötürməyi göstərir.",
+  "child": "yoldaşla topu ötürür.",
+  "notes": "Müəllim: \"Top sinədə, iki əlimiz yanda. İtələ! Yoldaş qolunu açır, tutur.\" Məsafə 1–1,5 m. Top yavaş atılır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Almanı kim yığır?",
+    "hedgehog"
+   ],
+   [
+    "Topu necə ötürürük?",
+    "basketball"
+   ],
+   [
+    "Yoldaşa nə edirik?",
+    "handshake"
+   ],
+   [
+    "Səbətə nə atırıq?",
+    "red_apple"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Bağban və kirpi. 2) Sinədən. 3) Yoldaşa göndəririk. 4) Almanı."
+ },
+ "more": {
+  "title": "Tikan qaydaları",
+  "sub": "Topun üç sirri.",
+  "cols": [
+   [
+    "open_hands",
+    "Əllər",
+    "Fincan kimi."
+   ],
+   [
+    "handshake",
+    "Cüt",
+    "Yoldaşa baxır."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "Topa."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydaları təkrar edir.",
+  "notes": "Top yalnız yoldaşa göndərilir, başa atmırıq. Düşən topu götürüb yenidən başlayırıq."
+ },
+ "life": {
+  "title": "Bağda nə böyüyür?",
+  "sub": "Bağban işi.",
+  "items": [
+   [
+    "summer_apple_tree",
+    "Alma ağacı"
+   ],
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "watering_can",
+    "Suvarma"
+   ],
+   [
+    "bucket",
+    "Vedrə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bağban nə edir?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: ağacı qırmırıq, almanı yaxşı yuyub yeyirik, bağbanın zəhmətinə hörmət edirik."
+ },
+ "task1": {
+  "title": "Cütdə top ötür!",
+  "sub": "Yoldaşla top at.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "basketball",
+    "Top",
+    "Sinədən at."
+   ],
+   [
+    "handshake",
+    "Yoldaş",
+    "Yoldaş tutur."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "cütləri qurur, ilk atışı göstərir.",
+  "child": "yoldaşa topu atıb tutur.",
+  "notes": "Hər cüt 5 atışa çalışır. Sonra yer dəyişirik. Düşəndə yerdən götürürük."
+ },
+ "task2": {
+  "title": "Səbətə at!",
+  "sub": "Almanı səbətə düş.",
+  "cards": [
+   [
+    "kids_basket_hoop",
+    "Səbət",
+    "Topu at."
+   ],
+   [
+    "bullseye",
+    "Hədəf",
+    "Səbətə çatdır."
+   ],
+   [
+    "red_apple",
+    "Alma",
+    "Birini yığ."
+   ]
+  ],
+  "teacher": "səbətləri qoyur, hədəfə məsafəni göstərir.",
+  "child": "topu səbətə atır.",
+  "notes": "Səbətə məsafə 1 m, sonra 1,5 m. Hər uşaq 3 dəfə atır. Düşməyəndə yenə cəhd edir."
+ },
+ "game": {
+  "title": "Oyun: \"Bağda alma yığımı\"",
+  "sub": "Top ötürmə · 4 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "summer_apple_tree",
+   "basket_of_balls",
+   "kids_basket_hoop"
+  ],
+  "caption": "Toplar — almalar",
+  "steps": [
+   [
+    "Ağac silkələnir",
+    "Almalar yerə düşür."
+   ],
+   [
+    "Yığırıq",
+    "Topları səbətə yığ."
+   ],
+   [
+    "Hamı birlikdə",
+    "Say: 1, 2, 3, 4, 5."
+   ]
+  ],
+  "rule": "itələmirik, topu bir-birimizin əlinə verə-verə gedirik.",
+  "teacher": "Tikan olub \"alma yığın\" deyir.",
+  "child": "topları yığıb səbətə atır, sayır.",
+  "notes": "Oyun 2 dəfə təkrarlanır, hər dəfə yeni cütlə. Əvvəlki top oyunundan fərqli olaraq cüt əməkdaşlığı vacibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu ötürdük",
+    "basketball"
+   ],
+   [
+    "Səbətə atdıq",
+    "kids_basket_hoop"
+   ],
+   [
+    "Alma yığdıq",
+    "red_apple"
+   ],
+   [
+    "Bağbanı sevdik",
+    "summer_apple_tree"
+   ]
+  ],
+  "question": "Hansı oyun daha maraqlı idi?",
+  "teacher": "hər fikri göstərir.",
+  "child": "hərəkətlə göstərir.",
+  "notes": "Sakitləşmə: \"Bağda axşam\" — uşaqlar oturub topu dizdə tutur, 3 dərin nəfəs (30 san.)."
+ },
+ "final": {
+  "line1": "Sən zirək",
+  "line2": "bağbansan!",
+  "chant": "\"Ötür, tut, at — alma yığırıq!\"",
+  "hero": "hedgehog",
+  "row": [
+   "red_apple",
+   "kids_basket_hoop",
+   "clapping_hands"
+  ],
+  "notes": "Tikan: \"Bağ xoşbəxtdir! Sabah da kömək edin.\""
+ }
+}

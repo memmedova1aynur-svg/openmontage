@@ -1,0 +1,301 @@
+{
+ "n": 66,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Çay dəstgahı\" (gil işi)",
+ "slug": "t66-cay-destgahi-gil-ishi-4-5-yas",
+ "cover": {
+  "line1": "Çay",
+  "line2": "dəstgahı",
+  "size": 44,
+  "sub": "Dovşan Tüklü qonaq çağırır!",
+  "icons": [
+   "rabbit",
+   "teapot",
+   "armudu_tea_glass",
+   "girl"
+  ],
+  "row": [
+   "saucer",
+   "armudu_tea_glass",
+   "pakhlava",
+   "plasticine"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tüklü qonaq gözləyir"
+   ],
+   [
+    "Çay dəstgahında nə var?",
+    "Necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Nəlbəki və stəkan",
+    "Çaydan düzəlt",
+    "Oyun: \"Qonaq gəlib\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən nəlbəki (yastı dairə), armudu stəkan və çaydan düzəldir; yumaqlamaq, basıb yastılatmaq və yapışdırmaq üsullarını bilir; \"nəlbəki\", \"stəkan\", \"çaydan\" sözlərini işlədir.",
+  "materials": "plastilin (və ya gil), taxta lövhəciklər, salfet, nəmli parça; çay dəstgahı nümunəsi, oyuncaq dovşan, oyuncaq süfrə.",
+  "notes": "Həftənin mövzusu: «Kəpənək; Mağazada». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: plastilini və gili ağıza almırıq, gözə və buruna toxunmuruq; qırıntıları lövhənin üstündə saxlayırıq; real çay və isti qab gətirilmir; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Tüklü qonaq gözləyir",
+  "sub": "Süfrədə nə çatmır?",
+  "scene": [
+   "rabbit",
+   "teapot",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Tüklüyəm. Qonaq gəlir, amma çay dəstgahım yoxdur!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tüklüyə əl yelləyirik."
+   ],
+   [
+    "Qonaq gəlir",
+    "Süfrəyə baxırıq."
+   ],
+   [
+    "Qab düzəldək!",
+    "Tüklüyə kömək edirik."
+   ]
+  ],
+  "teacher": "dovşanı və boş süfrəni göstərir.",
+  "child": "dovşana baxır, \"kömək edək\" deyir.",
+  "notes": "Müəllim: \"Azərbaycanda qonaq gələndə çay süfrəsi açılır. Çayı armudu stəkanda içirlər.\""
+ },
+ "concept": {
+  "title": "Çay dəstgahında nə var?",
+  "sub": "Qablar və şirniyyat.",
+  "visual": [
+   [
+    "teapot",
+    "Çaydan"
+   ],
+   [
+    "armudu_tea_glass",
+    "Armudu stəkan"
+   ],
+   [
+    "saucer",
+    "Nəlbəki"
+   ],
+   [
+    "pakhlava",
+    "Paxlava"
+   ]
+  ],
+  "facts": [
+   "Stəkan nəlbəkinin üstündədir",
+   "Çaydanın qulpu var"
+  ],
+  "teacher": "qabları göstərir, hissələrini adlandırır.",
+  "child": "göstərir: \"stəkan\", \"nəlbəki\".",
+  "notes": "Əsas sözlər: ÇAYDAN, STƏKAN, NƏLBƏKİ, QONAQ, SÜFRƏ. Armudu stəkanın ortası dar olur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "teapot"
+   ],
+   [
+    "Stəkan nəyin üstündə durur?",
+    "saucer"
+   ],
+   [
+    "Çayı nədə içirik?",
+    "armudu_tea_glass"
+   ],
+   [
+    "Qonağı kim gözləyir?",
+    "rabbit"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Çaydan. 2) Nəlbəkinin üstündə. 3) Stəkanda. 4) Dovşan Tüklü."
+ },
+ "more": {
+  "title": "Necə düzəldirik?",
+  "sub": "Yumaqla → bas → yapışdır.",
+  "cols": [
+   [
+    "plasticine",
+    "1. Yumaqla",
+    "Plastilindən top düzəlt."
+   ],
+   [
+    "saucer",
+    "2. Bas",
+    "Avucla yastıla, nəlbəki olsun."
+   ],
+   [
+    "armudu_tea_glass",
+    "3. Yapışdır",
+    "Stəkanı nəlbəkiyə qoy."
+   ]
+  ],
+  "teacher": "plastilinlə addım-addım göstərir, hər addımı adlandırır.",
+  "child": "barmaqları ilə yumaqlayır və basır.",
+  "notes": "Plastilini əvvəlcə avuc arasında isidin. Nəlbəki nazik, stəkan isə hündür olsun. \"Yumaqla — bas — yapışdır.\""
+ },
+ "life": {
+  "title": "Süfrədə daha nə var?",
+  "sub": "Çay süfrəsi.",
+  "items": [
+   [
+    "pakhlava",
+    "Paxlava"
+   ],
+   [
+    "shekerbura",
+    "Şəkərbura"
+   ],
+   [
+    "samovar",
+    "Samovar"
+   ],
+   [
+    "spoon",
+    "Qaşıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Süfrədə şirniyyat da olur.\"",
+  "child": "adını deyir, bir şeyi seçir.",
+  "notes": "Qonaq gələndə nə edirik? Salam veririk, çay təklif edirik, \"buyurun\" deyirik."
+ },
+ "task1": {
+  "title": "Nəlbəki və stəkan",
+  "sub": "Dairə və silindr.",
+  "corner": "saucer",
+  "cards": [
+   [
+    "plasticine",
+    "Top",
+    "Avuclar arasında yumaqla."
+   ],
+   [
+    "saucer",
+    "Nəlbəki",
+    "Topu bas, yastılaşsın."
+   ],
+   [
+    "armudu_tea_glass",
+    "Stəkan",
+    "Kiçik silindr düzəlt."
+   ]
+  ],
+  "teacher": "nəlbəki və stəkan düzəldir: \"Top yastı olur.\"",
+  "child": "nəlbəki və stəkan düzəldir.",
+  "notes": "Stəkanın ortasını barmaqla azacıq sıxın, armudu forma alınsın. Kim bacarırsa, iki dəst düzəltsin."
+ },
+ "task2": {
+  "title": "Çaydan düzəlt",
+  "sub": "Gövdə, qulp, ağız.",
+  "cards": [
+   [
+    "plasticine",
+    "Gövdə",
+    "Böyük top yumaqla."
+   ],
+   [
+    "teapot",
+    "Qulp və ağız",
+    "İki kiçik hissə yapışdır."
+   ],
+   [
+    "sparkles",
+    "Çaydan hazır!",
+    "Qapaq üçün kiçik top."
+   ]
+  ],
+  "teacher": "hissələri göstərir, yapışdırmanı nümayiş etdirir.",
+  "child": "çaydan düzəldir, hissələrini deyir.",
+  "notes": "Hissələri yapışdırarkən birləşmə yerini barmaqla hamarlayın. İşin sonunda qabları sayın: \"Bir, iki, üç stəkan.\" (1–5)."
+ },
+ "game": {
+  "title": "Oyun: \"Qonaq gəlib\"",
+  "sub": "Rollu oyun · 3 dəqiqə",
+  "scene": [
+   "rabbit",
+   "teapot",
+   "armudu_tea_glass",
+   "saucer"
+  ],
+  "caption": "Düzəldilmiş qablar süfrədə, uşaqlar — qonaq və ev sahibi",
+  "steps": [
+   [
+    "\"Qonaq gəlir\"",
+    "Qapıdan salam verir."
+   ],
+   [
+    "\"Buyurun!\"",
+    "Ev sahibi çay təklif edir."
+   ],
+   [
+    "\"Sağ olun!\"",
+    "Qonaq təşəkkür edir."
+   ]
+  ],
+  "rule": "qabları ehtiyatla tuturuq, yerə atmırıq.",
+  "teacher": "süfrəni qurur, nümunə dialoq göstərir.",
+  "child": "qonaq və ev sahibi rolunu oynayır.",
+  "notes": "Cümlələr: \"Xoş gəlmisiniz!\", \"Buyurun, çay!\", \"Çox sağ olun!\" Rolları növbə ilə dəyişin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Çaydan, stəkan, nəlbəki düzəltdik",
+    "teapot"
+   ],
+   [
+    "Plastilini yumaqladıq və basdıq",
+    "plasticine"
+   ],
+   [
+    "Qonağa \"buyurun\" deyirik",
+    "armudu_tea_glass"
+   ],
+   [
+    "Tüklü qonağı qarşıladı",
+    "rabbit",
+    "clapping_hands"
+   ]
+  ],
+  "question": "Sənin süfrəndə neçə stəkan var?",
+  "teacher": "qabları süfrəyə düzür.",
+  "child": "işini göstərir, stəkanları sayır.",
+  "notes": "Sərgi: \"Çay süfrəsi\". Uşaq qabların adını desin."
+ },
+ "final": {
+  "line1": "Çaydan, stəkan —",
+  "line2": "süfrə hazır!",
+  "chant": "\"Qonaq gəldi evimizə, çay verək, buyurun, xoş gəlmisiniz!\"",
+  "hero": "teapot",
+  "row": [
+   "rabbit",
+   "armudu_tea_glass",
+   "clapping_hands"
+  ],
+  "notes": "Dovşan Tüklü: \"Çay dəstgahım çox gözəldir, sağ olun!\""
+ }
+}

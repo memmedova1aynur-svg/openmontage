@@ -1,0 +1,300 @@
+{
+ "n": 4,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Alçaq maneənin üstündən hoppanma",
+ "slug": "f04-cuce-den-yigir-hoppanma-4-5-yas",
+ "cover": {
+  "line1": "Dənləri",
+  "line2": "yığırıq!",
+  "size": 42,
+  "sub": "Cücə Pipik tökülən dənləri yığır!",
+  "icons": [
+   "baby_chick",
+   "chicken_coop",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "wheat_ears",
+   "basket",
+   "bread",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "baby_chick",
+   "light_bulb",
+   "low_hurdle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pipik dən itirib"
+   ],
+   [
+    "İsinmə: \"Cücələr\"",
+    "İki ayaqla hoppanma",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Maneənin üstündən",
+    "Halqaya hoppan",
+    "Oyun: \"Dən yığ\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayaqla yerdən götürülərək 10–15 sm hündürlüyündə maneənin üstündən hoppanır, yumşaq yerə enir; çörəyin və dənin qədrini bilir.",
+  "materials": "oyuncaq cücə, 3 alçaq manee (hündürlük 10–15 sm), 4 halqa, sarı kisəciklər (\"dənlər\"), səbət.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Manee yüngül plastik və ya yumşaq olmalıdır. Düşəndə yıxılmaması üçün matın üstündə hoppanırıq. Hər uşaq 2–3 dəfə hoppanır."
+ },
+ "motivation": {
+  "title": "Pipik dənləri itirib!",
+  "sub": "Dən yerə tökülüb, yığmaq lazımdır.",
+  "scene": [
+   "baby_chick",
+   "wheat_ears",
+   "basket"
+  ],
+  "bubble": "Çik-çik! Dənlər yerə tökülüb!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pipik: \"Çik-çik, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Dənləri yığmaq lazımdır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Cücələr\": yerində yüngül hoppan."
+   ]
+  ],
+  "teacher": "cücəni göstərir, onun adından danışır, isinməni aparır.",
+  "child": "cücəyə kömək edir, isinir.",
+  "notes": "İsinmə \"Cücələr\": qanad kimi qolları çalırıq, çömbəlib \"dən yığırıq\", yerində 5 dəfə yüngül hoppanırıq."
+ },
+ "concept": {
+  "title": "Necə hoppanırıq?",
+  "sub": "Üç addım: əyil, hoppan, yumşaq düş.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Dizlər bükülü"
+   ],
+   [
+    "up_arrow",
+    "Hoppan"
+   ],
+   [
+    "footprints",
+    "İki ayaq birgə"
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs ver"
+   ]
+  ],
+  "facts": [
+   "Qollar geriyə, sonra irəli",
+   "Yerə yumşaq düşürük"
+  ],
+  "teacher": "maneənin yanında durub göstərir.",
+  "child": "dizlərini bükür, müəllimlə birgə hoppanır.",
+  "notes": "Başlanğıc: ayaqlar birgə, dizlər bükülü, qollar arxada. Hərəkət: qollar irəli, hoppan. Enmə: dizlər bükülü, yumşaq. Maneə 10–15 sm olsun."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pipik kimdir?",
+    "baby_chick"
+   ],
+   [
+    "Dən nədən olur?",
+    "wheat_ears"
+   ],
+   [
+    "Dənləri nəyə yığırıq?",
+    "basket"
+   ],
+   [
+    "Çörəyi yerə tökmək olarmı?",
+    "bread"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Cücə. 2) Buğdadan. 3) Səbətə. 4) Xeyr, tökmürük."
+ },
+ "more": {
+  "title": "Cücə qaydaları",
+  "sub": "Hoppanmanın üç sirri.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Yay kimi bükülür."
+   ],
+   [
+    "footprints",
+    "Ayaqlar",
+    "Birlikdə qalxır."
+   ],
+   [
+    "raised_hand",
+    "Qollar",
+    "Qanad kimi yellənir."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "dizini bükür, qollarını yelləyir.",
+  "notes": "Maneənin üstündən hoppananda toxunmaq təhlükəsiz olsun: maneə yüngül və sürüşməyən. Dəstə arası 2 m məsafə."
+ },
+ "life": {
+  "title": "Çörək nədən olur?",
+  "sub": "Dən — çörəyin əvvəlidir.",
+  "items": [
+   [
+    "wheat_ears",
+    "Buğda"
+   ],
+   [
+    "flour_sack",
+    "Un"
+   ],
+   [
+    "dough_bowl",
+    "Xəmir"
+   ],
+   [
+    "bread",
+    "Çörək"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Çörək necə olur?\"",
+  "child": "şəklə baxır, ardıcıllığı deyir.",
+  "notes": "Tərbiyəvi an: çörək əməklə alınır, onu yerə tökmürük, yeməyə hörmət edirik."
+ },
+ "task1": {
+  "title": "Maneənin üstündən!",
+  "sub": "Alçaq maneəyə yaxınlaş.",
+  "corner": "baby_chick",
+  "cards": [
+   [
+    "low_hurdle",
+    "Maneə",
+    "Dayan, dizləri bük."
+   ],
+   [
+    "up_arrow",
+    "Hoppan",
+    "İki ayaqla üstündən."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Yumşaq düş."
+   ]
+  ],
+  "teacher": "hər uşağa maneənin yanından yol göstərir.",
+  "child": "maneənin üstündən iki ayaqla hoppanır.",
+  "notes": "Hər uşaq 3 dəfə hoppanır. Hoppanmadan qorxan uşaq əvvəl 5 sm hündürlükdən başlayır."
+ },
+ "task2": {
+  "title": "Halqalara hoppan!",
+  "sub": "Dənləri halqalardan götür.",
+  "cards": [
+   [
+    "hoop",
+    "Halqa",
+    "Birinci halqaya hoppan."
+   ],
+   [
+    "sandbag",
+    "Dən götür",
+    "Əyilib götür."
+   ],
+   [
+    "basket",
+    "Səbətə at",
+    "Dəni səbətə qoy."
+   ]
+  ],
+  "teacher": "halqaları düz xətlə düzür.",
+  "child": "halqadan halqaya hoppanıb dəni götürür və səbətə qoyur.",
+  "notes": "Halqalar arası 20–30 sm, 4 halqa. Hər halqada 1 \"dən\". Sonda səbətdə 4 dən olur."
+ },
+ "game": {
+  "title": "Oyun: \"Dən yığ\"",
+  "sub": "Siqnala diqqət · 4 dəqiqə",
+  "scene": [
+   "baby_chick",
+   "hoop",
+   "basket",
+   "wheat_ears"
+  ],
+  "caption": "Halqalar — meydança, səbət — yuva",
+  "steps": [
+   [
+    "Cücələr gəzir",
+    "Halqalara yaxın gəzirlər."
+   ],
+   [
+    "Fit!",
+    "Halqaya hoppan, dən götür."
+   ],
+   [
+    "Yuvaya qaç",
+    "Səbətə dəni qoy."
+   ]
+  ],
+  "rule": "hər uşaq yalnız bir dən götürür.",
+  "teacher": "fitlə siqnal verir, səbəti tutur.",
+  "child": "siqnalla halqaya hoppanır, dəni səbətə qoyur.",
+  "notes": "Oyun 3 dövrə. Dənləri sayırıq: \"Bir, iki, üç, dörd, beş!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Maneənin üstündən hoppandıq",
+    "low_hurdle"
+   ],
+   [
+    "Halqalara hoppandıq",
+    "hoop"
+   ],
+   [
+    "Dənləri səbətə yığdıq",
+    "basket"
+   ],
+   [
+    "Çörəyin qədrini bildik",
+    "bread",
+    "wheat_ears"
+   ]
+  ],
+  "question": "Çörəyi niyə yerə tökmürük?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, cavab verir.",
+  "notes": "Sakitləşdirmə: \"Cücələr yuvada\" — uşaqlar çömbəlib başı dizlərinə qoyur, burundan sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "cücəsən!",
+  "chant": "\"Çik-çik, hop-hop, dən yığdıq, çörək olsun!\"",
+  "hero": "baby_chick",
+  "row": [
+   "basket",
+   "bread",
+   "clapping_hands"
+  ],
+  "notes": "Pipik: \"Bütün dənləri yığdınız! Çörəyin qədrini bilirsiniz!\""
+ }
+}

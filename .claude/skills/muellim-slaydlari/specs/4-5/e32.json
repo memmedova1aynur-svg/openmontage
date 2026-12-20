@@ -1,0 +1,300 @@
+{
+ "n": 32,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qışın əlamətləri",
+ "slug": "e32-qisin-elametleri-4-5-yas",
+ "cover": {
+  "line1": "Qışın",
+  "line2": "əlamətləri",
+  "size": 50,
+  "sub": "Qar adamı Qarcıq qışı tanıdır!",
+  "icons": [
+   "snowman",
+   "snowflake",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cloud_with_snow",
+   "icicles",
+   "frosted_window",
+   "winter_snow_tree"
+  ],
+  "deco": "ice"
+ },
+ "plan": {
+  "icons": [
+   "snowman",
+   "light_bulb",
+   "snowflake",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qar adamı Qarcıq gəldi"
+   ],
+   [
+    "Qışın əlamətləri",
+    "Təbiətdə qış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qışın əlamətləri",
+    "Qış, yoxsa yay?",
+    "Oyun: \"Qış, yay\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qışın əlamətlərini (soyuq, qar, buz, qısa gün) adlandırır; qışda heyvanların və insanların necə qorunduğunu deyir; qış və yay əlamətlərini ayırır; \"Qışda hava soyuqdur\" kimi 3–4 sözlük cümlə qurur.",
+  "materials": "qar adamı oyuncağı (və ya şəkli), termometr, buz və qar şəkilləri, qış və yay şəkilləri, isti geyim şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Soyuq hava barədə danışanda isti geyinməyin vacibliyini xatırladın. Buz və qar şəkillərinə baxırıq, real buzu əlimizdə uzun saxlamırıq. Bu həftə \"Yolka\" mövzusu ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Qar adamı Qarcıq gəldi!",
+  "sub": "Qış necə olur?",
+  "scene": [
+   "snowman",
+   "cloud_with_snow",
+   "snowflake"
+  ],
+  "bubble": "Br-r! Qış gəldi!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qarcıq: \"Br-r, salam!\""
+   ],
+   [
+    "Nə hiss edir?",
+    "\"Hava çox soyuqdur!\""
+   ],
+   [
+    "Sual",
+    "\"Qışı necə tanıyırıq?\""
+   ]
+  ],
+  "teacher": "qar adamını göstərir, əllərini ovuşdurur, soyuğu göstərir.",
+  "child": "əllərini ovuşdurur, qar adamına baxır.",
+  "notes": "Müəllim: \"Qarcıq qışda doğulur. Gəlin, qışın əlamətlərini tapaq!\""
+ },
+ "concept": {
+  "title": "Qışın əlamətləri",
+  "sub": "Qışı nədən tanıyırıq?",
+  "visual": [
+   [
+    "thermometer",
+    "Soyuqdur"
+   ],
+   [
+    "cloud_with_snow",
+    "Qar yağır"
+   ],
+   [
+    "icicles",
+    "Buz salxımları"
+   ],
+   [
+    "winter_snow_tree",
+    "Ağac qarlıdır"
+   ]
+  ],
+  "facts": [
+   "Qışda hava soyuq olur",
+   "Gün qısa, gecə uzun olur"
+  ],
+  "teacher": "şəkli göstərir, əlamətin adını deyir.",
+  "child": "əlaməti adlandırır, hərəkətlə göstərir.",
+  "notes": "Əsas sözlər: QIŞ, SOYUQ, QAR, BUZ. Nümunə: \"Qışda qar yağır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qışda hava necə olur?",
+    "thermometer"
+   ],
+   [
+    "Göydən nə yağır?",
+    "cloud_with_snow"
+   ],
+   [
+    "Qışda nə geyinirik?",
+    "coat"
+   ],
+   [
+    "Pəncərədə nə olur?",
+    "frosted_window"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümləyə yönəldir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Soyuq. 2) Qar. 3) Gödəkçə, papaq, əlcək, şərf. 4) Buz naxışı."
+ },
+ "more": {
+  "title": "Təbiətdə qış",
+  "sub": "Heyvanlar necə qorunur?",
+  "cols": [
+   [
+    "hedgehog",
+    "Kirpi",
+    "Qışda yatır."
+   ],
+   [
+    "bird_feeder",
+    "Quşlar",
+    "Yemlik lazımdır."
+   ],
+   [
+    "squirrel",
+    "Dələ",
+    "Ehtiyatını yeyir."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Dələ payızda ehtiyat yığıb.\"",
+  "child": "heyvanın qışda nə etdiyini deyir.",
+  "notes": "Sözlər: yatır, ehtiyat, yemlik. Kirpi qışda yatır, ona toxunmuruq."
+ },
+ "life": {
+  "title": "Qışda necə qorunuruq?",
+  "sub": "İsti qalmaq üçün.",
+  "items": [
+   [
+    "coat",
+    "İsti geyim"
+   ],
+   [
+    "house",
+    "İsti ev"
+   ],
+   [
+    "hot_beverage",
+    "İsti çay"
+   ],
+   [
+    "steaming_bowl",
+    "İsti şorba"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Soyuqda necə qorunuruq?\"",
+  "child": "şəkli adlandırır, cümlə qurur.",
+  "notes": "Uşaq: \"Mən isti geyinirəm.\" Qaynar çayı yalnız böyük verir, uşaq tutmur."
+ },
+ "task1": {
+  "title": "Qışın əlamətləri",
+  "sub": "Hansı əlamət?",
+  "corner": "snowman",
+  "cards": [
+   [
+    "snowflake",
+    "Qar",
+    "Yağır, ağdır."
+   ],
+   [
+    "icicles",
+    "Buz",
+    "Soyuqda donur."
+   ],
+   [
+    "thermometer",
+    "Termometr",
+    "Aşağı düşür."
+   ]
+  ],
+  "teacher": "əlaməti göstərir: \"Bu qışdır?\"",
+  "child": "əlaməti adlandırır, izah edir.",
+  "notes": "Uşaq: \"Termometr soyuğu göstərir.\" Real termometri uşaqlara göstərin, cəld dəyişməsini izah edin."
+ },
+ "task2": {
+  "title": "Qış, yoxsa yay?",
+  "sub": "Düz seç.",
+  "cards": [
+   [
+    "snowman",
+    "Qar adamı",
+    "Qışdır."
+   ],
+   [
+    "watermelon",
+    "Qarpız",
+    "Yaydır."
+   ],
+   [
+    "sled",
+    "Kirşə",
+    "Qışdır."
+   ]
+  ],
+  "teacher": "əşyanı göstərir: \"Bu hansı fəsildir?\"",
+  "child": "fəsli deyir, səbəbini söyləyir.",
+  "notes": "Uşaq: \"Qarpız yayda olur.\" Yanlış cavabda kömək edin: \"Hava necə idi?\""
+ },
+ "game": {
+  "title": "Oyun: \"Qış, yay\"",
+  "sub": "Fəsli hiss et! · 4–5 dəqiqə",
+  "scene": [
+   "snowman",
+   "sun",
+   "snowflake",
+   "coat"
+  ],
+  "caption": "\"Qış\" — büzüşürük, \"yay\" — açılırıq",
+  "steps": [
+   [
+    "\"Qış!\"",
+    "Əllərimizi ovuşdururuq."
+   ],
+   [
+    "\"Yay!\"",
+    "Əllərimizi açırıq."
+   ],
+   [
+    "Fəsli tap",
+    "Şəkilə göstəririk."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, itələşmirik.",
+  "teacher": "\"qış\" və \"yay\" komandası verir.",
+  "child": "komandaya uyğun hərəkət edir.",
+  "notes": "Sürəti tədricən artırın. 3 dəfə təkrar edin. Sonda Qarcıq: \"Mən qışı çox sevirəm!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qışda hava soyuq olur",
+    "thermometer"
+   ],
+   [
+    "Qar yağır, buz bağlayır",
+    "snowflake",
+    "icicles"
+   ],
+   [
+    "Heyvanlar qışa hazırlaşır",
+    "hedgehog"
+   ],
+   [
+    "Biz isti geyinirik",
+    "coat"
+   ]
+  ],
+  "question": "Qışı hansı əlamətindən tanıyırsan?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Qışda nə yağır? Niyə isti geyinirik?\" Evdə pəncərədən qışın əlamətini tapmağı tapşırın."
+ },
+ "final": {
+  "line1": "Qış gəldi,",
+  "line2": "salam, qış!",
+  "chant": "\"Soyuq, qar, buz — qışın əlamətləridir!\"",
+  "hero": "snowman",
+  "row": [
+   "snowflake",
+   "icicles",
+   "clapping_hands"
+  ],
+  "notes": "Qarcıq sevinir: \"Br-r! Siz qışı tanıyırsınız!\""
+ }
+}

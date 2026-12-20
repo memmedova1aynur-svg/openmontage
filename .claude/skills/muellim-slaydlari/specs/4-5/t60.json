@@ -1,0 +1,301 @@
+{
+ "n": 60,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Parovoz düzəltmək\" (quraşdırma)",
+ "slug": "t60-parovoz-duzeltmek-qurasdirma-4-5-yas",
+ "cover": {
+  "line1": "Parovoz",
+  "line2": "düzəldək",
+  "size": 48,
+  "sub": "Ayı Mişa qatarla yola çıxır!",
+  "icons": [
+   "bear",
+   "steam_locomotive",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "building_blocks",
+   "wheel",
+   "railway_car",
+   "railway_track"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "bear",
+   "light_bulb",
+   "building_blocks",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Mişanın qatarı"
+   ],
+   [
+    "Parovoz necədir?",
+    "Parovozu necə quraşdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və baca",
+    "Təkərlər və vaqon",
+    "Oyun: \"Qatar stansiyaya gedir\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kub və silindr hissələrdən parovoz quraşdırır: kabina, gövdə (qazan), baca, təkərlər; vaqonu birləşdirir; \"parovoz\", \"vaqon\", \"baca\", \"təkər\" sözlərini işlədir; hissələri 5-ə qədər sayır.",
+  "materials": "yumşaq tikinti kubları, kiçik silindr və dairəvi detallar, kartondan rulon (baca), karton təkərlər, vaqon üçün boş qutu; oyuncaq ayı, parovoz və qatar şəkilləri.",
+  "notes": "Həftənin mövzusu: «Nəqliyyat / Tikilər». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Parovoz köhnə qatardır, bacadan tüstü çıxır. Hər uşaq 5–6 hissədən quraşdırır. Təhlükəsizlik: kublar və kiçik hissələri ağıza almırıq, atmırıq; qutunu və rulonu yerdə tikirik, yıxılmasın deyə düz səthdə işləyirik; hissələri bitəndən sonra qutuya yığırıq."
+ },
+ "motivation": {
+  "title": "Mişanın qatarı",
+  "sub": "Qatar hardadır?",
+  "scene": [
+   "bear",
+   "steam_locomotive",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Ayı Mişayam. Qatarla nənəmgilə getmək istəyirəm, amma parovozum yoxdur! Birlikdə quraşdıraq?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ayı kimi yoğun addımlayırıq."
+   ],
+   [
+    "Parovoz yoxdur",
+    "Mişa üzülür."
+   ],
+   [
+    "Quraşdıraq!",
+    "Kub və təkər."
+   ]
+  ],
+  "teacher": "ayı oyuncağını və qatar şəklini göstərir.",
+  "child": "ayıya baxır, \"quraşdıraq\" deyir.",
+  "notes": "Müəllim: \"Parovoz vaqonları dartır. Bacasından tüstü çıxır.\""
+ },
+ "concept": {
+  "title": "Parovoz necədir?",
+  "sub": "Gövdə, baca, təkər.",
+  "visual": [
+   [
+    "steam_locomotive",
+    "Parovoz"
+   ],
+   [
+    "building_blocks",
+    "Kub — kabina"
+   ],
+   [
+    "wheel",
+    "Təkər — dəyirmi"
+   ],
+   [
+    "railway_car",
+    "Vaqon — arxada"
+   ]
+  ],
+  "facts": [
+   "Parovozun bacası var",
+   "Parovoz relsdə gedir"
+  ],
+  "teacher": "parovoz və vaqon şəklini göstərir, hissələri adlandırır.",
+  "child": "göstərir: \"baca\", \"təkər\".",
+  "notes": "Əsas sözlər: PAROVOZ, VAQON, BACA, TƏKƏR, RELS, KABİNA.",
+  "corner": "steam_locomotive"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "steam_locomotive"
+   ],
+   [
+    "Təkər necədir?",
+    "wheel"
+   ],
+   [
+    "Qatar harada gedir?",
+    "railway_track"
+   ],
+   [
+    "Kim qatarla getmək istəyir?",
+    "bear"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Parovoz. 2) Dəyirmi. 3) Relsdə. 4) Ayı Mişa."
+ },
+ "more": {
+  "title": "Parovozu necə quraşdırırıq?",
+  "sub": "Gövdə → baca → təkər.",
+  "cols": [
+   [
+    "building_blocks",
+    "1. Gövdə",
+    "Uzun kub, üstünə kabina."
+   ],
+   [
+    "steam_locomotive",
+    "2. Baca",
+    "Rulonu ön tərəfə qoy."
+   ],
+   [
+    "wheel",
+    "3. Təkərlər",
+    "Yanlara 2–3 təkər."
+   ]
+  ],
+  "teacher": "addım-addım göstərir.",
+  "child": "\"qoy\", \"düz\", \"birləşdir\" deyir.",
+  "notes": "Hissələri əvvəl yerdə düzün, sonra birləşdirin. Parovoz düz dayanmalıdır."
+ },
+ "life": {
+  "title": "Qatar yolu",
+  "sub": "Qatarla kim gedir?",
+  "items": [
+   [
+    "railway_track",
+    "Rels"
+   ],
+   [
+    "station",
+    "Stansiya"
+   ],
+   [
+    "railway_car",
+    "Vaqon"
+   ],
+   [
+    "train",
+    "Qatar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qatar stansiyada dayanır.\"",
+  "child": "adını deyir.",
+  "notes": "Qatarla getmiş uşaqlar təəssüratlarını danışsın."
+ },
+ "task1": {
+  "title": "Gövdə və baca",
+  "sub": "Kub və rulon.",
+  "corner": "steam_locomotive",
+  "cards": [
+   [
+    "building_blocks",
+    "Uzun kub",
+    "Qazanın yerinə."
+   ],
+   [
+    "steam_locomotive",
+    "Baca",
+    "Rulonu ön tərəfə qoy."
+   ],
+   [
+    "thumbs_up",
+    "Say",
+    "Bir, iki, üç, dörd."
+   ]
+  ],
+  "teacher": "gövdəni və bacanı quraşdırmağı göstərir.",
+  "child": "gövdəni düzür, bacanı qoyur.",
+  "notes": "Hissələr bir-birinə toxunsun və yıxılmasın. Kublar atılmır!"
+ },
+ "task2": {
+  "title": "Təkərlər və vaqon",
+  "sub": "Dəyirmi və düzbucaqlı.",
+  "cards": [
+   [
+    "wheel",
+    "Təkərlər",
+    "Hər yana 2."
+   ],
+   [
+    "railway_car",
+    "Vaqon",
+    "Boş qutu."
+   ],
+   [
+    "bear",
+    "Mişaya ver",
+    "Qatar hazırdır!"
+   ]
+  ],
+  "teacher": "materialları paylayır.",
+  "child": "təkərləri qoyur, vaqonu birləşdirir.",
+  "notes": "Təkərləri yanlara basaraq düzün. Qatarı relsə düzmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Qatar stansiyaya gedir\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "bear",
+   "steam_locomotive",
+   "station",
+   "sparkles"
+  ],
+  "caption": "Yerdə lent — relslər, uşaqlar vaqondur",
+  "steps": [
+   [
+    "\"Qatar yola düşdü\"",
+    "Sıra ilə yeriyirik."
+   ],
+   [
+    "\"Stansiya!\"",
+    "Dayanırıq."
+   ],
+   [
+    "\"Siqnal!\"",
+    "Tut-tut deyirik."
+   ]
+  ],
+  "rule": "sıranı pozmuruq, qabağımızdakını itələmirik.",
+  "teacher": "stansiya rolunda dayanır.",
+  "child": "qatar kimi sıra ilə gedir.",
+  "notes": "Hər uşaq növbə ilə \"parovoz\" olur. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Parovozun gövdəsi və bacası var",
+    "steam_locomotive"
+   ],
+   [
+    "Təkərlər dəyirmidir",
+    "wheel"
+   ],
+   [
+    "Vaqon parovozun arxasındadır",
+    "railway_car"
+   ],
+   [
+    "Mişa qatara mindi",
+    "bear"
+   ]
+  ],
+  "question": "Qatarında neçə hissə var?",
+  "teacher": "qatarları sərgiyə qoyur.",
+  "child": "qatarını göstərir, hissələri sayır.",
+  "notes": "Sərgi: \"Bizim stansiya\". Hissələri qutuya yığın."
+ },
+ "final": {
+  "line1": "Gövdə, baca —",
+  "line2": "parovoz hazır!",
+  "chant": "\"Tuk-tuk-tuk, qatar gedir, vaqonlar arxasınca gedir!\"",
+  "hero": "steam_locomotive",
+  "row": [
+   "bear",
+   "building_blocks",
+   "clapping_hands"
+  ],
+  "notes": "Ayı Mişa: \"Tut-tut! Nənəmgilə gedirik! Sağ olun!\""
+ }
+}

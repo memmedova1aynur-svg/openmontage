@@ -1,0 +1,302 @@
+{
+ "n": 6,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Analar və balalar\" (hekayə)",
+ "slug": "b06-analar-ve-balalar-hekaye-4-5-yas",
+ "cover": {
+  "line1": "\"Analar və",
+  "line2": "balalar\"",
+  "size": 40,
+  "sub": "Buzov Alabaş ilə ana və balanı tanıyırıq!",
+  "icons": [
+   "calf",
+   "cow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "chicken",
+   "baby_chick",
+   "goat",
+   "goat_kids"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "calf",
+   "open_book",
+   "cow",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Buzov Alabaş anasını axtarır"
+   ],
+   [
+    "Hekayəni dinləyirik",
+    "Ana və bala",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kim kimin balasıdır?",
+    "Mənim ailəm",
+    "Oyun: \"Anasını tap\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni dinləyib mövzunu deyir; heyvanların ana və balasını ayırır; ailə üzvlərini (ana, ata, nənə, baba) adlandırır; ana-bala münasibətini mehribanlıqla ifadə edir.",
+  "materials": "hekayə olan kitab, oyuncaq buzov, heyvan ana-bala şəkilləri (inək-buzov, toyuq-cücə, keçi-oğlaq), ailə şəkilləri, cüt kartlar.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Hekayəni kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: ana, bala, buzov, oğlaq. Səslər: inək — mö-mö, toyuq — qəq-qəq, cücə — cik-cik, keçi — mə-mə. Həftənin teması: \"Mənim ailəm\", \"Ailə üzvləri\"."
+ },
+ "motivation": {
+  "title": "Buzov Alabaş itirib",
+  "sub": "Anası hanı?",
+  "scene": [
+   "calf",
+   "cow",
+   "sparkles"
+  ],
+  "bubble": "Mö-mö, anam hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Alabaş!\""
+   ],
+   [
+    "Buzov ağlayır",
+    "\"Mən anamı axtarıram.\""
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, hekayə dinləyək!\""
+   ]
+  ],
+  "teacher": "oyuncaq buzovu göstərir, onun adından danışır.",
+  "child": "buzovu sakitləşdirir: \"Narahat olma!\"",
+  "notes": "Müəllim: \"Alabaş anasını tapa bilmir. Bir hekayədə analar və balalar haqqında danışılır. Gəlin, dinləyək, bəlkə kömək olar!\""
+ },
+ "concept": {
+  "title": "Hekayə: \"Analar və balalar\"",
+  "sub": "Dinləyirik və baxırıq.",
+  "visual": [
+   [
+    "open_book",
+    "Hekayəni dinləyirik"
+   ],
+   [
+    "cow",
+    "Ana"
+   ],
+   [
+    "calf",
+    "Bala"
+   ],
+   [
+    "two_hearts",
+    "Sevgi"
+   ]
+  ],
+  "facts": [
+   "Hər balanın anası var",
+   "Ana balasına qayğı göstərir"
+  ],
+  "teacher": "hekayəni kitabdan ifadəli oxuyur, sonra şəkillərə baxdırır.",
+  "child": "sakit dinləyir, ana və bala şəklini göstərir.",
+  "notes": "Hekayəni 2 dəfə oxuyun. Müəllim: \"Hekayədə kimlər var? Ana balasına nə edir?\" Uşaq öz sözləri ilə desin; kitabdakı hadisəni yoxlayın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hekayə kimlər haqqındadır?",
+    "open_book"
+   ],
+   [
+    "İnəyin balası kimdir?",
+    "calf"
+   ],
+   [
+    "Toyuğun balası kimdir?",
+    "baby_chick"
+   ],
+   [
+    "Ana balasına nə edir?",
+    "two_hearts"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, şəkli göstərir.",
+  "notes": "Cavablar: 1) Analar və balalar. 2) Buzov. 3) Cücə. 4) Qayğı göstərir, yedizdirir, qoruyur. Cavabı tam cümlə ilə təkrar edin: \"Buzov inəyin balasıdır.\""
+ },
+ "more": {
+  "title": "Ana və bala",
+  "sub": "Kim kimdir?",
+  "cols": [
+   [
+    "cow",
+    "İnək",
+    "Balası — buzov."
+   ],
+   [
+    "chicken",
+    "Toyuq",
+    "Balası — cücə."
+   ],
+   [
+    "goat",
+    "Keçi",
+    "Balası — oğlaq."
+   ]
+  ],
+  "teacher": "hər ananı göstərir, səsini çıxarır: \"mö-mö\".",
+  "child": "ananın və balanın səsini təkrar edir.",
+  "notes": "Səs oyunu: inək — mö-mö, toyuq — qəq-qəq, cücə — cik-cik, keçi — mə-mə. Sözlük: ana, bala, buzov, oğlaq."
+ },
+ "life": {
+  "title": "Mənim ailəm",
+  "sub": "Evdə kimlər var?",
+  "items": [
+   [
+    "woman",
+    "Ana"
+   ],
+   [
+    "man",
+    "Ata"
+   ],
+   [
+    "old_woman",
+    "Nənə"
+   ],
+   [
+    "old_man",
+    "Baba"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu — anadır.\"",
+  "child": "şəkli adlandırır: \"Bu mənim nənəmdir.\"",
+  "notes": "Həftənin teması: \"Mənim ailəm\", \"Ailə üzvləri\". Hər uşaq ailəsində bir nəfəri deyir: \"Mənim anamın adı...\" Ailəsi olmayan uşağa nəzakətlə yanaşın, \"yaxın adam\" deyin."
+ },
+ "task1": {
+  "title": "Kim kimin balasıdır?",
+  "sub": "Balanı anasına apar.",
+  "corner": "calf",
+  "cards": [
+   [
+    "calf",
+    "Buzov",
+    "Anası — inək."
+   ],
+   [
+    "baby_chick",
+    "Cücə",
+    "Anası — toyuq."
+   ],
+   [
+    "goat_kids",
+    "Oğlaq",
+    "Anası — keçi."
+   ]
+  ],
+  "teacher": "bala kartlarını paylayır, ana şəkillərini düzür.",
+  "child": "balanı anasının yanına qoyur: \"Bu, inəyin balasıdır.\"",
+  "notes": "Uşaq cütü qurur və cümlə deyir. Səhv olsa, müəllim səsi xatırladır: \"Cücə cik-cik deyir, kim ona cavab verir?\""
+ },
+ "task2": {
+  "title": "Ailədə kim nə edir?",
+  "sub": "Ailə üzvləri.",
+  "corner": "house",
+  "cards": [
+   [
+    "woman",
+    "Ana",
+    "Yemək bişirir."
+   ],
+   [
+    "man",
+    "Ata",
+    "İşə gedir."
+   ],
+   [
+    "old_woman",
+    "Nənə",
+    "Nağıl danışır."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Ana nə edir?\"",
+  "child": "\"Ana yemək bişirir\" deyir.",
+  "notes": "Ailə üzvlərinin işi fərqli ola bilər, uşağın öz ailəsindən nümunə dinləyin. Qısa cümlə: \"Mənim atam sürücüdür.\""
+ },
+ "game": {
+  "title": "Oyun: \"Anasını tap\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "cow",
+   "calf",
+   "chicken",
+   "baby_chick"
+  ],
+  "caption": "Yarı uşaqlar — analar, yarısı — balalar",
+  "steps": [
+   [
+    "\"Hərə bir şəkil!\"",
+    "Ana və ya bala kartı götürürük."
+   ],
+   [
+    "\"Səsini çıxar!\"",
+    "Heyvanın səsini deyirik."
+   ],
+   [
+    "\"Cütünü tap!\"",
+    "Səsə görə cütümüzü tapıb əl tuturuq."
+   ]
+  ],
+  "rule": "qaçmırıq, yavaş gəzirik.",
+  "teacher": "kartları paylayır, oyunu idarə edir.",
+  "child": "səsi eşidib cütünü tapır.",
+  "notes": "İki dəfə rolları dəyişin. Yaxın səsləri (mə-mə / mö-mö) fərqləndirmək üçün müəllim əvvəlcə göstərir. Sonda Alabaş anasını tapır!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Hekayəni dinlədik",
+    "open_book"
+   ],
+   [
+    "Hər balanın anası var",
+    "cow",
+    "calf"
+   ],
+   [
+    "Ana balasını sevir və qoruyur",
+    "two_hearts"
+   ],
+   [
+    "Mənim ailəm: ana, ata, nənə, baba",
+    "woman",
+    "man"
+   ]
+  ],
+  "question": "Buzovun anası kimdir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, ana-bala cütünü göstərir.",
+  "notes": "Refleksiya: \"Sənin ailən kimlərdir?\" Valideynlərə: heyvan ana-bala şəkillərinə birlikdə baxıb səslərini təkrar etsinlər."
+ },
+ "final": {
+  "line1": "Ana sevgisi —",
+  "line2": "ən böyük sevgi!",
+  "chant": "\"Ana, ana, əziz ana, səni çox sevirəm!\"",
+  "hero": "cow",
+  "row": [
+   "calf",
+   "two_hearts",
+   "clapping_hands"
+  ],
+  "notes": "Alabaş uşaqlara təşəkkür edir: \"Anamı tapdım! Sağ olun!\""
+ }
+}

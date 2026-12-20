@@ -1,0 +1,301 @@
+{
+ "n": 8,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Göy qurşağı\" hekayəsi (T.İsgəndərova)",
+ "slug": "b08-goy-qurshagi-hekaye-4-5-yas",
+ "cover": {
+  "line1": "\"Göy",
+  "line2": "qurşağı\"",
+  "size": 44,
+  "sub": "T.İsgəndərova · Qurbağa Qırt ilə rəngləri axtarırıq!",
+  "icons": [
+   "frog",
+   "rainbow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sun_behind_rain_cloud",
+   "umbrella_with_rain_drops",
+   "droplet",
+   "open_book"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "open_book",
+   "rainbow",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbağa Qırt yağışda"
+   ],
+   [
+    "Hekayəni dinləyirik",
+    "Göy qurşağı necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Rəngləri tanıyırıq",
+    "Göy qurşağını düzək",
+    "Oyun: \"Rəngli dairələr\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni dinləyir, mövzunu (göy qurşağı) deyir; göy qurşağının rənglərini (qırmızı, sarı, yaşıl, mavi) adlandırır; göy qurşağının yağışdan sonra günəş çıxanda göründüyünü deyir.",
+  "materials": "T.İsgəndərovanın \"Göy qurşağı\" hekayəsi olan kitab, oyuncaq qurbağa, rəngli kağız dairələr (qırmızı, narıncı, sarı, yaşıl, mavi, bənövşəyi), göy qurşağı şəkli, mavi parça (göy).",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Hekayəni kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: göy qurşağı, yağış, damcı, rəng. Həftənin teması: \"Yağışın yağması və külək\", \"Göy qurşağı necə yaranır\". Təhlükəsizlik: gölməçədə oynamırıq, rəngləri ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Qurbağa Qırt yağışda",
+  "sub": "Yağış kəsildi!",
+  "scene": [
+   "frog",
+   "sun_behind_rain_cloud",
+   "sparkles"
+  ],
+  "bubble": "Qur-qur! Göyə baxın!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qırt!\""
+   ],
+   [
+    "Qurbağa göstərir",
+    "\"Göydə rəngli yol var!\""
+   ],
+   [
+    "Maraqlanırıq",
+    "\"O nədir? Gəlin, öyrənək.\""
+   ]
+  ],
+  "teacher": "oyuncaq qurbağanı göstərir, onun adından danışır.",
+  "child": "qurbağanı salamlayır, göyə baxır.",
+  "notes": "Müəllim: \"Qırt yağışdan sonra göydə gözəl rəngli qövs gördü. Bu nədir? Bir hekayə bunu danışır. Gəlin, dinləyək!\""
+ },
+ "concept": {
+  "title": "Hekayə: \"Göy qurşağı\"",
+  "sub": "T.İsgəndərova. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Hekayəni dinləyirik"
+   ],
+   [
+    "cloud_with_rain",
+    "Yağış yağır"
+   ],
+   [
+    "sun_behind_cloud",
+    "Günəş çıxır"
+   ],
+   [
+    "rainbow",
+    "Göy qurşağı"
+   ]
+  ],
+  "facts": [
+   "Göy qurşağı çox rənglidir",
+   "Yağışdan sonra günəş çıxanda görünür"
+  ],
+  "teacher": "hekayəni kitabdan ifadəli oxuyur, sonra şəkillərə baxdırır.",
+  "child": "sakit dinləyir, göy qurşağı şəklini göstərir.",
+  "notes": "Hekayəni 2 dəfə oxuyun. Müəllim: \"Əvvəl nə oldu? Sonra göydə nə göründü?\" Uşaq öz sözləri ilə desin; kitabla yoxlayın. Qısa izah: günəş şüası yağış damcılarından keçəndə rənglər görünür."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hekayə nə haqqındadır?",
+    "rainbow"
+   ],
+   [
+    "Göy qurşağı nə vaxt görünür?",
+    "sun_behind_rain_cloud"
+   ],
+   [
+    "Hansı rənglər var?",
+    "artist_palette"
+   ],
+   [
+    "Yağış nədən yağır?",
+    "cloud_with_rain"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, şəkli göstərir.",
+  "notes": "Cavablar: 1) Göy qurşağı. 2) Yağışdan sonra, günəş çıxanda. 3) Qırmızı, sarı, yaşıl, mavi. 4) Buluddan. Cavabı tam cümlə ilə təkrar edin: \"Göy qurşağı yağışdan sonra görünür.\""
+ },
+ "more": {
+  "title": "Göy qurşağının rəngləri",
+  "sub": "Gəlin, sayaq və adlandıraq.",
+  "cols": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Yuxarıdakı rəng."
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "Günəş rəngidir."
+   ],
+   [
+    "blue_circle",
+    "Mavi",
+    "Göy rəngidir."
+   ]
+  ],
+  "teacher": "hər rəngi göstərir: \"Bu — qırmızıdır.\"",
+  "child": "rəngi tapıb adını deyir.",
+  "notes": "Qalan rənglər: narıncı, yaşıl, bənövşəyi (göstərin). Sıra: qırmızı, narıncı, sarı, yaşıl, mavi, göy, bənövşəyi. Uşaqdan 3–4 rəngi öyrənmək gözlənilir."
+ },
+ "life": {
+  "title": "Yağış və günəş",
+  "sub": "Göy qurşağı necə yaranır?",
+  "items": [
+   [
+    "cloud_with_rain",
+    "Yağış yağır"
+   ],
+   [
+    "droplet",
+    "Damcılar var"
+   ],
+   [
+    "sun",
+    "Günəş çıxır"
+   ],
+   [
+    "rainbow",
+    "Göy qurşağı"
+   ]
+  ],
+  "teacher": "şəkilləri sıra ilə göstərir: \"Əvvəl yağış, sonra günəş.\"",
+  "child": "sıranı təkrar edir: \"Yağış, günəş, göy qurşağı.\"",
+  "notes": "Həftənin teması: \"Yağışın yağması və külək\", \"Göy qurşağı necə yaranır\". Tərbiyəvi an: yağış təbiətə və bitkilərə lazımdır; yağışda çətir və isti geyim."
+ },
+ "task1": {
+  "title": "Rəngləri düzək",
+  "sub": "Kartları sıra ilə qoy.",
+  "corner": "artist_palette",
+  "cards": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Birinci rəng."
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "İkinci rəng."
+   ],
+   [
+    "blue_circle",
+    "Mavi",
+    "Üçüncü rəng."
+   ]
+  ],
+  "teacher": "üç rəngi göstərir: \"Birinci hansıdır?\"",
+  "child": "rəngləri qırmızı, sarı, mavi sırası ilə düzür.",
+  "notes": "Əvvəl 3 rəng, bacaran uşaqlara 5–6 rəng verin. Sıranı sözlə təkrar etdirin: birinci, ikinci, üçüncü."
+ },
+ "task2": {
+  "title": "Qırtın göy qurşağı",
+  "sub": "Qövs düzəldirik.",
+  "corner": "rainbow",
+  "cards": [
+   [
+    "paper_semicircle",
+    "Qövs",
+    "Yarımdairə kəsilmiş kağız."
+   ],
+   [
+    "colored_paper",
+    "Rəngli kağız",
+    "Rəngləri sıra ilə yapışdırırıq."
+   ],
+   [
+    "rainbow",
+    "Hazırdır!",
+    "Göy qurşağı yarandı."
+   ]
+  ],
+  "teacher": "qövs şablonunu göstərir, rəngli zolaqları paylayır.",
+  "child": "zolağı qövsə qoyur: \"Bu sarıdır.\"",
+  "notes": "Uşaq zolaqları yalnız qoyur (yapışdırmaq istəyən müəllim köməyi ilə). Qayçını uşaqlara vermirik, zolaqlar hazırdır."
+ },
+ "game": {
+  "title": "Oyun: \"Rəngli dairələr\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "frog",
+   "rainbow",
+   "red_circle",
+   "blue_circle"
+  ],
+  "caption": "Uşaqlar — qurbağa balaları",
+  "steps": [
+   [
+    "\"Yağış yağır!\"",
+    "Barmaqlar yağış kimi, yerində gəzirik."
+   ],
+   [
+    "\"Qırmızıya hoppan!\"",
+    "Qırmızı dairəyə yavaş keçirik."
+   ],
+   [
+    "\"Göy qurşağı!\"",
+    "Əllərlə böyük qövs çəkirik."
+   ]
+  ],
+  "rule": "qaçmırıq, dairələrə yavaş keçirik.",
+  "teacher": "rəngli dairələri döşəyir, rəngi deyir.",
+  "child": "rəngi eşidib dairəyə keçir.",
+  "notes": "3 dəfə təkrar edin. Hoppanmaq yerinə sadə addım atın. Sonda Qırt deyir: \"Göy qurşağı çox gözəldir, sağ olun!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Göy qurşağı\" hekayəsini dinlədik",
+    "open_book"
+   ],
+   [
+    "Yağışdan sonra günəş çıxır",
+    "sun_behind_rain_cloud"
+   ],
+   [
+    "Göy qurşağı rəngarəngdir",
+    "rainbow"
+   ],
+   [
+    "Rəngləri tanıdıq",
+    "red_circle",
+    "blue_circle"
+   ]
+  ],
+  "question": "Göy qurşağı nə vaxt görünür?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, rəngləri göstərir.",
+  "notes": "Refleksiya: \"Hansı rəng sənin xoşuna gəlir?\" Valideynlərə: yağışdan sonra göyə birlikdə baxsınlar, göy qurşağını axtarsınlar."
+ },
+ "final": {
+  "line1": "Göy qurşağı",
+  "line2": "kimi gözəl ol!",
+  "chant": "\"Yağış yağdı, günəş çıxdı, göy qurşağı göründü!\"",
+  "hero": "rainbow",
+  "row": [
+   "frog",
+   "droplet",
+   "clapping_hands"
+  ],
+  "notes": "Qırt uşaqlara təşəkkür edir: \"Göy qurşağını birlikdə tapdıq! Sağ olun!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 47,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Nəqliyyat vasitələri",
+ "slug": "e47-neqliyyat-vasiteleri-4-5-yas",
+ "cover": {
+  "line1": "Nəqliyyat",
+  "line2": "vasitələri",
+  "size": 48,
+  "sub": "Zürafə Hündür səyahətə çıxır!",
+  "icons": [
+   "giraffe",
+   "bus",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "airplane",
+   "ship",
+   "train",
+   "bicycle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "giraffe",
+   "light_bulb",
+   "bus",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Hündür səyahətə çıxır"
+   ],
+   [
+    "Nəqliyyat nədir?",
+    "Quruda, suda, havada",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Quru nəqliyyatı",
+    "Su və hava",
+    "Oyun: \"Yola düşdük!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nəqliyyat vasitələrini (avtobus, qatar, təyyarə, gəmi, velosiped) adlandırır; quru, su və hava nəqliyyatını fərqləndirir; \"Təyyarə havada uçur\" kimi 3–4 sözlük cümlə qurur.",
+  "materials": "oyuncaq zürafə, nəqliyyat şəkilləri və oyuncaqları (avtobus, qatar, təyyarə, gəmi, velosiped), üç vərəq: yol, dəniz, səma.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Həftənin mövzusu: «Svetofor və yollar». Təhlükəsizlik: oyunda itələmirik, qaçmırıq; kiçik oyuncaq hissələrini ağıza almırıq; yolda hərəkətə böyüklə çıxırıq."
+ },
+ "motivation": {
+  "title": "Zürafə Hündür səyahətə çıxır",
+  "sub": "Nə ilə gedək?",
+  "scene": [
+   "giraffe",
+   "bus",
+   "airplane"
+  ],
+  "bubble": "Nə ilə gedim?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Hündür: \"Salam, dostlar!\""
+   ],
+   [
+    "Səyahət istəyir",
+    "\"Uzaq yerə getmək istəyirəm.\""
+   ],
+   [
+    "Seçirik",
+    "\"Nə ilə gedək?\""
+   ]
+  ],
+  "teacher": "zürafəni göstərir, nəqliyyat şəkillərini yanına qoyur.",
+  "child": "nəqliyyat vasitəsi təklif edir.",
+  "notes": "Müəllim: \"Hündür uzaq bir yerə getmək istəyir. Yol uzundur, nəqliyyat lazımdır. Gəlin, seçək.\""
+ },
+ "concept": {
+  "title": "Nəqliyyat vasitələri",
+  "sub": "Bizi aparır.",
+  "corner": "bus",
+  "visual": [
+   [
+    "bus",
+    "Avtobus"
+   ],
+   [
+    "train",
+    "Qatar"
+   ],
+   [
+    "airplane",
+    "Təyyarə"
+   ],
+   [
+    "ship",
+    "Gəmi"
+   ]
+  ],
+  "facts": [
+   "Nəqliyyat bizi bir yerdən başqa yerə aparır",
+   "Quruda, suda və havada gedir"
+  ],
+  "teacher": "şəkli göstərir, adını və harada getdiyini soruşur.",
+  "child": "adlandırır, hərəkətini göstərir.",
+  "notes": "Əsas sözlər: AVTOBUS, QATAR, TƏYYARƏ, GƏMİ, VELOSİPED. Bakıda metro da var."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Havada nə uçur?",
+    "airplane"
+   ],
+   [
+    "Suda nə üzür?",
+    "ship"
+   ],
+   [
+    "Rels üstündə nə gedir?",
+    "train"
+   ],
+   [
+    "Sən nə ilə gedirsən?",
+    "bicycle"
+   ]
+  ],
+  "teacher": "sual verir, cavabı cümlə ilə təkrarlayır.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Təyyarə. 2) Gəmi. 3) Qatar. 4) Uşağın cavabı: avtobus, maşın, velosiped."
+ },
+ "more": {
+  "title": "Quru, su, hava",
+  "sub": "Hara aiddir?",
+  "cols": [
+   [
+    "bus",
+    "Quruda",
+    "Avtobus, maşın."
+   ],
+   [
+    "sailboat",
+    "Suda",
+    "Gəmi, qayıq."
+   ],
+   [
+    "airplane",
+    "Havada",
+    "Təyyarə, vertolyot."
+   ]
+  ],
+  "teacher": "üç zonanı göstərir: \"Bu hara aiddir?\"",
+  "child": "nəqliyyatı zonaya yerləşdirir.",
+  "notes": "Cümlə: \"Gəmi suda üzür.\" Zonaları vərəqlə göstəririk."
+ },
+ "life": {
+  "title": "Xüsusi nəqliyyat",
+  "sub": "Kim kömək edir?",
+  "items": [
+   [
+    "ambulance",
+    "Təcili yardım"
+   ],
+   [
+    "fire_engine",
+    "Yanğınsöndürən"
+   ],
+   [
+    "police_car",
+    "Polis maşını"
+   ],
+   [
+    "taxi",
+    "Taksi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar bizə kömək edir.\"",
+  "child": "şəkli adlandırır, kimə kömək etdiyini deyir.",
+  "notes": "Təcili yardım xəstələrə, yanğınsöndürən yanğına, polis qayda-qanuna kömək edir."
+ },
+ "task1": {
+  "title": "Quru nəqliyyatı",
+  "sub": "Yolda gedirlər.",
+  "corner": "bus",
+  "cards": [
+   [
+    "automobile",
+    "Maşın",
+    "Yolda gedir."
+   ],
+   [
+    "bicycle",
+    "Velosiped",
+    "Pedalla gedir."
+   ],
+   [
+    "tram",
+    "Tramvay",
+    "Relslə gedir."
+   ]
+  ],
+  "teacher": "şəkli göstərir, necə getdiyini soruşur.",
+  "child": "hərəkəti jestlə göstərir, adlandırır.",
+  "notes": "Uşaq deyir: \"Velosiped pedalla gedir.\" Hərəkəti səs və jestlə təkrarlayırıq."
+ },
+ "task2": {
+  "title": "Su və hava",
+  "sub": "Kim nə ilə?",
+  "cards": [
+   [
+    "ship",
+    "Gəmi",
+    "Dənizdə üzür."
+   ],
+   [
+    "airplane",
+    "Təyyarə",
+    "Göydə uçur."
+   ],
+   [
+    "helicopter",
+    "Vertolyot",
+    "Pərlə uçur."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu harada gedir?\"",
+  "child": "yeri deyir, cümlə qurur.",
+  "notes": "Uşaq deyir: \"Gəmi dənizdə üzür.\" Vertolyotun pərini əllə göstəririk."
+ },
+ "game": {
+  "title": "Oyun: \"Yola düşdük!\"",
+  "sub": "Quru, su, hava! · 4–5 dəqiqə",
+  "scene": [
+   "bus",
+   "ship",
+   "airplane",
+   "giraffe"
+  ],
+  "caption": "Üç zona: yol, dəniz, səma (vərəqlər)",
+  "steps": [
+   [
+    "Kartı götür",
+    "Nəqliyyat şəkli."
+   ],
+   [
+    "Zonanı seç",
+    "Yol, dəniz, səma."
+   ],
+   [
+    "Düz qoy",
+    "\"Gəmi dənizdədir!\""
+   ]
+  ],
+  "rule": "kartı yavaşca qoyuruq, itələmirik.",
+  "teacher": "təsvir deyir: \"Mən göydə uçuram.\"",
+  "child": "təsvirə uyğun nəqliyyatı tapıb zonaya qoyur.",
+  "notes": "3 raund; hər dəfə təsvir verin: \"Mən göydə uçuram — təyyarə.\" Hündür: \"Afərin!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Nəqliyyat bizi aparır",
+    "bus"
+   ],
+   [
+    "Quruda avtobus, qatar gedir",
+    "bus",
+    "train"
+   ],
+   [
+    "Suda gəmi üzür",
+    "ship"
+   ],
+   [
+    "Havada təyyarə uçur",
+    "airplane"
+   ]
+  ],
+  "question": "Sən nə ilə səyahət etmək istəyirsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Gəmi harada üzür? Təyyarə harada uçur? Qatar nə ilə gedir?\""
+ },
+ "final": {
+  "line1": "Biz nəqliyyatı",
+  "line2": "tanıyırıq!",
+  "chant": "\"Quruda, suda, havada — nəqliyyat bizi aparır!\"",
+  "hero": "bus",
+  "row": [
+   "train",
+   "ship",
+   "airplane"
+  ],
+  "notes": "Hündür sevinir: \"Çox sağ olun, indi səyahətə çıxa bilərəm!\""
+ }
+}

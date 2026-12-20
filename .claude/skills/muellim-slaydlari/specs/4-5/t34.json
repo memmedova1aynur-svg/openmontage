@@ -1,0 +1,301 @@
+{
+ "n": 34,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Tısbağa\" (gil işi)",
+ "slug": "t34-tisbaga-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Tısbağa",
+  "line2": "(gil işi)",
+  "size": 46,
+  "sub": "Dovşan Tüklü tısbağa ilə dostlaşır!",
+  "icons": [
+   "turtle",
+   "rabbit",
+   "clay_ball",
+   "girl"
+  ],
+  "row": [
+   "plasticine",
+   "green_circle",
+   "brown_circle",
+   "sparkles"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan Tüklü gəlir"
+   ],
+   [
+    "Tısbağa necədir?",
+    "Tısbağanı necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qabıq və gövdə",
+    "Baş və ayaqlar",
+    "Oyun: \"Tısbağa gəzir\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən tısbağanın qabığını (yarımkürə), başını və dörd ayağını düzəldir; qabığı naxışla bəzəyir; \"tısbağa\", \"qabıq\", \"ayaq\", \"baş\" sözlərini işlədir; ayaqları sayır (4).",
+  "materials": "yaşıl, qəhvəyi, sarı plastilin, plastilin lövhəsi, stek, nəm salfet, mavi karton altlıq; oyuncaq dovşan, oyuncaq tısbağa və ya şəkli.",
+  "notes": "Həftənin mövzusu: «Biz qışı sevirik / Buz niyə əriyir?». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Qabığı əvvəlcə iri kürədən yarımkürəyə çevirin. Bəzi tısbağalar qışda yuxuya gedir — uşağa sadə söyləyin. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Dovşan Tüklü gəlir",
+  "sub": "Yeni dost axtarır.",
+  "scene": [
+   "rabbit",
+   "turtle",
+   "sparkles"
+  ],
+  "bubble": "Mən Dovşan Tüklüyəm. Yavaş gedən dostum Tısbağanı axtarıram!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dovşana əl yelləyirik."
+   ],
+   [
+    "Tısbağa yavaş gedir",
+    "Yavaş-yavaş yeriyirik."
+   ],
+   [
+    "Dost düzəldək",
+    "Gildən tısbağa."
+   ]
+  ],
+  "teacher": "dovşanı və tısbağa şəklini göstərir.",
+  "child": "tısbağanın yavaş getdiyini təqlid edir.",
+  "notes": "Müəllim: \"Tısbağa yavaş gedir, dovşan sürətli qaçır. Hər kəsin öz tempi var.\""
+ },
+ "concept": {
+  "title": "Tısbağa necədir?",
+  "sub": "Qabığı, dörd ayağı var.",
+  "visual": [
+   [
+    "turtle",
+    "Tısbağa"
+   ],
+   [
+    "brown_circle",
+    "Qabıq"
+   ],
+   [
+    "green_circle",
+    "Baş"
+   ],
+   [
+    "footprints",
+    "Ayaqlar"
+   ]
+  ],
+  "facts": [
+   "Tısbağanın sərt qabığı var",
+   "Dörd ayağı və kiçik başı var"
+  ],
+  "teacher": "tısbağanın hissələrini göstərir.",
+  "child": "göstərir: \"qabıq\", \"baş\".",
+  "notes": "Əsas sözlər: TISBAĞA, QABIQ, BAŞ, AYAQ, QUYRUQ. Tısbağa təhlükədə başını qabığa çəkir. Bəzi tısbağalar qışda yuxuya gedir.",
+  "corner": "sparkles"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "turtle"
+   ],
+   [
+    "Tısbağanın neçə ayağı var?",
+    "footprints"
+   ],
+   [
+    "Tısbağa necə gedir?",
+    "left_right_arrow"
+   ],
+   [
+    "Dovşan nə axtarır?",
+    "rabbit"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Tısbağa. 2) Dörd. 3) Yavaş. 4) Dostunu, Tısbağanı."
+ },
+ "more": {
+  "title": "Tısbağanı necə düzəldirik?",
+  "sub": "Qabıq → baş → ayaq.",
+  "cols": [
+   [
+    "clay_ball",
+    "1. Qabıq",
+    "Yarımkürə düzəlt."
+   ],
+   [
+    "green_circle",
+    "2. Baş",
+    "Kiçik kürə."
+   ],
+   [
+    "footprints",
+    "3. Ayaqlar",
+    "Dörd kiçik parça."
+   ]
+  ],
+  "teacher": "addım-addım tısbağa düzəldir.",
+  "child": "barmaqları ilə kürə yoğurur.",
+  "notes": "Qabığı yastı altlıq üzərinə qoyun. Ayaqları aşağıdan sıxın, qopmasın."
+ },
+ "life": {
+  "title": "Başqa heyvanlar",
+  "sub": "Yavaş və tez.",
+  "items": [
+   [
+    "snail",
+    "İlbiz"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "horse",
+    "At"
+   ],
+   [
+    "hedgehog",
+    "Kirpi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"İlbiz də yavaş gedir.\"",
+  "child": "adını deyir, yavaş/tez deyir.",
+  "notes": "Soruşun: \"Hansı heyvan tez gedir?\" Sürət haqqında danışın."
+ },
+ "task1": {
+  "title": "Qabıq və gövdə",
+  "sub": "Yarımkürə.",
+  "corner": "turtle",
+  "cards": [
+   [
+    "plasticine",
+    "Gili götür",
+    "Bir ovuc."
+   ],
+   [
+    "clay_ball",
+    "Kürə yoğur",
+    "Əllər arasında."
+   ],
+   [
+    "brown_circle",
+    "Qabıq et",
+    "Yarıya basır."
+   ]
+  ],
+  "teacher": "kürədən qabığı düzəldir.",
+  "child": "qabığı düzəldir, lövhəyə qoyur.",
+  "notes": "Stek ilə qabığa altıbucaq naxışlar çəkmək olar. Qabıq tısbağanın evidir."
+ },
+ "task2": {
+  "title": "Baş və ayaqlar",
+  "sub": "4 ayaq, 1 baş.",
+  "cards": [
+   [
+    "green_circle",
+    "Baş",
+    "Kiçik kürə."
+   ],
+   [
+    "footprints",
+    "Dörd ayaq",
+    "Dörd kiçik kürə."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "İki kiçik nöqtə."
+   ]
+  ],
+  "teacher": "parçaları qabığa birləşdirir.",
+  "child": "baş və 4 ayaq düzəldir, sayır.",
+  "notes": "Ayaqları 4-ə qədər sayın. Uzun boyunlu tısbağa da düzəltmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Tısbağa gəzir\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "turtle",
+   "rabbit",
+   "footprints",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — tısbağalar, yol — ip",
+  "steps": [
+   [
+    "\"Tısbağa gedir\"",
+    "Dörd ayaq üstə yavaş."
+   ],
+   [
+    "\"Dovşan gəlir!\"",
+    "Tez durub əl yelləyirik."
+   ],
+   [
+    "\"Evə!\"",
+    "Qabığa gizlənirik."
+   ]
+  ],
+  "rule": "yavaş, bir-birinə toxunmadan.",
+  "teacher": "yol ipini düzür, əmrlər verir.",
+  "child": "tısbağa kimi yeriyir, qabığa (çömbəlib) gizlənir.",
+  "notes": "Diz və əllərin altında yumşaq döşəmə olsun. Sonda dərin nəfəs alın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Tısbağanın qabığı var",
+    "turtle"
+   ],
+   [
+    "Dörd ayağı və kiçik başı var",
+    "footprints"
+   ],
+   [
+    "Gildən tısbağa düzəltdik",
+    "plasticine"
+   ],
+   [
+    "Dovşan dost tapdı",
+    "rabbit"
+   ]
+  ],
+  "question": "Sənin tısbağanın neçə ayağı var?",
+  "teacher": "tısbağaları yol boyu düzür.",
+  "child": "tısbağasını göstərir, ayaqlarını sayır.",
+  "notes": "Sərgi: \"Tısbağalar yarışı\" (yavaş). Növbəti dərsdə qış mövzusunda başqa işlər olacaq."
+ },
+ "final": {
+  "line1": "Qabıq, ayaq —",
+  "line2": "tısbağa hazır!",
+  "chant": "\"Tısbağa yavaş gedir, amma yolu tapır, sağ olsun!\"",
+  "hero": "turtle",
+  "row": [
+   "rabbit",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Dovşan Tüklü: \"Dostumu tapdım, sağ olun!\""
+ }
+}

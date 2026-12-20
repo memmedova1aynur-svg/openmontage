@@ -1,0 +1,300 @@
+{
+ "n": 29,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Quşlara yem paylayaq",
+ "slug": "f29-quslara-yem-paylayaq-4-5-yas",
+ "cover": {
+  "line1": "Quşlara yem",
+  "line2": "paylayaq!",
+  "size": 40,
+  "sub": "Sağsağan Ağqanad qışda ac qalıb!",
+  "icons": [
+   "magpie",
+   "bird_feeder",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "basket_of_balls",
+   "hoop",
+   "snowflake",
+   "clapping_hands"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "magpie",
+   "light_bulb",
+   "basket_of_balls",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağqanad ac qalıb"
+   ],
+   [
+    "İsinmə: \"Qanadlar\"",
+    "Topu tutmaq və atmaq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Topu yuvarlamaq",
+    "Topu yemliyə atmaq",
+    "Oyun: \"Yem payla\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu iki əllə sinədən 1,5–2 m atır, tutur, yerlə yuvarlayır və halqaya atır; qışlayan quşlara qayğı göstərməyi bilir.",
+  "materials": "oyuncaq sağsağan, hər uşağa kiçik rezin top (\"dən\"), 3 halqa (\"yemlik\"), 2 səbət, ip xətt.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Atma məsafəsi 1,5–2 m; top yumşaq, kiçikdir (15–20 sm). Atış yalnız siqnalla, hamı eyni istiqamətə atır, qabaqda kimsə durmur."
+ },
+ "motivation": {
+  "title": "Sağsağan ac qalıb!",
+  "sub": "Qışda dən tapmaq çətindir.",
+  "scene": [
+   "magpie",
+   "bird_feeder",
+   "snowflake"
+  ],
+  "bubble": "Çaq-çaq! Mənə yem verin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağqanad: \"Çaq-çaq, salam!\""
+   ],
+   [
+    "Dərdini deyir",
+    "\"Qar yağıb, dən tapa bilmirəm.\""
+   ],
+   [
+    "İsinirik",
+    "\"Qanadlar\": qolları aç, topu ovucda yelləndir."
+   ]
+  ],
+  "teacher": "sağsağanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "sağsağana salam verir, topla isinir.",
+  "notes": "İsinmə: qolları yanlara açıb 6 dəfə çalırıq, topu bir əldən o birinə ötürürük, topla yerində əyilib qalxırıq (4 dəfə)."
+ },
+ "concept": {
+  "title": "Topla üç hərəkət",
+  "sub": "Tut, yuvarla, at.",
+  "visual": [
+   [
+    "open_hands",
+    "Tut"
+   ],
+   [
+    "fitness_ball",
+    "Yuvarla"
+   ],
+   [
+    "boy_throwing",
+    "At"
+   ],
+   [
+    "bullseye",
+    "Hədəfə"
+   ]
+  ],
+  "facts": [
+   "Topa baxırıq, iki əllə tuturuq",
+   "Atanda hədəfə baxırıq"
+  ],
+  "teacher": "hər hərəkəti topla göstərir.",
+  "child": "topla hərəkəti təkrar edir.",
+  "notes": "Müəllim: \"Tutmaq — əllər açıq, dirsəklər azca bükülü. Yuvarlamaq — əyilib topu yerlə buraxırıq. Atmaq — iki əllə sinədən irəli itələyirik.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Sağsağan niyə ac qalıb?",
+    "snowflake"
+   ],
+   [
+    "Quşlara yemi hara qoyuruq?",
+    "bird_feeder"
+   ],
+   [
+    "Topu necə tuturuq?",
+    "open_hands"
+   ],
+   [
+    "Atanda hara baxırıq?",
+    "bullseye"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Qar yağıb, dən tapa bilmir. 2) Yemliyə. 3) İki əllə. 4) Hədəfə."
+ },
+ "more": {
+  "title": "Topla qaydalar",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Göz",
+    "Topa bax."
+   ],
+   [
+    "open_hands",
+    "Əllər",
+    "Açıq, iki əl."
+   ],
+   [
+    "person_standing",
+    "Ayaqlar",
+    "Çiyin qədər aralı."
+   ]
+  ],
+  "teacher": "hər qaydanı topla göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Top yalnız yoldaşa verilir, başqasının üzünə atılmır. Tutmayanı tərifləyirik: \"Yenə cəhd et!\""
+ },
+ "life": {
+  "title": "Qışda quşlara kömək",
+  "sub": "Quşlar qışda ac qalır.",
+  "items": [
+   [
+    "bird_feeder",
+    "Yemlik asırıq"
+   ],
+   [
+    "wheat_ears",
+    "Dən səpirik"
+   ],
+   [
+    "droplet",
+    "Su qoyuruq"
+   ],
+   [
+    "birdhouse",
+    "Quş evi quraşdırırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Quşlara necə kömək edirik?\"",
+  "child": "şəklin adını deyir, kömək yolunu söyləyir.",
+  "notes": "Tərbiyəvi an: quşlara dən və təmiz su veririk, duzlu yemək vermirik."
+ },
+ "task1": {
+  "title": "Topu yuvarla və tut!",
+  "sub": "Cütlük ilə.",
+  "corner": "magpie",
+  "cards": [
+   [
+    "fitness_ball",
+    "Yuvarla",
+    "Yoldaşına, 2 m."
+   ],
+   [
+    "open_hands",
+    "Tut",
+    "İki əllə."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "cütlükləri düzür, top yuvarlamağı göstərir.",
+  "child": "topu yoldaşına yuvarlayır, tutur.",
+  "notes": "Cütlüklər üz-üzə, 2 m aralıdır. Hər cütlük 5 dəfə yuvarlayır, sonra yerini dəyişir."
+ },
+ "task2": {
+  "title": "Topu yemliyə at!",
+  "sub": "Halqa — yemlik.",
+  "cards": [
+   [
+    "basket_of_balls",
+    "Topu götür",
+    "Bir top."
+   ],
+   [
+    "boy_throwing",
+    "At",
+    "İki əllə, sinədən."
+   ],
+   [
+    "hoop",
+    "Yemliyə düşdü!",
+    "Halqanın içinə."
+   ]
+  ],
+  "teacher": "halqanı uşaqdan 1,5 m qoyur, siqnal verir.",
+  "child": "topu götürüb halqaya atır.",
+  "notes": "4 cəhd, atılan topların hamısını birlikdə toplayırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Yem payla\"",
+  "sub": "Dəqiqlik · 4–5 dəqiqə",
+  "scene": [
+   "magpie",
+   "bird_feeder",
+   "basket_of_balls",
+   "hoop"
+  ],
+  "caption": "Top — dən, halqa — yemlik",
+  "steps": [
+   [
+    "Dənləri götür",
+    "Səbətdən bir top."
+   ],
+   [
+    "Yemliyə at",
+    "Halqanın içinə at."
+   ],
+   [
+    "Sağsağan sevinir",
+    "Atılan topları sayırıq."
+   ]
+  ],
+  "rule": "top atılanda qabaqda heç kim durmur.",
+  "teacher": "topların sayını yoxlayır, sağsağanın adından sevinir.",
+  "child": "topu atır, halqadakı topları sayır.",
+  "notes": "Atış yalnız siqnaldan sonra. 5-ə qədər sayma: halqada neçə top var? Uşaqlarla birlikdə sayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu yuvarladıq",
+    "fitness_ball"
+   ],
+   [
+    "Topu tutduq",
+    "open_hands"
+   ],
+   [
+    "Topu yemliyə atdıq",
+    "boy_throwing",
+    "bird_feeder"
+   ],
+   [
+    "Quşlara kömək etdik",
+    "magpie"
+   ]
+  ],
+  "question": "Qışda quşlara necə kömək edirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Cavab: yem və su veririk. Sakitləşdirmə: \"Sağsağan yem yeyir\" — uşaqlar oturub topu ovucda sakitcə yelləyir, dərin nəfəs (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən quşların",
+  "line2": "dostusan!",
+  "chant": "\"Çaq-çaq, at-tut — quşlar yem tapdı!\"",
+  "hero": "magpie",
+  "row": [
+   "basket_of_balls",
+   "bird_feeder",
+   "clapping_hands"
+  ],
+  "notes": "Ağqanad: \"Qarnım doydu! Sağ olun, dostlar!\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 30,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Təbiət lövhələri\" (İ.İmanzadə)",
+ "slug": "b30-tebiet-lovheleri-4-5-yas",
+ "cover": {
+  "line1": "\"Təbiət",
+  "line2": "lövhələri\"",
+  "size": 44,
+  "sub": "İ.İmanzadə · Dələ Fındıq meşəni gəzir!",
+  "icons": [
+   "squirrel",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "mountain",
+   "cloud",
+   "butterfly"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "open_book",
+   "deciduous_tree",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dələ Fındıq"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Təbiətdə nə var?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Canlı və cansız",
+    "Təbiətin səsləri",
+    "Oyun: \"Təbiət lövhəsi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun təbiət haqqında olduğunu deyir; təbiət obyektlərini (dağ, bulud, ağac, quş) adlandırır; canlı və cansızı ayırır.",
+  "materials": "İ.İmanzadənin \"Təbiət lövhələri\" şeiri olan kitab, oyuncaq dələ, təbiət şəkilləri (dağ, meşə, bulud, yağış), canlı-cansız təbiət kartları.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: təbiət, meşə, dağ, bulud, yağış. Təhlükəsizlik: oyunda yerimizdə hərəkət edirik, bir-birimizə toxunmuruq."
+ },
+ "motivation": {
+  "title": "Dələ Fındıq meşədə",
+  "sub": "O, nələri görür?",
+  "scene": [
+   "squirrel",
+   "deciduous_tree",
+   "sparkles"
+  ],
+  "bubble": "Bu nə gözəl lövhədir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Fındıq!\""
+   ],
+   [
+    "Dələ göstərir",
+    "\"Bax, dağ, bulud!\""
+   ],
+   [
+    "Soruşur",
+    "\"Sizin gördüklərinizi deyin.\""
+   ]
+  ],
+  "teacher": "dələni göstərir, onun adından danışır.",
+  "child": "dələni salamlayır, gördüyünü deyir.",
+  "notes": "Müəllim: \"Fındıq təbiəti şəkil kimi görür. Gəlin, şair İ.İmanzadənin \"Təbiət lövhələri\" şeirini oxuyaq.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Təbiət lövhələri\"",
+  "sub": "İ.İmanzadə. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "mountain",
+    "Dağ"
+   ],
+   [
+    "cloud",
+    "Bulud"
+   ],
+   [
+    "deciduous_tree",
+    "Meşə"
+   ]
+  ],
+  "facts": [
+   "Şeir təbiət haqqındadır",
+   "Təbiət şəkil kimi gözəldir"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur.",
+  "child": "dinləyir, şəkildə təbiəti göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə təbiətin hansı hissəsinin adı çəkilirsə, onu şəkillərdən seçin. Müəllim: \"Pəncərədən nə görürük?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "deciduous_tree"
+   ],
+   [
+    "Dağ necədir?",
+    "mountain"
+   ],
+   [
+    "Göydə nə var?",
+    "cloud"
+   ],
+   [
+    "Təbiəti sevirsən?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Təbiət haqqında. 2) Hündür. 3) Bulud, günəş. 4) \"Bəli, sevirəm!\""
+ },
+ "more": {
+  "title": "Təbiətdə nə var?",
+  "sub": "Şəkli oxuyuruq.",
+  "cols": [
+   [
+    "mountain",
+    "Dağ",
+    "Hündürdür."
+   ],
+   [
+    "cloud",
+    "Bulud",
+    "Göydə üzür."
+   ],
+   [
+    "deciduous_tree",
+    "Meşə",
+    "Ağaclar çoxdur."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu nədir? Necədir?\"",
+  "child": "adlandırır, əlamətini deyir.",
+  "notes": "Hərəkətli söz: dağ — ayaq ucunda ucalırıq; bulud — qollar yuxarıda üzür; ağac — qollar budaq olur."
+ },
+ "life": {
+  "title": "Canlı təbiət",
+  "sub": "Kim canlıdır?",
+  "items": [
+   [
+    "squirrel",
+    "Dələ"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "fish",
+    "Balıq"
+   ],
+   [
+    "sparrow",
+    "Sərçə"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu canlıdır?\"",
+  "child": "adlandırır: \"Dələ canlıdır, yeyir.\"",
+  "notes": "Uşaqlar canlıların nə etdiyini deyirlər: yeyir, hərəkət edir. Həftənin teması: canlı və cansız təbiət."
+ },
+ "task1": {
+  "title": "Canlı və cansız",
+  "sub": "Kartları ayırırıq.",
+  "corner": "squirrel",
+  "cards": [
+   [
+    "butterfly",
+    "Kəpənək",
+    "Canlıdır."
+   ],
+   [
+    "rock",
+    "Daş",
+    "Cansızdır."
+   ],
+   [
+    "deciduous_tree",
+    "Ağac",
+    "Canlıdır."
+   ]
+  ],
+  "teacher": "kartı göstərir: \"Canlıdır, yoxsa cansız?\"",
+  "child": "kartı iki qrupdan birinə qoyur.",
+  "notes": "Əlamət: canlı böyüyür, yeyir. Cansız böyümür. Daş kimi əşyaları əlimizə alanda kiçik daşları ağıza almırıq."
+ },
+ "task2": {
+  "title": "Təbiətin səsləri",
+  "sub": "Nə səslənir?",
+  "corner": null,
+  "cards": [
+   [
+    "cloud_with_rain",
+    "Yağış",
+    "Damla-damla."
+   ],
+   [
+    "wind_face",
+    "Külək",
+    "Uf-uf."
+   ],
+   [
+    "sun",
+    "Günəş",
+    "Səssiz parlayır."
+   ]
+  ],
+  "teacher": "səsləri təqlid edir: \"Bu hansıdır?\"",
+  "child": "səsi təqlid edir, şəkli göstərir.",
+  "notes": "Uşaqlar səsləri barmaq və nəfəslə təqlid edirlər. Günəşin səssiz olduğunu qeyd edin."
+ },
+ "game": {
+  "title": "Oyun: \"Təbiət lövhəsi\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "squirrel",
+   "deciduous_tree",
+   "mountain",
+   "cloud"
+  ],
+  "caption": "Uşaqlar — təbiət şəkilləri",
+  "steps": [
+   [
+    "\"Meşə!\"",
+    "Qollar budaq olur."
+   ],
+   [
+    "\"Dağ!\"",
+    "Ayaq ucunda hündür dururuq."
+   ],
+   [
+    "\"Yağış!\"",
+    "Barmaqlarla damcı çəkirik."
+   ]
+  ],
+  "rule": "sözü eşidib dayanırıq, hərəkəti yavaş edirik.",
+  "teacher": "sözü deyir, uşaqlar \"şəkil\" olur.",
+  "child": "sözə uyğun \"şəkil\" olur, donur.",
+  "notes": "Hər turda söz sürətini artırın. Sonda uşaqlar öz \"təbiət şəklini\" seçsinlər. 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Təbiət lövhələri\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Dağ, bulud, meşəni tanıdıq",
+    "mountain",
+    "cloud"
+   ],
+   [
+    "Canlı və cansızı ayırdıq",
+    "butterfly",
+    "rock"
+   ],
+   [
+    "Təbiəti sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Təbiətdə ən çox nəyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, sevdiyini deyir.",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Canlı nədir?\" Valideynlərə: gəzintidə uşaqla canlı-cansız axtarsınlar."
+ },
+ "final": {
+  "line1": "Təbiət —",
+  "line2": "gözəl lövhə!",
+  "chant": "\"Dağ, meşə, bulud — gözəl təbiət!\"",
+  "hero": "squirrel",
+  "row": [
+   "deciduous_tree",
+   "mountain",
+   "clapping_hands"
+  ],
+  "notes": "Dələ Fındıq deyir: \"Afərin! Siz təbiəti çox gözəl tanıyırsınız!\""
+ }
+}

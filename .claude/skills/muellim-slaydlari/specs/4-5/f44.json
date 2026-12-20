@@ -1,0 +1,299 @@
+{
+ "n": 44,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Robot Voltik enerji toplayır",
+ "slug": "f44-robot-voltikin-hoppanisi-4-5-yas",
+ "cover": {
+  "line1": "Robot kimi",
+  "line2": "hoppanırıq!",
+  "size": 38,
+  "sub": "Robot Voltikin batareyası bitir!",
+  "icons": [
+   "robot",
+   "light_bulb",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "low_hurdle",
+   "hoop",
+   "jump_rope",
+   "electric_plug"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "robot",
+   "light_bulb",
+   "low_hurdle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Voltik enerji istəyir"
+   ],
+   [
+    "İsinmə: \"Robot hərəkətləri\"",
+    "Necə hoppanırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Maneə üstündən",
+    "Halqadan halqaya",
+    "Oyun: \"Enerji yığırıq\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayaqla yerdən qalxıb 10–15 sm maneənin üstündən hoppanır, halqadan halqaya keçir, yumşaq yerə enir; \"qalx, hoppan, düş\" sözlərini bilir.",
+  "materials": "oyuncaq robot, 4 alçaq maneə (10–15 sm), 6 halqa, ip, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Maneələr yüngül və yıxılan olsun; hər hoppanışdan əvvəl qabaqda boş yer; rozetkaya və elektrik şəbəkəsinə toxunmuruq."
+ },
+ "motivation": {
+  "title": "Voltik enerji istəyir!",
+  "sub": "Robot hoppanışdan enerji alır.",
+  "scene": [
+   "robot",
+   "electric_plug",
+   "light_bulb"
+  ],
+  "bubble": "Bip-bip! Batareyam az qalıb!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Voltik: \"Bip-bip, salam!\""
+   ],
+   [
+    "Enerjini göstəririk",
+    "\"Hər hoppanış bir işıq yandırır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Robot hərəkətləri\": qol-ayaq düz."
+   ]
+  ],
+  "teacher": "robotu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Voltikə kömək edəcəyini deyir, robot kimi hərəkət edir.",
+  "notes": "İsinmə \"Robot hərəkətləri\": robot kimi yeriyirik, qolları düz yuxarı qaldırırıq, yerində dizləri bükərək hoppanmağa hazırlaşırıq, ayaq biləklərini fırladırıq."
+ },
+ "concept": {
+  "title": "Necə hoppanırıq?",
+  "sub": "Qalx, hoppan, yumşaq düş.",
+  "visual": [
+   [
+    "low_hurdle",
+    "Maneə"
+   ],
+   [
+    "hoop",
+    "Halqa"
+   ],
+   [
+    "jump_rope",
+    "İp"
+   ],
+   [
+    "up_arrow",
+    "Yuxarı"
+   ]
+  ],
+  "facts": [
+   "Dizlər bükülü, qollar irəliyə",
+   "Yerə barmaqla, sonra daban ilə enirik"
+  ],
+  "teacher": "maneənin üstündən hoppanmanı göstərir.",
+  "child": "müəllimi təkrar edir.",
+  "notes": "Müəllim: \"Əvvəl diz bük, sonra yuxarı qalx, qollar irəli. Yumşaq yerə en, dizlər bükülü.\" Maneənin hündürlüyü 10–15 sm."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Voltik nə istəyir?",
+    "electric_plug"
+   ],
+   [
+    "Hoppananda dizlər necə olur?",
+    "person_kneeling"
+   ],
+   [
+    "Hara hoppanırıq?",
+    "hoop"
+   ],
+   [
+    "Yerə necə enirik?",
+    "footprints"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Enerji. 2) Bükülü. 3) Halqaya. 4) Yumşaq, dizlər bükülü."
+ },
+ "more": {
+  "title": "Hoppanma qaydaları",
+  "sub": "Üç sirri.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Bükülü, yay kimi."
+   ],
+   [
+    "up_arrow",
+    "Qollar",
+    "İrəli, yuxarı."
+   ],
+   [
+    "footprints",
+    "Enmə",
+    "Yumşaq, səssiz."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, yaylanır.",
+  "child": "dizlərini bükür, birlikdə yaylanır.",
+  "notes": "Ayaqqabılar bağlı olsun. Bir-birinə yaxın hoppanmırıq. Elektrik rozetkasına və naqillərə heç vaxt toxunmuruq — bu təhlükəlidir."
+ },
+ "life": {
+  "title": "Elektrik harada var?",
+  "sub": "Elektrik bizə kömək edir.",
+  "items": [
+   [
+    "light_bulb",
+    "Lampa"
+   ],
+   [
+    "electric_kettle",
+    "Çaydan"
+   ],
+   [
+    "refrigerator",
+    "Soyuducu"
+   ],
+   [
+    "electric_plug",
+    "Fiş"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Elektrik nəyə lazımdır?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: rozetkaya, fişə, naqillərə toxunmuruq; böyükdən kömək istəyirik."
+ },
+ "task1": {
+  "title": "Maneənin üstündən!",
+  "sub": "Yerdən qalx.",
+  "corner": "robot",
+  "cards": [
+   [
+    "low_hurdle",
+    "Maneə",
+    "İki ayaqla hoppan."
+   ],
+   [
+    "up_arrow",
+    "Yuxarı",
+    "Dizlər bükülü."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Yumşaq en."
+   ]
+  ],
+  "teacher": "maneəni düzür, hoppanmanı göstərir.",
+  "child": "maneənin üstündən hoppanır.",
+  "notes": "Hər uşaq 3 dəfə hoppanır. Maneənin hündürlüyü 10 sm-dən başlayır. Çətin olarsa, ipi yerdə tutub hoppanırıq."
+ },
+ "task2": {
+  "title": "Halqadan halqaya!",
+  "sub": "Enerji yığ.",
+  "cards": [
+   [
+    "hoop",
+    "Halqa 1",
+    "İçinə hoppan."
+   ],
+   [
+    "hoop",
+    "Halqa 2",
+    "Yenə hoppan."
+   ],
+   [
+    "sparkles",
+    "Enerji!",
+    "Bir də et."
+   ]
+  ],
+  "teacher": "halqaları ardıcıl qoyur, növbəni göstərir.",
+  "child": "halqadan halqaya iki ayaqla hoppanır.",
+  "notes": "Halqalar arası 30 sm. Yalnız 3–4 halqa. Halqanın kənarına basmırıq. Hər hoppanışdan sonra dayanıb nəfəs alırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Enerji yığırıq\"",
+  "sub": "Hoppanma və sayma · 4 dəqiqə",
+  "scene": [
+   "robot",
+   "light_bulb",
+   "hoop",
+   "low_hurdle"
+  ],
+  "caption": "Halqalar — enerji stansiyasıdır",
+  "steps": [
+   [
+    "Startda dayan",
+    "Robot kimi hazır ol."
+   ],
+   [
+    "Maneə və halqa",
+    "Hoppanıb keç."
+   ],
+   [
+    "Lampa yanır",
+    "Hər keçiş bir işıqdır."
+   ]
+  ],
+  "rule": "başqasını itələmirik, hoppanıb sakitcə dayanırıq.",
+  "teacher": "fit çalır, \"lampanı yandırır\".",
+  "child": "maneə və halqadan keçib \"işıq yandırır\".",
+  "notes": "Oyunu 3 dəfə təkrar edin. Hər uşaq keçəndən sonra \"bir işıq yandı\" deyir. Sonda işıqları birlikdə sayırıq (1–5)."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Maneədən hoppandıq",
+    "low_hurdle"
+   ],
+   [
+    "Halqalara hoppandıq",
+    "hoop"
+   ],
+   [
+    "Yumşaq endik",
+    "footprints"
+   ],
+   [
+    "Voltikə kömək etdik",
+    "robot"
+   ]
+  ],
+  "question": "Ən çox hansı hoppanma xoşuna gəldi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Robot söndü\" — uşaqlar yavaş-yavaş yerə oturur, əllərini dizlərinə qoyur, sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən gücü",
+  "line2": "dolu robotsan!",
+  "chant": "\"Dizlər bük, yuxarı qalx, yumşaq düş!\"",
+  "hero": "robot",
+  "row": [
+   "low_hurdle",
+   "light_bulb",
+   "clapping_hands"
+  ],
+  "notes": "Voltik: \"Bip-bip! Enerjim doldu. Təşəkkür edirəm, dostlar!\""
+ }
+}

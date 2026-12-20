@@ -1,0 +1,301 @@
+{
+ "n": 44,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Kuklalar üçün kiçik skamya\" (kollektiv iş, quraşdırma)",
+ "slug": "t44-kuklalar-ucun-kicik-skamya-kollektiv-is-4-5-yas",
+ "cover": {
+  "line1": "Kuklalar üçün",
+  "line2": "skamya",
+  "size": 44,
+  "sub": "Kukla Nazlı oturmağa yer axtarır!",
+  "icons": [
+   "doll",
+   "doll_bench",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "building_blocks",
+   "matchbox",
+   "plasticine",
+   "straight_ruler"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "doll",
+   "light_bulb",
+   "building_blocks",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kukla Nazlı oturmağa yer axtarır"
+   ],
+   [
+    "Skamya nədən ibarətdir?",
+    "Qrupla necə işləyirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Oturacağı və ayaqları yığ",
+    "Skamyanı yoxla və bəzə",
+    "Oyun: \"Kukla qonaqlığı\""
+   ],
+   [
+    "Skamya sərgisi",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaqlar 4–5 nəfərlik qrupda oturacaq (uzun hissə) və iki dayaqdan skamya quraşdırır; \"skamya\", \"oturacaq\", \"ayaq\", \"birlikdə\" sözlərini işlədir; növbə ilə işləyir.",
+  "materials": "kublar və uzun lövhəciklər, boş kibrit qutuları, plastilin, kağız zolaqlar; kuklalar (qrupa 3–5 ədəd), oyuncaq kukla Nazlı, stolun üstündə böyük iş vərəqi.",
+  "notes": "Həftənin mövzusu: «Qab-qacaq / Elektrik əşyaları». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Kollektiv iş: hər qrupda 4–5 uşaq, hər kəsin vəzifəsi var (oturacaq, ayaq, bəzək). Təhlükəsizlik: kublar və plastilin ağıza alınmır; kublar yerə atılmır; itələşmirik, növbə gözləyirik."
+ },
+ "motivation": {
+  "teacher": "oyuncaq kuklanı göstərir, boş otağa işarə edir.",
+  "child": "kuklaya baxır, \"skamya düzəldək\" deyir.",
+  "notes": "Müəllim: \"Kukla Nazlı qonaqlığa gəlib, amma oturacaq yer yoxdur. Dostları da gələcək.\"",
+  "title": "Kukla oturmağa yer axtarır",
+  "sub": "Skamya yoxdur.",
+  "scene": [
+   "doll",
+   "doll_bench",
+   "sparkles"
+  ],
+  "bubble": "Mən Kukla Nazlıyam! Dostlarım gəlir, oturmağa yer yoxdur!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kuklaya əl yelləyirik."
+   ],
+   [
+    "Yer yoxdur",
+    "Başımızı yelləyirik."
+   ],
+   [
+    "Skamya düzəldək",
+    "Birlikdə quraşdırırıq."
+   ]
+  ]
+ },
+ "concept": {
+  "teacher": "skamya şəklini göstərir, hissələrini adlandırır.",
+  "child": "göstərir: \"oturacaq\", \"ayaq\".",
+  "notes": "Əsas sözlər: SKAMYA, OTURACAQ, AYAQ, BİRLİKDƏ. Skamyanın uzun oturacağı və iki dayağı var. Dayaqlar bərabər hündürlükdə olmalıdır.",
+  "title": "Skamya nədir?",
+  "sub": "Oturacaq və ayaq.",
+  "visual": [
+   [
+    "doll_bench",
+    "Skamya"
+   ],
+   [
+    "brick",
+    "Oturacaq — uzun"
+   ],
+   [
+    "building_blocks",
+    "Ayaq — iki dayaq"
+   ],
+   [
+    "doll",
+    "Kukla oturur"
+   ]
+  ],
+  "facts": [
+   "Oturacaq uzundur",
+   "Ayaqlar bərabərdir"
+  ],
+  "corner": "doll_bench"
+ },
+ "dialog": {
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Skamya. 2) İki. 3) Oturacaq, üstündə. 4) Kukla.",
+  "q": [
+   [
+    "Bu nədir?",
+    "doll_bench"
+   ],
+   [
+    "Skamyanın neçə ayağı var?",
+    "keycap_2"
+   ],
+   [
+    "Kukla harada oturur?",
+    "seat"
+   ],
+   [
+    "Kim oturmağa yer axtarır?",
+    "doll"
+   ]
+  ]
+ },
+ "more": {
+  "teacher": "qrupla işi göstərir: kim nə edir.",
+  "child": "vəzifəsini deyir: \"mən oturacaq\".",
+  "notes": "Vəzifələr: 1) oturacaq seçən, 2) ayaq qoyan, 3) yoxlayan, 4) bəzəyən. Növbə ilə dəyişin. \"Birlikdə yaxşıdır!\"",
+  "title": "Birlikdə necə işləyirik?",
+  "sub": "Hər kəsin işi var.",
+  "cols": [
+   [
+    "building_blocks",
+    "1. Seç",
+    "Oturacaq və ayaq."
+   ],
+   [
+    "matchbox",
+    "2. Yığ",
+    "Ayaqları qoy."
+   ],
+   [
+    "doll",
+    "3. Yoxla",
+    "Kukla otursun."
+   ]
+  ]
+ },
+ "life": {
+  "teacher": "şəkilləri göstərir: \"Evdə hansı mebel var?\"",
+  "child": "adını deyir, harada olduğunu göstərir.",
+  "notes": "Söhbət: \"Skamya, stul, divan — hamısı oturmaq üçündür.\"",
+  "title": "Oturmaq üçün nə var?",
+  "sub": "Mebel.",
+  "items": [
+   [
+    "chair",
+    "Stul"
+   ],
+   [
+    "armchair",
+    "Kreslo"
+   ],
+   [
+    "couch_and_lamp",
+    "Divan"
+   ],
+   [
+    "table",
+    "Masa"
+   ]
+  ]
+ },
+ "task1": {
+  "teacher": "oturacaq və dayaqları göstərir.",
+  "child": "hissələri seçir, uzunluğuna baxır.",
+  "notes": "Oturacaq ayaqlardan uzun olsun. Yarış yoxdur — kimin hissəsi uyğundursa, o qoyur. Qrup birlikdə qərar verir.",
+  "title": "Hissələri seçək",
+  "sub": "Uzun və qısa.",
+  "corner": "building_blocks",
+  "cards": [
+   [
+    "brick",
+    "Oturacaq",
+    "Ən uzun hissə."
+   ],
+   [
+    "building_blocks",
+    "İki ayaq",
+    "Eyni hündürlük."
+   ],
+   [
+    "matchbox",
+    "Kibrit qutusu",
+    "Alternativ ayaq."
+   ]
+  ]
+ },
+ "task2": {
+  "teacher": "quraşdırmanı mərhələ-mərhələ göstərir.",
+  "child": "skamyanı yığır, kuklanı oturdur.",
+  "notes": "Ayaqları əvvəl yerə qoyun, sonra oturacağı üstünə. Əgər yellənirsə, plastilinlə bərkidin. Kuklanı yoxlayırıq: əyilmir?",
+  "title": "Skamyanı yığ",
+  "sub": "Ayaq → oturacaq.",
+  "cards": [
+   [
+    "building_blocks",
+    "Ayaqları qoy",
+    "Bərabər, yan-yana."
+   ],
+   [
+    "doll_bench",
+    "Oturacaq",
+    "Üstünə qoy."
+   ],
+   [
+    "doll",
+    "Kuklanı otur",
+    "Yoxla, bəzə."
+   ]
+  ]
+ },
+ "game": {
+  "teacher": "kuklaları qrupların yanında düzür.",
+  "child": "qonaq və ev sahibi olur, kuklaları yerləşdirir.",
+  "notes": "Müəllim: \"Nazlıya qonaq gəlir!\" Uşaq kuklaları skamyaya düzür və sayır: \"Üç kukla oturur\". 5-ə qədər sayırıq.",
+  "title": "Oyun: \"Kukla qonaqlığı\"",
+  "sub": "Rollu oyun · 3 dəqiqə",
+  "scene": [
+   "doll",
+   "doll_bench",
+   "teddy_bear",
+   "sparkles"
+  ],
+  "caption": "Kuklalar skamyada, uşaqlar — ev sahibləri",
+  "steps": [
+   [
+    "\"Qonaq gəldi!\"",
+    "Kuklaları qarşılayırıq."
+   ],
+   [
+    "\"Otur, buyur!\"",
+    "Skamyaya düzürük."
+   ],
+   [
+    "\"Neçə qonaq?\"",
+    "Sayırıq, sağ olun deyirik."
+   ]
+  ],
+  "rule": "kuklanı yumşaq tuturuq, növbə ilə."
+ },
+ "summary": {
+  "teacher": "skamyalar sərgisini qurur.",
+  "child": "qrupla birlikdə skamyasını göstərir.",
+  "notes": "Sərgi: \"Kuklalar üçün skamyalar\". Hər qrup öz işi haqqında 1–2 cümlə deyir. Növbəti dərsdə rəsm çəkəcəyik.",
+  "rows": [
+   [
+    "Skamyanın oturacağı və ayaqları var",
+    "doll_bench"
+   ],
+   [
+    "Birlikdə skamya düzəltdik",
+    "people_holding_hands"
+   ],
+   [
+    "Kublar ağıza alınmır",
+    "prohibited"
+   ],
+   [
+    "Kukla Nazlı oturdu",
+    "doll"
+   ]
+  ],
+  "question": "Skamyanda neçə kukla otura bilər?"
+ },
+ "final": {
+  "line1": "Oturacaq, ayaq —",
+  "line2": "skamya hazır!",
+  "chant": "\"Birlikdə yığdıq, kukla oturdu — dostluq belə uğurdur!\"",
+  "hero": "doll_bench",
+  "row": [
+   "doll",
+   "building_blocks",
+   "clapping_hands"
+  ],
+  "notes": "Kukla Nazlı: \"Çox sağ olun! İndi hamımız oturub söhbət edirik!\""
+ }
+}

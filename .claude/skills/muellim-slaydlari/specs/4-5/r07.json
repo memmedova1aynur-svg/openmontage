@@ -1,0 +1,305 @@
+{
+ "n": 7,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Məkan anlayışı: sağ-sol, qabaq, arxa, irəli, geri",
+ "slug": "r07-mekan-sag-sol-qabaq-arxa-ireli-geri-4-5-yas",
+ "cover": {
+  "line1": "Sağ – sol,",
+  "line2": "irəli – geri",
+  "size": 44,
+  "sub": "Dələ Qoz payız meşəsində!",
+  "icons": [
+   "squirrel",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "left_arrow",
+   "right_arrow",
+   "up_arrow",
+   "down_arrow"
+  ],
+  "deco": "fallen_leaf"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "footprints",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dələ Qoz yol axtarır"
+   ],
+   [
+    "Sağ, sol",
+    "Qabaq, arxa",
+    "İrəli, geri"
+   ],
+   [
+    "Sağ–solu göstər",
+    "İrəli–geri addımla",
+    "Oyun: \"Qoz yolu\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq sağ və sol əlini ayırır; \"irəli\", \"geri\", \"qabaqda\", \"arxada\" sözlərini başa düşür və işlədir; kiçik yolu sözlə deyilən istiqamətlə gedir.",
+  "materials": "oyuncaq dələ, qoz (5 ədəd, iri), sağ biləyə bağlamaq üçün qırmızı lent, yerə qoyulan üç yarpaq, yol xətti (lent), istiqamət oxları.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Sağ əlimiz — qırmızı lent bağladığımız əl. Bütün hərəkətləri müəllim uşaqla eyni istiqamətə baxaraq göstərir. Təhlükəsizlik: yolda tələsmirik, yarpaqlara büdrəmirik, itələmirik."
+ },
+ "motivation": {
+  "title": "Dələ Qoz meşədə!",
+  "sub": "Qozlarını axtarır.",
+  "scene": [
+   "squirrel",
+   "deciduous_tree",
+   "chestnut"
+  ],
+  "bubble": "Hansı tərəfə gedim?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qoz!\""
+   ],
+   [
+    "Meşəyə baxırıq",
+    "Ağac qabaqdadır."
+   ],
+   [
+    "Kömək edirik",
+    "İstiqamət deyirik."
+   ]
+  ],
+  "teacher": "dələni meşə şəkli yanında göstərir, yolunu itirdiyini deyir.",
+  "child": "qulaq asır, əli ilə istiqamət göstərir.",
+  "notes": "Müəllim: \"Payızda dələ qoz yığır. Qoz yolunu itirib. Ona kömək edək! Sağa gedək? Sola? İrəli? Gəlin, əllərimizi tanıyaq.\""
+ },
+ "concept": {
+  "title": "Sağ, sol, irəli, geri",
+  "sub": "İstiqamətləri tanıyaq.",
+  "corner": "squirrel",
+  "visual": [
+   [
+    "left_arrow",
+    "Sol"
+   ],
+   [
+    "right_arrow",
+    "Sağ"
+   ],
+   [
+    "up_arrow",
+    "İrəli"
+   ],
+   [
+    "down_arrow",
+    "Geri"
+   ]
+  ],
+  "facts": [
+   "Sağ əlimizə lent bağlayırıq",
+   "İrəli — üzümüzün baxdığı tərəf"
+  ],
+  "teacher": "sağ biləyə lent bağlayır, istiqamətləri göstərir.",
+  "child": "sağ əlini, sol əlini qaldırır, irəli addım atır.",
+  "notes": "Əsas sözlər: SAĞ, SOL, QABAQ, ARXA, İRƏLİ, GERİ. Qabaq — gözümüzün önü; arxa — kürəyimizin tərəfi. İrəli — qabağa, geri — arxaya hərəkət."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Sağ əlini göstər.",
+    "raised_hand"
+   ],
+   [
+    "Sol ayağını göstər.",
+    "foot"
+   ],
+   [
+    "Qabağında nə var?",
+    "eyes"
+   ],
+   [
+    "İrəli bir addım at.",
+    "footprints"
+   ]
+  ],
+  "teacher": "tapşırıq verir, özü də göstərir.",
+  "child": "deyilənləri edir, söyləyir.",
+  "notes": "Hər uşaq hərəkəti özü edir. Cavablar uşağın yerinə görədir: məsələn, qabağında stul var, arxasında divar. Səhv olanda lentli əli xatırladın."
+ },
+ "more": {
+  "title": "Yarpaq yolu",
+  "sub": "Yolu addımla keçək.",
+  "cols": [
+   [
+    "footprints",
+    "İrəli",
+    "Qabağa addım."
+   ],
+   [
+    "footprints",
+    "Geri",
+    "Arxaya addım."
+   ],
+   [
+    "right_arrow",
+    "Sağa",
+    "Sağ tərəfə dön."
+   ]
+  ],
+  "teacher": "yarpaq yolunu göstərir, istiqamət deyir.",
+  "child": "istiqaməti deyir, addım atır.",
+  "notes": "Yerə üç yarpaq qoyun. Dələ yarpaqlardan keçir: bir addım irəli, bir addım geri, sağa dön. Hər uşaq tək-tək yoldan keçir."
+ },
+ "life": {
+  "title": "Qrupda yer",
+  "sub": "Yerləri deyək.",
+  "items": [
+   [
+    "door",
+    "Qapı"
+   ],
+   [
+    "window",
+    "Pəncərə"
+   ],
+   [
+    "books",
+    "Kitablar"
+   ],
+   [
+    "chair",
+    "Stul"
+   ]
+  ],
+  "teacher": "qrupda göstərir: \"Qapı sağdadır, yoxsa soldadır?\"",
+  "child": "tapır, \"sağda\", \"solda\", \"qabaqda\" deyir.",
+  "notes": "Cavablar qrupa görədir: məsələn, qapı uşağın sağındadır, pəncərə solundadır, kitablar qabağındadır. Uşaqlara öz yerlərindən baxdırın."
+ },
+ "task1": {
+  "title": "Sağ–solu göstər",
+  "sub": "Əlini qaldır.",
+  "corner": "squirrel",
+  "cards": [
+   [
+    "raised_hand",
+    "Sağ əl",
+    "Lentli əli qaldır."
+   ],
+   [
+    "raised_hand",
+    "Sol əl",
+    "Lentsiz əli qaldır."
+   ],
+   [
+    "foot",
+    "Sol ayaq",
+    "Sol ayağı göstər."
+   ]
+  ],
+  "teacher": "tapşırıq verir: \"Sağ əlini qaldır.\"",
+  "child": "əlini qaldırır, deyir: \"Bu sağ əlimdir.\"",
+  "notes": "Uşaq səhv edəndə lentə baxıb yoxlayır. Hər uşaq üç tapşırıq yerinə yetirir. Digər uşaqlar yoxlamağa kömək edir."
+ },
+ "task2": {
+  "title": "İrəli–geri addımla",
+  "sub": "Dələyə kömək et.",
+  "corner": "footprints",
+  "cards": [
+   [
+    "footprints",
+    "İki addım irəli",
+    "Say və at."
+   ],
+   [
+    "footprints",
+    "Bir addım geri",
+    "Yavaş at."
+   ],
+   [
+    "chestnut",
+    "Qozu tap",
+    "Sağ tərəfdədir."
+   ]
+  ],
+  "teacher": "tapşırığı deyir, yerdə xətt çəkir.",
+  "child": "addım atır, \"irəli\", \"geri\" deyir.",
+  "notes": "Qoz sağ tərəfdə, xətdən iki addım irəlidə yerləşsin. Uşaq tapşırığı yerinə yetirib qozu götürür. Yolu dəyişərək təkrar edin."
+ },
+ "game": {
+  "title": "Oyun: \"Qoz yolu\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "squirrel",
+   "footprints",
+   "chestnut",
+   "child"
+  ],
+  "caption": "Uşaqlar — dələ balaları",
+  "steps": [
+   [
+    "Dayanırıq",
+    "Yolun başlanğıcında."
+   ],
+   [
+    "Siqnal",
+    "\"İrəli!\", \"Sağa!\", \"Geri!\""
+   ],
+   [
+    "Qozu tapırıq",
+    "Sakitcə götürürük."
+   ]
+  ],
+  "rule": "yavaş gedirik, qabağımızdakı uşağa dəymirik.",
+  "teacher": "istiqamət verir, rəhbərlik edir.",
+  "child": "deyilən istiqamətə addım atır.",
+  "notes": "3–4 uşaq eyni anda yol keçir. İstiqamətləri sadə verin: bir addım irəli, sağa dön, bir addım geri. Hər uşaq bir qoz tapır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sağ və sol əl",
+    "raised_hand",
+    "right_arrow"
+   ],
+   [
+    "İrəli — qabağa",
+    "up_arrow",
+    "footprints"
+   ],
+   [
+    "Geri — arxaya",
+    "down_arrow",
+    "footprints"
+   ],
+   [
+    "Qozu tapdıq",
+    "squirrel",
+    "chestnut"
+   ]
+  ],
+  "question": "Sağ əlimiz hansı əldir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əlini göstərir.",
+  "notes": "Cavab: lent bağladığımız əl. Refleksiya: \"Dələ hansı tərəfə getdi?\" Valideynlərə: evdə \"sağ əlinlə qaşığı götür\", \"iki addım irəli\" kimi oyunlar oynasınlar."
+ },
+ "final": {
+  "line1": "Sağı, solu,",
+  "line2": "irəlini bilirəm!",
+  "chant": "\"Sağ, sol, irəli, geri — yolu özüm tapıram!\"",
+  "hero": "squirrel",
+  "row": [
+   "left_arrow",
+   "right_arrow",
+   "chestnut"
+  ],
+  "notes": "Dələ Qoz deyir: \"Sağ olun! Qozlarımı tapdım, yolum aydındır!\""
+ }
+}

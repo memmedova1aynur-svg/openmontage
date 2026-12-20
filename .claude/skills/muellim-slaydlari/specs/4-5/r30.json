@@ -1,0 +1,304 @@
+{
+ "n": 30,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Həndəsi fiqurların möhkəmləndirilməsi",
+ "slug": "r30-hendesi-fiqurlarin-mohkemlendirilmesi-4-5-yas",
+ "cover": {
+  "line1": "Dairə, kvadrat,",
+  "line2": "üçbucaq",
+  "size": 42,
+  "sub": "Ördək Cıqqı fiqurlu qayıq hazırlayır!",
+  "icons": [
+   "duck",
+   "sailboat",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "blue_square",
+   "triangle_shape",
+   "green_circle"
+  ],
+  "deco": "water_wave"
+ },
+ "plan": {
+  "icons": [
+   "duck",
+   "light_bulb",
+   "triangle_shape",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Cıqqının qayığı"
+   ],
+   [
+    "Üç fiqur",
+    "Küncləri sayırıq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Fiqurları ayır",
+    "Qayıq düzəlt",
+    "Oyun: \"Fiqur gölməçəsi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dairə, kvadrat və üçbucağı tanıyır və adlarını deyir; onları əlamətlərinə görə (künc, tərəf) fərqləndirir; ətrafda həmin fiqurlara oxşar əşya tapır.",
+  "materials": "oyuncaq ördək, kartondan dairə, kvadrat və üçbucaq fiqurları, kağız qayıq hissələri, yapışqan, ip və ya lentlə döşəmədə 3 fiqur, top və başqa fiqurlu əşyalar.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Bu mövzu 11, 15 və 25-ci mövzuların möhkəmləndirilməsidir. Hər fiquru əllə yoxlayırıq. Sayma 4-ə qədərdir. Təhlükəsizlik: yapışqanı ağıza almırıq; oyunda qaçmırıq; döşəmədəki lentə büdrəməyək."
+ },
+ "motivation": {
+  "title": "Ördək Cıqqı gəldi!",
+  "sub": "Gölməçədə qayıq üzür.",
+  "scene": [
+   "duck",
+   "sailboat",
+   "water_wave"
+  ],
+  "bubble": "Qayığım hansı fiqurlardandır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Cıqqı!\""
+   ],
+   [
+    "Qayığa baxırıq",
+    "Yelkən və gövdə."
+   ],
+   [
+    "Kömək edirik",
+    "\"Fiqurları tanıyaq!\""
+   ]
+  ],
+  "teacher": "ördəyi və kağız qayığı göstərir.",
+  "child": "qayığa baxır, fiqurları təxmin edir.",
+  "notes": "Müəllim: \"Cıqqı qayıq düzəldib. Qayıq fiqurlardan düzəlib. Hansı fiqurlardan? Gəlin, dairəni, kvadratı və üçbucağı yadımıza salaq.\""
+ },
+ "concept": {
+  "title": "Üç fiqur",
+  "sub": "Küncləri sayırıq.",
+  "corner": "duck",
+  "visual": [
+   [
+    "red_circle",
+    "Dairə"
+   ],
+   [
+    "blue_square",
+    "Kvadrat"
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq"
+   ],
+   [
+    "sailboat",
+    "Qayıq"
+   ]
+  ],
+  "facts": [
+   "Dairənin küncü yoxdur",
+   "Kvadratın 4, üçbucağın 3 küncü var"
+  ],
+  "teacher": "fiqurları göstərir, küncləri barmaqla saydırır.",
+  "child": "fiquru adlandırır, küncləri sayır.",
+  "notes": "Əsas sözlər: DAİRƏ, KVADRAT, ÜÇBUCAQ, KÜNC. Qayıqda yelkən üçbucaqdır, gövdə kvadrata bənzəyir (və ya düzbucaqlıya, uşaqlara \"kvadrat kimi\" deyə bilərsiniz)."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Top hansı fiqura oxşayır?",
+    "soccer_ball"
+   ],
+   [
+    "Hansı fiqurun küncü yoxdur?",
+    "red_circle"
+   ],
+   [
+    "Bayraqcıq hansı fiqurdur?",
+    "triangular_flag"
+   ],
+   [
+    "Pəncərə hansı fiqura oxşayır?",
+    "window"
+   ]
+  ],
+  "teacher": "əşyaları göstərib soruşur.",
+  "child": "qısa cavab verir, barmaqla göstərir.",
+  "notes": "Cavablar: 1) Dairə. 2) Dairənin. 3) Üçbucaq. 4) Kvadrata. Uşaq səhv deyəndə fiquru əlinə verib küncləri saydırın."
+ },
+ "more": {
+  "title": "Fiqurlar harada?",
+  "sub": "Ətrafda tapırıq.",
+  "cols": [
+   [
+    "red_circle",
+    "Dairə",
+    "Top, günəş, saat."
+   ],
+   [
+    "blue_square",
+    "Kvadrat",
+    "Pəncərə, şəkil çərçivəsi."
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq",
+    "Bayraqcıq, çadır."
+   ]
+  ],
+  "teacher": "hər fiqura uyğun əşya göstərir.",
+  "child": "əşyanı fiqurla uyğunlaşdırır.",
+  "notes": "Qrupda hər fiqura uyğun əşya axtarın. Cavablar qrupun əşyalarına görədir. Hər uşaq 1 nümunə tapsın."
+ },
+ "life": {
+  "title": "Fiqurlu əşyalar",
+  "sub": "Hansı fiquru xatırladır?",
+  "items": [
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "window",
+    "Pəncərə"
+   ],
+   [
+    "tent",
+    "Çadır"
+   ],
+   [
+    "soccer_ball",
+    "Top"
+   ]
+  ],
+  "teacher": "əşyanı göstərir: \"Hansı fiqura oxşayır?\"",
+  "child": "fiqurun adını deyir.",
+  "notes": "Cavablar: günəş — dairə; pəncərə — kvadrat; çadır — üçbucaq; top — dairə. Sonuncuya əlavə sual verin: \"Top və günəş eyni fiqurdur?\""
+ },
+ "task1": {
+  "title": "Fiqurları ayır",
+  "sub": "Hər fiquru öz yerinə qoy.",
+  "corner": "red_circle",
+  "cards": [
+   [
+    "red_circle",
+    "Dairələr",
+    "Hamısını bir yerə qoy."
+   ],
+   [
+    "blue_square",
+    "Kvadratlar",
+    "Hamısını bir yerə qoy."
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaqlar",
+    "Hamısını bir yerə qoy."
+   ]
+  ],
+  "teacher": "qarışıq fiqurları verir: \"Eyniləri bir yerə yığ.\"",
+  "child": "fiqurları ayırır, adlarını deyir.",
+  "notes": "Hər qrupda 2–3 fiqur olsun. Sonda: \"Neçə dairə var?\" — sayın. Say 4-dən çox olmasın."
+ },
+ "task2": {
+  "title": "Ördəyə qayıq",
+  "sub": "Fiqurlardan qayıq düzəlt.",
+  "cards": [
+   [
+    "yellow_square",
+    "Qayığın dibi",
+    "Kvadratı seç."
+   ],
+   [
+    "triangle_shape",
+    "Yelkən",
+    "Üçbucağı seç."
+   ],
+   [
+    "sailboat",
+    "Hazır qayıq",
+    "Neçə fiqur işlətdin?"
+   ]
+  ],
+  "teacher": "fiqurları verir, yapışdırmağı göstərir.",
+  "child": "qayığı düzəldir, fiqurları sayır.",
+  "notes": "Cavab: 2 fiqur — kvadrat və üçbucaq. İstəsələr, dairə ilə günəş əlavə etsinlər. Yapışqanı ağıza almırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Fiqur gölməçəsi\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "duck",
+   "red_circle",
+   "blue_square",
+   "triangle_shape"
+  ],
+  "caption": "Döşəməyə 3 fiqur — 3 gölməçə",
+  "steps": [
+   [
+    "Ördəklər gəzir",
+    "Fiqurların ətrafında gəzirik."
+   ],
+   [
+    "Fiqur deyilir",
+    "Müəllim fiqurun adını söyləyir."
+   ],
+   [
+    "Gölməçəyə girir",
+    "Uşaqlar həmin fiqura keçir."
+   ]
+  ],
+  "rule": "qaçmırıq, addımla gedirik, itələşmirik.",
+  "teacher": "fiqurun adını deyir, uşaqların yerini yoxlayır.",
+  "child": "adı eşidir, düzgün fiqura keçir.",
+  "notes": "Döşəməyə lentlə və ya ipdən böyük dairə, kvadrat, üçbucaq çəkin. 6–8 dəfə təkrar edin. Sonuncu dəfə uşaq fiquru deyir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dairənin küncü yoxdur",
+    "red_circle",
+    "eyes"
+   ],
+   [
+    "Kvadratın 4 küncü var",
+    "blue_square",
+    "keycap_3"
+   ],
+   [
+    "Üçbucağın 3 küncü var",
+    "triangle_shape",
+    "keycap_3"
+   ],
+   [
+    "Qayıq düzəltdik",
+    "sailboat",
+    "duck"
+   ]
+  ],
+  "question": "Hansı fiqurun küncü yoxdur?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, fiquru göstərir.",
+  "notes": "Cavab: dairənin. Refleksiya: \"Qayığı hansı fiqurlardan düzəltdik?\" Valideynlərə: evdə dairəli, kvadratlı və üçbucaqlı əşyaları tapmağı xahiş edin."
+ },
+ "final": {
+  "line1": "Fiqurları",
+  "line2": "tanıyıram!",
+  "chant": "\"Dairə yumru, üçbucaq üç künc, kvadrat dörd künc!\"",
+  "hero": "duck",
+  "row": [
+   "red_circle",
+   "blue_square",
+   "triangle_shape"
+  ],
+  "notes": "Ördək Cıqqı deyir: \"Sağ olun, qayığım üzür!\""
+ }
+}

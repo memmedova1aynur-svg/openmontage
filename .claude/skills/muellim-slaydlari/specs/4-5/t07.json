@@ -1,0 +1,302 @@
+{
+ "n": 7,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Qərənfil\" (kəsib-yapışdırma)",
+ "slug": "t07-qerenfil-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Qırmızı",
+  "line2": "qərənfil",
+  "size": 46,
+  "sub": "Göyərçin Ağca qərənfil gətirir!",
+  "icons": [
+   "dove",
+   "carnation",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "paper_strips",
+   "green_circle",
+   "scissors"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dove",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Göyərçin qərənfil gətirir"
+   ],
+   [
+    "Qərənfil necədir?",
+    "Necə kəsib yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dairəni kəs",
+    "Qərənfili yığ",
+    "Oyun: \"Göyərçin uçur\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qırmızı kağız dairənin kənarını kiçik kəsiklərlə dişli edir; 2–3 dairəni üst-üstə yapışdırıb qərənfil düzəldir; yaşıl sap və yarpaq əlavə edir; \"qərənfil\", \"ləçək\", \"sap\" sözlərini işlədir.",
+  "materials": "qırmızı kağızdan hazır dairələr (3 ölçü), yaşıl kağız zolaq və yarpaq, uşaq qayçısı, yapışqan, fon vərəqi, salfet; oyuncaq göyərçin, qərənfil şəkli.",
+  "notes": "Həftənin mövzusu: «Şəhidlər» (sakit, hörmətli ton). Motivasiya 4 dəq, Dərketmə 6 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Deyin: «Qərənfil xatirə gülüdür; Vətən qəhrəmanlarını hörmətlə yad edirik.» Uşaqları qorxutmayın, sadə danışın. Təhlükəsizlik: qayçını oturub, ucu aşağıda tuturuq, yoldaşa uzatmırıq; yapışqanı dadmırıq; kağız parçalarını ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Göyərçin qərənfil gətirir",
+  "sub": "Qərənfil nə üçündür?",
+  "scene": [
+   "dove",
+   "carnation",
+   "sparkles"
+  ],
+  "bubble": "Mən Göyərçin Ağcayam. Qərənfil gətirirəm. Birlikdə düzəldək?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sakitcə əl yelləyirik."
+   ],
+   [
+    "Qərənfilə baxırıq",
+    "Qırmızı və gözəldir."
+   ],
+   [
+    "Qərənfil düzəldək",
+    "Kəsib yapışdıraq."
+   ]
+  ],
+  "teacher": "göyərçini və qərənfil şəklini göstərir, sakit danışır.",
+  "child": "qərənfilə baxır, rəngini deyir.",
+  "notes": "Müəllim: \"Qərənfil Vətənimiz üçün canını verənlərin xatirəsinə qoyulan güldür. Biz onları unutmuruq.\" Qısa və sakit danışın."
+ },
+ "concept": {
+  "title": "Qərənfil necədir?",
+  "sub": "Qırmızıdır, kənarı dişlidir.",
+  "visual": [
+   [
+    "carnation",
+    "Qərənfil"
+   ],
+   [
+    "red_circle",
+    "Qırmızı ləçək"
+   ],
+   [
+    "green_square",
+    "Yaşıl sap"
+   ],
+   [
+    "herb",
+    "Yarpaq"
+   ]
+  ],
+  "facts": [
+   "Qərənfil qırmızı güldür",
+   "Ləçəyinin kənarı dişlidir"
+  ],
+  "teacher": "qərənfil şəklini göstərir, ləçəyi və sapı adlandırır.",
+  "child": "ləçəyi və sapı göstərir.",
+  "notes": "Əsas sözlər: QƏRƏNFİL, LƏÇƏK, SAP, YARPAQ. Qırmızı rəngi başqa qırmızı əşyalarla müqayisə edin.",
+  "corner": "carnation"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu hansı güldür?",
+    "carnation"
+   ],
+   [
+    "Qərənfil hansı rəngdədir?",
+    "red_circle"
+   ],
+   [
+    "Göyərçin nə gətirir?",
+    "dove"
+   ],
+   [
+    "Kağızı nə ilə kəsirik?",
+    "scissors"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qərənfil. 2) Qırmızı. 3) Qərənfil. 4) Qayçı ilə."
+ },
+ "more": {
+  "title": "Necə kəsib yapışdırırıq?",
+  "sub": "Dişli kənar → üst-üstə → sap.",
+  "cols": [
+   [
+    "scissors",
+    "1. Kiçik kəsiklər",
+    "Kənarı dişli et."
+   ],
+   [
+    "red_circle",
+    "2. Üst-üstə",
+    "Böyükdən kiçiyə."
+   ],
+   [
+    "green_square",
+    "3. Sap",
+    "Yaşıl zolaq yapışdır."
+   ]
+  ],
+  "teacher": "dairənin kənarında kiçik kəsiklər açır, dairələri üst-üstə yapışdırır.",
+  "child": "havada kiçik kəsiklər göstərir (qayçı kimi).",
+  "notes": "Kəsiklər dairənin kənarından mərkəzə doğru, kiçik (1 sm). Böyük dairə altda, kiçik üstdə olsun."
+ },
+ "life": {
+  "title": "Bizim güllər",
+  "sub": "Hansı gülləri tanıyırıq?",
+  "items": [
+   [
+    "carnation",
+    "Qərənfil"
+   ],
+   [
+    "rose",
+    "Gül"
+   ],
+   [
+    "tulip",
+    "Lalə"
+   ],
+   [
+    "sunflower",
+    "Günəbaxan"
+   ]
+  ],
+  "teacher": "gülləri göstərib fərqini soruşur.",
+  "child": "gülün adını deyir, rəngini göstərir.",
+  "notes": "Gülləri müqayisə edin: \"Qərənfil qırmızı, günəbaxan sarıdır.\" Gülləri dərmirik, qoruyuruq."
+ },
+ "task1": {
+  "title": "Dairəni kəs",
+  "sub": "Kənarda kiçik kəsiklər.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "red_circle",
+    "Dairə",
+    "Qırmızı kağızdan."
+   ],
+   [
+    "scissors",
+    "Kəsiklər",
+    "Kənardan içəri doğru."
+   ],
+   [
+    "sparkles",
+    "Dişli dairə",
+    "Ləçəklər hazırdır."
+   ]
+  ],
+  "teacher": "bir dairəni nümayiş kəsir, xətləri göstərir.",
+  "child": "iki dairənin kənarını kiçik kəsiklərlə dişli edir.",
+  "notes": "Kəsikləri çox dərin etməyin, 1 sm kifayətdir. Çətin olarsa, müəllim ilk kəsikləri edir."
+ },
+ "task2": {
+  "title": "Qərənfili yığ",
+  "sub": "Dairələr, sap, yarpaq.",
+  "cards": [
+   [
+    "glue_stick",
+    "Yapışdır",
+    "Böyük dairəni altdan."
+   ],
+   [
+    "green_square",
+    "Sap",
+    "Yaşıl zolaq aşağıya."
+   ],
+   [
+    "carnation",
+    "Qərənfil oldu",
+    "Yarpaq əlavə et."
+   ]
+  ],
+  "teacher": "yığma ardıcıllığını göstərir, yapışqan paylayır.",
+  "child": "dairələri, sapı və yarpağı yapışdırır, qərənfili tamamlayır.",
+  "notes": "Yapışqanı yalnız kiçik dairənin arxasına çəkirik. Uşaq istəsə, 2 qərənfil düzəldə bilər."
+ },
+ "game": {
+  "title": "Oyun: \"Göyərçin uçur\"",
+  "sub": "Sakit oyun · 4 dəqiqə",
+  "scene": [
+   "dove",
+   "carnation",
+   "wing",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — göyərçinlər, qərənfillər masanın üstündə",
+  "steps": [
+   [
+    "\"Göyərçinlər uçur\"",
+    "Qolları yavaş yelləyirik."
+   ],
+   [
+    "\"Qərənfil tap\"",
+    "Bir qərənfilin yanına get."
+   ],
+   [
+    "\"Dayan və say\"",
+    "Qərənfillər 1–5."
+   ]
+  ],
+  "rule": "yavaş gəzirik, səssiz oynayırıq.",
+  "teacher": "qərənfil şəkillərini masaya düzür, \"uçun\" deyir.",
+  "child": "göyərçin kimi qollarını yelləyir, qərənfilin yanında dayanır.",
+  "notes": "Sonda dərin nəfəs alıb qolları yavaşca endirin. Oyunun sakit və hörmətli ab-havasını qoruyun."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qərənfil qırmızı güldür",
+    "carnation"
+   ],
+   [
+    "Dairənin kənarını dişli kəsdik",
+    "scissors"
+   ],
+   [
+    "Dairələri üst-üstə yapışdırdıq",
+    "glue_stick"
+   ],
+   [
+    "Göyərçin qərənfilləri sevdi",
+    "dove",
+    "red_heart"
+   ]
+  ],
+  "question": "Sənin qərənfilin neçə dairədən ibarətdir?",
+  "teacher": "qərənfilləri sərgiyə qoyur.",
+  "child": "qərənfilini göstərir, dairələri sayır.",
+  "notes": "Sərgi: \"Xatirə qərənfilləri\". Növbəti dərsdə heyvanları rəsm edəcəyik."
+ },
+ "final": {
+  "line1": "Kəsdik, yapışdırdıq —",
+  "line2": "qərənfil hazır!",
+  "chant": "\"Qərənfil qırmızı, Vətən əziz, qəhrəmanlar yadımızdadır.\"",
+  "hero": "carnation",
+  "row": [
+   "dove",
+   "scissors",
+   "red_heart"
+  ],
+  "notes": "Göyərçin Ağca: \"Sağ olun! Qərənfillər çox gözəldir.\""
+ }
+}

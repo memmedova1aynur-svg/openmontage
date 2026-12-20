@@ -1,0 +1,304 @@
+{
+ "n": 19,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "4 dairəsində sadə riyazi əməllər",
+ "slug": "r19-4-dairesinde-sade-riyazi-emeller-4-5-yas",
+ "cover": {
+  "line1": "Dörd",
+  "line2": "dairəsində",
+  "size": 48,
+  "sub": "Pinqvin Pinqo balıq yığır!",
+  "icons": [
+   "penguin",
+   "fish",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3",
+   "keycap_4"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "fish",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pinqonun balıqları"
+   ],
+   [
+    "Əlavə edirik",
+    "Çıxırıq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Balıq əlavə et",
+    "Balıq götür",
+    "Oyun: \"Buz üstündə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 4 dairəsində əşya əlavə edir (2+1, 2+2, 3+1) və çıxır (4−1, 3−1); nəticəni saymaqla tapır; \"əlavə etdik\", \"götürdük\" sözlərini işlədir.",
+  "materials": "oyuncaq pinqvin, kağızdan 4 balıq, qab, rəqəm kartları 1–4, kubiklər, buz şəkli, kiçik səbət.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Hər əməldə əşyaları əldə hərəkətlə göstəririk. Təhlükəsizlik: buz oyununda yavaş yeriyirik; kağız balığı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Pinqvin Pinqo gəldi!",
+  "sub": "Buzun üstündə balıq var.",
+  "scene": [
+   "penguin",
+   "fish",
+   "snowflake"
+  ],
+  "bubble": "Neçə balıq oldu?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Pinqo!\""
+   ],
+   [
+    "Balıqlara baxırıq",
+    "Pinqonun iki balığı var."
+   ],
+   [
+    "Əlavə edirik",
+    "Bir balıq da tapdı."
+   ]
+  ],
+  "teacher": "pinqvini göstərir, iki balığı qaba qoyur.",
+  "child": "balıqları sayır, \"neçə oldu?\" soruşur.",
+  "notes": "Müəllim: \"Pinqonun iki balığı var. Bir balıq da tapdı. İndi neçə balıq oldu?\" Cavab: üç."
+ },
+ "concept": {
+  "title": "Əlavə edirik, çıxırıq",
+  "sub": "Balıqlarla öyrənirik.",
+  "corner": "penguin",
+  "visual": [
+   [
+    "keycap_2",
+    "2 balıq"
+   ],
+   [
+    "keycap_1",
+    "+ 1 balıq"
+   ],
+   [
+    "keycap_3",
+    "= 3 balıq"
+   ],
+   [
+    "fish",
+    "Balıq"
+   ]
+  ],
+  "facts": [
+   "Əlavə — daha çox olur",
+   "Çıxmaq — daha az qalır"
+  ],
+  "teacher": "iki balıq qoyur, birini əlavə edir: \"İki və bir — üç!\"",
+  "child": "balıqları sayır, nəticəni deyir.",
+  "notes": "Əsas sözlər: ƏLAVƏ, GÖTÜRDÜK, NEÇƏ OLDU? Nümunələr: 2+1=3, 3+1=4, 4−1=3, 3−1=2. Cavabı slaydda yazmırıq; uşaq özü sayır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "İki balığa bir balıq əlavə etsək?",
+    "fish"
+   ],
+   [
+    "Üç balığa bir balıq əlavə etsək?",
+    "penguin"
+   ],
+   [
+    "Dörd balıqdan birini götürsək?",
+    "fish"
+   ],
+   [
+    "Üç balıqdan birini götürsək?",
+    "keycap_3"
+   ]
+  ],
+  "teacher": "balıqları əldə göstərib soruşur.",
+  "child": "balıqları sayıb cavab verir.",
+  "notes": "Cavablar: 1) Üç; 2) Dörd; 3) Üç; 4) İki. Uşaq səhv edəndə balıqları yenidən qoyub saydırın."
+ },
+ "more": {
+  "title": "Pinqonun balıqları",
+  "sub": "Balığı artırırıq, azaldırıq.",
+  "cols": [
+   [
+    "fish",
+    "2 + 2",
+    "Dörd balıq olur."
+   ],
+   [
+    "fish",
+    "4 − 1",
+    "Üç balıq qalır."
+   ],
+   [
+    "fish",
+    "4 − 2",
+    "İki balıq qalır."
+   ]
+  ],
+  "teacher": "balıqları qabda əlavə edir və götürür.",
+  "child": "hər dəfə sayır, cavab deyir.",
+  "notes": "Nümunə təsvirləri: 2+2=4; 4−1=3; 4−2=2. Uşaq əllə göstərib deyir, sonra balıqları sayır."
+ },
+ "life": {
+  "title": "Qrupda əməl",
+  "sub": "Əşyalarla say.",
+  "items": [
+   [
+    "toy_cube",
+    "Kublar"
+   ],
+   [
+    "red_apple",
+    "Almalar"
+   ],
+   [
+    "books",
+    "Kitablar"
+   ],
+   [
+    "balloon",
+    "Şarlar"
+   ]
+  ],
+  "teacher": "kublarla: \"İki kub və bir kub — neçə oldu?\"",
+  "child": "qrupda əşya əlavə edib çıxır.",
+  "notes": "Cavablar real əşyaların sayına görədir (məsələn, 2+1=3). Hər uşaq bir misal həll edir. 4-dən çox əşya verməyin."
+ },
+ "task1": {
+  "title": "Balıq əlavə et",
+  "sub": "Səbətə balıq qoy.",
+  "corner": "penguin",
+  "cards": [
+   [
+    "fish",
+    "2 balıq",
+    "Üçüncü balığı əlavə et."
+   ],
+   [
+    "keycap_3",
+    "Neçə oldu?",
+    "Say, deyin."
+   ],
+   [
+    "speech_balloon",
+    "Söylə",
+    "\"İki və bir — üç.\""
+   ]
+  ],
+  "teacher": "iki balıq verir, bir balıq daha əlavə etdirir.",
+  "child": "əlavə edir, sayır, deyir.",
+  "notes": "Cavab: üç. Sonra daha bir misal: 3+1=4. Uşaq səhv edəndə balıqları bir-bir sayın."
+ },
+ "task2": {
+  "title": "Balıq götür",
+  "sub": "Pinqo balığı yeyir.",
+  "cards": [
+   [
+    "fish",
+    "4 balıq",
+    "Birini götür."
+   ],
+   [
+    "keycap_3",
+    "Neçə qaldı?",
+    "Say."
+   ],
+   [
+    "speech_balloon",
+    "Söylə",
+    "\"Dörd, bir getdi — üç.\""
+   ]
+  ],
+  "teacher": "dörd balıq göstərir: \"Pinqo birini yedi.\"",
+  "child": "balığı götürür, qalanı sayır.",
+  "notes": "Cavab: üç. Sonra 4−2=2 misalı. Balıqlar kağızdandır, yemirik. Səhv: götürülən balığı yenidən saymaq."
+ },
+ "game": {
+  "title": "Oyun: \"Buz üstündə\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "penguin",
+   "snowflake",
+   "fish",
+   "child"
+  ],
+  "caption": "Uşaqlar — pinqvinlər",
+  "steps": [
+   [
+    "Pinqvinlər buzda",
+    "Üç uşaq buz dairəsinə girir."
+   ],
+   [
+    "\"Bir pinqvin gəldi!\"",
+    "Bir uşaq da girir — dörd olur."
+   ],
+   [
+    "\"Bir pinqvin getdi!\"",
+    "Bir uşaq çıxır — üç qalır."
+   ]
+  ],
+  "rule": "yavaş gedirik, itələmirik.",
+  "teacher": "hekayə danışır, soruşur: \"Neçə pinqvin qaldı?\"",
+  "child": "dairədəkiləri sayır, cavab verir.",
+  "notes": "Dairə: yerdə lent və ya ip. 4-dən çox uşaq daxil olmasın. 3–4 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əlavə etdik",
+    "fish",
+    "keycap_3"
+   ],
+   [
+    "Çıxdıq",
+    "fish",
+    "keycap_1"
+   ],
+   [
+    "Dörd dairəsində",
+    "keycap_4",
+    "penguin"
+   ],
+   [
+    "Balıqları saydıq",
+    "fish",
+    "penguin"
+   ]
+  ],
+  "question": "İki balığa iki balıq əlavə etsək neçə olar?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, barmaqla göstərir.",
+  "notes": "Cavab: dörd. Valideynlərə: evdə 4 daxilində \"əlavə et\", \"götür\" oyunları oynasınlar."
+ },
+ "final": {
+  "line1": "Dörd dairəsində",
+  "line2": "hesablayıram!",
+  "chant": "\"Əlavə edirəm — çoxalır, götürürəm — azalır!\"",
+  "hero": "penguin",
+  "row": [
+   "fish",
+   "keycap_4",
+   "snowflake"
+  ],
+  "notes": "Pinqvin Pinqo deyir: \"Sağ olun! Balıqlarımı düz saydınız.\""
+ }
+}

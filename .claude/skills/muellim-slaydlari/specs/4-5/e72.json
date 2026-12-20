@@ -1,0 +1,300 @@
+{
+ "n": 72,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "1 İyun Beynəlxalq uşaqlar günü",
+ "slug": "e72-1-iyun-usaqlar-gunu-4-5-yas",
+ "cover": {
+  "line1": "1 İyun —",
+  "line2": "Uşaqlar günü",
+  "size": 44,
+  "sub": "Kenquru Hoppa dostları bayrama dəvət edir!",
+  "icons": [
+   "balloon",
+   "kangaroo",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "birthday_cake",
+   "kite",
+   "party_popper",
+   "teddy_bear_45"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "kangaroo",
+   "light_bulb",
+   "balloon",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kenquru Hoppa dəvət edir"
+   ],
+   [
+    "1 İyun nədir?",
+    "Uşağın haqları",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dostluq əli",
+    "Hansı haqqımızdır?",
+    "Oyun: \"Balon rəqsi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 1 İyunun bütün dünya uşaqlarının bayramı olduğunu bilir; hər uşağın oynamaq, oxumaq, sağlam olmaq və sevilmək haqqını deyir; dostluq və mehribanlıq qaydalarını bilir; \"Mənim oynamaq haqqım var\" cümləsini qurur.",
+  "materials": "oyuncaq kenquru, balonlar (şişirilmiş, müəllim hazırlayır), uçurtma, tort şəkli, məktəb, oyuncaq və həkim şəkilləri, dünya xəritəsi, 3 şəkil kartı.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Balonlar yalnız böyüyün nəzarəti ilə işlənir, partlamış balon parçalarını ağıza almırıq. Oyunda yeriyirik, bir-birimizi itələmirik. Mövzunu uşaqların sevinci ilə bağlayın."
+ },
+ "motivation": {
+  "title": "Kenquru Hoppa gəldi!",
+  "sub": "Əlində rəngli balonlar var.",
+  "scene": [
+   "kangaroo",
+   "balloon",
+   "party_popper"
+  ],
+  "bubble": "Bu gün bizim bayramımızdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Hoppa: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Hoppa soruşur",
+    "\"Bu gün hansı bayramdır?\""
+   ],
+   [
+    "Öyrənək",
+    "\"Gəlin, birlikdə sevinək!\""
+   ]
+  ],
+  "teacher": "kenqurunu və balonları göstərir, hoppanaraq gəlir.",
+  "child": "salam verir, bayram haqqında bildiklərini deyir.",
+  "notes": "Müəllim: \"Hoppa uzaqdan hoppanıb gəldi. O deyir ki, bu gün bütün dünyanın uşaqlarının bayramıdır.\""
+ },
+ "concept": {
+  "title": "1 İyun nədir?",
+  "sub": "Uşaqların bayramı.",
+  "visual": [
+   [
+    "balloon",
+    "Balon"
+   ],
+   [
+    "kids_in_circle",
+    "Uşaqlar"
+   ],
+   [
+    "world_map",
+    "Dünya"
+   ],
+   [
+    "birthday_cake",
+    "Şənlik"
+   ]
+  ],
+  "facts": [
+   "1 İyun Beynəlxalq uşaqlar günüdür",
+   "Bu gün bütün dünya uşaqları sevinir"
+  ],
+  "teacher": "şəkilləri göstərir, qısa izah edir.",
+  "child": "adlandırır, \"1 İyun uşaqların bayramıdır\" deyir.",
+  "notes": "Əsas sözlər: 1 İYUN, UŞAQLAR, BAYRAM, DOSTLUQ. Cümlə: \"Mən uşağam, bu gün mənim bayramımdır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "1 İyun kimin bayramıdır?",
+    "kids_in_circle"
+   ],
+   [
+    "Bayramda nə olur?",
+    "balloon"
+   ],
+   [
+    "Uşaq harada oxuyur?",
+    "school"
+   ],
+   [
+    "Dostumuza nə veririk?",
+    "wrapped_gift"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Uşaqların. 2) Balon, oyun, şənlik. 3) Məktəbdə, bağçada. 4) Hədiyyə, gülüş."
+ },
+ "more": {
+  "title": "Uşağın haqları",
+  "sub": "Hər uşağın haqqı var.",
+  "cols": [
+   [
+    "toy_cube",
+    "Oynamaq",
+    "Oyuncaqla oynayırıq."
+   ],
+   [
+    "school",
+    "Oxumaq",
+    "Bağçaya, məktəbə gedirik."
+   ],
+   [
+    "health_worker",
+    "Sağlam olmaq",
+    "Həkim kömək edir."
+   ]
+  ],
+  "teacher": "şəkillərə işarə edir: \"Hər uşağın haqqı var.\"",
+  "child": "haqqı adlandırır, \"Mənim ... haqqım var\" deyir.",
+  "notes": "Müqayisə: dünya uşaqları da oynayır, oxuyur. Uşaq deyir: \"Mənim oynamaq haqqım var.\""
+ },
+ "life": {
+  "title": "Dünya uşaqları",
+  "sub": "Hamı dostdur.",
+  "items": [
+   [
+    "kids_in_circle",
+    "Uşaqlar"
+   ],
+   [
+    "world_map",
+    "Dünya"
+   ],
+   [
+    "handshake",
+    "Dostluq"
+   ],
+   [
+    "dove",
+    "Sülh"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dünyada uşaqlar nə istəyir?\"",
+  "child": "adlandırır, \"Mən dostluq istəyirəm\" deyir.",
+  "notes": "Uşaq deyir: \"Biz dostluq və sülh istəyirik.\" Müxtəlif ölkələrin uşaqları haqqında qısa danışın."
+ },
+ "task1": {
+  "title": "Dostluq əli",
+  "sub": "Mehriban ol.",
+  "corner": "kangaroo",
+  "cards": [
+   [
+    "handshake",
+    "Əl ver",
+    "Dostuna salam ver."
+   ],
+   [
+    "people_holding_hands",
+    "Dostluq",
+    "Əl-ələ tuturuq."
+   ],
+   [
+    "two_hearts",
+    "Mehribanlıq",
+    "Xoş söz deyirik."
+   ]
+  ],
+  "teacher": "vəziyyəti göstərir: \"Dostuna necə kömək edirsən?\"",
+  "child": "düz hərəkəti seçir, jestlə göstərir.",
+  "notes": "Uşaq deyir: \"Mən dostuma oyuncaq verirəm.\" Sonda cütlərlə əl-ələ verib \"Dostum!\" deyirik."
+ },
+ "task2": {
+  "title": "Hansı haqqımızdır?",
+  "sub": "Düzünü seç.",
+  "cards": [
+   [
+    "toy_cube",
+    "Oynamaq",
+    "Oyuncaqla oynayırıq."
+   ],
+   [
+    "school",
+    "Oxumaq",
+    "Məktəbə gedirik."
+   ],
+   [
+    "red_heart",
+    "Sevilmək",
+    "Ailə bizi sevir."
+   ]
+  ],
+  "teacher": "vəziyyət deyir: \"Bu hansı haqdır?\"",
+  "child": "kartı seçir, qısa izah edir.",
+  "notes": "Uşaq deyir: \"Oyun oynayıram, bu, oynamaq haqqımdır.\" Hər uşaq bir haqqı seçib deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Balon rəqsi\"",
+  "sub": "Balonu havada saxla! · 3–4 dəqiqə",
+  "scene": [
+   "balloon",
+   "kangaroo",
+   "kids_in_circle",
+   "party_popper"
+  ],
+  "caption": "Uşaqlar balonu yüngülcə havaya atır",
+  "steps": [
+   [
+    "Balon",
+    "Balonu yüngülcə qaldırırıq."
+   ],
+   [
+    "Say",
+    "Yerə düşməsin, sayırıq: 1, 2, 3."
+   ],
+   [
+    "Dostluq",
+    "Balonu dostumuza ötürürük."
+   ]
+  ],
+  "rule": "balonu partlatmırıq, itələmirik, yavaş hərəkət edirik.",
+  "teacher": "say deyir, balonları yoxlayır.",
+  "child": "balonu havada saxlayır, dostuna ötürür.",
+  "notes": "Oyunu 2–3 dəfə təkrar edin, sayı 5-ə qədər artırın. Hoppa: \"Bu bayram çox gözəl keçdi!\" Partlamış balonu müəllim yığır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "1 İyun uşaqlar günüdür",
+    "balloon"
+   ],
+   [
+    "Hər uşağın oynamaq haqqı var",
+    "toy_cube"
+   ],
+   [
+    "Hər uşaq oxuyur və sevilir",
+    "school",
+    "red_heart"
+   ],
+   [
+    "Dünya uşaqları dostdur",
+    "handshake"
+   ]
+  ],
+  "question": "Sən bayramda nə etməyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"1 İyun kimin bayramıdır? Uşağın hansı haqları var? Dostumuza necə kömək edirik?\" Ailə ilə bayram şəkli çəkməyi təklif edin."
+ },
+ "final": {
+  "line1": "Uşaqlar günü",
+  "line2": "mübarək!",
+  "chant": "\"Oynayırıq, oxuyuruq, dost olub gülürük — 1 İyun bizimdir!\"",
+  "hero": "balloon",
+  "row": [
+   "kangaroo",
+   "party_popper",
+   "clapping_hands"
+  ],
+  "notes": "Hoppa sevinir: \"Mən bütün uşaqları sevirəm! Sağ olun, dostlar!\""
+ }
+}

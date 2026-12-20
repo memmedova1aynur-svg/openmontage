@@ -1,0 +1,299 @@
+{
+ "n": 66,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Mağazada",
+ "slug": "e66-magazada-4-5-yas",
+ "cover": {
+  "line1": "Biz",
+  "line2": "mağazada",
+  "size": 48,
+  "sub": "Meymun Şən alış-veriş etmək istəyir!",
+  "icons": [
+   "shopping_cart",
+   "monkey",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bread",
+   "red_apple",
+   "glass_of_milk",
+   "coin"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "monkey",
+   "light_bulb",
+   "shopping_cart",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Meymun Şən mağazaya gəlir"
+   ],
+   [
+    "Mağazada nə var?",
+    "Alış-veriş necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Alış-veriş siyahısı",
+    "Nəzakətli sözlər",
+    "Oyun: \"Mağaza\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq mağazanın nə üçün lazım olduğunu bilir; satıcı və alıcı rollarını ayırır; \"Zəhmət olmasa\", \"Sağ olun\" kimi nəzakətli sözlər deyir; 5-ə qədər əşya alır; \"Mənə ... verin\" cümləsini qurur.",
+  "materials": "oyuncaq meymun, oyuncaq məhsullar (çörək, alma, süd qutusu, yerkökü), səbət, oyuncaq pul, \"mağaza piştaxtası\" (masa), alış-veriş siyahısı şəkilləri, torba.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Mağazada böyüyün əlindən tuturuq və itmirik. Tanımadığımız adamla getmirik. Oyun üçün yalnız oyuncaq pul işlədin, onu ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Meymun Şən gəldi!",
+  "sub": "Əlində boş səbət var.",
+  "scene": [
+   "monkey",
+   "shopping_cart",
+   "sparkles"
+  ],
+  "bubble": "Mən çörək və alma almaq istəyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şən: \"Salam, dostlar!\""
+   ],
+   [
+    "Şən soruşur",
+    "\"Hara gedim? Necə alım?\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, mağazada necə alış-veriş edərik?\""
+   ]
+  ],
+  "teacher": "meymunu və səbəti göstərir, çaşqın danışır.",
+  "child": "salam verir, mağazanın nə olduğunu deyir.",
+  "notes": "Müəllim: \"Şənin evdə çörəyi qurtarıb. O, mağazaya getmək istəyir, amma necə alacağını bilmir.\""
+ },
+ "concept": {
+  "title": "Mağazada nə var?",
+  "sub": "Məhsullar çoxdur.",
+  "visual": [
+   [
+    "bread",
+    "Çörək"
+   ],
+   [
+    "glass_of_milk",
+    "Süd"
+   ],
+   [
+    "red_apple",
+    "Meyvə"
+   ],
+   [
+    "carrot",
+    "Tərəvəz"
+   ]
+  ],
+  "facts": [
+   "Mağazada məhsulları pulla alırıq",
+   "Satıcı bizə kömək edir"
+  ],
+  "teacher": "məhsulları göstərir, adlarını deyir.",
+  "child": "məhsulu adlandırır, \"Mən çörək alıram\" deyir.",
+  "notes": "Əsas sözlər: MAĞAZA, SATICI, ALICI, PUL. Cümlə: \"Mənə iki alma verin.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Mağazada kim işləyir?",
+    "woman"
+   ],
+   [
+    "Çörək hardan alınır?",
+    "bread"
+   ],
+   [
+    "Alma üçün nə veririk?",
+    "coin"
+   ],
+   [
+    "Satıcıya nə deyirik?",
+    "folded_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Satıcı. 2) Mağazadan. 3) Pul. 4) Zəhmət olmasa, sağ olun."
+ },
+ "more": {
+  "title": "Pul və torba",
+  "sub": "Alış-verişdə nə lazımdır?",
+  "cols": [
+   [
+    "coin",
+    "Pul",
+    "Məhsul üçün veririk."
+   ],
+   [
+    "shopping_bags",
+    "Torba",
+    "Alışı yığırıq."
+   ],
+   [
+    "package",
+    "Qutu",
+    "Məhsul qablaşdırılır."
+   ]
+  ],
+  "teacher": "oyuncaq pulu göstərir: \"Bununla nə alırıq?\"",
+  "child": "əşyanı adlandırır, nə üçün lazım olduğunu deyir.",
+  "notes": "Müqayisə: 1 çörək və 2 alma. Uşaq deyir: \"Mən 1 çörək və 2 alma alıram.\" Oyuncaq pulu ağıza almırıq."
+ },
+ "life": {
+  "title": "Mağazada kim var?",
+  "sub": "Hər kəsin işi var.",
+  "items": [
+   [
+    "woman",
+    "Satıcı"
+   ],
+   [
+    "man",
+    "Alıcı"
+   ],
+   [
+    "child",
+    "Uşaq"
+   ],
+   [
+    "delivery_truck",
+    "Yük maşını"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kim nə edir?\"",
+  "child": "rolu adlandırır, işi deyir.",
+  "notes": "Uşaq deyir: \"Satıcı məhsul satır. Alıcı alır. Maşın məhsul gətirir.\""
+ },
+ "task1": {
+  "title": "Alış-veriş siyahısı",
+  "sub": "Nə alırıq?",
+  "corner": "monkey",
+  "cards": [
+   [
+    "bread",
+    "Çörək",
+    "1 ədəd."
+   ],
+   [
+    "red_apple",
+    "Alma",
+    "3 ədəd."
+   ],
+   [
+    "glass_of_milk",
+    "Süd",
+    "2 qutu."
+   ]
+  ],
+  "teacher": "siyahını oxuyur: \"Hər məhsuldan neçəsini alırıq?\"",
+  "child": "siyahıya baxıb sayı deyir, məhsulu səbətə qoyur.",
+  "notes": "Siyahını bitirən uşaq oxuyur: \"Mən 3 alma aldım.\" Sayı mütləq yoxlayın: 1+3+2."
+ },
+ "task2": {
+  "title": "Nəzakətli sözlər",
+  "sub": "Mağazada nə deyirik?",
+  "cards": [
+   [
+    "waving_hand",
+    "Salam",
+    "Girəndə deyirik."
+   ],
+   [
+    "folded_hands",
+    "Zəhmət olmasa",
+    "Xahiş edirik."
+   ],
+   [
+    "smiling_face",
+    "Sağ olun",
+    "Aldıqdan sonra."
+   ]
+  ],
+  "teacher": "vəziyyət göstərir: \"Burada nə deyək?\"",
+  "child": "düz sözü seçir, cümləyə daxil edir.",
+  "notes": "Uşaq deyir: \"Salam! Zəhmət olmasa, mənə çörək verin. Sağ olun!\" Rol oyunu ilə təkrar edin."
+ },
+ "game": {
+  "title": "Oyun: \"Mağaza\"",
+  "sub": "Satıcı və alıcı! · 3–4 dəqiqə",
+  "scene": [
+   "shopping_cart",
+   "bread",
+   "coin",
+   "monkey"
+  ],
+  "caption": "Masada oyuncaq məhsullar, satıcı və alıcı",
+  "steps": [
+   [
+    "Salam",
+    "Alıcı satıcıya salam verir."
+   ],
+   [
+    "İstək",
+    "\"Mənə 2 alma verin.\""
+   ],
+   [
+    "Ödəniş",
+    "Oyuncaq pulu verir, \"sağ olun\" deyir."
+   ]
+  ],
+  "rule": "növbə ilə gəlirik, itələmirik, nəzakətli danışırıq.",
+  "teacher": "rolları paylayır, nəzakətli sözləri yoxlayır.",
+  "child": "alıcı və ya satıcı olur, cümlə ilə danışır.",
+  "notes": "Rolları dəyişin: hər uşaq həm alıcı, həm satıcı olsun. Şən: \"Çox sağ olun, mən indi alış-veriş edə bilirəm!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Mağazada məhsul satılır",
+    "shopping_cart"
+   ],
+   [
+    "Məhsulu pulla alırıq",
+    "coin"
+   ],
+   [
+    "Satıcı bizə kömək edir",
+    "woman"
+   ],
+   [
+    "Salam və sağ ol deyirik",
+    "folded_hands"
+   ]
+  ],
+  "question": "Sən mağazada nə alardın?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Mağazada kim satır? Nə üçün pul veririk? Nə deyirik?\" Evdə valideynlə alış-verişə baxmağı təklif edin."
+ },
+ "final": {
+  "line1": "Nəzakətlə",
+  "line2": "alış-veriş!",
+  "chant": "\"Salam, zəhmət olmasa, sağ olun — mağazada belə danışırıq!\"",
+  "hero": "shopping_cart",
+  "row": [
+   "monkey",
+   "bread",
+   "clapping_hands"
+  ],
+  "notes": "Şən sevinir: \"Mən alış-verişi öyrəndim! Sağ olun, dostlar!\""
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "n": 9,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Ölçü: uzun–qısa",
+ "slug": "r09-olcu-uzun-qisa-4-5-yas",
+ "cover": {
+  "line1": "Uzun",
+  "line2": "qısa",
+  "size": 54,
+  "sub": "At Qırat bayram lentlərini seçir!",
+  "icons": [
+   "horse",
+   "ribbon",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "ribbon",
+   "jump_rope",
+   "pencil",
+   "scarf"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "horse",
+   "light_bulb",
+   "ribbon",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qırat lent seçir"
+   ],
+   [
+    "Uzun nədir?",
+    "Qısa nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Lentləri müqayisə et",
+    "Uzun yol, qısa yol",
+    "Oyun: \"Uzun və qısa addım\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki və üç əşyanı uzunluğuna görə müqayisə edir; \"uzun\", \"qısa\", \"daha uzun\" sözlərini işlədir; \"Bu lent daha uzundur\" kimi cümlə qurur.",
+  "materials": "oyuncaq at, müxtəlif uzunluqda 3 lent, 2 ip, karandaş (uzun və qısa), şərf, kağız zolaqlar, yerə çəkilmiş uzun və qısa yol xətləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Müqayisədə əşyaların bir ucunu eyni xəttə qoyuruq, o biri ucu uzanan əşya uzundur. Təhlükəsizlik: ipləri, lentləri boyuna dolamırıq; yerdəki yolda tələsmirik."
+ },
+ "motivation": {
+  "title": "At Qırat lent seçir!",
+  "sub": "Bayram üçün lent lazımdır.",
+  "scene": [
+   "horse",
+   "ribbon",
+   "scarf"
+  ],
+  "bubble": "Hansı lent uzundur?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qırat!\""
+   ],
+   [
+    "Lentlərə baxırıq",
+    "Biri uzun, biri qısa."
+   ],
+   [
+    "Seçməyə kömək edirik",
+    "\"Birlikdə müqayisə edək!\""
+   ]
+  ],
+  "teacher": "atı lentlərin yanında göstərir, lentləri yan-yana qoyur.",
+  "child": "lentlərə baxır, hansının uzun olduğunu deyir.",
+  "notes": "Müəllim: \"Qırat bayrama hazırlaşır. O, ayaqlarına bağlamaq üçün lent seçir. Uzun lentlər var, qısa lentlər də var. Gəlin, köməyə gedək.\""
+ },
+ "concept": {
+  "title": "Uzun və qısa",
+  "sub": "Bir ucundan düzüb baxırıq.",
+  "corner": "horse",
+  "visual": [
+   [
+    "ribbon",
+    "Uzun lent"
+   ],
+   [
+    "ribbon",
+    "Qısa lent"
+   ],
+   [
+    "scarf",
+    "Uzun şərf"
+   ],
+   [
+    "pencil",
+    "Qısa karandaş"
+   ]
+  ],
+  "facts": [
+   "Uzun — daha çox uzanır",
+   "Qısa — daha az uzanır"
+  ],
+  "teacher": "iki lenti bir xətdən başlayıb yan-yana qoyur.",
+  "child": "göstərir: \"Bu uzundur, bu qısadır.\"",
+  "notes": "Əsas sözlər: UZUN, QISA, DAHA UZUN, DAHA QISA. Jest: uzun — qollar iki yana açılır; qısa — ovuclar yaxınlaşır. Müqayisə həmişə eyni başlanğıcdan aparılır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hansı lent daha uzundur?",
+    "ribbon"
+   ],
+   [
+    "Hansı ip qısadır?",
+    "jump_rope"
+   ],
+   [
+    "Hansı karandaş uzundur?",
+    "pencil"
+   ],
+   [
+    "Qırat hansı yolla gedir?",
+    "horse"
+   ]
+  ],
+  "teacher": "əşyaları yan-yana qoyub soruşur.",
+  "child": "göstərir, qısa cavab verir.",
+  "notes": "Cavablar müəllimin seçdiyi əşyalara görədir: məsələn, qırmızı lent daha uzundur, mavi ip qısadır, sarı karandaş uzundur. Qırat yolu uzun yolla gedir."
+ },
+ "more": {
+  "title": "Uzun və qısa əşyalar",
+  "sub": "Hər birini müqayisə edək.",
+  "cols": [
+   [
+    "ribbon",
+    "Lent",
+    "Qırmızı lent uzundur."
+   ],
+   [
+    "jump_rope",
+    "İp",
+    "Mavi ip qısadır."
+   ],
+   [
+    "pencil",
+    "Karandaş",
+    "Biri daha uzundur."
+   ]
+  ],
+  "teacher": "iki-iki müqayisə edir, ucunu bir xətdən qoyur.",
+  "child": "deyir: \"Bu daha uzundur\".",
+  "notes": "Real əşyaları seçin. Cavab uşaqların qoyduğuna görədir. Hər müqayisədə ikisini yanaşı qoyub bir ucu üst-üstə gətirin."
+ },
+ "life": {
+  "title": "Qrupda uzun, qısa",
+  "sub": "Tapıb müqayisə et.",
+  "items": [
+   [
+    "straight_ruler",
+    "Xətkeş"
+   ],
+   [
+    "pencil",
+    "Karandaş"
+   ],
+   [
+    "jump_rope",
+    "İp"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ]
+  ],
+  "teacher": "qrupda iki əşya göstərir: \"Hansı uzundur?\"",
+  "child": "göstərir, \"uzun\", \"qısa\" deyir.",
+  "notes": "Qrupa görə seçin: məsələn, uzun və qısa karandaş, ip, şərf. Uşaq özü iki əşya seçib müqayisə etsin."
+ },
+ "task1": {
+  "title": "Lentləri müqayisə et",
+  "sub": "Hansı daha uzundur?",
+  "corner": "horse",
+  "cards": [
+   [
+    "paper_strips",
+    "Kağız zolaqlar",
+    "Hansı uzundur?"
+   ],
+   [
+    "ribbon",
+    "Lent",
+    "Hansı qısadır?"
+   ],
+   [
+    "jump_rope",
+    "İp",
+    "Özün seç, söylə."
+   ]
+  ],
+  "teacher": "iki əşya verir, bir ucundan düzməyi göstərir.",
+  "child": "düzür, deyir: \"Bu daha uzundur.\"",
+  "notes": "Hər uşaq iki əşyanı müqayisə edir. Səhv olanda: \"Başlanğıcı eyni yerdən qoyduq? Gəl, yenidən baxaq.\" Üç əşyanı sıralamaq istəyən uşağa kömək edin."
+ },
+ "task2": {
+  "title": "Uzun yol, qısa yol",
+  "sub": "Qıratı yola sal.",
+  "corner": "footprints",
+  "cards": [
+   [
+    "horse",
+    "Uzun yol",
+    "Lenti uzun yola qoy."
+   ],
+   [
+    "horse",
+    "Qısa yol",
+    "Lenti qısa yola qoy."
+   ],
+   [
+    "footprints",
+    "Addımlarla say",
+    "Hansı yol uzundur?"
+   ]
+  ],
+  "teacher": "yerə uzun və qısa xətt çəkir.",
+  "child": "lentləri yolun yanına qoyur, deyir.",
+  "notes": "Yerə iki xətt çəkin: biri 2 metr, digəri 1 metr. Uşaq xətti addımlayıb müqayisə edir: uzun yolda daha çox addım olur. Yolda tələsmirik."
+ },
+ "game": {
+  "title": "Oyun: \"Uzun və qısa addım\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "horse",
+   "footprints",
+   "ribbon",
+   "child"
+  ],
+  "caption": "Uşaqlar — atlar",
+  "steps": [
+   [
+    "Atlar gəzir",
+    "Yavaş-yavaş yeriyirik."
+   ],
+   [
+    "\"Uzun addım!\"",
+    "Böyük addım atırıq."
+   ],
+   [
+    "\"Qısa addım!\"",
+    "Kiçik addım atırıq."
+   ]
+  ],
+  "rule": "addımı yavaş atırıq, tələsmirik, itələmirik.",
+  "teacher": "\"uzun addım\" və ya \"qısa addım\" deyir.",
+  "child": "deyilən kimi addım atır.",
+  "notes": "Yer düz və boş olsun. Hərəkətləri növbə ilə dəyişin: uzun, qısa, uzun. Sonda Qırat deyir: \"Uzun yol qət etdim!\" Uşaqlar sakitcə yerinə oturur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Uzun — daha çox uzanır",
+    "ribbon",
+    "scarf"
+   ],
+   [
+    "Qısa — daha az uzanır",
+    "jump_rope",
+    "pencil"
+   ],
+   [
+    "Bir ucundan düzdük",
+    "straight_ruler",
+    "ribbon"
+   ],
+   [
+    "Addımla yol saydıq",
+    "footprints",
+    "horse"
+   ]
+  ],
+  "question": "Qırmızı lent uzun idi, yoxsa qısa?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əlləri ilə göstərir.",
+  "notes": "Cavab: müəllimin qoyduğu lentlərə görədir — məsələn, qırmızı lent uzun idi. Refleksiya: \"Qırat hansı lenti seçdi?\" Valideynlərə: evdə iki şərf, iki çubuq müqayisə etsinlər."
+ },
+ "final": {
+  "line1": "Uzunu, qısanı",
+  "line2": "tanıyıram!",
+  "chant": "\"Uzun — daha çox, qısa — daha az, müqayisə edirəm özüm!\"",
+  "hero": "horse",
+  "row": [
+   "ribbon",
+   "scarf",
+   "jump_rope"
+  ],
+  "notes": "At Qırat deyir: \"Sağ olun! Lentlərimi düz seçdiniz!\""
+ }
+}

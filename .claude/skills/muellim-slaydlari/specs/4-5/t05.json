@@ -1,0 +1,302 @@
+{
+ "n": 5,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Günəş bizi isidir\" (rəsm)",
+ "slug": "t05-gunes-bizi-isidir-resm-4-5-yas",
+ "cover": {
+  "line1": "Günəş",
+  "line2": "bizi isidir",
+  "size": 46,
+  "sub": "Cücə Sarıca günəşdə isinir!",
+  "icons": [
+   "baby_chick",
+   "sun_with_face",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sun",
+   "yellow_circle",
+   "orange_circle",
+   "herb"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "baby_chick",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Cücə üşüyür"
+   ],
+   [
+    "Günəş necədir?",
+    "Günəşi necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Günəşi çək",
+    "Şüalar və çəmən",
+    "Oyun: \"Günəş çıxdı\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dairə (günəş) çəkir, ətrafına 6–8 şüa əlavə edir; sarı və narıncı rəngdən istifadə edir; \"günəş\", \"şüa\", \"isti\" sözlərini işlədir.",
+  "materials": "albom vərəqləri (açıq mavi fon), sarı, narıncı, yaşıl karandaşlar və ya guaş, fırça, su qabı, salfet; oyuncaq cücə, günəş şəkli.",
+  "notes": "Həftənin mövzusu: «Mənim Vətənim Azərbaycan» — Vətənimizin günəşli günlərini xatırladın. Motivasiya 4 dəq, Dərketmə 6 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Deyin: günəşə birbaşa baxmırıq, çöldə papaq geyinirik. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Cücə üşüyür",
+  "sub": "Kim onu isidir?",
+  "scene": [
+   "baby_chick",
+   "sun_behind_cloud",
+   "sparkles"
+  ],
+  "bubble": "Cip-cip! Mən Cücə Sarıcayam. Mənə soyuqdur! Məni kim isidər?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cücə kimi \"cip-cip\"."
+   ],
+   [
+    "Cücə üşüyür",
+    "Bulud günəşi örtüb."
+   ],
+   [
+    "Günəş çıxsın!",
+    "Günəşi çəkək."
+   ]
+  ],
+  "teacher": "cücəni göstərir, buluda işarə edir.",
+  "child": "\"cip-cip\" deyir, günəşi çağırır.",
+  "notes": "Müəllim: \"Günəş çıxanda hava isti olur. Günəş bizi də, çiçəkləri də isidir.\""
+ },
+ "concept": {
+  "title": "Günəş necədir?",
+  "sub": "Yumru, parlaq və istidir.",
+  "visual": [
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "yellow_circle",
+    "Dairə"
+   ],
+   [
+    "sparkles",
+    "Şüalar"
+   ],
+   [
+    "thermometer",
+    "İsti"
+   ]
+  ],
+  "facts": [
+   "Günəş bizi isidir",
+   "Günəşin şüaları var"
+  ],
+  "teacher": "günəş şəklində dairəni və şüaları göstərir.",
+  "child": "dairə və şüaları barmaqla göstərir.",
+  "notes": "Əsas sözlər: GÜNƏŞ, ŞÜA, İSTİ, İŞIQ. Günəşə birbaşa baxmırıq — yalnız şəklə baxırıq.",
+  "corner": "sun"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "sun"
+   ],
+   [
+    "Günəş bizi nə edir?",
+    "thermometer"
+   ],
+   [
+    "Günəşin nəyi var?",
+    "sparkles"
+   ],
+   [
+    "Kim üşüyür?",
+    "baby_chick"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Günəş. 2) İsidir. 3) Şüaları var. 4) Cücə Sarıca."
+ },
+ "more": {
+  "title": "Günəşi necə çəkirik?",
+  "sub": "Dairə → şüa → rəng.",
+  "cols": [
+   [
+    "yellow_circle",
+    "1. Dairə",
+    "Ortada yumru dairə."
+   ],
+   [
+    "sparkles",
+    "2. Şüalar",
+    "Ətrafa düz xətlər."
+   ],
+   [
+    "orange_circle",
+    "3. Rəng",
+    "Sarı və narıncı."
+   ]
+  ],
+  "teacher": "lövhədə günəşi addım-addım çəkir.",
+  "child": "havada dairə və şüalar çəkir.",
+  "notes": "Şüalar bərabər aralı olsun: yuxarı, aşağı, sağ, sol. Dairəni əvvəlcə yüngül çəkin."
+ },
+ "life": {
+  "title": "Günəş nəyi isidir?",
+  "sub": "Günəş hər kəsə lazımdır.",
+  "items": [
+   [
+    "seedling",
+    "Bitki"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "girl",
+    "Uşaq"
+   ],
+   [
+    "baby_chick",
+    "Cücə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Günəş bunları isidir.\"",
+  "child": "adını deyir: \"Günəş çiçəyi isidir.\"",
+  "notes": "Günəşsiz bitki böyümür. Qısa cümlə: \"Günəş çiçəyi isidir.\""
+ },
+ "task1": {
+  "title": "Günəşi çək",
+  "sub": "Dairə və şüalar.",
+  "corner": "sun",
+  "cards": [
+   [
+    "yellow_circle",
+    "Dairə",
+    "Yuxarı küncdə."
+   ],
+   [
+    "sparkles",
+    "Şüalar",
+    "Bərabər aralı xətlər."
+   ],
+   [
+    "orange_circle",
+    "Rəngləyirik",
+    "Sarı, sonra narıncı."
+   ]
+  ],
+  "teacher": "vərəqin yuxarı küncündə günəş çəkir.",
+  "child": "dairə və 6–8 şüa çəkir.",
+  "notes": "Dairəni stəkanın dibini konturlamaqla da çəkmək olar. Şüaları saymaq: \"Bir, iki, üç...\""
+ },
+ "task2": {
+  "title": "Şüalar və çəmən",
+  "sub": "Günəşin altında nə var?",
+  "cards": [
+   [
+    "herb",
+    "Çəmən",
+    "Aşağıda yaşıl xətlər."
+   ],
+   [
+    "meadow_flowers",
+    "Çiçək",
+    "Günəşə doğru."
+   ],
+   [
+    "baby_chick",
+    "Cücə",
+    "Günəşdə isinir."
+   ]
+  ],
+  "teacher": "nümunəni göstərir, rəngləri paylayır.",
+  "child": "günəşin altında çəmən, çiçək və cücə çəkir.",
+  "notes": "Cücə oval və dairədən ibarət ola bilər. Rəngləri vərəqə tam yaymağı xatırladın."
+ },
+ "game": {
+  "title": "Oyun: \"Günəş çıxdı\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "baby_chick",
+   "sun",
+   "cloud",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — cücələr, müəllim — günəş",
+  "steps": [
+   [
+    "\"Bulud gəldi\"",
+    "Cücələr büzüşür."
+   ],
+   [
+    "\"Günəş çıxdı!\"",
+    "Qolları açıb isinirik."
+   ],
+   [
+    "\"Cücələr gəzir\"",
+    "Yavaş gəzib oynayırıq."
+   ]
+  ],
+  "rule": "yoldaşa toxunmuruq, yavaş gəzirik.",
+  "teacher": "\"bulud\" və \"günəş\" deyir, günəş şəklini qaldırır.",
+  "child": "cücə kimi büzüşür, qollarını açır.",
+  "notes": "Nəfəs: \"günəş\" deyəndə dərin nəfəs alıb qolları açırıq. 3–4 dəfə təkrarlayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Günəş bizi isidir",
+    "sun"
+   ],
+   [
+    "Günəşin dairəsi və şüaları var",
+    "yellow_circle"
+   ],
+   [
+    "Sarı və narıncıdan istifadə etdik",
+    "orange_circle"
+   ],
+   [
+    "Cücə isindi",
+    "baby_chick",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən neçə şüa çəkdin?",
+  "teacher": "rəsmləri sərgiyə qoyur.",
+  "child": "günəşini göstərir, şüaları sayır.",
+  "notes": "Sərgi: \"Günəşli gün\". Növbəti dərsdə gildən gül düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Dairə, şüalar —",
+  "line2": "günəş hazırdır!",
+  "chant": "\"Günəş, günəş, çıx görək, bizi isit, gül görək!\"",
+  "hero": "sun_with_face",
+  "row": [
+   "baby_chick",
+   "crayon",
+   "clapping_hands"
+  ],
+  "notes": "Cücə Sarıca: \"Cip-cip! İndi mənə isti oldu, sağ olun!\""
+ }
+}

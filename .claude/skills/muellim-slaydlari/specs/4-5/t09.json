@@ -1,0 +1,302 @@
+{
+ "n": 9,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Heyvanlar aləmi\" (rəsm)",
+ "slug": "t09-heyvanlar-alemi-resm-4-5-yas",
+ "cover": {
+  "line1": "Heyvanlar",
+  "line2": "aləmi",
+  "size": 46,
+  "sub": "Tülkü Qırmızıquyruq heyvan şəkli axtarır!",
+  "icons": [
+   "fox",
+   "lion",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "elephant",
+   "cow",
+   "horse",
+   "dog"
+  ],
+  "deco": "paw_prints"
+ },
+ "plan": {
+  "icons": [
+   "fox",
+   "light_bulb",
+   "crayon",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tülkünün heyvan albomu"
+   ],
+   [
+    "Heyvanlar kimlərdir?",
+    "Heyvanı necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və baş",
+    "Ayaq, quyruq, rəng",
+    "Oyun: \"Heyvanı tap\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq oval gövdə, yumru baş, ayaq və quyruqdan ibarət heyvan rəsmi çəkir; heyvanın əlamətini (yal, uzun qulaq, buynuz) əlavə edir; heyvanın adını və 1–2 əlamətini deyir.",
+  "materials": "albom vərəqləri, qəhvəyi, sarı, boz, qara karandaşlar və ya guaş, fırça, su qabı, salfet; oyuncaq tülkü, heyvan şəkilləri (aslan, fil, inək, at).",
+  "notes": "Həftənin mövzusu: «Heyvanlar aləmi». Motivasiya 4 dəq, Dərketmə 6 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Uşaq bir heyvan seçir; müqayisə: ayağı uzun/qısa, quyruğu böyük/kiçik. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Tülkünün heyvan albomu",
+  "sub": "Albomda heyvan yoxdur.",
+  "scene": [
+   "fox",
+   "lion",
+   "sparkles"
+  ],
+  "bubble": "Mən Tülkü Qırmızıquyruğam. Albomumda heyvan yoxdur! Çəkib verərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tülkü kimi sakit yeriyirik."
+   ],
+   [
+    "Albom boşdur",
+    "Heyvanları xatırlayırıq."
+   ],
+   [
+    "Heyvan çəkək!",
+    "Sevdiyini seç."
+   ]
+  ],
+  "teacher": "tülkünü və boş albomu göstərir.",
+  "child": "tülkünün adını deyir, bir heyvan adı çəkir.",
+  "notes": "Müəllim: \"Meşədə də, evdə də, çöldə də heyvanlar yaşayır.\""
+ },
+ "concept": {
+  "title": "Heyvanlar kimlərdir?",
+  "sub": "Gövdə, baş, ayaq, quyruq.",
+  "visual": [
+   [
+    "lion",
+    "Aslan"
+   ],
+   [
+    "elephant",
+    "Fil"
+   ],
+   [
+    "cow",
+    "İnək"
+   ],
+   [
+    "horse",
+    "At"
+   ]
+  ],
+  "facts": [
+   "Heyvanın gövdəsi və başı var",
+   "Hər heyvanın öz əlaməti var"
+  ],
+  "teacher": "heyvanları göstərib adlandırır, hissələrini deyir.",
+  "child": "heyvanın adını deyir, ayağını göstərir.",
+  "notes": "Əsas sözlər: HEYVAN, GÖVDƏ, BAŞ, AYAQ, QUYRUQ. Müqayisə: fil böyük, siçan kiçikdir.",
+  "corner": "paw_prints"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "lion"
+   ],
+   [
+    "Filin xortumu necədir?",
+    "elephant"
+   ],
+   [
+    "İnək nə verir?",
+    "glass_of_milk"
+   ],
+   [
+    "Kim albom istəyir?",
+    "fox"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Aslan. 2) Uzun. 3) Süd. 4) Tülkü."
+ },
+ "more": {
+  "title": "Heyvanı necə çəkirik?",
+  "sub": "Oval + dairə + ayaq.",
+  "cols": [
+   [
+    "yellow_circle",
+    "1. Gövdə",
+    "Böyük oval."
+   ],
+   [
+    "brown_circle",
+    "2. Baş",
+    "Yumru, gövdənin yanında."
+   ],
+   [
+    "paw_prints",
+    "3. Ayaq, quyruq",
+    "4 ayaq, 1 quyruq."
+   ]
+  ],
+  "teacher": "lövhədə gövdə, baş, ayaq və quyruq çəkir.",
+  "child": "havada oval və dairə çəkir.",
+  "notes": "Əvvəlcə böyük forma (gövdə), sonra baş, sonra ayaqlar. Sonda əlamət: yal, buynuz, xortum."
+ },
+ "life": {
+  "title": "Heyvanlar harada yaşayır?",
+  "sub": "Meşə, ferma, çöl.",
+  "items": [
+   [
+    "fox",
+    "Meşədə"
+   ],
+   [
+    "cow",
+    "Fermada"
+   ],
+   [
+    "camel",
+    "Səhrada"
+   ],
+   [
+    "dog",
+    "Evdə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur: \"Harada yaşayır?\"",
+  "child": "heyvanı yaşayış yerinə uyğun göstərir.",
+  "notes": "Sadə cümlə: \"Tülkü meşədə yaşayır.\" Uşaqlar tanıdığı heyvanı əlavə etsin."
+ },
+ "task1": {
+  "title": "Gövdə və baş",
+  "sub": "Oval və dairə.",
+  "corner": "paw_prints",
+  "cards": [
+   [
+    "crayon",
+    "Karandaş",
+    "Üç barmaqla tut."
+   ],
+   [
+    "yellow_circle",
+    "Oval gövdə",
+    "Vərəqin ortasında."
+   ],
+   [
+    "brown_circle",
+    "Yumru baş",
+    "Gövdənin yanında."
+   ]
+  ],
+  "teacher": "gövdə və başı lövhədə çəkir.",
+  "child": "oval və dairə çəkir.",
+  "notes": "Gövdə böyük olsun ki, ayaqlara yer qalsın. Uşaq istədiyi heyvanı seçsin."
+ },
+ "task2": {
+  "title": "Ayaq, quyruq, rəng",
+  "sub": "Heyvanı tamamla.",
+  "cards": [
+   [
+    "paw_prints",
+    "4 ayaq",
+    "Aşağıya düz xətlər."
+   ],
+   [
+    "fox",
+    "Quyruq, qulaq",
+    "Heyvanın əlaməti."
+   ],
+   [
+    "artist_palette",
+    "Rəngləyirik",
+    "Heyvanın öz rəngi."
+   ]
+  ],
+  "teacher": "nümunəni göstərir, işlərə baxır.",
+  "child": "ayaq, quyruq, qulaq əlavə edib rəngləyir, ayaqları sayır.",
+  "notes": "Ayaq sayı: \"Bir, iki, üç, dörd ayaq\". Rəsmdə heyvana ad verin."
+ },
+ "game": {
+  "title": "Oyun: \"Heyvanı tap\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "fox",
+   "lion",
+   "elephant",
+   "paw_prints"
+  ],
+  "caption": "Uşaqlar — heyvanlar, müəllim səs çıxarır",
+  "steps": [
+   [
+    "\"Səsi dinlə\"",
+    "Müəllim heyvan səsi çıxarır."
+   ],
+   [
+    "\"Heyvan ol!\"",
+    "Heyvan kimi hərəkət et."
+   ],
+   [
+    "\"Növbə dəyişir\"",
+    "Yeni uşaq səs çıxarır."
+   ]
+  ],
+  "rule": "yoldaşa toxunmuruq, yavaş hərəkət edirik.",
+  "teacher": "heyvan səsi çıxarır, cavabı gözləyir.",
+  "child": "heyvan kimi hərəkət edir, adını deyir.",
+  "notes": "Heyvanlar: aslan (güclü addım), fil (ağır addım), dovşan (hoppanma). Hərəkətlər kiçik olsun."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Heyvanın gövdəsi, başı, ayağı var",
+    "fox"
+   ],
+   [
+    "Oval və dairə çəkdik",
+    "yellow_circle"
+   ],
+   [
+    "Heyvanı rənglədik",
+    "crayon"
+   ],
+   [
+    "Tülkünün albomu doldu",
+    "fox",
+    "open_book"
+   ]
+  ],
+  "question": "Sən hansı heyvanı çəkdin?",
+  "teacher": "rəsmləri tülkünün albomuna yığır.",
+  "child": "heyvanını göstərir, adını deyir.",
+  "notes": "Sərgi: \"Heyvanlar aləmi\". Növbəti dərsdə sevdiyin heyvanı plastilindən düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Gövdə, baş, ayaq —",
+  "line2": "heyvan hazır!",
+  "chant": "\"Aslan, fil, tülkü, at — rəsmdə heyvan çox!\"",
+  "hero": "lion",
+  "row": [
+   "fox",
+   "crayon",
+   "clapping_hands"
+  ],
+  "notes": "Tülkü Qırmızıquyruq: \"Albomum doldu, sağ olun!\""
+ }
+}

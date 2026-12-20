@@ -1,0 +1,299 @@
+{
+ "n": 57,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Müxtəlif addımlarla yeriş və yük daşıma",
+ "slug": "f57-gul-bagi-muxtelif-addimlarla-yeris-4-5-yas",
+ "cover": {
+  "line1": "Kirpi Tikan",
+  "line2": "gül bağında gəzir!",
+  "size": 36,
+  "sub": "Bağda güllər açıb, tərəvəzlər yetişir.",
+  "icons": [
+   "hedgehog",
+   "meadow_flowers",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tulip",
+   "cone",
+   "vegetable_basket",
+   "footprints"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "vegetable_basket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tikan bağa gəlir"
+   ],
+   [
+    "İsinmə: \"Bağda gəzinti\"",
+    "Kiçik və böyük addım",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gül cərgələri arasında",
+    "Səbətlə yeriş",
+    "Oyun: \"Bağbanın səbəti\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kiçik və böyük addımla yeriyir, yüngül yükü (səbət) əlində aparır, düz yolda istiqaməti saxlayır; bağdakı gül və tərəvəzləri tanıyır.",
+  "materials": "oyuncaq kirpi, 8 konus (gül cərgəsi), kiçik səbət, oyuncaq tərəvəzlər, yerə qoyulmuş 5 m-lik ip, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Cərgələr arası 1 m. Səbət yüngül olur, tərəvəzlər ağıza salınmır. Yeriş zamanı uşaqlar baxışı irəliyə yönəldir."
+ },
+ "motivation": {
+  "title": "Tikan bağa gəldi!",
+  "sub": "Güllər açıb, tərəvəzlər yetişir.",
+  "scene": [
+   "hedgehog",
+   "meadow_flowers",
+   "vegetable_basket"
+  ],
+  "bubble": "Pırtı-pırtı! Bağ nə qədər gözəldir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tikan: \"Pırtı, salam!\""
+   ],
+   [
+    "Bağı göstərir",
+    "\"Burda güllər və tərəvəzlər var.\""
+   ],
+   [
+    "İsinirik",
+    "\"Bağda gəzinti\": addımla, qollar yellənir."
+   ]
+  ],
+  "teacher": "kirpini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Tikana salam verir, bağda gəzir.",
+  "notes": "İsinmə \"Bağda gəzinti\": adi addımla yeriyirik, sonra kiçik addımlarla (kirpi kimi), böyük addımlarla (leylək kimi), hər dəfə nəfəs alıb veririk."
+ },
+ "concept": {
+  "title": "Kiçik və böyük addım",
+  "sub": "Addım uzunluğu dəyişir.",
+  "visual": [
+   [
+    "footprints",
+    "Kiçik addım"
+   ],
+   [
+    "person_walking",
+    "Böyük addım"
+   ],
+   [
+    "vegetable_basket",
+    "Yüklə yeriş"
+   ],
+   [
+    "cone",
+    "Konus arası"
+   ]
+  ],
+  "facts": [
+   "Yük əlimizdə, qollar bükülü",
+   "Baxış irəlidə, kürək düzdür"
+  ],
+  "teacher": "kiçik və böyük addımları ipin yanında göstərir.",
+  "child": "müəllimin addımını təkrar edir.",
+  "notes": "Müəllim: \"Kiçik addım — ayaq ayağın yanında. Böyük addım — uzun, ayaq uzağa. Yükü iki əllə qarnın önündə tuturuq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Tikan harada gəzir?",
+    "meadow_flowers"
+   ],
+   [
+    "Bağda nə yetişir?",
+    "vegetable_basket"
+   ],
+   [
+    "Kiçik addım necədir?",
+    "footprints"
+   ],
+   [
+    "Yükü necə tuturuq?",
+    "open_hands"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Bağda. 2) Tərəvəz və giləmeyvə. 3) Qısa, yavaş. 4) İki əllə, önündə."
+ },
+ "more": {
+  "title": "Yük aparmağın qaydaları",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "open_hands",
+    "Əllər",
+    "İki əl, sabit."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "İrəli, yola."
+   ],
+   [
+    "person_standing",
+    "Kürək",
+    "Düz, əyilməz."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, səbəti qaldırır.",
+  "child": "səbəti iki əllə tutur, düz yeriyir.",
+  "notes": "Yük yüngül olmalıdır (tərəvəz oyuncaqları, 300 q-a qədər). Yük düşsə, danlamırıq, götürüb yenidən başlayırıq."
+ },
+ "life": {
+  "title": "Bağda nə becərilir?",
+  "sub": "Bağban zəhmət çəkir.",
+  "items": [
+   [
+    "tulip",
+    "Lalə"
+   ],
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "tomato",
+    "Pomidor"
+   ],
+   [
+    "watering_can",
+    "Su"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bağda nə var?\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Tərbiyəvi an: güllərə toxunmadan, qoparmadan baxırıq, bağbanın zəhmətinə hörmət edirik."
+ },
+ "task1": {
+  "title": "Kiçik və böyük addım!",
+  "sub": "İpin yanında başla.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "footprints",
+    "Kiçik",
+    "Kiçik addımla 5 m."
+   ],
+   [
+    "person_walking",
+    "Böyük",
+    "Böyük addımla 5 m."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "ipi qoyur, hər addım növünü göstərir.",
+  "child": "ipin yanında kiçik və böyük addımla yeriyir.",
+  "notes": "Fit: bir dəfə — kiçik addım, iki dəfə — böyük addım. 3 uşaq eyni anda gedir, aralarında 2 m. Hər addım növü 2 dəfə təkrarlanır."
+ },
+ "task2": {
+  "title": "Gül cərgələri arasında!",
+  "sub": "Səbətlə yeri.",
+  "cards": [
+   [
+    "cone",
+    "Gül cərgəsi",
+    "Konuslar arasından yeri."
+   ],
+   [
+    "vegetable_basket",
+    "Səbət",
+    "İki əllə tut."
+   ],
+   [
+    "carrot",
+    "Tərəvəz",
+    "Səbətə qoy."
+   ]
+  ],
+  "teacher": "cərgələri düzür, səbət verir, marşrutu göstərir.",
+  "child": "səbətlə cərgələr arasında yeriyir, tərəvəz yığır.",
+  "notes": "Cərgələr arası 1 m. Yeriş zamanı səbət yüksəkdə olmasın. Səhv edən uşağa: \"Yavaş-yavaş, baxışı irəli.\" Tərifləyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Bağbanın səbəti\"",
+  "sub": "Yeriş · 4–5 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "vegetable_basket",
+   "cone",
+   "tulip"
+  ],
+  "caption": "Konuslar — gül cərgəsi, səbət — bağbanın",
+  "steps": [
+   [
+    "Səbəti götür",
+    "Bağbandan səbət al."
+   ],
+   [
+    "Cərgələr arasından",
+    "Konuslar arasında yeri."
+   ],
+   [
+    "Tərəvəzi qoy",
+    "Səbəti yerinə qoy."
+   ]
+  ],
+  "rule": "səbəti qaçaraq aparmırıq, tərəvəzi atmırıq.",
+  "teacher": "bağban olur, siqnal verir.",
+  "child": "səbəti düzgün tutur, yavaş yeriyir.",
+  "notes": "Hər uşaq 2 dəfə iştirak edir. Marşrutu çətinləşdirmək üçün cərgələr yanlara əyilir. Oyunu rəqabətsiz keçirin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kiçik addımla getdik",
+    "footprints"
+   ],
+   [
+    "Böyük addımla getdik",
+    "person_walking"
+   ],
+   [
+    "Səbət apardıq",
+    "vegetable_basket"
+   ],
+   [
+    "Bağı tanıdıq",
+    "tulip"
+   ]
+  ],
+  "question": "Bağda ən çox nəyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, yerişi göstərir.",
+  "notes": "Sakitləşdirmə: \"Bağda sakitlik\" — uşaqlar yavaş addımlarla gəzir, güllərin iyini çəkir (burundan nəfəs), əllərini aşağı salır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən diqqətli",
+  "line2": "bağbansan!",
+  "chant": "\"Kiçik addım, böyük addım — bağ mənim!\"",
+  "hero": "hedgehog",
+  "row": [
+   "tulip",
+   "carrot",
+   "clapping_hands"
+  ],
+  "notes": "Tikan: \"Bağınız çox gözəldir! Sabah yenə gələcəyəm.\""
+ }
+}

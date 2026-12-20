@@ -1,0 +1,304 @@
+{
+ "n": 13,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Ölçü: qalın, nazik",
+ "slug": "r13-olcu-qalin-nazik-4-5-yas",
+ "cover": {
+  "line1": "Qalın",
+  "line2": "və nazik",
+  "size": 48,
+  "sub": "Kirpi Tikan qışa hazırlaşır!",
+  "icons": [
+   "hedgehog",
+   "scarf",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "coat",
+   "t_shirt",
+   "blue_book",
+   "thread"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "scarf",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tikanın şərfi"
+   ],
+   [
+    "Qalın nədir?",
+    "Nazik nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qalını nazikdən ayır",
+    "Şərfi geyindir",
+    "Oyun: \"Qalın və nazik ağaclar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki əşyanı qalınlığına görə müqayisə edir; \"qalın\", \"nazik\" sözlərini işlədir; \"Bu kitab qalındır\" kimi 2–4 sözlük cümlə qurur; əşyanı əlləyib seçir.",
+  "materials": "oyuncaq kirpi, qalın və nazik şərf, qalın və nazik kitab, qalın və nazik ip, qalın və nazik karandaş, qalın palto və nazik köynək.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Qalın — yoğun, nazik — arıq. Söz + hərəkət: qalın — əllər geniş, nazik — iki barmaq yaxın. Təhlükəsizlik: ipi boğaza dolamırıq; çubuqla bir-birimizi vurmuruq."
+ },
+ "motivation": {
+  "title": "Kirpi Tikan üşüyür!",
+  "sub": "Qış gəlir, şərf lazımdır.",
+  "scene": [
+   "hedgehog",
+   "scarf",
+   "snowflake"
+  ],
+  "bubble": "Hansı şərf mənə yaraşır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tikan!\""
+   ],
+   [
+    "Şərflərə baxırıq",
+    "Biri qalın, biri nazik."
+   ],
+   [
+    "Seçirik",
+    "\"Qışda qalın şərf lazımdır!\""
+   ]
+  ],
+  "teacher": "kirpini göstərir, qalın və nazik şərfi xalçaya qoyur.",
+  "child": "şərflərə baxır, əlləyir, fərqini deyir.",
+  "notes": "Müəllim: \"Kirpi Tikan üşüyür. İki şərfimiz var. Bunlar eynidir? Əlinizlə yoxlayın.\""
+ },
+ "concept": {
+  "title": "Qalın və nazik",
+  "sub": "İki əşyanı yan-yana qoyuruq.",
+  "corner": "hedgehog",
+  "visual": [
+   [
+    "blue_book",
+    "Qalın kitab"
+   ],
+   [
+    "closed_book",
+    "Nazik kitab"
+   ],
+   [
+    "scarf",
+    "Qalın şərf"
+   ],
+   [
+    "thread",
+    "Nazik sap"
+   ]
+  ],
+  "facts": [
+   "Qalın — yoğun əşya",
+   "Nazik — arıq əşya"
+  ],
+  "teacher": "iki kitabı yan-yana qoyub göstərir.",
+  "child": "əlləyir, \"qalın\", \"nazik\" deyir.",
+  "notes": "Əsas sözlər: QALIN, NAZİK, HANSI? Eyni əşyalardan (kitab, ip) istifadə edin ki, uşaq yalnız qalınlığı müqayisə etsin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hansı kitab qalındır?",
+    "blue_book"
+   ],
+   [
+    "Sap qalındır, yoxsa nazik?",
+    "thread"
+   ],
+   [
+    "Qışda hansı paltar qalındır?",
+    "coat"
+   ],
+   [
+    "Yayda hansı köynək nazikdir?",
+    "t_shirt"
+   ]
+  ],
+  "teacher": "əşyaları göstərib soruşur.",
+  "child": "2–4 sözlük cavab verir.",
+  "notes": "Cavablar: 1) müəllimin göstərdiyi qalın kitab; 2) nazik; 3) Palto qalındır; 4) Köynək nazikdir."
+ },
+ "more": {
+  "title": "Qalın və nazik ağaclar",
+  "sub": "Meşədə kim necədir?",
+  "cols": [
+   [
+    "evergreen_tree",
+    "Qalın gövdə",
+    "Qoca ağacın gövdəsi qalındır."
+   ],
+   [
+    "seedling",
+    "Nazik fidan",
+    "Körpə fidan nazikdir."
+   ],
+   [
+    "wooden_stick",
+    "Nazik çubuq",
+    "Çubuq gövdədən nazikdir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, böyük ağacla fidanı müqayisə edir.",
+  "child": "\"qalın\" və \"nazik\" deyir.",
+  "notes": "Fidan böyüyəndə gövdəsi qalınlaşır. Mümkünsə həyətdə real ağac gövdəsi və nazik budaq göstərin."
+ },
+ "life": {
+  "title": "Qışda nə geyinirik?",
+  "sub": "Qalın və nazik paltarlar.",
+  "items": [
+   [
+    "coat",
+    "Qalın palto"
+   ],
+   [
+    "gloves",
+    "Qalın əlcək"
+   ],
+   [
+    "t_shirt",
+    "Nazik köynək"
+   ],
+   [
+    "socks",
+    "Nazik corab"
+   ]
+  ],
+  "teacher": "paltarları göstərib soruşur: \"Qışda hansını geyinirik?\"",
+  "child": "qalın paltarı seçir.",
+  "notes": "Qışda qalın geyinirik ki, üşüməyək. Yayda nazik paltar sərindir. Cavablar real geyimə görədir."
+ },
+ "task1": {
+  "title": "Qalını nazikdən ayır",
+  "sub": "Əşyaları əlinlə yoxla.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "blue_book",
+    "Kitablar",
+    "Qalın hansıdır?"
+   ],
+   [
+    "jump_rope",
+    "İplər",
+    "Nazik hansıdır?"
+   ],
+   [
+    "pencil",
+    "Karandaşlar",
+    "Qalın hansıdır?"
+   ]
+  ],
+  "teacher": "hər cütü qoyub tapşırıq verir.",
+  "child": "əlləyir, qalın və ya nazik olanı seçir.",
+  "notes": "Cütləri müəllim hazırlayır: biri qalın, biri nazik. Uşaq səhv edəndə yan-yana qoyub soruşun: \"Hansı daha yoğundur?\""
+ },
+ "task2": {
+  "title": "Şərfi geyindir",
+  "sub": "Kirpi üçün düzgün şərf.",
+  "cards": [
+   [
+    "snowflake",
+    "Qışda",
+    "Qalın şərf lazımdır."
+   ],
+   [
+    "sun",
+    "Yayda",
+    "Nazik şal kifayətdir."
+   ],
+   [
+    "speech_balloon",
+    "Söylə",
+    "\"Bu şərf ... dır.\""
+   ]
+  ],
+  "teacher": "Tikanın havasını deyir: \"Bu gün soyuqdur.\"",
+  "child": "uyğun şərfi seçir, cümlə deyir.",
+  "notes": "Cavablar: soyuq havada qalın şərf, isti havada nazik şal. Hər uşaq bir cümlə qurur."
+ },
+ "game": {
+  "title": "Oyun: \"Qalın və nazik ağaclar\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "evergreen_tree",
+   "seedling",
+   "hedgehog",
+   "child"
+  ],
+  "caption": "Uşaqlar — meşə ağacları",
+  "steps": [
+   [
+    "\"Qalın ağac!\"",
+    "Qollarımızı yanlara geniş açırıq."
+   ],
+   [
+    "\"Nazik fidan!\"",
+    "Qollarımızı yuxarı, yan-yana tuturuq."
+   ],
+   [
+    "Kirpi yoxlayır",
+    "Düz edənə şərf verir."
+   ]
+  ],
+  "rule": "yerimizdə dayanırıq, bir-birimizə dəymirik.",
+  "teacher": "komanda verir, düz edəni təriflə.",
+  "child": "hərəkət edir, \"qalın\", \"nazik\" deyir.",
+  "notes": "4 dəfə təkrar edin, komandanı tez-tez dəyişin. Sonda uşaq komandanı özü verir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qalın — yoğun",
+    "blue_book",
+    "scarf"
+   ],
+   [
+    "Nazik — arıq",
+    "closed_book",
+    "thread"
+   ],
+   [
+    "Qışda qalın paltar",
+    "coat",
+    "gloves"
+   ],
+   [
+    "Yayda nazik köynək",
+    "t_shirt",
+    "sun"
+   ]
+  ],
+  "question": "Qışda hansı şərf lazımdır?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əşyaları göstərir.",
+  "notes": "Cavab: qalın şərf. Valideynlərə: evdə qalın və nazik əşyaları göstərib soruşsunlar."
+ },
+ "final": {
+  "line1": "Qalını da, nazik də",
+  "line2": "tanıyıram!",
+  "chant": "\"Qalın palto qışda, nazik köynək yayda!\"",
+  "hero": "hedgehog",
+  "row": [
+   "scarf",
+   "coat",
+   "t_shirt"
+  ],
+  "notes": "Kirpi Tikan deyir: \"Sağ olun! İndi isti şərfim var.\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 67,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Bayrağım mənim\" (kəsib-yapışdırma)",
+ "slug": "t67-bayragim-menim-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Bayrağım",
+  "line2": "mənim",
+  "size": 44,
+  "sub": "Leylək Lək-lək bayraq düzəldir!",
+  "icons": [
+   "stork_45",
+   "azerbaijan_flag_45",
+   "small_flag",
+   "boy"
+  ],
+  "row": [
+   "blue_square",
+   "red_square",
+   "green_square",
+   "crescent_moon"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "stork_45",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Lək-lək bayraq görür"
+   ],
+   [
+    "Bayraqda nə var?",
+    "Necə yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Zolaqları kəs",
+    "Bayrağı yapışdır",
+    "Oyun: \"Rəngi tap\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq rəngli kağız zolaqlarını (mavi, qırmızı, yaşıl) yuxarıdan aşağı düzüb yapışdırır; ağ aypara və ulduz əlavə edir; bayrağın rənglərinin adlarını deyir.",
+  "materials": "albom kağızı, mavi, qırmızı, yaşıl kağız zolaqları, ağ aypara və ulduz fiqurları, uşaq qayçısı, yapışqan, kiçik taxta çubuq, salfet; bayraq şəkli, oyuncaq leylək.",
+  "notes": "Həftənin mövzusu: «Bizim Liderimiz; Ordumuz». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Hörmətlə deyin: bayraq dövlətimizin rəmzidir, onu yerə atmırıq. Təhlükəsizlik: qayçını oturub istifadə edirik, uclarını aşağı tuturuq; yapışqanı ağıza almırıq; çubuğu göz hizasına tutmuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Lək-lək bayraq görür",
+  "sub": "Bayrağın rəngləri hansıdır?",
+  "scene": [
+   "stork_45",
+   "azerbaijan_flag_45",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Lək-ləkəm. Bayrağım mənim üçün əzizdir. Onu düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Leyləyə əl yelləyirik."
+   ],
+   [
+    "Bayrağa baxırıq",
+    "Rəngləri göstəririk."
+   ],
+   [
+    "Bayraq düzəldək!",
+    "Leyləyə kömək edirik."
+   ]
+  ],
+  "teacher": "leyləyi və bayraq şəklini göstərir.",
+  "child": "bayrağa baxır, rəngləri deyir.",
+  "notes": "Müəllim: \"Bayraq dövlətimizin rəmzidir. Biz onu sevir və hörmət edirik.\""
+ },
+ "concept": {
+  "title": "Bayraqda nə var?",
+  "sub": "Üç rəng, aypara və ulduz.",
+  "visual": [
+   [
+    "blue_square",
+    "Mavi — yuxarıda"
+   ],
+   [
+    "red_square",
+    "Qırmızı — ortada"
+   ],
+   [
+    "green_square",
+    "Yaşıl — aşağıda"
+   ],
+   [
+    "crescent_moon",
+    "Aypara"
+   ]
+  ],
+  "facts": [
+   "Bayraqda üç zolaq var",
+   "Ortada ağ aypara var"
+  ],
+  "teacher": "bayraq şəklində zolaqları yuxarıdan aşağı göstərir.",
+  "child": "göstərir: \"mavi\", \"qırmızı\", \"yaşıl\".",
+  "notes": "Əsas sözlər: BAYRAQ, ZOLAQ, MAVİ, QIRMIZI, YAŞIL, AYPARA. Sıra: mavi, qırmızı, yaşıl. Ortada qırmızı zolaqda ağ aypara və ulduz var."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Üstdəki zolaq hansı rəngdədir?",
+    "blue_square"
+   ],
+   [
+    "Ortadakı zolaq hansıdır?",
+    "red_square"
+   ],
+   [
+    "Aşağıdakı zolaq hansıdır?",
+    "green_square"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Bayraq. 2) Mavi. 3) Qırmızı. 4) Yaşıl."
+ },
+ "more": {
+  "title": "Necə yapışdırırıq?",
+  "sub": "Mavi → qırmızı → yaşıl.",
+  "cols": [
+   [
+    "blue_square",
+    "1. Mavi",
+    "Ən yuxarı zolaq."
+   ],
+   [
+    "red_square",
+    "2. Qırmızı",
+    "Mavinin altına yapışdır."
+   ],
+   [
+    "green_square",
+    "3. Yaşıl",
+    "Ən aşağı zolaq."
+   ]
+  ],
+  "teacher": "üç zolağı sıra ilə yapışdırır, rəngləri adlandırır.",
+  "child": "barmağı ilə yerini göstərir.",
+  "notes": "Əvvəlcə zolaqları vərəqdə yerinə qoyun, sonra yapışdırın. Zolaqlar bir-birinə toxunsun, boşluq qalmasın."
+ },
+ "life": {
+  "title": "Bayrağın başqa hissələri",
+  "sub": "Bayraq və çubuq.",
+  "items": [
+   [
+    "small_flag",
+    "Kiçik bayraq"
+   ],
+   [
+    "crossed_flags",
+    "İki bayraq"
+   ],
+   [
+    "wooden_stick",
+    "Çubuq"
+   ],
+   [
+    "star",
+    "Ulduz"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayraq çubuqda dalğalanır.\"",
+  "child": "adını deyir.",
+  "notes": "Bayrağı yerə atmırıq, hörmətlə tuturuq. Qeyd edin: bayrağın yeri hündürdür."
+ },
+ "task1": {
+  "title": "Zolaqları kəs",
+  "sub": "Üç rəngli zolaq.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı",
+    "Düz xətt boyu kəs."
+   ],
+   [
+    "paper_strips",
+    "Zolaq",
+    "Üç eyni zolaq."
+   ],
+   [
+    "colored_paper",
+    "Rənglər",
+    "Mavi, qırmızı, yaşıl."
+   ]
+  ],
+  "teacher": "zolaq kəsməyi göstərir: \"Qayçı düz gedir.\"",
+  "child": "zolaq kəsir və ya hazır zolaq götürür.",
+  "notes": "Zolaqları əvvəlcədən xətt çəkib hazırlayın. Çətinlik çəkənə hazır zolaq verin. Qayçı ilə gəzmirik."
+ },
+ "task2": {
+  "title": "Bayrağı yapışdır",
+  "sub": "Zolaqlar və aypara.",
+  "cards": [
+   [
+    "glue_stick",
+    "Yapışqan",
+    "Zolağın arxasına sür."
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Üç zolaq",
+    "Mavi, qırmızı, yaşıl."
+   ],
+   [
+    "crescent_moon",
+    "Aypara",
+    "Qırmızı zolağın ortasına."
+   ]
+  ],
+  "teacher": "nümunəni göstərir, yapışqan və zolaqları paylayır.",
+  "child": "zolaqları yapışdırır, rəngləri deyir.",
+  "notes": "Aypara və ulduzu müəllim əvvəlcədən hazırlayır, uşaq yapışdırır. İstəsə, kağızı çubuğa yapışdırsın. Sonda zolaqları sayın: \"Üç zolaq.\""
+ },
+ "game": {
+  "title": "Oyun: \"Rəngi tap\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "small_flag",
+   "blue_square",
+   "red_square",
+   "green_square"
+  ],
+  "caption": "Otağın üç küncündə rəngli kartlar, uşaqlar — leylək balaları",
+  "steps": [
+   [
+    "\"Leyləklər gəzir\"",
+    "Yavaş-yavaş yeriyirik."
+   ],
+   [
+    "\"Mavi!\"",
+    "Mavi kartın yanına gedirik."
+   ],
+   [
+    "\"Sıra düz!\"",
+    "Mavi, qırmızı, yaşıl deyirik."
+   ]
+  ],
+  "rule": "qaçmırıq, yavaş gedirik.",
+  "teacher": "rəng deyir, kartları göstərir.",
+  "child": "rəngi tapıb kartın yanında dayanır.",
+  "notes": "Məsafə 3–4 metr. Rənglər 3 olur. Sonda üç rəngi sırayla deyin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bayraqda üç zolaq var",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Mavi, qırmızı, yaşıl",
+    "blue_square",
+    "red_square"
+   ],
+   [
+    "Bayrağa hörmət edirik",
+    "small_flag"
+   ],
+   [
+    "Lək-lək bayrağı bəyəndi",
+    "stork_45",
+    "clapping_hands"
+   ]
+  ],
+  "question": "Bayrağın birinci zolağı hansı rəngdədir?",
+  "teacher": "bayraqları sərgiyə qoyur.",
+  "child": "bayrağını göstərir, rəngləri deyir.",
+  "notes": "Sərgi: \"Bayrağım mənim\". Uşaq zolaqların sırasını göstərsin."
+ },
+ "final": {
+  "line1": "Mavi, qırmızı,",
+  "line2": "yaşıl bayraq!",
+  "chant": "\"Bayrağım, bayrağım, üç rəngli bayrağım, dalğalan hər zaman!\"",
+  "hero": "azerbaijan_flag_45",
+  "row": [
+   "stork_45",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Leylək Lək-lək: \"Bayrağım gözəldir, sağ olun!\""
+ }
+}

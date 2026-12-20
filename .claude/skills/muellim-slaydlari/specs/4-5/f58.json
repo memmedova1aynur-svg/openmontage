@@ -1,0 +1,299 @@
+{
+ "n": 58,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Estafet qaçışı və siqnalla qaçış",
+ "slug": "f58-terevez-yigimi-estafet-qacis-4-5-yas",
+ "cover": {
+  "line1": "Dovşan Ağquyruq",
+  "line2": "tərəvəz yığır!",
+  "size": 34,
+  "sub": "Dovşan bağdan səbətə tərəvəz daşıyır.",
+  "icons": [
+   "rabbit",
+   "carrot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "vegetable_basket",
+   "cone",
+   "tomato",
+   "whistle"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "vegetable_basket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağquyruq bağa gəlir"
+   ],
+   [
+    "İsinmə: \"Dovşan hoppanışı\"",
+    "Qaçışın növləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Estafet: tərəvəz daşı",
+    "Siqnalla qaçış",
+    "Oyun: \"Dovşanlar və bağban\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 10–12 m qaçır, estafetdə əşya daşıyır, siqnalla dayanır və yönünü dəyişir; tərəvəzləri tanıyır.",
+  "materials": "oyuncaq dovşan, 2 səbət, oyuncaq tərəvəzlər (5–6 ədəd), 6 konus, fit, qırmızı lent.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. İki komanda 3–4 nəfərlik olur, cərgələr arası 3 m. Estafetdə yalnız yüngül tərəvəzlər istifadə olunur."
+ },
+ "motivation": {
+  "title": "Ağquyruq bağa gəldi!",
+  "sub": "Səbətdə tərəvəz azdır, yığmaq lazımdır.",
+  "scene": [
+   "rabbit",
+   "carrot",
+   "vegetable_basket"
+  ],
+  "bubble": "Mən tez qaçıram! Kimi qaçırıq?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağquyruq: \"Salam, dostlar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Tərəvəzləri tez səbətə yığaq.\""
+   ],
+   [
+    "İsinirik",
+    "\"Dovşan hoppanışı\": yerində qaçış və hoppanış."
+   ]
+  ],
+  "teacher": "dovşanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Ağquyruğa salam verir, dovşan kimi isinir.",
+  "notes": "İsinmə \"Dovşan hoppanışı\": yerində yüngül hoppanırıq, qulaq kimi əlləri başa qoyub yelləyirik, kiçik addımlarla qaçırıq, nəfəs alıb veririk."
+ },
+ "concept": {
+  "title": "Necə qaçırıq?",
+  "sub": "Başla, qaç, dayan.",
+  "visual": [
+   [
+    "person_standing",
+    "Hazır dur"
+   ],
+   [
+    "person_running",
+    "Qaç"
+   ],
+   [
+    "cone",
+    "Konusu dolan"
+   ],
+   [
+    "whistle",
+    "Fitdə dayan"
+   ]
+  ],
+  "facts": [
+   "Dirsəklər bükülü, qollar yelləyir",
+   "Dayanarkən addımlar kiçilir"
+  ],
+  "teacher": "start xəttindən qaçıb göstərir, sonra yavaşlayıb dayanır.",
+  "child": "müəllimlə birlikdə başlayır və dayanır.",
+  "notes": "Müəllim: \"Hazır dur — bir ayaq irəlidə. Fit — qaç. Konusu dolan, geri qayıt. Fit — dayan.\" Estafet çubuğu əvəzinə tərəvəz."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ağquyruq nə yığır?",
+    "carrot"
+   ],
+   [
+    "Estafetdə nə daşıyırıq?",
+    "vegetable_basket"
+   ],
+   [
+    "Fit çalanda nə edirik?",
+    "whistle"
+   ],
+   [
+    "Hansı tərəvəzi tanıyırsan?",
+    "tomato"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Kök, tərəvəz. 2) Tərəvəz. 3) Dayanırıq. 4) Pomidor, kök, xiyar və s."
+ },
+ "more": {
+  "title": "Estafet qaydaları",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "person_standing",
+    "Start",
+    "Xəttin arxasında."
+   ],
+   [
+    "open_hands",
+    "Əşya",
+    "İki əllə ver."
+   ],
+   [
+    "clapping_hands",
+    "Növbə",
+    "Dostunu gözlə."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, təhvili nümayiş etdirir.",
+  "child": "xəttin arxasında dayanır, əşyanı təhvil verir.",
+  "notes": "Estafet rəqabət deyil, komanda oyunudur: hər kəs bir dəfə qaçır, bitirən uşaq dostunu alqışlayır. Tərəvəzlər yumşaq materialdan olur."
+ },
+ "life": {
+  "title": "Dovşan nə yeyir?",
+  "sub": "Heyvanlar da qidalanır.",
+  "items": [
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "cabbage",
+    "Kələm"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "vegetable_basket",
+    "Səbət"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dovşan nə sevir?\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Tərbiyəvi an: təbii tərəvəzləri yuyub yeyirik, qida ilə oynamırıq."
+ },
+ "task1": {
+  "title": "Siqnalla qaç!",
+  "sub": "Xəttdə hazırlaş.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "person_standing",
+    "Hazır",
+    "Xəttdə dur."
+   ],
+   [
+    "person_running",
+    "Qaç",
+    "Konusa qədər."
+   ],
+   [
+    "whistle",
+    "Dayan",
+    "Fitdə dayan."
+   ]
+  ],
+  "teacher": "start xəttini göstərir, fit çalır.",
+  "child": "siqnalla qaçır, fitdə dayanır.",
+  "notes": "Konus 10 m aralıqda. Fit: bir dəfə — qaç, iki dəfə — dayan. 3 uşaq eyni anda qaçır. Hər uşaq 2 dəfə qaçır."
+ },
+ "task2": {
+  "title": "Tərəvəz estafeti!",
+  "sub": "Komandada qaç.",
+  "cards": [
+   [
+    "carrot",
+    "Götür",
+    "Konusun yanından tərəvəz götür."
+   ],
+   [
+    "vegetable_basket",
+    "Gətir",
+    "Səbətə qoy."
+   ],
+   [
+    "clapping_hands",
+    "Növbə",
+    "Dostuna təhvil ver."
+   ]
+  ],
+  "teacher": "komandaları düzür, qaydanı göstərir.",
+  "child": "konusa qaçır, tərəvəz götürüb səbətə qoyur.",
+  "notes": "Hər komanda 3–4 uşaqdır. Hər uşaq bir tərəvəz gətirir. Səbətdə tərəvəzi sayırıq (4-ə qədər). Qalib elan etmirik, birlikdə sevinirik."
+ },
+ "game": {
+  "title": "Oyun: \"Dovşanlar və bağban\"",
+  "sub": "Siqnala diqqət · 4–5 dəqiqə",
+  "scene": [
+   "rabbit",
+   "carrot",
+   "cone",
+   "vegetable_basket"
+  ],
+  "caption": "Konuslar — bağ, halqa — dovşan evi",
+  "steps": [
+   [
+    "Dovşanlar bağda",
+    "Qaçıb \"kök yeyirlər\"."
+   ],
+   [
+    "\"Bağban!\"",
+    "Evinizə qaç!"
+   ],
+   [
+    "Bağban getdi",
+    "Yenə bağa qayıt."
+   ]
+  ],
+  "rule": "bağbana toxunmuruq, öz evimizə qaçırıq.",
+  "teacher": "bağban olur, \"Bağban!\" deyir.",
+  "child": "dovşan kimi qaçır, siqnalda evinə girir.",
+  "notes": "Bağban uşaqları tutmur, yalnız siqnal verir. Oyunu 3 dəfə təkrarlayın. Evlərin sayı uşaq sayına bərabərdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Siqnalla qaçdıq",
+    "whistle"
+   ],
+   [
+    "Konusu dolandıq",
+    "cone"
+   ],
+   [
+    "Tərəvəz daşıdıq",
+    "carrot"
+   ],
+   [
+    "Komandada işlədik",
+    "vegetable_basket"
+   ]
+  ],
+  "question": "Dovşana necə kömək etdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, qaçışı göstərir.",
+  "notes": "Sakitləşdirmə: \"Dovşan yatır\" — uşaqlar yavaş yeriyir, çömbəlir, başı dizlərə qoyur, burundan sakit nəfəs alırlar (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən sürətli",
+  "line2": "dovşansan!",
+  "chant": "\"Qaç-qaç, yığ-yığ — səbət dolub!\"",
+  "hero": "rabbit",
+  "row": [
+   "carrot",
+   "vegetable_basket",
+   "clapping_hands"
+  ],
+  "notes": "Ağquyruq: \"Səbətimiz tərəvəzlə doldu! Sağ olun, uşaqlar.\""
+ }
+}
