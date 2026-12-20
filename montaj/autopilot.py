@@ -216,6 +216,7 @@ def plan_cuts(words: list[dict[str, Any]], db: np.ndarray, dur: float) -> tuple[
             parts = nxt
         final += [(p0, p1) for p0, p1 in parts if p1 - p0 > 0.12]
     report["real_words"] = real
+    report["removed_runs"] = sorted(set((round(a1, 2), round(b1, 2)) for a1, b1 in removes))
     return [(round(a1, 3), round(min(b1, dur), 3)) for a1, b1 in final], report
 
 
@@ -302,6 +303,11 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
         w["w"] = fix.get(w["w"], fix.get(w["w"].strip(".,?!"), w["w"]))
     keep, rep = plan_cuts(words, db, info["dur"])
     real = rep.pop("real_words")
+    try:
+        from montaj import audiotag
+        rep["removed_tags"] = audiotag.classify_runs(load_audio(src), rep["removed_runs"])
+    except Exception as e:  # noqa: BLE001
+        rep["removed_tags"] = [{"error": str(e)}]
     fr = frame_plan(src, info, posture, hflip)
 
     segs, t = [], 0.0
