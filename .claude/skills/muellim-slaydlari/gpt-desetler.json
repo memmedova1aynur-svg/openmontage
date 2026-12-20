@@ -630,5 +630,30 @@
    "yellow_heart",
    "yellow_square"
   ]
+ },
+ "Dəst W": {
+  "cols": 5,
+  "names": [
+   "table",
+   "rug",
+   "pillow",
+   "driver",
+   "nanny",
+   "jackal",
+   "squirrel",
+   "beet",
+   "toy_cube",
+   "jar_lid",
+   "wooden_stick",
+   "winter_hat",
+   "spiky_massage_ball",
+   "calf",
+   "barn",
+   "chicken_coop",
+   "beach_ball",
+   "goat_kids",
+   "basket_of_balls",
+   "clay_ball"
+  ]
  }
 }
