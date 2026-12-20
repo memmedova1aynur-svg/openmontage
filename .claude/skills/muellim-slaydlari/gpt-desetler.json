@@ -577,5 +577,58 @@
    "writing_hand",
    "yo_yo"
   ]
+ },
+ "Dəst U": {
+  "cols": 6,
+  "names": [
+   "ambulance",
+   "baby_bottle",
+   "backhand_index_pointing_down",
+   "backhand_index_pointing_right",
+   "backhand_index_pointing_up",
+   "baguette_bread",
+   "bison",
+   "blue_book",
+   "blue_heart",
+   "blue_square",
+   "blueberries",
+   "boar",
+   "brown_circle",
+   "brown_square",
+   "canned_food",
+   "card_index",
+   "confounded_face",
+   "curly_loop",
+   "flatbread",
+   "framed_picture",
+   "graduation_cap",
+   "green_book",
+   "green_heart",
+   "green_square"
+  ]
+ },
+ "Dəst V": {
+  "cols": 6,
+  "names": [
+   "handbag",
+   "horse_face",
+   "jar",
+   "mans_shoe",
+   "milky_way",
+   "monkey_face",
+   "motorway",
+   "page_facing_up",
+   "pancakes",
+   "pencil",
+   "red_square",
+   "rescue_workers_helmet",
+   "ring",
+   "shopping_cart",
+   "tokyo_tower",
+   "top_hat",
+   "white_circle",
+   "yellow_heart",
+   "yellow_square"
+  ]
  }
 }
