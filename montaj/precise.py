@@ -455,7 +455,7 @@ def subtitle_blocks(words, keep, fps, max_chars=26, max_lines=2):
 
     for i, w in enumerate(words):
         cand = " ".join(x["w"] for x in cur + [w])
-        if cur and len(cand) > max_chars * max_lines:
+        if cur and len(wrap(cand, max_chars)) > max_lines:  # sətir sayı ilə yoxla (uzunluqla yox)
             flush()
         cur.append(w)
         nxt = words[i + 1] if i + 1 < len(words) else None
