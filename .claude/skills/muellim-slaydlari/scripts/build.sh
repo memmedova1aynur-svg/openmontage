@@ -22,8 +22,8 @@ node "$HERE/icons.js" "$SPEC" | while IFS= read -r name; do
 done
 # HD=1 → ikonlar pulsuz lokal Real-ESRGAN ilə itiləşdirilir (scripts/upscale.py, keşlənir)
 if [ "${HD:-0}" = 1 ]; then
-  M="$CACHE/models/RealESRGAN_x4plus.pth"
-  [ -s "$M" ] || { mkdir -p "$CACHE/models"; curl -sfL --max-time 180 -o "$M" https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth || rm -f "$M"; }
+  M="$CACHE/models/realesr-general-x4v3.pth"
+  [ -s "$M" ] || { mkdir -p "$CACHE/models"; curl -sfL --max-time 180 -o "$M" https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-general-x4v3.pth || rm -f "$M"; }
   HDD="$FL-hd"; mkdir -p "$HDD/src"
   node "$HERE/icons.js" "$SPEC" | while IFS= read -r name; do
     sn=$(echo "$name" | tr 'A-Z' 'a-z' | sed -E 's/[^a-z0-9]+/_/g; s/^_|_$//g')

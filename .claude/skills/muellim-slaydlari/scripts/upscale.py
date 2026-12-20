@@ -40,8 +40,22 @@ class RRDBNet(nn.Module):
         f = s.l(s.conv_up2(F.interpolate(f, scale_factor=2, mode="nearest")))
         return s.conv_last(s.l(s.conv_hr(f)))
 
+class SRVGG(nn.Module):  # realesr-general-x4v3 — ~10x sürətli
+    def __init__(s, nf=64, nc=32, up=4):
+        super().__init__(); s.up = up
+        b = [nn.Conv2d(3, nf, 3, 1, 1), nn.PReLU(nf)]
+        for _ in range(nc):
+            b += [nn.Conv2d(nf, nf, 3, 1, 1), nn.PReLU(nf)]
+        b += [nn.Conv2d(nf, 3 * up * up, 3, 1, 1)]
+        s.body = nn.ModuleList(b); s.ps = nn.PixelShuffle(up)
+    def forward(s, x):
+        o = x
+        for m in s.body:
+            o = m(o)
+        return s.ps(o) + F.interpolate(x, scale_factor=s.up, mode="nearest")
+
 src, dst = sys.argv[1], sys.argv[2]
-mp = sys.argv[3] if len(sys.argv) > 3 else os.path.expanduser("~/.cache/muellim/models/RealESRGAN_x4plus.pth")
+mp = sys.argv[3] if len(sys.argv) > 3 else os.path.expanduser("~/.cache/muellim/models/realesr-general-x4v3.pth")
 SIZE = int(os.environ.get("UPSCALE_SIZE", "512"))
 os.makedirs(dst, exist_ok=True)
 todo = [f for f in sorted(glob.glob(os.path.join(src, "*.png")))
@@ -49,9 +63,10 @@ todo = [f for f in sorted(glob.glob(os.path.join(src, "*.png")))
 if not todo:
     sys.exit(0)
 torch.set_num_threads(os.cpu_count() or 4)
-model = RRDBNet()
 sd = torch.load(mp, map_location="cpu", weights_only=True)
-model.load_state_dict(sd.get("params_ema", sd.get("params", sd)))
+sd = sd.get("params_ema", sd.get("params", sd))
+model = SRVGG() if "body.0.weight" in sd else RRDBNet()
+model.load_state_dict(sd)
 model.eval()
 
 def run(rgb):  # HxWx3 uint8 -> 4H x 4W x3 uint8
