@@ -34,6 +34,7 @@ OW, OH = (750, 1334) if PREVIEW else (W, H)
 # optional top crop (fraction of the 9:16 frame removed from the TOP only, bottom untouched)
 CT = float(C.get('crop_top', 0.0))
 H2 = int(round(H * (1 - CT))) // 2 * 2; OH2 = int(round(OH * (1 - CT))) // 2 * 2
+GRADE = (C['grade'] + ',') if C.get('grade') else ''  # optional ffmpeg colour/sharpness filter chain, applied before scaling
 SUBPOS = C.get('sub_pos', 'chest')  # 'chest' (under the chin) or 'wall' (free space above the head)
 DATA = os.path.expanduser('~/montaj-data')
 SR = 48000
@@ -444,7 +445,7 @@ def render():
     for i, (a, b, si) in enumerate(keep):
         cw, ch, cl, ct = fr[si]['box']
         crop = '' if fr[si]['zoom'] == 1.0 and (cw, ch) == (sw, sh) else f'crop={cw}:{ch}:{cl}:{ct},'
-        vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{crop}scale={OW}:{OH}:flags=bicubic,crop={OW}:{OH2}:0:{OH - OH2},setsar=1[v{i}]")
+        vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{crop}{GRADE}scale={OW}:{OH}:flags=bicubic,crop={OW}:{OH2}:0:{OH - OH2},setsar=1[v{i}]")
     n = len(keep)
     vf.append(''.join(f'[v{i}]' for i in range(n)) + f"concat=n={n}:v=1:a=0,ass={WD}/subs.ass:fontsdir={DATA}/fonts,format=yuv420p[vo]")
     inputs = sum([['-ss', f'{a:.4f}', '-t', f'{b - a + 0.2:.4f}', '-i', SRC] for a, b, _ in keep], [])
