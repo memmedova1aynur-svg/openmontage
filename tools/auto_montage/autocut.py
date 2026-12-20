@@ -51,13 +51,14 @@ class Seg:
         P = self.peak(w); last = re.sub(r'[^\wəıöüçşğ]', '', w['w'].lower())[-1:]
         noisy_end = last in set('sşzxhfçckptqr')
         i0 = self.i(w['s']); L = min(self.i(limit) + 2, len(self.db) - 3)
-        lv = None; nq = nv = 0
+        lv = None; nq = nv = 0; imin = self.i(w['s'] + 0.75 * (w['e'] - w['s']))
         for i in range(i0, L):
             if self.voiced(i, P): lv = i; nq = nv = 0
             else:
                 nv += 1; nq = nq + 1 if self.quiet(i) else 0
-                if lv is not None and (nq >= 3 or nv >= 14): break
+                if lv is not None and (nq >= 3 or nv >= 14) and i >= imin: break   # sözün ortasındakı t/p/k/q kipləşməsi son deyil
         if lv is None: lv = self.i(w['e']) - 1
+        lv = max(lv, self.i(w['e'] - 0.05))                                     # hizalanmış sondan çox əvvəl kəsmə
         i = lv + 1; cap = lv + (18 if noisy_end else 6); mn = i
         while i < min(cap, L):
             if self.quiet(i) and self.quiet(i + 1): break
