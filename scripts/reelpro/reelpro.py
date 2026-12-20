@@ -97,7 +97,12 @@ def plan():
             k = int(a * 100)
             while k > 0 and e[k - 1] > thr and (a - k / 100) < 0.20: k -= 1
             a = k / 100
-            regs.append([max(0, a - PAD_HEAD), min(s1 - s0 + TAILX, b + PAD_TAIL)])
+            # padding after the word stops where the next sound starts (never grabs the onset of a new word)
+            pe = b; k = int(b * 100)
+            while pe < b + PAD_TAIL and k < len(e) and e[k] < thr: k += 1; pe = k / 100
+            ph = a; k = int(a * 100) - 1
+            while ph > a - PAD_HEAD and k >= 0 and e[k] < thr: k -= 1; ph = (k + 1) / 100
+            regs.append([max(0, ph), min(s1 - s0 + TAILX, pe)])
         # merge overlapping regions
         mg = []
         for a, b in regs:
@@ -264,7 +269,8 @@ def protect_tails(keep, align):
         if hit and i + 1 < len(keep):
             nb = b + 0.12
             if keep[i + 1][2] != keep[i][2] or nb < keep[i + 1][0]:
-                lim = C['segs'][keep[i][2]][1] + 0.45
+                lim = C['segs'][keep[i][2]][1]  # the planner already handled tails past a hand-picked end
+                if keep[i][1] >= lim - 0.005: continue
                 keep[i][1] = round(min(nb, lim), 3); changed += 1
     return changed
 
