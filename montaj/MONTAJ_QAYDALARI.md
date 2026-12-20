@@ -5,6 +5,23 @@ Drive linki + montaj sorğusu gələndə **yalnız bu fayl** oxunur. Başqa qayd
 Müştəri profilindən (`templates/expert-reels/experts/<ad>.json`) yalnız **müştəriyə aid** olanlar götürülür: rəng ailəsi, şrift,
 ad/titul, lüğət və müştərinin istifadəçi tərəfindən təsdiqlənmiş öz məhdudiyyətləri. "Araya kadr/B-roll yoxdur" kimi qadağa profilə yazılmır: B-roll və animasiya hər videoda storyboardda təklif olunur, lazımdırsa qoyulur, lazım deyilsə qoyulmur — qərarı istifadəçi verir. Ümumi qayda profilə yazılmır.
 
+## 0. Dəqiq kəsim, kadraj və altyazı — `montaj.precise` (danışan-baş videolarında MƏCBURİ)
+Kəsim, kafe səsi, kadraj və altyazı əl ilə yox, həmişə `python -m montaj.precise SRC OUT [--subs] [--frame] [--title "1-ci|2-ci"]` ilə edilir.
+İstifadəçi bunları hər dəfə demir — standartdır:
+- **Söz sərhədi:** hər söz MMS hizalayıcısı ilə səsə bağlanır; söz sonu səs sönənə qədər (+80 ms), başlanğıcı 70 ms əvvəldən qorunur.
+  Energi həddi ilə "kor" kəsim QADAĞANDIR (söz sonlarını, x/s/ş samitlərini qırır).
+- **Fasilə/nəfəs ≥ 0.10 s** kəsilir; daha qısa boşluqda kafe səsi −24 dB susdurulur. Səs: DeepFilterNet 20 dB, −14 LUFS, −1.5 dBTP.
+- **Təkrar çəkiliş** (eyni ≥4 söz yenidən deyilir) → son cəhd saxlanılır. Yarımçıq cəhd / whisperin eşitmədiyi söz: `--cut a:b`.
+- **review:** kəsiləcək yerdə danışıq varsa (whisper sözü buraxıb) kəsilmir, hesabatdakı `review` siyahısına düşür — hər birini dinləyib qərar ver.
+- **Kadraj (`--frame`):** baş üfüqi mərkəzdə, kamera əyriliyi fondakı şaquli xətlərə görə düzəldilir (başın əyilməsinə görə yox),
+  göz xətti 33–42 % arası, yaxınlaşma ≤1.15x və yalnız lazım olanda; kənarda qara zolaq qalmır.
+- **Altyazı (`--subs`):** Montserrat Bold, eni × 0.05 (1080-də 54 px), ≤2 sətir, sətirdə ≤26 hərf, ağ + yumşaq kölgə;
+  yeri sinədə (çənədən aşağı, kadrın 58–72 %-i), üzə/boğaza heç vaxt düşmür. Vaxtı hizalanmış sözlərdən gəlir.
+  **Mətn:** whisper mətni `az_fix.json` ilə düzəldilir, sonra render-dən ƏVVƏL bütöv oxunub düzəldilir (`--text duzelis.txt` ilə yenidən hizalanır).
+  Yeni tez-tez səhv sözü `az_fix.json`-a əlavə et.
+- **Başlıq (`--title`):** başın üstündə (örpək/saçın üst kənarından ≥2 % yuxarı), 0.25–2.75 s, fade.
+- Render sonrası: çıxışı yenidən transkripsiya et (söz itkisi yoxdur), 3 kadra bax (başlıq/altyazı üzdə deyil, kənarda qara yoxdur).
+
 ## 1. İş axını
 1. Link gələndə ilkin sorğu yoxdur. Yalnız müştəri adı bilinmirsə onu soruş. Qovluqda bir neçə video varsa — **ardıcıl**, hər biri ayrı.
 2. `new --title "<ad>" --link "<link>" --client "<Profil adı>" --type <N>` → `storyboard <pid> --quick` → `framefix` → `voice-clean`

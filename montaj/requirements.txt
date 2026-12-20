@@ -12,3 +12,5 @@ fonttools>=4.40          # woff2 → TTF (ffmpeg drawtext üçün, fonts.py)
 brotli>=1.0              # fonttools-un woff2 oxuması üçün
 # arxa səs təmizləmə (voiceclean.py): torch CPU + deepfilternet burada DEYİL — scripts/cloud-setup.sh ayrıca quraşdırır
 # (əvvəl torch CPU indeksdən, yoxsa pip böyük CUDA torch çəkir)
+silero-vad>=6.0
+transformers>=4.40  # MMS söz hizalayıcısı (MahmoudAshraf/mms-300m-1130-forced-aligner)
