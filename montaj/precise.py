@@ -523,7 +523,7 @@ def title_card(title, head_top, W, H, ts, t0=0.25, t1=3.2):
     return out
 
 
-def ass_file(blocks, face, path, W=1080, H=1920, title=None):
+def ass_file(blocks, face, path, W=1080, H=1920, title=None, ranking=None, map_t=None, words=None):
     size = round(W * SUB_SCALE)
     chin = face["bottom"] if face else 0.42
     yc = float(np.clip(chin + 0.08 + 0.04, 0.58, 0.72))  # blokun mərkəzi
@@ -546,12 +546,20 @@ ScaledBorderAndShadow: yes
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Sub,Montserrat,{size},&H00FFFFFF,&H00FFFFFF,&H64000000,&H8C000000,-1,0,0,0,100,100,0,0,1,3,3,5,50,50,0,1
 Style: Title,Montserrat,{TITLE_SIZE},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Rank,Montserrat,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    ev = []
+    ev, hide = [], []
+    if ranking:  # sıralama qrafikası; ad+nömrə deyilən anlarda altyazı gizlənir
+        from montaj import ranking as R
+        rev, hide = R.build(R.load(ranking), words, map_t, ts, Path(FONT_DIR) / "montserrat-wght-700.ttf",
+                            W, H, head_top=head_top, card_y=yc)
+        ev += rev
     for b in blocks:
+        if any(b["s"] < e and b["e"] > s for s, e in hide):
+            continue
         lines = wrap(b["text"])
         ev.append(f"Dialogue: 0,{ts(b['s'])},{ts(b['e'])},Sub,,0,0,0,,{{\\pos({W // 2},{int(yc * H)})\\blur1}}"
                   + "\\N".join(lines))
@@ -599,7 +607,7 @@ def render(src, out, keep, fps, wav, vf_extra, ass, info):
 
 
 def process(src, out, subs=False, frame=False, title=None, extra_cut=(), extra_keep=(), text_file=None,
-            do_cut=True, hotwords=None, words_json=None, mms_check=False, no_retakes=False):
+            do_cut=True, hotwords=None, words_json=None, mms_check=False, no_retakes=False, ranking=None):
     src, out = Path(src), Path(out)
     info = probe(src)
     fps = info["fps"]
@@ -631,14 +639,15 @@ def process(src, out, subs=False, frame=False, title=None, extra_cut=(), extra_k
     wav = str(out) + ".clean.wav"
     run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-c:a", "pcm_s16le", wav],
         input=y.tobytes())
-    vf, face = framing(src, info, apply=frame) if (frame or subs or title) else (None, None)
+    vf, face = framing(src, info, apply=frame) if (frame or subs or title or ranking) else (None, None)
     if vf is None and (info["w"], info["h"]) != (1080, 1920):
         vf = "scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920"
     ass, sub_info, blocks = None, None, []
-    if subs or title:
+    if subs or title or ranking:
         blocks = subtitle_blocks(words, keep, fps) if subs else []
         ass = str(out) + ".ass"
-        sub_info = ass_file(blocks, face, ass, title=title)
+        sub_info = ass_file(blocks, face, ass, title=title, ranking=ranking, words=words,
+                            map_t=lambda t: map_time(t, keep, fps))
     render(src, out, keep, fps, wav, vf, ass, info)
     os.remove(wav)
     rep = {"retakes": [t for _, _, t in rt] if do_cut else [], "src": str(src), "src_dur": round(info["dur"], 2), "out_dur": round(sum(b - a for a, b in keep) / fps, 2),
@@ -671,9 +680,10 @@ def main():
     ap.add_argument("--no-cut", action="store_true")
     ap.add_argument("--no-retakes", action="store_true", help="təkrar çəkiliş axtarma (qəsdən təkrarlanan ifadələr üçün)")
     ap.add_argument("--mms-check", action="store_true", help="Meta MMS ilə ikinci transkript (mətn yoxlaması üçün)")
+    ap.add_argument("--ranking", help="sıralama (top-N) qrafikası üçün spec JSON (montaj/ranking.py)")
     a = ap.parse_args()
     rep = process(a.src, a.out, a.subs, a.frame, a.title, _ranges(a.cut), _ranges(a.keep), a.text,
-                  not a.no_cut, a.hotwords, a.words, a.mms_check, a.no_retakes)
+                  not a.no_cut, a.hotwords, a.words, a.mms_check, a.no_retakes, a.ranking)
     print(json.dumps({k: rep[k] for k in ("retakes", "src_dur", "out_dur", "cuts", "mutes", "review", "framing", "subs")},
                      ensure_ascii=False))
 
