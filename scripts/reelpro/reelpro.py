@@ -505,7 +505,7 @@ def render():
     open(f'{WD}/graph.fc', 'w').write(';'.join(vf + af))
     OUT = C['out']; os.makedirs(os.path.dirname(OUT), exist_ok=True)
     run(['ffmpeg', '-v', 'error', '-y'] + inputs + ['-filter_complex_script', f'{WD}/graph.fc', '-map', '[vo]', '-map', '[ao]',
-         '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast' if PREVIEW else 'slow', '-crf', '21' if PREVIEW else '16', '-profile:v', 'high', '-pix_fmt', 'yuv420p',
+         '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast' if PREVIEW else C.get('x264_preset', 'slow'), '-crf', '21' if PREVIEW else str(C.get('crf', 16)), '-profile:v', 'high', '-pix_fmt', 'yuv420p',
          '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
          '-movflags', '+faststart', OUT])
     check(OUT, keep)
