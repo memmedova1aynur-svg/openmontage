@@ -2,7 +2,7 @@
 istifadə: python3 /root/adwork/auto/run.py <video_adı>"""
 import sys, json, subprocess, os, numpy as np
 sys.path.insert(0, '/root/adwork/auto')
-name = sys.argv[1]; O = f'/root/adwork/final/{name}'; env = {**os.environ, 'NOSR': '1'}
+name = sys.argv[1]; O = f'/root/adwork/final/{name}'; env = {**os.environ, 'NOSR': '1', **({'FAST': '1'} if '--fast' in sys.argv else {})}
 def sh(*a): subprocess.run(list(a), check=True, env=env)
 if '--qa' not in sys.argv:
     sh('python3', '/root/adwork/build_final.py', name)
@@ -14,19 +14,20 @@ from PIL import ImageFont, Image, ImageDraw
 spec = json.load(open('/root/adwork/nv_specs.json'))[name]; ev = json.load(open(f'{O}/events.json'))
 fails, notes = [], []
 # 1) səs: ssenari ilə eşidilən müqayisəsi (itən/yarımçıq söz, aha/a/ım)
-iss, hyp = qa.compare(' '.join(x[3] for x in spec), f'{O}/audio.wav')
+FASTQA = '--fast' in sys.argv   # yalnız kadraj dəyişəndə: ağır səs yoxlaması keçilir
+iss, hyp = ([], '') if FASTQA else qa.compare(' '.join(x[3] for x in spec), f'{O}/audio.wav')
 for i in iss: (fails if i['op'] in ('delete', 'insert') or len(i['script']) > 3 else notes).append(f"səs: {i}")
 # 1b) Meta MMS (hərfbəhərf CTC): Whisper-in atdığı "a / ım / aha / hə" səsləri
 import re as _re, mms_asr
 FILL = _re.compile(r'^(a+h?a*|ı+m*|i+m+|ə+|e+|hə+|ha+|ah+|hm+|m+|ee+|aha+|ıh+|eh+)$')
-mt, mw = mms_asr.transcribe(f'{O}/audio.wav')
+mt, mw = ('', []) if FASTQA else mms_asr.transcribe(f'{O}/audio.wav')
 sw_ = set(qa.norm(' '.join(x[3] for x in spec)))
 for w in mw:
     ww = w['w'].replace('i̇', 'i').lower()
     if FILL.match(ww) and ww not in sw_: fails.append(f"səs: {w['s']:.2f}s-də artıq səs '{ww}' (MMS)")
 # 1c) ssenari sözlərinə aid olmayan səsli parçalar (ASR-ın eşitmədiyi zəif "aha" da daxil)
 import stray
-for a_, b_, lv in stray.find(f'{O}/audio.wav', json.load(open(f'{O}/meta.json'))['words']):
+for a_, b_, lv in ([] if FASTQA else stray.find(f'{O}/audio.wav', json.load(open(f'{O}/meta.json'))['words'])):
     fails.append(f'səs: {a_:.2f}-{b_:.2f}s arasında sözə aid olmayan səs (aha/a/ım ola bilər)')
 # 2) alt yazı: maks 2 sətir, sabit ölçü
 f = ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Black.otf', ev.get('capfs', 62)); d = ImageDraw.Draw(Image.new('RGBA', (9, 9)))
