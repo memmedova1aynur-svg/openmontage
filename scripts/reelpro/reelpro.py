@@ -404,7 +404,10 @@ def subtitles(keep, fr, words):
         if SUBPOS == 'wall':
             # top of head ~ half a face-height above the forehead landmark; text block centre 0.12 above it
             head_top = (g['chin'] - 1.5 * g['face'] - CT) / (1 - CT)
-            cy = min(max(head_top - 0.12, 0.14), 0.24)
+            if C.get('title'):  # title box sits at the very top; text goes between title and head
+                cy = min(max(head_top - 0.09, 0.245), 0.30)
+            else:
+                cy = min(max(head_top - 0.12, 0.14), 0.24)
         else:
             cy = (min(max(g['chin'] + 1.5 * g['face'], 0.66), 0.80) - CT) / (1 - CT)
         ev.append((s, e, two_lines([toks[j] for j in c]), cy))
@@ -418,7 +421,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: S,{SUBFONT},{FS},&H00FFFFFF,&H00FFFFFF,&H50000000,&H78000000,0,0,0,0,100,100,0,0,1,1.8,2.5,5,90,90,0,1
-Style: T,Montserrat Thin SemiBold,62,&H00222222,&H00222222,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,3,22,0,8,120,120,{int(H2 * 0.10)},1
+Style: T,Montserrat Thin SemiBold,62,&H00222222,&H00222222,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,3,22,0,8,120,120,{int(H2 * (0.045 if SUBPOS == 'wall' else 0.10))},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
