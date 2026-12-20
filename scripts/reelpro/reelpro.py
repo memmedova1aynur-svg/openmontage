@@ -428,9 +428,27 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     for s, e, t, cy in ev:
         head += f"Dialogue: 0,{at(s)},{at(e)},S,,0,0,0,,{{\\pos({W // 2},{int(cy * H2)})\\blur0.6}}{t}\n"
-    if C.get('title'): head += f"Dialogue: 1,{at(0)},{at(L)},T,,0,0,0,,{C['title']}\n"
+    if C.get('title') and not C.get('title_style'): head += f"Dialogue: 1,{at(0)},{at(L)},T,,0,0,0,,{C['title']}\n"
     open(f'{WD}/subs.ass', 'w').write(head)
     return L, ev
+
+# ---------------------------------------------------------------- title card (PNG overlay, cleaner than an ASS box)
+def title_png(lines, style, path, Wt, Ht, top=0.045):
+    from PIL import Image, ImageDraw, ImageFont, ImageFilter
+    k = Wt / 1080; FB = f'{DATA}/fonts/montserrat-reel-700.ttf'
+    im = Image.new('RGBA', (Wt, Ht), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    f = ImageFont.truetype(FB, int(54 * k)); lh = int(70 * k); px, py = int(52 * k), int(34 * k)
+    tw = max(d.textlength(l, font=f) for l in lines)
+    bw, bh = tw + 2 * px, lh * len(lines) + 2 * py - (lh - int(54 * k)); x0, y0 = (Wt - bw) / 2, Ht * top
+    if style == 'glass':
+        d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], int(30 * k), fill=(20, 20, 22, 165)); col = (255, 255, 255)
+    else:  # 'card': white rounded card with a soft shadow
+        sh = Image.new('RGBA', (Wt, Ht), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rounded_rectangle([x0, y0 + 8 * k, x0 + bw, y0 + bh + 8 * k], int(30 * k), fill=(0, 0, 0, 70))
+        im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(18 * k))); d = ImageDraw.Draw(im)
+        d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], int(30 * k), fill=(255, 255, 255, 240)); col = (28, 28, 30)
+    for i, l in enumerate(lines): d.text((Wt / 2, y0 + py + i * lh), l, font=f, fill=col, anchor='mt')
+    im.save(path)
 
 # ---------------------------------------------------------------- render
 def lufs(p):
@@ -450,9 +468,17 @@ def render():
         crop = '' if fr[si]['zoom'] == 1.0 and (cw, ch) == (sw, sh) else f'crop={cw}:{ch}:{cl}:{ct},'
         vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{crop}{GRADE}scale={OW}:{OH}:flags=bicubic,crop={OW}:{OH2}:0:{OH - OH2},setsar=1[v{i}]")
     n = len(keep)
-    vf.append(''.join(f'[v{i}]' for i in range(n)) + f"concat=n={n}:v=1:a=0,ass={WD}/subs.ass:fontsdir={DATA}/fonts,format=yuv420p[vo]")
     inputs = sum([['-ss', f'{a:.4f}', '-t', f'{b - a + 0.2:.4f}', '-i', SRC] for a, b, _ in keep], [])
-    speech = f'{WD}/cut.wav'; inputs += ['-i', speech]; si_ = n
+    if C.get('title') and C.get('title_style'):
+        tp = f'{WD}/title.png'; title_png(C['title'].split('\\N'), C['title_style'], tp, OW, OH2)
+        inputs += ['-loop', '1', '-t', f'{L + 0.5:.3f}', '-i', tp]
+        vf.append(''.join(f'[v{i}]' for i in range(n)) + f"concat=n={n}:v=1:a=0,ass={WD}/subs.ass:fontsdir={DATA}/fonts[vc];"
+                  f"[vc][{n}:v]overlay=0:0:shortest=1,format=yuv420p[vo]")
+        n_extra = 1
+    else:
+        vf.append(''.join(f'[v{i}]' for i in range(n)) + f"concat=n={n}:v=1:a=0,ass={WD}/subs.ass:fontsdir={DATA}/fonts,format=yuv420p[vo]")
+        n_extra = 0
+    speech = f'{WD}/cut.wav'; inputs += ['-i', speech]; si_ = n + n_extra
     sl = lufs(speech); gain = C.get('lufs', -15) - sl
     af = [f"[{si_}:a]aresample=48000,aformat=channel_layouts=stereo,volume={gain:.2f}dB[sp]"]
     if C.get('music'):
