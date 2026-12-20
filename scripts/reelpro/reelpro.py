@@ -125,6 +125,15 @@ def plan():
             tight.append([t, b])
         mg = [r for r in tight if r[1] - r[0] > 0.06]
         for a, b in mg: keep.append([round(s0 + a, 3), round(s0 + b, 3), si])
+    # explicit force-keep ranges (quiet word onsets/endings the energy gate misses): union into the same seg
+    for f0, f1 in C.get('force', []):
+        si = next((i for i, (s0, s1) in enumerate(C['segs']) if s0 <= f0 < s1), None)
+        if si is None: continue
+        keep.append([f0, f1, si]); keep.sort(key=lambda k: k[0]); mk = []
+        for k in keep:
+            if mk and mk[-1][2] == k[2] and k[0] <= mk[-1][1] + 0.001: mk[-1][1] = max(mk[-1][1], k[1])
+            else: mk.append(list(k))
+        keep = mk
     # explicit drops
     for d0, d1 in C.get('drop', []):
         nk = []
