@@ -1,5 +1,7 @@
 {
-"Dəst 1": [
+"Dəst 1": {
+"cols": 4,
+"names": [
 "airplane",
 "alarm_clock",
 "anchor",
@@ -12,8 +14,11 @@
 "badger",
 "ballet_shoes",
 "balloon"
-],
-"Dəst 2": [
+]
+},
+"Dəst A": {
+"cols": 6,
+"names": [
 "banana",
 "basket",
 "basketball",
@@ -25,9 +30,7 @@
 "bicycle",
 "billed_cap",
 "bird",
-"birthday_cake"
-],
-"Dəst 3": [
+"birthday_cake",
 "black_cat",
 "blossom",
 "bone",
@@ -40,8 +43,11 @@
 "bug",
 "building_construction",
 "bullseye"
-],
-"Dəst 4": [
+]
+},
+"Dəst B": {
+"cols": 6,
+"names": [
 "bus",
 "bus_stop",
 "busts_in_silhouette",
@@ -53,9 +59,7 @@
 "castle",
 "cat",
 "cat_face",
-"chair"
-],
-"Dəst 5": [
+"chair",
 "cheese_wedge",
 "chequered_flag",
 "cherries",
@@ -68,8 +72,11 @@
 "closed_mailbox_with_raised_flag",
 "cloud",
 "cloud_with_rain"
-],
-"Dəst 6": [
+]
+},
+"Dəst C": {
+"cols": 6,
+"names": [
 "clown_face",
 "coat",
 "construction_worker",
@@ -81,9 +88,7 @@
 "crocodile",
 "crown",
 "deciduous_tree",
-"deer"
-],
-"Dəst 7": [
+"deer",
 "desert",
 "dog",
 "dog_face",
@@ -96,8 +101,11 @@
 "eagle",
 "ear",
 "ear_of_corn"
-],
-"Dəst 8": [
+]
+},
+"Dəst D": {
+"cols": 6,
+"names": [
 "egg",
 "elephant",
 "envelope",
@@ -109,9 +117,7 @@
 "fire_extinguisher",
 "firefighter",
 "first_quarter_moon",
-"fish"
-],
-"Dəst 9": [
+"fish",
 "flag_in_hole",
 "flamingo",
 "flexed_biceps",
@@ -124,8 +130,11 @@
 "giraffe",
 "gloves",
 "goal_net"
-],
-"Dəst 10": [
+]
+},
+"Dəst E": {
+"cols": 6,
+"names": [
 "goat",
 "goose",
 "gorilla",
@@ -137,9 +146,7 @@
 "hatching_chick",
 "health_worker",
 "hedgehog",
-"helicopter"
-],
-"Dəst 11": [
+"helicopter",
 "herb",
 "hibiscus",
 "hiking_boot",
@@ -152,8 +159,11 @@
 "house",
 "house_with_garden",
 "hut"
-],
-"Dəst 12": [
+]
+},
+"Dəst F": {
+"cols": 6,
+"names": [
 "ice",
 "ice_skate",
 "kangaroo",
@@ -165,9 +175,7 @@
 "leopard",
 "lion",
 "lizard",
-"llama"
-],
-"Dəst 13": [
+"llama",
 "locomotive",
 "lotus",
 "maple_leaf",
@@ -180,8 +188,11 @@
 "musical_note",
 "national_park",
 "nest_with_eggs"
-],
-"Dəst 14": [
+]
+},
+"Dəst G": {
+"cols": 6,
+"names": [
 "octopus",
 "oncoming_automobile",
 "oncoming_bus",
@@ -193,9 +204,7 @@
 "palm_tree",
 "palms_up_together",
 "panda",
-"parachute"
-],
-"Dəst 15": [
+"parachute",
 "parrot",
 "peacock",
 "peanuts",
@@ -208,8 +217,11 @@
 "person_kneeling",
 "person_raising_hand",
 "person_running"
-],
-"Dəst 16": [
+]
+},
+"Dəst H": {
+"cols": 6,
+"names": [
 "person_standing",
 "pinching_hand",
 "pizza",
@@ -221,9 +233,7 @@
 "rabbit_face",
 "raccoon",
 "racing_car",
-"railway_car"
-],
-"Dəst 17": [
+"railway_car",
 "railway_track",
 "rainbow",
 "raising_hands",
@@ -236,8 +246,11 @@
 "rocket",
 "rooster",
 "rose"
-],
-"Dəst 18": [
+]
+},
+"Dəst I": {
+"cols": 6,
+"names": [
 "running_shoe",
 "sauropod",
 "scarf",
@@ -249,9 +262,7 @@
 "shushing_face",
 "skier",
 "sled",
-"sleeping_face"
-],
-"Dəst 19": [
+"sleeping_face",
 "sloth",
 "snail",
 "snake",
@@ -264,8 +275,11 @@
 "spiral_shell",
 "sports_medal",
 "star"
-],
-"Dəst 20": [
+]
+},
+"Dəst J": {
+"cols": 6,
+"names": [
 "station",
 "stop_sign",
 "straight_ruler",
@@ -277,9 +291,7 @@
 "sunrise",
 "sunrise_over_mountains",
 "swan",
-"t_rex"
-],
-"Dəst 21": [
+"t_rex",
 "taxi",
 "tennis",
 "tent",
@@ -292,8 +304,11 @@
 "train",
 "tram_car",
 "triangular_flag"
-],
-"Dəst 22": [
+]
+},
+"Dəst K": {
+"cols": 6,
+"names": [
 "tropical_fish",
 "tulip",
 "two_hearts",
@@ -305,9 +320,7 @@
 "volleyball",
 "wastebasket",
 "water_wave",
-"watermelon"
-],
-"Dəst 23": [
+"watermelon",
 "whale",
 "wheel",
 "wind_face",
@@ -320,8 +333,6 @@
 "wrapped_gift",
 "yarn",
 "zebra"
-],
-"Dəst 24": [
-"zzz"
 ]
+}
 }

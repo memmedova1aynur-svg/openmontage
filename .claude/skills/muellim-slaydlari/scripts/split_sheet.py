@@ -6,9 +6,10 @@ import sys, os, json, numpy as np
 from PIL import Image
 from rembg import remove, new_session
 sheet, key, out = sys.argv[1], sys.argv[2], sys.argv[3]; os.makedirs(out, exist_ok=True)
-names = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'gpt-desetler.json')))[key]
+ent = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'gpt-desetler.json')))[key]
+names, cols = (ent, 4) if isinstance(ent, list) else (ent['names'], ent['cols'])
 im = Image.open(sheet).convert('RGB'); W, H = im.size
-cols = 4; rows = (len(names) + cols - 1) // cols
+rows = (len(names) + cols - 1) // cols
 sess = new_session('isnet-general-use')
 from scipy import ndimage
 cut_all = np.array(remove(im, session=sess, post_process_mask=True))
