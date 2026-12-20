@@ -129,6 +129,15 @@ def plan():
             if b - t > 0.12: nk.append([t, b, si])
         keep = nk; json.dump(keep, open(f'{WD}/keep.json', 'w'))
         build_audio(keep); words = transcribe(f'{WD}/cut.wav', C.get('text'))
+    if C.get('text') and C.get('mms', True):
+        al = mms_align(f'{WD}/cut.wav', C['text'])
+        if al:
+            n = protect_tails(keep, al)
+            if n:
+                log('MMS: extended', n, 'cut(s) that ended inside a word')
+                json.dump(keep, open(f'{WD}/keep.json', 'w')); build_audio(keep)
+                words = transcribe(f'{WD}/cut.wav', C.get('text')); al = mms_align(f'{WD}/cut.wav', C['text'])
+            json.dump(al, open(f'{WD}/align.json', 'w'))
     json.dump(words, open(f'{WD}/words.json', 'w'), ensure_ascii=False)
     L = sum(b - a for a, b, _ in keep)
     log('pieces', len(keep), 'length', round(L, 2), 'removed', round(sum(b - a for a, b in C['segs']) - L, 2))
@@ -168,6 +177,56 @@ def transcribe(path, prompt=None):
     return [{'w': w.word.strip(), 's': round(w.start, 2), 'e': round(w.end, 2)} for s in seg for w in s.words]
 
 def norm(s): return re.sub(r'[^\wəöüğıçş]', '', unicodedata.normalize('NFC', s.lower().replace('i̇', 'i')))
+
+# ---------------------------------------------------------------- Meta MMS forced alignment
+ROMAN = {'ə': 'e', 'ı': 'i', 'ş': 'sh', 'ç': 'ch', 'ğ': 'g', 'ö': 'o', 'ü': 'u', 'â': 'a', 'î': 'i', 'û': 'u'}
+_AL = None
+def mms_align(path, text):
+    """word start/end for every token of the script, measured on the audio with Meta MMS (CTC forced alignment).
+    tokens with no letters (numbers, dashes) get None."""
+    global _AL
+    import torch, torchaudio.functional as F
+    from transformers import Wav2Vec2ForCTC
+    from huggingface_hub import snapshot_download
+    if _AL is None:
+        p = snapshot_download('MahmoudAshraf/mms-300m-1130-forced-aligner', allow_patterns=['*.json', '*.txt', 'model.safetensors'])
+        _AL = (Wav2Vec2ForCTC.from_pretrained(p).eval(), json.load(open(p + '/vocab.json')))
+    model, vocab = _AL
+    x = read_audio(path, 16000)
+    x = (x - x.mean()) / (x.std() + 1e-7)
+    em = []
+    with torch.inference_mode():
+        step = 16000 * 30
+        for i in range(0, len(x), step):
+            em.append(model(torch.from_numpy(x[i:i + step + 1600])[None]).logits[0][: (min(len(x), i + step) - i) // 320 + 1])
+    lp = torch.log_softmax(torch.cat(em), -1)
+    toks = text.split(); ids = []; owner = []
+    for wi, t in enumerate(toks):
+        r = ''.join(ROMAN.get(ch, ch) for ch in unicodedata.normalize('NFC', t.lower().replace('i̇', 'i')))
+        r = [ch for ch in r if ch in vocab and ch not in ('<blank>', '<pad>', '</s>', '<unk>', "'")]
+        for ch in r: ids.append(vocab[ch]); owner.append(wi)
+    if not ids or len(ids) > lp.shape[0]: return None
+    ali, sc = F.forced_align(lp[None], torch.tensor([ids], dtype=torch.int32), blank=0)
+    spans = F.merge_tokens(ali[0], sc[0].exp())
+    fr = 320 / 16000; out = [None] * len(toks)
+    for k, s in enumerate(spans):
+        w = owner[k]; a, b = s.start * fr, s.end * fr
+        out[w] = [a, b] if out[w] is None else [out[w][0], b]
+    return out
+
+def protect_tails(keep, align):
+    """if an aligned word ends in the last 60 ms of a piece, the cut is probably inside the word: extend it."""
+    acc = offsets(keep); changed = 0
+    ends = sorted(e for (s, e) in [a for a in align if a])
+    for i, (a, b, o) in enumerate(acc):
+        pe = o + b - a
+        hit = [e for e in ends if pe - 0.06 <= e <= pe + 0.02]
+        if hit and i + 1 < len(keep):
+            nb = b + 0.12
+            if keep[i + 1][2] != keep[i][2] or nb < keep[i + 1][0]:
+                lim = C['segs'][keep[i][2]][1]
+                keep[i][1] = round(min(nb, lim), 3); changed += 1
+    return changed
 
 # ---------------------------------------------------------------- framing
 def face_stats(keep):
@@ -245,6 +304,11 @@ def subtitles(keep, fr, words):
         elif tag == 'replace':
             s0, e0 = words[i1]['s'], words[i2 - 1]['e']; n = j2 - j1
             for k in range(n): ts[j1 + k] = (s0 + (e0 - s0) * k / n, s0 + (e0 - s0) * (k + 1) / n)
+    if os.path.exists(f'{WD}/align.json'):  # Meta MMS timing is exact for the script words; whisper only fills gaps
+        al = json.load(open(f'{WD}/align.json')) or []
+        if len(al) == len(B):
+            for j, a in enumerate(al):
+                if a and (ts[j] is None or abs(a[0] - ts[j][0]) < 1.0): ts[j] = tuple(a)
     for j in range(len(B)):
         if ts[j] is None:
             p = next((ts[k][1] for k in range(j - 1, -1, -1) if ts[k]), 0.0)
@@ -349,4 +413,4 @@ def check(OUT, keep):
 
 if MODE == 'plan': plan()
 elif MODE == 'render': render()
-else: sys.exit(__doc__)
+elif MODE != 'lib': sys.exit(__doc__)
