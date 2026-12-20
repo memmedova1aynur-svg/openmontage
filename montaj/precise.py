@@ -495,9 +495,36 @@ def wrap(text, max_chars=SUB_CHARS):
     return lines
 
 
+TITLE_SIZE, TITLE_BOX = 64, "&H7D57C9&"  # başlıq: brend çəhrayısı #C9577D qutuda ağ qalın yazı (istifadəçi: sadə ağ başlıq oxunmurdu)
+
+
+def title_card(title, head_top, W, H, ts, t0=0.25, t1=3.2):
+    """Yuvarlaq künclü çəhrayı qutu + ağ mətn; qutu başın üstündə, kadrdan çıxmır."""
+    from PIL import ImageFont
+    font = ImageFont.truetype(str(Path(FONT_DIR) / "montserrat-wght-700.ttf"), TITLE_SIZE)
+    lines = title.split("|")
+    tw = max(font.getlength(l) for l in lines)
+    lh = TITLE_SIZE * 1.22
+    px, py, r = 38, 28, 44
+    bw, bh = int(tw + 2 * px), int(len(lines) * lh + 2 * py)
+    bottom = max(0.17, head_top - 0.10) * H  # qutunun altı örpəyin üstündə (alın ~7 % yuxarıda örpək + boşluq)
+    y0 = max(int(0.075 * H), int(bottom - bh))
+    x0 = (W - bw) // 2
+    w, h = bw, bh
+    path = (f"m {r} 0 l {w - r} 0 b {w} 0 {w} 0 {w} {r} l {w} {h - r} b {w} {h} {w} {h} {w - r} {h} "
+            f"l {r} {h} b 0 {h} 0 {h} 0 {h - r} l 0 {r} b 0 0 0 0 {r} 0")
+    fad = "\\fad(220,280)"
+    box = (f"Dialogue: 1,{ts(t0)},{ts(t1)},Title,,0,0,0,,{{\\an7\\pos({x0},{y0})\\1c{TITLE_BOX}\\1a&H08&"
+           f"\\bord0\\shad0{fad}\\p1}}{path}")
+    out = [box]
+    for i, l in enumerate(lines):  # hər sətir ayrıca ortalanır
+        yc = int(y0 + py + lh * (i + 0.5))
+        out.append(f"Dialogue: 2,{ts(t0)},{ts(t1)},Title,,0,0,0,,{{\\an5\\pos({W // 2},{yc}){fad}}}{l}")
+    return out
+
+
 def ass_file(blocks, face, path, W=1080, H=1920, title=None):
     size = round(W * SUB_SCALE)
-    tsize = round(W * 0.0525)  # başlıq ölçüsü dəyişmir
     chin = face["bottom"] if face else 0.42
     yc = float(np.clip(chin + 0.08 + 0.04, 0.58, 0.72))  # blokun mərkəzi
     if face and yc - 0.04 < face["bottom"] + 0.02:
@@ -518,7 +545,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Sub,Montserrat,{size},&H00FFFFFF,&H00FFFFFF,&H64000000,&H8C000000,-1,0,0,0,100,100,0,0,1,3,3,5,50,50,0,1
-Style: Title,Montserrat,{tsize},&H00FFFFFF,&H00FFFFFF,&H64000000,&H8C000000,-1,0,0,0,100,100,0,0,1,2.4,3,8,60,60,0,1
+Style: Title,Montserrat,{TITLE_SIZE},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -529,10 +556,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         ev.append(f"Dialogue: 0,{ts(b['s'])},{ts(b['e'])},Sub,,0,0,0,,{{\\pos({W // 2},{int(yc * H)})\\blur1}}"
                   + "\\N".join(lines))
     if title:
-        ty = max(0.10, head_top - 0.125)  # üz qutusu alından başlayır; örpək/saç ~7 % yuxarıda + boşluq
-        tl = title.split("|")
-        ev.append(f"Dialogue: 1,{ts(0.25)},{ts(2.75)},Title,,0,0,0,,{{\\an2\\pos({W // 2},{int(ty * H)})\\fad(220,280)\\blur1}}"
-                  + "\\N".join(tl))
+        ev += title_card(title, head_top, W, H, ts)
     Path(path).write_text(hdr + "\n".join(ev) + "\n", encoding="utf-8")
     return {"size": size, "y_center": round(yc, 3)}
 
