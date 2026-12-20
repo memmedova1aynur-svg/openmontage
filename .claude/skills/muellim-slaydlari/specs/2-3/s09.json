@@ -26,7 +26,7 @@
  "life": { "title": "Ətrafda hansı fiqurlar var?", "sub": "Dəyirmi və künclü.",
    "items": [["Sun", "Günəş — dairə"], ["Window", "Pəncərə — kvadrat"], ["Glowing star", "Ulduz — göydə"], ["Wrapped gift", "Hədiyyə qutusu — kvadrat"]],
    "teacher": "şəkilləri göstərir: \"Günəş dəyirmidir — dairə kimi!\"", "child": "şəklə baxır, havada dairə və ya kvadrat çəkir.",
-   "notes": "Qrupda axtarın: saat — dairə, kub — kvadrat, boşqab — dairə. Uşaqlar tapıb göstərsin: \"Bu da dairədir!\"" },
+   "notes": "Qrupda axtarın: saat — dairə, kubun üzü — kvadrat, boşqab — dairə. Uşaqlar tapıb göstərsin: \"Bu da dairədir!\"" },
  "task1": { "title": "Yuvaya qoy", "sub": "Fiqur qutusu ilə iş.", "corner": "Package",
    "cards": [["Red circle", "Dairəni götür", "Dəyirmi yuvanı tap."], ["Blue square", "Kvadratı götür", "Künclü yuvanı tap."], ["Star", "Ulduzu götür", "Ulduz yuvaya — tıq!"]],
    "teacher": "hər uşağa fiqur verir, yuvanı barmaqla göstərib kömək edir.", "child": "fiquru sınayır, uyğun yuvaya salır, \"oldu!\" deyir.",

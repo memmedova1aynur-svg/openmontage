@@ -9,7 +9,7 @@
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Mətn sadələşdirilmiş variantdır — kitabdakı orijinal tapşırıq fərqli olarsa, orijinalı kitabdan oxuyun. Halqaların tam qapalı və düzgün olması tələb olunmur — böyük və kiçik hərəkəti fərqləndirmək əsasdır. Təhlükəsizlik: karandaşı ağıza almırıq; gimnastika halqası ilə oynayanda itələmirik."},
  "motivation": { "title": "Xomyak halqa istəyir!", "sub": "Dəyirmi halqalarda qaçmağı sevir.", "scene": ["Hamster", "Ring buoy", "Sparkles"], "bubble": "Salam, balalar! Mən Xomyak Dəyirmiyəm. Halqalarda qaçmağı çox sevirəm! Mənə böyük və kiçik halqalar çəkərsiniz?",
    "steps": [["Salamlaşırıq", "Xomyak kimi yanaqları şişiririk!"], ["Halqalara baxırıq", "Biri böyük, biri kiçik."], ["Halqadan baxırıq", "Ortası deşik — \"ku-ku!\""]],
-   "teacher": "böyük və kiçik halqanı göstərir, xomyaku halqadan \"keçirir\".", "child": "yanaqlarını şişirir, halqalara baxır, \"böyük!\", \"kiçik!\" deyir.",
+   "teacher": "böyük və kiçik halqanı göstərir, xomyakı halqadan \"keçirir\".", "child": "yanaqlarını şişirir, halqalara baxır, \"böyük!\", \"kiçik!\" deyir.",
    "notes": "Yanaqları şişirmək uşaqları güldürür və nəfəs məşqidir." },
  "concept": { "title": "Halqa — dairə", "sub": "Halqa dəyirmidir, ortası boşdur.",
    "visual": [["Ring buoy", "Böyük halqa"], ["Ring", "Kiçik halqa"], ["Hollow red circle", "Dairə — ortası boş"], ["Curly loop", "Fır-fır — dövrə"]],

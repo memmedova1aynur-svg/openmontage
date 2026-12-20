@@ -1,13 +1,13 @@
 {
  "n": 3, "section": "Sensor tərbiyə", "age": "2–3 yaş", "minutes": 15, "neutralLabels": true,
  "title": "Tap gətir", "slug": "s03-tap-getir-2-3-yas",
- "cover": { "line1": "Tap,", "line2": "gətir!", "size": 48, "sub": "Kuçu Bobik oyun sevir: \"Tap, gətir!\"", "icons": ["Poodle", "Basket", "Girl", "Boy"], "row": ["Red circle", "Package", "Duck", "Bell"], "deco": "Sparkles" },
+ "cover": { "line1": "Tap,", "line2": "gətir!", "size": 48, "sub": "Küçük Bobik oyun sevir: \"Tap, gətir!\"", "icons": ["Poodle", "Basket", "Girl", "Boy"], "row": ["Red circle", "Package", "Duck", "Bell"], "deco": "Sparkles" },
  "plan": { "icons": ["Poodle", "Light bulb", "Basket", "Trophy"],
-   "stages": [["Kuçu Bobik gəldi"], ["Bu nədir?", "Belə əşyanı tap", "Gəlin, danışaq"], ["Rənginə görə tap", "Formasına görə tap", "Oyun: \"Bobikə gətir\""], ["Nə öyrəndik?", "Afərin!"]],
+   "stages": [["Küçük Bobik gəldi"], ["Bu nədir?", "Belə əşyanı tap", "Gəlin, danışaq"], ["Rənginə görə tap", "Formasına görə tap", "Oyun: \"Bobikə gətir\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq müəllimin göstərdiyi və ya adını dediyi əşyanı qrupda tapıb gətirir; əşyanı rənginə (qırmızı, sarı) və formasına (şar, kub) görə seçir; \"tapdım\", \"gətirdim\", \"al\" sözlərini deyir; diqqət və yaddaşı inkişaf edir.",
    "materials": "oyuncaq it, səbət, qrupda aydın görünən yerlərə qoyulmuş tanış oyuncaqlar (top, kub, ördək, zınqırov, ayıcıq), qırmızı və sarı şarlar, kublar (2 rəngdə), nümunə kartları.",
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Əşyaları uşağın boyuna uyğun, rəflərin aşağısında və görünən yerlərdə qoyun. Təhlükəsizlik: qrupda qaçmırıq, yeriyirik; stullara, rəflərə dırmaşmırıq; əşyanı əldən-ələ veririk, atmırıq." },
- "motivation": { "title": "Kuçu Bobik gəldi!", "sub": "Bobik oyun oynamaq istəyir.", "scene": ["Poodle", "Basket", "Softball"], "bubble": "Hav-hav! Salam, balalar! Mənimlə oynayın: tap, gətir!",
+ "motivation": { "title": "Küçük Bobik gəldi!", "sub": "Bobik oyun oynamaq istəyir.", "scene": ["Poodle", "Basket", "Softball"], "bubble": "Hav-hav! Salam, balalar! Mənimlə oynayın: tap, gətir!",
    "steps": [["Salamlaşırıq", "\"Salam, Bobik!\" — hav-hav."], ["Səbətə baxırıq", "Səbət boşdur!"], ["Kömək edirik", "\"Gəl, oyuncaq tapaq!\""]],
    "teacher": "itcik oyuncağını və boş səbəti göstərir.", "child": "salam verir, \"hav-hav\" deyir, səbətə baxır.",
    "notes": "Müəllim: \"Bobikin səbəti boşdur. Gəlin, Bobikə oyuncaq tapıb gətirək!\" Əvvəlcə özünüz bir əşya tapıb göstərin." },
@@ -43,5 +43,5 @@
    "question": "Bobikə nə gətirdin?", "teacher": "hər şəkli göstərir, uşaqları adı ilə tərifləyir.", "child": "əşyanın adını deyir: \"top\", \"ördək\".",
    "notes": "Refleksiya: \"Sən nə tapdın? Hansı rəngdə idi?\" Valideynlərə tövsiyə: evdə \"Tap, gətir\" oynasınlar: \"Qırmızı qaşığı gətir\", \"Ayaqqabını gətir\"." },
  "final": { "line1": "Tapdım,", "line2": "gətirdim!", "chant": "\"Hav-hav Bobik, səbət dolsun — tap, gətir, al, sənin olsun!\"", "hero": "Poodle", "row": ["Basket", "Bell", "Clapping hands"],
-   "notes": "Kuçu Bobik deyir: \"Hav-hav! Afərin, balalar! Səbətim doldu — sağ olun!\" Sonda oyuncaqları birlikdə yerinə qaytarın." }
+   "notes": "Küçük Bobik deyir: \"Hav-hav! Afərin, balalar! Səbətim doldu — sağ olun!\" Sonda oyuncaqları birlikdə yerinə qaytarın." }
 }

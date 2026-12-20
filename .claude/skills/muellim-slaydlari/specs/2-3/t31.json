@@ -21,7 +21,7 @@
    "notes": "Cavablar: 1) Zürafə. 2) Qüllə, qala. 3) Üstünə. 4) Sarı. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },
  "more": { "title": "Qülləni necə qururuq?", "sub": "Kubik — üstünə — düz qoy.",
    "cols": [["Red square", "Birinci kubik", "Masaya — düz."], ["Yellow square", "Üstünə qoy", "Yavaş-yavaş."], ["Blue square", "Yenə üstünə", "Hündür oldu!"]],
-   "teacher": "kubikləri yavaş, düz qoyur, hər dəfə \"üstünə\" deyir.", "child": "baxır, kubikləri sayır kimi \"bu, bu, bu\" deyir.",
+   "teacher": "kubikləri yavaş, düz qoyur, hər dəfə \"üstünə\" deyir.", "child": "baxır, kubikləri sayırmış kimi \"bu, bu, bu\" deyir.",
    "notes": "Kubiki iki əllə tutub yavaş qoymağı göstərin. Damı (üçbucaq) sonda qoyulur." },
  "life": { "title": "Kim hündürdür?", "sub": "Hündür və alçaq.",
    "items": [["Giraffe", "Zürafə — hündür"], ["Elephant", "Fil — böyük"], ["Kangaroo", "Kenquru"], ["Castle", "Qala"]],
@@ -40,7 +40,7 @@
    "teacher": "siqnalları deyir, əvvəl yavaş, sonra sürətli.", "child": "hündür qalxır, alçalır, \"bum\" deyib oturur.",
    "notes": "Zürafə oyuncağını yuxarı qaldırın — \"hündür\" siqnalı kimi. Hamı qalib!" },
  "summary": { "rows": [["Zürafə hündürdür", "Giraffe"], ["Kubikləri üst-üstə qoyduq", "Red square", "Yellow square"], ["Damı qoyduq", "Castle"], ["Qüllə hündür oldu!", "Up arrow"]],
-   "question": "Sənin qüllən hündürdür, yoxsa alçaq?", "teacher": "qüllələri gəzib baxır, hər uşağı adı ilə tərifləyir.", "child": "qülləsini göstərir, kubikləri sayır kimi göstərir.",
+   "question": "Sənin qüllən hündürdür, yoxsa alçaq?", "teacher": "qüllələri gəzib baxır, hər uşağı adı ilə tərifləyir.", "child": "qülləsini göstərir, kubikləri sayırmış kimi göstərir.",
    "notes": "Sonda kubikləri birlikdə qutuya yığın. Valideynlərə tövsiyə: evdə kubiklərlə qüllə qursunlar, \"hündür\", \"alçaq\", \"üstünə\" sözlərini işlətsinlər." },
  "final": { "line1": "Yuxarı,", "line2": "yuxarı!", "chant": "\"Kubik-kubik üst-üstə — qüllə qalxdı göyə tərəf!\"", "hero": "Giraffe", "row": ["Castle", "Red square", "Clapping hands"],
    "notes": "Zürafə Uzun deyir: \"Sağ olun, balalar! Qüllələriniz mənim kimi hündürdür!\"" }

@@ -24,7 +24,7 @@
    "teacher": "böyük vərəqdə topu addım-addım çəkib göstərir.", "child": "baxır, havada dairə çəkir.",
    "notes": "Kiçik uşaqlara hazır kontur verin, bacaranlar dairəni özləri çəksin. Bəzəmək üçün başqa rəngli karandaş: nöqtələr (tıp-tıp) və ya zolaqlar." },
  "life": { "title": "Toplar harada var?", "sub": "Topla oynayırıq.",
-   "items": [["Soccer ball", "Futbol topu"], ["Basketball", "Basketbol topu"], ["Tennis", "Tennis topu"], ["Beach with umbrella", "Çimərlik topu"]],
+   "items": [["Soccer ball", "Futbol topu"], ["Basketball", "Basketbol topu"], ["Tennis", "Tennis topu"], ["Beach with umbrella", "Çimərlikdə"]],
    "teacher": "şəkilləri göstərir: \"Futbolda topu ayaqla vururlar.\"", "child": "şəklə baxır, \"top!\" deyir, hərəkəti göstərir.",
    "notes": "Hər topun hərəkətini göstərin: ayaqla vur, əllə at, diyirlət." },
  "task1": { "title": "Top çək", "sub": "Böyük dairə — top.", "corner": "Curly loop",

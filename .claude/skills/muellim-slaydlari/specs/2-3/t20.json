@@ -5,7 +5,7 @@
  "plan": { "icons": ["Goat", "Light bulb", "Snowflake", "Trophy"],
    "stages": [["Keçi qar gözləyir"], ["Qar necədir?", "Qarı necə çəkirik?", "Gəlin, danışaq"], ["Barmaqla qar yağdır", "Yerə qar yığ", "Oyun: \"Qar dənələri\""], ["Sərgi və təriflər", "Afərin!"]],
    "goal": "uşaq ağ boyaya batırdığı barmağı ilə göy (tünd) kağız üzərində ritmik nöqtələr qoyaraq \"yağan qarı\" təsvir edir; vərəqin aşağısında ovucla ağ \"qar örtüyü\" yaradır; qarın ağ və soyuq olduğunu bilir; \"qar\", \"ağ\", \"soyuq\", \"tıq-tıq\" sözlərini deyir; ritm hissi və xırda motorika inkişaf edir.",
-   "materials": "göy və ya tünd mavi kağız vərəqlər, ağ quaş (kiçik qablarda), nəm salfetlər, önlüklər, pambıq çubuqlar (barmaqla işləmək istəməyən uşaqlar üçün), oyuncaq keçi (və ya şəkli), qış şəkli; mümkünsə qabda bir az real qar və ya buz.",
+   "materials": "göy və ya tünd mavi kağız vərəqlər, ağ guaş (kiçik qablarda), nəm salfetlər, önlüklər, pambıq çubuqlar (barmaqla işləmək istəməyən uşaqlar üçün), oyuncaq keçi (və ya şəkli), qış şəkli; mümkünsə qabda bir az real qar və ya buz.",
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Mətn sadələşdirilmiş variantdır — kitabdakı orijinal tapşırıq fərqli olarsa, orijinalı kitabdan oxuyun. Fərq: \"Yağış\" mövzusunda xətlər çəkirdik, burada barmaqla nöqtələr qoyuruq. Təhlükəsizlik: boyalı barmağı ağıza, gözə aparmırıq; qarı yemirik; işdən sonra əllər sabunla yuyulur." },
  "motivation": { "title": "Keçi qar gözləyir", "sub": "Qış gəldi, qar hanı?", "scene": ["Goat", "Cloud with snow", "Sparkles"], "bubble": "Mə-ə-ə! Salam, balalar! Mən Keçi Dəcələm. Qış gəlib, amma mənim çəmənliyimdə qar yoxdur! Mənə qar yağdırarsınız?",
    "steps": [["Salamlaşırıq", "Keçi kimi \"mə-ə-ə\" deyirik."], ["Qış şəklinə baxırıq", "Hər yer ağappaqdır!"], ["Qara toxunuruq", "Soyuqdur — brrr!"]],
@@ -42,6 +42,6 @@
  "summary": { "rows": [["Keçi qar istəyirdi", "Goat"], ["Qar ağdır, soyuqdur", "Snowflake", "White circle"], ["Barmaqla qar yağdırdıq", "Index pointing up"], ["Yer ağappaq oldu", "Snowman"]],
    "question": "Sənin şəklində qar çox yağdı, yoxsa az?", "teacher": "rəsmləri qurudub yan-yana asır, hər uşağı adı ilə tərifləyir.", "child": "öz rəsmini göstərir, \"qar yağır!\" deyir.",
    "notes": "Sərgi: \"Qış nağılı\". Valideynlərə tövsiyə: qar yağanda uşaqla pəncərədən baxsınlar, əlcəkli əlinə qar dənəsi tutub \"ağ\", \"soyuq\" desinlər." },
- "final": { "line1": "Tıq-tıq —", "line2": "qar yağır!", "chant": "\"Ağ-ağ qar, yumşaq qar — keçi sevindi, gəl oynaq!\"", "hero": "Goat", "row": ["Snowflake", "Snowman", "Clapping hands"],
+ "final": { "line1": "Tıq-tıq —", "line2": "qar yağır!", "chant": "\"Ağ-ağ qar, yumşaq qar — keçi sevindi, gəl oynayaq!\"", "hero": "Goat", "row": ["Snowflake", "Snowman", "Clapping hands"],
    "notes": "Keçi Dəcəl deyir: \"Sağ olun, balalar! Çəmənliyim ağappaq oldu!\" Əllər sabunla yuyulur." }
 }

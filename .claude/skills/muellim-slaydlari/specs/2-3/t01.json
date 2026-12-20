@@ -8,7 +8,7 @@
    "materials": "yoğun rəngli karandaşlar (və ya mum karandaşları) — hər uşağa 2–3 rəng; üzərində pələng konturu çəkilmiş A4 vərəq (zolaqsız); boş vərəqlər; oyuncaq pələng və ya şəkli; nümunə üçün müəllimin rəsmi.",
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Mətn sadələşdirilmiş variantdır — kitabdakı orijinal tapşırıq fərqli olarsa, orijinalı kitabdan oxuyun. 2–3 yaşda rəsmin dəqiqliyi deyil, PROSES vacibdir: hər xətti tərifləyin. Təhlükəsizlik: karandaşı ağıza almırıq; iti ucunu gözə, üzə yaxın tutmuruq; karandaşla dostumuza toxunmuruq; işdən sonra əllər yuyulur."},
  "motivation": { "title": "Pələng zolaqsız qalıb!", "sub": "Zolaqlarını kim çəkəcək?", "scene": ["Tiger face", "Page facing up", "Sparkles"], "bubble": "Rrr! Salam, balalar! Mən Pələng Zolağam. Yağış yağdı, zolaqlarım yuyuldu! Rəngli karandaşlarla mənə zolaq çəkərsiniz?",
-   "steps": [["Salamlaşırıq", "\"Rrr!\" — pələng kimi, yumşaq."], ["Şəkilə baxırıq", "Pələng var — zolaq yoxdur!"], ["Karandaş qutusu", "Açırıq — içində rəngbərəng karandaşlar!"]],
+   "steps": [["Salamlaşırıq", "\"Rrr!\" — pələng kimi, yumşaq."], ["Şəklə baxırıq", "Pələng var — zolaq yoxdur!"], ["Karandaş qutusu", "Açırıq — içində rəngbərəng karandaşlar!"]],
    "teacher": "zolaqsız pələng şəklini göstərir, karandaş qutusunu açır.", "child": "\"rrr\" deyir, pələngə baxır, karandaşlara toxunur.",
    "notes": "Qutunu yavaş, sirli şəkildə açın: \"Bax, içində kim yaşayır? Rəngbərəng karandaşlar!\"" },
  "concept": { "title": "Karandaş nədir?", "sub": "Karandaşla rəsm çəkirik.",

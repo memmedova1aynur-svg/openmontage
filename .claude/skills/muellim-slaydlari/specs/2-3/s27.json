@@ -28,7 +28,7 @@
    "teacher": "şəkilləri göstərir: \"Ana deyir: ayaqqabını gətir!\"", "child": "şəklə baxır, \"gətirərəm!\" deyir.",
    "notes": "Valideynlərə ideya: evdə \"tap, gətir\" tapşırıqları versinlər — uşaq kömək etdiyi üçün qürur duyur." },
  "task1": { "title": "Nümunəyə görə tap", "sub": "Kartdakı əşyanı qrupda tap.", "corner": "Card index",
-   "cards": [["Card index", "Kartı al", "Şəkilə bax."], ["Magnifying glass tilted left", "Axtar, tap", "Qrupda gəz, bax."], ["Fox", "Fındığa gətir", "\"Budur! Eynidir!\""]],
+   "cards": [["Card index", "Kartı al", "Şəklə bax."], ["Magnifying glass tilted left", "Axtar, tap", "Qrupda gəz, bax."], ["Fox", "Fındığa gətir", "\"Budur! Eynidir!\""]],
    "teacher": "hər uşağa bir kart verir; əşyalar qrupda görünən yerlərdədir.", "child": "karta baxır, eyni əşyanı tapıb gətirir, kartın yanına qoyur.",
    "notes": "Əşyalar görünən yerdə olsun (gizli yox). Bacaran uşağa \"böyük\" və ya \"kiçik\" sözü əlavə edin: \"Kiçik sarı kubu gətir.\"" },
  "task2": { "title": "Toxunub tap", "sub": "Torbadan yumşağı, bərki tap.",

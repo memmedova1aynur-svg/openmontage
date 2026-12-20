@@ -71,7 +71,7 @@
    ],
    [
     "Halqalara baxırıq",
-    "Qırmızı, sarı, göy, yaşıl."
+    "Qırmızı, sarı, mavi, yaşıl."
    ],
    [
     "Halqadan baxırıq",
@@ -104,12 +104,12 @@
    ]
   ],
   "facts": [
-   "Halqa dəyirmidir — yuvarlanır",
+   "Halqa dəyirmidir — diyirlənir",
    "Ortası deşikdir — çubuğa keçir"
   ],
   "teacher": "halqanı barmağı ilə dairəvi çevirir, deşiyi göstərir.",
   "child": "halqaya toxunur, barmağını deşikdən keçirir.",
-  "notes": "Əsas sözlər: HALQA, DƏYİRMİ, DEŞİK, KEÇİR. Halqanı yerdə yuvarlayın — \"bax, yuvarlanır, çünki dəyirmidir!\""
+  "notes": "Əsas sözlər: HALQA, DƏYİRMİ, DEŞİK, KEÇİR. Halqanı yerdə diyirlədin — \"bax, diyirlənir, çünki dəyirmidir!\""
  },
  "dialog": {
   "q": [
@@ -181,7 +181,7 @@
   ],
   "teacher": "şəkilləri göstərir: \"Donat da halqadır — ortası deşik!\"",
   "child": "şəklə baxır, \"halqa!\" deyir.",
-  "notes": "Real simit və ya quru halqa (suxarik) gətirmək olar — uşaqlar deşikdən baxsın. Üzük kiçik halqadır, amma ağıza almırıq."
+  "notes": "Real simit və ya kiçik quru simit gətirmək olar — uşaqlar deşikdən baxsın. Üzük kiçik halqadır, amma ağıza almırıq."
  },
  "task1": {
   "title": "Piramida qur",
@@ -210,12 +210,12 @@
  },
  "task2": {
   "title": "Halqalarla oyun",
-  "sub": "Yuvarla, say, rəngə bax.",
+  "sub": "Diyirlət, rəngə bax.",
   "cards": [
    [
     "Ring buoy",
-    "Yuvarla",
-    "Halqa yerdə yuvarlanır."
+    "Diyirlət",
+    "Halqa yerdə diyirlənir."
    ],
    [
     "Rainbow",
@@ -228,9 +228,9 @@
     "\"Ku-ku!\""
    ]
   ],
-  "teacher": "halqanı yerdə yuvarlayır, uşağa ötürür.",
-  "child": "halqanı tutur, geri yuvarlayır, rəngi deyir və ya göstərir.",
-  "notes": "Halqanı uşaqla müəllim arasında yuvarlayın — bu, növbə gözləməyi öyrədir. Rəng adlarını müəllim deyir, uşaq təkrar edir."
+  "teacher": "halqanı yerdə diyirlədir, uşağa ötürür.",
+  "child": "halqanı tutur, geri diyirlədir, rəngi deyir və ya göstərir.",
+  "notes": "Halqanı uşaqla müəllim arasında diyirlədin — bu, növbə gözləməyi öyrədir. Rəng adlarını müəllim deyir, uşaq təkrar edir."
  },
  "game": {
   "title": "Oyun: \"Halqaya gir\"",

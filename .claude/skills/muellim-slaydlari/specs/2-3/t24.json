@@ -26,7 +26,7 @@
  "life": { "title": "Suda kim yaşayır?", "sub": "Su heyvanları.",
    "items": [["Fish", "Balıq"], ["Blowfish", "Kirpi balıq"], ["Crab", "Krab"], ["Otter", "Su samuru"]],
    "teacher": "şəkilləri göstərir: \"Bu balıq şişir — kirpi balıq!\"", "child": "şəklə baxır, adını deyir, balıq kimi \"üzür\".",
-   "notes": "Pişiyin balığa baxmağı sevdiyini, amma balığı tutmağın olmaz olduğunu deyin — heyvanlara qayğı." },
+   "notes": "Pişik balığa baxmağı sevir, amma balığı tutmaq olmaz — heyvanlara qayğı." },
  "task1": { "title": "Balıqları rənglə", "sub": "Rəngbərəng balıqlar.", "corner": "Tropical fish",
    "cards": [["Crayon", "Rəng seç", "Sarı, qırmızı, narıncı."], ["Tropical fish", "Birinci balıq", "İçini rənglə."], ["Fish", "İkinci balıq", "Başqa rənglə."]],
    "teacher": "konturlu vərəqləri paylayır, hər balıq üçün rəng seçməyə kömək edir.", "child": "balıqların içini rəngləyir, rəngini deyir.",

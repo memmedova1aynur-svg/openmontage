@@ -36,7 +36,7 @@
    "teacher": "üç rəngli nümunə qüllə tikir, uşaqlardan eynisini tikməyi xahiş edir.", "child": "nümunəyə baxıb eyni rəng ardıcıllığı ilə qüllə tikir.",
    "notes": "Bu çətin tapşırıqdır — yalnız istəyən və bacaran uşaqlarla edin. Digərləri sadəcə hündür qüllə tiksin. Rəngləri birlikdə deyin." },
  "game": { "title": "Oyun: \"Qüllə və külək\"", "sub": "Hərəkətli oyun · 3–4 dəqiqə", "scene": ["Tokyo tower", "Wind face", "Giraffe", "Red square"], "caption": "Uşaqlar — kublar, birlikdə qüllə",
-   "steps": [["\"Qüllə tikirik!\"", "Çömbəlmişdən yavaş qalxırıq — hündür oluruq."], ["\"Külək əsir!\"", "Yellənirik — vıyy! Amma durruq."], ["\"Qüllə yıxıldı — bum!\"", "Yavaşca çömbəlirik, gülürük — yenidən!"]], "rule": "yerimizdə hərəkət edirik, yıxılanda yavaş çömbəlirik.",
+   "steps": [["\"Qüllə tikirik!\"", "Çömbəlmişdən yavaş qalxırıq — hündür oluruq."], ["\"Külək əsir!\"", "Yellənirik — vıyy! Amma yıxılmırıq."], ["\"Qüllə yıxıldı — bum!\"", "Yavaşca çömbəlirik, gülürük — yenidən!"]], "rule": "yerimizdə hərəkət edirik, yıxılanda yavaş çömbəlirik.",
    "teacher": "siqnalları deyir, \"külək\" olub \"vıyy\" deyir.", "child": "qalxır, yellənir, yavaş çömbəlir.",
    "notes": "Yerə \"yıxılma\" yox — yavaş çömbəlmə! Uşaqlar arasında məsafə olsun. Hamı qüllə oldu — hamı qalib! 3 dəfə təkrar edin." },
  "summary": { "rows": [["Kubun düz tərəfləri var", "Red square", "Open hands"], ["Kub üst-üstə durur, şar durmur", "Tokyo tower", "Red circle"], ["Hündür qüllə tikdik", "Giraffe"], ["Rəngli qüllə düzəltdik", "Yellow square", "Blue square"]],

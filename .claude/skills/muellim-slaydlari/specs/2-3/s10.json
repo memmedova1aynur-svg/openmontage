@@ -36,7 +36,7 @@
    "teacher": "dörd rəngli səbət qoyur, şarları xalçaya səpələyir.", "child": "şarları rənginə görə uyğun səbətə yığır.",
    "notes": "Hər uşaq bir rəngə \"cavabdeh\" ola bilər: \"Sən yaşılları yığ.\" Sonda səbətlərə baxıb soruşun: \"Bu səbətdə hansı rəng var?\"" },
  "game": { "title": "Oyun: \"Rəngli gölməçə\"", "sub": "Hərəkətli oyun · 3–4 dəqiqə", "scene": ["Frog", "Green circle", "Water wave", "Herb"], "caption": "Uşaqlar — qurbağalar, halqalar — gölməçələr",
-   "steps": [["\"Qurbağalar tullanır!\"", "Yerində yavaş tullanırıq — vaq-vaq!"], ["\"Yaşıl gölməçəyə!\"", "Hamı yaşıl halqaya gəlir."], ["\"Vaq-vaq, oturduq!\"", "Çömbəlib qurbağa kimi oturuq."]], "rule": "yavaş tullanırıq, bir-birimizə dəymirik.",
+   "steps": [["\"Qurbağalar tullanır!\"", "Yerində yavaş tullanırıq — vaq-vaq!"], ["\"Yaşıl gölməçəyə!\"", "Hamı yaşıl halqaya gəlir."], ["\"Vaq-vaq, oturduq!\"", "Çömbəlib qurbağa kimi otururuq."]], "rule": "yavaş tullanırıq, bir-birimizə dəymirik.",
    "teacher": "rəngli halqaları yerə qoyur, rəng deyib siqnal verir.", "child": "tullanır, deyilən rəngdə halqaya gəlir, çömbəlir.",
    "notes": "Halqalar böyük olsun — bir neçə uşaq sığsın. Hər raundda rəngi dəyişin. Hamı gölməçədə — hamı qalib! 3–4 dəfə təkrar edin." },
  "summary": { "rows": [["Oxşar — eyni rəngdir", "Eyes", "Green circle"], ["Yeni rəng: yaşıl", "Green circle", "Frog"], ["Oxşar şarları seçdik", "Red circle", "Blue circle"], ["Rəngə görə səbətə yığdıq", "Basket"]],
