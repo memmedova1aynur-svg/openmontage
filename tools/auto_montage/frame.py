@@ -21,12 +21,14 @@ def persp(deg):
     Hm = K @ Rx @ np.linalg.inv(K); c = Hm @ [540, 960, 1]; c = c[:2] / c[2]
     return np.array([[1, 0, 540 - c[0]], [0, 1, 960 - c[1]], [0, 0, 1]]) @ Hm
 def post_x(fr):
-    """kadrın sağındakı ağ rəf dirəyinin x-i (yoxdursa 1080)"""
-    g = fr[500:1500].astype(float).mean(2).mean(0); best = None
-    for x in range(620, 1000):
-        d = g[x] - (g[x - 10] + g[x + 10]) / 2
-        if d > 12 and (best is None or d > best[1]): best = (x, d)
-    return best[0] if best else 1080
+    """kadrın sağındakı ağ rəf dirəyinin x-i (yoxdursa 1080): uzun, şaquli, eyni x-də davam edən parlaq xətt"""
+    G = fr.astype(float).mean(2); hits = {}
+    for y0 in range(700, 1700, 50):
+        g = G[y0:y0 + 50].mean(0)
+        for x in range(620, 1000):
+            if g[x] - (g[x - 10] + g[x + 10]) / 2 > 12: hits.setdefault(x // 6, set()).add(y0)
+    good = [(len(v), k) for k, v in hits.items() if len(v) >= 9]       # 20 zolaqdan ən azı 9-unda (qol haşiyəsi qısadır)
+    return min(k for n, k in good) * 6 if good else 1080
 def ap(M, p):
     v = M @ [p[0], p[1], 1.0]; return v[:2] / v[2]
 def rot(ang):
@@ -79,6 +81,14 @@ def params(src, segs, card=False, flip=True, persp_deg=0, H_fix=None, eye_y=None
     PM = persp(persp_deg); EY = eye_y or EYE_Y
     H = float(H_fix) if H_fix else float(np.clip(H_PER_SW * sw, 1100, 1900))
     while any(not inside(PM @ rot(a_), 540 - H * 9 / 32, 960 - H / 2, H * 9 / 16, H) for a_ in angs) and H > 900: H *= 0.98   # fırlanmada boş künc qalmasın
+    if avoid_post:   # Nərgiz mərkəzdə qalsın: dirəyə sığmırsa bütün video üçün kəsimi bir az kiçilt
+        for si, l in enumerate(lm):
+            l = l or good[0]; R = PM @ rot(angs[si])
+            if l.get('post', 1080) >= 1080: continue
+            eye, ls, rs = ap(R, l['eye']), ap(R, l['lsh']), ap(R, l['rsh']); cx = (eye[0] + (ls[0] + rs[0]) / 2) / 2
+            px = min(ap(R, (l['post'], y))[0] for y in range(300, 1900, 100))
+            H = min(H, 2 * (px - 16 - cx) * 16 / 9)
+        print('kəsim hündürlüyü (mərkəz + rəfsiz):', round(H))
     Wd = H * 9 / 16; S = 1920 / H
     crops, shm_o, sw_o, vb_o, mo_o = [], [], [], [], []
     for si, l in enumerate(lm):
