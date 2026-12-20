@@ -96,3 +96,12 @@ Bunlar qaydadan azad etmir: §2-dəki qaydalar məcburidir, kod isə ayrıca iş
 ```
 `variation` `storyboard` çıxışındakı təklifdən götürülür. Qrafika `y`-ləri preflight-da interfeys zonasına görə avtomatik düzəlir.
 Azərbaycan dili: `ə ğ ı İ ö ü ş ç` şriftdə olmalıdır; `i→İ`, `ı→I` (`lib/az_text`); rəqəmlər `1 200`, `4,5`.
+
+## Autopilot (Səidə Əliyeva) — istifadəçinin təkrar düzəlişləri KODLA məcburidir
+`python -m montaj.autopilot SRC OUT --posture standing|seated --music FILE --fix instagram-clients/seide-eliyeva/autopilot_fix.json`
+- Hflip həmişə (kamera güzgü yazır). Oturanda ayaq/stul görünmür (S=0.645), ayaqüstündə S=0.73; baş üstü ~16–20%.
+- Altyazı: sadə ağ, qutusuz, kadr hündürlüyünün 4,1%-i, y=0,72, ≤2 sətir, çənədən aşağı (toqquşsa avtomatik aşağı, olmasa xəta).
+- Söz sonu: Whisper aralıqları səssizliyi də əhatə edir -> hər söz real səsli hissəyə sıxılır, sonra ≥0,20 s quyruq saxlanır, kəsim enerji minimumundadır.
+- Sözlər arası ≥0,16 s səsli hissə = doldurucu (ee/əə/ıı), çıxarılır. 0,32 s-dən uzun pauza qısaldılır.
+- QA qapısı (çıxış transkripsiya olunur): doldurucu qalıbsa, səs −14±0,8 LUFS deyilsə, pik > −1,2 dBFS-dirsə, kəsimdə enerji yüksəkdirsə, kadraj sapıbsa — exit 1.
+- ASR səhvləri (məs. vaxid->vahid) `autopilot_fix.json`-a yazılır; əmin olmadığın sözü uydurma, istifadəçidən soruş.
