@@ -12,7 +12,7 @@
   "sub": "Ördək Vakvak soruşur: kim nə yeyir?",
   "icons": [
    "cat",
-   "weasel",
+   "doll",
    "girl",
    "boy"
   ],
@@ -50,9 +50,9 @@
     "Afərin!"
    ]
   ],
-  "goal": "uşaq nağılı dinləyir, qəhrəmanları adlandırır; pişik və gəlinciyi xarici görünüşünə görə fərqləndirir; heyvanların nə yediyini və necə səs çıxardığını deyir.",
-  "materials": "\"Pişik və gəlincik\" nağılı olan kitab, oyuncaq ördək, pişik və gəlincik şəkilləri, heyvan və yem şəkilləri (süd, kök, qoz, ot, dən).",
-  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılın mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Burada \"gəlincik\" — kiçik, uzunsov, cəld heyvandır (kitabdakı şəkillə yoxlayın). Sözlük işi: gəlincik, cəld, yem. Həftənin teması: \"Hansı heyvan nə yeyir?\", \"Hansı heyvan necə səs çıxarır?\"."
+  "goal": "uşaq nağılı dinləyir, qəhrəmanları adlandırır; canlı pişiyi oyuncaq gəlincikdən (kukladan) fərqləndirir; heyvanların nə yediyini və necə səs çıxardığını deyir.",
+  "materials": "\"Pişik və gəlincik\" nağılı olan kitab, oyuncaq ördək, gəlincik (kukla), pişik şəkli, heyvan və yem şəkilləri (süd, kök, qoz, ot, dən).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılın mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Burada \"gəlincik\" — oyuncaq kukladır. Sözlük işi: gəlincik, oyuncaq, yem. Həftənin teması: \"Hansı heyvan nə yeyir?\", \"Hansı heyvan necə səs çıxarır?\"."
  },
  "motivation": {
   "title": "Ördək Vakvakın sualı",
@@ -70,7 +70,7 @@
    ],
    [
     "Ördək soruşur",
-    "\"Pişik nə yeyir? Gəlincik nə yeyir?\""
+    "\"Pişik nə yeyir? Gəlincik də yeyir?\""
    ],
    [
     "Dinləyirik",
@@ -94,7 +94,7 @@
     "Pişik"
    ],
    [
-    "weasel",
+    "doll",
     "Gəlincik"
    ],
    [
@@ -104,7 +104,7 @@
   ],
   "facts": [
    "Nağılda pişik və gəlincik var",
-   "Hər birinin öz xasiyyəti var"
+   "Pişik canlıdır, gəlincik oyuncaqdır"
   ],
   "teacher": "nağılı kitabdan ifadəli oxuyur, səsləri dəyişir.",
   "child": "dinləyir, qəhrəmanları göstərir.",
@@ -117,8 +117,8 @@
     "cat"
    ],
    [
-    "Gəlincik necədir?",
-    "weasel"
+    "Gəlincik nədir?",
+    "doll"
    ],
    [
     "Nağılda nə oldu?",
@@ -131,26 +131,26 @@
   ],
   "teacher": "sual verir, cavabı birlikdə təkrar edir.",
   "child": "2–4 sözlə cavab verir.",
-  "notes": "Cavablar: 1) Pişik və gəlincik. 2) Balaca, uzunsov, cəld. 3) Kitabdakı mətnə görə. 4) \"Miyav\"."
+  "notes": "Cavablar: 1) Pişik və gəlincik. 2) Oyuncaq, kukla. 3) Kitabdakı mətnə görə. 4) \"Miyav\"."
  },
  "more": {
   "title": "Pişik və gəlincik",
-  "sub": "Oxşar və fərqli.",
+  "sub": "Canlı və oyuncaq.",
   "cols": [
    [
     "cat",
     "Pişik",
-    "Ev heyvanı, \"miyav\" deyir."
+    "Canlıdır: yeyir, miyovlayır."
    ],
    [
-    "weasel",
+    "doll",
     "Gəlincik",
-    "Vəhşi, çox cəld və balaca."
+    "Oyuncaqdır: yemir, danışmır."
    ]
   ],
-  "teacher": "iki şəkli yan-yana qoyur: \"Hansı evdə yaşayır?\"",
+  "teacher": "pişik şəkli ilə gəlinciyi yan-yana qoyur: \"Hansı yemək yeyir?\"",
   "child": "fərqi 2–4 sözlə deyir.",
-  "notes": "Fakt: gəlincik kiçik vəhşi heyvandır, çox cəld qaçır, yuvada yaşayır. Pişik — ev heyvanıdır. Hər ikisinin quyruğu və bığı var."
+  "notes": "Fakt: pişik canlıdır — yeyir, içir, böyüyür, səs çıxarır. Gəlincik oyuncaqdır — onunla oynayırıq, onu qoruyuruq, amma o yemir və böyümür."
  },
  "life": {
   "title": "Kim necə səs çıxarır?",
@@ -262,9 +262,9 @@
     "open_book"
    ],
    [
-    "Pişik — ev, gəlincik — vəhşi",
+    "Pişik — canlı, gəlincik — oyuncaq",
     "cat",
-    "weasel"
+    "doll"
    ],
    [
     "Heyvanların yemini tapdıq",
