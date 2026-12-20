@@ -47,6 +47,7 @@ CAP_MIN_Y, CAP_MAX_Y = 0.68, 0.80
 POSTURE = {               # S: kəsimin kadra nisbəti (zoom = 1/S); head: baş üstünün çıxışdakı hədəf yeri
     "standing": {"S": 0.73, "head": 0.20},
     "seated": {"S": 0.645, "head": 0.16},
+    "original": {"S": 1.0, "head": 0.0},     # yaxınlaşdırma yox: çəkildiyi kimi (yalnız güzgü)
 }
 FONT_DIR = Path(__file__).resolve().parent.parent / ".claude/skills/ig-carousel/fonts"
 FILLERS = {"ee", "eee", "eeee", "ə", "əə", "əəə", "ıı", "ııı", "hmm", "hm", "mm", "mmm", "ah", "eh", "ım"}
@@ -453,7 +454,7 @@ def qa(src: Path, out: Path, meta: dict[str, Any]) -> list[str]:
     if peak is not None and peak > -1.2:
         problems.append(f"pik {peak} dBFS (≤ −1.5 olmalı)")
     fr = meta["frame"]
-    if not 0.10 <= fr["head_out"] <= 0.30:
+    if fr["S"] < 1.0 and not 0.10 <= fr["head_out"] <= 0.30:
         problems.append(f"baş üstü {fr['head_out']:.2f} (0.10–0.30 olmalı)")
     if abs(fr["face_cx_out"] - 0.5) > 0.06:
         problems.append(f"üz mərkəzdən {fr['face_cx_out'] - 0.5:+.2f} sapıb")
