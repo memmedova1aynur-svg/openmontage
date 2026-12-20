@@ -166,6 +166,17 @@ def plan():
                 log('MMS: extended', n, 'cut(s) that ended inside a word')
                 json.dump(keep, open(f'{WD}/keep.json', 'w')); build_audio(keep)
                 words = transcribe(f'{WD}/cut.wav', C.get('text')); al = mms_align(f'{WD}/cut.wav', C['text'])
+            # micro-gaps (<100 ms) between pieces of continuous speech are not pauses: join them, no jump cut
+            mk = []
+            for k in keep:
+                if mk and mk[-1][2] == k[2] and k[0] - mk[-1][1] < C.get('min_cut', 0.10) and \
+                   not any(mk[-1][1] - 0.02 <= d0 and d1 <= k[0] + 0.02 for d0, d1 in C.get('drop', [])):
+                    mk[-1][1] = k[1]
+                else: mk.append(list(k))
+            if len(mk) != len(keep):
+                log('joined', len(keep) - len(mk), 'micro-gap(s)'); keep[:] = mk
+                json.dump(keep, open(f'{WD}/keep.json', 'w')); build_audio(keep)
+                words = transcribe(f'{WD}/cut.wav', C.get('text')); al = mms_align(f'{WD}/cut.wav', C['text'])
             json.dump(al, open(f'{WD}/align.json', 'w'))
     json.dump(words, open(f'{WD}/words.json', 'w'), ensure_ascii=False)
     L = sum(b - a for a, b, _ in keep)
@@ -250,6 +261,7 @@ def heal_inside_words(keep, align):
     for i in range(len(acc) - 1):
         a, b, o = acc[i]; j = o + b - a
         if keep[i][2] != keep[i + 1][2]: continue
+        if any(keep[i][1] - 0.02 <= d0 and d1 <= keep[i + 1][0] + 0.02 for d0, d1 in C.get('drop', [])): continue  # deliberate cut
         if any(ws + 0.02 < j < we - 0.02 for ws, we in spans): merge.add(i)
     if not merge: return 0
     nk = []
@@ -268,6 +280,8 @@ def protect_tails(keep, align):
         hit = [e for e in ends if pe - 0.06 <= e <= pe + 0.02]
         if hit and i + 1 < len(keep):
             nb = b + 0.12
+            for d0, d1 in C.get('drop', []):  # never extend into a deliberately removed range
+                if d0 >= b - 0.02: nb = min(nb, d0)
             if keep[i + 1][2] != keep[i][2] or nb < keep[i + 1][0]:
                 lim = C['segs'][keep[i][2]][1]  # the planner already handled tails past a hand-picked end
                 if keep[i][1] >= lim - 0.005: continue
