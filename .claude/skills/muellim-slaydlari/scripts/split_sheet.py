@@ -10,15 +10,24 @@ names = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'gpt-desetl
 im = Image.open(sheet).convert('RGB'); W, H = im.size
 cols = 4; rows = (len(names) + cols - 1) // cols
 sess = new_session('isnet-general-use')
+from scipy import ndimage
+cut_all = np.array(remove(im, session=sess, post_process_mask=True))
+alpha = cut_all[..., 3] > 20
+lab, k = ndimage.label(ndimage.binary_dilation(alpha, iterations=6))  # yaxın hissələri (ip, konfeti) birləşdir
+cells = {i: [] for i in range(len(names))}
+for j, sl in enumerate(ndimage.find_objects(lab), 1):
+    m = lab[sl] == j
+    if m.sum() < 400: continue
+    ys, xs = np.nonzero(m); cy = (ys.mean() + sl[0].start) / H; cx = (xs.mean() + sl[1].start) / W
+    idx = min(int(cy * rows), rows - 1) * cols + min(int(cx * cols), cols - 1)
+    if idx in cells: cells[idx].append(j)
 for i, n in enumerate(names):
-    r, c = divmod(i, cols)
-    cell = im.crop((c * W // cols, r * H // rows, (c + 1) * W // cols, (r + 1) * H // rows))
-    cut = remove(cell, session=sess, post_process_mask=True)
-    bb = cut.getbbox()
-    if not bb: print('EMPTY', n); continue
-    cut = cut.crop(bb); s = max(cut.size) + 16
-    sq = Image.new('RGBA', (s, s)); sq.paste(cut, ((s - cut.width) // 2, (s - cut.height) // 2))
-    # kənara toxunursa — kəsik ola bilər
-    edge = bb[0] < 2 or bb[1] < 2 or bb[2] > cell.width - 2 or bb[3] > cell.height - 2
+    if not cells[i]: print('EMPTY', n); continue
+    mask = np.isin(lab, cells[i]) & alpha
+    ys, xs = np.nonzero(mask); bb = (xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)
+    rgba = cut_all.copy(); rgba[..., 3] = np.where(mask, rgba[..., 3], 0)
+    obj = Image.fromarray(rgba, 'RGBA').crop(bb); s = max(obj.size) + 16
+    sq = Image.new('RGBA', (s, s)); sq.paste(obj, ((s - obj.width) // 2, (s - obj.height) // 2))
+    edge = bb[0] < 3 or bb[1] < 3 or bb[2] > W - 3 or bb[3] > H - 3
     sq.resize((512, 512), Image.LANCZOS).save(os.path.join(out, n + '.png'))
     print(('EDGE ' if edge else 'ok ') + n)
