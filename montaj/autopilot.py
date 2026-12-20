@@ -341,7 +341,7 @@ def drop_retakes(words: list[dict[str, Any]], n: int = 7) -> tuple[list[dict[str
     return [w for w, k in zip(words, keep) if k], dropped
 
 
-def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False, overlays: list[dict[str, Any]] | None = None) -> dict[str, Any]:
+def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False, sharp: float = 0.0, overlays: list[dict[str, Any]] | None = None) -> dict[str, Any]:
     work = out.parent / (out.stem + "_work")
     work.mkdir(parents=True, exist_ok=True)
     info = probe(src)
@@ -423,6 +423,7 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
     n = len(segs)
     cat = "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[vc][ac]"
     flip = "hflip," if hflip else ""
+    sp = f",unsharp=3:3:{1.0 * sharp:.2f}:3:3:0,unsharp=7:7:{0.5 * sharp:.2f}:7:7:0" if sharp > 0 else ""
     ov_inputs: list[str] = []
     if overlays:
         cards, wins = [], []
@@ -446,9 +447,9 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
             cur = f"o{i}"
         en = "+".join(f"between(t,{o['t0']:.2f},{o['t1']:.2f})" for o in overlays_ranges(overlays))
         chain += f";[{cur}][sp]overlay=60+0:1492:enable='{en}'[vs1]"
-        vf = f"[vc]{flip}crop={cw}:{ch}:{cx}:{cy},scale={W}:{H}:flags=lanczos,fps=30[vs0];{chain};[vs1]ass={ass}:fontsdir={FONT_DIR}[vout]"
+        vf = f"[vc]{flip}crop={cw}:{ch}:{cx}:{cy},scale={W}:{H}:flags=lanczos{sp},fps=30[vs0];{chain};[vs1]ass={ass}:fontsdir={FONT_DIR}[vout]"
     else:
-        vf = f"[vc]{flip}crop={cw}:{ch}:{cx}:{cy},scale={W}:{H}:flags=lanczos,fps=30,ass={ass}:fontsdir={FONT_DIR}[vout]"
+        vf = f"[vc]{flip}crop={cw}:{ch}:{cx}:{cy},scale={W}:{H}:flags=lanczos{sp},fps=30,ass={ass}:fontsdir={FONT_DIR}[vout]"
     if music:
         af = ("[ac]highpass=f=70,aformat=sample_rates=48000:channel_layouts=stereo,asplit[vo][vs];"
               f"amovie={music},aloop=loop=-1:size=2000000000,atrim=0:{total + 1:.2f},"
@@ -532,10 +533,11 @@ def main() -> None:
     ap.add_argument("--fix", help="json: {'yanlış':'düzgün'}")
     ap.add_argument("--no-flip", action="store_true")
     ap.add_argument("--overlays", help="json: ekran qrafikaları (çıxış vaxtı ilə)")
+    ap.add_argument("--sharp", type=float, default=0.0, help="kəskinlik gücü (1.0 = normal, 1.4 = güclü)")
     ap.add_argument("--clean", action="store_true", help="arxa fon xışıltı/uğultu təmizləmə (DeepFilterNet3)")
     a = ap.parse_args()
     fix = json.loads(Path(a.fix).read_text()) if a.fix else {}
-    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean, overlays=json.loads(Path(a.overlays).read_text()) if a.overlays else None)
+    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean, sharp=a.sharp, overlays=json.loads(Path(a.overlays).read_text()) if a.overlays else None)
     probs = qa(Path(a.src), Path(a.out), meta)
     Path(a.out).with_suffix(".report.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     print(json.dumps({"duration": round(meta["duration"], 1), "plan": meta["plan"], "frame": {k: round(v, 3) for k, v in meta["frame"].items()},
