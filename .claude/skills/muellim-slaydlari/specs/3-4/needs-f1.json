@@ -1,0 +1,67 @@
+{
+ "arch_gate": {
+  "desc": "low colorful plastic arch gate for children to crawl under",
+  "used": [
+   "f13"
+  ]
+ },
+ "cone": {
+  "desc": "small orange plastic sports training cone",
+  "used": [
+   "f17",
+   "f32"
+  ]
+ },
+ "gym_bench": {
+  "desc": "long low wooden gymnastics bench for kindergarten",
+  "used": [
+   "f15",
+   "f20",
+   "f21",
+   "f26",
+   "f27"
+  ]
+ },
+ "hoop": {
+  "desc": "colorful plastic gymnastics hoop lying flat on the floor",
+  "used": [
+   "f05",
+   "f10",
+   "f14",
+   "f18",
+   "f21",
+   "f30",
+   "f31"
+  ]
+ },
+ "inclined_board": {
+  "desc": "wooden plank with one end raised on a low stand, inclined board for kids",
+  "used": [
+   "f18",
+   "f25"
+  ]
+ },
+ "jump_rope": {
+  "desc": "children's skipping rope with wooden handles",
+  "used": [
+   "f07",
+   "f11",
+   "f16",
+   "f19",
+   "f24",
+   "f35"
+  ]
+ },
+ "sandbag": {
+  "desc": "small colorful fabric sandbag for throwing",
+  "used": [
+   "f24"
+  ]
+ },
+ "sparrow": {
+  "desc": "small brown house sparrow bird",
+  "used": [
+   "f05"
+  ]
+ }
+}

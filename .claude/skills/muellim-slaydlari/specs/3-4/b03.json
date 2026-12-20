@@ -1,0 +1,300 @@
+{
+ "n": 3,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Bağçamız\" (Mövlud Əlibəyli)",
+ "slug": "b03-bagcamiz-3-4-yas",
+ "cover": {
+  "line1": "\"Bağçamız\"",
+  "line2": "",
+  "size": 48,
+  "sub": "Mövlud Əlibəyli · Kuçu Ağca bağçaya gəldi!",
+  "icons": [
+   "school",
+   "dog",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "teddy_bear",
+   "toy_cube",
+   "playground_slide"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dog",
+   "open_book",
+   "teddy_bear",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kuçu Ağca bağçada"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Bağçada nə var?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Oyuncaqlar yerinə",
+    "Bağça günü",
+    "Oyun: \"Oyuncaqlar oyandı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun bağça haqqında olduğunu deyir; bağçada nələr etdiyimizi (oynayırıq, yeyirik, yatırıq) 2–4 sözlə danışır; oyuncaqları adlandırır, yerinə yığır.",
+  "materials": "Mövlud Əlibəylinin \"Bağçamız\" şeiri olan kitab, oyuncaq küçük, qrupdakı oyuncaqlar (ayıcıq, kub, top, maşın), səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: bağça, tərbiyəçi, qrup. Tərbiyəvi məqsəd: bağçanı və oyuncaqları sevmək, qorumaq."
+ },
+ "motivation": {
+  "title": "Kuçu Ağca bağçaya gəldi!",
+  "sub": "O, bağçanı tanımır.",
+  "scene": [
+   "dog",
+   "school",
+   "sparkles"
+  ],
+  "bubble": "Hav-hav, bu haradır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Kuçu Ağca!\""
+   ],
+   [
+    "Kuçu soruşur",
+    "\"Bura nə yerdir?\""
+   ],
+   [
+    "Cavab veririk",
+    "\"Bura — bizim bağçamız!\""
+   ]
+  ],
+  "teacher": "oyuncaq küçüyü göstərir, onun adından danışır.",
+  "child": "küçüyə \"Bu — bağçamızdır\" deyir.",
+  "notes": "Müəllim: \"Kuçu Ağca bağçamızı görmək istəyir. Gəlin, ona şair Mövlud Əlibəylinin \"Bağçamız\" şeirini oxuyaq.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Bağçamız\"",
+  "sub": "Mövlud Əlibəyli. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "school",
+    "Bağça"
+   ],
+   [
+    "busts_in_silhouette",
+    "Dostlar"
+   ],
+   [
+    "teacher",
+    "Tərbiyəçi"
+   ]
+  ],
+  "facts": [
+   "Şeir bizim bağça haqqındadır",
+   "Bağçada dostlarla oynayırıq"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, qrupu göstərir.",
+  "child": "dinləyir, qrupda əşyaları göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə adı çəkilən əşya və hərəkətləri qrupda real göstərin. Müəllim: \"Şeirdə bağçada nə var? Gəlin, bizim qrupda da tapaq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "school"
+   ],
+   [
+    "Bağçada nə edirik?",
+    "teddy_bear"
+   ],
+   [
+    "Sənin dostun kimdir?",
+    "busts_in_silhouette"
+   ],
+   [
+    "Bağçanı sevirsən?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Bağça haqqında. 2) Oynayırıq, yeyirik, yatırıq. 3) Dostunun adını deyir. 4) \"Bəli, sevirəm!\""
+ },
+ "more": {
+  "title": "Bağçada günümüz",
+  "sub": "Səhərdən axşama.",
+  "cols": [
+   [
+    "bowl_with_spoon",
+    "Yeyirik",
+    "Səhər yeməyi."
+   ],
+   [
+    "teddy_bear",
+    "Oynayırıq",
+    "Dostlarla birlikdə."
+   ],
+   [
+    "bed",
+    "Yatırıq",
+    "Günorta yuxusu."
+   ]
+  ],
+  "teacher": "şəkilləri sıra ilə göstərir: \"Əvvəl yeyirik, sonra...\"",
+  "child": "hərəkətlə göstərir: yeyir, oynayır, \"yatır\".",
+  "notes": "Söz + jest: yeyirik — qaşıq hərəkəti; oynayırıq — əl çalırıq; yatırıq — ovuclar yanağın altında."
+ },
+ "life": {
+  "title": "Mənim oyuncaqlarım",
+  "sub": "Qrupda hansı oyuncaqlar var?",
+  "items": [
+   [
+    "teddy_bear",
+    "Ayıcıq"
+   ],
+   [
+    "toy_cube",
+    "Kub"
+   ],
+   [
+    "beach_ball",
+    "Top"
+   ],
+   [
+    "automobile",
+    "Maşın"
+   ]
+  ],
+  "teacher": "oyuncaqları göstərir: \"Bu nədir? Necədir?\"",
+  "child": "adlandırır: \"Bu — top. Top dəyirmidir.\"",
+  "notes": "Həftənin teması: \"Bağçamız\", \"Mənim oyuncaqlarım\". Hər uşaq sevdiyi oyuncağı göstərib adını desin."
+ },
+ "task1": {
+  "title": "Oyuncaqlar yerinə",
+  "sub": "Səliqəli qrup — gözəl bağça.",
+  "corner": "dog",
+  "cards": [
+   [
+    "teddy_bear",
+    "Ayıcıq",
+    "Rəfə qoy."
+   ],
+   [
+    "toy_cube",
+    "Kublar",
+    "Qutuya yığ."
+   ],
+   [
+    "basket",
+    "Toplar",
+    "Səbətə qoy."
+   ]
+  ],
+  "teacher": "oyuncaqları xalçaya səpir, yerlərini göstərir.",
+  "child": "oyuncağı götürür, yerinə qoyur, adını deyir.",
+  "notes": "Müəllim: \"Kuçu Ağca qarışıqlığı sevmir. Gəlin, oyuncaqları yerinə qoyaq!\" Kiçik oyuncaqları ağıza almırıq."
+ },
+ "task2": {
+  "title": "Bağçada kim nə edir?",
+  "sub": "Bağçada işləyənlər.",
+  "cards": [
+   [
+    "teacher",
+    "Tərbiyəçi",
+    "Oyun oynadır."
+   ],
+   [
+    "cook",
+    "Aşpaz",
+    "Yemək bişirir."
+   ],
+   [
+    "nanny",
+    "Dayə",
+    "Səliqə yaradır."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu kimdir? Nə edir?\"",
+  "child": "adlandırır: \"Aşpaz yemək bişirir.\"",
+  "notes": "Uşaqlara bağça işçilərinin adlarını xatırladın. Tərbiyəvi an: böyüklərə \"Sağ olun!\" deyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Oyuncaqlar oyandı\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "toy_cube",
+   "dog",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — oyuncaqlar",
+  "steps": [
+   [
+    "\"Oyuncaqlar yatır\"",
+    "Çömbəlib gözləri yumuruq."
+   ],
+   [
+    "\"Oyuncaqlar oyandı!\"",
+    "Qalxıb ayıcıq kimi gəzirik."
+   ],
+   [
+    "\"Kuçu gəlir!\"",
+    "Yerimizdə donuruq."
+   ]
+  ],
+  "rule": "qaçmırıq, yıxılmamaq üçün yavaş gəzirik.",
+  "teacher": "siqnal verir, oyuncağın adını deyir.",
+  "child": "oyuncaq kimi hərəkət edir, siqnalda donur.",
+  "notes": "Hər dəfə başqa oyuncaq seçin: ayıcıq, top (yerində hoppanır), maşın (\"bi-bi\"). 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Bağçamız\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Bağçada oynayır, yeyir, yatırıq",
+    "school"
+   ],
+   [
+    "Oyuncaqları yerinə qoyduq",
+    "teddy_bear",
+    "basket"
+   ],
+   [
+    "Bağçamızı sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Bağçada nə xoşuna gəlir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, sevdiyini deyir.",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Bağçada nə edirik?\" Valideynlərə: şeiri evdə oxusunlar, uşaqdan bağça gününü soruşsunlar."
+ },
+ "final": {
+  "line1": "Bağçamız",
+  "line2": "gözəldir!",
+  "chant": "\"Bağçam, bağçam, gözəl bağçam — dostlarımla şən bağçam!\"",
+  "hero": "dog",
+  "row": [
+   "school",
+   "teddy_bear",
+   "clapping_hands"
+  ],
+  "notes": "Kuçu Ağca deyir: \"Hav-hav! Sizin bağçanız çox gözəldir. Mən də yenə gələcəyəm!\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 25,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Kuzənin milli naxışlarla bəzədilməsi\" (rəsm)",
+ "slug": "t25-kuzenin-milli-naxislarla-bezedilmesi-resm-3-4-yas",
+ "cover": {
+  "line1": "Küzəni",
+  "line2": "bəzəyək",
+  "size": 46,
+  "sub": "Nənə Zərif küzəsini naxışla bəzəmək istəyir!",
+  "icons": [
+   "old_woman",
+   "kuze_jug",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "yellow_circle",
+   "blue_circle",
+   "paintbrush"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "old_woman",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Nənənin küzəsi"
+   ],
+   [
+    "Naxış nədir?",
+    "Necə bəzəyirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Nöqtə-dairə",
+    "Küzəni bəzə",
+    "Oyun: \"Küzəni ötür\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Azərbaycan küzəsi ilə tanış olur; küzə konturunu sadə naxış elementləri (nöqtə, dairə, düz və dalğalı xətt) ilə bəzəyir; naxışı zolaq boyu təkrarlayır (nöqtə-dairə-nöqtə); \"naxış\", \"bəzək\" sözlərini işlədir.",
+  "materials": "küzə konturu çəkilmiş vərəqlər, flomasterlər və ya guaş, nazik fırçalar, pambıq çubuqlar (nöqtə üçün), su qabı, salfet; real və ya şəkildə küzə, naxışlı xalça/parça nümunəsi, nənə gəlinciyi.",
+  "notes": "Həftənin mövzusu: «Geyimlər / Necə geyinim». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Pambıq çubuqla nöqtə vurmaq 3–4 yaş üçün asan və effektlidir. Naxışı küzənin üzərində əvvəlcədən çəkilmiş zolaqlara vururuq. Həftənin mövzusu \"Geyimlər\" — milli geyimdə də naxış olduğunu göstərin. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Nənənin küzəsi",
+  "sub": "Küzə ağ qalıb!",
+  "scene": [
+   "old_woman",
+   "kuze_jug",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalarım! Mən Nənə Zərifəm. Bu küzədə su saxlayıram. Amma o, ağdır, bəzəyi yoxdur! Naxışla bəzəyərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Nənəyə hörmətlə salam."
+   ],
+   [
+    "Küzəyə baxırıq",
+    "Forması, ağzı, qulpu."
+   ],
+   [
+    "Naxışlar",
+    "Xalçaya baxırıq."
+   ]
+  ],
+  "teacher": "küzəni və naxışlı parçanı göstərir.",
+  "child": "küzəyə toxunur, naxışlara baxır.",
+  "notes": "Müəllim: \"Küzə qədim Azərbaycan qabıdır. Ustalar onu gildən düzəldib naxışla bəzəyirdi.\""
+ },
+ "concept": {
+  "title": "Naxış nədir?",
+  "sub": "Təkrarlanan bəzək.",
+  "visual": [
+   [
+    "kuze_jug",
+    "Küzə"
+   ],
+   [
+    "red_circle",
+    "Dairə"
+   ],
+   [
+    "curly_loop",
+    "Dalğalı xətt"
+   ],
+   [
+    "sparkles",
+    "Nöqtələr"
+   ]
+  ],
+  "facts": [
+   "Naxış təkrarlanır",
+   "Naxış küzəni bəzəyir"
+  ],
+  "teacher": "naxış elementlərini lövhədə göstərir.",
+  "child": "barmaqla havada dalğa və dairə çəkir.",
+  "notes": "Əsas sözlər: KÜZƏ, NAXIŞ, BƏZƏK, NÖQTƏ, DALĞA. Küzənin hissələri: ağız, boğaz, qulp, gövdə.",
+  "corner": "kuze_jug"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "kuze_jug"
+   ],
+   [
+    "Küzədə nə saxlayırıq?",
+    "droplet"
+   ],
+   [
+    "Naxışda nə var?",
+    "red_circle"
+   ],
+   [
+    "Küzə kimindir?",
+    "old_woman"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Küzə. 2) Su. 3) Dairə, nöqtə, xətt. 4) Nənə Zərifin."
+ },
+ "more": {
+  "title": "Necə bəzəyirik?",
+  "sub": "Zolaq-zolaq.",
+  "cols": [
+   [
+    "curly_loop",
+    "1. Dalğa",
+    "Yuxarı zolaqda."
+   ],
+   [
+    "red_circle",
+    "2. Dairələr",
+    "Ortada, yan-yana."
+   ],
+   [
+    "sparkles",
+    "3. Nöqtələr",
+    "Çubuqla bas."
+   ]
+  ],
+  "teacher": "naxışı addım-addım vurur.",
+  "child": "pambıq çubuqla havada \"nöqtə\" vurur.",
+  "notes": "Naxışı soldan sağa vururuq — zolaq bitənə qədər."
+ },
+ "life": {
+  "title": "Naxış harada var?",
+  "sub": "Milli bəzəklər.",
+  "items": [
+   [
+    "rug",
+    "Xalça"
+   ],
+   [
+    "kuze_jug",
+    "Küzə"
+   ],
+   [
+    "scarf",
+    "Kəlağayı"
+   ],
+   [
+    "womans_hat",
+    "Papaq"
+   ]
+  ],
+  "teacher": "əşyaları göstərir: \"Xalçada da naxış var.\"",
+  "child": "naxışı tanıyır, göstərir.",
+  "notes": "Qrupdakı xalçanı birlikdə araşdırın: təkrarlanan naxışı tapın."
+ },
+ "task1": {
+  "title": "Nöqtə-dairə",
+  "sub": "Naxış məşqi.",
+  "corner": "curly_loop",
+  "cards": [
+   [
+    "sparkles",
+    "Nöqtə",
+    "Çubuqla bas."
+   ],
+   [
+    "red_circle",
+    "Dairə",
+    "Fırlat."
+   ],
+   [
+    "curly_loop",
+    "Təkrar",
+    "Nöqtə, dairə, nöqtə."
+   ]
+  ],
+  "teacher": "qaralama vərəqdə ardıcıllığı göstərir.",
+  "child": "naxış zolağını təkrarlayır.",
+  "notes": "Ardıcıllığı səslə deyirik: \"Nöqtə — dairə — nöqtə!\""
+ },
+ "task2": {
+  "title": "Küzəni bəzə",
+  "sub": "Nənəyə hədiyyə.",
+  "cards": [
+   [
+    "kuze_jug",
+    "Küzə",
+    "Zolaqları tap."
+   ],
+   [
+    "paintbrush",
+    "Naxış vur",
+    "Rəng seç."
+   ],
+   [
+    "old_woman",
+    "Nənəyə ver",
+    "Bəzəkli küzə!"
+   ]
+  ],
+  "teacher": "vərəqləri paylayır, kömək edir.",
+  "child": "küzəni naxışlarla bəzəyir, rəngləri deyir.",
+  "notes": "Hər küzə fərqli olsun — uşaq rəngləri özü seçir."
+ },
+ "game": {
+  "title": "Oyun: \"Küzəni ötür\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "old_woman",
+   "kuze_jug",
+   "musical_notes",
+   "sparkles"
+  ],
+  "caption": "Dairədə oturub plastik küzə ötürürük",
+  "steps": [
+   [
+    "\"Musiqi çalır\"",
+    "Küzəni yanımızdakına veririk."
+   ],
+   [
+    "\"Musiqi dayandı!\"",
+    "Küzə kimdədirsə — ayağa qalxır."
+   ],
+   [
+    "\"Naxış de!\"",
+    "Bir naxış adı deyir."
+   ]
+  ],
+  "rule": "küzəni ehtiyatla, iki əllə ötürürük.",
+  "teacher": "musiqini açıb-bağlayır.",
+  "child": "küzəni ötürür, naxış adı deyir.",
+  "notes": "Plastik və ya qırılmayan qab istifadə edin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Küzə qədim qabdır",
+    "kuze_jug"
+   ],
+   [
+    "Naxış təkrarlanır",
+    "curly_loop"
+   ],
+   [
+    "Nöqtə, dairə, dalğa",
+    "sparkles",
+    "red_circle"
+   ],
+   [
+    "Nənə sevindi",
+    "old_woman"
+   ]
+  ],
+  "question": "Sənin küzəndə hansı naxış var?",
+  "teacher": "küzələri \"Nənənin rəfi\" sərgisinə düzür.",
+  "child": "küzəsini göstərir, naxışı deyir.",
+  "notes": "Valideynlərə: evdə naxışlı əşya tapıb uşaqla baxsınlar."
+ },
+ "final": {
+  "line1": "Nöqtə, dairə —",
+  "line2": "küzə bəzəndi!",
+  "chant": "\"Küzə, küzə, naxışlı küzə — nənəmə hədiyyə, gözəl-gözəl!\"",
+  "hero": "kuze_jug",
+  "row": [
+   "old_woman",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Nənə Zərif: \"Sağ olun, balalarım! Belə küzə heç görməmişdim!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 13,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Keçilər\" (yanıltmac)",
+ "slug": "b13-keciler-yaniltmac-3-4-yas",
+ "cover": {
+  "line1": "\"Keçilər\"",
+  "line2": "yanıltmac",
+  "size": 44,
+  "sub": "Çəpiş Mələş dilimizi \"oynadır\"!",
+  "icons": [
+   "goat",
+   "goat_kids",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "mouth",
+   "tongue",
+   "socks",
+   "scarf"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "goat",
+   "mouth",
+   "socks",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çəpiş Mələş gəldi"
+   ],
+   [
+    "Yanıltmacı dinləyirik",
+    "Yanıltmac nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yavaş — tez",
+    "Keçidən nə alırıq?",
+    "Oyun: \"Keçilər körpüdə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yanıltmacı dinləyir və müəllimin ardınca yavaş, aydın təkrar edir; \"k\" və \"ç\" səslərini düzgün tələffüz edir; keçinin insana verdiyi faydaları (süd, yun) deyir; yundan isti geyim toxunduğunu bilir.",
+  "materials": "\"Keçilər\" yanıltmacı olan kitab, oyuncaq keçi və çəpiş, yun yumağı, yun corab və şərf, güzgü.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Kitabdakı \"Keçilər\" yanıltmacını oxuyun. Aşağıdakı qısa yanıltmaclar əlavə məşq üçündür. Əvvəl çox yavaş, hecalarla deyin, sonra bir az sürətli. Uşağı tələsdirmirik. Həftənin teması: \"Geyimlər\", \"Necə geyinim\"."
+ },
+ "motivation": {
+  "title": "Çəpiş Mələş gəldi!",
+  "sub": "Onun dili dolaşır.",
+  "scene": [
+   "goat_kids",
+   "goat",
+   "sparkles"
+  ],
+  "bubble": "Mə-ə! Dilim dolaşdı!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Mələş!\""
+   ],
+   [
+    "Çəpiş deyə bilmir",
+    "\"Ke... çe... keçi!\""
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, birlikdə deyək!\""
+   ]
+  ],
+  "teacher": "çəpişi göstərir, onun adından dolaşıq danışır.",
+  "child": "güləndən sonra sözü aydın deyir: \"Keçi!\"",
+  "notes": "Müəllim: \"Mələşin dili dolaşır. Dilimizi oynatmaq üçün yanıltmac var. Gəlin, keçilər haqqında yanıltmac öyrənək!\""
+ },
+ "concept": {
+  "title": "Yanıltmac nədir?",
+  "sub": "Dilimiz üçün məşq.",
+  "visual": [
+   [
+    "mouth",
+    "Ağzımız"
+   ],
+   [
+    "tongue",
+    "Dilimiz"
+   ],
+   [
+    "goat",
+    "Keçi"
+   ],
+   [
+    "speech_balloon",
+    "Aydın deyirik"
+   ]
+  ],
+  "facts": [
+   "Yanıltmac — dili dolaşdıran sözlərdir",
+   "Əvvəl yavaş, sonra tez deyirik"
+  ],
+  "teacher": "yanıltmacı kitabdan aydın, yavaş oxuyur.",
+  "child": "dinləyir, \"k\" səsini təkrar edir.",
+  "notes": "Əlavə yanıltmaclar (xalq üslubunda): \"Kiçik keçi körpüdən keçdi.\" \"Çəpiş çəpərə çıxdı.\" Hər birini 2–3 dəfə yavaş təkrar edin. Güzgüyə baxıb dodaq və dilə diqqət edin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yanıltmac kim haqqındadır?",
+    "goat"
+   ],
+   [
+    "Keçinin balası kimdir?",
+    "goat_kids"
+   ],
+   [
+    "Keçi necə səs çıxarır?",
+    "speech_balloon"
+   ],
+   [
+    "Yanıltmacı necə deyirik?",
+    "hourglass_not_done"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Keçilər haqqında. 2) Çəpiş. 3) \"Mə-ə!\" 4) Əvvəl yavaş, sonra tez. Hər cavabdan sonra yanıltmacı bir dəfə birlikdə deyin."
+ },
+ "more": {
+  "title": "Dil gimnastikası",
+  "sub": "Səslər üçün isinmə.",
+  "cols": [
+   [
+    "tongue",
+    "Dil yuxarı",
+    "Dişlərə toxun."
+   ],
+   [
+    "mouth",
+    "\"K-k-k\"",
+    "Keçi addımlayır."
+   ],
+   [
+    "face_with_open_mouth",
+    "\"Ç-ç-ç\"",
+    "Çəpiş qaçır."
+   ]
+  ],
+  "teacher": "hər hərəkəti güzgü qarşısında göstərir.",
+  "child": "hərəkəti təkrar edir, səsi deyir.",
+  "notes": "Dil gimnastikası 1–2 dəqiqə. Uşaqlar səsi qışqırmadan, aydın desin. Səsi alınmayan uşağı düzəltmirik, tərifləyib birlikdə təkrar edirik."
+ },
+ "life": {
+  "title": "Keçidən nə alırıq?",
+  "sub": "Keçi faydalı heyvandır.",
+  "items": [
+   [
+    "glass_of_milk",
+    "Süd"
+   ],
+   [
+    "cheese_wedge",
+    "Pendir"
+   ],
+   [
+    "yarn",
+    "Yun"
+   ],
+   [
+    "socks",
+    "Yun corab"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Keçi bizə nə verir?\"",
+  "child": "adlandırır: \"Keçi süd verir.\"",
+  "notes": "Keçinin yunundan ip əyirib corab, şərf toxuyurlar. Qışda yun corab ayağımızı isti saxlayır. Bu, həftənin \"Geyimlər\" teması ilə bağlıdır."
+ },
+ "task1": {
+  "title": "Yavaş — tez",
+  "sub": "Yanıltmacı oynayaq.",
+  "corner": "goat_kids",
+  "cards": [
+   [
+    "snail",
+    "Yavaş",
+    "İlbiz kimi."
+   ],
+   [
+    "goat",
+    "Orta",
+    "Keçi kimi."
+   ],
+   [
+    "rabbit",
+    "Tez",
+    "Dovşan kimi!"
+   ]
+  ],
+  "teacher": "şəkli göstərir, yanıltmacı həmin sürətlə deyir.",
+  "child": "yanıltmacı göstərilən sürətlə təkrar edir.",
+  "notes": "Tez deyəndə dolaşmaq gülməlidir — birlikdə gülürük, yenidən yavaş deyirik. Hər uşaq bir dəfə təklikdə də desin (istəsə)."
+ },
+ "task2": {
+  "title": "Yundan nə toxunur?",
+  "sub": "Qış geyimləri.",
+  "cards": [
+   [
+    "socks",
+    "Corab",
+    "Ayağa."
+   ],
+   [
+    "scarf",
+    "Şərf",
+    "Boyuna."
+   ],
+   [
+    "gloves",
+    "Əlcək",
+    "Əllərə."
+   ]
+  ],
+  "teacher": "yun geyimləri göstərir, uşaqlara toxunmağa verir.",
+  "child": "toxunur, \"yumşaq\", \"isti\" deyir, adını deyir.",
+  "notes": "Uşaqlar geyimi bədənin hansı hissəsinə geyindiyimizi göstərsin. Şərfi boyuna çox bərk bağlamırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Keçilər körpüdə\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "goat",
+   "goat_kids",
+   "bridge_at_night",
+   "leafy_green"
+  ],
+  "caption": "Yerdə lent — körpü, uşaqlar — keçilər",
+  "steps": [
+   [
+    "\"Keçilər, körpüyə!\"",
+    "Lentin üstü ilə yavaş gedirik."
+   ],
+   [
+    "Yanıltmacı deyirik",
+    "Hər addımda bir söz."
+   ],
+   [
+    "\"Çəmənə çatdıq!\"",
+    "\"Mə-ə!\" deyib ot \"yeyirik\"."
+   ]
+  ],
+  "rule": "körpüdə itələşmirik, növbə ilə gedirik.",
+  "teacher": "körpünü göstərir, yanıltmacı başlayır.",
+  "child": "lentin üstü ilə gedir, sözləri addımla deyir.",
+  "notes": "3 dəfə təkrar edin. Sözləri addımla demək ritm hissini inkişaf etdirir. Yıxılmamaq üçün tələsmirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Keçilər haqqında yanıltmac öyrəndik",
+    "goat"
+   ],
+   [
+    "\"K\" və \"ç\" səslərini dedik",
+    "mouth"
+   ],
+   [
+    "Keçi süd və yun verir",
+    "glass_of_milk",
+    "yarn"
+   ],
+   [
+    "Yundan isti geyim toxunur",
+    "socks",
+    "scarf"
+   ]
+  ],
+  "question": "Yanıltmacı birlikdə deyək?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "yanıltmacı yavaş təkrar edir.",
+  "notes": "Refleksiya: \"Yanıltmac nə üçündür? Keçi bizə nə verir?\" Valideynlərə: yanıltmacı evdə oyun kimi təkrar etsinlər — əvvəl yavaş, sonra tez."
+ },
+ "final": {
+  "line1": "Dilim",
+  "line2": "dolaşmadı!",
+  "chant": "\"Kiçik keçi körpüdən keçdi — mə-ə-ə!\"",
+  "hero": "goat_kids",
+  "row": [
+   "goat",
+   "socks",
+   "clapping_hands"
+  ],
+  "notes": "Çəpiş Mələş deyir: \"Mə-ə! İndi mənim də dilim dolaşmır!\""
+ }
+}

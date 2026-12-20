@@ -1,0 +1,296 @@
+{
+ "n": 33,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Mən kiməm?\" şeiri (Teymur Elçin)",
+ "slug": "b33-men-kimem-3-4-yas",
+ "cover": {
+  "line1": "\"Mən",
+  "line2": "kiməm?\"",
+  "size": 48,
+  "sub": "Teymur Elçin · Robot Usta peşələri soruşur!",
+  "icons": [
+   "robot",
+   "construction_worker",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "brick",
+   "thread",
+   "stethoscope"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "robot",
+   "open_book",
+   "construction_worker",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Robot Ustanın sualı"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Peşələr",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kimə nə lazımdır?",
+    "Böyüyəndə mən...",
+    "Oyun: \"Peşəni göstər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir; peşələri (bənna, dərzi, aşpaz, həkim) adlandırır, onların nə etdiyini deyir; peşəni alətinə görə tanıyır; \"Böyüyəndə mən ... olacağam\" cümləsini qurur.",
+  "materials": "Teymur Elçinin \"Mən kiməm?\" şeiri olan kitab, oyuncaq robot, peşə şəkilləri (bənna, dərzi, aşpaz, həkim), alət şəkilləri və ya oyuncaqları (kərpic, sap-iynə şəkli, qazan, stetoskop).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: peşə, bənna, dərzi, usta. Təhlükəsizlik: real iynə, qayçı gətirmirik — yalnız şəkil və oyuncaq. Həftənin teması: \"Peşələr\", \"Bənna, dərzi\"."
+ },
+ "motivation": {
+  "title": "Robot Ustanın sualı",
+  "sub": "O, iş axtarır.",
+  "scene": [
+   "robot",
+   "toolbox",
+   "sparkles"
+  ],
+  "bubble": "Mən kim olum?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Robot Usta!\""
+   ],
+   [
+    "Robot soruşur",
+    "\"Mən kim ola bilərəm?\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, şeirdən öyrənək!\""
+   ]
+  ],
+  "teacher": "robotu göstərir, \"robot səsi\" ilə danışır.",
+  "child": "robotu salamlayır, bir peşə adı deyir.",
+  "notes": "Müəllim: \"Robot Usta bilmək istəyir: insanlar hansı işləri görür? Gəlin, şair Teymur Elçinin \"Mən kiməm?\" şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Mən kiməm?\"",
+  "sub": "Teymur Elçin. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "construction_worker",
+    "Bənna"
+   ],
+   [
+    "thread",
+    "Dərzi"
+   ],
+   [
+    "cook",
+    "Aşpaz"
+   ]
+  ],
+  "facts": [
+   "Şeirdə peşə tapmaca kimi təsvir olunur",
+   "Hər peşə insanlara lazımdır"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, sonda soruşur: \"Kimdir?\"",
+  "child": "dinləyir, peşə şəklini göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə hansı peşədən danışıldığını kitaba görə uşaqlarla birlikdə tapın və şəkildə göstərin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "open_book"
+   ],
+   [
+    "Evi kim tikir?",
+    "construction_worker"
+   ],
+   [
+    "Paltarı kim tikir?",
+    "thread"
+   ],
+   [
+    "Yeməyi kim bişirir?",
+    "cook"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Peşə haqqında (kitaba görə). 2) Bənna. 3) Dərzi. 4) Aşpaz."
+ },
+ "more": {
+  "title": "Bənna və dərzi",
+  "sub": "Nə edirlər?",
+  "cols": [
+   [
+    "construction_worker",
+    "Bənna",
+    "Kərpicdən ev tikir."
+   ],
+   [
+    "thread",
+    "Dərzi",
+    "Parçadan paltar tikir."
+   ]
+  ],
+  "teacher": "iki şəkli göstərir: \"Bənna nə tikir? Dərzi nə tikir?\"",
+  "child": "cavab verir: \"Bənna ev tikir.\"",
+  "notes": "Maraqlı fakt: hər ikisi \"tikir\" — biri evi, biri paltarı. Söz + jest: kərpic qoymaq — ovuclar üst-üstə; tikmək — barmaqlarla \"iynə\" hərəkəti."
+ },
+ "life": {
+  "title": "Başqa peşələr",
+  "sub": "Onlar da lazımdır.",
+  "items": [
+   [
+    "health_worker",
+    "Həkim"
+   ],
+   [
+    "cook",
+    "Aşpaz"
+   ],
+   [
+    "firefighter",
+    "Yanğınsöndürən"
+   ],
+   [
+    "woman_teacher",
+    "Müəllim"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu kimdir? Nə edir?\"",
+  "child": "adlandırır: \"Həkim müalicə edir.\"",
+  "notes": "Uşaqlardan soruşun: \"Sənin anan, atan nə işləyir?\" Hər peşəyə hörmət edirik."
+ },
+ "task1": {
+  "title": "Kimə nə lazımdır?",
+  "sub": "Aləti ustaya ver.",
+  "corner": "robot",
+  "cards": [
+   [
+    "brick",
+    "Kərpic",
+    "Bənnaya."
+   ],
+   [
+    "thread",
+    "Sap",
+    "Dərziyə."
+   ],
+   [
+    "stethoscope",
+    "Stetoskop",
+    "Həkimə."
+   ]
+  ],
+  "teacher": "peşə şəkillərini qoyur, alətləri paylayır.",
+  "child": "aləti uyğun peşəyə qoyur, cümlə qurur.",
+  "notes": "Uşaq desin: \"Kərpic bənnaya lazımdır.\" Səhv edərsə, soruşun: \"Həkim kərpiclə nə edər?\""
+ },
+ "task2": {
+  "title": "Böyüyəndə mən...",
+  "sub": "Arzumuzu deyirik.",
+  "cards": [
+   [
+    "construction_worker",
+    "Bənna",
+    "Ev tikəcəyəm."
+   ],
+   [
+    "health_worker",
+    "Həkim",
+    "Müalicə edəcəyəm."
+   ],
+   [
+    "cook",
+    "Aşpaz",
+    "Yemək bişirəcəyəm."
+   ]
+  ],
+  "teacher": "nümunə verir: \"Böyüyəndə mən müəllim olacağam.\"",
+  "child": "cümləni tamamlayır: \"Böyüyəndə mən ... olacağam.\"",
+  "notes": "Hər uşaq öz arzusunu desin. Seçdiyi peşəni hərəkətlə də göstərə bilər."
+ },
+ "game": {
+  "title": "Oyun: \"Peşəni göstər\"",
+  "sub": "Pantomima · 3–4 dəqiqə",
+  "scene": [
+   "robot",
+   "construction_worker",
+   "cook",
+   "health_worker"
+  ],
+  "caption": "Bir uşaq göstərir, qalanları tapır",
+  "steps": [
+   [
+    "Uşaq kart seçir",
+    "Adını demir!"
+   ],
+   [
+    "Hərəkətlə göstərir",
+    "\"Kərpic qoyur\", \"qarışdırır\"."
+   ],
+   [
+    "Qalanlar tapır",
+    "\"Sən — bənnasan!\""
+   ]
+  ],
+  "rule": "növbə ilə göstəririk, qışqırmırıq.",
+  "teacher": "kartları gizli verir, kömək edir.",
+  "child": "peşəni hərəkətlə göstərir və ya tapır.",
+  "notes": "3–4 uşaq göstərsin. Çətinlik çəkənə müəllim pıçıltı ilə hərəkət təklif edir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Mən kiməm?\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Bənna ev, dərzi paltar tikir",
+    "construction_worker",
+    "thread"
+   ],
+   [
+    "Peşəni alətindən tanıdıq",
+    "brick",
+    "stethoscope"
+   ],
+   [
+    "Böyüyəndə kim olacağımızı dedik",
+    "star"
+   ]
+  ],
+  "question": "Böyüyəndə kim olacaqsan?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "arzusunu deyir.",
+  "notes": "Refleksiya: \"Bənna nə edir? Dərzi nə edir?\" Valideynlərə: uşağa öz peşələrini danışsınlar, iş yerinin şəklini göstərsinlər."
+ },
+ "final": {
+  "line1": "Hər peşə",
+  "line2": "gözəldir!",
+  "chant": "\"Bənna, dərzi, aşpaz, həkim — hər iş lazım, hər iş gözəl!\"",
+  "hero": "robot",
+  "row": [
+   "construction_worker",
+   "thread",
+   "clapping_hands"
+  ],
+  "notes": "Robot Usta deyir: \"İndi bilirəm! Mən də usta olacağam — sizə oyuncaq düzəldəcəyəm!\""
+ }
+}

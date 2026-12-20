@@ -1,0 +1,300 @@
+{
+ "n": 3,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Pəncə üstə yeriş",
+ "slug": "f03-pence-uste-yeris-3-4-yas",
+ "cover": {
+  "line1": "Pəncə üstə",
+  "line2": "yeriş",
+  "size": 44,
+  "sub": "Pişik Mırmır kimi səssiz gedirik!",
+  "icons": [
+   "cat",
+   "baby",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cat",
+   "house",
+   "red_heart",
+   "footprints"
+  ],
+  "deco": "zzz"
+ },
+ "plan": {
+  "icons": [
+   "cat",
+   "light_bulb",
+   "person_walking",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Körpə yatır"
+   ],
+   [
+    "İsinmə: \"Ailəmiz\"",
+    "Pəncə üstə yeriş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Körpəni oyatma",
+    "Ata kimi hündür ol",
+    "Oyun: \"Səssiz pişiklər\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dabanlarını qaldırıb pəncə üstə kiçik addımlarla, səssiz yeriyir, bədənini düz saxlayır; ailə üzvlərini adlandırır.",
+  "materials": "oyuncaq pişik, yataqda gəlincik-körpə, iki lent (cığır 3–4 m), yuxarıda asılmış kağız ulduzlar, sakit musiqi.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Uşaqlar sürüşməyən idman ayaqqabısında olsun; corabla yerimirik."
+ },
+ "motivation": {
+  "title": "Şşş... körpə yatır!",
+  "sub": "Mırmır balaca bacısını oyatmaq istəmir.",
+  "scene": [
+   "cat",
+   "baby",
+   "zzz"
+  ],
+  "bubble": "Miyav... yavaş gedək, bacım yatıb!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pıçıltı ilə: \"Salam, Mırmır!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Bacım oyanmasın, səssiz gedək.\""
+   ],
+   [
+    "İsinirik",
+    "\"Ailəmiz\": ata — hündür, nənə — yavaş."
+   ]
+  ],
+  "teacher": "pişiyi göstərir, pıçıltı ilə danışır, isinməni göstərir.",
+  "child": "pıçıltı ilə salam verir, isinir.",
+  "notes": "İsinmə \"Ailəmiz\": ata kimi hündür gedirik (pəncə üstə, əllər yuxarı), nənə kimi yavaş, ana kimi yüngül, körpə kimi çömbəlirik."
+ },
+ "concept": {
+  "title": "Pəncə üstə necə gedirik?",
+  "sub": "Dabanlar havada, addımlar kiçik.",
+  "visual": [
+   [
+    "person_standing",
+    "Düz dur"
+   ],
+   [
+    "foot",
+    "Dabanları qaldır"
+   ],
+   [
+    "footprints",
+    "Kiçik addım"
+   ],
+   [
+    "shushing_face",
+    "Səssiz get"
+   ]
+  ],
+  "facts": [
+   "Əllər beldə, kürək düz",
+   "Sakit nəfəs alırıq, tələsmirik"
+  ],
+  "teacher": "əllərini belinə qoyur, dabanlarını qaldırıb yavaş yeriyir.",
+  "child": "müəllimin ardınca pəncə üstə yeriyir.",
+  "notes": "Müəllim: \"Dabanlar yuxudadır — yerə dəymir! Barmaqların ucunda gedirik, kiçik addımlarla.\" Əvvəl yerində qalxıb-enirik, sonra yeriyirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Mırmırın bacısı nə edir?",
+    "baby"
+   ],
+   [
+    "Necə gedirik?",
+    "foot"
+   ],
+   [
+    "Ailəndə kimlər var?",
+    "house"
+   ],
+   [
+    "Səssiz necə deyirik?",
+    "shushing_face"
+   ]
+  ],
+  "teacher": "sual verir, cavabı pıçıltı ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Yatır. 2) Pəncə üstə, səssiz. 3) Ana, ata, bacı, nənə. 4) \"Şşş...\" — barmaq dodaqda."
+ },
+ "more": {
+  "title": "Pişik yerişi",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "foot",
+    "Pəncə",
+    "Yalnız barmaqların ucu."
+   ],
+   [
+    "footprints",
+    "Kiçik addım",
+    "Tələsmədən."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Burundan sakit nəfəs."
+   ]
+  ],
+  "teacher": "hər sirri göstərir, uşaqlar təkrar edir.",
+  "child": "dabanlarını qaldırıb yerində dayanır, sonra yeriyir.",
+  "notes": "Müvazinət itəndə əlləri yana açırıq. Yorulan uşaq dabanlarını yerə qoyub dincəlir, sonra davam edir."
+ },
+ "life": {
+  "title": "Mənim ailəm",
+  "sub": "Ailədə hamı bir-birini sevir.",
+  "items": [
+   [
+    "man",
+    "Ata"
+   ],
+   [
+    "woman",
+    "Ana"
+   ],
+   [
+    "old_woman",
+    "Nənə"
+   ],
+   [
+    "baby",
+    "Körpə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu kimdir? Ata.\"",
+  "child": "ailə üzvünün adını deyir, öz ailəsindən danışır.",
+  "notes": "Tərbiyəvi an: evdə kimsə yatanda səs-küy salmırıq — ailəmizi qoruyuruq."
+ },
+ "task1": {
+  "title": "Körpəni oyatma!",
+  "sub": "Yataqcığın yanından pəncə üstə keç.",
+  "corner": "cat",
+  "cards": [
+   [
+    "person_standing",
+    "Dabanları qaldır",
+    "Cığırın başında."
+   ],
+   [
+    "foot",
+    "Səssiz keç",
+    "Körpənin yanından."
+   ],
+   [
+    "red_heart",
+    "Öp göndər",
+    "Sonda əl yellə."
+   ]
+  ],
+  "teacher": "cığırın ortasına yataqda gəlincik qoyur, sakit musiqi qoşur.",
+  "child": "pəncə üstə səssiz keçir, sonda körpəyə \"öpüş\" göndərir.",
+  "notes": "Hər uşaq 2 dəfə keçir. Bərk addımlayan uşağa: \"Pişik kimi yumşaq!\" — yenidən cəhd edir."
+ },
+ "task2": {
+  "title": "Ata kimi hündür ol!",
+  "sub": "Pəncə üstə, əllər yuxarı.",
+  "cards": [
+   [
+    "raising_hands",
+    "Əllər yuxarı",
+    "Ata kimi böyük ol."
+   ],
+   [
+    "foot",
+    "Pəncə üstə get",
+    "Ulduzlara qədər."
+   ],
+   [
+    "glowing_star",
+    "Ulduza toxun",
+    "Əlinlə toxun."
+   ]
+  ],
+  "teacher": "yuxarıda (uşağın əli çatacaq hündürlükdə) kağız ulduzlar asır.",
+  "child": "pəncə üstə gedib, dartınaraq ulduza toxunur.",
+  "notes": "Ulduzlar uşağın boyundan 10–15 sm hündür asılır. Dartınanda nəfəs alırıq, enəndə veririk."
+ },
+ "game": {
+  "title": "Oyun: \"Səssiz pişiklər\"",
+  "sub": "Musiqi ilə · 3–4 dəqiqə",
+  "scene": [
+   "cat",
+   "baby",
+   "musical_note",
+   "shushing_face"
+  ],
+  "caption": "Musiqi — pəncə üstə, \"Körpə!\" — donuruq",
+  "steps": [
+   [
+    "Musiqi çalır",
+    "Pişiklər pəncə üstə gəzir."
+   ],
+   [
+    "\"Körpə oyandı!\"",
+    "Hamı \"Şşş!\" deyib donur."
+   ],
+   [
+    "\"Yatdı\"",
+    "Yenidən səssiz gəzirik."
+   ]
+  ],
+  "rule": "səs salmırıq, bir-birimizə toxunmuruq.",
+  "teacher": "musiqini açıb-bağlayır, \"Körpə!\" deyir.",
+  "child": "pəncə üstə gəzir, siqnalda donur.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Hər dəfə ən səssiz \"pişiyi\" tərifləyin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Pəncə üstə getdik",
+    "foot"
+   ],
+   [
+    "Səssiz addımladıq",
+    "shushing_face"
+   ],
+   [
+    "Ata kimi hündür olduq",
+    "raising_hands"
+   ],
+   [
+    "Ailəmizi adlandırdıq",
+    "man",
+    "woman"
+   ]
+  ],
+  "question": "Sənin ailəndə kimlər var?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, ailəsini sayır.",
+  "notes": "Sakitləşdirmə: uşaqlar xalçaya uzanır, \"pişik yatır\" — gözlər yumulu, qarın qalxıb-enir, burundan sakit nəfəs (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən səssiz",
+  "line2": "pişiksən!",
+  "chant": "\"Miyav-miyav, yavaş-yavaş, pəncə üstə gedirik!\"",
+  "hero": "cat",
+  "row": [
+   "baby",
+   "foot",
+   "red_heart"
+  ],
+  "notes": "Mırmır pıçıltı ilə təşəkkür edir: \"Bacım şirin yatdı. Sağ olun!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 24,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "4 qardaş (fəsillər)",
+ "slug": "e24-4-qardas-fesiller-3-4-yas",
+ "cover": {
+  "line1": "Dörd qardaş",
+  "line2": "(fəsillər)",
+  "size": 44,
+  "sub": "Qu quşu Ağca dörd qardaşı tanıdır!",
+  "icons": [
+   "deciduous_tree",
+   "swan",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowflake",
+   "tulip",
+   "sun",
+   "maple_leaf"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "swan",
+   "light_bulb",
+   "snowflake",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qu quşu Ağca gəldi"
+   ],
+   [
+    "Dörd qardaş kimdir?",
+    "Hər qardaşın hədiyyəsi",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Hədiyyəni qardaşa ver",
+    "Qardaşlar növbə ilə",
+    "Oyun: \"Fəsli göstər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ilin dörd fəslini (qış, yaz, yay, payız) adlandırır; hər fəslin əsas əlamətini deyir (qışda qar, yazda çiçək, yayda isti, payızda sarı yarpaq); fəsillərin növbə ilə gəldiyini bilir; indi hansı fəsil olduğunu deyir.",
+  "materials": "oyuncaq qu quşu, dörd \"qardaş\" şəkli (və ya dörd rəngli papaq: ağ, yaşıl, sarı, narıncı), fəsil şəkilləri, fəsil əşyaları (qar dənəsi, çiçək, günəş, yarpaq), dörd səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Hərəkətli oyunda yer açıq olsun, uşaqlar bir-birinə dəymir. Bu həftə \"Nə üçün payızda solur yarpaqlar\" ilə əlaqələndirin. (Qeyd: fəsillər mövzusu yanvarda \"İlin fəsilləri\" ilə genişlənir.)"
+ },
+ "motivation": {
+  "title": "Qu quşu Ağca gəldi!",
+  "sub": "O, dörd qardaşdan danışır.",
+  "scene": [
+   "swan",
+   "busts_in_silhouette",
+   "sparkles"
+  ],
+  "bubble": "Dörd qardaş var — hamısı fərqli!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağca: \"Salam, balalar!\""
+   ],
+   [
+    "Tapmaca",
+    "\"Dörd qardaş var, növbə ilə gəlir.\""
+   ],
+   [
+    "Tanış olaq",
+    "\"Onlar kimdir?\""
+   ]
+  ],
+  "teacher": "qu quşunu göstərir, dörd qardaşın şəklini üzü aşağı qoyur.",
+  "child": "salam verir, təxmin etməyə çalışır.",
+  "notes": "Müəllim: \"Bu qardaşlar ilin fəsilləridir: Qış, Yaz, Yay, Payız. Hər biri bizə öz hədiyyəsini gətirir.\""
+ },
+ "concept": {
+  "title": "Dörd qardaş kimdir?",
+  "sub": "İlin dörd fəsli var.",
+  "visual": [
+   [
+    "snowflake",
+    "Qış"
+   ],
+   [
+    "tulip",
+    "Yaz"
+   ],
+   [
+    "sun",
+    "Yay"
+   ],
+   [
+    "maple_leaf",
+    "Payız"
+   ]
+  ],
+  "facts": [
+   "Fəsillər növbə ilə gəlir",
+   "İndi payızdır, sonra qış gələcək"
+  ],
+  "teacher": "şəkilləri bir-bir açır, hər fəsli adlandırır.",
+  "child": "fəsli adlandırır, şəkildəki əlaməti deyir.",
+  "notes": "Əsas sözlər: FƏSİL, QIŞ, YAZ, YAY, PAYIZ. Ardıcıllıq: qış → yaz → yay → payız → yenə qış."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "swan"
+   ],
+   [
+    "Qışda nə yağır?",
+    "snowflake"
+   ],
+   [
+    "Yazda nə açır?",
+    "tulip"
+   ],
+   [
+    "İndi hansı fəsildir?",
+    "maple_leaf"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qu quşu Ağca. 2) Qar yağır. 3) Çiçəklər açır. 4) Payız."
+ },
+ "more": {
+  "title": "Hər qardaşın hədiyyəsi",
+  "sub": "Fəsil nə gətirir?",
+  "cols": [
+   [
+    "snowman",
+    "Qış",
+    "Qar, qardan adam."
+   ],
+   [
+    "cherry_blossom",
+    "Yaz",
+    "Çiçəklər, yaşıl ot."
+   ],
+   [
+    "beach_with_umbrella",
+    "Yay",
+    "İsti, dəniz, meyvə."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər fəslin hədiyyəsini danışır.",
+  "child": "fəsli və hədiyyəsini deyir: \"Qış qar gətirir.\"",
+  "notes": "Payızın hədiyyəsini uşaqlar özləri deyir: sarı yarpaq, yağış, meyvə. Müqayisə: yayda isti, qışda soyuq."
+ },
+ "life": {
+  "title": "Fəsildə nə edirik?",
+  "sub": "Hər fəslin öz oyunu var.",
+  "items": [
+   [
+    "sled",
+    "Qışda xizək"
+   ],
+   [
+    "kite",
+    "Yazda uçurtma"
+   ],
+   [
+    "water_wave",
+    "Yayda üzmək"
+   ],
+   [
+    "umbrella",
+    "Payızda çətir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda xizəklə sürüşürük.\"",
+  "child": "şəkli adlandırır, fəsli deyir, hərəkəti təqlid edir.",
+  "notes": "Uşaq sevdiyi fəsli və oyununu deyir: \"Mən yayı sevirəm, çünki dənizdə üzürəm.\""
+ },
+ "task1": {
+  "title": "Hədiyyəni qardaşa ver",
+  "sub": "Hansı fəslə aiddir?",
+  "corner": "swan",
+  "cards": [
+   [
+    "snowflake",
+    "Qar dənəsi",
+    "Qışa."
+   ],
+   [
+    "tulip",
+    "Lalə",
+    "Yaza."
+   ],
+   [
+    "fallen_leaf",
+    "Sarı yarpaq",
+    "Payıza."
+   ]
+  ],
+  "teacher": "dörd səbət qoyur, üstündə fəsil şəkli; əşya şəkillərini paylayır.",
+  "child": "şəkli düz fəslin səbətinə qoyur, cümlə qurur.",
+  "notes": "Uşaq izah edir: \"Lalə yazda açır.\" Hər səbətdə 1–3 şəkil olur, birlikdə sayırıq."
+ },
+ "task2": {
+  "title": "Qardaşlar növbə ilə",
+  "sub": "Kim kimdən sonra gəlir?",
+  "cards": [
+   [
+    "snowflake",
+    "Qış",
+    "Birinci."
+   ],
+   [
+    "tulip",
+    "Yaz",
+    "Sonra."
+   ],
+   [
+    "sun",
+    "Yay",
+    "Ondan sonra."
+   ]
+  ],
+  "teacher": "fəsil kartlarını dairə şəklində düzməyə kömək edir.",
+  "child": "kartları sıraya qoyur, \"sonra\" sözü ilə danışır.",
+  "notes": "Sonda Payızı da qoyuruq və dairə bağlanır: \"Payızdan sonra yenə qış gəlir.\" Dairəni barmaqla gəzirik."
+ },
+ "game": {
+  "title": "Oyun: \"Fəsli göstər\"",
+  "sub": "Fəsli eşit — hərəkət et! · 3–4 dəqiqə",
+  "scene": [
+   "swan",
+   "snowflake",
+   "tulip",
+   "sun"
+  ],
+  "caption": "Uşaqlar dairədə, Ağca fəsli deyir",
+  "steps": [
+   [
+    "\"Qış!\"",
+    "Üşüyürük, qollarla özümüzü qucaqlayırıq."
+   ],
+   [
+    "\"Yaz!\"",
+    "Çiçək kimi əlləri açırıq."
+   ],
+   [
+    "\"Yay!\" / \"Payız!\"",
+    "Günəş kimi parlayırıq / yarpaq kimi yellənirik."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, yoldaşa dəymirik.",
+  "teacher": "fəsilləri müxtəlif ardıcıllıqla deyir.",
+  "child": "fəslə uyğun hərəkət edir.",
+  "notes": "Əvvəl ardıcıl, sonra qarışıq deyirik. Oyunu 2–3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qış, yaz, yay, payız",
+    "snowflake",
+    "tulip"
+   ],
+   [
+    "Hər fəslin hədiyyəsi var",
+    "sun",
+    "maple_leaf"
+   ],
+   [
+    "Fəsillər növbə ilə gəlir",
+    "deciduous_tree"
+   ],
+   [
+    "İndi payızdır",
+    "fallen_leaf"
+   ]
+  ],
+  "question": "Sən hansı fəsli sevirsən? Niyə?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "fəsli adlandırır, səbəbini deyir.",
+  "notes": "Refleksiya: \"İlin neçə fəsli var? İndi hansı fəsildir? Payızdan sonra hansı fəsil gəlir?\" Evdə fəsillər haqqında şəkil çəkməyi tapşırın."
+ },
+ "final": {
+  "line1": "Dörd qardaş —",
+  "line2": "dörd fəsil!",
+  "chant": "\"Qış — qar, yaz — çiçək, yay — günəş, payız — yarpaq!\"",
+  "hero": "swan",
+  "row": [
+   "snowflake",
+   "tulip",
+   "clapping_hands"
+  ],
+  "notes": "Ağca hər uşağa sevdiyi fəslin şəklini verir: \"Hər fəsil gözəldir!\""
+ }
+}

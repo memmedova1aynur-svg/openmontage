@@ -1,0 +1,302 @@
+{
+ "n": 7,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Gəmi\" (quraşdırma)",
+ "slug": "t07-gemi-qurasdirma-3-4-yas",
+ "cover": {
+  "line1": "Kublardan",
+  "line2": "gəmi",
+  "size": 46,
+  "sub": "Pinqvin Pıqpıq dənizə üzmək istəyir!",
+  "icons": [
+   "penguin",
+   "ship",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "toy_cube",
+   "ship",
+   "water_wave",
+   "anchor"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "toy_cube",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pinqvin dənizə çıxır"
+   ],
+   [
+    "Gəminin hissələri",
+    "Gəmini necə tikirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Uzun gövdə",
+    "Pinqvinə gəmi",
+    "Oyun: \"Gəmilər üzür\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kərpicləri uzununa düzüb gəminin gövdəsini qurur; ön tərəfə prizma (burun), üstünə kub (kayut) qoyur; \"gəmi\", \"dəniz\", \"üzür\", \"uzun\" sözlərini işlədir.",
+  "materials": "taxta kərpiclər, kublar, prizmalar, silindr (boru), mavi parça (dəniz), kiçik oyuncaqlar; oyuncaq pinqvin, gəmi şəkli.",
+  "notes": "Həftənin mövzusu: «Mənim Vətənim Azərbaycandır / Mənim şəhərim». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Mavi parçanı yerə sərin — gəmilər \"dənizdə\" tikilsin. Tikilini oyun üçün saxlayırıq. Təhlükəsizlik: kubları atmırıq, tikilini yoldaşın üstünə yıxmırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
+ },
+ "motivation": {
+  "title": "Pinqvin dənizə çıxır",
+  "sub": "Gəmisi yoxdur!",
+  "scene": [
+   "penguin",
+   "water_wave",
+   "ship"
+  ],
+  "bubble": "Salam! Mən Pinqvin Pıqpıq. Bakıya, Xəzər dənizinə gəlmişəm. Gəzmək üçün gəmi lazımdır! Tikərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pinqvin kimi yırğalanaraq."
+   ],
+   [
+    "Dəniz",
+    "Mavi parçaya baxırıq."
+   ],
+   [
+    "Gəmi tikək!",
+    "Detalları gətiririk."
+   ]
+  ],
+  "teacher": "pinqvini göstərir, mavi parçanı açır.",
+  "child": "pinqvin kimi yeriyir, \"gəmi tikək\" deyir.",
+  "notes": "Müəllim: \"Bakı dəniz kənarındadır. Xəzərdə gəmilər üzür.\""
+ },
+ "concept": {
+  "title": "Gəminin hissələri",
+  "sub": "Gövdə, burun, kayut, boru.",
+  "visual": [
+   [
+    "ship",
+    "Gəmi"
+   ],
+   [
+    "brick",
+    "Gövdə — uzun"
+   ],
+   [
+    "triangle_shape",
+    "Burun — iti"
+   ],
+   [
+    "anchor",
+    "Lövbər"
+   ]
+  ],
+  "facts": [
+   "Gəmi suda üzür",
+   "Gəminin burnu iti olur"
+  ],
+  "teacher": "gəmi şəklində hissələri göstərir.",
+  "child": "hissəni göstərir, adını deyir.",
+  "notes": "Əsas sözlər: GƏMİ, DƏNİZ, ÜZÜR, UZUN, BURUN, LÖVBƏR.",
+  "corner": "ship"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "ship"
+   ],
+   [
+    "Gəmi harada üzür?",
+    "water_wave"
+   ],
+   [
+    "Gəmini kim idarə edir?",
+    "man"
+   ],
+   [
+    "Kim gəmi istəyir?",
+    "penguin"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Gəmi. 2) Dənizdə, suda. 3) Kapitan. 4) Pinqvin Pıqpıq."
+ },
+ "more": {
+  "title": "Gəmini necə tikirik?",
+  "sub": "Uzun gövdə — üstünə kayut.",
+  "cols": [
+   [
+    "brick",
+    "1. Gövdə",
+    "Kərpicləri uzun düz."
+   ],
+   [
+    "triangle_shape",
+    "2. Burun",
+    "Önə prizma qoy."
+   ],
+   [
+    "toy_cube",
+    "3. Kayut, boru",
+    "Üstünə kub, silindr."
+   ]
+  ],
+  "teacher": "addım-addım nümunə tikir.",
+  "child": "\"uzun\", \"önə\", \"üstünə\" sözlərini təkrar edir.",
+  "notes": "Kərpicləri bir-birinin ardınca, ucları toxunan qoyuruq."
+ },
+ "life": {
+  "title": "Suda nə üzür?",
+  "sub": "Su nəqliyyatı.",
+  "items": [
+   [
+    "ship",
+    "Gəmi"
+   ],
+   [
+    "sailboat",
+    "Yelkənli qayıq"
+   ],
+   [
+    "motor_boat",
+    "Motorlu qayıq"
+   ],
+   [
+    "canoe",
+    "Kanoe"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər birini adlandırır.",
+  "child": "adını təkrar edir, \"suda üzür\" deyir.",
+  "notes": "Böyük və kiçik gəmini müqayisə edin."
+ },
+ "task1": {
+  "title": "Uzun gövdə",
+  "sub": "Kərpic ardınca kərpic.",
+  "corner": "brick",
+  "cards": [
+   [
+    "brick",
+    "1 kərpic",
+    "Qoy."
+   ],
+   [
+    "brick",
+    "2 kərpic",
+    "Ardına qoy."
+   ],
+   [
+    "brick",
+    "3 kərpic",
+    "Uzun oldu!"
+   ]
+  ],
+  "teacher": "kərpicləri sayaraq düzür.",
+  "child": "kərpicləri bir-birinin ardınca qoyur, 3-ə qədər sayır.",
+  "notes": "\"Uzun\" və \"qısa\" gövdəni müqayisə edin: 1 kərpic — qısa, 3 kərpic — uzun."
+ },
+ "task2": {
+  "title": "Pinqvinə gəmi",
+  "sub": "Gövdə + burun + kayut.",
+  "cards": [
+   [
+    "brick",
+    "Gövdə",
+    "Uzun düz."
+   ],
+   [
+    "triangle_shape",
+    "Burun",
+    "Önə prizma."
+   ],
+   [
+    "penguin",
+    "Kapitan",
+    "Pinqvini oturt."
+   ]
+  ],
+  "teacher": "detalları paylayır, nümunəni göstərir.",
+  "child": "gəmini tikir, pinqvini oturdur, \"üzür\" deyir.",
+  "notes": "Gəmiyə ad verin. Uşaqlar səsli \"tuuut!\" deyə gəmi siqnalı verir."
+ },
+ "game": {
+  "title": "Oyun: \"Gəmilər üzür\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "penguin",
+   "ship",
+   "water_wave",
+   "anchor"
+  ],
+  "caption": "Uşaqlar — gəmilər, mavi parça — dəniz",
+  "steps": [
+   [
+    "\"Gəmilər üzür\"",
+    "Qolları yana açıb gəzirik."
+   ],
+   [
+    "\"Dalğa!\"",
+    "Yırğalanırıq — sağa, sola."
+   ],
+   [
+    "\"Limana!\"",
+    "Lövbər salıb otururuq."
+   ]
+  ],
+  "rule": "bir-birimizə toxunmuruq.",
+  "teacher": "\"tuuut\" deyib işarə verir.",
+  "child": "gəmi kimi \"üzür\", yırğalanır, oturur.",
+  "notes": "Sonda: \"Bütün gəmilər limana çatdı!\" Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Gəmi suda üzür",
+    "ship",
+    "water_wave"
+   ],
+   [
+    "Uzun gövdə tikdik",
+    "brick"
+   ],
+   [
+    "Önə burun qoyduq",
+    "triangle_shape"
+   ],
+   [
+    "Pinqvin dənizə çıxdı",
+    "penguin"
+   ]
+  ],
+  "question": "Sənin gəmin neçə kərpicdən oldu?",
+  "teacher": "gəmilərə baxır, tərifləyir.",
+  "child": "gəmisini göstərir, kərpicləri sayır.",
+  "notes": "Gəmiləri \"limanda\" saxlayın — sərbəst oyunda oynasınlar."
+ },
+ "final": {
+  "line1": "Tuuut! —",
+  "line2": "gəmi üzür!",
+  "chant": "\"Gəmi, gəmi, üz, üz, Xəzər dənizi göm-göy!\"",
+  "hero": "ship",
+  "row": [
+   "penguin",
+   "brick",
+   "clapping_hands"
+  ],
+  "notes": "Pinqvin Pıqpıq: \"Sağ olun! İndi Xəzərdə gəzə bilərəm!\""
+ }
+}

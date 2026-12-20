@@ -1,0 +1,302 @@
+{
+ "n": 29,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Nəqliyyat vasitəsi. Avtobus\" (rəsm)",
+ "slug": "t29-neqliyyat-vasitesi-avtobus-resm-3-4-yas",
+ "cover": {
+  "line1": "Avtobus",
+  "line2": "çəkirik",
+  "size": 46,
+  "sub": "Meymun Cıqcıq avtobusla zooparka getmək istəyir!",
+  "icons": [
+   "monkey",
+   "bus",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bus",
+   "yellow_square",
+   "wheel",
+   "crayon"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "monkey",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Meymun yola çıxır"
+   ],
+   [
+    "Avtobus necədir?",
+    "Avtobusu necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Formalardan avtobus",
+    "Meymuna avtobus",
+    "Oyun: \"Avtobus\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq avtobusu düzbucaqlı (gövdə), kvadratlar (pəncərələr) və dairələr (təkərlər) ilə çəkir; içini rəngləyir; avtobusun sərnişin daşıdığını bilir; \"təkər\", \"pəncərə\", \"sürücü\" sözlərini işlədir.",
+  "materials": "albom vərəqləri (yol xətti çəkilmiş), rəngli karandaşlar və flomasterlər, avtobus konturu (zəif uşaqlar üçün), oyuncaq avtobus; oyuncaq meymun.",
+  "notes": "Həftənin mövzusu: «Nəqliyyat vasitələri / Avtobus». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Düzbucaqlını müəllim zəif xətlə çəkib verə bilər — uşaq üstündən keçir. Təkərləri qara rəngdə, yolun üstündə çəkirik. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Meymun yola çıxır",
+  "sub": "Zooparka necə gedək?",
+  "scene": [
+   "monkey",
+   "bus_stop",
+   "bus"
+  ],
+  "bubble": "Salam! Mən Meymun Cıqcıq. Zooparka dostlarımın yanına getmək istəyirəm. Mənə avtobus çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Meymun kimi əl yelləyirik."
+   ],
+   [
+    "Dayanacaq",
+    "Avtobusu gözləyirik."
+   ],
+   [
+    "Avtobus çəkək",
+    "Oyuncağa baxırıq."
+   ]
+  ],
+  "teacher": "meymunu və oyuncaq avtobusu göstərir.",
+  "child": "avtobusa baxır, təkərlərini sayır.",
+  "notes": "Müəllim: \"Avtobus çoxlu adam daşıyır. Ona sərnişin deyirik.\""
+ },
+ "concept": {
+  "title": "Avtobus necədir?",
+  "sub": "Uzun, pəncərəli, təkərli.",
+  "visual": [
+   [
+    "bus",
+    "Avtobus"
+   ],
+   [
+    "yellow_square",
+    "Gövdə — uzun"
+   ],
+   [
+    "window",
+    "Pəncərələr"
+   ],
+   [
+    "wheel",
+    "Təkərlər"
+   ]
+  ],
+  "facts": [
+   "Avtobus çox adam daşıyır",
+   "Avtobusu sürücü idarə edir"
+  ],
+  "teacher": "oyuncaqda hissələri göstərir.",
+  "child": "hissəni göstərir, adını deyir.",
+  "notes": "Əsas sözlər: AVTOBUS, SÜRÜCÜ, SƏRNİŞİN, TƏKƏR, PƏNCƏRƏ, DAYANACAQ.",
+  "corner": "bus"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "bus"
+   ],
+   [
+    "Avtobusun neçə təkəri görünür?",
+    "wheel"
+   ],
+   [
+    "Avtobusu kim sürür?",
+    "driver"
+   ],
+   [
+    "Avtobusu harada gözləyirik?",
+    "bus_stop"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Avtobus. 2) İki (bir tərəfdən). 3) Sürücü. 4) Dayanacaqda."
+ },
+ "more": {
+  "title": "Avtobusu necə çəkirik?",
+  "sub": "Gövdə → pəncərə → təkər.",
+  "cols": [
+   [
+    "yellow_square",
+    "1. Gövdə",
+    "Uzun düzbucaqlı."
+   ],
+   [
+    "window",
+    "2. Pəncərələr",
+    "Kiçik kvadratlar."
+   ],
+   [
+    "wheel",
+    "3. Təkərlər",
+    "Aşağıda iki dairə."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım çəkir.",
+  "child": "havada formaları çəkir.",
+  "notes": "Pəncərələrə sərnişinlərin \"başlarını\" (kiçik dairələr) çəkmək olar."
+ },
+ "life": {
+  "title": "Nəqliyyat vasitələri",
+  "sub": "Yolda nə gedir?",
+  "items": [
+   [
+    "automobile",
+    "Maşın"
+   ],
+   [
+    "taxi",
+    "Taksi"
+   ],
+   [
+    "tram_car",
+    "Tramvay"
+   ],
+   [
+    "bicycle",
+    "Velosiped"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir.",
+  "child": "adını deyir, səsini təqlid edir.",
+  "notes": "Avtobusda qaydalar: oturub gedirik, tutacaqdan tuturuq, səs-küy etmirik."
+ },
+ "task1": {
+  "title": "Formalardan avtobus",
+  "sub": "Kartlarla qururuq.",
+  "corner": "bus",
+  "cards": [
+   [
+    "yellow_square",
+    "Düzbucaqlı",
+    "Gövdə."
+   ],
+   [
+    "blue_square",
+    "Kvadratlar",
+    "Pəncərələr."
+   ],
+   [
+    "wheel",
+    "Dairələr",
+    "Təkərlər."
+   ]
+  ],
+  "teacher": "kağız formalardan stolda avtobus düzür.",
+  "child": "formaları düzüb avtobus qurur.",
+  "notes": "Bu, rəsmdən əvvəl formanı başa düşmək üçündür."
+ },
+ "task2": {
+  "title": "Meymuna avtobus",
+  "sub": "Rəsm çəkirik.",
+  "cards": [
+   [
+    "yellow_square",
+    "Gövdə",
+    "Çək, rənglə."
+   ],
+   [
+    "window",
+    "Pəncərələr",
+    "3 pəncərə."
+   ],
+   [
+    "wheel",
+    "Təkərlər",
+    "Yolun üstündə."
+   ]
+  ],
+  "teacher": "vərəqləri paylayır, kömək edir.",
+  "child": "avtobus çəkir, pəncərələri sayır.",
+  "notes": "Kim istəsə, pəncərəyə meymun çəkir. Hər işi tərifləyin."
+ },
+ "game": {
+  "title": "Oyun: \"Avtobus\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "monkey",
+   "bus",
+   "bus_stop",
+   "vertical_traffic_light"
+  ],
+  "caption": "Uşaqlar bir-birinin çiynindən tutub avtobus olur",
+  "steps": [
+   [
+    "\"Avtobus gedir\"",
+    "Sürücünün ardınca yeriyirik."
+   ],
+   [
+    "\"Dayanacaq!\"",
+    "Dayanırıq, \"sərnişin\" minir."
+   ],
+   [
+    "\"Qırmızı işıq!\"",
+    "Hamı dayanır."
+   ]
+  ],
+  "rule": "çiyindən yumşaq tuturuq, dartmırıq.",
+  "teacher": "sürücü olur, işarə verir.",
+  "child": "\"avtobus\" olub hərəkət edir, dayanır.",
+  "notes": "Sürücünü dəyişin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Avtobus çox adam daşıyır",
+    "bus"
+   ],
+   [
+    "Gövdə, pəncərə, təkər",
+    "window",
+    "wheel"
+   ],
+   [
+    "Sürücü idarə edir",
+    "driver"
+   ],
+   [
+    "Meymun zooparka getdi",
+    "monkey"
+   ]
+  ],
+  "question": "Sənin avtobusunun neçə pəncərəsi var?",
+  "teacher": "rəsmləri sərgiyə asır.",
+  "child": "avtobusunu göstərir, pəncərələri sayır.",
+  "notes": "Növbəti dərsdə avtobusu plastilindən düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Bip-bip —",
+  "line2": "avtobus gəlir!",
+  "chant": "\"Avtobus gəlir, bip-bip-bip, minək hamı, gedək-gedək!\"",
+  "hero": "bus",
+  "row": [
+   "monkey",
+   "crayon",
+   "clapping_hands"
+  ],
+  "notes": "Meymun Cıqcıq: \"Avtobusla zooparka gedirəm! Sağ olun!\""
+ }
+}

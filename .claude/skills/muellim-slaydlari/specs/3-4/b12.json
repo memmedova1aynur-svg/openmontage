@@ -1,0 +1,301 @@
+{
+ "n": 12,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Nə üçün payızda solur yarpaqlar\" (R. Yusifoğlu)",
+ "slug": "b12-payizda-yarpaqlar-3-4-yas",
+ "cover": {
+  "line1": "Payızda",
+  "line2": "yarpaqlar",
+  "size": 44,
+  "sub": "R. Yusifoğlu · Bayquş Bilgə soruşur: niyə?",
+  "icons": [
+   "maple_leaf",
+   "owl",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "fallen_leaf",
+   "cloud_with_rain",
+   "leaf_fluttering_in_wind"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "open_book",
+   "fallen_leaf",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bayquşun sualı"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Yarpaq niyə saralır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Rənginə görə ayır",
+    "Dörd qardaş",
+    "Oyun: \"Yarpaqlar uçur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir; payızda yarpaqların saraldığını, töküldüyünü deyir; yarpaqları rənginə görə (yaşıl, sarı, qırmızı) ayırır; dörd fəslin adını eşidir, payızı tanıyır.",
+  "materials": "R. Yusifoğlunun \"Nə üçün payızda solur yarpaqlar\" şeiri olan kitab, oyuncaq bayquş, real payız yarpaqları (yaşıl, sarı, qırmızı), 3 səbət, fəsil şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: solmaq, saralmaq, tökülmək, xəzan. Həftənin teması: \"Yarpaq niyə saralır?\", \"4 qardaş (fəsillər)\". Real yarpaqları təmiz götürün, ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Bayquş Bilgənin sualı",
+  "sub": "Yarpaqlara nə olub?",
+  "scene": [
+   "owl",
+   "fallen_leaf",
+   "sparkles"
+  ],
+  "bubble": "Hu-hu! Niyə saralıb?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Bilgə!\""
+   ],
+   [
+    "Yarpaqlara baxırıq",
+    "Yaşıl, sarı, qırmızı."
+   ],
+   [
+    "Bayquş soruşur",
+    "\"Yarpaqlar niyə saralır?\""
+   ]
+  ],
+  "teacher": "bayquşu göstərir, yarpaqları xalçaya səpir.",
+  "child": "yarpaqları götürür, rəngini deyir.",
+  "notes": "Müəllim: \"Bayquş Bilgə çox şey bilir, amma bu sualın cavabını axtarır. Gəlin, şair R. Yusifoğlunun şeirini dinləyək — orada cavab var.\""
+ },
+ "concept": {
+  "title": "R. Yusifoğlunun şeiri",
+  "sub": "R. Yusifoğlu. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "maple_leaf",
+    "Sarı yarpaq"
+   ],
+   [
+    "cloud_with_rain",
+    "Soyuq yağış"
+   ],
+   [
+    "fallen_leaf",
+    "Yarpaq tökülür"
+   ]
+  ],
+  "facts": [
+   "Payızda hava soyuyur, günəş az isidir",
+   "Yarpaqlar saralır və tökülür"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, yarpaqları göstərir.",
+  "child": "dinləyir, sarı yarpağı qaldırır.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdəki cavabı kitaba görə uşaqlarla birlikdə tapın. Sadə izah: \"Payızda soyuq olur, ağac qışa hazırlaşır, yarpaqlar saralıb tökülür.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "fallen_leaf"
+   ],
+   [
+    "Payızda yarpaqlar necə olur?",
+    "maple_leaf"
+   ],
+   [
+    "Payızda hava necədir?",
+    "cloud_with_rain"
+   ],
+   [
+    "Yarpaqlar hara düşür?",
+    "leaf_fluttering_in_wind"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Payızda yarpaqlar haqqında. 2) Sarı, qırmızı olur. 3) Soyuq, yağışlı. 4) Yerə tökülür."
+ },
+ "more": {
+  "title": "Yarpaq rəngləri",
+  "sub": "Yayda və payızda.",
+  "cols": [
+   [
+    "green_circle",
+    "Yaşıl",
+    "Yayda belədir."
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "Payızda saralır."
+   ],
+   [
+    "red_circle",
+    "Qırmızı",
+    "Payızda qızarır."
+   ]
+  ],
+  "teacher": "hər rəngdə yarpaq qaldırır, rəngini deyir.",
+  "child": "eyni rəngli yarpağı tapıb qaldırır.",
+  "notes": "Sözlük işi: saralmaq — sarı olmaq; solmaq — təzəliyini itirmək. Yarpağı ovucda tutub xışıltısını dinləyin: quru yarpaq xışıldayır."
+ },
+ "life": {
+  "title": "Dörd qardaş — dörd fəsil",
+  "sub": "İlin fəsilləri.",
+  "items": [
+   [
+    "snowflake",
+    "Qış"
+   ],
+   [
+    "cherry_blossom",
+    "Yaz"
+   ],
+   [
+    "sun",
+    "Yay"
+   ],
+   [
+    "fallen_leaf",
+    "Payız"
+   ]
+  ],
+  "teacher": "fəsil şəkillərini göstərir: \"İndi hansı fəsildir?\"",
+  "child": "şəkli adlandırır, payızı göstərir.",
+  "notes": "Həftənin teması: \"4 qardaş (fəsillər)\". 3–4 yaşda fəsillərin adlarını eşitmək və payızı tanımaq kifayətdir."
+ },
+ "task1": {
+  "title": "Rənginə görə ayır",
+  "sub": "Hər rəng öz səbətinə.",
+  "corner": "owl",
+  "cards": [
+   [
+    "green_circle",
+    "Yaşıl səbət",
+    "Yaşıl yarpaqlar."
+   ],
+   [
+    "yellow_circle",
+    "Sarı səbət",
+    "Sarı yarpaqlar."
+   ],
+   [
+    "red_circle",
+    "Qırmızı səbət",
+    "Qırmızı yarpaqlar."
+   ]
+  ],
+  "teacher": "üç səbəti rəngli dairə ilə işarələyir, yarpaqları paylayır.",
+  "child": "yarpağı uyğun səbətə qoyur, rəngini deyir.",
+  "notes": "Hər uşaq 2–3 yarpaq qoyur. Sonda soruşun: \"Hansı səbətdə çox yarpaq var? Niyə?\" (payızdır — sarı çoxdur)."
+ },
+ "task2": {
+  "title": "Payız, yoxsa yay?",
+  "sub": "Şəkilə bax, fəsli de.",
+  "cards": [
+   [
+    "fallen_leaf",
+    "Yarpaq tökülür",
+    "Payız."
+   ],
+   [
+    "beach_ball",
+    "Dənizdə çimirik",
+    "Yay."
+   ],
+   [
+    "closed_umbrella",
+    "Çətir götürürük",
+    "Payız."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu, hansı fəsildə olur?\"",
+  "child": "\"payız\" və ya \"yay\" deyir.",
+  "notes": "Bacaran uşaq cümlə qursun: \"Payızda yarpaqlar tökülür.\" Payız əlamətlərini birlikdə sayın: soyuq, yağış, sarı yarpaq."
+ },
+ "game": {
+  "title": "Oyun: \"Yarpaqlar uçur\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "leaf_fluttering_in_wind",
+   "maple_leaf",
+   "wind_face",
+   "deciduous_tree"
+  ],
+  "caption": "Uşaqlar — payız yarpaqları",
+  "steps": [
+   [
+    "\"Külək əsdi!\"",
+    "Yarpaq tutub fırlanırıq."
+   ],
+   [
+    "\"Yarpaqlar uçur!\"",
+    "Yavaş qaçıb yelləyirik."
+   ],
+   [
+    "\"Külək dayandı!\"",
+    "Çömbəlib yerə \"düşürük\"."
+   ]
+  ],
+  "rule": "yavaş fırlanırıq, başımız gicəllənməsin.",
+  "teacher": "\"külək\" olur, siqnal verir.",
+  "child": "yarpaqla \"uçur\", siqnalda çömbəlir.",
+  "notes": "Fırlanmanı 2–3 dövrədən çox etmirik. 3 dəfə təkrar edin. Sonda yarpaqları birlikdə səbətə yığırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Payız şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Payızda hava soyuyur",
+    "cloud_with_rain"
+   ],
+   [
+    "Yarpaqlar saralır, tökülür",
+    "maple_leaf",
+    "fallen_leaf"
+   ],
+   [
+    "Dörd fəsil var",
+    "snowflake",
+    "sun"
+   ]
+  ],
+  "question": "Yarpaqlar niyə saralır?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, sarı yarpağı göstərir.",
+  "notes": "Refleksiya: \"Payızda yarpaqlar necə olur? Niyə?\" Valideynlərə: gəzintidə uşaqla müxtəlif rəngli yarpaq yığsınlar, rəngləri adlandırsınlar."
+ },
+ "final": {
+  "line1": "Payız gəldi,",
+  "line2": "yarpaq saraldı!",
+  "chant": "\"Sarı yarpaq, qırmızı yarpaq — payız gəldi, xəzan oldu!\"",
+  "hero": "owl",
+  "row": [
+   "maple_leaf",
+   "fallen_leaf",
+   "clapping_hands"
+  ],
+  "notes": "Bayquş Bilgə deyir: \"Hu-hu! İndi mən də bilirəm, yarpaqlar niyə saralır!\""
+ }
+}

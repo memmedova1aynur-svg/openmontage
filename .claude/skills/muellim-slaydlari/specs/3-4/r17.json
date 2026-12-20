@@ -1,0 +1,302 @@
+{
+ "n": 17,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Zaman. Həftənin günləri",
+ "slug": "r17-zaman-heftenin-gunleri-3-4-yas",
+ "cover": {
+  "line1": "Həftənin",
+  "line2": "günləri",
+  "size": 48,
+  "sub": "Qar adamı Qarçı günləri öyrənir!",
+  "icons": [
+   "snowman",
+   "calendar",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowflake",
+   "school",
+   "house",
+   "calendar"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "snowman",
+   "light_bulb",
+   "calendar",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qarçının təqvimi"
+   ],
+   [
+    "Həftədə günlər",
+    "Bağça günləri, ev günləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bu gün, sabah",
+    "Qarçının həftəsi",
+    "Oyun: \"Bağçaya — evə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq həftənin günlərinin adlarını eşidir və müəllimlə təkrar edir; bağçaya gəldiyi günləri və evdə istirahət etdiyi günləri — şənbə, bazar — fərqləndirir; \"bu gün\", \"sabah\", \"dünən\" sözlərini işlətməyə başlayır.",
+  "materials": "oyuncaq qar adamı, böyük təqvim (vərəqli), 7 vərəqlik \"günlər qatarı\" (5 bağça, 2 ev şəkli), qış şəkilləri, zəng.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Günlərin adlarını əzbərlətmirik — eşidib təkrar edirik. Təhlükəsizlik: oyunda yavaş yeriyirik, \"yatanda\" xalçada otururuq; qışda gəzintidə qar yemirik, buzda qaçmırıq."
+ },
+ "motivation": {
+  "title": "Qar adamı Qarçı gəldi!",
+  "sub": "Qarçının əlində təqvim var.",
+  "scene": [
+   "snowman",
+   "calendar",
+   "snowflake"
+  ],
+  "bubble": "Bu gün hansı gündür?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qarçı!\""
+   ],
+   [
+    "Təqvimə baxırıq",
+    "Hər vərəq — bir gün."
+   ],
+   [
+    "Öyrənirik",
+    "\"Gəlin, günləri tanıyaq!\""
+   ]
+  ],
+  "teacher": "qar adamını və təqvimi göstərir, vərəqləri çevirir.",
+  "child": "baxır, \"bu gün\" sözünü təkrar edir.",
+  "notes": "Müəllim: \"Qış gəldi, qar yağdı — Qarçı yarandı! O bilmək istəyir: uşaqlar hansı günlər bağçaya gəlir, hansı günlər evdə dincəlir?\""
+ },
+ "concept": {
+  "title": "Həftədə günlər",
+  "sub": "Günlər bir-birinin ardınca gəlir.",
+  "corner": "calendar",
+  "visual": [
+   [
+    "calendar",
+    "Həftə"
+   ],
+   [
+    "school",
+    "Bağça günləri"
+   ],
+   [
+    "house",
+    "Ev günləri"
+   ],
+   [
+    "snowman",
+    "Qarçının günü"
+   ]
+  ],
+  "facts": [
+   "Hər günün öz adı var",
+   "Günlər qatar kimi ardıcıl gəlir"
+  ],
+  "teacher": "\"günlər qatarını\" göstərir, hər günün adını deyir.",
+  "child": "günlərin adını müəllimlə birlikdə təkrar edir.",
+  "notes": "Günlər: bazar ertəsi, çərşənbə axşamı, çərşənbə, cümə axşamı, cümə, şənbə, bazar. Əsas sözlər: HƏFTƏ, GÜN, BU GÜN, SABAH, DÜNƏN."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu gün bağçaya gəldin?",
+    "school"
+   ],
+   [
+    "Şənbə, bazar harada oluruq?",
+    "house"
+   ],
+   [
+    "Bu gün hansı gündür?",
+    "calendar"
+   ],
+   [
+    "Qışda nə yağır?",
+    "cloud_with_snow"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Bəli. 2) Evdə, ailə ilə. 3) Məşğələnin gününə görə — müəllim deyir, uşaqlar təkrar edir. 4) Qar."
+ },
+ "more": {
+  "title": "Bağça günləri, ev günləri",
+  "sub": "Bəzi günlər bağçada, bəzi günlər evdə.",
+  "cols": [
+   [
+    "school",
+    "Bağça",
+    "Bazar ertəsindən cüməyə qədər."
+   ],
+   [
+    "house",
+    "Ev",
+    "Şənbə və bazar istirahətdir."
+   ],
+   [
+    "people_hugging",
+    "Ailə",
+    "Ev günlərində ailə ilə gəzirik."
+   ]
+  ],
+  "teacher": "qatarın vaqonlarını göstərir: bağça şəkli, ev şəkli.",
+  "child": "\"bağça günü\", \"ev günü\" deyir.",
+  "notes": "Uşaqlardan soruşun: \"Bazar günü nə etdin?\" Qısa cavablar: \"Parka getdim\", \"Nənəmgilə getdim.\""
+ },
+ "life": {
+  "title": "Qışın əlamətləri",
+  "sub": "Qarçı hər gün nə görür?",
+  "items": [
+   [
+    "snowflake",
+    "Qar yağır"
+   ],
+   [
+    "cold_face",
+    "Hava soyuqdur"
+   ],
+   [
+    "ice",
+    "Buz bağlayır"
+   ],
+   [
+    "winter_hat",
+    "İsti geyinirik"
+   ]
+  ],
+  "teacher": "qış şəkillərini göstərir, hər günü bir əlamətlə bağlayır.",
+  "child": "əlaməti adlandırır, təkrar edir.",
+  "notes": "Hər gün səhər pəncərədən baxıb deyin: \"Bu gün qar yağır.\" Uşaqlar havanı təqvimə şəkil ilə qeyd edə bilər."
+ },
+ "task1": {
+  "title": "Bu gün, sabah",
+  "sub": "Təqvim vərəqini çeviririk.",
+  "corner": "calendar",
+  "cards": [
+   [
+    "calendar",
+    "Bu gün",
+    "Qatarda bu günü tap."
+   ],
+   [
+    "right_arrow",
+    "Sabah",
+    "Sonrakı vaqon."
+   ],
+   [
+    "left_arrow",
+    "Dünən",
+    "Əvvəlki vaqon."
+   ]
+  ],
+  "teacher": "qatarda bu günü göstərir, sabahı və dünəni soruşur.",
+  "child": "vaqonu göstərir, \"bu gün\", \"sabah\" deyir.",
+  "notes": "Sual: \"Sabah bağçaya gələcəksən, yoxsa evdə olacaqsan?\" Cavab sabahın gününə görədir."
+ },
+ "task2": {
+  "title": "Qarçının həftəsi",
+  "sub": "Hansı gün nə etdi?",
+  "cards": [
+   [
+    "snowman",
+    "Bağça günü",
+    "Uşaqlarla oynayır."
+   ],
+   [
+    "sled",
+    "Şənbə",
+    "Xizəklə sürüşür."
+   ],
+   [
+    "sleeping_face",
+    "Bazar",
+    "Dincəlir."
+   ]
+  ],
+  "teacher": "kartları qarışıq göstərir, \"bağça günü\" və \"ev günü\" qruplarına ayırdır.",
+  "child": "kartı uyğun qrupa qoyur.",
+  "notes": "Qış idmanı: xizək, sürüşmə — yalnız böyüklərlə. Uşaqlar desin: \"Şənbə — ev günü.\""
+ },
+ "game": {
+  "title": "Oyun: \"Bağçaya — evə\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "school",
+   "house",
+   "snowman",
+   "child"
+  ],
+  "caption": "Uşaqlar günün adına qulaq asır",
+  "steps": [
+   [
+    "Günün adı",
+    "Müəllim bir gün deyir."
+   ],
+   [
+    "Bağça günü",
+    "Addımlayıb \"bağçaya\" gedirik."
+   ],
+   [
+    "Ev günü",
+    "Xalçada oturub dincəlirik."
+   ]
+  ],
+  "rule": "diqqətlə qulaq asırıq, yavaş yeriyirik.",
+  "teacher": "günlərin adını qarışıq deyir.",
+  "child": "bağça günündə yeriyir, şənbə və bazar oturur.",
+  "notes": "Şənbə və bazar — ev günləri. Əvvəl müəllim də hərəkət edir, sonra uşaqlar özü seçir. 5–6 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Həftədə günlər var",
+    "calendar"
+   ],
+   [
+    "Bağçaya gəldiyimiz günlər",
+    "school"
+   ],
+   [
+    "Şənbə, bazar — evdə",
+    "house",
+    "people_hugging"
+   ],
+   [
+    "Bu gün, sabah, dünən",
+    "left_arrow",
+    "right_arrow"
+   ]
+  ],
+  "question": "Bazar günü bağçaya gəlirik?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, təkrar edir.",
+  "notes": "Refleksiya cavabı: yox, evdə dincəlirik. Valideynlərə: hər səhər \"Bu gün ... günüdür\" desinlər, uşaq təkrar etsin."
+ },
+ "final": {
+  "line1": "Gün-gün,",
+  "line2": "həftə-həftə!",
+  "chant": "\"Bağça günü — oynayıram, ev günü — dincəlirəm!\"",
+  "hero": "snowman",
+  "row": [
+   "calendar",
+   "snowflake",
+   "school"
+  ],
+  "notes": "Qar adamı Qarçı deyir: \"Sabah yenə gələcəyəm! Sabah hansı gündür, bilirsiniz?\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 18,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Dostluq",
+ "slug": "e18-dostluq-3-4-yas",
+ "cover": {
+  "line1": "Dostluq",
+  "line2": "",
+  "size": 52,
+  "sub": "Delfin Dostcan dost axtarır!",
+  "icons": [
+   "handshake",
+   "dolphin",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "people_hugging",
+   "two_hearts",
+   "wrapped_gift",
+   "smiling_face"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dolphin",
+   "light_bulb",
+   "handshake",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Delfin Dostcan gəldi"
+   ],
+   [
+    "Dost kimdir?",
+    "Sehrli sözlər",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dostuna kömək et",
+    "Cütünü tap",
+    "Oyun: \"Dostluq dairəsi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq \"dost\" sözünün mənasını sadə dillə izah edir; dostların birlikdə oynadığını, paylaşdığını, bir-birinə kömək etdiyini bilir; nəzakət sözlərini (\"Bağışla\", \"Gəl barışaq\", \"Buyur\") işlədir; küsəndə necə barışmağı deyir.",
+  "materials": "oyuncaq delfin, dostluq vəziyyətləri şəkilləri, cüt şəkilli kartlar (iki eyni şəkil), kağız ürəklər, bir neçə oyuncaq, sakit musiqi.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Vəziyyətləri danışarkən heç bir uşağın adını \"pis nümunə\" kimi çəkmirik. Qucaqlaşmaq istəməyən uşağa əl sıxmağı təklif edirik."
+ },
+ "motivation": {
+  "title": "Delfin Dostcan gəldi!",
+  "sub": "O, tək üzür, kədərlidir.",
+  "scene": [
+   "dolphin",
+   "water_wave",
+   "crying_face"
+  ],
+  "bubble": "Mənim dostum yoxdur...",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dostcan: \"Salam...\""
+   ],
+   [
+    "Kədəri",
+    "\"Tək oynamaq darıxdırıcıdır.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Biz sənin dostun olarıq!\""
+   ]
+  ],
+  "teacher": "delfini göstərir, kədərli səslə danışır.",
+  "child": "delfinə təsəlli verir, \"Biz dostuq!\" deyir.",
+  "notes": "Müəllim: \"Dostcanın dostu yoxdur, ona görə kədərlidir. Gəlin, dostluğun nə olduğunu öyrənək və onunla dost olaq!\""
+ },
+ "concept": {
+  "title": "Dost kimdir?",
+  "sub": "Dost — birlikdə oynadığın, sevdiyin insandır.",
+  "visual": [
+   [
+    "soccer_ball",
+    "Birlikdə oynayırıq"
+   ],
+   [
+    "wrapped_gift",
+    "Paylaşırıq"
+   ],
+   [
+    "open_hands",
+    "Kömək edirik"
+   ],
+   [
+    "people_hugging",
+    "Sevinirik"
+   ]
+  ],
+  "facts": [
+   "Dost dostu incitmir",
+   "Küsəndə barışırıq"
+  ],
+  "teacher": "şəkilləri göstərir, hər birini qısa danışır.",
+  "child": "şəklə baxıb nə etdiyini deyir.",
+  "notes": "Əsas sözlər: DOST, DOSTLUQ, PAYLAŞMAQ, BARIŞMAQ. Cümlə: \"Mənim dostum ...dır. Biz birlikdə oynayırıq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dostcan niyə kədərli idi?",
+    "dolphin"
+   ],
+   [
+    "Dostlar nə edir?",
+    "people_hugging"
+   ],
+   [
+    "Dostun yıxılsa nə edərsən?",
+    "open_hands"
+   ],
+   [
+    "Küsəndə nə deyirik?",
+    "handshake"
+   ]
+  ],
+  "teacher": "sual verir, uşağı fikrini izah etməyə yönəldir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Dostu yox idi. 2) Oynayır, paylaşır, kömək edir. 3) Qaldırıram, \"Ağrıyır?\" soruşuram. 4) \"Bağışla. Gəl barışaq.\""
+ },
+ "more": {
+  "title": "Sehrli sözlər",
+  "sub": "Dostlar nəzakətli olur.",
+  "cols": [
+   [
+    "folded_hands",
+    "\"Buyur\"",
+    "Oyuncağı verəndə."
+   ],
+   [
+    "handshake",
+    "\"Bağışla\"",
+    "Səhv edəndə."
+   ],
+   [
+    "people_hugging",
+    "\"Gəl barışaq\"",
+    "Küsəndə."
+   ]
+  ],
+  "teacher": "vəziyyəti göstərir: \"Dostunun qülləsini yıxdın. Nə deyirsən?\"",
+  "child": "sehrli sözü deyir, hərəkətlə göstərir.",
+  "notes": "Barışmaq ritualı: barmaqları birləşdirib deyirik: \"Barışdıq, barışdıq, daha küsmürük!\""
+ },
+ "life": {
+  "title": "Dostlar necə olur?",
+  "sub": "Bu, dostluqdur?",
+  "items": [
+   [
+    "smiling_face",
+    "Birlikdə gülürük"
+   ],
+   [
+    "crying_face",
+    "Oyuncağı almaq — olmaz"
+   ],
+   [
+    "two_hearts",
+    "Bir-birini sevirik"
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə veririk"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu dostluqdur?\"",
+  "child": "\"bəli\" və ya \"yox\" deyib səbəbini izah edir.",
+  "notes": "Uşaq səbəbi deyir: \"Oyuncağı almırıq — xahiş edirik.\" Dostcan da qulaq asır və öyrənir."
+ },
+ "task1": {
+  "title": "Dostuna kömək et",
+  "sub": "Nə edərsən?",
+  "corner": "dolphin",
+  "cards": [
+   [
+    "crying_face",
+    "Dostun ağlayır",
+    "Təsəlli ver."
+   ],
+   [
+    "toy_cube",
+    "Oyuncağın biridir",
+    "Növbə ilə oyna."
+   ],
+   [
+    "person_running",
+    "Dostun yıxıldı",
+    "Qaldır, soruş."
+   ]
+  ],
+  "teacher": "vəziyyət şəklini göstərir, uşaqla birlikdə səhnələşdirir.",
+  "child": "vəziyyətdə nə edəcəyini deyir və göstərir.",
+  "notes": "Kiçik səhnəciklər: iki uşaq bir maşın üçün \"mübahisə edir\", sonra növbə ilə oynamağa razılaşır. Hər səhnədən sonra alqış."
+ },
+ "task2": {
+  "title": "Cütünü tap",
+  "sub": "Eyni şəkil — dostun!",
+  "cards": [
+   [
+    "card_index",
+    "Kart götür",
+    "Şəklinə bax."
+   ],
+   [
+    "eyes",
+    "Cütü axtar",
+    "Eyni şəkli tap."
+   ],
+   [
+    "handshake",
+    "Əl sıx",
+    "\"Salam, dostum!\""
+   ]
+  ],
+  "teacher": "cüt şəkilli kartları qarışdırıb paylayır.",
+  "child": "eyni şəkilli kartı olan yoldaşı tapır, əlini sıxır.",
+  "notes": "Kartlar tək sayda olarsa, müəllim də oyuna qoşulur — heç kim tək qalmır. Cütlər bir-birinin adını deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Dostluq dairəsi\"",
+  "sub": "Əl-ələ, ürək-ürəyə · 3–4 dəqiqə",
+  "scene": [
+   "dolphin",
+   "people_hugging",
+   "two_hearts",
+   "musical_notes"
+  ],
+  "caption": "Uşaqlar dairədə, ortada Dostcan",
+  "steps": [
+   [
+    "Dairə qururuq",
+    "Əl-ələ tuturuq."
+   ],
+   [
+    "Ürəyi ötür",
+    "Kağız ürəyi yoldaşa veririk."
+   ],
+   [
+    "Xoş söz de",
+    "\"Sən mənim dostumsan!\""
+   ]
+  ],
+  "rule": "ürəyi yavaşca veririk, növbəmizi gözləyirik.",
+  "teacher": "musiqini yandırır, ürəyin dövrəsini izləyir.",
+  "child": "ürəyi alıb yoldaşına xoş söz deyir.",
+  "notes": "Musiqi dayananda ürək kimdədirsə, o, Dostcanı qucaqlayır. Hər uşaq bir dəfə danışsın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dost — birlikdə oynadığımızdır",
+    "people_hugging"
+   ],
+   [
+    "Paylaşırıq, kömək edirik",
+    "wrapped_gift",
+    "open_hands"
+   ],
+   [
+    "\"Bağışla\", \"Gəl barışaq\"",
+    "handshake"
+   ],
+   [
+    "Dostcan dost tapdı",
+    "dolphin",
+    "two_hearts"
+   ]
+  ],
+  "question": "Sənin dostun kimdir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "dostunun adını deyir.",
+  "notes": "Refleksiya: \"Dostlar nə edir? Küsəndə nə deyirik? Oyuncaq bir dənədirsə, necə oynayırıq?\" Bu gün dostuna bir xoş söz deməyi tapşırın."
+ },
+ "final": {
+  "line1": "Dostluq —",
+  "line2": "ən gözəl hədiyyədir!",
+  "chant": "\"Sən mənim dostum, mən sənin dostun — birlikdə oynayırıq, küsmürük!\"",
+  "hero": "dolphin",
+  "row": [
+   "people_hugging",
+   "two_hearts",
+   "clapping_hands"
+  ],
+  "notes": "Dostcan sevinir: \"İndi mənim çoxlu dostum var!\" Hər uşağa kağız ürək verilir."
+ }
+}

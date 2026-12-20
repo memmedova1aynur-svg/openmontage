@@ -1,0 +1,300 @@
+{
+ "n": 11,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Masa arxasında davranış qaydaları",
+ "slug": "e11-masa-arxasinda-davranis-qaydalari-3-4-yas",
+ "cover": {
+  "line1": "Masa arxasında",
+  "line2": "davranış qaydaları",
+  "size": 38,
+  "sub": "Meymun Şıltaq yemək yeməyi öyrənir!",
+  "icons": [
+   "fork_and_knife_with_plate",
+   "monkey",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "soap",
+   "spoon",
+   "paper_napkin",
+   "teacup_without_handle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "monkey",
+   "light_bulb",
+   "fork_and_knife_with_plate",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Meymun Şıltaq acıb"
+   ],
+   [
+    "Masa qaydaları",
+    "Masada nə var?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kuklaya süfrə aç",
+    "Şıltağı yedizdirək",
+    "Oyun: \"Nuş olsun!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yeməkdən əvvəl əl yumağın vacibliyini bilir; masada düz oturmağı, qaşıqdan düzgün istifadə etməyi, ağzı bağlı çeynəməyi, salfetdən istifadəni deyir və göstərir; \"Nuş olsun!\", \"Təşəkkür edirəm\" sözlərini işlədir.",
+  "materials": "oyuncaq meymun, uşaq masası və stul, plastik qab-qacaq (boşqab, qaşıq, fincan), salfet, sabun, dəsmal, \"düz — səhv\" şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Yalnız plastik, sınmayan qab-qacaqdan istifadə edirik. Bıçaq vermirik. Bu həftə \"Zərərli mikrob\" nağılı ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Meymun Şıltaq acıb!",
+  "sub": "O, masada necə oturur?",
+  "scene": [
+   "monkey",
+   "banana",
+   "table"
+  ],
+  "bubble": "Mən yeməyi əllə yeyirəm, hi-hi!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şıltaq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Şıltaq səhv edir",
+    "Əl yumur, masaya çıxır."
+   ],
+   [
+    "Öyrədək",
+    "\"Gəlin, ona qaydaları göstərək!\""
+   ]
+  ],
+  "teacher": "meymunu masaya oturdur, onun adından səhv hərəkətlər edir.",
+  "child": "gülür, \"Belə olmaz!\" deyir.",
+  "notes": "Müəllim: \"Şıltaq masada necə davranmağı bilmir. Əlini yumur, yeməyi dağıdır. Gəlin, ona masa qaydalarını öyrədək.\""
+ },
+ "concept": {
+  "title": "Masa qaydaları",
+  "sub": "Yeməkdən əvvəl və yeməkdə.",
+  "visual": [
+   [
+    "soap",
+    "Əllər təmiz"
+   ],
+   [
+    "chair",
+    "Düz otururuq"
+   ],
+   [
+    "spoon",
+    "Qaşıqla yeyirik"
+   ],
+   [
+    "paper_napkin",
+    "Salfetlə silirik"
+   ]
+  ],
+  "facts": [
+   "Ağzımız dolu danışmırıq",
+   "Yeməkdən sonra \"Təşəkkür edirəm\" deyirik"
+  ],
+  "teacher": "hər qaydanı göstərir: əl yuyur, düz oturur, qaşığı düzgün tutur.",
+  "child": "qaydanı təkrar edir, hərəkətlə göstərir.",
+  "notes": "Əsas sözlər: QAYDA, QAŞIQ, SALFET, NUŞ OLSUN, TƏŞƏKKÜR EDİRƏM. Qaşığı üç barmaqla tuturuq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "monkey"
+   ],
+   [
+    "Yeməkdən əvvəl nə edirik?",
+    "soap"
+   ],
+   [
+    "Ağzımız dolu danışmaq olar?",
+    "face_with_hand_over_mouth"
+   ],
+   [
+    "Yeməkdən sonra nə deyirik?",
+    "folded_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Meymun Şıltaq. 2) Əllərimizi yuyuruq. 3) Yox. 4) \"Təşəkkür edirəm!\""
+ },
+ "more": {
+  "title": "Masada nə var?",
+  "sub": "Hər əşyanın işi var.",
+  "cols": [
+   [
+    "bowl_with_spoon",
+    "Boşqab, qaşıq",
+    "Şorba içirik."
+   ],
+   [
+    "teacup_without_handle",
+    "Fincan",
+    "Çay, süd içirik."
+   ],
+   [
+    "paper_napkin",
+    "Salfet",
+    "Ağzı, əli silirik."
+   ]
+  ],
+  "teacher": "əşyaları göstərir, nə üçün lazım olduğunu soruşur.",
+  "child": "əşyanı adlandırır, istifadəsini göstərir.",
+  "notes": "Uşaq cümlə qurur: \"Qaşıqla şorba içirik.\" Müqayisə: boşqab dayazdır, kasa dərindir."
+ },
+ "life": {
+  "title": "Düz və səhv",
+  "sub": "Şıltaq kimi etmirik!",
+  "items": [
+   [
+    "chair",
+    "Düz oturmaq"
+   ],
+   [
+    "face_with_hand_over_mouth",
+    "Ağzı bağlı çeynəmək"
+   ],
+   [
+    "prohibited",
+    "Masaya çıxmaq olmaz"
+   ],
+   [
+    "folded_hands",
+    "Təşəkkür etmək"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu düzdür, yoxsa səhv?\"",
+  "child": "\"düz\" və ya \"olmaz\" deyir, səbəbini izah edir.",
+  "notes": "Uşaq səbəbi deyir: \"Masaya çıxmırıq, yıxıla bilərik.\" Tərbiyəvi an: çörəyi yerə atmırıq."
+ },
+ "task1": {
+  "title": "Kuklaya süfrə aç",
+  "sub": "Hər şey öz yerinə.",
+  "corner": "table",
+  "cards": [
+   [
+    "fork_and_knife_with_plate",
+    "Boşqab",
+    "Ortaya qoy."
+   ],
+   [
+    "spoon",
+    "Qaşıq",
+    "Sağ tərəfə."
+   ],
+   [
+    "paper_napkin",
+    "Salfet",
+    "Yanına qoy."
+   ]
+  ],
+  "teacher": "kukla masası qoyur, plastik qab-qacaq verir.",
+  "child": "süfrəni açır, hər əşyanı adlandırır.",
+  "notes": "Uşaqlar 2 nəfər birlikdə işləyir. Sonda Şıltaq masaya düz oturur: \"İndi bilirəm!\""
+ },
+ "task2": {
+  "title": "Şıltağı yedizdirək",
+  "sub": "Qaydalarla yeyirik.",
+  "cards": [
+   [
+    "soap",
+    "Əlini yu",
+    "Sabunla."
+   ],
+   [
+    "spoon",
+    "Qaşığı tut",
+    "Düzgün tut."
+   ],
+   [
+    "folded_hands",
+    "Təşəkkür et",
+    "\"Sağ olun!\""
+   ]
+  ],
+  "teacher": "uşaqdan meymunun \"əlini yumağı\" və onu yedizdirməyi xahiş edir.",
+  "child": "meymunla hərəkətləri edir, qaydanı deyir.",
+  "notes": "Uşaq Şıltağa öyrədir: \"Əvvəl əllərini yu!\" Müəllim uşağı \"kiçik müəllim\" adlandırıb tərifləyir."
+ },
+ "game": {
+  "title": "Oyun: \"Nuş olsun!\"",
+  "sub": "Qonaq süfrəsində · 3–4 dəqiqə",
+  "scene": [
+   "monkey",
+   "fork_and_knife_with_plate",
+   "teacup_without_handle",
+   "paper_napkin"
+  ],
+  "caption": "Uşaqlar — qonaqlar, müəllim — ev sahibi",
+  "steps": [
+   [
+    "Qonaq gəlir",
+    "Salam verib oturur."
+   ],
+   [
+    "\"Buyurun!\"",
+    "Yeməyi \"yeyirik\", ağız bağlı."
+   ],
+   [
+    "\"Nuş olsun!\"",
+    "\"Təşəkkür edirəm\" deyirik."
+   ]
+  ],
+  "rule": "yerimizdən qalxmırıq, yoldaşı itələmirik.",
+  "teacher": "ev sahibi olub qonaqları qarşılayır, \"süfrəyə\" dəvət edir.",
+  "child": "nəzakət sözlərini deyir, qaydalara əməl edir.",
+  "notes": "Oyunda real yemək yoxdur — təqlid edirik. 2–3 qrup növbə ilə \"qonaq\" olur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əllərimizi yuyuruq",
+    "soap"
+   ],
+   [
+    "Düz otururuq",
+    "chair"
+   ],
+   [
+    "Qaşıq və salfetlə",
+    "spoon",
+    "paper_napkin"
+   ],
+   [
+    "\"Nuş olsun!\", \"Sağ olun!\"",
+    "folded_hands"
+   ]
+  ],
+  "question": "Evdə masada hansı qaydaya əməl edəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "qaydanı deyir.",
+  "notes": "Refleksiya: \"Yeməkdən əvvəl nə edirik? Ağzı dolu danışmaq olar? Yeməkdən sonra nə deyirik?\" Nahar vaxtı qaydaları birlikdə təkrar edin."
+ },
+ "final": {
+  "line1": "Masa qaydalarını",
+  "line2": "bilirəm!",
+  "chant": "\"Əlimi yudum, düz oturdum, qaşıqla yedim — sağ olun!\"",
+  "hero": "monkey",
+  "row": [
+   "spoon",
+   "paper_napkin",
+   "clapping_hands"
+  ],
+  "notes": "Şıltaq sevinir: \"Daha şıltaqlıq etmirəm! Nuş olsun, dostlar!\""
+ }
+}

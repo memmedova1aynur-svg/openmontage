@@ -1,0 +1,303 @@
+{
+ "n": 33,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Zaman anlayışlarının möhkəmləndirilməsi",
+ "slug": "r33-zaman-anlayislarinin-mohkemlendirilmesi-3-4-yas",
+ "cover": {
+  "line1": "Zaman",
+  "line2": "anlayışları",
+  "size": 46,
+  "sub": "Zürafə Zəri peşələrlə tanış olur!",
+  "icons": [
+   "giraffe",
+   "alarm_clock",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sunrise",
+   "sun",
+   "sunset",
+   "night_with_stars"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "giraffe",
+   "light_bulb",
+   "alarm_clock",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zərinin günü"
+   ],
+   [
+    "Günün hissələri",
+    "Fəsillər, bu gün, sabah",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kim nə vaxt işləyir?",
+    "Ardıcıllıq",
+    "Oyun: \"Saat nə deyir?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq günün hissələrini, fəsilləri, \"bu gün\", \"sabah\", \"dünən\" sözlərini düzgün işlədir; şəkilləri zaman ardıcıllığı ilə düzür; peşə sahiblərinin işini günün hissəsi ilə əlaqələndirir: aşpaz səhər yemək bişirir.",
+  "materials": "oyuncaq zürafə, zəngli saat, günün hissələri şəkilləri, fəsil şəkilləri, peşə şəkilləri (aşpaz, həkim, fermer, inşaatçı, yanğınsöndürən), 3 hissəli ardıcıllıq kartları.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Uşaqlar zaman sözlərini öz təcrübəsi ilə bağlasın. Təhlükəsizlik: oyunda \"gecə\" olanda yerimizdə dururuq; peşələri təqlid edəndə əşyaları yelləmirik."
+ },
+ "motivation": {
+  "title": "Zürafə Zəri oyandı!",
+  "sub": "Saat zəng çaldı.",
+  "scene": [
+   "giraffe",
+   "alarm_clock",
+   "sunrise"
+  ],
+  "bubble": "Dırrr! Səhər oldu!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Sabahınız xeyir, Zəri!\""
+   ],
+   [
+    "Saata qulaq asırıq",
+    "Zəng çalır — oyanırıq."
+   ],
+   [
+    "Soruşuruq",
+    "\"Böyüklər nə vaxt işləyir?\""
+   ]
+  ],
+  "teacher": "zəngli saatı çaldırır, zürafəni \"oyandırır\".",
+  "child": "oyanır, gərnəşir, salam verir.",
+  "notes": "Müəllim: \"Zəri böyüyəndə kim olacağını bilmir. O, peşə sahiblərinin gününü izləmək istəyir: kim səhər işləyir, kim gecə?\""
+ },
+ "concept": {
+  "title": "Günün hissələri",
+  "sub": "Səhər, günorta, axşam, gecə.",
+  "corner": "alarm_clock",
+  "visual": [
+   [
+    "sunrise",
+    "Səhər"
+   ],
+   [
+    "sun",
+    "Günorta"
+   ],
+   [
+    "sunset",
+    "Axşam"
+   ],
+   [
+    "night_with_stars",
+    "Gecə"
+   ]
+  ],
+  "facts": [
+   "Gecədən sonra yenə səhər gəlir",
+   "Hər hissənin öz işi var"
+  ],
+  "teacher": "şəkilləri qarışdırır, uşaqlarla düzgün sıraya qoyur.",
+  "child": "günün hissəsini adlandırır, o vaxt nə etdiyini deyir.",
+  "notes": "Əsas sözlər: SƏHƏR, GÜNORTA, AXŞAM, GECƏ, BU GÜN, SABAH, DÜNƏN, ƏVVƏL, SONRA."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Səhər nə edirsən?",
+    "sunrise"
+   ],
+   [
+    "Dünən bağçada nə etdik?",
+    "school"
+   ],
+   [
+    "Sabah hara gedəcəksən?",
+    "house"
+   ],
+   [
+    "İndi hansı fəsildir?",
+    "blossom"
+   ]
+  ],
+  "teacher": "sual verir, uşaqların cavablarını dinləyir.",
+  "child": "qısa cümlə ilə cavab verir.",
+  "notes": "Cavablar fərdi olur. 4) Yaz (may). Uşaq \"dünən\" və \"sabah\"ı qarışdırsa, düzgün cümləni birlikdə təkrar edin."
+ },
+ "more": {
+  "title": "Fəsillər, bu gün, sabah",
+  "sub": "Zaman həmişə irəli gedir.",
+  "cols": [
+   [
+    "calendar",
+    "Bu gün",
+    "İndi, bağçadayıq."
+   ],
+   [
+    "right_arrow",
+    "Sabah",
+    "Bu gündən sonra."
+   ],
+   [
+    "left_arrow",
+    "Dünən",
+    "Bu gündən əvvəl."
+   ]
+  ],
+  "teacher": "təqvimdə bu günü göstərir, sabahı və dünəni soruşur.",
+  "child": "təqvimdə göstərir, sözləri təkrar edir.",
+  "notes": "Fəsilləri də xatırlayın: \"İndi yazdır. Yazdan sonra hansı fəsil gələcək?\" Cavab: yay."
+ },
+ "life": {
+  "title": "Peşələr",
+  "sub": "Kim nə iş görür?",
+  "items": [
+   [
+    "cook",
+    "Aşpaz"
+   ],
+   [
+    "health_worker",
+    "Həkim"
+   ],
+   [
+    "construction_worker",
+    "İnşaatçı"
+   ],
+   [
+    "firefighter",
+    "Yanğınsöndürən"
+   ]
+  ],
+  "teacher": "peşə şəkillərini göstərir, işini soruşur.",
+  "child": "peşənin adını və işini deyir.",
+  "notes": "Bənna ev tikir, dərzi paltar tikir, aşpaz yemək bişirir, həkim müalicə edir. Hər peşə lazımdır, hamıya hörmət edirik."
+ },
+ "task1": {
+  "title": "Kim nə vaxt işləyir?",
+  "sub": "Peşə və günün hissəsi.",
+  "corner": "cook",
+  "cards": [
+   [
+    "cook",
+    "Aşpaz",
+    "Səhər nahar bişirir."
+   ],
+   [
+    "man_farmer",
+    "Fermer",
+    "Səhər tezdən inəyi sağır."
+   ],
+   [
+    "firefighter",
+    "Yanğınsöndürən",
+    "Gecə də növbədədir."
+   ]
+  ],
+  "teacher": "peşə şəklinin yanına günün hissəsi şəklini qoymağı xahiş edir.",
+  "child": "uyğun şəkli tapır, cümlə qurur.",
+  "notes": "Həkim, yanğınsöndürən, polis gecə də işləyir — biz yatanda onlar bizi qoruyur."
+ },
+ "task2": {
+  "title": "Ardıcıllıq",
+  "sub": "Əvvəl nə, sonra nə?",
+  "cards": [
+   [
+    "seedling",
+    "Əvvəl",
+    "Fermer toxum əkir."
+   ],
+   [
+    "sheaf_of_rice",
+    "Sonra",
+    "Buğda böyüyür."
+   ],
+   [
+    "bread",
+    "Sonda",
+    "Çörək bişir."
+   ]
+  ],
+  "teacher": "3 kartı qarışıq verir, sıraya düzdürür.",
+  "child": "kartları ardıcıl düzür, \"əvvəl\", \"sonra\" deyir.",
+  "notes": "Uşaq düzdükdən sonra danışsın: \"Əvvəl toxum əkdilər, sonra buğda böyüdü, sonra çörək bişdi.\" Çörəyə hörmət edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Saat nə deyir?\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "alarm_clock",
+   "giraffe",
+   "sun",
+   "child"
+  ],
+  "caption": "Müəllim şəkli qaldırır",
+  "steps": [
+   [
+    "\"Səhər!\"",
+    "Oyanırıq, gərnəşirik."
+   ],
+   [
+    "\"Günorta!\"",
+    "Peşəni təqlid edirik: aşpaz qarışdırır."
+   ],
+   [
+    "\"Gecə!\"",
+    "Yanağa ovuc qoyub \"yatırıq\"."
+   ]
+  ],
+  "rule": "səssiz \"yatırıq\", yavaş hərəkət edirik.",
+  "teacher": "zaman şəkillərini qarışıq qaldırır, bəzən saat çalır.",
+  "child": "siqnala görə hərəkət edir, sözü deyir.",
+  "notes": "\"Günorta\" siqnalında hər dəfə başqa peşə təqlid edilir: inşaatçı kərpic qoyur, həkim qulaq asır. 5–6 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Səhər, günorta, axşam, gecə",
+    "sunrise",
+    "night_with_stars"
+   ],
+   [
+    "Bu gün, sabah, dünən",
+    "calendar"
+   ],
+   [
+    "Peşə sahibləri işləyir",
+    "cook",
+    "firefighter"
+   ],
+   [
+    "Əvvəl, sonra — ardıcıllıq",
+    "seedling",
+    "bread"
+   ]
+  ],
+  "question": "Biz yatanda kim işləyir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, şəkli göstərir.",
+  "notes": "Refleksiya cavabı: həkim, yanğınsöndürən, polis. Valideynlərə: öz peşələrini və iş vaxtlarını uşağa danışsınlar."
+ },
+ "final": {
+  "line1": "Zamanı",
+  "line2": "tanıyıram!",
+  "chant": "\"Səhər iş, axşam ev — hər peşə gözəl, hər peşəni sev!\"",
+  "hero": "giraffe",
+  "row": [
+   "alarm_clock",
+   "cook",
+   "sun"
+  ],
+  "notes": "Zürafə Zəri deyir: \"Sağ olun! İndi bilirəm: böyüyəndə mən də işləyəcəyəm!\""
+ }
+}

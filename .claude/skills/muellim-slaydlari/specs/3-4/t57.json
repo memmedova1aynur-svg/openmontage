@@ -1,0 +1,303 @@
+{
+ "n": 57,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Ev heyvanı. Qoyun\" (rəsm)",
+ "slug": "t57-ev-heyvani-qoyun-resm-3-4-yas",
+ "cover": {
+  "line1": "Ev heyvanı",
+  "line2": "qoyun",
+  "size": 46,
+  "sub": "At Kəhər tövlədə qoyun dostunu axtarır!",
+  "icons": [
+   "horse",
+   "ewe",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "white_circle",
+   "yarn",
+   "paintbrush",
+   "herb"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "horse",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Atın dostu harada?"
+   ],
+   [
+    "Qoyun necədir?",
+    "Qoyunu necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Tıq-tıq üsulu",
+    "Qoyun çək",
+    "Oyun: \"Çoban və qoyunlar\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qoyunun ev heyvanı olduğunu, ot yediyini, \"mə-ə\" səsi çıxardığını, yunundan isti paltar toxunduğunu bilir; oval gövdə çəkir, pambıq çubuqla ağ boyanı \"tıqqıldadaraq\" yun çəkir; baş və 4 ayaq əlavə edir; ayaqları sayır.",
+  "materials": "albom vərəqləri (yaşıl çəmənli fon, üstündə oval qoyun konturu), ağ guaş, pambıq çubuqlar, qara yoğun karandaş, su qabı, salfet, önlük; oyuncaq at, qoyun şəkli, yun yumağı və ya yun corab.",
+  "notes": "Həftənin mövzusu: «\"Hansı heyvan nə yeyir?\" / Hansı heyvan necə səs çıxarır». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Tıqqıltı üsulu: pambıq çubuğu boyaya batırıb kağıza dik basırıq — nöqtə yun olur. Nöqtələr bir-birinə yaxın, ovalın içində. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Atın dostu harada?",
+  "sub": "Tövlədə qoyun yoxdur.",
+  "scene": [
+   "horse",
+   "barn",
+   "sparkles"
+  ],
+  "bubble": "İ-hi-hi! Salam, balalar! Mən At Kəhərəm. Tövlədə dostum qoyun yoxdur! Mənə yumşaq, yunlu qoyun çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "At kimi \"dıqqıldıq\" çapırıq."
+   ],
+   [
+    "Tövləyə baxırıq",
+    "At var, qoyun yoxdur."
+   ],
+   [
+    "Qoyun çəkək",
+    "Yumşaq yunla!"
+   ]
+  ],
+  "teacher": "oyuncaq atı tövlə şəklinin yanına qoyur.",
+  "child": "atla salamlaşır, atın səsini təqlid edir.",
+  "notes": "Yun yumağını uşaqlara toxundurun: \"Bu, qoyunun yunudur — yumşaq və istidir!\""
+ },
+ "concept": {
+  "title": "Qoyun necədir?",
+  "sub": "Yunlu, ağ, mələyir.",
+  "visual": [
+   [
+    "ewe",
+    "Qoyun"
+   ],
+   [
+    "yarn",
+    "Yun"
+   ],
+   [
+    "herb",
+    "Ot yeyir"
+   ],
+   [
+    "ram",
+    "Qoç"
+   ]
+  ],
+  "facts": [
+   "Qoyun ev heyvanıdır",
+   "Qoyunun yunundan corab, şərf toxuyurlar"
+  ],
+  "teacher": "qoyun şəklində gövdəni, başı, ayaqları göstərir.",
+  "child": "qoyun kimi \"mə-ə\" deyir, ayaqları sayır.",
+  "notes": "Əsas sözlər: QOYUN, QUZU, YUN, YUMŞAQ, MƏLƏYİR. Qoyunun balasına quzu, erkəyinə qoç deyilir.",
+  "corner": "horse"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "ewe"
+   ],
+   [
+    "Qoyun nə yeyir?",
+    "herb"
+   ],
+   [
+    "Qoyundan nə alırıq?",
+    "yarn"
+   ],
+   [
+    "At necə səs çıxarır?",
+    "horse"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qoyun. 2) Ot. 3) Yun, süd. 4) İ-hi-hi. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Qoyunu necə çəkirik?",
+  "sub": "Yun — baş — ayaqlar.",
+  "cols": [
+   [
+    "white_circle",
+    "1. Yun",
+    "Pambıq çubuqla tıq-tıq."
+   ],
+   [
+    "ewe",
+    "2. Baş",
+    "Qara oval, iki qulaq."
+   ],
+   [
+    "crayon",
+    "3. Ayaqlar",
+    "4 düz xətt aşağı."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım göstərir, hər addımı deyir.",
+  "child": "barmağı ilə stolda \"tıq-tıq\" edir.",
+  "notes": "Ağ boya quruyandan sonra başı və ayaqları qara karandaşla çəkmək rahatdır."
+ },
+ "life": {
+  "title": "Kim nə yeyir?",
+  "sub": "Ev heyvanlarının yeməyi.",
+  "items": [
+   [
+    "ewe",
+    "Qoyun — ot"
+   ],
+   [
+    "cow",
+    "İnək — ot"
+   ],
+   [
+    "cat",
+    "Pişik — süd"
+   ],
+   [
+    "dog",
+    "İt — sümük"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Hansı heyvan nə yeyir?\"",
+  "child": "şəklə baxır, heyvanın yeməyini deyir.",
+  "notes": "Didaktik oyun: heyvan şəklini və yemək şəklini cüt-cüt tapdırın."
+ },
+ "task1": {
+  "title": "Tıq-tıq üsulu",
+  "sub": "Pambıq çubuqla nöqtələr.",
+  "corner": "ewe",
+  "cards": [
+   [
+    "paintbrush",
+    "Batır",
+    "Boyaya az."
+   ],
+   [
+    "index_pointing_up",
+    "Dik bas",
+    "Tıq — nöqtə!"
+   ],
+   [
+    "white_circle",
+    "Çox nöqtə",
+    "Yan-yana."
+   ]
+  ],
+  "teacher": "qaralamada tıqqıltı üsulunu göstərir.",
+  "child": "qaralamada nöqtələr qoyur, \"tıq-tıq\" deyir.",
+  "notes": "Çubuğu sürtmürük, yalnız basırıq. Çubuğu ağıza almırıq."
+ },
+ "task2": {
+  "title": "Qoyun çək",
+  "sub": "Yumşaq, ağ qoyun.",
+  "corner": "yarn",
+  "cards": [
+   [
+    "page_facing_up",
+    "Vərəq",
+    "Oval kontur var."
+   ],
+   [
+    "white_circle",
+    "Yun",
+    "Ovalın içini doldur."
+   ],
+   [
+    "horse",
+    "Dost hazır!",
+    "Ata bağışla."
+   ]
+  ],
+  "teacher": "vərəqləri, boyanı və çubuqları paylayır.",
+  "child": "yun çəkir, baş və 4 ayaq əlavə edir, ayaqları sayır.",
+  "notes": "Bacaran uşaq qoyunun yanında yaşıl xətlərlə ot çəksin. Hər işi tərifləyin."
+ },
+ "game": {
+  "title": "Oyun: \"Çoban və qoyunlar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "ewe",
+   "dog",
+   "herb",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — qoyunlar, müəllim — çoban",
+  "steps": [
+   [
+    "\"Qoyunlar otlayır\"",
+    "Dördayaq iməkləyib \"mə-ə\" deyirik."
+   ],
+   [
+    "\"Canavar gəlir!\"",
+    "Çobanın yanına qaçırıq."
+   ],
+   [
+    "\"Canavar getdi!\"",
+    "Yenə otlayırıq."
+   ]
+  ],
+  "rule": "iməkləyəndə bir-birimizə toxunmuruq.",
+  "teacher": "çoban olub qoyunları çağırır.",
+  "child": "qoyun kimi iməkləyir, mələyir, çobana qaçır.",
+  "notes": "Xalçanın üstündə oynayın. Tutulan yoxdur — çoban hamını qoruyur. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qoyun ev heyvanıdır",
+    "ewe"
+   ],
+   [
+    "Qoyunun yunu yumşaqdır",
+    "yarn"
+   ],
+   [
+    "Tıq-tıq üsulu ilə çəkdik",
+    "paintbrush",
+    "white_circle"
+   ],
+   [
+    "Atın dostu oldu",
+    "horse"
+   ]
+  ],
+  "question": "Sənin qoyunun neçə ayaqlıdır?",
+  "teacher": "rəsmləri \"Tövlə\" sərgisinə asır, hər uşağı adı ilə tərifləyir.",
+  "child": "öz qoyununu göstərir, ayaqları sayır.",
+  "notes": "Sərgi: \"Atın dostları\". Valideynlərə: evdə yun paltarlara birlikdə toxunub \"qoyunun yunu\" desinlər."
+ },
+ "final": {
+  "line1": "Mə-ə —",
+  "line2": "qoyun gəldi!",
+  "chant": "\"Ağ qoyun, yumşaq yun — mə-ə deyir hər gün!\"",
+  "hero": "ewe",
+  "row": [
+   "horse",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "At Kəhər deyir: \"İ-hi-hi! Sağ olun! İndi tövlədə tək deyiləm!\""
+ }
+}

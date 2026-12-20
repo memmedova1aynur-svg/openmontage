@@ -1,0 +1,302 @@
+{
+ "n": 5,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Çəmənlikdə göbələklər\" (rəsm)",
+ "slug": "t05-cemenlikde-gobelekler-resm-3-4-yas",
+ "cover": {
+  "line1": "Çəmənlikdə",
+  "line2": "göbələklər",
+  "size": 44,
+  "sub": "Kirpi Tikanlı göbələk axtarır!",
+  "icons": [
+   "hedgehog",
+   "mushroom",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "mushroom",
+   "herb",
+   "brown_circle",
+   "red_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpi göbələk axtarır"
+   ],
+   [
+    "Göbələk necədir?",
+    "Göbələyi necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ot çəkək",
+    "Göbələkləri çək",
+    "Oyun: \"Kirpi göbələk yığır\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq göbələyi iki hissədən (papaq və ayaq) çəkir; papağı yarımdairə, ayağı düz xətlərlə çəkir; yaşıl ot (qısa xətlər) çəkir; \"papaq\", \"ayaq\", \"çəmən\" sözlərini işlədir.",
+  "materials": "albom vərəqləri (açıq yaşıl fon), qəhvəyi, qırmızı, yaşıl karandaşlar və ya guaş, fırça, su qabı, salfet; oyuncaq kirpi, göbələk müqəvvası, səbət.",
+  "notes": "Həftənin mövzusu: «Bağçamız / Mənim oyuncaqlarım». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Mütləq deyin: meşədə göbələyi böyüksüz dərmirik və dadmırıq — zəhərli ola bilər. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Kirpi göbələk axtarır",
+  "sub": "Çəmənlikdə nə bitib?",
+  "scene": [
+   "hedgehog",
+   "mushroom",
+   "sparkles"
+  ],
+  "bubble": "Fır-fır! Mən Kirpi Tikanlıyam. Çəmənlikdə göbələk axtarıram, amma tapa bilmirəm! Mənə çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kirpi kimi büzüşürük."
+   ],
+   [
+    "Səbət boşdur",
+    "Kirpi kədərlidir."
+   ],
+   [
+    "Göbələk çəkək!",
+    "Ona kömək edək."
+   ]
+  ],
+  "teacher": "kirpini və boş səbəti göstərir.",
+  "child": "kirpiyə baxır, \"kömək edək\" deyir.",
+  "notes": "Müəllim: \"Payızda yağışdan sonra çəmənlikdə göbələklər çıxır.\""
+ },
+ "concept": {
+  "title": "Göbələk necədir?",
+  "sub": "Papağı və ayağı var.",
+  "visual": [
+   [
+    "mushroom",
+    "Göbələk"
+   ],
+   [
+    "red_circle",
+    "Papaq — yuxarıda"
+   ],
+   [
+    "brown_square",
+    "Ayaq — aşağıda"
+   ],
+   [
+    "herb",
+    "Çəmən"
+   ]
+  ],
+  "facts": [
+   "Papaq yarımdairədir",
+   "Ayaq düz, qalındır"
+  ],
+  "teacher": "göbələk müqəvvasının papağını və ayağını göstərir.",
+  "child": "göstərir: \"papaq\", \"ayaq\".",
+  "notes": "Əsas sözlər: GÖBƏLƏK, PAPAQ, AYAQ, ÇƏMƏN, OT. Yalnız böyüklər göbələyi yoxlayır — biz dərmirik.",
+  "corner": "mushroom"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "mushroom"
+   ],
+   [
+    "Göbələyin papağı harada?",
+    "up_arrow"
+   ],
+   [
+    "Göbələk harada bitir?",
+    "herb"
+   ],
+   [
+    "Kim göbələk axtarır?",
+    "hedgehog"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Göbələk. 2) Yuxarıda. 3) Çəmənlikdə, meşədə. 4) Kirpi Tikanlı."
+ },
+ "more": {
+  "title": "Göbələyi necə çəkirik?",
+  "sub": "Ayaq → papaq → ot.",
+  "cols": [
+   [
+    "brown_square",
+    "1. Ayaq",
+    "Qəhvəyi — düz, qalın."
+   ],
+   [
+    "red_circle",
+    "2. Papaq",
+    "Üstdə yarımdairə."
+   ],
+   [
+    "herb",
+    "3. Ot",
+    "Yaşıl qısa xətlər."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım çəkir, hər hissəni adlandırır.",
+  "child": "barmağı ilə havada \"papaq\" çəkir.",
+  "notes": "Papağı \"çətir\" kimi izah edin: \"Göbələk çətirini açıb!\" Papağa ağ xallar qoymaq olar."
+ },
+ "life": {
+  "title": "Çəmənlikdə daha nə var?",
+  "sub": "Payız çəmənliyi.",
+  "items": [
+   [
+    "herb",
+    "Ot"
+   ],
+   [
+    "fallen_leaf",
+    "Yarpaq"
+   ],
+   [
+    "snail",
+    "İlbiz"
+   ],
+   [
+    "blossom",
+    "Çiçək"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"İlbiz də çəmənlikdə yaşayır.\"",
+  "child": "adını deyir, rəngini göstərir.",
+  "notes": "Gəzintidə çəmənliyə baxın: \"Burada nə bitir?\""
+ },
+ "task1": {
+  "title": "Ot çəkək",
+  "sub": "Qısa xətlər — yuxarı.",
+  "corner": "herb",
+  "cards": [
+   [
+    "crayon",
+    "Yaşıl karandaş",
+    "Üç barmaqla tut."
+   ],
+   [
+    "herb",
+    "Xətt-xətt",
+    "Aşağıdan yuxarı."
+   ],
+   [
+    "sparkles",
+    "Çəmən oldu!",
+    "Vərəqin altında."
+   ]
+  ],
+  "teacher": "vərəqin aşağısında qısa xətlər çəkir: \"Ot bitir — yuxarı!\"",
+  "child": "yaşıl karandaşla qısa xətlər çəkir.",
+  "notes": "Xətlər sıx olsun — \"çəmən qalın olsun\". Uşaq yavaş çəksin."
+ },
+ "task2": {
+  "title": "Göbələkləri çək",
+  "sub": "Bir, iki, üç göbələk.",
+  "cards": [
+   [
+    "brown_square",
+    "Ayaq",
+    "Qəhvəyi xətt."
+   ],
+   [
+    "red_circle",
+    "Papaq",
+    "Qırmızı yarımdairə."
+   ],
+   [
+    "hedgehog",
+    "Kirpiyə ver",
+    "Səbət doldu!"
+   ]
+  ],
+  "teacher": "nümunəni göstərir, rəngləri paylayır.",
+  "child": "çəmənliyin üstündə 1–3 göbələk çəkir, sayır.",
+  "notes": "Kim bacarırsa, böyük və kiçik göbələk çəksin. Papağın içini rəngləyirik — ağ yer qalmasın."
+ },
+ "game": {
+  "title": "Oyun: \"Kirpi göbələk yığır\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "mushroom",
+   "basket",
+   "sparkles"
+  ],
+  "caption": "Göbələk şəkilləri yerdə, uşaqlar — kirpilər",
+  "steps": [
+   [
+    "\"Kirpilər gəzir\"",
+    "Büzüşüb yavaş yeriyirik."
+   ],
+   [
+    "\"Göbələk tap!\"",
+    "Bir göbələk şəkli götür."
+   ],
+   [
+    "\"Səbətə qoy\"",
+    "Səbətə qoyub sayırıq."
+   ]
+  ],
+  "rule": "bir dəfəyə bir göbələk götürürük.",
+  "teacher": "yerə göbələk şəkilləri səpir, səbəti tutur.",
+  "child": "kirpi kimi yeriyir, şəkli tapıb səbətə qoyur.",
+  "notes": "Sonda birlikdə sayırıq: \"Bir, iki, üç... çox göbələk!\" Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Göbələyin papağı və ayağı var",
+    "mushroom"
+   ],
+   [
+    "Çəmənə ot çəkdik",
+    "herb"
+   ],
+   [
+    "Göbələyi dərmirik — yalnız baxırıq",
+    "prohibited"
+   ],
+   [
+    "Kirpinin səbəti doldu",
+    "hedgehog",
+    "basket"
+   ]
+  ],
+  "question": "Sən neçə göbələk çəkdin?",
+  "teacher": "rəsmləri sərgiyə qoyur.",
+  "child": "rəsmini göstərir, göbələkləri sayır.",
+  "notes": "Sərgi: \"Göbələkli çəmənlik\". Növbəti dərsdə göbələyi gildən düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Papaq, ayaq —",
+  "line2": "göbələk hazır!",
+  "chant": "\"Yağış yağdı, çıxdı göbələk, papağı var — qırmızı, bəzək!\"",
+  "hero": "mushroom",
+  "row": [
+   "hedgehog",
+   "crayon",
+   "clapping_hands"
+  ],
+  "notes": "Kirpi Tikanlı: \"Fır-fır! Səbətim doldu, sağ olun!\""
+ }
+}

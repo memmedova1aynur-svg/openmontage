@@ -1,0 +1,302 @@
+{
+ "n": 4,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Arzuladığım ev\" (kəsib-yapışdırma)",
+ "slug": "t04-arzuladigim-ev-kesib-yapisdirma-3-4-yas",
+ "cover": {
+  "line1": "Arzuladığım",
+  "line2": "ev",
+  "size": 44,
+  "sub": "Siçan Xırdaca kağızdan ev istəyir!",
+  "icons": [
+   "mouse",
+   "house",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_square",
+   "triangle_shape",
+   "colored_paper",
+   "glue_stick"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "mouse",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Siçanın evi kiçikdir"
+   ],
+   [
+    "Ev hansı formalardan?",
+    "Necə yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qapı kəs",
+    "Siçana ev yapışdır",
+    "Oyun: \"Siçan, evinə!\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kvadrat (ev) və üçbucaq (dam) formalarını tanıyır; hazır formaları fonun üzərinə düzgün yerləşdirir (dam üstdə); yapışqan qələmlə işləməyi öyrənir; qayçı ilə ilk düz kəsiyi edir.",
+  "materials": "rəngli kağızdan kəsilmiş kvadratlar və üçbucaqlar, kiçik kvadratlar (pəncərə), düzbucaqlı (qapı), karton fon, yapışqan qələm, küt uclu uşaq qayçısı, salfet, yağlı parça; oyuncaq siçan.",
+  "notes": "Həftənin mövzusu: «Mənim ailəm / Böyüyəndə mən». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Formaları müəllim əvvəlcədən kəsir. Uşaq yalnız 1 düz kəsik edir — enli zolaqdan \"qapı\" kəsir. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Siçanın evi kiçikdir",
+  "sub": "Xırdaca böyük ev arzulayır.",
+  "scene": [
+   "mouse",
+   "house",
+   "sparkles"
+  ],
+  "bubble": "Cik! Mən Siçan Xırdacayam. Evim çox kiçikdir — pəncərəsi də yoxdur! Mənə gözəl ev düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Siçan kimi barmaq ucunda."
+   ],
+   [
+    "Arzu evi",
+    "Necə ev istəyir?"
+   ],
+   [
+    "Kağız formalar",
+    "Kvadrat, üçbucaq."
+   ]
+  ],
+  "teacher": "siçanı göstərir, formaları zərfdən çıxarır.",
+  "child": "siçanla salamlaşır, formalara baxır.",
+  "notes": "Müəllim: \"Arzu evi rəngli olur, pəncərəsi işıqlı olur!\""
+ },
+ "concept": {
+  "title": "Ev hansı formalardan?",
+  "sub": "Kvadrat + üçbucaq.",
+  "visual": [
+   [
+    "red_square",
+    "Kvadrat — ev"
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq — dam"
+   ],
+   [
+    "window",
+    "Pəncərə"
+   ],
+   [
+    "door",
+    "Qapı"
+   ]
+  ],
+  "facts": [
+   "Dam evin üstündə olur",
+   "Pəncərə — kiçik kvadrat"
+  ],
+  "teacher": "formaları göstərib adlandırır, bir-birinə qoyub ev düzəldir.",
+  "child": "formanı əli ilə yoxlayır, adını təkrar edir.",
+  "notes": "Əsas sözlər: KVADRAT, ÜÇBUCAQ, DAM, PƏNCƏRƏ, YAPIŞDIR. Üçbucağın \"ucu\" yuxarı baxmalıdır.",
+  "corner": "house"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu hansı formadır?",
+    "red_square"
+   ],
+   [
+    "Dam hansı formadır?",
+    "triangle_shape"
+   ],
+   [
+    "Pəncərə nə üçündür?",
+    "window"
+   ],
+   [
+    "Ev kimə lazımdır?",
+    "mouse"
+   ]
+  ],
+  "teacher": "formaları göstərib soruşur.",
+  "child": "formanı adlandırır, qısa cavab verir.",
+  "notes": "Cavablar: 1) Kvadrat. 2) Üçbucaq. 3) İçəri işıq düşsün. 4) Siçan Xırdacaya."
+ },
+ "more": {
+  "title": "Necə yapışdırırıq?",
+  "sub": "Yağla — bas — sil.",
+  "cols": [
+   [
+    "glue_stick",
+    "1. Yağla",
+    "Formanın arxasına."
+   ],
+   [
+    "open_hands",
+    "2. Bas",
+    "Fona qoy, ovucla bas."
+   ],
+   [
+    "sponge",
+    "3. Sil",
+    "Artıq yapışqanı sil."
+   ]
+  ],
+  "teacher": "yapışqan qələmlə formanın arxasını yağlayıb fona basır.",
+  "child": "əlləri ilə \"basmaq\" hərəkətini təkrar edir.",
+  "notes": "Yapışqanı yağlı parçanın üstündə çəkirik — stol təmiz qalır. Qələmin qapağını bağlayırıq."
+ },
+ "life": {
+  "title": "Evdə hansı formalar var?",
+  "sub": "Formalar ətrafımızda.",
+  "items": [
+   [
+    "window",
+    "Pəncərə — kvadrat"
+   ],
+   [
+    "door",
+    "Qapı — düzbucaqlı"
+   ],
+   [
+    "framed_picture",
+    "Şəkil çərçivəsi"
+   ],
+   [
+    "toy_cube",
+    "Kub"
+   ]
+  ],
+  "teacher": "qrupdakı əşyaları göstərir: \"Pəncərəmiz hansı formadadır?\"",
+  "child": "əşyanı göstərir, formasını deyir.",
+  "notes": "Gəzintidə evlərin pəncərələrini sayın: \"Bir, iki, üç!\""
+ },
+ "task1": {
+  "title": "Qapı kəs",
+  "sub": "Qayçı ilə bir kəsik.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçını tut",
+    "Barmaqlar halqada."
+   ],
+   [
+    "colored_paper",
+    "Zolağı kəs",
+    "Bir dəfə — çık!"
+   ],
+   [
+    "door",
+    "Qapı oldu!",
+    "Kiçik düzbucaqlı."
+   ]
+  ],
+  "teacher": "qayçını göstərir: \"Ağzını aç — bağla. Çık!\"",
+  "child": "müəllimlə birlikdə zolağı xətt üzrə bir dəfə kəsir.",
+  "notes": "Uşağın əlini öz əlinizlə yönəldin. Qayçı ilə gəzmirik, işdən sonra qutuya qoyuruq."
+ },
+ "task2": {
+  "title": "Siçana ev yapışdır",
+  "sub": "Ev → dam → pəncərə.",
+  "cards": [
+   [
+    "red_square",
+    "Ev",
+    "Kvadratı yapışdır."
+   ],
+   [
+    "triangle_shape",
+    "Dam",
+    "Üstünə üçbucaq."
+   ],
+   [
+    "window",
+    "Pəncərə, qapı",
+    "Kiçik formalar."
+   ]
+  ],
+  "teacher": "formaları paylayır, ardıcıllığı lövhədə göstərir.",
+  "child": "formaları ardıcıl yapışdırır, adlarını deyir.",
+  "notes": "Kim istəsə, evin yanına yaşıl zolaqdan ot və ya sarı dairədən günəş yapışdırır."
+ },
+ "game": {
+  "title": "Oyun: \"Siçan, evinə!\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "mouse",
+   "house",
+   "cat",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — siçanlar, oyuncaq pişik — \"yatır\"",
+  "steps": [
+   [
+    "\"Pişik yatır\"",
+    "Siçanlar barmaq ucunda gəzir."
+   ],
+   [
+    "\"Pişik oyandı!\"",
+    "Hamı evə — stulun arxasına."
+   ],
+   [
+    "\"Miyav!\"",
+    "Sakitcə otururuq."
+   ]
+  ],
+  "rule": "yavaş qaçırıq, stulları itələmirik.",
+  "teacher": "pişik olur, \"miyav\" deyir.",
+  "child": "sakit gəzir, işarədə \"evinə\" qaçır.",
+  "notes": "Pişik heç kimi tutmur — sadəcə \"miyav\" deyir. 2–3 dəfə oynayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ev — kvadrat, dam — üçbucaq",
+    "red_square",
+    "triangle_shape"
+   ],
+   [
+    "Yapışqanla yapışdırdıq",
+    "glue_stick"
+   ],
+   [
+    "Qayçı ilə qapı kəsdik",
+    "scissors"
+   ],
+   [
+    "Siçanın arzu evi var",
+    "mouse"
+   ]
+  ],
+  "question": "Sənin evinin damı hansı rəngdədir?",
+  "teacher": "işləri divara asır, tərifləyir.",
+  "child": "evini göstərir, formaları adlandırır.",
+  "notes": "Sərgi: \"Arzu evləri küçəsi\". Ötən dərsdəki kub evlə müqayisə edin: \"Orda kub idi, bu gün kağız!\""
+ },
+ "final": {
+  "line1": "Kvadrat, üçbucaq —",
+  "line2": "ev hazır!",
+  "chant": "\"Kvadrat ev, üçbucaq dam — içində siçan, şən hər an!\"",
+  "hero": "house",
+  "row": [
+   "mouse",
+   "glue_stick",
+   "clapping_hands"
+  ],
+  "notes": "Siçan Xırdaca: \"Cik-cik! Bu, mənim arzu evimdir!\""
+ }
+}

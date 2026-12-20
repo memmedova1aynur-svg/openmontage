@@ -1,0 +1,303 @@
+{
+ "n": 55,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Kosa papağı\" (quraşdırma)",
+ "slug": "t55-kosa-papagi-quras-3-4-yas",
+ "cover": {
+  "line1": "Kosa",
+  "line2": "papağı",
+  "size": 46,
+  "sub": "Keçi Saqqal Novruz şənliyində Kosa olmaq istəyir!",
+  "icons": [
+   "goat",
+   "kosa_hat",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "colored_paper",
+   "glue_stick",
+   "star",
+   "ribbon"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "goat",
+   "light_bulb",
+   "kosa_hat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Keçinin arzusu"
+   ],
+   [
+    "Kosa papağı necədir?",
+    "Papağı necə qururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yarımdairəni bük",
+    "Kosa papağı qur",
+    "Oyun: \"Kosa-Kosa\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Kosa və Keçəlin Novruz şənliyinin personajları olduğunu bilir; hazır yarımdairəni müəllimin köməyi ilə konus kimi bükür; kənarını yapışdırıb papaq düzəldir; papağı rəngli kağız parçaları, ulduzlar ilə bəzəyir; \"uca\", \"şiş\" sözlərini işlədir.",
+  "materials": "qalın rəngli kağızdan və ya kartondan hazır yarımdairələr, yapışqan qələm, PVA, rəngli kağız parçaları və ulduzlar, ip və ya lent, sıxac (bükülmüş papağı tutmaq üçün), salfet; oyuncaq keçi, Kosa papağı nümunəsi.",
+  "notes": "Həftənin mövzusu: «Yaz fəsli / Davranış qaydaları». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Yarımdairəni bükəndə müəllim tutur, uşaq kənarını basır. Papağın altına ip bağlanır — boğaza sıx bağlamırıq. Təhlükəsizlik: hissələri atmırıq, ağıza almırıq; tikinti uçanda geri çəkilirik; masada sakit işləyirik; işdən sonra hər şeyi yerinə yığırıq."
+ },
+ "motivation": {
+  "title": "Keçinin arzusu",
+  "sub": "Novruz şənliyi gəlir.",
+  "scene": [
+   "goat",
+   "kosa_hat",
+   "sparkles"
+  ],
+  "bubble": "Mə-ə! Salam, balalar! Mən Keçi Saqqalam. Saqqalım var — Kosa kimi! Novruzda Kosa olmaq istəyirəm, papağım yoxdur! Düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Keçi kimi \"mə-ə\" deyirik."
+   ],
+   [
+    "Kosa və Keçəl",
+    "Novruzda uşaqları güldürür."
+   ],
+   [
+    "Papaq lazımdır",
+    "Kağızdan quraq!"
+   ]
+  ],
+  "teacher": "oyuncaq keçini və papaq nümunəsini göstərir.",
+  "child": "keçi ilə salamlaşır, papağa baxır.",
+  "notes": "Müəllim: \"Novruzda Kosa və Keçəl oynayır, mahnı oxuyur, uşaqları sevindirir. Kosanın papağı uca və şişdir.\""
+ },
+ "concept": {
+  "title": "Kosa papağı necədir?",
+  "sub": "Uca, şiş, bəzəkli.",
+  "visual": [
+   [
+    "kosa_hat",
+    "Kosa papağı"
+   ],
+   [
+    "paper_semicircle",
+    "Yarımdairə"
+   ],
+   [
+    "star",
+    "Bəzəklər"
+   ],
+   [
+    "semeni",
+    "Novruz"
+   ]
+  ],
+  "facts": [
+   "Yarımdairəni büksək — şiş papaq olur",
+   "Kosa papağını Novruzda geyinir"
+  ],
+  "teacher": "nümunədə yarımdairəni açıb-bükərək göstərir.",
+  "child": "\"uca\", \"şiş\" deyir, papağın ucunu göstərir.",
+  "notes": "Əsas sözlər: KOSA, PAPAQ, ŞİŞ, BÜK, BƏZƏ. Yarımdairə — dairənin yarısıdır.",
+  "corner": "goat"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "kosa_hat"
+   ],
+   [
+    "Papaq necədir?",
+    "up_arrow"
+   ],
+   [
+    "Kosa nə vaxt gəlir?",
+    "semeni"
+   ],
+   [
+    "Papağı nə ilə bəzəyirik?",
+    "star"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kosa papağı. 2) Uca, şiş. 3) Novruzda. 4) Ulduzla, rəngli kağızla. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Papağı necə qururuq?",
+  "sub": "Bük — yapışdır — bəzə.",
+  "cols": [
+   [
+    "paper_semicircle",
+    "1. Bük",
+    "Yarımdairəni şiş et."
+   ],
+   [
+    "glue_stick",
+    "2. Yapışdır",
+    "Kənarını bas, say: beşə qədər."
+   ],
+   [
+    "star",
+    "3. Bəzə",
+    "Ulduzlar, parçalar."
+   ]
+  ],
+  "teacher": "nümunədə addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, ovucunu \"şiş\" kimi qatlayır.",
+  "notes": "Bükəndə bir kənar o birinin üstünə keçir. Yapışqanı müəllim çəkir, uşaq basır və saxlayır."
+ },
+ "life": {
+  "title": "Novruz şənliyi",
+  "sub": "Bayramda nələr olur?",
+  "items": [
+   [
+    "semeni",
+    "Səməni"
+   ],
+   [
+    "fire",
+    "Tonqal"
+   ],
+   [
+    "egg",
+    "Yumurta döyüşdürmək"
+   ],
+   [
+    "kosa_hat",
+    "Kosa-Keçəl"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, Novruz adətlərini sadə danışır.",
+  "child": "şəklə baxır, bayramda nə etdiyini deyir.",
+  "notes": "Təhlükəsizlik: tonqala yaxın getmirik, onu böyüklər yandırır və gözləyir."
+ },
+ "task1": {
+  "title": "Yarımdairəni bük",
+  "sub": "Konus düzəldirik.",
+  "corner": "kosa_hat",
+  "cards": [
+   [
+    "paper_semicircle",
+    "Yarımdairə",
+    "Düz tərəfi aşağı."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Bük",
+    "Kənarları birləşdir."
+   ],
+   [
+    "kosa_hat",
+    "Şiş oldu!",
+    "Ucu yuxarı."
+   ]
+  ],
+  "teacher": "yarımdairəni bükməyi qaralama kağızda göstərir.",
+  "child": "müəllimlə birlikdə yarımdairəni bükür, ucu göstərir.",
+  "notes": "Əvvəl yapışqansız bükürük — forma tanış olsun. Sonra açıb yapışdırırıq."
+ },
+ "task2": {
+  "title": "Kosa papağı qur",
+  "sub": "Bəzəkli şiş papaq.",
+  "corner": "goat",
+  "cards": [
+   [
+    "glue_stick",
+    "Yapışdır",
+    "Kənarı bas."
+   ],
+   [
+    "star",
+    "Bəzə",
+    "Ulduz, rəngli parça."
+   ],
+   [
+    "goat",
+    "Papaq hazır!",
+    "Keçiyə geydir."
+   ]
+  ],
+  "teacher": "yarımdairələri paylayır, bükməyə kömək edir, ip bağlayır.",
+  "child": "papaq qurur, bəzəyir, ulduzları sayır.",
+  "notes": "Bəzəkləri papaq yapışandan sonra əlavə edirik. Hazır papaqları şənlikdə geyinmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Kosa-Kosa\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "kosa_hat",
+   "goat",
+   "semeni",
+   "sparkles"
+  ],
+  "caption": "Bir uşaq — Kosa, qalanları — dairədə",
+  "steps": [
+   [
+    "\"Kosa gəldi!\"",
+    "Kosa dairənin içində rəqs edir."
+   ],
+   [
+    "\"Kosa yatdı!\"",
+    "Kosa uzanır, hamı \"oyat\" deyir."
+   ],
+   [
+    "\"Kosa oyandı!\"",
+    "Hamı əl çalıb rəqs edir."
+   ]
+  ],
+  "rule": "dairədə əl-ələ tutub dururuq, itələmirik.",
+  "teacher": "Kosa papağını növbə ilə uşaqlara geydirir.",
+  "child": "dairədə əl çalır, Kosa olanda rəqs edir.",
+  "notes": "Kosanı növbə ilə 3–4 uşaq oynasın. Uşaqlar sevinclə \"Kosa-kosa gəlibdir!\" desin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kosa Novruzda gəlir",
+    "kosa_hat"
+   ],
+   [
+    "Yarımdairəni büküb papaq etdik",
+    "paper_semicircle"
+   ],
+   [
+    "Papağı bəzədik",
+    "star",
+    "glue_stick"
+   ],
+   [
+    "Keçi Kosa oldu",
+    "goat"
+   ]
+  ],
+  "question": "Sənin papağında neçə ulduz var?",
+  "teacher": "papaqları sərgiyə düzür, hər uşağı adı ilə tərifləyir.",
+  "child": "öz papağını göstərir, ulduzları sayır.",
+  "notes": "Papaqları Novruz şənliyində istifadə edin. Valideynlərə: Kosa-Keçəl haqqında uşaqla danışsınlar."
+ },
+ "final": {
+  "line1": "Kosa-kosa —",
+  "line2": "gəlibdir!",
+  "chant": "\"Kosa gəldi, papaq şiş — bahar gəldi, getdi qış!\"",
+  "hero": "kosa_hat",
+  "row": [
+   "goat",
+   "star",
+   "clapping_hands"
+  ],
+  "notes": "Keçi Saqqal deyir: \"Mə-ə! Sağ olun! İndi mən də əsl Kosayam!\""
+ }
+}

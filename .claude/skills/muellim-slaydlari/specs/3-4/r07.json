@@ -1,0 +1,303 @@
+{
+ "n": 7,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Ölçü: uzun – qısa",
+ "slug": "r07-olcu-uzun-qisa-3-4-yas",
+ "cover": {
+  "line1": "Uzun",
+  "line2": "qısa",
+  "size": 50,
+  "sub": "Dələ Fındıq payız meşəsində!",
+  "icons": [
+   "squirrel",
+   "scarf",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "maple_leaf",
+   "fallen_leaf",
+   "wooden_stick",
+   "straight_ruler"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "wooden_stick",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Fındıq üşüyür"
+   ],
+   [
+    "Uzun nədir?",
+    "Qısa nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Çubuqları müqayisə et",
+    "Uzun yol, qısa yol",
+    "Oyun: \"Uzun ilan, qısa ilan\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki əşyanı uzunluğuna görə müqayisə edir: üst-üstə və ya yan-yana qoyub uclarını bərabərləşdirir; \"uzun\", \"qısa\", \"daha uzun\" sözlərini işlədir; uzun və qısa əşyaları seçib göstərir.",
+  "materials": "oyuncaq dələ, uzun və qısa şərf (və ya lent), uzun və qısa çubuqlar (hər uşağa 2 ədəd), iki ip (\"yol\"), payız yarpaqları, səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Müqayisədə əşyaların bir ucu mütləq bərabər qoyulur. Təhlükəsizlik: çubuqları yellətmirik, üzə tutmuruq; yerdəki ipə ilişməmək üçün ayağımıza baxırıq."
+ },
+ "motivation": {
+  "title": "Dələ Fındıq üşüyür!",
+  "sub": "Payız gəldi, külək əsir.",
+  "scene": [
+   "squirrel",
+   "leaf_fluttering_in_wind",
+   "scarf"
+  ],
+  "bubble": "Mənə hansı şərf?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Fındıq!\""
+   ],
+   [
+    "Şərflərə baxırıq",
+    "Biri uzun, biri qısa."
+   ],
+   [
+    "Seçirik",
+    "Uzun şərf boynu yaxşı isidir."
+   ]
+  ],
+  "teacher": "dələni göstərir, iki şərfi yan-yana tutur.",
+  "child": "baxır, uzun şərfi göstərir.",
+  "notes": "Müəllim: \"Payızda havalar soyuyur. Fındıq şərf istəyir. Bu şərf uzundur — boynuna dolanır. Bu qısadır — çatmır!\""
+ },
+ "concept": {
+  "title": "Uzun və qısa",
+  "sub": "Uclarını bərabər qoy — fərqi gör.",
+  "corner": "straight_ruler",
+  "visual": [
+   [
+    "scarf",
+    "Uzun şərf"
+   ],
+   [
+    "ribbon",
+    "Qısa lent"
+   ],
+   [
+    "wooden_stick",
+    "Uzun çubuq"
+   ],
+   [
+    "pencil",
+    "Qısa karandaş"
+   ]
+  ],
+  "facts": [
+   "Bir ucu bərabər qoyuruq",
+   "Hansı uzanıb qaldı — o uzundur"
+  ],
+  "teacher": "iki çubuğu yan-yana qoyur, uclarını bərabərləşdirir, fərqi göstərir.",
+  "child": "barmağı ilə uzunun ucunu göstərir: \"Bu uzundur.\"",
+  "notes": "Əsas sözlər: UZUN, QISA, DAHA UZUN, BƏRABƏR. Jest: uzun — əllər geniş aralanır; qısa — əllər yaxınlaşır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dələnin quyruğu necədir?",
+    "squirrel"
+   ],
+   [
+    "Hansı yol uzundur?",
+    "footprints"
+   ],
+   [
+    "Sənin saçın uzundur, yoxsa qısa?",
+    "girl"
+   ],
+   [
+    "Bu çubuqlardan hansı qısadır?",
+    "wooden_stick"
+   ]
+  ],
+  "teacher": "sual verir, əşyaları yan-yana qoyub göstərir.",
+  "child": "\"uzun\", \"qısa\" deyir, əllə göstərir.",
+  "notes": "Cavablar: 1) Uzun, yumşaq. 2) Müəllimin qoyduğu iplərə görə. 3) Uşaq özü deyir. 4) Müəllimin göstərdiyi kiçik çubuq."
+ },
+ "more": {
+  "title": "Payız meşəsində",
+  "sub": "Uzun və qısa nələr var?",
+  "cols": [
+   [
+    "wooden_stick",
+    "Budaqlar",
+    "Biri uzun, biri qısa."
+   ],
+   [
+    "worm",
+    "Soxulcan",
+    "Uzanır — uzun olur."
+   ],
+   [
+    "fallen_leaf",
+    "Yarpağın saplağı",
+    "Qısa, balaca."
+   ]
+  ],
+  "teacher": "real budaq və yarpaqları göstərir, müqayisə edir.",
+  "child": "budaqları yan-yana qoyur, \"uzun\", \"qısa\" deyir.",
+  "notes": "Gəzintidə toplanmış budaqlardan istifadə edin. Budaqlar təmiz, iti ucsuz olsun."
+ },
+ "life": {
+  "title": "Bizim ətrafımızda",
+  "sub": "Uzun nədir, qısa nədir?",
+  "items": [
+   [
+    "scarf",
+    "Şərf"
+   ],
+   [
+    "socks",
+    "Corab"
+   ],
+   [
+    "jeans",
+    "Şalvar"
+   ],
+   [
+    "shorts",
+    "Şort"
+   ]
+  ],
+  "teacher": "cütləri göstərir: \"Şalvar uzundur, şort qısadır.\"",
+  "child": "təkrar edir, öz paltarına baxır.",
+  "notes": "Soruşun: \"Payızda uzun şalvar geyinirik, yoxsa şort? Niyə?\" Cavab: uzun, çünki havalar soyuyur."
+ },
+ "task1": {
+  "title": "Çubuqları müqayisə et",
+  "sub": "Uclarını bərabər qoy.",
+  "corner": "wooden_stick",
+  "cards": [
+   [
+    "wooden_stick",
+    "İki çubuq götür",
+    "Yan-yana qoy."
+   ],
+   [
+    "straight_ruler",
+    "Ucları bərabər",
+    "Bir ucu bir xəttdə."
+   ],
+   [
+    "index_pointing_up",
+    "Göstər",
+    "\"Bu uzundur, bu qısadır.\""
+   ]
+  ],
+  "teacher": "hər uşağa uzun və qısa çubuq verir, müqayisəni göstərir.",
+  "child": "çubuqları yan-yana qoyur, uzununu və qısasını göstərir.",
+  "notes": "Uclar bərabər olmayanda uşaq səhv nəticə çıxara bilər — birlikdə düzəldin. Sonda uzun çubuqlar bir səbətə, qısalar başqasına yığılır."
+ },
+ "task2": {
+  "title": "Uzun yol, qısa yol",
+  "sub": "Fındığa fındıq aparırıq.",
+  "cards": [
+   [
+    "squirrel",
+    "Fındıq gözləyir",
+    "Yolun sonunda."
+   ],
+   [
+    "footprints",
+    "İki yol",
+    "Biri uzun, biri qısa."
+   ],
+   [
+    "chestnut",
+    "Hansı tez?",
+    "Qısa yolla tez çatırıq."
+   ]
+  ],
+  "teacher": "yerə iki ip qoyur: biri uzun, biri qısa; soruşur: \"Hansı yol uzundur?\"",
+  "child": "hər iki yolla gedir, \"uzun\", \"qısa\" deyir.",
+  "notes": "Uşaqlar iplərin üstü ilə yavaş yeriyir. Sonra soruşun: \"Hansı yolla tez çatdın?\" Cavab: qısa yolla."
+ },
+ "game": {
+  "title": "Oyun: \"Uzun ilan, qısa ilan\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "snake",
+   "child",
+   "squirrel",
+   "maple_leaf"
+  ],
+  "caption": "Uşaqlar əl-ələ tutub ilan olur",
+  "steps": [
+   [
+    "\"Qısa ilan!\"",
+    "İki-üç uşaq əl-ələ tutur."
+   ],
+   [
+    "\"Uzun ilan!\"",
+    "Hamı əl-ələ tutub uzanır."
+   ],
+   [
+    "İlan sürünür",
+    "Yavaş-yavaş ilanvari gedirik."
+   ]
+  ],
+  "rule": "əli bərk dartmırıq, yavaş gedirik.",
+  "teacher": "siqnal verir, soruşur: \"İlan uzundur, yoxsa qısa?\"",
+  "child": "əl-ələ tutur, cavab verir.",
+  "notes": "Qısa ilanda 2–3 uşaq, uzun ilanda hamı olur. 3 dəfə təkrar edin. Sonda ilan \"yuvasına\" — xalçaya qayıdır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Uzun — uzanıb qalır",
+    "scarf"
+   ],
+   [
+    "Qısa — balaca, gödək",
+    "ribbon",
+    "pencil"
+   ],
+   [
+    "Uclarını bərabər qoyduq",
+    "wooden_stick",
+    "straight_ruler"
+   ],
+   [
+    "Fındığa uzun şərf verdik",
+    "squirrel",
+    "scarf"
+   ]
+  ],
+  "question": "Hansı şərf boynu yaxşı isidir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əllə göstərir.",
+  "notes": "Refleksiya: \"Çubuqları necə müqayisə etdik?\" Valideynlərə: evdə qaşıqları, karandaşları, corabları uzunluğuna görə müqayisə etsinlər."
+ },
+ "final": {
+  "line1": "Uzun da, qısa da —",
+  "line2": "mən bilirəm!",
+  "chant": "\"Uzun şərf — boyuna, qısa lent — saçıma!\"",
+  "hero": "squirrel",
+  "row": [
+   "maple_leaf",
+   "scarf",
+   "wooden_stick"
+  ],
+  "notes": "Dələ Fındıq deyir: \"Uzun şərfim məni isidir. Sağ olun, balalar!\""
+ }
+}

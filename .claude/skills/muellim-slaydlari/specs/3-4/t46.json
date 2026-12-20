@@ -1,0 +1,303 @@
+{
+ "n": 46,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Zürafə\" (gil işi)",
+ "slug": "t46-zurafe-gil-3-4-yas",
+ "cover": {
+  "line1": "Plastilin",
+  "line2": "zürafə",
+  "size": 46,
+  "sub": "Meymun Şıltaq uzunboyun dostunu axtarır!",
+  "icons": [
+   "monkey",
+   "giraffe",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "plasticine",
+   "giraffe",
+   "wooden_stick",
+   "yellow_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "monkey",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Meymunun dostu"
+   ],
+   [
+    "Zürafə necədir?",
+    "Zürafəni necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Uzun kolbasa",
+    "Zürafə düzəlt",
+    "Oyun: \"Zürafə və meymun\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq zürafənin əsas əlamətini (uzun boyun, uzun ayaqlar, xallar) deyir; plastilindən oval gövdə, uzun \"kolbasa\" boyun və kiçik baş düzəldir; hissələri bir-birinə birləşdirir; \"uzun\" və \"qısa\" sözlərini müqayisədə işlədir.",
+  "materials": "sarı və qəhvəyi plastilin, plastilin taxtası, stek, 4 sayma çubuğu (ayaqlar üçün), salfet, önlük; oyuncaq meymun, zürafə şəkli.",
+  "notes": "Həftənin mövzusu: «Meşədəki heyvanlar / Həşəratlar». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Ayaqlar üçün sayma çubuqlarını plastilinə batırmaq zürafəni ayaq üstə saxlayır. Xalları qəhvəyi kiçik toplarla və ya stek ilə edirik. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları udmuruq; stek ilə yavaş işləyirik, onu yoldaşa tərəf tutmuruq; işdən sonra əllər salfetlə silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Meymunun dostu",
+  "sub": "Uzunboyun dost harada?",
+  "scene": [
+   "monkey",
+   "giraffe",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Meymun Şıltağam. Mənim dostum var — boynu çox uzundur! Tapdınız? Gəlin onu plastilindən düzəldək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Meymun kimi əl yelləyirik."
+   ],
+   [
+    "Tapmaca",
+    "Boynu uzun — kimdir?"
+   ],
+   [
+    "Zürafə!",
+    "Plastilindən düzəldək."
+   ]
+  ],
+  "teacher": "oyuncaq meymunu göstərir, tapmacanı deyir.",
+  "child": "tapmacanın cavabını deyir: \"zürafə\".",
+  "notes": "Müəllim: \"Zürafə meşədə yox, isti ölkələrdə yaşayır. Onu heyvanxanada görmək olar.\""
+ },
+ "concept": {
+  "title": "Zürafə necədir?",
+  "sub": "Uzun boyun, uzun ayaqlar.",
+  "visual": [
+   [
+    "giraffe",
+    "Zürafə"
+   ],
+   [
+    "up_arrow",
+    "Uzun boyun"
+   ],
+   [
+    "yellow_circle",
+    "Sarı rəng"
+   ],
+   [
+    "brown_circle",
+    "Qəhvəyi xallar"
+   ]
+  ],
+  "facts": [
+   "Zürafə ən hündür heyvandır",
+   "Ağacın yuxarısındakı yarpaqları yeyir"
+  ],
+  "teacher": "zürafə şəklində boynu, ayaqları, xalları göstərir.",
+  "child": "\"uzun boyun\", \"xallar\" deyir, boynu barmaqla göstərir.",
+  "notes": "Əsas sözlər: ZÜRAFƏ, BOYUN, UZUN, XAL, YAPIŞDIR. Müqayisə: zürafənin boynu uzundur, bizim boynumuz qısadır.",
+  "corner": "monkey"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "giraffe"
+   ],
+   [
+    "Zürafənin boynu necədir?",
+    "up_arrow"
+   ],
+   [
+    "Zürafə nə yeyir?",
+    "deciduous_tree"
+   ],
+   [
+    "Meymun harada yaşayır?",
+    "palm_tree"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Zürafə. 2) Uzun. 3) Ağac yarpaqlarını. 4) İsti ölkələrdə, ağacda. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Zürafəni necə düzəldirik?",
+  "sub": "Gövdə — boyun — baş — ayaqlar.",
+  "cols": [
+   [
+    "plasticine",
+    "1. Gövdə",
+    "Oval düzəlt."
+   ],
+   [
+    "giraffe",
+    "2. Boyun və baş",
+    "Uzun kolbasa, üstə kiçik top."
+   ],
+   [
+    "wooden_stick",
+    "3. Ayaqlar",
+    "4 çubuğu altdan bat."
+   ]
+  ],
+  "teacher": "addım-addım düzəldir, hər addımı deyir.",
+  "child": "baxır, ovuclarında \"kolbasa\" yuvarlayır.",
+  "notes": "Boyunu gövdəyə yaxşıca basıb birləşdiririk. Sonda qəhvəyi kiçik toplar — xallar. Qulaq üçün iki kiçik top."
+ },
+ "life": {
+  "title": "Kim uzun, kim qısa?",
+  "sub": "Müqayisə edirik.",
+  "items": [
+   [
+    "giraffe",
+    "Boynu uzun"
+   ],
+   [
+    "elephant",
+    "Xortumu uzun"
+   ],
+   [
+    "rabbit",
+    "Qulaqları uzun"
+   ],
+   [
+    "hedgehog",
+    "Ayaqları qısa"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Fil — xortumu uzun, dovşan — qulaqları uzun.\"",
+  "child": "şəklə baxır, \"uzun\" və ya \"qısa\" deyir.",
+  "notes": "Uşaqlardan soruşun: \"Bizim nəyimiz uzundur?\" (saçlar, qollar)."
+ },
+ "task1": {
+  "title": "Uzun kolbasa",
+  "sub": "Uzun və qısa.",
+  "corner": "plasticine",
+  "cards": [
+   [
+    "plasticine",
+    "Kolbasa",
+    "Ovuclar arasında."
+   ],
+   [
+    "up_arrow",
+    "Uzun",
+    "İrəli-geri yuvarla."
+   ],
+   [
+    "pinching_hand",
+    "Qısa",
+    "Bir parçasını çimdiklə."
+   ]
+  ],
+  "teacher": "plastilini paylayır, uzun və qısa kolbasa düzəltməyi göstərir.",
+  "child": "uzun və qısa kolbasa düzəldir, müqayisə edib deyir.",
+  "notes": "Kolbasanı taxtanın üstündə ovucla irəli-geri yuvarlamaq asandır. Plastilini ağıza almırıq."
+ },
+ "task2": {
+  "title": "Zürafə düzəlt",
+  "sub": "Sarı zürafə, qəhvəyi xallar.",
+  "corner": "giraffe",
+  "cards": [
+   [
+    "plasticine",
+    "Gövdə və boyun",
+    "Birləşdir, bas."
+   ],
+   [
+    "wooden_stick",
+    "Ayaqlar",
+    "4 çubuq — bir, iki, üç, dörd."
+   ],
+   [
+    "monkey",
+    "Dost hazır!",
+    "Meymuna bağışla."
+   ]
+  ],
+  "teacher": "plastilini və çubuqları paylayır, çətinlik çəkənə kömək edir.",
+  "child": "zürafə düzəldir, ayaqları sayır, xallar yapışdırır.",
+  "notes": "Çubuqları yalnız stolda işlədirik, ucunu üzə tutmuruq. Zürafələri bir \"heyvanxanaya\" düzün."
+ },
+ "game": {
+  "title": "Oyun: \"Zürafə və meymun\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "giraffe",
+   "monkey",
+   "palm_tree",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar növbə ilə zürafə və meymun olur",
+  "steps": [
+   [
+    "\"Zürafə!\"",
+    "Barmaq ucunda qalxıb əlləri yuxarı uzadırıq."
+   ],
+   [
+    "\"Meymun!\"",
+    "Çömbəlib yerimizdə hoppanırıq."
+   ],
+   [
+    "\"Ağac!\"",
+    "Dayanıb qolları yana açırıq."
+   ]
+  ],
+  "rule": "hoppananda yoldaşa toxunmuruq.",
+  "teacher": "sözləri gah yavaş, gah tez deyir.",
+  "child": "sözə uyğun hərəkəti edir.",
+  "notes": "Sözləri qarışıq ardıcıllıqla deyin ki, uşaqlar diqqətlə dinləsin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Zürafənin boynu uzundur",
+    "giraffe",
+    "up_arrow"
+   ],
+   [
+    "Kolbasa yuvarladıq",
+    "plasticine"
+   ],
+   [
+    "4 ayaq taxdıq",
+    "wooden_stick"
+   ],
+   [
+    "Meymun dost tapdı",
+    "monkey"
+   ]
+  ],
+  "question": "Sənin zürafənin neçə xalı var?",
+  "teacher": "zürafələri sərgiyə düzür, hər uşağı adı ilə tərifləyir.",
+  "child": "öz zürafəsini göstərir, xalları sayır.",
+  "notes": "Sərgi: \"Balaca heyvanxana\". Valideynlərə: kitabda və ya heyvanxanada zürafəyə birlikdə baxsınlar."
+ },
+ "final": {
+  "line1": "Uzunboyun —",
+  "line2": "zürafə hazır!",
+  "chant": "\"Zürafənin boynu uzun, yarpağa çatır uzun-uzun!\"",
+  "hero": "giraffe",
+  "row": [
+   "plasticine",
+   "monkey",
+   "clapping_hands"
+  ],
+  "notes": "Meymun Şıltaq deyir: \"Sağ olun! Dostum gəldi, birlikdə oynayacağıq!\""
+ }
+}

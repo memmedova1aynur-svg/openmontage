@@ -1,0 +1,73 @@
+{
+ "triangle_shape": {
+  "desc": "flat green triangle shape, simple geometric figure",
+  "used": [
+   "t04",
+   "t07",
+   "t08",
+   "t15",
+   "t35"
+  ]
+ },
+ "colored_paper": {
+  "desc": "small stack of colorful craft paper sheets (red, yellow, blue, green)",
+  "used": [
+   "t04",
+   "t08",
+   "t20",
+   "t24",
+   "t28",
+   "t31",
+   "t32",
+   "t36"
+  ]
+ },
+ "glue_stick": {
+  "desc": "children's glue stick with cap off",
+  "used": [
+   "t04",
+   "t08",
+   "t16",
+   "t20",
+   "t23",
+   "t24",
+   "t27",
+   "t28",
+   "t32",
+   "t36"
+  ]
+ },
+ "pomegranate": {
+  "desc": "ripe red pomegranate fruit, whole, with small crown on top",
+  "used": [
+   "t16"
+  ]
+ },
+ "azerbaijan_flag": {
+  "desc": "flag of Azerbaijan on a small pole: blue, red, green horizontal stripes with white crescent and eight-pointed star",
+  "used": [
+   "t17",
+   "t18"
+  ]
+ },
+ "kuze_jug": {
+  "desc": "traditional Azerbaijani clay water jug (kuze) with handle, terracotta color, simple ornament",
+  "used": [
+   "t25"
+  ]
+ },
+ "paper_strips": {
+  "desc": "bundle of colorful paper strips for crafts",
+  "used": [
+   "t27",
+   "t31",
+   "t35"
+  ]
+ },
+ "beads": {
+  "desc": "child's necklace of large colorful round beads on a string",
+  "used": [
+   "t32"
+  ]
+ }
+}

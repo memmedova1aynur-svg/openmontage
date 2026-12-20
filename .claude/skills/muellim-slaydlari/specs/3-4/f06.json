@@ -1,0 +1,300 @@
+{
+ "n": 6,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İrəliyə sürünərək irəliləmək",
+ "slug": "f06-ireliye-surunerek-irelilemek-3-4-yas",
+ "cover": {
+  "line1": "İrəliyə",
+  "line2": "sürünürük",
+  "size": 44,
+  "sub": "Tısbağa Yavaşca oyuncaqları axtarır!",
+  "icons": [
+   "turtle",
+   "teddy_bear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "turtle",
+   "toy_cube",
+   "racing_car",
+   "beach_ball"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "light_bulb",
+   "person_kneeling",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Oyuncaqlar itib"
+   ],
+   [
+    "İsinmə: \"Oyuncaqlar\"",
+    "Dördayaq sürünmə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Oyuncağı gətir",
+    "Topu başla itələ",
+    "Oyun: \"Tısbağalar evə\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq əllər və dizlər üstə 3 m irəli sürünür, başını qaldırıb qabağa baxır; oyuncaqlarını adlandırır, onları qoruyur.",
+  "materials": "oyuncaq tısbağa, idman döşəkcikləri və ya xalça cığırı (3 m), oyuncaqlar (ayı, kub, maşın, top), səbət, yüngül top.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Sürünmə yalnız təmiz, yumşaq örtükdə; uşaqlar arasında 1,5 m məsafə."
+ },
+ "motivation": {
+  "title": "Oyuncaqlar harada?",
+  "sub": "Yavaşca kömək istəyir.",
+  "scene": [
+   "turtle",
+   "teddy_bear",
+   "toy_cube"
+  ],
+  "bubble": "Oyuncaqlarım dağılıb, yığmağa kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yavaşca: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Oyuncaqlarım otağın o başındadır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Oyuncaqlar\": kukla, əsgər, top."
+   ]
+  ],
+  "teacher": "tısbağanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "tısbağa ilə salamlaşır, oyuncaqları təqlid edir.",
+  "notes": "İsinmə \"Oyuncaqlar\": taxta əsgər kimi düz yeriyirik, kukla kimi qolları yelləyirik, top kimi hoppanırıq, ayıcıq kimi yırğalanırıq."
+ },
+ "concept": {
+  "title": "Tısbağa kimi sürün!",
+  "sub": "Əllər və dizlər yerdə — irəli.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Dördayaq dur"
+   ],
+   [
+    "open_hands",
+    "Əllər yerdə"
+   ],
+   [
+    "turtle",
+    "İrəli sürün"
+   ],
+   [
+    "eyes",
+    "Qabağa bax"
+   ]
+  ],
+  "facts": [
+   "Sağ əl — sol diz, sol əl — sağ diz",
+   "Sakit nəfəs alırıq, tələsmirik"
+  ],
+  "teacher": "döşəkcikdə dördayaq durub yavaş sürünərək göstərir.",
+  "child": "müəllimin ardınca dördayaq durur, sürünür.",
+  "notes": "Müəllim: \"Əllər çiyinlərin altında, dizlər yerdə. Başı qaldırırıq, qabağa baxırıq. Əl — diz, əl — diz.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yavaşca nə itirib?",
+    "teddy_bear"
+   ],
+   [
+    "Necə sürünürük?",
+    "person_kneeling"
+   ],
+   [
+    "Hara baxırıq?",
+    "eyes"
+   ],
+   [
+    "Sənin sevimli oyuncağın?",
+    "toy_cube"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Oyuncaqları. 2) Əllər və dizlər üstə. 3) Qabağa. 4) \"Mənim maşınım\", \"Mənim gəlinciyim\"."
+ },
+ "more": {
+  "title": "Yaxşı sürünən",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "open_hands",
+    "Əllər",
+    "Barmaqlar açıq, qabağa."
+   ],
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Yerdən qalxmır."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Burundan, sakit."
+   ]
+  ],
+  "teacher": "hər sirri göstərir, uşaqlar təkrar edir.",
+  "child": "əllərini düz qoyur, sürünməyə hazırlaşır.",
+  "notes": "Uşaq qarnı üstə düşərsə, kömək edirik: \"Tısbağanın evi — kürəyi düz!\""
+ },
+ "life": {
+  "title": "Mənim oyuncaqlarım",
+  "sub": "Oyuncaqlarımızı qoruyuruq.",
+  "items": [
+   [
+    "teddy_bear",
+    "Ayıcıq"
+   ],
+   [
+    "toy_cube",
+    "Kublar"
+   ],
+   [
+    "racing_car",
+    "Maşın"
+   ],
+   [
+    "beach_ball",
+    "Top"
+   ]
+  ],
+  "teacher": "oyuncaqları göstərir: \"Bu nədir? Necə oynayırıq?\"",
+  "child": "oyuncağın adını deyir, necə oynadığını göstərir.",
+  "notes": "Tərbiyəvi an: oyundan sonra oyuncaqları yerinə qoyuruq, sındırmırıq."
+ },
+ "task1": {
+  "title": "Oyuncağı gətir!",
+  "sub": "Sürün, götür, qayıt.",
+  "corner": "turtle",
+  "cards": [
+   [
+    "person_kneeling",
+    "Sürün",
+    "Cığırla irəli."
+   ],
+   [
+    "teddy_bear",
+    "Götür",
+    "Bir oyuncaq seç."
+   ],
+   [
+    "basket",
+    "Səbətə qoy",
+    "Yerimizə gəzərək qayıdırıq."
+   ]
+  ],
+  "teacher": "cığırın sonunda oyuncaqlar qoyur, başlanğıcda səbət.",
+  "child": "sürünərək oyuncağa çatır, götürüb səbətə gətirir.",
+  "notes": "Hər uşaq 2 dəfə sürünür. Geri qayıdanda ayağa qalxıb yeriyirik — oyuncaq əldədir."
+ },
+ "task2": {
+  "title": "Topu başla itələ!",
+  "sub": "Tısbağa topu evinə aparır.",
+  "cards": [
+   [
+    "beach_ball",
+    "Top qabaqda",
+    "Yüngül top yerdə."
+   ],
+   [
+    "person_kneeling",
+    "Sürün",
+    "Topu başla itələ."
+   ],
+   [
+    "house",
+    "Evə çat",
+    "Top xəttdən keçsin."
+   ]
+  ],
+  "teacher": "yüngül top verir, finiş xətti çəkir.",
+  "child": "dördayaq sürünərək topu başı ilə itələyir.",
+  "notes": "Top yüngül və yumşaq olsun. Çətin olsa, topu bir əllə itələmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Tısbağalar evə\"",
+  "sub": "Siqnala diqqət · 3–4 dəqiqə",
+  "scene": [
+   "turtle",
+   "sun",
+   "cloud_with_rain",
+   "house"
+  ],
+  "caption": "Döşəkciklər — evlər, müəllim — yağış",
+  "steps": [
+   [
+    "Tısbağalar gəzir",
+    "Dördayaq sərbəst sürünürük."
+   ],
+   [
+    "\"Yağış!\"",
+    "Evə — döşəkciyə sürün."
+   ],
+   [
+    "\"Günəş!\"",
+    "Yenə çıxırıq."
+   ]
+  ],
+  "rule": "bir-birimizin üstünə çıxmırıq.",
+  "teacher": "\"Yağış!\", \"Günəş!\" siqnalı verir.",
+  "child": "dördayaq sürünür, siqnalda evinə gedir.",
+  "notes": "Oyunu 2–3 dəfə təkrar edin. Tısbağa yavaşdır — tələsmək yoxdur, qaydaya əməl edən qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dördayaq süründük",
+    "person_kneeling"
+   ],
+   [
+    "Qabağa baxdıq",
+    "eyes"
+   ],
+   [
+    "Topu başla itələdik",
+    "beach_ball"
+   ],
+   [
+    "Oyuncaqları yığdıq",
+    "teddy_bear",
+    "basket"
+   ]
+  ],
+  "question": "Sənin sevimli oyuncağın hansıdır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, oyuncağını deyir.",
+  "notes": "Sakitləşdirmə: \"Tısbağa qabığında yatır\" — uşaqlar diz üstə oturub başı xalçaya əyir, sakit nəfəs alır, sonra yavaş qalxır."
+ },
+ "final": {
+  "line1": "Sən zəhmətkeş",
+  "line2": "tısbağasan!",
+  "chant": "\"Yavaş-yavaş, əl və diz, oyuncaqlar yerində!\"",
+  "hero": "turtle",
+  "row": [
+   "teddy_bear",
+   "basket",
+   "clapping_hands"
+  ],
+  "notes": "Yavaşca: \"Bütün oyuncaqlarım tapıldı! Sağ olun, dostlar!\""
+ }
+}

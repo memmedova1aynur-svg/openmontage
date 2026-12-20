@@ -1,0 +1,302 @@
+{
+ "n": 30,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Nəqliyyat vasitəsi. Avtobus\" (gil işi)",
+ "slug": "t30-neqliyyat-vasitesi-avtobus-gil-isi-3-4-yas",
+ "cover": {
+  "line1": "Gildən",
+  "line2": "avtobus",
+  "size": 46,
+  "sub": "Fil Xortum böyük avtobus istəyir!",
+  "icons": [
+   "elephant",
+   "bus",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "clay_ball",
+   "bus",
+   "wheel",
+   "yellow_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "elephant",
+   "light_bulb",
+   "clay_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Filin avtobusu"
+   ],
+   [
+    "Böyük və kiçik",
+    "Avtobusu necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Təkərlər",
+    "Filə avtobus",
+    "Oyun: \"Sürücülər\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilin parçasını ovucları arasında sıxıb düzbucaqlı \"kərpic\" (gövdə) formasına salır; kiçik kürələr (təkər) yuvarlayıb yanlara basır; pəncərələri stekla cızır; təkərləri sayır.",
+  "materials": "sarı və ya qırmızı plastilin (gövdə), qara plastilin (təkərlər), lövhə, stek, nəm salfet; oyuncaq fil, oyuncaq avtobus.",
+  "notes": "Həftənin mövzusu: «Nəqliyyat vasitələri / Avtobus». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Gövdəni əvvəl uzun çubuq yuvarlayıb, sonra ovucla üstündən basaraq düzbucaqlı edirik. Hər tərəfə 2 təkər basırıq: \"bir, iki\". Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Filin avtobusu",
+  "sub": "Fil böyükdür — maşına sığmır!",
+  "scene": [
+   "elephant",
+   "automobile",
+   "bus"
+  ],
+  "bubble": "Salam! Mən Fil Xortumam. Kiçik maşına sığmıram! Mənə böyük avtobus düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Xortum kimi qolu yelləyirik."
+   ],
+   [
+    "Kiçik maşın",
+    "Fil sığmır!"
+   ],
+   [
+    "Böyük avtobus",
+    "Gildən düzəldək."
+   ]
+  ],
+  "teacher": "fili və kiçik maşını göstərir.",
+  "child": "güləc, \"böyük avtobus lazımdır\" deyir.",
+  "notes": "Müəllim: \"Ötən dərsdə avtobus çəkdik. Bu gün onu əlimizlə düzəldirik.\""
+ },
+ "concept": {
+  "title": "Böyük və kiçik",
+  "sub": "Avtobus və maşın.",
+  "visual": [
+   [
+    "bus",
+    "Avtobus — böyük"
+   ],
+   [
+    "automobile",
+    "Maşın — kiçik"
+   ],
+   [
+    "wheel",
+    "Təkər — dəyirmi"
+   ],
+   [
+    "window",
+    "Pəncərə"
+   ]
+  ],
+  "facts": [
+   "Avtobus maşından böyükdür",
+   "Təkərlər dəyirmidir"
+  ],
+  "teacher": "oyuncaq avtobusu və maşını müqayisə edir.",
+  "child": "böyüyü və kiçiyi göstərir.",
+  "notes": "Əsas sözlər: GÖVDƏ, TƏKƏR, BÖYÜK, KİÇİK, CIZ.",
+  "corner": "bus"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hansı böyükdür?",
+    "bus"
+   ],
+   [
+    "Təkər necədir?",
+    "wheel"
+   ],
+   [
+    "Avtobus nəyin üstündə gedir?",
+    "motorway"
+   ],
+   [
+    "Kim avtobus istəyir?",
+    "elephant"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Avtobus. 2) Dəyirmi, qara. 3) Yolda, təkərlərin üstündə. 4) Fil Xortum."
+ },
+ "more": {
+  "title": "Avtobusu necə düzəldirik?",
+  "sub": "Gövdə → təkər → pəncərə.",
+  "cols": [
+   [
+    "yellow_square",
+    "1. Gövdə",
+    "Çubuq — bas, düzbucaqlı."
+   ],
+   [
+    "wheel",
+    "2. Təkərlər",
+    "Kiçik kürələr, yanlara."
+   ],
+   [
+    "writing_hand",
+    "3. Pəncərələr",
+    "Stekla cız."
+   ]
+  ],
+  "teacher": "addım-addım göstərir.",
+  "child": "\"bas\", \"yuvarla\", \"cız\" hərəkətlərini təkrar edir.",
+  "notes": "Təkəri basanda gövdəni o biri əllə saxlayırıq."
+ },
+ "life": {
+  "title": "Kim nə ilə gedir?",
+  "sub": "Nəqliyyat və insanlar.",
+  "items": [
+   [
+    "bus",
+    "Uşaqlar — avtobusla"
+   ],
+   [
+    "fire_engine",
+    "Yanğınsöndürən"
+   ],
+   [
+    "ambulance",
+    "Həkim — təcili yardım"
+   ],
+   [
+    "tractor",
+    "Fermer — traktor"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir.",
+  "child": "adını deyir.",
+  "notes": "Xüsusi maşınların siqnalını təqlid edin."
+ },
+ "task1": {
+  "title": "Təkərlər",
+  "sub": "Kiçik kürələr.",
+  "corner": "wheel",
+  "cards": [
+   [
+    "clay_ball",
+    "Qara plastilin",
+    "Kiçik parçalar."
+   ],
+   [
+    "wheel",
+    "Yuvarla",
+    "Ovucda."
+   ],
+   [
+    "thumbs_up",
+    "Say",
+    "Bir, iki — bir tərəf."
+   ]
+  ],
+  "teacher": "təkər yuvarlamağı göstərir.",
+  "child": "təkərləri yuvarlayır, ikişər sayır.",
+  "notes": "Kiçik parçaları ağıza almırıq!"
+ },
+ "task2": {
+  "title": "Filə avtobus",
+  "sub": "Gövdə + təkər.",
+  "cards": [
+   [
+    "yellow_square",
+    "Gövdə",
+    "Düzbucaqlı."
+   ],
+   [
+    "wheel",
+    "Təkərlər",
+    "Yanlara bas."
+   ],
+   [
+    "elephant",
+    "Fil mindi",
+    "Bip-bip!"
+   ]
+  ],
+  "teacher": "materialları paylayır.",
+  "child": "avtobusu düzəldir, pəncərələri cızır.",
+  "notes": "Avtobusları bir sıraya düzüb \"avtovağzal\" düzəldin."
+ },
+ "game": {
+  "title": "Oyun: \"Sürücülər\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "elephant",
+   "bus",
+   "vertical_traffic_light",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar əllərində \"sükan\" (halqa)",
+  "steps": [
+   [
+    "\"Yaşıl işıq!\"",
+    "Sükanla yavaş \"sürürük\"."
+   ],
+   [
+    "\"Sarı işıq!\"",
+    "Yerimizdə dayanırıq."
+   ],
+   [
+    "\"Qırmızı işıq!\"",
+    "Oturuq, gözləyirik."
+   ]
+  ],
+  "rule": "bir-birimizə toxunmuruq.",
+  "teacher": "rəngli kartları qaldırır.",
+  "child": "işığa görə hərəkət edir.",
+  "notes": "İşıqları qarışıq göstərin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Gövdəni basıb düzəltdik",
+    "yellow_square"
+   ],
+   [
+    "Təkərlər yuvarladıq",
+    "wheel"
+   ],
+   [
+    "Avtobus maşından böyükdür",
+    "bus",
+    "automobile"
+   ],
+   [
+    "Fil avtobusa mindi",
+    "elephant"
+   ]
+  ],
+  "question": "Sənin avtobusun hansı rəngdədir?",
+  "teacher": "avtobusları sıraya düzür.",
+  "child": "avtobusunu göstərir, təkərləri sayır.",
+  "notes": "Ötən dərsin rəsmləri ilə yan-yana sərgiləyin."
+ },
+ "final": {
+  "line1": "Bas, yuvarla —",
+  "line2": "avtobus hazır!",
+  "chant": "\"Təkərlər fırlanır, fır-fır-fır, avtobus gedir, vır-vır-vır!\"",
+  "hero": "bus",
+  "row": [
+   "elephant",
+   "clay_ball",
+   "clapping_hands"
+  ],
+  "notes": "Fil Xortum: \"Bu avtobusa mən də sığıram! Sağ olun!\""
+ }
+}

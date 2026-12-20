@@ -1,0 +1,300 @@
+{
+ "n": 36,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Qardan adam",
+ "slug": "e36-qardan-adam-3-4-yas",
+ "cover": {
+  "line1": "Qardan",
+  "line2": "adam",
+  "size": 52,
+  "sub": "Qardan adam Qarlı burnunu itirib!",
+  "icons": [
+   "snowflake",
+   "snowman",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "scarf",
+   "bucket",
+   "broom"
+  ],
+  "deco": "cloud_with_snow"
+ },
+ "plan": {
+  "icons": [
+   "snowman",
+   "light_bulb",
+   "snowman",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qardan adam Qarlı gəldi"
+   ],
+   [
+    "Qardan adam necədir?",
+    "Böyük, orta, kiçik",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qarlını yığ",
+    "Nə çatmır?",
+    "Oyun: \"Qardan adam əriyir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qardan adamın hissələrini (üç kürə, baş, gözlər, burun, əllər, şlyapa) adlandırır; kürələri ölçüsünə görə düzür (böyük, orta, kiçik); qardan adamı düzəltməyin ardıcıllığını deyir; qardan adamın günəşdə əridiyini bilir; 1–3 sayır.",
+  "materials": "qardan adam oyuncağı (və ya böyük şəkli), üç ölçüdə ağ kağız dairə (böyük, orta, kiçik), kök şəkli, qara düymələr (\"kömür\", yalnız müəllimdə), vedrə, şərf, çubuqlar (şəkil), süpürgə, günəş şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Kiçik düymələri ağıza almırıq — onlar yalnız müəllimdədir. Real qarla oynayanda əlcək taxırıq. Bu həftə \"Qış\" şeiri və \"Qardan adam\" kəsib-yapışdırma işi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Qardan adam Qarlı gəldi!",
+  "sub": "O, nəyi itirib?",
+  "scene": [
+   "snowman",
+   "carrot",
+   "cold_face"
+  ],
+  "bubble": "Burnum hanı? Kim tapacaq?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qarlı: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Kədər",
+    "\"Külək burnumu apardı!\""
+   ],
+   [
+    "Kömək",
+    "\"Gəlin, Qarlıya burun tapaq!\""
+   ]
+  ],
+  "teacher": "burunsuz qardan adamı göstərir, kökü otaqda gizlədir.",
+  "child": "salam verir, kökü axtarır, tapanda Qarlıya verir.",
+  "notes": "Müəllim: \"Qarlının burnu kökdür. Külək onu aparıb. Tapdıq! İndi qardan adamın necə düzəldildiyini öyrənək!\""
+ },
+ "concept": {
+  "title": "Qardan adam necədir?",
+  "sub": "Hissələrini tanıyaq.",
+  "visual": [
+   [
+    "white_circle",
+    "Üç kürə"
+   ],
+   [
+    "carrot",
+    "Burun — kök"
+   ],
+   [
+    "bucket",
+    "Şlyapa — vedrə"
+   ],
+   [
+    "wooden_stick",
+    "Əllər — çubuq"
+   ]
+  ],
+  "facts": [
+   "Qardan adam qardan düzəldilir",
+   "Gözləri — kömür, şərfi var"
+  ],
+  "teacher": "şəkildə hər hissəni göstərir, adlandırır.",
+  "child": "hissəni göstərib adını deyir.",
+  "notes": "Əsas sözlər: QARDAN ADAM, KÜRƏ, BÖYÜK, ORTA, KİÇİK. Kürələri sayırıq: bir, iki, üç."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "snowman"
+   ],
+   [
+    "Qarlının burnu nədir?",
+    "carrot"
+   ],
+   [
+    "Ən aşağıda hansı kürə var?",
+    "white_circle"
+   ],
+   [
+    "Günəş çıxanda nə olur?",
+    "sun"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qardan adam Qarlı. 2) Kök. 3) Ən böyük kürə. 4) Qardan adam əriyir."
+ },
+ "more": {
+  "title": "Böyük, orta, kiçik",
+  "sub": "Kürələr fərqlidir.",
+  "cols": [
+   [
+    "white_circle",
+    "Böyük",
+    "Aşağıda — gövdə."
+   ],
+   [
+    "white_circle",
+    "Orta",
+    "Ortada — qarın."
+   ],
+   [
+    "white_circle",
+    "Kiçik",
+    "Yuxarıda — baş."
+   ]
+  ],
+  "teacher": "üç kağız dairəni göstərir, ölçülərini müqayisə edir.",
+  "child": "\"böyük\", \"orta\", \"kiçik\" deyib əllə ölçünü göstərir.",
+  "notes": "Söz + jest: böyük — qolları geniş açırıq; orta — az açırıq; kiçik — ovucları yaxınlaşdırırıq."
+ },
+ "life": {
+  "title": "Qardan adam nə istəyir?",
+  "sub": "Ona nə lazımdır?",
+  "items": [
+   [
+    "scarf",
+    "Şərf"
+   ],
+   [
+    "broom",
+    "Süpürgə"
+   ],
+   [
+    "snowflake",
+    "Soyuq hava"
+   ],
+   [
+    "sun",
+    "Günəş — olmaz!"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Günəş çıxsa, Qarlıya nə olar?\"",
+  "child": "şəkli adlandırır, səbəbini deyir.",
+  "notes": "Uşaq izah edir: \"Qardan adam günəşdə əriyir, çünki isti olur.\" Müqayisə: qışda soyuq — qardan adam var, yazda isti — yoxdur."
+ },
+ "task1": {
+  "title": "Qarlını yığ",
+  "sub": "Böyükdən kiçiyə!",
+  "corner": "snowman",
+  "cards": [
+   [
+    "white_circle",
+    "1. Böyük kürə",
+    "Aşağıya qoy."
+   ],
+   [
+    "white_circle",
+    "2. Orta kürə",
+    "Üstünə qoy."
+   ],
+   [
+    "white_circle",
+    "3. Kiçik kürə",
+    "Ən yuxarıya."
+   ]
+  ],
+  "teacher": "hər uşağa üç ölçüdə kağız dairə verir.",
+  "child": "dairələri aşağıdan yuxarı düzür, ölçüsünü deyir.",
+  "notes": "Uşaq ardıcıllığı deyir: \"Əvvəl böyük, sonra orta, sonra kiçik.\" Kürələri birlikdə sayırıq (3)."
+ },
+ "task2": {
+  "title": "Nə çatmır?",
+  "sub": "Qarlının əşyalarını tap.",
+  "cards": [
+   [
+    "carrot",
+    "Burun",
+    "Kök yoxdur."
+   ],
+   [
+    "bucket",
+    "Şlyapa",
+    "Vedrə yoxdur."
+   ],
+   [
+    "scarf",
+    "Şərf",
+    "Şərf yoxdur."
+   ]
+  ],
+  "teacher": "hər birində bir hissəsi çatmayan üç qardan adam şəkli göstərir.",
+  "child": "çatmayan hissəni tapır, adlandırır, şəkli qoyur.",
+  "notes": "Uşaq deyir: \"Bu qardan adamın burnu yoxdur.\" Düz tapanda Qarlı \"Sağ ol!\" deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Qardan adam əriyir\"",
+  "sub": "Şaxta — dur, günəş — əri! · 3–4 dəqiqə",
+  "scene": [
+   "snowman",
+   "sun",
+   "snowflake",
+   "cold_face"
+  ],
+  "caption": "Uşaqlar — qardan adamlar, müəllim — günəş və şaxta",
+  "steps": [
+   [
+    "\"Şaxta!\"",
+    "Düz dururuq, qollar yanda — qardan adamıq."
+   ],
+   [
+    "\"Günəş çıxdı!\"",
+    "Yavaş-yavaş \"əriyirik\", yerə otururuq."
+   ],
+   [
+    "\"Qar yağdı!\"",
+    "Yenidən qalxırıq."
+   ]
+  ],
+  "rule": "yavaş \"əriyirik\", yerə yıxılmırıq, oturuq.",
+  "teacher": "günəş və qar dənəsi şəkillərini növbə ilə qaldırır.",
+  "child": "işarəyə görə \"donur\", \"əriyir\", qalxır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. \"Əriyəndə\" yavaşca çömbəlib otururuq, başı yerə vurmuruq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Üç kürə: böyük, orta, kiçik",
+    "white_circle"
+   ],
+   [
+    "Burnu — kök, şlyapası — vedrə",
+    "carrot",
+    "bucket"
+   ],
+   [
+    "Günəşdə əriyir",
+    "sun"
+   ],
+   [
+    "Qarlıya burun tapdıq",
+    "snowman"
+   ]
+  ],
+  "question": "Sən qardan adamı necə düzəldərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "ardıcıllığı deyir.",
+  "notes": "Refleksiya: \"Qardan adamın neçə kürəsi var? Ən aşağıda hansı kürə var? Günəş çıxanda nə olur?\" Qar yağanda valideynlə qardan adam düzəltməyi tapşırın."
+ },
+ "final": {
+  "line1": "Qardan adam",
+  "line2": "gülümsəyir!",
+  "chant": "\"Böyük kürə, orta kürə, kiçik kürə — burnu kök, qardan adam hazırdır!\"",
+  "hero": "snowman",
+  "row": [
+   "carrot",
+   "scarf",
+   "clapping_hands"
+  ],
+  "notes": "Qarlı burnunu taxıb sevinir: \"Sağ olun, dostlar! İndi tamam gözələm!\""
+ }
+}

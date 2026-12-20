@@ -1,0 +1,303 @@
+{
+ "n": 29,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Maqnit, böyüdücü şüşədən istifadə edərək tədqiqatlar",
+ "slug": "r29-maqnit-ve-boyuducu-suse-ile-tedqiqat-3-4-yas",
+ "cover": {
+  "line1": "Maqnit və",
+  "line2": "böyüdücü şüşə",
+  "size": 42,
+  "sub": "Panda Pandi kiçik alimdir!",
+  "icons": [
+   "panda",
+   "magnet",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "magnet",
+   "magnifying_glass_tilted_left",
+   "paper_clip",
+   "feather"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "panda",
+   "light_bulb",
+   "magnet",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pandinin laboratoriyası"
+   ],
+   [
+    "Maqnit nə edir?",
+    "Böyüdücü şüşə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yapışır, yapışmır",
+    "Kim nə yeyir?",
+    "Oyun: \"Maqnit və dəmir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq maqnitin bəzi əşyaları çəkdiyini müşahidə edir; əşyaları \"yapışır\", \"yapışmır\" qruplarına ayırır; böyüdücü şüşə ilə toxumlara, dənlərə baxır; \"böyük göründü\" deyir; heyvanların nə yediyini xatırlayır.",
+  "materials": "böyük maqnit (uşaq dəsti, kiçik hissəsiz), ataşlar, metal qapaq, taxta kub, lələk, kağız, plastik top, böyüdücü şüşə (uşaq üçün), buğda dəni, yerkökü, ot, iki qutu.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Əşyalar əvvəlcədən yoxlanır: maqnitə yapışan və yapışmayan olsun. Təhlükəsizlik: kiçik maqnit və ataşları ağıza almırıq — udmaq çox təhlükəlidir; maqniti telefona, saata yaxınlaşdırmırıq; böyüdücü ilə günəşə baxmırıq."
+ },
+ "motivation": {
+  "title": "Panda Pandi alim olub!",
+  "sub": "Pandinin çantasında sehrli əşyalar var.",
+  "scene": [
+   "panda",
+   "magnet",
+   "magnifying_glass_tilted_left"
+  ],
+  "bubble": "Gəlin, tədqiqat aparaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Pandi!\""
+   ],
+   [
+    "Çantaya baxırıq",
+    "Maqnit və böyüdücü şüşə."
+   ],
+   [
+    "Sınayırıq",
+    "Maqnit ataşı çəkir!"
+   ]
+  ],
+  "teacher": "pandanı göstərir, maqniti ataşa yaxınlaşdırır.",
+  "child": "təəccüblə baxır, \"yapışdı!\" deyir.",
+  "notes": "Müəllim: \"Alimlər hər şeyi sınayır, baxır, öyrənir. Bu gün biz də alimik! Pandinin sehrli əşyaları ilə tədqiqat aparacağıq.\""
+ },
+ "concept": {
+  "title": "Maqnit nə edir?",
+  "sub": "Maqnit dəmiri özünə çəkir.",
+  "corner": "magnet",
+  "visual": [
+   [
+    "magnet",
+    "Maqnit"
+   ],
+   [
+    "paper_clip",
+    "Ataş — yapışır"
+   ],
+   [
+    "jar_lid",
+    "Metal qapaq — yapışır"
+   ],
+   [
+    "feather",
+    "Lələk — yapışmır"
+   ]
+  ],
+  "facts": [
+   "Dəmir əşyalar yapışır",
+   "Taxta, kağız yapışmır"
+  ],
+  "teacher": "maqniti növbə ilə əşyalara yaxınlaşdırır, nəticəni deyir.",
+  "child": "baxır, \"yapışdı\" və ya \"yapışmadı\" deyir.",
+  "notes": "Əsas sözlər: MAQNİT, YAPIŞIR, YAPIŞMIR, BÖYÜDÜCÜ ŞÜŞƏ, TƏDQİQAT. Hər metal yapışmır — yalnız dəmir qarışığı olan əşyalar."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Maqnit ataşı çəkir?",
+    "paper_clip"
+   ],
+   [
+    "Lələk maqnitə yapışır?",
+    "feather"
+   ],
+   [
+    "Taxta kub yapışır?",
+    "toy_cube"
+   ],
+   [
+    "Böyüdücü şüşədə dən necə görünür?",
+    "magnifying_glass_tilted_left"
+   ]
+  ],
+  "teacher": "sual verir, uşaq özü sınayır.",
+  "child": "sınayır, nəticəni deyir.",
+  "notes": "Cavablar: 1) Bəli. 2) Yox. 3) Yox. 4) Böyük."
+ },
+ "more": {
+  "title": "Böyüdücü şüşə",
+  "sub": "Kiçik şeyləri böyük göstərir.",
+  "cols": [
+   [
+    "magnifying_glass_tilted_left",
+    "Böyüdücü",
+    "Şüşədən baxırıq."
+   ],
+   [
+    "sheaf_of_rice",
+    "Dən",
+    "Kiçik dən böyük görünür."
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq",
+    "Damarları görünür."
+   ]
+  ],
+  "teacher": "böyüdücünü dənin üstündə tutur, uşaqlara növbə ilə verir.",
+  "child": "baxır, \"böyük göründü\" deyir.",
+  "notes": "Böyüdücünü əşyanın üstündə yavaş-yavaş qaldırıb-endiririk. Günəşə baxmırıq — gözə zərərdir!"
+ },
+ "life": {
+  "title": "Hansı heyvan nə yeyir?",
+  "sub": "Böyüdücü ilə baxırıq.",
+  "items": [
+   [
+    "chicken",
+    "Toyuq — dən"
+   ],
+   [
+    "rabbit",
+    "Dovşan — yerkökü"
+   ],
+   [
+    "cow",
+    "İnək — ot"
+   ],
+   [
+    "squirrel",
+    "Dələ — qoz"
+   ]
+  ],
+  "teacher": "heyvanı və yemi göstərir, böyüdücü ilə yemə baxdırır.",
+  "child": "heyvanın adını və nə yediyini deyir.",
+  "notes": "Heyvanlara yalnız onların yeyə biləcəyi yemi veririk. Zooparkda heyvanlara yem atmırıq."
+ },
+ "task1": {
+  "title": "Yapışır, yapışmır",
+  "sub": "İki qutuya ayır.",
+  "corner": "magnet",
+  "cards": [
+   [
+    "paper_clip",
+    "Ataş",
+    "Sına, qutuya qoy."
+   ],
+   [
+    "feather",
+    "Lələk",
+    "Sına, qutuya qoy."
+   ],
+   [
+    "jar_lid",
+    "Qapaq",
+    "Sına, qutuya qoy."
+   ]
+  ],
+  "teacher": "iki qutu qoyur: \"yapışır\" və \"yapışmır\".",
+  "child": "maqnitlə sınayır, əşyanı uyğun qutuya qoyur.",
+  "notes": "Cavablar: ataş — yapışır; lələk — yapışmır; metal qapaq — yapışır. Sonda soruşun: \"Yapışan qutuda neçə əşya var?\""
+ },
+ "task2": {
+  "title": "Kim nə yeyir?",
+  "sub": "Yemə böyüdücü ilə bax, sahibini tap.",
+  "cards": [
+   [
+    "sheaf_of_rice",
+    "Dən",
+    "Kimin yemidir?"
+   ],
+   [
+    "carrot",
+    "Yerkökü",
+    "Kimin yemidir?"
+   ],
+   [
+    "herb",
+    "Ot",
+    "Kimin yemidir?"
+   ]
+  ],
+  "teacher": "yemləri göstərir, böyüdücü ilə baxdırır.",
+  "child": "baxır, yemi uyğun heyvan şəklinin yanına qoyur.",
+  "notes": "Cavablar: dən — toyuq; yerkökü — dovşan; ot — inək. Uşaq desin: \"Toyuq dən yeyir.\""
+ },
+ "game": {
+  "title": "Oyun: \"Maqnit və dəmir\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "magnet",
+   "paper_clip",
+   "panda",
+   "child"
+  ],
+  "caption": "Müəllim — maqnit, uşaqlar — ataşlar",
+  "steps": [
+   [
+    "Ataşlar gəzir",
+    "Sərbəst, yavaş gəzirik."
+   ],
+   [
+    "\"Maqnit işə düşdü!\"",
+    "Hamı müəllimə yaxınlaşır."
+   ],
+   [
+    "\"Maqnit söndü!\"",
+    "Ataşlar yenə səpələnir."
+   ]
+  ],
+  "rule": "maqnitə yavaş gəlirik, itələmirik.",
+  "teacher": "\"maqnit\" olur, siqnal verir.",
+  "child": "\"yapışır\" — yaxınlaşır, \"söndü\" — uzaqlaşır.",
+  "notes": "Sonra bəzi uşaqlar \"lələk\" olur — maqnitə yaxınlaşmır! 3–4 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Maqnit dəmiri çəkir",
+    "magnet",
+    "paper_clip"
+   ],
+   [
+    "Lələk, kağız yapışmır",
+    "feather"
+   ],
+   [
+    "Böyüdücü böyük göstərir",
+    "magnifying_glass_tilted_left",
+    "sheaf_of_rice"
+   ],
+   [
+    "Heyvanlar nə yeyir",
+    "chicken",
+    "rabbit"
+   ]
+  ],
+  "question": "Maqnitə nə yapışdı, nə yapışmadı?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əşyanı göstərir.",
+  "notes": "Refleksiya: \"Biz bu gün kim olduq?\" — alim! Valideynlərə: soyuducu maqniti ilə evdə ehtiyatla sınaq etsinlər, kiçik hissələrə nəzarət etsinlər."
+ },
+ "final": {
+  "line1": "Mən kiçik",
+  "line2": "alimim!",
+  "chant": "\"Maqnit çəkir — dəmir gəlir, böyüdücü — hər şey böyük!\"",
+  "hero": "panda",
+  "row": [
+   "magnet",
+   "magnifying_glass_tilted_left",
+   "paper_clip"
+  ],
+  "notes": "Panda Pandi deyir: \"Afərin, alimlər! Gələn dəfə yenə tədqiqat aparacağıq!\""
+ }
+}

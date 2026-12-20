@@ -1,0 +1,304 @@
+{
+ "n": 26,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Fiqurların köməyi ilə artma və azalma",
+ "slug": "r26-fiqurlarin-komeyi-ile-artma-ve-azalma-3-4-yas",
+ "cover": {
+  "line1": "Artma",
+  "line2": "və azalma",
+  "size": 48,
+  "sub": "Toyuq Fərə cücələrini sayır!",
+  "icons": [
+   "chicken",
+   "baby_chick",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "yellow_circle",
+   "keycap_1",
+   "keycap_2",
+   "keycap_3"
+  ],
+  "deco": "hatching_chick"
+ },
+ "plan": {
+  "icons": [
+   "chicken",
+   "light_bulb",
+   "yellow_circle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Fərənin cücələri"
+   ],
+   [
+    "Artdı",
+    "Azaldı",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Cücələri say",
+    "Yolu keçirik",
+    "Oyun: \"Toyuq və cücələr\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq fiqurlarla — sarı dairələrlə — say artanda və azalanda nə baş verdiyini göstərir; \"artdı\", \"azaldı\", \"neçə oldu?\", \"neçə qaldı?\" sözlərini işlədir; 3 dairəsində bir əlavə edir və bir götürür; nəticəni rəqəm kartı ilə göstərir.",
+  "materials": "oyuncaq toyuq, sarı karton dairələr (\"cücələr\", hər uşağa 3), yaşıl kağız \"çəmənlik\", 1, 2, 3 rəqəm kartları, \"zebra\" keçid, işıqfor şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər cücə — bir sarı dairə. Real cücələr əvəzinə fiqurlarla işləyirik. Təhlükəsizlik: oyunda \"yolu\" yalnız müəllimin siqnalı ilə, əl-ələ keçirik; qaçmırıq; dairələri ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Toyuq Fərə narahatdır!",
+  "sub": "Cücələr çəmənliyə səpələnib.",
+  "scene": [
+   "chicken",
+   "baby_chick",
+   "hatching_chick"
+  ],
+  "bubble": "Qıt-qıdıq! Balalarım hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Fərə!\""
+   ],
+   [
+    "Çəmənliyə baxırıq",
+    "Bir cücə var, bir də gəldi."
+   ],
+   [
+    "Sayırıq",
+    "\"Neçə oldu?\""
+   ]
+  ],
+  "teacher": "toyuğu göstərir, çəmənliyə sarı dairələri bir-bir qoyur.",
+  "child": "sayır, \"cik-cik\" deyir.",
+  "notes": "Müəllim: \"Toyuq Fərənin cücələri var. Onlar çəmənlikdə dən dimdikləyir. Bəziləri gəlir, bəziləri gedir. Gəlin, sayaq!\""
+ },
+ "concept": {
+  "title": "Artdı",
+  "sub": "Bir cücə də gəldi.",
+  "corner": "chicken",
+  "visual": [
+   [
+    "yellow_circle",
+    "Bir cücə"
+   ],
+   [
+    "yellow_circle",
+    "Bir də gəldi"
+   ],
+   [
+    "keycap_2",
+    "Oldu iki"
+   ],
+   [
+    "right_arrow",
+    "Artdı"
+   ]
+  ],
+  "facts": [
+   "Gəldi — artdı, çox oldu",
+   "Getdi — azaldı, az oldu"
+  ],
+  "teacher": "çəmənliyə bir dairə, sonra bir də qoyur: \"Artdı! Neçə oldu?\"",
+  "child": "sayır, \"iki oldu\" deyir.",
+  "notes": "Əsas sözlər: ARTDI, AZALDI, OLDU, QALDI. Sonra üçüncü cücə gəlir: \"Yenə artdı — üç oldu!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "İki cücəyə bir cücə gəldi. Neçə oldu?",
+    "baby_chick"
+   ],
+   [
+    "Üç cücədən biri qaçdı. Neçə qaldı?",
+    "yellow_circle"
+   ],
+   [
+    "Cücələr artdı, yoxsa azaldı?",
+    "hatching_chick"
+   ],
+   [
+    "Toyuq nə yeyir?",
+    "sheaf_of_rice"
+   ]
+  ],
+  "teacher": "sual verir, dairələrlə göstərir.",
+  "child": "sayır, cavab verir.",
+  "notes": "Cavablar: 1) Üç. 2) İki. 3) Müəllimin göstərdiyinə görə. 4) Dən, buğda."
+ },
+ "more": {
+  "title": "Azaldı",
+  "sub": "Bir cücə getdi.",
+  "cols": [
+   [
+    "keycap_3",
+    "Üç cücə",
+    "Çəmənlikdə üç cücə."
+   ],
+   [
+    "baby_chick",
+    "Biri getdi",
+    "Anasının yanına qaçdı."
+   ],
+   [
+    "keycap_2",
+    "İki qaldı",
+    "Azaldı!"
+   ]
+  ],
+  "teacher": "üç dairədən birini toyuğun yanına aparır, soruşur.",
+  "child": "qalanları sayır, \"azaldı\" deyir.",
+  "notes": "Sonra yenə bir cücə gedir: \"Üç idi, iki oldu, bir qaldı — yenə azaldı!\""
+ },
+ "life": {
+  "title": "Toyuqlar və cücələr",
+  "sub": "Quş həyətində.",
+  "items": [
+   [
+    "chicken",
+    "Toyuq"
+   ],
+   [
+    "rooster",
+    "Xoruz"
+   ],
+   [
+    "baby_chick",
+    "Cücə"
+   ],
+   [
+    "egg",
+    "Yumurta"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Toyuq yumurta qoyur, yumurtadan cücə çıxır.\"",
+  "child": "adını deyir, səsini təqlid edir.",
+  "notes": "Toyuq — qıt-qıdıq, xoruz — quqquluqu, cücə — cik-cik. Ev quşlarına dən veririk, onları qorxutmuruq."
+ },
+ "task1": {
+  "title": "Cücələri say",
+  "sub": "Fiqurlarla göstər.",
+  "corner": "yellow_circle",
+  "cards": [
+   [
+    "yellow_circle",
+    "Bir qoy",
+    "Bir cücə gəldi."
+   ],
+   [
+    "yellow_circle",
+    "Bir də qoy",
+    "Yenə gəldi — artdı."
+   ],
+   [
+    "keycap_3",
+    "Bir də qoy",
+    "Neçə oldu?"
+   ]
+  ],
+  "teacher": "hər uşağa çəmənlik və 3 dairə verir, tapşırıq deyir.",
+  "child": "dairələri qoyur, sayır, 3 kartını göstərir.",
+  "notes": "Cavab: üç. Sonra azaltmaq: \"Bir cücə getdi — neçə qaldı?\" Cavab: iki. Kartı dəyişsin."
+ },
+ "task2": {
+  "title": "Yolu keçirik",
+  "sub": "Fərə cücələri ilə yolu keçir.",
+  "cards": [
+   [
+    "children_crossing",
+    "Zebra",
+    "Yalnız keçiddən."
+   ],
+   [
+    "vertical_traffic_light",
+    "Yaşıl işıq",
+    "Gözləyirik, sonra keçirik."
+   ],
+   [
+    "keycap_3",
+    "Say",
+    "Hamı keçdi? Neçə cücə?"
+   ]
+  ],
+  "teacher": "cücələri bir-bir keçiddən keçirir, uşaqlar sayır.",
+  "child": "keçən cücələri sayır: \"Biri keçdi, artdı!\"",
+  "notes": "Yol qaydası: yolu yalnız böyüklə, keçiddən, yaşıl işıqda keçirik. Bir cücə geri qalsa — \"Azaldı! Gözləyək!\""
+ },
+ "game": {
+  "title": "Oyun: \"Toyuq və cücələr\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "chicken",
+   "baby_chick",
+   "children_crossing",
+   "child"
+  ],
+  "caption": "Müəllim — toyuq, uşaqlar — cücələr",
+  "steps": [
+   [
+    "Cücələr gəzir",
+    "\"Cik-cik\" deyib dən yığırıq."
+   ],
+   [
+    "\"Ananın yanına!\"",
+    "3 cücə toyuğun yanına gəlir."
+   ],
+   [
+    "Sayırıq",
+    "Artdı? Azaldı?"
+   ]
+  ],
+  "rule": "toyuğun yanına yavaş gəlirik, itələmirik.",
+  "teacher": "cücələri çağırır, bəzən birini \"gəzməyə\" göndərir.",
+  "child": "gəlir, gedir, sayır, \"artdı\", \"azaldı\" deyir.",
+  "notes": "Toyuğun yanında 3-dən çox cücə olmasın. Qalanlar \"çəmənlikdə\" gözləyir. Növbə ilə 3 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Gəldi — artdı",
+    "yellow_circle",
+    "right_arrow"
+   ],
+   [
+    "Getdi — azaldı",
+    "baby_chick",
+    "left_arrow"
+   ],
+   [
+    "Fiqurlarla saydıq",
+    "keycap_2",
+    "keycap_3"
+   ],
+   [
+    "Yolu ehtiyatla keçdik",
+    "children_crossing",
+    "vertical_traffic_light"
+   ]
+  ],
+  "question": "Üç cücədən biri getsə, artar, yoxsa azalar?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, göstərir.",
+  "notes": "Refleksiya cavabı: azalar, iki qalar. Valideynlərə: evdə düymə, qaşıqla \"gəldi — getdi\" oynasınlar."
+ },
+ "final": {
+  "line1": "Artdı, azaldı —",
+  "line2": "sayıram!",
+  "chant": "\"Cik-cik, gəldi — artdı, cik-cik, getdi — azaldı!\"",
+  "hero": "chicken",
+  "row": [
+   "baby_chick",
+   "egg",
+   "yellow_circle"
+  ],
+  "notes": "Toyuq Fərə deyir: \"Qıt-qıdıq! Sağ olun! Bütün balalarım yanımdadır!\""
+ }
+}

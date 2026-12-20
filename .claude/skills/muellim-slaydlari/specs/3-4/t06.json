@@ -1,0 +1,301 @@
+{
+ "n": 6,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Göbələk\" (gil işi)",
+ "slug": "t06-gobelek-gil-isi-3-4-yas",
+ "cover": {
+  "line1": "Gildən",
+  "line2": "göbələk",
+  "size": 46,
+  "sub": "Dələ Fındıq qış üçün göbələk yığır!",
+  "icons": [
+   "squirrel",
+   "mushroom",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "clay_ball",
+   "mushroom",
+   "brown_circle",
+   "red_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "clay_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dələ qışa hazırlaşır"
+   ],
+   [
+    "Göbələyin hissələri",
+    "Göbələyi necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kürə və çubuq",
+    "Dələyə göbələk",
+    "Oyun: \"Dələlər və göbələklər\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən kürəcik yuvarlayıb ovucları ilə yastılayır (papaq); çubuq yuvarlayır (ayaq); iki hissəni birləşdirir; \"yuvarla\", \"yastıla\", \"birləşdir\" sözlərini işlədir.",
+  "materials": "qəhvəyi, qırmızı, ağ plastilin, plastilin lövhəsi, stek, nəm salfet, karton \"çəmən\" altlığı; oyuncaq dələ, göbələk müqəvvası.",
+  "notes": "Həftənin mövzusu: «Bağçamız / Mənim oyuncaqlarım». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Papaq üçün parça ayaq üçün olandan böyük olsun. Ağ plastilindən kiçik xallar papağı bəzəyir. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Dələ qışa hazırlaşır",
+  "sub": "Fındıq göbələk yığır.",
+  "scene": [
+   "squirrel",
+   "mushroom",
+   "chestnut"
+  ],
+  "bubble": "Salam! Mən Dələ Fındıq. Qışda yemək üçün göbələk qurudacağam, amma azdır! Gildən göbələk düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dələ kimi quyruğu yelləyirik."
+   ],
+   [
+    "Dələnin anbarı",
+    "Göbələk azdır."
+   ],
+   [
+    "Gildən düzəldək",
+    "Plastilinə baxırıq."
+   ]
+  ],
+  "teacher": "dələni göstərir, boş səbəti açır.",
+  "child": "dələ ilə salamlaşır, \"düzəldək\" deyir.",
+  "notes": "Müəllim: \"Ötən dərsdə göbələk çəkdik. Bu gün onu əlimizlə yoğuracağıq!\""
+ },
+ "concept": {
+  "title": "Göbələyin hissələri",
+  "sub": "Papaq və ayaq.",
+  "visual": [
+   [
+    "mushroom",
+    "Göbələk"
+   ],
+   [
+    "red_circle",
+    "Papaq — yastı"
+   ],
+   [
+    "brown_square",
+    "Ayaq — çubuq"
+   ],
+   [
+    "clay_ball",
+    "Plastilin"
+   ]
+  ],
+  "facts": [
+   "Papaq yuxarıda olur",
+   "Ayaq papağı saxlayır"
+  ],
+  "teacher": "müqəvvanın hissələrini göstərir, plastilinə toxundurur.",
+  "child": "plastilini əlinə alır, yumşaq olduğunu deyir.",
+  "notes": "Əsas sözlər: PAPAQ, AYAQ, KÜRƏ, YASTI, ÇUBUQ. Plastilini əvvəlcə ovucda isidirik — yumşalır.",
+  "corner": "clay_ball"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "mushroom"
+   ],
+   [
+    "Papaq hansı rəngdədir?",
+    "red_circle"
+   ],
+   [
+    "Plastilin necədir?",
+    "clay_ball"
+   ],
+   [
+    "Göbələyi kim yığır?",
+    "squirrel"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "2–3 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Göbələk. 2) Qırmızı (qəhvəyi). 3) Yumşaq. 4) Dələ Fındıq."
+ },
+ "more": {
+  "title": "Göbələyi necə düzəldirik?",
+  "sub": "Kürə → yastı → çubuq.",
+  "cols": [
+   [
+    "clay_ball",
+    "1. Kürə yuvarla",
+    "Ovucda dairəvi."
+   ],
+   [
+    "open_hands",
+    "2. Yastıla",
+    "Ovucla bas — papaq."
+   ],
+   [
+    "mushroom",
+    "3. Ayağa tax",
+    "Çubuğu papağa birləşdir."
+   ]
+  ],
+  "teacher": "hər addımı göstərir və deyir.",
+  "child": "ovuclarla \"kürə\" və \"bas\" hərəkətini təkrar edir.",
+  "notes": "Papağın altını barmaqla bir az çökəldin — ayaq ora girsin. Birləşdirəndə yüngülcə sıxırıq."
+ },
+ "life": {
+  "title": "Dələ qışa nə yığır?",
+  "sub": "Dələnin anbarı.",
+  "items": [
+   [
+    "chestnut",
+    "Şabalıd"
+   ],
+   [
+    "peanuts",
+    "Qoz-fındıq"
+   ],
+   [
+    "mushroom",
+    "Göbələk"
+   ],
+   [
+    "red_apple",
+    "Quru alma"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dələ bunları gizlədir.\"",
+  "child": "adını təkrar edir.",
+  "notes": "Dələ qışda yuxuya getmir, yığdığını yeyir."
+ },
+ "task1": {
+  "title": "Kürə və çubuq",
+  "sub": "İki hərəkət öyrənirik.",
+  "corner": "clay_ball",
+  "cards": [
+   [
+    "clay_ball",
+    "Kürə",
+    "Dairəvi yuvarla."
+   ],
+   [
+    "palms_up_together",
+    "Çubuq",
+    "İrəli-geri yuvarla."
+   ],
+   [
+    "thumbs_up",
+    "Hazırdır!",
+    "İkisi də var."
+   ]
+  ],
+  "teacher": "kürə və çubuğu yan-yana qoyur: \"Bu — dəyirmi, bu — uzun.\"",
+  "child": "kürə və çubuq yuvarlayır.",
+  "notes": "Kürəni ovucda, çubuğu lövhədə yuvarlamaq asandır."
+ },
+ "task2": {
+  "title": "Dələyə göbələk",
+  "sub": "Bir, iki, üç göbələk.",
+  "cards": [
+   [
+    "red_circle",
+    "Papaq",
+    "Kürəni yastıla."
+   ],
+   [
+    "brown_square",
+    "Ayaq",
+    "Çubuğu tax."
+   ],
+   [
+    "sparkles",
+    "Xallar",
+    "Ağ nöqtələr."
+   ]
+  ],
+  "teacher": "materialı paylayır, köməyə ehtiyacı olanlara yaxınlaşır.",
+  "child": "göbələk düzəldir, çəmən altlığına qoyur, sayır.",
+  "notes": "Kim bacarırsa 2–3 göbələk düzəldir: böyük və kiçik. Xalları barmaq ucu ilə basırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Dələlər və göbələklər\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "squirrel",
+   "mushroom",
+   "deciduous_tree",
+   "sparkles"
+  ],
+  "caption": "Yarı uşaq — göbələk, yarı uşaq — dələ",
+  "steps": [
+   [
+    "\"Göbələklər böyüyür\"",
+    "Çömbəlib yavaş qalxırıq."
+   ],
+   [
+    "\"Dələlər gəldi\"",
+    "Dələlər hoppana-hoppana gəzir."
+   ],
+   [
+    "\"Göbələyi tap!\"",
+    "Dələ göbələyin əlindən tutur."
+   ]
+  ],
+  "rule": "yavaş hoppanırıq, toxunuşla dartmırıq.",
+  "teacher": "rolları bölür, sözləri deyir.",
+  "child": "göbələk kimi \"böyüyür\" və ya dələ kimi hoppanır.",
+  "notes": "Sonra rolları dəyişin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kürə yuvarladıq",
+    "clay_ball"
+   ],
+   [
+    "Yastıladıq — papaq oldu",
+    "open_hands"
+   ],
+   [
+    "Ayağa taxdıq",
+    "mushroom"
+   ],
+   [
+    "Dələnin göbələyi var",
+    "squirrel"
+   ]
+  ],
+  "question": "Sənin göbələyin böyükdür, yoxsa kiçik?",
+  "teacher": "işləri \"çəmənlikdə\" bir yerə yığır.",
+  "child": "göbələyini göstərir, hissələrini adlandırır.",
+  "notes": "Ötən dərsin rəsmləri ilə yan-yana qoyun: \"Çəkdik və düzəltdik!\""
+ },
+ "final": {
+  "line1": "Yuvarla, bas —",
+  "line2": "göbələk oldu!",
+  "chant": "\"Kürə, kürə, yastı papaq — göbələk durur, ayağı var!\"",
+  "hero": "mushroom",
+  "row": [
+   "squirrel",
+   "clay_ball",
+   "clapping_hands"
+  ],
+  "notes": "Dələ Fındıq: \"Anbarım doldu! Qışda ac qalmaram!\""
+ }
+}

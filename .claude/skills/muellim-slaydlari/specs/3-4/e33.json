@@ -1,0 +1,302 @@
+{
+ "n": 33,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Qışın əlamətləri",
+ "slug": "e33-qisin-elameti-3-4-yas",
+ "cover": {
+  "line1": "Qışın",
+  "line2": "əlamətləri",
+  "size": 48,
+  "sub": "Ağ ayı Qartopu şimaldan qonaq gəlib!",
+  "icons": [
+   "snowflake",
+   "polar_bear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cloud_with_snow",
+   "snowman",
+   "ice",
+   "winter_hat"
+  ],
+  "deco": "cold_face"
+ },
+ "plan": {
+  "icons": [
+   "polar_bear",
+   "light_bulb",
+   "snowflake",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağ ayı Qartopu gəldi"
+   ],
+   [
+    "Qış necə gəlir?",
+    "Qışda heyvanlar",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qış əlamətlərini tap",
+    "Kim yatır, kim oyaqdır?",
+    "Oyun: \"Şaxta və uşaqlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qışın əlamətlərini (qar yağır, şaxta olur, su donub buza çevrilir, ağaclar çılpaqdır, günlər qısadır) adlandırır; qışda heyvanların həyatını bilir (ayı və kirpi yatır, dovşan ağarır, quşlar ac qalır); \"Qışda ...\" ilə başlayan cümlə qurur; qışda isti geyinməyin vacibliyini bilir.",
+  "materials": "oyuncaq ağ ayı, qış şəkilləri, qış əlamətləri kartları (və bir neçə yay kartı), buz parçası (qabda), heyvan şəkilləri (ayı, kirpi, dovşan, sincab, sərçə), mavi kağız (\"buz\").",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Buzu ağıza almırıq, uzun müddət əldə saxlamırıq. Qışda buz üstündə qaçmırıq — sürüşkəndir. Bu həftə \"Yolkamız\" şeiri (M.Seyidzadə) və \"Həftənin günləri\" mövzusu ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Ağ ayı Qartopu gəldi!",
+  "sub": "O, qışı çox sevir.",
+  "scene": [
+   "polar_bear",
+   "snowflake",
+   "ice"
+  ],
+  "bubble": "Brrr! Mən soyuğu sevirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qartopu: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Qonaq",
+    "\"Mənim yurdumda həmişə qışdır.\""
+   ],
+   [
+    "Sual",
+    "\"Sizdə qış gəlibmi?\""
+   ]
+  ],
+  "teacher": "ağ ayını göstərir, buz parçasını qabda göstərir.",
+  "child": "salam verir, buza baxır, \"soyuqdur\" deyir.",
+  "notes": "Müəllim: \"Qartopu soyuq yerdə yaşayır. O, bizdə də qışın gəldiyini eşidib. Gəlin, ona qışın əlamətlərini göstərək!\""
+ },
+ "concept": {
+  "title": "Qış necə gəlir?",
+  "sub": "Qışda təbiət dəyişir.",
+  "visual": [
+   [
+    "cloud_with_snow",
+    "Qar yağır"
+   ],
+   [
+    "cold_face",
+    "Şaxta olur"
+   ],
+   [
+    "ice",
+    "Su donur"
+   ],
+   [
+    "deciduous_tree",
+    "Ağaclar çılpaqdır"
+   ]
+  ],
+  "facts": [
+   "Qışda günlər qısa, gecələr uzundur",
+   "Qışda isti geyinirik"
+  ],
+  "teacher": "şəkilləri göstərir, pəncərədən baxmağı təklif edir.",
+  "child": "əlaməti adlandırır, cümlə qurur.",
+  "notes": "Əsas sözlər: QIŞ, QAR, ŞAXTA, BUZ, DONUR. Uşaq cümlə qurur: \"Qışda su donub buz olur.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "polar_bear"
+   ],
+   [
+    "Qışda nə yağır?",
+    "cloud_with_snow"
+   ],
+   [
+    "Su donanda nə olur?",
+    "ice"
+   ],
+   [
+    "Qışda ayı nə edir?",
+    "bear"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ağ ayı Qartopu. 2) Qar. 3) Buz olur. 4) Yuvada yatır."
+ },
+ "more": {
+  "title": "Qışda heyvanlar",
+  "sub": "Kim yatır, kim oyaqdır?",
+  "cols": [
+   [
+    "bear",
+    "Ayı yatır",
+    "Bütün qış yuvada."
+   ],
+   [
+    "rabbit",
+    "Dovşan oyaqdır",
+    "Ağ tük geyinir."
+   ],
+   [
+    "sparrow",
+    "Sərçə üşüyür",
+    "Ona yem lazımdır."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər heyvanın qışını danışır.",
+  "child": "heyvanı adlandırır, \"yatır\" və ya \"oyaqdır\" deyir.",
+  "notes": "Söz + jest: yatır — əlləri yanağa qoyuruq; oyaqdır — gözləri açırıq. Kirpi də qışda yatır."
+ },
+ "life": {
+  "title": "Qışda nə edirik?",
+  "sub": "Qışın sevincləri.",
+  "items": [
+   [
+    "sled",
+    "Xizək sürürük"
+   ],
+   [
+    "snowman",
+    "Qardan adam düzəldirik"
+   ],
+   [
+    "christmas_tree",
+    "Yeni il yolkası"
+   ],
+   [
+    "scarf",
+    "İsti geyinirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda Yeni il bayramı olur.\"",
+  "child": "şəkli adlandırır, qışda sevdiyi işi deyir.",
+  "notes": "Uşaq cümlə qurur: \"Qışda xizək sürməyi sevirəm.\" Tərbiyəvi an: qışda əlcək taxırıq, şərf bağlayırıq."
+ },
+ "task1": {
+  "title": "Qış əlamətlərini tap",
+  "sub": "Qış kartlarını seç!",
+  "corner": "polar_bear",
+  "cards": [
+   [
+    "snowflake",
+    "Qar dənəsi",
+    "Qışdır!"
+   ],
+   [
+    "beach_with_umbrella",
+    "Dəniz kənarı",
+    "Yox, yaydır."
+   ],
+   [
+    "ice",
+    "Buz",
+    "Qışdır!"
+   ]
+  ],
+  "teacher": "qış və yay kartlarını qarışıq qoyur.",
+  "child": "qış kartını seçir, Qartopuya verir, adını deyir.",
+  "notes": "Uşaq izah edir: \"Bu, qışdır, çünki qar var.\" Səhv kartda Qartopu \"Brrr, yox, bu isti!\" deyir."
+ },
+ "task2": {
+  "title": "Kim yatır, kim oyaqdır?",
+  "sub": "Heyvanları yerinə qoy.",
+  "cards": [
+   [
+    "bear",
+    "Ayı",
+    "Yuvaya — yatır."
+   ],
+   [
+    "hedgehog",
+    "Kirpi",
+    "Yarpaqların altına — yatır."
+   ],
+   [
+    "squirrel",
+    "Sincab",
+    "Ağacda — oyaqdır."
+   ]
+  ],
+  "teacher": "iki hissə ayırır: \"yatanlar\" (yuva) və \"oyaq olanlar\" (meşə).",
+  "child": "heyvanı düz yerə qoyur, cümlə qurur.",
+  "notes": "Sonda sayırıq: \"Neçə heyvan yatır?\" (2). \"Neçəsi oyaqdır?\" (1). Uşaq barmaqla göstərir."
+ },
+ "game": {
+  "title": "Oyun: \"Şaxta və uşaqlar\"",
+  "sub": "Şaxta toxunsa — don! · 3–4 dəqiqə",
+  "scene": [
+   "polar_bear",
+   "cold_face",
+   "snowflake",
+   "winter_hat"
+  ],
+  "caption": "Bir tərəf — ev, o biri — meşə",
+  "steps": [
+   [
+    "\"Mən Şaxtayam!\"",
+    "Müəllim ortada durur."
+   ],
+   [
+    "Uşaqlar keçir",
+    "Evdən meşəyə yavaş qaçırıq."
+   ],
+   [
+    "Şaxta toxundu",
+    "\"Donuruq\" — dururuq."
+   ]
+  ],
+  "rule": "yalnız yavaş qaçırıq, itələşmirik, \"donanda\" tərpənmirik.",
+  "teacher": "Şaxta olub yüngülcə toxunur, sonra \"donanları\" \"isti nəfəslə\" açır.",
+  "child": "keçir, toxunanda donur, sonra oyuna qayıdır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Toxunuş yüngül olsun, itələmək olmaz. Qaçış qısa məsafədə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qar yağır, şaxta olur",
+    "cloud_with_snow",
+    "cold_face"
+   ],
+   [
+    "Su donub buz olur",
+    "ice"
+   ],
+   [
+    "Ayı yatır, dovşan ağarır",
+    "bear",
+    "rabbit"
+   ],
+   [
+    "İsti geyinirik",
+    "scarf",
+    "winter_hat"
+   ]
+  ],
+  "question": "Qışda sənə ən çox nə xoş gəlir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Qışda nə yağır? Su donanda nə olur? Ayı qışda nə edir?\" Gəzintidə qış əlamətlərini birlikdə tapmağı tapşırın."
+ },
+ "final": {
+  "line1": "Qış",
+  "line2": "gəldi!",
+  "chant": "\"Qar yağır, şaxta var, buz parıldayır — qış gəldi, qış gəldi!\"",
+  "hero": "polar_bear",
+  "row": [
+   "snowflake",
+   "snowman",
+   "clapping_hands"
+  ],
+  "notes": "Qartopu sevinir: \"Siz qışı çox yaxşı tanıyırsınız!\" Hər uşağa kağız qar dənəsi verir."
+ }
+}

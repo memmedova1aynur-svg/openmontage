@@ -1,0 +1,303 @@
+{
+ "n": 57,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Qaçış (sürətli)",
+ "slug": "f57-qacis-suretli-3-4-yas",
+ "cover": {
+  "line1": "Sürətli",
+  "line2": "qaçış",
+  "size": 48,
+  "sub": "At Qaşqa heyvanlara yem aparır!",
+  "icons": [
+   "horse",
+   "person_running",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "bone",
+   "sheaf_of_rice",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "horse",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "At Qaşqa gəldi",
+    "İsinmə: \"At yerişi\""
+   ],
+   [
+    "Sürətli qaçış",
+    "Kim nə yeyir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Siqnalla qaç",
+    "Yemi çatdır",
+    "Oyun: \"Ac heyvanlar\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq siqnalla start xəttindən 10–15 m məsafəyə sürətlə qaçır, qollarını dirsəkdə büküb işlədir; finişdən sonra yavaşıyıb dayanır; heyvanın nə yediyini deyir.",
+  "materials": "oyuncaq at, start və finiş lentləri, heyvan şəkilləri (dovşan, it, at, toyuq), yem kartları (kökü, sümük, ot, dən), səbətlər, fit.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Sürətli qaçış 3–4 uşaqlıq qrupla, hər qaçışdan sonra dincəlmə. Finişdən sonra divara 3–4 m boş yer qalır."
+ },
+ "motivation": {
+  "title": "Heyvanlar acdır!",
+  "sub": "Qaşqa yemi tez çatdırmaq istəyir.",
+  "scene": [
+   "horse",
+   "sheaf_of_rice",
+   "sparkles"
+  ],
+  "bubble": "İqa-qa! Dostlarım ac qalıb, tez qaçmalıyıq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qaşqa: \"İqa-qa, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Heyvanlar yemi gözləyir.\""
+   ],
+   [
+    "İsinirik",
+    "At kimi dizləri qaldırıb yeriyirik."
+   ]
+  ],
+  "teacher": "atı göstərir, isinmə aparır: \"at yerişi\", yüngül qaçış, çöməlmə.",
+  "child": "\"dıq-dıq\" deyib dizləri qaldıraraq yeriyir.",
+  "notes": "\"At sürətli qaçır. Biz də at kimi cəld olacağıq!\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Sürətli qaçış",
+  "sub": "Siqnalla — tez, qabağa.",
+  "visual": [
+   [
+    "person_standing",
+    "Startda dur"
+   ],
+   [
+    "whistle",
+    "Fit — qaç!"
+   ],
+   [
+    "person_running",
+    "Qollar işləyir"
+   ],
+   [
+    "chequered_flag",
+    "Finişdə yavaşla"
+   ]
+  ],
+  "facts": [
+   "Pəncə üstə, iri addımlarla",
+   "Qabağa baxırıq, yana yox"
+  ],
+  "teacher": "startdan finişə sürətlə qaçıb göstərir.",
+  "child": "qollarını dirsəkdə büküb yerində tez \"qaçır\".",
+  "notes": "Başlanğıc: bir ayaq qabaqda, gövdə bir az əyilmiş. Hərəkət: fitlə sürətlə qaçırıq, qollar irəli-geri. Nəfəs: burunla al, ağızla ver. Finişdən sonra 3–4 addım yavaşla."
+ },
+ "dialog": {
+  "q": [
+   [
+    "At nə yeyir?",
+    "horse"
+   ],
+   [
+    "Dovşan nə sevir?",
+    "carrot"
+   ],
+   [
+    "İt nə yeyir?",
+    "bone"
+   ],
+   [
+    "Qaçanda hara baxırıq?",
+    "eyes"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Ot, arpa. 2) Kökü, kələm. 3) Sümük, ət. 4) Qabağa."
+ },
+ "more": {
+  "title": "Start və finiş",
+  "sub": "Qaçışın üç anı.",
+  "cols": [
+   [
+    "person_standing",
+    "Start",
+    "Hazır ol, siqnalı gözlə."
+   ],
+   [
+    "person_running",
+    "Qaçış",
+    "Sürətlə, düz xətt üzrə."
+   ],
+   [
+    "chequered_flag",
+    "Finiş",
+    "Yavaşla, dayan."
+   ]
+  ],
+  "teacher": "üç anı göstərir, uşaqlarla \"hazır ol — qaç!\" məşq edir.",
+  "child": "\"start\", \"finiş\" deyib göstərir.",
+  "notes": "Finişdə qəfil dayanmaq yıxılmaya səbəb olur. Yavaşlayaraq dayanmağı xüsusi göstəririk."
+ },
+ "life": {
+  "title": "Kim nə yeyir?",
+  "sub": "Hər heyvanın öz yemi var.",
+  "items": [
+   [
+    "rabbit",
+    "Dovşan — kökü"
+   ],
+   [
+    "dog",
+    "İt — sümük"
+   ],
+   [
+    "horse",
+    "At — ot"
+   ],
+   [
+    "chicken",
+    "Toyuq — dən"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dovşan nə yeyir? Kökü!\"",
+  "child": "heyvanı və yemini adlandırır.",
+  "notes": "Həftənin mövzusu: \"Hansı heyvan nə yeyir?\" Küçə heyvanlarını əllə yedirmirik — dişləyə bilər."
+ },
+ "task1": {
+  "title": "Siqnalla qaç!",
+  "sub": "3–4 uşaq birlikdə, 10–15 m.",
+  "corner": "horse",
+  "cards": [
+   [
+    "person_standing",
+    "Hazır ol",
+    "Start xəttində."
+   ],
+   [
+    "whistle",
+    "Fit!",
+    "Sürətlə qaç."
+   ],
+   [
+    "chequered_flag",
+    "Finiş",
+    "Yavaşla, dur."
+   ]
+  ],
+  "teacher": "fit çalır, qrupları növbə ilə buraxır, finişdə gözləyir.",
+  "child": "siqnalla sürətlə qaçır, finişdə yavaşlayır.",
+  "notes": "Hər uşaq 2–3 qaçış. Qaçışlar arası 1 dəq dincəlmə. Yarış deyil — hər kəs \"ən sürətli özü\"dür."
+ },
+ "task2": {
+  "title": "Yemi çatdır!",
+  "sub": "Yem kartını götür — heyvana tez apar.",
+  "cards": [
+   [
+    "carrot",
+    "Kartı götür",
+    "Startda yem kartı."
+   ],
+   [
+    "person_running",
+    "Qaç",
+    "Sürətlə heyvana."
+   ],
+   [
+    "rabbit",
+    "Ver",
+    "Düzgün heyvana."
+   ]
+  ],
+  "teacher": "finişdə heyvan şəkillərini və səbətləri qoyur.",
+  "child": "kartı götürür, qaçır, düzgün heyvanın səbətinə qoyur.",
+  "notes": "Möhkəmləndirmə: qaçış + düşünmə. Səhv səbət olsa, müəllim soruşur: \"İt kökü yeyir?\" Uşaq düzəldir. Geri yeriyərək qayıdırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Ac heyvanlar\"",
+  "sub": "Heyvanlar çağırır — tez çatdır · 4 dəqiqə",
+  "scene": [
+   "horse",
+   "rabbit",
+   "dog",
+   "person_running"
+  ],
+  "caption": "Heyvan şəkilləri zalın o başında",
+  "steps": [
+   [
+    "Heyvan çağırır",
+    "Müəllim: \"Dovşan acdır!\""
+   ],
+   [
+    "Kökü olanlar qaçır",
+    "Sürətlə dovşana."
+   ],
+   [
+    "\"Sağ ol!\"",
+    "Dovşan təşəkkür edir, yeriyib qayıdırıq."
+   ]
+  ],
+  "rule": "yalnız öz heyvanımız çağıranda qaçırıq.",
+  "teacher": "heyvanların adından danışır, növbə ilə çağırır.",
+  "child": "öz kartına baxır, çağırılanda qaçır.",
+  "notes": "3–4 dövr, kartlar dəyişir. Bütün heyvanlar doydu — hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sürətlə qaçdıq",
+    "person_running",
+    "horse"
+   ],
+   [
+    "Siqnalla start götürdük",
+    "whistle"
+   ],
+   [
+    "Finişdə yavaşladıq",
+    "chequered_flag"
+   ],
+   [
+    "Heyvanların yemini bildik",
+    "carrot",
+    "bone"
+   ]
+  ],
+  "question": "At nə yeyir? Dovşan nə yeyir?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"At tövləyə gedir\" — yavaş yeriş, əllər yuxarı — nəfəs al, aşağı — ver; ürəyimizi dinləyirik. Refleksiya: \"Finişdə nə etdik? (yavaşladıq)\""
+ },
+ "final": {
+  "line1": "Sən cəld",
+  "line2": "atçıqsan!",
+  "chant": "\"Dıq-dıq, dıq-dıq — at kimi qaçıram, yemi çatdırıram!\"",
+  "hero": "horse",
+  "row": [
+   "carrot",
+   "person_running",
+   "clapping_hands"
+  ],
+  "notes": "Qaşqa deyir: \"Bütün heyvanlar doydu — sizin sayənizdə!\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 35,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İpin altından sürünüb keçmək",
+ "slug": "f35-ipin-altindan-surunub-kecmek-3-4-yas",
+ "cover": {
+  "line1": "İpin altından",
+  "line2": "sürünürük",
+  "size": 40,
+  "sub": "Porsuq Qışlı yuvasına tələsir!",
+  "icons": [
+   "badger",
+   "jump_rope",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowflake",
+   "cloud_with_snow",
+   "gloves",
+   "footprints"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "badger",
+   "light_bulb",
+   "person_kneeling",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qar yağır, Qışlı tələsir"
+   ],
+   [
+    "İsinmə: \"Qar yağır\"",
+    "Alçaqdan sürünmə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yuvaya sürün",
+    "Qar tuneli",
+    "Oyun: \"Qar dənəsini tap\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 35–40 sm hündürlükdəki ipin altından dördayaq, bədənini aşağı salaraq, ipə toxunmadan sürünüb keçir; qarın necə yağdığını təsvir edir.",
+  "materials": "oyuncaq porsuq, 2 dayaq və iki ip, ipə asılmış kağız qar dənəcikləri, döşəkcik, \"yuva\" (stol altı, örtük), kağız qar dənələri, vedrə.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Yalnız döşəkcik üzərində sürünürük; ip yüngül bağlanır, toxunanda düşür."
+ },
+ "motivation": {
+  "title": "Qar yağır — Qışlı tələsir!",
+  "sub": "Porsuq qışda yuvasında yatır.",
+  "scene": [
+   "badger",
+   "cloud_with_snow",
+   "hole"
+  ],
+  "bubble": "Qar yağır! Yuvama necə girim?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qışlı: \"Salam, balalar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Yuvamın girişi çox alçaqdır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Qar yağır\": qar dənəsi kimi."
+   ]
+  ],
+  "teacher": "porsuğu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "porsuqla salamlaşır, qar kimi isinir.",
+  "notes": "İsinmə \"Qar yağır\": barmaqlar \"qar\" kimi oynayıb yuxarıdan aşağı enir, fırlanırıq, \"qar kürüyürük\" — əyilirik, \"qarda iz\" — yerində addımlayırıq."
+ },
+ "concept": {
+  "title": "Alçaqdan necə sürünürük?",
+  "sub": "Porsuq kimi — aşağıdan.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Dördayaq"
+   ],
+   [
+    "jump_rope",
+    "İp alçaqdır"
+   ],
+   [
+    "badger",
+    "Başı, kürəyi endir"
+   ],
+   [
+    "hole",
+    "Yuvaya gir"
+   ]
+  ],
+  "facts": [
+   "Dirsəkləri azca bükürük — alçalırıq",
+   "Sakit nəfəs alırıq, tələsmirik"
+  ],
+  "teacher": "dördayaq durub dirsəklərini bükərək ipin altından alçaqdan keçir.",
+  "child": "müəllimin ardınca bədənini endirib sürünür.",
+  "notes": "Müəllim: \"İp çox alçaqdır! Dirsəkləri bükürük, başı və kürəyi aşağı salırıq. Yavaş-yavaş, ipə toxunmadan.\" İp 35–40 sm hündürlükdə."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qışlı kimdir?",
+    "badger"
+   ],
+   [
+    "Porsuq qışda nə edir?",
+    "zzz"
+   ],
+   [
+    "İpin altından necə keçirik?",
+    "person_kneeling"
+   ],
+   [
+    "Göydən nə yağır?",
+    "cloud_with_snow"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Porsuq. 2) Yuvada yatır. 3) Alçaqdan, ipə toxunmadan. 4) Qar."
+ },
+ "more": {
+  "title": "Alçaq tunel",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Alçal",
+    "Dirsəklər bükülü."
+   ],
+   [
+    "eyes",
+    "Bax",
+    "İpin yerini gör."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Burundan, sakit."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "İpi düşürən uşaq özü qaldırır, yenidən keçir. Sürətə yox, ehtiyata tərif veririk."
+ },
+ "life": {
+  "title": "Qar yağır",
+  "sub": "Qış nağılı.",
+  "items": [
+   [
+    "cloud_with_snow",
+    "Qar buludu"
+   ],
+   [
+    "snowflake",
+    "Qar dənəsi"
+   ],
+   [
+    "gloves",
+    "Əlcək geyinirik"
+   ],
+   [
+    "footprints",
+    "Qarda izlər"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qar dənələri yavaş-yavaş düşür, yer ağarır.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: qarla oynayanda əlcək geyinirik, qarı yemirik."
+ },
+ "task1": {
+  "title": "Yuvaya sürün!",
+  "sub": "İpin altından — porsuğun yuvasına.",
+  "corner": "badger",
+  "cards": [
+   [
+    "person_kneeling",
+    "Dördayaq",
+    "İpin qarşısında."
+   ],
+   [
+    "jump_rope",
+    "Alçaqdan keç",
+    "İpə toxunma."
+   ],
+   [
+    "hole",
+    "Yuvaya çat",
+    "Porsuğu \"yatırt\"."
+   ]
+  ],
+  "teacher": "ipin arxasında \"yuva\" (örtüklü masa altı) düzəldir.",
+  "child": "ipin altından sürünüb yuvaya çatır, porsuğu oraya qoyur.",
+  "notes": "Hər uşaq 2 dəfə keçir. Sonda: \"Şşş... Qışlı yatdı.\""
+ },
+ "task2": {
+  "title": "Qar tuneli!",
+  "sub": "İpdə qar dənələri — salma!",
+  "cards": [
+   [
+    "snowflake",
+    "Qarlı ip",
+    "Qar dənələri asılıb."
+   ],
+   [
+    "person_kneeling",
+    "Yavaş keç",
+    "Toxunsan — qar düşər."
+   ],
+   [
+    "check_mark_button",
+    "Qar yerindədir",
+    "Afərin!"
+   ]
+  ],
+  "teacher": "ipə kağız qar dənələri asır.",
+  "child": "ipin altından ehtiyatla sürünür, qarı salmamağa çalışır.",
+  "notes": "Qar düşsə, gülümsəyirik: \"Qar yağdı!\" Uşaq onu yenidən asmağa kömək edir."
+ },
+ "game": {
+  "title": "Oyun: \"Qar dənəsini tap\"",
+  "sub": "Axtarış oyunu · 3–4 dəqiqə",
+  "scene": [
+   "badger",
+   "snowflake",
+   "bucket",
+   "cloud_with_snow"
+  ],
+  "caption": "Otaqda kağız qar dənələri gizlənib",
+  "steps": [
+   [
+    "Qar yağdı",
+    "Müəllim qar dənələri səpir."
+   ],
+   [
+    "Dördayaq axtar",
+    "Sürünüb bir dənə tap."
+   ],
+   [
+    "Vedrəyə at",
+    "Gətir, vedrəyə qoy."
+   ]
+  ],
+  "rule": "bir dənə tapırıq, başqasının əlindən almırıq.",
+  "teacher": "qar dənələrini otağa səpir, vedrəni tutur.",
+  "child": "dördayaq sürünərək qar dənəsi tapıb vedrəyə qoyur.",
+  "notes": "2 dəfə oynayın. Sonda vedrədəki qar dənələrini birlikdə sayırıq: \"bir, iki, üç... çox!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "İpin altından süründük",
+    "jump_rope",
+    "person_kneeling"
+   ],
+   [
+    "Alçaqdan, toxunmadan keçdik",
+    "check_mark_button"
+   ],
+   [
+    "Porsuğu yuvaya apardıq",
+    "badger",
+    "hole"
+   ],
+   [
+    "Qarın yağmasını gördük",
+    "snowflake",
+    "cloud_with_snow"
+   ]
+  ],
+  "question": "Qar necə yağır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Porsuq yuxuya gedir\" — uşaqlar qıvrılıb uzanır, burundan sakit nəfəs alır, yavaş verir; müəllim pıçıltı ilə \"Qar yağır...\" deyir."
+ },
+ "final": {
+  "line1": "Sən ehtiyatlı",
+  "line2": "porsuqsan!",
+  "chant": "\"Qar yağır, ağ-ağ — porsuq yuvada yatır!\"",
+  "hero": "badger",
+  "row": [
+   "snowflake",
+   "hole",
+   "clapping_hands"
+  ],
+  "notes": "Qışlı pıçıltı ilə: \"Yuvam isti, yatıram. Yazda görüşərik!\""
+ }
+}

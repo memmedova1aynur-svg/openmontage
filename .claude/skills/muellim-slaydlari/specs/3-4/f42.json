@@ -1,0 +1,302 @@
+{
+ "n": 42,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Sürətli və asta qaçış",
+ "slug": "f42-suretli-ve-asta-qacis-3-4-yas",
+ "cover": {
+  "line1": "Sürətli",
+  "line2": "və asta qaçış",
+  "size": 44,
+  "sub": "Saat Tıqtıq gah tez, gah yavaş işləyir!",
+  "icons": [
+   "alarm_clock",
+   "person_running",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "drum",
+   "snail",
+   "horse",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "alarm_clock",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Saat Tıqtıq gəldi",
+    "İsinmə: \"Tıq-tıq\""
+   ],
+   [
+    "Sürətli qaçış",
+    "Asta qaçış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Təbilə qulaq as",
+    "Tez — yavaş — dur",
+    "Oyun: \"Saat və siçan\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq təbilin tez vuruşunda sürətli, yavaş vuruşunda asta qaçır; tempi siqnala görə dəyişir, qaçışda başqalarına toxunmur, siqnalla dayanır.",
+  "materials": "oyuncaq saat (zəngli saat), təbil və ya dəf, siçan papaqcığı və ya oyuncaq siçan, zalın kənarında \"ev\" xətti (lent).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Sürətli qaçış 10–15 saniyədən çox çəkmir, sonra asta qaçış və yeriş. Qaçış bir istiqamətdə, dairə üzrə; toqquşmanın qarşısı alınır."
+ },
+ "motivation": {
+  "title": "Saat Tıqtıq xarab olub!",
+  "sub": "Gah tez işləyir, gah yavaş.",
+  "scene": [
+   "alarm_clock",
+   "drum",
+   "sparkles"
+  ],
+  "bubble": "Tıq-tıq-tıq! Mən tez gedirəm... tıııq... tııııq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tıqtıq: \"Tıq-tıq, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Gah tələsirəm, gah ləngiyirəm.\""
+   ],
+   [
+    "İsinirik",
+    "\"Tıq-tıq\": başımızı sağa-sola əyirik."
+   ]
+  ],
+  "teacher": "saatı göstərir, isinmə aparır: yeriş, qol fırlatma, yüngül qaçış.",
+  "child": "\"tıq-tıq\" deyib başını, qollarını yelləyir.",
+  "notes": "\"Evdə saat var. O vaxtı göstərir. Tıqtıq gah tez, gah yavaş işləyir — biz də elə qaçacağıq!\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Sürətli və asta",
+  "sub": "Təbil tez vursa — sürətli, yavaş vursa — asta.",
+  "visual": [
+   [
+    "drum",
+    "Təbilə qulaq as"
+   ],
+   [
+    "horse",
+    "Sürətli — at kimi"
+   ],
+   [
+    "snail",
+    "Asta — ilbiz kimi"
+   ],
+   [
+    "raised_hand",
+    "Dur!"
+   ]
+  ],
+  "facts": [
+   "Sürətli — iri, tez addımlar",
+   "Asta — kiçik, yumşaq addımlar"
+  ],
+  "teacher": "təbili tez, sonra yavaş vurub hər tempdə qaçaraq göstərir.",
+  "child": "təbili dinləyir, yerində tez və yavaş \"qaçır\".",
+  "notes": "Başlanğıc: düz dururuq, qollar dirsəkdə. Hərəkət: sürətli — pəncə üstə, tez; asta — yumşaq, yavaş. Nəfəs: burunla alırıq, ağızla veririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Saat nə göstərir?",
+    "alarm_clock"
+   ],
+   [
+    "At necə qaçır?",
+    "horse"
+   ],
+   [
+    "İlbiz necə gedir?",
+    "snail"
+   ],
+   [
+    "Təbil dayananda nə edirik?",
+    "drum"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Vaxtı. 2) Sürətli, tez. 3) Asta, yavaş. 4) Dayanırıq."
+ },
+ "more": {
+  "title": "Tez və yavaş",
+  "sub": "Hərəkəti müqayisə edirik.",
+  "cols": [
+   [
+    "horse",
+    "Sürətli",
+    "Tez-tez addım, qollar işləyir."
+   ],
+   [
+    "snail",
+    "Asta",
+    "Yavaş, yumşaq, sakit."
+   ],
+   [
+    "person_standing",
+    "Dayan",
+    "Təbil susdu — donduq."
+   ]
+  ],
+  "teacher": "\"tez\" və \"yavaş\" sözlərini əl çalmaqla da göstərir.",
+  "child": "\"tez\", \"yavaş\" deyib əl çalır.",
+  "notes": "Yeni sözlər: SÜRƏTLİ, ASTA. Sürətli qaçışdan sonra mütləq asta qaçış və yeriş gəlir — nəfəs bərpa olunur."
+ },
+ "life": {
+  "title": "Evdə qaçmırıq!",
+  "sub": "Məişət əşyaları yanında ehtiyatlı.",
+  "items": [
+   [
+    "teapot",
+    "İsti çaydan"
+   ],
+   [
+    "kitchen_knife",
+    "Bıçaq"
+   ],
+   [
+    "electric_plug",
+    "Elektrik"
+   ],
+   [
+    "broom",
+    "Süpürgə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Mətbəxdə qaçsaq, nə ola bilər?\"",
+  "child": "əşyanı adlandırır, \"qaçmırıq\" deyir.",
+  "notes": "Həftənin mövzusu: məişət əşyaları. Qaçmaq zalda, həyətdə olar; evdə, mətbəxdə yox — isti, iti əşyalar var."
+ },
+ "task1": {
+  "title": "Təbilə qulaq as!",
+  "sub": "Dairə boyunca bir istiqamətdə qaçırıq.",
+  "corner": "alarm_clock",
+  "cards": [
+   [
+    "drum",
+    "Tez vuruş",
+    "Sürətli qaç."
+   ],
+   [
+    "snail",
+    "Yavaş vuruş",
+    "Asta qaç."
+   ],
+   [
+    "raised_hand",
+    "Səs yox",
+    "Dərhal dayan."
+   ]
+  ],
+  "teacher": "təbili gah tez, gah yavaş vurur, hər tempi 10–15 saniyə saxlayır.",
+  "child": "tempə uyğun qaçır, səs kəsiləndə dayanır.",
+  "notes": "2–3 dövr. Qabaqdakını ötmürük, itələmirik. Sonda 20 saniyə yeriş — nəfəs dərmək üçün."
+ },
+ "task2": {
+  "title": "Tez — yavaş — dur",
+  "sub": "İndi siqnalı Tıqtıq verir: zəng çalır.",
+  "cards": [
+   [
+    "alarm_clock",
+    "Zəng çaldı",
+    "Sürətli qaç!"
+   ],
+   [
+    "snail",
+    "Zəng susdu",
+    "Asta qaç."
+   ],
+   [
+    "person_standing",
+    "\"Tıq!\"",
+    "Dur, saat ol."
+   ]
+  ],
+  "teacher": "saatın zəngini (və ya zınqırovu) çalır, \"tıq!\" deyəndə əllərini qaldırır.",
+  "child": "zəngə qulaq asır, tempi dəyişir, \"saat\" kimi donur.",
+  "notes": "Möhkəmləndirmə: siqnal dəyişdi — uşaq yeni səsə uyğunlaşır. \"Saat\" pozası: qollar başın üstündə, \"əqrəb\" kimi."
+ },
+ "game": {
+  "title": "Oyun: \"Saat və siçan\"",
+  "sub": "Saat vurur — siçanlar qaçır · 4 dəqiqə",
+  "scene": [
+   "alarm_clock",
+   "mouse",
+   "drum",
+   "person_running"
+  ],
+  "caption": "Uşaqlar — siçanlar, xəttin arxası — ev",
+  "steps": [
+   [
+    "Siçanlar gəzir",
+    "Zalda asta qaçırıq."
+   ],
+   [
+    "\"Tıq-tıq-tıq!\"",
+    "Saat tez vurdu — evə sürətlə qaç."
+   ],
+   [
+    "Evdə",
+    "Xəttin arxasında dincəlirik."
+   ]
+  ],
+  "rule": "evə qaçanda bir-birimizə dəymirik.",
+  "teacher": "saatın adından \"tıq-tıq\" deyir, \"evə\" çatanları sayır.",
+  "child": "asta qaçır, siqnalla sürətlə evə qaçır.",
+  "notes": "3–4 dövr. Siçanlar \"tutulmur\" — hamı evə çatır, hamı qalibdir. Sonuncu dövrü yerişlə bitiririk."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sürətli qaçdıq",
+    "horse",
+    "person_running"
+   ],
+   [
+    "Asta qaçdıq",
+    "snail"
+   ],
+   [
+    "Siqnalla dayandıq",
+    "raised_hand"
+   ],
+   [
+    "Evdə qaçmırıq",
+    "teapot"
+   ]
+  ],
+  "question": "Sürətli qaçmaq xoşdur, yoxsa asta?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Saat yatır\" — yavaş yeriş, əllər yuxarı — nəfəs al, aşağı — ver; sonra oturub 3 dəfə \"tıq\" deyirik. Refleksiya: \"Təbil tez vuranda necə qaçdıq?\""
+ },
+ "final": {
+  "line1": "Sən saat kimi",
+  "line2": "dəqiqsən!",
+  "chant": "\"Tıq-tıq-tıq — qaçıram tez, tııq... tııq — asta gedirəm!\"",
+  "hero": "alarm_clock",
+  "row": [
+   "horse",
+   "snail",
+   "clapping_hands"
+  ],
+  "notes": "Tıqtıq deyir: \"Siz mənə düzgün işləməyi öyrətdiniz!\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 10,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Dovşanın nağıl kitabı\" nağılı",
+ "slug": "b10-dovsanin-nagil-kitabi-3-4-yas",
+ "cover": {
+  "line1": "Dovşanın",
+  "line2": "nağıl kitabı",
+  "size": 42,
+  "sub": "Dovşan Ağquyruq bostandan kitabla gəldi!",
+  "icons": [
+   "rabbit",
+   "open_book",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "leafy_green",
+   "beet",
+   "books"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "open_book",
+   "carrot",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşanın kitabı"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Kitab necə qorunur?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dovşan nə yeyir?",
+    "Kitabı qoruyaq",
+    "Oyun: \"Bostanda dovşanlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir, qəhrəmanı adlandırır; kitabı səliqə ilə saxlamağın vacibliyini anlayır; bostan tərəvəzlərini tanıyır, dovşanın nə yediyini deyir; suallara 2–4 sözlə cavab verir.",
+  "materials": "\"Dovşanın nağıl kitabı\" nağılı olan kitab, oyuncaq dovşan, cırılmış köhnə kağız (nümunə), tərəvəz mulyajları (kök, çuğundur, xiyar, pomidor), səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılın mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: nağıl, kitab, vərəq, bostan. Həftənin teması: \"Dovşan nə yeyir?\", \"Bostan və tərəvəzlər\"."
+ },
+ "motivation": {
+  "title": "Dovşanın kitabı",
+  "sub": "Ağquyruq nə gətirib?",
+  "scene": [
+   "rabbit",
+   "open_book",
+   "sparkles"
+  ],
+  "bubble": "Mənə nağıl oxuyun!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağquyruq!\""
+   ],
+   [
+    "Kitabı görürük",
+    "\"Bu — nağıl kitabıdır!\""
+   ],
+   [
+    "Dovşan xahiş edir",
+    "\"Mənə nağıl oxuyun!\""
+   ]
+  ],
+  "teacher": "dovşanı və kitabı göstərir, onun adından danışır.",
+  "child": "dovşanı salamlayır, kitaba baxır.",
+  "notes": "Müəllim: \"Ağquyruğun nağıl kitabı var. O, kitabı çox sevir. Gəlin, bu kitab haqqındakı nağılı dinləyək.\""
+ },
+ "concept": {
+  "title": "Nağıl: \"Dovşanın nağıl kitabı\"",
+  "sub": "Dinləyirik və baxırıq.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "books",
+    "Kitab"
+   ],
+   [
+    "thinking_face",
+    "Nə oldu?"
+   ]
+  ],
+  "facts": [
+   "Nağıl dovşan və onun kitabı haqqındadır",
+   "Kitab — bizim dostumuzdur"
+  ],
+  "teacher": "nağılı kitabdan ifadəli oxuyur, şəkilləri göstərir.",
+  "child": "dinləyir, dovşanı və kitabı göstərir.",
+  "notes": "Nağılı 2 dəfə oxuyun. Hadisələri kitabdakı şəkillər üzrə xatırladın: \"Dovşanın kitabına nə oldu? Sonra nə etdi?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağıl kim haqqındadır?",
+    "rabbit"
+   ],
+   [
+    "Dovşanın nəyi var idi?",
+    "books"
+   ],
+   [
+    "Nağılda nə oldu?",
+    "thinking_face"
+   ],
+   [
+    "Kitabı necə saxlayırıq?",
+    "open_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Dovşan haqqında. 2) Nağıl kitabı. 3) Kitabdakı mətnə görə — uşaq öz sözləri ilə deyir. 4) Səliqə ilə, cırmırıq."
+ },
+ "more": {
+  "title": "Kitabı necə qoruyuruq?",
+  "sub": "Kitab qaydaları.",
+  "cols": [
+   [
+    "open_hands",
+    "Təmiz əllə",
+    "Əlləri yuyub açırıq."
+   ],
+   [
+    "page_facing_up",
+    "Yavaş çevir",
+    "Vərəqi cırmırıq."
+   ],
+   [
+    "books",
+    "Rəfə qoy",
+    "Oxuyandan sonra."
+   ]
+  ],
+  "teacher": "kitabı yavaş-yavaş vərəqləyir, göstərir.",
+  "child": "qaydanı təkrar edir, jestlə göstərir.",
+  "notes": "Müəllim cırılmış köhnə kağızı göstərir: \"Kitab cırılsa, kədərlənir. Biz kitabı qoruyuruq.\" Kitabın üstünə yemək, su qoymuruq."
+ },
+ "life": {
+  "title": "Bostanda nə bitir?",
+  "sub": "Bostan tərəvəzləri.",
+  "items": [
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "beet",
+    "Çuğundur"
+   ],
+   [
+    "cucumber",
+    "Xiyar"
+   ],
+   [
+    "tomato",
+    "Pomidor"
+   ]
+  ],
+  "teacher": "tərəvəzləri göstərir: \"Bu nədir? Hansı rəngdədir?\"",
+  "child": "adlandırır: \"Bu — xiyar. Xiyar yaşıldır.\"",
+  "notes": "Tərəvəzlər bostanda, torpaqda bitir. Tərəvəzi yuyub yeyirik. Dovşanlar kök və yarpaqlı tərəvəzi sevir."
+ },
+ "task1": {
+  "title": "Dovşan nə yeyir?",
+  "sub": "Dovşanın səbətini dolduraq.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "carrot",
+    "Kök",
+    "Dovşan sevir!"
+   ],
+   [
+    "leafy_green",
+    "Yaşıl yarpaq",
+    "Dovşan sevir!"
+   ],
+   [
+    "candle",
+    "Şam",
+    "Yemək deyil!"
+   ]
+  ],
+  "teacher": "səbəti dovşanın yanına qoyur, şəkilləri paylayır.",
+  "child": "yeməli tərəvəzi səbətə qoyur, şamı kənara.",
+  "notes": "Uşaq hər dəfə deyir: \"Dovşan kök yeyir\" və ya \"Dovşan şam yemir\". Gülməli səhvlər nitqi canlandırır."
+ },
+ "task2": {
+  "title": "Kitabı qoruyaq",
+  "sub": "Düzgün, yoxsa səhv?",
+  "cards": [
+   [
+    "open_book",
+    "Yavaş vərəqlə",
+    "Düzgündür!"
+   ],
+   [
+    "scissors",
+    "Kitabı kəsmək",
+    "Olmaz!"
+   ],
+   [
+    "books",
+    "Rəfə qoymaq",
+    "Düzgündür!"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Belə etmək olar?\"",
+  "child": "\"olar\" və ya \"olmaz\" deyir, jest göstərir.",
+  "notes": "Sonda hər uşaq qrup kitabını götürüb düzgün vərəqləyir və rəfə qoyur."
+ },
+ "game": {
+  "title": "Oyun: \"Bostanda dovşanlar\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "rabbit",
+   "carrot",
+   "beet",
+   "man_farmer"
+  ],
+  "caption": "Uşaqlar — dovşanlar, müəllim — bağban",
+  "steps": [
+   [
+    "\"Dovşanlar bostana!\"",
+    "Hoppanaraq \"bostana\" gəlirik."
+   ],
+   [
+    "\"Kök çəkirik!\"",
+    "Çömbəlib kökü \"çəkirik\"."
+   ],
+   [
+    "\"Bağban gəlir!\"",
+    "Evə hoppanırıq, otururuq."
+   ]
+  ],
+  "rule": "yavaş hoppanırıq, itələşmirik.",
+  "teacher": "\"bağban\" olur, siqnal verir.",
+  "child": "dovşan kimi hoppanır, \"kök çəkir\".",
+  "notes": "3 dəfə təkrar edin. Hoppanmalar alçaq, sakit olsun. Sonda bağban dovşanlara bir kök \"bağışlayır\"."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dovşanın nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Kitabı səliqə ilə saxlayırıq",
+    "books"
+   ],
+   [
+    "Bostanda tərəvəz bitir",
+    "carrot",
+    "cucumber"
+   ],
+   [
+    "Dovşan kök yeyir",
+    "rabbit"
+   ]
+  ],
+  "question": "Kitabı necə qoruyuruq?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, kitabı yavaş vərəqləyir.",
+  "notes": "Refleksiya: \"Nağıl kim haqqında idi? Dovşan nə yeyir?\" Valideynlərə: evdə uşaqla \"kitab guşəsi\" düzəltsinlər, hər axşam bir nağıl oxusunlar."
+ },
+ "final": {
+  "line1": "Kitab —",
+  "line2": "dostumuzdur!",
+  "chant": "\"Vərəq-vərəq, yavaş-yavaş — kitabımı qoruyuram!\"",
+  "hero": "rabbit",
+  "row": [
+   "open_book",
+   "carrot",
+   "clapping_hands"
+  ],
+  "notes": "Dovşan Ağquyruq deyir: \"Sağ olun! Mən də kitabımı qoruyacağam!\""
+ }
+}

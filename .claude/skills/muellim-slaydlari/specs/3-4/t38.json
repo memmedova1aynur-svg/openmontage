@@ -1,0 +1,303 @@
+{
+ "n": 38,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Balıq\" (gil işi)",
+ "slug": "t38-baliq-gil-3-4-yas",
+ "cover": {
+  "line1": "Plastilin",
+  "line2": "balıq",
+  "size": 46,
+  "sub": "Qu quşu Ağca gölə balıq dostlar axtarır!",
+  "icons": [
+   "swan",
+   "fish",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "plasticine",
+   "fish",
+   "blowfish",
+   "water_wave"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "swan",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qu quşunun gölü"
+   ],
+   [
+    "Balıq necədir?",
+    "Balığı necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Top və oval",
+    "Balıq düzəlt",
+    "Oyun: \"Balıqçı və balıqlar\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilini ovucları arasında yumurlayır, sonra yastılayıb ovala çevirir; quyruğu çimdikləyərək düzəldir; stek ilə pulcuq çəkir; balığın suda yaşadığını və üzdüyünü deyir.",
+  "materials": "plastilin (narıncı, sarı, qırmızı, mavi), plastilin taxtası, stek, salfet, önlük; mavi karton (\"göl\"); oyuncaq qu quşu, balıq şəkli.",
+  "notes": "Həftənin mövzusu: «Balıqlar suda yaşayır / Canlı və cansız təbiət». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Əvvəlki rəsm məşğələsində öyrəndikləri balıq hissələrini xatırladın. Plastilini əvvəlcədən ovucda isidin — yumşaq olsun. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları udmuruq; stek ilə yavaş işləyirik, onu yoldaşa tərəf tutmuruq; işdən sonra əllər salfetlə silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Qu quşunun gölü",
+  "sub": "Göl boşdur.",
+  "scene": [
+   "swan",
+   "water_wave",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Qu quşu Ağcayam. Gölümdə heç kim yoxdur. Mənə plastilindən balıq düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qu quşu kimi qolları qanad edirik."
+   ],
+   [
+    "Mavi göl",
+    "Kartona baxırıq — boşdur."
+   ],
+   [
+    "Balıq lazımdır",
+    "Plastilindən düzəldək!"
+   ]
+  ],
+  "teacher": "oyuncaq qu quşunu mavi kartonun üstünə qoyur.",
+  "child": "qu quşu ilə salamlaşır, qanad çalır.",
+  "notes": "Müəllim: \"Balıqlar suda yaşayır. Qu quşunun gölünə balıqlar gətirək!\""
+ },
+ "concept": {
+  "title": "Balıq necədir?",
+  "sub": "Gövdə, quyruq, göz, pulcuq.",
+  "visual": [
+   [
+    "fish",
+    "Gövdə"
+   ],
+   [
+    "tropical_fish",
+    "Quyruq"
+   ],
+   [
+    "eye",
+    "Göz"
+   ],
+   [
+    "blowfish",
+    "Pulcuqlar"
+   ]
+  ],
+  "facts": [
+   "Balıq suda üzür",
+   "Balığın bədəni pulcuqla örtülüdür"
+  ],
+  "teacher": "balıq şəklində hissələri göstərir.",
+  "child": "gövdəni, quyruğu, gözü göstərir və adını deyir.",
+  "notes": "Əsas sözlər: BALIQ, QUYRUQ, PULCUQ, YUMRULA, YASTILA. Balığın ayağı yoxdur — quyruğu ilə üzür.",
+  "corner": "swan"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "fish"
+   ],
+   [
+    "Balıq harada yaşayır?",
+    "water_wave"
+   ],
+   [
+    "Balığın ayağı varmı?",
+    "tropical_fish"
+   ],
+   [
+    "Plastilini nə edirik?",
+    "plasticine"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Balıq. 2) Suda. 3) Yox, quyruğu var. 4) Yumrulayırıq, yastılayırıq. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Balığı necə düzəldirik?",
+  "sub": "Yumrula — yastıla — çimdiklə.",
+  "cols": [
+   [
+    "plasticine",
+    "1. Yumrula",
+    "Ovucda top düzəlt."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "2. Yastıla",
+    "Ovucla bas — oval."
+   ],
+   [
+    "fish",
+    "3. Quyruq, göz",
+    "Çimdiklə, stek ilə çək."
+   ]
+  ],
+  "teacher": "addım-addım balıq düzəldir, hər addımı deyir.",
+  "child": "əllərini ovuc-ovuca sürtüb \"yumrulayır\".",
+  "notes": "Quyruğu bir ucundan iki barmaqla çimdikləyib dartın. Göz üçün kiçik qara top, pulcuq üçün stek ilə \"qövslər\"."
+ },
+ "life": {
+  "title": "Balıq harada yaşayır?",
+  "sub": "Su hər yerdə var.",
+  "items": [
+   [
+    "aquarium",
+    "Akvariumda"
+   ],
+   [
+    "water_wave",
+    "Dənizdə"
+   ],
+   [
+    "fishing_pole",
+    "Çayda"
+   ],
+   [
+    "swan",
+    "Göldə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Balıq dənizdə də, çayda da yaşayır.\"",
+  "child": "şəklə baxır, \"suda\" deyir.",
+  "notes": "Xəzər dənizini xatırladın: \"Bizim Xəzərdə də balıqlar var.\""
+ },
+ "task1": {
+  "title": "Top və oval",
+  "sub": "Əllərimizi hazırlayırıq.",
+  "corner": "plasticine",
+  "cards": [
+   [
+    "plasticine",
+    "Top",
+    "Ovucda fır-fır."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Bas",
+    "Top yastı oldu."
+   ],
+   [
+    "pinching_hand",
+    "Çimdiklə",
+    "Bir ucunu dart."
+   ]
+  ],
+  "teacher": "hər uşağa bir parça plastilin verir, hərəkəti göstərir.",
+  "child": "top yumrulayır, yastılayır, çimdikləyir.",
+  "notes": "Plastilin yapışırsa, əlləri bir az nəm salfetlə silin. Kiçik parçaları ağıza almırıq."
+ },
+ "task2": {
+  "title": "Balıq düzəlt",
+  "sub": "Gölyə balıq.",
+  "corner": "fish",
+  "cards": [
+   [
+    "plasticine",
+    "Gövdə",
+    "Oval düzəlt."
+   ],
+   [
+    "tropical_fish",
+    "Quyruq və göz",
+    "Çimdiklə, göz yapışdır."
+   ],
+   [
+    "swan",
+    "Gölyə qoy",
+    "Qu quşuna bağışla."
+   ]
+  ],
+  "teacher": "rəngli plastilin paylayır, çətinlik çəkənə əli ilə kömək edir.",
+  "child": "balıq düzəldir, stek ilə pulcuq çəkir, gölə qoyur.",
+  "notes": "Bacaran uşaq üzgəc üçün kiçik üçbucaq əlavə etsin. Hazır balıqları mavi kartona düzün — kollektiv \"göl\" alınır."
+ },
+ "game": {
+  "title": "Oyun: \"Balıqçı və balıqlar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "fish",
+   "swan",
+   "water_wave",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — balıqlar, qu quşu — gözətçi",
+  "steps": [
+   [
+    "\"Balıqlar üzür\"",
+    "Əllər birlikdə — irəli üzürük."
+   ],
+   [
+    "\"Qu quşu gəldi!\"",
+    "Dayanırıq — balıq kimi susuruq."
+   ],
+   [
+    "\"Dalğa gəldi\"",
+    "Fırlanıb yenə üzürük."
+   ]
+  ],
+  "rule": "susmaq lazım olanda danışmırıq.",
+  "teacher": "qu quşunu \"üzdürür\", qanad çalır.",
+  "child": "işarəyə görə \"üzür\" və donur.",
+  "notes": "\"Balıq lal olur\" — dayananda dodaqları bağlı saxlayın. Gülən olsa, oyuna davam edir. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Balıq suda yaşayır",
+    "fish",
+    "water_wave"
+   ],
+   [
+    "Yumruladıq, yastıladıq",
+    "plasticine"
+   ],
+   [
+    "Quyruğu çimdiklədik",
+    "pinching_hand"
+   ],
+   [
+    "Göl doldu",
+    "swan"
+   ]
+  ],
+  "question": "Sənin balığın neçə gözlüdür?",
+  "teacher": "kollektiv \"göl\"ü sərgiyə qoyur, hər uşağı tərifləyir.",
+  "child": "öz balığını göstərir, rəngini deyir.",
+  "notes": "Sərgi: \"Ağcanın gölü\". Valideynlərə: evdə plastilindən 2–3 balıq düzəltsinlər."
+ },
+ "final": {
+  "line1": "Ağca sevindi —",
+  "line2": "balıqlar gəldi!",
+  "chant": "\"Yumrula, yastıla, quyruq çək — balıq oldu, üz, balıq, üz!\"",
+  "hero": "swan",
+  "row": [
+   "fish",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Qu quşu Ağca deyir: \"Gölüm şən oldu, sağ olun!\""
+ }
+}

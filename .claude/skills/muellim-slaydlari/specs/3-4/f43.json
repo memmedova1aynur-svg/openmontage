@@ -1,0 +1,303 @@
+{
+ "n": 43,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Skamya üzərində sürünmə",
+ "slug": "f43-skamya-uzerinde-surunme-3-4-yas",
+ "cover": {
+  "line1": "Skamyada",
+  "line2": "sürünmə",
+  "size": 46,
+  "sub": "Timsah Dişli heyvanxanadan qonaq gəlib!",
+  "icons": [
+   "crocodile",
+   "gym_bench",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "lizard",
+   "turtle",
+   "snake",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "crocodile",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Timsah Dişli gəldi",
+    "İsinmə: \"Heyvanlar\""
+   ],
+   [
+    "Necə sürünürük?",
+    "Kim sürünür?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Timsah kimi sürün",
+    "Çaya çat",
+    "Oyun: \"Heyvanxanada\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq gimnastika skamyası üzərində qarnı üstə uzanıb əlləri ilə skamyanın kənarlarından tutaraq dartınır və irəli sürünür; skamyanın sonunda müəllimin köməyi ilə yerə enir.",
+  "materials": "oyuncaq timsah, 2 gimnastika skamyası (hündürlüyü 25–30 sm), skamyanın sonunda döşəkcik, mavi parça (\"çay\"), heyvan şəkilləri (timsah, kərtənkələ, tısbağa).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Skamya sürüşməməlidir, kənarları hamar olmalıdır. Müəllim skamyanın yanında yeriyir, uşağı sığortalayır. Skamyada eyni vaxtda bir uşaq olur."
+ },
+ "motivation": {
+  "title": "Timsah Dişli qonaqdır!",
+  "sub": "Heyvanxanadan çaya getmək istəyir.",
+  "scene": [
+   "crocodile",
+   "water_wave",
+   "sparkles"
+  ],
+  "bubble": "Mən sürünə-sürünə gedirəm. Siz də bacarırsınız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dişli: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Heyvanxana",
+    "Timsah, fil, zürafə orada yaşayır."
+   ],
+   [
+    "İsinirik",
+    "Fil kimi yeriyir, zürafə kimi uzanırıq."
+   ]
+  ],
+  "teacher": "timsahı göstərir, isinmə aparır: \"fil\" yerişi, pəncə üstə \"zürafə\".",
+  "child": "heyvanları təqlid edir, yeriyir, uzanır.",
+  "notes": "\"Heyvanxanada heyvanlara baxırıq, onlara yem atmırıq.\" İsinmə 1,5 dəq: yeriş, dartınma, çöməlmə."
+ },
+ "concept": {
+  "title": "Necə sürünürük?",
+  "sub": "Skamyanın üstündə timsah kimi.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Skamyanın başında"
+   ],
+   [
+    "crocodile",
+    "Qarnı üstə uzan"
+   ],
+   [
+    "open_hands",
+    "Kənardan tut"
+   ],
+   [
+    "right_arrow",
+    "Dartın, irəli"
+   ]
+  ],
+  "facts": [
+   "Əllərlə dartınırıq, ayaqlar köməkdir",
+   "Başı qaldırırıq, qabağa baxırıq"
+  ],
+  "teacher": "skamyada sürünməni yavaş göstərir, hər hərəkəti adlandırır.",
+  "child": "yerdə əlləri ilə \"dartınma\" hərəkətini təkrar edir.",
+  "notes": "Başlanğıc: skamyanın başında diz çöküb qarnı üstə uzanırıq. Hərəkət: əllərlə kənardan tutub dartınırıq. Nəfəs: sakit, tələsmirik. Sonda müəllim enməyə kömək edir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "crocodile"
+   ],
+   [
+    "Timsah harada yaşayır?",
+    "water_wave"
+   ],
+   [
+    "Skamyadan necə tuturuq?",
+    "open_hands"
+   ],
+   [
+    "Daha kim sürünür?",
+    "lizard"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Timsah Dişli. 2) Suda, çayda. 3) İki əllə, kənarlardan. 4) Kərtənkələ, ilan, tısbağa."
+ },
+ "more": {
+  "title": "Kim necə sürünür?",
+  "sub": "Heyvanları müqayisə edirik.",
+  "cols": [
+   [
+    "crocodile",
+    "Timsah",
+    "Qarnı üstə, pəncələrlə."
+   ],
+   [
+    "snake",
+    "İlan",
+    "Ayaqsız, əyri-üyrü."
+   ],
+   [
+    "turtle",
+    "Tısbağa",
+    "Yavaş-yavaş, evi belində."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər heyvanın hərəkətini əli ilə təqlid edir.",
+  "child": "heyvanı adlandırır, hərəkətini göstərir.",
+  "notes": "Biz skamyada timsah kimi sürünürük: qarnı üstə, əllərlə. Yerdə ilan və tısbağa kimi də sürünmək olar."
+ },
+ "life": {
+  "title": "Heyvanxanada kimlər var?",
+  "sub": "Hər heyvanın öz evi var.",
+  "items": [
+   [
+    "crocodile",
+    "Timsah"
+   ],
+   [
+    "elephant",
+    "Fil"
+   ],
+   [
+    "giraffe",
+    "Zürafə"
+   ],
+   [
+    "lion",
+    "Şir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Fil necə yeriyir? Zürafə necə uzanır?\"",
+  "child": "heyvanı adlandırır, hərəkətini təqlid edir.",
+  "notes": "Həftənin mövzusu: heyvanxana. Heyvanxanada qəfəsə yaxınlaşmırıq, heyvanları qıcıqlandırmırıq."
+ },
+ "task1": {
+  "title": "Timsah kimi sürün!",
+  "sub": "Skamyanın başından sonuna qədər.",
+  "corner": "crocodile",
+  "cards": [
+   [
+    "gym_bench",
+    "Uzan",
+    "Qarnı üstə, skamyada."
+   ],
+   [
+    "open_hands",
+    "Dartın",
+    "Əllərlə kənardan tut."
+   ],
+   [
+    "clapping_hands",
+    "En",
+    "Müəllimlə yerə en."
+   ]
+  ],
+  "teacher": "uşağı skamyaya yerləşdirir, yanında yeriyir, sonda enməyə kömək edir.",
+  "child": "skamyada qarnı üstə sürünür, sona çatır.",
+  "notes": "Hər uşaq 2 dəfə. İki skamya — iki axın. Növbədə gözləyənlər yerdə \"timsah ağzı\" (qollar) açıb-yumur."
+ },
+ "task2": {
+  "title": "Çaya çat!",
+  "sub": "Skamyanın sonunda \"çay\" var — timsah suya girir.",
+  "cards": [
+   [
+    "gym_bench",
+    "Sürün",
+    "Skamya ilə irəli."
+   ],
+   [
+    "water_wave",
+    "Çay",
+    "Döşəkcikdə mavi parça."
+   ],
+   [
+    "crocodile",
+    "Üz!",
+    "Qollarla \"üzürük\"."
+   ]
+  ],
+  "teacher": "skamyanın sonuna döşəkcik və mavi parça qoyur.",
+  "child": "sürünüb \"çaya\" enir, qollarla üzür.",
+  "notes": "Yerə tullanmırıq — dizlərlə, yavaşca enirik. Çətinlik çəkən uşaq skamyanın yarısından başlaya bilər."
+ },
+ "game": {
+  "title": "Oyun: \"Heyvanxanada\"",
+  "sub": "Heyvanın adını eşit — hərəkət et · 4 dəqiqə",
+  "scene": [
+   "crocodile",
+   "elephant",
+   "giraffe",
+   "gym_bench"
+  ],
+  "caption": "Müəllim heyvanın şəklini göstərir",
+  "steps": [
+   [
+    "\"Timsah!\"",
+    "Skamyada qarnı üstə sürünürük."
+   ],
+   [
+    "\"Fil!\"",
+    "Ağır addımlarla yeriyirik."
+   ],
+   [
+    "\"Zürafə!\"",
+    "Pəncə üstə, əllər yuxarı."
+   ]
+  ],
+  "rule": "skamyaya növbə ilə çıxırıq, itələmirik.",
+  "teacher": "şəkilləri növbə ilə göstərir, skamyanın yanında durur.",
+  "child": "uyğun heyvanın hərəkətini edir.",
+  "notes": "3 dövr. \"Timsah\" siqnalında 2–3 uşaq skamyada, qalanları yerdə sürünür. Hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Skamyada süründük",
+    "gym_bench",
+    "crocodile"
+   ],
+   [
+    "Əllərlə dartındıq",
+    "open_hands"
+   ],
+   [
+    "Yavaşca endik",
+    "person_kneeling"
+   ],
+   [
+    "Heyvanxana heyvanlarını tanıdıq",
+    "elephant",
+    "giraffe"
+   ]
+  ],
+  "question": "Timsah kimi sürünmək çətin idi?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Timsah günəşdə yatır\" — arxası üstə uzanırıq, qarnımız qalxır-enir (3 nəfəs). Refleksiya: \"Necə süründük? (qarnı üstə)\""
+ },
+ "final": {
+  "line1": "Sən güclü",
+  "line2": "timsahsan!",
+  "chant": "\"Dartın, dartın, irəli — timsah gedir çaya sarı!\"",
+  "hero": "crocodile",
+  "row": [
+   "gym_bench",
+   "water_wave",
+   "clapping_hands"
+  ],
+  "notes": "Dişli deyir: \"Çaya çatdım! Sizinlə sürünmək çox xoş idi!\""
+ }
+}

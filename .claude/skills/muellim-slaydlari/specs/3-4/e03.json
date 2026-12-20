@@ -1,0 +1,301 @@
+{
+ "n": 3,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Mənim ailəm",
+ "slug": "e03-menim-ailem-3-4-yas",
+ "cover": {
+  "line1": "Mənim",
+  "line2": "ailəm",
+  "size": 48,
+  "sub": "Kenquru Cibli balasını gəzdirir!",
+  "icons": [
+   "house_with_garden",
+   "kangaroo",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "woman",
+   "man",
+   "old_woman",
+   "old_man"
+  ],
+  "deco": "red_heart"
+ },
+ "plan": {
+  "icons": [
+   "kangaroo",
+   "light_bulb",
+   "house_with_garden",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kenquru Cibli gəldi"
+   ],
+   [
+    "Ailədə kimlər var?",
+    "Kiçik və böyük",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ailə evini doldur",
+    "Kimə nə lazımdır?",
+    "Oyun: \"Ailə evi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ailə üzvlərini (ana, ata, nənə, baba, bacı, qardaş) adlandırır; \"Mənim anam ...\", \"Mənim atam ...\" cümlələrini qurur; ailədə bir-birini sevib qayğı göstərdiyimizi bilir; evdə böyüklərə necə kömək etdiyini deyir.",
+  "materials": "oyuncaq kenquru (və ya şəkli), ailə üzvlərinin şəkilləri, kağız ev maketi (pəncərəli), uşaqların ailə fotoşəkilləri (valideynlərdən əvvəlcədən istənilir), ürək şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Ailə tərkibi hər uşaqda fərqli ola bilər — müqayisə etmirik, heç bir uşağı narahat edəcək sual vermirik. Bu həftə \"Anamın arzusu\" şeiri ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Kenquru Cibli gəldi!",
+  "sub": "Onun cibində kim var?",
+  "scene": [
+   "kangaroo",
+   "baby",
+   "red_heart"
+  ],
+  "bubble": "Mən balamı çox sevirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cibli: \"Salam, balalar!\""
+   ],
+   [
+    "Cibə baxırıq",
+    "\"Burada balam yatır.\""
+   ],
+   [
+    "Ailə haqqında",
+    "\"Mənim ailəm var. Bəs sizin?\""
+   ]
+  ],
+  "teacher": "kenqurunu göstərir, cibindən kiçik balasını çıxarır.",
+  "child": "salam verir, balaya baxır, \"bala\" deyir.",
+  "notes": "Müəllim: \"Cibli balasını cibində gəzdirir, onu qoruyur. Ana balasını sevir. Bu gün ailə haqqında danışacağıq.\""
+ },
+ "concept": {
+  "title": "Ailədə kimlər var?",
+  "sub": "Ailə — bir evdə yaşayan doğmalarımızdır.",
+  "visual": [
+   [
+    "woman",
+    "Ana"
+   ],
+   [
+    "man",
+    "Ata"
+   ],
+   [
+    "old_woman",
+    "Nənə"
+   ],
+   [
+    "old_man",
+    "Baba"
+   ]
+  ],
+  "facts": [
+   "Ailədə hamı bir-birini sevir",
+   "Bacı və qardaş da ailədir"
+  ],
+  "teacher": "şəkilləri bir-bir göstərir, adlandırır, kağız evin pəncərəsinə yapışdırır.",
+  "child": "ailə üzvünü adlandırır: \"Bu — ana.\"",
+  "notes": "Əsas sözlər: AİLƏ, ANA, ATA, NƏNƏ, BABA, BACI, QARDAŞ. Uşaq gətirdiyi fotoşəkildə anasını, atasını göstərir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kenqurunun cibində kim var?",
+    "baby"
+   ],
+   [
+    "Sənin ailəndə kim var?",
+    "house_with_garden"
+   ],
+   [
+    "Ananın adı nədir?",
+    "woman"
+   ],
+   [
+    "Evdə kimə kömək edirsən?",
+    "open_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "\"Mənim anam var, atam var\" deyir.",
+  "notes": "Cavablar: 1) Balası. 2) \"Mənim ailəmdə anam, atam, ... var.\" 3) Uşaq ananın adını deyir. 4) \"Anama kömək edirəm.\""
+ },
+ "more": {
+  "title": "Kiçik və böyük",
+  "sub": "Ailədə hamı fərqlidir.",
+  "cols": [
+   [
+    "baby",
+    "Körpə",
+    "Kiçikdir, qayğı lazımdır."
+   ],
+   [
+    "girl",
+    "Mən",
+    "Böyüyürəm, kömək edirəm."
+   ],
+   [
+    "old_man",
+    "Baba",
+    "Yaşlıdır, ona hörmət edirik."
+   ]
+  ],
+  "teacher": "şəkilləri sırayla düzür: \"Körpə kiçikdir, baba yaşlıdır.\"",
+  "child": "\"kiçik\", \"böyük\" deyir, əl ilə hündürlüyü göstərir.",
+  "notes": "Müqayisə: körpə — kiçik, ata — böyük. Tərbiyəvi an: kiçiklərə qayğı göstəririk, böyüklərə hörmət edirik."
+ },
+ "life": {
+  "title": "Ailədə nə edirik?",
+  "sub": "Birlikdə yaxşıdır.",
+  "items": [
+   [
+    "fork_and_knife_with_plate",
+    "Birlikdə yeyirik"
+   ],
+   [
+    "open_book",
+    "Nağıl oxuyuruq"
+   ],
+   [
+    "broom",
+    "Evi yığırıq"
+   ],
+   [
+    "people_hugging",
+    "Qucaqlaşırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Axşam ailə ilə nə edirsiniz?\"",
+  "child": "şəklə baxır, evdə nə etdiyini 2–4 sözlə deyir.",
+  "notes": "Hər uşaq evdə ailə ilə sevdiyi bir işi deyir: \"Atamla top oynayıram.\""
+ },
+ "task1": {
+  "title": "Ailə evini doldur",
+  "sub": "Hər kəs öz pəncərəsində.",
+  "corner": "house_with_garden",
+  "cards": [
+   [
+    "house",
+    "Ev",
+    "Kağız ev hazırdır."
+   ],
+   [
+    "woman",
+    "Ailəni seç",
+    "Şəkli götür."
+   ],
+   [
+    "red_heart",
+    "Pəncərəyə qoy",
+    "\"Bu — babam.\" de."
+   ]
+  ],
+  "teacher": "kağız evi taxtaya qoyur, ailə şəkillərini stola düzür.",
+  "child": "şəkli seçir, adlandırıb evin pəncərəsinə qoyur.",
+  "notes": "Hər uşaq bir şəkil qoyur. Sonda birlikdə sayırıq: \"Evdə neçə nəfər var?\" Ev dolu və şən olur."
+ },
+ "task2": {
+  "title": "Kimə nə lazımdır?",
+  "sub": "Ailəmizə qayğı göstəririk.",
+  "cards": [
+   [
+    "baby_bottle",
+    "Körpəyə",
+    "Süd şüşəsi."
+   ],
+   [
+    "old_woman",
+    "Nənəyə",
+    "Eynək, şal."
+   ],
+   [
+    "man",
+    "Ataya",
+    "Alətlər."
+   ]
+  ],
+  "teacher": "əşya şəkillərini göstərir: \"Bunu kimə verək?\"",
+  "child": "əşyanı ailə üzvünün yanına qoyur, səbəbini deyir.",
+  "notes": "Uşaq izah edir: \"Süd şüşəsi körpəyə, çünki o kiçikdir.\" Müəllim cavabı tam cümlə ilə təkrar edir."
+ },
+ "game": {
+  "title": "Oyun: \"Ailə evi\"",
+  "sub": "Evə qaçırıq · 3–4 dəqiqə",
+  "scene": [
+   "kangaroo",
+   "house",
+   "people_hugging",
+   "red_heart"
+  ],
+  "caption": "Halqalar — evlər, uşaqlar — ailə",
+  "steps": [
+   [
+    "Gəzirik",
+    "Uşaqlar sərbəst gəzir."
+   ],
+   [
+    "\"Evə qayıdın!\"",
+    "2–3 nəfər bir halqaya girir."
+   ],
+   [
+    "\"Ailəyik!\"",
+    "Qucaqlaşıb salam deyirik."
+   ]
+  ],
+  "rule": "itələşmirik, evdə yer hamıya çatır.",
+  "teacher": "işarə verir, uşaqları evlərə yönəldir.",
+  "child": "halqaya girir, yoldaşı ilə qucaqlaşır.",
+  "notes": "Halqalar yerdə düz durur, üstünə basıb sürüşmürük. Oyunu 3 dəfə, yoldaşları dəyişərək oynayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ana, ata, nənə, baba",
+    "woman",
+    "man"
+   ],
+   [
+    "Bacı və qardaş",
+    "girl",
+    "boy"
+   ],
+   [
+    "Ailəmizi sevirik",
+    "red_heart"
+   ],
+   [
+    "Evdə kömək edirik",
+    "broom"
+   ]
+  ],
+  "question": "Bu axşam ailənə nə deyəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"Anamı sevirəm\" deyir.",
+  "notes": "Refleksiya: \"Ailədə kimlər olur? Körpə kiçikdir, baba necədir? Evdə necə kömək edirsən?\" Evdə tapşırıq: ailəsinə \"Sizi sevirəm!\" desin."
+ },
+ "final": {
+  "line1": "Mənim ailəm —",
+  "line2": "mənim sevincim!",
+  "chant": "\"Anam, atam, nənəm, babam — hamısını sevirəm mən!\"",
+  "hero": "kangaroo",
+  "row": [
+   "house",
+   "people_hugging",
+   "red_heart"
+  ],
+  "notes": "Cibli hər uşağa kağız ürək verir: \"Bunu ailənə hədiyyə et!\""
+ }
+}

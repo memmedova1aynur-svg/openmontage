@@ -1,0 +1,301 @@
+{
+ "n": 4,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Dizi üstə oturaraq topu bir-birinə diyirlətmək",
+ "slug": "f04-dizi-uste-oturaraq-topu-diyirletmek-3-4-yas",
+ "cover": {
+  "line1": "Topu bir-birinə",
+  "line2": "diyirlədirik",
+  "size": 38,
+  "sub": "Ayıcıq Topuş böyüyəndə futbolçu olacaq!",
+  "icons": [
+   "teddy_bear",
+   "beach_ball",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "beach_ball",
+   "soccer_ball",
+   "goal_net",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Topuş futbolçu olmaq istəyir"
+   ],
+   [
+    "İsinmə: \"Böyüyürük\"",
+    "Diz üstə diyirlətmə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yoldaşa diyirlət",
+    "Qapıdan keçir",
+    "Oyun: \"Topu tut, peşəni de\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq diz üstə, dabanlarına oturaraq topu iki əllə itələyib 1,5–2 m məsafədəki yoldaşına diyirlədir və gələn topu tutur; böyüyəndə kim olmaq istədiyini deyir.",
+  "materials": "oyuncaq ayı, orta ölçülü rezin toplar (diametri 15–20 sm, cütə bir), iki kub (\"qapı\", arası 50 sm), xalça və ya döşəkcik.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Uşaqlar yumşaq örtük üzərində diz çöküb otursun ki, dizləri ağrımasın."
+ },
+ "motivation": {
+  "title": "Topuş böyüyəndə kim olacaq?",
+  "sub": "Futbolçu topla yaxşı oynamalıdır.",
+  "scene": [
+   "teddy_bear",
+   "soccer_ball",
+   "sparkles"
+  ],
+  "bubble": "Mən böyüyəndə futbolçu olacağam!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Topuş: \"Salam, balaca dostlar!\""
+   ],
+   [
+    "Arzunu eşidirik",
+    "\"Topu yaxşı ötürməyi öyrədin!\""
+   ],
+   [
+    "İsinirik",
+    "\"Böyüyürük\": çömbəl — qalx, dartın."
+   ]
+  ],
+  "teacher": "ayını göstərir, onun adından danışır, isinməni aparır.",
+  "child": "ayı ilə salamlaşır, isinmə hərəkətlərini edir.",
+  "notes": "İsinmə \"Böyüyürük\": çömbəlirik — \"balacayıq\", yavaş qalxırıq, pəncə üstə dartınırıq — \"böyüdük!\" (3 dəfə); qolları fırladırıq, barmaqları açıb-yumuruq."
+ },
+ "concept": {
+  "title": "Topu necə diyirlədirik?",
+  "sub": "Diz üstə, iki əllə, düz yoldaşa.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Diz üstə otur"
+   ],
+   [
+    "open_hands",
+    "İki əllə tut"
+   ],
+   [
+    "beach_ball",
+    "İtələ"
+   ],
+   [
+    "palms_up_together",
+    "Gələni tut"
+   ]
+  ],
+  "facts": [
+   "Topu yoldaşa baxaraq itələyirik",
+   "İtələyəndə nəfəsi veririk: \"Fuu!\""
+  ],
+  "teacher": "diz üstə oturur, topu iki əllə yanlardan tutub yerlə itələyir.",
+  "child": "yoldaşı ilə üz-üzə oturur, hərəkəti təkrar edir.",
+  "notes": "Müəllim: \"Dizlərimiz yerdə, dabanlara otururuq. Topu iki əllə yanlardan tuturuq, irəli əyilib itələyirik — top yerlə qaçır. Gələn topu ovuclarla qarşılayırıq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Topuş kim olmaq istəyir?",
+    "teddy_bear"
+   ],
+   [
+    "Necə otururuq?",
+    "person_kneeling"
+   ],
+   [
+    "Topu neçə əllə itələyirik?",
+    "open_hands"
+   ],
+   [
+    "Sən kim olacaqsan?",
+    "thinking_face"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, arzusunu deyir.",
+  "notes": "Cavablar: 1) Futbolçu. 2) Diz üstə, dabanlara. 3) İki əllə. 4) \"Həkim olacağam\", \"Sürücü olacağam\" və s."
+ },
+ "more": {
+  "title": "Yaxşı ötürmə",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "Əvvəl yoldaşa baxırıq."
+   ],
+   [
+    "beach_ball",
+    "Yerlə",
+    "Top atılmır — yuvarlanır."
+   ],
+   [
+    "palms_up_together",
+    "Tut",
+    "Ovuclar açıq, qarşıla."
+   ]
+  ],
+  "teacher": "hər qaydanı topla göstərir.",
+  "child": "qaydanı təkrar edir, topu itələyir.",
+  "notes": "Top tez-tez kənara gedirsə, məsafəni 1 m-ə qədər qısaldın. Uğur hissi — əsas məqsəd."
+ },
+ "life": {
+  "title": "Böyüyəndə kim olacağam?",
+  "sub": "Hər peşə lazımdır.",
+  "items": [
+   [
+    "health_worker",
+    "Həkim"
+   ],
+   [
+    "firefighter",
+    "Yanğınsöndürən"
+   ],
+   [
+    "cook",
+    "Aşpaz"
+   ],
+   [
+    "teacher",
+    "Müəllim"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Həkim nə edir? Xəstəni sağaldır.\"",
+  "child": "peşəni adlandırır, onun hərəkətini təqlid edir.",
+  "notes": "Tərbiyəvi an: hər peşədə güclü və sağlam olmaq lazımdır — ona görə idman edirik."
+ },
+ "task1": {
+  "title": "Yoldaşa diyirlət!",
+  "sub": "Cüt-cüt, üz-üzə.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "person_kneeling",
+    "Üz-üzə otur",
+    "Aranız 1,5 m."
+   ],
+   [
+    "beach_ball",
+    "Diyirlət",
+    "İki əllə itələ."
+   ],
+   [
+    "palms_up_together",
+    "Tut",
+    "Topu ovuclarla qarşıla."
+   ]
+  ],
+  "teacher": "uşaqları cütləşdirir, hər cütə top verir.",
+  "child": "topu yoldaşına diyirlədir, gələni tutur.",
+  "notes": "Hər cüt 6–8 dəfə ötürür. Müəllim cütləri gəzir, \"Bax — itələ — tut!\" deyə ritm verir."
+ },
+ "task2": {
+  "title": "Qapıdan keçir!",
+  "sub": "Top iki kubun arası ilə getsin.",
+  "cards": [
+   [
+    "toy_cube",
+    "Qapı",
+    "İki kub — qapı."
+   ],
+   [
+    "beach_ball",
+    "Diyirlət",
+    "Topu qapıdan keçir."
+   ],
+   [
+    "goal_net",
+    "Qol!",
+    "Yoldaş tutur."
+   ]
+  ],
+  "teacher": "cütlərin arasına iki kub qoyur (arası 50 sm).",
+  "child": "topu kubların arası ilə yoldaşa diyirlədir.",
+  "notes": "Top qapıdan keçəndə hamı \"Qol!\" deyir. Kubu yıxan uşağa: \"Heç nə, yenə cəhd et!\""
+ },
+ "game": {
+  "title": "Oyun: \"Topu tut, peşəni de\"",
+  "sub": "Dairədə · 3–4 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "beach_ball",
+   "health_worker",
+   "firefighter"
+  ],
+  "caption": "Müəllim ortada, uşaqlar dairədə diz üstə",
+  "steps": [
+   [
+    "Dairədə otur",
+    "Hamı diz üstə."
+   ],
+   [
+    "Topu tut",
+    "Müəllim topu birinə diyirlədir."
+   ],
+   [
+    "Peşəni de",
+    "\"Sürücü olacağam!\" — topu qaytar."
+   ]
+  ],
+  "rule": "topu yalnız adı çəkilənə ötürürük.",
+  "teacher": "topu növbə ilə uşaqlara diyirlədir, sual verir.",
+  "child": "topu tutur, peşəni deyir, topu geri diyirlədir.",
+  "notes": "Hər uşaq 1–2 dəfə cavab verir. Bilməyənə kömək: \"Bəlkə aşpaz?\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Diz üstə oturduq",
+    "person_kneeling"
+   ],
+   [
+    "Topu iki əllə itələdik",
+    "beach_ball"
+   ],
+   [
+    "Qapıdan keçirdik",
+    "toy_cube",
+    "goal_net"
+   ],
+   [
+    "Peşələri dedik",
+    "health_worker",
+    "cook"
+   ]
+  ],
+  "question": "Böyüyəndə kim olacaqsan?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, arzusunu deyir.",
+  "notes": "Sakitləşdirmə: uşaqlar diz üstə oturub topu qucaqlayır, \"topu şişirdirik\" — burundan nəfəs alıb ağızdan yavaş veririk (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən əla",
+  "line2": "futbolçusan!",
+  "chant": "\"Diyir-diyir, top gedir, dostum onu tez tutur!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "beach_ball",
+   "goal_net",
+   "clapping_hands"
+  ],
+  "notes": "Topuş: \"Sizdən çox şey öyrəndim! Böyüyəndə hamımız bacarıqlı olacağıq!\""
+ }
+}

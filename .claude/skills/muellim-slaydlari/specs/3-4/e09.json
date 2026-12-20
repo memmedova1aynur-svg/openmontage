@@ -1,0 +1,300 @@
+{
+ "n": 9,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Heyvanları qoruyaq",
+ "slug": "e09-heyvanlari-qoruyaq-3-4-yas",
+ "cover": {
+  "line1": "Heyvanları",
+  "line2": "qoruyaq!",
+  "size": 44,
+  "sub": "Panda Pambıq dostlarını qorumaq istəyir!",
+  "icons": [
+   "deciduous_tree",
+   "panda",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bird",
+   "squirrel",
+   "hedgehog",
+   "dog"
+  ],
+  "deco": "red_heart"
+ },
+ "plan": {
+  "icons": [
+   "panda",
+   "light_bulb",
+   "red_heart",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Panda Pambıq kədərlidir"
+   ],
+   [
+    "Heyvanlara nə lazımdır?",
+    "Düz və səhv",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Quşcuğu yedizdir",
+    "Heyvanı evinə apar",
+    "Oyun: \"Quşlar yuvaya\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq heyvanların da qayğıya ehtiyacı olduğunu bilir; heyvanları necə qoruyacağımızı deyir (yem vermək, incitməmək, yuvasına toxunmamaq); 4 Oktyabr — Heyvanların müdafiəsi günü haqqında sadə məlumat alır; tanımadığı heyvana yaxınlaşmamaq qaydasını bilir.",
+  "materials": "oyuncaq panda, heyvan şəkilləri (quş, sincab, kirpi, it, pişik), \"düz — səhv\" davranış şəkilləri, dən, kiçik qab, kağız quş yuvası.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Tanımadığımız itə, pişiyə yaxınlaşmırıq, əl uzatmırıq — yalnız böyüklə. Heyvana toxunduqdan sonra əlləri yuyuruq. Dəni ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Panda Pambıq kədərlidir!",
+  "sub": "Nə olub?",
+  "scene": [
+   "panda",
+   "crying_face",
+   "bird"
+  ],
+  "bubble": "Quşcuq ac qalıb, kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pambıq: \"Salam, dostlar!\""
+   ],
+   [
+    "Pambıq danışır",
+    "\"Quşcuğun yemi yoxdur.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Heyvanları birlikdə qoruyaq!\""
+   ]
+  ],
+  "teacher": "pandanı və quş şəklini göstərir, kədərli səslə danışır.",
+  "child": "pandaya təsəlli verir, kömək etməyə razılaşır.",
+  "notes": "Müəllim: \"4 Oktyabr heyvanları qoruma günüdür. Heyvanlar da ac qalır, üşüyür. Gəlin, onları necə qoruyacağımızı öyrənək.\""
+ },
+ "concept": {
+  "title": "Heyvanlara nə lazımdır?",
+  "sub": "Heyvanlar da bizim kimi canlıdır.",
+  "visual": [
+   [
+    "sheaf_of_rice",
+    "Yem"
+   ],
+   [
+    "droplet",
+    "Su"
+   ],
+   [
+    "house",
+    "Yuva, ev"
+   ],
+   [
+    "red_heart",
+    "Qayğı"
+   ]
+  ],
+  "facts": [
+   "Heyvanlar yeyir, içir, yatır",
+   "Onları incitmək olmaz"
+  ],
+  "teacher": "şəkilləri göstərir: \"Quşa dən lazımdır, itə su lazımdır.\"",
+  "child": "şəkli adlandırır: \"Heyvana su lazımdır.\"",
+  "notes": "Əsas sözlər: QORUYAQ, QAYĞI, YEM, YUVA. Cümlə: \"Heyvanları incitmirik, onlara qayğı göstəririk.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pambıq niyə kədərli idi?",
+    "panda"
+   ],
+   [
+    "Quşa nə veririk?",
+    "sheaf_of_rice"
+   ],
+   [
+    "Quş yuvasına toxunmaq olar?",
+    "nest_with_eggs"
+   ],
+   [
+    "Tanımadığın itə yaxınlaşmaq olar?",
+    "dog"
+   ]
+  ],
+  "teacher": "sual verir, uşağı fikrini izah etməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Quşcuq ac idi. 2) Dən. 3) Yox, quş qorxar. 4) Yox, yalnız böyüklə."
+ },
+ "more": {
+  "title": "Düz və səhv",
+  "sub": "Biz necə edirik?",
+  "cols": [
+   [
+    "bird",
+    "Quşa dən veririk",
+    "Düzdür!"
+   ],
+   [
+    "nest_with_eggs",
+    "Yuvaya toxunmuruq",
+    "Düzdür!"
+   ],
+   [
+    "prohibited",
+    "Pişiyin quyruğunu çəkmək",
+    "Olmaz!"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, uşaqlar \"düz\" ya \"olmaz\" deyir.",
+  "child": "əl ilə göstərir: baş barmaq yuxarı — düz, əllər çarpaz — olmaz.",
+  "notes": "Hər davranışı müzakirə edirik: \"Niyə olmaz? — Pişiyə ağrıyar.\" Uşaq səbəbi öz sözləri ilə deyir."
+ },
+ "life": {
+  "title": "Kimi qoruyuruq?",
+  "sub": "Bütün heyvanları.",
+  "items": [
+   [
+    "squirrel",
+    "Sincab"
+   ],
+   [
+    "hedgehog",
+    "Kirpi"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "cat",
+    "Pişik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kəpənəyi tutub əzmirik.\"",
+  "child": "heyvanı adlandırır, onu necə qoruyacağını deyir.",
+  "notes": "Uşaq cümlə qurur: \"Kəpənəyə baxıram, tutmuram.\" Tərbiyəvi an: böcəkləri də əzmirik."
+ },
+ "task1": {
+  "title": "Quşcuğu yedizdir",
+  "sub": "Dən töküb, su qoyaq.",
+  "corner": "bird",
+  "cards": [
+   [
+    "sheaf_of_rice",
+    "Dən götür",
+    "Bir qaşıq."
+   ],
+   [
+    "bowl_with_spoon",
+    "Qaba tök",
+    "Yavaşca."
+   ],
+   [
+    "bird",
+    "Quş sevinir",
+    "\"Cik-cik, sağ ol!\""
+   ]
+  ],
+  "teacher": "kiçik qablar və dən verir, kağız quşu qabın yanına qoyur.",
+  "child": "dəni qaba tökür, \"Ye, quşcuq!\" deyir.",
+  "notes": "Dəni ağıza almırıq. Gəzintidə dəni həyətdəki quş yemliyinə tökməyi planlaşdırın. İşdən sonra əlləri yuyuruq."
+ },
+ "task2": {
+  "title": "Heyvanı evinə apar",
+  "sub": "Hər kəsin öz evi var.",
+  "cards": [
+   [
+    "bird",
+    "Quş",
+    "Yuvaya."
+   ],
+   [
+    "squirrel",
+    "Sincab",
+    "Ağac koğuşuna."
+   ],
+   [
+    "dog",
+    "İt",
+    "İt damına."
+   ]
+  ],
+  "teacher": "heyvan və ev şəkillərini qarışıq qoyur.",
+  "child": "heyvanı evinin yanına qoyur, cümlə qurur.",
+  "notes": "Nümunə: \"Sincab ağacın koğuşunda yaşayır.\" Səhv olanda yoldaşlar kömək edir."
+ },
+ "game": {
+  "title": "Oyun: \"Quşlar yuvaya\"",
+  "sub": "Yağış yağanda gizlənirik · 3–4 dəqiqə",
+  "scene": [
+   "panda",
+   "bird",
+   "nest_with_eggs",
+   "cloud_with_rain"
+  ],
+  "caption": "Uşaqlar — quşlar, halqalar — yuvalar",
+  "steps": [
+   [
+    "\"Quşlar uçur!\"",
+    "Qolları yelləyib gəzirik."
+   ],
+   [
+    "\"Yağış yağır!\"",
+    "Yuvaya — halqaya gəlirik."
+   ],
+   [
+    "\"Pambıq qoruyur\"",
+    "Panda yuvaları sayır."
+   ]
+  ],
+  "rule": "yuvaya sakit gəlirik, yoldaşı itələmirik.",
+  "teacher": "yağış işarəsi verir, panda ilə yuvaları yoxlayır.",
+  "child": "işarəyə görə \"uçur\" və yuvada \"gizlənir\".",
+  "notes": "Oyunu 3 dəfə təkrar edin. Halqalar yerdə düz durur, üstünə basıb sürüşmürük."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Heyvanlara qayğı lazımdır",
+    "red_heart"
+   ],
+   [
+    "Yem, su veririk",
+    "sheaf_of_rice",
+    "droplet"
+   ],
+   [
+    "Yuvaya toxunmuruq",
+    "nest_with_eggs"
+   ],
+   [
+    "Tanımadığımız itə yaxınlaşmırıq",
+    "dog"
+   ]
+  ],
+  "question": "Sən heyvanlara necə kömək edə bilərsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Heyvanlara nə lazımdır? Pişiyi incitmək olar? Tanımadığın itə nə edirik?\" Evdə valideynlə quşlar üçün dən qoymağı tapşırın."
+ },
+ "final": {
+  "line1": "Heyvanları",
+  "line2": "qoruyuruq!",
+  "chant": "\"Quşa dən, itə su, pişiyə nəvaziş — heyvanların dostuyuq biz!\"",
+  "hero": "panda",
+  "row": [
+   "bird",
+   "squirrel",
+   "red_heart"
+  ],
+  "notes": "Pambıq sevinir: \"Quşcuq doydu! Siz heyvanların əsl dostusunuz!\""
+ }
+}

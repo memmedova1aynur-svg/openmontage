@@ -1,0 +1,301 @@
+{
+ "n": 25,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Maili taxtanın üzəri ilə sürünmə",
+ "slug": "f25-maili-taxtanin-uzeri-ile-surunme-3-4-yas",
+ "cover": {
+  "line1": "Maili taxta ilə",
+  "line2": "sürünürük",
+  "size": 40,
+  "sub": "Pinqvin Frak qış paltarı axtarır!",
+  "icons": [
+   "penguin",
+   "inclined_board",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "coat",
+   "scarf",
+   "gloves",
+   "winter_hat"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "inclined_board",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Frak üşüyür"
+   ],
+   [
+    "İsinmə: \"Geyinirik\"",
+    "Taxtada sürünmə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Buz təpəsinə çıx",
+    "Qış paltarını seç",
+    "Oyun: \"Kimdə var?\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq maili taxta (eni 25–30 sm, bir ucu 20–25 sm hündür) ilə dördayaq yuxarı sürünür, ehtiyatla düşür; qış və yay paltarlarını fərqləndirir.",
+  "materials": "oyuncaq pinqvin, maili taxta, döşəkciklər, paltar şəkilləri və ya oyuncaq paltarlar (palto, şərf, əlcək, papaq, şort, köynək), iki səbət.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Taxta bərkidilir, ətrafında döşəkcik; müəllim taxtanın yanında durur."
+ },
+ "motivation": {
+  "title": "Frak üşüyür!",
+  "sub": "Paltarları buz təpəsinin o başındadır.",
+  "scene": [
+   "penguin",
+   "snowflake",
+   "coat"
+  ],
+  "bubble": "Brrr! Paltomu, şərfimi gətirin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Frak: \"Salam, uşaqlar! Brrr!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Paltarlarım təpənin o tayındadır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Geyinirik\": corab, papaq, əlcək."
+   ]
+  ],
+  "teacher": "pinqvini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "pinqvinə təsəlli verir, geyinmə hərəkətlərini edir.",
+  "notes": "İsinmə \"Geyinirik\": oturub \"corab geyinirik\" — ayağı qaldırırıq, \"papaq qoyuruq\" — əllər başa, \"əlcək taxırıq\" — barmaqları açıb-yumuruq, \"düymə bağlayırıq\" — əyilib-qalxırıq."
+ },
+ "concept": {
+  "title": "Taxta ilə necə sürünürük?",
+  "sub": "Buz təpəsinə — dördayaq.",
+  "visual": [
+   [
+    "inclined_board",
+    "Taxtaya bax"
+   ],
+   [
+    "person_kneeling",
+    "Dördayaq"
+   ],
+   [
+    "open_hands",
+    "Kənardan tut"
+   ],
+   [
+    "up_arrow",
+    "Yuxarı sürün"
+   ]
+  ],
+  "facts": [
+   "Əllər taxtanın kənarından tutur",
+   "Sakit nəfəs alırıq, tələsmirik"
+  ],
+  "teacher": "taxtaya dördayaq çıxıb yavaş yuxarı sürünür, yuxarıda dayanıb düşür.",
+  "child": "müəllimin köməyi ilə taxtaya çıxır.",
+  "notes": "Müəllim: \"Əllər kənarlardan tutur, dizlər ortada. Əl — diz, əl — diz, yuxarı. Sonda ayağa qalxmırıq — yan tərəfdən, döşəkciyə düşürük.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Frak niyə üşüyür?",
+    "penguin"
+   ],
+   [
+    "Taxtada necə sürünürük?",
+    "person_kneeling"
+   ],
+   [
+    "Qışda nə geyinirik?",
+    "coat"
+   ],
+   [
+    "Bu nədir?",
+    "gloves"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Paltarı yoxdur, qışdır. 2) Dördayaq, kənardan tutaraq. 3) Palto, şərf, papaq. 4) Əlcək."
+ },
+ "more": {
+  "title": "Təpəyə çıxış",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "open_hands",
+    "Tut",
+    "Taxtanın kənarından."
+   ],
+   [
+    "person_kneeling",
+    "Sürün",
+    "Əl — diz, yavaş."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Yuxarıda dayan, nəfəs al."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Taxtada iki uşaq birlikdə olmur. Növbəti uşaq öndəki düşəndən sonra başlayır."
+ },
+ "life": {
+  "title": "Qış paltarları",
+  "sub": "Bizi soyuqdan qoruyur.",
+  "items": [
+   [
+    "coat",
+    "Palto"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ],
+   [
+    "gloves",
+    "Əlcək"
+   ],
+   [
+    "winter_hat",
+    "Papaq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda palto, şərf, papaq geyinirik.\"",
+  "child": "paltarı adlandırır, onu \"geyinir\".",
+  "notes": "Tərbiyəvi an: paltarımızı səliqə ilə asırıq, yerə atmırıq."
+ },
+ "task1": {
+  "title": "Buz təpəsinə çıx!",
+  "sub": "Sürün — paltarı götür.",
+  "corner": "penguin",
+  "cards": [
+   [
+    "inclined_board",
+    "Taxtaya çıx",
+    "Aşağı ucdan."
+   ],
+   [
+    "person_kneeling",
+    "Yuxarı sürün",
+    "Dördayaq."
+   ],
+   [
+    "scarf",
+    "Paltarı götür",
+    "Frakın yanına apar."
+   ]
+  ],
+  "teacher": "taxtanın yuxarı ucunun yanına paltar şəkilləri qoyur.",
+  "child": "sürünüb yuxarı çıxır, düşüb bir paltar götürür.",
+  "notes": "Hər uşaq 2 dəfə sürünür. Paltarı Frakın yanına qoyur: \"Al, Frak, şərf!\""
+ },
+ "task2": {
+  "title": "Qış paltarını seç!",
+  "sub": "Qışa — bu səbət, yaya — o səbət.",
+  "cards": [
+   [
+    "coat",
+    "Qış",
+    "Qış səbətinə."
+   ],
+   [
+    "shorts",
+    "Yay",
+    "Yay səbətinə."
+   ],
+   [
+    "penguin",
+    "Frakı geyindir",
+    "Qış paltarları ona."
+   ]
+  ],
+  "teacher": "taxtanın sonunda qarışıq paltarlar və iki səbət qoyur.",
+  "child": "sürünüb çıxır, paltarı seçib uyğun səbətə qoyur.",
+  "notes": "Səhv seçəndə soruşun: \"Şortla qışda üşümərik?\" Uşaq özü düzəldir."
+ },
+ "game": {
+  "title": "Oyun: \"Kimdə var?\"",
+  "sub": "Qaçış oyunu · 3–4 dəqiqə",
+  "scene": [
+   "penguin",
+   "t_shirt",
+   "jeans",
+   "socks"
+  ],
+  "caption": "Müəllim paltarı deyir — kimdə varsa, qaçır",
+  "steps": [
+   [
+    "\"Kimdə şalvar var?\"",
+    "Şalvarlı uşaqlar dairəni qaçır."
+   ],
+   [
+    "\"Kimdə qırmızı var?\"",
+    "Qırmızılı uşaqlar qaçır."
+   ],
+   [
+    "\"Hamıda corab!\"",
+    "Hamı qaçıb yerinə qayıdır."
+   ]
+  ],
+  "rule": "qaçanda dairədən kənara çıxmırıq.",
+  "teacher": "paltar və rəng adlarını deyir.",
+  "child": "öz paltarına baxır, adı çəkiləndə qaçır.",
+  "notes": "Hər uşaq ən azı bir dəfə qaçsın. 4–5 sual kifayətdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Maili taxta ilə süründük",
+    "inclined_board",
+    "person_kneeling"
+   ],
+   [
+    "Ehtiyatla düşdük",
+    "down_arrow"
+   ],
+   [
+    "Qış paltarını seçdik",
+    "coat",
+    "scarf"
+   ],
+   [
+    "Frakı geyindirdik",
+    "penguin"
+   ]
+  ],
+  "question": "Qışda nə geyinirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, paltarları sayır.",
+  "notes": "Sakitləşdirmə: \"Pinqvin isindi\" — uşaqlar oturub özünü qucaqlayır, burundan nəfəs alıb \"isti hava\" — \"haaa\" deyə ovuclarına verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən cəsur",
+  "line2": "alpinistsən!",
+  "chant": "\"Brrr, soyuqdur — palto, şərf, papaq geyinək!\"",
+  "hero": "penguin",
+  "row": [
+   "coat",
+   "winter_hat",
+   "clapping_hands"
+  ],
+  "notes": "Frak: \"İndi heç üşümürəm! Sağ olun, dostlarım!\""
+ }
+}

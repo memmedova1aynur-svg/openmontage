@@ -1,0 +1,300 @@
+{
+ "n": 6,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Mənim oyuncaqlarım",
+ "slug": "e06-menim-oyuncaqlarim-3-4-yas",
+ "cover": {
+  "line1": "Mənim",
+  "line2": "oyuncaqlarım",
+  "size": 44,
+  "sub": "Təlxək Şənbaş oyuncaq qutusu gətirib!",
+  "icons": [
+   "package",
+   "clown_face",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "teddy_bear",
+   "toy_cube",
+   "racing_car",
+   "beach_ball"
+  ],
+  "deco": "balloon"
+ },
+ "plan": {
+  "icons": [
+   "clown_face",
+   "light_bulb",
+   "teddy_bear",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Təlxək Şənbaş gəldi"
+   ],
+   [
+    "Bu hansı oyuncaqdır?",
+    "Yumşaq və bərk",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Sehrli çanta",
+    "Oyuncaqları yerinə yığ",
+    "Oyun: \"Oyuncaqlar canlandı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 6–8 oyuncağı adlandırır və təsvir edir (rəngi, forması, yumşaq/bərk); oyuncağı necə oynadığını deyir; oyuncaqlara qayğı göstərməyi, yerinə yığmağı və yoldaşla paylaşmağı bilir.",
+  "materials": "oyuncaq təlxək (və ya şəkli), oyuncaq qutusu, oyuncaqlar: ayıcıq, kub, maşın, top, matryoşka, yo-yo, uçurtma, puzzl; parça çanta, rəfli \"oyuncaq evi\".",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Kiçik detallı oyuncaqları ağıza almırıq, burnuna, qulağına salmırıq. Qırılmış oyuncaqla oynamırıq — müəllimə veririk."
+ },
+ "motivation": {
+  "title": "Təlxək Şənbaş gəldi!",
+  "sub": "Qutuda nə var?",
+  "scene": [
+   "clown_face",
+   "package",
+   "balloon"
+  ],
+  "bubble": "Hoppa! Qutum sehrlidir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şənbaş: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Qutunu silkələyirik",
+    "\"Nə səs gəlir?\""
+   ],
+   [
+    "Açırıq",
+    "\"Oyuncaqlar!\""
+   ]
+  ],
+  "teacher": "təlxəyi göstərir, qutunu silkələyir, yavaşca açır.",
+  "child": "salam verir, təxmin edir, qutuya baxır.",
+  "notes": "Müəllim: \"Şənbaş oyuncaqlarını bizə göstərmək istəyir. Görək, hansılar var və onlarla necə oynayırıq.\""
+ },
+ "concept": {
+  "title": "Bu hansı oyuncaqdır?",
+  "sub": "Oyuncaqları tanıyaq.",
+  "visual": [
+   [
+    "teddy_bear",
+    "Ayıcıq"
+   ],
+   [
+    "toy_cube",
+    "Kub"
+   ],
+   [
+    "racing_car",
+    "Maşın"
+   ],
+   [
+    "nesting_dolls",
+    "Matryoşka"
+   ]
+  ],
+  "facts": [
+   "Oyuncaqlar müxtəlifdir",
+   "Oyuncaqla oynayırıq, onu qoruyuruq"
+  ],
+  "teacher": "oyuncağı qutudan çıxarır, adını deyir, uşağa verir.",
+  "child": "oyuncağı əlinə alır, adını deyir, təsvir edir.",
+  "notes": "Əsas sözlər: OYUNCAQ, YUMŞAQ, BƏRK, OYNAYIRAM. Nümunə: \"Ayıcıq yumşaqdır. Kub bərkdir.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "clown_face"
+   ],
+   [
+    "Ayıcıq necədir?",
+    "teddy_bear"
+   ],
+   [
+    "Maşınla necə oynayırıq?",
+    "racing_car"
+   ],
+   [
+    "Oynayandan sonra nə edirik?",
+    "package"
+   ]
+  ],
+  "teacher": "sual verir, uşağın cavabını genişləndirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Təlxək Şənbaş. 2) Yumşaqdır, qəhvəyidir. 3) Sürürük: \"vıj-vıj\". 4) Yerinə yığırıq."
+ },
+ "more": {
+  "title": "Yumşaq və bərk",
+  "sub": "Toxun — de!",
+  "cols": [
+   [
+    "teddy_bear",
+    "Yumşaq",
+    "Ayıcıq, kukla."
+   ],
+   [
+    "toy_cube",
+    "Bərk",
+    "Kub, maşın."
+   ],
+   [
+    "beach_ball",
+    "Yumru",
+    "Top diyirlənir."
+   ]
+  ],
+  "teacher": "oyuncaqları uşağın əlinə verir: \"Sıx — yumşaqdır, yoxsa bərk?\"",
+  "child": "oyuncağı sıxır, \"yumşaq\" və ya \"bərk\" deyir.",
+  "notes": "Uşaq iki oyuncağı müqayisə edir: \"Ayıcıq yumşaqdır, kub isə bərkdir.\" Topu diyirlədib \"yumru\" sözünü möhkəmləndiririk."
+ },
+ "life": {
+  "title": "Daha hansı oyuncaqlar var?",
+  "sub": "Oyuncaq çoxdur.",
+  "items": [
+   [
+    "kite",
+    "Uçurtma"
+   ],
+   [
+    "yo_yo",
+    "Yo-yo"
+   ],
+   [
+    "puzzle_piece",
+    "Puzzl"
+   ],
+   [
+    "drum",
+    "Təbil"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Uçurtma havada uçur.\"",
+  "child": "oyuncağı adlandırır, evdəki sevimli oyuncağını danışır.",
+  "notes": "Hər uşaq sevimli oyuncağı haqqında bir cümlə deyir: \"Mənim maşınım qırmızıdır.\""
+ },
+ "task1": {
+  "title": "Sehrli çanta",
+  "sub": "Toxun — tap — de!",
+  "corner": "handbag",
+  "cards": [
+   [
+    "handbag",
+    "Əlini sal",
+    "Çantaya."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Toxun",
+    "Yumşaq? Bərk?"
+   ],
+   [
+    "teddy_bear",
+    "Çıxar",
+    "\"Bu ayıcıqdır!\""
+   ]
+  ],
+  "teacher": "çantaya 4 oyuncaq qoyur, uşağı çağırır.",
+  "child": "toxunaraq təxmin edir, çıxarıb adını və əlamətini deyir.",
+  "notes": "Əvvəl təxmin edir, sonra yoxlayır: \"Yumşaqdır — ayıcıqdır!\" Kiçik oyuncaq qoymuruq."
+ },
+ "task2": {
+  "title": "Oyuncaqları yerinə yığ",
+  "sub": "Hər oyuncağın evi var.",
+  "cards": [
+   [
+    "teddy_bear",
+    "Yumşaqlar",
+    "Səbətə."
+   ],
+   [
+    "toy_cube",
+    "Kublar",
+    "Qutuya."
+   ],
+   [
+    "racing_car",
+    "Maşınlar",
+    "Qaraja (rəfə)."
+   ]
+  ],
+  "teacher": "oyuncaqları qarışıq qoyur: \"Şənbaş yığmağı unudub!\"",
+  "child": "oyuncağı götürür, yerinə qoyur, harada olduğunu deyir.",
+  "notes": "Tərbiyəvi an: oyundan sonra hamımız oyuncaqları yığırıq. Uşaq deyir: \"Maşını qaraja qoydum.\""
+ },
+ "game": {
+  "title": "Oyun: \"Oyuncaqlar canlandı\"",
+  "sub": "Musiqi — hərəkət, sus — dur! · 3–4 dəqiqə",
+  "scene": [
+   "clown_face",
+   "teddy_bear",
+   "racing_car",
+   "musical_notes"
+  ],
+  "caption": "Uşaqlar — oyuncaqlar, Şənbaş — usta",
+  "steps": [
+   [
+    "Oyuncaq seç",
+    "Ayıcıq, maşın, top..."
+   ],
+   [
+    "Musiqi çalır",
+    "Oyuncaq kimi hərəkət edirik."
+   ],
+   [
+    "Musiqi susdu",
+    "Donub dururuq."
+   ]
+  ],
+  "rule": "musiqi susanda dururuq, yoldaşa toxunmuruq.",
+  "teacher": "musiqini yandırıb-söndürür, \"donmuş\" oyuncaqları sayır.",
+  "child": "seçdiyi oyuncağı təqlid edir, işarədə donur.",
+  "notes": "Maşın — \"vıj-vıj\" sürür, ayıcıq — yırğalanır, top — yerində hoppanır. Oyunu 3 dəfə, oyuncağı dəyişərək oynayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Oyuncaqları tanıdıq",
+    "teddy_bear",
+    "toy_cube"
+   ],
+   [
+    "Yumşaq və bərk",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "Oyuncağı yerinə yığırıq",
+    "package"
+   ],
+   [
+    "Dostla paylaşırıq",
+    "handshake"
+   ]
+  ],
+  "question": "Sənin ən sevimli oyuncağın hansıdır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "oyuncağını adlandırır, təsvir edir.",
+  "notes": "Refleksiya: \"Ayıcıq necədir? Oynayandan sonra nə edirik? Oyuncaq qırılsa kimə deyirik?\" Sabah evdən sevimli oyuncağı gətirib təqdim etməyi tapşırın."
+ },
+ "final": {
+  "line1": "Oyuncaqlarımı",
+  "line2": "qoruyuram!",
+  "chant": "\"Oynadım, yığdım, yerinə qoydum — oyuncaqlarım sevindi!\"",
+  "hero": "clown_face",
+  "row": [
+   "teddy_bear",
+   "package",
+   "clapping_hands"
+  ],
+  "notes": "Şənbaş qutusunu qrupa hədiyyə edir: \"Oyuncaqlara yaxşı baxın!\""
+ }
+}

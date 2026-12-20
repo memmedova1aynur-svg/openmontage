@@ -1,0 +1,301 @@
+{
+ "n": 26,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Çil toyuq və siçan balaları\" nağılı",
+ "slug": "b26-cil-toyuq-ve-sican-balalari-3-4-yas",
+ "cover": {
+  "line1": "\"Çil toyuq",
+  "line2": "və siçan balaları\"",
+  "size": 36,
+  "sub": "Həyətdə toyuq, cücə və siçanlar!",
+  "icons": [
+   "chicken",
+   "mouse",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "baby_chick",
+   "egg",
+   "rooster"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "chicken",
+   "open_book",
+   "baby_chick",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çil toyuq qaqqıldayır"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Toyuq ailəsi",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yumurtadan cücəyə",
+    "Kim nə edir?",
+    "Oyun: \"Cücələr yolu keçir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir, qəhrəmanları adlandırır; toyuq ailəsini (xoruz, toyuq, cücə) tanıyır; cücənin yumurtadan çıxdığını ardıcıl göstərir; yolu keçmə qaydasını (qırmızı — dur, yaşıl — keç) deyir.",
+  "materials": "\"Çil toyuq və siçan balaları\" nağılı olan kitab, oyuncaq toyuq, cücə, siçan, yumurta şəkilləri, qırmızı və yaşıl dairə (svetofor), yerdə \"zebra\" (ağ zolaqlar).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılın mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: çil — xallı; qaqqıldamaq, civildəmək. Həftənin teması: \"Toyuqlar və cücələr\", \"Mən yolu ehtiyatla keçirəm\"."
+ },
+ "motivation": {
+  "title": "Çil toyuq qaqqıldayır",
+  "sub": "Həyətdə nə olub?",
+  "scene": [
+   "chicken",
+   "mouse",
+   "sparkles"
+  ],
+  "bubble": "Qaq-qaq-qaq!",
+  "steps": [
+   [
+    "Dinləyirik",
+    "Müəllim \"qaq-qaq\" deyir."
+   ],
+   [
+    "Kim gəlib?",
+    "\"Çil toyuq!\""
+   ],
+   [
+    "Kimlə dostdur?",
+    "\"Siçan balaları ilə!\""
+   ]
+  ],
+  "teacher": "toyuğu və siçanları göstərir, səsləri təqlid edir.",
+  "child": "\"qaq-qaq\", \"cik-cik\" deyir.",
+  "notes": "Müəllim: \"Çil — yəni xallı-xallı toyuq. Onun və siçan balalarının nağılı var. Gəlin, dinləyək.\""
+ },
+ "concept": {
+  "title": "Nağılı dinləyirik",
+  "sub": "Dinləyirik və baxırıq.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "chicken",
+    "Çil toyuq"
+   ],
+   [
+    "mouse",
+    "Siçan balaları"
+   ],
+   [
+    "thinking_face",
+    "Nə oldu?"
+   ]
+  ],
+  "facts": [
+   "Nağılda çil toyuq və siçan balaları var",
+   "Hər qəhrəmanın öz işi var"
+  ],
+  "teacher": "nağılı kitabdan ifadəli oxuyur, səsləri dəyişir.",
+  "child": "dinləyir, qəhrəmanları göstərir.",
+  "notes": "Nağılı 2 dəfə oxuyun. Sonra kitabdakı şəkillər üzrə soruşun: \"Toyuq nə etdi? Siçan balaları nə etdi? Sonda nə oldu?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağılda kim var?",
+    "chicken"
+   ],
+   [
+    "Toyuq necə səs çıxarır?",
+    "speech_balloon"
+   ],
+   [
+    "Siçan balaları nə etdi?",
+    "mouse"
+   ],
+   [
+    "Nağıldan nə öyrəndik?",
+    "thinking_face"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Çil toyuq və siçan balaları. 2) \"Qaq-qaq\". 3) Kitabdakı mətnə görə. 4) Nağılın əsas fikri — kitaba görə uşaqlarla birlikdə deyin."
+ },
+ "more": {
+  "title": "Toyuq ailəsi",
+  "sub": "Kim kimdir?",
+  "cols": [
+   [
+    "rooster",
+    "Xoruz",
+    "\"Quqquluqu!\" — səhəri açır."
+   ],
+   [
+    "chicken",
+    "Toyuq",
+    "\"Qaq-qaq!\" — yumurta qoyur."
+   ],
+   [
+    "baby_chick",
+    "Cücə",
+    "\"Cik-cik!\" — balacadır."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, səsləri təqlid edir.",
+  "child": "adlandırır, səsi təkrar edir.",
+  "notes": "Xoruzun pipiyi, toyuğun lələkləri, cücənin yumşaq tükləri. Söz + jest: dimdikləmək — barmaq ovuca toxunur."
+ },
+ "life": {
+  "title": "Mən yolu ehtiyatla keçirəm",
+  "sub": "Yol qaydaları.",
+  "items": [
+   [
+    "vertical_traffic_light",
+    "Svetofor"
+   ],
+   [
+    "red_circle",
+    "Qırmızı — dur"
+   ],
+   [
+    "green_circle",
+    "Yaşıl — keç"
+   ],
+   [
+    "children_crossing",
+    "Böyüklə keç"
+   ]
+  ],
+  "teacher": "svetoforu göstərir, rəngləri izah edir.",
+  "child": "rəngi deyir: \"Qırmızı — dururuq!\"",
+  "notes": "Həftənin teması: \"Mən yolu ehtiyatla keçirəm\". Yolu yalnız böyüklə, əl-ələ tutaraq, \"zebra\"dan keçirik."
+ },
+ "task1": {
+  "title": "Yumurtadan cücəyə",
+  "sub": "Sıra ilə düz.",
+  "corner": "chicken",
+  "cards": [
+   [
+    "egg",
+    "Yumurta",
+    "Toyuq qoyur."
+   ],
+   [
+    "hatching_chick",
+    "Çatladı",
+    "Cücə çıxır."
+   ],
+   [
+    "baby_chick",
+    "Cücə",
+    "Cik-cik!"
+   ]
+  ],
+  "teacher": "şəkilləri qarışıq qoyur: \"Əvvəl nə idi?\"",
+  "child": "şəkilləri sıra ilə düzür, danışır.",
+  "notes": "Uşaq cümlə qursun: \"Əvvəl yumurta, sonra cücə çıxdı.\" Toyuq yumurtanı isti saxlayır — üstündə oturur."
+ },
+ "task2": {
+  "title": "Kim nə edir?",
+  "sub": "Hərəkəti tap.",
+  "cards": [
+   [
+    "rooster",
+    "Xoruz",
+    "Banlayır."
+   ],
+   [
+    "chicken",
+    "Toyuq",
+    "Dən dimdikləyir."
+   ],
+   [
+    "mouse",
+    "Siçan",
+    "Cik-cik, qaçır."
+   ]
+  ],
+  "teacher": "qəhrəmanı göstərir: \"Bu nə edir?\"",
+  "child": "hərəkəti deyir və təqlid edir.",
+  "notes": "Uşaqlar növbə ilə bir qəhrəmanı təqlid edir, qalanları tapır: \"Bu — xoruzdur!\""
+ },
+ "game": {
+  "title": "Oyun: \"Cücələr yolu keçir\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "chicken",
+   "baby_chick",
+   "vertical_traffic_light",
+   "children_crossing"
+  ],
+  "caption": "Müəllim — ana toyuq, uşaqlar — cücələr",
+  "steps": [
+   [
+    "\"Cücələr, ardımca!\"",
+    "Toyuğun ardınca gedirik."
+   ],
+   [
+    "Qırmızı işıq!",
+    "\"Zebra\"nın qabağında dururuq."
+   ],
+   [
+    "Yaşıl işıq!",
+    "\"Cik-cik\" deyib keçirik."
+   ]
+  ],
+  "rule": "qırmızıda dururuq, yolda qaçmırıq.",
+  "teacher": "ana toyuq olur, rəngli dairəni qaldırır.",
+  "child": "cücə kimi gedir, rəngə görə dayanır və keçir.",
+  "notes": "3 dəfə təkrar edin. Sonra bir uşaq svetofor olsun. Keçəndə itələşmirik, ardıcıl gedirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Çil toyuq nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Xoruz, toyuq, cücə — bir ailə",
+    "rooster",
+    "baby_chick"
+   ],
+   [
+    "Cücə yumurtadan çıxır",
+    "egg",
+    "hatching_chick"
+   ],
+   [
+    "Qırmızıda dururuq, yaşılda keçirik",
+    "vertical_traffic_light"
+   ]
+  ],
+  "question": "Cücə haradan çıxır?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, \"cik-cik\" deyir.",
+  "notes": "Refleksiya: \"Nağılda kim var idi? Yolu necə keçirik?\" Valideynlərə: nağılı evdə oxusunlar, küçədə svetoforu uşaqla birlikdə izləsinlər."
+ },
+ "final": {
+  "line1": "Qırmızı — dur,",
+  "line2": "yaşıl — keç!",
+  "chant": "\"Qaq-qaq, cik-cik — yolu ehtiyatla keçirik!\"",
+  "hero": "chicken",
+  "row": [
+   "baby_chick",
+   "vertical_traffic_light",
+   "clapping_hands"
+  ],
+  "notes": "Çil toyuq deyir: \"Qaq-qaq! Mənim cücələrim kimi siz də ağıllısınız!\""
+ }
+}

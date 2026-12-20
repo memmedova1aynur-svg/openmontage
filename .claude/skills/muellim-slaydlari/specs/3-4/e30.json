@@ -1,0 +1,300 @@
+{
+ "n": 30,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Nəqliyyat vasitəsi. Avtobus",
+ "slug": "e30-neqliyyat-vasitesi-avtobus-3-4-yas",
+ "cover": {
+  "line1": "Nəqliyyat vasitəsi:",
+  "line2": "avtobus",
+  "size": 40,
+  "sub": "Qurbağa Vaqvaq avtobusla bağçaya gəlir!",
+  "icons": [
+   "bus",
+   "frog",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bus_stop",
+   "driver",
+   "ticket",
+   "seat"
+  ],
+  "deco": "wheel"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "bus",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbağa Vaqvaq gəldi"
+   ],
+   [
+    "Avtobusun hissələri",
+    "Avtobusda qaydalar",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Avtobusu yığ",
+    "Sərnişinləri say",
+    "Oyun: \"Avtobus\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq avtobusun hissələrini (təkər, qapı, pəncərə, oturacaq, sükan) adlandırır; avtobusu sürücünün idarə etdiyini, sərnişinlərin dayanacaqda mindiyini bilir; avtobusda davranış qaydalarını deyir (oturub tuturuq, qışqırmırıq, böyüklərə yer veririk); 1–3 sərnişini sayır.",
+  "materials": "oyuncaq qurbağa, oyuncaq avtobus (və ya böyük şəkli), avtobusun hissələri (kağızdan), stullar (\"avtobus\" üçün), sükan (karton), kağız biletlər, \"Dayanacaq\" lövhəsi.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Stul-avtobusda stulların üstünə çıxmırıq, stulu yelləmirik. Pəncərədən əl, baş çıxarmırıq (real avtobusda). Bu həftə avtobus rəsmi və gil işi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Qurbağa Vaqvaq gəldi!",
+  "sub": "O, avtobusla gəlib.",
+  "scene": [
+   "frog",
+   "bus",
+   "ticket"
+  ],
+  "bubble": "Vaq-vaq! Avtobus çox böyükdür!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Vaqvaq: \"Vaq-vaq, salam!\""
+   ],
+   [
+    "Danışır",
+    "\"Avtobusla gəldim!\""
+   ],
+   [
+    "Sual",
+    "\"Avtobusda nələr var?\""
+   ]
+  ],
+  "teacher": "qurbağanı oyuncaq avtobusdan \"düşürür\".",
+  "child": "\"vaq-vaq\" deyir, avtobusa baxır.",
+  "notes": "Müəllim: \"Vaqvaq ilk dəfə avtobusa minib. O, çox sual verir. Gəlin, avtobusla yaxından tanış olaq!\""
+ },
+ "concept": {
+  "title": "Avtobusun hissələri",
+  "sub": "Avtobus necə qurulub?",
+  "visual": [
+   [
+    "wheel",
+    "Təkər"
+   ],
+   [
+    "door",
+    "Qapı"
+   ],
+   [
+    "window",
+    "Pəncərə"
+   ],
+   [
+    "seat",
+    "Oturacaq"
+   ]
+  ],
+  "facts": [
+   "Avtobusu sürücü idarə edir",
+   "Avtobus çox adam daşıyır"
+  ],
+  "teacher": "avtobus şəklində hissələri göstərir, adlandırır.",
+  "child": "hissəni göstərib adını deyir.",
+  "notes": "Əsas sözlər: AVTOBUS, SÜRÜCÜ, SƏRNİŞİN, DAYANACAQ. Müqayisə: avtobus böyükdür, maşın kiçikdir; avtobusda çox oturacaq var."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "frog"
+   ],
+   [
+    "Avtobusu kim sürür?",
+    "driver"
+   ],
+   [
+    "Avtobusa harada minirik?",
+    "bus_stop"
+   ],
+   [
+    "Avtobusda kim oturur?",
+    "seat"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qurbağa Vaqvaq. 2) Sürücü. 3) Dayanacaqda. 4) Sərnişinlər: uşaqlar, analar, nənələr."
+ },
+ "more": {
+  "title": "Avtobusda qaydalar",
+  "sub": "Biz nəzakətli sərnişinik.",
+  "cols": [
+   [
+    "seat",
+    "Otururuq",
+    "Tutacaqdan tuturuq."
+   ],
+   [
+    "shushing_face",
+    "Sakit oluruq",
+    "Qışqırmırıq."
+   ],
+   [
+    "old_woman",
+    "Yer veririk",
+    "Nənələrə, babalara."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər qaydanı izah edir.",
+  "child": "qaydanı deyir, hərəkətlə göstərir.",
+  "notes": "Uşaq cümlə qurur: \"Avtobusda nənəyə yer verirəm.\" Real avtobusda böyüklə gedirik, onun əlindən tuturuq."
+ },
+ "life": {
+  "title": "Avtobusda kim var?",
+  "sub": "İnsanlar hara gedir?",
+  "items": [
+   [
+    "driver",
+    "Sürücü"
+   ],
+   [
+    "woman",
+    "Ana işə gedir"
+   ],
+   [
+    "child",
+    "Uşaq bağçaya"
+   ],
+   [
+    "old_man",
+    "Baba bazara"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ana işə gedir.\"",
+  "child": "sərnişini adlandırır, hara getdiyini deyir.",
+  "notes": "Uşaq avtobusla hara getdiyini danışır: \"Mən nənəmlə avtobusla parka getdim.\""
+ },
+ "task1": {
+  "title": "Avtobusu yığ",
+  "sub": "Hissələri yerinə qoy!",
+  "corner": "frog",
+  "cards": [
+   [
+    "wheel",
+    "Təkərlər",
+    "Aşağıya."
+   ],
+   [
+    "window",
+    "Pəncərələr",
+    "Yuxarıya."
+   ],
+   [
+    "door",
+    "Qapı",
+    "Yana."
+   ]
+  ],
+  "teacher": "kağız avtobus gövdəsi və hissələri verir.",
+  "child": "hissəni düz yerə qoyur, adlandırır.",
+  "notes": "2 uşaq birlikdə işləyir. Sonda sayırıq: \"Avtobusun neçə təkəri var?\" Avtobusa ad veririk."
+ },
+ "task2": {
+  "title": "Sərnişinləri say",
+  "sub": "Dayanacaqda neçə nəfər mindi?",
+  "cards": [
+   [
+    "bus_stop",
+    "1-ci dayanacaq",
+    "1 sərnişin."
+   ],
+   [
+    "bus_stop",
+    "2-ci dayanacaq",
+    "2 sərnişin."
+   ],
+   [
+    "bus_stop",
+    "3-cü dayanacaq",
+    "3 sərnişin."
+   ]
+  ],
+  "teacher": "oyuncaq avtobusu \"dayanacaqlarda\" saxlayır, fiqurlar mindirir.",
+  "child": "minən sərnişinləri sayır, sayı deyir.",
+  "notes": "Say 1–3 arası. Hər dayanacaqda sərnişinləri yenidən sayırıq. Müəllim soruşur: \"Burada neçə nəfər mindi?\""
+ },
+ "game": {
+  "title": "Oyun: \"Avtobus\"",
+  "sub": "Bilet al, otur, get! · 3–4 dəqiqə",
+  "scene": [
+   "frog",
+   "bus",
+   "bus_stop",
+   "ticket"
+  ],
+  "caption": "Stullar — avtobus, bir uşaq — sürücü",
+  "steps": [
+   [
+    "Bilet alırıq",
+    "\"Bir bilet, zəhmət olmasa!\""
+   ],
+   [
+    "Oturub gedirik",
+    "Mahnı oxuyuruq, sakit oturuq."
+   ],
+   [
+    "\"Dayanacaq!\"",
+    "Sərnişinlər düşür, yeniləri minir."
+   ]
+  ],
+  "rule": "stuldan qalxmırıq, avtobus dayananda düşürük.",
+  "teacher": "dayanacağı elan edir, sürücünü dəyişir.",
+  "child": "sürücü, sərnişin rolunu oynayır, nəzakət sözləri deyir.",
+  "notes": "Sürücü sükanı tutur, \"bip-bip\" deyir. Oyunu 2–3 dəfə, rolları dəyişərək oynayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Təkər, qapı, pəncərə, oturacaq",
+    "wheel",
+    "door"
+   ],
+   [
+    "Sürücü avtobusu idarə edir",
+    "driver"
+   ],
+   [
+    "Dayanacaqda minirik",
+    "bus_stop"
+   ],
+   [
+    "Avtobusda sakit otururuq",
+    "seat"
+   ]
+  ],
+  "question": "Sən avtobusla hara getmək istərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Avtobusu kim sürür? Avtobusa harada minirik? Avtobusda necə davranırıq?\" Gəzintidə dayanacağa baxmağı tapşırın."
+ },
+ "final": {
+  "line1": "Avtobusla",
+  "line2": "gedirik!",
+  "chant": "\"Təkərlər fırlanır, qapı açılır — avtobusa minirik, sakit gedirik!\"",
+  "hero": "frog",
+  "row": [
+   "bus",
+   "ticket",
+   "clapping_hands"
+  ],
+  "notes": "Vaqvaq sevinir: \"Vaq-vaq! İndi avtobusda necə davranacağımı bilirəm!\""
+ }
+}

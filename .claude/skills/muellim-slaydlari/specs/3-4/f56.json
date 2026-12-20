@@ -1,0 +1,304 @@
+{
+ "n": 56,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İşarə ilə düzülmə",
+ "slug": "f56-isare-ile-duzulme-3-4-yas",
+ "cover": {
+  "line1": "İşarə ilə",
+  "line2": "düzülmə",
+  "size": 46,
+  "sub": "Bayquş Müdrik qaydaları öyrədir!",
+  "icons": [
+   "owl",
+   "bell",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "drum",
+   "clapping_hands",
+   "busts_in_silhouette",
+   "thumbs_up"
+  ],
+  "deco": "crescent_moon"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "light_bulb",
+   "bell",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bayquş Müdrik gəldi",
+    "İsinmə: \"Bayquş baxır\""
+   ],
+   [
+    "Üç işarə",
+    "Kolon, sıra, dairə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Səsə görə düzül",
+    "Kartla düzül",
+    "Oyun: \"Bayquş gecə uçur\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq səs işarəsinə görə tez və sakit düzülür: zınqırovda kolona, əl çalmada sıraya, təbildə dairəyə; düzüləndə yoldaşını itələmir, öz yerini tapır.",
+  "materials": "oyuncaq bayquş, zınqırov, təbil, üç işarə kartı (kolon, sıra, dairə şəkli), döşəmədə dairə üçün lent, qayda şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Əvvəl hər işarə ayrıca məşq edilir, sonra qarışıq verilir. Düzülmə zamanı qaçmırıq — tez yeriyirik."
+ },
+ "motivation": {
+  "title": "Bayquş qayda sevir!",
+  "sub": "Müdrik hər şeyi görür və bilir.",
+  "scene": [
+   "owl",
+   "bell",
+   "crescent_moon"
+  ],
+  "bubble": "Uhu-uhu! Qaydanı bilən uşaq çaşmır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Müdrik: \"Uhu, salam!\""
+   ],
+   [
+    "Qaydalar",
+    "Növbə gözləyirik, itələmirik."
+   ],
+   [
+    "İsinirik",
+    "Bayquş kimi başı fırladır, qanad çalırıq."
+   ]
+  ],
+  "teacher": "bayquşu göstərir, isinmə aparır: baş hərəkətləri, qol yelləmə, yeriş.",
+  "child": "\"uhu\" deyir, başını sağa-sola çevirir.",
+  "notes": "\"Bayquş gecə oyaq olur, hər şeyi görür.\" İsinmə 1,5 dəq: baş, çiyin, qol hərəkətləri, yeriş."
+ },
+ "concept": {
+  "title": "Üç işarə",
+  "sub": "Səsə qulaq as — düzül.",
+  "visual": [
+   [
+    "ear",
+    "Qulaq as!"
+   ],
+   [
+    "bell",
+    "Zınqırov — kolon"
+   ],
+   [
+    "clapping_hands",
+    "Əl çal — sıra"
+   ],
+   [
+    "drum",
+    "Təbil — dairə"
+   ]
+  ],
+  "facts": [
+   "İşarəni eşit — yerini tap",
+   "Tez yeriyirik, qaçmırıq"
+  ],
+  "teacher": "hər işarəni səsləndirib uşaqlarla düzülür.",
+  "child": "səsi dinləyir, müəllimin ardınca düzülür.",
+  "notes": "Başlanğıc: zalda sərbəst gəzirik. Hərəkət: işarəni eşidən kimi dayanırıq, sonra yerimizə gedirik. Nəfəs: sakit — tələsəndə çaşırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bayquş nə vaxt oyaq olur?",
+    "owl"
+   ],
+   [
+    "Zınqırovda necə düzülürük?",
+    "bell"
+   ],
+   [
+    "Təbil səsində nə qururuq?",
+    "drum"
+   ],
+   [
+    "Düzüləndə itələmək olar?",
+    "prohibited"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Gecə. 2) Kolona — arxa-arxaya. 3) Dairə. 4) Yox, olmaz."
+ },
+ "more": {
+  "title": "Kolon, sıra, dairə",
+  "sub": "Üç cür düzülürük.",
+  "cols": [
+   [
+    "footprints",
+    "Kolon",
+    "Bir-birinin arxasınca."
+   ],
+   [
+    "busts_in_silhouette",
+    "Sıra",
+    "Yan-yana, xətt üstündə."
+   ],
+   [
+    "hollow_red_circle",
+    "Dairə",
+    "Əl-ələ, dairə boyunca."
+   ]
+  ],
+  "teacher": "üç kartı göstərir, hər birini uşaqlarla qurur.",
+  "child": "kartı adlandırır, düzülür.",
+  "notes": "Dairədə əl-ələ tutub geri çəkilirik — dairə böyüyür. Bu, uşağa öz yerini tapmağa kömək edir."
+ },
+ "life": {
+  "title": "Davranış qaydaları",
+  "sub": "Qaydalar hər yerdə lazımdır.",
+  "items": [
+   [
+    "busts_in_silhouette",
+    "Növbə"
+   ],
+   [
+    "shushing_face",
+    "Sakit danış"
+   ],
+   [
+    "handshake",
+    "Kömək et"
+   ],
+   [
+    "prohibited",
+    "İtələmə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Mağazada, avtobusda da növbə var.\"",
+  "child": "qaydanı bir-iki sözlə deyir.",
+  "notes": "Həftənin mövzusu: davranış qaydaları. Qayda hamını qoruyur: kimsə yıxılmır, inciməz."
+ },
+ "task1": {
+  "title": "Səsə görə düzül!",
+  "sub": "İşarə qarışıq gəlir — diqqətli ol.",
+  "corner": "owl",
+  "cards": [
+   [
+    "bell",
+    "Zınqırov",
+    "Kolona düzül."
+   ],
+   [
+    "clapping_hands",
+    "Əl çalma",
+    "Sıraya düzül."
+   ],
+   [
+    "drum",
+    "Təbil",
+    "Dairə qur."
+   ]
+  ],
+  "teacher": "uşaqlar gəzəndə işarələri qarışıq qaydada verir.",
+  "child": "işarəyə görə tez düzülür.",
+  "notes": "5–6 işarə. Hər düzülmədən sonra bayquş yoxlayır: \"Uhu! Düzdür!\" Çaşan uşağa yoldaşı kömək edir."
+ },
+ "task2": {
+  "title": "Kartla düzül",
+  "sub": "İndi səs yox — bayquş kart göstərir.",
+  "cards": [
+   [
+    "owl",
+    "Karta bax",
+    "Bayquş kartı qaldırır."
+   ],
+   [
+    "eyes",
+    "Tanı",
+    "Kolon? Sıra? Dairə?"
+   ],
+   [
+    "thumbs_up",
+    "Düzül",
+    "Səssizcə, tez."
+   ]
+  ],
+  "teacher": "kartları səssizcə qaldırır, uşaqlar yalnız gözlə \"oxuyur\".",
+  "child": "kartı tanıyır, səssiz düzülür.",
+  "notes": "Möhkəmləndirmə: səs işarəsindən görmə işarəsinə keçid. Uşaqlar danışmadan düzülməyə çalışır — \"bayquş gecəsi\"."
+ },
+ "game": {
+  "title": "Oyun: \"Bayquş gecə uçur\"",
+  "sub": "Gündüz oynayırıq, gecə düzülürük · 4 dəqiqə",
+  "scene": [
+   "owl",
+   "crescent_moon",
+   "sun",
+   "bell"
+  ],
+  "caption": "Müəllim — bayquş, uşaqlar — quşlar",
+  "steps": [
+   [
+    "\"Gündüz!\"",
+    "Quşlar zalda uçur."
+   ],
+   [
+    "\"Gecə!\"",
+    "Bayquş oyanır — işarə verir."
+   ],
+   [
+    "Düzülürük",
+    "İşarəyə görə tez yerimizi tuturuq."
+   ]
+  ],
+  "rule": "düzülməyən quş bayquşa \"uhu\" deyir.",
+  "teacher": "bayquş olur, \"gecə\" deyib işarələrdən birini verir.",
+  "child": "\"uçur\", işarədə tez düzülür.",
+  "notes": "3–4 dövr. Gec düzülən quş oyundan çıxmır, sadəcə \"uhu\" deyir — hamı gülür, hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İşarə ilə düzüldük",
+    "bell",
+    "drum"
+   ],
+   [
+    "Kolon, sıra, dairə qurduq",
+    "footprints",
+    "hollow_red_circle"
+   ],
+   [
+    "Səssiz kartla da bacardıq",
+    "eyes"
+   ],
+   [
+    "Qaydaları xatırladıq",
+    "owl",
+    "handshake"
+   ]
+  ],
+  "question": "Hansı qaydanı ən çox sevirsən?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Bayquş yuxuya gedir\" — dairədə oturub gözləri yumuruq, 3 yavaş nəfəs. Refleksiya: \"Təbil səsində nə qurduq? (dairə)\""
+ },
+ "final": {
+  "line1": "Sən qayda",
+  "line2": "bilirsən!",
+  "chant": "\"Zınq — kolon, çap — sıra, gup — dairə, uhu-uhu!\"",
+  "hero": "owl",
+  "row": [
+   "bell",
+   "drum",
+   "clapping_hands"
+  ],
+  "notes": "Müdrik deyir: \"Qaydaları bilirsiniz — siz də müdriksiniz!\""
+ }
+}

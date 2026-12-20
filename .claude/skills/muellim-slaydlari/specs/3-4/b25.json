@@ -1,0 +1,295 @@
+{
+ "n": 25,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Anamı incitmirəm\" şeiri (Hüseyn A.)",
+ "slug": "b25-anami-incitmirem-3-4-yas",
+ "cover": {
+  "line1": "\"Anamı",
+  "line2": "incitmirəm\"",
+  "size": 42,
+  "sub": "Hüseyn A. · Kenquru Cibli balasını qucaqlayır!",
+  "icons": [
+   "kangaroo",
+   "woman",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "bouquet",
+   "red_heart",
+   "tulip"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "kangaroo",
+   "open_book",
+   "bouquet",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kenqurunun cibi"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Ananı necə sevindirək?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Şən, yoxsa kədərli?",
+    "Anaya gül dəstəsi",
+    "Oyun: \"Gül dəstəsi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun anaya sevgi haqqında olduğunu deyir; ananı sevindirən və kədərləndirən hərəkətləri fərqləndirir; anaya xoş söz deyir; 3-ə qədər gül sayır.",
+  "materials": "Hüseyn A.-nın \"Anamı incitmirəm\" şeiri olan kitab, oyuncaq kenquru (və ya şəkil), kağız güllər (qırmızı, sarı, ağ), vaza, \"şən\" və \"kədərli\" üz kartları.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: incitmək, sevindirmək, qayğı. Həftənin teması: \"Anamı çox sevirəm\" (8 Mart). Ailə vəziyyəti fərqli olan uşaqlara həssas yanaşın: \"bizi sevən böyük\" ifadəsini də işlədin."
+ },
+ "motivation": {
+  "title": "Kenquru Cibli gəldi!",
+  "sub": "Cibində kim var?",
+  "scene": [
+   "kangaroo",
+   "red_heart",
+   "sparkles"
+  ],
+  "bubble": "Balam cibimdədir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Cibli!\""
+   ],
+   [
+    "Cibə baxırıq",
+    "\"Orada balası var!\""
+   ],
+   [
+    "Kenquru deyir",
+    "\"Mən balamı çox sevirəm.\""
+   ]
+  ],
+  "teacher": "kenqurunu göstərir, cibindəki balanı çıxarır.",
+  "child": "salam verir, balanı göstərir.",
+  "notes": "Müəllim: \"Ana kenquru balasını cibində gəzdirir, qoruyur. Bizim analarımız da bizi qoruyur. Gəlin, \"Anamı incitmirəm\" şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Anamı incitmirəm\"",
+  "sub": "Hüseyn A. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "woman",
+    "Ana"
+   ],
+   [
+    "child",
+    "Bala"
+   ],
+   [
+    "red_heart",
+    "Sevgi"
+   ]
+  ],
+  "facts": [
+   "Şeir anaya sevgi haqqındadır",
+   "Ananı incitmirik, sevindiririk"
+  ],
+  "teacher": "şeiri kitabdan ifadəli, mehriban səslə oxuyur.",
+  "child": "dinləyir, ürəyini göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə uşağın ananı necə incitmədiyini (kitaba görə) uşaqlarla birlikdə adlandırın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir kim haqqındadır?",
+    "woman"
+   ],
+   [
+    "\"İncitmək\" nədir?",
+    "crying_face"
+   ],
+   [
+    "Ananı necə sevindiririk?",
+    "smiling_face"
+   ],
+   [
+    "Anana nə hədiyyə edərsən?",
+    "bouquet"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ana və bala haqqında. 2) Kədərləndirmək, ağlatmaq. 3) Sözünə baxırıq, kömək edirik, qucaqlayırıq. 4) Gül, rəsm, öpüş."
+ },
+ "more": {
+  "title": "Şən ana, kədərli ana",
+  "sub": "Nə üçün?",
+  "cols": [
+   [
+    "smiling_face",
+    "Ana şəndir",
+    "Sözünə baxanda."
+   ],
+   [
+    "crying_face",
+    "Ana kədərlidir",
+    "Dəcəllik edəndə."
+   ]
+  ],
+  "teacher": "iki üz kartını göstərir, vəziyyəti danışır.",
+  "child": "kartı qaldırır: \"Ana şəndir!\"",
+  "notes": "Hər vəziyyəti qısa danışın: \"Uşaq oyuncaqlarını yığdı\" — şən; \"Uşaq qışqırdı\" — kədərli. Uşaqlar üz ifadəsi ilə də göstərsin."
+ },
+ "life": {
+  "title": "Anamı çox sevirəm",
+  "sub": "Ana üçün nə edirik?",
+  "items": [
+   [
+    "broom",
+    "Kömək edirik"
+   ],
+   [
+    "people_hugging",
+    "Qucaqlayırıq"
+   ],
+   [
+    "framed_picture",
+    "Rəsm çəkirik"
+   ],
+   [
+    "bouquet",
+    "Gül veririk"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ana üçün nə edək?\"",
+  "child": "şəkli adlandırır, hərəkətlə göstərir.",
+  "notes": "Həftənin ikinci teması: \"Polis bizim dostumuzdur\". Qısa bağlantı: \"Ana bizi evdə qoruyur, polis — küçədə.\""
+ },
+ "task1": {
+  "title": "Şən, yoxsa kədərli?",
+  "sub": "Şəkilləri ayır.",
+  "corner": "kangaroo",
+  "cards": [
+   [
+    "smiling_face",
+    "Şən ana",
+    "Kömək edirəm."
+   ],
+   [
+    "crying_face",
+    "Kədərli ana",
+    "Qışqırıram."
+   ],
+   [
+    "red_heart",
+    "Mən seçirəm",
+    "Ananı sevindirirəm!"
+   ]
+  ],
+  "teacher": "vəziyyət şəkillərini paylayır, iki kart qoyur.",
+  "child": "şəkli uyğun karta qoyur, cümlə ilə izah edir.",
+  "notes": "Vəziyyətlər: oyuncaq yığmaq, qucaqlamaq — şən; qışqırmaq, oyuncaq atmaq — kədərli. Uşaqları danlamırıq, birlikdə düzgün seçimi deyirik."
+ },
+ "task2": {
+  "title": "Anaya gül dəstəsi",
+  "sub": "Bir, iki, üç gül.",
+  "cards": [
+   [
+    "tulip",
+    "Qırmızı gül",
+    "Birinci."
+   ],
+   [
+    "hibiscus",
+    "Çəhrayı gül",
+    "İkinci."
+   ],
+   [
+    "white_flower",
+    "Ağ gül",
+    "Üçüncü."
+   ]
+  ],
+  "teacher": "vazanı qoyur, gülləri paylayır.",
+  "child": "gülü vazaya qoyur, sayır, rəngini deyir.",
+  "notes": "Hər masada 3 gül olsun: \"bir, iki, üç\". Dəstə hazır olanda uşaq deyir: \"Ana, bu sənə!\""
+ },
+ "game": {
+  "title": "Oyun: \"Gül dəstəsi\"",
+  "sub": "Musiqili oyun · 3–4 dəqiqə",
+  "scene": [
+   "bouquet",
+   "tulip",
+   "white_flower",
+   "red_heart"
+  ],
+  "caption": "Uşaqlar — güllər",
+  "steps": [
+   [
+    "\"Güllər açır\"",
+    "Hər uşaqda rəngli gül kartı."
+   ],
+   [
+    "\"Qırmızı güllər, gəlin!\"",
+    "Həmin rəng ortaya gəlir."
+   ],
+   [
+    "\"Böyük dəstə!\"",
+    "Hamı dairədə birləşir."
+   ]
+  ],
+  "rule": "yavaş gəlirik, itələşmirik.",
+  "teacher": "rəngləri çağırır, musiqi qoşur.",
+  "child": "rəngini eşidəndə ortaya gəlir.",
+  "notes": "Sonda böyük dairə — \"anaya böyük gül dəstəsi\". 3 dəfə təkrar edin, kartları dəyişin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Anamı incitmirəm\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Ananı sevindiririk",
+    "smiling_face"
+   ],
+   [
+    "Anaya gül dəstəsi düzəltdik",
+    "bouquet"
+   ],
+   [
+    "Anamızı çox sevirik",
+    "red_heart",
+    "woman"
+   ]
+  ],
+  "question": "Ananı necə sevindirirsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, xoş söz deyir.",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Ana nə vaxt şən olur?\" Valideynlərə: şeiri evdə birlikdə oxusunlar, uşağın kiçik köməyini tərifləsinlər."
+ },
+ "final": {
+  "line1": "Anamı",
+  "line2": "sevindirirəm!",
+  "chant": "\"Anam, anam, can anam — səni heç incitmərəm!\"",
+  "hero": "kangaroo",
+  "row": [
+   "bouquet",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Kenquru Cibli deyir: \"Afərin! Sizin analarınız sizinlə fəxr edir!\""
+ }
+}

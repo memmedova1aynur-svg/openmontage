@@ -1,0 +1,301 @@
+{
+ "n": 28,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Qoxusundan tanı",
+ "slug": "e28-qoxusundan-tani-3-4-yas",
+ "cover": {
+  "line1": "Qoxusundan",
+  "line2": "tanı!",
+  "size": 44,
+  "sub": "Ayı Balbal balın qoxusunu uzaqdan bilir!",
+  "icons": [
+   "honey_pot",
+   "bear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "lemon",
+   "rose",
+   "bread",
+   "soap"
+  ],
+  "deco": "nose"
+ },
+ "plan": {
+  "icons": [
+   "bear",
+   "light_bulb",
+   "nose",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayı Balbal gəldi"
+   ],
+   [
+    "Burnum nə bilir?",
+    "Xoş və kəskin",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qutudan iylə — tap!",
+    "Balbala balı tapdır",
+    "Oyun: \"Ayılar və arılar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq burnu ilə qoxunu hiss etdiyini bilir; tanış qoxuları (limon, naringi, gül, çörək, sabun, nanə) tanıyır və adlandırır; xoş və kəskin qoxunu fərqləndirir; tanımadığı şüşəni, dərmanı, təmizləyici vasitəni iyləməmək qaydasını bilir.",
+  "materials": "oyuncaq ayı, qoxu qutuları (bağlı qutular, üstü deşikli: limon qabığı, naringi qabığı, nanə, çörək, sabun, qızılgül ləçəyi), real əşyalar (müqayisə üçün), səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Qoxu qutularını yalnız müəllim hazırlayır, içindəkiləri ağıza almırıq. Allergiyanı yoxlayın. Dərman, ətir, təmizləyici şüşəni heç vaxt iyləmirik! Bu həftə \"Ayılara kömək edək\" didaktik oyunu ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Ayı Balbal gəldi!",
+  "sub": "O, nəyisə iyləyir.",
+  "scene": [
+   "bear",
+   "honey_pot",
+   "nose"
+  ],
+  "bubble": "Hımm! Bal qoxusu gəlir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Balbal: \"Salam, balalar!\""
+   ],
+   [
+    "İyləyir",
+    "\"Burnum balı tapdı!\""
+   ],
+   [
+    "Sual",
+    "\"Siz də qoxudan tanıyırsınız?\""
+   ]
+  ],
+  "teacher": "ayını göstərir, \"burnunu\" bal qabına uzadır.",
+  "child": "salam verir, ayının hərəkətini təqlid edib iyləyir.",
+  "notes": "Müəllim: \"Ayılar balın qoxusunu uzaqdan bilir. Bizim də burnumuz var! Gəlin, qoxuları tanımağı öyrənək.\""
+ },
+ "concept": {
+  "title": "Burnum nə bilir?",
+  "sub": "Burnumuzla qoxunu hiss edirik.",
+  "visual": [
+   [
+    "lemon",
+    "Limon — turş qoxu"
+   ],
+   [
+    "rose",
+    "Gül — xoş qoxu"
+   ],
+   [
+    "bread",
+    "Çörək — isti qoxu"
+   ],
+   [
+    "soap",
+    "Sabun — təmiz qoxu"
+   ]
+  ],
+  "facts": [
+   "Burnumuzla nəfəs alırıq və iyləyirik",
+   "Bəzi qoxular xoş, bəziləri kəskindir"
+  ],
+  "teacher": "əşyanı göstərir, iyləyib qoxusunu sözlə təsvir edir.",
+  "child": "iyləyir, əşyanı adlandırır, \"xoş\" deyir.",
+  "notes": "Əsas sözlər: QOXU, İYLƏMƏK, XOŞ, KƏSKİN. Necə iyləyirik: əşyanı burna çox yaxın tutmuruq, yavaşca nəfəs alırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "bear"
+   ],
+   [
+    "Nə ilə iyləyirik?",
+    "nose"
+   ],
+   [
+    "Gülün qoxusu necədir?",
+    "rose"
+   ],
+   [
+    "Dərmanı iyləmək olar?",
+    "pill"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ayı Balbal. 2) Burunla. 3) Xoşdur, gözəldir. 4) Yox! Yalnız həkim, böyüklər bilir."
+ },
+ "more": {
+  "title": "Xoş və kəskin",
+  "sub": "Qoxular fərqlidir.",
+  "cols": [
+   [
+    "rose",
+    "Xoş",
+    "Gül, naringi."
+   ],
+   [
+    "onion",
+    "Kəskin",
+    "Soğan, sarımsaq."
+   ],
+   [
+    "warning",
+    "Təhlükəli",
+    "Dərman, ətir — iyləmirik!"
+   ]
+  ],
+  "teacher": "gül və soğanı növbə ilə iylədir, fərqi soruşur.",
+  "child": "üz ifadəsi ilə göstərir, \"xoş\" və ya \"kəskin\" deyir.",
+  "notes": "Kəskin qoxunu qısa iylədirik. Təhlükəsizlik qaydası birlikdə təkrar olunur: \"Tanımadığım şüşəni iyləmirəm!\""
+ },
+ "life": {
+  "title": "Qoxu harada var?",
+  "sub": "Ətrafımızda qoxular.",
+  "items": [
+   [
+    "bread",
+    "Mətbəxdə — çörək"
+   ],
+   [
+    "sunflower",
+    "Bağda — çiçək"
+   ],
+   [
+    "soap",
+    "Hamamda — sabun"
+   ],
+   [
+    "herb",
+    "Nanə — təzə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Mətbəxdən nə qoxu gəlir?\"",
+  "child": "yeri və qoxunu deyir.",
+  "notes": "Uşaq evdə sevdiyi qoxunu deyir: \"Anamın bişirdiyi çörəyin qoxusunu sevirəm.\""
+ },
+ "task1": {
+  "title": "Qutudan iylə — tap!",
+  "sub": "Gözlə görmürük, burunla tapırıq.",
+  "corner": "bear",
+  "cards": [
+   [
+    "package",
+    "Qutunu iylə",
+    "Yavaşca."
+   ],
+   [
+    "thinking_face",
+    "Fikirləş",
+    "Bu nədir?"
+   ],
+   [
+    "tangerine",
+    "Tap!",
+    "\"Naringidir!\""
+   ]
+  ],
+  "teacher": "qoxu qutularını təqdim edir, real əşyaları yanına düzür.",
+  "child": "qutunu iyləyir, real əşyalar arasından uyğununu tapır.",
+  "notes": "3–4 qutu kifayətdir. Uşaq deyir: \"Bu limondur, çünki turş qoxur.\" Sonra qutunu açıb yoxlayırıq."
+ },
+ "task2": {
+  "title": "Balbala balı tapdır",
+  "sub": "Qoxu izi ilə.",
+  "cards": [
+   [
+    "paw_prints",
+    "İzlə",
+    "Ayı izi ilə get."
+   ],
+   [
+    "nose",
+    "İylə",
+    "\"Hımm, bal!\""
+   ],
+   [
+    "honey_pot",
+    "Tapdıq!",
+    "Balbal sevinir."
+   ]
+  ],
+  "teacher": "otaqda kağız ayı izləri düzür, sonunda bal qabı şəkli gizlədir.",
+  "child": "izlə gedir, \"iyləyir\", bal qabını tapıb ayıya verir.",
+  "notes": "İzlərlə yavaş yeriyirik, qaçmırıq. 3–4 uşaq növbə ilə gedir, qalanları istiqamət deyir: \"Sağa! Düz!\""
+ },
+ "game": {
+  "title": "Oyun: \"Ayılar və arılar\"",
+  "sub": "Ayılar bala gedir · 3–4 dəqiqə",
+  "scene": [
+   "bear",
+   "honey_pot",
+   "honeybee",
+   "evergreen_tree"
+  ],
+  "caption": "Uşaqlar — ayılar, müəllim — arı",
+  "steps": [
+   [
+    "Ayılar gəzir",
+    "Ağır-ağır yeriyirik, iyləyirik."
+   ],
+   [
+    "\"Bal tapdıq!\"",
+    "\"Hımm!\" deyib çömbəlirik."
+   ],
+   [
+    "\"Arılar gəlir! Vız-vız!\"",
+    "Yuvaya — yerimizə qayıdırıq."
+   ]
+  ],
+  "rule": "yuvaya sakit qayıdırıq, bir-birimizə dəymirik.",
+  "teacher": "arı olub \"vız-vız\" deyir, işarə verir.",
+  "child": "ayı kimi yeriyir, işarədə yerinə qayıdır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Sonda ayılar \"yuxuya gedir\" — sakitləşirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Burunla iyləyirik",
+    "nose"
+   ],
+   [
+    "Limon, gül, çörək, sabun",
+    "lemon",
+    "rose"
+   ],
+   [
+    "Xoş və kəskin qoxu",
+    "rose",
+    "onion"
+   ],
+   [
+    "Dərmanı iyləmirik!",
+    "pill"
+   ]
+  ],
+  "question": "Sən hansı qoxunu sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "sevdiyi qoxunu deyir.",
+  "notes": "Refleksiya: \"Nə ilə iyləyirik? Soğan necə qoxur? Tanımadığın şüşəni iyləmək olar?\" Evdə mətbəxdə 2 qoxunu tanımağı tapşırın."
+ },
+ "final": {
+  "line1": "Burnum",
+  "line2": "hər şeyi bilir!",
+  "chant": "\"Hımm-hımm — limon, gül, çörək! Qoxusundan tanıyıram!\"",
+  "hero": "bear",
+  "row": [
+   "honey_pot",
+   "nose",
+   "clapping_hands"
+  ],
+  "notes": "Balbal sevinir: \"Siz də mənim kimi qoxunu tanıyırsınız! Sağ olun!\""
+ }
+}

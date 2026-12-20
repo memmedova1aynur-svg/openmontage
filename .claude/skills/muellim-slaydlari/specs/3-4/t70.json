@@ -1,0 +1,303 @@
+{
+ "n": 70,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Kəpənək\" (gil işi)",
+ "slug": "t70-kepenek-gil-3-4-yas",
+ "cover": {
+  "line1": "Plastilin",
+  "line2": "kəpənək",
+  "size": 46,
+  "sub": "Tırtıl Yaşılca kəpənək olmaq arzusundadır!",
+  "icons": [
+   "bug",
+   "butterfly",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "plasticine",
+   "butterfly",
+   "blossom",
+   "sparkles"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "bug",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tırtılın arzusu"
+   ],
+   [
+    "Kəpənək necədir?",
+    "Kəpənəyi necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yastı qanad",
+    "Kəpənək düzəlt",
+    "Oyun: \"Tırtıldan kəpənəyə\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kəpənəyin hissələrini (gövdə, qanadlar, bığcıqlar) tanıyır; \"kolbasa\" gövdə düzəldir; topları yastılayıb 4 qanad (2 böyük, 2 kiçik) yapışdırır; qanadları kiçik rəngli toplarla eyni cür bəzəyir; tırtılın kəpənəyə çevrildiyini deyir.",
+  "materials": "plastilin (müxtəlif parlaq rənglər), plastilin taxtası, stek, karton altlıq (çiçək şəkilli), salfet, önlük; oyuncaq tırtıl (və ya şəkli), kəpənək şəkli.",
+  "notes": "Həftənin mövzusu: «Çöl quşları (qaranquş, sərçə) / Ev quşları». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Qanadlar gövdənin iki tərəfinə: yuxarıda 2 böyük, aşağıda 2 kiçik. Sağ və sol qanadı eyni bəzəyirik — \"kəpənək güzgüdür\". Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları udmuruq; stek ilə yavaş işləyirik, onu yoldaşa tərəf tutmuruq; işdən sonra əllər salfetlə silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Tırtılın arzusu",
+  "sub": "Tırtıl uçmaq istəyir.",
+  "scene": [
+   "bug",
+   "leafy_green",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Tırtıl Yaşılcayam. Yarpaq yeyirəm, sürünürəm. Bir gün mən kəpənək olacağam! Mənə kəpənək dostlar düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tırtıl kimi yavaş sürünürük."
+   ],
+   [
+    "Tırtıl böyüyür",
+    "Yarpaq yeyir."
+   ],
+   [
+    "Kəpənək olur!",
+    "Plastilindən düzəldək!"
+   ]
+  ],
+  "teacher": "oyuncaq tırtılı yarpaq üstündə \"sürüdür\".",
+  "child": "tırtılla salamlaşır, onun rəngini deyir.",
+  "notes": "Müəllim: \"Tırtıl çox yeyir, sonra yatır, oyanır — və kəpənək olur!\""
+ },
+ "concept": {
+  "title": "Kəpənək necədir?",
+  "sub": "Gövdə, 4 qanad, bığcıqlar.",
+  "visual": [
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "bug",
+    "Əvvəl — tırtıl"
+   ],
+   [
+    "blossom",
+    "Çiçəyə qonur"
+   ],
+   [
+    "curly_loop",
+    "Bığcıqlar"
+   ]
+  ],
+  "facts": [
+   "Kəpənəyin qanadları rəngbərəngdir",
+   "Sağ və sol qanad eynidir"
+  ],
+  "teacher": "kəpənək şəklində gövdəni, qanadları, bığcıqları göstərir.",
+  "child": "qanadları sayır: \"bir, iki, üç, dörd\".",
+  "notes": "Əsas sözlər: KƏPƏNƏK, QANAD, GÖVDƏ, BIĞCIQ, EYNİ. Kəpənəyi tutmuruq — qanadları incədir.",
+  "corner": "bug"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "butterfly"
+   ],
+   [
+    "Kəpənək əvvəl kim idi?",
+    "bug"
+   ],
+   [
+    "Kəpənəyin neçə qanadı var?",
+    "butterfly"
+   ],
+   [
+    "Kəpənək haraya qonur?",
+    "blossom"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kəpənək. 2) Tırtıl. 3) Dörd. 4) Çiçəyə. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Kəpənəyi necə düzəldirik?",
+  "sub": "Gövdə — qanadlar — bəzək.",
+  "cols": [
+   [
+    "plasticine",
+    "1. Gövdə",
+    "Kolbasa, altlığa bas."
+   ],
+   [
+    "butterfly",
+    "2. Qanadlar",
+    "4 top, yastıla, yanlara yapışdır."
+   ],
+   [
+    "sparkles",
+    "3. Bəzək",
+    "Kiçik toplar — eyni cür."
+   ]
+  ],
+  "teacher": "addım-addım düzəldir, hər addımı deyir.",
+  "child": "baxır, əlləri ilə \"qanad çalır\".",
+  "notes": "Bığcıqlar üçün iki nazik qısa kolbasa. Bəzəkdə bir qanada qırmızı top qoysaq, o birinə də qırmızı qoyuruq."
+ },
+ "life": {
+  "title": "Kim uçur?",
+  "sub": "Quşlar və həşəratlar.",
+  "items": [
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "sparrow",
+    "Sərçə"
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kəpənək və arı — həşərat, sərçə və qaranquş — quş.\"",
+  "child": "şəklə baxır, adını deyir, \"uçur\" deyir.",
+  "notes": "Bu həftə çöl quşlarından danışırıq: sərçə və qaranquş da kəpənək kimi uçur, amma onların lələyi var."
+ },
+ "task1": {
+  "title": "Yastı qanad",
+  "sub": "Top — bas — qanad.",
+  "corner": "plasticine",
+  "cards": [
+   [
+    "plasticine",
+    "Top",
+    "2 böyük, 2 kiçik."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Bas",
+    "Ovucla yastıla."
+   ],
+   [
+    "left_right_arrow",
+    "Müqayisə",
+    "Böyük — kiçik."
+   ]
+  ],
+  "teacher": "plastilini paylayır, böyük və kiçik top düzəltməyi göstərir.",
+  "child": "4 top düzəldir, yastılayır, böyük və kiçiyi müqayisə edir.",
+  "notes": "Kiçik parçaları ağıza almırıq. Əllər yapışsa, nəm salfetlə silirik."
+ },
+ "task2": {
+  "title": "Kəpənək düzəlt",
+  "sub": "Rəngbərəng qanadlar.",
+  "corner": "butterfly",
+  "cards": [
+   [
+    "plasticine",
+    "Gövdə",
+    "Ortaya."
+   ],
+   [
+    "butterfly",
+    "Qanadlar",
+    "Sağa, sola."
+   ],
+   [
+    "bug",
+    "Uçdu!",
+    "Tırtıla göstər."
+   ]
+  ],
+  "teacher": "altlıqları paylayır, çətinlik çəkənə kömək edir.",
+  "child": "kəpənək düzəldir, qanadları eyni bəzəyir, qanadları sayır.",
+  "notes": "Kəpənəkləri çiçəkli altlıqlarda sərgiyə qoyun — \"kəpənəklər çiçəyə qondu\"."
+ },
+ "game": {
+  "title": "Oyun: \"Tırtıldan kəpənəyə\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "bug",
+   "butterfly",
+   "blossom",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — tırtıllar, sonra kəpənəklər",
+  "steps": [
+   [
+    "\"Tırtıl sürünür\"",
+    "Dizlər üstə yavaş iməkləyirik."
+   ],
+   [
+    "\"Tırtıl yatdı\"",
+    "Büzülüb gözləri yumuruq."
+   ],
+   [
+    "\"Kəpənək oldu!\"",
+    "Qalxıb qolları qanad kimi çalırıq."
+   ]
+  ],
+  "rule": "uçanda toxunmuruq, yavaş fırlanırıq.",
+  "teacher": "nağıl kimi danışır, işarə verir.",
+  "child": "tırtıl kimi iməkləyir, yatır, kəpənək kimi \"uçur\".",
+  "notes": "Yumşaq musiqi altında oynayın. 2 dəfə təkrarlayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Tırtıl kəpənək olur",
+    "bug",
+    "butterfly"
+   ],
+   [
+    "4 qanad yapışdırdıq",
+    "plasticine"
+   ],
+   [
+    "Qanadları eyni bəzədik",
+    "sparkles"
+   ],
+   [
+    "Kəpənəklər çiçəyə qondu",
+    "blossom"
+   ]
+  ],
+  "question": "Sənin kəpənəyinin qanadları hansı rəngdədir?",
+  "teacher": "kəpənəkləri sərgiyə düzür, hər uşağı adı ilə tərifləyir.",
+  "child": "öz kəpənəyini göstərir, qanadları sayır.",
+  "notes": "Sərgi: \"Kəpənəklər bağı\". Valideynlərə: gəzintidə kəpənəkləri izləsinlər, amma tutmasınlar."
+ },
+ "final": {
+  "line1": "Tırtıl yatdı —",
+  "line2": "kəpənək uçdu!",
+  "chant": "\"Bir qanad, iki qanad — kəpənək uçur şad-şad!\"",
+  "hero": "butterfly",
+  "row": [
+   "bug",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Tırtıl Yaşılca deyir: \"Sağ olun! Mən də bir gün belə gözəl kəpənək olacağam!\""
+ }
+}

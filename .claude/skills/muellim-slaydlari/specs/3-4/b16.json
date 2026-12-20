@@ -1,0 +1,300 @@
+{
+ "n": 16,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Dərman\" hekayəsi",
+ "slug": "b16-derman-hekayesi-3-4-yas",
+ "cover": {
+  "line1": "\"Dərman\"",
+  "line2": "hekayəsi",
+  "size": 44,
+  "sub": "Fil Xortum xəstələnib — kim kömək edəcək?",
+  "icons": [
+   "elephant",
+   "health_worker",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "pill",
+   "thermometer",
+   "stethoscope",
+   "red_heart"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "elephant",
+   "open_book",
+   "pill",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Fil Xortum xəstədir"
+   ],
+   [
+    "Hekayəni dinləyirik",
+    "Dərman nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Olar — olmaz",
+    "Sağlam olmaq üçün",
+    "Oyun: \"Həkim və xəstə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni dinləyir, qəhrəmanları adlandırır; dərmanı yalnız böyüklərin verdiyini, onun konfet olmadığını anlayır; həkimin işini deyir; sağlam olmaq üçün nə etdiyimizi adlandırır.",
+  "materials": "\"Dərman\" hekayəsi olan kitab, oyuncaq fil, oyuncaq həkim dəsti (termometr, stetoskop), boş dərman qutusu, sağlamlıq şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hekayənin mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitaba görə yoxlayın. Real dərman gətirmirik — yalnız boş qutu və oyuncaq. Təhlükəsizlik: dərmanı özümüz götürmürük, dadına baxmırıq. Həftənin teması: \"Mənim sağlamlığım\"."
+ },
+ "motivation": {
+  "title": "Fil Xortum xəstədir",
+  "sub": "Onun hərarəti var.",
+  "scene": [
+   "elephant",
+   "face_with_thermometer",
+   "sparkles"
+  ],
+  "bubble": "Apçı! Başım ağrıyır...",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Xortum!\""
+   ],
+   [
+    "Fil xəstədir",
+    "\"Apçı! Üşüyürəm.\""
+   ],
+   [
+    "Nə edək?",
+    "\"Həkimi çağıraq!\""
+   ]
+  ],
+  "teacher": "fili göstərir, onun adından zəif səslə danışır.",
+  "child": "fili təsəlli edir, \"həkim çağıraq\" deyir.",
+  "notes": "Müəllim: \"Xortum xəstələnib. Onu kim sağaldar? Gəlin, dərman haqqında hekayəni dinləyək.\""
+ },
+ "concept": {
+  "title": "Hekayə: \"Dərman\"",
+  "sub": "Diqqətlə dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Hekayəni dinləyirik"
+   ],
+   [
+    "health_worker",
+    "Həkim"
+   ],
+   [
+    "pill",
+    "Dərman"
+   ],
+   [
+    "smiling_face",
+    "Sağaldı"
+   ]
+  ],
+  "facts": [
+   "Dərmanı həkim yazır, böyüklər verir",
+   "Dərman konfet deyil!"
+  ],
+  "teacher": "hekayəni kitabdan ifadəli oxuyur, şəkilləri göstərir.",
+  "child": "dinləyir, həkim və dərman şəklini göstərir.",
+  "notes": "Hekayəni 2 dəfə oxuyun. Sonra soruşun: \"Hekayədə kim xəstə idi? Ona kim kömək etdi?\" Hekayənin əsas fikrini sadə cümlə ilə deyin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hekayədə kim var?",
+    "open_book"
+   ],
+   [
+    "Xəstəni kim müalicə edir?",
+    "health_worker"
+   ],
+   [
+    "Dərmanı kim verir?",
+    "woman"
+   ],
+   [
+    "Dərmanı özümüz götürə bilərik?",
+    "prohibited"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kitabdakı qəhrəmanlar. 2) Həkim. 3) Ana, ata, həkim — böyüklər. 4) Yox, olmaz!"
+ },
+ "more": {
+  "title": "Həkimin alətləri",
+  "sub": "Həkim nə ilə yoxlayır?",
+  "cols": [
+   [
+    "thermometer",
+    "Termometr",
+    "Hərarəti ölçür."
+   ],
+   [
+    "stethoscope",
+    "Stetoskop",
+    "Ürəyi dinləyir."
+   ],
+   [
+    "pill",
+    "Dərman",
+    "Həkim yazır."
+   ]
+  ],
+  "teacher": "oyuncaq alətləri göstərir, fil üzərində işlədir.",
+  "child": "alətin adını deyir, fili \"yoxlayır\".",
+  "notes": "Sözlük işi: hərarət, müalicə, sağalmaq. Alətlərlə ehtiyatlı oynayırıq: qulağa, ağıza soxmuruq."
+ },
+ "life": {
+  "title": "Sağlam olmaq üçün",
+  "sub": "Nə edirik?",
+  "items": [
+   [
+    "soap",
+    "Əl yuyuruq"
+   ],
+   [
+    "red_apple",
+    "Meyvə yeyirik"
+   ],
+   [
+    "person_running",
+    "Hərəkət edirik"
+   ],
+   [
+    "bed",
+    "Vaxtında yatırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sağlam olmaq üçün nə edirik?\"",
+  "child": "şəkli adlandırır, hərəkətlə göstərir.",
+  "notes": "Həftənin teması: \"Mənim sağlamlığım\", \"Yolu necə keçim?\". Ən yaxşı dərman — sağlam həyatdır."
+ },
+ "task1": {
+  "title": "Olar — olmaz",
+  "sub": "Dərman qaydaları.",
+  "corner": "elephant",
+  "cards": [
+   [
+    "pill",
+    "Özün götürmək",
+    "Olmaz!"
+   ],
+   [
+    "woman",
+    "Böyük verir",
+    "Olar."
+   ],
+   [
+    "cookie",
+    "Dərman — peçenye deyil",
+    "Dadına baxmırıq!"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Belə etmək olar?\"",
+  "child": "\"olar\" və ya \"olmaz\" deyir, jest göstərir.",
+  "notes": "Rəngli həblər konfetə oxşayır — ona görə dadına baxmırıq. Tapsaq, böyüyə veririk. Bu qaydanı 2–3 dəfə birlikdə təkrar edin."
+ },
+ "task2": {
+  "title": "Fili sağaldaq",
+  "sub": "Həkim oluruq.",
+  "cards": [
+   [
+    "thermometer",
+    "Ölç",
+    "Hərarət var?"
+   ],
+   [
+    "stethoscope",
+    "Dinlə",
+    "Ürək döyünür."
+   ],
+   [
+    "red_heart",
+    "Qayğı göstər",
+    "Örtüyü ört, sığalla."
+   ]
+  ],
+  "teacher": "oyuncaq alətləri növbə ilə verir.",
+  "child": "fili \"yoxlayır\", qayğı göstərir, \"sağal!\" deyir.",
+  "notes": "Hər uşaq bir hərəkət edir. Sonda fil \"sağalır\": \"Sağ olun, həkimlər!\" Dərman rolu yalnız boş qutudur."
+ },
+ "game": {
+  "title": "Oyun: \"Həkim və xəstə\"",
+  "sub": "Rollu oyun · 3–4 dəqiqə",
+  "scene": [
+   "health_worker",
+   "elephant",
+   "stethoscope",
+   "hospital"
+  ],
+  "caption": "Cütlər: həkim və xəstə",
+  "steps": [
+   [
+    "\"Xəstə gəldi\"",
+    "\"Başım ağrıyır\" deyir."
+   ],
+   [
+    "\"Həkim yoxlayır\"",
+    "Termometr qoyur, dinləyir."
+   ],
+   [
+    "\"Sağaldım!\"",
+    "\"Sağ olun, həkim!\" deyirik."
+   ]
+  ],
+  "rule": "alətləri ağıza, qulağa soxmuruq.",
+  "teacher": "cütləri qurur, rolları dəyişdirir.",
+  "child": "həkim və ya xəstə olur, nəzakətli danışır.",
+  "notes": "Rolları dəyişin ki, hər uşaq həkim olsun. Nəzakətli sözləri xatırladın: \"Salam\", \"Sağ olun\"."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Dərman\" hekayəsini dinlədik",
+    "open_book"
+   ],
+   [
+    "Həkim xəstəni sağaldır",
+    "health_worker"
+   ],
+   [
+    "Dərmanı yalnız böyüklər verir",
+    "pill",
+    "woman"
+   ],
+   [
+    "Sağlam olmaq üçün hərəkət edirik",
+    "person_running"
+   ]
+  ],
+  "question": "Dərmanı kim verir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, \"olmaz\" jestini göstərir.",
+  "notes": "Refleksiya: \"Dərman konfetdir? (yox) Kim verir? (böyüklər)\" Valideynlərə: dərmanları uşağın əli çatmayan yerdə saxlasınlar."
+ },
+ "final": {
+  "line1": "Sağlam ol,",
+  "line2": "şən ol!",
+  "chant": "\"Dərman — konfet deyil, böyüklər verir!\"",
+  "hero": "elephant",
+  "row": [
+   "health_worker",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Fil Xortum deyir: \"Mən sağaldım! Siz də sağlam olun, əllərinizi yuyun!\""
+ }
+}

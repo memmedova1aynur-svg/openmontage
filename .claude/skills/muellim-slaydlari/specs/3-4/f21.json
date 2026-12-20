@@ -1,0 +1,301 @@
+{
+ "n": 21,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Skamyadan halqanın içinə hoppanmaq",
+ "slug": "f21-skamyadan-halqanin-icine-hoppanmaq-3-4-yas",
+ "cover": {
+  "line1": "Skamyadan",
+  "line2": "halqaya hoppan!",
+  "size": 40,
+  "sub": "Qurbağa Vaqvaq gölünü təmizləyir!",
+  "icons": [
+   "frog",
+   "hoop",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "frog",
+   "water_wave",
+   "seedling",
+   "wastebasket"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "hoop",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Vaqvaqın gölü çirklənib"
+   ],
+   [
+    "İsinmə: \"Qurbağalar\"",
+    "Hündürdən hoppanma",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gölə tullan",
+    "Gölü təmizlə",
+    "Oyun: \"Kva-kva, say!\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq alçaq skamyadan (15 sm) iki ayaqla halqanın içinə hoppanır, dizlərini bükərək yumşaq düşür; təbiəti qorumaq üçün nə etmək lazım olduğunu bilir.",
+  "materials": "oyuncaq qurbağa, alçaq skamya və ya pillə (15 sm), mavi halqa (\"göl\"), döşəkcik, kağız \"zibil\" parçaları, zibil qutusu.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Halqa döşəkcik üzərində, skamyadan 20–30 sm aralı; müəllim yanda durub sığortalayır."
+ },
+ "motivation": {
+  "title": "Vaqvaqın gölü çirklənib!",
+  "sub": "Kimsə gölə zibil atıb.",
+  "scene": [
+   "frog",
+   "water_wave",
+   "wastebasket"
+  ],
+  "bubble": "Kva-kva! Gölüm çirkli oldu!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Vaqvaq: \"Kva-kva, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Gölümü təmizləməyə kömək edin!\""
+   ],
+   [
+    "İsinirik",
+    "\"Qurbağalar\": çömbəl, tullan."
+   ]
+  ],
+  "teacher": "qurbağanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "\"kva-kva\" deyir, qurbağa kimi isinir.",
+  "notes": "İsinmə \"Qurbağalar\": çömbəlib \"kva-kva\" deyirik, qalxıb dartınırıq, \"ağcaqanad tuturuq\" — əl çalırıq, yerində 4 dəfə hoppanırıq."
+ },
+ "concept": {
+  "title": "Hündürdən necə hoppanırıq?",
+  "sub": "Skamyadan — gölə.",
+  "visual": [
+   [
+    "gym_bench",
+    "Kənarda dur"
+   ],
+   [
+    "person_kneeling",
+    "Dizləri bük"
+   ],
+   [
+    "frog",
+    "Hoppan"
+   ],
+   [
+    "hoop",
+    "Halqaya düş"
+   ]
+  ],
+  "facts": [
+   "Düşəndə dizlər bükülür — yumşaq",
+   "Hoppananda nəfəsi veririk"
+  ],
+  "teacher": "skamyanın kənarında durub dizlərini bükür, halqaya hoppanır.",
+  "child": "skamyaya çıxır, müəllimin əlindən tutub hoppanır.",
+  "notes": "Müəllim: \"Ayaq barmaqları skamyanın kənarında. Dizləri bükürük, əlləri yelləyirik — hop! Pəncə üstə, dizləri bükərək düşürük.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Vaqvaq kimdir?",
+    "frog"
+   ],
+   [
+    "Göl niyə çirkləndi?",
+    "wastebasket"
+   ],
+   [
+    "Necə düşürük?",
+    "person_kneeling"
+   ],
+   [
+    "Təbiəti necə qoruyuruq?",
+    "seedling"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Qurbağa. 2) Zibil atıblar. 3) Yumşaq, dizləri bükərək. 4) Zibil atmırıq, ağac əkirik, gül qoparmırıq."
+ },
+ "more": {
+  "title": "Yumşaq düşmə",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Düşəndə bükülür."
+   ],
+   [
+    "footprints",
+    "Birgə",
+    "İki ayaq birlikdə."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Hop — nəfəsi ver."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Qorxan uşaq əvvəl əl tutaraq hoppanır, sonra özü. Heç kimi itələmirik, növbə ilə."
+ },
+ "life": {
+  "title": "Təbiəti necə qoruyaq?",
+  "sub": "Biz təbiətin dostuyuq.",
+  "items": [
+   [
+    "wastebasket",
+    "Zibili qutuya atırıq"
+   ],
+   [
+    "seedling",
+    "Ağac əkirik"
+   ],
+   [
+    "droplet",
+    "Suyu boşa axıtmırıq"
+   ],
+   [
+    "blossom",
+    "Gülləri dərmirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər qaydanı izah edir.",
+  "child": "qaydanı təkrar edir, göstərir.",
+  "notes": "Tərbiyəvi an: gəzintidə zibili yerə atmırıq, quşları, böcəkləri incitmirik."
+ },
+ "task1": {
+  "title": "Gölə tullan!",
+  "sub": "Skamyadan halqanın içinə.",
+  "corner": "frog",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamyaya çıx",
+    "Kənarda dur."
+   ],
+   [
+    "frog",
+    "Hoppan",
+    "İki ayaqla."
+   ],
+   [
+    "hoop",
+    "Gölə düş",
+    "Halqanın içində qal."
+   ]
+  ],
+  "teacher": "skamyanın qarşısına halqa qoyur, yanında durur.",
+  "child": "skamyadan halqaya hoppanır, \"kva!\" deyir.",
+  "notes": "Hər uşaq 3 dəfə hoppanır. Halqanın kənarına düşən uşağa: \"Bir az da irəli!\""
+ },
+ "task2": {
+  "title": "Gölü təmizlə!",
+  "sub": "Hoppan — zibili götür.",
+  "cards": [
+   [
+    "frog",
+    "Gölə hoppan",
+    "Skamyadan halqaya."
+   ],
+   [
+    "page_facing_up",
+    "Zibili götür",
+    "Kağız parçasını."
+   ],
+   [
+    "wastebasket",
+    "Qutuya at",
+    "Göl təmiz oldu!"
+   ]
+  ],
+  "teacher": "halqanın içinə kağız \"zibil\" qoyur.",
+  "child": "hoppanır, zibili götürüb qutuya atır.",
+  "notes": "Sonda göl təmizdir: \"Vaqvaq sevinir!\" Zibili yalnız qutuya atdığımızı vurğulayın."
+ },
+ "game": {
+  "title": "Oyun: \"Kva-kva, say!\"",
+  "sub": "Sayırıq · 3–4 dəqiqə",
+  "scene": [
+   "frog",
+   "water_wave",
+   "hoop",
+   "clapping_hands"
+  ],
+  "caption": "Neçə əl çalınır — o qədər hoppan",
+  "steps": [
+   [
+    "Gölün kənarında",
+    "Qurbağalar çömbəlib oturur."
+   ],
+   [
+    "Əl çalır: 1, 2, 3",
+    "O qədər irəli hoppan."
+   ],
+   [
+    "\"Kva-kva!\"",
+    "Hamı \"gölə\" — halqalara."
+   ]
+  ],
+  "rule": "sayı birlikdə ucadan deyirik.",
+  "teacher": "1, 2 və ya 3 dəfə əl çalır.",
+  "child": "sayıb o qədər hoppanır.",
+  "notes": "Sayı 3-dən çox olmur. 4–5 dəfə oynayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Skamyadan hoppandıq",
+    "gym_bench",
+    "frog"
+   ],
+   [
+    "Halqaya yumşaq düşdük",
+    "hoop"
+   ],
+   [
+    "Gölü təmizlədik",
+    "wastebasket"
+   ],
+   [
+    "Təbiəti qoruyuruq",
+    "seedling",
+    "blossom"
+   ]
+  ],
+  "question": "Təbiəti necə qoruyuruq?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Qurbağa gölün kənarında yatır\" — uşaqlar çömbəlib başı dizə qoyur, burundan nəfəs alıb \"kva\" deyə yavaş verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən təbiətin",
+  "line2": "dostusan!",
+  "chant": "\"Kva-kva, hop-hop, gölümüz təmiz oldu!\"",
+  "hero": "frog",
+  "row": [
+   "hoop",
+   "seedling",
+   "clapping_hands"
+  ],
+  "notes": "Vaqvaq: \"Gölüm yenə təmizdir! Təbiəti birlikdə qoruyaq!\""
+ }
+}

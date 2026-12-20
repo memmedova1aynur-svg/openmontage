@@ -1,0 +1,303 @@
+{
+ "n": 50,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Güllər\" (gil işi)",
+ "slug": "t50-guller-gil-3-4-yas",
+ "cover": {
+  "line1": "Plastilin",
+  "line2": "güllər",
+  "size": 46,
+  "sub": "Qarışqa Çalışqan anasına gül bağışlamaq istəyir!",
+  "icons": [
+   "ant",
+   "hibiscus",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "plasticine",
+   "tulip",
+   "blossom",
+   "red_heart"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "ant",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qarışqanın hədiyyəsi"
+   ],
+   [
+    "Gülün hissələri",
+    "Gülü necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ləçək düzəlt",
+    "Gül düzəlt",
+    "Oyun: \"Qarışqa və güllər\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kiçik topları yumrulayıb barmaqla yastılayır (ləçək); ləçəkləri ortadakı topun ətrafına yapışdırır; nazik \"kolbasa\" ilə saplaq, yastı damcı ilə yarpaq düzəldir; ləçəkləri sayır; anasına xoş söz deyir.",
+  "materials": "plastilin (qırmızı, sarı, çəhrayı, yaşıl), plastilin taxtası, stek, karton dairə (altlıq), salfet, önlük; oyuncaq qarışqa (və ya şəkli), real gül.",
+  "notes": "Həftənin mövzusu: «Anamı çox sevirəm / \"Polis bizim dostumuzdur\"». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Ləçəklər üçün eyni ölçüdə 5 kiçik top hazırlayırıq. Ləçəkləri karton altlığa basıb yapışdırırıq — iş dağılmır. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları udmuruq; stek ilə yavaş işləyirik, onu yoldaşa tərəf tutmuruq; işdən sonra əllər salfetlə silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Qarışqanın hədiyyəsi",
+  "sub": "Ana üçün gül.",
+  "scene": [
+   "ant",
+   "hibiscus",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Qarışqa Çalışqanam. Anama gül bağışlamaq istəyirəm, amma gül çox ağırdır! Plastilindən düzəldək?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qarışqa kimi tez-tez addımlayırıq."
+   ],
+   [
+    "Real gül",
+    "Ləçəklərə baxırıq."
+   ],
+   [
+    "Plastilindən gül",
+    "Anaya hədiyyə!"
+   ]
+  ],
+  "teacher": "qarışqanı göstərir, real gülü uşaqlara iylədir.",
+  "child": "qarışqa ilə salamlaşır, gülün rəngini deyir.",
+  "notes": "Müəllim: \"Qarışqa balacadır, amma çox çalışqandır. Biz də çalışqan olub anaya gül düzəldək!\""
+ },
+ "concept": {
+  "title": "Gülün hissələri",
+  "sub": "Orta, ləçək, saplaq, yarpaq.",
+  "visual": [
+   [
+    "hibiscus",
+    "Gül"
+   ],
+   [
+    "blossom",
+    "Ləçəklər"
+   ],
+   [
+    "herb",
+    "Saplaq"
+   ],
+   [
+    "seedling",
+    "Yarpaq"
+   ]
+  ],
+  "facts": [
+   "Ləçəklər ortanın ətrafındadır",
+   "Yarpaq və saplaq yaşıldır"
+  ],
+  "teacher": "real güldə hissələri göstərir.",
+  "child": "hissələri göstərir, ləçəkləri sayır.",
+  "notes": "Əsas sözlər: LƏÇƏK, SAPLAQ, YARPAQ, YUMRULA, YASTILA. Gülləri qopartmırıq — onlar da canlıdır.",
+  "corner": "ant"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "hibiscus"
+   ],
+   [
+    "Ləçəklər necədir?",
+    "blossom"
+   ],
+   [
+    "Saplaq hansı rəngdədir?",
+    "herb"
+   ],
+   [
+    "Gülü kimə bağışlayırıq?",
+    "woman"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Gül. 2) Rəngli, yumşaq. 3) Yaşıl. 4) Anaya. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Gülü necə düzəldirik?",
+  "sub": "Top — yastı ləçək — saplaq.",
+  "cols": [
+   [
+    "yellow_circle",
+    "1. Orta",
+    "Sarı top, altlığa bas."
+   ],
+   [
+    "blossom",
+    "2. Ləçəklər",
+    "5 kiçik top, barmaqla yastıla."
+   ],
+   [
+    "herb",
+    "3. Saplaq, yarpaq",
+    "Yaşıl kolbasa, yastı damcı."
+   ]
+  ],
+  "teacher": "addım-addım düzəldir, hər addımı deyir.",
+  "child": "baxır, barmaqla \"yastılamağı\" havada göstərir.",
+  "notes": "Ləçəyi ortaya bir ucu ilə toxundururuq. Yarpaq üçün kiçik yaşıl topu bir tərəfdən sıxıb damcı edirik."
+ },
+ "life": {
+  "title": "Hansı güllər var?",
+  "sub": "Güllərin adları.",
+  "items": [
+   [
+    "tulip",
+    "Lalə"
+   ],
+   [
+    "rose",
+    "Qızılgül"
+   ],
+   [
+    "sunflower",
+    "Günəbaxan"
+   ],
+   [
+    "white_flower",
+    "Ağ gül"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, adlarını deyir.",
+  "child": "şəklə baxır, gülün rəngini deyir.",
+  "notes": "Bahar gəlir — gəzintidə açılan güllərə baxın, amma qopartmayın."
+ },
+ "task1": {
+  "title": "Ləçək düzəlt",
+  "sub": "Top — bas — ləçək.",
+  "corner": "plasticine",
+  "cards": [
+   [
+    "plasticine",
+    "Top",
+    "Kiçik, fır-fır."
+   ],
+   [
+    "index_pointing_up",
+    "Bas",
+    "Barmaqla yastı."
+   ],
+   [
+    "blossom",
+    "Say",
+    "Bir, iki, üç, dörd, beş."
+   ]
+  ],
+  "teacher": "plastilini paylayır, ləçək düzəltməyi göstərir.",
+  "child": "kiçik toplar düzəldir, yastılayır, ləçəkləri sayır.",
+  "notes": "Kiçik topları ağıza almırıq. Topların ölçüsü təxminən eyni olsun — \"noxud boyda\"."
+ },
+ "task2": {
+  "title": "Gül düzəlt",
+  "sub": "Ana üçün hədiyyə.",
+  "corner": "hibiscus",
+  "cards": [
+   [
+    "yellow_circle",
+    "Orta",
+    "Altlığa yapışdır."
+   ],
+   [
+    "hibiscus",
+    "Ləçəklər",
+    "Ətrafına düz."
+   ],
+   [
+    "ant",
+    "Hədiyyə hazır!",
+    "Saplaq, yarpaq."
+   ]
+  ],
+  "teacher": "altlıqları paylayır, çətinlik çəkənə kömək edir.",
+  "child": "gül düzəldir, saplaq və yarpaq əlavə edir, rəngi deyir.",
+  "notes": "Bacaran uşaq 2 gül düzəltsin. Stek ilə yarpağa \"damar\" xətti çəkmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Qarışqa və güllər\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "ant",
+   "tulip",
+   "rose",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — qarışqalar, döşəmədə — gül kartları",
+  "steps": [
+   [
+    "\"Qarışqalar, işə!\"",
+    "Tez-tez addımlayırıq."
+   ],
+   [
+    "\"Gül tap!\"",
+    "Bir gül kartının yanında dururuq."
+   ],
+   [
+    "\"Anaya apar!\"",
+    "Kartı səbətə qoyuruq."
+   ]
+  ],
+  "rule": "qaçmırıq, addımlayırıq; kartları dartışdırmırıq.",
+  "teacher": "\"gül tap!\" deyir, səbəti tutur.",
+  "child": "gül tapır, rəngini deyir, səbətə qoyur.",
+  "notes": "Kartlar uşaqların sayından çox olsun. Sonda: \"Səbət gül dəstəsi oldu!\" Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Gülün ləçəkləri var",
+    "blossom"
+   ],
+   [
+    "Topları yastıladıq",
+    "plasticine"
+   ],
+   [
+    "Saplaq və yarpaq düzəltdik",
+    "herb",
+    "seedling"
+   ],
+   [
+    "Qarışqa anaya gül apardı",
+    "ant"
+   ]
+  ],
+  "question": "Sənin gülünün neçə ləçəyi var?",
+  "teacher": "gülləri sərgiyə düzür, hər uşağı adı ilə tərifləyir.",
+  "child": "öz gülünü göstərir, ləçəkləri sayır.",
+  "notes": "Gülləri 8 Mart hədiyyəsi kimi evə verin. Valideynlərə: evdə gül dibçəyinə birlikdə su versinlər."
+ },
+ "final": {
+  "line1": "Bir gül, bir ürək —",
+  "line2": "anaya hədiyyə!",
+  "chant": "\"Yumrula, yastıla, ləçək et — anaya gül hədiyyə et!\"",
+  "hero": "ant",
+  "row": [
+   "hibiscus",
+   "plasticine",
+   "red_heart"
+  ],
+  "notes": "Qarışqa Çalışqan deyir: \"Sağ olun! Anam çox sevinəcək!\""
+ }
+}

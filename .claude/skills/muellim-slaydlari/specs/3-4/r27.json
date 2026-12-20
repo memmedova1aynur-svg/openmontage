@@ -1,0 +1,303 @@
+{
+ "n": 27,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Əşyaların ölçüsünə görə müqayisəsi",
+ "slug": "r27-esyalarin-olcusune-gore-muqayisesi-3-4-yas",
+ "cover": {
+  "line1": "Ölçüsünə görə",
+  "line2": "müqayisə",
+  "size": 42,
+  "sub": "Kosa bayram xonçası bəzəyir!",
+  "icons": [
+   "kosa_hat",
+   "xoncha_tray",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "egg",
+   "semeni",
+   "candle",
+   "cookie"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "kosa_hat",
+   "light_bulb",
+   "egg",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kosa gəldi"
+   ],
+   [
+    "Böyük, orta, kiçik",
+    "Sıraya düzürük",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yumurtaları düz",
+    "Xonçanı bəzə",
+    "Oyun: \"Kosa gizlədi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3 əşyanı ölçüsünə görə müqayisə edir və sıraya düzür: böyükdən kiçiyə, kiçikdən böyüyə; \"böyük\", \"orta\", \"kiçik\", \"ən böyük\", \"ən kiçik\" sözlərini işlədir; Novruz bayramının əlamətlərini adlandırır.",
+  "materials": "Kosa papağı, 3 ölçüdə boyanmış yumurta (taxta və ya karton), 3 ölçüdə səməni (stəkan, kasa, boşqab), xonça (sini), 3 ölçüdə karton peçenye, səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Sıralamada hər dəfə \"ən böyük\"ü tapıb başlayırıq. Təhlükəsizlik: şamı yalnız böyüklər yandırır, uşaqlar odun yanına getmir; çiy yumurtadan istifadə etmirik; oyunda gizlədilən əşyanı axtaranda qaçmırıq."
+ },
+ "motivation": {
+  "title": "Kosa gəldi!",
+  "sub": "Bahar bayramı — Novruz gəlir.",
+  "scene": [
+   "kosa_hat",
+   "xoncha_tray",
+   "semeni"
+  ],
+  "bubble": "Xonçanı bəzəməyə kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Bayramınız mübarək!\""
+   ],
+   [
+    "Xonçaya baxırıq",
+    "Səməni, yumurta, şirniyyat."
+   ],
+   [
+    "Kömək edirik",
+    "\"Ölçüsünə görə düzək!\""
+   ]
+  ],
+  "teacher": "Kosa papağını taxır, boş xonçanı və əşyaları göstərir.",
+  "child": "bayram təbriki deyir, əşyaların adını deyir.",
+  "notes": "Müəllim: \"Novruz bahar bayramıdır. Səməni göyərdirik, yumurta boyayırıq, xonça bəzəyirik. Kosa xonçanı səliqəli düzmək istəyir — böyük, orta, kiçik!\""
+ },
+ "concept": {
+  "title": "Böyük, orta, kiçik",
+  "sub": "Üç əşyanı müqayisə edirik.",
+  "corner": "kosa_hat",
+  "visual": [
+   [
+    "egg",
+    "Böyük yumurta"
+   ],
+   [
+    "egg",
+    "Orta yumurta"
+   ],
+   [
+    "egg",
+    "Kiçik yumurta"
+   ],
+   [
+    "semeni",
+    "Səməni"
+   ]
+  ],
+  "facts": [
+   "Əvvəl ən böyüyü tapırıq",
+   "Sonra ortanı, sonra kiçiyi"
+  ],
+  "teacher": "üç yumurtanı yan-yana qoyur, \"ən böyük\" və \"ən kiçik\"i göstərir.",
+  "child": "təkrar edir, yumurtaları göstərir.",
+  "notes": "Əsas sözlər: BÖYÜK, ORTA, KİÇİK, ƏN BÖYÜK, ƏN KİÇİK, SIRA. Əl jesti ilə ölçünü göstərin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ən böyük yumurta hansıdır?",
+    "egg"
+   ],
+   [
+    "Hansı səməni kiçikdir?",
+    "semeni"
+   ],
+   [
+    "Novruzda nə bişiririk?",
+    "cookie"
+   ],
+   [
+    "Xonçaya nə qoyuruq?",
+    "xoncha_tray"
+   ]
+  ],
+  "teacher": "sual verir, əşyaları göstərir.",
+  "child": "göstərir, qısa cavab verir.",
+  "notes": "Cavablar: 1) Müəllimin göstərdiyi böyük yumurta. 2) Stəkandakı səməni. 3) Şəkərbura, paxlava. 4) Səməni, yumurta, şirniyyat, şam."
+ },
+ "more": {
+  "title": "Sıraya düzürük",
+  "sub": "Böyükdən kiçiyə.",
+  "cols": [
+   [
+    "semeni",
+    "Böyük səməni",
+    "Birinci — ən böyük."
+   ],
+   [
+    "semeni",
+    "Orta səməni",
+    "Sonra — orta."
+   ],
+   [
+    "semeni",
+    "Kiçik səməni",
+    "Sonda — ən kiçik."
+   ]
+  ],
+  "teacher": "səmənilər sıraya düzür, uşaqlarla birlikdə adlandırır.",
+  "child": "\"böyük, orta, kiçik\" deyir, əl ilə göstərir.",
+  "notes": "Sonra əksinə düzün: kiçikdən böyüyə. Səməni buğdadan göyərir, yaz gəlişini bildirir."
+ },
+ "life": {
+  "title": "Bahar bayramı",
+  "sub": "Novruzun əlamətləri.",
+  "items": [
+   [
+    "semeni",
+    "Səməni"
+   ],
+   [
+    "egg",
+    "Boyanmış yumurta"
+   ],
+   [
+    "candle",
+    "Şam"
+   ],
+   [
+    "kosa_hat",
+    "Kosa"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, bayram adətlərini qısa danışır.",
+  "child": "adını deyir, öz evindəki bayramı xatırlayır.",
+  "notes": "Novruzda evdə səməni göyərdilir, yumurta boyanır, Kosa və Keçəl uşaqları əyləndirir. Şamı yalnız böyüklər yandırır."
+ },
+ "task1": {
+  "title": "Yumurtaları düz",
+  "sub": "Ən böyükdən başla.",
+  "corner": "egg",
+  "cards": [
+   [
+    "egg",
+    "Ən böyüyü tap",
+    "Birinci qoy."
+   ],
+   [
+    "egg",
+    "Ortanı tap",
+    "Yanına qoy."
+   ],
+   [
+    "egg",
+    "Ən kiçiyi",
+    "Sonda qoy."
+   ]
+  ],
+  "teacher": "hər uşağa 3 ölçüdə yumurta verir.",
+  "child": "yumurtaları sıraya düzür, ölçüsünü deyir.",
+  "notes": "Uşaq çaşanda iki-iki müqayisə etdirin: \"Bu ikisindən hansı böyükdür?\" Sonra üçüncünü əlavə edin."
+ },
+ "task2": {
+  "title": "Xonçanı bəzə",
+  "sub": "Hər şey ölçüsünə görə.",
+  "cards": [
+   [
+    "xoncha_tray",
+    "Xonça",
+    "Ortada böyük səməni."
+   ],
+   [
+    "cookie",
+    "Peçenye",
+    "Böyük, orta, kiçik — sıra ilə."
+   ],
+   [
+    "egg",
+    "Yumurtalar",
+    "Kiçikdən böyüyə."
+   ]
+  ],
+  "teacher": "xonçanı qoyur, uşaqlar növbə ilə bəzəyir.",
+  "child": "əşyanı seçir, ölçüsünə görə yerinə qoyur.",
+  "notes": "Hazır xonçaya hamı birlikdə baxır: \"Nə gözəl oldu!\" Bayram təbriki deyirik: \"Novruz bayramınız mübarək!\""
+ },
+ "game": {
+  "title": "Oyun: \"Kosa gizlədi\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "kosa_hat",
+   "egg",
+   "basket",
+   "child"
+  ],
+  "caption": "Kosa qrupda 3 yumurta gizlədir",
+  "steps": [
+   [
+    "Gözləri yumuruq",
+    "Kosa yumurtaları gizlədir."
+   ],
+   [
+    "Axtarırıq",
+    "Yavaş gəzib tapırıq."
+   ],
+   [
+    "Sıraya düzürük",
+    "Böyük, orta, kiçik."
+   ]
+  ],
+  "rule": "axtaranda qaçmırıq, tapanı itələmirik.",
+  "teacher": "Kosa olur, 3 ölçüdə yumurta gizlədir, \"isti-soyuq\" deyir.",
+  "child": "axtarır, tapır, yumurtaları sıraya düzür.",
+  "notes": "Hər dəfə 3 uşaq axtarır, qalanlar \"isti-soyuq\" deyərək kömək edir. 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Böyük, orta, kiçik",
+    "egg",
+    "semeni"
+   ],
+   [
+    "Sıraya düzdük",
+    "egg"
+   ],
+   [
+    "Xonçanı bəzədik",
+    "xoncha_tray",
+    "cookie"
+   ],
+   [
+    "Novruz — bahar bayramı",
+    "kosa_hat",
+    "candle"
+   ]
+  ],
+  "question": "Sıraya düzəndə hansından başlayırıq?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, göstərir.",
+  "notes": "Refleksiya cavabı: ən böyükdən (və ya ən kiçikdən). Valideynlərə: evdə qabları, oyuncaqları ölçüsünə görə sıraya düzsünlər."
+ },
+ "final": {
+  "line1": "Böyük, orta, kiçik —",
+  "line2": "bayram xonçası!",
+  "chant": "\"Novruz gəldi, yaz gəldi — xonça bəzəndi, sıra düzəldi!\"",
+  "hero": "kosa_hat",
+  "row": [
+   "semeni",
+   "egg",
+   "xoncha_tray"
+  ],
+  "notes": "Kosa deyir: \"Bayramınız mübarək, balalar! Xonçamız ən gözəl xonçadır!\""
+ }
+}

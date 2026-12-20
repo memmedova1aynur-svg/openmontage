@@ -1,0 +1,301 @@
+{
+ "n": 8,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Kirpi və alma\" (Azərbaycan xalq nağılı)",
+ "slug": "b08-kirpi-ve-alma-3-4-yas",
+ "cover": {
+  "line1": "\"Kirpi",
+  "line2": "və alma\"",
+  "size": 46,
+  "sub": "Azərbaycan xalq nağılı · Payız meyvələri vaxtı!",
+  "icons": [
+   "hedgehog",
+   "red_apple",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "pear",
+   "grapes",
+   "fallen_leaf"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "open_book",
+   "red_apple",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpi Tikancıq gəldi"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Kirpi necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kirpiyə alma yığaq",
+    "Payız meyvələri",
+    "Oyun: \"Kirpi top olur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq xalq nağılını dinləyir; qəhrəmanları adlandırır; kirpinin xarici görünüşünü (tikanlı, balaca) təsvir edir; payız meyvələrini tanıyır, 3-ə qədər sayır; meyvələrin faydalı olduğunu deyir.",
+  "materials": "\"Kirpi və alma\" nağılı olan kitab, oyuncaq kirpi, 3 real və ya oyuncaq alma, armud, üzüm, səbət, nağıl şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılın mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: tikan, tikanlı, yumağa dönmək. Təhlükəsizlik: həyatda kirpiyə əl vurmuruq — tikanları batar. Meyvəni yuyub yeyirik."
+ },
+ "motivation": {
+  "title": "Kirpi Tikancıq gəldi!",
+  "sub": "Belində nə var?",
+  "scene": [
+   "hedgehog",
+   "red_apple",
+   "sparkles"
+  ],
+  "bubble": "Fıs-fıs, salam!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tikancıq!\""
+   ],
+   [
+    "Tikanlara baxırıq",
+    "\"Kirpinin tikanı var!\""
+   ],
+   [
+    "Alma tapırıq",
+    "\"Kirpi alma gətirib!\""
+   ]
+  ],
+  "teacher": "oyuncaq kirpini göstərir, \"fıs-fıs\" deyir, almanı çıxarır.",
+  "child": "kirpini salamlayır, \"fıs-fıs\" deyir.",
+  "notes": "Müəllim: \"Payızda bağlarda alma yetişir. Kirpi Tikancıq da alma tapıb. Gəlin, kirpi və alma haqqında xalq nağılını dinləyək.\""
+ },
+ "concept": {
+  "title": "Nağıl: \"Kirpi və alma\"",
+  "sub": "Xalq nağılı. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "hedgehog",
+    "Kirpi"
+   ],
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "deciduous_tree",
+    "Alma ağacı"
+   ]
+  ],
+  "facts": [
+   "Nağıl kirpi və alma haqqındadır",
+   "Xalq nağılını xalq düzəldib"
+  ],
+  "teacher": "nağılı kitabdan ifadəli oxuyur, şəkilləri göstərir.",
+  "child": "dinləyir, kirpi və almanı göstərir.",
+  "notes": "Nağılı 2 dəfə oxuyun. Sonra kitabdakı şəkillər üzrə soruşun: \"Kirpi nə tapdı? Sonra nə etdi?\" Hadisələri kitabdakı ardıcıllıqla xatırladın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağıl kim haqqındadır?",
+    "hedgehog"
+   ],
+   [
+    "Kirpi nə tapdı?",
+    "red_apple"
+   ],
+   [
+    "Alma harada bitir?",
+    "deciduous_tree"
+   ],
+   [
+    "Kirpinin belində nə var?",
+    "hedgehog"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kirpi haqqında. 2) Alma. 3) Ağacda. 4) Tikan. Nağıldakı digər hadisələri kitabdakı mətnə görə soruşun."
+ },
+ "more": {
+  "title": "Kirpi necədir?",
+  "sub": "Həqiqi kirpi.",
+  "cols": [
+   [
+    "hedgehog",
+    "Tikanlı",
+    "Beli tikanla örtülü."
+   ],
+   [
+    "yarn",
+    "Yumaq olur",
+    "Qorxanda bükülür."
+   ],
+   [
+    "sleeping_face",
+    "Qışda yatır",
+    "Yarpaqların altında."
+   ]
+  ],
+  "teacher": "kirpini göstərir, \"top olmağı\" əllə göstərir.",
+  "child": "\"tikanlı\" deyir, büzülüb \"top\" olur.",
+  "notes": "Fakt: kirpi qorxanda bükülüb tikanlı topa dönür. Payızda yuva hazırlayır, qışda yuxuya gedir. Böcək, qurd yeyir. Söz + jest: tikanlı — barmaqlar açılır."
+ },
+ "life": {
+  "title": "Payız meyvələri",
+  "sub": "Bağda nə yetişir?",
+  "items": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "grapes",
+    "Üzüm"
+   ],
+   [
+    "chestnut",
+    "Şabalıd"
+   ]
+  ],
+  "teacher": "meyvələri göstərir: \"Bu nədir? Hansı rəngdədir?\"",
+  "child": "adlandırır: \"Bu — armud. Armud sarıdır.\"",
+  "notes": "Həftənin teması: \"Payız meyvələri\", \"Meyvələrin faydası\". Meyvələrdə vitamin var — bizi sağlam edir. Meyvəni yuyub yeyirik."
+ },
+ "task1": {
+  "title": "Kirpiyə alma yığaq",
+  "sub": "Bir, iki, üç!",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "red_apple",
+    "Bir alma",
+    "Səbətə qoy."
+   ],
+   [
+    "red_apple",
+    "İki alma",
+    "Yenə qoy."
+   ],
+   [
+    "basket",
+    "Üç alma",
+    "Səbət doldu!"
+   ]
+  ],
+  "teacher": "almaları xalçaya qoyur, səbəti kirpinin yanına qoyur.",
+  "child": "almanı səbətə qoyur, birlikdə sayır.",
+  "notes": "3-ə qədər sayırıq, artıq yox. Hər uşaq bir almanı qoyur və sayır. Sonda: \"Neçə alma oldu? — Üç!\""
+ },
+ "task2": {
+  "title": "Hansı meyvə?",
+  "sub": "Toxun və tap.",
+  "cards": [
+   [
+    "pinching_hand",
+    "Toxun",
+    "Gözlər bağlı."
+   ],
+   [
+    "red_apple",
+    "Hamar, yumru",
+    "Bu — alma!"
+   ],
+   [
+    "grapes",
+    "Xırda gilələr",
+    "Bu — üzüm!"
+   ]
+  ],
+  "teacher": "meyvəni torbaya qoyur, uşağa toxunmağı təklif edir.",
+  "child": "toxunur, adını deyir: \"Bu — alma!\"",
+  "notes": "Gözü bağlamaq istəməyən uşaq sadəcə gözünü yumsun. Meyvələri sonra yuyub birlikdə dadmaq olar (allergiyanı nəzərə alın)."
+ },
+ "game": {
+  "title": "Oyun: \"Kirpi top olur\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "fallen_leaf",
+   "red_apple",
+   "deciduous_tree"
+  ],
+  "caption": "Uşaqlar — kirpilər",
+  "steps": [
+   [
+    "\"Kirpilər gəzir!\"",
+    "Kiçik addımlarla \"fıs-fıs\" gəzirik."
+   ],
+   [
+    "\"Tülkü gəlir!\"",
+    "Çömbəlib top oluruq."
+   ],
+   [
+    "\"Alma tapdıq!\"",
+    "Bir alma götürüb səbətə qoyuruq."
+   ]
+  ],
+  "rule": "yavaş gəzirik, çömbələndə ehtiyatlı oluruq.",
+  "teacher": "siqnalları deyir, almaları səpir.",
+  "child": "kirpi kimi gəzir, büzülür, alma gətirir.",
+  "notes": "3 dəfə təkrar edin. Çömbəlib büzüləndə başımızı qoruyuruq, yerə yıxılmırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Kirpi və alma\" nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Kirpi tikanlıdır",
+    "hedgehog"
+   ],
+   [
+    "Üç alma saydıq",
+    "red_apple",
+    "basket"
+   ],
+   [
+    "Meyvələr faydalıdır",
+    "pear",
+    "grapes"
+   ]
+  ],
+  "question": "Kirpi nə tapdı?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, kirpi kimi \"fıs-fıs\" deyir.",
+  "notes": "Refleksiya: \"Nağıl kim haqqında idi? Kirpi necədir?\" Valideynlərə: nağılı evdə yenidən oxusunlar, uşaqla payız meyvələrini sayıb adlandırsınlar."
+ },
+ "final": {
+  "line1": "Meyvə ye,",
+  "line2": "sağlam ol!",
+  "chant": "\"Fıs-fıs-fıs, kirpicik — alma, armud, üzümcük!\"",
+  "hero": "hedgehog",
+  "row": [
+   "red_apple",
+   "pear",
+   "clapping_hands"
+  ],
+  "notes": "Kirpi Tikancıq deyir: \"Sağ olun! İndi qışa almam da var!\""
+ }
+}

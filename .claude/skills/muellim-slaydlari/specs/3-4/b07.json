@@ -1,0 +1,300 @@
+{
+ "n": 7,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Şəngülüm, Şüngülüm, Məngülüm\" (Azərbaycan xalq nağılı)",
+ "slug": "b07-sengulum-sungulum-mengulum-3-4-yas",
+ "cover": {
+  "line1": "Şəngülüm, Şüngülüm,",
+  "line2": "Məngülüm",
+  "size": 36,
+  "sub": "Azərbaycan xalq nağılı · Keçi və üç balası",
+  "icons": [
+   "goat",
+   "goat_kids",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "house",
+   "door",
+   "fallen_leaf"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "goat",
+   "open_book",
+   "door",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qapını kim döyür?"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Keçi balaları",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Nağılı şəkillərlə danış",
+    "Kimin səsi?",
+    "Oyun: \"Ana keçi və balalar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq xalq nağılını dinləyir; qəhrəmanları (ana keçi, üç bala, canavar) adlandırır; hadisələri şəkillər üzrə ardıcıl göstərir; ananın sözünə qulaq asmağın və yad adama qapı açmamağın vacibliyini anlayır.",
+  "materials": "\"Şəngülüm, Şüngülüm, Məngülüm\" nağılı olan kitab, keçi, üç keçi balası və canavar oyuncağı və ya şəkli, 4 süjet şəkli, oyuncaq qapı (karton).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılı kitabdan oxuyun, detalları kitaba görə dəqiqləşdirin. Qorxulu səhnəni yumşaq danışın: \"canavar balaları apardı\". Ana keçinin mahnısını kitabdakı kimi oxuyun. Həftənin teması: \"Payız fəsli\"."
+ },
+ "motivation": {
+  "title": "Tak-tak! Qapını kim döyür?",
+  "sub": "Səsə qulaq asaq.",
+  "scene": [
+   "door",
+   "goat",
+   "sparkles"
+  ],
+  "bubble": "Mə-ə! Mən gəldim!",
+  "steps": [
+   [
+    "Qapı döyülür",
+    "Müəllim stolu döyür: \"Tak-tak!\""
+   ],
+   [
+    "Kim gəlib?",
+    "Mehriban səs: \"Mə-ə!\""
+   ],
+   [
+    "Tanıyırıq",
+    "\"Bu — ana keçidir!\""
+   ]
+  ],
+  "teacher": "karton qapının arxasından keçini çıxarır, incə səslə mələyir.",
+  "child": "səsə qulaq asır, \"Keçi!\" deyir.",
+  "notes": "Müəllim: \"Ana keçinin üç balası var: Şəngülüm, Şüngülüm, Məngülüm. Gəlin, onların nağılını dinləyək.\" Uşaqlar adları birlikdə təkrar etsin."
+ },
+ "concept": {
+  "title": "Nağılın qəhrəmanları",
+  "sub": "Xalq nağılı. Dinləyirik.",
+  "visual": [
+   [
+    "goat",
+    "Ana keçi"
+   ],
+   [
+    "goat_kids",
+    "Üç bala"
+   ],
+   [
+    "wolf",
+    "Canavar"
+   ],
+   [
+    "door",
+    "Qapı"
+   ]
+  ],
+  "facts": [
+   "Ana keçi otlağa gedir, balalara deyir: qapını açmayın",
+   "Canavar aldadır, ana keçi balalarını xilas edir"
+  ],
+  "teacher": "nağılı ifadəli danışır, səsləri dəyişir.",
+  "child": "dinləyir, qəhrəmanları göstərir, balaların adını deyir.",
+  "notes": "Qısa məzmun: Ana keçi otlağa gedəndə balalarına tapşırır ki, yalnız onun səsinə qapı açsınlar. Canavar mahnını eşidib gəlir, balalar qapını açır. Canavar Şəngülümü və Şüngülümü aparır, Məngülüm gizlənir. Ana keçi qayıdır, canavarı buynuzları ilə məğlub edir, balalarını xilas edir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ana keçinin neçə balası var?",
+    "goat_kids"
+   ],
+   [
+    "Balaların adları nədir?",
+    "goat"
+   ],
+   [
+    "Kim balaları aldatdı?",
+    "wolf"
+   ],
+   [
+    "Kim balaları xilas etdi?",
+    "goat"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Üç. 2) Şəngülüm, Şüngülüm, Məngülüm. 3) Canavar. 4) Ana keçi. Uşaqlar adları ritmlə təkrar etsin: \"Şən-gü-lüm, Şün-gü-lüm, Mən-gü-lüm!\""
+ },
+ "more": {
+  "title": "Ana keçi necədir?",
+  "sub": "Qəhrəmanları müqayisə edirik.",
+  "cols": [
+   [
+    "goat",
+    "Ana keçi",
+    "Mehriban, cəsur."
+   ],
+   [
+    "goat_kids",
+    "Balalar",
+    "Balaca, sadəlövh."
+   ],
+   [
+    "wolf",
+    "Canavar",
+    "Hiyləgər, pis."
+   ]
+  ],
+  "teacher": "qəhrəmanı göstərir: \"Ana keçi necədir?\"",
+  "child": "bir sözlə xarakteri deyir: \"Mehriban!\"",
+  "notes": "Sözlük işi: cəsur, hiyləgər, mehriban. Söz + jest: cəsur — buynuz kimi barmaqlar başda; hiyləgər — gözləri qıyırıq."
+ },
+ "life": {
+  "title": "Yad adama qapı açmırıq",
+  "sub": "Nağıldan dərs.",
+  "items": [
+   [
+    "door",
+    "Qapını açmırıq"
+   ],
+   [
+    "ear",
+    "Səsi tanıyırıq"
+   ],
+   [
+    "woman",
+    "Böyüyü çağırırıq"
+   ],
+   [
+    "house",
+    "Evdə gözləyirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qapını kim döyəndə açırıq?\"",
+  "child": "şəkli adlandırır: \"Yad adama açmırıq.\"",
+  "notes": "Təhlükəsizlik qaydası: qapı döyüləndə özümüz açmırıq — böyüyü çağırırıq. Payız həftəsi: \"Payızda keçilər otlaqda son yaşıl otu yeyir\" deyə nağılı həftənin teması ilə bağlayın."
+ },
+ "task1": {
+  "title": "Nağılı şəkillərlə danış",
+  "sub": "Əvvəl, sonra, sonda.",
+  "corner": "goat_kids",
+  "cards": [
+   [
+    "goat",
+    "Əvvəl",
+    "Ana otlağa getdi."
+   ],
+   [
+    "wolf",
+    "Sonra",
+    "Canavar gəldi."
+   ],
+   [
+    "goat_kids",
+    "Sonda",
+    "Balalar xilas oldu."
+   ]
+  ],
+  "teacher": "şəkilləri qarışıq qoyur: \"Əvvəl nə oldu?\"",
+  "child": "şəkilləri sıra ilə düzür, 2–4 sözlə danışır.",
+  "notes": "Bacaran uşaq bir şəkil üzrə tam cümlə qursun: \"Ana keçi otlağa getdi.\" Çətinlik çəkənə müəllim cümləni başlayır."
+ },
+ "task2": {
+  "title": "Kimin səsi?",
+  "sub": "Səsə görə tanıyırıq.",
+  "cards": [
+   [
+    "goat",
+    "İncə səs",
+    "\"Mə-ə\" — ana keçi."
+   ],
+   [
+    "wolf",
+    "Qalın səs",
+    "Canavar — açmırıq!"
+   ],
+   [
+    "ear",
+    "Diqqətlə dinlə",
+    "Kim danışır?"
+   ]
+  ],
+  "teacher": "pərdə arxasından incə və qalın səslə danışır.",
+  "child": "\"Ana!\" və ya \"Canavar!\" deyir.",
+  "notes": "Uşaqlar növbə ilə incə və qalın səslə danışmağa çalışsın. Bu, nağılın əsas hadisəsini yaxşı yadda saxlamağa kömək edir."
+ },
+ "game": {
+  "title": "Oyun: \"Ana keçi və balalar\"",
+  "sub": "Rollu oyun · 3–4 dəqiqə",
+  "scene": [
+   "goat",
+   "goat_kids",
+   "door",
+   "wolf"
+  ],
+  "caption": "Uşaqlar — keçi balaları",
+  "steps": [
+   [
+    "\"Balalar evdə\"",
+    "Stulların arxasında otururuq."
+   ],
+   [
+    "\"Mə-ə, mən gəldim!\"",
+    "İncə səs — qapını açırıq."
+   ],
+   [
+    "\"Qalın səs!\"",
+    "Açmırıq: \"Sən ana deyilsən!\""
+   ]
+  ],
+  "rule": "qaçmırıq, stulları itələmirik.",
+  "teacher": "növbə ilə incə və qalın səslə qapını döyür.",
+  "child": "səsə qulaq asır, qapını açır və ya açmır.",
+  "notes": "3 dəfə təkrar edin. Canavar rolunu yalnız müəllim oynasın. Sonda ana keçi balaları qucaqlayır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Xalq nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Ana keçinin üç balası var",
+    "goat",
+    "goat_kids"
+   ],
+   [
+    "Canavar hiyləgərdir",
+    "wolf"
+   ],
+   [
+    "Yad adama qapı açmırıq",
+    "door"
+   ]
+  ],
+  "question": "Balaları kim xilas etdi?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, balaların adını deyir.",
+  "notes": "Refleksiya: \"Balalar nəyi səhv etdi? Biz nə edirik?\" Valideynlərə: nağılı evdə danışsınlar, uşaqla \"yad adam\" qaydasını təkrar etsinlər."
+ },
+ "final": {
+  "line1": "Ananın sözünə",
+  "line2": "qulaq asırıq!",
+  "chant": "\"Şəngülüm, Şüngülüm, Məngülüm — ananın sözünü dinləyirik!\"",
+  "hero": "goat",
+  "row": [
+   "goat_kids",
+   "door",
+   "clapping_hands"
+  ],
+  "notes": "Ana keçi deyir: \"Mə-ə! Afərin, balalar! Siz çox ağıllısınız!\""
+ }
+}

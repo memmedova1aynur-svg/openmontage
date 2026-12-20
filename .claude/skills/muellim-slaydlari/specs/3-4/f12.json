@@ -1,0 +1,302 @@
+{
+ "n": 12,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İşarə üzrə hərəkəti dəyişməklə yürüşdən yerişə keçmək",
+ "slug": "f12-isare-uzre-yurusden-yerise-kecmek-3-4-yas",
+ "cover": {
+  "line1": "Siqnalla qaçış,",
+  "line2": "sonra yeriş",
+  "size": 38,
+  "sub": "Panda Pambıq vitamin axtarır!",
+  "icons": [
+   "panda",
+   "carrot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "red_apple",
+   "broccoli",
+   "lemon"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "panda",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pambıq gücsüzdür"
+   ],
+   [
+    "İsinmə: \"Vitamin yığırıq\"",
+    "Qaçış — yeriş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Təbilə qulaq as",
+    "Vitamin topla",
+    "Oyun: \"Vitamin qatarı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq təbilin siqnalı ilə qaçışdan yerişə, yerişdən qaçışa keçir, birdən dayanmır; vitaminli qidaları (meyvə, tərəvəz) adlandırır.",
+  "materials": "oyuncaq panda, təbil, meyvə-tərəvəz şəkilləri və ya oyuncaqları, 2 səbət, fit.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Hamı eyni istiqamətdə qaçır; qaçış 20–30 saniyədən uzun olmur."
+ },
+ "motivation": {
+  "title": "Pambıq yorğundur!",
+  "sub": "Vitamin yesə, güclü olacaq.",
+  "scene": [
+   "panda",
+   "carrot",
+   "red_apple"
+  ],
+  "bubble": "Ah, gücüm yoxdur... Nə yeyim?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pambıq: \"Salam... yoruldum.\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Mənə vitamin lazımdır!\""
+   ],
+   [
+    "İsinirik",
+    "\"Vitamin yığırıq\": dart, əyil."
+   ]
+  ],
+  "teacher": "pandanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "pandaya təsəlli verir, isinir.",
+  "notes": "İsinmə \"Vitamin yığırıq\": pəncə üstə \"almaya\" uzanırıq, çömbəlib \"kök çıxarırıq\", sağa-sola əyilib \"üzüm\" dəririk, yerində yavaş qaçırıq."
+ },
+ "concept": {
+  "title": "Təbil nə deyir?",
+  "sub": "Tez — qaçırıq, yavaş — yeriyirik.",
+  "visual": [
+   [
+    "drum",
+    "Təbil tez"
+   ],
+   [
+    "person_running",
+    "Qaçırıq"
+   ],
+   [
+    "drum",
+    "Təbil yavaş"
+   ],
+   [
+    "person_walking",
+    "Yeriyirik"
+   ]
+  ],
+  "facts": [
+   "Qaçışdan birdən dayanmırıq — yavaşıyırıq",
+   "Burundan nəfəs alırıq, ağızdan veririk"
+  ],
+  "teacher": "təbili tez çalıb qaçır, yavaş çalıb yeriyir.",
+  "child": "təbilə qulaq asır, hərəkəti dəyişir.",
+  "notes": "Müəllim: \"Qulaqlarımız diqqətlidir! Təbil tez-tez — qaçırıq, yüngül, pəncə üstə. Təbil yavaş — sakit yeriyirik.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pambıqa nə lazımdır?",
+    "panda"
+   ],
+   [
+    "Təbil tez çalanda?",
+    "person_running"
+   ],
+   [
+    "Təbil yavaş çalanda?",
+    "person_walking"
+   ],
+   [
+    "Vitamin harada var?",
+    "carrot"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Vitamin. 2) Qaçırıq. 3) Yeriyirik. 4) Meyvə və tərəvəzdə: alma, kök, limon."
+ },
+ "more": {
+  "title": "Qaçış və yeriş",
+  "sub": "Necə keçirik?",
+  "cols": [
+   [
+    "person_running",
+    "Qaçış",
+    "Yüngül, qollar bükülü."
+   ],
+   [
+    "person_walking",
+    "Yeriş",
+    "Sakit, düz addım."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Yerişdə nəfəsimiz sakitləşir."
+   ]
+  ],
+  "teacher": "hər birini göstərir, keçidi izah edir.",
+  "child": "qaçışdan yerişə yavaş keçməyi məşq edir.",
+  "notes": "Qaçışdan sonra yeriş — dincəlmək vaxtıdır. Uşaqlar nəfəsini \"burun — ağız\" ritmi ilə bərpa edir."
+ },
+ "life": {
+  "title": "Vitaminli qidalar",
+  "sub": "Bizi güclü edir.",
+  "items": [
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "broccoli",
+    "Brokkoli"
+   ],
+   [
+    "lemon",
+    "Limon"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kök — gözlər üçün faydalıdır.\"",
+  "child": "şəklə baxır, adını deyir, sevdiyini göstərir.",
+  "notes": "Tərbiyəvi an: meyvə-tərəvəzi yuyub yeyirik; şirniyyat az, vitamin çox."
+ },
+ "task1": {
+  "title": "Təbilə qulaq as!",
+  "sub": "Tez — qaç, yavaş — yeri.",
+  "corner": "panda",
+  "cards": [
+   [
+    "drum",
+    "Təbil tez",
+    "Dairə üzrə qaç."
+   ],
+   [
+    "drum",
+    "Təbil yavaş",
+    "Yeriyə keç."
+   ],
+   [
+    "raised_hand",
+    "Təbil susur",
+    "Dayan, əl qaldır."
+   ]
+  ],
+  "teacher": "təbili növbə ilə tez və yavaş çalır.",
+  "child": "siqnala görə qaçır, yeriyir, dayanır.",
+  "notes": "3–4 dəfə növbələşdirin. Qaçış hissəsi qısa (20–30 saniyə), yeriş — bir az uzun."
+ },
+ "task2": {
+  "title": "Vitamin topla!",
+  "sub": "Qaç — götür — yeriyərək apar.",
+  "cards": [
+   [
+    "person_running",
+    "Qaç",
+    "Fitlə — şəkillərə."
+   ],
+   [
+    "carrot",
+    "Götür",
+    "Bir vitamin seç."
+   ],
+   [
+    "person_walking",
+    "Yeriyərək apar",
+    "Səbətə, Pambıqa."
+   ]
+  ],
+  "teacher": "otağın o başına meyvə-tərəvəz şəkilləri qoyur.",
+  "child": "fitlə qaçır, şəkli götürüb yeriyərək səbətə qoyur.",
+  "notes": "Geri yeriyərək qayıdırıq — qaçmırıq. Səbət dolanda Pambıq \"güclənir\": \"Hey, gücüm gəldi!\""
+ },
+ "game": {
+  "title": "Oyun: \"Vitamin qatarı\"",
+  "sub": "Təbillə · 3–4 dəqiqə",
+  "scene": [
+   "panda",
+   "locomotive",
+   "carrot",
+   "red_apple"
+  ],
+  "caption": "Uşaqlar — vaqon, müəllim — lokomotiv",
+  "steps": [
+   [
+    "Qatar gedir",
+    "Təbil tez — qatar qaçır."
+   ],
+   [
+    "Qatar yavaşıyır",
+    "Təbil yavaş — yeriyirik."
+   ],
+   [
+    "Stansiya!",
+    "Dayan, bir vitamin adı de."
+   ]
+  ],
+  "rule": "vaqonu itələmirik, aralığı saxlayırıq.",
+  "teacher": "lokomotiv olur, təbili çalır, stansiyada sual verir.",
+  "child": "bir-birinin ardınca qaçır, yeriyir, vitamin adı deyir.",
+  "notes": "3 stansiya edin: \"Meyvə\", \"Tərəvəz\", \"Giləmeyvə\"."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Siqnalla qaçdıq",
+    "person_running",
+    "drum"
+   ],
+   [
+    "Yerişə keçdik",
+    "person_walking"
+   ],
+   [
+    "Vitamin topladıq",
+    "carrot",
+    "basket"
+   ],
+   [
+    "Vitaminli qidaları tanıdıq",
+    "red_apple",
+    "lemon"
+   ]
+  ],
+  "question": "Hansı vitamini sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, sevdiyi meyvəni deyir.",
+  "notes": "Sakitləşdirmə: \"Panda bambuk üstündə dincəlir\" — uşaqlar oturur, gözləri yumur, burundan 3 dəfə dərin nəfəs alıb ağızdan yavaş verir."
+ },
+ "final": {
+  "line1": "Sən güclü",
+  "line2": "və diqqətlisən!",
+  "chant": "\"Kök, alma, limon — vitamin bizə dost!\"",
+  "hero": "panda",
+  "row": [
+   "carrot",
+   "red_apple",
+   "clapping_hands"
+  ],
+  "notes": "Pambıq: \"Vitaminlərdən sonra yenə güclüyəm! Sağ olun!\""
+ }
+}

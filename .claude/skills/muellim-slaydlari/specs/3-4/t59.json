@@ -1,0 +1,303 @@
+{
+ "n": 59,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Kibrit qutularından robot\" (quraşdırma)",
+ "slug": "t59-kibrit-qutularindan-robot-quras-3-4-yas",
+ "cover": {
+  "line1": "Qutulardan",
+  "line2": "robot",
+  "size": 46,
+  "sub": "Robot Dəmir dostlar istəyir!",
+  "icons": [
+   "robot",
+   "matchbox",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "matchbox",
+   "glue_stick",
+   "colored_paper",
+   "toy_cube"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "robot",
+   "light_bulb",
+   "matchbox",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Robot Dəmir gəldi"
+   ],
+   [
+    "Robot necədir?",
+    "Robotu necə qururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Robot kimi say",
+    "Robot qur",
+    "Oyun: \"Robotlar\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq boş kibrit qutularını yapışdırıb robot quraşdırır (gövdə, baş, qollar, ayaqlar); hissələri sayır; robotu rəngli kağız dairələrlə bəzəyir; kibritin təhlükəli olduğunu, onu götürmədiyimizi deyir.",
+  "materials": "əvvəlcədən rəngli kağızla örtülmüş BOŞ kibrit qutuları (hər uşağa 6 ədəd), PVA yapışqan və fırça, rəngli kağız dairələr (düymələr, gözlər), salfet, önlük; nümunə robot, oyuncaq robot.",
+  "notes": "Həftənin mövzusu: «Təhlükəsizliyimizi qoruyaq / Təhlükəli əşyalar». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Qutular tamamilə boş olmalıdır — içində kibrit qalmasın, müəllim yoxlayır. Gövdə — 2 qutu üst-üstə, baş — 1, qollar — 2 qutu yanlarda, ayaqlar — kublar və ya 1 qutu. Təhlükəsizlik: hissələri atmırıq, ağıza almırıq; tikinti uçanda geri çəkilirik; masada sakit işləyirik; işdən sonra hər şeyi yerinə yığırıq."
+ },
+ "motivation": {
+  "title": "Robot Dəmir gəldi",
+  "sub": "Robot tək darıxır.",
+  "scene": [
+   "robot",
+   "matchbox",
+   "sparkles"
+  ],
+  "bubble": "Bip-bip! Salam, balalar! Mən Robot Dəmirəm. Mən təkəm, darıxıram! Mənə balaca robot dostlar qurarsınız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Robot kimi düz-düz addımlayırıq."
+   ],
+   [
+    "Qutulara baxırıq",
+    "Kiçik, düzbucaqlı."
+   ],
+   [
+    "Robot quraq!",
+    "Qutulardan!"
+   ]
+  ],
+  "teacher": "oyuncaq robotu \"yeridir\", boş qutuları göstərir.",
+  "child": "robot kimi \"bip-bip\" deyir, qutulara baxır.",
+  "notes": "Vacib söhbət: \"Bu qutular boşdur. Kibrit təhlükəlidir — ondan yanğın olur. Kibrit görsək, götürmürük, böyüyə deyirik!\""
+ },
+ "concept": {
+  "title": "Robot necədir?",
+  "sub": "Baş, gövdə, qollar, ayaqlar.",
+  "visual": [
+   [
+    "robot",
+    "Robot"
+   ],
+   [
+    "matchbox",
+    "Qutu"
+   ],
+   [
+    "warning",
+    "Kibrit — təhlükəli!"
+   ],
+   [
+    "fire_extinguisher",
+    "Yanğından qoru"
+   ]
+  ],
+  "facts": [
+   "Robot bir-birinə bağlı hissələrdən qurulur",
+   "Kibritlə oynamırıq — təhlükəlidir"
+  ],
+  "teacher": "robotun hissələrini göstərir, sayır.",
+  "child": "hissələri göstərir: \"baş, gövdə, qollar\".",
+  "notes": "Əsas sözlər: ROBOT, QUTU, BAŞ, GÖVDƏ, TƏHLÜKƏLİ. Kibrit, bıçaq, dərman — böyüklərin əşyalarıdır.",
+  "corner": "robot"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "robot"
+   ],
+   [
+    "Robotu nədən quracağıq?",
+    "matchbox"
+   ],
+   [
+    "Kibritlə oynamaq olarmı?",
+    "warning"
+   ],
+   [
+    "Kibrit görsən, nə edərsən?",
+    "woman_teacher"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Robot. 2) Qutulardan. 3) Yox, təhlükəlidir. 4) Götürmərəm, böyüyə deyərəm. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Robotu necə qururuq?",
+  "sub": "Gövdə — baş — qollar.",
+  "cols": [
+   [
+    "matchbox",
+    "1. Gövdə",
+    "2 qutu üst-üstə yapışdır."
+   ],
+   [
+    "robot",
+    "2. Baş",
+    "1 qutu ən üstə."
+   ],
+   [
+    "glue_stick",
+    "3. Qollar, ayaqlar",
+    "Yanlara və aşağı yapışdır."
+   ]
+  ],
+  "teacher": "nümunədə addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, hissələri sayır.",
+  "notes": "Yapışqanı müəllim çəkir, uşaq qutuları basıb 5-ə qədər sayır. Yapışqan quruyana qədər robotu yatıq saxlayırıq."
+ },
+ "life": {
+  "title": "Təhlükəli əşyalar",
+  "sub": "Bunları böyüklər işlədir.",
+  "items": [
+   [
+    "matchbox",
+    "Kibrit"
+   ],
+   [
+    "kitchen_knife",
+    "Bıçaq"
+   ],
+   [
+    "pill",
+    "Dərman"
+   ],
+   [
+    "electric_plug",
+    "Elektrik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlara toxunmuruq, böyüyə deyirik.\"",
+  "child": "şəklə baxır, \"təhlükəlidir\" deyir.",
+  "notes": "Hər əşya üçün sual verin: \"Bunu görsən, nə edərsən?\" — \"Toxunmaram, böyüyə deyərəm.\""
+ },
+ "task1": {
+  "title": "Robot kimi say",
+  "sub": "Hissələri tanı.",
+  "corner": "matchbox",
+  "cards": [
+   [
+    "robot",
+    "Baş",
+    "Bir qutu."
+   ],
+   [
+    "matchbox",
+    "Gövdə",
+    "İki qutu."
+   ],
+   [
+    "raising_hands",
+    "Qollar",
+    "İki qutu."
+   ]
+  ],
+  "teacher": "qutuları qruplara ayırıb göstərir, sayır.",
+  "child": "qutuları sayır, robotun hissəsinə uyğun qoyur.",
+  "notes": "Mini-oyun: \"Robota baş ver!\" — uşaq bir qutu götürür. Qutuları ağıza almırıq."
+ },
+ "task2": {
+  "title": "Robot qur",
+  "sub": "Dəmirə balaca dost.",
+  "corner": "robot",
+  "cards": [
+   [
+    "matchbox",
+    "Yapışdır",
+    "Gövdə, baş, qollar."
+   ],
+   [
+    "colored_paper",
+    "Bəzə",
+    "Göz, düymələr."
+   ],
+   [
+    "robot",
+    "Robot hazır!",
+    "Dəmirə göstər."
+   ]
+  ],
+  "teacher": "qutuları paylayır, yapışdırmağa kömək edir.",
+  "child": "robot qurur, göz və düymələr yapışdırır, \"bip-bip\" deyir.",
+  "notes": "Robotlara ad qoyun. Hazır robotları bir sıraya düzün — \"robot ailəsi\"."
+ },
+ "game": {
+  "title": "Oyun: \"Robotlar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "robot",
+   "light_bulb",
+   "stop_sign",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — robotlar, müəllim — pult",
+  "steps": [
+   [
+    "\"Robotlar, işə düş!\"",
+    "Düz qollarla addımlayırıq."
+   ],
+   [
+    "\"Dayan!\"",
+    "Donuruq."
+   ],
+   [
+    "\"Batareya bitdi\"",
+    "Yavaş-yavaş çömbəlirik."
+   ]
+  ],
+  "rule": "addımlayırıq, qaçmırıq; toqquşmuruq.",
+  "teacher": "\"pult\" olub əmrlər verir.",
+  "child": "robot kimi hərəkət edir, əmri yerinə yetirir.",
+  "notes": "Sonda: \"Batareya doldu!\" — hamı qalxıb əl çalır. 2–3 dəfə təkrarlayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Robot qutulardan quruldu",
+    "robot",
+    "matchbox"
+   ],
+   [
+    "Hissələri saydıq",
+    "glue_stick"
+   ],
+   [
+    "Kibrit təhlükəlidir",
+    "warning"
+   ],
+   [
+    "Dəmirin dostları oldu",
+    "robot"
+   ]
+  ],
+  "question": "Sənin robotunun neçə qutusu var?",
+  "teacher": "robotları sərgiyə düzür, hər uşağı adı ilə tərifləyir.",
+  "child": "öz robotunu göstərir, hissələri sayır.",
+  "notes": "Sərgi: \"Robot ailəsi\". Valideynlərə: evdə təhlükəli əşyaları uşağın əli çatmayan yerdə saxlasınlar."
+ },
+ "final": {
+  "line1": "Bip-bip —",
+  "line2": "robotlar hazır!",
+  "chant": "\"Baş, gövdə, qollar — robot oldu dostlar!\"",
+  "hero": "robot",
+  "row": [
+   "matchbox",
+   "glue_stick",
+   "clapping_hands"
+  ],
+  "notes": "Robot Dəmir deyir: \"Bip-bip! Sağ olun! Kibritlə oynamayın, dostlar!\""
+ }
+}

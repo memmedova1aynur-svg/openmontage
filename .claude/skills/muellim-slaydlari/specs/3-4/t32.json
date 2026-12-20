@@ -1,0 +1,302 @@
+{
+ "n": 32,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Rəngli muncuqlar\" (kəsib-yapışdırma)",
+ "slug": "t32-rengli-muncuqlar-kesib-yapisdirma-3-4-yas",
+ "cover": {
+  "line1": "Rəngli",
+  "line2": "muncuqlar",
+  "size": 46,
+  "sub": "Tovuz Rəngbərəng boyunbağı istəyir!",
+  "icons": [
+   "peacock",
+   "beads",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "yellow_circle",
+   "blue_circle",
+   "green_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "peacock",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tovuzun bəzəyi"
+   ],
+   [
+    "Muncuqlar necə düzülür?",
+    "Necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Muncuq kəs",
+    "Tovuza boyunbağı",
+    "Oyun: \"Canlı boyunbağı\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq rəngli zolaqları qayçı ilə kiçik hissələrə (\"muncuqlar\") kəsir; onları ip şəklində çəkilmiş xəttin üzərinə növbə ilə (qırmızı-sarı) yapışdırır; 2 rəngi ardıcıl təkrarlayır.",
+  "materials": "boyunbağı xətti (dairəvi xətt) çəkilmiş karton, rəngli kağız zolaqları (2 sm enində), hazır rəngli dairələr, yapışqan qələm, küt uclu qayçı, salfet; oyuncaq tovuzquşu, real iri muncuqlu boyunbağı.",
+  "notes": "Həftənin mövzusu: «Mənim sağlamlığım / Yolu necə keçim?». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Real iri muncuqları yalnız müəllimin əlində göstərin — kiçik muncuqları uşaqlara vermirik (boğulma təhlükəsi). Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Tovuzun bəzəyi",
+  "sub": "Bayrama boyunbağı lazımdır!",
+  "scene": [
+   "peacock",
+   "beads",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Tovuz Rəngbərəngəm. Lələklərim rəngli, amma boynum bəzəksizdir! Mənə rəngli muncuqlar düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tovuz kimi qolları açırıq."
+   ],
+   [
+    "Boyunbağı",
+    "Muncuqlara baxırıq."
+   ],
+   [
+    "Kağız muncuq",
+    "Zolaqlara baxırıq."
+   ]
+  ],
+  "teacher": "tovuzu və real boyunbağını göstərir.",
+  "child": "boyunbağıya baxır, rəngləri deyir.",
+  "notes": "Müəllim: \"Muncuqlar ipə düzülür — biri qırmızı, biri sarı...\""
+ },
+ "concept": {
+  "title": "Muncuqlar necə düzülür?",
+  "sub": "Növbə ilə.",
+  "visual": [
+   [
+    "beads",
+    "Boyunbağı"
+   ],
+   [
+    "red_circle",
+    "Qırmızı"
+   ],
+   [
+    "yellow_circle",
+    "Sarı"
+   ],
+   [
+    "thread",
+    "İp"
+   ]
+  ],
+  "facts": [
+   "Muncuqlar ipə düzülür",
+   "Rənglər növbə ilə gəlir"
+  ],
+  "teacher": "dairələri növbə ilə düzür: \"qırmızı, sarı, qırmızı...\"",
+  "child": "ardıcıllığı səslə deyir.",
+  "notes": "Əsas sözlər: MUNCUQ, BOYUNBAĞI, İP, NÖVBƏ İLƏ, SONRA.",
+  "corner": "beads"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "beads"
+   ],
+   [
+    "Qırmızıdan sonra hansı gəlir?",
+    "yellow_circle"
+   ],
+   [
+    "Muncuqlar nəyə düzülür?",
+    "thread"
+   ],
+   [
+    "Kim bəzək istəyir?",
+    "peacock"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Boyunbağı, muncuq. 2) Sarı. 3) İpə. 4) Tovuz Rəngbərəng."
+ },
+ "more": {
+  "title": "Necə düzəldirik?",
+  "sub": "Kəs → düz → yapışdır.",
+  "cols": [
+   [
+    "scissors",
+    "1. Kəs",
+    "Zolaqdan muncuq."
+   ],
+   [
+    "red_circle",
+    "2. Düz",
+    "Qırmızı, sarı, qırmızı."
+   ],
+   [
+    "glue_stick",
+    "3. Yapışdır",
+    "Xəttin üstünə."
+   ]
+  ],
+  "teacher": "addım-addım göstərir.",
+  "child": "ardıcıllığı təkrar edir.",
+  "notes": "Kəsilmiş kvadratcıqlar da \"muncuq\"dur — dəyirmi olmaq şərt deyil."
+ },
+ "life": {
+  "title": "Bəzək əşyaları",
+  "sub": "Nə ilə bəzənirik?",
+  "items": [
+   [
+    "ribbon",
+    "Lent"
+   ],
+   [
+    "crown",
+    "Tac"
+   ],
+   [
+    "ring",
+    "Üzük"
+   ],
+   [
+    "beads",
+    "Boyunbağı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir.",
+  "child": "adını deyir.",
+  "notes": "Milli geyimlərdə muncuq və bəzəklərdən danışın."
+ },
+ "task1": {
+  "title": "Muncuq kəs",
+  "sub": "Zolaqdan.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı",
+    "Ucu aşağı."
+   ],
+   [
+    "colored_paper",
+    "Kəs",
+    "Çık-çık."
+   ],
+   [
+    "beads",
+    "3 muncuq",
+    "Say!"
+   ]
+  ],
+  "teacher": "kəsməyi göstərir, əli yönəldir.",
+  "child": "iki rəngli zolaqdan 3-ər muncuq kəsir.",
+  "notes": "Kəsilən hissələri qaba yığırıq — itməsin."
+ },
+ "task2": {
+  "title": "Tovuza boyunbağı",
+  "sub": "Növbə ilə yapışdır.",
+  "cards": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Birinci."
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "Sonra."
+   ],
+   [
+    "peacock",
+    "Tovuza ver",
+    "Bəzəndi!"
+   ]
+  ],
+  "teacher": "kartonları paylayır.",
+  "child": "muncuqları növbə ilə yapışdırır, rəngləri deyir.",
+  "notes": "Bacaran uşaq üç rəngli ardıcıllıq edir: qırmızı-sarı-mavi."
+ },
+ "game": {
+  "title": "Oyun: \"Canlı boyunbağı\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "peacock",
+   "beads",
+   "red_circle",
+   "yellow_circle"
+  ],
+  "caption": "Uşaqların əlində qırmızı və ya sarı kart",
+  "steps": [
+   [
+    "\"Muncuqlar səpələndi\"",
+    "Sərbəst gəzirik."
+   ],
+   [
+    "\"İpə düzülün!\"",
+    "Növbə ilə sıraya: qırmızı, sarı."
+   ],
+   [
+    "\"Boyunbağı!\"",
+    "Əl-ələ tutub dairə."
+   ]
+  ],
+  "rule": "sırada yerimizi tapırıq, itələşmirik.",
+  "teacher": "işarə verir, sıranı yoxlayır.",
+  "child": "kartına görə sırada yerini tapır.",
+  "notes": "Səhv varsa, birlikdə düzəldirik. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Muncuqları kəsdik",
+    "scissors"
+   ],
+   [
+    "Növbə ilə düzdük",
+    "red_circle",
+    "yellow_circle"
+   ],
+   [
+    "Boyunbağı hazır",
+    "beads"
+   ],
+   [
+    "Tovuz bəzəndi",
+    "peacock"
+   ]
+  ],
+  "question": "Sənin boyunbağında qırmızıdan sonra hansı gəlir?",
+  "teacher": "işləri sərgiyə asır.",
+  "child": "boyunbağısını göstərir, ardıcıllığı deyir.",
+  "notes": "Sərgi: \"Rəngli muncuqlar\"."
+ },
+ "final": {
+  "line1": "Qırmızı, sarı —",
+  "line2": "muncuq düzdük!",
+  "chant": "\"Bir qırmızı, bir sarı, muncuq düzək, bəzək olsun!\"",
+  "hero": "beads",
+  "row": [
+   "peacock",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Tovuz Rəngbərəng: \"Nə gözəl boyunbağı! İndi bayrama hazıram!\""
+ }
+}

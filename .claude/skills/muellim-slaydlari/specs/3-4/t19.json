@@ -1,0 +1,301 @@
+{
+ "n": 19,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Tullantı materiallarından ağac\" (quraşdırma)",
+ "slug": "t19-tullanti-materiallarindan-agac-qurasdirma-3-4-yas",
+ "cover": {
+  "line1": "Qutudan",
+  "line2": "ağac",
+  "size": 46,
+  "sub": "Qunduz Çalışqan atılan qutulardan ağac düzəldir!",
+  "icons": [
+   "beaver",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "roll_of_paper",
+   "package",
+   "wastebasket",
+   "seedling"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "beaver",
+   "light_bulb",
+   "toy_cube",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qunduzun ideyası"
+   ],
+   [
+    "Ağac necədir?",
+    "Ağacı necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdəni bəzə",
+    "Ağac düzəlt",
+    "Oyun: \"Ağaclar və külək\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kağız rulonu (gövdə) şaquli qoyur; ona hazır yaşıl kağız tac (dairə) taxır; tullantı materialların yenidən istifadə oluna biləcəyini bilir; \"gövdə\", \"tac\", \"yenidən\" sözlərini işlədir.",
+  "materials": "təmiz kağız rulonlar (gövdə), yaşıl karton dairələr (tac, kənarında yarıq), kiçik qapaqlar və rəngli kağız parçaları (meyvə), yapışqan, salfet; oyuncaq qunduz.",
+  "notes": "Həftənin mövzusu: «Dovşan nə yeyir? / Bostan və tərəvəzlər». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Rulonun yuxarısında iki qarşılıqlı yarıq açın — tac ora taxılır. Materiallar təmiz olmalıdır. Təhlükəsizlik: kubları atmırıq, tikilini yoldaşın üstünə yıxmırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
+ },
+ "motivation": {
+  "title": "Qunduzun ideyası",
+  "sub": "Qutular zibilə atılmasın!",
+  "scene": [
+   "beaver",
+   "wastebasket",
+   "roll_of_paper"
+  ],
+  "bubble": "Salam! Mən Qunduz Çalışqanam. Mən heç nəyi atmıram — hər şeydən nəsə düzəldirəm! Gəlin, bu rulonlardan ağac düzəldək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qunduz kimi dişləri göstəririk."
+   ],
+   [
+    "Qutu səbəti",
+    "Rulonlara baxırıq."
+   ],
+   [
+    "Ağac düzəldək!",
+    "Fikir veririk."
+   ]
+  ],
+  "teacher": "qunduzu və tullantı səbətini göstərir.",
+  "child": "rulonlara toxunur, \"nə olacaq?\" soruşur.",
+  "notes": "Müəllim: \"Təbiəti qorumaq üçün tullantını yenidən istifadə edirik.\""
+ },
+ "concept": {
+  "title": "Ağac necədir?",
+  "sub": "Gövdə + tac.",
+  "visual": [
+   [
+    "deciduous_tree",
+    "Ağac"
+   ],
+   [
+    "wood",
+    "Gövdə"
+   ],
+   [
+    "leafy_green",
+    "Tac — yarpaqlar"
+   ],
+   [
+    "roll_of_paper",
+    "Rulon — gövdə"
+   ]
+  ],
+  "facts": [
+   "Gövdə ağacı saxlayır",
+   "Tac yuxarıda olur"
+  ],
+  "teacher": "rulonu gövdə kimi göstərir, tacı üstünə qoyur.",
+  "child": "rulonu ağac gövdəsi ilə müqayisə edir.",
+  "notes": "Əsas sözlər: TULLANTI, RULON, GÖVDƏ, TAC, YENİDƏN.",
+  "corner": "seedling"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "roll_of_paper"
+   ],
+   [
+    "Rulondan nə olacaq?",
+    "deciduous_tree"
+   ],
+   [
+    "Ağacın yaşıl hissəsi nədir?",
+    "leafy_green"
+   ],
+   [
+    "Kim heç nəyi atmır?",
+    "beaver"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Rulon. 2) Ağac. 3) Tac, yarpaqlar. 4) Qunduz Çalışqan."
+ },
+ "more": {
+  "title": "Ağacı necə düzəldirik?",
+  "sub": "Gövdə → tac → meyvə.",
+  "cols": [
+   [
+    "roll_of_paper",
+    "1. Gövdə",
+    "Rulonu dik qoy."
+   ],
+   [
+    "green_circle",
+    "2. Tac",
+    "Yarığa tax."
+   ],
+   [
+    "red_circle",
+    "3. Meyvə",
+    "Qapaqları yapışdır."
+   ]
+  ],
+  "teacher": "addım-addım nümunə düzəldir.",
+  "child": "ardıcıllığı təkrar edir.",
+  "notes": "Tacı yarığa taxmaq üçün uşağa kömək edin — iki əllə aşağı basılır."
+ },
+ "life": {
+  "title": "Tullantıdan nə düzəldək?",
+  "sub": "Yenidən istifadə.",
+  "items": [
+   [
+    "package",
+    "Qutudan — ev"
+   ],
+   [
+    "roll_of_paper",
+    "Rulondan — ağac"
+   ],
+   [
+    "jar",
+    "Bankadan — qələmqabı"
+   ],
+   [
+    "jar_lid",
+    "Qapaqdan — təkər"
+   ]
+  ],
+  "teacher": "nümunələri göstərir.",
+  "child": "fikirlərini deyir.",
+  "notes": "Uşaqlardan soruşun: \"Evdə qutudan nə düzəldə bilərsən?\""
+ },
+ "task1": {
+  "title": "Gövdəni bəzə",
+  "sub": "Qəhvəyi zolaqlar.",
+  "corner": "roll_of_paper",
+  "cards": [
+   [
+    "roll_of_paper",
+    "Rulon",
+    "Götür."
+   ],
+   [
+    "brown_square",
+    "Qəhvəyi kağız",
+    "Yapışdır."
+   ],
+   [
+    "wood",
+    "Gövdə oldu",
+    "Ağac kimi."
+   ]
+  ],
+  "teacher": "rulona qəhvəyi kağız yapışdırmağı göstərir.",
+  "child": "rulonu qəhvəyi kağızla bəzəyir.",
+  "notes": "Kağızı əvvəlcədən rulon ölçüsündə kəsin."
+ },
+ "task2": {
+  "title": "Ağac düzəlt",
+  "sub": "Tac + meyvələr.",
+  "cards": [
+   [
+    "green_circle",
+    "Tacı tax",
+    "Yuxarıya."
+   ],
+   [
+    "red_circle",
+    "Meyvələr",
+    "1, 2, 3 qapaq."
+   ],
+   [
+    "beaver",
+    "Qunduza göstər",
+    "Ağac hazır!"
+   ]
+  ],
+  "teacher": "tacları paylayır, köməyə ehtiyacı olanlara yaxınlaşır.",
+  "child": "tacı taxır, meyvələri yapışdırıb sayır.",
+  "notes": "Ağacları yan-yana qoyub \"meşə\" düzəldin."
+ },
+ "game": {
+  "title": "Oyun: \"Ağaclar və külək\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "beaver",
+   "deciduous_tree",
+   "wind_face",
+   "seedling"
+  ],
+  "caption": "Uşaqlar — ağaclar",
+  "steps": [
+   [
+    "\"Toxum\"",
+    "Çömbəlirik, kiçiyik."
+   ],
+   [
+    "\"Ağac böyüyür\"",
+    "Yavaş qalxıb qolları açırıq."
+   ],
+   [
+    "\"Külək!\"",
+    "Yellənirik, yerimizdə qalırıq."
+   ]
+  ],
+  "rule": "yerimizdən tərpənmirik.",
+  "teacher": "sözləri deyir, \"fuu\" edir.",
+  "child": "böyüyür, yellənir.",
+  "notes": "2–3 dəfə təkrarlayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Rulondan gövdə etdik",
+    "roll_of_paper"
+   ],
+   [
+    "Tac taxdıq",
+    "green_circle"
+   ],
+   [
+    "Tullantını yenidən işlətdik",
+    "seedling"
+   ],
+   [
+    "Qunduz sevindi",
+    "beaver"
+   ]
+  ],
+  "question": "Sənin ağacında neçə meyvə var?",
+  "teacher": "ağaclardan meşə düzəldir.",
+  "child": "ağacını göstərir, meyvələri sayır.",
+  "notes": "Valideynlərə: təmiz qutu və rulonları qrupa gətirsinlər — növbəti işlər üçün."
+ },
+ "final": {
+  "line1": "Atmırıq —",
+  "line2": "ağac düzəldirik!",
+  "chant": "\"Rulon, qutu, qapaq — biz atmırıq, düzəldirik!\"",
+  "hero": "deciduous_tree",
+  "row": [
+   "beaver",
+   "roll_of_paper",
+   "clapping_hands"
+  ],
+  "notes": "Qunduz Çalışqan: \"Siz də mənim kimi çalışqansınız!\""
+ }
+}

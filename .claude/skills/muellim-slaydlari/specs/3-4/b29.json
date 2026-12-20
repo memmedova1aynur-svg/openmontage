@@ -1,0 +1,297 @@
+{
+ "n": 29,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Pişik və gəlincik\" nağılı",
+ "slug": "b29-pisik-ve-gelincik-3-4-yas",
+ "cover": {
+  "line1": "\"Pişik",
+  "line2": "və gəlincik\"",
+  "size": 44,
+  "sub": "Ördək Vakvak soruşur: kim nə yeyir?",
+  "icons": [
+   "cat",
+   "weasel",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "duck",
+   "glass_of_milk",
+   "fish"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "duck",
+   "open_book",
+   "cat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ördək Vakvakın sualı"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Pişik və gəlincik",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kim nə yeyir?",
+    "Kim necə səs çıxarır?",
+    "Oyun: \"Ac heyvanlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir, qəhrəmanları adlandırır; pişik və gəlinciyi xarici görünüşünə görə fərqləndirir; heyvanların nə yediyini və necə səs çıxardığını deyir.",
+  "materials": "\"Pişik və gəlincik\" nağılı olan kitab, oyuncaq ördək, pişik və gəlincik şəkilləri, heyvan və yem şəkilləri (süd, kök, qoz, ot, dən).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılın mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Burada \"gəlincik\" — kiçik, uzunsov, cəld heyvandır (kitabdakı şəkillə yoxlayın). Sözlük işi: gəlincik, cəld, yem. Həftənin teması: \"Hansı heyvan nə yeyir?\", \"Hansı heyvan necə səs çıxarır?\"."
+ },
+ "motivation": {
+  "title": "Ördək Vakvakın sualı",
+  "sub": "O, ac qalıb.",
+  "scene": [
+   "duck",
+   "thinking_face",
+   "sparkles"
+  ],
+  "bubble": "Vak-vak! Kim nə yeyir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Vakvak!\""
+   ],
+   [
+    "Ördək soruşur",
+    "\"Pişik nə yeyir? Gəlincik nə yeyir?\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, nağıldan öyrənək!\""
+   ]
+  ],
+  "teacher": "ördəyi göstərir, onun adından soruşur.",
+  "child": "ördəyi salamlayır, \"vak-vak\" deyir.",
+  "notes": "Müəllim: \"Vakvak heyvanların nə yediyini bilmək istəyir. Gəlin, \"Pişik və gəlincik\" nağılını dinləyək, sonra birlikdə öyrənək.\""
+ },
+ "concept": {
+  "title": "Nağıl: \"Pişik və gəlincik\"",
+  "sub": "Dinləyirik və baxırıq.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "cat",
+    "Pişik"
+   ],
+   [
+    "weasel",
+    "Gəlincik"
+   ],
+   [
+    "thinking_face",
+    "Nə oldu?"
+   ]
+  ],
+  "facts": [
+   "Nağılda pişik və gəlincik var",
+   "Hər birinin öz xasiyyəti var"
+  ],
+  "teacher": "nağılı kitabdan ifadəli oxuyur, səsləri dəyişir.",
+  "child": "dinləyir, qəhrəmanları göstərir.",
+  "notes": "Nağılı 2 dəfə oxuyun. Sonra kitabdakı şəkillər üzrə soruşun: \"Pişik nə etdi? Gəlincik nə etdi? Sonda nə oldu?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağılda kim var?",
+    "cat"
+   ],
+   [
+    "Gəlincik necədir?",
+    "weasel"
+   ],
+   [
+    "Nağılda nə oldu?",
+    "thinking_face"
+   ],
+   [
+    "Pişik necə səs çıxarır?",
+    "speech_balloon"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Pişik və gəlincik. 2) Balaca, uzunsov, cəld. 3) Kitabdakı mətnə görə. 4) \"Miyav\"."
+ },
+ "more": {
+  "title": "Pişik və gəlincik",
+  "sub": "Oxşar və fərqli.",
+  "cols": [
+   [
+    "cat",
+    "Pişik",
+    "Ev heyvanı, \"miyav\" deyir."
+   ],
+   [
+    "weasel",
+    "Gəlincik",
+    "Vəhşi, çox cəld və balaca."
+   ]
+  ],
+  "teacher": "iki şəkli yan-yana qoyur: \"Hansı evdə yaşayır?\"",
+  "child": "fərqi 2–4 sözlə deyir.",
+  "notes": "Fakt: gəlincik kiçik vəhşi heyvandır, çox cəld qaçır, yuvada yaşayır. Pişik — ev heyvanıdır. Hər ikisinin quyruğu və bığı var."
+ },
+ "life": {
+  "title": "Kim necə səs çıxarır?",
+  "sub": "Dinlə və təqlid et.",
+  "items": [
+   [
+    "cat",
+    "\"Miyav!\""
+   ],
+   [
+    "dog",
+    "\"Hav-hav!\""
+   ],
+   [
+    "cow",
+    "\"Mö-ö!\""
+   ],
+   [
+    "duck",
+    "\"Vak-vak!\""
+   ]
+  ],
+  "teacher": "səsi deyir, uşaq heyvanı göstərir.",
+  "child": "səsi təqlid edir, heyvanı adlandırır.",
+  "notes": "Sonra tərsinə: müəllim heyvanı göstərir, uşaqlar səsi deyir. Bərk qışqırmırıq."
+ },
+ "task1": {
+  "title": "Kim nə yeyir?",
+  "sub": "Yemi heyvana ver.",
+  "corner": "duck",
+  "cards": [
+   [
+    "rabbit",
+    "Dovşan",
+    "Kök."
+   ],
+   [
+    "squirrel",
+    "Sincab",
+    "Qoz-fındıq."
+   ],
+   [
+    "cow",
+    "İnək",
+    "Ot."
+   ]
+  ],
+  "teacher": "heyvanları lövhəyə qoyur, yem şəkillərini paylayır.",
+  "child": "yemi heyvanın yanına qoyur: \"Dovşan kök yeyir.\"",
+  "notes": "Şəkillər: kök, qoz, ot (yaşıl yarpaq). Uşaq tam cümlə qursun. Pişik üçün süd və balıq şəklini də əlavə edin."
+ },
+ "task2": {
+  "title": "Kimin yemi deyil?",
+  "sub": "Artıq olanı tap.",
+  "cards": [
+   [
+    "glass_of_milk",
+    "Süd",
+    "Pişiyə!"
+   ],
+   [
+    "fish",
+    "Balıq",
+    "Pişiyə!"
+   ],
+   [
+    "carrot",
+    "Kök",
+    "Pişiyə yox!"
+   ]
+  ],
+  "teacher": "pişiyin yanına üç yem qoyur: \"Hansını pişik yemir?\"",
+  "child": "artıq yemi götürür: \"Kök — dovşana!\"",
+  "notes": "Gülməli sual nitqi canlandırır: \"Pişik kök yeyər? Yox!\" Bacaranlar səbəbini desin."
+ },
+ "game": {
+  "title": "Oyun: \"Ac heyvanlar\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "cat",
+   "rabbit",
+   "duck",
+   "basket"
+  ],
+  "caption": "Uşaqlarda heyvan kartları",
+  "steps": [
+   [
+    "\"Heyvanlar gəzir\"",
+    "Hər kəs öz heyvanı kimi gəzir."
+   ],
+   [
+    "Müəllim yemi göstərir",
+    "Kök — dovşanlar gəlir."
+   ],
+   [
+    "\"Yedik, doyduq!\"",
+    "Səsini çıxarıb otururuq."
+   ]
+  ],
+  "rule": "yavaş hərəkət edirik, itələşmirik.",
+  "teacher": "yem kartlarını növbə ilə qaldırır.",
+  "child": "yemini tanıyıb gəlir, heyvanın səsini çıxarır.",
+  "notes": "3–4 yem göstərin: kök, süd, dən, ot. Kartları dəyişib 2 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Pişik və gəlincik\" nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Pişik — ev, gəlincik — vəhşi",
+    "cat",
+    "weasel"
+   ],
+   [
+    "Heyvanların yemini tapdıq",
+    "carrot",
+    "glass_of_milk"
+   ],
+   [
+    "Heyvan səslərini dedik",
+    "duck",
+    "dog"
+   ]
+  ],
+  "question": "Pişik nə yeyir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, səsləri təqlid edir.",
+  "notes": "Refleksiya: \"Nağıl kim haqqında idi? Kim nə yeyir?\" Valideynlərə: nağılı evdə oxusunlar, şəkillərdə heyvan və yemini birlikdə tapsınlar."
+ },
+ "final": {
+  "line1": "Hər heyvanın",
+  "line2": "öz yemi var!",
+  "chant": "\"Pişik — süd, dovşan — kök, ördək — dən!\"",
+  "hero": "duck",
+  "row": [
+   "cat",
+   "carrot",
+   "clapping_hands"
+  ],
+  "notes": "Ördək Vakvak deyir: \"Vak-vak! İndi bilirəm, kim nə yeyir! Sağ olun!\""
+ }
+}

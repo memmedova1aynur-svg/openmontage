@@ -1,0 +1,300 @@
+{
+ "n": 28,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Gülümsəyən çiçəklər\" hekayəsi (Günel Almaz)",
+ "slug": "b28-gulumseyen-cicekler-3-4-yas",
+ "cover": {
+  "line1": "\"Gülümsəyən",
+  "line2": "çiçəklər\"",
+  "size": 42,
+  "sub": "Günel Almaz · Arı Vızvız çiçəkləri sevir!",
+  "icons": [
+   "tulip",
+   "honeybee",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "cherry_blossom",
+   "droplet",
+   "smiling_face"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "honeybee",
+   "open_book",
+   "tulip",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Arı Vızvız gəldi"
+   ],
+   [
+    "Hekayəni dinləyirik",
+    "Çiçək nə vaxt gülümsəyir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Şən — solğun çiçək",
+    "Nəzakətli sözlər",
+    "Oyun: \"Arılar və çiçəklər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni dinləyir, qəhrəmanları adlandırır; çiçəklərə qayğının vacibliyini anlayır (sulamaq, dərməmək); yaz çiçəklərini tanıyır; nəzakətli sözləri (salam, sağ ol, buyurun, bağışlayın) işlədir.",
+  "materials": "Günel Almazın \"Gülümsəyən çiçəklər\" hekayəsi olan kitab, arı oyuncağı və ya şəkli, otaq çiçəyi, suvarma qabı, çiçək şəkilləri (lalə, qızılgül, çobanyastığı), solmuş çiçək şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hekayənin mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: gülümsəmək, solmaq, qayğı, nəzakət. Həftənin teması: \"Yaz fəsli\", \"Davranış qaydaları\". Təhlükəsizlik: arıya əl vurmuruq."
+ },
+ "motivation": {
+  "title": "Arı Vızvız gəldi!",
+  "sub": "Çiçək axtarır.",
+  "scene": [
+   "honeybee",
+   "tulip",
+   "sparkles"
+  ],
+  "bubble": "Vız-vız! Çiçəklər hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Vızvız!\""
+   ],
+   [
+    "Arı soruşur",
+    "\"Çiçəklər niyə gülümsəyir?\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, hekayəni dinləyək!\""
+   ]
+  ],
+  "teacher": "arını \"uçurur\", çiçəyin üstünə qondurur.",
+  "child": "\"vız-vız\" deyir, arını salamlayır.",
+  "notes": "Müəllim: \"Yaz gəldi, çiçəklər açıldı. Vızvız deyir ki, çiçəklər gülümsəyə bilir! Gəlin, Günel Almazın \"Gülümsəyən çiçəklər\" hekayəsini dinləyək.\""
+ },
+ "concept": {
+  "title": "Hekayə: \"Gülümsəyən çiçəklər\"",
+  "sub": "Günel Almaz. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Hekayəni dinləyirik"
+   ],
+   [
+    "tulip",
+    "Çiçəklər"
+   ],
+   [
+    "smiling_face",
+    "Gülümsəyir"
+   ],
+   [
+    "red_heart",
+    "Qayğı"
+   ]
+  ],
+  "facts": [
+   "Hekayə çiçəklər haqqındadır",
+   "Qayğı görən çiçək şən olur"
+  ],
+  "teacher": "hekayəni kitabdan ifadəli oxuyur.",
+  "child": "dinləyir, çiçək şəklini göstərir.",
+  "notes": "Hekayəni 2 dəfə oxuyun. Sonra soruşun: \"Çiçəklər niyə gülümsəyirdi?\" Cavabı kitabdakı mətnə görə birlikdə tapın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hekayə nə haqqındadır?",
+    "tulip"
+   ],
+   [
+    "Çiçəklər nə vaxt gülümsəyir?",
+    "smiling_face"
+   ],
+   [
+    "Çiçəyə nə lazımdır?",
+    "droplet"
+   ],
+   [
+    "Çiçəyi dərmək olar?",
+    "prohibited"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Çiçəklər haqqında. 2) Kitabdakı mətnə görə; məsələn, qayğı görəndə. 3) Su, günəş, torpaq. 4) Yox, dərmirik — baxırıq."
+ },
+ "more": {
+  "title": "Yaz çiçəkləri",
+  "sub": "Baxırıq, iyləyirik.",
+  "cols": [
+   [
+    "tulip",
+    "Lalə",
+    "Qırmızı, uzun saplı."
+   ],
+   [
+    "rose",
+    "Qızılgül",
+    "Ətirli, tikanlı."
+   ],
+   [
+    "white_flower",
+    "Çobanyastığı",
+    "Ağ ləçəkli."
+   ]
+  ],
+  "teacher": "çiçəkləri göstərir, real çiçəyi iylətdirir.",
+  "child": "adlandırır, rəngini deyir.",
+  "notes": "Qızılgülün tikanı var — ehtiyatla toxunuruq. Çiçəyi iyləyəndə burnumuzu çox yaxın aparmırıq."
+ },
+ "life": {
+  "title": "Davranış qaydaları",
+  "sub": "Nəzakətli sözlər.",
+  "items": [
+   [
+    "waving_hand",
+    "\"Salam!\""
+   ],
+   [
+    "folded_hands",
+    "\"Sağ ol!\""
+   ],
+   [
+    "open_hands",
+    "\"Buyurun!\""
+   ],
+   [
+    "person_bowing",
+    "\"Bağışlayın!\""
+   ]
+  ],
+  "teacher": "jesti göstərir, sözü deyir.",
+  "child": "sözü təkrar edir, jesti göstərir.",
+  "notes": "Həftənin teması: \"Davranış qaydaları\". Müəllim: \"Nəzakətli söz eşidəndə insanlar da çiçək kimi gülümsəyir!\""
+ },
+ "task1": {
+  "title": "Şən çiçək, solğun çiçək",
+  "sub": "Nə üçün?",
+  "corner": "honeybee",
+  "cards": [
+   [
+    "tulip",
+    "Şən çiçək",
+    "Sulayırıq, qoruyuruq."
+   ],
+   [
+    "wilted_flower",
+    "Solğun çiçək",
+    "Su yoxdur."
+   ],
+   [
+    "droplet",
+    "Kömək et!",
+    "Sula — gülümsəsin."
+   ]
+  ],
+  "teacher": "iki şəkli göstərir: \"Bu çiçəyə nə olub?\"",
+  "child": "fərqi deyir, solğun çiçəyə \"su verir\".",
+  "notes": "Sonra uşaqlar qrupdakı çiçəyi növbə ilə bir az sulayır. Suyu çox tökmürük."
+ },
+ "task2": {
+  "title": "Nəzakətli sözü tap",
+  "sub": "Hansı söz lazımdır?",
+  "cards": [
+   [
+    "wrapped_gift",
+    "Hədiyyə verdilər",
+    "\"Sağ ol!\""
+   ],
+   [
+    "waving_hand",
+    "Səhər gəldik",
+    "\"Salam!\""
+   ],
+   [
+    "person_bowing",
+    "Dostu itələdik",
+    "\"Bağışla!\""
+   ]
+  ],
+  "teacher": "vəziyyəti danışır: \"Sənə hədiyyə verdilər. Nə deyirsən?\"",
+  "child": "nəzakətli sözü deyir.",
+  "notes": "Uşaqlar cüt-cüt vəziyyəti oynayır. Hər düzgün sözdən sonra müəllim kağız çiçəyi \"gülümsədir\" (üz çəkir)."
+ },
+ "game": {
+  "title": "Oyun: \"Arılar və çiçəklər\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "honeybee",
+   "tulip",
+   "white_flower",
+   "sun"
+  ],
+  "caption": "Bir qrup — çiçəklər, digəri — arılar",
+  "steps": [
+   [
+    "\"Çiçəklər açılır\"",
+    "Oturan uşaqlar qolları açır."
+   ],
+   [
+    "\"Arılar uçur!\"",
+    "\"Vız-vız\" deyib gəzirik."
+   ],
+   [
+    "\"Arı çiçəyə qondu!\"",
+    "Çiçəyin yanında dayanıb \"Salam!\" deyirik."
+   ]
+  ],
+  "rule": "yavaş \"uçuruq\", çiçəklərə dəymirik.",
+  "teacher": "siqnalları deyir, rolları dəyişir.",
+  "child": "arı və ya çiçək olur, nəzakətli salamlaşır.",
+  "notes": "3 dəfə təkrar edin, sonra rolları dəyişin. Çiçək arı gələndə gülümsəyir: \"Sağ ol!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Çiçəklər haqqında hekayə dinlədik",
+    "open_book"
+   ],
+   [
+    "Çiçəklərə qayğı göstəririk",
+    "tulip",
+    "droplet"
+   ],
+   [
+    "Çiçəkləri dərmirik",
+    "prohibited"
+   ],
+   [
+    "Nəzakətli sözlər deyirik",
+    "folded_hands"
+   ]
+  ],
+  "question": "Çiçəklər nə vaxt gülümsəyir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, gülümsəyir.",
+  "notes": "Refleksiya: \"Hekayə nə haqqında idi? Hansı nəzakətli sözləri bilirik?\" Valideynlərə: evdə uşaqla bitki sulasınlar, nəzakətli sözləri tərifləsinlər."
+ },
+ "final": {
+  "line1": "Gülümsə,",
+  "line2": "çiçək kimi!",
+  "chant": "\"Vız-vız-vız, arıcıq — çiçəklərə qayğı göstər!\"",
+  "hero": "honeybee",
+  "row": [
+   "tulip",
+   "smiling_face",
+   "clapping_hands"
+  ],
+  "notes": "Arı Vızvız deyir: \"Vız-vız! Bütün çiçəklər sizə gülümsəyir!\""
+ }
+}

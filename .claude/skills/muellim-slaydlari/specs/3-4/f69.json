@@ -1,0 +1,302 @@
+{
+ "n": 69,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Əllər müxtəlif vəziyyətdə yeriş",
+ "slug": "f69-eller-muxtelif-veziyyetde-yeris-mohkemlendirme-3-4-yas",
+ "cover": {
+  "line1": "Quş kimi",
+  "line2": "yeriyirik",
+  "size": 46,
+  "sub": "Qaranquş Qanadlı cənubdan qayıdıb!",
+  "icons": [
+   "swallow_bird",
+   "sparrow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "nest_with_eggs",
+   "feather",
+   "hoop",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "swallow_bird",
+   "light_bulb",
+   "person_walking",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qaranquş gəldi",
+    "İsinmə: \"Quşlar oyanır\""
+   ],
+   [
+    "Qanadlar — əllər",
+    "Möhkəmləndirmə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Quş yerişləri",
+    "Yuvaya uç",
+    "Oyun: \"Quşlar və yuvalar\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq əllərin müxtəlif vəziyyətində bərabər yeriyir: qollar yanda (\"qanad\" yelləyərək), əllər çiyində, əllər qabaqda, əllər başın üstündə; vəziyyəti siqnalla dəyişir.",
+  "materials": "oyuncaq qaranquş və sərçə (və ya şəkilləri), dəf, 5–6 halqa (\"yuvalar\"), lələklər, quş şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Möhkəmləndirmə məşğələsidir: aprelin vəziyyətlərindən fərqli olaraq, bu dəfə əllər çiyində, qabaqda, başın üstündədir. Qollar açılanda məsafə 1 m."
+ },
+ "motivation": {
+  "title": "Qaranquş qayıtdı!",
+  "sub": "Yazda quşlar yuva qurur.",
+  "scene": [
+   "swallow_bird",
+   "nest_with_eggs",
+   "sun"
+  ],
+  "bubble": "Cik-cik! Uzaqdan uçub gəlmişəm, yuvam hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qanadlı: \"Salam, balalar!\""
+   ],
+   [
+    "Çöl quşları",
+    "Qaranquş, sərçə — bizim qonşularımız."
+   ],
+   [
+    "İsinirik",
+    "Qanad çalır, \"dən dimdikləyirik\"."
+   ]
+  ],
+  "teacher": "qaranquşu və sərçəni göstərir, isinmə aparır.",
+  "child": "qanad çalır, çöməlib \"dən yığır\".",
+  "notes": "\"Qaranquş payızda isti ölkələrə uçur, yazda qayıdır. Sərçə qışda da bizimlə qalır.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Əllər — qanadlar",
+  "sub": "Hər vəziyyət — bir quş hərəkəti.",
+  "visual": [
+   [
+    "swallow_bird",
+    "Qanad yellə"
+   ],
+   [
+    "person_standing",
+    "Əllər çiyində"
+   ],
+   [
+    "open_hands",
+    "Əllər qabaqda"
+   ],
+   [
+    "raising_hands",
+    "Başın üstündə"
+   ]
+  ],
+  "facts": [
+   "Bədən düz, addımlar bərabər",
+   "Əllər dəyişir — yeriş davam edir"
+  ],
+  "teacher": "hər vəziyyəti göstərib bir neçə addım yeriyir.",
+  "child": "vəziyyəti təkrar edir, adını deyir.",
+  "notes": "Başlanğıc: düz dururuq. Hərəkət: qollar yanda yuxarı-aşağı; barmaqlar çiyində; qollar qabağa uzalı; əllər başın üstündə. Nəfəs: qanad yuxarı — al, aşağı — ver."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qaranquş yazda haradan gəlir?",
+    "swallow_bird"
+   ],
+   [
+    "Sərçə qışda harada olur?",
+    "sparrow"
+   ],
+   [
+    "Quş nə ilə uçur?",
+    "feather"
+   ],
+   [
+    "Quş yuvada nə saxlayır?",
+    "nest_with_eggs"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) İsti ölkələrdən. 2) Bizimlə qalır. 3) Qanadla. 4) Yumurta, balalar."
+ },
+ "more": {
+  "title": "Qaranquş və sərçə",
+  "sub": "İki çöl quşunu müqayisə edirik.",
+  "cols": [
+   [
+    "swallow_bird",
+    "Qaranquş",
+    "Quyruğu çəngəl kimi, cəld uçur."
+   ],
+   [
+    "sparrow",
+    "Sərçə",
+    "Balaca, boz, cik-cik edir."
+   ],
+   [
+    "nest_with_eggs",
+    "Yuva",
+    "Hər ikisi yuva qurur."
+   ]
+  ],
+  "teacher": "iki quşu müqayisə edir, fərqlərini göstərir.",
+  "child": "quşu adlandırır, bir əlamətini deyir.",
+  "notes": "Həftənin mövzusu: çöl quşları. Quş yuvasına toxunmuruq, yumurtaları götürmürük."
+ },
+ "life": {
+  "title": "Quşlara qayğı",
+  "sub": "Biz quşlara necə kömək edirik?",
+  "items": [
+   [
+    "house",
+    "Quş evi"
+   ],
+   [
+    "sheaf_of_rice",
+    "Dən səpirik"
+   ],
+   [
+    "droplet",
+    "Su qoyuruq"
+   ],
+   [
+    "nest_with_eggs",
+    "Yuvaya toxunma"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda quşlara dən səpirik.\"",
+  "child": "köməyi bir-iki sözlə deyir.",
+  "notes": "Bağçanın həyətində quş evi asmaq, dən səpmək olar. Quşları qovmuruq, daş atmırıq."
+ },
+ "task1": {
+  "title": "Quş yerişləri",
+  "sub": "Dəf vurur — əllərin yeri dəyişir.",
+  "corner": "swallow_bird",
+  "cards": [
+   [
+    "swallow_bird",
+    "Qanad",
+    "Qollar yanda, yellə."
+   ],
+   [
+    "person_standing",
+    "Çiyində",
+    "Barmaqlar çiyində."
+   ],
+   [
+    "raising_hands",
+    "Başda",
+    "Əllər başın üstündə."
+   ]
+  ],
+  "teacher": "dəf vurub vəziyyətin adını deyir, uşaqlarla yeriyir.",
+  "child": "dairə boyunca yeriyir, əllərin vəziyyətini dəyişir.",
+  "notes": "Hər vəziyyət 8–10 addım. Sonra \"əllər qabaqda\" əlavə olunur. Yorulanda əllər aşağı — sərbəst yeriş."
+ },
+ "task2": {
+  "title": "Yuvaya uç!",
+  "sub": "Qanad çalaraq yeri, yuvada çöməl.",
+  "cards": [
+   [
+    "swallow_bird",
+    "Uç",
+    "Qanad yelləyərək yeri."
+   ],
+   [
+    "hoop",
+    "Yuva tap",
+    "Boş halqaya gir."
+   ],
+   [
+    "nest_with_eggs",
+    "Otur",
+    "Çöməl, \"cik-cik\" de."
+   ]
+  ],
+  "teacher": "halqaları zalda dağınıq qoyur, \"Yuvaya!\" deyir.",
+  "child": "qanad çalaraq yeriyir, halqaya girib çöməlir.",
+  "notes": "Hər halqada 2–3 \"quş\" ola bilər. 3–4 dəfə. Yuvaya qaçmırıq — yeriyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Quşlar və yuvalar\"",
+  "sub": "Siqnalla vəziyyət, siqnalla yuva · 4 dəqiqə",
+  "scene": [
+   "swallow_bird",
+   "sparrow",
+   "hoop",
+   "nest_with_eggs"
+  ],
+  "caption": "Halqalar — yuvalar, uşaqlar — quşlar",
+  "steps": [
+   [
+    "\"Qaranquşlar!\"",
+    "Qanad yelləyib yeriyirik."
+   ],
+   [
+    "\"Sərçələr!\"",
+    "Əllər çiyində, kiçik addımla."
+   ],
+   [
+    "\"Yuvaya!\"",
+    "Halqaya girib çöməlirik."
+   ]
+  ],
+  "rule": "yuvada yoldaşı itələmirik, yer veririk.",
+  "teacher": "siqnalları deyir, quş şəkillərini qaldırır.",
+  "child": "siqnala uyğun yeriyir, yuvaya girir.",
+  "notes": "3–4 dövr. Bütün quşlar yuvasını tapır — hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əllər müxtəlif vəziyyətdə yeridik",
+    "raising_hands"
+   ],
+   [
+    "Qanad kimi yellədik",
+    "swallow_bird"
+   ],
+   [
+    "Yuvaya uçduq",
+    "hoop",
+    "nest_with_eggs"
+   ],
+   [
+    "Çöl quşlarını tanıdıq",
+    "sparrow"
+   ]
+  ],
+  "question": "Sən quşlara necə kömək edərsən?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Quşlar yuvada yatır\" — halqada oturub qolları yavaşca qatlayırıq, 3 yavaş nəfəs. Refleksiya: \"Əllər harada idi?\""
+ },
+ "final": {
+  "line1": "Sən qanadlı",
+  "line2": "quşcuqsan!",
+  "chant": "\"Qanad yuxarı, qanad aşağı — qaranquş kimi yeriyirəm!\"",
+  "hero": "swallow_bird",
+  "row": [
+   "sparrow",
+   "nest_with_eggs",
+   "clapping_hands"
+  ],
+  "notes": "Qanadlı deyir: \"Yuvamı tapdım — sizin sayənizdə!\""
+ }
+}

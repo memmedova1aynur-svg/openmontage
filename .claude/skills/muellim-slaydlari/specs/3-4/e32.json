@@ -1,0 +1,300 @@
+{
+ "n": 32,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Yolu necə keçim?",
+ "slug": "e32-yolu-nece-kecim-3-4-yas",
+ "cover": {
+  "line1": "Yolu necə",
+  "line2": "keçim?",
+  "size": 44,
+  "sub": "Zebr Zolaqlı yol qaydalarını öyrədir!",
+  "icons": [
+   "vertical_traffic_light",
+   "zebra",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "zebra_crossing",
+   "children_crossing",
+   "police_officer",
+   "automobile"
+  ],
+  "deco": "stop_sign"
+ },
+ "plan": {
+  "icons": [
+   "zebra",
+   "light_bulb",
+   "vertical_traffic_light",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zebr Zolaqlı gəldi"
+   ],
+   [
+    "Svetofor nə deyir?",
+    "Yolda qaydalar",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Svetoforu yığ",
+    "Kukla yolu keçir",
+    "Oyun: \"Svetofor\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq svetoforun rənglərini və mənasını bilir (qırmızı — dur, sarı — gözlə, yaşıl — keç); yolu yalnız piyada keçidindən (\"zebr\") və böyüklə əl-ələ keçdiyini deyir; küçədə oynamağın təhlükəli olduğunu bilir.",
+  "materials": "oyuncaq zebr (və ya şəkli), svetofor maketi (qırmızı, sarı, yaşıl dairələr), ağ zolaqlı \"piyada keçidi\" (kağız), oyuncaq maşınlar, yol polisinin çubuğu (oyuncaq), rəngli dairələr.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Oyunda yalnız otaqda, kağız yolda \"keçirik\". Real yolu yalnız böyüklə, əl-ələ keçirik — bunu dəfələrlə təkrar edin. Mart ayındakı \"Polis bizim dostumuzdur\" mövzusu bu mövzunu davam etdirir."
+ },
+ "motivation": {
+  "title": "Zebr Zolaqlı gəldi!",
+  "sub": "Onun zolaqları nəyə bənzəyir?",
+  "scene": [
+   "zebra",
+   "zebra_crossing",
+   "sparkles"
+  ],
+  "bubble": "Mənim zolaqlarım yolda da var!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Zolaqlı: \"Salam, piyadalar!\""
+   ],
+   [
+    "Tapmaca",
+    "\"Yolda ağ zolaqlar haradadır?\""
+   ],
+   [
+    "Öyrənək",
+    "\"Gəlin, yolu keçməyi öyrənək!\""
+   ]
+  ],
+  "teacher": "zebri göstərir, onun zolaqlarını piyada keçidi ilə müqayisə edir.",
+  "child": "salam verir, zolaqları sayır.",
+  "notes": "Müəllim: \"Yolda ağ zolaqlı keçid var — ona \"zebr\" deyirlər. Yolu orada keçirik. Gəlin, Zolaqlı ilə qaydaları öyrənək!\""
+ },
+ "concept": {
+  "title": "Svetofor nə deyir?",
+  "sub": "Üç rəng — üç qayda.",
+  "visual": [
+   [
+    "red_circle",
+    "Qırmızı — dur!"
+   ],
+   [
+    "yellow_circle",
+    "Sarı — gözlə!"
+   ],
+   [
+    "green_circle",
+    "Yaşıl — keç!"
+   ],
+   [
+    "zebra_crossing",
+    "Keçiddən keç"
+   ]
+  ],
+  "facts": [
+   "Yolu böyüklə, əl-ələ keçirik",
+   "Əvvəl sola, sonra sağa baxırıq"
+  ],
+  "teacher": "svetofor maketində rəngləri növbə ilə yandırır.",
+  "child": "rəngi və qaydanı deyir: \"Qırmızı — dururuq.\"",
+  "notes": "Əsas sözlər: SVETOFOR, PİYADA, KEÇİD, DUR, KEÇ. Svetoforda qırmızı yuxarıda, sarı ortada, yaşıl aşağıdadır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "zebra"
+   ],
+   [
+    "Qırmızı işıqda nə edirik?",
+    "red_circle"
+   ],
+   [
+    "Yolu harada keçirik?",
+    "zebra_crossing"
+   ],
+   [
+    "Yolu kiminlə keçirik?",
+    "woman"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Zebr Zolaqlı. 2) Dururuq. 3) Piyada keçidindən (zebrdən). 4) Böyüklə, əl-ələ."
+ },
+ "more": {
+  "title": "Yolda qaydalar",
+  "sub": "Təhlükəsiz gedirik.",
+  "cols": [
+   [
+    "people_holding_hands",
+    "Əl-ələ",
+    "Böyüyün əlindən tuturuq."
+   ],
+   [
+    "soccer_ball",
+    "Top yola düşdü",
+    "Dalınca qaçmırıq!"
+   ],
+   [
+    "children_crossing",
+    "Səki",
+    "Səkidə gedirik."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər qaydanı izah edir.",
+  "child": "qaydanı deyir, hərəkətlə göstərir.",
+  "notes": "Uşaq səbəbi deyir: \"Topun dalınca qaçmıram, çünki maşın gələ bilər.\" Böyükdən topu götürməsini xahiş edirik."
+ },
+ "life": {
+  "title": "Yolda kim kömək edir?",
+  "sub": "Yolun dostları.",
+  "items": [
+   [
+    "police_officer",
+    "Yol polisi"
+   ],
+   [
+    "vertical_traffic_light",
+    "Svetofor"
+   ],
+   [
+    "children_crossing",
+    "Yol nişanı"
+   ],
+   [
+    "driver",
+    "Diqqətli sürücü"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yol polisi maşınları və piyadaları idarə edir.\"",
+  "child": "adlandırır, nə etdiyini deyir.",
+  "notes": "Uşaq cümlə qurur: \"Yol polisi bizə yolu keçməyə kömək edir.\" Polis bizim dostumuzdur."
+ },
+ "task1": {
+  "title": "Svetoforu yığ",
+  "sub": "Rəngləri yerinə qoy!",
+  "corner": "zebra",
+  "cards": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Yuxarıya."
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "Ortaya."
+   ],
+   [
+    "green_circle",
+    "Yaşıl",
+    "Aşağıya."
+   ]
+  ],
+  "teacher": "boş svetofor şəkli və rəngli dairələr verir.",
+  "child": "dairələri düz yerə qoyur, qaydanı deyir.",
+  "notes": "Hər uşaq bir dairə qoyur və deyir: \"Yaşıl — keçirik.\" Səhv olanda Zolaqlı soruşur: \"Yuxarıda hansı rəng olur?\""
+ },
+ "task2": {
+  "title": "Kukla yolu keçir",
+  "sub": "Düzgün keçidi göstər.",
+  "cards": [
+   [
+    "zebra_crossing",
+    "Keçidə gəl",
+    "Zolaqların yanında dur."
+   ],
+   [
+    "eyes",
+    "Bax",
+    "Sola, sağa."
+   ],
+   [
+    "green_circle",
+    "Yaşıl işıq",
+    "Əl-ələ keç."
+   ]
+  ],
+  "teacher": "yerə kağız yol və piyada keçidi qoyur, kuklanı verir.",
+  "child": "kuklanı keçiddən keçirir, hər addımı deyir.",
+  "notes": "Uşaq deyir: \"Dayandım, baxdım, yaşıl yandı — keçirəm.\" Maşın oyuncağı keçid qarşısında dayanır."
+ },
+ "game": {
+  "title": "Oyun: \"Svetofor\"",
+  "sub": "Rəngə bax — hərəkət et! · 3–4 dəqiqə",
+  "scene": [
+   "zebra",
+   "vertical_traffic_light",
+   "zebra_crossing",
+   "automobile"
+  ],
+  "caption": "Uşaqlar — piyadalar, müəllim — svetofor",
+  "steps": [
+   [
+    "Qırmızı!",
+    "Dururuq, yerimizdə."
+   ],
+   [
+    "Sarı!",
+    "Hazırlaşırıq, əl-ələ tuturuq."
+   ],
+   [
+    "Yaşıl!",
+    "Keçiddən yavaş keçirik."
+   ]
+  ],
+  "rule": "qırmızıda tərpənmirik, keçiddə qaçmırıq.",
+  "teacher": "rəngli dairələri növbə ilə qaldırır, bəzən tez dəyişir.",
+  "child": "rəngə görə dayanır, hazırlaşır, keçir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Bir uşaq \"yol polisi\" olub çubuqla göstərə bilər."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qırmızı — dur, yaşıl — keç",
+    "red_circle",
+    "green_circle"
+   ],
+   [
+    "Keçiddən keçirik",
+    "zebra_crossing"
+   ],
+   [
+    "Böyüklə, əl-ələ",
+    "people_holding_hands"
+   ],
+   [
+    "Yolda oynamırıq",
+    "soccer_ball"
+   ]
+  ],
+  "question": "Yolu keçəndə nə edəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "qaydanı cümlə ilə deyir.",
+  "notes": "Refleksiya: \"Qırmızı işıqda nə edirik? Yolu harada keçirik? Top yola düşsə nə edirik?\" Valideynlə bağçaya gələndə svetofora baxmağı tapşırın."
+ },
+ "final": {
+  "line1": "Yolu düz",
+  "line2": "keçirəm!",
+  "chant": "\"Qırmızı — dur, sarı — gözlə, yaşıl — keç, zebrdən keç!\"",
+  "hero": "zebra",
+  "row": [
+   "vertical_traffic_light",
+   "zebra_crossing",
+   "clapping_hands"
+  ],
+  "notes": "Zolaqlı hər uşağa kağız svetofor verir: \"Yolda diqqətli olun!\""
+ }
+}

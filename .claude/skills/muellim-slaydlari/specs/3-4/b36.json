@@ -1,0 +1,300 @@
+{
+ "n": 36,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Qarağacın kölgəsi\" hekayəsi (Əli Səmədli)",
+ "slug": "b36-qaragacin-kolgesi-3-4-yas",
+ "cover": {
+  "line1": "\"Qarağacın",
+  "line2": "kölgəsi\"",
+  "size": 44,
+  "sub": "Əli Səmədli · Parabüzən Xallı ağacın altında!",
+  "icons": [
+   "deciduous_tree",
+   "lady_beetle",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "sun",
+   "wastebasket",
+   "seedling"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "lady_beetle",
+   "open_book",
+   "deciduous_tree",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Parabüzən isinib"
+   ],
+   [
+    "Hekayəni dinləyirik",
+    "Kölgə nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Zibil qutuya",
+    "Təbiəti necə qoruyaq?",
+    "Oyun: \"Təbiət keşikçiləri\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni dinləyir, onun qarağac haqqında olduğunu deyir; kölgənin günəşdən qoruduğunu anlayır; təbiəti qorumaq qaydalarını (zibil atmamaq, ağac əkmək, budaq sındırmamaq) adlandırır; təbiətin hamımızın evi olduğunu deyir.",
+  "materials": "Əli Səmədlinin \"Qarağacın kölgəsi\" hekayəsi olan kitab, parabüzən oyuncağı və ya şəkli, ağac şəkli, fənər (kölgə üçün), kağız \"zibil\" parçaları, zibil qutusu, təbiət şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hekayənin mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: qarağac, kölgə, sərin, keşikçi. Həftənin teması: \"Ətraf mühiti qoruyaq\", \"Təbiət bizim evimizdir\". Təhlükəsizlik: həyətdə zibili əllə yığmırıq — bunu böyüklər əlcəklə edir."
+ },
+ "motivation": {
+  "title": "Parabüzən Xallı isinib",
+  "sub": "Günəş çox yandırır!",
+  "scene": [
+   "lady_beetle",
+   "sun",
+   "sparkles"
+  ],
+  "bubble": "Uf, çox istidir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Xallı!\""
+   ],
+   [
+    "Parabüzən isinib",
+    "\"Mən sərin yer axtarıram.\""
+   ],
+   [
+    "Kömək edirik",
+    "\"Ağacın kölgəsinə gəl!\""
+   ]
+  ],
+  "teacher": "parabüzəni günəş şəklinin altından ağacın altına aparır.",
+  "child": "parabüzəni salamlayır, ağacı göstərir.",
+  "notes": "Müəllim: \"Yayda ağacın kölgəsi sərin olur. Qarağac böyük, kölgəli ağacdır. Gəlin, Əli Səmədlinin \"Qarağacın kölgəsi\" hekayəsini dinləyək.\""
+ },
+ "concept": {
+  "title": "Hekayə: \"Qarağacın kölgəsi\"",
+  "sub": "Əli Səmədli. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Hekayəni dinləyirik"
+   ],
+   [
+    "deciduous_tree",
+    "Qarağac"
+   ],
+   [
+    "sun",
+    "İsti günəş"
+   ],
+   [
+    "sun_behind_cloud",
+    "Sərin kölgə"
+   ]
+  ],
+  "facts": [
+   "Hekayə qarağac və onun kölgəsi haqqındadır",
+   "Ağac kölgəsi ilə bizi günəşdən qoruyur"
+  ],
+  "teacher": "hekayəni kitabdan ifadəli oxuyur.",
+  "child": "dinləyir, ağac şəklini göstərir.",
+  "notes": "Hekayəni 2 dəfə oxuyun. Sonra soruşun: \"Hekayədə kim kölgədə dincəlirdi? Qarağaca nə oldu?\" Cavabları kitaba görə yoxlayın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hekayə nə haqqındadır?",
+    "deciduous_tree"
+   ],
+   [
+    "Kölgə necədir?",
+    "sun_behind_cloud"
+   ],
+   [
+    "Yayda kölgə nə üçündür?",
+    "sun"
+   ],
+   [
+    "Ağaca necə qayğı göstəririk?",
+    "droplet"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qarağacın kölgəsi haqqında. 2) Sərin. 3) Günəşdən qoruyur. 4) Sulayırıq, budağını sındırmırıq."
+ },
+ "more": {
+  "title": "Kölgə nədir?",
+  "sub": "Kiçik təcrübə.",
+  "cols": [
+   [
+    "flashlight",
+    "İşıq",
+    "Fənər yanır."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Əl",
+    "İşığın qabağında."
+   ],
+   [
+    "sun_behind_cloud",
+    "Kölgə",
+    "Divarda qaranlıq iz!"
+   ]
+  ],
+  "teacher": "fənərlə divara işıq salır, əli ilə kölgə düzəldir.",
+  "child": "kölgəni göstərir, öz əli ilə kölgə düzəldir.",
+  "notes": "Sadə izah: \"Əşya işığı tutur — arxasında kölgə olur. Ağac da günəşi tutur — altında sərin kölgə olur.\" Fənəri gözə tutmuruq."
+ },
+ "life": {
+  "title": "Təbiət bizim evimizdir",
+  "sub": "Təbiətdə kimlər yaşayır?",
+  "items": [
+   [
+    "deciduous_tree",
+    "Ağaclar"
+   ],
+   [
+    "bird",
+    "Quşlar"
+   ],
+   [
+    "butterfly",
+    "Kəpənəklər"
+   ],
+   [
+    "children_crossing",
+    "Biz"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Hamımızın evi — təbiətdir.\"",
+  "child": "adlandırır, \"təbiət\" sözünü təkrar edir.",
+  "notes": "Həftənin teması: \"Ətraf mühiti qoruyaq\", \"Təbiət bizim evimizdir\". Evimizi necə təmiz saxlayırıqsa, təbiəti də elə qoruyuruq."
+ },
+ "task1": {
+  "title": "Zibil qutuya",
+  "sub": "Təbiət təmiz olsun.",
+  "corner": "lady_beetle",
+  "cards": [
+   [
+    "page_facing_up",
+    "Kağız",
+    "Qutuya at."
+   ],
+   [
+    "wastebasket",
+    "Zibil qutusu",
+    "Hər şey burada."
+   ],
+   [
+    "deciduous_tree",
+    "Təmiz park",
+    "Ağac sevinir!"
+   ]
+  ],
+  "teacher": "qrupda \"park\" düzəldir, kağız parçaları səpir.",
+  "child": "kağızları yığıb qutuya atır.",
+  "notes": "Bu oyunda yalnız təmiz kağız parçaları işlədilir. Sonda: \"Park təmiz oldu, qarağac sevinir!\""
+ },
+ "task2": {
+  "title": "Təbiəti necə qoruyaq?",
+  "sub": "Olar — olmaz.",
+  "cards": [
+   [
+    "seedling",
+    "Ağac əkmək",
+    "Olar!"
+   ],
+   [
+    "prohibited",
+    "Budaq sındırmaq",
+    "Olmaz!"
+   ],
+   [
+    "wastebasket",
+    "Zibili qutuya atmaq",
+    "Olar!"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Belə etmək olar?\"",
+  "child": "\"olar\" və ya \"olmaz\" deyir, jestlə göstərir.",
+  "notes": "Bacaran uşaq cümlə qursun: \"Ağacın budağını sındırmırıq.\" Əlavə qayda: gülləri dərmirik, böcəkləri incitmirik."
+ },
+ "game": {
+  "title": "Oyun: \"Təbiət keşikçiləri\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "lady_beetle",
+   "deciduous_tree",
+   "wastebasket",
+   "sun"
+  ],
+  "caption": "Uşaqlar — təbiət keşikçiləri",
+  "steps": [
+   [
+    "\"Parkı gəzirik\"",
+    "Yavaş addımlarla gəzirik."
+   ],
+   [
+    "\"Zibil tapdıq!\"",
+    "Kağızı götürüb qutuya atırıq."
+   ],
+   [
+    "\"Kölgədə dincəlirik\"",
+    "\"Ağacın\" altında otururuq."
+   ]
+  ],
+  "rule": "qaçmırıq, kağızı qutuya atırıq — bir-birimizə yox.",
+  "teacher": "siqnalları deyir, kağızları səpir.",
+  "child": "gəzir, kağız yığır, kölgədə dincəlir.",
+  "notes": "2–3 dəfə təkrar edin. Sonda müəllim keşikçilərə \"kağız medal\" verir: \"Siz təbiətin dostusunuz!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qarağac hekayəsini dinlədik",
+    "open_book"
+   ],
+   [
+    "Ağacın kölgəsi sərindir",
+    "deciduous_tree",
+    "sun_behind_cloud"
+   ],
+   [
+    "Zibili qutuya atırıq",
+    "wastebasket"
+   ],
+   [
+    "Təbiət bizim evimizdir",
+    "seedling"
+   ]
+  ],
+  "question": "Təbiəti necə qoruyuruq?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, \"olar\", \"olmaz\" deyir.",
+  "notes": "Refleksiya: \"Hekayə nə haqqında idi? Kölgə nə üçündür?\" Valideynlərə: gəzintidə uşaqla kölgəli ağac tapsınlar, zibili qutuya atmağı birlikdə etsinlər."
+ },
+ "final": {
+  "line1": "Təbiəti",
+  "line2": "qoruyuruq!",
+  "chant": "\"Ağac əkək, təmiz saxlayaq — təbiət bizim evimizdir!\"",
+  "hero": "lady_beetle",
+  "row": [
+   "deciduous_tree",
+   "seedling",
+   "clapping_hands"
+  ],
+  "notes": "Parabüzən Xallı deyir: \"Sağ olun! Qarağacın kölgəsində hamıya yer var!\""
+ }
+}

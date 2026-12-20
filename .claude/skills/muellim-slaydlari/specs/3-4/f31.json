@@ -1,0 +1,301 @@
+{
+ "n": 31,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Dairə üzrə yeriş",
+ "slug": "f31-daire-uzre-yeris-3-4-yas",
+ "cover": {
+  "line1": "Dairə üzrə",
+  "line2": "yeriş",
+  "size": 44,
+  "sub": "Aslan Güclü sağlam olmağın sirrini bilir!",
+  "icons": [
+   "lion",
+   "busts_in_silhouette",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "soap",
+   "toothbrush",
+   "bed",
+   "flexed_biceps"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "lion",
+   "light_bulb",
+   "person_walking",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Güclünün sirri"
+   ],
+   [
+    "İsinmə: \"Səhər idmanı\"",
+    "Dairə üzrə yeriş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dairə xətti ilə",
+    "İstiqaməti dəyiş",
+    "Oyun: \"Karusel\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yerə qoyulmuş dairə xətti üzrə bir-birinin ardınca, dairədən çıxmadan yeriyir, siqnalla istiqaməti dəyişir; sağlam olmaq üçün nə etmək lazım olduğunu bilir.",
+  "materials": "oyuncaq aslan, uzun ip (diametri 4–5 m dairə), halqa və ona bağlanmış lentlər (\"karusel\"), fit, sağlamlıq şəkilləri.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Dönəndə dayanıb dönürük; karuseldə sürət artanda lenti buraxmırıq, yıxılan olsa, karusel dayanır."
+ },
+ "motivation": {
+  "title": "Güclü niyə belə güclüdür?",
+  "sub": "Aslan sağlamlığın sirrini danışır.",
+  "scene": [
+   "lion",
+   "flexed_biceps",
+   "sparkles"
+  ],
+  "bubble": "Mən hər səhər idman edirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Güclü: \"Rrr, salam, balalar!\""
+   ],
+   [
+    "Sirri eşidirik",
+    "\"İdman, təmizlik, yuxu — sağlamlıq!\""
+   ],
+   [
+    "İsinirik",
+    "\"Səhər idmanı\": dartın, əyil, çömbəl."
+   ]
+  ],
+  "teacher": "aslanı göstərir, onun adından danışır, səhər idmanını aparır.",
+  "child": "aslanla salamlaşır, idman edir.",
+  "notes": "İsinmə \"Səhər idmanı\": dartınırıq, sağa-sola əyilirik, 3 dəfə çömbəlirik, yerində yeriyirik, qolları fırladırıq."
+ },
+ "concept": {
+  "title": "Dairə üzrə necə yeriyirik?",
+  "sub": "Xəttin üstü ilə, bir-birinin ardınca.",
+  "visual": [
+   [
+    "hollow_red_circle",
+    "Dairəyə bax"
+   ],
+   [
+    "person_walking",
+    "Xətlə yeri"
+   ],
+   [
+    "busts_in_silhouette",
+    "Ardıcıl get"
+   ],
+   [
+    "right_arrow_curving_up",
+    "Dön"
+   ]
+  ],
+  "facts": [
+   "Öndəkinə çatmırıq, dairədən çıxmırıq",
+   "Burundan nəfəs alırıq, sakit yeriyirik"
+  ],
+  "teacher": "dairə xətti üzrə yavaş yeriyir, uşaqları ardınca aparır.",
+  "child": "müəllimin ardınca dairə xətti ilə yeriyir.",
+  "notes": "Müəllim: \"Ayaqlar xəttin üstündə. Öndəkinin kürəyinə baxırıq. Dairə fırlanır — biz də fırlanırıq!\" Dairənin diametri 4–5 m."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Güclü niyə güclüdür?",
+    "lion"
+   ],
+   [
+    "Necə yeriyirik?",
+    "hollow_red_circle"
+   ],
+   [
+    "Yeməkdən əvvəl nə edirik?",
+    "soap"
+   ],
+   [
+    "Gecə nə edirik?",
+    "bed"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) İdman edir. 2) Dairə üzrə, ardıcıl. 3) Əlləri yuyuruq. 4) Vaxtında yatırıq."
+ },
+ "more": {
+  "title": "Dairə qaydası",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "hollow_red_circle",
+    "Xətt",
+    "Dairədən çıxmırıq."
+   ],
+   [
+    "busts_in_silhouette",
+    "Aralıq",
+    "Öndəkinə çatmırıq."
+   ],
+   [
+    "raised_hand",
+    "Siqnal",
+    "Fit — dön, əks tərəfə."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "İstiqamət dəyişəndə hamı yerində dayanır, dönür, sonra yeriyir — itələşmə olmasın."
+ },
+ "life": {
+  "title": "Sağlam olmaq üçün",
+  "sub": "Hər gün nə edirik?",
+  "items": [
+   [
+    "soap",
+    "Əl yuyuruq"
+   ],
+   [
+    "toothbrush",
+    "Diş fırçalayırıq"
+   ],
+   [
+    "bed",
+    "Vaxtında yatırıq"
+   ],
+   [
+    "person_running",
+    "İdman edirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər vərdişi izah edir.",
+  "child": "vərdişi hərəkətlə göstərir.",
+  "notes": "Tərbiyəvi an: təmiz hava, meyvə, tərəvəz və gəzinti də sağlamlıqdır."
+ },
+ "task1": {
+  "title": "Dairə xətti ilə!",
+  "sub": "Xəttdən çıxmadan.",
+  "corner": "lion",
+  "cards": [
+   [
+    "hollow_red_circle",
+    "Xəttə dur",
+    "Bir-birinin ardınca."
+   ],
+   [
+    "person_walking",
+    "Yeri",
+    "Xətlə, sakit."
+   ],
+   [
+    "foot",
+    "Pəncə üstə",
+    "Fitlə — pəncəyə qalx."
+   ]
+  ],
+  "teacher": "ipi dairə şəklində yerə qoyur.",
+  "child": "dairə xətti üzrə yeriyir, fitlə pəncə üstə keçir.",
+  "notes": "2 dövrə adi yeriş, 1 dövrə pəncə üstə, 1 dövrə yenə adi."
+ },
+ "task2": {
+  "title": "İstiqaməti dəyiş!",
+  "sub": "Fit — dön, o biri tərəfə.",
+  "cards": [
+   [
+    "person_walking",
+    "Dairə üzrə yeri",
+    "Saat əqrəbi ilə."
+   ],
+   [
+    "raised_hand",
+    "Fit — dayan",
+    "Yerində dön."
+   ],
+   [
+    "left_arrow",
+    "Əks tərəfə",
+    "Yenə yeri."
+   ]
+  ],
+  "teacher": "fitlə istiqamət dəyişmə siqnalı verir.",
+  "child": "dayanıb dönür, əks tərəfə yeriyir.",
+  "notes": "3–4 dəfə dəyişin. Dönmə zamanı tələsmirik."
+ },
+ "game": {
+  "title": "Oyun: \"Karusel\"",
+  "sub": "Lentli halqa ilə · 3–4 dəqiqə",
+  "scene": [
+   "lion",
+   "hoop",
+   "ribbon",
+   "carousel_horse"
+  ],
+  "caption": "Müəllim halqanı tutur, uşaqlar lentlərdən",
+  "steps": [
+   [
+    "\"Yavaş-yavaş...\"",
+    "Karusel yeriyir."
+   ],
+   [
+    "\"Tez-tez...\"",
+    "Karusel yüngül qaçır."
+   ],
+   [
+    "\"Dayan!\"",
+    "Lenti buraxmadan dur."
+   ]
+  ],
+  "rule": "lenti buraxmırıq, öndəkinə toxunmuruq.",
+  "teacher": "halqanı başı üstündə tutub sözləri deyir.",
+  "child": "lenti tutub dairə üzrə yeriyir, qaçır, dayanır.",
+  "notes": "Sözlər: \"Yavaş-yavaş, yavaş-yavaş fırlanır karusel, sonra tez-tez, tez-tez...\" 2 dəfə, istiqaməti dəyişərək."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dairə üzrə yeridik",
+    "hollow_red_circle",
+    "person_walking"
+   ],
+   [
+    "İstiqaməti dəyişdik",
+    "left_arrow"
+   ],
+   [
+    "Karuseldə fırlandıq",
+    "carousel_horse"
+   ],
+   [
+    "Sağlamlığın sirrini bildik",
+    "soap",
+    "toothbrush"
+   ]
+  ],
+  "question": "Sağlam olmaq üçün nə edirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, vərdişi deyir.",
+  "notes": "Sakitləşdirmə: \"Aslan dincəlir\" — uşaqlar xalçaya uzanır, qarna əl qoyur, burundan nəfəs alıb qarnı qaldırır, ağızdan verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən aslan kimi",
+  "line2": "güclüsən!",
+  "chant": "\"Rrr! İdman edirik, sağlam oluruq!\"",
+  "hero": "lion",
+  "row": [
+   "flexed_biceps",
+   "soap",
+   "clapping_hands"
+  ],
+  "notes": "Güclü: \"Siz də mənim kimi güclü və sağlamsınız!\""
+ }
+}

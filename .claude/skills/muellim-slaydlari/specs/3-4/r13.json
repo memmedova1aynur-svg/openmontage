@@ -1,0 +1,302 @@
+{
+ "n": 13,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Həndəsi fiqurlar. Kvadrat",
+ "slug": "r13-hendesi-fiqurlar-kvadrat-3-4-yas",
+ "cover": {
+  "line1": "Həndəsi fiqur:",
+  "line2": "kvadrat",
+  "size": 44,
+  "sub": "Fil Filiz geyimlərini seçir!",
+  "icons": [
+   "elephant",
+   "blue_square",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_square",
+   "yellow_square",
+   "green_square",
+   "scarf"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "elephant",
+   "light_bulb",
+   "blue_square",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Filizin cibləri"
+   ],
+   [
+    "Kvadrat necədir?",
+    "Dairə və kvadrat",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ciblər tik",
+    "Kvadratı tap",
+    "Oyun: \"Kvadrat ev\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kvadratı tanıyır və adını deyir; kvadratın künclərini barmağı ilə göstərir; kvadratı dairədən fərqləndirir; ətrafda və geyimlərdə kvadrata bənzəyən əşyaları tapır: cib, dəsmal, kəlağayı.",
+  "materials": "oyuncaq fil, kağızdan köynək siluetləri (hər uşağa bir), rəngli karton kvadratlar və dairələr, kvadrat dəsmal və ya kəlağayı, yapışqan, yerə lentlə çəkilmiş böyük kvadrat.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Kvadratın künclərini birlikdə sayırıq — 3-ə qədər sayıb dayanmırıq, müəllim \"dörd\" deyir. Təhlükəsizlik: yapışqanı ağıza, gözə yaxınlaşdırmırıq; işdən sonra əlləri yuyuruq; oyunda itələmirik."
+ },
+ "motivation": {
+  "title": "Fil Filizin cibi yoxdur!",
+  "sub": "Filiz cibli köynək istəyir.",
+  "scene": [
+   "elephant",
+   "t_shirt",
+   "blue_square"
+  ],
+  "bubble": "Köynəyimə cib lazımdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Filiz!\""
+   ],
+   [
+    "Köynəyə baxırıq",
+    "Cibi yoxdur."
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, cib tikək!\""
+   ]
+  ],
+  "teacher": "fili və cibsiz kağız köynəyi göstərir, kvadratlar çıxarır.",
+  "child": "baxır, kömək etməyə razılaşır.",
+  "notes": "Müəllim: \"Filiz qış üçün geyim seçir. Köynəyinin cibi yoxdur — əlləri üşüyür, dəsmalını qoymağa yer yoxdur. Cibimiz hansı fiqurdan olsun?\""
+ },
+ "concept": {
+  "title": "Kvadrat necədir?",
+  "sub": "Kvadratın tərəfləri düz, küncləri var.",
+  "corner": "elephant",
+  "visual": [
+   [
+    "blue_square",
+    "Mavi kvadrat"
+   ],
+   [
+    "red_square",
+    "Qırmızı kvadrat"
+   ],
+   [
+    "index_pointing_up",
+    "Küncü göstər"
+   ],
+   [
+    "red_circle",
+    "Dairə — küncsüz"
+   ]
+  ],
+  "facts": [
+   "Kvadratın küncləri var",
+   "Tərəfləri bərabər, düz"
+  ],
+  "teacher": "barmağı ilə kvadratın kənarından keçir, künclərdə dayanır: \"Künc!\"",
+  "child": "barmağı ilə kvadratı dolanır, küncləri göstərir.",
+  "notes": "Əsas sözlər: KVADRAT, KÜNC, TƏRƏF. Kvadratın dörd küncü var — müəllim deyir, uşaqlar küncləri barmaqla göstərir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu fiqurun adı nədir?",
+    "yellow_square"
+   ],
+   [
+    "Kvadratın küncü varmı?",
+    "green_square"
+   ],
+   [
+    "Dairənin küncü varmı?",
+    "red_circle"
+   ],
+   [
+    "Pəncərə nəyə bənzəyir?",
+    "window"
+   ]
+  ],
+  "teacher": "sual verir, fiqurları əlində göstərir.",
+  "child": "qısa cavab verir, küncləri göstərir.",
+  "notes": "Cavablar: 1) Kvadrat. 2) Bəli, var. 3) Yox. 4) Kvadrata (qrupun pəncərəsinə görə)."
+ },
+ "more": {
+  "title": "Geyimlərdə kvadrat",
+  "sub": "Necə geyinək?",
+  "cols": [
+   [
+    "scarf",
+    "Kəlağayı",
+    "Açanda — kvadrat."
+   ],
+   [
+    "jeans",
+    "Cib",
+    "Şalvarın cibi."
+   ],
+   [
+    "coat",
+    "Palto",
+    "Qışda isti geyinirik."
+   ]
+  ],
+  "teacher": "kəlağayını açıb göstərir: \"Bax, kvadratdır!\"",
+  "child": "künclərini tapır, öz cibini göstərir.",
+  "notes": "Kəlağayı — milli baş örtüyümüz, açanda kvadrat olur. Qışda palto, papaq, şərf geyinirik, düymələri bağlayırıq."
+ },
+ "life": {
+  "title": "Ətrafda kvadrat",
+  "sub": "Kvadrata bənzəyən nədir?",
+  "items": [
+   [
+    "window",
+    "Pəncərə"
+   ],
+   [
+    "toy_cube",
+    "Kubun üzü"
+   ],
+   [
+    "framed_picture",
+    "Şəkil çərçivəsi"
+   ],
+   [
+    "package",
+    "Qutu"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, qrupda real əşyaları tapdırır.",
+  "child": "əşyanı tapır, künclərini göstərir.",
+  "notes": "Qrupdakı pəncərə, şəkil düzbucaqlı ola bilər — uşaqlara kvadrata yaxın əşyalar göstərin, məsələn kubun üzü."
+ },
+ "task1": {
+  "title": "Ciblər tik",
+  "sub": "Köynəyə kvadrat cib yapışdır.",
+  "corner": "t_shirt",
+  "cards": [
+   [
+    "t_shirt",
+    "Köynək",
+    "Kağız köynəyi götür."
+   ],
+   [
+    "blue_square",
+    "Kvadrat seç",
+    "Dairəni yox, kvadratı."
+   ],
+   [
+    "glue_stick",
+    "Yapışdır",
+    "Cib hazırdır!"
+   ]
+  ],
+  "teacher": "hər uşağa köynək, qarışıq kvadrat və dairə verir.",
+  "child": "kvadratı seçir, köynəyə cib kimi yapışdırır.",
+  "notes": "Uşaq dairə seçsə: \"Küncü var? Yox? Deməli, bu dairədir. Kvadratı tap.\" Hazır köynəklər fil Filizə göstərilir."
+ },
+ "task2": {
+  "title": "Kvadratı tap",
+  "sub": "Fiqurların arasında axtar.",
+  "cards": [
+   [
+    "green_square",
+    "Kvadrat",
+    "Küncləri var — götür."
+   ],
+   [
+    "blue_circle",
+    "Dairə",
+    "Küncü yoxdur — qoy."
+   ],
+   [
+    "yellow_square",
+    "Yenə kvadrat",
+    "Filizə ver."
+   ]
+  ],
+  "teacher": "kvadrat və dairələri qarışıq qoyur: \"Yalnız kvadratları Filizə ver.\"",
+  "child": "kvadratları seçir, \"kvadrat\" deyir.",
+  "notes": "Sonda kvadratları rənginə görə sıraya düzün. Uşaq rəngini və fiqurun adını desin: \"Mavi kvadrat.\""
+ },
+ "game": {
+  "title": "Oyun: \"Kvadrat ev\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "elephant",
+   "blue_square",
+   "child",
+   "house"
+  ],
+  "caption": "Yerdə lentlə çəkilmiş kvadrat",
+  "steps": [
+   [
+    "Fillər gəzir",
+    "Qolu xortum kimi yelləyib gəzirik."
+   ],
+   [
+    "\"Kvadrat evə!\"",
+    "Hamı kvadratın içinə girir."
+   ],
+   [
+    "Küncləri tap",
+    "4 uşaq 4 küncdə dayanır."
+   ]
+  ],
+  "rule": "kvadrata yavaş giririk, itələmirik.",
+  "teacher": "siqnal verir, küncləri göstərir.",
+  "child": "kvadrata girir, künclərdə dayanır.",
+  "notes": "3 dəfə təkrar edin. Hər dəfə künclərə başqa uşaqlar keçir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kvadratın küncləri var",
+    "blue_square",
+    "index_pointing_up"
+   ],
+   [
+    "Dairənin küncü yoxdur",
+    "red_circle"
+   ],
+   [
+    "Köynəyə kvadrat cib tikdik",
+    "t_shirt",
+    "glue_stick"
+   ],
+   [
+    "Kəlağayı da kvadratdır",
+    "scarf"
+   ]
+  ],
+  "question": "Kvadrat dairədən nə ilə fərqlənir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, küncləri göstərir.",
+  "notes": "Refleksiya cavabı: kvadratın küncləri var, dairənin yoxdur. Valideynlərə: evdə dəsmal, salfet, qutu üzərində kvadrat tapsınlar."
+ },
+ "final": {
+  "line1": "Kvadratın küncü var —",
+  "line2": "tanıyıram!",
+  "chant": "\"Künc, künc, kvadrat — cibimdə dəsmal var!\"",
+  "hero": "elephant",
+  "row": [
+   "blue_square",
+   "red_square",
+   "green_square"
+  ],
+  "notes": "Fil Filiz deyir: \"Sağ olun! İndi köynəyimin kvadrat cibləri var!\""
+ }
+}

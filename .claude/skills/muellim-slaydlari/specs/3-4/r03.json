@@ -1,0 +1,304 @@
+{
+ "n": 3,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Yuxarı – aşağı",
+ "slug": "r03-yuxari-asagi-3-4-yas",
+ "cover": {
+  "line1": "Yuxarı",
+  "line2": "aşağı",
+  "size": 50,
+  "sub": "Meymuncuq Mimi bağçada oynayır!",
+  "icons": [
+   "monkey",
+   "playground_slide",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "up_arrow",
+   "down_arrow",
+   "balloon",
+   "ladder"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "monkey",
+   "light_bulb",
+   "playground_slide",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Mimi bağçaya gəldi"
+   ],
+   [
+    "Yuxarı harada?",
+    "Aşağı harada?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Oyuncağı yerləşdir",
+    "Şar və top",
+    "Oyun: \"Yuxarı — aşağı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq \"yuxarı\" və \"aşağı\" sözlərini başa düşür və işlədir; əşyanın yuxarıda və ya aşağıda olduğunu göstərir; müəllimin tapşırığı ilə oyuncağı yuxarı rəfə və aşağı rəfə qoyur; əlləri ilə istiqaməti göstərir.",
+  "materials": "oyuncaq meymun, iki rəfli şkaf və ya iki qutu (üst-üstə), şar, top, kiçik nərdivan (oyuncaq), yuxarı və aşağı ox kartları, oyuncaqlar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər dəfə söz + jest: yuxarı — əllər yuxarı, aşağı — əllər aşağı. Təhlükəsizlik: hündür yerə çıxmırıq, oyuncağı rəfə müəllimin yanında qoyuruq; oyunda bir-birimizə dəymirik."
+ },
+ "motivation": {
+  "title": "Meymuncuq Mimi bağçadadır!",
+  "sub": "Mimi sürüşkəndə oynayır.",
+  "scene": [
+   "monkey",
+   "playground_slide",
+   "balloon"
+  ],
+  "bubble": "Mən yuxarı çıxdım!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Mimi!\""
+   ],
+   [
+    "Baxırıq",
+    "Mimi nərdivanla yuxarı çıxır."
+   ],
+   [
+    "Sürüşür",
+    "Sonra aşağı sürüşür: vuuu!"
+   ]
+  ],
+  "teacher": "meymunu oyuncaq nərdivanla yuxarı qaldırır, sonra aşağı \"sürüşdürür\".",
+  "child": "izləyir, əllərini yuxarı, sonra aşağı aparır.",
+  "notes": "Müəllim: \"Mimi bizim bağçamızı çox sevir. O, sürüşkənə çıxır — yuxarı! Sonra sürüşür — aşağı! Gəlin, biz də öyrənək.\""
+ },
+ "concept": {
+  "title": "Yuxarı və aşağı",
+  "sub": "Başımızın üstü — yuxarı, ayağımızın altı — aşağı.",
+  "corner": "monkey",
+  "visual": [
+   [
+    "up_arrow",
+    "Yuxarı"
+   ],
+   [
+    "cloud",
+    "Buludlar yuxarıda"
+   ],
+   [
+    "down_arrow",
+    "Aşağı"
+   ],
+   [
+    "footprints",
+    "Döşəmə aşağıda"
+   ]
+  ],
+  "facts": [
+   "Yuxarı — əllər göyə",
+   "Aşağı — əllər yerə"
+  ],
+  "teacher": "əllərini qaldırır: \"Yuxarı!\"; döşəməyə toxunur: \"Aşağı!\"",
+  "child": "hərəkəti təkrar edir, sözləri deyir.",
+  "notes": "Əsas sözlər: YUXARI, AŞAĞI, YUXARIDA, AŞAĞIDA. Tavanı və döşəməni göstərin: \"Lampa yuxarıdadır, xalça aşağıdadır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Günəş harada?",
+    "sun"
+   ],
+   [
+    "Ayaqqabı harada?",
+    "running_shoe"
+   ],
+   [
+    "Şar hara uçur?",
+    "balloon"
+   ],
+   [
+    "Top hara düşür?",
+    "soccer_ball"
+   ]
+  ],
+  "teacher": "sual verir, cavabı əl hərəkəti ilə birlikdə deyir.",
+  "child": "bir-iki sözlə cavab verir, əli ilə göstərir.",
+  "notes": "Cavablar: 1) Yuxarıda, göydə. 2) Aşağıda, ayağımızda. 3) Yuxarı. 4) Aşağı. Real şarı buraxıb göstərmək olar."
+ },
+ "more": {
+  "title": "Mənim oyuncaqlarım",
+  "sub": "Rəfdə: yuxarıda və aşağıda.",
+  "cols": [
+   [
+    "teddy_bear",
+    "Yuxarı rəf",
+    "Ayıcıq yuxarıda oturub."
+   ],
+   [
+    "automobile",
+    "Aşağı rəf",
+    "Maşın aşağıda dayanıb."
+   ],
+   [
+    "ladder",
+    "Nərdivan",
+    "Pillə-pillə yuxarı çıxırıq."
+   ]
+  ],
+  "teacher": "şkafı göstərir, oyuncaqların yerini deyir.",
+  "child": "\"yuxarıda\", \"aşağıda\" deyir, oyuncağı göstərir.",
+  "notes": "Qrupun öz oyuncaq rəfindən istifadə edin. Soruşun: \"Kuklalar harada? Kublar harada?\""
+ },
+ "life": {
+  "title": "Bağçada yuxarı–aşağı",
+  "sub": "Ətrafımıza baxaq.",
+  "items": [
+   [
+    "light_bulb",
+    "Lampa"
+   ],
+   [
+    "rug",
+    "Xalça"
+   ],
+   [
+    "framed_picture",
+    "Şəkil divarda"
+   ],
+   [
+    "running_shoe",
+    "Ayaqqabılar"
+   ]
+  ],
+  "teacher": "hər şəkli göstərir, qrupda həmin əşyanı tapdırır.",
+  "child": "əşyanı tapır, \"yuxarıda\" və ya \"aşağıda\" deyir.",
+  "notes": "Cavablar: lampa — yuxarıda; xalça — aşağıda; şəkil — yuxarıda; ayaqqabılar — aşağıda, şkafda."
+ },
+ "task1": {
+  "title": "Oyuncağı yerləşdir",
+  "sub": "Mimi deyir — sən qoyursan.",
+  "corner": "monkey",
+  "cards": [
+   [
+    "teddy_bear",
+    "Ayıcığı yuxarı qoy",
+    "Yuxarı rəfə."
+   ],
+   [
+    "automobile",
+    "Maşını aşağı qoy",
+    "Aşağı rəfə."
+   ],
+   [
+    "toy_cube",
+    "Kub hara?",
+    "Özün seç, söylə."
+   ]
+  ],
+  "teacher": "tapşırıq verir: \"Ayıcığı yuxarı rəfə qoy.\"",
+  "child": "oyuncağı qoyur, deyir: \"Ayıcıq yuxarıdadır.\"",
+  "notes": "Hər uşaq bir tapşırıq yerinə yetirir. Səhv olanda müəllim soruşur: \"Bu yuxarıdır? Gəl, bir də baxaq.\""
+ },
+ "task2": {
+  "title": "Şar və top",
+  "sub": "Hansı yuxarı, hansı aşağı?",
+  "cards": [
+   [
+    "balloon",
+    "Şar",
+    "Hara uçur?"
+   ],
+   [
+    "soccer_ball",
+    "Top",
+    "Hara düşür?"
+   ],
+   [
+    "feather",
+    "Lələk",
+    "Üfürsək, hara qalxır?"
+   ]
+  ],
+  "teacher": "şarı və topu əlində tutub buraxır, lələyi üfürür.",
+  "child": "baxır, \"yuxarı\" və ya \"aşağı\" deyib əli ilə göstərir.",
+  "notes": "Cavablar: helium şar — yuxarı; top — aşağı; lələk üfürüləndə yuxarı qalxır, sonra yavaş-yavaş aşağı düşür."
+ },
+ "game": {
+  "title": "Oyun: \"Yuxarı — aşağı\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "monkey",
+   "up_arrow",
+   "down_arrow",
+   "child"
+  ],
+  "caption": "Uşaqlar — meymuncuqlar",
+  "steps": [
+   [
+    "\"Yuxarı!\"",
+    "Pəncələr üstə qalxıb əlləri göyə uzadırıq."
+   ],
+   [
+    "\"Aşağı!\"",
+    "Çömbəlib əlləri yerə qoyuruq."
+   ],
+   [
+    "Ox kartı",
+    "Müəllim ox göstərir — söz demir."
+   ]
+  ],
+  "rule": "yavaş qalxırıq, yavaş çömbəlirik.",
+  "teacher": "əvvəl sözlə, sonra yalnız ox kartı ilə siqnal verir.",
+  "child": "siqnala görə qalxır və ya çömbəlir, sözü deyir.",
+  "notes": "Tempi yavaş saxlayın. 5–6 dəfə. Sonda: \"Meymuncuqlar yorulub — aşağı oturub dincəlirik.\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yuxarı — başımızın üstü",
+    "up_arrow",
+    "cloud"
+   ],
+   [
+    "Aşağı — ayağımızın altı",
+    "down_arrow",
+    "rug"
+   ],
+   [
+    "Oyuncaqları rəfə qoyduq",
+    "teddy_bear",
+    "automobile"
+   ],
+   [
+    "Şar yuxarı, top aşağı",
+    "balloon",
+    "soccer_ball"
+   ]
+  ],
+  "question": "Lampa harada? Bəs xalça?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əli ilə göstərir.",
+  "notes": "Refleksiya: \"Mimi sürüşkəndə hara çıxdı? Hara sürüşdü?\" Valideynlərə: evdə oyuncaqları yığanda \"yuxarı rəf\", \"aşağı rəf\" desinlər."
+ },
+ "final": {
+  "line1": "Yuxarı da,",
+  "line2": "aşağı da bilirəm!",
+  "chant": "\"Əllər yuxarı — günəşə, əllər aşağı — torpağa!\"",
+  "hero": "monkey",
+  "row": [
+   "up_arrow",
+   "down_arrow",
+   "playground_slide"
+  ],
+  "notes": "Meymuncuq Mimi deyir: \"Afərin! Siz də mənim kimi yuxarı-aşağını bilirsiniz!\""
+ }
+}

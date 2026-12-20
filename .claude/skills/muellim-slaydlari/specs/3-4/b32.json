@@ -1,0 +1,300 @@
+{
+ "n": 32,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Günəbaxan\" hekayəsi (İsmayıl Bilgin)",
+ "slug": "b32-gunebaxan-hekayesi-3-4-yas",
+ "cover": {
+  "line1": "\"Günəbaxan\"",
+  "line2": "",
+  "size": 46,
+  "sub": "İsmayıl Bilgin · Hamster Yanaqlı tum sevir!",
+  "icons": [
+   "sunflower",
+   "hamster",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "sun",
+   "seedling",
+   "carrot"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hamster",
+   "open_book",
+   "sunflower",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Hamsterin tumu"
+   ],
+   [
+    "Hekayəni dinləyirik",
+    "Günəbaxan necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Toxumdan günəbaxana",
+    "Dadından tanı",
+    "Oyun: \"Günəbaxan günəşə baxır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni dinləyir, onun günəbaxan haqqında olduğunu deyir; günəbaxanı təsvir edir (sarı, hündür, tumlu); bitkinin toxumdan böyüdüyünü ardıcıl göstərir; tərəvəzləri dadından tanıyır.",
+  "materials": "İsmayıl Bilginin \"Günəbaxan\" hekayəsi olan kitab, oyuncaq hamster, günəbaxan şəkli (və ya real), qabıqlı tum (göstərmək üçün), tərəvəz dilimləri (xiyar, kök, pomidor), boşqablar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hekayənin mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: günəbaxan, tum, cücərmək. Təhlükəsizlik: tumu müəllim icazəsi olmadan yemirik, qabığını udmuruq; dadmaq üçün tərəvəzləri müəllim doğrayır (allergiyanı nəzərə alın). Həftənin teması: \"Tərəvəzlər\", \"Dadından tanı\"."
+ },
+ "motivation": {
+  "title": "Hamster Yanaqlının tumu",
+  "sub": "Yanaqları dolu!",
+  "scene": [
+   "hamster",
+   "sunflower",
+   "sparkles"
+  ],
+  "bubble": "Mənim tumum var!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Yanaqlı!\""
+   ],
+   [
+    "Hamster göstərir",
+    "\"Bu tum haradandır?\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, hekayədən öyrənək!\""
+   ]
+  ],
+  "teacher": "hamsteri göstərir, ovucunda tum göstərir.",
+  "child": "hamsteri salamlayır, tuma baxır.",
+  "notes": "Müəllim: \"Hamster tumu çox sevir. Tum günəbaxanda bitir. Gəlin, İsmayıl Bilginin \"Günəbaxan\" hekayəsini dinləyək.\""
+ },
+ "concept": {
+  "title": "Hekayə: \"Günəbaxan\"",
+  "sub": "İsmayıl Bilgin. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Hekayəni dinləyirik"
+   ],
+   [
+    "sunflower",
+    "Günəbaxan"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "seedling",
+    "Cücərti"
+   ]
+  ],
+  "facts": [
+   "Hekayə günəbaxan haqqındadır",
+   "Günəbaxan başını günəşə çevirir"
+  ],
+  "teacher": "hekayəni kitabdan ifadəli oxuyur.",
+  "child": "dinləyir, günəbaxanı göstərir.",
+  "notes": "Hekayəni 2 dəfə oxuyun. Sonra soruşun: \"Hekayədə günəbaxan nə edir?\" Cavabı kitaba görə yoxlayın. Fakt: gənc günəbaxan başını günəşin ardınca çevirir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hekayə nə haqqındadır?",
+    "sunflower"
+   ],
+   [
+    "Günəbaxan hansı rəngdədir?",
+    "yellow_circle"
+   ],
+   [
+    "Günəbaxan hara baxır?",
+    "sun"
+   ],
+   [
+    "Günəbaxandan nə alırıq?",
+    "hamster"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Günəbaxan haqqında. 2) Sarı. 3) Günəşə. 4) Tum, yağ. Hekayənin digər detallarını kitaba görə soruşun."
+ },
+ "more": {
+  "title": "Günəbaxan necədir?",
+  "sub": "Baxırıq, toxunuruq.",
+  "cols": [
+   [
+    "sunflower",
+    "Sarı ləçəklər",
+    "Günəşə oxşayır."
+   ],
+   [
+    "seedling",
+    "Hündür gövdə",
+    "Bizdən də hündür!"
+   ],
+   [
+    "hamster",
+    "Tumlar",
+    "Ortasında çoxlu tum."
+   ]
+  ],
+  "teacher": "şəkildə hissələri göstərir.",
+  "child": "adlandırır, \"hündür\" jestini göstərir.",
+  "notes": "Müqayisə: \"Günəbaxan günəşə oxşayır — sarıdır, dəyirmidir.\" Söz + jest: hündür — qollar yuxarı."
+ },
+ "life": {
+  "title": "Bostan tərəvəzləri",
+  "sub": "Tərəvəzlər.",
+  "items": [
+   [
+    "cucumber",
+    "Xiyar"
+   ],
+   [
+    "tomato",
+    "Pomidor"
+   ],
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "onion",
+    "Soğan"
+   ]
+  ],
+  "teacher": "tərəvəzləri göstərir: \"Bu nədir? Hansı rəngdədir?\"",
+  "child": "adlandırır, rəngini deyir.",
+  "notes": "Həftənin teması: \"Tərəvəzlər\". Günəbaxan da tərəvəzlər kimi torpaqda, günəşin altında böyüyür."
+ },
+ "task1": {
+  "title": "Toxumdan günəbaxana",
+  "sub": "Sıra ilə düz.",
+  "corner": "hamster",
+  "cards": [
+   [
+    "seedling",
+    "Toxum cücərdi",
+    "Torpaqdan çıxdı."
+   ],
+   [
+    "leafy_green",
+    "Böyüdü",
+    "Yarpaqlar açdı."
+   ],
+   [
+    "sunflower",
+    "Çiçək açdı",
+    "Günəbaxan!"
+   ]
+  ],
+  "teacher": "şəkilləri qarışıq qoyur: \"Əvvəl nə oldu?\"",
+  "child": "şəkilləri sıra ilə düzür, danışır.",
+  "notes": "Uşaq cümlə qursun: \"Əvvəl toxum, sonra çiçək.\" Bitkiyə nə lazımdır? — Su, günəş, torpaq."
+ },
+ "task2": {
+  "title": "Dadından tanı",
+  "sub": "Gözləri yumub dad.",
+  "cards": [
+   [
+    "cucumber",
+    "Xiyar",
+    "Sulu, təzə."
+   ],
+   [
+    "carrot",
+    "Kök",
+    "Bərk, şirin."
+   ],
+   [
+    "tomato",
+    "Pomidor",
+    "Yumşaq, turşməzə."
+   ]
+  ],
+  "teacher": "tərəvəz dilimini uşağa verir.",
+  "child": "gözünü yumub dadır, adını deyir.",
+  "notes": "Həftənin \"Dadından tanı\" oyunu. Dilimlər kiçik olsun, uşaq dadmaq istəmirsə, iyləsin. Allergiyanı yoxlayın, əllər təmiz olsun."
+ },
+ "game": {
+  "title": "Oyun: \"Günəbaxan günəşə baxır\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "sunflower",
+   "sun",
+   "seedling",
+   "hamster"
+  ],
+  "caption": "Uşaqlar — günəbaxanlar",
+  "steps": [
+   [
+    "\"Səhər — günəş burada!\"",
+    "Hamı günəşə tərəf dönür."
+   ],
+   [
+    "\"Günorta — günəş yuxarıda!\"",
+    "Başımızı qaldırırıq."
+   ],
+   [
+    "\"Axşam — günəş getdi!\"",
+    "Başımızı əyib \"yatırıq\"."
+   ]
+  ],
+  "rule": "yerimizdə dönürük, itələşmirik.",
+  "teacher": "günəşi (sarı dairə) otağın müxtəlif yerlərinə aparır.",
+  "child": "günəşə tərəf dönür, siqnala görə hərəkət edir.",
+  "notes": "3 dəfə təkrar edin. Ayaqlar yerdə \"kök\" kimi qalır, yalnız bədən və baş dönür."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Günəbaxan\" hekayəsini dinlədik",
+    "open_book"
+   ],
+   [
+    "Günəbaxan sarı və hündürdür",
+    "sunflower"
+   ],
+   [
+    "Toxumdan çiçək böyüyür",
+    "seedling"
+   ],
+   [
+    "Tərəvəzləri dadından tanıdıq",
+    "cucumber",
+    "carrot"
+   ]
+  ],
+  "question": "Günəbaxan hara baxır?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, \"günəbaxan\" olub günəşə dönür.",
+  "notes": "Refleksiya: \"Hekayə nə haqqında idi? Günəbaxandan nə alırıq?\" Valideynlərə: evdə saksıda tum əkib cücərməsini izləsinlər."
+ },
+ "final": {
+  "line1": "Günəşə bax,",
+  "line2": "böyü, böyü!",
+  "chant": "\"Sarı günəbaxan, günəşə bax — böyü, böyü, ucal!\"",
+  "hero": "hamster",
+  "row": [
+   "sunflower",
+   "sun",
+   "clapping_hands"
+  ],
+  "notes": "Hamster Yanaqlı deyir: \"Sağ olun! İndi bilirəm, tum haradan gəlir!\""
+ }
+}

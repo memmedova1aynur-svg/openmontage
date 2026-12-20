@@ -1,0 +1,302 @@
+{
+ "n": 28,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Süfrənin bəzədilməsi\" (kəsib-yapışdırma)",
+ "slug": "t28-sufrenin-bezedilmesi-kesib-yapisdirma-3-4-yas",
+ "cover": {
+  "line1": "Süfrəni",
+  "line2": "bəzəyək",
+  "size": 46,
+  "sub": "Panda Bambu qonaqları gözləyir!",
+  "icons": [
+   "panda",
+   "table",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "green_square",
+   "colored_paper",
+   "glue_stick"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "panda",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pandanın qonaqları"
+   ],
+   [
+    "Süfrə necə bəzənir?",
+    "Necə bəzəyirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Növbə ilə düz",
+    "Pandanın süfrəsi",
+    "Oyun: \"Qonaqlar gəlir\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kağız süfrənin kənarı boyunca rəngli formaları (dairə, kvadrat) növbə ilə yapışdırır; ortasına çiçək düzəldir; kənardan zolaq kəsib haşiyə edir; \"kənar\", \"orta\", \"növbə ilə\" sözlərini işlədir.",
+  "materials": "ağ kağız \"süfrələr\" (kvadrat), rəngli dairələr və kvadratlar, ləçək formaları, rəngli zolaqlar, yapışqan qələm, küt uclu qayçı, salfet; oyuncaq panda, real süfrə.",
+  "notes": "Həftənin mövzusu: «Duyğu orqanlarımız / Qoxusundan tanı». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Ardıcıllıq: dairə, kvadrat, dairə... Bu həftə duyğu orqanları öyrənilir — süfrədə qoxu, dad haqqında danışmaq olar. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Pandanın qonaqları",
+  "sub": "Süfrə bəzəksizdir!",
+  "scene": [
+   "panda",
+   "table",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Panda Bambuyam. Qonaqlarım gəlir! Süfrəm ağdır, bəzəyi yoxdur. Bəzəyərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Panda kimi yırğalanırıq."
+   ],
+   [
+    "Ağ süfrə",
+    "Real süfrəyə baxırıq."
+   ],
+   [
+    "Bəzəyək!",
+    "Formaları alırıq."
+   ]
+  ],
+  "teacher": "pandanı və ağ süfrəni göstərir.",
+  "child": "süfrəyə baxır, \"bəzəyək\" deyir.",
+  "notes": "Müəllim: \"Qonaq gələndə süfrəni gözəl açırıq.\""
+ },
+ "concept": {
+  "title": "Süfrə necə bəzənir?",
+  "sub": "Kənarı və ortası.",
+  "visual": [
+   [
+    "table",
+    "Süfrə"
+   ],
+   [
+    "red_circle",
+    "Kənarda dairə"
+   ],
+   [
+    "green_square",
+    "Kənarda kvadrat"
+   ],
+   [
+    "blossom",
+    "Ortada çiçək"
+   ]
+  ],
+  "facts": [
+   "Kənarda naxış təkrarlanır",
+   "Ortada çiçək olur"
+  ],
+  "teacher": "nümunə süfrənin kənarını və ortasını göstərir.",
+  "child": "kənarı barmaqla izləyir.",
+  "notes": "Əsas sözlər: SÜFRƏ, KƏNAR, ORTA, NÖVBƏ İLƏ, HAŞİYƏ.",
+  "corner": "table"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "table"
+   ],
+   [
+    "Ortada nə var?",
+    "blossom"
+   ],
+   [
+    "Kənarda hansı formalar var?",
+    "red_circle"
+   ],
+   [
+    "Kim qonaq gözləyir?",
+    "panda"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Süfrə. 2) Çiçək. 3) Dairə, kvadrat. 4) Panda Bambu."
+ },
+ "more": {
+  "title": "Necə bəzəyirik?",
+  "sub": "Kənar → orta → haşiyə.",
+  "cols": [
+   [
+    "red_circle",
+    "1. Kənar",
+    "Dairə, kvadrat, dairə."
+   ],
+   [
+    "blossom",
+    "2. Orta",
+    "Ləçəkləri düz."
+   ],
+   [
+    "scissors",
+    "3. Haşiyə",
+    "Zolaq kəs, yapışdır."
+   ]
+  ],
+  "teacher": "addım-addım nümunə göstərir.",
+  "child": "ardıcıllığı səslə deyir: \"dairə — kvadrat\".",
+  "notes": "Əvvəl formaları yapışdırmadan düzürük, sonra yapışdırırıq."
+ },
+ "life": {
+  "title": "Süfrədə nə olur?",
+  "sub": "Qonaq süfrəsi.",
+  "items": [
+   [
+    "teapot",
+    "Çaydan"
+   ],
+   [
+    "teacup_without_handle",
+    "Stəkan"
+   ],
+   [
+    "bread",
+    "Çörək"
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Boşqab"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir.",
+  "child": "adlarını təkrar edir.",
+  "notes": "Süfrə qaydaları: əlləri yuyuruq, \"nuş olsun\" deyirik."
+ },
+ "task1": {
+  "title": "Növbə ilə düz",
+  "sub": "Dairə — kvadrat.",
+  "corner": "red_circle",
+  "cards": [
+   [
+    "red_circle",
+    "Dairə",
+    "Birinci."
+   ],
+   [
+    "green_square",
+    "Kvadrat",
+    "İkinci."
+   ],
+   [
+    "red_circle",
+    "Yenə dairə",
+    "Üçüncü."
+   ]
+  ],
+  "teacher": "ardıcıllığı lövhədə göstərir.",
+  "child": "formaları süfrənin kənarına növbə ilə yapışdırır.",
+  "notes": "Uşaq ardıcıllığı pozsa, birlikdə səslə yoxlayırıq."
+ },
+ "task2": {
+  "title": "Pandanın süfrəsi",
+  "sub": "Çiçək və haşiyə.",
+  "cards": [
+   [
+    "blossom",
+    "Çiçək",
+    "Ortaya ləçəklər."
+   ],
+   [
+    "scissors",
+    "Haşiyə",
+    "Zolaq kəs."
+   ],
+   [
+    "panda",
+    "Pandaya ver",
+    "Süfrə hazır!"
+   ]
+  ],
+  "teacher": "materialları paylayır, kömək edir.",
+  "child": "çiçəyi düzəldir, zolaq kəsib kənara yapışdırır.",
+  "notes": "Hər süfrə fərqli olsun — rəngi uşaq seçir."
+ },
+ "game": {
+  "title": "Oyun: \"Qonaqlar gəlir\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "panda",
+   "table",
+   "teapot",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — qonaqlar, panda — ev sahibi",
+  "steps": [
+   [
+    "\"Qapı döyülür\"",
+    "Tıq-tıq — qonaq gəlir."
+   ],
+   [
+    "\"Xoş gəldiniz!\"",
+    "Salamlaşırıq, əl veririk."
+   ],
+   [
+    "\"Süfrəyə buyurun\"",
+    "Stullara otururuq."
+   ]
+  ],
+  "rule": "nəzakətli oluruq, tələsmirik.",
+  "teacher": "pandanın adından qonaqları qarşılayır.",
+  "child": "salam verir, \"təşəkkür edirəm\" deyir.",
+  "notes": "Nəzakət sözlərini möhkəmləndirin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kənarı növbə ilə bəzədik",
+    "red_circle",
+    "green_square"
+   ],
+   [
+    "Ortada çiçək",
+    "blossom"
+   ],
+   [
+    "Haşiyə kəsdik",
+    "scissors"
+   ],
+   [
+    "Panda qonaqları qarşıladı",
+    "panda"
+   ]
+  ],
+  "question": "Sənin süfrəndə hansı rənglər var?",
+  "teacher": "süfrələri bir \"masaya\" düzür.",
+  "child": "süfrəsini göstərir, formaları deyir.",
+  "notes": "Kağız süfrələri nahar vaxtı altlıq kimi istifadə edin."
+ },
+ "final": {
+  "line1": "Süfrə bəzəndi —",
+  "line2": "buyurun!",
+  "chant": "\"Süfrəmiz gözəl, rəngbərəng — qonaqlar gəlsin, şən-şən!\"",
+  "hero": "table",
+  "row": [
+   "panda",
+   "glue_stick",
+   "clapping_hands"
+  ],
+  "notes": "Panda Bambu: \"Qonaqlarım çox sevinəcək! Sağ olun!\""
+ }
+}

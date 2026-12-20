@@ -1,0 +1,303 @@
+{
+ "n": 24,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Həndəsi fiqurlar. Üçbucaq",
+ "slug": "r24-hendesi-fiqurlar-ucbucaq-3-4-yas",
+ "cover": {
+  "line1": "Həndəsi fiqur:",
+  "line2": "üçbucaq",
+  "size": 44,
+  "sub": "Keçi Mələş qonaqları qarşılayır!",
+  "icons": [
+   "goat",
+   "triangle_shape",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "triangle_shape",
+   "blue_square",
+   "red_circle",
+   "house"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "goat",
+   "light_bulb",
+   "triangle_shape",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Mələşin evi"
+   ],
+   [
+    "Üçbucaq necədir?",
+    "Üç fiqur",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Evə dam qoy",
+    "Fiqurları ayır",
+    "Oyun: \"Fiqurunu tap\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq üçbucağı tanıyır və adını deyir; üçbucağın üç küncünü sayır; üçbucağı dairə və kvadratdan fərqləndirir; ətrafda üçbucağa bənzəyən əşyaları tapır: dam, bayraqcıq, pişiyin qulaqları.",
+  "materials": "oyuncaq keçi, karton üçbucaqlar, dairələr, kvadratlar (hər uşağa 1–2), kağızdan ev divarı (kvadrat) və dam (üçbucaq), yapışqan, ev heyvanları şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Üçbucağın künclərini sayırıq: bir, iki, üç. Təhlükəsizlik: karton fiqurların küncünü üzə, gözə tutmuruq; yapışqanı ağıza almırıq, işdən sonra əlləri yuyuruq."
+ },
+ "motivation": {
+  "title": "Keçi Mələş qonaq gözləyir!",
+  "sub": "Mələşin evinin damı yoxdur.",
+  "scene": [
+   "goat",
+   "house",
+   "triangle_shape"
+  ],
+  "bubble": "Mə-ə! Evimə dam lazımdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Mələş!\""
+   ],
+   [
+    "Evə baxırıq",
+    "Divar var, dam yoxdur."
+   ],
+   [
+    "Kömək edirik",
+    "\"Dam hansı fiqurdan olsun?\""
+   ]
+  ],
+  "teacher": "keçini və damsız kağız evi göstərir.",
+  "child": "baxır, dam axtarmağa kömək edir.",
+  "notes": "Müəllim: \"Mələşin qonaqları gəlir — dovşan, pişik, it! Amma evinin damı yoxdur, yağış yağsa, islanacaqlar. Gəlin, dam qoyaq!\""
+ },
+ "concept": {
+  "title": "Üçbucaq necədir?",
+  "sub": "Üç küncü, üç tərəfi var.",
+  "corner": "goat",
+  "visual": [
+   [
+    "triangle_shape",
+    "Üçbucaq"
+   ],
+   [
+    "keycap_3",
+    "Üç künc"
+   ],
+   [
+    "index_pointing_up",
+    "Küncü göstər"
+   ],
+   [
+    "house",
+    "Dam — üçbucaq"
+   ]
+  ],
+  "facts": [
+   "Üçbucağın üç küncü var",
+   "Üçbucaq yuvarlanmır"
+  ],
+  "teacher": "barmağı ilə üçbucağın künclərini göstərir, sayır: \"Bir, iki, üç!\"",
+  "child": "künclərə toxunub sayır, \"üçbucaq\" deyir.",
+  "notes": "Əsas sözlər: ÜÇBUCAQ, KÜNC, ÜÇ. Adını izah edin: \"Üç küncü var — ona görə üçbucaq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu fiqurun adı nədir?",
+    "triangle_shape"
+   ],
+   [
+    "Üçbucağın neçə küncü var?",
+    "keycap_3"
+   ],
+   [
+    "Dairənin küncü varmı?",
+    "red_circle"
+   ],
+   [
+    "Damın forması necədir?",
+    "house"
+   ]
+  ],
+  "teacher": "sual verir, fiqurları göstərir.",
+  "child": "sayır, cavab verir.",
+  "notes": "Cavablar: 1) Üçbucaq. 2) Üç. 3) Yox. 4) Üçbucaq kimi."
+ },
+ "more": {
+  "title": "Üç fiqur",
+  "sub": "Dairə, kvadrat, üçbucaq.",
+  "cols": [
+   [
+    "red_circle",
+    "Dairə",
+    "Küncü yoxdur, yuvarlanır."
+   ],
+   [
+    "blue_square",
+    "Kvadrat",
+    "Küncləri var — dörd."
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq",
+    "Üç küncü var."
+   ]
+  ],
+  "teacher": "üç fiquru yan-yana qoyur, hər birini adlandırır.",
+  "child": "adını deyir, küncləri göstərir.",
+  "notes": "Uşaq barmağı ilə hər fiquru dolansın: dairə — hamar, kvadrat və üçbucaq — künclü."
+ },
+ "life": {
+  "title": "Dovşanın qonaqları",
+  "sub": "Ev heyvanlarında üçbucaq axtar.",
+  "items": [
+   [
+    "cat",
+    "Pişiyin qulaqları"
+   ],
+   [
+    "dog",
+    "İtin qulaqları"
+   ],
+   [
+    "triangular_flag",
+    "Bayraqcıq"
+   ],
+   [
+    "house",
+    "Damı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, üçbucaq formasını barmaqla çəkir.",
+  "child": "üçbucağı tapır, göstərir.",
+  "notes": "Ev heyvanları: pişik, it, keçi evdə, həyətdə yaşayır. Onlara yem, su veririk, qayğı göstəririk."
+ },
+ "task1": {
+  "title": "Evə dam qoy",
+  "sub": "Kvadrat divar, üçbucaq dam.",
+  "corner": "house",
+  "cards": [
+   [
+    "blue_square",
+    "Divar",
+    "Kvadratı götür."
+   ],
+   [
+    "triangle_shape",
+    "Dam",
+    "Üçbucağı üstə qoy."
+   ],
+   [
+    "glue_stick",
+    "Yapışdır",
+    "Ev hazırdır!"
+   ]
+  ],
+  "teacher": "hər uşağa kvadrat, üçbucaq və dairə verir.",
+  "child": "kvadratın üstünə üçbucaq qoyub yapışdırır.",
+  "notes": "Dairə — pəncərə və ya günəş ola bilər. Hazır evlərdə Mələşin qonaqları \"yaşayır\"."
+ },
+ "task2": {
+  "title": "Fiqurları ayır",
+  "sub": "Hər fiqur öz qutusuna.",
+  "cards": [
+   [
+    "red_circle",
+    "Dairələr",
+    "Bu qutuya."
+   ],
+   [
+    "blue_square",
+    "Kvadratlar",
+    "Bu qutuya."
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaqlar",
+    "Bu qutuya."
+   ]
+  ],
+  "teacher": "fiqurları qarışıq tökür, üç qutu qoyur.",
+  "child": "fiquru adlandırır, uyğun qutuya qoyur.",
+  "notes": "Uşaq çaşanda: \"Küncləri say. Üç küncü var? Deməli, üçbucaq.\""
+ },
+ "game": {
+  "title": "Oyun: \"Fiqurunu tap\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "goat",
+   "triangle_shape",
+   "blue_square",
+   "red_circle"
+  ],
+  "caption": "Hər uşağın əlində bir fiqur",
+  "steps": [
+   [
+    "Keçilər gəzir",
+    "\"Mə-ə\" deyib gəzirik."
+   ],
+   [
+    "\"Üçbucaqlar!\"",
+    "Üçbucağı olanlar bir yerə toplanır."
+   ],
+   [
+    "Say",
+    "Üçbucaqlı uşaqlar neçədir?"
+   ]
+  ],
+  "rule": "yavaş gəzirik, fiquru yerə atmırıq.",
+  "teacher": "fiqurun adını deyir, qrupu saydırır.",
+  "child": "öz fiqurunu tanıyır, dostlarını tapır.",
+  "notes": "Hər qrupda 3-ə qədər uşaq olsun. Fiqurları dəyişib 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Üçbucağın üç küncü var",
+    "triangle_shape",
+    "keycap_3"
+   ],
+   [
+    "Dairə, kvadrat, üçbucaq",
+    "red_circle",
+    "blue_square"
+   ],
+   [
+    "Evə dam qoyduq",
+    "house",
+    "glue_stick"
+   ],
+   [
+    "Pişiyin qulağı — üçbucaq",
+    "cat"
+   ]
+  ],
+  "question": "Üçbucaq kvadratdan nə ilə fərqlənir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, küncləri göstərir.",
+  "notes": "Refleksiya cavabı: üçbucağın üç küncü var. Valideynlərə: evdə və gəzintidə üçbucaq formalı əşyalar axtarsınlar."
+ },
+ "final": {
+  "line1": "Üç künc —",
+  "line2": "üçbucaq!",
+  "chant": "\"Bir, iki, üç künc — dam olur üçbucaq!\"",
+  "hero": "goat",
+  "row": [
+   "triangle_shape",
+   "house",
+   "cat"
+  ],
+  "notes": "Keçi Mələş deyir: \"Mə-ə! Sağ olun! İndi qonaqlarım islanmayacaq!\""
+ }
+}

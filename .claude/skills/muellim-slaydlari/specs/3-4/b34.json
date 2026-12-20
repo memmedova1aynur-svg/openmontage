@@ -1,0 +1,300 @@
+{
+ "n": 34,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Vətən sevgisi\" şeiri (Solmaz Şirin)",
+ "slug": "b34-veten-sevgisi-3-4-yas",
+ "cover": {
+  "line1": "\"Vətən",
+  "line2": "sevgisi\"",
+  "size": 46,
+  "sub": "Solmaz Şirin · Ceyran Ala Vətəni sevir!",
+  "icons": [
+   "deer",
+   "azerbaijan_flag",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "red_heart",
+   "bouquet",
+   "books"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "deer",
+   "open_book",
+   "red_heart",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ceyran Ala gəldi"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Vətəni necə sevirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Vətən sevgisi ağacı",
+    "Vətənin gözəllikləri",
+    "Oyun: \"Ceyranlar çöldə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun Vətənə sevgi haqqında olduğunu deyir; Vətəni sevməyin necə göstərildiyini sadə misallarla deyir (təbiəti qoruyuruq, böyüklərə hörmət edirik); Vətən haqqında xoş sözlər işlədir.",
+  "materials": "Solmaz Şirinin \"Vətən sevgisi\" şeiri olan kitab, ceyran oyuncağı və ya şəkli, Azərbaycan bayrağı, kağız ağac və ürəkciklər, gül dəstəsi, Vətən təbiəti şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: Vətən, sevgi, hörmət. Həftənin teması: \"Ulu öndər\", \"Heydər Baba və uşaqlar (şəkil üzrə)\". Mətn hörmətli, sadə və siyasi şərhsiz olsun; real şəxsin portreti istifadə edilmir."
+ },
+ "motivation": {
+  "title": "Ceyran Ala gəldi!",
+  "sub": "Çöllərdən qaçıb gəlib.",
+  "scene": [
+   "deer",
+   "sparkles",
+   "red_heart"
+  ],
+  "bubble": "Mən Vətənimi sevirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ala!\""
+   ],
+   [
+    "Ceyran danışır",
+    "\"Mən Azərbaycan çöllərində yaşayıram.\""
+   ],
+   [
+    "Soruşur",
+    "\"Siz də Vətəni sevirsiniz?\""
+   ]
+  ],
+  "teacher": "ceyranı göstərir, onun adından danışır.",
+  "child": "ceyranı salamlayır, \"sevirik!\" deyir.",
+  "notes": "Müəllim: \"Ceyran — Azərbaycanın gözəl, zərif heyvanıdır. Ala Vətənini çox sevir. Gəlin, şairə Solmaz Şirinin \"Vətən sevgisi\" şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Vətən sevgisi\"",
+  "sub": "Solmaz Şirin. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "azerbaijan_flag",
+    "Vətən"
+   ],
+   [
+    "red_heart",
+    "Sevgi"
+   ],
+   [
+    "busts_in_silhouette",
+    "Biz"
+   ]
+  ],
+  "facts": [
+   "Şeir Vətənə sevgi haqqındadır",
+   "Vətəni ana kimi sevirik"
+  ],
+  "teacher": "şeiri kitabdan ifadəli, sakit səslə oxuyur.",
+  "child": "dinləyir, əlini ürəyinə qoyur.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə Vətənin hansı gözəlliklərindən danışıldığını kitaba görə uşaqlarla birlikdə adlandırın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "red_heart"
+   ],
+   [
+    "Vətənimizin adı nədir?",
+    "azerbaijan_flag"
+   ],
+   [
+    "Vətəni necə sevirik?",
+    "seedling"
+   ],
+   [
+    "Vətənə nə arzulayırsan?",
+    "sparkles"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Vətən sevgisi haqqında. 2) Azərbaycan. 3) Təbiəti qoruyuruq, ağac əkirik, böyüklərə hörmət edirik. 4) Sərbəst: \"Gözəl olsun!\", \"Var olsun!\""
+ },
+ "more": {
+  "title": "Vətəni sevmək — nədir?",
+  "sub": "Kiçik işlərlə.",
+  "cols": [
+   [
+    "seedling",
+    "Təbiəti qoruyuruq",
+    "Ağac əkirik."
+   ],
+   [
+    "books",
+    "Öyrənirik",
+    "Kitab oxuyuruq."
+   ],
+   [
+    "people_hugging",
+    "Hörmət edirik",
+    "Böyüklərə, dostlara."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər birini izah edir.",
+  "child": "hərəkətlə göstərir, təkrar edir.",
+  "notes": "Müəllim: \"Vətəni sevmək — onu təmiz saxlamaq, yaxşı öyrənmək, bir-birimizə hörmət etməkdir.\""
+ },
+ "life": {
+  "title": "Ulu öndəri anırıq",
+  "sub": "Bayram günündə.",
+  "items": [
+   [
+    "azerbaijan_flag",
+    "Bayraq"
+   ],
+   [
+    "bouquet",
+    "Gül dəstəsi"
+   ],
+   [
+    "books",
+    "Kitab"
+   ],
+   [
+    "children_crossing",
+    "Uşaqlar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, sakit və hörmətlə danışır.",
+  "child": "şəkli adlandırır, dinləyir.",
+  "notes": "Sadə izah: \"Mayın 10-u Ulu öndər Heydər Əliyevin doğum günüdür. Bu gün onu hörmətlə anırıq, gül qoyuruq.\" Siyasi şərh vermirik."
+ },
+ "task1": {
+  "title": "Vətən sevgisi ağacı",
+  "sub": "Ürəkciklərlə bəzəyirik.",
+  "corner": "deer",
+  "cards": [
+   [
+    "deciduous_tree",
+    "Ağac",
+    "Bizim Vətən."
+   ],
+   [
+    "red_heart",
+    "Ürəkcik",
+    "Bir xoş söz de."
+   ],
+   [
+    "clapping_hands",
+    "Ağac çiçəkləndi!",
+    "Hamımızın sevgisi."
+   ]
+  ],
+  "teacher": "kağız ağacı lövhəyə qoyur, ürəkcikləri paylayır.",
+  "child": "ürəkciyi yapışdırır, Vətənə xoş söz deyir.",
+  "notes": "Hər uşaq bir söz deyir: \"Vətənim gözəldir\", \"Azərbaycanı sevirəm\". Ürəkciklər hazır olsun, uşaq yalnız yapışdırır."
+ },
+ "task2": {
+  "title": "Vətənin gözəllikləri",
+  "sub": "Şəkili tanı.",
+  "cards": [
+   [
+    "water_wave",
+    "Xəzər",
+    "Mavi dəniz."
+   ],
+   [
+    "mountain",
+    "Dağlar",
+    "Uca dağlar."
+   ],
+   [
+    "deer",
+    "Ceyran",
+    "Çöllərin gözəli."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu nədir? Necədir?\"",
+  "child": "adlandırır, bir sifət deyir.",
+  "notes": "Sifətləri birlikdə toplayın: mavi, uca, gözəl, zərif. Bu, nitqi zənginləşdirir."
+ },
+ "game": {
+  "title": "Oyun: \"Ceyranlar çöldə\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "deer",
+   "mountain",
+   "azerbaijan_flag",
+   "seedling"
+  ],
+  "caption": "Uşaqlar — ceyranlar",
+  "steps": [
+   [
+    "\"Ceyranlar otlayır\"",
+    "Çömbəlib ot \"yeyirik\"."
+   ],
+   [
+    "\"Ceyranlar qaçır!\"",
+    "Yüngül, barmaq ucunda qaçırıq."
+   ],
+   [
+    "\"Bayrağa toplaşın!\"",
+    "Bayrağın yanında dairə qururuq."
+   ]
+  ],
+  "rule": "yüngül qaçırıq, bir-birimizə dəymirik.",
+  "teacher": "siqnalları deyir, bayrağı qaldırır.",
+  "child": "ceyran kimi hərəkət edir, bayrağın yanına gəlir.",
+  "notes": "3 dəfə təkrar edin. Sonda hamı bayrağın yanında birlikdə deyir: \"Vətənimi sevirəm!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Vətən sevgisi\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Vətənimiz — Azərbaycan",
+    "azerbaijan_flag"
+   ],
+   [
+    "Vətəni qoruyub sevirik",
+    "seedling",
+    "red_heart"
+   ],
+   [
+    "Ulu öndəri hörmətlə anırıq",
+    "bouquet"
+   ]
+  ],
+  "question": "Vətəni necə sevirik?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, əlini ürəyinə qoyur.",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Vətəni sevmək nədir?\" Valideynlərə: şeiri evdə oxusunlar, uşaqla birlikdə ağac və ya gül əksinlər."
+ },
+ "final": {
+  "line1": "Vətənimi",
+  "line2": "sevirəm!",
+  "chant": "\"Azərbaycan — gözəl Vətən, səni sevirik, can Vətən!\"",
+  "hero": "deer",
+  "row": [
+   "azerbaijan_flag",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Ceyran Ala deyir: \"Siz Vətənin gözəl balalarısınız! Afərin!\""
+ }
+}

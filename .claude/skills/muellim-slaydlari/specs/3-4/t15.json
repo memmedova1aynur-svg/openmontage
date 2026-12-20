@@ -1,0 +1,302 @@
+{
+ "n": 15,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Qala qurmaq\" (quraşdırma)",
+ "slug": "t15-qala-qurmaq-qurasdirma-3-4-yas",
+ "cover": {
+  "line1": "Qala",
+  "line2": "quraq!",
+  "size": 46,
+  "sub": "Şahzadə Gülnarın qalası dağılıb — kömək edək!",
+  "icons": [
+   "princess",
+   "castle",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "toy_cube",
+   "brick",
+   "triangle_shape",
+   "crown"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "princess",
+   "light_bulb",
+   "toy_cube",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şahzadənin qalası"
+   ],
+   [
+    "Qala necədir?",
+    "Qalanı necə qururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Hündür və alçaq qüllə",
+    "Şahzadəyə qala",
+    "Oyun: \"Hündür — alçaq\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kublardan hündür və alçaq qüllələr qurur; qüllələri hasarla (kərpic) birləşdirir; \"hündür\", \"alçaq\", \"qüllə\" sözlərini işlədir; tikilini müqayisə edir.",
+  "materials": "taxta kublar, kərpiclər, silindrlər, prizmalar (qüllə damı), qala şəkli; oyuncaq şahzadə (gəlincik).",
+  "notes": "Həftənin mövzusu: «Payız meyvələri / Meyvələrin faydası». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Bu həftə riyaziyyatda \"hündür-alçaq\" öyrənilir — qüllələri müqayisə etdirin. Təhlükəsizlik: kubları atmırıq, tikilini yoldaşın üstünə yıxmırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
+ },
+ "motivation": {
+  "title": "Şahzadənin qalası",
+  "sub": "Külək qalanı yıxıb!",
+  "scene": [
+   "princess",
+   "castle",
+   "wind_face"
+  ],
+  "bubble": "Salam! Mən Şahzadə Gülnaram. Külək qalamı dağıtdı! Mənə hündür qüllələri olan qala qurarsınız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Baş əyib salam veririk."
+   ],
+   [
+    "Qala şəkli",
+    "Qüllələrə baxırıq."
+   ],
+   [
+    "Qala quraq!",
+    "Kubları gətiririk."
+   ]
+  ],
+  "teacher": "gəlinciyi və qala şəklini göstərir.",
+  "child": "şəklə baxır, \"qala quraq\" deyir.",
+  "notes": "Müəllim: \"Qalanın hündür qüllələri və möhkəm divarı olur.\""
+ },
+ "concept": {
+  "title": "Qala necədir?",
+  "sub": "Qüllələr və divar.",
+  "visual": [
+   [
+    "castle",
+    "Qala"
+   ],
+   [
+    "toy_cube",
+    "Qüllə — kublar"
+   ],
+   [
+    "brick",
+    "Divar"
+   ],
+   [
+    "triangular_flag",
+    "Bayraqcıq"
+   ]
+  ],
+  "facts": [
+   "Qüllə hündür olur",
+   "Divar qüllələri birləşdirir"
+  ],
+  "teacher": "şəkildə qüllə və divarı göstərir.",
+  "child": "hündür qülləni göstərir.",
+  "notes": "Əsas sözlər: QALA, QÜLLƏ, DİVAR, HÜNDÜR, ALÇAQ.",
+  "corner": "castle"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "castle"
+   ],
+   [
+    "Qüllə necədir?",
+    "up_arrow"
+   ],
+   [
+    "Qalanı nə yıxdı?",
+    "wind_face"
+   ],
+   [
+    "Qala kimindir?",
+    "princess"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qala. 2) Hündür. 3) Külək. 4) Şahzadə Gülnarın."
+ },
+ "more": {
+  "title": "Qalanı necə qururuq?",
+  "sub": "Qüllə → divar → dam.",
+  "cols": [
+   [
+    "toy_cube",
+    "1. Qüllə",
+    "Kub üstünə kub."
+   ],
+   [
+    "brick",
+    "2. Divar",
+    "Qüllələrin arasına."
+   ],
+   [
+    "triangle_shape",
+    "3. Dam",
+    "Qüllənin üstünə."
+   ]
+  ],
+  "teacher": "addım-addım nümunə qurur.",
+  "child": "\"üstünə\", \"arasına\" sözlərini təkrar edir.",
+  "notes": "Kubu kubun tam üstünə qoyuruq — qüllə əyilməsin."
+ },
+ "life": {
+  "title": "Hündür və alçaq",
+  "sub": "Ətrafda müqayisə.",
+  "items": [
+   [
+    "deciduous_tree",
+    "Ağac — hündür"
+   ],
+   [
+    "herb",
+    "Ot — alçaq"
+   ],
+   [
+    "giraffe",
+    "Zürafə — hündür"
+   ],
+   [
+    "mouse",
+    "Siçan — alçaq"
+   ]
+  ],
+  "teacher": "cütləri göstərir: \"Ağac hündür, ot alçaq.\"",
+  "child": "hündür və alçağı göstərir.",
+  "notes": "Uşaqları boylarına görə yanaşı qoyub \"hündür-alçaq\" oynayın."
+ },
+ "task1": {
+  "title": "Hündür və alçaq qüllə",
+  "sub": "Müqayisə edək.",
+  "corner": "up_arrow",
+  "cards": [
+   [
+    "toy_cube",
+    "Alçaq qüllə",
+    "1 kub."
+   ],
+   [
+    "toy_cube",
+    "Hündür qüllə",
+    "3 kub."
+   ],
+   [
+    "up_arrow",
+    "Hansı hündürdür?",
+    "Göstər!"
+   ]
+  ],
+  "teacher": "iki qüllə qurub soruşur: \"Hansı hündürdür?\"",
+  "child": "1 və 3 kubdan qüllə qurur, hündürü göstərir.",
+  "notes": "Qülləni 3-dən çox kubla qurmaq olar, amma sayı 3-ə qədər edirik."
+ },
+ "task2": {
+  "title": "Şahzadəyə qala",
+  "sub": "Qüllə + divar.",
+  "cards": [
+   [
+    "toy_cube",
+    "2 qüllə",
+    "Hündür."
+   ],
+   [
+    "brick",
+    "Divar",
+    "Arasına."
+   ],
+   [
+    "crown",
+    "Şahzadə",
+    "Qalaya köçdü!"
+   ]
+  ],
+  "teacher": "detalları paylayır, 2–3 uşağı birlikdə işləməyə dəvət edir.",
+  "child": "qüllə və divar qurur, gəlinciyi yerləşdirir.",
+  "notes": "Qalanı cütlüklə də qurmaq olar — biri qüllə, biri divar."
+ },
+ "game": {
+  "title": "Oyun: \"Hündür — alçaq\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "princess",
+   "castle",
+   "up_arrow",
+   "down_arrow"
+  ],
+  "caption": "Müəllim söz deyir, uşaqlar göstərir",
+  "steps": [
+   [
+    "\"Hündür qüllə!\"",
+    "Barmaq ucunda, əllər yuxarı."
+   ],
+   [
+    "\"Alçaq qüllə!\"",
+    "Çömbəlirik."
+   ],
+   [
+    "\"Qala!\"",
+    "Əl-ələ verib dairə."
+   ]
+  ],
+  "rule": "ehtiyatla çömbəlirik, yıxılmırıq.",
+  "teacher": "sözləri qarışıq ardıcıllıqla deyir.",
+  "child": "sözə uyğun hərəkət edir.",
+  "notes": "Tempi yavaş-yavaş artırın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qala qüllələrdən ibarətdir",
+    "castle"
+   ],
+   [
+    "Hündür və alçaq qüllə qurduq",
+    "up_arrow",
+    "down_arrow"
+   ],
+   [
+    "Divarla birləşdirdik",
+    "brick"
+   ],
+   [
+    "Şahzadənin qalası var",
+    "princess"
+   ]
+  ],
+  "question": "Sənin qüllən neçə kubdan oldu?",
+  "teacher": "qalalara baxır, tərifləyir.",
+  "child": "qalasını göstərir, hündür qülləni deyir.",
+  "notes": "Qalaları sərbəst oyun üçün saxlayın."
+ },
+ "final": {
+  "line1": "Hündür qüllə —",
+  "line2": "möhkəm qala!",
+  "chant": "\"Kub üstündə kub durar, qala ucalır — hündür, hündür!\"",
+  "hero": "castle",
+  "row": [
+   "princess",
+   "toy_cube",
+   "clapping_hands"
+  ],
+  "notes": "Şahzadə Gülnar: \"Bu qala küləkdən qorxmur! Sağ olun!\""
+ }
+}

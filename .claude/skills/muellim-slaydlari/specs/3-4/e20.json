@@ -1,0 +1,303 @@
+{
+ "n": 20,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Bostan və tərəvəzlər",
+ "slug": "e20-bostan-ve-terevezler-3-4-yas",
+ "cover": {
+  "line1": "Bostan və",
+  "line2": "tərəvəzlər",
+  "size": 44,
+  "sub": "Xoruz Pipiş bostanı qoruyur!",
+  "icons": [
+   "basket",
+   "rooster",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tomato",
+   "cucumber",
+   "potato",
+   "onion"
+  ],
+  "deco": "seedling"
+ },
+ "plan": {
+  "icons": [
+   "rooster",
+   "light_bulb",
+   "basket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xoruz Pipiş gəldi"
+   ],
+   [
+    "Bostanda nə bitir?",
+    "Yerin altında və üstündə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Tərəvəzi yerinə qoy",
+    "Pipişin səbəti",
+    "Oyun: \"Bağban və toxumlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq tərəvəzləri (pomidor, xiyar, kartof, soğan, kök, kələm, bibər, çuğundur) adlandırır, rəngini və formasını deyir; tərəvəzlərin bostanda bitdiyini bilir; yerin altında və üstündə bitən tərəvəzləri fərqləndirir; bostanda görülən işləri (əkmək, sulamaq, yığmaq) deyir.",
+  "materials": "oyuncaq xoruz, real və ya oyuncaq tərəvəzlər, bostan şəkli, kağız \"torpaq\" (qəhvəyi parça), su qabı (lətək), kiçik bel (oyuncaq), səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Çiy kartofu, soğanı dadmırıq. Oyuncaq bellə ehtiyatla işləyirik, yelləmirik. Bu həftə \"Böyük — kiçik\" riyazi mövzusu ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Xoruz Pipiş gəldi!",
+  "sub": "Səhər tezdən qışqırır.",
+  "scene": [
+   "rooster",
+   "sunrise",
+   "seedling"
+  ],
+  "bubble": "Quqquluqu! Bostan yığılmağa hazırdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pipiş: \"Quqquluqu, salam!\""
+   ],
+   [
+    "Bostandan xəbər",
+    "\"Tərəvəzlər yetişib!\""
+   ],
+   [
+    "Köməyə çağırır",
+    "\"Gəlin, məhsul yığaq!\""
+   ]
+  ],
+  "teacher": "xoruzu göstərir, \"quqquluqu\" deyir, bostan şəklini açır.",
+  "child": "\"quqquluqu\" deyir, bostana baxır.",
+  "notes": "Müəllim: \"Pipiş hər səhər bostanı yoxlayır. Bu gün tərəvəzlər yetişib. Gəlin, onlarla tanış olaq!\""
+ },
+ "concept": {
+  "title": "Bostanda nə bitir?",
+  "sub": "Tərəvəzlər bostanda bitir.",
+  "visual": [
+   [
+    "tomato",
+    "Pomidor"
+   ],
+   [
+    "cucumber",
+    "Xiyar"
+   ],
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "leafy_green",
+    "Kələm"
+   ]
+  ],
+  "facts": [
+   "Tərəvəzləri torpağa əkirlər",
+   "Tərəvəzdən salat, şorba bişirirlər"
+  ],
+  "teacher": "tərəvəzi göstərir, adını, rəngini, formasını deyir.",
+  "child": "tərəvəzi əlinə alır, adını və rəngini deyir.",
+  "notes": "Əsas sözlər: BOSTAN, TƏRƏVƏZ, ƏKMƏK, SULAMAQ. Nümunə: \"Pomidor qırmızıdır, yumrudur. Xiyar yaşıldır, uzundur.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "rooster"
+   ],
+   [
+    "Xiyar hansı rəngdədir?",
+    "cucumber"
+   ],
+   [
+    "Kartof harada bitir?",
+    "potato"
+   ],
+   [
+    "Bostanı kim becərir?",
+    "man_farmer"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Xoruz Pipiş. 2) Yaşıldır. 3) Yerin altında. 4) Bağban, fermer, nənə-baba."
+ },
+ "more": {
+  "title": "Yerin altında və üstündə",
+  "sub": "Tərəvəz harada gizlənir?",
+  "cols": [
+   [
+    "potato",
+    "Altında",
+    "Kartof, kök, soğan."
+   ],
+   [
+    "tomato",
+    "Üstündə",
+    "Pomidor, xiyar, bibər."
+   ],
+   [
+    "seedling",
+    "Yarpağı üstdə",
+    "Kökün yarpağı görünür."
+   ]
+  ],
+  "teacher": "parçanın altından kök, kartof \"çıxarır\", pomidoru \"koldan dərir\".",
+  "child": "\"altında\", \"üstündə\" deyib əl ilə göstərir.",
+  "notes": "Söz + jest: altında — əllər aşağı; üstündə — əllər yuxarı. Müqayisə: kartof böyükdür, soğan kiçikdir."
+ },
+ "life": {
+  "title": "Bostanda nə iş görürük?",
+  "sub": "Tərəvəz zəhmətlə böyüyür.",
+  "items": [
+   [
+    "seedling",
+    "Əkirik"
+   ],
+   [
+    "droplet",
+    "Sulayırıq"
+   ],
+   [
+    "sun",
+    "Günəş isidir"
+   ],
+   [
+    "basket",
+    "Yığırıq"
+   ]
+  ],
+  "teacher": "şəkilləri ardıcıl düzür: \"Əvvəl əkirik, sonra sulayırıq...\"",
+  "child": "hərəkəti təqlid edir, adını deyir.",
+  "notes": "Söz + jest: əkirik — çömbəlib toxum qoyuruq; sulayırıq — \"lətəklə\" tökürük; yığırıq — \"dəririk\". Tərbiyəvi an: bağbanın zəhmətinə hörmət."
+ },
+ "task1": {
+  "title": "Tərəvəzi yerinə qoy",
+  "sub": "Altında, yoxsa üstündə?",
+  "corner": "rooster",
+  "cards": [
+   [
+    "carrot",
+    "Kök",
+    "Torpağın altına."
+   ],
+   [
+    "cucumber",
+    "Xiyar",
+    "Kolun üstünə."
+   ],
+   [
+    "onion",
+    "Soğan",
+    "Torpağın altına."
+   ]
+  ],
+  "teacher": "lövhədə iki hissə çəkir: yuxarıda kol, aşağıda torpaq.",
+  "child": "tərəvəz şəklini düz yerə qoyur, cümlə qurur.",
+  "notes": "Uşaq izah edir: \"Kök torpağın altında bitir.\" Çətinlik olanda real kökün yarpağını göstəririk."
+ },
+ "task2": {
+  "title": "Pipişin səbəti",
+  "sub": "Böyük və kiçik.",
+  "cards": [
+   [
+    "potato",
+    "Böyük kartof",
+    "Böyük səbətə."
+   ],
+   [
+    "tomato",
+    "Kiçik pomidor",
+    "Kiçik səbətə."
+   ],
+   [
+    "basket",
+    "Say!",
+    "Neçə tərəvəz?"
+   ]
+  ],
+  "teacher": "böyük və kiçik səbət, müxtəlif ölçülü tərəvəzlər qoyur.",
+  "child": "tərəvəzi ölçüsünə görə səbətə qoyur, sayır.",
+  "notes": "Say 1–3 arası. Müəllim soruşur: \"Kiçik səbətdə neçə pomidor var?\" Hər səbətə 2–3 tərəvəz qoyulur; uşaq barmaqla sayır."
+ },
+ "game": {
+  "title": "Oyun: \"Bağban və toxumlar\"",
+  "sub": "Toxum böyüyür! · 3–4 dəqiqə",
+  "scene": [
+   "rooster",
+   "seedling",
+   "droplet",
+   "sun"
+  ],
+  "caption": "Uşaqlar — toxumlar, müəllim — bağban",
+  "steps": [
+   [
+    "Toxum əkildi",
+    "Çömbəlib kiçik oluruq."
+   ],
+   [
+    "Bağban sulayır",
+    "Yavaş-yavaş qalxırıq."
+   ],
+   [
+    "Tərəvəz yetişdi!",
+    "Əlləri açıb adımızı deyirik: \"Pomidor!\""
+   ]
+  ],
+  "rule": "yavaş \"böyüyürük\", yoldaşı itələmirik.",
+  "teacher": "\"lətəklə\" uşaqları \"sulayır\", günəşi göstərir.",
+  "child": "çömbəlir, yavaş qalxır, öz tərəvəzini deyir.",
+  "notes": "Oyunu 3 dəfə, tərəvəzləri dəyişərək oynayın. Sonda Pipiş \"quqquluqu\" deyir — məhsul yığıldı!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Pomidor, xiyar, kök, kələm",
+    "tomato",
+    "cucumber"
+   ],
+   [
+    "Yerin altında və üstündə",
+    "potato",
+    "seedling"
+   ],
+   [
+    "Əkirik, sulayırıq, yığırıq",
+    "droplet",
+    "basket"
+   ],
+   [
+    "Böyük və kiçik",
+    "potato",
+    "tomato"
+   ]
+  ],
+  "question": "Sən hansı tərəvəzi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "tərəvəzi adlandırır, təsvir edir.",
+  "notes": "Refleksiya: \"Kartof harada bitir? Pomidor hansı rəngdədir? Bostanda nə iş görürük?\" Evdə valideynlə salat hazırlamağı tapşırın."
+ },
+ "final": {
+  "line1": "Bostanımız",
+  "line2": "bərəkətlidir!",
+  "chant": "\"Quqquluqu! Pomidor, xiyar, kök, kələm — bostan doldu, səbət doldu!\"",
+  "hero": "rooster",
+  "row": [
+   "tomato",
+   "carrot",
+   "clapping_hands"
+  ],
+  "notes": "Pipiş hər uşağa tərəvəz şəkli verir: \"Köməyinizə görə sağ olun!\""
+ }
+}

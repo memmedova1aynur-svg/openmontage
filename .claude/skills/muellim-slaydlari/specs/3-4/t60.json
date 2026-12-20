@@ -1,0 +1,303 @@
+{
+ "n": 60,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Sevdiyim oyuncaq\" (kəsib-yapışdırma)",
+ "slug": "t60-sevdiyim-oyuncaq-kesib-3-4-yas",
+ "cover": {
+  "line1": "Sevdiyim",
+  "line2": "oyuncaq",
+  "size": 46,
+  "sub": "Kenquru Cibli cibinə yeni oyuncaq istəyir!",
+  "icons": [
+   "kangaroo",
+   "toy_pyramid",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "colored_paper",
+   "scissors",
+   "glue_stick",
+   "teddy_bear"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "kangaroo",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kenqurunun cibi"
+   ],
+   [
+    "Piramida necədir?",
+    "Necə kəsib yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Zolaqları kəs",
+    "Piramida düzəlt",
+    "Oyun: \"Kenqurunun cibi\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq sevdiyi oyuncağı adlandırır; rəngli zolaqları xətt üzrə kəsir; zolaqları uzundan qısaya doğru (aşağıdan yuxarı) yapışdırıb piramida düzəldir; \"uzun\", \"qısa\", \"ən uzun\" sözlərini işlədir; oyuncaqlarla ehtiyatlı oynamaq qaydalarını deyir.",
+  "materials": "açıq rəngli vərəqlər (fon, altda çubuq/dayaq çəkilmiş), müxtəlif uzunluqda rəngli kağız zolaqları (kəsmə xətləri çəkilmiş), hazır kəsilmiş kiçik dairə (piramidanın papağı), uşaq qayçısı (küt uclu), yapışqan qələm, salfet, yağlı parça; oyuncaq kenquru, real piramida oyuncağı.",
+  "notes": "Həftənin mövzusu: «Təhlükəsizliyimizi qoruyaq / Təhlükəli əşyalar». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Ən uzun zolaq aşağıda, ən qısa yuxarıda. Zolaqlar arasında boşluq qoymuruq. Sonda ən üstə dairə — \"papaq\". Təhlükəsizlik: uşaq qayçısı (küt uclu) ilə yalnız oturaraq kəsirik, qayçını qapalı halda, dəstəyi ilə uzadırıq; yapışqanı ağıza və gözə toxundurmuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Kenqurunun cibi",
+  "sub": "Cibdə oyuncaq yoxdur!",
+  "scene": [
+   "kangaroo",
+   "teddy_bear",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Kenquru Cibliyəm. Cibimdə oyuncaq gəzdirirəm, amma cibim boşdur! Mənə oyuncaq düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kenquru kimi hoppanırıq."
+   ],
+   [
+    "Sevdiyin oyuncaq",
+    "Hərə öz oyuncağını deyir."
+   ],
+   [
+    "Piramida düzəldək",
+    "Kağızdan!"
+   ]
+  ],
+  "teacher": "oyuncaq kenqurunu və real piramidanı göstərir.",
+  "child": "kenqurunu salamlayır, sevdiyi oyuncağın adını deyir.",
+  "notes": "Müəllim: \"Oyuncaqlarımızı sevirik, onları qırmırıq, oynayandan sonra yerinə yığırıq.\""
+ },
+ "concept": {
+  "title": "Piramida necədir?",
+  "sub": "Halqalar: böyükdən kiçiyə.",
+  "visual": [
+   [
+    "toy_pyramid",
+    "Piramida"
+   ],
+   [
+    "down_arrow",
+    "Ən uzun — aşağıda"
+   ],
+   [
+    "up_arrow",
+    "Ən qısa — yuxarıda"
+   ],
+   [
+    "teddy_bear",
+    "Oyuncaq"
+   ]
+  ],
+  "facts": [
+   "Piramidanın halqaları aşağıdan yuxarı kiçilir",
+   "Oyuncaqla ehtiyatlı oynayırıq"
+  ],
+  "teacher": "real piramidanı söküb yığır, halqaları müqayisə edir.",
+  "child": "\"böyük\", \"kiçik\" deyir, halqanı göstərir.",
+  "notes": "Əsas sözlər: OYUNCAQ, PİRAMİDA, UZUN, QISA, KƏS. Kiçik hissəli oyuncaqları ağıza almırıq.",
+  "corner": "kangaroo"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "toy_pyramid"
+   ],
+   [
+    "Ən böyük halqa haradadır?",
+    "down_arrow"
+   ],
+   [
+    "Sənin sevdiyin oyuncaq hansıdır?",
+    "teddy_bear"
+   ],
+   [
+    "Oynayandan sonra nə edirik?",
+    "basket"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Piramida. 2) Aşağıda. 3) Ayıcıq, top, kukla və s. 4) Yerinə yığırıq. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Necə kəsib yapışdırırıq?",
+  "sub": "Kəs — düz — yapışdır.",
+  "cols": [
+   [
+    "scissors",
+    "1. Kəs",
+    "Zolaqları xətt üzrə."
+   ],
+   [
+    "paper_strips",
+    "2. Düz",
+    "Uzundan qısaya."
+   ],
+   [
+    "glue_stick",
+    "3. Yapışdır",
+    "Aşağıdan yuxarı, sonda papaq."
+   ]
+  ],
+  "teacher": "addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, zolaqları əli ilə \"uzun — qısa\" göstərir.",
+  "notes": "Əvvəl zolaqları yapışqansız düzürük — yoxlayırıq. Sonra bir-bir yapışdırırıq."
+ },
+ "life": {
+  "title": "Oyuncaqlarımız",
+  "sub": "Kim nə ilə oynayır?",
+  "items": [
+   [
+    "teddy_bear",
+    "Ayıcıq"
+   ],
+   [
+    "soccer_ball",
+    "Top"
+   ],
+   [
+    "kite",
+    "Çərpələng"
+   ],
+   [
+    "yo_yo",
+    "Yo-yo"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sən hansı ilə oynamağı sevirsən?\"",
+  "child": "şəklə baxır, sevdiyi oyuncağı deyir.",
+  "notes": "Təhlükəsizlik: sınmış oyuncaqla oynamırıq, kiçik hissələri ağıza almırıq, topla pəncərə qarşısında oynamırıq."
+ },
+ "task1": {
+  "title": "Zolaqları kəs",
+  "sub": "Uzun, orta, qısa.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "paper_strips",
+    "Zolaq",
+    "Xətti gör."
+   ],
+   [
+    "scissors",
+    "Kəs",
+    "Çık!"
+   ],
+   [
+    "left_right_arrow",
+    "Müqayisə",
+    "Uzun — qısa."
+   ]
+  ],
+  "teacher": "zolaqları paylayır, qayçını necə tutmağı göstərir.",
+  "child": "zolaqları kəsir, uzun və qısanı müqayisə edib deyir.",
+  "notes": "Qayçı ilə gəzmirik, qayçını qapalı halda masaya qoyuruq."
+ },
+ "task2": {
+  "title": "Piramida düzəlt",
+  "sub": "Kenquruya oyuncaq.",
+  "corner": "toy_pyramid",
+  "cards": [
+   [
+    "down_arrow",
+    "Aşağıda",
+    "Ən uzun zolaq."
+   ],
+   [
+    "up_arrow",
+    "Yuxarıda",
+    "Ən qısa zolaq."
+   ],
+   [
+    "kangaroo",
+    "Hazırdır!",
+    "Kenquruya bağışla."
+   ]
+  ],
+  "teacher": "fonları paylayır, ardıcıllığı yoxlayır.",
+  "child": "zolaqları uzundan qısaya yapışdırır, papaq qoyur, rəngləri deyir.",
+  "notes": "Bacaran uşaq piramidanın yanına sevdiyi başqa oyuncağı (top, dairə) yapışdırsın."
+ },
+ "game": {
+  "title": "Oyun: \"Kenqurunun cibi\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "kangaroo",
+   "teddy_bear",
+   "soccer_ball",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — kenqurular, səbətdə — oyuncaqlar",
+  "steps": [
+   [
+    "\"Kenqurular, hoppan!\"",
+    "İki ayaqla yüngül hoppanırıq."
+   ],
+   [
+    "\"Oyuncaq götür!\"",
+    "Səbətdən bir oyuncaq götürürük."
+   ],
+   [
+    "\"Yerinə qoy!\"",
+    "Oyuncağı səbətə qaytarırıq."
+   ]
+  ],
+  "rule": "yüngül hoppanırıq, oyuncaqları atmırıq.",
+  "teacher": "səbəti tutur, oyuncağın adını soruşur.",
+  "child": "hoppanır, oyuncaq götürür, adını deyir, yerinə qoyur.",
+  "notes": "Oyun \"oyuncaqları yerinə yığırıq\" qaydasını möhkəmləndirir. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sevdiyimiz oyuncaqları dedik",
+    "teddy_bear"
+   ],
+   [
+    "Zolaqları kəsdik",
+    "scissors"
+   ],
+   [
+    "Uzundan qısaya yapışdırdıq",
+    "paper_strips",
+    "glue_stick"
+   ],
+   [
+    "Kenquru oyuncaq aldı",
+    "kangaroo"
+   ]
+  ],
+  "question": "Sənin piramidanın ən uzun zolağı hansı rəngdədir?",
+  "teacher": "işləri sərgiyə asır, hər uşağı adı ilə tərifləyir.",
+  "child": "öz piramidasını göstərir, rəngləri deyir.",
+  "notes": "Sərgi: \"Bizim oyuncaqlar\". Valideynlərə: evdə oyuncaqları birlikdə yığsınlar və böyükdən kiçiyə düzsünlər."
+ },
+ "final": {
+  "line1": "Uzun, qısa —",
+  "line2": "piramida hazır!",
+  "chant": "\"Halqa-halqa, üst-üstə — oyuncaq oldu bir dəstə!\"",
+  "hero": "kangaroo",
+  "row": [
+   "toy_pyramid",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Kenquru Cibli deyir: \"Sağ olun! Cibimdə ən gözəl oyuncaq var!\""
+ }
+}

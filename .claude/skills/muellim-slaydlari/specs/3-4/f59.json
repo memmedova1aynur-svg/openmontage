@@ -1,0 +1,302 @@
+{
+ "n": 59,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Əllər müxtəlif vəziyyətdə yeriş",
+ "slug": "f59-eller-muxtelif-veziyyetde-yeris-3-4-yas",
+ "cover": {
+  "line1": "Əllər",
+  "line2": "müxtəlif vəziyyətdə",
+  "size": 40,
+  "sub": "Yanğınsöndürən Cəsur məşqə çağırır!",
+  "icons": [
+   "firefighter",
+   "fire_engine",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "fire_extinguisher",
+   "person_walking",
+   "raising_hands",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "firefighter",
+   "light_bulb",
+   "person_walking",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Cəsur gəldi",
+    "İsinmə: \"Yanğın maşını\""
+   ],
+   [
+    "Əllərin vəziyyəti",
+    "Təhlükəli əşyalar",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Əllərlə yeriş",
+    "Siqnalla dəyiş",
+    "Oyun: \"Yanğınsöndürənlər\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq əllərin müxtəlif vəziyyətində düz bədənlə yeriyir: əllər belə, əllər yuxarı, əllər yana, əllər arxada; siqnalla əllərin vəziyyətini dəyişir, addımını itirmir.",
+  "materials": "oyuncaq yanğınsöndürən (və ya papaq), oyuncaq yanğın maşını, dəf, əl vəziyyəti kartları (4 ədəd), təhlükəli əşya şəkilləri (kibrit, ütü, bıçaq, elektrik rozetkası).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Yeriş dairə boyunca, bir istiqamətdə. Əllər yana açılanda uşaqlar arası məsafə qol uzunluğundan çox olmalıdır."
+ },
+ "motivation": {
+  "title": "Yanğınsöndürən məşq edir!",
+  "sub": "Cəsur hər gün idman edir.",
+  "scene": [
+   "firefighter",
+   "fire_engine",
+   "fire_extinguisher"
+  ],
+  "bubble": "Yanğınsöndürən güclü və çevik olmalıdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cəsur: \"Salam, balaca köməkçilər!\""
+   ],
+   [
+    "Təhlükəsizlik",
+    "Odla, kibritlə oynamırıq."
+   ],
+   [
+    "İsinirik",
+    "\"Yanğın maşını\": yeriş, qaçış, dayanma."
+   ]
+  ],
+  "teacher": "yanğınsöndürəni göstərir, isinmə aparır: \"maşın\" kimi yeriş, qaçış.",
+  "child": "\"vıu-vıu\" deyib \"maşın\" kimi yeriyir.",
+  "notes": "\"Yanğınsöndürən bizi oddan qoruyur. Yanğın olsa, böyüyə xəbər veririk, 112-yə zəng edirik.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Əllər harada?",
+  "sub": "Dörd vəziyyət — dörd cür yeriş.",
+  "visual": [
+   [
+    "person_standing",
+    "Əllər beldə"
+   ],
+   [
+    "raising_hands",
+    "Əllər yuxarı"
+   ],
+   [
+    "open_hands",
+    "Əllər yana"
+   ],
+   [
+    "person_walking",
+    "Əllər arxada"
+   ]
+  ],
+  "facts": [
+   "Bədən düz, baş yuxarı",
+   "Əllərin yeri dəyişir — addım dəyişmir"
+  ],
+  "teacher": "hər vəziyyəti göstərib bir neçə addım yeriyir.",
+  "child": "vəziyyəti təkrar edir, adını deyir.",
+  "notes": "Başlanğıc: düz dururuq. Hərəkət: beldə — dirsəklər yana; yuxarı — barmaqlar düz; yana — çiyin səviyyəsində; arxada — biləkdən tuturuq. Nəfəs: sakit, burunla."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yanğını kim söndürür?",
+    "firefighter"
+   ],
+   [
+    "Kibritlə oynamaq olar?",
+    "prohibited"
+   ],
+   [
+    "Əllər yuxarıda necə yeriyirik?",
+    "raising_hands"
+   ],
+   [
+    "Yanğın olsa, nə edirik?",
+    "fire_engine"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Yanğınsöndürən. 2) Yox, olmaz. 3) Düz, barmaqlar yuxarı. 4) Böyüyə deyirik, 112-yə zəng edirik."
+ },
+ "more": {
+  "title": "Təhlükəli əşyalar",
+  "sub": "Bunlarla oynamırıq.",
+  "cols": [
+   [
+    "fire",
+    "Od, kibrit",
+    "Yanğın çıxa bilər."
+   ],
+   [
+    "kitchen_knife",
+    "Bıçaq",
+    "Kəsər — böyüklər üçün."
+   ],
+   [
+    "electric_plug",
+    "Rozetka",
+    "Elektrik vurar."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər əşyanın təhlükəsini qısa izah edir.",
+  "child": "\"olmaz\" deyir, əşyanı adlandırır.",
+  "notes": "Həftənin mövzusu: \"Təhlükəsizliyimizi qoruyaq\". Təhlükəli əşyanı görəndə toxunmuruq, böyüyə deyirik."
+ },
+ "life": {
+  "title": "Əllər nə vaxt belədir?",
+  "sub": "Hər vəziyyət bir işə bənzəyir.",
+  "items": [
+   [
+    "raising_hands",
+    "Uzanırıq"
+   ],
+   [
+    "airplane",
+    "Təyyarə kimi"
+   ],
+   [
+    "person_standing",
+    "Dincəlirik"
+   ],
+   [
+    "classical_building",
+    "Muzeydə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Muzeydə əllər arxada — heç nəyə toxunmuruq.\"",
+  "child": "vəziyyəti göstərib bir söz deyir.",
+  "notes": "Əllər yuxarı — günəşə uzanırıq; yana — təyyarə uçur; beldə — dincəlirik; arxada — muzeydə gəzirik."
+ },
+ "task1": {
+  "title": "Əllərlə yeriş!",
+  "sub": "Dairə boyunca, kart göstərən kimi.",
+  "corner": "firefighter",
+  "cards": [
+   [
+    "person_standing",
+    "Beldə",
+    "8–10 addım."
+   ],
+   [
+    "raising_hands",
+    "Yuxarı",
+    "8–10 addım."
+   ],
+   [
+    "open_hands",
+    "Yana",
+    "8–10 addım."
+   ]
+  ],
+  "teacher": "kartları növbə ilə qaldırır, uşaqlarla birlikdə yeriyir.",
+  "child": "kartdakı vəziyyətdə yeriyir.",
+  "notes": "Hər vəziyyət 8–10 addım. Sonra \"əllər arxada\" da əlavə olunur. Əllər yorulanda sərbəst yeriş."
+ },
+ "task2": {
+  "title": "Siqnalla dəyiş!",
+  "sub": "Dəf vurdu — əllərin yeri dəyişir.",
+  "cards": [
+   [
+    "drum",
+    "Dəf",
+    "Bir dəfə vurdu."
+   ],
+   [
+    "person_walking",
+    "Dəyiş",
+    "Yeni vəziyyət."
+   ],
+   [
+    "thumbs_up",
+    "Davam et",
+    "Addımı saxla."
+   ]
+  ],
+  "teacher": "dəf vurub vəziyyəti sözlə deyir: \"Yuxarı!\", \"Arxada!\"",
+  "child": "dayanmadan əllərin yerini dəyişir.",
+  "notes": "Möhkəmləndirmə: dayanmadan dəyişmək çətindir. Çaşan uşaq dayanıb müəllimə baxa bilər, sonra davam edir."
+ },
+ "game": {
+  "title": "Oyun: \"Yanğınsöndürənlər\"",
+  "sub": "Siqnal gəldi — komanda yola çıxır · 4 dəqiqə",
+  "scene": [
+   "firefighter",
+   "fire_engine",
+   "fire_extinguisher",
+   "fire"
+  ],
+  "caption": "Zalın küncündə \"yanğın\" (qırmızı parça)",
+  "steps": [
+   [
+    "Komandada",
+    "Əllər arxada, kolonda yeriyirik."
+   ],
+   [
+    "\"Yanğın!\"",
+    "Əllər yana — \"şlanq\" açırıq."
+   ],
+   [
+    "\"Söndü!\"",
+    "Əllər yuxarı — \"ura!\""
+   ]
+  ],
+  "rule": "kolonda gedirik, qabaqdakını ötmürük.",
+  "teacher": "komanda rəisi olur, siqnalları verir, \"yanğını\" göstərir.",
+  "child": "siqnala görə əllərin vəziyyətini dəyişib yeriyir.",
+  "notes": "3 dövr. \"Yanğın\" həmişə sönür — komanda qalibdir. Bu oyun odla oynamaq üçün deyil, kömək etməyi öyrənmək üçündür."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əllər beldə, yuxarıda yeridik",
+    "raising_hands"
+   ],
+   [
+    "Əllər yanda, arxada yeridik",
+    "open_hands"
+   ],
+   [
+    "Siqnalla dəyişdik",
+    "drum"
+   ],
+   [
+    "Təhlükəli əşyalara toxunmuruq",
+    "prohibited",
+    "fire"
+   ]
+  ],
+  "question": "Kibrit görsən, nə edərsən?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, \"böyüyə deyərəm\" deyir.",
+  "notes": "Sakitləşmə: \"Yanğın söndü\" — yavaş yeriş, əllər yuxarı — nəfəs al, yana enir — ver (3 dəfə). Refleksiya: \"Əllər harada idi?\""
+ },
+ "final": {
+  "line1": "Sən cəsur",
+  "line2": "köməkçisən!",
+  "chant": "\"Əllər beldə, əllər yuxarı — oddan qorunuram!\"",
+  "hero": "firefighter",
+  "row": [
+   "fire_engine",
+   "raising_hands",
+   "clapping_hands"
+  ],
+  "notes": "Cəsur deyir: \"Siz əsl yanğınsöndürən köməkçilərisiniz!\""
+ }
+}

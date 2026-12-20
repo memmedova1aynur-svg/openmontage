@@ -1,0 +1,304 @@
+{
+ "n": 11,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Ölçü: qalın – nazik",
+ "slug": "r11-olcu-qalin-nazik-3-4-yas",
+ "cover": {
+  "line1": "Qalın",
+  "line2": "nazik",
+  "size": 50,
+  "sub": "Bayquş Ağıllı meşəni qoruyur!",
+  "icons": [
+   "owl",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "wood",
+   "wooden_stick",
+   "books",
+   "thread"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "light_bulb",
+   "wood",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağıllı meşədən gəldi"
+   ],
+   [
+    "Qalın nədir?",
+    "Nazik nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kitabları ayır",
+    "Budaqları müqayisə et",
+    "Oyun: \"Qalın ağac, nazik budaq\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki əşyanı qalınlığına görə müqayisə edir; \"qalın\", \"nazik\" sözlərini işlədir; əli ilə tutaraq, baxaraq fərqi tapır; ağacın gövdəsinin qalın, budağın nazik olduğunu deyir; ağaclara qayğı göstərməyi öyrənir.",
+  "materials": "oyuncaq bayquş, qalın və nazik kitab, qalın və nazik budaq (gəzintidən), qalın və nazik ip, qalın və nazik karandaş, ağac şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Müqayisədə əşyaların uzunluğu təxminən eyni olsun ki, uşaq yalnız qalınlığa baxsın. Təhlükəsizlik: budaqları yellətmirik, iti ucunu üzə tutmuruq; ipi boyna dolamırıq."
+ },
+ "motivation": {
+  "title": "Bayquş Ağıllı gəldi!",
+  "sub": "Meşədə küləkdən budaqlar sınıb.",
+  "scene": [
+   "owl",
+   "deciduous_tree",
+   "wooden_stick"
+  ],
+  "bubble": "Ağaclara kömək edək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağıllı!\""
+   ],
+   [
+    "Budaqlara baxırıq",
+    "Biri qalın, biri nazik."
+   ],
+   [
+    "Söz veririk",
+    "\"Ağacları qoruyacağıq!\""
+   ]
+  ],
+  "teacher": "bayquşu göstərir, qalın və nazik budağı çıxarır.",
+  "child": "budaqlara toxunur, onları müqayisə edir.",
+  "notes": "Müəllim: \"Ağıllı meşədə yaşayır. O deyir: ağacların budaqlarını sındırmaq olmaz! Gəlin, baxaq: budaqlar necədir?\""
+ },
+ "concept": {
+  "title": "Qalın və nazik",
+  "sub": "Tutanda, baxanda fərqi hiss edirik.",
+  "corner": "owl",
+  "visual": [
+   [
+    "wood",
+    "Qalın kötük"
+   ],
+   [
+    "wooden_stick",
+    "Nazik çubuq"
+   ],
+   [
+    "books",
+    "Qalın kitab"
+   ],
+   [
+    "thread",
+    "Nazik sap"
+   ]
+  ],
+  "facts": [
+   "Qalın — ovcu doldurur",
+   "Nazik — barmaqla tutulur"
+  ],
+  "teacher": "qalın və nazik əşyanı uşağın əlinə verir: \"Hiss et!\"",
+  "child": "tutur, deyir: \"Bu qalındır, bu nazikdir.\"",
+  "notes": "Əsas sözlər: QALIN, NAZİK, DAHA QALIN. Jest: qalın — iki ovuc dairə kimi; nazik — iki barmaq yaxın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ağacın gövdəsi necədir?",
+    "deciduous_tree"
+   ],
+   [
+    "Budaq necədir?",
+    "wooden_stick"
+   ],
+   [
+    "Hansı kitab qalındır?",
+    "books"
+   ],
+   [
+    "Budağı sındırmaq olar?",
+    "prohibited"
+   ]
+  ],
+  "teacher": "sual verir, əşyaları göstərir.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qalın. 2) Nazik. 3) Müəllimin göstərdiyi böyük kitab. 4) Yox! Ağacı qoruyuruq."
+ },
+ "more": {
+  "title": "Ağaclar və kollar",
+  "sub": "Ağacın gövdəsi qalın, kolun budağı nazik.",
+  "cols": [
+   [
+    "deciduous_tree",
+    "Ağac",
+    "Gövdəsi qalın, güclü."
+   ],
+   [
+    "bush",
+    "Kol",
+    "Budaqları nazik, çox."
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq",
+    "Nazik, yüngül."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, ağac və kolu müqayisə edir.",
+  "child": "\"qalın\", \"nazik\" deyir, əllə göstərir.",
+  "notes": "Təbiəti qoruyuruq: budaq sındırmırıq, ağaca su veririk, zibili yerə atmırıq."
+ },
+ "life": {
+  "title": "Qrupda qalın və nazik",
+  "sub": "Cütləri müqayisə edək.",
+  "items": [
+   [
+    "crayon",
+    "Qalın karandaş"
+   ],
+   [
+    "pencil",
+    "Nazik karandaş"
+   ],
+   [
+    "pancakes",
+    "Qalın blin"
+   ],
+   [
+    "flatbread",
+    "Nazik lavaş"
+   ]
+  ],
+  "teacher": "cütləri göstərir, real əşyaları uşağın əlinə verir.",
+  "child": "tutur, adını və qalınlığını deyir.",
+  "notes": "Qrupda qalın və nazik karandaşla rəsm çəkib fərqi göstərmək olar: qalın xətt, nazik xətt."
+ },
+ "task1": {
+  "title": "Kitabları ayır",
+  "sub": "Qalınlar bir yerə, naziklər bir yerə.",
+  "corner": "books",
+  "cards": [
+   [
+    "closed_book",
+    "Qalın kitab",
+    "Sol tərəfə qoy."
+   ],
+   [
+    "blue_book",
+    "Nazik kitab",
+    "Sağ tərəfə qoy."
+   ],
+   [
+    "index_pointing_up",
+    "Söylə",
+    "\"Bu kitab qalındır.\""
+   ]
+  ],
+  "teacher": "qalın və nazik kitabları qarışıq qoyur.",
+  "child": "kitabları ayırır, sözü deyir.",
+  "notes": "Uşaqlar kitabı yan tərəfdən göstərsin — qalınlıq orada aydın görünür. Kitablarla ehtiyatlı davranırıq."
+ },
+ "task2": {
+  "title": "Budaqları müqayisə et",
+  "sub": "Ağıllıya kömək edirik.",
+  "cards": [
+   [
+    "wooden_stick",
+    "İki budaq",
+    "Əlinə götür."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Tut, hiss et",
+    "Hansı ovcunu doldurur?"
+   ],
+   [
+    "owl",
+    "Ağıllıya ver",
+    "Qalını — yuvaya."
+   ]
+  ],
+  "teacher": "hər uşağa qalın və nazik budaq verir.",
+  "child": "budaqları tutub müqayisə edir, qalınını bayquşa verir.",
+  "notes": "Bayquş deyir: \"Qalın budaq — yuvam üçün möhkəmdir!\" Uşaqlar yerdən yığılmış budaqlardan istifadə edir, ağacdan qırmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Qalın ağac, nazik budaq\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "deciduous_tree",
+   "owl",
+   "child",
+   "leaf_fluttering_in_wind"
+  ],
+  "caption": "Uşaqlar — ağac və budaqlar",
+  "steps": [
+   [
+    "\"Qalın ağac!\"",
+    "3 uşaq qucaqlaşıb bir gövdə olur."
+   ],
+   [
+    "\"Nazik budaq!\"",
+    "Hər kəs tək durub qolunu uzadır."
+   ],
+   [
+    "\"Külək!\"",
+    "Budaqlar yavaş yellənir."
+   ]
+  ],
+  "rule": "qucaqlaşanda sıxmırıq, yavaş yellənirik.",
+  "teacher": "siqnal verir, uşaqları qruplara bölür.",
+  "child": "qrupla \"qalın ağac\", tək \"nazik budaq\" olur.",
+  "notes": "3 dəfə təkrar edin. Sonda bayquş \"gecə oldu\" deyir — ağaclar yatır, uşaqlar oturur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qalın — ovcu doldurur",
+    "wood",
+    "books"
+   ],
+   [
+    "Nazik — barmaqla tutulur",
+    "wooden_stick",
+    "thread"
+   ],
+   [
+    "Kitabları ayırdıq",
+    "closed_book",
+    "blue_book"
+   ],
+   [
+    "Ağacları qoruyuruq",
+    "deciduous_tree",
+    "owl"
+   ]
+  ],
+  "question": "Ağacın gövdəsi qalındır, yoxsa budağı?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, jestlə göstərir.",
+  "notes": "Refleksiya: \"Ağıllıya hansı budağı verdik? Niyə?\" Valideynlərə: evdə qalın və nazik kitab, dilim çörək müqayisə etsinlər."
+ },
+ "final": {
+  "line1": "Qalın da, nazik də —",
+  "line2": "tanıyıram!",
+  "chant": "\"Qalın gövdə, nazik budaq — ağacları qoruyaq!\"",
+  "hero": "owl",
+  "row": [
+   "deciduous_tree",
+   "wood",
+   "wooden_stick"
+  ],
+  "notes": "Bayquş Ağıllı deyir: \"Uhu-uhu! Siz meşənin dostusunuz!\""
+ }
+}

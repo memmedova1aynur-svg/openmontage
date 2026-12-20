@@ -1,0 +1,301 @@
+{
+ "n": 27,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Kağızlardan rəngli şarlar\" (quraşdırma)",
+ "slug": "t27-kagizlardan-rengli-sarlar-qurasdirma-3-4-yas",
+ "cover": {
+  "line1": "Kağızdan",
+  "line2": "rəngli şarlar",
+  "size": 46,
+  "sub": "Kloun Şən bayram üçün şar axtarır!",
+  "icons": [
+   "clown_face",
+   "balloon",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "yellow_circle",
+   "blue_circle",
+   "paper_strips"
+  ],
+  "deco": "party_popper"
+ },
+ "plan": {
+  "icons": [
+   "clown_face",
+   "light_bulb",
+   "toy_cube",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Klounun bayramı"
+   ],
+   [
+    "Şar necədir?",
+    "Şarı necə qururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Halqa düzəlt",
+    "Klouna şar",
+    "Oyun: \"Şarı yerə salma\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq rəngli kağız zolaqlarını halqa şəklində bükərək yapışdırır; bir neçə halqanı çarpaz birləşdirib həcmli \"şar\" düzəldir; şara sap bağlayır (müəllimlə); rəngləri adlandırır.",
+  "materials": "rəngli kağız zolaqları (2×20 sm), yapışqan qələm, stepler (yalnız müəllim üçün), saplar, salfet; oyuncaq kloun və ya şəkli, real şarlar.",
+  "notes": "Həftənin mövzusu: «Duyğu orqanlarımız / Qoxusundan tanı». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Üç halqanı çarpaz yerləşdirib ortadan müəllim stepler ilə bərkidir — top kimi şar alınır. Stepleri uşaqlara vermirik. Təhlükəsizlik: kubları atmırıq, tikilini yoldaşın üstünə yıxmırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
+ },
+ "motivation": {
+  "title": "Klounun bayramı",
+  "sub": "Şarlar uçub getdi!",
+  "scene": [
+   "clown_face",
+   "balloon",
+   "circus_tent"
+  ],
+  "bubble": "Salam, balalar! Mən Kloun Şənəm. Bayram üçün şarlarım vardı, külək apardı! Mənə rəngli şarlar düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kloun kimi gülümsəyirik."
+   ],
+   [
+    "Real şar",
+    "Toxunuruq, yüngüldür."
+   ],
+   [
+    "Kağızdan şar",
+    "Zolaqlara baxırıq."
+   ]
+  ],
+  "teacher": "klounu və bir real şarı göstərir.",
+  "child": "şara toxunur, rəngini deyir.",
+  "notes": "Müəllim: \"Şar yumru və yüngüldür. Biz onu kağızdan quracağıq!\""
+ },
+ "concept": {
+  "title": "Şar necədir?",
+  "sub": "Yumru, rəngli, yüngül.",
+  "visual": [
+   [
+    "balloon",
+    "Şar"
+   ],
+   [
+    "red_circle",
+    "Yumru"
+   ],
+   [
+    "paper_strips",
+    "Kağız zolaq"
+   ],
+   [
+    "thread",
+    "Sap"
+   ]
+  ],
+  "facts": [
+   "Şar yumrudur",
+   "Zolaq bükülür — halqa olur"
+  ],
+  "teacher": "zolağı bükərək halqa göstərir.",
+  "child": "zolağı bükür, halqa düzəldir.",
+  "notes": "Əsas sözlər: ŞAR, YUMRU, ZOLAQ, HALQA, BÜK, YAPIŞDIR.",
+  "corner": "balloon"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "balloon"
+   ],
+   [
+    "Şar necədir?",
+    "red_circle"
+   ],
+   [
+    "Zolağı bükəndə nə olur?",
+    "paper_strips"
+   ],
+   [
+    "Şar kimə lazımdır?",
+    "clown_face"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Şar. 2) Yumru, yüngül. 3) Halqa. 4) Kloun Şənə."
+ },
+ "more": {
+  "title": "Şarı necə qururuq?",
+  "sub": "Halqa → çarpaz → sap.",
+  "cols": [
+   [
+    "paper_strips",
+    "1. Halqa",
+    "Zolağın uclarını yapışdır."
+   ],
+   [
+    "curly_loop",
+    "2. Çarpaz",
+    "3 halqanı içinə qoy."
+   ],
+   [
+    "thread",
+    "3. Sap",
+    "Bağlayırıq."
+   ]
+  ],
+  "teacher": "addım-addım düzəldir, bərkitməni özü edir.",
+  "child": "halqa hərəkətini təkrar edir.",
+  "notes": "Uşaq halqaları hazırlayır, müəllim birləşdirir — birgə iş."
+ },
+ "life": {
+  "title": "Bayramda nə olur?",
+  "sub": "Şən bayram.",
+  "items": [
+   [
+    "balloon",
+    "Şarlar"
+   ],
+   [
+    "birthday_cake",
+    "Tort"
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə"
+   ],
+   [
+    "musical_notes",
+    "Musiqi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir.",
+  "child": "bayramda sevdiyini deyir.",
+  "notes": "Uşaqların ad günü xatirələri haqqında qısa danışın."
+ },
+ "task1": {
+  "title": "Halqa düzəlt",
+  "sub": "Bir zolaq — bir halqa.",
+  "corner": "paper_strips",
+  "cards": [
+   [
+    "paper_strips",
+    "Zolaq",
+    "Götür."
+   ],
+   [
+    "glue_stick",
+    "Uclarını yağla",
+    "Bir ucu."
+   ],
+   [
+    "curly_loop",
+    "Birləşdir",
+    "Halqa!"
+   ]
+  ],
+  "teacher": "zolağın ucunu yağlamağı göstərir.",
+  "child": "3 halqa düzəldir, sayır.",
+  "notes": "Halqanın ucunu 5 saniyə sıxıb saxlayırıq: \"Bir, iki, üç...\""
+ },
+ "task2": {
+  "title": "Klouna şar",
+  "sub": "Üç halqa — bir şar.",
+  "cards": [
+   [
+    "curly_loop",
+    "3 halqa",
+    "Hazırla."
+   ],
+   [
+    "balloon",
+    "Birləşdir",
+    "Müəllimlə."
+   ],
+   [
+    "clown_face",
+    "Klouna ver",
+    "Sapdan tut!"
+   ]
+  ],
+  "teacher": "halqaları birləşdirir, sap bağlayır.",
+  "child": "şarını götürür, rəngini deyir.",
+  "notes": "Şarları ipə asıb qrupu bəzəyin."
+ },
+ "game": {
+  "title": "Oyun: \"Şarı yerə salma\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "clown_face",
+   "balloon",
+   "party_popper",
+   "sparkles"
+  ],
+  "caption": "Real şarlar havada",
+  "steps": [
+   [
+    "\"Şar uçur\"",
+    "Şarı əllə yuxarı vururuq."
+   ],
+   [
+    "\"Üfür!\"",
+    "Şarı üfürüb uçururuq."
+   ],
+   [
+    "\"Tut!\"",
+    "Şarı iki əllə tuturuq."
+   ]
+  ],
+  "rule": "şara yumşaq toxunuruq, partlatmırıq.",
+  "teacher": "şarları havaya atır.",
+  "child": "şarı yerə salmamağa çalışır.",
+  "notes": "Partlayan şarın hissələrini dərhal yığın — ağıza almaq təhlükəlidir. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Zolaqdan halqa etdik",
+    "paper_strips"
+   ],
+   [
+    "Üç halqa — bir şar",
+    "curly_loop"
+   ],
+   [
+    "Şarlar rəngbərəngdir",
+    "balloon"
+   ],
+   [
+    "Kloun sevindi",
+    "clown_face"
+   ]
+  ],
+  "question": "Sənin şarın hansı rəngdədir?",
+  "teacher": "şarları asır.",
+  "child": "şarını göstərir, rəngini deyir.",
+  "notes": "Şarları növbəti bayram üçün saxlayın."
+ },
+ "final": {
+  "line1": "Halqa, halqa —",
+  "line2": "şar uçur!",
+  "chant": "\"Qırmızı şar, sarı şar — bayramımız şən olar!\"",
+  "hero": "balloon",
+  "row": [
+   "clown_face",
+   "paper_strips",
+   "clapping_hands"
+  ],
+  "notes": "Kloun Şən: \"Ha-ha! Nə gözəl şarlar! Bayram başlayır!\""
+ }
+}

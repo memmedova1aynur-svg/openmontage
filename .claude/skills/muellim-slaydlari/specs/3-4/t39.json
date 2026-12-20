@@ -1,0 +1,303 @@
+{
+ "n": 39,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Tısbağa düzəltmək\" (quraşdırma)",
+ "slug": "t39-tisbaga-duzeltmek-quras-3-4-yas",
+ "cover": {
+  "line1": "Kublardan",
+  "line2": "tısbağa",
+  "size": 46,
+  "sub": "Tısbağa Tıqtıq qışda yatır — ona oyuncaq dost quraq!",
+  "icons": [
+   "turtle",
+   "toy_cube",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "toy_cube",
+   "green_square",
+   "turtle",
+   "snowflake"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "light_bulb",
+   "toy_cube",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tıqtıq yuxudan oyandı"
+   ],
+   [
+    "Tısbağa necədir?",
+    "Tısbağanı necə qururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kubları tanı",
+    "Tısbağa qur",
+    "Oyun: \"Tısbağa yuxuladı\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq tikinti materialının hissələrini (kub, kərpic, lövhə) tanıyır və adlandırır; nümunəyə baxaraq tısbağa quraşdırır: lövhə gövdə, 4 kub ayaq, 1 kub baş; \"bir, iki, üç, dörd\" deyib ayaqları sayır; tısbağanın yavaş yeridiyini, qışda yatdığını deyir.",
+  "materials": "stolüstü tikinti materialı: yaşıl lövhələr (və ya böyük düzbucaqlı kərpic), kiçik kublar (hər uşağa 5 ədəd), nümunə tısbağa; oyuncaq tısbağa, qış şəkli.",
+  "notes": "Həftənin mövzusu: «İlin fəsilləri / Gün rejimi». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Hər uşağa ayrıca dəst verin: 1 lövhə + 5 kub. Nümunə tısbağanı masanın ortasında saxlayın ki, hamı görsün. Təhlükəsizlik: hissələri atmırıq, ağıza almırıq; tikinti uçanda geri çəkilirik; masada sakit işləyirik; işdən sonra hər şeyi yerinə yığırıq."
+ },
+ "motivation": {
+  "title": "Tıqtıq yuxudan oyandı",
+  "sub": "Qışda tısbağa yatır.",
+  "scene": [
+   "turtle",
+   "snowflake",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Tısbağa Tıqtığam. Qışda yatıram, yazda oyanıram. Mənə oyuncaq dostlar düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tısbağa kimi yavaş yeriyirik."
+   ],
+   [
+    "Qış gəldi",
+    "Tısbağa yuxuya gedir."
+   ],
+   [
+    "Dost lazımdır",
+    "Kublardan quraq!"
+   ]
+  ],
+  "teacher": "oyuncaq tısbağanı yavaş-yavaş \"yeridir\", sonra \"yatırır\".",
+  "child": "tısbağa kimi yavaş yeriyir, \"yatır\".",
+  "notes": "Müəllim: \"İlin fəsilləri dəyişir. Qışda soyuq olur — tısbağa yatır. Yazda isti olur — oyanır.\""
+ },
+ "concept": {
+  "title": "Tısbağa necədir?",
+  "sub": "Çanağı, 4 ayağı, başı var.",
+  "visual": [
+   [
+    "turtle",
+    "Tısbağa"
+   ],
+   [
+    "green_square",
+    "Çanaq — ev"
+   ],
+   [
+    "foot",
+    "4 ayaq"
+   ],
+   [
+    "snail",
+    "Yavaş yeriyir"
+   ]
+  ],
+  "facts": [
+   "Tısbağa evini belində gəzdirir",
+   "Qışda yuxuya gedir"
+  ],
+  "teacher": "tısbağa şəklində çanağı, ayaqları, başı göstərir.",
+  "child": "ayaqları sayır: \"bir, iki, üç, dörd\".",
+  "notes": "Əsas sözlər: TISBAĞA, ÇANAQ, KUB, LÖVHƏ, YAVAŞ. Tısbağa qorxanda başını çanağına gizlədir.",
+  "corner": "turtle"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "turtle"
+   ],
+   [
+    "Tısbağa necə yeriyir?",
+    "snail"
+   ],
+   [
+    "Tısbağa qışda nə edir?",
+    "snowflake"
+   ],
+   [
+    "Bu hansı hissədir?",
+    "toy_cube"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib sual verir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Tısbağa. 2) Yavaş-yavaş. 3) Yatır. 4) Kub. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Tısbağanı necə qururuq?",
+  "sub": "Lövhə — ayaqlar — baş.",
+  "cols": [
+   [
+    "toy_cube",
+    "1. Ayaqlar",
+    "4 kubu kvadrat kimi qoy."
+   ],
+   [
+    "green_square",
+    "2. Çanaq",
+    "Lövhəni kubların üstünə qoy."
+   ],
+   [
+    "turtle",
+    "3. Baş",
+    "1 kubu qabağa qoy."
+   ]
+  ],
+  "teacher": "nümunədə addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, ayaqları barmaqla sayır.",
+  "notes": "Ayaq kublarını \"stolun dörd ayağı kimi\" künclərə qoyun. Lövhə tam üstə otursun ki, tısbağa yıxılmasın."
+ },
+ "life": {
+  "title": "Kimin evi belindədir?",
+  "sub": "Çanaqlı və qabıqlı heyvanlar.",
+  "items": [
+   [
+    "turtle",
+    "Tısbağa"
+   ],
+   [
+    "snail",
+    "İlbiz"
+   ],
+   [
+    "crab",
+    "Krab"
+   ],
+   [
+    "spiral_shell",
+    "Balıqqulağı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"İlbiz də evini daşıyır!\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Gəzintidə yazda ilbiz və tısbağa görsəniz, birlikdə izləyin, əlləmirik."
+ },
+ "task1": {
+  "title": "Kubları tanı",
+  "sub": "Kub, kərpic, lövhə.",
+  "corner": "toy_cube",
+  "cards": [
+   [
+    "toy_cube",
+    "Kub",
+    "Hər tərəfi eyni."
+   ],
+   [
+    "brick",
+    "Kərpic",
+    "Uzun, düzbucaqlı."
+   ],
+   [
+    "green_square",
+    "Lövhə",
+    "Yastı, enli."
+   ]
+  ],
+  "teacher": "hissələri bir-bir göstərib adını deyir, uşaqlara toxundurur.",
+  "child": "hissəni əlinə alır, adını deyir, səbətə qoyur.",
+  "notes": "Mini-oyun: \"Mənə kub ver!\" — uşaq lazım olan hissəni tapıb verir."
+ },
+ "task2": {
+  "title": "Tısbağa qur",
+  "sub": "Nümunəyə bax, özün qur.",
+  "corner": "turtle",
+  "cards": [
+   [
+    "toy_cube",
+    "4 ayaq",
+    "Bir, iki, üç, dörd."
+   ],
+   [
+    "green_square",
+    "Çanaq",
+    "Lövhəni üstə qoy."
+   ],
+   [
+    "turtle",
+    "Baş",
+    "Tısbağa hazır!"
+   ]
+  ],
+  "teacher": "dəstləri paylayır, çətinlik çəkənə nümunəni yenidən göstərir.",
+  "child": "tısbağa qurur, ayaqları sayır, tısbağanı \"yeridir\".",
+  "notes": "Bacaran uşaq quyruq üçün kiçik kərpic əlavə etsin. Sonra tısbağaları \"yarışa\" düzün — kim daha yavaş?"
+ },
+ "game": {
+  "title": "Oyun: \"Tısbağa yuxuladı\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "turtle",
+   "snowflake",
+   "sun",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — tısbağalar, müəllim — fəsillər",
+  "steps": [
+   [
+    "\"Yay gəldi!\"",
+    "Dizlər üstə yavaş iməkləyirik."
+   ],
+   [
+    "\"Qış gəldi!\"",
+    "Büzülüb \"çanağa\" gizlənirik."
+   ],
+   [
+    "\"Yaz gəldi!\"",
+    "Başımızı qaldırıb oyanırıq."
+   ]
+  ],
+  "rule": "yavaş iməkləyirik, toqquşmuruq.",
+  "teacher": "günəş və qar dənəsi kartlarını qaldırır.",
+  "child": "işarəyə görə iməkləyir, büzülür, oyanır.",
+  "notes": "Xalçanın üstündə oynayın. Oyunu 2–3 dəfə təkrarlayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Tısbağa yavaş yeriyir",
+    "turtle"
+   ],
+   [
+    "Qışda yatır",
+    "snowflake"
+   ],
+   [
+    "Kub, kərpic, lövhə",
+    "toy_cube",
+    "brick"
+   ],
+   [
+    "4 ayaqlı tısbağa qurduq",
+    "green_square"
+   ]
+  ],
+  "question": "Sənin tısbağanın neçə ayağı var?",
+  "teacher": "tısbağaları sərgiyə düzür, hər uşağı adı ilə tərifləyir.",
+  "child": "öz tısbağasını göstərir, ayaqları sayır.",
+  "notes": "Sərgi: \"Tısbağalar ailəsi\". Sonda hissələri birlikdə səbətə yığırıq. Valideynlərə: evdə kublardan tısbağa qursunlar."
+ },
+ "final": {
+  "line1": "Tıq-tıq —",
+  "line2": "tısbağa hazır!",
+  "chant": "\"Tısbağa, tısbağa, yavaş gəl, qışda yat, yazda gəl!\"",
+  "hero": "turtle",
+  "row": [
+   "toy_cube",
+   "green_square",
+   "clapping_hands"
+  ],
+  "notes": "Tısbağa Tıqtıq deyir: \"Sağ olun! İndi yuxuda tək deyiləm!\""
+ }
+}

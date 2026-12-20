@@ -1,0 +1,300 @@
+{
+ "n": 11,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Ağac\" şeiri (Vaqif Nəsibov)",
+ "slug": "b11-agac-seiri-3-4-yas",
+ "cover": {
+  "line1": "\"Ağac\"",
+  "line2": "",
+  "size": 50,
+  "sub": "Vaqif Nəsibov · Sincab Fındıq ağacda yaşayır!",
+  "icons": [
+   "deciduous_tree",
+   "squirrel",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "leaf_fluttering_in_wind",
+   "nest_with_eggs",
+   "seedling"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "open_book",
+   "deciduous_tree",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sincab Fındığın evi"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Ağacın hissələri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ağacı yığaq",
+    "Ağaca qayğı",
+    "Oyun: \"Toxumdan ağaca\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun ağac haqqında olduğunu deyir; ağacın hissələrini (kök, gövdə, budaq, yarpaq) göstərir; ağacın insanlara, quşlara nə verdiyini deyir; ağaclara qayğı göstərməyi anlayır.",
+  "materials": "Vaqif Nəsibovun \"Ağac\" şeiri olan kitab, oyuncaq sincab, böyük ağac şəkli və ayrıca hissələri (kök, gövdə, budaq, yarpaq), suvarma qabı, otaq bitkisi.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: gövdə, budaq, kök, kölgə. Həftənin teması: \"Təbiəti necə qoruyaq?\", \"Ağaclar və kollar\"."
+ },
+ "motivation": {
+  "title": "Sincab Fındığın evi",
+  "sub": "O, harada yaşayır?",
+  "scene": [
+   "squirrel",
+   "deciduous_tree",
+   "sparkles"
+  ],
+  "bubble": "Mənim evim ağacdadır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Fındıq!\""
+   ],
+   [
+    "Sincab danışır",
+    "\"Mən ağacda yaşayıram.\""
+   ],
+   [
+    "Soruşur",
+    "\"Ağacı sevirsiniz?\""
+   ]
+  ],
+  "teacher": "sincabı ağac şəklinin budağına qoyur, onun adından danışır.",
+  "child": "sincabı salamlayır, ağacı göstərir.",
+  "notes": "Müəllim: \"Fındığın evi — ağacdır. Ağac ona ev, qoz-fındıq verir. Gəlin, şair Vaqif Nəsibovun \"Ağac\" şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Ağac\"",
+  "sub": "Vaqif Nəsibov. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "deciduous_tree",
+    "Ağac"
+   ],
+   [
+    "nest_with_eggs",
+    "Quş yuvası"
+   ],
+   [
+    "red_heart",
+    "Ağacı sevirik"
+   ]
+  ],
+  "facts": [
+   "Şeir ağac haqqındadır",
+   "Ağac canlıdır: böyüyür, su içir"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, ağacı göstərir.",
+  "child": "dinləyir, ağac şəklini göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Müəllim: \"Şeirdə ağac haqqında nə deyilir?\" Uşaqların cavablarını kitabdakı mətnlə yoxlayın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "deciduous_tree"
+   ],
+   [
+    "Ağacda kim yaşayır?",
+    "squirrel"
+   ],
+   [
+    "Ağac bizə nə verir?",
+    "red_apple"
+   ],
+   [
+    "Ağacın budağını sındırmaq olar?",
+    "prohibited"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ağac haqqında. 2) Sincab, quşlar. 3) Meyvə, kölgə, təmiz hava. 4) Yox, olmaz — ağac ağrıyır."
+ },
+ "more": {
+  "title": "Ağacın hissələri",
+  "sub": "Yuxarıdan aşağı.",
+  "cols": [
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq",
+    "Budaqlarda bitir."
+   ],
+   [
+    "wooden_stick",
+    "Budaq",
+    "Gövdədən çıxır."
+   ],
+   [
+    "deciduous_tree",
+    "Gövdə və kök",
+    "Kök torpaqdadır."
+   ]
+  ],
+  "teacher": "ağac şəklində hissələri göstərir, adını deyir.",
+  "child": "hissəni göstərir, adını təkrar edir.",
+  "notes": "Söz + jest: kök — ayaqlar yerə basılır; gövdə — düz dururuq; budaqlar — qollar yana; yarpaqlar — barmaqlar tərpənir."
+ },
+ "life": {
+  "title": "Ağac nə verir?",
+  "sub": "Ağac hamıya lazımdır.",
+  "items": [
+   [
+    "red_apple",
+    "Meyvə"
+   ],
+   [
+    "nest_with_eggs",
+    "Quşlara yuva"
+   ],
+   [
+    "sun_behind_cloud",
+    "Kölgə"
+   ],
+   [
+    "wind_face",
+    "Təmiz hava"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ağac quşlara nə verir?\"",
+  "child": "şəkli adlandırır: \"Ağac yuva verir.\"",
+  "notes": "Ağaclar və kollar fərqlidir: ağacın bir hündür gövdəsi var, kolun çox nazik budaqları yerdən çıxır. Gəzintidə ağac və kolu birlikdə tapın."
+ },
+ "task1": {
+  "title": "Ağacı yığaq",
+  "sub": "Hissələri yerinə qoy.",
+  "corner": "squirrel",
+  "cards": [
+   [
+    "deciduous_tree",
+    "Gövdə",
+    "Ortaya qoy."
+   ],
+   [
+    "wooden_stick",
+    "Budaqlar",
+    "Gövdəyə tax."
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaqlar",
+    "Budaqlara qoy."
+   ]
+  ],
+  "teacher": "flanelqrafda kök və gövdəni qoyur, qalanını paylayır.",
+  "child": "budaq və yarpaqları yerinə qoyur, adını deyir.",
+  "notes": "Ağac yığılandan sonra sincabı budağa \"qondurun\": \"Fındığın evi hazırdır!\" Kiçik hissələri ağıza almırıq."
+ },
+ "task2": {
+  "title": "Ağaca qayğı",
+  "sub": "Yaxşı, yoxsa pis?",
+  "cards": [
+   [
+    "droplet",
+    "Sulayırıq",
+    "Yaxşıdır!"
+   ],
+   [
+    "seedling",
+    "Əkirik",
+    "Yaxşıdır!"
+   ],
+   [
+    "prohibited",
+    "Budaq sındırmaq",
+    "Olmaz!"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Belə etmək olar?\"",
+  "child": "\"olar\" və ya \"olmaz\" deyir.",
+  "notes": "Sonda uşaqlar növbə ilə qrupdakı bitkini bir az sulayır. Suyu çox tökmürük."
+ },
+ "game": {
+  "title": "Oyun: \"Toxumdan ağaca\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "seedling",
+   "deciduous_tree",
+   "droplet",
+   "sun"
+  ],
+  "caption": "Uşaqlar — toxumlar",
+  "steps": [
+   [
+    "\"Toxum torpaqda\"",
+    "Çömbəlib büzülürük."
+   ],
+   [
+    "\"Yağış yağdı, günəş çıxdı!\"",
+    "Yavaş-yavaş qalxırıq."
+   ],
+   [
+    "\"Ağac böyüdü!\"",
+    "Qolları açıb budaq oluruq."
+   ]
+  ],
+  "rule": "yavaş qalxırıq, yerimizdə dururuq.",
+  "teacher": "yağış (barmaqlar) və günəş jestini göstərir.",
+  "child": "toxumdan ağaca \"böyüyür\", budaqlarını yelləyir.",
+  "notes": "3 dəfə təkrar edin. Sonda \"külək\" əsir — ağaclar yavaşca yellənir. Ayağımız yerdən qalxmır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Ağac\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Ağacın kökü, gövdəsi, budağı var",
+    "deciduous_tree"
+   ],
+   [
+    "Ağac quşlara yuva verir",
+    "nest_with_eggs",
+    "squirrel"
+   ],
+   [
+    "Ağacı qoruyuruq",
+    "droplet"
+   ]
+  ],
+  "question": "Ağac bizə nə verir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, \"ağac\" olub göstərir.",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Ağacın hansı hissələri var?\" Valideynlərə: gəzintidə uşaqla ağacları tanısınlar, birlikdə bitki sulasınlar."
+ },
+ "final": {
+  "line1": "Ağacı",
+  "line2": "qoruyuruq!",
+  "chant": "\"Kökü yerdə, başı göydə — ağac bizim dostumuzdur!\"",
+  "hero": "squirrel",
+  "row": [
+   "deciduous_tree",
+   "seedling",
+   "clapping_hands"
+  ],
+  "notes": "Sincab Fındıq deyir: \"Sağ olun! Mənim evimi — ağacı qoruyun!\""
+ }
+}

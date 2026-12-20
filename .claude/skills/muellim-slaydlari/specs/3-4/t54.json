@@ -1,0 +1,303 @@
+{
+ "n": 54,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Səməni\" (gil işi)",
+ "slug": "t54-semeni-gil-3-4-yas",
+ "cover": {
+  "line1": "Plastilin",
+  "line2": "səməni",
+  "size": 46,
+  "sub": "Qaranquş Xəbərçi baharın gəlişini xəbər verir!",
+  "icons": [
+   "swallow_bird",
+   "semeni",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "plasticine",
+   "green_circle",
+   "ribbon",
+   "xoncha_tray"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "swallow_bird",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qaranquş xəbər gətirdi"
+   ],
+   [
+    "Səməninin hissələri",
+    "Səməni necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Nazik kolbasa",
+    "Səməni düzəlt",
+    "Oyun: \"Qaranquş və quşlar\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilini yastılayıb qab düzəldir; yaşıl plastilindən çoxlu nazik \"kolbasa\" yuvarlayıb qabın içinə dik basır; qırmızı nazik lent düzəldib qaba sarıyır; səməninin buğdadan göyərdiyini, Novruzda xonçaya qoyulduğunu deyir.",
+  "materials": "plastilin (yaşıl, açıq yaşıl, qırmızı, qəhvəyi və ya sarı), plastilin taxtası, stek, karton altlıq, salfet, önlük; oyuncaq qaranquş (və ya şəkli), real səməni.",
+  "notes": "Həftənin mövzusu: «Bahar bayramı / Bayram xonçası». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Əvvəlki rəsm məşğələsini xatırladın. Səməni \"otları\" qısa və nazik olsun — 5–8 ədəd kifayətdir. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları udmuruq; stek ilə yavaş işləyirik, onu yoldaşa tərəf tutmuruq; işdən sonra əllər salfetlə silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Qaranquş xəbər gətirdi",
+  "sub": "Bahar gəlir!",
+  "scene": [
+   "swallow_bird",
+   "semeni",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Qaranquş Xəbərçiyəm. Uzaqdan uçub gəldim, xəbər gətirdim: bahar gəlir! Bayram üçün səməni düzəldək?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qaranquş kimi qanad açıb \"uçuruq\"."
+   ],
+   [
+    "Xoş xəbər",
+    "Bahar gəlir, Novruz gəlir!"
+   ],
+   [
+    "Səməni düzəldək",
+    "Plastilindən!"
+   ]
+  ],
+  "teacher": "qaranquşu \"uçurub\" stola qondurur, real səmənini göstərir.",
+  "child": "qaranquşla salamlaşır, səməniyə toxunur.",
+  "notes": "Müəllim: \"Qaranquşlar yazda qayıdır. Onları görəndə deyirik: bahar gəldi!\""
+ },
+ "concept": {
+  "title": "Səməninin hissələri",
+  "sub": "Qab, yaşıl ot, lent.",
+  "visual": [
+   [
+    "semeni",
+    "Səməni"
+   ],
+   [
+    "seedling",
+    "Yaşıl ot"
+   ],
+   [
+    "ribbon",
+    "Qırmızı lent"
+   ],
+   [
+    "swallow_bird",
+    "Bahar quşu"
+   ]
+  ],
+  "facts": [
+   "Səməni sıx və yaşıl olur",
+   "Qırmızı lent səmənini bəzəyir"
+  ],
+  "teacher": "real səmənidə qabı, otu, lenti göstərir.",
+  "child": "hissələri göstərir, \"yaşıl\", \"qırmızı\" deyir.",
+  "notes": "Əsas sözlər: SƏMƏNİ, QAB, LENT, NOVRUZ, QARANQUŞ. Səməni nə qədər sıx olsa, o qədər gözəldir.",
+  "corner": "swallow_bird"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu quş kimdir?",
+    "swallow_bird"
+   ],
+   [
+    "Bu nədir?",
+    "semeni"
+   ],
+   [
+    "Lent hansı rəngdədir?",
+    "ribbon"
+   ],
+   [
+    "Səməni nə vaxt qoyulur?",
+    "xoncha_tray"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qaranquş. 2) Səməni. 3) Qırmızı. 4) Novruzda, xonçaya. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Səməni necə düzəldirik?",
+  "sub": "Qab — otlar — lent.",
+  "cols": [
+   [
+    "plasticine",
+    "1. Qab",
+    "Top düzəlt, bas — yastı qab."
+   ],
+   [
+    "seedling",
+    "2. Otlar",
+    "Nazik yaşıl kolbasalar, dik bas."
+   ],
+   [
+    "ribbon",
+    "3. Lent",
+    "Qırmızı nazik lent, qaba sar."
+   ]
+  ],
+  "teacher": "addım-addım düzəldir, hər addımı deyir.",
+  "child": "baxır, ovuclarında nazik \"kolbasa\" yuvarlayır.",
+  "notes": "Otları qabın üstünə dik, bir-birinə yaxın basırıq. Lenti qabın ortasından sarıyırıq."
+ },
+ "life": {
+  "title": "Bahar gələndə",
+  "sub": "Təbiət oyanır.",
+  "items": [
+   [
+    "swallow_bird",
+    "Quşlar qayıdır"
+   ],
+   [
+    "seedling",
+    "Otlar göyərir"
+   ],
+   [
+    "blossom",
+    "Ağaclar çiçəkləyir"
+   ],
+   [
+    "sun",
+    "Günəş isidir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bahar gələndə hər şey oyanır.\"",
+  "child": "şəklə baxır, baharın əlamətini deyir.",
+  "notes": "Gəzintidə baharın əlamətlərini axtarın: yaşıl ot, tumurcuq, quşlar."
+ },
+ "task1": {
+  "title": "Nazik kolbasa",
+  "sub": "Nazik və qısa.",
+  "corner": "plasticine",
+  "cards": [
+   [
+    "plasticine",
+    "Kiçik parça",
+    "Yaşıl plastilin."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Yuvarla",
+    "Barmaqla irəli-geri."
+   ],
+   [
+    "seedling",
+    "Ot oldu!",
+    "Bir, iki, üç."
+   ]
+  ],
+  "teacher": "nazik kolbasa yuvarlamağı göstərir.",
+  "child": "nazik kolbasalar düzəldir, sayır.",
+  "notes": "Kolbasanı taxtada bir barmaqla yuvarlamaq asandır. Plastilini ağıza almırıq."
+ },
+ "task2": {
+  "title": "Səməni düzəlt",
+  "sub": "Bayram səmənisi.",
+  "corner": "semeni",
+  "cards": [
+   [
+    "plasticine",
+    "Qab",
+    "Yastı, dəyirmi."
+   ],
+   [
+    "seedling",
+    "Otları bas",
+    "Dik, sıx."
+   ],
+   [
+    "swallow_bird",
+    "Lent bağla",
+    "Qaranquşa bağışla."
+   ]
+  ],
+  "teacher": "plastilini paylayır, çətinlik çəkənə kömək edir.",
+  "child": "qab düzəldir, otları basır, lenti sarıyır.",
+  "notes": "Səmənilərin hamısını bir xonçaya (böyük boşqaba) düzün — kollektiv \"bayram xonçası\" alınır."
+ },
+ "game": {
+  "title": "Oyun: \"Qaranquş və quşlar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "swallow_bird",
+   "sun",
+   "cloud",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — quşlar, qaranquş — öndə uçan",
+  "steps": [
+   [
+    "\"Bahar gəldi!\"",
+    "Qolları açıb uçuruq."
+   ],
+   [
+    "\"Qaranquş qondu!\"",
+    "Çömbəlirik."
+   ],
+   [
+    "\"Qaranquş oxuyur!\"",
+    "Qalxıb \"cik-cik\" deyirik."
+   ]
+  ],
+  "rule": "uçanda yoldaşa toxunmuruq.",
+  "teacher": "qaranquş olub öndə \"uçur\", işarə verir.",
+  "child": "qaranquşun hərəkətini təkrarlayır.",
+  "notes": "Qaranquş rolunu növbə ilə uşaqlara verin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bahar gəlir, quşlar qayıdır",
+    "swallow_bird"
+   ],
+   [
+    "Nazik kolbasalar yuvarladıq",
+    "plasticine"
+   ],
+   [
+    "Səməni düzəltdik",
+    "semeni",
+    "ribbon"
+   ],
+   [
+    "Xonça bəzəndi",
+    "xoncha_tray"
+   ]
+  ],
+  "question": "Sənin səməninin neçə otu var?",
+  "teacher": "kollektiv xonçanı sərgiyə qoyur, hər uşağı tərifləyir.",
+  "child": "öz səmənisini göstərir, otları sayır.",
+  "notes": "Sərgi: \"Bizim bayram xonçası\". Valideynlərə: Novruzda uşaqla xonça bəzəsinlər."
+ },
+ "final": {
+  "line1": "Qaranquş gəldi —",
+  "line2": "bahar gəldi!",
+  "chant": "\"Yaşıl səməni, qırmızı lent — Novruz gəldi, bayrama gəl!\"",
+  "hero": "swallow_bird",
+  "row": [
+   "semeni",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Qaranquş Xəbərçi deyir: \"Sağ olun! Hamıya bahar xəbərini aparacağam!\""
+ }
+}

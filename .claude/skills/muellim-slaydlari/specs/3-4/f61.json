@@ -1,0 +1,302 @@
+{
+ "n": 61,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Qaçış (sürətli və asta)",
+ "slug": "f61-qacis-suretli-ve-asta-3-4-yas",
+ "cover": {
+  "line1": "Sürətli",
+  "line2": "və asta qaçış",
+  "size": 44,
+  "sub": "Xomyak Yumru meyvə bağına gedir!",
+  "icons": [
+   "hamster",
+   "basket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "pear",
+   "peach",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "hamster",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xomyak Yumru gəldi",
+    "İsinmə: \"Bağa gedirik\""
+   ],
+   [
+    "Boş əllə — sürətli",
+    "Yüklə — asta",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bağa tez qaç",
+    "Meyvə ilə asta",
+    "Oyun: \"Meyvə yığımı\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq boş əllə bağa (10–12 m) sürətlə qaçır, meyvəni götürüb geri asta qaçır; tempi tapşırığa görə özü seçir, meyvəni düşürmür.",
+  "materials": "oyuncaq xomyak, səbətlər, oyuncaq meyvələr (alma, armud, şaftalı, nar — hər uşağa 2), start xətti, zalın o başında \"bağ\" (ağac şəkli).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Gedən və qayıdan uşaqlar ayrı xətlə qaçır ki, toqquşmasınlar. Sürətli qaçışdan sonra mütləq asta qaçış və ya yeriş."
+ },
+ "motivation": {
+  "title": "Xomyak meyvə yığır!",
+  "sub": "Bağda meyvələr yetişib.",
+  "scene": [
+   "hamster",
+   "basket",
+   "red_apple"
+  ],
+  "bubble": "Səbətimi doldurmağa kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yumru: \"Salam, bağbanlar!\""
+   ],
+   [
+    "Meyvələr",
+    "Alma, armud, şaftalı, nar."
+   ],
+   [
+    "İsinirik",
+    "\"Meyvə dərmək\": uzanır, çöməlirik."
+   ]
+  ],
+  "teacher": "xomyağı göstərir, isinmə aparır: pəncə üstə uzanma, çöməlmə, yeriş.",
+  "child": "\"meyvə dərir\", səbətə \"qoyur\".",
+  "notes": "\"Meyvələr vitaminlidir, bizi sağlam edir.\" İsinmə 1,5 dəq: yeriş, uzanma, yüngül qaçış."
+ },
+ "concept": {
+  "title": "Nə vaxt tez, nə vaxt yavaş?",
+  "sub": "Boş əllə — sürətli. Meyvə ilə — asta.",
+  "visual": [
+   [
+    "person_running",
+    "Bağa — sürətli"
+   ],
+   [
+    "red_apple",
+    "Meyvəni götür"
+   ],
+   [
+    "basket",
+    "Geri — asta"
+   ],
+   [
+    "person_walking",
+    "Səbətə qoy"
+   ]
+  ],
+  "facts": [
+   "Əldə əşya olanda tələsmirik",
+   "Sürətli qaçışdan sonra asta qaçırıq"
+  ],
+  "teacher": "bağa sürətlə qaçır, meyvə ilə asta qayıdır.",
+  "child": "yerində tez və yavaş \"qaçır\".",
+  "notes": "Başlanğıc: start xəttində. Hərəkət: bağa — sürətli, qollar işləyir; geri — asta, meyvə iki əldə. Nəfəs: burunla al, ağızla ver."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Xomyak nə yığır?",
+    "hamster"
+   ],
+   [
+    "Bağa necə qaçırıq?",
+    "person_running"
+   ],
+   [
+    "Meyvə ilə necə qayıdırıq?",
+    "basket"
+   ],
+   [
+    "Bu hansı meyvədir?",
+    "pear"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Meyvə. 2) Sürətli, tez. 3) Asta, yavaş. 4) Armud."
+ },
+ "more": {
+  "title": "Meyvələrin faydası",
+  "sub": "Meyvə yeyirik — güclü oluruq.",
+  "cols": [
+   [
+    "red_apple",
+    "Alma",
+    "Dişləri möhkəmləndirir."
+   ],
+   [
+    "peach",
+    "Şaftalı",
+    "Şirəli, dadlı."
+   ],
+   [
+    "pear",
+    "Armud",
+    "Vitamin verir."
+   ]
+  ],
+  "teacher": "meyvələri göstərir, hər birinin dadını soruşur.",
+  "child": "meyvəni adlandırır, dadını deyir.",
+  "notes": "Həftənin mövzusu: meyvələr. Meyvəni yuyub yeyirik. Narın dənəsini ağızda saxlamırıq, yaxşı çeynəyirik."
+ },
+ "life": {
+  "title": "Harada tez, harada yavaş?",
+  "sub": "Həyatda da tempi seçirik.",
+  "items": [
+   [
+    "playground_slide",
+    "Meydançada tez"
+   ],
+   [
+    "shopping_cart",
+    "Mağazada yavaş"
+   ],
+   [
+    "bowl_with_spoon",
+    "Yeməkdə yavaş"
+   ],
+   [
+    "stop_sign",
+    "Yolda dayan"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Mağazada qaçmaq olar?\"",
+  "child": "\"tez\" və ya \"yavaş\" deyir.",
+  "notes": "Əlimizdə isti çay, şüşə əşya olanda heç vaxt qaçmırıq."
+ },
+ "task1": {
+  "title": "Bağa tez qaç!",
+  "sub": "Start — bağ, 10–12 m.",
+  "corner": "hamster",
+  "cards": [
+   [
+    "person_standing",
+    "Hazır ol",
+    "Start xəttində."
+   ],
+   [
+    "person_running",
+    "Sürətli qaç",
+    "Bağa qədər."
+   ],
+   [
+    "red_apple",
+    "Götür",
+    "Bir meyvə."
+   ]
+  ],
+  "teacher": "siqnal verir, 3–4 uşağı birlikdə buraxır.",
+  "child": "sürətlə bağa qaçır, meyvə götürür.",
+  "notes": "Bağda meyvələr yerdə, səbətdə durur. Uşaq meyvəni götürüb dərhal qayıtmır — 2–3 saniyə nəfəs dərir."
+ },
+ "task2": {
+  "title": "Meyvə ilə asta",
+  "sub": "Meyvəni düşürmədən geri qayıt, səbətə qoy.",
+  "cards": [
+   [
+    "red_apple",
+    "İki əldə",
+    "Meyvəni bərk tut."
+   ],
+   [
+    "person_running",
+    "Asta qaç",
+    "Yavaş, bərabər."
+   ],
+   [
+    "basket",
+    "Səbətə qoy",
+    "Yumruya ver."
+   ]
+  ],
+  "teacher": "qayıdış xəttini göstərir, asta qaçanları tərifləyir.",
+  "child": "meyvə ilə asta qaçır, səbətə qoyur.",
+  "notes": "Tələsən uşağa: \"Meyvə əzilər!\" Hər uşaq 2 gediş-gəliş. Gediş — sürətli, gəliş — asta."
+ },
+ "game": {
+  "title": "Oyun: \"Meyvə yığımı\"",
+  "sub": "Bağban çağırır · 4 dəqiqə",
+  "scene": [
+   "hamster",
+   "basket",
+   "red_apple",
+   "peach"
+  ],
+  "caption": "Bağda meyvələr, startda səbətlər",
+  "steps": [
+   [
+    "\"Almalar!\"",
+    "Hamı sürətlə bağa, alma götürür."
+   ],
+   [
+    "Asta qayıt",
+    "Meyvə ilə asta qaçırıq."
+   ],
+   [
+    "Səbət doldu",
+    "Meyvəni adlandırıb qoyuruq."
+   ]
+  ],
+  "rule": "bağa — sürətli, geri — asta.",
+  "teacher": "meyvənin adını deyir, səbətlərin yanında gözləyir.",
+  "child": "adı eşidib qaçır, meyvə gətirir.",
+  "notes": "3 dövr, hər dəfə başqa meyvə. Səbətlər doldu — Yumru sevinir, hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bağa sürətlə qaçdıq",
+    "person_running"
+   ],
+   [
+    "Meyvə ilə asta qaçdıq",
+    "basket"
+   ],
+   [
+    "Meyvələri düşürmədik",
+    "red_apple"
+   ],
+   [
+    "Meyvələrin faydasını bildik",
+    "peach",
+    "pear"
+   ]
+  ],
+  "question": "Hansı meyvəni daha çox sevirsən?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Meyvəni iyləyirik\" — oturub burunla iylə, ağızla \"üf\" (3 dəfə). Refleksiya: \"Meyvə ilə necə qaçdıq? (asta)\""
+ },
+ "final": {
+  "line1": "Sən zəhmətkeş",
+  "line2": "bağbansan!",
+  "chant": "\"Bağa tez-tez, geri asta — səbət doldu meyvə ilə!\"",
+  "hero": "hamster",
+  "row": [
+   "basket",
+   "red_apple",
+   "clapping_hands"
+  ],
+  "notes": "Yumru deyir: \"Bütün qış meyvəm olacaq — sağ olun!\""
+ }
+}

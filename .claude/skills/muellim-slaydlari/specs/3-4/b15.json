@@ -1,0 +1,296 @@
+{
+ "n": 15,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Tülkü və kəklik\" (Azərbaycan xalq nağılı)",
+ "slug": "b15-tulku-ve-keklik-3-4-yas",
+ "cover": {
+  "line1": "\"Tülkü",
+  "line2": "və kəklik\"",
+  "size": 46,
+  "sub": "Azərbaycan xalq nağılı · Dağda kəklik, meşədə tülkü!",
+  "icons": [
+   "fox",
+   "partridge",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "mountain",
+   "evergreen_tree",
+   "nest_with_eggs"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "partridge",
+   "open_book",
+   "fox",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kəklik oxuyur"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Tülkü və kəklik",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kim necədir?",
+    "Quş, yoxsa heyvan?",
+    "Oyun: \"Kəkliklər və tülkü\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq xalq nağılını dinləyir; qəhrəmanları adlandırır, onları xarakterinə görə (hiyləgər, ağıllı) təsvir edir; quşu heyvandan fərqləndirir; suallara 2–4 sözlə cavab verir.",
+  "materials": "\"Tülkü və kəklik\" nağılı olan kitab, tülkü oyuncağı, kəklik şəkli, dağ və meşə şəkilləri, lələk, quş və heyvan şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılın mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: kəklik, hiyləgər, ağıllı, yuva. Həftənin teması: \"Nəqliyyat vasitələri\" — sonda \"Kəklik qanadla uçur, biz nə ilə gedirik?\" deyə keçid etmək olar."
+ },
+ "motivation": {
+  "title": "Kəklik oxuyur!",
+  "sub": "Dağdan səs gəlir.",
+  "scene": [
+   "partridge",
+   "mountain",
+   "sparkles"
+  ],
+  "bubble": "Qaq-qaq-qaq!",
+  "steps": [
+   [
+    "Dinləyirik",
+    "Müəllim kəklik səsini təqlid edir."
+   ],
+   [
+    "Kəkliyi görürük",
+    "\"Bu — kəklikdir!\""
+   ],
+   [
+    "Kim gizlənib?",
+    "Ağacın arxasında — tülkü!"
+   ]
+  ],
+  "teacher": "kəklik şəklini göstərir, sonra tülkünü ağacın arxasından çıxarır.",
+  "child": "səsi təkrar edir, kəkliyi və tülkünü adlandırır.",
+  "notes": "Müəllim: \"Kəklik dağlarda yaşayan gözəl quşdur. Tülkü isə hiyləgərdir. Gəlin, onların nağılını dinləyək.\""
+ },
+ "concept": {
+  "title": "Nağıl: \"Tülkü və kəklik\"",
+  "sub": "Xalq nağılı. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "fox",
+    "Tülkü"
+   ],
+   [
+    "partridge",
+    "Kəklik"
+   ],
+   [
+    "nest_with_eggs",
+    "Yuva"
+   ]
+  ],
+  "facts": [
+   "Nağılda tülkü və kəklik var",
+   "Nağıl bizə ağıllı olmağı öyrədir"
+  ],
+  "teacher": "nağılı kitabdan ifadəli oxuyur, səsləri dəyişir.",
+  "child": "dinləyir, qəhrəmanları göstərir.",
+  "notes": "Nağılı 2 dəfə oxuyun. Hadisələri kitabdakı şəkillər üzrə xatırladın: \"Tülkü nə istədi? Kəklik nə etdi? Sonda nə oldu?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağılda kim var?",
+    "fox"
+   ],
+   [
+    "Kəklik harada yaşayır?",
+    "mountain"
+   ],
+   [
+    "Tülkü necədir?",
+    "thinking_face"
+   ],
+   [
+    "Nağıl necə bitdi?",
+    "open_book"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Tülkü və kəklik. 2) Dağda. 3) Hiyləgər. 4) Kitabdakı mətnə görə — uşaq öz sözləri ilə deyir."
+ },
+ "more": {
+  "title": "Kim necədir?",
+  "sub": "Qəhrəmanları müqayisə edirik.",
+  "cols": [
+   [
+    "fox",
+    "Tülkü",
+    "Qırmızı, quyruğu uzun, hiyləgər."
+   ],
+   [
+    "partridge",
+    "Kəklik",
+    "Ala lələkli, cəld, ağıllı."
+   ]
+  ],
+  "teacher": "iki şəkli yan-yana qoyur: \"Tülkü necədir? Kəklik necədir?\"",
+  "child": "bir-iki sözlə deyir: \"Tülkü — hiyləgər.\"",
+  "notes": "Söz + jest: tülkü — yumşaq addımlar, gözləri qıyırıq; kəklik — qanadları çırpırıq, \"qaq-qaq\". Xalq nağıllarında tülkü adətən hiyləgər olur."
+ },
+ "life": {
+  "title": "Dağda və meşədə kimlər yaşayır?",
+  "sub": "Quşlar və heyvanlar.",
+  "items": [
+   [
+    "partridge",
+    "Kəklik"
+   ],
+   [
+    "eagle",
+    "Qartal"
+   ],
+   [
+    "fox",
+    "Tülkü"
+   ],
+   [
+    "deer",
+    "Maral"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kim dağda yaşayır?\"",
+  "child": "şəkli adlandırır.",
+  "notes": "Quşların qanadı, lələyi var — uçurlar. Heyvanların tükü var — qaçırlar. Lələyə toxunub \"yüngül\" sözünü işlədin."
+ },
+ "task1": {
+  "title": "Quş, yoxsa heyvan?",
+  "sub": "İki qrupa ayırırıq.",
+  "corner": "partridge",
+  "cards": [
+   [
+    "feather",
+    "Quşlar",
+    "Lələk, qanad."
+   ],
+   [
+    "paw_prints",
+    "Heyvanlar",
+    "Tük, dörd ayaq."
+   ],
+   [
+    "partridge",
+    "Kəklik hara?",
+    "Quşlara!"
+   ]
+  ],
+  "teacher": "şəkilləri paylayır, iki xalça (lələk və pəncə işarəli) qoyur.",
+  "child": "şəkli uyğun qrupa qoyur: \"Kəklik — quşdur.\"",
+  "notes": "Şəkillər: kəklik, qartal, toyuq — quş; tülkü, dovşan, ayı — heyvan. Uşaq səbəbini desin: \"Qanadı var\"."
+ },
+ "task2": {
+  "title": "Nağılı rollarla danış",
+  "sub": "Səsimizi dəyişirik.",
+  "cards": [
+   [
+    "fox",
+    "Tülkü",
+    "Şirin, hiyləli səs."
+   ],
+   [
+    "partridge",
+    "Kəklik",
+    "Cəld, aydın səs."
+   ],
+   [
+    "clapping_hands",
+    "Tamaşaçılar",
+    "Əl çalırıq."
+   ]
+  ],
+  "teacher": "nağıldan qısa dialoqu iki səslə göstərir.",
+  "child": "tülkü və ya kəklik rolunda bir cümlə deyir.",
+  "notes": "Dialoqları kitabdakı mətndən götürün, 1–2 cümlə ilə kifayətlənin. Hər uşaq bir rolu oynaya bilər."
+ },
+ "game": {
+  "title": "Oyun: \"Kəkliklər və tülkü\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "partridge",
+   "fox",
+   "nest_with_eggs",
+   "mountain"
+  ],
+  "caption": "Uşaqlar — kəkliklər, müəllim — tülkü",
+  "steps": [
+   [
+    "\"Kəkliklər dən yığır\"",
+    "Çömbəlib \"dən\" dimdikləyirik."
+   ],
+   [
+    "\"Tülkü oyandı!\"",
+    "Qanad çalıb \"yuvaya\" gedirik."
+   ],
+   [
+    "\"Yuvada!\"",
+    "Halqada oturub \"qaq-qaq\" deyirik."
+   ]
+  ],
+  "rule": "yavaş qaçırıq, yuvada itələşmirik.",
+  "teacher": "\"tülkü\" olur, yavaş-yavaş yaxınlaşır.",
+  "child": "\"dən yığır\", siqnalda yuvaya gedir.",
+  "notes": "Tülkü heç kimi tutmur — yalnız \"qorxudur\". Yuva (halqalar) yaxın olsun. 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Xalq nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Tülkü hiyləgərdir",
+    "fox"
+   ],
+   [
+    "Kəklik dağda yaşayan quşdur",
+    "partridge",
+    "mountain"
+   ],
+   [
+    "Quşu heyvandan ayırdıq",
+    "feather",
+    "paw_prints"
+   ]
+  ],
+  "question": "Nağılda kim ağıllı idi?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, kəklik kimi \"qaq-qaq\" deyir.",
+  "notes": "Refleksiya: \"Tülkü necədir? Kəklik necədir?\" Valideynlərə: nağılı evdə yenidən danışsınlar, uşaqdan sonunu soruşsunlar."
+ },
+ "final": {
+  "line1": "Ağıllı ol,",
+  "line2": "diqqətli ol!",
+  "chant": "\"Qaq-qaq-qaq, kəklik — dağda uçan çevik quş!\"",
+  "hero": "partridge",
+  "row": [
+   "fox",
+   "mountain",
+   "clapping_hands"
+  ],
+  "notes": "Kəklik deyir: \"Qaq-qaq! Siz çox ağıllı balalarsınız!\""
+ }
+}

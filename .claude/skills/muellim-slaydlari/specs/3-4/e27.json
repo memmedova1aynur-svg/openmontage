@@ -1,0 +1,301 @@
+{
+ "n": 27,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Duyğu orqanlarımız",
+ "slug": "e27-duygu-orqanlarimiz-3-4-yas",
+ "cover": {
+  "line1": "Duyğu",
+  "line2": "orqanlarımız",
+  "size": 44,
+  "sub": "Siçan Cikcik hər şeyi bilmək istəyir!",
+  "icons": [
+   "eyes",
+   "mouse",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "eye",
+   "ear",
+   "nose",
+   "tongue"
+  ],
+  "deco": "hand_with_fingers_splayed"
+ },
+ "plan": {
+  "icons": [
+   "mouse",
+   "light_bulb",
+   "eyes",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Siçan Cikcik gəldi"
+   ],
+   [
+    "Bizim köməkçilərimiz",
+    "Toxun və hiss et",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Nə ilə?",
+    "Qulaq as — tanı!",
+    "Oyun: \"Göstər!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq duyğu orqanlarını (göz, qulaq, burun, dil, əl) adlandırır və göstərir; hər orqanın nə etdiyini deyir (görürük, eşidirik, iyləyirik, dadırıq, toxunuruq); onları qorumaq qaydalarını bilir (gözü ovmuruq, qulağa əşya salmırıq).",
+  "materials": "oyuncaq siçan, güzgü, duyğu orqanlarının şəkilləri, səs çıxaran əşyalar (zəng, təbil, kağız), toxunma üçün əşyalar (yumşaq parça, daş, süngər), göz bağı (yumşaq parça).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Göz bağını bərk bağlamırıq — istəməyən uşaq sadəcə gözünü yumur. Qulağa, buruna heç nə salmırıq. Bu həftə \"Əlcək\" nağılı ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Siçan Cikcik gəldi!",
+  "sub": "O, hər şeyi necə bilir?",
+  "scene": [
+   "mouse",
+   "ear",
+   "sparkles"
+  ],
+  "bubble": "Cik-cik! Mən hər səsi eşidirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cikcik: \"Cik-cik, salam!\""
+   ],
+   [
+    "Sirr",
+    "\"Qulaqlarım hər şeyi eşidir.\""
+   ],
+   [
+    "Sual",
+    "\"Bəs siz nə ilə eşidirsiniz?\""
+   ]
+  ],
+  "teacher": "siçanı göstərir, onun qulaqlarına diqqət çəkir.",
+  "child": "\"cik-cik\" deyir, öz qulağını göstərir.",
+  "notes": "Müəllim: \"Cikcik qulaqları ilə eşidir, burnu ilə iyləyir. Bizim də belə köməkçilərimiz var — duyğu orqanları!\""
+ },
+ "concept": {
+  "title": "Bizim köməkçilərimiz",
+  "sub": "Hər birinin işi var.",
+  "visual": [
+   [
+    "eye",
+    "Göz — görür"
+   ],
+   [
+    "ear",
+    "Qulaq — eşidir"
+   ],
+   [
+    "nose",
+    "Burun — iyləyir"
+   ],
+   [
+    "tongue",
+    "Dil — dadır"
+   ]
+  ],
+  "facts": [
+   "Əllərimizlə toxunub hiss edirik",
+   "Onları qorumalıyıq"
+  ],
+  "teacher": "hər orqanı öz üzündə göstərir, nə etdiyini deyir.",
+  "child": "orqanı göstərir, adını və işini deyir.",
+  "notes": "Əsas sözlər: GÖRÜRÜK, EŞİDİRİK, İYLƏYİRİK, DADIRIQ, TOXUNURUQ. Uşaq güzgüdə öz gözünü, qulağını göstərir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "mouse"
+   ],
+   [
+    "Nə ilə görürük?",
+    "eye"
+   ],
+   [
+    "Nə ilə eşidirik?",
+    "ear"
+   ],
+   [
+    "Gözü ovmaq olar?",
+    "prohibited"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Siçan Cikcik. 2) Gözlərlə görürük. 3) Qulaqlarla eşidirik. 4) Yox, gözə zərərdir."
+ },
+ "more": {
+  "title": "Toxun və hiss et",
+  "sub": "Əllərimiz də hiss edir.",
+  "cols": [
+   [
+    "teddy_bear",
+    "Yumşaq",
+    "Ayıcıq."
+   ],
+   [
+    "rock",
+    "Bərk",
+    "Daş."
+   ],
+   [
+    "sponge",
+    "Kələ-kötür",
+    "Süngər."
+   ]
+  ],
+  "teacher": "əşyaları uşağın əlinə verir: \"Gözünü yum, toxun — necədir?\"",
+  "child": "toxunur, \"yumşaq\", \"bərk\" deyir.",
+  "notes": "Müqayisə: ayıcıq yumşaqdır, daş bərkdir. Uşaq cümlə qurur: \"Əllərimlə toxunub bilirəm.\""
+ },
+ "life": {
+  "title": "Onları necə qoruyuruq?",
+  "sub": "Köməkçilərimizə qayğı.",
+  "items": [
+   [
+    "eye",
+    "Gözü ovmuruq"
+   ],
+   [
+    "ear",
+    "Qulağa əşya salmırıq"
+   ],
+   [
+    "nose",
+    "Burnu dəsmalla silirik"
+   ],
+   [
+    "toothbrush",
+    "Dişləri fırçalayırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər qaydanı izah edir.",
+  "child": "qaydanı deyir, hərəkətlə göstərir.",
+  "notes": "Tərbiyəvi an: televizora yaxından baxmırıq, qulağın yanında qışqırmırıq. Uşaq bir qaydanı deyir: \"Gözümü ovmuram.\""
+ },
+ "task1": {
+  "title": "Nə ilə?",
+  "sub": "Hərəkəti köməkçiyə apar.",
+  "corner": "mouse",
+  "cards": [
+   [
+    "musical_note",
+    "Musiqi",
+    "Qulaqla eşidirik."
+   ],
+   [
+    "rose",
+    "Gül",
+    "Burunla iyləyirik."
+   ],
+   [
+    "framed_picture",
+    "Şəkil",
+    "Gözlə görürük."
+   ]
+  ],
+  "teacher": "hərəkət şəkillərini paylayır, orqan şəkillərini taxtaya asır.",
+  "child": "şəkli düz orqanın yanına qoyur, cümlə qurur.",
+  "notes": "Uşaq deyir: \"Musiqini qulağımla eşidirəm.\" Hər uşaq bir cüt düzəldir."
+ },
+ "task2": {
+  "title": "Qulaq as — tanı!",
+  "sub": "Gözünü yum, dinlə.",
+  "cards": [
+   [
+    "see_no_evil_monkey",
+    "Gözünü yum",
+    "Heç nə görmürük."
+   ],
+   [
+    "bell",
+    "Dinlə",
+    "Nə səs gəlir?"
+   ],
+   [
+    "speech_balloon",
+    "De!",
+    "\"Bu zəngdir!\""
+   ]
+  ],
+  "teacher": "pərdə arxasında zəng, təbil, kağız səsləndirir.",
+  "child": "gözünü yumub dinləyir, əşyanı adlandırır.",
+  "notes": "3 səs kifayətdir. Çətin olanda iki səsi müqayisə edirik: \"Bu ucadır, bu yavaşdır.\""
+ },
+ "game": {
+  "title": "Oyun: \"Göstər!\"",
+  "sub": "Tez eşit — tez göstər · 3–4 dəqiqə",
+  "scene": [
+   "mouse",
+   "eyes",
+   "ear",
+   "nose"
+  ],
+  "caption": "Uşaqlar dairədə, Cikcik əmr verir",
+  "steps": [
+   [
+    "\"Gözlər!\"",
+    "Gözlərimizi göstəririk."
+   ],
+   [
+    "\"Qulaqlar!\"",
+    "Qulaqlarımızı tuturuq."
+   ],
+   [
+    "\"Burun, dil, əllər!\"",
+    "Növbə ilə göstəririk."
+   ]
+  ],
+  "rule": "yalnız özümüzə toxunuruq, yoldaşın üzünə toxunmuruq.",
+  "teacher": "əmrləri tədricən sürətləndirir, bəzən qəsdən səhv göstərir.",
+  "child": "əmri eşidir, orqanı göstərir, səhvi tapır.",
+  "notes": "Oyunu 2–3 dəfə təkrar edin. Sonda \"Hamısı!\" deyəndə uşaqlar özünü qucaqlayır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Göz görür, qulaq eşidir",
+    "eye",
+    "ear"
+   ],
+   [
+    "Burun iyləyir, dil dadır",
+    "nose",
+    "tongue"
+   ],
+   [
+    "Əllər toxunur",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "Onları qoruyuruq",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən gözlərinlə bu gün nə gördün?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Nə ilə eşidirik? Gözü ovmaq olar? Dil nə edir?\" Evdə 5 orqanı valideynə göstərib adlandırmağı tapşırın."
+ },
+ "final": {
+  "line1": "Köməkçilərimi",
+  "line2": "qoruyuram!",
+  "chant": "\"Gözlə görürəm, qulaqla eşidirəm, burunla iyləyirəm — hər şeyi bilirəm!\"",
+  "hero": "mouse",
+  "row": [
+   "eye",
+   "ear",
+   "clapping_hands"
+  ],
+  "notes": "Cikcik sevinir: \"Cik-cik! Siz də mənim kimi hər şeyi hiss edirsiniz!\""
+ }
+}

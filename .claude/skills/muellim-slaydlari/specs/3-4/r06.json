@@ -1,0 +1,304 @@
+{
+ "n": 6,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Məkan anlayışı: irəli, geri",
+ "slug": "r06-mekan-anlayisi-ireli-geri-3-4-yas",
+ "cover": {
+  "line1": "İrəli",
+  "line2": "geri",
+  "size": 50,
+  "sub": "Xomyak Xumi vitamin toplayır!",
+  "icons": [
+   "hamster",
+   "right_arrow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "red_apple",
+   "left_arrow",
+   "right_arrow"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hamster",
+   "light_bulb",
+   "carrot",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xumi qonaq gəldi"
+   ],
+   [
+    "İrəli necədir?",
+    "Geri necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Vitamin cığırı",
+    "Masaya otururuq",
+    "Oyun: \"Qatar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq \"irəli\" və \"geri\" sözlərini başa düşür, tapşırıqla irəli və geri addım atır; oyuncağı irəli və geri hərəkət etdirir; \"qabaqda\", \"arxada\" sözlərini işlədir; masa arxasında düzgün oturmağı xatırlayır.",
+  "materials": "oyuncaq xomyak, yerə yapışdırılmış lent (\"cığır\"), oyuncaq tərəvəz və meyvələr (yerkökü, alma, naringi), oyuncaq maşın, ox kartları, stullar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Geri addımı yavaş, arxaya baxaraq atırıq. Təhlükəsizlik: geri gedəndə qaçmırıq; arxamızda kimsə olmadığını yoxlayırıq; oyuncaq meyvələri ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Xomyak Xumi acıb!",
+  "sub": "Vitaminlər cığırın sonundadır.",
+  "scene": [
+   "hamster",
+   "carrot",
+   "red_apple"
+  ],
+  "bubble": "Mənə vitamin lazımdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Xumi!\""
+   ],
+   [
+    "Cığıra baxırıq",
+    "Qabaqda — yerkökü, alma."
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, irəli gedək!\""
+   ]
+  ],
+  "teacher": "xomyakı cığırın başına qoyur, meyvələri cığırın sonuna düzür.",
+  "child": "baxır, meyvələrin adını deyir, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Xumi güclü olmaq istəyir. Yerkökü, alma — vitaminlidir! Onlara çatmaq üçün irəli getmək lazımdır.\""
+ },
+ "concept": {
+  "title": "İrəli və geri",
+  "sub": "Üzümüz tərəf — irəli, kürəyimiz tərəf — geri.",
+  "corner": "hamster",
+  "visual": [
+   [
+    "right_arrow",
+    "İrəli"
+   ],
+   [
+    "person_walking",
+    "İrəli addım"
+   ],
+   [
+    "left_arrow",
+    "Geri"
+   ],
+   [
+    "footprints",
+    "Geri addım"
+   ]
+  ],
+  "facts": [
+   "İrəli — üzümüzə tərəf",
+   "Geri — kürəyimizə tərəf"
+  ],
+  "teacher": "bir addım irəli atır: \"İrəli!\"; bir addım geri: \"Geri!\"",
+  "child": "müəllimlə birlikdə addım atır, sözü deyir.",
+  "notes": "Əsas sözlər: İRƏLİ, GERİ, QABAQDA, ARXADA. Ox kartını uşağın hərəkət istiqamətində tutun ki, çaşmasın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Xumi hara getməlidir?",
+    "hamster"
+   ],
+   [
+    "Maşın irəli gedir, yoxsa geri?",
+    "automobile"
+   ],
+   [
+    "Sənin arxanda kim var?",
+    "child"
+   ],
+   [
+    "Qabağında nə var?",
+    "table"
+   ]
+  ],
+  "teacher": "oyuncaqları hərəkət etdirir, sual verir.",
+  "child": "\"irəli\", \"geri\", \"qabaqda\", \"arxada\" deyir.",
+  "notes": "Cavablar: 1) İrəli, vitaminlərə. 2) Müəllimin hərəkətinə görə. 3) Uşaq arxasına baxıb adını deyir. 4) Stol, stul və s."
+ },
+ "more": {
+  "title": "Masa arxasında",
+  "sub": "Necə otururuq?",
+  "cols": [
+   [
+    "chair",
+    "Stul",
+    "Stulu yavaş irəli çəkirik."
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Boşqab",
+    "Boşqab qabağımızdadır."
+   ],
+   [
+    "face_savoring_food",
+    "Yeyirik",
+    "Arxamıza dönmürük, danışmırıq."
+   ]
+  ],
+  "teacher": "stulu yavaşca irəli çəkib düzgün oturmağı göstərir.",
+  "child": "təkrar edir: \"Stulu irəli çəkirəm.\"",
+  "notes": "Masa qaydaları: dik otururuq, boşqab qabaqda, yeyəndə arxaya dönmürük. Yeməkdən sonra stulu yavaşca geri itələyirik."
+ },
+ "life": {
+  "title": "Vitaminli qidalar",
+  "sub": "Xumi bunları sevir.",
+  "items": [
+   [
+    "carrot",
+    "Yerkökü"
+   ],
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "leafy_green",
+    "Göyərti"
+   ],
+   [
+    "tangerine",
+    "Naringi"
+   ]
+  ],
+  "teacher": "hər şəkli göstərir, adını deyir: \"Bu vitaminlidir.\"",
+  "child": "adını təkrar edir, \"vitaminli\" deyir.",
+  "notes": "Meyvə və tərəvəzi yeməzdən əvvəl yuyuruq. Uşaqlardan soruşun: \"Sən hansını sevirsən?\""
+ },
+ "task1": {
+  "title": "Vitamin cığırı",
+  "sub": "Bir addım irəli — bir vitamin.",
+  "corner": "carrot",
+  "cards": [
+   [
+    "person_walking",
+    "İrəli get",
+    "Cığırla irəli."
+   ],
+   [
+    "carrot",
+    "Götür",
+    "Vitamini Xumiyə ver."
+   ],
+   [
+    "footprints",
+    "Geri qayıt",
+    "Yavaş, geri-geri."
+   ]
+  ],
+  "teacher": "uşağı cığırın başına qoyur: \"İrəli get, yerkökünü götür.\"",
+  "child": "irəli gedir, meyvəni götürür, geri qayıdır.",
+  "notes": "Geri qayıdanda müəllim uşağın arxasında durur, sığortalayır. Hər uşaq bir dəfə gedir, qalanları \"irəli!\", \"geri!\" deyə kömək edir."
+ },
+ "task2": {
+  "title": "Xumi hara gedir?",
+  "sub": "Oyuncağı hərəkət etdir.",
+  "cards": [
+   [
+    "hamster",
+    "Xumi",
+    "Stolun üstündə dayanıb."
+   ],
+   [
+    "right_arrow",
+    "İrəli kartı",
+    "Xumini irəli apar."
+   ],
+   [
+    "left_arrow",
+    "Geri kartı",
+    "Xumini geri apar."
+   ]
+  ],
+  "teacher": "ox kartını göstərir, uşaq xomyakı hərəkət etdirir.",
+  "child": "kartı görür, oyuncağı irəli və ya geri aparır, sözü deyir.",
+  "notes": "Ox kartını uşağın tərəfindən göstərin. Sonda uşaq özü kartı seçib yoldaşına tapşırıq versin."
+ },
+ "game": {
+  "title": "Oyun: \"Qatar\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "train",
+   "hamster",
+   "child",
+   "right_arrow"
+  ],
+  "caption": "Uşaqlar — vaqonlar, müəllim — parovoz",
+  "steps": [
+   [
+    "Qatar düzülür",
+    "Bir-birimizin çiyninə əl qoyuruq."
+   ],
+   [
+    "\"İrəli!\"",
+    "Qatar yavaş irəli gedir: çuxu-çuxu!"
+   ],
+   [
+    "\"Geri!\"",
+    "Qatar yavaş-yavaş geri gedir."
+   ]
+  ],
+  "rule": "geri gedəndə çox yavaş, kiçik addımla.",
+  "teacher": "parovoz olur, \"irəli\" və \"geri\" siqnalı verir.",
+  "child": "qatarda gedir, sözləri birlikdə deyir.",
+  "notes": "Geri hərəkət 2–3 addımdan çox olmasın. 3 dəfə təkrar edin. Sonda qatar \"vitamin stansiyasına\" çatır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İrəli — üzümüzə tərəf",
+    "right_arrow",
+    "person_walking"
+   ],
+   [
+    "Geri — kürəyimizə tərəf",
+    "left_arrow",
+    "footprints"
+   ],
+   [
+    "Masada düzgün oturduq",
+    "chair",
+    "fork_and_knife_with_plate"
+   ],
+   [
+    "Xumiyə vitamin verdik",
+    "hamster",
+    "carrot"
+   ]
+  ],
+  "question": "Vitaminlərə çatmaq üçün hara getdik?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, addımla göstərir.",
+  "notes": "Refleksiya: \"Xumi nə yedi? Biz necə getdik?\" Valideynlərə: gəzintidə \"iki addım irəli, bir addım geri\" oynasınlar."
+ },
+ "final": {
+  "line1": "İrəli, geri —",
+  "line2": "addım-addım!",
+  "chant": "\"İrəli addım — vitamin, geri addım — evimiz!\"",
+  "hero": "hamster",
+  "row": [
+   "carrot",
+   "red_apple",
+   "tangerine"
+  ],
+  "notes": "Xomyak Xumi deyir: \"Sağ olun! Vitaminlərlə mən güclü oldum!\""
+ }
+}

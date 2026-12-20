@@ -1,0 +1,302 @@
+{
+ "n": 29,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Nəqliyyat vasitələri",
+ "slug": "e29-neqliyyat-vasiteleri-3-4-yas",
+ "cover": {
+  "line1": "Nəqliyyat",
+  "line2": "vasitələri",
+  "size": 44,
+  "sub": "Tülkü Narıncı səyahətə çıxır!",
+  "icons": [
+   "automobile",
+   "fox",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bus",
+   "train",
+   "airplane",
+   "ship"
+  ],
+  "deco": "bicycle"
+ },
+ "plan": {
+  "icons": [
+   "fox",
+   "light_bulb",
+   "automobile",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tülkü Narıncı gəldi"
+   ],
+   [
+    "Nə ilə gedirik?",
+    "Yolda, suda, havada",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Hər nəqliyyat öz yerinə",
+    "Kimi çağıraq?",
+    "Oyun: \"Təyyarə, gəmi, maşın\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nəqliyyat vasitələrini (maşın, avtobus, qatar, velosiped, gəmi, qayıq, təyyarə, helikopter) adlandırır; onların harada hərəkət etdiyini deyir (yolda, suda, havada); xüsusi maşınları (təcili yardım, yanğınsöndürən, polis) tanıyır; \"... ilə gedirəm\" cümləsini qurur.",
+  "materials": "oyuncaq tülkü, oyuncaq nəqliyyat vasitələri (maşın, avtobus, qatar, gəmi, təyyarə), nəqliyyat şəkilləri, üç fon (yol, dəniz, səma), xüsusi maşınların şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Oyuncaq maşınları atmırıq, yalnız yerdə sürürük. Bu həftə \"Tülkü və kəklik\" nağılı və \"Səhər, günorta, axşam\" riyazi mövzusu ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Tülkü Narıncı gəldi!",
+  "sub": "O, nənəsinə qonaq gedir.",
+  "scene": [
+   "fox",
+   "world_map",
+   "sparkles"
+  ],
+  "bubble": "Nə ilə gedim? Yol uzaqdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Narıncı: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Problem",
+    "\"Nənəm uzaqda yaşayır.\""
+   ],
+   [
+    "Sual",
+    "\"Nə ilə gedim?\""
+   ]
+  ],
+  "teacher": "tülkünü göstərir, xəritədə yolu göstərir.",
+  "child": "salam verir, təklif edir: \"Maşınla!\"",
+  "notes": "Müəllim: \"Narıncı uzağa getmək istəyir. Piyada çox çəkər. İnsanlar nə ilə gedir? Gəlin, nəqliyyatla tanış olaq!\""
+ },
+ "concept": {
+  "title": "Nə ilə gedirik?",
+  "sub": "İnsanları və yükləri daşıyır.",
+  "visual": [
+   [
+    "automobile",
+    "Maşın"
+   ],
+   [
+    "bus",
+    "Avtobus"
+   ],
+   [
+    "train",
+    "Qatar"
+   ],
+   [
+    "airplane",
+    "Təyyarə"
+   ]
+  ],
+  "facts": [
+   "Sürücü maşını, pilot təyyarəni idarə edir",
+   "Nəqliyyat uzağa tez aparır"
+  ],
+  "teacher": "oyuncağı göstərir, adını və səsini deyir.",
+  "child": "nəqliyyatı adlandırır, səsini təqlid edir.",
+  "notes": "Əsas sözlər: NƏQLİYYAT, SÜRÜCÜ, PİLOT, KAPİTAN. Səslər: maşın — \"bip-bip\", qatar — \"tu-tu\", təyyarə — \"vıyy\"."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "fox"
+   ],
+   [
+    "Təyyarə harada uçur?",
+    "airplane"
+   ],
+   [
+    "Gəmi harada üzür?",
+    "ship"
+   ],
+   [
+    "Sən nə ilə gəzməyi sevirsən?",
+    "bicycle"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Tülkü Narıncı. 2) Göydə, havada. 3) Suda, dənizdə. 4) \"Mən ... ilə gəzməyi sevirəm.\""
+ },
+ "more": {
+  "title": "Yolda, suda, havada",
+  "sub": "Hər nəqliyyatın yolu var.",
+  "cols": [
+   [
+    "bus",
+    "Yolda",
+    "Maşın, avtobus, qatar."
+   ],
+   [
+    "sailboat",
+    "Suda",
+    "Gəmi, qayıq."
+   ],
+   [
+    "helicopter",
+    "Havada",
+    "Təyyarə, helikopter."
+   ]
+  ],
+  "teacher": "üç fonu göstərir, nəqliyyatı öz yerinə qoyur.",
+  "child": "\"yolda\", \"suda\", \"havada\" deyib əl ilə göstərir.",
+  "notes": "Söz + jest: yolda — əllərlə \"sükan\"; suda — \"avar\"; havada — qollar \"qanad\". Müqayisə: təyyarə maşından sürətlidir."
+ },
+ "life": {
+  "title": "Xüsusi maşınlar",
+  "sub": "Onlar kömək edir.",
+  "items": [
+   [
+    "ambulance",
+    "Təcili yardım"
+   ],
+   [
+    "fire_engine",
+    "Yanğınsöndürən"
+   ],
+   [
+    "police_officer",
+    "Polis"
+   ],
+   [
+    "tractor",
+    "Traktor"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Təcili yardım xəstəyə tez çatır.\"",
+  "child": "maşını adlandırır, kimə kömək etdiyini deyir.",
+  "notes": "Uşaq cümlə qurur: \"Yanğınsöndürən maşın yanğını söndürür.\" Xüsusi maşının siqnalını eşidəndə ona yol veririk."
+ },
+ "task1": {
+  "title": "Hər nəqliyyat öz yerinə",
+  "sub": "Yol, dəniz, səma.",
+  "corner": "fox",
+  "cards": [
+   [
+    "automobile",
+    "Maşın",
+    "Yola."
+   ],
+   [
+    "ship",
+    "Gəmi",
+    "Dənizə."
+   ],
+   [
+    "airplane",
+    "Təyyarə",
+    "Səmaya."
+   ]
+  ],
+  "teacher": "üç fon qoyur (boz yol, mavi dəniz, açıq göy səma), şəkilləri paylayır.",
+  "child": "şəkli düz fona qoyur, cümlə qurur.",
+  "notes": "Uşaq deyir: \"Gəmi dənizdə üzür.\" Hər fonda neçə nəqliyyat olduğunu sayırıq (1–3)."
+ },
+ "task2": {
+  "title": "Kimi çağıraq?",
+  "sub": "Köməyə hansı maşın gəlir?",
+  "cards": [
+   [
+    "fire",
+    "Yanğın",
+    "Yanğınsöndürən."
+   ],
+   [
+    "face_with_thermometer",
+    "Xəstə",
+    "Təcili yardım."
+   ],
+   [
+    "sheaf_of_rice",
+    "Tarla",
+    "Traktor."
+   ]
+  ],
+  "teacher": "vəziyyət şəkillərini göstərir: \"Burada nə olub? Kim gəlsin?\"",
+  "child": "uyğun maşını seçir, səbəbini deyir.",
+  "notes": "Uşaq izah edir: \"Yanğın var — yanğınsöndürən gəlir.\" Odla oynamırıq — yalnız şəkildə danışırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Təyyarə, gəmi, maşın\"",
+  "sub": "Eşit — hərəkət et! · 3–4 dəqiqə",
+  "scene": [
+   "fox",
+   "airplane",
+   "ship",
+   "automobile"
+  ],
+  "caption": "Uşaqlar — nəqliyyat, Narıncı — dispetçer",
+  "steps": [
+   [
+    "\"Təyyarələr!\"",
+    "Qolları açıb \"uçuruq\"."
+   ],
+   [
+    "\"Gəmilər!\"",
+    "Əllərlə \"avar çəkirik\"."
+   ],
+   [
+    "\"Maşınlar!\"",
+    "\"Sükanı\" tutub sürürük, \"bip-bip\"."
+   ]
+  ],
+  "rule": "bir-birimizə \"çırpılmırıq\", məsafə saxlayırıq.",
+  "teacher": "nəqliyyat adlarını qarışıq deyir, tempi dəyişir.",
+  "child": "işarəyə görə hərəkəti dəyişir.",
+  "notes": "Sonda \"Dayanacaq!\" deyəndə hamı dayanır. Oyunu 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Maşın, avtobus, qatar",
+    "automobile",
+    "train"
+   ],
+   [
+    "Gəmi suda, təyyarə havada",
+    "ship",
+    "airplane"
+   ],
+   [
+    "Xüsusi maşınlar kömək edir",
+    "ambulance",
+    "fire_engine"
+   ],
+   [
+    "Narıncı nənəsinə getdi",
+    "fox"
+   ]
+  ],
+  "question": "Sən nə ilə səyahət etmək istərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Gəmi harada üzür? Təyyarəni kim idarə edir? Xəstəyə hansı maşın gəlir?\" Gəzintidə küçədəki nəqliyyatı adlandırmağı tapşırın."
+ },
+ "final": {
+  "line1": "Yolumuz",
+  "line2": "uzaqdır!",
+  "chant": "\"Bip-bip maşın, tu-tu qatar, vıyy təyyarə — səyahətə gedirik!\"",
+  "hero": "fox",
+  "row": [
+   "airplane",
+   "train",
+   "clapping_hands"
+  ],
+  "notes": "Narıncı qatara minib nənəsinə gedir: \"Sağ olun! Yol yoldaşları!\""
+ }
+}

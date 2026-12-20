@@ -1,0 +1,296 @@
+{
+ "n": 35,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Quş zəhməti\" (Mobil Quluzadə)",
+ "slug": "b35-qus-zehmeti-3-4-yas",
+ "cover": {
+  "line1": "\"Quş",
+  "line2": "zəhməti\"",
+  "size": 48,
+  "sub": "Mobil Quluzadə · Sərçə Cikcik yuva qurur!",
+  "icons": [
+   "sparrow",
+   "nest_with_eggs",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "swallow_bird",
+   "feather",
+   "wooden_stick"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "sparrow",
+   "open_book",
+   "nest_with_eggs",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sərçənin çöpü"
+   ],
+   [
+    "Əsəri dinləyirik",
+    "Quş necə yuva qurur?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yuva quraq",
+    "Çöl quşu — ev quşu",
+    "Oyun: \"Quşlar yuvaya\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq əsəri dinləyir, onun quşların zəhməti haqqında olduğunu deyir; quşların yuva qurduğunu, balalarını yemlədiyini anlayır; çöl quşlarını (sərçə, qaranquş) ev quşlarından (toyuq, ördək, qaz) fərqləndirir; zəhmətə hörmət edir.",
+  "materials": "Mobil Quluzadənin \"Quş zəhməti\" əsəri olan kitab, sərçə oyuncağı və ya şəkli, quş yuvası şəkli (və ya səbət), çöplər, lələklər, yun parçaları, çöl və ev quşları şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Əsərin mətnini kitabdan oxuyun; burada mətn verilmir. Sözlük işi: zəhmət, yuva, çöp, dimdik. Təhlükəsizlik: quş yuvasına əl vurmuruq, yumurtalara toxunmuruq. Həftənin teması: \"Çöl quşları (qaranquş, sərçə)\", \"Ev quşları\"."
+ },
+ "motivation": {
+  "title": "Sərçənin çöpü",
+  "sub": "Dimdiyində nə var?",
+  "scene": [
+   "sparrow",
+   "wooden_stick",
+   "sparkles"
+  ],
+  "bubble": "Cik-cik! Yuva qururam!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Cikcik!\""
+   ],
+   [
+    "Sərçə çöp gətirir",
+    "\"Bu, yuvam üçündür.\""
+   ],
+   [
+    "Soruşuruq",
+    "\"Yuva qurmaq çətindir?\""
+   ]
+  ],
+  "teacher": "sərçəni göstərir, dimdiyinə çöp \"verir\".",
+  "child": "sərçəni salamlayır, \"cik-cik\" deyir.",
+  "notes": "Müəllim: \"Cikcik bütün günü çöp daşıyır. Quşlar çox zəhmətkeşdir. Gəlin, Mobil Quluzadənin \"Quş zəhməti\" əsərini dinləyək.\""
+ },
+ "concept": {
+  "title": "\"Quş zəhməti\"",
+  "sub": "Mobil Quluzadə. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Dinləyirik"
+   ],
+   [
+    "swallow_bird",
+    "Quş"
+   ],
+   [
+    "nest_with_eggs",
+    "Yuva"
+   ],
+   [
+    "baby_chick",
+    "Balalar"
+   ]
+  ],
+  "facts": [
+   "Quşlar yuvanı özləri qurur",
+   "Quşlar balalarını yemləyir"
+  ],
+  "teacher": "əsəri kitabdan ifadəli oxuyur, şəkilləri göstərir.",
+  "child": "dinləyir, quş və yuva şəklini göstərir.",
+  "notes": "Əsəri 2 dəfə oxuyun. Əsərdə hansı quşdan və onun hansı zəhmətindən danışıldığını kitaba görə uşaqlarla birlikdə deyin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Əsər kim haqqındadır?",
+    "swallow_bird"
+   ],
+   [
+    "Quş nə qurur?",
+    "nest_with_eggs"
+   ],
+   [
+    "Yuvanı nədən qurur?",
+    "wooden_stick"
+   ],
+   [
+    "Quş balalarına nə gətirir?",
+    "worm"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Quş haqqında (kitaba görə). 2) Yuva. 3) Çöpdən, lələkdən, palçıqdan. 4) Böcək, qurd, dən."
+ },
+ "more": {
+  "title": "Qaranquş və sərçə",
+  "sub": "Çöl quşları.",
+  "cols": [
+   [
+    "swallow_bird",
+    "Qaranquş",
+    "Çəngəl quyruq, palçıq yuva."
+   ],
+   [
+    "sparrow",
+    "Sərçə",
+    "Balaca, boz, \"cik-cik\" deyir."
+   ]
+  ],
+  "teacher": "iki şəkli göstərir, fərqi izah edir.",
+  "child": "fərqi 2–4 sözlə deyir.",
+  "notes": "Fakt: qaranquş yuvasını palçıqdan, evlərin damının altında qurur; payızda isti ölkələrə uçur, yazda qayıdır. Sərçə qışda da bizimlə qalır."
+ },
+ "life": {
+  "title": "Ev quşları",
+  "sub": "Həyətdə yaşayır.",
+  "items": [
+   [
+    "chicken",
+    "Toyuq"
+   ],
+   [
+    "duck",
+    "Ördək"
+   ],
+   [
+    "goose",
+    "Qaz"
+   ],
+   [
+    "turkey",
+    "Hinduşka"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, səsləri təqlid edir.",
+  "child": "adlandırır, səsi təkrar edir.",
+  "notes": "Ev quşlarına insan qulluq edir: dən, su, hin verir. Çöl quşları özləri yem tapır, yuva qurur."
+ },
+ "task1": {
+  "title": "Yuva quraq",
+  "sub": "Quş kimi zəhmət çəkirik.",
+  "corner": "sparrow",
+  "cards": [
+   [
+    "wooden_stick",
+    "Çöplər",
+    "Əsasını qoy."
+   ],
+   [
+    "feather",
+    "Lələklər",
+    "İçini yumşalt."
+   ],
+   [
+    "nest_with_eggs",
+    "Yuva hazırdır!",
+    "Balalar üçün."
+   ]
+  ],
+  "teacher": "səbəti \"yuva\" kimi qoyur, çöp və lələkləri paylayır.",
+  "child": "çöpü, lələyi səbətə qoyur, adını deyir.",
+  "notes": "Uşaqlar növbə ilə \"quş\" kimi bir çöp gətirir. Sonda: \"Baxın, birlikdə necə tez qurduq! Bu — zəhmətdir.\" Çöpləri ağıza, gözə aparmırıq."
+ },
+ "task2": {
+  "title": "Çöl quşu — ev quşu",
+  "sub": "İki qrupa ayır.",
+  "cards": [
+   [
+    "sparrow",
+    "Çöl quşları",
+    "Sərçə, qaranquş."
+   ],
+   [
+    "chicken",
+    "Ev quşları",
+    "Toyuq, ördək."
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş hara?",
+    "Çöl quşlarına!"
+   ]
+  ],
+  "teacher": "şəkilləri paylayır, iki xalça (ağac və hin işarəli) qoyur.",
+  "child": "şəkli uyğun qrupa qoyur, adını deyir.",
+  "notes": "Uşaq səbəbini desin: \"Toyuq evdə yaşayır — ev quşudur.\""
+ },
+ "game": {
+  "title": "Oyun: \"Quşlar yuvaya\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "sparrow",
+   "swallow_bird",
+   "nest_with_eggs",
+   "deciduous_tree"
+  ],
+  "caption": "Uşaqlar — quşlar, halqalar — yuvalar",
+  "steps": [
+   [
+    "\"Quşlar uçur!\"",
+    "Qolları açıb yavaş \"uçuruq\"."
+   ],
+   [
+    "\"Dən tapdıq!\"",
+    "Çömbəlib \"dimdikləyirik\"."
+   ],
+   [
+    "\"Yuvaya!\"",
+    "Öz halqamıza qayıdırıq."
+   ]
+  ],
+  "rule": "yavaş \"uçuruq\", bir-birimizə dəymirik.",
+  "teacher": "siqnalları deyir, halqaları qoyur.",
+  "child": "quş kimi hərəkət edir, yuvasına qayıdır.",
+  "notes": "Hər halqada 2–3 uşaq ola bilər. 3 dəfə təkrar edin. Sonda \"quşlar\" yuvada \"cik-cik\" deyib dincəlir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Quş zəhməti\"ni dinlədik",
+    "open_book"
+   ],
+   [
+    "Quşlar yuva qurur",
+    "nest_with_eggs",
+    "wooden_stick"
+   ],
+   [
+    "Qaranquş və sərçə — çöl quşları",
+    "swallow_bird",
+    "sparrow"
+   ],
+   [
+    "Zəhmətə hörmət edirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Quşlar necə zəhmət çəkir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, quş kimi \"uçur\".",
+  "notes": "Refleksiya: \"Əsər nə haqqında idi? Quşlar yuvanı nədən qurur?\" Valideynlərə: gəzintidə uşaqla quşlara baxsınlar, qışda yemlik asıb dən töksünlər."
+ },
+ "final": {
+  "line1": "Zəhmət —",
+  "line2": "gözəldir!",
+  "chant": "\"Cik-cik, sərçə, çöp gətir — yuva qur, bala böyüt!\"",
+  "hero": "sparrow",
+  "row": [
+   "swallow_bird",
+   "nest_with_eggs",
+   "clapping_hands"
+  ],
+  "notes": "Sərçə Cikcik deyir: \"Cik-cik! Siz də mənim kimi zəhmətkeşsiniz!\""
+ }
+}

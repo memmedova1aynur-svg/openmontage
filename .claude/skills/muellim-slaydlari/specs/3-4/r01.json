@@ -1,0 +1,303 @@
+{
+ "n": 1,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Say anlayışı",
+ "slug": "r01-say-anlayisi-3-4-yas",
+ "cover": {
+  "line1": "Say",
+  "line2": "anlayışı",
+  "size": 48,
+  "sub": "Ayıcıq Topış sayır: bir, iki, üç!",
+  "icons": [
+   "teddy_bear",
+   "sun_with_face",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3",
+   "index_pointing_up"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "toy_cube",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq Topış qonaqdır"
+   ],
+   [
+    "Saymağı öyrənək",
+    "Özümüzü sayaq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kubları say",
+    "Günəşə şüa ver",
+    "Oyun: \"Neçə dəfə?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3-ə qədər sayır: hər əşyanı barmağı ilə göstərib bir dəfə sayır; sonuncu sözün hamısını bildirdiyini anlayır; \"neçə?\" sualına \"bir\", \"iki\", \"üç\" deyə cavab verir; öz bədən üzvlərini sayır.",
+  "materials": "oyuncaq ayı, səbət, kublar (hər uşağa 3 ədəd), kağızdan sarı günəş dairəsi və 3 sarı kağız zolaq (şüa), 1, 2, 3 rəqəm kartları, zəng.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Sayarkən soldan sağa gedirik, hər əşyaya bir dəfə toxunuruq. 3-dən çox saymırıq. Təhlükəsizlik: kubları ağıza almırıq, atmırıq; oyunda yerimizdə hoppanırıq, bir-birimizi itələmirik."
+ },
+ "motivation": {
+  "title": "Ayıcıq Topış qonaq gəldi!",
+  "sub": "Ayıcığın səbətində nə var?",
+  "scene": [
+   "teddy_bear",
+   "toy_cube",
+   "sun_with_face"
+  ],
+  "bubble": "Salam! Saymağı öyrədin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Topış!\""
+   ],
+   [
+    "Səbətə baxırıq",
+    "İçində kublar var."
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, birlikdə sayaq!\""
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, səbətdən kubları bir-bir çıxarıb stolun üstünə düzür.",
+  "child": "salam verir, kublara baxır, ayıcığa kömək etməyə razılaşır.",
+  "notes": "Müəllim: \"Topış kublarını saya bilmir. Biz ona öyrədək? Hər kubu barmaqla göstərib sayacağıq: bir, iki, üç!\""
+ },
+ "concept": {
+  "title": "Saymağı öyrənək",
+  "sub": "Hər əşyaya bir dəfə toxunuruq.",
+  "corner": "index_pointing_up",
+  "visual": [
+   [
+    "keycap_1",
+    "Bir"
+   ],
+   [
+    "keycap_2",
+    "İki"
+   ],
+   [
+    "keycap_3",
+    "Üç"
+   ],
+   [
+    "index_pointing_up",
+    "Barmaqla göstər"
+   ]
+  ],
+  "facts": [
+   "Hər əşya — bir söz",
+   "Sonuncu söz — hamısı"
+  ],
+  "teacher": "3 kubu düzür, hər birinə toxunub sayır: \"Bir, iki, üç. Hamısı — üç!\"",
+  "child": "barmağı ilə toxunur, müəllimlə birlikdə sayır.",
+  "notes": "Əsas sözlər: SAYMAQ, NEÇƏ?, BİR, İKİ, ÜÇ. Uşaq bir əşyanı iki dəfə saymasın. Sayıb qurtaranda əl ilə hamısını dairəyə alırıq: \"Hamısı — üç!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Neçə burnun var?",
+    "nose"
+   ],
+   [
+    "Neçə gözün var?",
+    "eye"
+   ],
+   [
+    "Neçə qulağın var?",
+    "ear"
+   ],
+   [
+    "Göydə neçə günəş var?",
+    "sun"
+   ]
+  ],
+  "teacher": "sual verir, uşaqla birlikdə toxunub sayır.",
+  "child": "burnuna, gözlərinə toxunur, sayır və cavab verir.",
+  "notes": "Cavablar: 1) Bir burun. 2) İki göz. 3) İki qulaq. 4) Bir günəş. Uşaq çətinlik çəksə, müəllim onun əli ilə toxunaraq birlikdə sayır."
+ },
+ "more": {
+  "title": "Tanış olun, bu mənəm!",
+  "sub": "Özümüzü sayırıq.",
+  "cols": [
+   [
+    "foot",
+    "Ayaqlar",
+    "Bir, iki — iki ayaq."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Əllər",
+    "Bir, iki — iki əl."
+   ],
+   [
+    "mouth",
+    "Ağız",
+    "Bir — bir ağız."
+   ]
+  ],
+  "teacher": "ayağını, əllərini, ağzını göstərir, uşaqlarla birlikdə sayır.",
+  "child": "öz ayaqlarını, əllərini göstərib sayır.",
+  "notes": "Hər sayda hərəkət edirik: ayaqlarla tap-tap, əllərlə çəp-çəp. Uşaq deyir: \"Mənim iki əlim var.\""
+ },
+ "life": {
+  "title": "Qrupda sayaq",
+  "sub": "Ətrafa baxırıq, sayırıq.",
+  "items": [
+   [
+    "chair",
+    "Stullar"
+   ],
+   [
+    "window",
+    "Pəncərələr"
+   ],
+   [
+    "door",
+    "Qapı"
+   ],
+   [
+    "teddy_bear",
+    "Ayıcıqlar"
+   ]
+  ],
+  "teacher": "şəkli göstərir, sonra qrupda real əşyaları göstərir: \"Gəlin, sayaq!\"",
+  "child": "əşyaya baxır, barmağı ilə göstərib sayır.",
+  "notes": "Real əşyalar 3-dən çoxdursa, müəllim yalnız 3-nü seçib qabağa çıxarır. Cavablar qrupa görədir: məsələn, qapı — bir, pəncərə — iki."
+ },
+ "task1": {
+  "title": "Kubları say",
+  "sub": "Bir-bir götür, sayaraq düz.",
+  "corner": "toy_cube",
+  "cards": [
+   [
+    "toy_cube",
+    "Bir kub götür",
+    "\"Bir!\""
+   ],
+   [
+    "toy_cube",
+    "Daha birini qoy",
+    "\"Bir, iki!\""
+   ],
+   [
+    "toy_cube",
+    "Yenə birini qoy",
+    "\"Hamısı neçədir?\""
+   ]
+  ],
+  "teacher": "hər uşağa 3 kub verir, kubları bir-bir götürüb qatar kimi düzməyi xahiş edir.",
+  "child": "kubları düzür, hər birinə toxunub sayır.",
+  "notes": "Sonda soruşun: \"Neçə kub düzdün?\" Cavab: üç. Uşaq 3 rəqəm kartını tapıb kubların yanına qoysun."
+ },
+ "task2": {
+  "title": "Günəşə şüa ver",
+  "sub": "Günəş bizi isidir — şüaları sayaq.",
+  "cards": [
+   [
+    "sun",
+    "Günəş dairəsi",
+    "Stolun ortasına qoyuruq."
+   ],
+   [
+    "paper_strips",
+    "Şüaları qoy",
+    "Bir-bir, sayaraq."
+   ],
+   [
+    "sun_with_face",
+    "Neçə şüa?",
+    "Sayıb deyirik."
+   ]
+  ],
+  "teacher": "stolun ortasına kağız günəş qoyur, 3 sarı zolağı uşaqlara verir.",
+  "child": "şüaları günəşin ətrafına qoyur, sayır.",
+  "notes": "Cavab: üç şüa. Müəllim: \"Günəş şüalarını göndərir, bizi isidir!\" Uşaqlar əllərini günəşə tərəf uzadıb \"isinirlər\"."
+ },
+ "game": {
+  "title": "Oyun: \"Neçə dəfə?\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "bell",
+   "teddy_bear",
+   "child",
+   "sun"
+  ],
+  "caption": "Zəng neçə dəfə çalsa, o qədər hoppanırıq",
+  "steps": [
+   [
+    "Qulaq as",
+    "Müəllim zəngi 1–3 dəfə çalır."
+   ],
+   [
+    "Say",
+    "Uşaqlar pıçıltı ilə sayır."
+   ],
+   [
+    "Hoppan",
+    "O qədər dəfə hoppanırıq."
+   ]
+  ],
+  "rule": "yerimizdə hoppanırıq, yumşaq düşürük.",
+  "teacher": "zəngi 1, 2 və ya 3 dəfə çalır, sonra soruşur: \"Neçə dəfə?\"",
+  "child": "sayır, cavab verir, o qədər hoppanır.",
+  "notes": "Sonra rolu ayıcıq Topış alır: müəllim ayıcığın \"pəncəsi\" ilə stola vurur. 4–5 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Hər əşyaya bir dəfə toxunduq",
+    "index_pointing_up"
+   ],
+   [
+    "Bir, iki, üç — saydıq",
+    "keycap_1",
+    "keycap_3"
+   ],
+   [
+    "Özümüzü saydıq",
+    "eye",
+    "ear"
+   ],
+   [
+    "Günəşə şüa verdik",
+    "sun",
+    "paper_strips"
+   ]
+  ],
+  "question": "Səndə neçə göz var? Bəs neçə burun?",
+  "teacher": "hər sətri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cavab verir, barmaqla göstərir.",
+  "notes": "Refleksiya: \"Topışa nəyi öyrətdik? Necə sayırıq?\" Valideynlərə: evdə pilləkəni, qaşıqları, oyuncaqları 3-ə qədər birlikdə sayın."
+ },
+ "final": {
+  "line1": "Mən saymağı",
+  "line2": "bacarıram!",
+  "chant": "\"Bir, iki, üç — saymaq çox gözəl iş!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3"
+  ],
+  "notes": "Ayıcıq Topış deyir: \"Sağ olun, balalar! İndi mən də sayıram: bir, iki, üç!\""
+ }
+}

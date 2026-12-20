@@ -1,0 +1,303 @@
+{
+ "n": 47,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Hasar\" (quraşdırma)",
+ "slug": "t47-hasar-quras-3-4-yas",
+ "cover": {
+  "line1": "Bostana",
+  "line2": "hasar quraq",
+  "size": 46,
+  "sub": "Dovşan Ağquyruğun kələmlərini qorumaq lazımdır!",
+  "icons": [
+   "rabbit",
+   "wooden_fence",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "brick",
+   "toy_cube",
+   "carrot",
+   "leafy_green"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "brick",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşanın bostanı"
+   ],
+   [
+    "Hasar necədir?",
+    "Hasarı necə qururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kərpici dik qoy",
+    "Bostana hasar qur",
+    "Oyun: \"Dovşanın qonaqları\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kərpicləri dik (ensiz tərəfi üstə) qoyub bir-birinə yaxın düzür; hasarı bağlı formada (dairəvi və ya dördkünc) qurur, qapı yeri saxlayır; iki rəngi növbələşdirir (qırmızı–göy); hasarın nə üçün lazım olduğunu deyir; \"içində\", \"çölündə\" sözlərini işlədir.",
+  "materials": "stolüstü tikinti materialı: kərpiclər (iki rəngdə, hər uşağa 8–10 ədəd), kiçik oyuncaq heyvanlar (dovşan, toyuq, it), oyuncaq tərəvəzlər; nümunə hasar, hasar şəkli.",
+  "notes": "Həftənin mövzusu: «Ev heyvanları / Dovşanın qonaqları». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Kərpic dik qoyulanda hasar hündür olur. Kərpiclər bir-birinə toxunsun — \"aralıq qalmasın, dovşan qaçmasın\". Təhlükəsizlik: hissələri atmırıq, ağıza almırıq; tikinti uçanda geri çəkilirik; masada sakit işləyirik; işdən sonra hər şeyi yerinə yığırıq."
+ },
+ "motivation": {
+  "title": "Dovşanın bostanı",
+  "sub": "Kələmləri kim yeyir?",
+  "scene": [
+   "rabbit",
+   "leafy_green",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Dovşan Ağquyruğam. Bostanımda kələm və kök əkmişəm. Keçi gəlib yeyir! Hasar qurarsınız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dovşan kimi hoppanırıq."
+   ],
+   [
+    "Bostana baxırıq",
+    "Kələm, kök var."
+   ],
+   [
+    "Hasar lazımdır",
+    "Kərpicdən quraq!"
+   ]
+  ],
+  "teacher": "oyuncaq dovşanı və tərəvəzləri stola düzür, keçini yaxınlaşdırır.",
+  "child": "dovşanla salamlaşır, tərəvəzlərin adını deyir.",
+  "notes": "Müəllim: \"Hasar evi, bağı, bostanı qoruyur. Qonaq gələndə qapıdan girir.\""
+ },
+ "concept": {
+  "title": "Hasar necədir?",
+  "sub": "Taxtalar yan-yana, qapısı var.",
+  "visual": [
+   [
+    "wooden_fence",
+    "Hasar"
+   ],
+   [
+    "brick",
+    "Kərpic — dik"
+   ],
+   [
+    "door",
+    "Qapı"
+   ],
+   [
+    "house_with_garden",
+    "Həyəti qoruyur"
+   ]
+  ],
+  "facts": [
+   "Hasar evi və bağı qoruyur",
+   "Hasarın qapısı olur"
+  ],
+  "teacher": "hasar şəklini göstərir, taxtaları sayır.",
+  "child": "taxtaları barmaqla göstərir: \"bir, iki, üç\".",
+  "notes": "Əsas sözlər: HASAR, KƏRPİC, DİK, QAPI, İÇİNDƏ, ÇÖLÜNDƏ. Hasar taxtadan, daşdan, dəmirdən olur.",
+  "corner": "rabbit"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "wooden_fence"
+   ],
+   [
+    "Hasar nə üçün lazımdır?",
+    "house_with_garden"
+   ],
+   [
+    "Dovşan nə sevir?",
+    "carrot"
+   ],
+   [
+    "Hasarı nədən qururuq?",
+    "brick"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Hasar. 2) Bostanı qorumaq üçün. 3) Kök, kələm. 4) Kərpicdən. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Hasarı necə qururuq?",
+  "sub": "Dik qoy — yanına qoy — bağla.",
+  "cols": [
+   [
+    "brick",
+    "1. Dik qoy",
+    "Kərpici ensiz tərəfi üstə."
+   ],
+   [
+    "toy_cube",
+    "2. Yan-yana",
+    "Qırmızı, göy, qırmızı..."
+   ],
+   [
+    "wooden_fence",
+    "3. Qapı saxla",
+    "Bir yer açıq qalsın."
+   ]
+  ],
+  "teacher": "nümunədə addım-addım qurur, hər addımı deyir.",
+  "child": "baxır, rəngləri ardıcıl deyir: \"qırmızı, göy\".",
+  "notes": "Hasarı əvvəl düz xətlə, sonra dördkünc qurmağı göstərin. Qapı yerini barmaqla göstərin: \"Qonaq buradan girəcək.\""
+ },
+ "life": {
+  "title": "Hasarın içində kim yaşayır?",
+  "sub": "Ev heyvanları.",
+  "items": [
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "chicken",
+    "Toyuq"
+   ],
+   [
+    "goat",
+    "Keçi"
+   ],
+   [
+    "dog",
+    "İt"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ev heyvanları həyətdə, hasarın içində yaşayır.\"",
+  "child": "şəklə baxır, adını və səsini deyir.",
+  "notes": "Sual verin: \"Toyuq necə səs çıxarır? Keçi necə?\" Uşaqlar səsləri təqlid etsin."
+ },
+ "task1": {
+  "title": "Kərpici dik qoy",
+  "sub": "Yatıq və dik.",
+  "corner": "brick",
+  "cards": [
+   [
+    "brick",
+    "Yatıq",
+    "Uzanıb yatır."
+   ],
+   [
+    "up_arrow",
+    "Dik",
+    "Ayağa qalxdı!"
+   ],
+   [
+    "toy_cube",
+    "Yan-yana",
+    "Bir, iki, üç."
+   ]
+  ],
+  "teacher": "kərpici yatıq və dik qoyub göstərir.",
+  "child": "kərpici dik qoyur, yanına ikincisini, üçüncüsünü qoyur.",
+  "notes": "Mini-oyun: \"Kərpic yatdı — kərpic durdu!\" Uşaq sözə görə kərpici çevirir."
+ },
+ "task2": {
+  "title": "Bostana hasar qur",
+  "sub": "Hasarın içində tərəvəzlər.",
+  "corner": "wooden_fence",
+  "cards": [
+   [
+    "leafy_green",
+    "Bostan",
+    "Tərəvəzləri ortaya qoy."
+   ],
+   [
+    "wooden_fence",
+    "Hasar",
+    "Ətrafını kərpiclə bağla."
+   ],
+   [
+    "rabbit",
+    "Qapıdan gir",
+    "Dovşanı içəri burax."
+   ]
+  ],
+  "teacher": "kərpicləri və tərəvəzləri paylayır, qapı yerini xatırladır.",
+  "child": "hasar qurur, rəngləri növbələşdirir, dovşanı qapıdan keçirir.",
+  "notes": "Sonda soruşun: \"Kələm hasarın içindədir, yoxsa çölündə? Keçi harada?\" İşi bitirəndə kərpicləri qutuya yığırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Dovşanın qonaqları\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "rabbit",
+   "wooden_fence",
+   "carrot",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — hasar və qonaqlar",
+  "steps": [
+   [
+    "\"Hasar olun!\"",
+    "Əl-ələ tutub dairə qururuq."
+   ],
+   [
+    "\"Qapı açıldı!\"",
+    "İki uşaq əllərini qaldırır."
+   ],
+   [
+    "\"Qonaqlar gəldi!\"",
+    "Qonaqlar qapıdan içəri hoppanır."
+   ]
+  ],
+  "rule": "qapıdan bir-bir keçirik, itələmirik.",
+  "teacher": "\"qonaqları\" seçir, qapını açıb-bağlayır.",
+  "child": "hasar olur, qonaq olub qapıdan keçir.",
+  "notes": "Rolları dəyişin — hər uşaq həm hasar, həm qonaq olsun. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Hasar bostanı qoruyur",
+    "wooden_fence",
+    "leafy_green"
+   ],
+   [
+    "Kərpici dik qoyduq",
+    "brick"
+   ],
+   [
+    "Qapı saxladıq",
+    "door"
+   ],
+   [
+    "Dovşanın bostanı salamatdır",
+    "rabbit"
+   ]
+  ],
+  "question": "Sənin hasarında neçə qırmızı kərpic var?",
+  "teacher": "hasarları göstərir, hər uşağı adı ilə tərifləyir.",
+  "child": "öz hasarını göstərir, qapını göstərir.",
+  "notes": "Sərgi: \"Dovşanın bostanı\" (foto çəkin). Valideynlərə: gəzintidə hasarlara baxıb nədən olduğunu desinlər."
+ },
+ "final": {
+  "line1": "Hasar hazır —",
+  "line2": "bostan salamat!",
+  "chant": "\"Kərpic-kərpic, yan-yana — hasar oldu dovşana!\"",
+  "hero": "rabbit",
+  "row": [
+   "wooden_fence",
+   "carrot",
+   "clapping_hands"
+  ],
+  "notes": "Dovşan Ağquyruq deyir: \"Sağ olun! İndi qonaqlarımı qapıdan qarşılayacağam!\""
+ }
+}

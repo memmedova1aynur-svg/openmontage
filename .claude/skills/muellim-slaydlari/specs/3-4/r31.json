@@ -1,0 +1,304 @@
+{
+ "n": 31,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Keçirilən mövzuların təkrarı",
+ "slug": "r31-kecirilen-movzularin-tekrari-3-4-yas",
+ "cover": {
+  "line1": "Bildiklərimizi",
+  "line2": "təkrarlayırıq",
+  "size": 40,
+  "sub": "Koala Kiki meyvə bağında!",
+  "icons": [
+   "koala",
+   "red_apple",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_3",
+   "red_circle",
+   "blue_square",
+   "triangle_shape"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "koala",
+   "light_bulb",
+   "basket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kikinin meyvə bağı"
+   ],
+   [
+    "Sayırıq, müqayisə edirik",
+    "Fiqurları xatırlayırıq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Meyvə səbətləri",
+    "Fiqurlu boşqablar",
+    "Oyun: \"Meyvə yığımı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq il ərzində öyrəndiklərini təkrar edir: 3-ə qədər sayır və rəqəmi tanıyır; böyük–kiçik, çox–az müqayisə edir; dairə, kvadrat, üçbucağı adlandırır; yuxarı–aşağı istiqamətlərini göstərir; meyvələrin adını və faydasını deyir.",
+  "materials": "oyuncaq koala, oyuncaq meyvələr (alma, armud, banan, gilas), iki ölçüdə səbət, 1, 2, 3 rəqəm kartları, dairə, kvadrat, üçbucaq formalı karton boşqablar, karton \"ağac\" (meyvə kartları asılmış).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Tapşırıqlar uşaqlara tanışdır — tempi sərbəst saxlayın, uğuru tərifləyin. Təhlükəsizlik: oyuncaq meyvələri ağıza almırıq; \"ağacdan\" meyvə götürəndə dartmırıq, yavaş qalxırıq."
+ },
+ "motivation": {
+  "title": "Koala Kiki gəldi!",
+  "sub": "Kikinin meyvə bağı var.",
+  "scene": [
+   "koala",
+   "deciduous_tree",
+   "red_apple"
+  ],
+  "bubble": "Meyvələri yığmağa kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Kiki!\""
+   ],
+   [
+    "Bağa baxırıq",
+    "Ağacda və yerdə meyvələr."
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, yığaq və sayaq!\""
+   ]
+  ],
+  "teacher": "koalanı və meyvə ağacını göstərir.",
+  "child": "meyvələrin adını deyir, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Biz bu il çox şey öyrəndik! Kiki yoxlamaq istəyir: sayırıq? Fiqurları tanıyırıq? Gəlin, ona göstərək!\""
+ },
+ "concept": {
+  "title": "Sayırıq, müqayisə edirik",
+  "sub": "Neçə? Hansı böyük? Harada çox?",
+  "corner": "koala",
+  "visual": [
+   [
+    "keycap_3",
+    "Üçə qədər sayırıq"
+   ],
+   [
+    "red_apple",
+    "Böyük, kiçik"
+   ],
+   [
+    "cherries",
+    "Çox, az"
+   ],
+   [
+    "up_arrow",
+    "Yuxarı, aşağı"
+   ]
+  ],
+  "facts": [
+   "Hər meyvəyə bir dəfə toxunuruq",
+   "Cüt-cüt düzüb müqayisə edirik"
+  ],
+  "teacher": "meyvələri qruplara düzür, suallar verir.",
+  "child": "sayır, müqayisə edir, cavab verir.",
+  "notes": "Əsas sözlər: NEÇƏ?, ÇOX, AZ, BƏRABƏR, BÖYÜK, KİÇİK, YUXARI, AŞAĞI. Uşaqlar özləri sual versin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Səbətdə neçə alma var?",
+    "red_apple"
+   ],
+   [
+    "Hansı səbət böyükdür?",
+    "basket"
+   ],
+   [
+    "Gilas ağacda yuxarıda, yoxsa aşağıda?",
+    "cherries"
+   ],
+   [
+    "Meyvə niyə faydalıdır?",
+    "flexed_biceps"
+   ]
+  ],
+  "teacher": "sual verir, meyvələri göstərir.",
+  "child": "sayır, qısa cavab verir.",
+  "notes": "Cavablar: 1) Müəllimin qoyduğuna görə (1–3). 2) Müəllimin göstərdiyi. 3) Ağacdan asılanda — yuxarıda. 4) Vitaminlidir, güclü edir."
+ },
+ "more": {
+  "title": "Fiqurları xatırlayırıq",
+  "sub": "Dairə, kvadrat, üçbucaq.",
+  "cols": [
+   [
+    "red_circle",
+    "Dairə",
+    "Alma kimi yumrudur."
+   ],
+   [
+    "blue_square",
+    "Kvadrat",
+    "Küncləri var."
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq",
+    "Üç küncü var."
+   ]
+  ],
+  "teacher": "fiqurları göstərir, uşaqlar adlandırır.",
+  "child": "adını deyir, küncləri sayır.",
+  "notes": "Soruşun: \"Hansı meyvə dairəyə oxşayır?\" Cavab: alma, gilas, naringi."
+ },
+ "life": {
+  "title": "Meyvələr",
+  "sub": "Kikinin bağında nə bitir?",
+  "items": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "cherries",
+    "Gilas"
+   ],
+   [
+    "peach",
+    "Şaftalı"
+   ]
+  ],
+  "teacher": "meyvələri göstərir, adlarını soruşur.",
+  "child": "adını deyir, rəngini və formasını söyləyir.",
+  "notes": "Meyvəni yuyub yeyirik. Meyvə vitaminlidir, bizi sağlam edir."
+ },
+ "task1": {
+  "title": "Meyvə səbətləri",
+  "sub": "Say və kartı qoy.",
+  "corner": "basket",
+  "cards": [
+   [
+    "red_apple",
+    "Almalar",
+    "Say, kart qoy."
+   ],
+   [
+    "pear",
+    "Armudlar",
+    "Say, kart qoy."
+   ],
+   [
+    "banana",
+    "Bananlar",
+    "Harada çoxdur?"
+   ]
+  ],
+  "teacher": "üç səbətə 1, 2, 3 meyvə qoyur.",
+  "child": "sayır, rəqəm kartını qoyur, müqayisə edir.",
+  "notes": "Cavablar səbətlərə görədir. Sonra soruşun: \"Necə edək ki, bərabər olsun?\""
+ },
+ "task2": {
+  "title": "Fiqurlu boşqablar",
+  "sub": "Meyvəni boşqaba qoy.",
+  "cards": [
+   [
+    "red_circle",
+    "Dairə boşqab",
+    "Bir alma qoy."
+   ],
+   [
+    "blue_square",
+    "Kvadrat boşqab",
+    "İki gilas qoy."
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq boşqab",
+    "Üç meyvə qoy."
+   ]
+  ],
+  "teacher": "boşqabları qoyur, tapşırıq deyir.",
+  "child": "boşqabın fiqurunu deyir, tapşırıq qədər meyvə qoyur.",
+  "notes": "İki bacarıq bir yerdə: fiqur və say. Uşaq çaşanda tapşırığı yenidən, yavaş deyin."
+ },
+ "game": {
+  "title": "Oyun: \"Meyvə yığımı\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "deciduous_tree",
+   "koala",
+   "basket",
+   "child"
+  ],
+  "caption": "Ağacda — yuxarıda, yerdə — aşağıda",
+  "steps": [
+   [
+    "\"Yuxarıdan yığ!\"",
+    "Pəncə üstə qalxıb meyvə kartı götürürük."
+   ],
+   [
+    "\"Aşağıdan yığ!\"",
+    "Çömbəlib yerdən götürürük."
+   ],
+   [
+    "Səbətə qoy",
+    "Hər kəs 3 meyvə yığır, sayır."
+   ]
+  ],
+  "rule": "yavaş qalxırıq, kartı dartmırıq.",
+  "teacher": "siqnal verir, sonra hər uşağın səbətini saydırır.",
+  "child": "meyvə yığır, sayır: \"Bir, iki, üç!\"",
+  "notes": "Kartlar müəllimin əlinin çatdığı hündürlükdə, uşağın qalxıb çata biləcəyi yerdə asılır. 2 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "3-ə qədər saydıq",
+    "keycap_3",
+    "red_apple"
+   ],
+   [
+    "Böyük, kiçik, çox, az",
+    "basket",
+    "cherries"
+   ],
+   [
+    "Dairə, kvadrat, üçbucaq",
+    "red_circle",
+    "triangle_shape"
+   ],
+   [
+    "Yuxarı, aşağı",
+    "up_arrow",
+    "down_arrow"
+   ]
+  ],
+  "question": "Bu il nəyi öyrənmək sənə daha çox xoş gəldi?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, sevdiyi tapşırığı deyir.",
+  "notes": "Refleksiya: hər uşaq bir cümlə desin. Valideynlərə: evdə meyvələri sayıb, fiqurlara bənzətsinlər."
+ },
+ "final": {
+  "line1": "Mən çox şey",
+  "line2": "bilirəm!",
+  "chant": "\"Bir, iki, üç — alma, armud, gilas — hamısı bizim bağdan!\"",
+  "hero": "koala",
+  "row": [
+   "red_apple",
+   "pear",
+   "cherries"
+  ],
+  "notes": "Koala Kiki deyir: \"Afərin! Siz çox ağıllısınız! Meyvələr sizə hədiyyə!\""
+ }
+}

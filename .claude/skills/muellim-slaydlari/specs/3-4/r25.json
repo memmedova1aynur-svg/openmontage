@@ -1,0 +1,304 @@
+{
+ "n": 25,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Məntiqi məsələlər",
+ "slug": "r25-mentiqi-meseleler-3-4-yas",
+ "cover": {
+  "line1": "Məntiqi",
+  "line2": "məsələlər",
+  "size": 48,
+  "sub": "Polis iti Bobik tapmacaları açır!",
+  "icons": [
+   "dog",
+   "police_officer",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tulip",
+   "rose",
+   "thinking_face",
+   "magnifying_glass_tilted_left"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dog",
+   "light_bulb",
+   "thinking_face",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bobik iz axtarır"
+   ],
+   [
+    "Nə artıqdır?",
+    "Sonra nə gəlir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kimin nəyi?",
+    "Anaya gül dəstəsi",
+    "Oyun: \"Polis deyir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq sadə məntiqi tapşırıqları həll edir: üç əşyadan artıq olanı tapır və səbəbini bir sözlə deyir; iki əlamətin növbələşməsini davam etdirir; əşyanı sahibi ilə uyğunlaşdırır; \"niyə?\" sualına qısa cavab verir.",
+  "materials": "oyuncaq it (polis papağı ilə), \"artıq olanı tap\" kartları, rəngli dairələr (qırmızı, sarı), kağız lalə və qızılgüllər, peşə və əşya şəkilləri, işıqfor şəkli, böyüdücü şüşə.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər tapşırıqda 3 şəkil, uşaq \"niyə?\" sualına cavab verir. Təhlükəsizlik: oyunda dayan siqnalında yerimizdə dururuq; polis və ya tanımadığımız adam çağırsa, valideynlə gedirik — bu barədə qısa danışırıq."
+ },
+ "motivation": {
+  "title": "Polis iti Bobik gəldi!",
+  "sub": "Bobik tapmacaları açmağı sevir.",
+  "scene": [
+   "dog",
+   "police_officer",
+   "magnifying_glass_tilted_left"
+  ],
+  "bubble": "Hav-hav! Kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Bobik!\""
+   ],
+   [
+    "Tapşırığı eşidirik",
+    "\"Şəkillərdə səhv var!\""
+   ],
+   [
+    "Fikirləşirik",
+    "\"Gəlin, birlikdə tapaq!\""
+   ]
+  ],
+  "teacher": "iti göstərir, böyüdücü şüşə ilə şəkilə \"baxır\".",
+  "child": "maraqla baxır, kömək etməyə razılaşır.",
+  "notes": "Müəllim: \"Polis bizim dostumuzdur — yolda, şəhərdə bizi qoruyur. Onun köməkçisi Bobik iz axtarır, tapmacaları açır. Gəlin, biz də fikirləşək!\""
+ },
+ "concept": {
+  "title": "Nə artıqdır?",
+  "sub": "Üç şəkil — biri fərqlidir.",
+  "corner": "dog",
+  "visual": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "automobile",
+    "Maşın"
+   ],
+   [
+    "thinking_face",
+    "Niyə?"
+   ]
+  ],
+  "facts": [
+   "Diqqətlə baxırıq",
+   "Səbəbini deyirik"
+  ],
+  "teacher": "üç şəkli göstərir: \"Hansı artıqdır? Niyə?\"",
+  "child": "artıq şəkli göstərir, səbəbini deyir.",
+  "notes": "Cavab: maşın artıqdır, çünki alma və armud meyvədir. Əsas sözlər: ARTIQ, OXŞAR, FƏRQLİ, NİYƏ?, ÇÜNKİ."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pişik, it, balıq — kim suda yaşayır?",
+    "fish"
+   ],
+   [
+    "Qırmızı, sarı, qırmızı — sonra?",
+    "red_circle"
+   ],
+   [
+    "Polis harada işləyir?",
+    "police_officer"
+   ],
+   [
+    "Qar yazda yağır?",
+    "snowflake"
+   ]
+  ],
+  "teacher": "sual verir, fikirləşməyə vaxt verir.",
+  "child": "fikirləşir, qısa cavab verir.",
+  "notes": "Cavablar: 1) Balıq. 2) Sarı. 3) Yolda, şəhərdə — bizi qoruyur. 4) Yox, qışda yağır. Uşaq səhv etsə, tələsdirmədən birlikdə yoxlayın."
+ },
+ "more": {
+  "title": "Sonra nə gəlir?",
+  "sub": "Növbəni davam et.",
+  "cols": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Birinci gəlir."
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "Sonra gəlir."
+   ],
+   [
+    "thinking_face",
+    "Sonra?",
+    "Yenə nə gəlir?"
+   ]
+  ],
+  "teacher": "stolda \"qırmızı, sarı, qırmızı, sarı\" düzür, davam etdirməyi xahiş edir.",
+  "child": "növbəti dairəni qoyur, rəngini deyir.",
+  "notes": "Cavab: yenə qırmızı. İşıqforu xatırladın: qırmızı — dururuq, yaşıl — keçirik."
+ },
+ "life": {
+  "title": "Kimin nəyi?",
+  "sub": "Əşyanı sahibinə ver.",
+  "items": [
+   [
+    "police_officer",
+    "Polis"
+   ],
+   [
+    "vertical_traffic_light",
+    "İşıqfor"
+   ],
+   [
+    "cook",
+    "Aşpaz"
+   ],
+   [
+    "pot_of_food",
+    "Qazan"
+   ]
+  ],
+  "teacher": "cütləri qarışıq göstərir: \"Polisə nə lazımdır? Aşpaza?\"",
+  "child": "əşyanı sahibi ilə birləşdirir.",
+  "notes": "Cavablar: polis — işıqfor, yol; aşpaz — qazan. Uşaqlar desin: \"Aşpaz qazanda yemək bişirir.\""
+ },
+ "task1": {
+  "title": "Artıq olanı tap",
+  "sub": "Bobik ilə tapmacalar.",
+  "corner": "magnifying_glass_tilted_left",
+  "cards": [
+   [
+    "dog",
+    "İt, pişik, maşın",
+    "Hansı artıqdır?"
+   ],
+   [
+    "tulip",
+    "Lalə, gül, top",
+    "Hansı artıqdır?"
+   ],
+   [
+    "spoon",
+    "Qaşıq, çəngəl, papaq",
+    "Hansı artıqdır?"
+   ]
+  ],
+  "teacher": "kartları bir-bir göstərir, cavabı soruşur.",
+  "child": "artıq olanı tapır, \"çünki\" ilə izah edir.",
+  "notes": "Cavablar: 1) Maşın — canlı deyil. 2) Top — çiçək deyil. 3) Papaq — yemək üçün deyil. Hər cavabı alqışla qarşılayın."
+ },
+ "task2": {
+  "title": "Anaya gül dəstəsi",
+  "sub": "Növbə ilə düz: lalə, qızılgül...",
+  "cards": [
+   [
+    "tulip",
+    "Lalə",
+    "Birinci."
+   ],
+   [
+    "rose",
+    "Qızılgül",
+    "İkinci."
+   ],
+   [
+    "bouquet",
+    "Davam et",
+    "Sonra hansı?"
+   ]
+  ],
+  "teacher": "kağız güllərlə növbə qurur: \"Lalə, qızılgül, lalə...\"",
+  "child": "növbəti gülü seçir, dəstəni tamamlayır.",
+  "notes": "Cavab: qızılgül. Bu həftə anamızı təbrik edirik — gül dəstəsini analara hədiyyə edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Polis deyir\"",
+  "sub": "Diqqət oyunu · 3–4 dəqiqə",
+  "scene": [
+   "police_officer",
+   "dog",
+   "vertical_traffic_light",
+   "child"
+  ],
+  "caption": "Yalnız \"Polis deyir\" sözündən sonra!",
+  "steps": [
+   [
+    "\"Polis deyir: əl qaldır!\"",
+    "Hamı əlini qaldırır."
+   ],
+   [
+    "\"Əl çal!\"",
+    "\"Polis deyir\" yoxdur — dururuq!"
+   ],
+   [
+    "\"Polis deyir: dayan!\"",
+    "Hamı donur."
+   ]
+  ],
+  "rule": "diqqətli oluruq, tələsmirik.",
+  "teacher": "tapşırıqları bəzən \"Polis deyir\" ilə, bəzən onsuz deyir.",
+  "child": "yalnız \"Polis deyir\" eşidəndə hərəkət edir.",
+  "notes": "Səhv edən uşaq oyundan çıxmır — sadəcə gülümsəyib davam edir. 5–6 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Artıq olanı tapdıq",
+    "thinking_face",
+    "automobile"
+   ],
+   [
+    "Növbəni davam etdirdik",
+    "red_circle",
+    "yellow_circle"
+   ],
+   [
+    "Əşyanı sahibinə verdik",
+    "police_officer",
+    "cook"
+   ],
+   [
+    "Anaya gül dəstəsi düzdük",
+    "bouquet",
+    "tulip"
+   ]
+  ],
+  "question": "Alma, armud, maşın — hansı artıqdır? Niyə?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, səbəbini deyir.",
+  "notes": "Refleksiya cavabı: maşın, çünki meyvə deyil. Valideynlərə: evdə \"nə artıqdır?\" oyununu oynasınlar: qaşıq, çəngəl, corab."
+ },
+ "final": {
+  "line1": "Fikirləşirəm,",
+  "line2": "tapıram!",
+  "chant": "\"Hav-hav, Bobik dost — biz də fikirləşirik, tapırıq!\"",
+  "hero": "dog",
+  "row": [
+   "police_officer",
+   "bouquet",
+   "thinking_face"
+  ],
+  "notes": "Polis iti Bobik deyir: \"Hav-hav! Siz əsl kəşfiyyatçısınız!\""
+ }
+}

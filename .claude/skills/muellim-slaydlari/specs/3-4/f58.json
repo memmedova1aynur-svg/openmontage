@@ -1,0 +1,303 @@
+{
+ "n": 58,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Hoppanma (10 sm hündürlükdən)",
+ "slug": "f58-hoppanma-10-sm-hundurlukden-3-4-yas",
+ "cover": {
+  "line1": "Hoppanma",
+  "line2": "10 sm hündürlükdən",
+  "size": 40,
+  "sub": "Qurbağa Vaqvaq gölə hoppanır!",
+  "icons": [
+   "frog",
+   "low_step",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "water_wave",
+   "lotus",
+   "duck",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "low_step",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbağa Vaqvaq gəldi",
+    "İsinmə: \"Kim necə səslənir\""
+   ],
+   [
+    "Necə tullanırıq?",
+    "Yumşaq düşmək",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kötükdən hoppan",
+    "Hoppan, səs çıxar",
+    "Oyun: \"Qurbağalar gölə\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 10 sm hündürlükdəki platformanın (taxtanın) kənarında durub iki ayaqla təkan verərək aşağı hoppanır, ayaqlarının ön hissəsi üstə, dizlərini büküb yumşaq düşür.",
+  "materials": "oyuncaq qurbağa, 2–3 alçaq platforma (taxta və ya möhkəm kub, hündürlüyü 10 sm), döşəkcik, mavi parça (\"göl\"), heyvan şəkilləri (qurbağa, ördək, pişik, it).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Platforma sürüşməməlidir, düşmə yeri döşəkcikdir. Hər platformada bir uşaq. Müəllim düşmə yerinin yanında dayanır."
+ },
+ "motivation": {
+  "title": "Qurbağa gölə tullanır!",
+  "sub": "Kötükdən suya — hop!",
+  "scene": [
+   "frog",
+   "water_wave",
+   "lotus"
+  ],
+  "bubble": "Qur-qur! Kötükdən gölə hoppanmağı bilirsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Vaqvaq: \"Qur-qur, salam!\""
+   ],
+   [
+    "Kim necə səslənir?",
+    "Qurbağa — qur-qur, ördək — vak-vak."
+   ],
+   [
+    "İsinirik",
+    "Heyvanların səsi ilə yeriyirik."
+   ]
+  ],
+  "teacher": "qurbağanı göstərir, isinmə aparır: \"ördək\", \"pişik\" yerişləri.",
+  "child": "heyvanın səsini çıxarıb yeriyir.",
+  "notes": "\"Hər heyvanın öz səsi var.\" İsinmə 1,5 dəq: yeriş, çöməlmə, yerində 5 kiçik hoppanma."
+ },
+ "concept": {
+  "title": "Necə tullanırıq?",
+  "sub": "Platformanın kənarından — aşağı, yumşaq.",
+  "visual": [
+   [
+    "low_step",
+    "Kənarda dur"
+   ],
+   [
+    "down_arrow",
+    "Dizləri bük"
+   ],
+   [
+    "frog",
+    "Hop — aşağı!"
+   ],
+   [
+    "footprints",
+    "Pəncə üstə düş"
+   ]
+  ],
+  "facts": [
+   "Qollar irəli — təkan veririk",
+   "Düşəndə dizlər bükülür, səs çıxmır"
+  ],
+  "teacher": "platformadan hoppanıb hər mərhələni adlandırır.",
+  "child": "yerdə çöməlib \"qurbağa\" kimi hoppanır.",
+  "notes": "Başlanğıc: barmaqlar kənarda, dizlər bükülü, qollar arxada. Hərəkət: qolları irəli atıb təkan. Nəfəs: \"hop!\" deyib veririk. Düşmə: əvvəl pəncə, sonra daban."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qurbağa necə səslənir?",
+    "frog"
+   ],
+   [
+    "Ördək nə deyir?",
+    "duck"
+   ],
+   [
+    "Necə düşürük?",
+    "footprints"
+   ],
+   [
+    "Qurbağa harada yaşayır?",
+    "water_wave"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, səs çıxarır.",
+  "notes": "Cavablar: 1) Qur-qur (vaq-vaq). 2) Vak-vak. 3) Yumşaq, dizləri büküb. 4) Göldə, gölməçədə."
+ },
+ "more": {
+  "title": "Yumşaq düşmək",
+  "sub": "Düşməyin düzgün yolu.",
+  "cols": [
+   [
+    "footprints",
+    "Pəncə",
+    "Əvvəl ayağın önü."
+   ],
+   [
+    "down_arrow",
+    "Dizlər",
+    "Bükülür — yay kimi."
+   ],
+   [
+    "prohibited",
+    "Düz ayaq",
+    "Olmaz — zərbə olur."
+   ]
+  ],
+  "teacher": "düzgün və \"səhv\" düşməni yavaşca göstərir.",
+  "child": "\"yumşaq\" deyir, \"yay\" kimi dizlərini bükür.",
+  "notes": "Döşəkciyə düşüb səs çıxmırsa — düşmə düzgündür. Uşaqlar \"səssiz qurbağa\" olmağa çalışır."
+ },
+ "life": {
+  "title": "Kim necə səslənir?",
+  "sub": "Heyvanların səsləri.",
+  "items": [
+   [
+    "frog",
+    "Qur-qur"
+   ],
+   [
+    "duck",
+    "Vak-vak"
+   ],
+   [
+    "cat",
+    "Miyav"
+   ],
+   [
+    "dog",
+    "Hav-hav"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, uşaqlar səsi deyir.",
+  "child": "heyvanı adlandırır, səsini çıxarır.",
+  "notes": "Həftənin mövzusu: \"Hansı heyvan necə səs çıxardır\". Səsi eşidib heyvanı tapmaq oyunu da oynamaq olar."
+ },
+ "task1": {
+  "title": "Kötükdən hoppan!",
+  "sub": "10 sm-lik \"kötük\" — döşəkciyə.",
+  "corner": "frog",
+  "cards": [
+   [
+    "low_step",
+    "Çıx",
+    "Kötüyün kənarına."
+   ],
+   [
+    "down_arrow",
+    "Hazırlaş",
+    "Dizlər bükülü."
+   ],
+   [
+    "frog",
+    "Hop!",
+    "Yumşaq düş."
+   ]
+  ],
+  "teacher": "uşağı platformaya çıxarır, \"bir, iki, hop!\" deyir.",
+  "child": "platformadan hoppanır, yumşaq düşür.",
+  "notes": "Hər uşaq 4–5 dəfə. Qorxan uşağın əlindən tuturuq. Düşəndən sonra döşəkcikdən çıxıb növbəyə qayıdırıq."
+ },
+ "task2": {
+  "title": "Hoppan, səs çıxar!",
+  "sub": "Düşən kimi heyvanın səsini deyirik.",
+  "cards": [
+   [
+    "low_step",
+    "Hoppan",
+    "Platformadan aşağı."
+   ],
+   [
+    "footprints",
+    "Düş",
+    "Pəncə üstə."
+   ],
+   [
+    "duck",
+    "Səs çıxar",
+    "Müəllimin göstərdiyi heyvan."
+   ]
+  ],
+  "teacher": "uşaq hoppananda heyvan şəkli göstərir.",
+  "child": "düşüb şəkildəki heyvanın səsini çıxarır.",
+  "notes": "Möhkəmləndirmə: hərəkət + diqqət. Uşaq düşməyə fikir verir, sonra şəklə baxır. Hər uşaq 3–4 dəfə."
+ },
+ "game": {
+  "title": "Oyun: \"Qurbağalar gölə\"",
+  "sub": "Leylək gəlir — qurbağalar gölə · 4 dəqiqə",
+  "scene": [
+   "frog",
+   "water_wave",
+   "lotus",
+   "low_step"
+  ],
+  "caption": "Platformalar — kötüklər, döşəkcik — göl",
+  "steps": [
+   [
+    "Qurbağalar kötükdə",
+    "\"Qur-qur\" deyib oxuyuruq."
+   ],
+   [
+    "\"Leylək!\"",
+    "Platformadan gölə hoppanırıq."
+   ],
+   [
+    "Göldə",
+    "Çöməlib gizlənirik."
+   ]
+  ],
+  "rule": "kötükdə bir qurbağa olur, itələşmirik.",
+  "teacher": "\"leylək\" olur, qolları qanad kimi açıb siqnal verir.",
+  "child": "\"qur-qur\" oxuyur, siqnalla hoppanır.",
+  "notes": "3 dövr. Leylək heç kimi tutmur — bütün qurbağalar gizlənir, hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "10 sm hündürlükdən hoppandıq",
+    "low_step",
+    "frog"
+   ],
+   [
+    "Pəncə üstə yumşaq düşdük",
+    "footprints"
+   ],
+   [
+    "Dizlərimizi bükdük",
+    "down_arrow"
+   ],
+   [
+    "Heyvan səslərini dedik",
+    "duck",
+    "cat"
+   ]
+  ],
+  "question": "Ən çox hansı heyvanın səsini sevirsən?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, səs çıxarır.",
+  "notes": "Sakitləşmə: \"Qurbağa günəşdə dincəlir\" — oturub əllərə söykənirik, 3 yavaş nəfəs. Refleksiya: \"Necə düşdük? (yumşaq)\""
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "qurbağasan!",
+  "chant": "\"Qur-qur, hop-hop — yumşaq düşürəm, səs çıxarmıram!\"",
+  "hero": "frog",
+  "row": [
+   "low_step",
+   "water_wave",
+   "clapping_hands"
+  ],
+  "notes": "Vaqvaq deyir: \"Siz mənim kimi hoppanırsınız — afərin!\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 1,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İki xətt arasında yeriş",
+ "slug": "f01-iki-xett-arasinda-yeris-3-4-yas",
+ "cover": {
+  "line1": "İki xətt",
+  "line2": "arasında yeriş",
+  "size": 40,
+  "sub": "Cücə Sarıca ilə günəşli çəmənə gedirik!",
+  "icons": [
+   "front_facing_baby_chick",
+   "sun_with_face",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sun",
+   "blossom",
+   "person_walking",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "front_facing_baby_chick",
+   "light_bulb",
+   "person_walking",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sarıca günəşi axtarır"
+   ],
+   [
+    "İsinmə: \"Günəş şüaları\"",
+    "Xətlər arasında yeriş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Günəşli çəmənə get",
+    "Şüanı apar",
+    "Oyun: \"Günəş və bulud\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bir-birindən 20–25 sm aralı iki xəttin arası ilə xəttə basmadan, başını dik tutaraq yeriyir; günəşin bizi isitdiyini və işıq verdiyini bilir.",
+  "materials": "oyuncaq cücə, iki rəngli lent və ya ip (3 m), kağız günəş, sarı lentlər (\"şüalar\"), bulud şəkli, kağız çiçəklər.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Döşəmə sürüşkən olmasın; uşaqlar arasında 1–1,5 m məsafə saxlanılır."
+ },
+ "motivation": {
+  "title": "Sarıca günəşi axtarır!",
+  "sub": "Günəşli çəmənə gedən cığır dardır.",
+  "scene": [
+   "front_facing_baby_chick",
+   "sun_with_face",
+   "sparkles"
+  ],
+  "bubble": "Cik-cik, üşüyürəm! Günəş haradadır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sarıca: \"Cik-cik, salam, uşaqlar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Çəmənə gedən yolu tapa bilmirəm.\""
+   ],
+   [
+    "İsinirik",
+    "\"Günəş şüaları\": əllər yuxarı, yana, aşağı."
+   ]
+  ],
+  "teacher": "cücəni göstərir, onun adından danışır, isinmə hərəkətlərini göstərir.",
+  "child": "\"cik-cik\" deyir, müəllimlə birlikdə isinir.",
+  "notes": "Müəllim: \"Günəş bizi isidir, işıq verir. Sarıca üşüyür — gəlin, onu günəşli çəmənə aparaq!\" İsinmə: dairə üzrə yeriş, pəncə üstə \"şüalara\" uzanmaq, 3 dəfə çömbəlmək."
+ },
+ "concept": {
+  "title": "Cığır — iki xəttin arası",
+  "sub": "Xətlərin arası ilə gedirik, xəttə basmırıq.",
+  "visual": [
+   [
+    "person_standing",
+    "Düz dur"
+   ],
+   [
+    "straight_ruler",
+    "İki xətt"
+   ],
+   [
+    "person_walking",
+    "Ortadan get"
+   ],
+   [
+    "sun",
+    "Çəmənə çat"
+   ]
+  ],
+  "facts": [
+   "Başımız dik, kürəyimiz düz",
+   "Burundan nəfəs alırıq, sakit gedirik"
+  ],
+  "teacher": "lentləri yerə qoyur, xətlərin arası ilə yavaş yeriyərək göstərir.",
+  "child": "xətləri göstərir, müəllimin ardınca yeriyir.",
+  "notes": "Müəllim: \"Ayaqlar xətlərin arasında. Qabağa baxırıq. Əllər sərbəstdir. Burnumuzla nəfəs alırıq.\" Xətlər arası 20–25 sm, uzunluğu 3 m."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Sarıca nə axtarır?",
+    "sun"
+   ],
+   [
+    "Günəş bizə nə verir?",
+    "sun_with_face"
+   ],
+   [
+    "Xəttə basmaq olar?",
+    "raised_hand"
+   ],
+   [
+    "Necə gedirik?",
+    "person_walking"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Günəşi. 2) İstilik və işıq verir. 3) Yox, xətlərin arası ilə gedirik. 4) Düz, başı dik, sakit."
+ },
+ "more": {
+  "title": "Necə addımlayırıq?",
+  "sub": "Düzgün yerişin üç qaydası.",
+  "cols": [
+   [
+    "person_standing",
+    "Baş dik",
+    "Qabağa baxırıq, ayağa yox."
+   ],
+   [
+    "footprints",
+    "Addım",
+    "Ayağı xətlərin arasına qoyuruq."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Burundan alırıq, ağızdan veririk."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, uşaqlarla yerində təkrar edir.",
+  "child": "başını dik tutur, yerində addımlayır, nəfəs alıb-verir.",
+  "notes": "Uşaq ayağına baxsa, müəllim xatırladır: \"Günəşə bax!\" Cığırın sonunda günəş şəkli asılır — uşaq ona baxaraq gedir."
+ },
+ "life": {
+  "title": "Günəş bizə nə verir?",
+  "sub": "Günəşli gündə gəzməyi sevirik.",
+  "items": [
+   [
+    "sun",
+    "İstilik"
+   ],
+   [
+    "blossom",
+    "Çiçəklər açır"
+   ],
+   [
+    "sunflower",
+    "Günəbaxan"
+   ],
+   [
+    "playground_slide",
+    "Həyətdə oyun"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Günəş isidir — çiçəklər böyüyür.\"",
+  "child": "şəklə baxır, adını deyir, günəşi əllə göstərir.",
+  "notes": "Tərbiyəvi an: günəşə birbaşa baxmırıq; isti gündə papaq geyinirik."
+ },
+ "task1": {
+  "title": "Günəşli çəmənə get!",
+  "sub": "Bir-birinin ardınca, xəttə basmadan.",
+  "corner": "front_facing_baby_chick",
+  "cards": [
+   [
+    "person_standing",
+    "Başla",
+    "Cığırın başında dur."
+   ],
+   [
+    "person_walking",
+    "Addımla",
+    "Ortadan, başı dik get."
+   ],
+   [
+    "blossom",
+    "Çəmənə çat",
+    "Çiçəyi götür, Sarıcaya ver."
+   ]
+  ],
+  "teacher": "cığırın sonunda kağız çiçəklər qoyur.",
+  "child": "cığırla yeriyir, çiçəyi götürüb cücəyə verir.",
+  "notes": "Hər uşaq 2–3 dəfə keçir. Uşaq xəttə bassa, danlamadan yenidən göstərin: \"Gəl, bir də ortadan gedək.\""
+ },
+ "task2": {
+  "title": "Şüanı apar!",
+  "sub": "Əldə əşya var — yenə xəttə basmırıq.",
+  "cards": [
+   [
+    "ribbon",
+    "Şüanı götür",
+    "Sarı lenti əlinə al."
+   ],
+   [
+    "person_walking",
+    "Cığırla get",
+    "Lenti yuxarı tut."
+   ],
+   [
+    "sun",
+    "Günəşə qoy",
+    "Şüanı günəşin yanına qoy."
+   ]
+  ],
+  "teacher": "hər uşağa sarı lent verir, cığırın sonuna kağız günəş qoyur.",
+  "child": "lenti yuxarı tutub yeriyir, şüanı günəşə qoyur.",
+  "notes": "Əşya tutanda müvazinət çətinləşir — tələsmirik. Sonda günəşin bütün şüaları yerində olur: \"Günəş parladı!\""
+ },
+ "game": {
+  "title": "Oyun: \"Günəş və bulud\"",
+  "sub": "Siqnala diqqət · 3–4 dəqiqə",
+  "scene": [
+   "sun_with_face",
+   "cloud",
+   "front_facing_baby_chick",
+   "blossom"
+  ],
+  "caption": "Günəş — gəzirik, bulud — evə gedirik",
+  "steps": [
+   [
+    "\"Günəş çıxdı!\"",
+    "Uşaqlar sərbəst gəzir."
+   ],
+   [
+    "\"Bulud gəldi!\"",
+    "Cığırla \"evə\" — stullara gedirik."
+   ],
+   [
+    "Yenə günəş",
+    "Əl çalıb yenə çıxırıq."
+   ]
+  ],
+  "rule": "cığırda itələşmirik, xəttə basmırıq.",
+  "teacher": "günəş və bulud şəklini növbə ilə qaldırır.",
+  "child": "siqnalı görüb gəzir və ya cığırla \"evə\" gedir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Bulud gələndə də cığırda tələsmirik — qaçmırıq, yeriyirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İki xəttin arası ilə getdik",
+    "person_walking"
+   ],
+   [
+    "Başımız dik, xəttə basmadıq",
+    "person_standing"
+   ],
+   [
+    "Şüaları günəşə apardıq",
+    "ribbon",
+    "sun"
+   ],
+   [
+    "Sarıcanı isitdik",
+    "front_facing_baby_chick"
+   ]
+  ],
+  "question": "Günəş bizə nə verir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: uşaqlar xalçada oturur, \"günəşi qucaqlayır\" — burundan dərin nəfəs alıb əlləri açır, ağızdan yavaş verib özünü qucaqlayır (3 dəfə)."
+ },
+ "final": {
+  "line1": "Günəş kimi",
+  "line2": "parlayırsan!",
+  "chant": "\"Cik-cik-cik — cığırla gedirik, günəşə çatırıq!\"",
+  "hero": "front_facing_baby_chick",
+  "row": [
+   "sun",
+   "person_walking",
+   "clapping_hands"
+  ],
+  "notes": "Sarıca isinib: \"Sağ olun! İndi heç üşümürəm!\" Uşaqlar günəşə əl yelləyir."
+ }
+}

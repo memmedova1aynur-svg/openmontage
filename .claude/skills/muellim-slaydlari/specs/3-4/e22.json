@@ -1,0 +1,300 @@
+{
+ "n": 22,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Ağaclar və kollar",
+ "slug": "e22-agaclar-ve-kollar-3-4-yas",
+ "cover": {
+  "line1": "Ağaclar",
+  "line2": "və kollar",
+  "size": 48,
+  "sub": "Tutuquşu Budaq ağacda yaşayır!",
+  "icons": [
+   "deciduous_tree",
+   "parrot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "evergreen_tree",
+   "bush",
+   "fallen_leaf",
+   "wood"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "parrot",
+   "light_bulb",
+   "deciduous_tree",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tutuquşu Budaq gəldi"
+   ],
+   [
+    "Ağac necə qurulub?",
+    "Ağac və kol",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ağacı yığ",
+    "Ağac, yoxsa kol?",
+    "Oyun: \"Ağaclar və kollar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ağacın hissələrini (kök, gövdə, budaq, yarpaq) adlandırır; ağacı koldan fərqləndirir (ağacın bir qalın gövdəsi var, hündürdür; kolun çoxlu nazik gövdəsi var, alçaqdır); \"qalın\", \"nazik\", \"hündür\", \"alçaq\" sözlərini işlədir; ağac və kolun faydasını deyir.",
+  "materials": "oyuncaq tutuquşu, ağac və kol şəkilləri, ağacın hissələri (kəsilmiş kağız: kök, gövdə, budaqlar, yarpaqlar), qalın və nazik budaq (çubuq), küknar budağı, yarpaqlar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Budaqları yelləmirik, gözə yaxın tutmuruq. Gəzintidə kolların tikanlarına (qızılgül) diqqət edirik. Bu həftə \"Ağac\" şeiri və \"Qalın — nazik\" riyazi mövzusu ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Tutuquşu Budaq gəldi!",
+  "sub": "Onun evi harada?",
+  "scene": [
+   "parrot",
+   "deciduous_tree",
+   "nest_with_eggs"
+  ],
+  "bubble": "Mənim evim — hündür ağacda!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Budaq: \"Salam, salam!\""
+   ],
+   [
+    "Evini göstərir",
+    "\"Ağacın budağında yuvam var.\""
+   ],
+   [
+    "Soruşur",
+    "\"Ağac nədir, bilirsiniz?\""
+   ]
+  ],
+  "teacher": "tutuquşunu ağac şəklinin budağına qoyur.",
+  "child": "salam verir, tutuquşunun evini göstərir.",
+  "notes": "Müəllim: \"Budaq ağacda yaşayır. Bəs ağac necə qurulub? Kol nədir? Gəlin, öyrənək!\""
+ },
+ "concept": {
+  "title": "Ağac necə qurulub?",
+  "sub": "Ağacın hissələri var.",
+  "visual": [
+   [
+    "seedling",
+    "Kök"
+   ],
+   [
+    "wood",
+    "Gövdə"
+   ],
+   [
+    "deciduous_tree",
+    "Budaqlar"
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaqlar"
+   ]
+  ],
+  "facts": [
+   "Kök torpağın altında, su içir",
+   "Gövdə qalındır, budaqlar nazikdir"
+  ],
+  "teacher": "ağac şəklində hissələri barmaqla göstərir, adlandırır.",
+  "child": "hissəni göstərib adını deyir.",
+  "notes": "Əsas sözlər: KÖK, GÖVDƏ, BUDAQ, YARPAQ, KOL. Söz + jest: kök — barmaqlar aşağı; gövdə — düz dayanırıq; budaqlar — qollar yuxarı."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "parrot"
+   ],
+   [
+    "Ağacın kökü harada?",
+    "seedling"
+   ],
+   [
+    "Gövdə qalındır, yoxsa nazik?",
+    "wood"
+   ],
+   [
+    "Kol necədir?",
+    "bush"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Tutuquşu Budaq. 2) Torpağın altında. 3) Qalındır. 4) Alçaqdır, çoxlu nazik gövdəsi var."
+ },
+ "more": {
+  "title": "Ağac və kol",
+  "sub": "Fərqi tapaq.",
+  "cols": [
+   [
+    "deciduous_tree",
+    "Ağac",
+    "Hündür, bir qalın gövdə."
+   ],
+   [
+    "bush",
+    "Kol",
+    "Alçaq, çoxlu nazik gövdə."
+   ],
+   [
+    "rose",
+    "Qızılgül kolu",
+    "Tikanlıdır, ehtiyatlı!"
+   ]
+  ],
+  "teacher": "ağac və kol şəkillərini yan-yana qoyur, müqayisə edir.",
+  "child": "\"hündür — alçaq\", \"qalın — nazik\" deyir, əl ilə göstərir.",
+  "notes": "Müqayisə: qalın və nazik çubuqları əldə tuturuq. Uşaq cümlə qurur: \"Ağac hündürdür, kol alçaqdır.\""
+ },
+ "life": {
+  "title": "Ağaclar nə verir?",
+  "sub": "Ağac — böyük dostumuzdur.",
+  "items": [
+   [
+    "red_apple",
+    "Meyvə"
+   ],
+   [
+    "nest_with_eggs",
+    "Quşlara yuva"
+   ],
+   [
+    "beach_with_umbrella",
+    "Kölgə"
+   ],
+   [
+    "wind_face",
+    "Təmiz hava"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ağac yayda kölgə verir.\"",
+  "child": "faydanı adlandırır, cümlə qurur.",
+  "notes": "Fərqli ağaclar: küknar həmişə yaşıldır, alma ağacı meyvə verir. Küknar budağını iyləyirik: \"Ətirlidir!\""
+ },
+ "task1": {
+  "title": "Ağacı yığ",
+  "sub": "Hissələri yerinə qoy!",
+  "corner": "parrot",
+  "cards": [
+   [
+    "seedling",
+    "Kök",
+    "Aşağıya."
+   ],
+   [
+    "wood",
+    "Gövdə",
+    "Ortaya."
+   ],
+   [
+    "deciduous_tree",
+    "Budaq, yarpaq",
+    "Yuxarıya."
+   ]
+  ],
+  "teacher": "kağız hissələri qarışıq verir.",
+  "child": "ağacı aşağıdan yuxarı yığır, hissələri adlandırır.",
+  "notes": "2 uşaq birlikdə işləyir. Sonda tutuquşunu budağa qoyurlar: \"Budaq evinə qayıtdı!\""
+ },
+ "task2": {
+  "title": "Ağac, yoxsa kol?",
+  "sub": "Şəkilləri çeşidlə.",
+  "cards": [
+   [
+    "evergreen_tree",
+    "Küknar",
+    "Ağacdır."
+   ],
+   [
+    "bush",
+    "Kol",
+    "Kollara."
+   ],
+   [
+    "palm_tree",
+    "Palma",
+    "Ağacdır."
+   ]
+  ],
+  "teacher": "iki qrup yeri ayırır: ağaclar və kollar.",
+  "child": "şəkli düz qrupa qoyur, səbəbini deyir.",
+  "notes": "Uşaq izah edir: \"Bu ağacdır, çünki gövdəsi qalındır, hündürdür.\" Sonda sayırıq: neçə kol? (1–3)."
+ },
+ "game": {
+  "title": "Oyun: \"Ağaclar və kollar\"",
+  "sub": "Böyü — kiçil! · 3–4 dəqiqə",
+  "scene": [
+   "parrot",
+   "deciduous_tree",
+   "bush",
+   "bird"
+  ],
+  "caption": "Uşaqlar — ağaclar və kollar",
+  "steps": [
+   [
+    "\"Ağaclar!\"",
+    "Pəncə üstə qalxıb qolları yuxarı uzadırıq."
+   ],
+   [
+    "\"Kollar!\"",
+    "Çömbəlib qolları yana açırıq."
+   ],
+   [
+    "\"Quş qondu!\"",
+    "Donub dururuq."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, yoldaşa dəymirik.",
+  "teacher": "işarəni növbə ilə deyir, tutuquşunu \"uçurur\".",
+  "child": "işarəyə görə hündür və ya alçaq olur.",
+  "notes": "Tempi tədricən sürətləndirin. Oyunu 3 dəfə təkrar edin. Pəncə üstə qalxanda müvazinəti saxlayırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kök, gövdə, budaq, yarpaq",
+    "deciduous_tree"
+   ],
+   [
+    "Ağac hündür, kol alçaq",
+    "deciduous_tree",
+    "bush"
+   ],
+   [
+    "Gövdə qalın, budaq nazik",
+    "wood"
+   ],
+   [
+    "Ağac meyvə, kölgə verir",
+    "red_apple"
+   ]
+  ],
+  "question": "Bağçamızın həyətində hansı ağac var?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Ağacın hissələri hansılardır? Ağac koldan necə fərqlənir? Ağac bizə nə verir?\" Gəzintidə bir ağac və bir kol tapmağı tapşırın."
+ },
+ "final": {
+  "line1": "Ağac və kol —",
+  "line2": "dostlarımız!",
+  "chant": "\"Kökü yerdə, gövdəsi qalın, budaqları göyə uzanır!\"",
+  "hero": "parrot",
+  "row": [
+   "deciduous_tree",
+   "bush",
+   "clapping_hands"
+  ],
+  "notes": "Budaq uşaqlara təşəkkür edir: \"Evimi qoruyun — ağacları sındırmayın!\""
+ }
+}

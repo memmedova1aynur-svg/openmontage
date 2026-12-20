@@ -1,0 +1,303 @@
+{
+ "n": 69,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Çəmənlikdə çiçəklər\" (rəsm)",
+ "slug": "t69-cemenlikde-cicekler-resm-3-4-yas",
+ "cover": {
+  "line1": "Çəmənlikdə",
+  "line2": "çiçəklər",
+  "size": 44,
+  "sub": "Sərçə Cıvıl çiçəkli çəmənlikdə oynamaq istəyir!",
+  "icons": [
+   "sparrow",
+   "tulip",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "blossom",
+   "sunflower",
+   "paintbrush",
+   "herb"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "sparrow",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sərçənin çəmənliyi"
+   ],
+   [
+    "Çəmənlikdə nələr var?",
+    "Çiçəyi necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Barmaq nöqtələri",
+    "Çəmənlikdə çiçəklər çək",
+    "Oyun: \"Sərçələr və pişik\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq barmaq boyası ilə çiçək çəkir: ortaya bir nöqtə, ətrafına ləçək nöqtələri; fırça ilə yaşıl saplaq və ot çəkir; 3 çiçək çəkib sayır; rəngləri adlandırır; çöl quşlarını (sərçə, qaranquş) tanıyır.",
+  "materials": "albom vərəqləri (açıq mavi fon, altda yaşıl çəmən zolağı), barmaq boyası və ya guaş (sarı, qırmızı, ağ, bənövşəyi, yaşıl), yoğun fırça, su qabı, nəm salfetlər, önlük; oyuncaq sərçə (və ya şəkli), çiçəkli çəmənlik şəkli.",
+  "notes": "Həftənin mövzusu: «Çöl quşları (qaranquş, sərçə) / Ev quşları». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Barmaq üsulu: bir barmaq — bir rəng. Rəngi dəyişəndə barmağı nəm salfetlə silirik. Ləçəkləri ortanın ətrafına dairə kimi qoyuruq. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Sərçənin çəmənliyi",
+  "sub": "Çəmənlikdə çiçək yoxdur!",
+  "scene": [
+   "sparrow",
+   "herb",
+   "sparkles"
+  ],
+  "bubble": "Cik-cik! Salam, balalar! Mən Sərçə Cıvılam. Yaz gəldi, çəmənlikdə oynamaq istəyirəm, amma çiçək yoxdur! Çiçək çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sərçə kimi yüngül hoppanırıq."
+   ],
+   [
+    "Çəmənliyə baxırıq",
+    "Yaşıl ot var."
+   ],
+   [
+    "Çiçək lazımdır",
+    "Barmaqla çəkək!"
+   ]
+  ],
+  "teacher": "oyuncaq sərçəni boş çəmənlik şəklinin üstünə qoyur.",
+  "child": "sərçə ilə salamlaşır, \"cik-cik\" deyir.",
+  "notes": "Müəllim: \"Sərçə və qaranquş çöl quşlarıdır. Yazda onlar çəmənlikdə dən və böcək axtarır.\""
+ },
+ "concept": {
+  "title": "Çəmənlikdə nələr var?",
+  "sub": "Ot, çiçək, quşlar.",
+  "visual": [
+   [
+    "herb",
+    "Yaşıl ot"
+   ],
+   [
+    "blossom",
+    "Çiçək"
+   ],
+   [
+    "sparrow",
+    "Sərçə"
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş"
+   ]
+  ],
+  "facts": [
+   "Çiçəyin ortası və ləçəkləri var",
+   "Yazda çəmənlik rəngbərəng olur"
+  ],
+  "teacher": "çəmənlik şəklində otu, çiçəkləri, quşları göstərir.",
+  "child": "çiçəklərin rəngini deyir, quşları adlandırır.",
+  "notes": "Əsas sözlər: ÇƏMƏNLİK, ÇİÇƏK, LƏÇƏK, SƏRÇƏ, QARANQUŞ. Çiçəkləri qoparmırıq — çəmənlik gözəl qalsın.",
+  "corner": "sparrow"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu quş kimdir?",
+    "sparrow"
+   ],
+   [
+    "Bu quş kimdir?",
+    "swallow_bird"
+   ],
+   [
+    "Çiçək hansı rəngdədir?",
+    "tulip"
+   ],
+   [
+    "Ev quşları kimlərdir?",
+    "chicken"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Sərçə. 2) Qaranquş. 3) Qırmızı (və s.). 4) Toyuq, ördək, qaz. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Çiçəyi necə çəkirik?",
+  "sub": "Orta — ləçəklər — saplaq.",
+  "cols": [
+   [
+    "yellow_circle",
+    "1. Orta",
+    "Barmaqla bir nöqtə."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "2. Ləçəklər",
+    "Ətrafına nöqtələr."
+   ],
+   [
+    "herb",
+    "3. Saplaq və ot",
+    "Fırça ilə yaşıl xətt."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım göstərir, hər addımı deyir.",
+  "child": "barmağını havada \"nöqtə-nöqtə\" basır.",
+  "notes": "Ləçək nöqtələri ortaya yaxın olsun. Saplağı çiçəkdən aşağı, çəmənə qədər çəkirik."
+ },
+ "life": {
+  "title": "Çöl quşları, ev quşları",
+  "sub": "Kim harada yaşayır?",
+  "items": [
+   [
+    "sparrow",
+    "Sərçə — çöldə"
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş — çöldə"
+   ],
+   [
+    "chicken",
+    "Toyuq — həyətdə"
+   ],
+   [
+    "duck",
+    "Ördək — həyətdə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sərçə özü yem tapır, toyuğa insan yem verir.\"",
+  "child": "şəklə baxır, quşun adını deyir.",
+  "notes": "Qışda və yazda çöl quşlarına yemlik qoyuruq — dən səpirik."
+ },
+ "task1": {
+  "title": "Barmaq nöqtələri",
+  "sub": "Bir barmaq — bir rəng.",
+  "corner": "hand_with_fingers_splayed",
+  "cards": [
+   [
+    "index_pointing_up",
+    "Batır",
+    "Barmağı boyaya."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Bas",
+    "Nöqtə oldu!"
+   ],
+   [
+    "blossom",
+    "Dairəvi düz",
+    "Ləçəklər."
+   ]
+  ],
+  "teacher": "qaralamada barmaq üsulunu göstərir.",
+  "child": "qaralamada nöqtələr qoyur, \"bir, iki, üç\" sayır.",
+  "notes": "Boyalı barmağı ağıza, gözə toxundurmuruq. Hər rəngdən sonra barmağı silirik."
+ },
+ "task2": {
+  "title": "Çəmənlikdə çiçəklər çək",
+  "sub": "Üç rəngli çiçək.",
+  "corner": "sparrow",
+  "cards": [
+   [
+    "page_facing_up",
+    "Vərəq",
+    "Yaşıl çəmən var."
+   ],
+   [
+    "blossom",
+    "3 çiçək",
+    "Bir, iki, üç."
+   ],
+   [
+    "sparrow",
+    "Çəmənlik hazır!",
+    "Sərçəyə göstər."
+   ]
+  ],
+  "teacher": "vərəqləri və boyaları paylayır.",
+  "child": "üç çiçək çəkir, saplaq və ot əlavə edir, rəngləri deyir.",
+  "notes": "Bacaran uşaq çiçəyin yanına qəhvəyi nöqtələrlə sərçə və ya kəpənək çəksin. Hər işi tərifləyin."
+ },
+ "game": {
+  "title": "Oyun: \"Sərçələr və pişik\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "sparrow",
+   "cat",
+   "herb",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — sərçələr, müəllim — pişik",
+  "steps": [
+   [
+    "\"Sərçələr dənləyir\"",
+    "Çömbəlib barmaqla \"dən\" dənləyirik."
+   ],
+   [
+    "\"Pişik gəlir!\"",
+    "Qalxıb \"yuvaya\" uçuruq."
+   ],
+   [
+    "\"Pişik yatdı\"",
+    "Yenə çəmənə uçuruq."
+   ]
+  ],
+  "rule": "uçanda toxunmuruq, yuvada itələmirik.",
+  "teacher": "pişik olub yavaş yaxınlaşır, \"miyav\" deyir.",
+  "child": "sərçə kimi dənləyir, işarəyə görə yuvaya uçur.",
+  "notes": "\"Yuva\" — stullar və ya halqalar. Tutulan yoxdur. 2–3 dəfə təkrarlayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sərçə və qaranquş çöl quşlarıdır",
+    "sparrow",
+    "swallow_bird"
+   ],
+   [
+    "Barmaqla çiçək çəkdik",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "3 çiçək saydıq",
+    "blossom"
+   ],
+   [
+    "Çəmənlik rəngbərəng oldu",
+    "herb"
+   ]
+  ],
+  "question": "Sənin çiçəklərin hansı rəngdədir?",
+  "teacher": "rəsmləri \"Bahar çəmənliyi\" sərgisinə asır, hər uşağı tərifləyir.",
+  "child": "öz rəsmini göstərir, çiçəkləri sayır.",
+  "notes": "Sərgi: \"Sərçənin çəmənliyi\". Valideynlərə: parkda quşlara dən səpib onları izləsinlər."
+ },
+ "final": {
+  "line1": "Cik-cik —",
+  "line2": "çəmənlik çiçəkləndi!",
+  "chant": "\"Barmaq-barmaq, nöqtə-nöqtə — çiçək açdı çəmənlikdə!\"",
+  "hero": "sparrow",
+  "row": [
+   "blossom",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Sərçə Cıvıl deyir: \"Cik-cik! Sağ olun! İndi çəmənlikdə oynaya bilərəm!\""
+ }
+}

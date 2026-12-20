@@ -1,0 +1,303 @@
+{
+ "n": 71,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Qaçış (sürətli)",
+ "slug": "f71-qacis-suretli-mohkemlendirme-3-4-yas",
+ "cover": {
+  "line1": "Sürətli",
+  "line2": "qaçış",
+  "size": 48,
+  "sub": "Sincab Fındıq meşəni təmizləyir!",
+  "icons": [
+   "squirrel",
+   "wastebasket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "deciduous_tree",
+   "leaf_fluttering_in_wind",
+   "person_running",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sincab Fındıq gəldi",
+    "İsinmə: \"Meşə gəzintisi\""
+   ],
+   [
+    "Sürətli qaçış",
+    "Təbiəti qoruyuruq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dəstə ilə qaç",
+    "Zibili yığ",
+    "Oyun: \"Təmiz meşə\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq siqnalla 10–15 m məsafəyə sürətlə qaçır, əşyanı götürüb geri qayıdır; növbəni gözləyir, yoldaşının əlinə toxunduqdan sonra qaçışa başlayır.",
+  "materials": "oyuncaq sincab, \"zibil\" (təmiz kağız kürəciklər, plastik butulkalar — təhlükəsiz), 2 zibil qutusu, ağac şəkilləri, start lenti, fit.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Möhkəmləndirmə: apreldə tək qaçırdıq, indi dəstədə, ötürmə ilə qaçırıq. Hər qaçışdan sonra dincəlmə. Dəstələr arası 2 m."
+ },
+ "motivation": {
+  "title": "Meşə zibillənib!",
+  "sub": "Fındığın evi çirklidir.",
+  "scene": [
+   "squirrel",
+   "wastebasket",
+   "deciduous_tree"
+  ],
+  "bubble": "Meşədə zibil qoyublar! Tez təmizləməyə kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Fındıq: \"Salam, təbiət dostları!\""
+   ],
+   [
+    "Problemi görürük",
+    "Ağacların altında kağız, butulka."
+   ],
+   [
+    "İsinirik",
+    "Meşə gəzintisi: yeriş, qaçış, çöməlmə."
+   ]
+  ],
+  "teacher": "sincabı göstərir, \"zibilli meşə\" şəklini açır, isinmə aparır.",
+  "child": "\"kömək edək!\" deyir, isinmə hərəkətlərini edir.",
+  "notes": "\"Təbiət bizim evimizdir. Zibili yerə atmırıq.\" İsinmə 1,5 dəq: yeriş, yüngül qaçış, çöməlmə."
+ },
+ "concept": {
+  "title": "Sürətli qaçış dəstədə",
+  "sub": "Yoldaşın əlinə toxun — qaç!",
+  "visual": [
+   [
+    "person_standing",
+    "Növbədə dur"
+   ],
+   [
+    "handshake",
+    "Əlinə toxun"
+   ],
+   [
+    "person_running",
+    "Sürətlə qaç"
+   ],
+   [
+    "wastebasket",
+    "Qutuya at"
+   ]
+  ],
+  "facts": [
+   "Yoldaş gəlməmiş qaçmırıq",
+   "Qaçanda qollar işləyir"
+  ],
+  "teacher": "bir uşaqla ötürməni göstərir: toxunma — qaçış.",
+  "child": "növbədə durub əlini uzadır.",
+  "notes": "Başlanğıc: start xəttində, bir ayaq qabaqda. Hərəkət: əlinə toxunulan kimi sürətlə qaçırıq, qollar dirsəkdə. Nəfəs: burunla al, ağızla ver. Finişdə yavaşla."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Meşəni kim çirkləndirib?",
+    "wastebasket"
+   ],
+   [
+    "Zibili hara atırıq?",
+    "wastebasket"
+   ],
+   [
+    "Nə vaxt qaçırıq?",
+    "handshake"
+   ],
+   [
+    "Təbiət kimin evidir?",
+    "deciduous_tree"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Diqqətsiz insanlar. 2) Zibil qutusuna. 3) Yoldaş əlimə toxunanda. 4) Hamımızın: quşların, heyvanların, bizim."
+ },
+ "more": {
+  "title": "Təbiəti qoruyuruq",
+  "sub": "Nə etmək olar, nə olmaz?",
+  "cols": [
+   [
+    "wastebasket",
+    "Zibil qutuya",
+    "Yerə atmırıq."
+   ],
+   [
+    "deciduous_tree",
+    "Ağaca qayğı",
+    "Budaqları sındırmırıq."
+   ],
+   [
+    "water_wave",
+    "Su təmiz",
+    "Çaya zibil atmırıq."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər qaydanı uşaqlarla deyir.",
+  "child": "qaydanı bir-iki sözlə təkrar edir.",
+  "notes": "Həftənin mövzusu: \"Ətraf mühiti qoruyaq\". Yerdəki şüşəyə, iti əşyaya əl vurmuruq — böyüyə deyirik."
+ },
+ "life": {
+  "title": "Təbiət bizim evimizdir",
+  "sub": "Kimlər təbiətdə yaşayır?",
+  "items": [
+   [
+    "squirrel",
+    "Sincab"
+   ],
+   [
+    "bird",
+    "Quşlar"
+   ],
+   [
+    "fish",
+    "Balıqlar"
+   ],
+   [
+    "deciduous_tree",
+    "Ağaclar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Meşə təmiz olsa, sincab sevinər.\"",
+  "child": "canlını adlandırır.",
+  "notes": "Uşaqlar ailəsi ilə gəzintidən sonra zibili özü ilə götürməyi vəd edir."
+ },
+ "task1": {
+  "title": "Dəstə ilə qaç!",
+  "sub": "İki dəstə, ötürmə ilə.",
+  "corner": "squirrel",
+  "cards": [
+   [
+    "person_standing",
+    "Növbədə dur",
+    "Kolonda."
+   ],
+   [
+    "person_running",
+    "Qaç",
+    "Ağaca qədər, geri."
+   ],
+   [
+    "handshake",
+    "Toxun",
+    "Növbəti yoldaşa."
+   ]
+  ],
+  "teacher": "iki kolon qurur, fit çalır, ötürməni izləyir.",
+  "child": "ağaca qədər sürətlə qaçır, geri qayıdıb ötürür.",
+  "notes": "Məsafə 8–10 m (gediş-gəliş). Hər uşaq 2 dəfə. Qalib dəstə yoxdur — \"hər iki dəstə əla qaçdı!\""
+ },
+ "task2": {
+  "title": "Zibili yığ!",
+  "sub": "Qaç, bir \"zibil\" götür, qutuya at.",
+  "cards": [
+   [
+    "person_running",
+    "Qaç",
+    "Meşəyə, sürətlə."
+   ],
+   [
+    "wastebasket",
+    "Götür",
+    "Bir kağız və ya butulka."
+   ],
+   [
+    "handshake",
+    "Qayıt",
+    "Qutuya at, ötür."
+   ]
+  ],
+  "teacher": "zalın o başında \"zibil\" səpir, startın yanına qutular qoyur.",
+  "child": "qaçır, \"zibil\" gətirir, qutuya atır.",
+  "notes": "\"Zibil\" təmiz, təhlükəsiz materialdır. Uşaqlar sonra əllərini yuyur. Meşə təmizləndi — sincab sevinir."
+ },
+ "game": {
+  "title": "Oyun: \"Təmiz meşə\"",
+  "sub": "Sincab çağırır — təbiət dostları qaçır · 4 dəqiqə",
+  "scene": [
+   "squirrel",
+   "deciduous_tree",
+   "wastebasket",
+   "person_running"
+  ],
+  "caption": "Zalda \"zibil\", kənarda iki qutu",
+  "steps": [
+   [
+    "\"Kağız!\"",
+    "Hamı kağız kürəcik axtarır."
+   ],
+   [
+    "Sürətlə qutuya",
+    "Götürüb tez qutuya atırıq."
+   ],
+   [
+    "\"Təmizdir!\"",
+    "Hamı əl çalır, ağacı qucaqlayır."
+   ]
+  ],
+  "rule": "bir dəfəyə bir əşya götürürük, qapışmırıq.",
+  "teacher": "\"zibil\" növünü çağırır, meşəni yoxlayır.",
+  "child": "sürətlə qaçır, əşyanı qutuya atır.",
+  "notes": "2–3 dövr. Meşə tam təmizləndi — Fındıq hamıya \"fındıq\" paylayır. Hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sürətlə qaçdıq",
+    "person_running"
+   ],
+   [
+    "Dəstədə ötürmə ilə qaçdıq",
+    "handshake"
+   ],
+   [
+    "Meşəni təmizlədik",
+    "wastebasket",
+    "deciduous_tree"
+   ],
+   [
+    "Təbiəti qoruyuruq",
+    "squirrel",
+    "bird"
+   ]
+  ],
+  "question": "Sən təbiəti necə qoruyursan?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Təmiz meşə havası\" — əllər yuxarı, dərin nəfəs al, aşağı — ver (3 dəfə). Sonra əllər yuyulur. Refleksiya: \"Zibili hara atdıq? (qutuya)\""
+ },
+ "final": {
+  "line1": "Sən təbiətin",
+  "line2": "dostusan!",
+  "chant": "\"Qaçıram tez-tez, zibili yığıram — meşəm təmiz olsun!\"",
+  "hero": "squirrel",
+  "row": [
+   "deciduous_tree",
+   "wastebasket",
+   "clapping_hands"
+  ],
+  "notes": "Fındıq deyir: \"Meşəm yenə təmizdir — sağ olun, dostlar!\""
+ }
+}

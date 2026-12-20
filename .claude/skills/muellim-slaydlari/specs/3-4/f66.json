@@ -1,0 +1,303 @@
+{
+ "n": 66,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Hündürdə asılmış əşyaya hoppanaraq toxunmaq",
+ "slug": "f66-hundurde-asilmis-esyaya-toxunmaq-3-4-yas",
+ "cover": {
+  "line1": "Hoppan,",
+  "line2": "toxun!",
+  "size": 48,
+  "sub": "Bənna Qunduz zəngləri asıb!",
+  "icons": [
+   "beaver",
+   "bell",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "brick",
+   "hammer",
+   "thread",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "beaver",
+   "light_bulb",
+   "bell",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bənna Qunduz gəldi",
+    "İsinmə: \"Ustalar\""
+   ],
+   [
+    "Yuxarı hoppanmaq",
+    "Əllə toxunmaq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Zəngə toxun",
+    "Lentə toxun",
+    "Oyun: \"Ev tikirik\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yerindən iki ayaqla yuxarı hoppanır və yuxarı qaldırılmış əlinin 10–15 sm yuxarısında asılmış əşyaya (zəng, lent) bir və ya iki əllə toxunur; yumşaq düşür.",
+  "materials": "oyuncaq qunduz, ip (zalın eni boyu gərilir), ipdən asılmış zınqırovlar və rəngli lentlər (müxtəlif hündürlükdə), kublar, döşəkcik, peşə şəkilləri (bənna, dərzi).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Əşyalar uşağın qaldırılmış əlindən 10–15 sm yuxarıda asılır. İp bərk bağlanır, əşyalar yüngüldür. Uşaqlar arası 1 m."
+ },
+ "motivation": {
+  "title": "Qunduz ev tikib!",
+  "sub": "Damın altına zənglər asıb.",
+  "scene": [
+   "beaver",
+   "bell",
+   "brick"
+  ],
+  "bubble": "Mən bənnayam! Zəngə toxunan evə girə bilər!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qunduz: \"Salam, balaca ustalar!\""
+   ],
+   [
+    "Peşələr",
+    "Bənna ev tikir, dərzi paltar tikir."
+   ],
+   [
+    "İsinirik",
+    "\"Kərpic qoyuruq\", \"iynə-sap\" edirik."
+   ]
+  ],
+  "teacher": "qunduzu göstərir, isinmə aparır: \"kərpic\" qaldırma, \"tikiş\" hərəkətləri.",
+  "child": "ustaların hərəkətini təkrar edir.",
+  "notes": "\"Qunduz təbiətin bənnasıdır — çayda ev tikir.\" İsinmə 1,5 dəq: uzanma, çöməlmə, 5 yerində hoppanma."
+ },
+ "concept": {
+  "title": "Hoppan və toxun",
+  "sub": "Yuxarı hoppanırıq, əlimizi uzadırıq.",
+  "visual": [
+   [
+    "person_standing",
+    "Əşyanın altında"
+   ],
+   [
+    "down_arrow",
+    "Dizləri bük"
+   ],
+   [
+    "raising_hands",
+    "Hop — əllə toxun"
+   ],
+   [
+    "footprints",
+    "Yumşaq düş"
+   ]
+  ],
+  "facts": [
+   "Gözümüz əşyada olur",
+   "Əşyanı dartmırıq, yalnız toxunuruq"
+  ],
+  "teacher": "zəngin altında hoppanıb toxunmağı göstərir.",
+  "child": "yerində hoppanıb əllərini yuxarı uzadır.",
+  "notes": "Başlanğıc: əşyanın düz altında, dizlər bükülü. Hərəkət: qolları yuxarı ataraq hoppanır, əllə toxunuruq. Nəfəs: \"hop!\" deyib veririk. Düşmə: pəncə üstə."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bənna nə tikir?",
+    "brick"
+   ],
+   [
+    "Dərzi nə tikir?",
+    "thread"
+   ],
+   [
+    "Əşyaya necə toxunuruq?",
+    "raising_hands"
+   ],
+   [
+    "Zəngi dartmaq olar?",
+    "bell"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Ev. 2) Paltar. 3) Hoppanıb, əllə. 4) Yox, yalnız toxunuruq."
+ },
+ "more": {
+  "title": "Bir əllə, iki əllə",
+  "sub": "Toxunmağın iki yolu.",
+  "cols": [
+   [
+    "index_pointing_up",
+    "Bir əllə",
+    "Bir qol yuxarı uzanır."
+   ],
+   [
+    "raising_hands",
+    "İki əllə",
+    "Hər iki qol yuxarı."
+   ],
+   [
+    "footprints",
+    "Yumşaq düş",
+    "Hər dəfə dizlər bükülü."
+   ]
+  ],
+  "teacher": "bir əllə və iki əllə toxunmanı göstərir.",
+  "child": "\"bir əllə\", \"iki əllə\" deyib göstərir.",
+  "notes": "İki əllə hoppanmaq daha bərabərdir. Bir əllə toxunanda bədən bir az döndərilir."
+ },
+ "life": {
+  "title": "Peşələr: bənna, dərzi",
+  "sub": "Ustalar nə ilə işləyir?",
+  "items": [
+   [
+    "construction_worker",
+    "Bənna"
+   ],
+   [
+    "brick",
+    "Kərpic"
+   ],
+   [
+    "thread",
+    "Sap"
+   ],
+   [
+    "scissors",
+    "Qayçı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dərzi qayçı ilə parça kəsir.\"",
+  "child": "peşəni və alətini adlandırır.",
+  "notes": "Həftənin mövzusu: bənna, dərzi. Qayçı və iynə ilə yalnız böyüklərin yanında işləyirik."
+ },
+ "task1": {
+  "title": "Zəngə toxun!",
+  "sub": "Hoppan — zəng səslənsin.",
+  "corner": "beaver",
+  "cards": [
+   [
+    "bell",
+    "Altında dur",
+    "Zəngin düz altında."
+   ],
+   [
+    "raising_hands",
+    "Hop!",
+    "Əllə toxun."
+   ],
+   [
+    "footprints",
+    "Düş",
+    "Yumşaq, səssiz."
+   ]
+  ],
+  "teacher": "uşaqları zənglərin altına bir-bir yerləşdirir.",
+  "child": "hoppanıb zəngə toxunur, səsini eşidir.",
+  "notes": "Hər uşaq 4–5 cəhd. Çata bilməyən uşaq üçün daha alçaq zəng seçilir. Hər səs — sevinc!"
+ },
+ "task2": {
+  "title": "Lentə toxun!",
+  "sub": "Rəngli lentlər — müxtəlif hündürlükdə.",
+  "cards": [
+   [
+    "ribbon",
+    "Lent seç",
+    "Qırmızı? Mavi?"
+   ],
+   [
+    "raising_hands",
+    "Hoppan",
+    "Seçdiyinə toxun."
+   ],
+   [
+    "clapping_hands",
+    "Rəngini de",
+    "\"Mavi!\""
+   ]
+  ],
+  "teacher": "\"Qırmızı lentə toxun!\" kimi tapşırıq verir.",
+  "child": "lenti tapır, hoppanıb toxunur, rəngini deyir.",
+  "notes": "Möhkəmləndirmə: uşaq hündürlüyü özü seçir — bacarığına uyğun. Lentin rəngini adlandırmaq diqqəti də məşq etdirir."
+ },
+ "game": {
+  "title": "Oyun: \"Ev tikirik\"",
+  "sub": "Ustalar evin damına çatır · 4 dəqiqə",
+  "scene": [
+   "beaver",
+   "brick",
+   "bell",
+   "house"
+  ],
+  "caption": "Yerdə kublar, yuxarıda zənglər",
+  "steps": [
+   [
+    "Kərpic gətir",
+    "Bir kubu götürüb \"ev\"ə qoyuruq."
+   ],
+   [
+    "Dama çat",
+    "Zəngin altında hoppanıb toxunuruq."
+   ],
+   [
+    "Ev hazırdır",
+    "Hamı əl çalır."
+   ]
+  ],
+  "rule": "kublarla oynamırıq, atmırıq — yavaş qoyuruq.",
+  "teacher": "qunduzun adından \"usta\"lara iş verir.",
+  "child": "kub qoyur, hoppanıb zəngə toxunur.",
+  "notes": "2–3 dövr. Hər uşaq bir \"kərpic\" qoyur — ev birlikdə tikilir. Hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Hoppanıb zəngə toxunduq",
+    "bell",
+    "raising_hands"
+   ],
+   [
+    "Rəngli lentlərə çatdıq",
+    "ribbon"
+   ],
+   [
+    "Yumşaq düşdük",
+    "footprints"
+   ],
+   [
+    "Bənna və dərzini tanıdıq",
+    "construction_worker",
+    "thread"
+   ]
+  ],
+  "question": "Sən bənna olsan, nə tikərdin?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Ustalar dincəlir\" — oturub əlləri silkələyirik, 3 yavaş nəfəs. Refleksiya: \"Zəngə necə toxunduq? (hoppanıb)\""
+ },
+ "final": {
+  "line1": "Sən bacarıqlı",
+  "line2": "ustasan!",
+  "chant": "\"Hop — zınq! Hop — zınq! Mən hündürə çatıram!\"",
+  "hero": "beaver",
+  "row": [
+   "bell",
+   "brick",
+   "clapping_hands"
+  ],
+  "notes": "Qunduz deyir: \"Evimiz hazırdır — sizin kimi ustalarla!\""
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "n": 10,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Ölçü: böyük – kiçik",
+ "slug": "r10-olcu-boyuk-kicik-3-4-yas",
+ "cover": {
+  "line1": "Böyük",
+  "line2": "kiçik",
+  "size": 50,
+  "sub": "Dovşan Ağcan bostana gedir!",
+  "icons": [
+   "rabbit",
+   "carrot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "tomato",
+   "potato",
+   "basket"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "basket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağcan bostanda"
+   ],
+   [
+    "Böyük nədir?",
+    "Kiçik nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Səbətlərə yığ",
+    "Kimə hansı?",
+    "Oyun: \"Böyük dovşan, kiçik dovşan\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki əşyanı ölçüsünə görə müqayisə edir; \"böyük\", \"kiçik\" sözlərini işlədir; böyük əşyanı böyük qaba, kiçik əşyanı kiçik qaba yığır; tərəvəzlərin adını deyir: yerkökü, pomidor, kartof.",
+  "materials": "oyuncaq dovşan (böyük) və dovşan balası (kiçik), böyük və kiçik səbət, böyük və kiçik oyuncaq tərəvəzlər (yerkökü, pomidor, kartof), böyük və kiçik boşqab.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər cütdə yalnız ölçü fərqlənir, rəng və növ eyni olur. Təhlükəsizlik: oyuncaq tərəvəzləri ağıza almırıq, atmırıq; oyunda hoppanarkən yumşaq düşürük."
+ },
+ "motivation": {
+  "title": "Dovşan Ağcan bostanda!",
+  "sub": "Ağcan balası ilə tərəvəz yığır.",
+  "scene": [
+   "rabbit",
+   "carrot",
+   "basket"
+  ],
+  "bubble": "Böyüyü mənə, kiçiyi balama!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağcan!\""
+   ],
+   [
+    "Bostana baxırıq",
+    "Yerkökü, pomidor, kartof."
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, birlikdə yığaq!\""
+   ]
+  ],
+  "teacher": "böyük dovşanı və balasını göstərir, tərəvəzləri xalçaya düzür.",
+  "child": "tərəvəzlərin adını deyir, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Dovşan nə yeyir? Yerkökü, kələm! Ağcanın balası kiçikdir — ona kiçik yerkökü lazımdır. Ağcan özü böyükdür — ona böyük yerkökü!\""
+ },
+ "concept": {
+  "title": "Böyük və kiçik",
+  "sub": "Yan-yana qoy — fərqi gör.",
+  "corner": "rabbit",
+  "visual": [
+   [
+    "rabbit",
+    "Böyük dovşan"
+   ],
+   [
+    "rabbit_face",
+    "Kiçik bala"
+   ],
+   [
+    "basket",
+    "Böyük səbət"
+   ],
+   [
+    "carrot",
+    "Kiçik yerkökü"
+   ]
+  ],
+  "facts": [
+   "Böyük — çox yer tutur",
+   "Kiçik — ovcuma sığır"
+  ],
+  "teacher": "böyük və kiçik yerkökünü yan-yana qoyur: \"Bu böyükdür, bu kiçikdir.\"",
+  "child": "əllərini geniş açır: \"böyük\"; yaxınlaşdırır: \"kiçik\".",
+  "notes": "Əsas sözlər: BÖYÜK, KİÇİK, DAHA BÖYÜK. Jest: böyük — qollar açılır; kiçik — ovuclar yaxınlaşır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dovşan nə yeyir?",
+    "carrot"
+   ],
+   [
+    "Kim böyükdür: dovşan, yoxsa balası?",
+    "rabbit"
+   ],
+   [
+    "Bala hansı yerkökünü alsın?",
+    "carrot"
+   ],
+   [
+    "Böyük kartof hansı səbətə?",
+    "basket"
+   ]
+  ],
+  "teacher": "sual verir, əşyaları göstərir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Yerkökü, kələm. 2) Dovşan böyükdür. 3) Kiçik yerkökünü. 4) Böyük səbətə."
+ },
+ "more": {
+  "title": "Bostanda tərəvəzlər",
+  "sub": "Hər tərəvəz böyük də olur, kiçik də.",
+  "cols": [
+   [
+    "carrot",
+    "Yerkökü",
+    "Böyük — Ağcana."
+   ],
+   [
+    "tomato",
+    "Pomidor",
+    "Kiçik — balaya."
+   ],
+   [
+    "potato",
+    "Kartof",
+    "Böyük — səbətə."
+   ]
+  ],
+  "teacher": "real və ya oyuncaq tərəvəzləri cüt-cüt göstərir.",
+  "child": "tərəvəzin adını deyir, böyüyünü və kiçiyini seçir.",
+  "notes": "Bostanda tərəvəz yetişir. Onları yuyub yeyirik. Dovşan da tərəvəzi sevir."
+ },
+ "life": {
+  "title": "Ətrafda böyük və kiçik",
+  "sub": "Cütlərə baxaq.",
+  "items": [
+   [
+    "elephant",
+    "Fil"
+   ],
+   [
+    "mouse",
+    "Siçan"
+   ],
+   [
+    "bus",
+    "Avtobus"
+   ],
+   [
+    "automobile",
+    "Maşın"
+   ]
+  ],
+  "teacher": "cütləri göstərir: \"Fil böyükdür, siçan kiçikdir.\"",
+  "child": "təkrar edir, cütü müqayisə edir.",
+  "notes": "Uşaqlar özlərini də müqayisə etsin: \"Müəllim böyükdür, mən kiçiyəm. Mən də böyüyəcəyəm!\""
+ },
+ "task1": {
+  "title": "Səbətlərə yığ",
+  "sub": "Böyük — böyük səbətə, kiçik — kiçik səbətə.",
+  "corner": "basket",
+  "cards": [
+   [
+    "basket",
+    "Böyük səbət",
+    "Böyük tərəvəzlər üçün."
+   ],
+   [
+    "basket",
+    "Kiçik səbət",
+    "Kiçik tərəvəzlər üçün."
+   ],
+   [
+    "carrot",
+    "Seç və qoy",
+    "\"Bu böyükdür!\""
+   ]
+  ],
+  "teacher": "iki səbət qoyur, tərəvəzləri qarışıq verir.",
+  "child": "tərəvəzi müqayisə edir, uyğun səbətə qoyur, sözü deyir.",
+  "notes": "Uşaq çətinlik çəkəndə iki tərəvəzi əlinə verin: \"Hansı ağırdır, hansı ovcuna sığır?\""
+ },
+ "task2": {
+  "title": "Kimə hansı?",
+  "sub": "Ağcana — böyük, balaya — kiçik.",
+  "cards": [
+   [
+    "rabbit",
+    "Ağcan",
+    "Böyük boşqab."
+   ],
+   [
+    "rabbit_face",
+    "Bala",
+    "Kiçik boşqab."
+   ],
+   [
+    "tomato",
+    "Paylaşırıq",
+    "Hərəyə öz ölçüsü."
+   ]
+  ],
+  "teacher": "iki boşqab qoyur, uşaq tərəvəzləri paylayır.",
+  "child": "böyük boşqaba böyük, kiçiyə kiçik tərəvəz qoyur.",
+  "notes": "Sonda soruşun: \"Balanın boşqabı niyə kiçikdir?\" Cavab: çünki bala kiçikdir."
+ },
+ "game": {
+  "title": "Oyun: \"Böyük dovşan, kiçik dovşan\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "rabbit",
+   "rabbit_face",
+   "carrot",
+   "child"
+  ],
+  "caption": "Uşaqlar — dovşanlar",
+  "steps": [
+   [
+    "\"Böyük dovşan!\"",
+    "Qalxıb əlləri yuxarı — qulaqlar."
+   ],
+   [
+    "\"Kiçik dovşan!\"",
+    "Çömbəlib balaca oluruq."
+   ],
+   [
+    "\"Dovşanlar hoppanır!\"",
+    "Yerimizdə yüngülcə hoppanırıq."
+   ]
+  ],
+  "rule": "yumşaq hoppanırıq, yanımızdakına dəymirik.",
+  "teacher": "siqnal verir, tempi tədricən artırır.",
+  "child": "siqnala görə hərəkət edir, sözü deyir.",
+  "notes": "5–6 dəfə təkrar edin. Sonda dovşanlar yerkökü yeyib dincəlir — xalçada otururuq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Böyük — çox yer tutur",
+    "rabbit",
+    "basket"
+   ],
+   [
+    "Kiçik — balaca",
+    "rabbit_face",
+    "carrot"
+   ],
+   [
+    "Tərəvəzləri səbətə yığdıq",
+    "potato",
+    "tomato"
+   ],
+   [
+    "Hərəyə öz ölçüsünü verdik",
+    "rabbit"
+   ]
+  ],
+  "question": "Balaya böyük yerkökü verdik, yoxsa kiçik?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, jestlə göstərir.",
+  "notes": "Refleksiya: \"Ağcana nə verdik?\" Valideynlərə: evdə \"böyük qaşığı ver, kiçik boşqabı götür\" desinlər."
+ },
+ "final": {
+  "line1": "Böyük də, kiçik də —",
+  "line2": "seçə bilirəm!",
+  "chant": "\"Böyük yerkökü — anaya, kiçik yerkökü — balaya!\"",
+  "hero": "rabbit",
+  "row": [
+   "carrot",
+   "tomato",
+   "potato"
+  ],
+  "notes": "Dovşan Ağcan deyir: \"Sağ olun! Mən də, balam da toxuq!\""
+ }
+}

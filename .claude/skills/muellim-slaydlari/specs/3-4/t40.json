@@ -1,0 +1,302 @@
+{
+ "n": 40,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Çoxmərtəbəli ev\" (kəsib-yapışdırma)",
+ "slug": "t40-coxmertebeli-ev-kesib-3-4-yas",
+ "cover": {
+  "line1": "Çoxmərtəbəli",
+  "line2": "ev",
+  "size": 42,
+  "sub": "Yarasa Qaraca gecə evlərdə işıqları sayır!",
+  "icons": [
+   "bat",
+   "apartment_building",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "colored_paper",
+   "scissors",
+   "glue_stick",
+   "window"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "bat",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Yarasa gecə uçur"
+   ],
+   [
+    "Çoxmərtəbəli ev",
+    "Necə kəsib yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qayçı ilə kəs",
+    "Evə pəncərə yapışdır",
+    "Oyun: \"Gündüz — gecə\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kağız zolağı düz xətt üzrə bir kəsimlə kəsir (kvadrat pəncərə alır); pəncərələri evin üstünə yapışdırır; yapışqanı az və səliqəli çəkir; \"gündüz\", \"gecə\", \"yuxarı\", \"aşağı\" sözlərini düzgün işlədir.",
+  "materials": "hazır ev forması (uzun boz düzbucaqlı kağız, üstündə mərtəbə xətləri), sarı və mavi kağız zolaqları (eni 2 sm), uşaq qayçısı (küt uclu), yapışqan qələm, salfet, yağlı parça; oyuncaq yarasa, çoxmərtəbəli ev şəkli.",
+  "notes": "Həftənin mövzusu: «İlin fəsilləri / Gün rejimi». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Zolaq üzərində kəsmə xətlərini əvvəlcədən çəkin — uşaq bir kəsimlə kvadrat alsın. Sarı pəncərə — işıq yanır (gecə), mavi — işıq sönüb (yuxu vaxtı). Təhlükəsizlik: uşaq qayçısı (küt uclu) ilə yalnız oturaraq kəsirik, qayçını qapalı halda, dəstəyi ilə uzadırıq; yapışqanı ağıza və gözə toxundurmuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Yarasa gecə uçur",
+  "sub": "Evlərdə işıqlar yanır.",
+  "scene": [
+   "bat",
+   "apartment_building",
+   "crescent_moon"
+  ],
+  "bubble": "Salam, balalar! Mən Yarasa Qaracayam. Gecə uçanda evlərə baxıram. Bu evin pəncərələri yoxdur! Düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yarasa kimi qolları qanad edirik."
+   ],
+   [
+    "Gecə və gündüz",
+    "Gündüz oynayırıq, gecə yatırıq."
+   ],
+   [
+    "Pəncərəsiz ev",
+    "Pəncərə yapışdıraq!"
+   ]
+  ],
+  "teacher": "yarasanı ev şəklinin yanında \"uçurur\".",
+  "child": "yarasa ilə salamlaşır, evə baxır.",
+  "notes": "Gün rejimini xatırladın: \"Səhər oyanırıq, gündüz oynayırıq, axşam işıq yanır, gecə yatırıq.\""
+ },
+ "concept": {
+  "title": "Çoxmərtəbəli ev",
+  "sub": "Mərtəbələr üst-üstədir.",
+  "visual": [
+   [
+    "apartment_building",
+    "Hündür ev"
+   ],
+   [
+    "window",
+    "Pəncərə"
+   ],
+   [
+    "door",
+    "Qapı"
+   ],
+   [
+    "light_bulb",
+    "Gecə işıq yanır"
+   ]
+  ],
+  "facts": [
+   "Bir evdə çox ailə yaşayır",
+   "Mərtəbələr aşağıdan yuxarı sayılır"
+  ],
+  "teacher": "ev şəklində mərtəbələri aşağıdan yuxarı göstərir: \"Bir, iki, üç!\"",
+  "child": "mərtəbələri sayır, qapını və pəncərəni göstərir.",
+  "notes": "Əsas sözlər: MƏRTƏBƏ, PƏNCƏRƏ, QAPI, YUXARI, AŞAĞI. Qapı ən aşağıdadır.",
+  "corner": "bat"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "apartment_building"
+   ],
+   [
+    "Qapı harada olur?",
+    "door"
+   ],
+   [
+    "Gecə pəncərədə nə yanır?",
+    "light_bulb"
+   ],
+   [
+    "Gecə biz nə edirik?",
+    "sleeping_face"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Hündür ev. 2) Aşağıda. 3) İşıq. 4) Yatırıq. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Necə kəsib yapışdırırıq?",
+  "sub": "Kəs — yapışqan çək — bas.",
+  "cols": [
+   [
+    "scissors",
+    "1. Kəs",
+    "Zolağı xətt üzrə — çık!"
+   ],
+   [
+    "glue_stick",
+    "2. Yapışqan",
+    "Arxasına az çək."
+   ],
+   [
+    "window",
+    "3. Yapışdır",
+    "Evin üstünə qoy, bas."
+   ]
+  ],
+  "teacher": "addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, qayçını boş əllə \"açıb-bağlayır\".",
+  "notes": "Qayçını baş barmaq yuxarıda tuturuq. Yapışqanı salfetin üstündə çəkirik. Pəncərəni yağlı parça ilə basırıq."
+ },
+ "life": {
+  "title": "Hansı ev hansıdır?",
+  "sub": "Evlər müxtəlif olur.",
+  "items": [
+   [
+    "apartment_building",
+    "Hündür ev"
+   ],
+   [
+    "house",
+    "Kiçik ev"
+   ],
+   [
+    "house_with_garden",
+    "Bağlı ev"
+   ],
+   [
+    "hut",
+    "Daxma"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sən hansı evdə yaşayırsan?\"",
+  "child": "öz evini deyir: \"hündür\", \"kiçik\".",
+  "notes": "Uşaqlardan soruşun: \"Sizin ev neçə mərtəbədir?\" Bilməsələr — evdə valideynlə sayın."
+ },
+ "task1": {
+  "title": "Qayçı ilə kəs",
+  "sub": "Bir kəsim — bir pəncərə.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "paper_strips",
+    "Zolaq",
+    "Xətləri gör."
+   ],
+   [
+    "scissors",
+    "Kəs",
+    "Çık — kvadrat!"
+   ],
+   [
+    "yellow_square",
+    "Pəncərə",
+    "Bir, iki, üç."
+   ]
+  ],
+  "teacher": "qayçını necə tutmağı göstərir, zolaqları paylayır.",
+  "child": "zolağı xətt üzrə kəsir, kvadratları sayır.",
+  "notes": "Hər uşaq 4–6 pəncərə kəssin. Çətinlik çəkənin əlini əlinizlə yönəldin. Qayçı ilə gəzmirik."
+ },
+ "task2": {
+  "title": "Evə pəncərə yapışdır",
+  "sub": "Gecə — sarı, yuxu — mavi.",
+  "cards": [
+   [
+    "apartment_building",
+    "Ev",
+    "Mərtəbələr var."
+   ],
+   [
+    "glue_stick",
+    "Yapışdır",
+    "Hər mərtəbəyə."
+   ],
+   [
+    "bat",
+    "İşıqlar yandı!",
+    "Yarasaya göstər."
+   ]
+  ],
+  "teacher": "ev formalarını paylayır, yapışqanı göstərir.",
+  "child": "pəncərələri yapışdırır, \"sarı — işıq yanır\" deyir.",
+  "notes": "Sonda qapını (qəhvəyi düzbucaqlı) ən aşağıya yapışdırın. Evləri yan-yana düzsəniz, \"gecə küçəsi\" alınır."
+ },
+ "game": {
+  "title": "Oyun: \"Gündüz — gecə\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "bat",
+   "sun",
+   "crescent_moon",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — sakinlər, yarasa — gecə",
+  "steps": [
+   [
+    "\"Gündüz!\"",
+    "Qaçırıq, oynayırıq."
+   ],
+   [
+    "\"Gecə!\"",
+    "Çömbəlib \"yatırıq\" — əllər yanaq altında."
+   ],
+   [
+    "\"Səhər oldu!\"",
+    "Qalxıb gərnəşirik."
+   ]
+  ],
+  "rule": "sakit qaçırıq, bir-birimizə toxunmuruq.",
+  "teacher": "günəş və ay kartını növbə ilə qaldırır.",
+  "child": "işarəyə görə qaçır və \"yatır\".",
+  "notes": "\"Gecə\" zamanı yarasa səssiz uçur, uşaqlar susur. 2–3 dəfə təkrarlayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Çoxmərtəbəli ev hündürdür",
+    "apartment_building"
+   ],
+   [
+    "Qayçı ilə kəsdik",
+    "scissors"
+   ],
+   [
+    "Pəncərələri yapışdırdıq",
+    "glue_stick",
+    "window"
+   ],
+   [
+    "Gecə işıq yanır",
+    "bat"
+   ]
+  ],
+  "question": "Sənin evinin neçə pəncərəsi var?",
+  "teacher": "evləri \"gecə küçəsi\" sərgisinə düzür, hər uşağı tərifləyir.",
+  "child": "öz evini göstərir, pəncərələri sayır.",
+  "notes": "Sərgi: \"Gecə küçəsi\". Valideynlərə: axşam pəncərədən baxıb işığı yanan pəncərələri birlikdə saysınlar."
+ },
+ "final": {
+  "line1": "Gecə gəldi —",
+  "line2": "evlər işıqlandı!",
+  "chant": "\"Bir mərtəbə, iki mərtəbə — hər pəncərədə bir işıq!\"",
+  "hero": "bat",
+  "row": [
+   "apartment_building",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Yarasa Qaraca deyir: \"Gecə uçanda sizin evləri görəcəyəm!\""
+ }
+}

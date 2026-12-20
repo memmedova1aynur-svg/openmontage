@@ -1,0 +1,301 @@
+{
+ "n": 2,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Tanış olun, bu mənəm",
+ "slug": "e02-tanis-olun-bu-menem-3-4-yas",
+ "cover": {
+  "line1": "Tanış olun,",
+  "line2": "bu mənəm!",
+  "size": 44,
+  "sub": "Ayıcıq Topuş sizinlə tanış olmaq istəyir!",
+  "icons": [
+   "teddy_bear",
+   "mirror",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "name_badge",
+   "eyes",
+   "hand_with_fingers_splayed",
+   "smiling_face"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "mirror",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq Topuş gəldi"
+   ],
+   [
+    "Mən kiməm?",
+    "Güzgüdə mən",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Topa adını de",
+    "Kim gizləndi?",
+    "Oyun: \"Adını çağır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq adını, soyadını, yaşını və oğlan/qız olduğunu deyir; \"Mənim adım ...\", \"Mən ... yaşım var\" cümlələrini qurur; güzgüdə özünü təsvir edir (saç, göz); yoldaşının adını deyir.",
+  "materials": "oyuncaq ayıcıq, güzgü, ad kartları (şəkilli nişanlar), kiçik top, uşaqların fotoşəkilləri (istəyə görə), sakit musiqi.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Utancaq uşağı məcbur etmirik — o, ayıcığın qulağına pıçıldaya bilər. Güzgünü möhkəm tuturuq, sınmayan güzgü seçin."
+ },
+ "motivation": {
+  "title": "Ayıcıq Topuş gəldi!",
+  "sub": "O, bizimlə tanış olmaq istəyir.",
+  "scene": [
+   "teddy_bear",
+   "waving_hand",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mənim adım Topuşdur!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Topuş əl yelləyir."
+   ],
+   [
+    "Topuş özünü tanıdır",
+    "\"Mən ayıcığam, 3 yaşım var.\""
+   ],
+   [
+    "Bəs siz kimsiniz?",
+    "\"Adınızı deyin!\""
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, onun adından danışır, əl yelləyir.",
+  "child": "əl yelləyir, \"Salam, Topuş!\" deyir.",
+  "notes": "Müəllim: \"Topuş bu gün qrupumuza gəlib. O, hər birinizin adını öyrənmək istəyir. Gəlin, özümüzü tanıdaq!\""
+ },
+ "concept": {
+  "title": "Mən kiməm?",
+  "sub": "Hər birimizin adı var.",
+  "visual": [
+   [
+    "name_badge",
+    "Adım"
+   ],
+   [
+    "girl",
+    "Qızam"
+   ],
+   [
+    "boy",
+    "Oğlanam"
+   ],
+   [
+    "birthday_cake",
+    "Yaşım"
+   ]
+  ],
+  "facts": [
+   "Hər uşağın öz adı və soyadı var",
+   "Bizim 3 yaşımız var, böyüyürük"
+  ],
+  "teacher": "özünü nümunə kimi tanıdır: \"Mənim adım ... Mən müəlliməm.\"",
+  "child": "\"Mənim adım ...\" deyib ad kartını götürür.",
+  "notes": "Əsas cümlələr: \"Mənim adım ...\", \"Mən qızam / oğlanam\", \"Mənim 3 yaşım var.\" Yaşı barmaqla göstəririk: üç barmaq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "teddy_bear"
+   ],
+   [
+    "Sənin adın nədir?",
+    "name_badge"
+   ],
+   [
+    "Neçə yaşın var?",
+    "birthday_cake"
+   ],
+   [
+    "Sən qızsan, yoxsa oğlan?",
+    "girl"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "\"Mənim adım Leyla\" kimi tam cümlə ilə cavab verir.",
+  "notes": "Cavablar: 1) Ayıcıq Topuş. 2) \"Mənim adım ...\" 3) \"Mənim 3 yaşım var\" (barmaqla). 4) \"Mən qızam / oğlanam.\""
+ },
+ "more": {
+  "title": "Güzgüdə mən",
+  "sub": "Özümə baxıram.",
+  "cols": [
+   [
+    "eyes",
+    "Gözlərim",
+    "Gözlərim qaradır, mavidir..."
+   ],
+   [
+    "girl",
+    "Saçım",
+    "Saçım uzundur, qısadır..."
+   ],
+   [
+    "smiling_face",
+    "Gülürəm",
+    "Mən şənəm!"
+   ]
+  ],
+  "teacher": "güzgünü uşağa tutur: \"Gözlərin hansı rəngdədir?\"",
+  "child": "güzgüyə baxır, gözünü, saçını göstərib deyir.",
+  "notes": "Uşaq güzgüdə özünü 2–3 sözlə təsvir edir: \"Saçım uzundur.\" Müəllim hər uşağı tərifləyir: \"Sən çox gözəlsən!\""
+ },
+ "life": {
+  "title": "Mən nə edə bilirəm?",
+  "sub": "Mən artıq böyüyürəm!",
+  "items": [
+   [
+    "person_walking",
+    "Gəzirəm"
+   ],
+   [
+    "person_running",
+    "Qaçıram"
+   ],
+   [
+    "writing_hand",
+    "Rəsm çəkirəm"
+   ],
+   [
+    "musical_note",
+    "Mahnı oxuyuram"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sən qaça bilirsən?\"",
+  "child": "\"Bəli, mən qaçıram!\" deyib hərəkəti göstərir.",
+  "notes": "Uşaqların özünəinamını artırırıq: hər uşaq bacardığı bir işi deyir. Müəllim: \"Sən artıq böyüksən!\""
+ },
+ "task1": {
+  "title": "Topa adını de",
+  "sub": "Top kimdədir — o danışır.",
+  "corner": "soccer_ball",
+  "cards": [
+   [
+    "soccer_ball",
+    "Topu tut",
+    "Top sənə gəldi."
+   ],
+   [
+    "speech_balloon",
+    "Adını de",
+    "\"Mənim adım ...\""
+   ],
+   [
+    "right_arrow",
+    "Ötür",
+    "Yoldaşına diyirlət."
+   ]
+  ],
+  "teacher": "dairədə oturur, topu uşağa diyirlədir: \"Adın nədir?\"",
+  "child": "topu tutur, adını deyir, topu yoldaşına diyirlədir.",
+  "notes": "Top atılmır, yerdə diyirlədilir. Hər uşaq bir dəfə danışır. Sonda Topuş soruşur: \"Bu kimdir?\" — uşaqlar yoldaşının adını deyir."
+ },
+ "task2": {
+  "title": "Kim gizləndi?",
+  "sub": "Yoldaşının adını tap!",
+  "cards": [
+   [
+    "see_no_evil_monkey",
+    "Gözünü yum",
+    "Hamı gözünü yumur."
+   ],
+   [
+    "busts_in_silhouette",
+    "Bir uşaq gizlənir",
+    "Parçanın altına."
+   ],
+   [
+    "raising_hands",
+    "Tap!",
+    "\"Bu Aydındır!\" de."
+   ]
+  ],
+  "teacher": "bir uşağın üstünə yüngül parça örtür: \"Kim yoxdur?\"",
+  "child": "yoldaşına baxır, gizlənən uşağın adını deyir.",
+  "notes": "Parça yüngül və şəffaf olsun, üzü bərk örtmürük. Oyunu 3–4 dəfə, müxtəlif uşaqlarla təkrar edin."
+ },
+ "game": {
+  "title": "Oyun: \"Adını çağır\"",
+  "sub": "Adını eşit — gəl! · 3–4 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "waving_hand",
+   "girl",
+   "boy"
+  ],
+  "caption": "Uşaqlar dairədə, ortada Topuş",
+  "steps": [
+   [
+    "Dairə qururuq",
+    "Əl-ələ tuturuq."
+   ],
+   [
+    "Topuş ad çağırır",
+    "\"Leyla, gəl!\""
+   ],
+   [
+    "Ortada salam",
+    "Topuşa əl yelləyir, adını deyir."
+   ]
+  ],
+  "rule": "adımızı eşidəndə çıxırıq, növbəmizi gözləyirik.",
+  "teacher": "ayıcığın adından uşaqları bir-bir çağırır.",
+  "child": "adını eşidib ortaya çıxır, \"Mənəm!\" deyir.",
+  "notes": "Sonda: \"Topuş hamınızla tanış oldu!\" Bütün uşaqlar ortaya gəlib Topuşu qucaqlayır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Adımı dedim",
+    "name_badge"
+   ],
+   [
+    "Yaşımı göstərdim",
+    "birthday_cake"
+   ],
+   [
+    "Güzgüdə özümə baxdım",
+    "mirror",
+    "eyes"
+   ],
+   [
+    "Yoldaşımın adını bilirəm",
+    "girl",
+    "boy"
+   ]
+  ],
+  "question": "Yanında oturan dostunun adı nədir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "yoldaşının adını deyir.",
+  "notes": "Refleksiya: \"Sənin adın nədir? Neçə yaşın var? Sən qızsan, yoxsa oğlan?\" Valideynlərə tapşırıq: evdə uşaqla birlikdə ailə fotoalbomuna baxsınlar."
+ },
+ "final": {
+  "line1": "Bu mənəm —",
+  "line2": "mən xüsusiyəm!",
+  "chant": "\"Mənim adım var, gözüm var, əlim var — mən böyüyürəm!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "mirror",
+   "smiling_face",
+   "clapping_hands"
+  ],
+  "notes": "Topuş hər uşağa ad nişanı verir: \"Tanış olduğuma çox şadam!\""
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "azerbaijan_flag": {
+  "desc": "flag of Azerbaijan on a small pole: blue, red, green horizontal stripes with white crescent and eight-pointed star",
+  "used": [
+   "b04",
+   "b09",
+   "b34"
+  ]
+ },
+ "goldfish": {
+  "desc": "single bright orange-gold goldfish with flowing tail, side view",
+  "used": [
+   "b19"
+  ]
+ },
+ "kosa_hat": {
+  "desc": "traditional Novruz Kosa character hat: tall pointed felt hat, light brown/white, folk style",
+  "used": [
+   "b27"
+  ]
+ },
+ "matchbox": {
+  "desc": "small closed box of matches with a few matches beside it",
+  "used": [
+   "b30"
+  ]
+ },
+ "microbe": {
+  "desc": "cute cartoon green germ microbe, round blob with little spikes and a grumpy face",
+  "used": [
+   "b06"
+  ]
+ },
+ "paper_strips": {
+  "desc": "bundle of colorful paper strips for crafts",
+  "used": [
+   "b01"
+  ]
+ },
+ "partridge": {
+  "desc": "chukar partridge bird (kəklik), grey-brown with striped flanks and red beak, standing",
+  "used": [
+   "b15"
+  ]
+ },
+ "semeni": {
+  "desc": "Novruz semeni: green wheat sprouts growing in a small round plate tied with a red ribbon",
+  "used": [
+   "b27"
+  ]
+ },
+ "sparrow": {
+  "desc": "small brown house sparrow, standing, side view",
+  "used": [
+   "b35"
+  ]
+ },
+ "swallow_bird": {
+  "desc": "barn swallow bird with dark blue back, red throat and forked tail, flying",
+  "used": [
+   "b27",
+   "b31",
+   "b35"
+  ]
+ },
+ "thumbelina": {
+  "desc": "tiny girl (Thumbelina) sitting inside an open red tulip flower",
+  "used": [
+   "b31"
+  ]
+ },
+ "weasel": {
+  "desc": "small brown weasel with white belly and long slim body, standing",
+  "used": [
+   "b29"
+  ]
+ },
+ "xaribulbul_flower": {
+  "desc": "Khari bulbul flower (Ophrys caucasica): small orchid-like flower whose center looks like a bird, purple-green, on a stem",
+  "used": [
+   "b09"
+  ]
+ },
+ "xoncha_tray": {
+  "desc": "Novruz holiday tray (xonça): round tray with green semeni in the middle, colored eggs, candles and pastries around",
+  "used": [
+   "b27"
+  ]
+ }
+}

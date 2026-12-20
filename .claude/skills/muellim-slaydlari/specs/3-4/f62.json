@@ -1,0 +1,302 @@
+{
+ "n": 62,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Halqanın içinə hoppanmaq",
+ "slug": "f62-halqanin-icine-hoppanmaq-3-4-yas",
+ "cover": {
+  "line1": "Halqaya",
+  "line2": "hoppanmaq",
+  "size": 46,
+  "sub": "Uğur böcəyi Xallı vitamin axtarır!",
+  "icons": [
+   "lady_beetle",
+   "hoop",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "tangerine",
+   "grapes",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "lady_beetle",
+   "light_bulb",
+   "hoop",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xallı gəldi",
+    "İsinmə: \"Böcəklər\""
+   ],
+   [
+    "İçinə hoppanmaq",
+    "Çıxmaq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Halqaya hop",
+    "Halqadan-halqaya",
+    "Oyun: \"Vitamin boşqabları\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayaqla təkan verib yerdəki halqanın içinə hoppanır, yumşaq düşür, sonra halqadan çıxır; ardıcıl düzülmüş 3 halqadan hoppanaraq keçir.",
+  "materials": "oyuncaq uğur böcəyi, 3–4 gimnastika halqası (yerdə), hər halqada meyvə şəkli və ya oyuncaq meyvə, səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Halqalar döşəmədə sürüşməsin (rezin halqa və ya yapışqan lent). Halqanın kənarına basmırıq — ayaq ilişə bilər. Halqalar arası 30–40 sm."
+ },
+ "motivation": {
+  "title": "Xallı vitamin axtarır!",
+  "sub": "Meyvələr halqaların içindədir.",
+  "scene": [
+   "lady_beetle",
+   "hoop",
+   "red_apple"
+  ],
+  "bubble": "Vitamin yeyən güclü olur! Mənə kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Xallı: \"Salam, dostlar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Meyvələrə çata bilmirəm.\""
+   ],
+   [
+    "İsinirik",
+    "Böcək kimi \"uçur\", yerində hoppanırıq."
+   ]
+  ],
+  "teacher": "böcəyi göstərir, isinmə aparır: \"uçma\", yeriş, kiçik hoppanmalar.",
+  "child": "qollarını yelləyib \"uçur\", hoppanır.",
+  "notes": "\"Meyvələrdə vitamin var — o bizi xəstəlikdən qoruyur.\" İsinmə 1,5 dəq: yeriş, çöməlmə, 5 kiçik hoppanma."
+ },
+ "concept": {
+  "title": "Halqaya necə hoppanırıq?",
+  "sub": "İki ayaqla — içinə, sonra — çölə.",
+  "visual": [
+   [
+    "person_standing",
+    "Halqanın önündə"
+   ],
+   [
+    "down_arrow",
+    "Dizləri bük"
+   ],
+   [
+    "hoop",
+    "Hop — içinə!"
+   ],
+   [
+    "footprints",
+    "Yumşaq düş"
+   ]
+  ],
+  "facts": [
+   "Halqanın kənarına basmırıq",
+   "Düşəndə dizlər bükülür"
+  ],
+  "teacher": "halqanın içinə hoppanıb, sonra çıxaraq göstərir.",
+  "child": "halqanı göstərir: \"içi\", \"çölü\".",
+  "notes": "Başlanğıc: halqanın önündə, ayaqlar bitişik. Hərəkət: qolları irəli atıb iki ayaqla hoppanırıq. Nəfəs: \"hop!\" deyib veririk. Düşəndə pəncə üstə, dizlər bükülü."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Meyvədə nə var?",
+    "red_apple"
+   ],
+   [
+    "Halqaya neçə ayaqla hoppanırıq?",
+    "foot"
+   ],
+   [
+    "Kənarına basmaq olar?",
+    "hoop"
+   ],
+   [
+    "Bu hansı meyvədir?",
+    "tangerine"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Vitamin. 2) İki ayaqla. 3) Yox, olmaz. 4) Naringi."
+ },
+ "more": {
+  "title": "İçi və çölü",
+  "sub": "Halqanın içi harada, çölü harada?",
+  "cols": [
+   [
+    "hoop",
+    "İçinə",
+    "Hop — halqanın ortasına."
+   ],
+   [
+    "right_arrow",
+    "Çölə",
+    "Hop — halqadan çıx."
+   ],
+   [
+    "prohibited",
+    "Kənarına",
+    "Basma — ilişərsən."
+   ]
+  ],
+  "teacher": "\"İçinə!\", \"Çölə!\" deyir, uşaqlarla birlikdə hoppanır.",
+  "child": "\"içi\", \"çölü\" deyib hoppanır.",
+  "notes": "Yeni sözlər: İÇİNƏ, ÇÖLƏ. Halqa sürüşsə, hoppanmırıq — əvvəl düzəldirik."
+ },
+ "life": {
+  "title": "Meyvələrin xeyiri",
+  "sub": "Hər gün meyvə yeyirik.",
+  "items": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "tangerine",
+    "Naringi"
+   ],
+   [
+    "grapes",
+    "Üzüm"
+   ],
+   [
+    "strawberry",
+    "Çiyələk"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Naringi soyuqdəymədən qoruyur.\"",
+  "child": "meyvəni adlandırır, \"xeyirlidir\" deyir.",
+  "notes": "Həftənin mövzusu: meyvələrin xeyiri. Meyvəni yuyub yeyirik. Üzümü yaxşı çeynəyirik."
+ },
+ "task1": {
+  "title": "Halqaya hop!",
+  "sub": "Bir halqa — içinə, çölə.",
+  "corner": "lady_beetle",
+  "cards": [
+   [
+    "person_standing",
+    "Dur",
+    "Halqanın önündə."
+   ],
+   [
+    "hoop",
+    "Hop — içinə",
+    "Meyvəni götür."
+   ],
+   [
+    "right_arrow",
+    "Hop — çölə",
+    "Səbətə qoy."
+   ]
+  ],
+  "teacher": "uşaqları bir-bir çağırır, \"içinə — çölə\" deyir.",
+  "child": "halqaya hoppanır, meyvə götürür, çıxır.",
+  "notes": "Hər uşaq 3 dəfə. Uşaq halqanın içində çöməlib meyvəni götürür, qalxıb çölə hoppanır."
+ },
+ "task2": {
+  "title": "Halqadan-halqaya",
+  "sub": "3 halqa ardıcıl — hop, hop, hop!",
+  "cards": [
+   [
+    "hoop",
+    "Birinci",
+    "Hop — içinə."
+   ],
+   [
+    "hoop",
+    "İkinci",
+    "Hop — o birinə."
+   ],
+   [
+    "clapping_hands",
+    "Üçüncü",
+    "Hop — çölə, əl çal!"
+   ]
+  ],
+  "teacher": "3 halqanı 30–40 sm aralı düzür, yanında dayanır.",
+  "child": "halqadan-halqaya hoppanır, sayır: bir, iki, üç.",
+  "notes": "Hər hoppanmadan sonra qısa dayanmaq olar — tələsmirik. 3 dəfə keçid. Halqaları saymaq — riyazi əlaqə."
+ },
+ "game": {
+  "title": "Oyun: \"Vitamin boşqabları\"",
+  "sub": "Meyvənin adını eşit — halqaya hop · 4 dəqiqə",
+  "scene": [
+   "hoop",
+   "lady_beetle",
+   "red_apple",
+   "grapes"
+  ],
+  "caption": "Hər halqada bir meyvə şəkli",
+  "steps": [
+   [
+    "Böcəklər uçur",
+    "Halqaların arasında yeriyirik."
+   ],
+   [
+    "\"Alma!\"",
+    "Alma olan halqaya hoppanırıq."
+   ],
+   [
+    "\"Vitamin!\"",
+    "Halqada əl çalırıq, çölə çıxırıq."
+   ]
+  ],
+  "rule": "halqada 2–3 uşaq ola bilər, itələşmirik.",
+  "teacher": "meyvə adlarını deyir, halqalar arasında gəzir.",
+  "child": "meyvənin adını eşidib halqaya hoppanır.",
+  "notes": "3–4 dövr. Hər uşaq halqaya çata bilir — hamı vitamin aldı, hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Halqanın içinə hoppandıq",
+    "hoop"
+   ],
+   [
+    "Halqadan-halqaya keçdik",
+    "right_arrow"
+   ],
+   [
+    "Yumşaq düşdük",
+    "footprints"
+   ],
+   [
+    "Meyvələrin xeyirini bildik",
+    "red_apple",
+    "tangerine"
+   ]
+  ],
+  "question": "Sən hansı vitamin meyvəni yeyirsən?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Böcək yarpaqda dincəlir\" — halqanın içində oturub 3 yavaş nəfəs. Refleksiya: \"Halqanın kənarına basdıqmı? (yox)\""
+ },
+ "final": {
+  "line1": "Sən güclü",
+  "line2": "böcəksən!",
+  "chant": "\"Hop — içinə, hop — çölə, vitamin yeyirəm hər gün!\"",
+  "hero": "lady_beetle",
+  "row": [
+   "hoop",
+   "red_apple",
+   "clapping_hands"
+  ],
+  "notes": "Xallı deyir: \"Vitaminlərim tapıldı — indi mən də güclüyəm!\""
+ }
+}

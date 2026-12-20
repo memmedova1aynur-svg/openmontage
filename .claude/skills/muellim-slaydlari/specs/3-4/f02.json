@@ -1,0 +1,299 @@
+{
+ "n": 2,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İki ayaq üstə hoppanmaqla irəliləmək",
+ "slug": "f02-iki-ayaq-uste-hoppanmaqla-irelilemek-3-4-yas",
+ "cover": {
+  "line1": "İki ayaq üstə",
+  "line2": "hoppanaraq irəli",
+  "size": 36,
+  "sub": "Kenquru Hoppa ilə tanış olaq!",
+  "icons": [
+   "kangaroo",
+   "girl",
+   "boy",
+   "child"
+  ],
+  "row": [
+   "kangaroo",
+   "footprints",
+   "name_badge",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "kangaroo",
+   "light_bulb",
+   "footprints",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Hoppa tanış olmaq istəyir"
+   ],
+   [
+    "İsinmə: \"Mən kiməm?\"",
+    "İki ayaqla hoppanma",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kenquru cığırı",
+    "İzlərlə hoppan",
+    "Oyun: \"Ana kenquru çağırır\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayağını birlikdə itələyərək 2–3 m irəli hoppanır, yumşaq yerə enir; özünü təqdim edir: \"Mənim adım ...\".",
+  "materials": "oyuncaq kenquru, ip (start xətti), 6 kağız ayaq izi (aralarında 20–25 sm), ad nişanları, güzgü.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Döşəmə sürüşkən olmasın, kağız izlər yapışdırılsın ki, sürüşməsin."
+ },
+ "motivation": {
+  "title": "Hoppa sizinlə tanış olmaq istəyir!",
+  "sub": "Kenquru yerimir — hoppanır.",
+  "scene": [
+   "kangaroo",
+   "name_badge",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mənim adım Hoppa. Bəs sənin?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Hoppa: \"Salam, dostlar!\""
+   ],
+   [
+    "Tanış oluruq",
+    "Hər uşaq adını deyir."
+   ],
+   [
+    "İsinirik",
+    "\"Mən kiməm?\": özümüzü göstəririk."
+   ]
+  ],
+  "teacher": "kenquru ilə hoppanaraq gəlir, onun adından danışır.",
+  "child": "adını deyir, isinmə hərəkətlərini təkrar edir.",
+  "notes": "İsinmə \"Mən kiməm?\": \"Bu mənim başım\" — başı fırladırıq; \"Bunlar əllərim\" — çırpırıq; \"Bunlar ayaqlarım\" — yerində addımlayırıq; 3 dəfə çömbəlirik."
+ },
+ "concept": {
+  "title": "Kenquru kimi hoppan!",
+  "sub": "İki ayaq bir yerdə — irəli!",
+  "visual": [
+   [
+    "person_standing",
+    "Ayaqlar birgə"
+   ],
+   [
+    "person_kneeling",
+    "Dizləri bük"
+   ],
+   [
+    "kangaroo",
+    "İrəli hoppan"
+   ],
+   [
+    "footprints",
+    "Yumşaq düş"
+   ]
+  ],
+  "facts": [
+   "Əllərlə yelləyib itələnirik",
+   "Burundan nəfəs alırıq, sakit hoppanırıq"
+  ],
+  "teacher": "yavaş göstərir: ayaqlar birgə, dizlər bükülü, əllər arxadan irəli, hoppanma.",
+  "child": "müəllimlə yerində, sonra irəli hoppanır.",
+  "notes": "Müəllim: \"Ayaqlar dostdur — ayrılmır! Dizləri bükürük, əlləri yelləyirik — hop! Pəncə üstə yumşaq düşürük.\" Hər hoppanma 15–20 sm."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kenqurunun adı nədir?",
+    "kangaroo"
+   ],
+   [
+    "Sənin adın nədir?",
+    "name_badge"
+   ],
+   [
+    "Necə hoppanırıq?",
+    "footprints"
+   ],
+   [
+    "Yerə necə düşürük?",
+    "person_kneeling"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "adını deyir, 2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Hoppa. 2) \"Mənim adım Aysu.\" 3) İki ayaqla, birlikdə. 4) Yumşaq, dizləri bükərək."
+ },
+ "more": {
+  "title": "Hoppanmanın sirri",
+  "sub": "Üç kiçik qayda.",
+  "cols": [
+   [
+    "person_standing",
+    "Birgə",
+    "Ayaqlar bir-birinin yanında."
+   ],
+   [
+    "raising_hands",
+    "Əllər",
+    "Arxaya, sonra qabağa yellə."
+   ],
+   [
+    "person_kneeling",
+    "Yumşaq",
+    "Dizləri bük, səssiz düş."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, \"hop!\" deyir.",
+  "child": "qaydanı təkrar edir, \"hop!\" deyib hoppanır.",
+  "notes": "Səs-küylü düşmək — dizlər düzdür. Müəllim: \"Kenquru səssiz düşür, pişik kimi.\""
+ },
+ "life": {
+  "title": "Kim hoppanır?",
+  "sub": "Heyvanlar da hoppanır.",
+  "items": [
+   [
+    "kangaroo",
+    "Kenquru"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "frog",
+    "Qurbağa"
+   ],
+   [
+    "cricket",
+    "Cırcır böcəyi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər heyvan kimi hoppanmağı təklif edir.",
+  "child": "heyvanın adını deyir, onun kimi hoppanır.",
+  "notes": "Tərbiyəvi an: dostla tanış olanda adını deyirik və gülümsəyirik."
+ },
+ "task1": {
+  "title": "Kenquru cığırı",
+  "sub": "Startdan güzgüyə qədər hoppan.",
+  "corner": "kangaroo",
+  "cards": [
+   [
+    "person_standing",
+    "Startda dur",
+    "Ayaqlar birgə."
+   ],
+   [
+    "kangaroo",
+    "Hoppan",
+    "İrəli, 2–3 m."
+   ],
+   [
+    "mirror",
+    "Güzgüyə bax",
+    "\"Mənim adım ...\" de."
+   ]
+  ],
+  "teacher": "start xəttini və 2–3 m aralıda güzgü qoyur.",
+  "child": "hoppanaraq güzgüyə çatır, adını deyir.",
+  "notes": "Hər uşaq 2 dəfə keçir. Çətinlik çəkən uşağı müəllim iki əlindən tutub hoppanmağa kömək edir."
+ },
+ "task2": {
+  "title": "İzlərlə hoppan!",
+  "sub": "Hər izə bir hoppanma.",
+  "cards": [
+   [
+    "footprints",
+    "İzə bax",
+    "İzlər cığırda düzülüb."
+   ],
+   [
+    "kangaroo",
+    "İzdən izə",
+    "İki ayaqla hoppan."
+   ],
+   [
+    "clapping_hands",
+    "Sona çat",
+    "Əl çal!"
+   ]
+  ],
+  "teacher": "6 kağız iz qoyur, aralarında 20–25 sm.",
+  "child": "izdən izə iki ayaqla hoppanır, sonda əl çalır.",
+  "notes": "İzlərin arası kiçikdir — uşaq dayanmadan, ritmlə hoppanır. Növbə ilə gedirik, öndəkinə çatmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Ana kenquru çağırır\"",
+  "sub": "Adını eşit — hoppan! · 3–4 dəqiqə",
+  "scene": [
+   "kangaroo",
+   "name_badge",
+   "girl",
+   "boy"
+  ],
+  "caption": "Müəllim — ana kenquru, uşaqlar — balalar",
+  "steps": [
+   [
+    "Balalar evdə",
+    "Uşaqlar xəttin arxasında durur."
+   ],
+   [
+    "\"Aysu, gəl!\"",
+    "Adı çəkilən bala anaya hoppanır."
+   ],
+   [
+    "\"Hamı gəlsin!\"",
+    "Hamı birlikdə hoppanır."
+   ]
+  ],
+  "rule": "adını eşidəndə gedirik, itələşmirik.",
+  "teacher": "uşaqları adı ilə çağırır, gələni qucaqlayır.",
+  "child": "adını eşidəndə anaya doğru hoppanır.",
+  "notes": "Hər uşağı adı ilə çağırın — tanışlıq möhkəmlənir. Sonda hamı \"çantaya\" — müəllimin ətrafına toplanır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İki ayaqla irəli hoppandıq",
+    "kangaroo"
+   ],
+   [
+    "Yumşaq düşdük",
+    "person_kneeling"
+   ],
+   [
+    "İzlərlə getdik",
+    "footprints"
+   ],
+   [
+    "Adımızı dedik",
+    "name_badge"
+   ]
+  ],
+  "question": "Sənin adın nədir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "adını deyir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Kenquru yorulub\" — uşaqlar yerində yavaş addımlayır, əlləri yuxarı qaldırıb burundan nəfəs alır, endirib ağızdan verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən cəsur",
+  "line2": "kenqurusan!",
+  "chant": "\"Hop-hop, Hoppa, mən də səninlə hoppanıram!\"",
+  "hero": "kangaroo",
+  "row": [
+   "footprints",
+   "name_badge",
+   "clapping_hands"
+  ],
+  "notes": "Hoppa hər uşağa ad nişanı verir: \"Artıq hamınızı tanıyıram!\""
+ }
+}

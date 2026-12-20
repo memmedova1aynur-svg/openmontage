@@ -1,0 +1,301 @@
+{
+ "n": 24,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Qum kisəciyini iki əllə ipin üstündən atmaq",
+ "slug": "f24-qum-kiseciyini-ipin-ustunden-atmaq-3-4-yas",
+ "cover": {
+  "line1": "Qum kisəciyini",
+  "line2": "ipin üstündən at!",
+  "size": 38,
+  "sub": "Tülkü Xınalı dörd qardaşı axtarır!",
+  "icons": [
+   "fox",
+   "sandbag",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowman",
+   "blossom",
+   "sun",
+   "fallen_leaf"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "fox",
+   "light_bulb",
+   "sandbag",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xınalı dörd qardaşı axtarır"
+   ],
+   [
+    "İsinmə: \"Dörd fəsil\"",
+    "İki əllə atış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "İpin üstündən at",
+    "Fəsil halqası",
+    "Oyun: \"Fəsillər\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qum kisəciyini iki əllə aşağıdan-yuxarı yelləyib 1–1,5 m məsafədən ipin (hündürlüyü 50–60 sm) üstündən atır; dörd fəsli adlandırır.",
+  "materials": "oyuncaq tülkü, ip və iki dayaq, 4 rəngdə qum kisəcikləri (150 q), 4 halqa (ağ, yaşıl, sarı, narıncı), fəsil şəkilləri.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Kisəciyi yalnız ipə doğru atırıq; atış vaxtı ipin o tayında heç kim olmur."
+ },
+ "motivation": {
+  "title": "Dörd qardaş harada?",
+  "sub": "Qış, Yaz, Yay, Payız — dörd qardaş.",
+  "scene": [
+   "fox",
+   "snowman",
+   "blossom"
+  ],
+  "bubble": "Dörd qardaşı tapmağa kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Xınalı: \"Salam, ağıllı uşaqlar!\""
+   ],
+   [
+    "Tapmacanı eşidirik",
+    "\"Dörd qardaş, növbə ilə gəlir...\""
+   ],
+   [
+    "İsinirik",
+    "\"Dörd fəsil\": qar, gül, günəş, yarpaq."
+   ]
+  ],
+  "teacher": "tülkünü göstərir, onun adından danışır, isinməni aparır.",
+  "child": "tülkü ilə salamlaşır, fəsilləri hərəkətlə göstərir.",
+  "notes": "İsinmə \"Dörd fəsil\": qış — \"üşüyürük\", çiyinləri ovuşdururuq; yaz — \"çiçək açır\", qollar yuxarı; yay — \"üzürük\"; payız — \"yarpaq düşür\", çömbəlirik."
+ },
+ "concept": {
+  "title": "Kisəciyi necə atırıq?",
+  "sub": "İki əllə, aşağıdan yuxarı.",
+  "visual": [
+   [
+    "sandbag",
+    "İki əllə tut"
+   ],
+   [
+    "person_kneeling",
+    "Azca əyil"
+   ],
+   [
+    "jump_rope",
+    "Yellə — at"
+   ],
+   [
+    "eyes",
+    "Hara düşdü?"
+   ]
+  ],
+  "facts": [
+   "Kisəcik ipin üstündən uçur",
+   "Atanda nəfəsi veririk: \"Hop!\""
+  ],
+  "teacher": "kisəciyi iki əllə aşağıda tutur, yelləyib ipin üstündən atır.",
+  "child": "kisəciyi götürür, hərəkəti təkrar edir.",
+  "notes": "Müəllim: \"Ayaqlar azca aralı. Kisəciyi iki əllə aşağıda tuturuq, azca əyilirik. Qolları qabağa-yuxarı yelləyirik — kisəcik ipin üstündən uçur!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dörd qardaş kimdir?",
+    "fox"
+   ],
+   [
+    "Qışda nə olur?",
+    "snowman"
+   ],
+   [
+    "Yazda nə açır?",
+    "blossom"
+   ],
+   [
+    "Kisəciyi necə atırıq?",
+    "sandbag"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Qış, yaz, yay, payız. 2) Qar yağır, soyuq olur. 3) Çiçəklər. 4) İki əllə, ipin üstündən."
+ },
+ "more": {
+  "title": "Dəqiq atış",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "İpin o tayına."
+   ],
+   [
+    "open_hands",
+    "İki əl",
+    "Kisəcik iki əldə."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Atanda \"hop!\"."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Kisəcik ipə ilişsə, məsafəni 1 m-ə qısaldın. Kisəcikləri atışdan sonra hamı birlikdə yığır."
+ },
+ "life": {
+  "title": "Dörd qardaş",
+  "sub": "İlin fəsilləri.",
+  "items": [
+   [
+    "snowman",
+    "Qış"
+   ],
+   [
+    "blossom",
+    "Yaz"
+   ],
+   [
+    "sun",
+    "Yay"
+   ],
+   [
+    "fallen_leaf",
+    "Payız"
+   ]
+  ],
+  "teacher": "şəkilləri növbə ilə göstərir: \"Qışdan sonra yaz gəlir.\"",
+  "child": "fəsli adlandırır, əlaməti deyir.",
+  "notes": "İndi hansı fəsildir? — Payız. Payızdan sonra qış gəlir."
+ },
+ "task1": {
+  "title": "İpin üstündən at!",
+  "sub": "Kisəcik o tərəfə uçsun.",
+  "corner": "fox",
+  "cards": [
+   [
+    "sandbag",
+    "Kisəciyi götür",
+    "İki əllə."
+   ],
+   [
+    "jump_rope",
+    "At",
+    "İpin üstündən."
+   ],
+   [
+    "basket",
+    "Yığ",
+    "Sonda səbətə qoy."
+   ]
+  ],
+  "teacher": "ipi dayaqlara bağlayır, uşaqları xəttə düzür.",
+  "child": "kisəciyi ipin üstündən atır, sonda yığır.",
+  "notes": "Hər uşaq 3–4 dəfə atır. Bir dəstə atır, sonra hamı birlikdə yığmağa gedir."
+ },
+ "task2": {
+  "title": "Fəsil halqası!",
+  "sub": "Kisəciyi fəslin halqasına at.",
+  "cards": [
+   [
+    "snowman",
+    "Ağ — qış",
+    "Ağ halqa."
+   ],
+   [
+    "blossom",
+    "Yaşıl — yaz",
+    "Yaşıl halqa."
+   ],
+   [
+    "fallen_leaf",
+    "Sarı — payız",
+    "Sarı halqa."
+   ]
+  ],
+  "teacher": "ipin o tayına 4 halqa qoyur, fəsli deyir.",
+  "child": "fəslin adını eşidib kisəciyi o halqaya atmağa çalışır.",
+  "notes": "Dəqiq düşməsə də, tərifləyirik: \"Payıza çox yaxın!\" Narıncı halqa — yay."
+ },
+ "game": {
+  "title": "Oyun: \"Fəsillər\"",
+  "sub": "Şəkilə görə hərəkət · 3–4 dəqiqə",
+  "scene": [
+   "fox",
+   "snowman",
+   "sun",
+   "fallen_leaf"
+  ],
+  "caption": "Müəllim fəsil şəkli qaldırır",
+  "steps": [
+   [
+    "Qış",
+    "Üşüyürük, yerində qaçırıq."
+   ],
+   [
+    "Yaz, yay",
+    "Çiçək kimi böyü; dənizdə üz."
+   ],
+   [
+    "Payız",
+    "Yarpaq kimi fırlan, düş."
+   ]
+  ],
+  "rule": "bir-birimizə toxunmuruq.",
+  "teacher": "fəsil şəkillərini qarışıq qaldırır.",
+  "child": "şəklə baxıb uyğun hərəkəti edir.",
+  "notes": "Hər fəsli 2 dəfə göstərin. Sonda \"Payız!\" — yavaş çömbəlirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kisəciyi iki əllə atdıq",
+    "sandbag"
+   ],
+   [
+    "İpin üstündən keçirdik",
+    "jump_rope"
+   ],
+   [
+    "Fəsil halqasına atdıq",
+    "snowman",
+    "blossom"
+   ],
+   [
+    "Dörd qardaşı tapdıq",
+    "sun",
+    "fallen_leaf"
+   ]
+  ],
+  "question": "İndi hansı fəsildir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"Payız!\" deyir, fəsilləri sayır.",
+  "notes": "Sakitləşdirmə: \"Qış yuxusu\" — uşaqlar xalçaya uzanır, gözləri yumur, burundan 3 dəfə dərin nəfəs alıb ağızdan verir."
+ },
+ "final": {
+  "line1": "Sən fəsilləri",
+  "line2": "tanıyırsan!",
+  "chant": "\"Qış, yaz, yay, payız — dörd qardaş dost olub!\"",
+  "hero": "fox",
+  "row": [
+   "snowman",
+   "blossom",
+   "fallen_leaf"
+  ],
+  "notes": "Xınalı: \"Dörd qardaşın hamısını tapdınız! Ağıllı balalarsınız!\""
+ }
+}

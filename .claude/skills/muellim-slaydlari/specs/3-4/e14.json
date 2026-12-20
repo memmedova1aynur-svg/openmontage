@@ -1,0 +1,301 @@
+{
+ "n": 14,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Payızda təbiət",
+ "slug": "e14-payizda-tebiet-3-4-yas",
+ "cover": {
+  "line1": "Payızda",
+  "line2": "təbiət",
+  "size": 48,
+  "sub": "Bayquş Müdrik bizi payız meşəsinə aparır!",
+  "icons": [
+   "deciduous_tree",
+   "owl",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "maple_leaf",
+   "mushroom",
+   "hedgehog",
+   "droplet"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "light_bulb",
+   "deciduous_tree",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bayquş Müdrik gəldi"
+   ],
+   [
+    "Payızda təbiət dəyişir",
+    "Payızın səsləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ağacı geyindir",
+    "Yarpaqdan nə düzəldək?",
+    "Oyun: \"Gölməçələrdən keç\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq payızda ağacların, otların, heyvanların və havanın necə dəyişdiyini müşahidə edib danışır; yarpaqların rəngini (sarı, qırmızı, qəhvəyi) adlandırır; payız səslərini (yarpaq xışıltısı, yağış) fərqləndirir; \"Payızda ...\" ilə başlayan cümlə qurur.",
+  "materials": "oyuncaq bayquş, payız meşəsi şəkli, böyük ağac gövdəsi (kağızdan), rəngli kağız yarpaqlar, quru yarpaqlar, yağış səsi yazısı, mavi kağız \"gölməçələr\".",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Gəzintidə tanımadığımız göbələyə, giləmeyvəyə toxunmuruq, ağıza almırıq. Yaş yarpaq üstündə qaçmırıq — sürüşkəndir. Bu həftə \"Payız ağacı\" rəsmi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Bayquş Müdrik gəldi!",
+  "sub": "O, meşədə nə görüb?",
+  "scene": [
+   "owl",
+   "evergreen_tree",
+   "fallen_leaf"
+  ],
+  "bubble": "Uhu-uhu! Meşə rəngarəng olub!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Müdrik: \"Uhu, salam!\""
+   ],
+   [
+    "Meşədən xəbər",
+    "\"Ağaclar paltarını dəyişib!\""
+   ],
+   [
+    "Gəzintiyə",
+    "\"Gəlin, meşəyə baxaq!\""
+   ]
+  ],
+  "teacher": "bayquşu göstərir, payız meşəsi şəklini açır.",
+  "child": "\"uhu\" deyib salam verir, şəklə baxır.",
+  "notes": "Müəllim: \"Müdrik deyir ki, meşədə çox şey dəyişib. Gəlin, bu gün payızda təbiəti müşahidə edək!\""
+ },
+ "concept": {
+  "title": "Payızda təbiət dəyişir",
+  "sub": "Gəlin, baxaq və deyək.",
+  "visual": [
+   [
+    "deciduous_tree",
+    "Ağaclar rənglənir"
+   ],
+   [
+    "herb",
+    "Otlar saralır"
+   ],
+   [
+    "mushroom",
+    "Göbələk çıxır"
+   ],
+   [
+    "cloud",
+    "Göy buludludur"
+   ]
+  ],
+  "facts": [
+   "Yarpaqlar sarı, qırmızı, qəhvəyi olur",
+   "Böcəklər gizlənir"
+  ],
+  "teacher": "şəkilləri göstərir, pəncərədən ağaca baxmağı təklif edir.",
+  "child": "dəyişikliyi adlandırır: \"Ot saralıb.\"",
+  "notes": "Əsas sözlər: TƏBİƏT, RƏNGARƏNG, SARALIR, XIŞILTI. Müqayisə: yayda ağac yaşıl idi, payızda sarıdır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "owl"
+   ],
+   [
+    "Payızda ağaclar necədir?",
+    "deciduous_tree"
+   ],
+   [
+    "Meşədə nə çıxır?",
+    "mushroom"
+   ],
+   [
+    "Kirpi payızda nə edir?",
+    "hedgehog"
+   ]
+  ],
+  "teacher": "sual verir, cavabı genişləndirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Bayquş Müdrik. 2) Sarı, qırmızı, rəngarəng. 3) Göbələk. 4) Yuva qurur, yatmağa hazırlaşır."
+ },
+ "more": {
+  "title": "Payızın səsləri",
+  "sub": "Qulaq as — tanı!",
+  "cols": [
+   [
+    "leaf_fluttering_in_wind",
+    "Xış-xış",
+    "Yarpaq xışıldayır."
+   ],
+   [
+    "cloud_with_rain",
+    "Şıp-şıp",
+    "Yağış damır."
+   ],
+   [
+    "wind_face",
+    "Vıyy-vıyy",
+    "Külək əsir."
+   ]
+  ],
+  "teacher": "quru yarpaqları xışıldadır, yağış səsini səsləndirir.",
+  "child": "səsi tanıyır, təqlid edir.",
+  "notes": "Uşaq gözünü yumub dinləyir, səsi adlandırır. Söz + səs: \"Yarpaq xış-xış edir.\""
+ },
+ "life": {
+  "title": "Meşədə kim yaşayır?",
+  "sub": "Heyvanlar qışa hazırlaşır.",
+  "items": [
+   [
+    "hedgehog",
+    "Kirpi"
+   ],
+   [
+    "squirrel",
+    "Sincab"
+   ],
+   [
+    "bear",
+    "Ayı"
+   ],
+   [
+    "bird",
+    "Quş"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ayı payızda çox yeyir, qışda yatır.\"",
+  "child": "heyvanı adlandırır, nə etdiyini deyir.",
+  "notes": "Uşaq cümlə qurur: \"Ayı qışda yuxuya gedir.\" Tərbiyəvi an: meşədə səs-küy salmırıq, heyvanları qorxutmuruq."
+ },
+ "task1": {
+  "title": "Ağacı geyindir",
+  "sub": "Ağaca payız yarpağı tax!",
+  "corner": "owl",
+  "cards": [
+   [
+    "deciduous_tree",
+    "Ağac",
+    "Kağız gövdə."
+   ],
+   [
+    "maple_leaf",
+    "Yarpaq seç",
+    "Rəngini de."
+   ],
+   [
+    "sparkles",
+    "Yapışdır",
+    "Ağac gözəlləşdi!"
+   ]
+  ],
+  "teacher": "divara kağız ağac gövdəsi asır, yarpaqları paylayır.",
+  "child": "yarpağı budağa qoyur, rəngini deyir.",
+  "notes": "Uşaq deyir: \"Mən sarı yarpaq taxdım.\" Sonda birlikdə baxırıq: \"Ağac rəngarəng oldu!\""
+ },
+ "task2": {
+  "title": "Yarpaqdan nə düzəldək?",
+  "sub": "Yarpaqlarla şəkil.",
+  "cards": [
+   [
+    "fallen_leaf",
+    "Böyük yarpaq",
+    "Bədən."
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Kiçik yarpaqlar",
+    "Qanadlar."
+   ],
+   [
+    "butterfly",
+    "Kəpənək!",
+    "Hazırdır."
+   ]
+  ],
+  "teacher": "nümunə göstərir: iki yarpaqdan kəpənək düzəldir.",
+  "child": "yarpaqları düzür, nə alındığını deyir.",
+  "notes": "Yarpaqları kağızın üstünə düzürük, yapışdırmaq vacib deyil. Böyük və kiçik yarpağı müqayisə edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Gölməçələrdən keç\"",
+  "sub": "Yağışdan sonra gəzinti · 3–4 dəqiqə",
+  "scene": [
+   "owl",
+   "droplet",
+   "womans_boot",
+   "fallen_leaf"
+  ],
+  "caption": "Mavi kağızlar — gölməçələr",
+  "steps": [
+   [
+    "Yolla gedirik",
+    "Bayquşun ardınca yeriyirik."
+   ],
+   [
+    "Gölməçə!",
+    "Üstündən addımlayırıq."
+   ],
+   [
+    "Yarpaq yığ",
+    "Bir yarpaq götürürük."
+   ]
+  ],
+  "rule": "gölməçəyə basmırıq, tələsmirik.",
+  "teacher": "yerə mavi kağızlar və yarpaqlar düzür, öndə gedir.",
+  "child": "gölməçələrin üstündən addımlayır, yarpaq toplayır.",
+  "notes": "Kağızlar yerə yapışdırılır ki, sürüşməsin. Oyunu 2 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ağaclar rəngarəng olur",
+    "deciduous_tree"
+   ],
+   [
+    "Göbələk çıxır, ot saralır",
+    "mushroom",
+    "herb"
+   ],
+   [
+    "Payız səsləri: xış-xış, şıp-şıp",
+    "leaf_fluttering_in_wind"
+   ],
+   [
+    "Heyvanlar qışa hazırlaşır",
+    "hedgehog",
+    "bear"
+   ]
+  ],
+  "question": "Payızda meşədə nə görmək istərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Payızda ağaclar necədir? Yarpaq necə səs çıxarır? Kirpi nə edir?\" Gəzintidə bir ağacı müşahidə etməyi tapşırın."
+ },
+ "final": {
+  "line1": "Payız təbiəti",
+  "line2": "rəngarəngdir!",
+  "chant": "\"Xış-xış yarpaq, şıp-şıp yağış, uhu-uhu — payız gəlib!\"",
+  "hero": "owl",
+  "row": [
+   "maple_leaf",
+   "mushroom",
+   "clapping_hands"
+  ],
+  "notes": "Müdrik uşaqlara bir yarpaq hədiyyə edir: \"Payızı müşahidə etməyə davam edin!\""
+ }
+}

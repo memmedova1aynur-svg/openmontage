@@ -1,0 +1,300 @@
+{
+ "n": 30,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Bir-birinin ardınca düzülmə",
+ "slug": "f30-bir-birinin-ardinca-duzulme-3-4-yas",
+ "cover": {
+  "line1": "Bir-birinin",
+  "line2": "ardınca düzül!",
+  "size": 40,
+  "sub": "Zürafə Uzunboy avtobus sürür!",
+  "icons": [
+   "giraffe",
+   "bus",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bus",
+   "bus_stop",
+   "ticket",
+   "driver"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "giraffe",
+   "light_bulb",
+   "busts_in_silhouette",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Uzunboyun avtobusu"
+   ],
+   [
+    "İsinmə: \"Avtobus\"",
+    "Sırada düzülmə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Avtobusa min",
+    "Dayanacaq dəyişir",
+    "Oyun: \"Sərnişin götür\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq siqnalla müəllimin (və ya bələdçinin) arxasında bir-birinin ardınca, öndəkinin kürəyinə baxaraq düzülür, sırada aralığı saxlayır; avtobusda davranış qaydalarını bilir.",
+  "materials": "oyuncaq zürafə, avtobus və dayanacaq şəkilləri, kağız biletlər, sükan, böyük halqa.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Düzülərkən itələşmirik; sırada aralıq — uzadılmış əl qədər."
+ },
+ "motivation": {
+  "title": "Uzunboyun avtobusu gəldi!",
+  "sub": "Sərnişinlər sıraya düzülür.",
+  "scene": [
+   "giraffe",
+   "bus",
+   "ticket"
+  ],
+  "bubble": "Bilet alın, sıraya düzülün!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Uzunboy: \"Salam, sərnişinlər!\""
+   ],
+   [
+    "Qaydanı eşidirik",
+    "\"Avtobusa sıra ilə minirik.\""
+   ],
+   [
+    "İsinirik",
+    "\"Avtobus\": təkər, qapı, siqnal."
+   ]
+  ],
+  "teacher": "zürafəni göstərir, onun adından danışır, biletlər paylayır.",
+  "child": "bilet götürür, \"sağ olun\" deyir, isinir.",
+  "notes": "İsinmə \"Avtobus\": \"təkərlər fırlanır\" — qolları fırladırıq, \"qapılar açılır\" — qolları yana açırıq, \"silgəclər\" — əlləri sağa-sola, \"bi-bip\" — əl çalırıq."
+ },
+ "concept": {
+  "title": "Necə düzülürük?",
+  "sub": "Bir-birinin ardınca, sırada.",
+  "visual": [
+   [
+    "person_standing",
+    "Öndəkinin arxasında"
+   ],
+   [
+    "eyes",
+    "Kürəyə bax"
+   ],
+   [
+    "open_hands",
+    "Aralıq — bir əl"
+   ],
+   [
+    "busts_in_silhouette",
+    "Sıra hazırdır"
+   ]
+  ],
+  "facts": [
+   "Düz dururuq, itələşmirik",
+   "Sakit nəfəs alırıq"
+  ],
+  "teacher": "uşaqları bir-bir öz arxasına düzür, əli ilə aralığı göstərir.",
+  "child": "müəllimin arxasında düzülür, əli ilə aralığı yoxlayır.",
+  "notes": "Müəllim: \"Öndəkinin kürəyinə baxırıq. Əlimizi uzadırıq — çiyninə toxunur? Deməli, aralıq düzdür. Sonra əli endiririk.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Avtobusu kim sürür?",
+    "giraffe"
+   ],
+   [
+    "Avtobusa necə minirik?",
+    "busts_in_silhouette"
+   ],
+   [
+    "Avtobus harada dayanır?",
+    "bus_stop"
+   ],
+   [
+    "Sürücüyə nə veririk?",
+    "ticket"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Zürafə, sürücü. 2) Sıra ilə. 3) Dayanacaqda. 4) Bilet."
+ },
+ "more": {
+  "title": "Sıra qaydası",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "Öndəkinin kürəyinə."
+   ],
+   [
+    "open_hands",
+    "Aralıq",
+    "Bir əl qədər."
+   ],
+   [
+    "shushing_face",
+    "Sakit",
+    "Səs salmırıq."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Hər dəfə sıranın başına başqa uşaq keçir — \"sürücü\" olur. Hamı növbə ilə öndə olur."
+ },
+ "life": {
+  "title": "Avtobusda",
+  "sub": "Biz nəzakətli sərnişinik.",
+  "items": [
+   [
+    "bus_stop",
+    "Dayanacaqda gözləyirik"
+   ],
+   [
+    "ticket",
+    "Bilet alırıq"
+   ],
+   [
+    "seat",
+    "Düz otururuq"
+   ],
+   [
+    "old_woman",
+    "Yer veririk"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər qaydanı izah edir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Tərbiyəvi an: avtobusda qışqırmırıq, böyüklərə yer veririk."
+ },
+ "task1": {
+  "title": "Avtobusa min!",
+  "sub": "Siqnalla zürafənin arxasına.",
+  "corner": "giraffe",
+  "cards": [
+   [
+    "bell",
+    "Siqnal",
+    "\"Bi-bip!\" — düzül."
+   ],
+   [
+    "busts_in_silhouette",
+    "Sıraya dur",
+    "Öndəkinin ardınca."
+   ],
+   [
+    "bus",
+    "Avtobus gedir",
+    "Sıra ilə yeri."
+   ]
+  ],
+  "teacher": "\"Bi-bip!\" deyib bir yerdə durur.",
+  "child": "siqnalla onun arxasına düzülür, sıra ilə yeriyir.",
+  "notes": "3–4 dəfə. Hər dəfə müəllim otağın başqa yerində durur — uşaqlar onu tapıb düzülür."
+ },
+ "task2": {
+  "title": "Dayanacaq dəyişir!",
+  "sub": "Hara desə — ora düzül.",
+  "cards": [
+   [
+    "bus_stop",
+    "Dayanacaq",
+    "Şəkil hardadır?"
+   ],
+   [
+    "person_walking",
+    "Ora get",
+    "Yeriyərək."
+   ],
+   [
+    "busts_in_silhouette",
+    "Düzül",
+    "Şəklin arxasında sıra."
+   ]
+  ],
+  "teacher": "dayanacaq şəklini otağın müxtəlif yerlərinə qoyur.",
+  "child": "şəklin yanına gedib bir-birinin ardınca düzülür.",
+  "notes": "Düzülməni sayırıq: \"Bir, iki, üç — avtobus hazırdır!\" 3 dayanacaq kifayətdir."
+ },
+ "game": {
+  "title": "Oyun: \"Sərnişin götür\"",
+  "sub": "Hərəkət oyunu · 3–4 dəqiqə",
+  "scene": [
+   "giraffe",
+   "bus",
+   "hoop",
+   "bus_stop"
+  ],
+  "caption": "Halqa — sükan, sərnişinlər arxada",
+  "steps": [
+   [
+    "Sürücü gəlir",
+    "Halqa ilə — sükan kimi."
+   ],
+   [
+    "\"Dayanacaq!\"",
+    "Bir sərnişin arxaya düzülür."
+   ],
+   [
+    "Avtobus doldu",
+    "Hamı birlikdə dövrə vurur."
+   ]
+  ],
+  "rule": "öndəkini itələmirik, əllər çiyində.",
+  "teacher": "birinci sürücü olur, sonra rolu uşağa verir.",
+  "child": "sərnişin olub düzülür, sürücünün ardınca gedir.",
+  "notes": "Avtobus yavaş gedir — yerişlə. Sonda \"Son dayanacaq!\" — hamı yerinə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bir-birinin ardınca düzüldük",
+    "busts_in_silhouette"
+   ],
+   [
+    "Aralığı saxladıq",
+    "open_hands"
+   ],
+   [
+    "Dayanacağı tapdıq",
+    "bus_stop"
+   ],
+   [
+    "Avtobus qaydasını öyrəndik",
+    "bus",
+    "ticket"
+   ]
+  ],
+  "question": "Avtobusa necə minirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Avtobus qaraja girdi\" — uşaqlar sırada yavaş yeriyir, dayanıb burundan nəfəs alır, ağızdan \"şşş\" deyə verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən nəzakətli",
+  "line2": "sərnişinsən!",
+  "chant": "\"Bi-bip, avtobus, sırada dururuq, itələşmirik!\"",
+  "hero": "giraffe",
+  "row": [
+   "bus",
+   "ticket",
+   "clapping_hands"
+  ],
+  "notes": "Uzunboy: \"Belə səliqəli sərnişinlərim heç olmamışdı!\""
+ }
+}

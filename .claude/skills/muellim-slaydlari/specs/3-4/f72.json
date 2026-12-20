@@ -1,0 +1,302 @@
+{
+ "n": 72,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Hoppanma (10 sm hündürlükdən)",
+ "slug": "f72-hoppanma-10-sm-hundurlukden-mohkemlendirme-3-4-yas",
+ "cover": {
+  "line1": "Kötükdən",
+  "line2": "çəmənə hop!",
+  "size": 46,
+  "sub": "Çəyirtkə Cırcır çəməndə oynayır!",
+  "icons": [
+   "cricket",
+   "low_step",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "herb",
+   "blossom",
+   "butterfly",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "cricket",
+   "light_bulb",
+   "low_step",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çəyirtkə Cırcır gəldi",
+    "İsinmə: \"Çəmən\""
+   ],
+   [
+    "Hündürlükdən hop",
+    "Hoppan və irəli",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kötükdən çəmənə",
+    "Hop və iki sıçrayış",
+    "Oyun: \"Çəyirtkələr\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 10 sm hündürlükdən iki ayaqla hoppanıb yerdəki işarənin (\"çəmən\") içinə yumşaq düşür; düşəndən sonra iki ayaqla irəli 2 kiçik sıçrayış edir.",
+  "materials": "oyuncaq çəyirtkə, 2–3 alçaq platforma (10 sm), yaşıl parça dairələr (\"çəmən\", diametri 50–60 sm), döşəkcik, kağız çiçəklər.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Möhkəmləndirmə: apreldə sadəcə hoppanırdıq, indi işarəyə düşür və irəli sıçrayırıq. Platforma sürüşmür, düşmə yeri yumşaqdır."
+ },
+ "motivation": {
+  "title": "Çəyirtkə çəməndə!",
+  "sub": "Təbiət — hamımızın evidir.",
+  "scene": [
+   "cricket",
+   "herb",
+   "blossom"
+  ],
+  "bubble": "Cır-cır! Kötükdən çəmənə hoppanmaq necə də xoşdur!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cırcır: \"Cır-cır, salam!\""
+   ],
+   [
+    "Çəmən",
+    "Ot, çiçək, böcəklər."
+   ],
+   [
+    "İsinirik",
+    "Çiçək kimi açılır, böcək kimi hoppanırıq."
+   ]
+  ],
+  "teacher": "çəyirtkəni göstərir, isinmə aparır: \"çiçək açılır\", kiçik hoppanmalar.",
+  "child": "\"cır-cır\" deyib yerində hoppanır.",
+  "notes": "\"Çəməndə çoxlu canlı yaşayır. Çiçəkləri qoparmırıq, böcəkləri incitmirik.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Hoppan və sıçra",
+  "sub": "Kötükdən — çəmənə, sonra irəli.",
+  "visual": [
+   [
+    "low_step",
+    "Kötüyün kənarı"
+   ],
+   [
+    "down_arrow",
+    "Hop — aşağı"
+   ],
+   [
+    "herb",
+    "Çəmənə düş"
+   ],
+   [
+    "footprints",
+    "İki sıçrayış"
+   ]
+  ],
+  "facts": [
+   "Düşəndə işarənin içinə baxırıq",
+   "Sıçrayışlar kiçik, iki ayaqla"
+  ],
+  "teacher": "bütün hərəkəti yavaş göstərir: hop — düş — sıçra, sıçra.",
+  "child": "yerdə \"düş — sıçra, sıçra\" ritmini təkrar edir.",
+  "notes": "Başlanğıc: barmaqlar kənarda, dizlər bükülü. Hərəkət: aşağı hoppanırıq, yumşaq düşüb iki dəfə irəli sıçrayırıq. Nəfəs: hər \"hop\"da veririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Çəyirtkə necə səslənir?",
+    "cricket"
+   ],
+   [
+    "Çəməndə nə bitir?",
+    "herb"
+   ],
+   [
+    "Necə düşürük?",
+    "footprints"
+   ],
+   [
+    "Çiçəyi qoparmaq olar?",
+    "blossom"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Cır-cır. 2) Ot, çiçək. 3) Yumşaq, dizləri büküb. 4) Yox, qoruyuruq."
+ },
+ "more": {
+  "title": "Aprel və may",
+  "sub": "Bacarığımız böyüyür.",
+  "cols": [
+   [
+    "low_step",
+    "Əvvəl",
+    "Kötükdən hoppandıq."
+   ],
+   [
+    "herb",
+    "İndi",
+    "Çəmənə dəqiq düşürük."
+   ],
+   [
+    "footprints",
+    "Üstəlik",
+    "Sonra iki sıçrayış!"
+   ]
+  ],
+  "teacher": "əvvəlki və indiki tapşırığı müqayisə edir.",
+  "child": "\"əvvəl\", \"indi\" deyib göstərir.",
+  "notes": "Uşaq inkişafını görür. Çətinlik çəkən uşaq sıçrayışsız, yalnız çəmənə düşməklə davam edir."
+ },
+ "life": {
+  "title": "Təbiət bizim evimizdir",
+  "sub": "Çəməni qoruyuruq.",
+  "items": [
+   [
+    "herb",
+    "Otu tapdalama"
+   ],
+   [
+    "blossom",
+    "Gülü qoparma"
+   ],
+   [
+    "butterfly",
+    "Böcəyi incitmə"
+   ],
+   [
+    "wastebasket",
+    "Zibil qutuya"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Çəmən çəyirtkənin evidir.\"",
+  "child": "qaydanı bir-iki sözlə deyir.",
+  "notes": "Həftənin mövzusu: \"Təbiət bizim evimizdir\". Gəzintidə çəməndə cığırla gedirik."
+ },
+ "task1": {
+  "title": "Kötükdən çəmənə!",
+  "sub": "Yaşıl dairənin içinə düş.",
+  "corner": "cricket",
+  "cards": [
+   [
+    "low_step",
+    "Çıx",
+    "Kötüyün kənarına."
+   ],
+   [
+    "down_arrow",
+    "Hop!",
+    "Aşağı, iki ayaqla."
+   ],
+   [
+    "herb",
+    "Çəmənə düş",
+    "Dairənin içinə."
+   ]
+  ],
+  "teacher": "platformanın qarşısına yaşıl dairə qoyur, uşaqları bir-bir çağırır.",
+  "child": "hoppanıb dairənin içinə düşür.",
+  "notes": "Hər uşaq 3–4 dəfə. Dairə platformadan 20–30 sm aralı. Dairədən kənara düşsə — eybi yox, yenidən cəhd."
+ },
+ "task2": {
+  "title": "Hop və iki sıçrayış",
+  "sub": "Çəmənə düş, sonra irəli — bir, iki!",
+  "cards": [
+   [
+    "herb",
+    "Düş",
+    "Çəmənə, yumşaq."
+   ],
+   [
+    "footprints",
+    "Sıçra",
+    "Bir, iki — irəli."
+   ],
+   [
+    "blossom",
+    "Çiçəyə çat",
+    "Əl çal!"
+   ]
+  ],
+  "teacher": "çəmənin qabağına 2 kiçik işarə, sonda çiçək qoyur.",
+  "child": "hoppanır, iki dəfə irəli sıçrayıb çiçəyə çatır.",
+  "notes": "Sıçrayışlar kiçikdir (20–30 sm). Uşaq sayır: \"bir, iki!\" Hər uşaq 3 dəfə."
+ },
+ "game": {
+  "title": "Oyun: \"Çəyirtkələr\"",
+  "sub": "Çəyirtkələr kötükdən-çəmənə · 4 dəqiqə",
+  "scene": [
+   "cricket",
+   "low_step",
+   "herb",
+   "bird"
+  ],
+  "caption": "Platformalar — kötüklər, dairələr — çəmən",
+  "steps": [
+   [
+    "Kötükdə \"cır-cır\"",
+    "Növbə ilə kötüyə çıxırıq."
+   ],
+   [
+    "Çəmənə hop!",
+    "Hoppanıb dairəyə düşürük."
+   ],
+   [
+    "\"Quş!\"",
+    "Çəməndə çöməlib otda gizlənirik."
+   ]
+  ],
+  "rule": "kötükdə bir çəyirtkə, növbəni gözləyirik.",
+  "teacher": "\"quş\" olur, siqnal verir, çəyirtkələri tapmır.",
+  "child": "hoppanır, siqnalda çöməlib gizlənir.",
+  "notes": "3 dövr. Quş heç kimi tapmır — çəyirtkələr yaxşı gizlənir, hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "10 sm-dən hoppandıq",
+    "low_step"
+   ],
+   [
+    "Çəmənə dəqiq düşdük",
+    "herb"
+   ],
+   [
+    "İki dəfə irəli sıçradıq",
+    "footprints"
+   ],
+   [
+    "Təbiəti qoruyuruq",
+    "blossom",
+    "butterfly"
+   ]
+  ],
+  "question": "Çəməndə kimlər yaşayır?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Çəməndə uzanırıq\" — arxası üstə uzanıb səmaya baxırıq, 3 yavaş nəfəs. Refleksiya: \"Necə düşdük? (yumşaq, çəmənə)\""
+ },
+ "final": {
+  "line1": "Sən cəld",
+  "line2": "çəyirtkəsən!",
+  "chant": "\"Cır-cır, hop-hop — çəmənə düşürəm, təbiəti qoruyuram!\"",
+  "hero": "cricket",
+  "row": [
+   "low_step",
+   "herb",
+   "clapping_hands"
+  ],
+  "notes": "Cırcır deyir: \"Bütün il idman etdik — siz çox güclü oldunuz!\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 2,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Göy qurşağı\" (gil işi)",
+ "slug": "t02-goy-qursagi-gil-isi-3-4-yas",
+ "cover": {
+  "line1": "Göy",
+  "line2": "qurşağı",
+  "size": 46,
+  "sub": "Qurbağa Qurqur yağışdan sonra göy qurşağı gözləyir!",
+  "icons": [
+   "frog",
+   "rainbow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "yellow_circle",
+   "green_circle",
+   "blue_circle"
+  ],
+  "deco": "umbrella_with_rain_drops"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "clay_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbağa göy qurşağı istəyir"
+   ],
+   [
+    "Göy qurşağı",
+    "Çubuğu necə yuvarlayırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Rəngləri tap",
+    "Göy qurşağı düzəlt",
+    "Oyun: \"Yağış və göy qurşağı\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən ovuclar arasında uzun çubuqlar yuvarlayır; çubuqları qövs şəklində əyib bir-birinin yanına qoyur; göy qurşağının rənglərindən 3–4-nü adlandırır.",
+  "materials": "rəngli plastilin (qırmızı, sarı, yaşıl, mavi), plastilin lövhəsi, karton fon (mavi səma), nəm salfet; oyuncaq qurbağa, göy qurşağı şəkli.",
+  "notes": "Həftənin mövzusu: «Günəş bizi isidir / Tanış olun, bu mənəm». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. 3–4 yaşda bütün 7 rəng tələb olunmur — 3–4 rəng kifayətdir. Çubuq nazik qırılırsa, bir az qalın yuvarlayın. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Qurbağa göy qurşağı istəyir",
+  "sub": "Yağış yağdı, sonra nə olur?",
+  "scene": [
+   "frog",
+   "umbrella_with_rain_drops",
+   "rainbow"
+  ],
+  "bubble": "Vaq-vaq! Mən Qurbağa Qurqur. Yağış kəsdi, amma göy qurşağı görünmür! Düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qurbağa kimi \"vaq-vaq\"."
+   ],
+   [
+    "Yağış səsi",
+    "Barmaqlarla \"damcı-damcı\"."
+   ],
+   [
+    "Göy qurşağı",
+    "Şəklə baxırıq."
+   ]
+  ],
+  "teacher": "qurbağanı göstərir, barmaqları ilə stolda yağış səsi çıxarır.",
+  "child": "yağış səsini təkrar edir, göy qurşağı şəklinə baxır.",
+  "notes": "Müəllim: \"Yağışdan sonra günəş çıxanda göydə rəngli yol görünür — göy qurşağı!\""
+ },
+ "concept": {
+  "title": "Göy qurşağı",
+  "sub": "Rəngli qövs — yay kimi əyri.",
+  "visual": [
+   [
+    "rainbow",
+    "Göy qurşağı"
+   ],
+   [
+    "red_circle",
+    "Qırmızı"
+   ],
+   [
+    "yellow_circle",
+    "Sarı"
+   ],
+   [
+    "blue_circle",
+    "Mavi"
+   ]
+  ],
+  "facts": [
+   "Yağışdan sonra görünür",
+   "Rənglər yan-yana durur"
+  ],
+  "teacher": "göy qurşağını göstərib rəngləri bir-bir adlandırır.",
+  "child": "rəngləri təkrar edir, eyni rəngli plastilini göstərir.",
+  "notes": "Əsas sözlər: GÖY QURŞAĞI, QÖVS, ƏYRİ, RƏNG. Qövsü əllə göstərin: \"Belə əyilir — yay kimi.\"",
+  "corner": "rainbow"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "rainbow"
+   ],
+   [
+    "Göy qurşağı nə vaxt çıxır?",
+    "sun_behind_rain_cloud"
+   ],
+   [
+    "Bu hansı rəngdir?",
+    "red_circle"
+   ],
+   [
+    "Kim göy qurşağı istəyir?",
+    "frog"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir, rəngi göstərir.",
+  "notes": "Cavablar: 1) Göy qurşağı. 2) Yağışdan sonra. 3) Qırmızı. 4) Qurbağa Qurqur."
+ },
+ "more": {
+  "title": "Çubuğu necə yuvarlayırıq?",
+  "sub": "Ovuclar irəli-geri.",
+  "cols": [
+   [
+    "clay_ball",
+    "1. Parça götür",
+    "Bir rəng — bir parça."
+   ],
+   [
+    "palms_up_together",
+    "2. Yuvarla",
+    "Lövhədə irəli-geri."
+   ],
+   [
+    "rainbow",
+    "3. Əy",
+    "Yay kimi qövs."
+   ]
+  ],
+  "teacher": "plastilini ovuclar arasında yuvarlayıb uzun çubuq edir, sonra əyir.",
+  "child": "ovuclarını irəli-geri hərəkət etdirib təqlid edir.",
+  "notes": "Çubuğu lövhənin üstündə, iki ovucla yuvarlamaq daha asandır. Uzunluq — uşağın ovucundan bir az uzun."
+ },
+ "life": {
+  "title": "Rəngbərəng nələr var?",
+  "sub": "Göy qurşağı rəngləri ətrafda.",
+  "items": [
+   [
+    "red_apple",
+    "Qırmızı alma"
+   ],
+   [
+    "banana",
+    "Sarı banan"
+   ],
+   [
+    "leafy_green",
+    "Yaşıl yarpaq"
+   ],
+   [
+    "blue_book",
+    "Mavi kitab"
+   ]
+  ],
+  "teacher": "əşyaları göstərir: \"Alma qırmızıdır — göy qurşağında da qırmızı var!\"",
+  "child": "rəngi deyir, uyğun plastilini göstərir.",
+  "notes": "Rəngləri əşyalarla bağlayın — uşaq daha tez yadda saxlayır."
+ },
+ "task1": {
+  "title": "Rəngləri tap",
+  "sub": "Hər rəngdən bir parça.",
+  "corner": "clay_ball",
+  "cards": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Birinci."
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "İkinci."
+   ],
+   [
+    "blue_circle",
+    "Mavi",
+    "Üçüncü."
+   ]
+  ],
+  "teacher": "plastilin qutusunu açır: \"Qırmızını tap! Sarını tap!\"",
+  "child": "rəngi tapır, göstərir, adını deyir.",
+  "notes": "Uşaq 3 rəng seçir. Rəngi səhv göstərsə, müəllim yumşaq düzəldir: \"Bu yaşıldır. Qırmızı hanı?\""
+ },
+ "task2": {
+  "title": "Göy qurşağı düzəlt",
+  "sub": "Çubuqlar yan-yana.",
+  "cards": [
+   [
+    "palms_up_together",
+    "Yuvarla",
+    "3 çubuq."
+   ],
+   [
+    "rainbow",
+    "Əy, yapışdır",
+    "Fonun üstünə."
+   ],
+   [
+    "frog",
+    "Qurbağaya ver",
+    "Vaq-vaq — sağ ol!"
+   ]
+  ],
+  "teacher": "nümunəni göstərir, çubuqları fonun üstündə qövs kimi düzür.",
+  "child": "çubuqları yuvarlayır, əyir, yan-yana basıb yapışdırır.",
+  "notes": "Çubuğu fona barmaqla yüngülcə basırıq. Altına mavi plastilindən kiçik \"damcılar\" da qoymaq olar."
+ },
+ "game": {
+  "title": "Oyun: \"Yağış və göy qurşağı\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "frog",
+   "cloud_with_rain",
+   "rainbow",
+   "sparkles"
+  ],
+  "caption": "Rəngli lentlər — uşaqlar göy qurşağı olur",
+  "steps": [
+   [
+    "\"Yağış yağır\"",
+    "Barmaqlarla damcı, tıq-tıq."
+   ],
+   [
+    "\"Yağış kəsdi\"",
+    "Qurbağa kimi hoppanırıq."
+   ],
+   [
+    "\"Göy qurşağı!\"",
+    "Rəngli lentlə qövs qururuq."
+   ]
+  ],
+  "rule": "hoppananda itələşmirik.",
+  "teacher": "işarə verir, rəngli lentləri paylayır.",
+  "child": "yağışı təqlid edir, hoppanır, lenti qaldırır.",
+  "notes": "Sonda uşaqlar lentləri yan-yana tutub \"canlı göy qurşağı\" olurlar. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Göy qurşağı yağışdan sonra çıxır",
+    "rainbow"
+   ],
+   [
+    "Qırmızı, sarı, mavi",
+    "red_circle",
+    "blue_circle"
+   ],
+   [
+    "Çubuq yuvarladıq",
+    "palms_up_together"
+   ],
+   [
+    "Qurbağa sevindi",
+    "frog"
+   ]
+  ],
+  "question": "Sənin göy qurşağında hansı rənglər var?",
+  "teacher": "işləri sərgiyə qoyur, tərifləyir.",
+  "child": "öz işini göstərir, rəngləri sayır.",
+  "notes": "Sərgi: \"Göy qurşağı yolu\". Valideynlərə: yağışdan sonra göyə birlikdə baxsınlar."
+ },
+ "final": {
+  "line1": "Yağış kəsdi —",
+  "line2": "göy qurşağı!",
+  "chant": "\"Qırmızı, sarı, yaşıl, mavi — göy qurşağı çox gözəldi!\"",
+  "hero": "rainbow",
+  "row": [
+   "frog",
+   "clay_ball",
+   "clapping_hands"
+  ],
+  "notes": "Qurbağa Qurqur: \"Vaq-vaq! Belə gözəl göy qurşağı heç görməmişdim!\""
+ }
+}

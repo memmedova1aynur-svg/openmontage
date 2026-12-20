@@ -1,0 +1,300 @@
+{
+ "n": 22,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Topu qolun altından yoldaşına atmaq",
+ "slug": "f22-topu-qolun-altindan-yoldasina-atmaq-3-4-yas",
+ "cover": {
+  "line1": "Topu aşağıdan",
+  "line2": "yoldaşa at!",
+  "size": 40,
+  "sub": "Ayı balası Qonur meşədə oynayır!",
+  "icons": [
+   "bear",
+   "beach_ball",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "deciduous_tree",
+   "evergreen_tree",
+   "blueberries",
+   "beach_ball"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "bear",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qonur dost axtarır"
+   ],
+   [
+    "İsinmə: \"Ağaclar\"",
+    "Aşağıdan atma",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Cüt-cüt at",
+    "Ağac — kol",
+    "Oyun: \"Meşədə ayı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu iki əllə aşağıdan (qolun altından) 1,5–2 m məsafədəki yoldaşına atır və tutmağa çalışır; ağacı koldan fərqləndirir.",
+  "materials": "oyuncaq ayı, orta ölçülü yüngül toplar (cütə bir), ağac və kol şəkilləri, ayı papağı və ya şəkli.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Cütlər bir-birindən 2 m aralı dayanır ki, toplar başqasına dəyməsin."
+ },
+ "motivation": {
+  "title": "Qonur oynamaq istəyir!",
+  "sub": "Meşədə top oynayaq.",
+  "scene": [
+   "bear",
+   "deciduous_tree",
+   "beach_ball"
+  ],
+  "bubble": "Bu topu mənə atarsız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qonur: \"Salam, meşə dostları!\""
+   ],
+   [
+    "Dəvəti eşidirik",
+    "\"Gəlin, topla oynayaq!\""
+   ],
+   [
+    "İsinirik",
+    "\"Ağaclar\": böyü, yellən."
+   ]
+  ],
+  "teacher": "ayını göstərir, onun adından danışır, isinməni aparır.",
+  "child": "ayı ilə salamlaşır, ağac kimi isinir.",
+  "notes": "İsinmə \"Ağaclar\": çömbəlib \"toxum\" oluruq, yavaş qalxıb \"ağac\" oluruq, qolları budaq kimi yelləyirik, \"kol\" — yarı çömbəlib yanlara əyilirik."
+ },
+ "concept": {
+  "title": "Aşağıdan necə atırıq?",
+  "sub": "Top qolların altından yuxarı uçur.",
+  "visual": [
+   [
+    "person_standing",
+    "Düz dur"
+   ],
+   [
+    "open_hands",
+    "Topu aşağı tut"
+   ],
+   [
+    "beach_ball",
+    "Yellə — at"
+   ],
+   [
+    "palms_up_together",
+    "Gələni tut"
+   ]
+  ],
+  "facts": [
+   "Qollar düz, aşağıdan qabağa yellənir",
+   "Atanda nəfəsi veririk: \"Hop!\""
+  ],
+  "teacher": "topu iki əllə aşağıda tutub qolları qabağa-yuxarı yelləyərək atır.",
+  "child": "topu aşağı tutub hərəkəti təkrar edir.",
+  "notes": "Müəllim: \"Ayaqlar azca aralı. Topu iki əllə aşağıda tuturuq. Qolları arxaya, sonra qabağa yelləyirik — top dosta uçur! Tutanda əllər qabağa uzanır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qonur kimdir?",
+    "bear"
+   ],
+   [
+    "Topu necə atırıq?",
+    "open_hands"
+   ],
+   [
+    "Ağac böyükdür, kol?",
+    "deciduous_tree"
+   ],
+   [
+    "Meşədə ayı nə yeyir?",
+    "blueberries"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Ayı balası. 2) Aşağıdan, iki əllə. 3) Kol balacadır, alçaqdır. 4) Giləmeyvə, bal."
+ },
+ "more": {
+  "title": "Ağac və kol",
+  "sub": "Fərqi nədir?",
+  "cols": [
+   [
+    "deciduous_tree",
+    "Ağac",
+    "Hündür, bir gövdəli."
+   ],
+   [
+    "rose",
+    "Kol",
+    "Alçaq, çox budaqlı."
+   ],
+   [
+    "beach_ball",
+    "Atış",
+    "Uzağa — güclü, yaxına — yavaş."
+   ]
+  ],
+  "teacher": "ağac və kolu göstərir, fərqi izah edir.",
+  "child": "\"ağac\" deyəndə dartınır, \"kol\" deyəndə çömbəlir.",
+  "notes": "Ağac — hündür, bir qalın gövdə; kol — alçaq, budaqlar yerdən çıxır."
+ },
+ "life": {
+  "title": "Ağaclar və kollar",
+  "sub": "Meşədə, parkda bitir.",
+  "items": [
+   [
+    "deciduous_tree",
+    "Palıd ağacı"
+   ],
+   [
+    "evergreen_tree",
+    "Şam ağacı"
+   ],
+   [
+    "rose",
+    "Qızılgül kolu"
+   ],
+   [
+    "blueberries",
+    "Qaragilə kolu"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Şam qışda da yaşıldır.\"",
+  "child": "şəklə baxır, ağacdır, yoxsa kol — deyir.",
+  "notes": "Tərbiyəvi an: budaqları sındırmırıq, ağacların yanında zibil atmırıq."
+ },
+ "task1": {
+  "title": "Cüt-cüt at!",
+  "sub": "Aşağıdan — yoldaşa.",
+  "corner": "bear",
+  "cards": [
+   [
+    "person_standing",
+    "Üz-üzə dur",
+    "Aranız 1,5 m."
+   ],
+   [
+    "beach_ball",
+    "Aşağıdan at",
+    "İki əllə yellə."
+   ],
+   [
+    "palms_up_together",
+    "Tut",
+    "Əllər qabağa."
+   ]
+  ],
+  "teacher": "cütləri düzür, hər cütə top verir.",
+  "child": "topu aşağıdan yoldaşına atır, gələni tutur.",
+  "notes": "Hər cüt 6–8 dəfə ötürür. Tuta bilməyəndə top yerə düşsə, eybi yox: \"Götür, yenə at!\""
+ },
+ "task2": {
+  "title": "Ağac — kol!",
+  "sub": "Ağac — uzağa, kol — yaxına.",
+  "cards": [
+   [
+    "deciduous_tree",
+    "\"Ağac!\"",
+    "Yoldaş 2 m-ə çəkilir."
+   ],
+   [
+    "rose",
+    "\"Kol!\"",
+    "Yoldaş 1 m-ə gəlir."
+   ],
+   [
+    "beach_ball",
+    "At",
+    "Məsafəyə görə güc ver."
+   ]
+  ],
+  "teacher": "\"Ağac!\", \"Kol!\" deyir, şəkli qaldırır.",
+  "child": "yoldaşı ilə məsafəni dəyişib topu atır.",
+  "notes": "Uzağa atanda güclü, yaxına atanda yavaş. Uşaq gücü özü tənzimləməyi öyrənir."
+ },
+ "game": {
+  "title": "Oyun: \"Meşədə ayı\"",
+  "sub": "Söz və qaçış · 3–4 dəqiqə",
+  "scene": [
+   "bear",
+   "blueberries",
+   "deciduous_tree",
+   "house"
+  ],
+  "caption": "Müəllim — ayı, uşaqlar — giləmeyvə yığanlar",
+  "steps": [
+   [
+    "Giləmeyvə yığırıq",
+    "\"Ayı yatıb\" deyib yaxınlaşırıq."
+   ],
+   [
+    "Ayı oyandı!",
+    "\"Uuu!\" — ayı qalxır."
+   ],
+   [
+    "Evə qaç",
+    "Hamı evə qaçır."
+   ]
+  ],
+  "rule": "ayı yavaş qaçır, itələşmirik.",
+  "teacher": "ayı olur, yatır, oyanıb uşaqların ardınca yavaş qaçır.",
+  "child": "sözləri deyib yaxınlaşır, ayı oyananda evə qaçır.",
+  "notes": "3 dəfə təkrar edin. Sonuncu dəfə ayı \"bal yeyib\" yavaşıyır — sakitləşməyə keçid."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu aşağıdan atdıq",
+    "beach_ball"
+   ],
+   [
+    "Yoldaşdan tutduq",
+    "palms_up_together"
+   ],
+   [
+    "Ağacı koldan ayırdıq",
+    "deciduous_tree",
+    "rose"
+   ],
+   [
+    "Meşədə oynadıq",
+    "bear"
+   ]
+  ],
+  "question": "Ağac koldan nə ilə fərqlənir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Ayı yuvasında\" — uşaqlar çömbəlib özünü qucaqlayır, burundan sakit nəfəs alır, ağızdan yavaş verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən əla",
+  "line2": "dostsan!",
+  "chant": "\"At, tut, yenə at — meşədə oynayırıq!\"",
+  "hero": "bear",
+  "row": [
+   "beach_ball",
+   "deciduous_tree",
+   "clapping_hands"
+  ],
+  "notes": "Qonur: \"Meşədə belə şən dostlarım heç olmamışdı!\""
+ }
+}

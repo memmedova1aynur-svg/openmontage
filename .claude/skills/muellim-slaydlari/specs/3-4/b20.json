@@ -1,0 +1,301 @@
+{
+ "n": 20,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Tapmacalar",
+ "slug": "b20-tapmacalar-3-4-yas",
+ "cover": {
+  "line1": "Tapmacalar",
+  "line2": "",
+  "size": 48,
+  "sub": "Meymun Şıltaq tapmaca torbası gətirdi!",
+  "icons": [
+   "monkey",
+   "handbag",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowflake",
+   "sun",
+   "rabbit",
+   "alarm_clock"
+  ],
+  "deco": "thinking_face"
+ },
+ "plan": {
+  "icons": [
+   "monkey",
+   "handbag",
+   "thinking_face",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Meymunun torbası"
+   ],
+   [
+    "Tapmaca nədir?",
+    "Fəsil tapmacaları",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Tap və göstər",
+    "Gün rejimi tapmacası",
+    "Oyun: \"Tapmaca-hərəkət\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq tapmacanı diqqətlə dinləyir, əlamətlərə görə cavabı tapır; cavabını şəkillə göstərir və adlandırır; fəsillərin və gün rejiminin əsas əlamətlərini deyir.",
+  "materials": "Torba, tapmaca cavablarının şəkilləri və ya oyuncaqları (qar dənəsi, günəş, dovşan, yarpaq, saat, kirpi), fəsil şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Motivasiyada sadə xalq üslubunda tapmacalar verilir. Tapmacanı yavaş, 2 dəfə deyin. Cavab tapılmasa, ipucu olaraq əlamətləri təkrar edin. Həftənin teması: \"İlin fəsilləri\", \"Gün rejimi\"."
+ },
+ "motivation": {
+  "title": "Meymun Şıltağın torbası",
+  "sub": "İçində nə var?",
+  "scene": [
+   "monkey",
+   "handbag",
+   "sparkles"
+  ],
+  "bubble": "Tapın görüm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Şıltaq!\""
+   ],
+   [
+    "Torbanı görürük",
+    "\"İçində tapmacalar var!\""
+   ],
+   [
+    "Meymun soruşur",
+    "\"Tapmaca tapa bilərsiniz?\""
+   ]
+  ],
+  "teacher": "meymunu göstərir, torbanı silkələyir.",
+  "child": "torbaya baxır, \"tapa bilərik!\" deyir.",
+  "notes": "Müəllim: \"Şıltaq bir şeyi adını demədən təsvir edir — buna tapmaca deyirlər. Biz qulaq asıb tapırıq. Tapan uşaq şəkli torbadan çıxarır.\""
+ },
+ "concept": {
+  "title": "Tapmaca nədir?",
+  "sub": "Adını demirik — təsvir edirik.",
+  "visual": [
+   [
+    "ear",
+    "Dinlə"
+   ],
+   [
+    "thinking_face",
+    "Düşün"
+   ],
+   [
+    "speech_balloon",
+    "De"
+   ],
+   [
+    "handbag",
+    "Torbadan çıxar"
+   ]
+  ],
+  "facts": [
+   "Tapmacada əşyanın əlamətləri deyilir",
+   "Diqqətlə dinləsən, taparsan"
+  ],
+  "teacher": "tapmacanı yavaş deyir, əlamətləri barmaqla sayır.",
+  "child": "dinləyir, düşünür, cavab verir.",
+  "notes": "Tapmacalar (xalq üslubunda): \"Ağappaq yorğan yeri örtər, yaz gələndə əriyib gedər.\" (qar) \"Göydə sarı top, hamını isidir.\" (günəş) \"Uzun qulaq, qısa quyruq, kök yeyir.\" (dovşan)"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yeri örtər, yazda əriyər?",
+    "snowflake"
+   ],
+   [
+    "Göydə sarı top — nədir?",
+    "sun"
+   ],
+   [
+    "Uzun qulaq, kök yeyir?",
+    "rabbit"
+   ],
+   [
+    "Yazda yaşıl, payızda sarı?",
+    "fallen_leaf"
+   ]
+  ],
+  "teacher": "tapmacanı deyir, uşaq tapanda şəkli göstərir.",
+  "child": "cavabı deyir: \"Qar!\", \"Günəş!\"",
+  "notes": "Tapmacanı tam deyin: 1) \"Ağappaq yorğan yeri örtər, yaz gələndə əriyib gedər.\" — qar. 2) \"Göydə sarı top, hamını isidir.\" — günəş. 3) \"Uzun qulaq, qısa quyruq, kök yeyir.\" — dovşan. 4) \"Yazda yaşıl, payızda sarı.\" — yarpaq. Şəkli uşaq cavab verəndən sonra açın."
+ },
+ "more": {
+  "title": "Fəsil tapmacaları",
+  "sub": "Hansı fəsildir?",
+  "cols": [
+   [
+    "snowflake",
+    "Qış",
+    "Qar yağar, şaxta olar."
+   ],
+   [
+    "cherry_blossom",
+    "Yaz",
+    "Çiçəklər açar."
+   ],
+   [
+    "sun",
+    "Yay",
+    "İsti olar, dənizə gedərik."
+   ]
+  ],
+  "teacher": "fəsli təsvir edir, adını demir.",
+  "child": "fəsli tapır, şəkli göstərir.",
+  "notes": "Payızı da əlavə edin: \"Yarpaqlar saralar, yağış yağar\" (payız). 3–4 yaşda fəsli bir-iki əlamətə görə tanımaq kifayətdir."
+ },
+ "life": {
+  "title": "Gün rejimi",
+  "sub": "Gündə nə edirik?",
+  "items": [
+   [
+    "sunrise",
+    "Səhər oyanırıq"
+   ],
+   [
+    "bowl_with_spoon",
+    "Yeyirik"
+   ],
+   [
+    "teddy_bear",
+    "Oynayırıq"
+   ],
+   [
+    "night_with_stars",
+    "Gecə yatırıq"
+   ]
+  ],
+  "teacher": "şəkilləri sıra ilə göstərir: \"Səhər nə edirik?\"",
+  "child": "şəkli adlandırır, ardıcıllığı deyir.",
+  "notes": "Həftənin teması: \"Gün rejimi\". Tapmaca: \"Səhər oyadır, \"tik-tak\" deyir.\" (saat) Uşaq saatı tapanda: \"Saat bizə vaxtı göstərir.\""
+ },
+ "task1": {
+  "title": "Tap və göstər",
+  "sub": "Tapmacaya şəkil seç.",
+  "corner": "monkey",
+  "cards": [
+   [
+    "hedgehog",
+    "Tikanlıdır",
+    "Top olur — kimdir?"
+   ],
+   [
+    "alarm_clock",
+    "Tik-tak",
+    "Səhər oyadır — nədir?"
+   ],
+   [
+    "snowman",
+    "Qardan düzəlir",
+    "Burnu kök — kimdir?"
+   ]
+  ],
+  "teacher": "tapmacanı deyir, üç şəkli göstərir.",
+  "child": "uyğun şəkli seçir, adını deyir.",
+  "notes": "Cavablar: kirpi, saat, qar adamı. Cavab tapılanda hamı əl çalır. Hər uşaq bir dəfə cavab versin."
+ },
+ "task2": {
+  "title": "Özün tapmaca qur",
+  "sub": "Biz də təsvir edirik.",
+  "cards": [
+   [
+    "red_apple",
+    "Rəngi",
+    "Qırmızı..."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Forması",
+    "Yumru..."
+   ],
+   [
+    "face_savoring_food",
+    "Nə edir?",
+    "Yeyilir... Nədir?"
+   ]
+  ],
+  "teacher": "əşyanı gizli saxlayır, uşaqla birlikdə əlamətləri deyir.",
+  "child": "bir-iki əlamət deyir, başqaları tapır.",
+  "notes": "Sxem: rəngi + forması + nə edir. Uşaq çətinlik çəksə, müəllim pıçıltı ilə kömək edir. Bu tapşırıq rabitəli nitqi inkişaf etdirir."
+ },
+ "game": {
+  "title": "Oyun: \"Tapmaca-hərəkət\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "monkey",
+   "rabbit",
+   "snowflake",
+   "bird"
+  ],
+  "caption": "Cavabı hərəkətlə göstəririk",
+  "steps": [
+   [
+    "Tapmaca: dovşan",
+    "Tapanlar dovşan kimi hoppanır."
+   ],
+   [
+    "Tapmaca: qar",
+    "Qar kimi fırlanırıq."
+   ],
+   [
+    "Tapmaca: quş",
+    "Qanad çalıb \"uçuruq\"."
+   ]
+  ],
+  "rule": "yavaş hərəkət edirik, bir-birimizə dəymirik.",
+  "teacher": "tapmacanı deyir, cavabı səsli demir.",
+  "child": "tapanda hərəkətlə göstərir, sonra adını deyir.",
+  "notes": "Uşaqlar cavabı əvvəl hərəkətlə göstərir, sonra hamı birlikdə deyir. 3–4 tapmaca kifayətdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Tapmaca dinləyib tapdıq",
+    "thinking_face"
+   ],
+   [
+    "Fəsilləri tanıdıq",
+    "snowflake",
+    "sun"
+   ],
+   [
+    "Gün rejimini dedik",
+    "sunrise",
+    "night_with_stars"
+   ],
+   [
+    "Özümüz tapmaca qurduq",
+    "speech_balloon"
+   ]
+  ],
+  "question": "Hansı tapmaca xoşuna gəldi?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "sevdiyi tapmacanı xatırlayır.",
+  "notes": "Refleksiya: \"Tapmacanı necə tapırıq? (dinləyirik, düşünürük)\" Valideynlərə: evdə hər gün bir tapmaca deyib uşağa tapdırsınlar."
+ },
+ "final": {
+  "line1": "Tapmaca",
+  "line2": "tapdım!",
+  "chant": "\"Dinlə, düşün, tap — tapmacanı sən tap!\"",
+  "hero": "monkey",
+  "row": [
+   "handbag",
+   "thinking_face",
+   "clapping_hands"
+  ],
+  "notes": "Meymun Şıltaq deyir: \"Siz bütün tapmacaları tapdınız! Torbam boşaldı!\""
+ }
+}

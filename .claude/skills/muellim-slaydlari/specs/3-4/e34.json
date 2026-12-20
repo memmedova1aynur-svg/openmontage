@@ -1,0 +1,300 @@
+{
+ "n": 34,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Qış mənzərəsi",
+ "slug": "e34-qis-menzeresi-3-4-yas",
+ "cover": {
+  "line1": "Qış",
+  "line2": "mənzərəsi",
+  "size": 48,
+  "sub": "Pinqvin Pıtı qış şəkli gətirib!",
+  "icons": [
+   "framed_picture",
+   "penguin",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snow_capped_mountain",
+   "evergreen_tree",
+   "snowman",
+   "sled"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "framed_picture",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pinqvin Pıtı gəldi"
+   ],
+   [
+    "Mənzərədə nə var?",
+    "Harada nə var?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Mənzərəni tamamla",
+    "Səhvi tap!",
+    "Oyun: \"Pinqvinlər buz üstündə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qış mənzərəsini (şəkli) təsvir edir: nə gördüyünü adlandırır, rəngləri deyir (ağ qar, yaşıl küknar, mavi səma); 2–3 cümləlik kiçik təsvir qurur; \"yuxarıda\", \"aşağıda\", \"yanında\" sözlərini işlədir; mənzərədə qışa aid olmayan əşyanı tapır.",
+  "materials": "oyuncaq pinqvin, böyük qış mənzərəsi şəkli, qış mənzərəsi üçün ayrıca şəkillər (qardan adam, kirşə, küknar, ev), \"səhvi tap\" şəkli (qışda çiçək, şort), mavi kağız fon, ağ pambıq.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Pambıq parçalarını ağıza, buruna yaxın aparmırıq. Pinqvin yerişində tələsmirik. Bu həftə \"Bəzəkli yolka və qardan adam\" rəsmi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Pinqvin Pıtı gəldi!",
+  "sub": "Onun əlində şəkil var.",
+  "scene": [
+   "penguin",
+   "framed_picture",
+   "snowflake"
+  ],
+  "bubble": "Bu şəkildə nə var, danışın!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pıtı: \"Salam, dostlar!\""
+   ],
+   [
+    "Hədiyyə",
+    "\"Sizə qış şəkli gətirmişəm.\""
+   ],
+   [
+    "Xahiş",
+    "\"Şəkildə nə görürsünüz?\""
+   ]
+  ],
+  "teacher": "pinqvini \"yırğalanaraq\" gətirir, şəkli açır.",
+  "child": "salam verir, şəkilə diqqətlə baxır.",
+  "notes": "Müəllim: \"Pıtı rəssamın çəkdiyi qış şəklini gətirib. Belə şəkilə mənzərə deyirlər. Gəlin, ona baxıb danışaq!\""
+ },
+ "concept": {
+  "title": "Mənzərədə nə var?",
+  "sub": "Diqqətlə baxaq.",
+  "visual": [
+   [
+    "snow_capped_mountain",
+    "Qarlı dağlar"
+   ],
+   [
+    "evergreen_tree",
+    "Küknarlar"
+   ],
+   [
+    "house",
+    "Qarlı ev"
+   ],
+   [
+    "snowman",
+    "Qardan adam"
+   ]
+  ],
+  "facts": [
+   "Mənzərə — təbiətin şəklidir",
+   "Qış mənzərəsində hər yer ağdır"
+  ],
+  "teacher": "şəkildə hər obyekti göstərir, sual verir: \"Bu nədir? Necədir?\"",
+  "child": "obyekti göstərir, adını və rəngini deyir.",
+  "notes": "Əsas sözlər: MƏNZƏRƏ, QARLI, AĞ, YUXARIDA, AŞAĞIDA. Nümunə: \"Yuxarıda dağlar var. Aşağıda ev var.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "penguin"
+   ],
+   [
+    "Dağlar necədir?",
+    "snow_capped_mountain"
+   ],
+   [
+    "Küknar hansı rəngdədir?",
+    "evergreen_tree"
+   ],
+   [
+    "Uşaqlar nə edir?",
+    "sled"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümləyə yönəldir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Pinqvin Pıtı. 2) Hündürdür, başı qarlıdır. 3) Yaşıldır, qar altında. 4) Kirşə sürür, qardan adam düzəldir."
+ },
+ "more": {
+  "title": "Harada nə var?",
+  "sub": "Yuxarıda, aşağıda, yanında.",
+  "cols": [
+   [
+    "cloud_with_snow",
+    "Yuxarıda",
+    "Səma, bulud, qar."
+   ],
+   [
+    "house",
+    "Aşağıda",
+    "Ev, yol, uşaqlar."
+   ],
+   [
+    "evergreen_tree",
+    "Yanında",
+    "Evin yanında küknar."
+   ]
+  ],
+  "teacher": "şəkildə yerləri göstərir, sözləri jestlə müşayiət edir.",
+  "child": "\"yuxarıda\", \"aşağıda\", \"yanında\" sözləri ilə cümlə qurur.",
+  "notes": "Söz + jest: yuxarıda — əl yuxarı; aşağıda — əl aşağı; yanında — əllər yan-yana. Hər uşaq bir cümlə deyir."
+ },
+ "life": {
+  "title": "Qışda kim gəzir?",
+  "sub": "Mənzərəni canlandıraq.",
+  "items": [
+   [
+    "skier",
+    "Xizəkçi"
+   ],
+   [
+    "ice_skate",
+    "Konki sürən"
+   ],
+   [
+    "rabbit",
+    "Ağ dovşan"
+   ],
+   [
+    "sparrow",
+    "Sərçə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunları da mənzərəyə əlavə edək?\"",
+  "child": "adlandırır, mənzərədə harada olacağını deyir.",
+  "notes": "Uşaq cümlə qurur: \"Dovşan küknarın yanında tullanır.\" Mənzərə daha da canlı olur."
+ },
+ "task1": {
+  "title": "Mənzərəni tamamla",
+  "sub": "Boş yerləri doldur!",
+  "corner": "penguin",
+  "cards": [
+   [
+    "snowman",
+    "Qardan adam",
+    "Evin yanına."
+   ],
+   [
+    "evergreen_tree",
+    "Küknar",
+    "Dağın aşağısına."
+   ],
+   [
+    "sled",
+    "Kirşə",
+    "Təpənin üstünə."
+   ]
+  ],
+  "teacher": "mavi fon və kəsilmiş şəkillər verir, ağ pambıqla \"qar\" qoymağı göstərir.",
+  "child": "şəkli yerləşdirir, harada olduğunu deyir.",
+  "notes": "Uşaqlar kiçik qrupda bir mənzərə düzəldir. Sonda mənzərəni qrupa göstərib 2–3 cümlə ilə təsvir edirlər."
+ },
+ "task2": {
+  "title": "Səhvi tap!",
+  "sub": "Qışda bu olmaz!",
+  "cards": [
+   [
+    "tulip",
+    "Lalə",
+    "Yazda açır."
+   ],
+   [
+    "shorts",
+    "Şort",
+    "Yayda geyinirik."
+   ],
+   [
+    "beach_with_umbrella",
+    "Çimərlik",
+    "Yayda olur."
+   ]
+  ],
+  "teacher": "\"səhv\" şəkilli mənzərəni göstərir: \"Burada nə düz deyil?\"",
+  "child": "səhvi tapır, izah edir.",
+  "notes": "Uşaq deyir: \"Qışda lalə açmır, çünki soyuqdur.\" Hər səhvi tapanda Pıtı qanadlarını çırpır."
+ },
+ "game": {
+  "title": "Oyun: \"Pinqvinlər buz üstündə\"",
+  "sub": "Yırğalanaraq gəzirik · 3–4 dəqiqə",
+  "scene": [
+   "penguin",
+   "ice",
+   "snowflake",
+   "snow_capped_mountain"
+  ],
+  "caption": "Mavi kağızlar — buz parçaları",
+  "steps": [
+   [
+    "Pinqvin yerişi",
+    "Əllər aşağıda, ayaqlar yaxın, yırğalanırıq."
+   ],
+   [
+    "\"Buz parçasına!\"",
+    "Bir kağızın yanında dururuq."
+   ],
+   [
+    "\"Balıq tutduq!\"",
+    "Əl çalırıq."
+   ]
+  ],
+  "rule": "yavaş gedirik, kağızların üstünə basmırıq — sürüşməsin.",
+  "teacher": "işarə verir, pinqvinləri sayır.",
+  "child": "pinqvin kimi yeriyir, işarədə dayanır.",
+  "notes": "Kağızları yerə yapışdırın. Oyunu 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Mənzərə — təbiətin şəklidir",
+    "framed_picture"
+   ],
+   [
+    "Dağlar, küknar, ev, qardan adam",
+    "snow_capped_mountain",
+    "snowman"
+   ],
+   [
+    "Yuxarıda, aşağıda, yanında",
+    "evergreen_tree"
+   ],
+   [
+    "Səhvləri tapdıq",
+    "tulip"
+   ]
+  ],
+  "question": "Sən qış mənzərəsində nə çəkərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Mənzərə nədir? Şəkildə yuxarıda nə var? Qışda lalə açırmı?\" Evdə qış mənzərəsi çəkməyi tapşırın."
+ },
+ "final": {
+  "line1": "Qış mənzərəsi",
+  "line2": "gözəldir!",
+  "chant": "\"Ağ dağlar, yaşıl küknar, qardan adam — qış şəklimiz hazırdır!\"",
+  "hero": "penguin",
+  "row": [
+   "framed_picture",
+   "evergreen_tree",
+   "clapping_hands"
+  ],
+  "notes": "Pıtı uşaqların mənzərəsini qrupda asır: \"Siz əsl rəssamsınız!\""
+ }
+}

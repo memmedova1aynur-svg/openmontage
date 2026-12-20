@@ -1,0 +1,303 @@
+{
+ "n": 53,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Səməni\" (rəsm)",
+ "slug": "t53-semeni-resm-3-4-yas",
+ "cover": {
+  "line1": "Novruz",
+  "line2": "səmənisi",
+  "size": 46,
+  "sub": "Ördək Badi Novruz xonçasına səməni axtarır!",
+  "icons": [
+   "duck",
+   "semeni",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "xoncha_tray",
+   "green_circle",
+   "red_circle",
+   "paintbrush"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "duck",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ördəyin xonçası"
+   ],
+   [
+    "Səməni necədir?",
+    "Səməni necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Səməni xətləri",
+    "Səməni çək",
+    "Oyun: \"Səməni göyərir\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Novruz bayramının bahar bayramı olduğunu, səməninin bayram xonçasının bəzəyi olduğunu bilir; qab (oval) çəkir, qabın üstündən yuxarı qısa yaşıl xətlər (səməni) çəkir; qırmızı lenti çəkir; \"yaşıl\", \"çox\", \"qısa\" sözlərini işlədir.",
+  "materials": "albom vərəqləri (altda qab konturu çəkilmiş), yaşıl karandaşlar və ya yaşıl guaş, nazik və yoğun fırça, qırmızı karandaş, su qabı, salfet, önlük; oyuncaq ördək, real səməni (mümkünsə qrupda göyərdilmiş), xonça şəkli.",
+  "notes": "Həftənin mövzusu: «Bahar bayramı / Bayram xonçası». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Səməni xətləri aşağıdan yuxarı, qısa və sıx çəkilir — \"ot bitir\". Fırça ilə işləyəndə fırçanın ucu ilə yuxarı \"vururuq\". Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Ördəyin xonçası",
+  "sub": "Xonçada səməni yoxdur!",
+  "scene": [
+   "duck",
+   "xoncha_tray",
+   "sparkles"
+  ],
+  "bubble": "Vak-vak! Salam, balalar! Mən Ördək Badiyəm. Novruz gəlir, xonça bəzəyirəm. Səməni yoxdur! Mənə səməni çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ördək kimi yırğalanırıq."
+   ],
+   [
+    "Bayram xonçası",
+    "Şirniyyat, şam, yumurta."
+   ],
+   [
+    "Səməni lazımdır",
+    "Yaşıl rənglə çəkək!"
+   ]
+  ],
+  "teacher": "ördəyi və xonça şəklini göstərir.",
+  "child": "xonçada nə olduğunu deyir.",
+  "notes": "Qrupda göyərtdiyiniz real səməniyə baxın, toxunun: \"Bax, buğda dənələrindən yaşıl ot çıxdı!\""
+ },
+ "concept": {
+  "title": "Səməni necədir?",
+  "sub": "Yaşıl, sıx, qırmızı lentli.",
+  "visual": [
+   [
+    "semeni",
+    "Səməni"
+   ],
+   [
+    "sheaf_of_rice",
+    "Buğda"
+   ],
+   [
+    "seedling",
+    "Yaşıl cücərti"
+   ],
+   [
+    "ribbon",
+    "Qırmızı lent"
+   ]
+  ],
+  "facts": [
+   "Səməni buğdadan göyərir",
+   "Novruzda xonçanı səməni bəzəyir"
+  ],
+  "teacher": "real səmənini göstərir, lentə toxunur.",
+  "child": "\"yaşıl\", \"çox\", \"lent\" deyir.",
+  "notes": "Əsas sözlər: NOVRUZ, SƏMƏNİ, XONÇA, BAHAR, YAŞIL. Səməni baharın gəlişini bildirir.",
+  "corner": "duck"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "semeni"
+   ],
+   [
+    "Səməni hansı rəngdədir?",
+    "green_circle"
+   ],
+   [
+    "Səməni nədən göyərir?",
+    "sheaf_of_rice"
+   ],
+   [
+    "Səməni harada olur?",
+    "xoncha_tray"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Səməni. 2) Yaşıl. 3) Buğdadan. 4) Xonçada. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Səməni necə çəkirik?",
+  "sub": "Qab — yaşıl xətlər — lent.",
+  "cols": [
+   [
+    "crayon",
+    "1. Qab",
+    "Oval qabın kənarını çək."
+   ],
+   [
+    "seedling",
+    "2. Səməni",
+    "Qısa xətlər yuxarı — sıx-sıx."
+   ],
+   [
+    "ribbon",
+    "3. Lent",
+    "Qırmızı lent ortasına."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım səməni çəkir, hər addımı deyir.",
+  "child": "barmağı ilə stolda \"aşağıdan yuxarı\" xətlər çəkir.",
+  "notes": "Xətləri bir-birinə yaxın çəkin: \"Səməni sıx olur!\" Lent qabın ortasında bağlanır."
+ },
+ "life": {
+  "title": "Xonçada nələr var?",
+  "sub": "Bayram süfrəsi.",
+  "items": [
+   [
+    "semeni",
+    "Səməni"
+   ],
+   [
+    "egg",
+    "Boyanmış yumurta"
+   ],
+   [
+    "candle",
+    "Şam"
+   ],
+   [
+    "cookie",
+    "Şəkərbura"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Novruzda xonçaya bunları qoyuruq.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Uşaqlardan soruşun: \"Evdə səməni göyərdirsiniz?\" Şam yandırmağı yalnız böyüklər edir."
+ },
+ "task1": {
+  "title": "Səməni xətləri",
+  "sub": "Aşağıdan yuxarı.",
+  "corner": "seedling",
+  "cards": [
+   [
+    "index_pointing_up",
+    "Barmaqla",
+    "Stolda xətlər."
+   ],
+   [
+    "crayon",
+    "Qaralamada",
+    "Qısa, sıx."
+   ],
+   [
+    "seedling",
+    "Ot bitdi!",
+    "Say: çox!"
+   ]
+  ],
+  "teacher": "hərəkəti göstərir: \"Aşağıdan yuxarı — vur!\"",
+  "child": "barmaqla, sonra karandaşla qısa xətlər çəkir.",
+  "notes": "Bu hərəkət əli rəsmə hazırlayır. Xətlər çox uzun olmasın."
+ },
+ "task2": {
+  "title": "Səməni çək",
+  "sub": "Xonça üçün bayram səmənisi.",
+  "corner": "semeni",
+  "cards": [
+   [
+    "page_facing_up",
+    "Vərəq",
+    "Qab var."
+   ],
+   [
+    "paintbrush",
+    "Yaşıl səməni",
+    "Sıx-sıx, yuxarı."
+   ],
+   [
+    "duck",
+    "Bayram hazır!",
+    "Ördəyə bağışla."
+   ]
+  ],
+  "teacher": "vərəqləri paylayır, yaşıl və qırmızı rəng verir.",
+  "child": "səməni xətlərini çəkir, lent çəkir, \"çox səməni\" deyir.",
+  "notes": "Açıq yaşıl və tünd yaşıl qarışıq olsa, səməni daha canlı görünür. Hər işi tərifləyin."
+ },
+ "game": {
+  "title": "Oyun: \"Səməni göyərir\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "semeni",
+   "sun",
+   "droplet",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — buğda dənələri, müəllim — bahar",
+  "steps": [
+   [
+    "\"Dən torpaqdadır\"",
+    "Çömbəlib büzülürük."
+   ],
+   [
+    "\"Su verdik, günəş isitdi\"",
+    "Yavaş-yavaş qalxırıq."
+   ],
+   [
+    "\"Səməni göyərdi!\"",
+    "Əlləri yuxarı qaldırıb yellənirik."
+   ]
+  ],
+  "rule": "yavaş qalxırıq, yoldaşa toxunmuruq.",
+  "teacher": "\"su səpir\", \"günəş\" olur.",
+  "child": "dən kimi büzülür, yavaş \"böyüyür\".",
+  "notes": "Sonda uşaqlar bir-birinə yaxın durub \"sıx səməni\" olur — müəllim qırmızı lentlə \"bağlayır\". Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Novruz — bahar bayramı",
+    "semeni"
+   ],
+   [
+    "Səməni buğdadan göyərir",
+    "sheaf_of_rice"
+   ],
+   [
+    "Yaşıl xətlər çəkdik",
+    "paintbrush",
+    "seedling"
+   ],
+   [
+    "Ördəyin xonçası bəzəndi",
+    "xoncha_tray"
+   ]
+  ],
+  "question": "Səməninin lenti hansı rəngdədir?",
+  "teacher": "rəsmləri sərgiyə asır, hər uşağı adı ilə tərifləyir.",
+  "child": "öz səmənisini göstərir, rəngləri deyir.",
+  "notes": "Sərgi: \"Bayram xonçası\". Valideynlərə: evdə birlikdə səməni göyərtsinlər."
+ },
+ "final": {
+  "line1": "Novruz gəldi —",
+  "line2": "bayramınız mübarək!",
+  "chant": "\"Səməni, səməni, göyər, bahar gəlib bizə, gör!\"",
+  "hero": "semeni",
+  "row": [
+   "duck",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Ördək Badi deyir: \"Vak-vak! Sağ olun! Xonçam ən gözəl xonça oldu!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 19,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Dovşan nə yeyir?",
+ "slug": "e19-dovsan-ne-yeyir-3-4-yas",
+ "cover": {
+  "line1": "Dovşan",
+  "line2": "nə yeyir?",
+  "size": 48,
+  "sub": "Dovşan Ağquyruq acıb!",
+  "icons": [
+   "carrot",
+   "rabbit",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "leafy_green",
+   "herb",
+   "green_apple",
+   "deciduous_tree"
+  ],
+  "deco": "rabbit_face"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "carrot",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan Ağquyruq gəldi"
+   ],
+   [
+    "Dovşan nə yeyir?",
+    "Dovşan necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ağquyruğu yedizdir",
+    "Kimin yeməyi?",
+    "Oyun: \"Dovşanlar bostanda\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dovşanın nə yediyini (kök, kələm, ot, yarpaq, alma, qışda ağac qabığı) bilir; dovşanın xarici görünüşünü təsvir edir (uzun qulaqlar, qısa quyruq, yumşaq tük); dovşanın tullanaraq hərəkət etdiyini deyir; \"Dovşan ... yeyir\" cümləsini qurur.",
+  "materials": "oyuncaq dovşan, kök, kələm yarpağı, alma (və ya şəkilləri), dovşanın yemədiyi qidaların şəkilləri (balıq, konfet, sümük), dovşan qulaqları (baş bağı), səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Dadmaq üçün kök və almanı yalnız kiçik dilimlərlə veririk. Tullanmanı yumşaq döşəmədə edirik. Bu həftə \"Dovşanın nağıl kitabı\" nağılı ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Dovşan Ağquyruq gəldi!",
+  "sub": "Onun qarnı quruldayır.",
+  "scene": [
+   "rabbit",
+   "carrot",
+   "sparkles"
+  ],
+  "bubble": "Mən acmışam, nə yeyim?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağquyruq tullanır: \"Salam!\""
+   ],
+   [
+    "Ac qalıb",
+    "\"Meşədə yemək tapa bilmədim.\""
+   ],
+   [
+    "Kömək",
+    "\"Gəlin, ona yemək tapaq!\""
+   ]
+  ],
+  "teacher": "dovşanı tullandırır, qarnını sığallayır.",
+  "child": "dovşana salam verir, kömək etməyə razılaşır.",
+  "notes": "Müəllim: \"Ağquyruq acıb. Bəs dovşan nə yeyir? Hər yeməyi yeyirmi? Gəlin, öyrənək!\""
+ },
+ "concept": {
+  "title": "Dovşan nə yeyir?",
+  "sub": "Dovşan bitki yeyir.",
+  "visual": [
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "leafy_green",
+    "Kələm"
+   ],
+   [
+    "herb",
+    "Ot"
+   ],
+   [
+    "green_apple",
+    "Alma"
+   ]
+  ],
+  "facts": [
+   "Dovşan yaşıl ot və tərəvəz sevir",
+   "Qışda ağac qabığı gəmirir"
+  ],
+  "teacher": "qidaları göstərir, dovşanı \"yedizdirir\": \"Xırt-xırt!\"",
+  "child": "qidanı adlandırır: \"Dovşan kök yeyir.\"",
+  "notes": "Əsas sözlər: DOVŞAN, GƏMİRİR, KÖK, KƏLƏM. Söz + jest: gəmirir — dişlərlə \"xırt-xırt\" edirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "rabbit"
+   ],
+   [
+    "Dovşan nə yeyir?",
+    "carrot"
+   ],
+   [
+    "Dovşan balıq yeyir?",
+    "fish"
+   ],
+   [
+    "Qışda dovşan nə yeyir?",
+    "wood"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Dovşan Ağquyruq. 2) Kök, kələm, ot, alma. 3) Yox, dovşan balıq yemir. 4) Ağac qabığı, budaq."
+ },
+ "more": {
+  "title": "Dovşan necədir?",
+  "sub": "Gəlin, ona yaxşı baxaq.",
+  "cols": [
+   [
+    "rabbit_face",
+    "Uzun qulaqlar",
+    "Hər səsi eşidir."
+   ],
+   [
+    "rabbit",
+    "Qısa quyruq",
+    "Ağ, yumru."
+   ],
+   [
+    "person_running",
+    "Tullanır",
+    "Hop-hop, sürətlə."
+   ]
+  ],
+  "teacher": "dovşanı göstərir, qulaqlarını, quyruğunu toxundurur.",
+  "child": "\"uzun\", \"qısa\", \"yumşaq\" deyir, dovşan kimi tullanır.",
+  "notes": "Müqayisə: qulaqları uzundur, quyruğu qısadır. Uşaqlar dovşan qulaqlı baş bağı taxıb qulaqlarını \"tərpədir\"."
+ },
+ "life": {
+  "title": "Dovşanın evi harada?",
+  "sub": "Dovşanlar müxtəlif yerdə yaşayır.",
+  "items": [
+   [
+    "evergreen_tree",
+    "Meşədə"
+   ],
+   [
+    "hole",
+    "Yuvada"
+   ],
+   [
+    "house_with_garden",
+    "Evdə, qəfəsdə"
+   ],
+   [
+    "snowflake",
+    "Qışda ağarır"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Meşə dovşanı qışda ağ tük geyinir.\"",
+  "child": "şəklə baxır, dovşanın harada yaşadığını deyir.",
+  "notes": "Maraqlı fakt: ağ dovşan (ağdovşan) qışda qarda görünməsin deyə ağarır. Ev dovşanına insan qulluq edir."
+ },
+ "task1": {
+  "title": "Ağquyruğu yedizdir",
+  "sub": "Düz yeməyi seç!",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "carrot",
+    "Kök",
+    "Bəli, yeyir!"
+   ],
+   [
+    "fish",
+    "Balıq",
+    "Yox, yemir."
+   ],
+   [
+    "leafy_green",
+    "Kələm",
+    "Bəli, yeyir!"
+   ]
+  ],
+  "teacher": "qarışıq qida şəkillərini qoyur, dovşanın səbətini tutur.",
+  "child": "dovşanın yediyini seçir, səbətə qoyur, cümlə qurur.",
+  "notes": "Uşaq izah edir: \"Sümük itə lazımdır, dovşana yox.\" Səhv seçəndə Ağquyruq başını bulayır: \"Mən bunu yemirəm!\""
+ },
+ "task2": {
+  "title": "Kimin yeməyi?",
+  "sub": "Hər heyvanın öz yeməyi var.",
+  "cards": [
+   [
+    "carrot",
+    "Kök",
+    "Dovşana."
+   ],
+   [
+    "bone",
+    "Sümük",
+    "İtə."
+   ],
+   [
+    "glass_of_milk",
+    "Süd",
+    "Pişiyə."
+   ]
+  ],
+  "teacher": "heyvan şəkillərini taxtaya asır, qida şəkillərini paylayır.",
+  "child": "qidanı heyvanın yanına qoyur, cümlə qurur.",
+  "notes": "Müqayisə edirik: \"Dovşan kök yeyir, it isə sümük gəmirir.\" Hər uşaq bir cüt düzəldir."
+ },
+ "game": {
+  "title": "Oyun: \"Dovşanlar bostanda\"",
+  "sub": "Hop-hop, kökə çat! · 3–4 dəqiqə",
+  "scene": [
+   "rabbit",
+   "carrot",
+   "leafy_green",
+   "deciduous_tree"
+  ],
+  "caption": "Uşaqlar — dovşanlar, müəllim — bağban",
+  "steps": [
+   [
+    "Dovşanlar tullanır",
+    "İki ayaq üstə hop-hop."
+   ],
+   [
+    "Kök tap",
+    "Bir kağız kök götürürük."
+   ],
+   [
+    "\"Bağban gəlir!\"",
+    "Yuvaya qayıdıb çömbəlirik."
+   ]
+  ],
+  "rule": "yuvaya sakit qayıdırıq, bir-birimizə dəymirik.",
+  "teacher": "bağban olub \"gəzir\", işarə verir.",
+  "child": "tullanır, kök götürür, işarədə yuvada gizlənir.",
+  "notes": "Tullanma kiçik, yumşaq olsun. Oyunu 3 dəfə təkrar edin. Sonda kökləri sayırıq (1–3)."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dovşan kök, kələm, ot yeyir",
+    "carrot",
+    "leafy_green"
+   ],
+   [
+    "Balıq, sümük yemir",
+    "fish",
+    "bone"
+   ],
+   [
+    "Uzun qulaq, qısa quyruq",
+    "rabbit_face"
+   ],
+   [
+    "Dovşan tullanır",
+    "rabbit"
+   ]
+  ],
+  "question": "Dovşana nə hədiyyə edərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"Kök verərdim\" deyir.",
+  "notes": "Refleksiya: \"Dovşan nə yeyir? Qulaqları necədir? Qışda nə yeyir?\" Evdə valideynlə dovşan haqqında nağıl oxumağı tapşırın."
+ },
+ "final": {
+  "line1": "Dovşan",
+  "line2": "doydu!",
+  "chant": "\"Hop-hop, xırt-xırt — kök yedim, kələm yedim, dovşan doydu!\"",
+  "hero": "rabbit",
+  "row": [
+   "carrot",
+   "leafy_green",
+   "clapping_hands"
+  ],
+  "notes": "Ağquyruq sevinir: \"Sağ olun! İndi qarnım tox, tullanmağa gücüm var!\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 17,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İki-iki əşyalar arasında qaçış",
+ "slug": "f17-iki-iki-esyalar-arasinda-qacis-3-4-yas",
+ "cover": {
+  "line1": "İki-iki əşyalar",
+  "line2": "arasında qaçış",
+  "size": 38,
+  "sub": "Tutuquşu Rəngbərəng rəngləri axtarır!",
+  "icons": [
+   "parrot",
+   "cone",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "blue_square",
+   "red_square",
+   "green_square",
+   "cone"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "parrot",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Rəngbərəng rəng axtarır"
+   ],
+   [
+    "İsinmə: \"Rəngli hərəkət\"",
+    "Qapılardan qaçış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Üç qapıdan qaç",
+    "Rəngləri bayrağa apar",
+    "Oyun: \"Tutuquşu deyir\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq cüt-cüt qoyulmuş konusların (qapı eni 60–70 sm) arası ilə, toxunmadan qaçır; bayrağımızın üç rəngini — mavi, qırmızı, yaşıl — tanıyır.",
+  "materials": "oyuncaq tutuquşu, 6 konus (2 mavi, 2 qırmızı, 2 yaşıl) və ya kub, mavi, qırmızı, yaşıl lentlər, bayraq dayağı, Azərbaycan bayrağı.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Qapılar arası 1,5–2 m; uşaqlar bir-bir buraxılır ki, toqquşmasın."
+ },
+ "motivation": {
+  "title": "Rəngbərəng üç rəng axtarır!",
+  "sub": "Bu rənglər bayrağımızdadır.",
+  "scene": [
+   "parrot",
+   "blue_square",
+   "red_square"
+  ],
+  "bubble": "Mavi, qırmızı, yaşıl — haradadır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Rəngbərəng: \"Salam-salam!\""
+   ],
+   [
+    "Sualı eşidirik",
+    "\"Üç sehrli rəngi tapın!\""
+   ],
+   [
+    "İsinirik",
+    "\"Rəngli hərəkət\": rəngə görə hərəkət."
+   ]
+  ],
+  "teacher": "tutuquşunu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "tutuquşunun sözlərini təkrar edir, isinir.",
+  "notes": "Müəllim bayrağı göstərir: \"Bizim bayrağımız üç rənglidir: mavi, qırmızı, yaşıl.\" İsinmə: mavi kart — qollar yuxarı, qırmızı — çömbəl, yaşıl — yerində qaç."
+ },
+ "concept": {
+  "title": "Qapılardan qaç!",
+  "sub": "İki konus — bir qapı.",
+  "visual": [
+   [
+    "cone",
+    "Qapıya bax"
+   ],
+   [
+    "person_running",
+    "Ortadan qaç"
+   ],
+   [
+    "check_mark_button",
+    "Toxunma"
+   ],
+   [
+    "cone",
+    "Növbəti qapı"
+   ]
+  ],
+  "facts": [
+   "Qaçanda qollar dirsəkdən bükülü",
+   "Burundan nəfəs alırıq, ağızdan veririk"
+  ],
+  "teacher": "qapıların ortası ilə yüngül qaçaraq göstərir.",
+  "child": "qapıları göstərir, müəllimin ardınca qaçır.",
+  "notes": "Müəllim: \"Hər qapının ortasından qaçırıq, konuslara toxunmuruq. Pəncə üstə, yüngül!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Tutuquşu nə axtarır?",
+    "parrot"
+   ],
+   [
+    "Bayrağımızın rəngləri?",
+    "blue_square"
+   ],
+   [
+    "Konusa toxunmaq olar?",
+    "raised_hand"
+   ],
+   [
+    "Hardan qaçırıq?",
+    "cone"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Rəngləri. 2) Mavi, qırmızı, yaşıl. 3) Yox. 4) Qapıların ortasından."
+ },
+ "more": {
+  "title": "Yaxşı qaçış",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "Qapıya baxırıq."
+   ],
+   [
+    "person_running",
+    "Yüngül",
+    "Pəncə üstə qaçırıq."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sonda yavaşıyırıq."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir, yerində qaçır.",
+  "notes": "Konus yıxılsa, uşaq dayanıb onu qaldırır və davam edir."
+ },
+ "life": {
+  "title": "Bayrağımızın rəngləri",
+  "sub": "Üç rəngin sehri.",
+  "items": [
+   [
+    "blue_square",
+    "Mavi"
+   ],
+   [
+    "red_square",
+    "Qırmızı"
+   ],
+   [
+    "green_square",
+    "Yaşıl"
+   ],
+   [
+    "triangular_flag",
+    "Bayrağı qoruyuruq"
+   ]
+  ],
+  "teacher": "bayrağı göstərir, rəngləri yuxarıdan aşağı sayır.",
+  "child": "rəngləri adlandırır, bayrağa baxır.",
+  "notes": "Tərbiyəvi an: bayrağımız Vətənimizin rəmzidir, onu yerə atmırıq, hörmətlə tuturuq."
+ },
+ "task1": {
+  "title": "Üç qapıdan qaç!",
+  "sub": "Mavi, qırmızı, yaşıl qapı.",
+  "corner": "parrot",
+  "cards": [
+   [
+    "blue_square",
+    "Mavi qapı",
+    "Birinci."
+   ],
+   [
+    "red_square",
+    "Qırmızı qapı",
+    "İkinci."
+   ],
+   [
+    "green_square",
+    "Yaşıl qapı",
+    "Üçüncü."
+   ]
+  ],
+  "teacher": "qapıları rəng sırası ilə düzür.",
+  "child": "üç qapıdan ardıcıl qaçır, rəngləri deyir.",
+  "notes": "Hər uşaq 2–3 dəfə qaçır. Geri qapıların yanı ilə yeriyərək qayıdır."
+ },
+ "task2": {
+  "title": "Rəngləri bayrağa apar!",
+  "sub": "Lentlə qaçırıq.",
+  "cards": [
+   [
+    "ribbon",
+    "Lent götür",
+    "Mavi, qırmızı, ya yaşıl."
+   ],
+   [
+    "person_running",
+    "Qapılardan qaç",
+    "Lenti tut."
+   ],
+   [
+    "triangular_flag",
+    "Dayağa bağla",
+    "Bayraq yaranır!"
+   ]
+  ],
+  "teacher": "rəngli lentlər verir, sonda dayaq qoyur.",
+  "child": "lentlə qaçır, dayağa öz rəngini qoyur.",
+  "notes": "Müəllim lentləri dayaqda yuxarıdan aşağı düzür: mavi, qırmızı, yaşıl. \"Bax, bayrağımız!\""
+ },
+ "game": {
+  "title": "Oyun: \"Tutuquşu deyir\"",
+  "sub": "Rəng axtarırıq · 3–4 dəqiqə",
+  "scene": [
+   "parrot",
+   "blue_square",
+   "red_square",
+   "green_square"
+  ],
+  "caption": "Tutuquşu rəng deyir — uşaq o rəngə qaçır",
+  "steps": [
+   [
+    "\"Mavi!\"",
+    "Otaqda mavi bir şeyə qaç, toxun."
+   ],
+   [
+    "\"Qırmızı!\"",
+    "Qırmızı bir şeyə qaç."
+   ],
+   [
+    "\"Yaşıl!\"",
+    "Yaşıl bir şeyə qaç."
+   ]
+  ],
+  "rule": "toqquşmuruq, bir şeyə bir neçə uşaq toxuna bilər.",
+  "teacher": "tutuquşunun adından rəng deyir.",
+  "child": "rəngli əşyaya qaçıb toxunur, adını deyir.",
+  "notes": "Əvvəlcədən otağa rəngli əşyalar qoyun. 4–5 dəfə oynayın, sonda \"Bayraq!\" — hamı bayrağın yanına."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qapıların arası ilə qaçdıq",
+    "cone",
+    "person_running"
+   ],
+   [
+    "Konuslara toxunmadıq",
+    "check_mark_button"
+   ],
+   [
+    "Bayrağı rənglərdən qurduq",
+    "ribbon",
+    "triangular_flag"
+   ],
+   [
+    "Üç rəngi tanıdıq",
+    "blue_square",
+    "green_square"
+   ]
+  ],
+  "question": "Bayrağımız hansı rənglərdədir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"Mavi, qırmızı, yaşıl!\" deyir.",
+  "notes": "Sakitləşdirmə: uşaqlar dairədə durur, \"bayraq küləkdə\" — qolları yavaş yelləyir, burundan nəfəs alıb ağızdan verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən rəngləri",
+  "line2": "tanıyırsan!",
+  "chant": "\"Mavi, qırmızı, yaşıl — üç rəngli bayrağım var!\"",
+  "hero": "parrot",
+  "row": [
+   "blue_square",
+   "red_square",
+   "green_square"
+  ],
+  "notes": "Rəngbərəng: \"Üç sehrli rəngi tapdınız! Bayrağınız çox gözəldir!\""
+ }
+}

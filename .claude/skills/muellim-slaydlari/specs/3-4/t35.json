@@ -1,0 +1,301 @@
+{
+ "n": 35,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Yolka ağacı\" (quraşdırma)",
+ "slug": "t35-yolka-agaci-qurasdirma-3-4-yas",
+ "cover": {
+  "line1": "Kağızdan",
+  "line2": "yolka",
+  "size": 46,
+  "sub": "Maral Buynuzlu meşəyə yolka qurur!",
+  "icons": [
+   "deer",
+   "christmas_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "green_square",
+   "triangle_shape",
+   "glowing_star",
+   "paper_strips"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "deer",
+   "light_bulb",
+   "toy_cube",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Maralın bayramı"
+   ],
+   [
+    "Yolka necədir?",
+    "Yolkanı necə qururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qatlamaq",
+    "Marala yolka",
+    "Oyun: \"Yolka ətrafında\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yaşıl kağız dairələri (və ya üçbucaqları) yarıya qatlayır; qatlanmış hissələri böyükdən kiçiyə üst-üstə yapışdıraraq həcmli yolka qurur; təpəsinə ulduz qoyur; \"qatla\", \"böyük-kiçik\" sözlərini işlədir.",
+  "materials": "yaşıl kağız dairələr (3 ölçüdə), karton konus və ya çubuq (gövdə), sarı ulduz, rəngli kağız dairəciklər (oyuncaq), yapışqan qələm, salfet; oyuncaq maral, kiçik yolka.",
+  "notes": "Həftənin mövzusu: «Qar yağır / Qardan adam». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Qatlamanı müəllim göstərir: dairəni yarıya qatla, kənarlarını barmaqla \"ütülə\". Həftə: \"Qar yağır / Qardan adam\". Təhlükəsizlik: kubları atmırıq, tikilini yoldaşın üstünə yıxmırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
+ },
+ "motivation": {
+  "title": "Maralın bayramı",
+  "sub": "Meşədə yolka yoxdur!",
+  "scene": [
+   "deer",
+   "evergreen_tree",
+   "snowflake"
+  ],
+  "bubble": "Salam! Mən Maral Buynuzluyam. Meşə dostlarımla bayram edəcəyik, amma bəzəkli yolkamız yoxdur! Qurarsınız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Maral kimi yüngül addımlar."
+   ],
+   [
+    "Qarlı meşə",
+    "Şəklə baxırıq."
+   ],
+   [
+    "Yolka quraq",
+    "Kağızı alırıq."
+   ]
+  ],
+  "teacher": "maralı və qarlı meşə şəklini göstərir.",
+  "child": "maralla salamlaşır.",
+  "notes": "Müəllim: \"Yolka qışda da yaşıl qalır — iynələri tökülmür.\""
+ },
+ "concept": {
+  "title": "Yolka necədir?",
+  "sub": "Aşağıda geniş, yuxarıda dar.",
+  "visual": [
+   [
+    "christmas_tree",
+    "Yolka"
+   ],
+   [
+    "green_square",
+    "Yaşıl budaqlar"
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq forması"
+   ],
+   [
+    "glowing_star",
+    "Təpədə ulduz"
+   ]
+  ],
+  "facts": [
+   "Yolka qışda da yaşıldır",
+   "Aşağı budaqlar böyükdür"
+  ],
+  "teacher": "yolkada böyük və kiçik budaqları göstərir.",
+  "child": "budaqları aşağıdan yuxarı göstərir.",
+  "notes": "Əsas sözlər: YOLKA, İYNƏ, QATLA, BÖYÜK, KİÇİK, TƏPƏ.",
+  "corner": "evergreen_tree"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "christmas_tree"
+   ],
+   [
+    "Yolka qışda hansı rəngdədir?",
+    "green_square"
+   ],
+   [
+    "Təpədə nə var?",
+    "glowing_star"
+   ],
+   [
+    "Kim yolka istəyir?",
+    "deer"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Yolka. 2) Yaşıl. 3) Ulduz. 4) Maral Buynuzlu."
+ },
+ "more": {
+  "title": "Yolkanı necə qururuq?",
+  "sub": "Qatla → üst-üstə → bəzə.",
+  "cols": [
+   [
+    "green_square",
+    "1. Qatla",
+    "Dairəni yarıya."
+   ],
+   [
+    "christmas_tree",
+    "2. Üst-üstə",
+    "Böyük aşağıda."
+   ],
+   [
+    "glowing_star",
+    "3. Bəzə",
+    "Ulduz, oyuncaq."
+   ]
+  ],
+  "teacher": "addım-addım qurur.",
+  "child": "qatlama hərəkətini təkrar edir.",
+  "notes": "Qatlanmış dairələri gövdənin ətrafına yapışdırırıq — yolka həcmli olur."
+ },
+ "life": {
+  "title": "Qışda meşədə",
+  "sub": "Kim nə edir?",
+  "items": [
+   [
+    "deer",
+    "Maral gəzir"
+   ],
+   [
+    "rabbit",
+    "Dovşan ağarır"
+   ],
+   [
+    "bear",
+    "Ayı yatır"
+   ],
+   [
+    "squirrel",
+    "Dələ ehtiyat yeyir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir.",
+  "child": "təkrar edir.",
+  "notes": "Dovşanın qışda ağ kürk geyindiyini deyin."
+ },
+ "task1": {
+  "title": "Qatlamaq",
+  "sub": "Dairəni yarıya.",
+  "corner": "green_circle",
+  "cards": [
+   [
+    "green_circle",
+    "Dairə",
+    "Götür."
+   ],
+   [
+    "open_hands",
+    "Qatla",
+    "Kənarı-kənara."
+   ],
+   [
+    "thumbs_up",
+    "Ütülə",
+    "Barmaqla bas."
+   ]
+  ],
+  "teacher": "qatlamağı göstərir.",
+  "child": "3 dairəni qatlayır.",
+  "notes": "Kənarlar üst-üstə düşsün — \"ağız-ağıza\"."
+ },
+ "task2": {
+  "title": "Marala yolka",
+  "sub": "Böyük → kiçik.",
+  "cards": [
+   [
+    "green_square",
+    "Böyük",
+    "Aşağıya."
+   ],
+   [
+    "christmas_tree",
+    "Orta, kiçik",
+    "Yuxarıya."
+   ],
+   [
+    "glowing_star",
+    "Ulduz",
+    "Təpəyə."
+   ]
+  ],
+  "teacher": "materialları paylayır, kömək edir.",
+  "child": "yolkanı qurur, oyuncaqlar yapışdırır.",
+  "notes": "Hamı öz yolkasını \"meşəyə\" qoyur."
+ },
+ "game": {
+  "title": "Oyun: \"Yolka ətrafında\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "deer",
+   "christmas_tree",
+   "snowflake",
+   "glowing_star"
+  ],
+  "caption": "Uşaqlar yolkanın ətrafında dairə",
+  "steps": [
+   [
+    "\"Dairə quraq\"",
+    "Əl-ələ tuturuq."
+   ],
+   [
+    "\"Yolka böyüdü!\"",
+    "Qolları yuxarı qaldırırıq."
+   ],
+   [
+    "\"Yolka kiçildi\"",
+    "Çömbəlirik."
+   ]
+  ],
+  "rule": "əllərimizi buraxmırıq.",
+  "teacher": "sözləri deyir, mahnı oxuyur.",
+  "child": "dairədə gəzir, böyüyür, kiçilir.",
+  "notes": "Bayram mahnısı ilə oynayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dairəni qatladıq",
+    "green_circle"
+   ],
+   [
+    "Böyükdən kiçiyə qurduq",
+    "christmas_tree"
+   ],
+   [
+    "Ulduz qoyduq",
+    "glowing_star"
+   ],
+   [
+    "Maral sevindi",
+    "deer"
+   ]
+  ],
+  "question": "Sənin yolkanda neçə oyuncaq var?",
+  "teacher": "yolkalardan \"meşə\" düzəldir.",
+  "child": "yolkasını göstərir, oyuncaqları sayır.",
+  "notes": "Yolkaları bayram şənliyində bəzək kimi istifadə edin."
+ },
+ "final": {
+  "line1": "Qatla, qur —",
+  "line2": "yolka hazır!",
+  "chant": "\"Yaşıl yolka, ulduzu var, bayram gəldi — şən uşaqlar!\"",
+  "hero": "christmas_tree",
+  "row": [
+   "deer",
+   "paper_strips",
+   "clapping_hands"
+  ],
+  "notes": "Maral Buynuzlu: \"Meşədə ən gözəl bayram olacaq! Sağ olun!\""
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "n": 65,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Tərbiyəçinin atdığı topu tutmaq",
+ "slug": "f65-terbiyecinin-atdigi-topu-tutmaq-3-4-yas",
+ "cover": {
+  "line1": "Topu",
+  "line2": "tutmağı öyrənirik",
+  "size": 44,
+  "sub": "Poçtalyon Mestan bağlamaları paylayır!",
+  "icons": [
+   "cat",
+   "package",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "envelope",
+   "postbox",
+   "beach_ball",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "cat",
+   "light_bulb",
+   "palms_up_together",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Poçtalyon Mestan gəldi",
+    "İsinmə: \"Peşələr\""
+   ],
+   [
+    "Əllər hazır",
+    "Topu tutmaq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Müəllimdən tut",
+    "Tut və adını de",
+    "Oyun: \"Poçtalyon\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq müəllimin 1–1,5 m məsafədən atdığı topu əllərini qabağa uzadıb iki əllə tutur, döşünə sıxmadan saxlayır və müəllimə geri qaytarır.",
+  "materials": "oyuncaq pişik (poçtalyon çantası ilə), orta ölçülü yüngül top (diametri 15–20 sm), zərflər, bağlama qutusu, peşə şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Müəllim topu aşağıdan, yumşaq atır, uşağın döşünə doğru. Yüngül top seçilir. Gözləyən uşaqlar atış xəttindən kənarda oturur."
+ },
+ "motivation": {
+  "title": "Poçtalyon gəldi!",
+  "sub": "Mestan hamıya bağlama gətirib.",
+  "scene": [
+   "cat",
+   "package",
+   "envelope"
+  ],
+  "bubble": "Miyav! Bağlamanı tutun — düşməsin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Mestan: \"Miyav, salam!\""
+   ],
+   [
+    "Peşələr",
+    "Poçtalyon məktub, bağlama gətirir."
+   ],
+   [
+    "İsinirik",
+    "Peşə hərəkətləri: aşpaz, bənna, sürücü."
+   ]
+  ],
+  "teacher": "pişiyi göstərir, isinmə aparır: \"xəmir yoğur\", \"kərpic qoy\", \"sükan çevir\".",
+  "child": "peşələrin hərəkətini təkrar edir.",
+  "notes": "\"Hər peşə vacibdir. Poçtalyon olmasa, məktublar çatmaz.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Topu necə tuturuq?",
+  "sub": "Əllər qabaqda — \"səbət\" kimi.",
+  "visual": [
+   [
+    "person_standing",
+    "Müəllimə bax"
+   ],
+   [
+    "open_hands",
+    "Əllər qabaqda"
+   ],
+   [
+    "beach_ball",
+    "Topu tut"
+   ],
+   [
+    "palms_up_together",
+    "Yaxına çək"
+   ]
+  ],
+  "facts": [
+   "Barmaqlar açıq, gözlər topda",
+   "Topu tutanda qollar bir az bükülür"
+  ],
+  "teacher": "bir uşağa top atıb tutma hərəkətini izah edir.",
+  "child": "əllərini \"səbət\" kimi uzadır.",
+  "notes": "Başlanğıc: ayaqlar aralı, qollar qabağa uzalı, barmaqlar açıq. Hərəkət: top gələndə barmaqlarla tutub özümüzə çəkirik. Nəfəs: sakit. Gözü yummuruq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Poçtalyon nə gətirir?",
+    "envelope"
+   ],
+   [
+    "Topu neçə əllə tuturuq?",
+    "palms_up_together"
+   ],
+   [
+    "Top gələndə hara baxırıq?",
+    "eyes"
+   ],
+   [
+    "Sən kim olmaq istəyirsən?",
+    "construction_worker"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Məktub, bağlama. 2) İki əllə. 3) Topa. 4) Uşağın öz cavabı: həkim, aşpaz, bənna..."
+ },
+ "more": {
+  "title": "Necə tutmaq olar?",
+  "sub": "Düzgün və səhv tutma.",
+  "cols": [
+   [
+    "thumbs_up",
+    "Barmaqlarla",
+    "Əllər açıq, top barmaqlarda."
+   ],
+   [
+    "prohibited",
+    "Döşə sıxmaq",
+    "Top sıçrayıb qaçır."
+   ],
+   [
+    "eyes",
+    "Gözlər açıq",
+    "Qorxmuruq, topa baxırıq."
+   ]
+  ],
+  "teacher": "iki cür tutmanı göstərir, fərqi soruşur.",
+  "child": "\"barmaqlarla\" deyib əllərini göstərir.",
+  "notes": "3–4 yaşda uşaqlar topu döşə sıxır — bu normaldır. Tədricən barmaqlarla tutmağı öyrədirik."
+ },
+ "life": {
+  "title": "Peşələr",
+  "sub": "Kim nə iş görür?",
+  "items": [
+   [
+    "envelope",
+    "Poçtalyon"
+   ],
+   [
+    "cook",
+    "Aşpaz"
+   ],
+   [
+    "health_worker",
+    "Həkim"
+   ],
+   [
+    "construction_worker",
+    "Bənna"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Aşpaz yemək bişirir, bənna ev tikir.\"",
+  "child": "peşəni adlandırır, hərəkətini göstərir.",
+  "notes": "Həftənin mövzusu: peşələr. Bütün peşələr insanlara kömək edir. Poçtalyon məktub və bağlamaları evə çatdırır."
+ },
+ "task1": {
+  "title": "Müəllimdən tut!",
+  "sub": "Müəllim atır — sən tutursan, qaytarırsan.",
+  "corner": "cat",
+  "cards": [
+   [
+    "open_hands",
+    "Hazır ol",
+    "Əllər qabaqda."
+   ],
+   [
+    "beach_ball",
+    "Tut",
+    "İki əllə."
+   ],
+   [
+    "right_arrow",
+    "Qaytar",
+    "Müəllimə at."
+   ]
+  ],
+  "teacher": "uşaqları yarımdairəyə düzür, hər birinə növbə ilə atır.",
+  "child": "topu tutur, iki əllə geri atır.",
+  "notes": "Hər uşaq 4–5 dəfə. Məsafə 1 m-dən başlayır, bacaranlar üçün 1,5 m. Tuta bilməyənə: \"Gözlər topda!\""
+ },
+ "task2": {
+  "title": "Tut, peşəni de!",
+  "sub": "Topu tutan uşaq bir peşə adı deyir.",
+  "cards": [
+   [
+    "beach_ball",
+    "Tut",
+    "Müəllimin topunu."
+   ],
+   [
+    "speech_balloon",
+    "Peşə de",
+    "\"Həkim!\""
+   ],
+   [
+    "right_arrow",
+    "Qaytar",
+    "İki əllə."
+   ]
+  ],
+  "teacher": "topu atanda peşə şəkli göstərir və ya \"Kim?\" soruşur.",
+  "child": "topu tutur, peşəni adlandırır, qaytarır.",
+  "notes": "Möhkəmləndirmə: tutma + nitq. Uşaq cavab tapmasa, müəllim şəkil göstərir. Söz deməyə tələsmirik — əvvəl tuturuq."
+ },
+ "game": {
+  "title": "Oyun: \"Poçtalyon\"",
+  "sub": "Bağlama ünvanına çatır · 4 dəqiqə",
+  "scene": [
+   "cat",
+   "package",
+   "postbox",
+   "beach_ball"
+  ],
+  "caption": "Uşaqlar — evlər, müəllim — poçtalyon",
+  "steps": [
+   [
+    "Poçtalyon gəlir",
+    "Müəllim \"evlərin\" qarşısında gəzir."
+   ],
+   [
+    "\"Bağlama — Aysuya!\"",
+    "Adı deyib topu atır."
+   ],
+   [
+    "Aldım!",
+    "Uşaq tutur, \"sağ ol\" deyib qaytarır."
+   ]
+  ],
+  "rule": "adımızı eşidəndə tuturuq, qonşunun topunu almırıq.",
+  "teacher": "poçtalyon olur, hər uşağın adını deyib \"bağlama\" atır.",
+  "child": "adını eşidir, tutur, təşəkkür edir.",
+  "notes": "Hər uşaq 2–3 bağlama alır. Top düşsə: \"Bağlama yenidən göndərilir!\" Hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Müəllimin topunu tutduq",
+    "beach_ball",
+    "palms_up_together"
+   ],
+   [
+    "Əllər qabaqda, gözlər topda",
+    "eyes"
+   ],
+   [
+    "Peşələri adlandırdıq",
+    "cook",
+    "health_worker"
+   ],
+   [
+    "Poçtalyon oyunu oynadıq",
+    "cat",
+    "package"
+   ]
+  ],
+  "question": "Sən böyüyəndə kim olacaqsan?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Poçtalyon dincəlir\" — oturub çiyinləri qaldırıb endiririk, 3 yavaş nəfəs. Refleksiya: \"Topu necə tutduq? (iki əllə)\""
+ },
+ "final": {
+  "line1": "Sən etibarlı",
+  "line2": "köməkçisən!",
+  "chant": "\"Əllər hazır, gözlər topda — tuturam, qaytarıram!\"",
+  "hero": "cat",
+  "row": [
+   "package",
+   "beach_ball",
+   "clapping_hands"
+  ],
+  "notes": "Mestan deyir: \"Bütün bağlamalar çatdı — sağ olun!\""
+ }
+}

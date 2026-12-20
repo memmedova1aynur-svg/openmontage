@@ -1,0 +1,303 @@
+{
+ "n": 37,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Akvariumda üzən balıqlar\" (rəsm)",
+ "slug": "t37-akvariumda-uzen-baliqlar-resm-3-4-yas",
+ "cover": {
+  "line1": "Akvariumda",
+  "line2": "üzən balıqlar",
+  "size": 42,
+  "sub": "Ahtapot Səkkizayaq akvariumda tək qalıb — ona dost balıqlar çəkək!",
+  "icons": [
+   "octopus",
+   "aquarium",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "fish",
+   "tropical_fish",
+   "water_wave",
+   "paintbrush"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "octopus",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ahtapot tək qalıb"
+   ],
+   [
+    "Balıq necədir?",
+    "Balığı necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Barmaqla balıq",
+    "Akvariuma balıq çək",
+    "Oyun: \"Balıqlar və tor\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq balığın hissələrini (bədən, quyruq, üzgəc, göz) tanıyır; oval bədəni və üçbucaq quyruğu çəkir; içini rəngləyir; balıqların suda yaşadığını, üzdüyünü deyir; \"balıq üzür\" sözlərini cümlədə işlədir.",
+  "materials": "akvarium şəkli çəkilmiş albom vərəqləri (mavi fon), yoğun karandaşlar və ya guaş (qırmızı, sarı, narıncı), yoğun fırça, su qabı, salfet, önlük; oyuncaq ahtapot, balıq şəkilləri (mümkünsə qrupdakı canlı akvarium).",
+  "notes": "Həftənin mövzusu: «Balıqlar suda yaşayır / Canlı və cansız təbiət». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Əvvəl bədəni (oval), sonra quyruğu (üçbucaq), sonra gözü çəkirik. Bir vərəqdə 1–2 balıq kifayətdir. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Ahtapot tək qalıb",
+  "sub": "Akvariumda dost yoxdur.",
+  "scene": [
+   "octopus",
+   "aquarium",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Ahtapot Səkkizayağam. Akvariumda tək üzürəm, darıxıram! Mənə balıq dostlar çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Əllərimizi dalğa kimi yelləyirik."
+   ],
+   [
+    "Akvariuma baxırıq",
+    "Su var, daş var, yosun var."
+   ],
+   [
+    "Dost lazımdır",
+    "Balıq çəkək!"
+   ]
+  ],
+  "teacher": "oyuncaq ahtapotu boş akvarium şəklinin yanında göstərir.",
+  "child": "ahtapotla salamlaşır, akvariumda nə olduğunu deyir.",
+  "notes": "Qrupda canlı akvarium varsa, uşaqlarla ona yaxınlaşın: \"Baxın, balıq necə üzür!\" Şüşəni döymürük — balıqlar qorxur."
+ },
+ "concept": {
+  "title": "Balıq necədir?",
+  "sub": "Bədəni, quyruğu, üzgəcləri var.",
+  "visual": [
+   [
+    "fish",
+    "Bədən — oval"
+   ],
+   [
+    "tropical_fish",
+    "Quyruq"
+   ],
+   [
+    "eye",
+    "Göz"
+   ],
+   [
+    "water_wave",
+    "Suda yaşayır"
+   ]
+  ],
+  "facts": [
+   "Balıq suda yaşayır, suda üzür",
+   "Quyruğu ilə üzür, üzgəci ilə dönür"
+  ],
+  "teacher": "balıq şəklində bədəni, quyruğu, gözü barmaqla göstərir.",
+  "child": "hissələri göstərir, adını təkrar edir.",
+  "notes": "Əsas sözlər: BALIQ, AKVARİUM, QUYRUQ, ÜZGƏC, ÜZÜR. Balıq canlıdır: yemək yeyir, böyüyür. Daş cansızdır.",
+  "corner": "aquarium"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "fish"
+   ],
+   [
+    "Balıq harada yaşayır?",
+    "aquarium"
+   ],
+   [
+    "Balıq nə ilə üzür?",
+    "tropical_fish"
+   ],
+   [
+    "Ahtapot nə istəyir?",
+    "octopus"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib sual verir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Balıq. 2) Suda, akvariumda. 3) Quyruğu ilə, üzgəcləri ilə. 4) Dost balıqlar. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Balığı necə çəkirik?",
+  "sub": "Oval — üçbucaq — göz.",
+  "cols": [
+   [
+    "yellow_circle",
+    "1. Bədən",
+    "Uzunsov dairə — oval."
+   ],
+   [
+    "tropical_fish",
+    "2. Quyruq",
+    "Üçbucaq — bədənə yapışıq."
+   ],
+   [
+    "eye",
+    "3. Göz və rəng",
+    "Nöqtə göz, içini rənglə."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım balıq çəkir, hər addımı deyir.",
+  "child": "barmağı ilə havada oval və üçbucaq \"çəkir\".",
+  "notes": "Ovalı \"yumurta kimi\" izah edin. Quyruq bədənin arxasına yapışıq olmalıdır, yoxsa \"balıq quyruğunu itirər\"."
+ },
+ "life": {
+  "title": "Suda kimlər yaşayır?",
+  "sub": "Su canlıları.",
+  "items": [
+   [
+    "fish",
+    "Balıq"
+   ],
+   [
+    "crab",
+    "Krab"
+   ],
+   [
+    "octopus",
+    "Ahtapot"
+   ],
+   [
+    "dolphin",
+    "Delfin"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunların hamısı suda yaşayır.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Sual verin: \"Balıq quruda yaşaya bilərmi?\" — \"Yox, suda yaşayır.\""
+ },
+ "task1": {
+  "title": "Barmaqla balıq",
+  "sub": "Havada və stolda.",
+  "corner": "fish",
+  "cards": [
+   [
+    "index_pointing_up",
+    "Oval",
+    "Barmaqla stolda."
+   ],
+   [
+    "tropical_fish",
+    "Quyruq",
+    "Üçbucaq çək."
+   ],
+   [
+    "water_wave",
+    "Dalğa",
+    "Əl ilə dalğa."
+   ]
+  ],
+  "teacher": "hərəkəti göstərir: \"Oval — fır! Quyruq — bir, iki, üç!\"",
+  "child": "barmağı ilə stolda balıq çəkir, əli ilə \"üzür\".",
+  "notes": "Üçbucağı \"üç künc\" deyə sayaraq çəkin: bir, iki, üç. Bu hərəkət əli rəsmə hazırlayır."
+ },
+ "task2": {
+  "title": "Akvariuma balıq çək",
+  "sub": "1–2 rəngli balıq.",
+  "corner": "aquarium",
+  "cards": [
+   [
+    "page_facing_up",
+    "Akvarium vərəqi",
+    "Mavi su."
+   ],
+   [
+    "crayon",
+    "Balıq çək",
+    "Oval, quyruq, göz."
+   ],
+   [
+    "octopus",
+    "Dostlar gəldi!",
+    "Ahtapota bağışla."
+   ]
+  ],
+  "teacher": "vərəqləri paylayır, qırmızı, sarı, narıncı karandaş verir.",
+  "child": "balıq çəkir, içini rəngləyir, balığın rəngini deyir.",
+  "notes": "İstəyən uşaq altda yaşıl xətlərlə yosun, mavi dairələrlə qabarcıq əlavə etsin. Hər işi tərifləyin."
+ },
+ "game": {
+  "title": "Oyun: \"Balıqlar və tor\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "fish",
+   "tropical_fish",
+   "water_wave",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — balıqlar, müəllim — balıqçı",
+  "steps": [
+   [
+    "\"Balıqlar üzür!\"",
+    "Qolları yelləyib yüngül qaçırıq."
+   ],
+   [
+    "\"Tor gəlir!\"",
+    "Çömbəlib \"daşın\" arxasında gizlənirik."
+   ],
+   [
+    "\"Tor getdi!\"",
+    "Yenə üzürük."
+   ]
+  ],
+  "rule": "qaçanda toxunmuruq, yavaş çömbəlirik.",
+  "teacher": "əllərini tor kimi açıb yavaş yeriyir.",
+  "child": "\"üzür\", işarə ilə çömbəlir.",
+  "notes": "Oyunu 2–3 dəfə təkrarlayın. Torda \"tutulan\" yoxdur — hamı gizlənməyi bacarır. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Balıq suda yaşayır",
+    "fish",
+    "water_wave"
+   ],
+   [
+    "Bədən, quyruq, göz",
+    "tropical_fish"
+   ],
+   [
+    "Oval və üçbucaq çəkdik",
+    "crayon"
+   ],
+   [
+    "Ahtapot dost tapdı",
+    "octopus"
+   ]
+  ],
+  "question": "Sənin balığın hansı rəngdədir?",
+  "teacher": "rəsmləri \"böyük akvarium\" sərgisinə asır, hər uşağı adı ilə tərifləyir.",
+  "child": "öz balığını göstərir, rəngini deyir.",
+  "notes": "Sərgi: \"Bizim akvarium\". Valideynlərə: evdə və ya mağazada akvariuma birlikdə baxsınlar."
+ },
+ "final": {
+  "line1": "Balıqlar üzür —",
+  "line2": "akvarium şən oldu!",
+  "chant": "\"Balıq, balıq, üz-üz, quyruğunu düz-düz!\"",
+  "hero": "octopus",
+  "row": [
+   "fish",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Ahtapot Səkkizayaq deyir: \"Sağ olun! İndi mənim çoxlu dostum var!\""
+ }
+}

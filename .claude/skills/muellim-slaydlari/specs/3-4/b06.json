@@ -1,0 +1,300 @@
+{
+ "n": 6,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Zərərli mikrob\" haqqında nağıl (Yuliya Lavrençenko)",
+ "slug": "b06-zererli-mikrob-3-4-yas",
+ "cover": {
+  "line1": "\"Zərərli",
+  "line2": "mikrob\"",
+  "size": 44,
+  "sub": "Yuliya Lavrençenko · Yenot Təmizkar əl yuyur!",
+  "icons": [
+   "raccoon",
+   "microbe",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "soap",
+   "bubbles",
+   "red_apple",
+   "open_book"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "raccoon",
+   "open_book",
+   "soap",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Yenot Təmizkar gəldi"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Mikrob nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Əlləri necə yuyuruq?",
+    "Masa arxasında",
+    "Oyun: \"Mikrobu qov!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir; mikrobların gözlə görünmədiyini və çirkli əldə olduğunu anlayır; yeməkdən əvvəl əl yumağın vacibliyini deyir; əl yuma ardıcıllığını göstərir; masa arxasında davranış qaydalarını adlandırır.",
+  "materials": "Yuliya Lavrençenkonun \"Zərərli mikrob\" nağılı olan kitab, oyuncaq yenot (və ya şəkil), sabun, dəsmal, meyvə (alma), nağıl şəkilləri, əl yuma kartları.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılın mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: mikrob, zərərli, gigiyena. Uşaqları qorxutmayın: \"Mikrob sabundan qorxur — biz əlimizi yuyanda o qaçır.\""
+ },
+ "motivation": {
+  "title": "Yenot Təmizkar gəldi!",
+  "sub": "O, yeməkdən əvvəl nə edir?",
+  "scene": [
+   "raccoon",
+   "soap",
+   "sparkles"
+  ],
+  "bubble": "Əvvəlcə əl yuyaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Təmizkar!\""
+   ],
+   [
+    "Yenot alma gətirib",
+    "\"Gəlin, yeyək!\""
+   ],
+   [
+    "Bəs əllər?",
+    "\"Əvvəlcə əl yuyuruq!\""
+   ]
+  ],
+  "teacher": "yenotu göstərir, onun adından danışır, almanı uzadır.",
+  "child": "\"Əvvəlcə əl yuyaq!\" deyir.",
+  "notes": "Müəllim: \"Yenotlar yeməyi suda yuyur. Təmizkar bilir: çirkli əldə zərərli mikrob olur. Gəlin, mikrob haqqında nağıl dinləyək.\""
+ },
+ "concept": {
+  "title": "Nağıl: \"Zərərli mikrob\"",
+  "sub": "Yuliya Lavrençenko. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "microbe",
+    "Mikrob"
+   ],
+   [
+    "soap",
+    "Sabun"
+   ],
+   [
+    "smiling_face",
+    "Sağlam uşaq"
+   ]
+  ],
+  "facts": [
+   "Mikrob çox kiçikdir, gözə görünmür",
+   "Sabun və su mikrobu qovur"
+  ],
+  "teacher": "nağılı kitabdan ifadəli oxuyur, şəkilləri göstərir.",
+  "child": "dinləyir, mikrob və sabun şəklini göstərir.",
+  "notes": "Nağılı 2 dəfə oxuyun. Müəllim: \"Mikrob çirkli əldə, yuyulmamış meyvədə gizlənir. Qarına düşsə, qarın ağrıyar. Ona görə əllərimizi yuyuruq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağıl kim haqqındadır?",
+    "microbe"
+   ],
+   [
+    "Mikrob harada gizlənir?",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "Mikrobu nə qovur?",
+    "soap"
+   ],
+   [
+    "Nə vaxt əl yuyuruq?",
+    "fork_and_knife_with_plate"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Zərərli mikrob haqqında. 2) Çirkli əldə. 3) Sabun və su. 4) Yeməkdən əvvəl, tualetdən sonra, gəzintidən sonra. Nağıldakı detalları kitaba görə yoxlayın."
+ },
+ "more": {
+  "title": "Əlləri necə yuyuruq?",
+  "sub": "Üç addım.",
+  "cols": [
+   [
+    "droplet",
+    "Islat",
+    "Əlləri suya tut."
+   ],
+   [
+    "bubbles",
+    "Sabunla",
+    "Köpük et, ovuşdur."
+   ],
+   [
+    "roll_of_paper",
+    "Qurula",
+    "Dəsmalla sil."
+   ]
+  ],
+  "teacher": "əl yumağı jestlə göstərir, addımları sayır.",
+  "child": "jesti təkrarlayır, addımın adını deyir.",
+  "notes": "Sabunla əlləri yavaş-yavaş ovuşdururuq — ovuc, barmaqlar, əlin üstü. Təhlükəsizlik: sabunu gözə, ağıza vurmuruq; yerdə su varsa, ehtiyatlı gedirik."
+ },
+ "life": {
+  "title": "Masa arxasında",
+  "sub": "Yaxşı qaydalar.",
+  "items": [
+   [
+    "soap",
+    "Əl yuyuruq"
+   ],
+   [
+    "seat",
+    "Düz otururuq"
+   ],
+   [
+    "spoon",
+    "Qaşıqla yeyirik"
+   ],
+   [
+    "folded_hands",
+    "\"Sağ olun!\" deyirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, qaydanı deyir.",
+  "child": "şəkli adlandırır, qaydanı təkrar edir.",
+  "notes": "Həftənin teması: \"Masa arxasında davranış qaydaları\", \"Vitaminli qidalar\". Meyvəni də yeməkdən əvvəl yuyuruq."
+ },
+ "task1": {
+  "title": "Təmiz, yoxsa çirkli?",
+  "sub": "Şəkillərə baxırıq.",
+  "corner": "raccoon",
+  "cards": [
+   [
+    "red_apple",
+    "Yuyulmuş alma",
+    "Yemək olar."
+   ],
+   [
+    "microbe",
+    "Çirkli əl",
+    "Mikrob var!"
+   ],
+   [
+    "soap",
+    "Yuduq!",
+    "İndi təmizdir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Burada mikrob var, yoxsa yox?\"",
+  "child": "\"təmiz\" və ya \"çirkli\" deyir, şəkli ayırır.",
+  "notes": "Uşaqlar şəkilləri iki səbətə ayırır: təmiz — çirkli. Mikrob şəklini \"sabun\" kartı ilə örtüb deyirlər: \"Get, mikrob!\""
+ },
+ "task2": {
+  "title": "Əl yuyaq!",
+  "sub": "Real əl yuma.",
+  "cards": [
+   [
+    "droplet",
+    "Su",
+    "Kranı aç."
+   ],
+   [
+    "soap",
+    "Sabun",
+    "Köpükləndir."
+   ],
+   [
+    "roll_of_paper",
+    "Dəsmal",
+    "Qurula."
+   ]
+  ],
+  "teacher": "uşaqları növbə ilə əl yumağa aparır, kömək edir.",
+  "child": "ardıcıllıqla əl yuyur, addımları deyir.",
+  "notes": "Əl yuyarkən birlikdə sayın: \"bir, iki, üç\" — hər tərəfi ovuşdururuq. Su ilə oynamırıq, döşəməni islatmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Mikrobu qov!\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "microbe",
+   "soap",
+   "bubbles",
+   "raccoon"
+  ],
+  "caption": "Müəllim — mikrob, uşaqlar — sabun köpükləri",
+  "steps": [
+   [
+    "\"Mikrob gəlir!\"",
+    "Müəllim yavaş yaxınlaşır."
+   ],
+   [
+    "\"Köpüklər, qalxın!\"",
+    "Əllərimizi ovuşdururuq."
+   ],
+   [
+    "\"Puf-puf!\"",
+    "Üfürürük — mikrob qaçır!"
+   ]
+  ],
+  "rule": "qaçmırıq, bir-birimizə dəymirik.",
+  "teacher": "\"mikrob\" olur, uşaqlar üfürəndə \"qaçır\".",
+  "child": "əllərini ovuşdurub üfürür, sevinir.",
+  "notes": "Sonra bir uşaq \"mikrob\" olsun. 3 dəfə təkrar edin. Uşaqları qorxutmayın — mikrob gülməli və zəifdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Zərərli mikrob\" nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Mikrob gözə görünmür",
+    "microbe"
+   ],
+   [
+    "Sabun mikrobu qovur",
+    "soap",
+    "bubbles"
+   ],
+   [
+    "Yeməkdən əvvəl əl yuyuruq",
+    "fork_and_knife_with_plate"
+   ]
+  ],
+  "question": "Mikrobu nə qovur?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, əl yumağı göstərir.",
+  "notes": "Refleksiya: \"Mikrob harada gizlənir? Nə vaxt əl yuyuruq?\" Valideynlərə: evdə yeməkdən əvvəl uşaqla birlikdə əl yusunlar, nağılı xatırlatsınlar."
+ },
+ "final": {
+  "line1": "Təmiz əllər —",
+  "line2": "sağlam uşaq!",
+  "chant": "\"Su, sabun, köpük — mikrob, get uzağa!\"",
+  "hero": "raccoon",
+  "row": [
+   "soap",
+   "bubbles",
+   "clapping_hands"
+  ],
+  "notes": "Yenot Təmizkar deyir: \"Afərin! İndi gəlin, təmiz əllərlə almanı yeyək!\""
+ }
+}

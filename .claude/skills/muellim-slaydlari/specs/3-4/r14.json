@@ -1,0 +1,303 @@
+{
+ "n": 14,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Ayılara kömək edək\" — didaktik oyun",
+ "slug": "r14-ayilara-komek-edek-didaktik-oyun-3-4-yas",
+ "cover": {
+  "line1": "Ayılara",
+  "line2": "kömək edək",
+  "size": 46,
+  "sub": "Üç ayı — üç ölçü!",
+  "icons": [
+   "bear",
+   "teddy_bear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bowl_with_spoon",
+   "chair",
+   "bed",
+   "keycap_3"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "bear",
+   "light_bulb",
+   "bowl_with_spoon",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayı ailəsi gəldi"
+   ],
+   [
+    "Böyük, orta, kiçik",
+    "Ayıları sayaq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kasaları payla",
+    "Stulları düz",
+    "Oyun: \"Kimin səsidir?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3 əşyanı ölçüsünə görə müqayisə edir: böyük, orta, kiçik; hər ayıya uyğun kasa, qaşıq, stul seçir; 3-ə qədər sayır; səsi qulaqla dinləyib kimin səsi olduğunu tapır.",
+  "materials": "3 oyuncaq ayı (böyük, orta, kiçik), 3 ölçüdə kasa, qaşıq və stul (oyuncaq), 3 ölçüdə dəsmal, \"meşə evi\" (qutu), qulaq və burun şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Əvvəl iki ölçü — böyük və kiçik, sonra ortanı əlavə edirik. Təhlükəsizlik: oyuncaq qaşığı ağıza almırıq; ayılarla ehtiyatla oynayırıq, atmırıq; oyunda gözləri yumanda yerimizdən tərpənmirik."
+ },
+ "motivation": {
+  "title": "Ayı ailəsi qonaq gəldi!",
+  "sub": "Ayılar səhər yeməyinə hazırlaşır.",
+  "scene": [
+   "bear",
+   "teddy_bear",
+   "bowl_with_spoon"
+  ],
+  "bubble": "Kasalarımız qarışıb!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, ayılar!\""
+   ],
+   [
+    "Ailə ilə tanış oluruq",
+    "Ata ayı, ana ayı, bala ayı."
+   ],
+   [
+    "Problemi görürük",
+    "Kasalar, stullar qarışıb."
+   ]
+  ],
+  "teacher": "üç ayını böyükdən kiçiyə düzür, qarışıq kasaları göstərir.",
+  "child": "ayıları salamlayır, kömək etməyə razılaşır.",
+  "notes": "Müəllim: \"Ayılar sıyığın iyini burunları ilə hiss edib gəliblər. Amma kimin kasası hansıdır, bilmirlər. Kömək edək?\""
+ },
+ "concept": {
+  "title": "Böyük, orta, kiçik",
+  "sub": "Üç ayı — üç ölçü.",
+  "corner": "bear",
+  "visual": [
+   [
+    "bear",
+    "Ata ayı — böyük"
+   ],
+   [
+    "bear",
+    "Ana ayı — orta"
+   ],
+   [
+    "teddy_bear",
+    "Bala ayı — kiçik"
+   ],
+   [
+    "keycap_3",
+    "Üç ayı"
+   ]
+  ],
+  "facts": [
+   "Böyük, orta, kiçik",
+   "Hər ayıya — öz ölçüsü"
+  ],
+  "teacher": "ayıları yan-yana qoyur, hər birinin ölçüsünü deyir, sonra sayır.",
+  "child": "ayıları göstərir, \"böyük\", \"orta\", \"kiçik\" deyir, 3-ə qədər sayır.",
+  "notes": "Əsas sözlər: BÖYÜK, ORTA, KİÇİK, ÜÇ. Ayıları sayırıq: bir, iki, üç — hamısı üç ayı."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ən böyük ayı kimdir?",
+    "bear"
+   ],
+   [
+    "Bala ayı necədir?",
+    "teddy_bear"
+   ],
+   [
+    "Neçə ayı gəlib?",
+    "keycap_3"
+   ],
+   [
+    "Ayılar sıyığı nə ilə hiss etdi?",
+    "nose"
+   ]
+  ],
+  "teacher": "sual verir, ayıları göstərir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Ata ayı. 2) Kiçik. 3) Üç. 4) Burunla — iyini hiss etdi. Duyğu orqanları: gözlə görürük, qulaqla eşidirik, burunla iy bilirik."
+ },
+ "more": {
+  "title": "Duyğu orqanlarımız",
+  "sub": "Ayılar kimi biz də hiss edirik.",
+  "cols": [
+   [
+    "eye",
+    "Göz",
+    "Gözlə baxırıq: böyük, kiçik."
+   ],
+   [
+    "ear",
+    "Qulaq",
+    "Qulaqla səsi eşidirik."
+   ],
+   [
+    "nose",
+    "Burun",
+    "Burunla iy bilirik."
+   ]
+  ],
+  "teacher": "gözünü, qulağını, burnunu göstərir, nə etdiyini deyir.",
+  "child": "öz gözünü, qulağını, burnunu göstərir, adını deyir.",
+  "notes": "Uşaqlara sual: \"Sıyığın iyini nə ilə bilirik? Ayının səsini nə ilə eşidirik?\" Gözlərimizi qoruyuruq, qulağa əşya salmırıq."
+ },
+ "life": {
+  "title": "Ayıların evində",
+  "sub": "Hər şeyin üç ölçüsü var.",
+  "items": [
+   [
+    "bowl_with_spoon",
+    "Kasa"
+   ],
+   [
+    "spoon",
+    "Qaşıq"
+   ],
+   [
+    "chair",
+    "Stul"
+   ],
+   [
+    "bed",
+    "Çarpayı"
+   ]
+  ],
+  "teacher": "hər əşyanın üç ölçüsünü göstərir: \"Böyük, orta, kiçik.\"",
+  "child": "əşyaları ölçüsünə görə düzür.",
+  "notes": "Əşyaları əvvəl böyükdən kiçiyə, sonra kiçikdən böyüyə düzdürün."
+ },
+ "task1": {
+  "title": "Kasaları payla",
+  "sub": "Hər ayıya öz kasası.",
+  "corner": "bowl_with_spoon",
+  "cards": [
+   [
+    "bear",
+    "Ata ayıya",
+    "Böyük kasa."
+   ],
+   [
+    "bear",
+    "Ana ayıya",
+    "Orta kasa."
+   ],
+   [
+    "teddy_bear",
+    "Bala ayıya",
+    "Kiçik kasa."
+   ]
+  ],
+  "teacher": "kasaları qarışıq verir: \"Ata ayıya hansı kasa?\"",
+  "child": "kasanı seçir, ayının qabağına qoyur, sözü deyir.",
+  "notes": "Sonra qaşıqları da paylayın. Soruşun: \"Neçə kasa payladıq?\" Cavab: üç."
+ },
+ "task2": {
+  "title": "Stulları düz",
+  "sub": "Ayılar oturmaq istəyir.",
+  "cards": [
+   [
+    "chair",
+    "Böyük stul",
+    "Ata ayı oturur."
+   ],
+   [
+    "chair",
+    "Orta stul",
+    "Ana ayı oturur."
+   ],
+   [
+    "chair",
+    "Kiçik stul",
+    "Bala ayı oturur."
+   ]
+  ],
+  "teacher": "stulları qarışıq qoyur, uşaq ayıları oturdur.",
+  "child": "hər ayını uyğun stula oturdur, səhvi özü düzəldir.",
+  "notes": "Müəllim zarafat edir: bala ayını böyük stula qoyur — \"Düz oldu?\" Uşaqlar düzəldir. Sonda ayılar \"təşəkkür edir\"."
+ },
+ "game": {
+  "title": "Oyun: \"Kimin səsidir?\"",
+  "sub": "Dinləmə oyunu · 3–4 dəqiqə",
+  "scene": [
+   "bear",
+   "teddy_bear",
+   "ear",
+   "child"
+  ],
+  "caption": "Qulaqla dinləyirik",
+  "steps": [
+   [
+    "Gözləri yumuruq",
+    "Hamı sakitcə gözlərini yumur."
+   ],
+   [
+    "Səsə qulaq as",
+    "Müəllim qalın, orta və ya incə səslə \"Mır!\" deyir."
+   ],
+   [
+    "Tap",
+    "\"Ata ayı!\", \"Bala ayı!\""
+   ]
+  ],
+  "rule": "gözlər yumulanda yerimizdə otururuq.",
+  "teacher": "ayılardan birinin səsini təqlid edir, uşaqlar tapır.",
+  "child": "dinləyir, ayını adı ilə deyir, göstərir.",
+  "notes": "Qalın səs — ata ayı, orta — ana ayı, incə — bala ayı. Sonra uşaqlar özləri ayı səsi çıxarır. 4–5 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Böyük, orta, kiçik",
+    "bear",
+    "teddy_bear"
+   ],
+   [
+    "Üç ayını saydıq",
+    "keycap_3"
+   ],
+   [
+    "Kasaları, stulları payladıq",
+    "bowl_with_spoon",
+    "chair"
+   ],
+   [
+    "Qulaqla səsi tapdıq",
+    "ear",
+    "nose"
+   ]
+  ],
+  "question": "Bala ayıya hansı kasa düşdü?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, göstərir.",
+  "notes": "Refleksiya: \"Ayılara necə kömək etdik?\" Valideynlərə: evdə qabları, ayaqqabıları \"ata, ana, bala\" ölçüsünə görə düzsünlər."
+ },
+ "final": {
+  "line1": "Ayılara",
+  "line2": "kömək etdik!",
+  "chant": "\"Böyük ata, orta ana, kiçik bala — hamı toxdur, hamı şad!\"",
+  "hero": "bear",
+  "row": [
+   "bowl_with_spoon",
+   "chair",
+   "bed"
+  ],
+  "notes": "Ayı ailəsi deyir: \"Mır-mır! Sağ olun, balalar! İndi hər kəsin öz kasası var.\""
+ }
+}

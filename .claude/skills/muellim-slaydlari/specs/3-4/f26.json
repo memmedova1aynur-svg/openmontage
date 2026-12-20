@@ -1,0 +1,300 @@
+{
+ "n": 26,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Skamya üzərində yeriş və yürüş",
+ "slug": "f26-skamya-uzerinde-yeris-ve-yurus-3-4-yas",
+ "cover": {
+  "line1": "Skamyada yeriş,",
+  "line2": "sonra yürüş",
+  "size": 38,
+  "sub": "Fil balası Xortum geyinməyi öyrənir!",
+  "icons": [
+   "elephant",
+   "gym_bench",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "socks",
+   "jeans",
+   "coat",
+   "womans_boot"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "elephant",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xortum tələsir"
+   ],
+   [
+    "İsinmə: \"Səhər\"",
+    "Skamyada müxtəlif yeriş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Əllər müxtəlif",
+    "Yan addımla",
+    "Oyun: \"Papaq estafeti\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq skamya üzərində əllərini müxtəlif vəziyyətdə (beldə, yanda) saxlayaraq və yan addımlarla yeriyir, düşüb yüngül yüyürür; paltarı hansı ardıcıllıqla geyindiyini deyir.",
+  "materials": "oyuncaq fil, gimnastika skamyası (hündürlüyü 25–30 sm), döşəkciklər, 2 papaq, 2 stul, paltar şəkilləri (corab, şalvar, palto, çəkmə).",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Skamyada qaçmırıq; yürüş yalnız döşəmədə. Müəllim skamya boyu sığortalayır."
+ },
+ "motivation": {
+  "title": "Xortum gəzintiyə tələsir!",
+  "sub": "Amma paltarı tərs geyinib!",
+  "scene": [
+   "elephant",
+   "coat",
+   "socks"
+  ],
+  "bubble": "Çəkməni corabdan əvvəl geyindim...",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Xortum: \"Salam, dostlar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Nəyi əvvəl geyinim?\""
+   ],
+   [
+    "İsinirik",
+    "\"Səhər\": oyan, dartın, geyin."
+   ]
+  ],
+  "teacher": "fili göstərir, onun adından danışır, isinməni aparır.",
+  "child": "fillə salamlaşır, səhər hərəkətlərini edir.",
+  "notes": "İsinmə \"Səhər\": \"oyanırıq\" — dartınırıq, \"yuyunuruq\" — üzü ovuşdururuq, \"geyinirik\" — çömbəlib qalxırıq, \"fil kimi\" — qolu xortum kimi yelləyib yeriyirik."
+ },
+ "concept": {
+  "title": "Skamyada necə yeriyirik?",
+  "sub": "Hər dəfə başqa cür.",
+  "visual": [
+   [
+    "gym_bench",
+    "Skamyaya çıx"
+   ],
+   [
+    "person_standing",
+    "Əllər beldə"
+   ],
+   [
+    "open_hands",
+    "Əllər yanda"
+   ],
+   [
+    "left_right_arrow",
+    "Yan addım"
+   ]
+  ],
+  "facts": [
+   "Qabağa baxırıq, ayaq ortada",
+   "Yeriyəndə sakit, yüyürəndə tez nəfəs"
+  ],
+  "teacher": "skamyada əllərini belə, sonra yana qoyub yeriyir, yan addım göstərir.",
+  "child": "müəllimin əlindən tutaraq skamyada yeriyir.",
+  "notes": "Müəllim: \"Əllər beldə — fil kimi qürurlu gedirik. Əllər yanda — təyyarə kimi. Yan addım — ayaq ayağa yaxınlaşır.\" Sonda döşəkciyə düşüb yüyürürük."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Xortum nəyi səhv edib?",
+    "elephant"
+   ],
+   [
+    "Əvvəl nə geyinirik?",
+    "socks"
+   ],
+   [
+    "Skamyada qaçırıq?",
+    "raised_hand"
+   ],
+   [
+    "Sonra nə edirik?",
+    "person_running"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Paltarı tərs geyinib. 2) Corab, sonra şalvar. 3) Yox, yeriyirik. 4) Düşüb yüyürürük."
+ },
+ "more": {
+  "title": "Geyinmə ardıcıllığı",
+  "sub": "Nə — nədən sonra?",
+  "cols": [
+   [
+    "socks",
+    "1. Corab",
+    "Əvvəl corab."
+   ],
+   [
+    "jeans",
+    "2. Şalvar",
+    "Sonra şalvar."
+   ],
+   [
+    "womans_boot",
+    "3. Çəkmə",
+    "Ən sonda çəkmə, palto."
+   ]
+  ],
+  "teacher": "şəkilləri sıra ilə düzür, sayır.",
+  "child": "sıranı təkrar edir, şəkilləri göstərir.",
+  "notes": "Sayı: bir, iki, üç. Evdə də özümüz geyinməyə çalışırıq — böyüklər kömək edir."
+ },
+ "life": {
+  "title": "Necə geyinim?",
+  "sub": "Havaya görə geyinirik.",
+  "items": [
+   [
+    "coat",
+    "Soyuqda — palto"
+   ],
+   [
+    "umbrella",
+    "Yağışda — çətir"
+   ],
+   [
+    "t_shirt",
+    "İstidə — köynək"
+   ],
+   [
+    "mirror",
+    "Güzgüdə bax"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu gün hava necədir? Nə geyinək?\"",
+  "child": "havaya uyğun paltarı seçir.",
+  "notes": "Tərbiyəvi an: geyinəndə güzgüyə baxırıq — düymələr düzdür? Çəkmə düz ayaqdadır?"
+ },
+ "task1": {
+  "title": "Əllər müxtəlif!",
+  "sub": "Skamyada iki cür yeri.",
+  "corner": "elephant",
+  "cards": [
+   [
+    "person_standing",
+    "Əllər beldə",
+    "Birinci dəfə."
+   ],
+   [
+    "open_hands",
+    "Əllər yanda",
+    "İkinci dəfə."
+   ],
+   [
+    "person_running",
+    "Düş — yüyür",
+    "Stula qədər, qayıt."
+   ]
+  ],
+  "teacher": "skamyanın sonunda 3 m aralı stul qoyur, yanında gedir.",
+  "child": "skamyada yeriyir, düşüb stula qədər yüyürür.",
+  "notes": "Hər uşaq iki dəfə keçir — hər dəfə əllər başqa vəziyyətdə."
+ },
+ "task2": {
+  "title": "Yan addımla!",
+  "sub": "Fil kimi yan-yana.",
+  "cards": [
+   [
+    "gym_bench",
+    "Yan dur",
+    "Üzün otağa."
+   ],
+   [
+    "left_right_arrow",
+    "Yan addım",
+    "Ayaq — ayağa."
+   ],
+   [
+    "socks",
+    "Paltarı götür",
+    "Sonda — sıra ilə."
+   ]
+  ],
+  "teacher": "skamyanın sonunda paltar şəkilləri qoyur.",
+  "child": "skamyada yan addımla gedir, şəkli götürüb sıraya qoyur.",
+  "notes": "Yan addımda müəllim uşağın əlindən tutur. Sonda şəkillər: corab — şalvar — çəkmə — palto."
+ },
+ "game": {
+  "title": "Oyun: \"Papaq estafeti\"",
+  "sub": "İki komanda · 3–4 dəqiqə",
+  "scene": [
+   "elephant",
+   "winter_hat",
+   "chair",
+   "person_running"
+  ],
+  "caption": "İki sıra, hər sıranın qabağında stul",
+  "steps": [
+   [
+    "Papağı tut",
+    "Sıranın birincisi papaq tutur."
+   ],
+   [
+    "Stula yüyür",
+    "Papağı başına qoy, stulu dolan."
+   ],
+   [
+    "Qayıt, ötür",
+    "Papağı növbətiyə ver."
+   ]
+  ],
+  "rule": "papağı əldən-ələ veririk, atmırıq.",
+  "teacher": "sıraları düzür, \"Başla!\" deyir.",
+  "child": "papağı başına qoyub yüyürür, qayıdıb ötürür.",
+  "notes": "3–4 yaşda qalib yoxdur — hamı bitirəndə birlikdə alqışlayırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Skamyada müxtəlif yeridik",
+    "gym_bench"
+   ],
+   [
+    "Yan addımla getdik",
+    "left_right_arrow"
+   ],
+   [
+    "Döşəmədə yüyürdük",
+    "person_running"
+   ],
+   [
+    "Geyinməyi öyrəndik",
+    "socks",
+    "coat"
+   ]
+  ],
+  "question": "Əvvəl nə geyinirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, sıranı deyir.",
+  "notes": "Sakitləşdirmə: \"Fil dincəlir\" — uşaqlar yavaş yeriyir, qolları \"xortum\" kimi yuxarı qaldırıb burundan nəfəs alır, endirib verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən özün",
+  "line2": "geyinə bilirsən!",
+  "chant": "\"Corab, şalvar, çəkmə, palto — gəzintiyə hazıram!\"",
+  "hero": "elephant",
+  "row": [
+   "socks",
+   "coat",
+   "clapping_hands"
+  ],
+  "notes": "Xortum: \"İndi düz geyinirəm! Gəzintiyə hazıram!\""
+ }
+}

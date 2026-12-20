@@ -1,0 +1,304 @@
+{
+ "n": 15,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Zaman: səhər, günorta, axşam, gecə",
+ "slug": "r15-zaman-seher-gunorta-axsam-gece-3-4-yas",
+ "cover": {
+  "line1": "Səhər, günorta,",
+  "line2": "axşam, gecə",
+  "size": 40,
+  "sub": "Avtobus Bibi bütün gün yoldadır!",
+  "icons": [
+   "bus",
+   "sunrise",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sunrise",
+   "sun",
+   "sunset",
+   "night_with_stars"
+  ],
+  "deco": "crescent_moon"
+ },
+ "plan": {
+  "icons": [
+   "bus",
+   "light_bulb",
+   "sun",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bibi yola çıxır"
+   ],
+   [
+    "Səhər və günorta",
+    "Axşam və gecə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Günü düz",
+    "Bibi nə vaxt gedir?",
+    "Oyun: \"Gecə — gündüz\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq günün hissələrini — səhər, günorta, axşam, gecə — adlandırır; hər hissəni öz işləri ilə əlaqələndirir; şəkilləri ardıcıllıqla düzür; \"əvvəl\", \"sonra\" sözlərini işlədir.",
+  "materials": "oyuncaq avtobus, günün hissələri şəkilləri (səhər, günorta, axşam, gecə), uşağın gün rejimi şəkilləri, zəng, oyuncaq maşınlar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Uşaq günün hissələrini öz həyatı ilə bağlayır. 4 şəkil var — saymaq tələb olunmur. Təhlükəsizlik: oyunda \"gecə\" olanda yerimizdə dururuq; avtobusda oturanda ayağa qalxmırıq, tutacaqdan tuturuq."
+ },
+ "motivation": {
+  "title": "Avtobus Bibi yola çıxır!",
+  "sub": "Bibi uşaqları bağçaya aparır.",
+  "scene": [
+   "bus",
+   "sunrise",
+   "school"
+  ],
+  "bubble": "Bip-bip! Səhər oldu!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Bibi!\""
+   ],
+   [
+    "Səhər oldu",
+    "Günəş doğur, Bibi oyanır."
+   ],
+   [
+    "Yola çıxırıq",
+    "Bibi bağçaya gedir."
+   ]
+  ],
+  "teacher": "avtobusu \"sürür\", səhər şəklini göstərir.",
+  "child": "\"bip-bip\" deyir, avtobusla birlikdə \"gedir\".",
+  "notes": "Müəllim: \"Nəqliyyat vasitələri bütün gün işləyir. Bibi səhər tezdən oyanır. Gəlin, onun gününü izləyək!\""
+ },
+ "concept": {
+  "title": "Səhər və günorta",
+  "sub": "Gün başlayır.",
+  "corner": "sunrise",
+  "visual": [
+   [
+    "sunrise",
+    "Səhər"
+   ],
+   [
+    "toothbrush",
+    "Dişləri fırçalayırıq"
+   ],
+   [
+    "sun",
+    "Günorta"
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Nahar edirik"
+   ]
+  ],
+  "facts": [
+   "Səhər — günəş doğur",
+   "Günorta — günəş yuxarıda"
+  ],
+  "teacher": "şəkilləri göstərir, hər hissədə nə etdiyimizi deyir.",
+  "child": "təkrar edir: \"Səhər oyanırıq.\"",
+  "notes": "Əsas sözlər: SƏHƏR, GÜNORTA, AXŞAM, GECƏ, ƏVVƏL, SONRA. Səhər oyanırıq, yuyunuruq, bağçaya gəlirik. Günorta nahar edirik, yatırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Səhər nə edirik?",
+    "sunrise"
+   ],
+   [
+    "Nahar nə vaxt edirik?",
+    "sun"
+   ],
+   [
+    "Axşam hara gedirik?",
+    "house"
+   ],
+   [
+    "Gecə nə edirik?",
+    "sleeping_face"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Oyanırıq, yuyunuruq. 2) Günorta. 3) Evə. 4) Yatırıq."
+ },
+ "more": {
+  "title": "Axşam və gecə",
+  "sub": "Gün qurtarır.",
+  "cols": [
+   [
+    "sunset",
+    "Axşam",
+    "Günəş batır, evə gedirik."
+   ],
+   [
+    "night_with_stars",
+    "Gecə",
+    "Göydə ay, ulduzlar."
+   ],
+   [
+    "bed",
+    "Yuxu",
+    "Gecə yatıb dincəlirik."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, axşam və gecə nə etdiyimizi soruşur.",
+  "child": "danışır: \"Axşam anam məni aparır.\"",
+  "notes": "Gecə Bibi də qarajda yatır. Uşaqlara: \"Gecə yatmaq vacibdir — səhər gümrah oluruq.\""
+ },
+ "life": {
+  "title": "Bibinin dostları",
+  "sub": "Nəqliyyat da gün boyu işləyir.",
+  "items": [
+   [
+    "bus",
+    "Avtobus"
+   ],
+   [
+    "taxi",
+    "Taksi"
+   ],
+   [
+    "train",
+    "Qatar"
+   ],
+   [
+    "airplane",
+    "Təyyarə"
+   ]
+  ],
+  "teacher": "nəqliyyat vasitələrini göstərir: \"Gecə təyyarə də uçur.\"",
+  "child": "adını deyir, səsini təqlid edir.",
+  "notes": "Soruşun: \"Səhər bağçaya nə ilə gəlirsən?\" Cavablar müxtəlifdir: avtobusla, maşınla, piyada."
+ },
+ "task1": {
+  "title": "Günü düz",
+  "sub": "Əvvəl nə, sonra nə?",
+  "corner": "sun",
+  "cards": [
+   [
+    "sunrise",
+    "Səhər",
+    "Birinci şəkil."
+   ],
+   [
+    "sun",
+    "Günorta",
+    "Sonra."
+   ],
+   [
+    "sunset",
+    "Axşam",
+    "Daha sonra."
+   ]
+  ],
+  "teacher": "səhər, günorta, axşam, gecə şəkillərini qarışıq verir.",
+  "child": "şəkilləri ardıcıl düzür, hər birinin adını deyir.",
+  "notes": "Sonda gecə şəklini də əlavə edirik. Soruşun: \"Gecədən sonra nə gəlir?\" Cavab: yenə səhər!"
+ },
+ "task2": {
+  "title": "Bibi nə vaxt gedir?",
+  "sub": "Şəkilə bax, günün hissəsini de.",
+  "cards": [
+   [
+    "school",
+    "Bağçaya gedir",
+    "Nə vaxt?"
+   ],
+   [
+    "house",
+    "Evə qayıdır",
+    "Nə vaxt?"
+   ],
+   [
+    "zzz",
+    "Qarajda yatır",
+    "Nə vaxt?"
+   ]
+  ],
+  "teacher": "şəkli göstərir, soruşur: \"Bibi bağçaya nə vaxt gedir?\"",
+  "child": "cavab verir, uyğun günəş şəklini göstərir.",
+  "notes": "Cavablar: bağçaya — səhər; evə — axşam; yatır — gecə."
+ },
+ "game": {
+  "title": "Oyun: \"Gecə — gündüz\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "sun",
+   "crescent_moon",
+   "bus",
+   "child"
+  ],
+  "caption": "Uşaqlar — avtobuslar",
+  "steps": [
+   [
+    "\"Gündüz!\"",
+    "Avtobuslar \"bip-bip\" deyib gəzir."
+   ],
+   [
+    "\"Gecə!\"",
+    "Avtobuslar dayanır, gözlər yumulu."
+   ],
+   [
+    "\"Səhər!\"",
+    "Oyanırıq, gərnəşirik."
+   ]
+  ],
+  "rule": "gecədə dururuq, səs çıxarmırıq.",
+  "teacher": "günəş və ay şəklini növbə ilə qaldırır.",
+  "child": "siqnala görə gedir və ya dayanır.",
+  "notes": "5–6 dəfə təkrar edin. Sonda \"axşam\" olur — avtobuslar yavaş-yavaş qaraja qayıdır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Səhər oyanırıq",
+    "sunrise",
+    "toothbrush"
+   ],
+   [
+    "Günorta nahar edirik",
+    "sun",
+    "fork_and_knife_with_plate"
+   ],
+   [
+    "Axşam evə gedirik",
+    "sunset",
+    "house"
+   ],
+   [
+    "Gecə yatırıq",
+    "night_with_stars",
+    "bed"
+   ]
+  ],
+  "question": "İndi günün hansı hissəsidir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, şəkli göstərir.",
+  "notes": "Refleksiya cavabı: məşğələnin vaxtına görə — səhər. Valideynlərə: evdə \"səhər nə etdik, axşam nə edəcəyik\" deyə danışsınlar."
+ },
+ "final": {
+  "line1": "Səhər, günorta,",
+  "line2": "axşam, gecə!",
+  "chant": "\"Səhər oyan, günorta ye, axşam oyna, gecə yat!\"",
+  "hero": "bus",
+  "row": [
+   "sunrise",
+   "sun",
+   "night_with_stars"
+  ],
+  "notes": "Avtobus Bibi deyir: \"Bip-bip! Gecəniz xeyrə qalsın! Sabah səhər yenə gələcəyəm.\""
+ }
+}

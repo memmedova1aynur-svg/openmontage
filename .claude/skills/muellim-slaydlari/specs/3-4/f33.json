@@ -1,0 +1,302 @@
+{
+ "n": 33,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Topu baş üzərindən müəyyən istiqamətdə atmaq",
+ "slug": "f33-topu-bas-uzerinden-istiqametde-atmaq-3-4-yas",
+ "cover": {
+  "line1": "Topu baş üzərindən",
+  "line2": "atırıq!",
+  "size": 38,
+  "sub": "Ağ ayı Qartopu qışı gətirib!",
+  "icons": [
+   "polar_bear",
+   "beach_ball",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowflake",
+   "ice",
+   "sled",
+   "christmas_tree"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "polar_bear",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qartopu qış gətirib"
+   ],
+   [
+    "İsinmə: \"Qış\"",
+    "Baş üzərindən atış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Uzağa at",
+    "Hədəfə at",
+    "Oyun: \"Qar dənəcikləri\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu iki əllə başın arxasından irəli, göstərilən istiqamətə (hədəfə) atır; qışın əlamətlərini deyir.",
+  "materials": "oyuncaq ağ ayı, orta ölçülü yüngül toplar, iki hədəf (qardan adam və yolka şəkli), lentlər (məsafə xətləri), səbət.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Atış bir istiqamətdə; uşaqlar topu yığmağa yalnız siqnalla, hamı atandan sonra gedir."
+ },
+ "motivation": {
+  "title": "Qartopu qışı gətirib!",
+  "sub": "Qış gəldi — qar yağır, soyuqdur.",
+  "scene": [
+   "polar_bear",
+   "snowflake",
+   "ice"
+  ],
+  "bubble": "Uuu! Qışı çox sevirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qartopu: \"Salam, qış dostları!\""
+   ],
+   [
+    "Sualı eşidirik",
+    "\"Qış gəldiyini necə bilirsiniz?\""
+   ],
+   [
+    "İsinirik",
+    "\"Qış\": üşü, isin, qar kür."
+   ]
+  ],
+  "teacher": "ağ ayını göstərir, onun adından danışır, isinməni aparır.",
+  "child": "ayı ilə salamlaşır, qış hərəkətlərini edir.",
+  "notes": "İsinmə \"Qış\": \"üşüyürük\" — çiyinləri ovuşdururuq, \"isinirik\" — yerində qaçırıq, \"qar kürüyürük\" — əyilib qolları yelləyirik, \"qartopu düzəldirik\" — çömbəlirik."
+ },
+ "concept": {
+  "title": "Baş üzərindən necə atırıq?",
+  "sub": "İki əllə — başın arxasından.",
+  "visual": [
+   [
+    "open_hands",
+    "Topu iki əllə tut"
+   ],
+   [
+    "raising_hands",
+    "Başın arxasına"
+   ],
+   [
+    "beach_ball",
+    "İrəli at"
+   ],
+   [
+    "eyes",
+    "Hədəfə bax"
+   ]
+  ],
+  "facts": [
+   "Topu yuxarı qaldıranda nəfəs alırıq",
+   "Atanda nəfəsi veririk: \"Hop!\""
+  ],
+  "teacher": "topu başının arxasına aparıb iki əllə irəli atır.",
+  "child": "topu başının arxasına aparır, hərəkəti təkrar edir.",
+  "notes": "Müəllim: \"Bir ayaq azca qabaqda. Topu iki əllə başın üstündən arxaya aparırıq — nəfəs alırıq. Qabağa güclü atırıq — nəfəsi veririk!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qartopu kimdir?",
+    "polar_bear"
+   ],
+   [
+    "Qışda nə yağır?",
+    "snowflake"
+   ],
+   [
+    "Topu haradan atırıq?",
+    "raising_hands"
+   ],
+   [
+    "Hara atırıq?",
+    "eyes"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Ağ ayı. 2) Qar. 3) Başın arxasından, iki əllə. 4) Hədəfə, irəli."
+ },
+ "more": {
+  "title": "Hədəfə atış",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "Əvvəl hədəfə bax."
+   ],
+   [
+    "raising_hands",
+    "Qaldır",
+    "Top başın arxasında."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Al — qaldır, ver — at."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Top yuxarı gedib geri düşürsə, \"qabağa at, göyə yox\" deyirik. Hədəf 1,5–2 m-də."
+ },
+ "life": {
+  "title": "Qışın əlamətləri",
+  "sub": "Qış necə gəlir?",
+  "items": [
+   [
+    "snowflake",
+    "Qar yağır"
+   ],
+   [
+    "ice",
+    "Buz bağlayır"
+   ],
+   [
+    "cold_face",
+    "Hava soyuqdur"
+   ],
+   [
+    "sled",
+    "Kirşə sürürük"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda su buz olur.\"",
+  "child": "şəklə baxır, əlaməti deyir.",
+  "notes": "Tərbiyəvi an: buzun üstünə çıxmırıq, qarı ağıza almırıq."
+ },
+ "task1": {
+  "title": "Uzağa at!",
+  "sub": "Baş üzərindən, iki əllə.",
+  "corner": "polar_bear",
+  "cards": [
+   [
+    "person_standing",
+    "Xəttdə dur",
+    "Bir ayaq qabaqda."
+   ],
+   [
+    "raising_hands",
+    "Topu qaldır",
+    "Başın arxasına."
+   ],
+   [
+    "ribbon",
+    "At",
+    "Lentə qədər!"
+   ]
+  ],
+  "teacher": "1 m və 2 m məsafəyə lentlər qoyur.",
+  "child": "topu atır, hansı lentə çatdığına baxır.",
+  "notes": "Hər uşaq 3 dəfə atır. \"Bu dəfə ikinci lentə!\" — özü ilə yarışır."
+ },
+ "task2": {
+  "title": "Hədəfə at!",
+  "sub": "Hara desəm — ora at.",
+  "cards": [
+   [
+    "snowman",
+    "Sağda — qardan adam",
+    "\"Qardan adam!\""
+   ],
+   [
+    "christmas_tree",
+    "Solda — yolka",
+    "\"Yolka!\""
+   ],
+   [
+    "beach_ball",
+    "Dön, at",
+    "O tərəfə at."
+   ]
+  ],
+  "teacher": "sağda və solda iki hədəf qoyur, adını deyir.",
+  "child": "hədəfə dönüb topu baş üzərindən atır.",
+  "notes": "Hədəfə dəyməsə də, istiqamət düzdürsə tərifləyirik: \"Düz yolkaya tərəf!\""
+ },
+ "game": {
+  "title": "Oyun: \"Qar dənəcikləri\"",
+  "sub": "Musiqi ilə · 3–4 dəqiqə",
+  "scene": [
+   "polar_bear",
+   "snowflake",
+   "sun",
+   "cloud_with_snow"
+  ],
+  "caption": "Uşaqlar — qar dənələri, müəllim — ayaz",
+  "steps": [
+   [
+    "Qar yağır",
+    "Musiqi ilə yavaş fırlanıb uç."
+   ],
+   [
+    "\"Ayaz!\"",
+    "Hamı donur — buz oldu."
+   ],
+   [
+    "\"Günəş!\"",
+    "Yavaş-yavaş \"əri\", çömbəl."
+   ]
+  ],
+  "rule": "fırlananda bir-birimizə toxunmuruq.",
+  "teacher": "\"Ayaz!\", \"Günəş!\" siqnallarını verir.",
+  "child": "qar dənəsi kimi uçur, donur, \"əriyir\".",
+  "notes": "3 dəfə təkrar edin. Fırlanma yavaş və qısa olsun."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu baş üzərindən atdıq",
+    "raising_hands",
+    "beach_ball"
+   ],
+   [
+    "Hədəfə tərəf atdıq",
+    "snowman",
+    "christmas_tree"
+   ],
+   [
+    "Qar dənəsi olduq",
+    "snowflake"
+   ],
+   [
+    "Qışın əlamətlərini dedik",
+    "ice",
+    "cold_face"
+   ]
+  ],
+  "question": "Qış gəldiyini necə bilirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, əlaməti deyir.",
+  "notes": "Sakitləşdirmə: \"Qar dənəsini əritmə\" — uşaqlar ovucuna \"qar dənəsi\" qoyur, burundan nəfəs alıb ağızdan yavaş, isti hava verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən qışın",
+  "line2": "dostusan!",
+  "chant": "\"Qar yağır, ağ-ağ, qış gəlib, şən-şən!\"",
+  "hero": "polar_bear",
+  "row": [
+   "snowflake",
+   "beach_ball",
+   "clapping_hands"
+  ],
+  "notes": "Qartopu: \"Qış çox gözəldir! Gəzintidə qarla birlikdə oynayaq!\""
+ }
+}
