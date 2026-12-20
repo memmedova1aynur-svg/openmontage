@@ -300,7 +300,10 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
     db = energy_db(load_audio(src))
     words = transcribe(src, work / "words.json")
     for w in words:
-        w["w"] = fix.get(w["w"], fix.get(w["w"].strip(".,?!"), w["w"]))
+        core = w["w"].rstrip(".,?!:;")
+        tail = w["w"][len(core):]
+        if core in fix:
+            w["w"] = fix[core] + tail
     keep, rep = plan_cuts(words, db, info["dur"])
     try:
         from montaj import asr2
