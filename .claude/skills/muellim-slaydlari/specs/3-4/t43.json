@@ -10,7 +10,7 @@
   "line1": "Salfetdən",
   "line2": "qış mənzərəsi",
   "size": 42,
-  "sub": "Qütb ayısı Ağappaq heyvanxanada qarı darıxır!",
+  "sub": "Qütb ayısı Ağappaq heyvanxanada qar üçün darıxır!",
   "icons": [
    "polar_bear",
    "snowflake",
@@ -53,7 +53,7 @@
   ],
   "goal": "uşaq ağ salfeti xırda parçalara cırır, barmaqları arasında yumrulayıb \"qartopu\" düzəldir; topları yapışqan çəkilmiş yerə (ağac, ev, yer) yapışdırır; qışın əlamətlərini (qar, soyuq, ağ) deyir; \"çox\" və \"az\" sözlərini işlədir.",
   "materials": "ağ və mavi salfetlər, tünd göy karton (üstündə ağac və ev konturu çəkilmiş), PVA yapışqanı və yoğun fırça (və ya yapışqan qələm), salfet, önlük; oyuncaq qütb ayısı, qış şəkli.",
-  "notes": "Həftənin mövzusu: «Heyvanxanada / Sirkdə». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Salfeti cırmaq və yumrulamaq barmaqları gücləndirir. Yapışqanı müəllim kiçik sahələrə çəkir, uşaq topları üstünə qoyub basır. Təhlükəsizlik: hissələri atmırıq, ağıza almırıq; tikinti uçanda geri çəkilirik; masada sakit işləyirik; işdən sonra hər şeyi yerinə yığırıq."
+  "notes": "Həftənin mövzusu: «Heyvanxanada / Sirkdə». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Salfeti cırmaq və yumrulamaq barmaqları gücləndirir. Yapışqanı müəllim kiçik sahələrə çəkir, uşaq topları üstünə qoyub basır. Təhlükəsizlik: salfeti və yapışqanı ağıza almırıq, yapışqanlı əllə gözə toxunmuruq; masada sakit işləyirik; işdən sonra əllər yuyulur."
  },
  "motivation": {
   "title": "Ağappaq darıxır",
@@ -247,7 +247,7 @@
   "steps": [
    [
     "\"Qar yağır\"",
-    "Barmaqlarla \"yağış\" edib fırlanırıq."
+    "Barmaqlarla \"qar\" yağdırıb fırlanırıq."
    ],
    [
     "\"Külək əsdi!\"",

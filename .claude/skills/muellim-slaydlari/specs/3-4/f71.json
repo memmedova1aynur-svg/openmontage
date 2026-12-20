@@ -52,7 +52,7 @@
     "Afərin!"
    ]
   ],
-  "goal": "uşaq siqnalla 10–15 m məsafəyə sürətlə qaçır, əşyanı götürüb geri qayıdır; növbəni gözləyir, yoldaşının əlinə toxunduqdan sonra qaçışa başlayır.",
+  "goal": "uşaq siqnalla 8–10 m məsafədə (gediş-gəliş) sürətlə qaçır, əşyanı götürüb geri qayıdır; növbəni gözləyir, yoldaşının əlinə toxunduqdan sonra qaçışa başlayır.",
   "materials": "oyuncaq sincab, \"zibil\" (təmiz kağız kürəciklər, plastik butulkalar — təhlükəsiz), 2 zibil qutusu, ağac şəkilləri, start lenti, fit.",
   "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Möhkəmləndirmə: apreldə tək qaçırdıq, indi dəstədə, ötürmə ilə qaçırıq. Hər qaçışdan sonra dincəlmə. Dəstələr arası 2 m."
  },
@@ -116,7 +116,7 @@
   "q": [
    [
     "Meşəni kim çirkləndirib?",
-    "wastebasket"
+    "busts_in_silhouette"
    ],
    [
     "Zibili hara atırıq?",
@@ -219,7 +219,7 @@
     "Meşəyə, sürətlə."
    ],
    [
-    "wastebasket",
+    "plastic_bottle",
     "Götür",
     "Bir kağız və ya butulka."
    ],

@@ -51,7 +51,7 @@
    ]
   ],
   "goal": "uşaq anasının adını deyir, onu 2–3 sözlə təsvir edir (mehriban, gözəl, qayğıkeş); ananın evdə gördüyü işləri adlandırır; anaya xoş söz deməyi və kömək etməyi öyrənir; 8 Mart bayramını bilir.",
-  "materials": "oyuncaq balina (balası ilə), ana və uşaq şəkilləri, kağız güllər (lalə, qızılgül, ağ çiçək), lent, ürək kartları, ana ilə uşağın şəkilləri olan albom.",
+  "materials": "oyuncaq balina (balası ilə), ana və uşaq şəkilləri, kağız güllər (lalə, qızılgül, çəhrayı çiçək), lent, ürək kartları, ana ilə uşağın şəkilləri olan albom.",
   "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Anası ilə yaşamayan uşaq olarsa, \"anam və ya nənəm\" deyin — heç kəs özünü kənar hiss etməsin. Bu həftə \"Anamı incitmirəm\" şeirini oxuyuruq."
  },
  "motivation": {
@@ -166,7 +166,7 @@
     "Oyuncaqları yığıram"
    ],
    [
-    "fork_and_knife_with_plate",
+    "spoon",
     "Süfrəyə qaşıq qoyuram"
    ],
    [
@@ -222,8 +222,8 @@
     "İkinci gül."
    ],
    [
-    "white_flower",
-    "Ağ çiçək",
+    "blossom",
+    "Çəhrayı çiçək",
     "Üçüncü gül."
    ]
   ],
@@ -252,7 +252,7 @@
    ],
    [
     "Diqqət!",
-    "\"Hoppan!\" — \"anam deyir\" yoxdur — durmuruq."
+    "\"Hoppan!\" — \"anam deyir\" yoxdur — hoppanmırıq."
    ]
   ],
   "rule": "yalnız \"anam deyir\" sözündən sonra edirik.",

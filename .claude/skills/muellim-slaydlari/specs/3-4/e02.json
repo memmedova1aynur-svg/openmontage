@@ -17,7 +17,7 @@
    "boy"
   ],
   "row": [
-   "name_badge",
+   "speech_balloon",
    "eyes",
    "hand_with_fingers_splayed",
    "smiling_face"
@@ -50,7 +50,7 @@
     "Afərin!"
    ]
   ],
-  "goal": "uşaq adını, soyadını, yaşını və oğlan/qız olduğunu deyir; \"Mənim adım ...\", \"Mən ... yaşım var\" cümlələrini qurur; güzgüdə özünü təsvir edir (saç, göz); yoldaşının adını deyir.",
+  "goal": "uşaq adını, soyadını, yaşını və oğlan/qız olduğunu deyir; \"Mənim adım ...\", \"Mənim ... yaşım var\" cümlələrini qurur; güzgüdə özünü təsvir edir (saç, göz); yoldaşının adını deyir.",
   "materials": "oyuncaq ayıcıq, güzgü, ad kartları (şəkilli nişanlar), kiçik top, uşaqların fotoşəkilləri (istəyə görə), sakit musiqi.",
   "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Utancaq uşağı məcbur etmirik — o, ayıcığın qulağına pıçıldaya bilər. Güzgünü möhkəm tuturuq, sınmayan güzgü seçin."
  },
@@ -86,7 +86,7 @@
   "sub": "Hər birimizin adı var.",
   "visual": [
    [
-    "name_badge",
+    "speech_balloon",
     "Adım"
    ],
    [
@@ -118,7 +118,7 @@
    ],
    [
     "Sənin adın nədir?",
-    "name_badge"
+    "speech_balloon"
    ],
    [
     "Neçə yaşın var?",
@@ -170,7 +170,7 @@
     "Qaçıram"
    ],
    [
-    "writing_hand",
+    "crayon",
     "Rəsm çəkirəm"
    ],
    [
@@ -264,7 +264,7 @@
   "rows": [
    [
     "Adımı dedim",
-    "name_badge"
+    "speech_balloon"
    ],
    [
     "Yaşımı göstərdim",
@@ -288,7 +288,7 @@
  },
  "final": {
   "line1": "Bu mənəm —",
-  "line2": "mən xüsusiyəm!",
+  "line2": "mən bənzərsizəm!",
   "chant": "\"Mənim adım var, gözüm var, əlim var — mən böyüyürəm!\"",
   "hero": "teddy_bear",
   "row": [

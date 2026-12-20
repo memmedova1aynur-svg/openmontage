@@ -18,7 +18,7 @@
   ],
   "row": [
    "mouth",
-   "tongue",
+   "face_with_tongue",
    "socks",
    "scarf"
   ],
@@ -90,7 +90,7 @@
     "Ağzımız"
    ],
    [
-    "tongue",
+    "face_with_tongue",
     "Dilimiz"
    ],
    [
@@ -131,14 +131,14 @@
   ],
   "teacher": "sual verir, cavabı birlikdə təkrar edir.",
   "child": "2–4 sözlə cavab verir.",
-  "notes": "Cavablar: 1) Keçilər haqqında. 2) Çəpiş. 3) \"Mə-ə!\" 4) Əvvəl yavaş, sonra tez. Hər cavabdan sonra yanıltmacı bir dəfə birlikdə deyin."
+  "notes": "Cavablar: 1) Keçilər haqqında. 2) Oğlaq, çəpiş. 3) \"Mə-ə!\" 4) Əvvəl yavaş, sonra tez. Hər cavabdan sonra yanıltmacı bir dəfə birlikdə deyin."
  },
  "more": {
   "title": "Dil gimnastikası",
   "sub": "Səslər üçün isinmə.",
   "cols": [
    [
-    "tongue",
+    "face_with_tongue",
     "Dil yuxarı",
     "Dişlərə toxun."
    ],

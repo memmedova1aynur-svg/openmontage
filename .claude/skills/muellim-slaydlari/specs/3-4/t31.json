@@ -29,7 +29,7 @@
   "icons": [
    "bear",
    "light_bulb",
-   "toy_cube",
+   "roll_of_paper",
    "trophy"
   ],
   "stages": [
@@ -53,7 +53,7 @@
   ],
   "goal": "uşaq kağız rulonu sarı kağızla bürüyür; üzərinə qara zolaqlar yapışdırır; ağ kağızdan hazır qanadları yapışdırır; arının bal verdiyini və sancdığını bilir (yaxınlaşmırıq).",
   "materials": "təmiz kağız rulonlar, sarı kağız (rulon ölçüsündə), qara kağız zolaqları, ağ kağızdan hazır qanadlar, gözlər (çəkilmiş və ya yapışan), yapışqan qələm, salfet; oyuncaq ayı, bal qabı.",
-  "notes": "Həftənin mövzusu: «Mənim sağlamlığım / Yolu necə keçim?». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Sarı kağızı müəllim rulona əvvəlcədən yüngülcə bərkidə bilər. Bu həftə \"Mənim sağlamlığım\" — balın faydasından danışın. Təhlükəsizlik: kubları atmırıq, tikilini yoldaşın üstünə yıxmırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
+  "notes": "Həftənin mövzusu: «Mənim sağlamlığım / Yolu necə keçim?». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Sarı kağızı müəllim rulona əvvəlcədən yüngülcə bərkidə bilər. Bu həftə \"Mənim sağlamlığım\" — balın faydasından danışın. Təhlükəsizlik: rulonları atmırıq, yoldaşa tuşlamırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
  },
  "motivation": {
   "title": "Ayının balı bitdi",
@@ -172,8 +172,8 @@
     "Bal"
    ],
    [
-    "sunflower",
-    "Günəbaxan"
+    "beehive",
+    "Pətəkdə yaşayır"
    ],
    [
     "bear",

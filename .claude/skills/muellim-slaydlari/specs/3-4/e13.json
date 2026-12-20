@@ -131,7 +131,7 @@
   ],
   "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
   "child": "2–4 sözlə cavab verir.",
-  "notes": "Cavablar: 1) Sincab Fındıq. 2) Sarı, qırmızı olur, tökülür. 3) Çətir. 4) Qoz, şabalıd, göbələk."
+  "notes": "Cavablar: 1) Sincab Fındıq. 2) Sarı, qırmızı olur, tökülür. 3) Çətir. 4) Qoz, şabalıd, fındıq."
  },
  "more": {
   "title": "Payızda necə geyinirik?",
@@ -217,9 +217,9 @@
     "Səbətə qoy."
    ],
    [
-    "mushroom",
-    "Göbələk",
-    "Quru göbələk."
+    "peanuts",
+    "Fındıq",
+    "Qışa ehtiyat."
    ],
    [
     "basket",
@@ -227,7 +227,7 @@
     "Fındıq sevinir."
    ]
   ],
-  "teacher": "kağız qoz, şabalıd, göbələk şəkillərini otaqda gizlədir.",
+  "teacher": "kağız şabalıd, fındıq şəkillərini otaqda gizlədir.",
   "child": "şəkli tapır, adını deyir, sincabın səbətinə qoyur.",
   "notes": "Real qoz istifadə etmirik — boğulma təhlükəsi. Axtararkən qaçmırıq, yavaş yeriyirik."
  },

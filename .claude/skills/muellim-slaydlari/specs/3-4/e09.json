@@ -41,7 +41,7 @@
     "Gəlin, danışaq"
    ],
    [
-    "Quşcuğu yedizdir",
+    "Quşcuğu yedirt",
     "Heyvanı evinə apar",
     "Oyun: \"Quşlar yuvaya\""
    ],
@@ -155,7 +155,7 @@
   ],
   "teacher": "şəkilləri göstərir, uşaqlar \"düz\" ya \"olmaz\" deyir.",
   "child": "əl ilə göstərir: baş barmaq yuxarı — düz, əllər çarpaz — olmaz.",
-  "notes": "Hər davranışı müzakirə edirik: \"Niyə olmaz? — Pişiyə ağrıyar.\" Uşaq səbəbi öz sözləri ilə deyir."
+  "notes": "Hər davranışı müzakirə edirik: \"Niyə olmaz? — Pişiyin canı ağrıyar.\" Uşaq səbəbi öz sözləri ilə deyir."
  },
  "life": {
   "title": "Kimi qoruyuruq?",
@@ -183,7 +183,7 @@
   "notes": "Uşaq cümlə qurur: \"Kəpənəyə baxıram, tutmuram.\" Tərbiyəvi an: böcəkləri də əzmirik."
  },
  "task1": {
-  "title": "Quşcuğu yedizdir",
+  "title": "Quşcuğu yedirt",
   "sub": "Dən töküb, su qoyaq.",
   "corner": "bird",
   "cards": [

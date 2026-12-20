@@ -9,7 +9,7 @@
   "line1": "Forma",
   "line2": "və rəng",
   "size": 48,
-  "sub": "Uğurböcəyi Xallı yarpaq yığır!",
+  "sub": "Parabüzən Xallı yarpaq yığır!",
   "icons": [
    "lady_beetle",
    "maple_leaf",
@@ -51,11 +51,11 @@
    ]
   ],
   "goal": "uşaq əşyaları rənginə görə (qırmızı, sarı, yaşıl) və formasına görə (yumru, uzunsov) müqayisə edir; \"eyni\", \"fərqli\" sözlərini işlədir; eyni rəngli və eyni formalı əşyaları seçir.",
-  "materials": "oyuncaq uğurböcəyi, sarı, qırmızı, yaşıl payız yarpaqları (və ya kağızdan), qırmızı və yaşıl alma, armud, yerkökü, rəngli dairələr, üç rəngli səbət və ya qutu.",
+  "materials": "oyuncaq parabüzən, sarı, qırmızı, yaşıl payız yarpaqları (və ya kağızdan), qırmızı və yaşıl alma, armud, yerkökü, rəngli dairələr, üç rəngli səbət və ya qutu.",
   "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Bir tapşırıqda yalnız bir əlamət müqayisə edilir: ya rəng, ya forma. Təhlükəsizlik: yarpaqları ağıza almırıq; oyunda fırlananda yavaş fırlanırıq, başımız gicəllənməsin."
  },
  "motivation": {
-  "title": "Uğurböcəyi Xallı gəldi!",
+  "title": "Parabüzən Xallı gəldi!",
   "sub": "Payızda yarpaqlar saralır.",
   "scene": [
    "lady_beetle",
@@ -77,7 +77,7 @@
     "\"Gəlin, rənginə görə yığaq!\""
    ]
   ],
-  "teacher": "uğurböcəyini göstərir, rəngli yarpaqları xalçaya səpir.",
+  "teacher": "parabüzəni göstərir, rəngli yarpaqları xalçaya səpir.",
   "child": "yarpaqlara baxır, rəngləri deyir.",
   "notes": "Müəllim: \"Payız gəldi, yarpaqlar saraldı, qızardı. Xallı yarpaqları rənginə görə yığmaq istəyir. Kömək edək?\""
  },
@@ -229,7 +229,7 @@
    ]
   ],
   "teacher": "əşyaları bir-bir göstərir: \"Yumrudur? Xallıya ver!\"",
-  "child": "yumruları seçib uğurböcəyinin yanına qoyur.",
+  "child": "yumruları seçib parabüzənin yanına qoyur.",
   "notes": "Cavablar: pomidor — yumru; xiyar — uzunsov; naringi — yumru. Real tərəvəzlərdən istifadə etmək daha yaxşıdır."
  },
  "game": {
@@ -299,6 +299,6 @@
    "red_apple",
    "tomato"
   ],
-  "notes": "Uğurböcəyi Xallı deyir: \"Siz çox diqqətlisiniz! Yarpaqlar indi səliqəli yığılıb.\""
+  "notes": "Parabüzən Xallı deyir: \"Siz çox diqqətlisiniz! Yarpaqlar indi səliqəli yığılıb.\""
  }
 }

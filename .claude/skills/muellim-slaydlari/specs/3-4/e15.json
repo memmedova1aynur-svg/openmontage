@@ -149,8 +149,8 @@
    ],
    [
     "basket",
-    "Səbətdə",
-    "Yığırıq, evə aparırıq."
+    "Yığırıq",
+    "Səbətə qoyub aparırıq."
    ]
   ],
   "teacher": "şəkilləri göstərir, meyvəni yerinə qoyur.",
@@ -212,19 +212,19 @@
   "sub": "Hər qaba bir neçə meyvə.",
   "cards": [
    [
-    "red_apple",
-    "1 alma",
-    "Bir qaba."
+    "keycap_1",
+    "Bir",
+    "1 alma — bir qaba."
    ],
    [
-    "pear",
-    "2 armud",
-    "İkinci qaba."
+    "keycap_2",
+    "İki",
+    "2 armud — ikinci qaba."
    ],
    [
-    "pomegranate",
-    "3 nar",
-    "Üçüncü qaba."
+    "keycap_3",
+    "Üç",
+    "3 nar — üçüncü qaba."
    ]
   ],
   "teacher": "üç qab qoyur, nümunə ilə sayır: \"Bir alma.\"",

@@ -9,7 +9,7 @@
   "line1": "Hoppanma",
   "line2": "10 sm hündürlükdən",
   "size": 40,
-  "sub": "Qurbağa Vaqvaq gölə hoppanır!",
+  "sub": "Qurbağa Qurqur gölə hoppanır!",
   "icons": [
    "frog",
    "low_step",
@@ -33,7 +33,7 @@
   ],
   "stages": [
    [
-    "Qurbağa Vaqvaq gəldi",
+    "Qurbağa Qurqur gəldi",
     "İsinmə: \"Kim necə səslənir\""
    ],
    [
@@ -68,7 +68,7 @@
   "steps": [
    [
     "Salamlaşırıq",
-    "Vaqvaq: \"Qur-qur, salam!\""
+    "Qurqur: \"Qur-qur, salam!\""
    ],
    [
     "Kim necə səslənir?",
@@ -182,7 +182,7 @@
   ],
   "teacher": "şəkilləri göstərir, uşaqlar səsi deyir.",
   "child": "heyvanı adlandırır, səsini çıxarır.",
-  "notes": "Həftənin mövzusu: \"Hansı heyvan necə səs çıxardır\". Səsi eşidib heyvanı tapmaq oyunu da oynamaq olar."
+  "notes": "Həftənin mövzusu: \"Hansı heyvan necə səs çıxarır\". Səsi eşidib heyvanı tapmaq oyunu da oynamaq olar."
  },
  "task1": {
   "title": "Kötükdən hoppan!",
@@ -298,6 +298,6 @@
    "water_wave",
    "clapping_hands"
   ],
-  "notes": "Vaqvaq deyir: \"Siz mənim kimi hoppanırsınız — afərin!\""
+  "notes": "Qurqur deyir: \"Siz mənim kimi hoppanırsınız — afərin!\""
  }
 }

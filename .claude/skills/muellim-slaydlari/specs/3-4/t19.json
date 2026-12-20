@@ -29,7 +29,7 @@
   "icons": [
    "beaver",
    "light_bulb",
-   "toy_cube",
+   "roll_of_paper",
    "trophy"
   ],
   "stages": [
@@ -52,8 +52,8 @@
    ]
   ],
   "goal": "uşaq kağız rulonu (gövdə) şaquli qoyur; ona hazır yaşıl kağız tac (dairə) taxır; tullantı materialların yenidən istifadə oluna biləcəyini bilir; \"gövdə\", \"tac\", \"yenidən\" sözlərini işlədir.",
-  "materials": "təmiz kağız rulonlar (gövdə), yaşıl karton dairələr (tac, kənarında yarıq), kiçik qapaqlar və rəngli kağız parçaları (meyvə), yapışqan, salfet; oyuncaq qunduz.",
-  "notes": "Həftənin mövzusu: «Dovşan nə yeyir? / Bostan və tərəvəzlər». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Rulonun yuxarısında iki qarşılıqlı yarıq açın — tac ora taxılır. Materiallar təmiz olmalıdır. Təhlükəsizlik: kubları atmırıq, tikilini yoldaşın üstünə yıxmırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
+  "materials": "təmiz kağız rulonlar (gövdə), yaşıl karton dairələr (tac, kənarında yarıq), qəhvəyi kağız zolaqları, kiçik qapaqlar (meyvə), yapışqan, salfet; oyuncaq qunduz.",
+  "notes": "Həftənin mövzusu: «Dovşan nə yeyir? / Bostan və tərəvəzlər». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Rulonun yuxarısında iki qarşılıqlı yarıq açın — tac ora taxılır. Materiallar təmiz olmalıdır. Təhlükəsizlik: materialları atmırıq, yoldaşa tuşlamırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
  },
  "motivation": {
   "title": "Qunduzun ideyası",

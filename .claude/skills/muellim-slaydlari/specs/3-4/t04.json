@@ -197,7 +197,7 @@
    [
     "colored_paper",
     "Zolağı kəs",
-    "Bir dəfə — çık!"
+    "Bir dəfə — çıq!"
    ],
    [
     "door",
@@ -205,7 +205,7 @@
     "Kiçik düzbucaqlı."
    ]
   ],
-  "teacher": "qayçını göstərir: \"Ağzını aç — bağla. Çık!\"",
+  "teacher": "qayçını göstərir: \"Ağzını aç — bağla. Çıq!\"",
   "child": "müəllimlə birlikdə zolağı xətt üzrə bir dəfə kəsir.",
   "notes": "Uşağın əlini öz əlinizlə yönəldin. Qayçı ilə gəzmirik, işdən sonra qutuya qoyuruq."
  },

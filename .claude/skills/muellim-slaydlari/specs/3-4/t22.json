@@ -42,7 +42,7 @@
     "Gəlin, danışaq"
    ],
    [
-    "Qalın və nazik",
+    "Qalın, nazik çubuq",
     "Koalaya ağac",
     "Oyun: \"Qalın ağac, nazik budaq\""
    ],
@@ -185,7 +185,7 @@
   "notes": "Qrupda taxtadan olan əşyaları axtarın."
  },
  "task1": {
-  "title": "Qalın və nazik",
+  "title": "Qalın, nazik çubuq",
   "sub": "İki çubuq.",
   "corner": "clay_ball",
   "cards": [
@@ -289,7 +289,7 @@
  "final": {
   "line1": "Qalın gövdə —",
   "line2": "nazik budaq!",
-  "chant": "\"Gövdə qalın, budaq nazik, ağac bitdi — yaşıl, yaşıl!\"",
+  "chant": "\"Gövdə qalın, budaq nazik, ağac oldu — yaşıl, yaşıl!\"",
   "hero": "deciduous_tree",
   "row": [
    "koala",

@@ -51,7 +51,7 @@
    ]
   ],
   "goal": "uşaq şeiri dinləyir, onun anaya sevgi haqqında olduğunu deyir; ananı sevindirən və kədərləndirən hərəkətləri fərqləndirir; anaya xoş söz deyir; 3-ə qədər gül sayır.",
-  "materials": "Hüseyn A.-nın \"Anamı incitmirəm\" şeiri olan kitab, oyuncaq kenquru (və ya şəkil), kağız güllər (qırmızı, sarı, ağ), vaza, \"şən\" və \"kədərli\" üz kartları.",
+  "materials": "Hüseyn A.-nın \"Anamı incitmirəm\" şeiri olan kitab, oyuncaq kenquru (və ya şəkil), kağız güllər (qırmızı, çəhrayı, sarı), vaza, \"şən\" və \"kədərli\" üz kartları.",
   "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: incitmək, sevindirmək, qayğı. Həftənin teması: \"Anamı çox sevirəm\" (8 Mart). Ailə vəziyyəti fərqli olan uşaqlara həssas yanaşın: \"bizi sevən böyük\" ifadəsini də işlədin."
  },
  "motivation": {
@@ -212,13 +212,13 @@
     "Birinci."
    ],
    [
-    "hibiscus",
+    "cherry_blossom",
     "Çəhrayı gül",
     "İkinci."
    ],
    [
-    "white_flower",
-    "Ağ gül",
+    "sunflower",
+    "Sarı gül",
     "Üçüncü."
    ]
   ],
@@ -232,7 +232,7 @@
   "scene": [
    "bouquet",
    "tulip",
-   "white_flower",
+   "cherry_blossom",
    "red_heart"
   ],
   "caption": "Uşaqlar — güllər",

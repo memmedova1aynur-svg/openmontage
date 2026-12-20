@@ -244,7 +244,7 @@
   "steps": [
    [
     "Arxası dönük otur",
-    "Sürücü gözlərini yumur."
+    "Aparıcı gözlərini yumur."
    ],
    [
     "Səs ver",
@@ -255,10 +255,10 @@
     "\"Pişik idi! Bu, Nərmindir!\""
    ]
   ],
-  "rule": "səs verəndə yavaş çağırırıq, sürücü baxmır.",
+  "rule": "səs verəndə yavaş çağırırıq, aparıcı baxmır.",
   "teacher": "səs verəcək uşağı işarə ilə seçir.",
   "child": "heyvan səsi çıxarır və ya kimin çağırdığını tapır.",
-  "notes": "Sürücü həm heyvanı, həm dostunu tapmalıdır. 4–5 dəfə rolları dəyişin. Sonda Xırıltı hamını konsertdə birlikdə oxumağa çağırır."
+  "notes": "Aparıcı həm heyvanı, həm dostunu tapmalıdır. 4–5 dəfə rolları dəyişin. Sonda Xırıltı hamını konsertdə birlikdə oxumağa çağırır."
  },
  "summary": {
   "rows": [

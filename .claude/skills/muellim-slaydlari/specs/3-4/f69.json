@@ -76,7 +76,7 @@
    ],
    [
     "İsinirik",
-    "Qanad çalır, \"dən dimdikləyirik\"."
+    "Qanad çalırıq, \"dən dimdikləyirik\"."
    ]
   ],
   "teacher": "qaranquşu və sərçəni göstərir, isinmə aparır.",
@@ -110,7 +110,7 @@
   ],
   "teacher": "hər vəziyyəti göstərib bir neçə addım yeriyir.",
   "child": "vəziyyəti təkrar edir, adını deyir.",
-  "notes": "Başlanğıc: düz dururuq. Hərəkət: qollar yanda yuxarı-aşağı; barmaqlar çiyində; qollar qabağa uzalı; əllər başın üstündə. Nəfəs: qanad yuxarı — al, aşağı — ver."
+  "notes": "Başlanğıc: düz dururuq. Hərəkət: qollar yanda yuxarı-aşağı; barmaqlar çiyində; qollar qabağa uzadılıb; əllər başın üstündə. Nəfəs: qanad yuxarı — al, aşağı — ver."
  },
  "dialog": {
   "q": [
@@ -164,7 +164,7 @@
   "sub": "Biz quşlara necə kömək edirik?",
   "items": [
    [
-    "house",
+    "birdhouse",
     "Quş evi"
    ],
    [
@@ -289,7 +289,7 @@
  },
  "final": {
   "line1": "Sən qanadlı",
-  "line2": "quşcuqsan!",
+  "line2": "quşcuğazsan!",
   "chant": "\"Qanad yuxarı, qanad aşağı — qaranquş kimi yeriyirəm!\"",
   "hero": "swallow_bird",
   "row": [

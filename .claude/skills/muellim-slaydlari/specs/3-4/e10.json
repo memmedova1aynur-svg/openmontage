@@ -43,7 +43,7 @@
    [
     "Balanı anasına apar",
     "Tövləni doldur",
-    "Oyun: \"Alabaş və cücələr\""
+    "Oyun: \"Fermer çağırır\""
    ],
    [
     "Nə öyrəndik?",
@@ -232,7 +232,7 @@
   "notes": "Birlikdə sayırıq: \"Hində neçə toyuq var?\" (1–3). Tərbiyəvi an: heyvanlara su, yem veririk."
  },
  "game": {
-  "title": "Oyun: \"Alabaş və cücələr\"",
+  "title": "Oyun: \"Fermer çağırır\"",
   "sub": "Səsini eşit, gəl! · 3–4 dəqiqə",
   "scene": [
    "dog",

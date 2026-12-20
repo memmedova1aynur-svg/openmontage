@@ -6,8 +6,8 @@
  "title": "Topu baş üzərindən müəyyən istiqamətdə atmaq",
  "slug": "f33-topu-bas-uzerinden-istiqametde-atmaq-3-4-yas",
  "cover": {
-  "line1": "Topu baş üzərindən",
-  "line2": "atırıq!",
+  "line1": "Baş üzərindən",
+  "line2": "topu atırıq!",
   "size": 38,
   "sub": "Ağ ayı Qartopu qışı gətirib!",
   "icons": [
@@ -51,7 +51,7 @@
    ]
   ],
   "goal": "uşaq topu iki əllə başın arxasından irəli, göstərilən istiqamətə (hədəfə) atır; qışın əlamətlərini deyir.",
-  "materials": "oyuncaq ağ ayı, orta ölçülü yüngül toplar, iki hədəf (qardan adam və yolka şəkli), lentlər (məsafə xətləri), səbət.",
+  "materials": "oyuncaq ağ ayı, orta ölçülü yüngül toplar, iki hədəf (qardan adam və küknar şəkli), lentlər (məsafə xətləri), səbət.",
   "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Atış bir istiqamətdə; uşaqlar topu yığmağa yalnız siqnalla, hamı atandan sonra gedir."
  },
  "motivation": {
@@ -218,8 +218,8 @@
    ],
    [
     "christmas_tree",
-    "Solda — yolka",
-    "\"Yolka!\""
+    "Solda — küknar",
+    "\"Küknar!\""
    ],
    [
     "beach_ball",
@@ -229,7 +229,7 @@
   ],
   "teacher": "sağda və solda iki hədəf qoyur, adını deyir.",
   "child": "hədəfə dönüb topu baş üzərindən atır.",
-  "notes": "Hədəfə dəyməsə də, istiqamət düzdürsə tərifləyirik: \"Düz yolkaya tərəf!\""
+  "notes": "Hədəfə dəyməsə də, istiqamət düzdürsə tərifləyirik: \"Düz küknara tərəf!\""
  },
  "game": {
   "title": "Oyun: \"Qar dənəcikləri\"",

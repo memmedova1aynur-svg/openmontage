@@ -52,7 +52,7 @@
    ]
   ],
   "goal": "uşaq göbələyi iki hissədən (papaq və ayaq) çəkir; papağı yarımdairə, ayağı düz xətlərlə çəkir; yaşıl ot (qısa xətlər) çəkir; \"papaq\", \"ayaq\", \"çəmən\" sözlərini işlədir.",
-  "materials": "albom vərəqləri (açıq yaşıl fon), qəhvəyi, qırmızı, yaşıl karandaşlar və ya guaş, fırça, su qabı, salfet; oyuncaq kirpi, göbələk müqəvvası, səbət.",
+  "materials": "albom vərəqləri (açıq yaşıl fon), qəhvəyi, qırmızı, yaşıl karandaşlar və ya guaş, fırça, su qabı, salfet; oyuncaq kirpi, göbələk mulyajı, səbət.",
   "notes": "Həftənin mövzusu: «Bağçamız / Mənim oyuncaqlarım». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Mütləq deyin: meşədə göbələyi böyüksüz dərmirik və dadmırıq — zəhərli ola bilər. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
  },
  "motivation": {
@@ -107,7 +107,7 @@
    "Papaq yarımdairədir",
    "Ayaq düz, qalındır"
   ],
-  "teacher": "göbələk müqəvvasının papağını və ayağını göstərir.",
+  "teacher": "göbələk mulyajının papağını və ayağını göstərir.",
   "child": "göstərir: \"papaq\", \"ayaq\".",
   "notes": "Əsas sözlər: GÖBƏLƏK, PAPAQ, AYAQ, ÇƏMƏN, OT. Yalnız böyüklər göbələyi yoxlayır — biz dərmirik.",
   "corner": "mushroom"
@@ -137,22 +137,22 @@
  },
  "more": {
   "title": "Göbələyi necə çəkirik?",
-  "sub": "Ayaq → papaq → ot.",
+  "sub": "Ot → ayaq → papaq.",
   "cols": [
    [
+    "herb",
+    "1. Ot",
+    "Yaşıl qısa xətlər."
+   ],
+   [
     "brown_square",
-    "1. Ayaq",
+    "2. Ayaq",
     "Qəhvəyi — düz, qalın."
    ],
    [
     "red_circle",
-    "2. Papaq",
+    "3. Papaq",
     "Üstdə yarımdairə."
-   ],
-   [
-    "herb",
-    "3. Ot",
-    "Yaşıl qısa xətlər."
    ]
   ],
   "teacher": "lövhədə addım-addım çəkir, hər hissəni adlandırır.",

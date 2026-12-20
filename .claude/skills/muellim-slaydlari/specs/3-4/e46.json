@@ -50,7 +50,7 @@
     "Afərin!"
    ]
   ],
-  "goal": "uşaq həşəratları (arı, kəpənək, qarışqa, uğur böcəyi, cırcırama, çəyirtkə) tanıyır və adlandırır; onların kiçik olduğunu, çoxunun qanadı olduğunu bilir; həşəratları incitməməyi, arıya toxunmamağı öyrənir.",
+  "goal": "uşaq həşəratları (arı, kəpənək, qarışqa, parabüzən, cırcırama, çəyirtkə) tanıyır və adlandırır; onların kiçik olduğunu, çoxunun qanadı olduğunu bilir; həşəratları incitməməyi, arıya toxunmamağı öyrənir.",
   "materials": "oyuncaq kərtənkələ, həşərat şəkilləri, böyüdücü şüşə, həşərat oyuncaqları olan qutu, kiçik yumşaq kublar, \"yuva\" üçün parça.",
   "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Arı sancır — ona əl uzatmırıq. Həşəratları tutmuruq, öldürmürük. Oyunda yükü yavaş daşıyırıq, qaçmırıq."
  },
@@ -99,7 +99,7 @@
    ],
    [
     "lady_beetle",
-    "Uğur böcəyi"
+    "Parabüzən"
    ]
   ],
   "facts": [
@@ -108,7 +108,7 @@
   ],
   "teacher": "şəkilləri göstərir, adları deyir.",
   "child": "adları təkrar edir, kimin uçduğunu göstərir.",
-  "notes": "Əsas sözlər: HƏŞƏRAT, ARI, KƏPƏNƏK, QARIŞQA, UĞUR BÖCƏYİ. Qarışqanın qanadı yoxdur — o, yeriyir."
+  "notes": "Əsas sözlər: HƏŞƏRAT, ARI, KƏPƏNƏK, QARIŞQA, PARABÜZƏN. Qarışqanın qanadı yoxdur — o, yeriyir."
  },
  "dialog": {
   "q": [
@@ -131,7 +131,7 @@
   ],
   "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
   "child": "2–4 sözlə cavab verir: \"Arı bal verir.\"",
-  "notes": "Cavablar: 1) Uğur böcəyi. 2) Arı. 3) Rəngli, gözəl. 4) Yox, arı sancar. Müəllim: \"Arı yaxınlaşsa, əl yelləmirik, sakit dururuq.\""
+  "notes": "Cavablar: 1) Parabüzən. 2) Arı. 3) Rəngli, gözəl. 4) Yox, arı sancar. Müəllim: \"Arı yaxınlaşsa, əl yelləmirik, sakit dururuq.\""
  },
  "more": {
   "title": "Həşəratın bədəni",
@@ -171,7 +171,7 @@
    ],
    [
     "bug",
-    "Tırtıl"
+    "Böcək"
    ],
    [
     "honeybee",
@@ -263,7 +263,7 @@
  "summary": {
   "rows": [
    [
-    "Arı, kəpənək, qarışqa, uğur böcəyi",
+    "Arı, kəpənək, qarışqa, parabüzən",
     "honeybee",
     "ant"
    ],

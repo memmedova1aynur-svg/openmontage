@@ -84,7 +84,7 @@
  },
  "concept": {
   "title": "Qayıq necədir?",
-  "sub": "Gövdə, dirək, yelkən.",
+  "sub": "Gövdə, yelkən, dalğa.",
   "visual": [
    [
     "sailboat",
@@ -142,7 +142,7 @@
    [
     "scissors",
     "1. Dalğa kəs",
-    "Mavi zolaq — çık-çık."
+    "Mavi zolaq — çıq-çıq."
    ],
    [
     "brown_square",
@@ -197,7 +197,7 @@
    [
     "colored_paper",
     "Kəs",
-    "Çık — bir dalğa."
+    "Çıq — bir dalğa."
    ],
    [
     "water_wave",
@@ -225,8 +225,8 @@
    ],
    [
     "dolphin",
-    "Delfini çək",
-    "Yanında üzsün."
+    "Delfinə ver",
+    "Qayıq hazırdır!"
    ]
   ],
   "teacher": "formaları paylayır, köməyə ehtiyacı olanlara yaxınlaşır.",

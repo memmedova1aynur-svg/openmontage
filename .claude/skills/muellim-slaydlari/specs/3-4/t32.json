@@ -79,7 +79,7 @@
    ]
   ],
   "teacher": "tovuzu və real boyunbağını göstərir.",
-  "child": "boyunbağıya baxır, rəngləri deyir.",
+  "child": "boyunbağına baxır, rəngləri deyir.",
   "notes": "Müəllim: \"Muncuqlar ipə düzülür — biri qırmızı, biri sarı...\""
  },
  "concept": {
@@ -197,7 +197,7 @@
    [
     "colored_paper",
     "Kəs",
-    "Çık-çık."
+    "Çıq-çıq."
    ],
    [
     "beads",
@@ -284,7 +284,7 @@
   ],
   "question": "Sənin boyunbağında qırmızıdan sonra hansı gəlir?",
   "teacher": "işləri sərgiyə asır.",
-  "child": "boyunbağısını göstərir, ardıcıllığı deyir.",
+  "child": "boyunbağını göstərir, ardıcıllığı deyir.",
   "notes": "Sərgi: \"Rəngli muncuqlar\"."
  },
  "final": {

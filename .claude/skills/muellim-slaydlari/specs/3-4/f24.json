@@ -114,7 +114,7 @@
   "q": [
    [
     "Dörd qardaş kimdir?",
-    "fox"
+    "calendar"
    ],
    [
     "Qışda nə olur?",
@@ -233,7 +233,7 @@
  },
  "game": {
   "title": "Oyun: \"Fəsillər\"",
-  "sub": "Şəkilə görə hərəkət · 3–4 dəqiqə",
+  "sub": "Şəklə görə hərəkət · 3–4 dəqiqə",
   "scene": [
    "fox",
    "snowman",

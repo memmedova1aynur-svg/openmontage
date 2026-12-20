@@ -197,7 +197,7 @@
    [
     "scissors",
     "Kəs",
-    "Çık — budaq!"
+    "Çıq — budaq!"
    ],
    [
     "wood",
@@ -291,7 +291,7 @@
  "final": {
   "line1": "Vızz-vızz —",
   "line2": "ağac çiçəkləndi!",
-  "chant": "\"Budaq-budaq, çiçək-çiçək — arı gəldi, bal yeyəcək!\"",
+  "chant": "\"Budaq-budaq, çiçək-çiçək — arı gəldi, bal çəkəcək!\"",
   "hero": "honeybee",
   "row": [
    "cherry_blossom",

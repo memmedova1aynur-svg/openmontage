@@ -159,7 +159,7 @@
   "notes": "Uşaq barmağı ilə hər fiquru dolansın: dairə — hamar, kvadrat və üçbucaq — künclü."
  },
  "life": {
-  "title": "Dovşanın qonaqları",
+  "title": "Mələşin qonaqları",
   "sub": "Ev heyvanlarında üçbucaq axtar.",
   "items": [
    [
@@ -176,7 +176,7 @@
    ],
    [
     "house",
-    "Damı"
+    "Evin damı"
    ]
   ],
   "teacher": "şəkilləri göstərir, üçbucaq formasını barmaqla çəkir.",

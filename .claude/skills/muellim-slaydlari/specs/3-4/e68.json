@@ -9,7 +9,7 @@
   "line1": "Heydər baba",
   "line2": "və uşaqlar",
   "size": 44,
-  "sub": "Leylək Uzunayaq şəkilə baxmağa çağırır!",
+  "sub": "Leylək Uzunayaq şəklə baxmağa çağırır!",
   "icons": [
    "framed_picture",
    "stork",
@@ -50,7 +50,7 @@
     "Afərin!"
    ]
   ],
-  "goal": "uşaq süjetli şəkilə baxır, suallara cavab verir: kim var, harada, nə edirlər, necə hiss edirlər; şəkil üzrə 2–3 cümləlik hekayə qurur; böyüklərə hörmətlə müraciət etməyi, gül verəndə xoş söz deməyi öyrənir.",
+  "goal": "uşaq süjetli şəklə baxır, suallara cavab verir: kim var, harada, nə edirlər, necə hiss edirlər; şəkil üzrə 2–3 cümləlik hekayə qurur; böyüklərə hörmətlə müraciət etməyi, gül verəndə xoş söz deməyi öyrənir.",
   "materials": "oyuncaq leylək, bağçanın metodik dəstindən süjetli şəkil (Heydər Əliyev uşaqlarla), kağız güllər, sual kartları (göz, sual işarəsi, ürək), sakit musiqi.",
   "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Şəkil bağçanın rəsmi metodik dəstindən götürülür. Söhbət hörmətli, sadə və siyasi şərhsizdir. Şəkildə olmayan detalı uydurmuruq — yalnız gördüyümüzü danışırıq."
  },
@@ -78,8 +78,8 @@
    ]
   ],
   "teacher": "leyləyi göstərir, şəkli yavaşca açıb lövhəyə asır.",
-  "child": "salamlaşır, şəkilə diqqətlə baxır.",
-  "notes": "Müəllim: \"Bu şəkildə ulu öndərimiz Heydər Əliyev uşaqlarla birlikdədir. Uşaqlar onu mehribanlıqla \"Heydər baba\" çağırırdılar. Gəlin, şəkilə baxaq.\""
+  "child": "salamlaşır, şəklə diqqətlə baxır.",
+  "notes": "Müəllim: \"Bu şəkildə ulu öndərimiz Heydər Əliyev uşaqlarla birlikdədir. Uşaqlar onu mehribanlıqla \"Heydər baba\" çağırırdılar. Gəlin, şəklə baxaq.\""
  },
  "concept": {
   "title": "Şəkildə kim var?",
@@ -130,8 +130,8 @@
    ]
   ],
   "teacher": "şəkil üzrə sual verir, cavabı tam cümlə ilə təkrar edir.",
-  "child": "şəkilə baxıb 2–5 sözlə cavab verir.",
-  "notes": "Cavablar şəkildən asılıdır: 1) Heydər baba və uşaqlar. 2) Güllər (və ya nə görünürsə). 3) Şaddırlar, gülümsəyirlər. 4) Bağda, parkda, bayramda — şəkilə görə."
+  "child": "şəklə baxıb 2–5 sözlə cavab verir.",
+  "notes": "Cavablar şəkildən asılıdır: 1) Heydər baba və uşaqlar. 2) Güllər (və ya nə görünürsə). 3) Şaddırlar, gülümsəyirlər. 4) Bağda, parkda, bayramda — şəklə görə."
  },
  "more": {
   "title": "Uşaqlar nə edir?",
@@ -263,7 +263,7 @@
  "summary": {
   "rows": [
    [
-    "Şəkilə diqqətlə baxdıq",
+    "Şəklə diqqətlə baxdıq",
     "framed_picture",
     "eyes"
    ],

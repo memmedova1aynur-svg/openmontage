@@ -9,7 +9,7 @@
   "line1": "İrəli",
   "line2": "geri",
   "size": 50,
-  "sub": "Xomyak Xumi vitamin toplayır!",
+  "sub": "Hamster Xumi vitamin toplayır!",
   "icons": [
    "hamster",
    "right_arrow",
@@ -55,7 +55,7 @@
   "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Geri addımı yavaş, arxaya baxaraq atırıq. Təhlükəsizlik: geri gedəndə qaçmırıq; arxamızda kimsə olmadığını yoxlayırıq; oyuncaq meyvələri ağıza almırıq."
  },
  "motivation": {
-  "title": "Xomyak Xumi acıb!",
+  "title": "Hamster Xumi acıb!",
   "sub": "Vitaminlər cığırın sonundadır.",
   "scene": [
    "hamster",
@@ -299,6 +299,6 @@
    "red_apple",
    "tangerine"
   ],
-  "notes": "Xomyak Xumi deyir: \"Sağ olun! Vitaminlərlə mən güclü oldum!\""
+  "notes": "Hamster Xumi deyir: \"Sağ olun! Vitaminlərlə mən güclü oldum!\""
  }
 }

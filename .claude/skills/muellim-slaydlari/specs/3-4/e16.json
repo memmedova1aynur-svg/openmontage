@@ -91,7 +91,7 @@
    ],
    [
     "smiling_face",
-    "Kef verir"
+    "Şən edir"
    ],
    [
     "eye",
@@ -198,7 +198,7 @@
     "Yavaşca yu."
    ],
    [
-    "sponge",
+    "paper_napkin",
     "Qurula",
     "Dəsmalla sil."
    ]
@@ -233,7 +233,7 @@
  },
  "game": {
   "title": "Oyun: \"Kompot bişiririk\"",
-  "sub": "Qazana tullan! · 3–4 dəqiqə",
+  "sub": "Qazana gir! · 3–4 dəqiqə",
   "scene": [
    "elephant",
    "pot_of_food",

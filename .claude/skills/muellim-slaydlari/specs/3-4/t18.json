@@ -160,7 +160,7 @@
   "notes": "Yayanda soldan sağa basırıq, zolaqlar bir-birinə qarışmasın."
  },
  "life": {
-  "title": "Vətənimizin rəmzləri",
+  "title": "Vətənimiz Azərbaycan",
   "sub": "Biz fəxr edirik.",
   "items": [
    [
@@ -290,7 +290,7 @@
  "final": {
   "line1": "Gildən bayraq —",
   "line2": "ucalsın!",
-  "chant": "\"Mavi göy, qırmızı ürək, yaşıl torpaq — bizim bayraq!\"",
+  "chant": "\"Mavi, qırmızı, yaşıl — üçrəngli bayrağımız!\"",
   "hero": "azerbaijan_flag",
   "row": [
    "eagle",

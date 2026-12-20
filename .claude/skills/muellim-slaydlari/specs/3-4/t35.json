@@ -29,7 +29,7 @@
   "icons": [
    "deer",
    "light_bulb",
-   "toy_cube",
+   "green_circle",
    "trophy"
   ],
   "stages": [
@@ -53,7 +53,7 @@
   ],
   "goal": "uşaq yaşıl kağız dairələri (və ya üçbucaqları) yarıya qatlayır; qatlanmış hissələri böyükdən kiçiyə üst-üstə yapışdıraraq həcmli yolka qurur; təpəsinə ulduz qoyur; \"qatla\", \"böyük-kiçik\" sözlərini işlədir.",
   "materials": "yaşıl kağız dairələr (3 ölçüdə), karton konus və ya çubuq (gövdə), sarı ulduz, rəngli kağız dairəciklər (oyuncaq), yapışqan qələm, salfet; oyuncaq maral, kiçik yolka.",
-  "notes": "Həftənin mövzusu: «Qar yağır / Qardan adam». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Qatlamanı müəllim göstərir: dairəni yarıya qatla, kənarlarını barmaqla \"ütülə\". Həftə: \"Qar yağır / Qardan adam\". Təhlükəsizlik: kubları atmırıq, tikilini yoldaşın üstünə yıxmırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
+  "notes": "Həftənin mövzusu: «Qar yağır / Qardan adam». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Qatlamanı müəllim göstərir: dairəni yarıya qatla, kənarlarını barmaqla \"ütülə\". Həftə: \"Qar yağır / Qardan adam\". Təhlükəsizlik: kağızı ağıza almırıq, konusu atmırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
  },
  "motivation": {
   "title": "Maralın bayramı",
@@ -140,7 +140,7 @@
   "sub": "Qatla → üst-üstə → bəzə.",
   "cols": [
    [
-    "green_square",
+    "green_circle",
     "1. Qatla",
     "Dairəni yarıya."
    ],
@@ -214,7 +214,7 @@
   "sub": "Böyük → kiçik.",
   "cards": [
    [
-    "green_square",
+    "green_circle",
     "Böyük",
     "Aşağıya."
    ],
@@ -281,7 +281,7 @@
     "deer"
    ]
   ],
-  "question": "Sənin yolkanda neçə oyuncaq var?",
+  "question": "Sənin yolkanın təpəsində nə var?",
   "teacher": "yolkalardan \"meşə\" düzəldir.",
   "child": "yolkasını göstərir, oyuncaqları sayır.",
   "notes": "Yolkaları bayram şənliyində bəzək kimi istifadə edin."

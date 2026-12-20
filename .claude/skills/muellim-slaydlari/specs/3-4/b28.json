@@ -51,7 +51,7 @@
    ]
   ],
   "goal": "uşaq hekayəni dinləyir, qəhrəmanları adlandırır; çiçəklərə qayğının vacibliyini anlayır (sulamaq, dərməmək); yaz çiçəklərini tanıyır; nəzakətli sözləri (salam, sağ ol, buyurun, bağışlayın) işlədir.",
-  "materials": "Günel Almazın \"Gülümsəyən çiçəklər\" hekayəsi olan kitab, arı oyuncağı və ya şəkli, otaq çiçəyi, suvarma qabı, çiçək şəkilləri (lalə, qızılgül, çobanyastığı), solmuş çiçək şəkli.",
+  "materials": "Günel Almazın \"Gülümsəyən çiçəklər\" hekayəsi olan kitab, arı oyuncağı və ya şəkli, otaq çiçəyi, suvarma qabı, çiçək şəkilləri (lalə, qızılgül, çöl çiçəyi), solmuş çiçək şəkli.",
   "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hekayənin mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: gülümsəmək, solmaq, qayğı, nəzakət. Həftənin teması: \"Yaz fəsli\", \"Davranış qaydaları\". Təhlükəsizlik: arıya əl vurmuruq."
  },
  "motivation": {
@@ -148,9 +148,9 @@
     "Ətirli, tikanlı."
    ],
    [
-    "white_flower",
-    "Çobanyastığı",
-    "Ağ ləçəkli."
+    "blossom",
+    "Çöl çiçəyi",
+    "Çəhrayı ləçəkli."
    ]
   ],
   "teacher": "çiçəkləri göstərir, real çiçəyi iylətdirir.",
@@ -237,7 +237,7 @@
   "scene": [
    "honeybee",
    "tulip",
-   "white_flower",
+   "blossom",
    "sun"
   ],
   "caption": "Bir qrup — çiçəklər, digəri — arılar",

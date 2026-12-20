@@ -213,13 +213,13 @@
   "cards": [
    [
     "fallen_leaf",
-    "Böyük yarpaq",
-    "Bədən."
+    "Böyük yarpaqlar",
+    "Qanadlar."
    ],
    [
     "leaf_fluttering_in_wind",
-    "Kiçik yarpaqlar",
-    "Qanadlar."
+    "Kiçik yarpaq",
+    "Bədən."
    ],
    [
     "butterfly",
@@ -227,7 +227,7 @@
     "Hazırdır."
    ]
   ],
-  "teacher": "nümunə göstərir: iki yarpaqdan kəpənək düzəldir.",
+  "teacher": "nümunə göstərir: üç yarpaqdan kəpənək düzəldir.",
   "child": "yarpaqları düzür, nə alındığını deyir.",
   "notes": "Yarpaqları kağızın üstünə düzürük, yapışdırmaq vacib deyil. Böyük və kiçik yarpağı müqayisə edirik."
  },

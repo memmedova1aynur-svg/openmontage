@@ -53,7 +53,7 @@
    ]
   ],
   "goal": "uşaq gimnastika skamyası (hündürlüyü 20–25 sm) üzərində qollarını yana açaraq, qabağa baxaraq yeriyir; skamyanın sonunda iki ayaqla yumşaq enir.",
-  "materials": "oyuncaq keçi, 1–2 gimnastika skamyası, skamyanın sonunda döşəkcik, ev heyvanları şəkilləri (keçi, inək, it, pişik), mavi parça (\"çay\").",
+  "materials": "oyuncaq keçi, 1–2 gimnastika skamyası, skamyanın sonunda döşəkcik, ev heyvanları şəkilləri (keçi, inək, it, pişik), mavi parça (\"çay\"), yaşıl parça (\"otlaq\").",
   "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Müəllim skamyanın yanında yeriyir, ehtiyac olarsa uşağın əlindən tutur. Skamyada eyni vaxtda bir uşaq. Döşəkcik enişdə yıxılmanın qarşısını alır."
  },
  "motivation": {
@@ -289,8 +289,8 @@
   "notes": "Sakitləşmə: \"Heyvanlar yatır\" — oturub gözləri yumuruq, yavaş nəfəs (3 dəfə). Refleksiya: \"Keçilər niyə suya düşdü? (yol vermədilər)\""
  },
  "final": {
-  "line1": "Sən cəsur",
-  "line2": "körpüçüsən!",
+  "line1": "Sən körpüdən",
+  "line2": "cəsur keçdin!",
   "chant": "\"Mə-ə-ə! Körpüdən keçirəm, düşmürəm, yol verirəm!\"",
   "hero": "goat",
   "row": [

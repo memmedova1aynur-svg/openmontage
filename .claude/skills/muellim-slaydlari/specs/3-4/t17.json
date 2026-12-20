@@ -52,7 +52,7 @@
    ]
   ],
   "goal": "uşaq Azərbaycan bayrağının üç rəngini (mavi, qırmızı, yaşıl) və onların ardıcıllığını (yuxarıdan aşağı) tanıyır; üç zolağı üfüqi xətlərlə rəngləyir; ortada ağ aypara və səkkizguşəli ulduzun olduğunu bilir.",
-  "materials": "üç zolağa bölünmüş (konturlu) bayraq vərəqləri, mavi, qırmızı, yaşıl karandaş və ya guaş, fırça, su qabı, salfet; Azərbaycan bayrağı (kiçik, masa üstü), oyuncaq göyərçin.",
+  "materials": "üç zolağa bölünmüş (konturlu) bayraq vərəqləri, mavi, qırmızı, yaşıl karandaş və ya guaş, fırça, su qabı, salfet, hazır ağ aypara-ulduz, yapışqan; Azərbaycan bayrağı (kiçik, masa üstü), oyuncaq göyərçin.",
   "notes": "Həftənin mövzusu: «Üç rəngin sehri / Dostluq». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Aypara və ulduz 3–4 yaş üçün çətindir — onları ağ kağızdan hazır yapışdırın və ya müəllim çəkir. Bayrağa hörmətlə yanaşmağı izah edin. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
  },
  "motivation": {
@@ -215,12 +215,12 @@
   "cards": [
    [
     "blue_square",
-    "Mavi",
+    "Mavi, qırmızı",
     "Rənglə."
    ],
    [
-    "red_square",
-    "Qırmızı",
+    "green_square",
+    "Yaşıl",
     "Rənglə."
    ],
    [

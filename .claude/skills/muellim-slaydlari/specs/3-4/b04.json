@@ -108,7 +108,7 @@
   ],
   "teacher": "şeiri kitabdan ifadəli, sakit səslə oxuyur.",
   "child": "dinləyir, bayrağı göstərir.",
-  "notes": "Şeiri 2 dəfə oxuyun. Müəllim: \"Vətəni ana ilə müqayisə edirlər, çünki onu ana kimi sevirik.\" Şeirdə Vətənə aid adlanan şəkilləri kitabdan göstərin."
+  "notes": "Şeiri 2 dəfə oxuyun. Müəllim: \"Vətəni ana ilə müqayisə edirlər, çünki onu ana kimi sevirik.\" Şeirdə adı çəkilən yerlərin şəkillərini kitabdan göstərin."
  },
  "dialog": {
   "q": [
@@ -272,8 +272,8 @@
    ],
    [
     "Bayrağımız üç rənglidir",
-    "blue_square",
-    "green_square"
+    "azerbaijan_flag",
+    "sparkles"
    ],
    [
     "Vətəni ana kimi sevirik",

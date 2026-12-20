@@ -41,7 +41,7 @@
     "Gəlin, danışaq"
    ],
    [
-    "Ağquyruğu yedizdir",
+    "Ağquyruğu yedirt",
     "Kimin yeməyi?",
     "Oyun: \"Dovşanlar bostanda\""
    ],
@@ -106,7 +106,7 @@
    "Dovşan yaşıl ot və tərəvəz sevir",
    "Qışda ağac qabığı gəmirir"
   ],
-  "teacher": "qidaları göstərir, dovşanı \"yedizdirir\": \"Xırt-xırt!\"",
+  "teacher": "qidaları göstərir, dovşanı \"yedirdir\": \"Xırt-xırt!\"",
   "child": "qidanı adlandırır: \"Dovşan kök yeyir.\"",
   "notes": "Əsas sözlər: DOVŞAN, GƏMİRİR, KÖK, KƏLƏM. Söz + jest: gəmirir — dişlərlə \"xırt-xırt\" edirik."
  },
@@ -183,7 +183,7 @@
   "notes": "Maraqlı fakt: ağ dovşan (ağdovşan) qışda qarda görünməsin deyə ağarır. Ev dovşanına insan qulluq edir."
  },
  "task1": {
-  "title": "Ağquyruğu yedizdir",
+  "title": "Ağquyruğu yedirt",
   "sub": "Düz yeməyi seç!",
   "corner": "rabbit",
   "cards": [

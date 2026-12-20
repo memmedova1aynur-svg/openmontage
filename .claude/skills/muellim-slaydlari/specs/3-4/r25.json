@@ -52,7 +52,7 @@
   ],
   "goal": "uşaq sadə məntiqi tapşırıqları həll edir: üç əşyadan artıq olanı tapır və səbəbini bir sözlə deyir; iki əlamətin növbələşməsini davam etdirir; əşyanı sahibi ilə uyğunlaşdırır; \"niyə?\" sualına qısa cavab verir.",
   "materials": "oyuncaq it (polis papağı ilə), \"artıq olanı tap\" kartları, rəngli dairələr (qırmızı, sarı), kağız lalə və qızılgüllər, peşə və əşya şəkilləri, işıqfor şəkli, böyüdücü şüşə.",
-  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər tapşırıqda 3 şəkil, uşaq \"niyə?\" sualına cavab verir. Təhlükəsizlik: oyunda dayan siqnalında yerimizdə dururuq; polis və ya tanımadığımız adam çağırsa, valideynlə gedirik — bu barədə qısa danışırıq."
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər tapşırıqda 3 şəkil, uşaq \"niyə?\" sualına cavab verir. Təhlükəsizlik: oyunda dayan siqnalında yerimizdə dururuq; tanımadığımız adam çağırsa, getmirik — müəllimə, valideynə deyirik."
  },
  "motivation": {
   "title": "Polis iti Bobik gəldi!",
@@ -167,8 +167,8 @@
     "Polis"
    ],
    [
-    "vertical_traffic_light",
-    "İşıqfor"
+    "police_car",
+    "Polis maşını"
    ],
    [
     "cook",
@@ -181,7 +181,7 @@
   ],
   "teacher": "cütləri qarışıq göstərir: \"Polisə nə lazımdır? Aşpaza?\"",
   "child": "əşyanı sahibi ilə birləşdirir.",
-  "notes": "Cavablar: polis — işıqfor, yol; aşpaz — qazan. Uşaqlar desin: \"Aşpaz qazanda yemək bişirir.\""
+  "notes": "Cavablar: polis — polis maşını; aşpaz — qazan. Uşaqlar desin: \"Aşpaz qazanda yemək bişirir.\""
  },
  "task1": {
   "title": "Artıq olanı tap",

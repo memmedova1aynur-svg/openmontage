@@ -96,7 +96,7 @@
    ],
    [
     "orange_circle",
-    "Sarı, narıncı"
+    "Narıncı"
    ],
    [
     "sunrise",
@@ -282,7 +282,7 @@
     "baby_chick"
    ]
   ],
-  "question": "Sənin günəşinin neçə şüası var?",
+  "question": "Sənin günəşin hansı rəngdədir?",
   "teacher": "rəsmləri sərgiyə asır, hər uşağı adı ilə tərifləyir.",
   "child": "öz günəşini göstərir, rəngini deyir.",
   "notes": "Sərgi: \"Bizim günəşlər\". Valideynlərə: gəzintidə günəşin isitdiyini birlikdə hiss etsinlər."
@@ -290,7 +290,7 @@
  "final": {
   "line1": "Günəş çıxdı —",
   "line2": "hamı isindi!",
-  "chant": "\"Günəş, günəş, çıx bayıra, isit bizi, balalar!\"",
+  "chant": "\"Günəş, günəş, çıx bayıra, isit bütün balaları!\"",
   "hero": "sun_with_face",
   "row": [
    "sun",

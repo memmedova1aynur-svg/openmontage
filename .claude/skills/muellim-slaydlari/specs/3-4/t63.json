@@ -10,7 +10,7 @@
   "line1": "Kağız zolaqlarından",
   "line2": "mebel",
   "size": 38,
-  "sub": "Xomyak Yanaq yeni evinə masa və kətil istəyir!",
+  "sub": "Hamster Yanaq yeni evinə masa və kətil istəyir!",
   "icons": [
    "hamster",
    "table",
@@ -34,7 +34,7 @@
   ],
   "stages": [
    [
-    "Xomyakın yeni evi"
+    "Hamsterın yeni evi"
    ],
    [
     "Mebel nədir?",
@@ -53,21 +53,21 @@
   ],
   "goal": "uşaq mebelin adlarını (masa, stul, kətil, çarpayı) deyir; qalın kağız zolağın iki ucunu xətt üzrə aşağı qatlayıb masa, qısa zolaqdan kətil düzəldir; onları kartona yapışdırır; \"uzun — qısa\", \"böyük — kiçik\" sözlərini işlədir.",
   "materials": "qalın rəngli kağız (və ya nazik karton) zolaqlar: uzun (masa üçün) və qısa (kətil üçün), üstündə qatlama xətləri çəkilmiş; karton altlıq (\"otaq\"), yapışqan qələm, salfet; oyuncaq xomyak, oyuncaq mebel və ya şəkilləri.",
-  "notes": "Həftənin mövzusu: «Tərəvəzlər / \"Dadından tanı\"». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Qatlama xəttini müəllim əvvəlcədən çəkir və bir dəfə qatlayıb açır — uşaq asan qatlasın. Qatı barmaqla \"ütüləyirik\". Təhlükəsizlik: hissələri atmırıq, ağıza almırıq; tikinti uçanda geri çəkilirik; masada sakit işləyirik; işdən sonra hər şeyi yerinə yığırıq."
+  "notes": "Həftənin mövzusu: «Tərəvəzlər / \"Dadından tanı\"». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Qatlama xəttini müəllim əvvəlcədən çəkir və bir dəfə qatlayıb açır — uşaq asan qatlasın. Qatı barmaqla \"ütüləyirik\". Təhlükəsizlik: kağızı ağıza almırıq; yapışqanla gözə toxunmuruq; masada sakit işləyirik; işdən sonra hər şeyi yerinə yığırıq."
  },
  "motivation": {
-  "title": "Xomyakın yeni evi",
+  "title": "Hamsterın yeni evi",
   "sub": "Evdə mebel yoxdur!",
   "scene": [
    "hamster",
    "house",
    "sparkles"
   ],
-  "bubble": "Salam, balalar! Mən Xomyak Yanağam. Yeni evə köçmüşəm, amma masam da, kətilim də yoxdur! Tərəvəzləri harada yeyim?",
+  "bubble": "Salam, balalar! Mən Hamster Yanağam. Yeni evə köçmüşəm, amma masam da, kətilim də yoxdur! Tərəvəzləri harada yeyim?",
   "steps": [
    [
     "Salamlaşırıq",
-    "Xomyak kimi yanaqları şişiririk."
+    "Hamster kimi yanaqları şişiririk."
    ],
    [
     "Boş otaq",
@@ -80,7 +80,7 @@
   ],
   "teacher": "oyuncaq xomyakı boş karton \"otağa\" qoyur, yanına tərəvəz şəkli qoyur.",
   "child": "xomyakla salamlaşır, otaqda nə olmadığını deyir.",
-  "notes": "Müəllim: \"Xomyak kök, kələm sevir. Masa olsa, tərəvəzləri masanın üstünə qoyar.\""
+  "notes": "Müəllim: \"Hamster kök, kələm sevir. Masa olsa, tərəvəzləri masanın üstünə qoyar.\""
  },
  "concept": {
   "title": "Mebel nədir?",
@@ -127,7 +127,7 @@
     "chair"
    ],
    [
-    "Xomyak nə yeyir?",
+    "Hamster nə yeyir?",
     "carrot"
    ]
   ],
@@ -161,7 +161,7 @@
  },
  "life": {
   "title": "Tərəvəzlər masada",
-  "sub": "Xomyakın süfrəsi.",
+  "sub": "Hamsterın süfrəsi.",
   "items": [
    [
     "carrot",
@@ -211,7 +211,7 @@
  },
  "task2": {
   "title": "Masa və kətil qur",
-  "sub": "Xomyakın otağı.",
+  "sub": "Hamsterın otağı.",
   "corner": "table",
   "cards": [
    [
@@ -279,25 +279,25 @@
     "chair"
    ],
    [
-    "Xomyakın otağı oldu",
+    "Hamsterın otağı oldu",
     "hamster"
    ]
   ],
   "question": "Sənin masan uzundur, yoxsa qısa?",
   "teacher": "otaqları sərgiyə düzür, hər uşağı adı ilə tərifləyir.",
   "child": "öz otağını göstərir, mebelin adını deyir.",
-  "notes": "Sərgi: \"Xomyakın evi\". Valideynlərə: evdə mebellərin adlarını birlikdə desinlər."
+  "notes": "Sərgi: \"Hamsterın evi\". Valideynlərə: evdə mebellərin adlarını birlikdə desinlər."
  },
  "final": {
   "line1": "Masa, kətil —",
   "line2": "otaq hazır!",
-  "chant": "\"Qatla, ütülə, qoy — xomyaka mebel, toy!\"",
+  "chant": "\"Qatla, ütülə, yapışdır — xomyakın evi hazırdır!\"",
   "hero": "hamster",
   "row": [
    "table",
    "paper_strips",
    "clapping_hands"
   ],
-  "notes": "Xomyak Yanaq deyir: \"Sağ olun! İndi masamda kök yeyəcəyəm!\""
+  "notes": "Hamster Yanaq deyir: \"Sağ olun! İndi masamda kök yeyəcəyəm!\""
  }
 }

@@ -64,11 +64,11 @@
    "sunrise",
    "alarm_clock"
   ],
-  "bubble": "Qu-qu-qu-qu! Səhər oldu, qalxın!",
+  "bubble": "Quqquluqu! Səhər oldu, qalxın!",
   "steps": [
    [
     "Salamlaşırıq",
-    "Pipiş: \"Qu-qu-qu-qu! Sabahınız xeyir!\""
+    "Pipiş: \"Quqquluqu! Sabahınız xeyir!\""
    ],
    [
     "Gün rejimi",
@@ -80,7 +80,7 @@
    ]
   ],
   "teacher": "xoruzu göstərir, saatı çaldırır, səhər idmanı aparır.",
-  "child": "\"qu-qu-qu\" deyir, gərnəşir, yeriyir.",
+  "child": "\"quqquluqu\" deyir, gərnəşir, yeriyir.",
   "notes": "\"Uşaqlar yatıb, xoruz banladı!\" Uşaqlar \"oyanır\": gərnəşir, əlləri yuxarı qaldırır. İsinmə 1,5 dəq."
  },
  "concept": {
@@ -291,7 +291,7 @@
  "final": {
   "line1": "Sən səhər",
   "line2": "idmançısısan!",
-  "chant": "\"Qu-qu-qu! Səhər oldu — taxta ilə gedirik, düşmürük!\"",
+  "chant": "\"Quqquluqu! Səhər oldu — taxta ilə gedirik, düşmürük!\"",
   "hero": "rooster",
   "row": [
    "sunrise",

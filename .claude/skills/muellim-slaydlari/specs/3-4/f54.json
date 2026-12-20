@@ -97,7 +97,7 @@
    ],
    [
     "nose",
-    "Burnla nəfəs al"
+    "Burunla nəfəs al"
    ],
    [
     "person_walking",
@@ -176,8 +176,8 @@
     "Şam"
    ],
    [
-    "chestnut",
-    "Qoz-fındıq"
+    "shekerbura",
+    "Şəkərbura"
    ]
   ],
   "teacher": "şəkilləri göstərir: \"Xonçanın ortasına səməni qoyuruq.\"",
@@ -257,7 +257,7 @@
     "Xonçanı növbəti uşağa verir."
    ]
   ],
-  "rule": "qaçmırıq — asta qaçırıq, xonçanı düşürmürük.",
+  "rule": "tələsmirik — asta qaçırıq, xonçanı düşürmürük.",
   "teacher": "\"Bayramınız mübarək!\" deyib oyunu başladır.",
   "child": "xonçanı aparır, ötürür, \"mübarək\" deyir.",
   "notes": "Yarış yoxdur — kim xonçanı düşürmədi, o qalibdir. Hamı qalibdir!"

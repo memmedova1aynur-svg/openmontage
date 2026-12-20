@@ -227,7 +227,7 @@
     "Az-az su."
    ]
   ],
-  "teacher": "dağınıq oyuncaqları göstərir: \"Gəlin, Ulduzcanın evini səliqəyə salaq!\"",
+  "teacher": "dağınıq oyuncaqları göstərir: \"Gəlin, Ulduzcanla otağı səliqəyə salaq!\"",
   "child": "oyuncaqları qutuya yığır, stolu silir.",
   "notes": "Bu, elektriksiz işlərdir — uşaq özü edə bilər. Hər uşaq bir iş seçir. Sonda: \"Bax, ev necə səliqəli oldu!\""
  },
@@ -296,6 +296,6 @@
    "sponge",
    "clapping_hands"
   ],
-  "notes": "Ulduzcan deyir: \"Sağ olun! İndi evim parıldayır!\" Uşaqlar ona əl yelləyir."
+  "notes": "Ulduzcan deyir: \"Sağ olun! İndi ev parıldayır!\" Uşaqlar ona əl yelləyir."
  }
 }

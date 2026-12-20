@@ -9,7 +9,7 @@
   "line1": "Sürətli",
   "line2": "və asta qaçış",
   "size": 44,
-  "sub": "Xomyak Yumru meyvə bağına gedir!",
+  "sub": "Hamster Yumru meyvə bağına gedir!",
   "icons": [
    "hamster",
    "basket",
@@ -33,7 +33,7 @@
   ],
   "stages": [
    [
-    "Xomyak Yumru gəldi",
+    "Hamster Yumru gəldi",
     "İsinmə: \"Bağa gedirik\""
    ],
    [
@@ -57,7 +57,7 @@
   "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Gedən və qayıdan uşaqlar ayrı xətlə qaçır ki, toqquşmasınlar. Sürətli qaçışdan sonra mütləq asta qaçış və ya yeriş."
  },
  "motivation": {
-  "title": "Xomyak meyvə yığır!",
+  "title": "Hamster meyvə yığır!",
   "sub": "Bağda meyvələr yetişib.",
   "scene": [
    "hamster",
@@ -76,7 +76,7 @@
    ],
    [
     "İsinirik",
-    "\"Meyvə dərmək\": uzanır, çöməlirik."
+    "\"Meyvə dərmək\": uzanırıq, çöməlirik."
    ]
   ],
   "teacher": "xomyağı göstərir, isinmə aparır: pəncə üstə uzanma, çöməlmə, yeriş.",
@@ -96,11 +96,11 @@
     "Meyvəni götür"
    ],
    [
-    "basket",
+    "person_walking",
     "Geri — asta"
    ],
    [
-    "person_walking",
+    "basket",
     "Səbətə qoy"
    ]
   ],
@@ -115,7 +115,7 @@
  "dialog": {
   "q": [
    [
-    "Xomyak nə yığır?",
+    "Hamster nə yığır?",
     "hamster"
    ],
    [

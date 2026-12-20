@@ -11,7 +11,7 @@
   "size": 46,
   "sub": "Çəyirtkə Cırcır çəməndə oynayır!",
   "icons": [
-   "cricket",
+   "grasshopper",
    "low_step",
    "girl",
    "boy"
@@ -26,7 +26,7 @@
  },
  "plan": {
   "icons": [
-   "cricket",
+   "grasshopper",
    "light_bulb",
    "low_step",
    "trophy"
@@ -60,7 +60,7 @@
   "title": "Çəyirtkə çəməndə!",
   "sub": "Təbiət — hamımızın evidir.",
   "scene": [
-   "cricket",
+   "grasshopper",
    "herb",
    "blossom"
   ],
@@ -76,7 +76,7 @@
    ],
    [
     "İsinirik",
-    "Çiçək kimi açılır, böcək kimi hoppanırıq."
+    "Çiçək kimi açılırıq, böcək kimi hoppanırıq."
    ]
   ],
   "teacher": "çəyirtkəni göstərir, isinmə aparır: \"çiçək açılır\", kiçik hoppanmalar.",
@@ -116,7 +116,7 @@
   "q": [
    [
     "Çəyirtkə necə səslənir?",
-    "cricket"
+    "grasshopper"
    ],
    [
     "Çəməndə nə bitir?",
@@ -187,7 +187,7 @@
  "task1": {
   "title": "Kötükdən çəmənə!",
   "sub": "Yaşıl dairənin içinə düş.",
-  "corner": "cricket",
+  "corner": "grasshopper",
   "cards": [
    [
     "low_step",
@@ -237,7 +237,7 @@
   "title": "Oyun: \"Çəyirtkələr\"",
   "sub": "Çəyirtkələr kötükdən-çəmənə · 4 dəqiqə",
   "scene": [
-   "cricket",
+   "grasshopper",
    "low_step",
    "herb",
    "bird"
@@ -291,7 +291,7 @@
   "line1": "Sən cəld",
   "line2": "çəyirtkəsən!",
   "chant": "\"Cır-cır, hop-hop — çəmənə düşürəm, təbiəti qoruyuram!\"",
-  "hero": "cricket",
+  "hero": "grasshopper",
   "row": [
    "low_step",
    "herb",

@@ -34,7 +34,7 @@
   ],
   "stages": [
    [
-    "Tıqtıq yuxudan oyandı"
+    "Tıqtıq yuxuya gedir"
    ],
    [
     "Tısbağa necədir?",
@@ -56,7 +56,7 @@
   "notes": "Həftənin mövzusu: «İlin fəsilləri / Gün rejimi». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Hər uşağa ayrıca dəst verin: 1 lövhə + 5 kub. Nümunə tısbağanı masanın ortasında saxlayın ki, hamı görsün. Təhlükəsizlik: hissələri atmırıq, ağıza almırıq; tikinti uçanda geri çəkilirik; masada sakit işləyirik; işdən sonra hər şeyi yerinə yığırıq."
  },
  "motivation": {
-  "title": "Tıqtıq yuxudan oyandı",
+  "title": "Tıqtıq yuxuya gedir",
   "sub": "Qışda tısbağa yatır.",
   "scene": [
    "turtle",
@@ -137,7 +137,7 @@
  },
  "more": {
   "title": "Tısbağanı necə qururuq?",
-  "sub": "Lövhə — ayaqlar — baş.",
+  "sub": "Ayaqlar — çanaq — baş.",
   "cols": [
    [
     "toy_cube",

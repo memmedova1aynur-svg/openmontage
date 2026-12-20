@@ -33,7 +33,7 @@
   ],
   "stages": [
    [
-    "Hörgüclünın dəvəti"
+    "Hörgüclünün dəvəti"
    ],
    [
     "Zooparkda kim yaşayır?",
@@ -55,7 +55,7 @@
   "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Riyaziyyatda 3 ədədini keçirik — heyvanları 3-ə qədər sayırıq. Hərəkətli tapşırıqda bir-birimizdən aralı dururuq."
  },
  "motivation": {
-  "title": "Hörgüclünın dəvəti",
+  "title": "Hörgüclünün dəvəti",
   "sub": "Bilet hər kəsə çatır!",
   "scene": [
    "camel",
@@ -125,7 +125,7 @@
     "elephant"
    ],
    [
-    "Neçə meymun var? (3)",
+    "Neçə meymun var?",
     "monkey"
    ]
   ],
@@ -219,12 +219,12 @@
    [
     "giraffe",
     "Zürafə",
-    "Pəncə üstə, boyunu uzat."
+    "Pəncə üstə, boynunu uzat."
    ],
    [
     "penguin",
     "Pinqvin",
-    "Ləngər vur, əllər yanda."
+    "Yırğalan, əllər yanda."
    ]
   ],
   "teacher": "hər hərəkəti göstərir, sonra uşaqlardan birini seçir.",

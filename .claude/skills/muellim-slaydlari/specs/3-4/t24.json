@@ -10,7 +10,7 @@
   "line1": "Payız",
   "line2": "yarpaqları",
   "size": 46,
-  "sub": "Yenot Maskalı yarpaq çələngi istəyir!",
+  "sub": "Yenot Maskalı ağacına yeni yarpaq istəyir!",
   "icons": [
    "raccoon",
    "maple_leaf",
@@ -197,7 +197,7 @@
    [
     "colored_paper",
     "Kəs",
-    "Çık, çık, çık."
+    "Çıq, çıq, çıq."
    ],
    [
     "maple_leaf",
@@ -282,7 +282,7 @@
     "raccoon"
    ]
   ],
-  "question": "Sənin ağacında neçə sarı yarpaq var?",
+  "question": "Sənin ağacında hansı rəngli yarpaqlar var?",
   "teacher": "işləri sərgiyə asır.",
   "child": "ağacını göstərir, rəngləri deyir.",
   "notes": "Sərgi: \"Payız bağı\"."

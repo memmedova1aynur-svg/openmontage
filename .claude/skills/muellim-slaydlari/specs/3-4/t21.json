@@ -20,7 +20,7 @@
   "row": [
    "deciduous_tree",
    "evergreen_tree",
-   "herb",
+   "bush",
    "artist_palette"
   ],
   "deco": "sparkles"
@@ -91,7 +91,7 @@
     "Ağac — hündür"
    ],
    [
-    "herb",
+    "bush",
     "Kol — alçaq"
    ],
    [
@@ -120,7 +120,7 @@
    ],
    [
     "Kolun neçə budağı var?",
-    "herb"
+    "bush"
    ],
    [
     "Quş harada yuva qurur?",
@@ -150,7 +150,7 @@
     "Yaşıl — dairəvi ləkə."
    ],
    [
-    "herb",
+    "bush",
     "3. Kol",
     "Qısa xətlər, sıx."
    ]
@@ -219,7 +219,7 @@
     "Hündür."
    ],
    [
-    "herb",
+    "bush",
     "Kol",
     "Yanında, alçaq."
    ],
@@ -239,7 +239,7 @@
   "scene": [
    "bird",
    "deciduous_tree",
-   "herb",
+   "bush",
    "nest_with_eggs"
   ],
   "caption": "Halqalar — yuvalar, uşaqlar — quşlar",
@@ -267,7 +267,7 @@
    [
     "Ağac hündür, kol alçaq",
     "deciduous_tree",
-    "herb"
+    "bush"
    ],
    [
     "Guaşla çəkdik",
@@ -290,7 +290,7 @@
  "final": {
   "line1": "Ağac, kol —",
   "line2": "quşların evi!",
-  "chant": "\"Ağac hündür, kol alçaq, quşlar orda yaşasın şaq!\"",
+  "chant": "\"Ağac hündür, kol alçaq, quşlar üçün isti ocaq!\"",
   "hero": "deciduous_tree",
   "row": [
    "bird",

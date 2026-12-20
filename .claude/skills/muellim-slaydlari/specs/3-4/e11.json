@@ -9,7 +9,7 @@
   "line1": "Masa arxasında",
   "line2": "davranış qaydaları",
   "size": 38,
-  "sub": "Meymun Şıltaq yemək yeməyi öyrənir!",
+  "sub": "Meymun Şıltaq masa qaydalarını öyrənir!",
   "icons": [
    "fork_and_knife_with_plate",
    "monkey",
@@ -42,7 +42,7 @@
    ],
    [
     "Kuklaya süfrə aç",
-    "Şıltağı yedizdirək",
+    "Şıltağı yedirdək",
     "Oyun: \"Nuş olsun!\""
    ],
    [
@@ -208,7 +208,7 @@
   "notes": "Uşaqlar 2 nəfər birlikdə işləyir. Sonda Şıltaq masaya düz oturur: \"İndi bilirəm!\""
  },
  "task2": {
-  "title": "Şıltağı yedizdirək",
+  "title": "Şıltağı yedirdək",
   "sub": "Qaydalarla yeyirik.",
   "cards": [
    [
@@ -227,7 +227,7 @@
     "\"Sağ olun!\""
    ]
   ],
-  "teacher": "uşaqdan meymunun \"əlini yumağı\" və onu yedizdirməyi xahiş edir.",
+  "teacher": "uşaqdan meymunun \"əlini yumağı\" və onu yedirtməyi xahiş edir.",
   "child": "meymunla hərəkətləri edir, qaydanı deyir.",
   "notes": "Uşaq Şıltağa öyrədir: \"Əvvəl əllərini yu!\" Müəllim uşağı \"kiçik müəllim\" adlandırıb tərifləyir."
  },

@@ -106,7 +106,7 @@
    "Ayağı taxtanın ortasına qoyuruq",
    "Sakit nəfəs alırıq, tələsmirik"
   ],
-  "teacher": "qollarını yana açıb taxta ilə yavaş yuxarı çıxır, sonda pilləyə düşür.",
+  "teacher": "qollarını yana açıb taxta ilə yavaş yuxarı çıxır, sonda döşəkciyə düşür.",
   "child": "müəllimin əlindən tutaraq taxtaya çıxır.",
   "notes": "Müəllim: \"Qollar təyyarə kimi açıq. Ayaq taxtanın ortasında. Qabağa baxırıq. Yuxarıda dayanırıq, sonra döşəkciyə yavaş düşürük.\""
  },
@@ -174,7 +174,7 @@
     "Dənizçi"
    ],
    [
-    "triangular_flag",
+    "azerbaijan_flag",
     "Bayraq"
    ]
   ],
@@ -214,7 +214,7 @@
    [
     "up_arrow",
     "Yuxarı",
-    "Pilləyə qədər çıx."
+    "Taxtanın ucuna çıx."
    ],
    [
     "person_standing",

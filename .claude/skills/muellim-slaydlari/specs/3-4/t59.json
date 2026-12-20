@@ -53,7 +53,7 @@
   ],
   "goal": "uşaq boş kibrit qutularını yapışdırıb robot quraşdırır (gövdə, baş, qollar, ayaqlar); hissələri sayır; robotu rəngli kağız dairələrlə bəzəyir; kibritin təhlükəli olduğunu, onu götürmədiyimizi deyir.",
   "materials": "əvvəlcədən rəngli kağızla örtülmüş BOŞ kibrit qutuları (hər uşağa 6 ədəd), PVA yapışqan və fırça, rəngli kağız dairələr (düymələr, gözlər), salfet, önlük; nümunə robot, oyuncaq robot.",
-  "notes": "Həftənin mövzusu: «Təhlükəsizliyimizi qoruyaq / Təhlükəli əşyalar». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Qutular tamamilə boş olmalıdır — içində kibrit qalmasın, müəllim yoxlayır. Gövdə — 2 qutu üst-üstə, baş — 1, qollar — 2 qutu yanlarda, ayaqlar — kublar və ya 1 qutu. Təhlükəsizlik: hissələri atmırıq, ağıza almırıq; tikinti uçanda geri çəkilirik; masada sakit işləyirik; işdən sonra hər şeyi yerinə yığırıq."
+  "notes": "Həftənin mövzusu: «Təhlükəsizliyimizi qoruyaq / Təhlükəli əşyalar». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Qutular tamamilə boş olmalıdır — içində kibrit qalmasın, müəllim yoxlayır. Gövdə — 2 qutu üst-üstə, baş — 1, qollar — 2 qutu yanlarda, ayaqlar — kublar və ya 1 qutu. Təhlükəsizlik: qutuları atmırıq, ağıza almırıq; yapışqanla gözə toxunmuruq; masada sakit işləyirik; işdən sonra əllər yuyulur."
  },
  "motivation": {
   "title": "Robot Dəmir gəldi",
@@ -272,7 +272,7 @@
    ],
    [
     "Hissələri saydıq",
-    "glue_stick"
+    "keycap_3"
    ],
    [
     "Kibrit təhlükəlidir",

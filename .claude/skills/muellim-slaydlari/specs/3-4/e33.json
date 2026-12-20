@@ -98,8 +98,8 @@
     "Su donur"
    ],
    [
-    "deciduous_tree",
-    "Ağaclar çılpaqdır"
+    "snow_capped_mountain",
+    "Hər yer ağarır"
    ]
   ],
   "facts": [
@@ -163,7 +163,7 @@
   "items": [
    [
     "sled",
-    "Xizək sürürük"
+    "Kirşə sürürük"
    ],
    [
     "snowman",
@@ -180,7 +180,7 @@
   ],
   "teacher": "şəkilləri göstərir: \"Qışda Yeni il bayramı olur.\"",
   "child": "şəkli adlandırır, qışda sevdiyi işi deyir.",
-  "notes": "Uşaq cümlə qurur: \"Qışda xizək sürməyi sevirəm.\" Tərbiyəvi an: qışda əlcək taxırıq, şərf bağlayırıq."
+  "notes": "Uşaq cümlə qurur: \"Qışda kirşə sürməyi sevirəm.\" Tərbiyəvi an: qışda əlcək taxırıq, şərf bağlayırıq."
  },
  "task1": {
   "title": "Qış əlamətlərini tap",

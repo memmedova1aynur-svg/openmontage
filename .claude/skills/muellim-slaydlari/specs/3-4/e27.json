@@ -51,7 +51,7 @@
    ]
   ],
   "goal": "uşaq duyğu orqanlarını (göz, qulaq, burun, dil, əl) adlandırır və göstərir; hər orqanın nə etdiyini deyir (görürük, eşidirik, iyləyirik, dadırıq, toxunuruq); onları qorumaq qaydalarını bilir (gözü ovmuruq, qulağa əşya salmırıq).",
-  "materials": "oyuncaq siçan, güzgü, duyğu orqanlarının şəkilləri, səs çıxaran əşyalar (zəng, təbil, kağız), toxunma üçün əşyalar (yumşaq parça, daş, süngər), göz bağı (yumşaq parça).",
+  "materials": "oyuncaq siçan, güzgü, duyğu orqanlarının şəkilləri, səs çıxaran əşyalar (zəng, təbil, kağız), toxunma üçün əşyalar (yumşaq parça, daş, masaj topu), göz bağı (yumşaq parça).",
   "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Göz bağını bərk bağlamırıq — istəməyən uşaq sadəcə gözünü yumur. Qulağa, buruna heç nə salmırıq. Bu həftə \"Əlcək\" nağılı ilə əlaqələndirin."
  },
  "motivation": {
@@ -148,9 +148,9 @@
     "Daş."
    ],
    [
-    "sponge",
-    "Kələ-kötür",
-    "Süngər."
+    "spiky_massage_ball",
+    "Tikanlı",
+    "Masaj topu."
    ]
   ],
   "teacher": "əşyaları uşağın əlinə verir: \"Gözünü yum, toxun — necədir?\"",
@@ -184,7 +184,7 @@
  },
  "task1": {
   "title": "Nə ilə?",
-  "sub": "Hərəkəti köməkçiyə apar.",
+  "sub": "Şəkli köməkçiyə apar.",
   "corner": "mouse",
   "cards": [
    [
@@ -203,7 +203,7 @@
     "Gözlə görürük."
    ]
   ],
-  "teacher": "hərəkət şəkillərini paylayır, orqan şəkillərini taxtaya asır.",
+  "teacher": "əşya şəkillərini paylayır, orqan şəkillərini taxtaya asır.",
   "child": "şəkli düz orqanın yanına qoyur, cümlə qurur.",
   "notes": "Uşaq deyir: \"Musiqini qulağımla eşidirəm.\" Hər uşaq bir cüt düzəldir."
  },

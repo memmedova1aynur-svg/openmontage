@@ -44,7 +44,7 @@
    [
     "Top və oval",
     "Balıq düzəlt",
-    "Oyun: \"Balıqçı və balıqlar\""
+    "Oyun: \"Qu quşu və balıqlar\""
    ],
    [
     "Sərgi və təriflər",
@@ -211,7 +211,7 @@
  },
  "task2": {
   "title": "Balıq düzəlt",
-  "sub": "Gölyə balıq.",
+  "sub": "Gölə balıq.",
   "corner": "fish",
   "cards": [
    [
@@ -226,7 +226,7 @@
    ],
    [
     "swan",
-    "Gölyə qoy",
+    "Gölə qoy",
     "Qu quşuna bağışla."
    ]
   ],
@@ -235,7 +235,7 @@
   "notes": "Bacaran uşaq üzgəc üçün kiçik üçbucaq əlavə etsin. Hazır balıqları mavi kartona düzün — kollektiv \"göl\" alınır."
  },
  "game": {
-  "title": "Oyun: \"Balıqçı və balıqlar\"",
+  "title": "Oyun: \"Qu quşu və balıqlar\"",
   "sub": "Hərəkətli oyun · 3 dəqiqə",
   "scene": [
    "fish",
@@ -283,7 +283,7 @@
     "swan"
    ]
   ],
-  "question": "Sənin balığın neçə gözlüdür?",
+  "question": "Sənin balığın hansı rəngdədir?",
   "teacher": "kollektiv \"göl\"ü sərgiyə qoyur, hər uşağı tərifləyir.",
   "child": "öz balığını göstərir, rəngini deyir.",
   "notes": "Sərgi: \"Ağcanın gölü\". Valideynlərə: evdə plastilindən 2–3 balıq düzəltsinlər."

@@ -9,7 +9,7 @@
   "line1": "Gün",
   "line2": "rejimi",
   "size": 48,
-  "sub": "Ləngər Yuxucil hər şeyi gecikdirir!",
+  "sub": "Ləngər Yuxucil hər yerə gecikir!",
   "icons": [
    "sloth",
    "alarm_clock",
@@ -56,7 +56,7 @@
  },
  "motivation": {
   "title": "Yuxucil gecikdi!",
-  "sub": "Səhər yeməyini də yatıb qaldı.",
+  "sub": "Səhər yeməyinə də gecikdi.",
   "scene": [
    "sloth",
    "alarm_clock",

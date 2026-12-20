@@ -104,7 +104,7 @@
   ],
   "facts": [
    "Nağıl kirpi və alma haqqındadır",
-   "Xalq nağılını xalq düzəldib"
+   "Xalq nağılını xalq yaradıb"
   ],
   "teacher": "nağılı kitabdan ifadəli oxuyur, şəkilləri göstərir.",
   "child": "dinləyir, kirpi və almanı göstərir.",
@@ -188,17 +188,17 @@
   "corner": "hedgehog",
   "cards": [
    [
-    "red_apple",
+    "keycap_1",
     "Bir alma",
     "Səbətə qoy."
    ],
    [
-    "red_apple",
+    "keycap_2",
     "İki alma",
     "Yenə qoy."
    ],
    [
-    "basket",
+    "keycap_3",
     "Üç alma",
     "Səbət doldu!"
    ]
@@ -273,7 +273,7 @@
    [
     "Üç alma saydıq",
     "red_apple",
-    "basket"
+    "keycap_3"
    ],
    [
     "Meyvələr faydalıdır",

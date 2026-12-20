@@ -51,7 +51,7 @@
     "Afərin!"
    ]
   ],
-  "goal": "uşaq dovşanın yediyi tərəvəzləri (kök, kələm) tanıyır; narıncı üçbucaq köka yaşıl zolaqdan kəsilmiş yarpaqları yapışdırır; tərəvəzləri dovşanın qarşısındakı səbətə yapışdırır.",
+  "goal": "uşaq dovşanın yediyi tərəvəzləri (kök, kələm) tanıyır; narıncı üçbucaq kökə yaşıl zolaqdan kəsilmiş yarpaqları yapışdırır; tərəvəzləri dovşanın qarşısındakı səbətə yapışdırır.",
   "materials": "karton fon (dovşan və boş səbət çəkilmiş), narıncı üçbucaqlar (kök), yaşıl dairələr (kələm), yaşıl zolaqlar, yapışqan qələm, küt uclu qayçı, salfet; oyuncaq dovşan, real kök və kələm.",
   "notes": "Həftənin mövzusu: «Dovşan nə yeyir? / Bostan və tərəvəzlər». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Kök = narıncı üçbucaq + yaşıl \"saç\". Zolağı uşaq 2–3 hissəyə kəsir. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
  },
@@ -155,7 +155,7 @@
     "Yapışdır."
    ]
   ],
-  "teacher": "nümunə köku düzəldir.",
+  "teacher": "nümunə kökü düzəldir.",
   "child": "\"kök\", \"yarpaq\", \"səbət\" sözlərini təkrar edir.",
   "notes": "Kökün iti ucu aşağı, yarpaqları yuxarıda olur — real kökə baxaraq yoxlayın."
  },
@@ -169,7 +169,7 @@
    ],
    [
     "mouse",
-    "Siçan — pendir, dən"
+    "Siçan — dən, toxum"
    ],
    [
     "cow",
@@ -239,7 +239,7 @@
   "scene": [
    "rabbit",
    "carrot",
-   "dog",
+   "man_farmer",
    "leafy_green"
   ],
   "caption": "Yerdə kök şəkilləri, uşaqlar — dovşanlar",

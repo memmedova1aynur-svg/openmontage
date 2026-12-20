@@ -10,7 +10,7 @@
   "line1": "Payız",
   "line2": "meyvələri",
   "size": 46,
-  "sub": "Xomyak Tombul boşqabını meyvə ilə doldurmaq istəyir!",
+  "sub": "Hamster Tombul boşqabını meyvə ilə doldurmaq istəyir!",
   "icons": [
    "hamster",
    "red_apple",
@@ -34,7 +34,7 @@
   ],
   "stages": [
    [
-    "Xomyakın boş boşqabı"
+    "Hamsterın boş boşqabı"
    ],
    [
     "Payız meyvələri",
@@ -56,14 +56,14 @@
   "notes": "Həftənin mövzusu: «Payız meyvələri / Meyvələrin faydası». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Üzüm dənələrini uşaq bir-bir yapışdırır — barmaq motorikası üçün faydalıdır. Formaları müəllim əvvəlcədən kəsir. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
  },
  "motivation": {
-  "title": "Xomyakın boş boşqabı",
+  "title": "Hamsterın boş boşqabı",
   "sub": "Tombul ac qalıb!",
   "scene": [
    "hamster",
    "fork_and_knife_with_plate",
    "basket"
   ],
-  "bubble": "Salam! Mən Xomyak Tombulam. Boşqabım boşdur, mən isə payız meyvələrini çox sevirəm! Boşqabımı doldurarsınız?",
+  "bubble": "Salam! Mən Hamster Tombulam. Boşqabım boşdur, mən isə payız meyvələrini çox sevirəm! Boşqabımı doldurarsınız?",
   "steps": [
    [
     "Salamlaşırıq",
@@ -133,7 +133,7 @@
   ],
   "teacher": "meyvəni göstərib soruşur.",
   "child": "qısa cavab verir.",
-  "notes": "Cavablar: 1) Alma. 2) Salxımla. 3) Yuyuruq. 4) Xomyak Tombul."
+  "notes": "Cavablar: 1) Alma. 2) Salxımla. 3) Yuyuruq. 4) Hamster Tombul."
  },
  "more": {
   "title": "Necə yapışdırırıq?",
@@ -147,7 +147,7 @@
    [
     "scissors",
     "2. Yarpaq kəs",
-    "Yaşıl zolaq — çık."
+    "Yaşıl zolaq — çıq."
    ],
    [
     "grapes",
@@ -297,6 +297,6 @@
    "glue_stick",
    "clapping_hands"
   ],
-  "notes": "Xomyak Tombul: \"Ham-ham! Nə dadlı boşqab oldu!\""
+  "notes": "Hamster Tombul: \"Ham-ham! Nə dadlı boşqab oldu!\""
  }
 }

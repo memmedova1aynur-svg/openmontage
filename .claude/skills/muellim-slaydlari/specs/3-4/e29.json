@@ -140,7 +140,7 @@
    [
     "bus",
     "Yolda",
-    "Maşın, avtobus, qatar."
+    "Maşın, avtobus, velosiped."
    ],
    [
     "sailboat",
@@ -170,7 +170,7 @@
     "Yanğınsöndürən"
    ],
    [
-    "police_officer",
+    "police_car",
     "Polis"
    ],
    [
@@ -297,6 +297,6 @@
    "train",
    "clapping_hands"
   ],
-  "notes": "Narıncı qatara minib nənəsinə gedir: \"Sağ olun! Yol yoldaşları!\""
+  "notes": "Narıncı qatara minib nənəsinə gedir: \"Sağ olun, yol yoldaşlarım!\""
  }
 }

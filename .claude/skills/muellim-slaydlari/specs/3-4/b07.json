@@ -91,7 +91,7 @@
    ],
    [
     "goat_kids",
-    "Üç bala"
+    "Balalar"
    ],
    [
     "wolf",
@@ -114,7 +114,7 @@
   "q": [
    [
     "Ana keçinin neçə balası var?",
-    "goat_kids"
+    "keycap_3"
    ],
    [
     "Balaların adları nədir?",
@@ -269,7 +269,7 @@
    [
     "Ana keçinin üç balası var",
     "goat",
-    "goat_kids"
+    "keycap_3"
    ],
    [
     "Canavar hiyləgərdir",

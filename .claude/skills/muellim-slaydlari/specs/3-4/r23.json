@@ -41,7 +41,7 @@
     "Gəlin, danışaq"
    ],
    [
-    "Uğurböcəkləri",
+    "Parabüzənlər",
     "Qarışqalar",
     "Oyun: \"Arılar və gül\""
    ],
@@ -51,7 +51,7 @@
    ]
   ],
   "goal": "uşaq 3 dairəsində sadə əməliyyat aparır: ikiyə bir əlavə edəndə üç olur, üçdən biri gedəndə iki qalır; \"neçə oldu?\", \"neçə qaldı?\" suallarına cavab verir; nəticəni rəqəm kartı ilə göstərir; meşə heyvanlarını və həşəratları adlandırır.",
-  "materials": "oyuncaq tülkü, kağızdan uğurböcəkləri və qarışqalar (hər uşağa 3), yaşıl kağız yarpaqlar, 1, 2, 3 rəqəm kartları, kağız güllər (oyun üçün), meşə heyvanları şəkilləri.",
+  "materials": "oyuncaq tülkü, kağızdan parabüzənlər və qarışqalar (hər uşağa 3), yaşıl kağız yarpaqlar, 1, 2, 3 rəqəm kartları, kağız güllər (oyun üçün), meşə heyvanları şəkilləri.",
   "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər əməliyyatı əvvəl əşya ilə göstəririk, sonra kartı qoyuruq. Təhlükəsizlik: real həşəratları əllə tutmuruq — arı sanca bilər; kağız fiqurları ağıza almırıq; oyunda \"uçanda\" bir-birimizə dəymirik."
  },
  "motivation": {
@@ -70,14 +70,14 @@
    ],
    [
     "Yarpağa baxırıq",
-    "Üstündə uğurböcəkləri."
+    "Üstündə parabüzənlər."
    ],
    [
     "Sayırıq",
     "\"Neçədir? Bir də gəldi!\""
    ]
   ],
-  "teacher": "tülkünü göstərir, yarpağa iki uğurböcəyi qoyur.",
+  "teacher": "tülkünü göstərir, yarpağa iki parabüzən qoyur.",
   "child": "sayır, üçüncü böcəyin gəlişini izləyir.",
   "notes": "Müəllim: \"Meşədə ayı, tülkü, canavar yaşayır. Yerdə və yarpaqlarda isə balaca həşəratlar. Xına onları saymaq istəyir — kömək edək!\""
  },
@@ -184,12 +184,12 @@
   "notes": "Soruşun: \"Bunlardan üçünü say. Biri qaçdı — neçə qaldı?\" Kartı çevirib yoxlayın."
  },
  "task1": {
-  "title": "Uğurböcəkləri",
+  "title": "Parabüzənlər",
   "sub": "Yarpağa böcək qoy.",
   "corner": "lady_beetle",
   "cards": [
    [
-    "lady_beetle",
+    "keycap_2",
     "İki böcək qoy",
     "\"Bir, iki.\""
    ],
@@ -213,7 +213,7 @@
   "sub": "Biri yuvaya getdi.",
   "cards": [
    [
-    "ant",
+    "keycap_3",
     "Üç qarışqa",
     "Yolda düz."
    ],

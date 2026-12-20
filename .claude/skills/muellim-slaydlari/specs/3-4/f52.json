@@ -76,7 +76,7 @@
    ],
    [
     "İsinirik",
-    "\"Maşınlar\": sükanla yeriyir, yavaşıyırıq."
+    "\"Maşınlar\": sükanla yeriyirik, yavaşıyırıq."
    ]
   ],
   "teacher": "svetoforu göstərir, isinmə aparır: \"sükan\" çevirərək yeriş, yüngül qaçış.",
@@ -245,11 +245,11 @@
   "caption": "Uşaqların yarısı — maşın, yarısı — piyada",
   "steps": [
    [
-    "Yaşıl — maşınlar",
+    "Qırmızı — piyada durur",
     "\"Maşınlar\" sükanla yeriyir."
    ],
    [
-    "Qırmızı — piyadalar",
+    "Yaşıl — piyada keçir",
     "Maşınlar durur, piyadalar \"zebra\"dan keçir."
    ],
    [
@@ -257,7 +257,7 @@
     "Maşınlar istiqaməti dəyişir."
    ]
   ],
-  "rule": "qırmızıda maşın dayanır, piyada keçir.",
+  "rule": "piyada qırmızıda durur, yaşılda keçir.",
   "teacher": "svetofor olur, kartları qaldırır, rolları dəyişir.",
   "child": "rola görə hərəkət edir, işarəyə tabe olur.",
   "notes": "2 dövr, sonra rollar dəyişir. Qəza olmadı — hamı qalibdir: \"Siz düzgün sürücü və piyadasınız!\""

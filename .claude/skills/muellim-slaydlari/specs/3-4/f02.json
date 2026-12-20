@@ -19,7 +19,7 @@
   "row": [
    "kangaroo",
    "footprints",
-   "name_badge",
+   "speech_balloon",
    "clapping_hands"
   ],
   "deco": "sparkles"
@@ -59,7 +59,7 @@
   "sub": "Kenquru yerimir — hoppanır.",
   "scene": [
    "kangaroo",
-   "name_badge",
+   "speech_balloon",
    "sparkles"
   ],
   "bubble": "Salam! Mənim adım Hoppa. Bəs sənin?",
@@ -103,7 +103,7 @@
    ]
   ],
   "facts": [
-   "Əllərlə yelləyib itələnirik",
+   "Əlləri yelləyib itələnirik",
    "Burundan nəfəs alırıq, sakit hoppanırıq"
   ],
   "teacher": "yavaş göstərir: ayaqlar birgə, dizlər bükülü, əllər arxadan irəli, hoppanma.",
@@ -118,7 +118,7 @@
    ],
    [
     "Sənin adın nədir?",
-    "name_badge"
+    "speech_balloon"
    ],
    [
     "Necə hoppanırıq?",
@@ -155,7 +155,7 @@
   ],
   "teacher": "hər qaydanı göstərir, \"hop!\" deyir.",
   "child": "qaydanı təkrar edir, \"hop!\" deyib hoppanır.",
-  "notes": "Səs-küylü düşmək — dizlər düzdür. Müəllim: \"Kenquru səssiz düşür, pişik kimi.\""
+  "notes": "Bərk səslə düşürsə, dizlər düz qalıb. Müəllim: \"Kenquru səssiz düşür, pişik kimi.\""
  },
  "life": {
   "title": "Kim hoppanır?",
@@ -236,7 +236,7 @@
   "sub": "Adını eşit — hoppan! · 3–4 dəqiqə",
   "scene": [
    "kangaroo",
-   "name_badge",
+   "speech_balloon",
    "girl",
    "boy"
   ],
@@ -258,7 +258,7 @@
   "rule": "adını eşidəndə gedirik, itələşmirik.",
   "teacher": "uşaqları adı ilə çağırır, gələni qucaqlayır.",
   "child": "adını eşidəndə anaya doğru hoppanır.",
-  "notes": "Hər uşağı adı ilə çağırın — tanışlıq möhkəmlənir. Sonda hamı \"çantaya\" — müəllimin ətrafına toplanır."
+  "notes": "Hər uşağı adı ilə çağırın — tanışlıq möhkəmlənir. Sonda hamı \"kisəyə\" — müəllimin ətrafına toplanır."
  },
  "summary": {
   "rows": [
@@ -276,7 +276,7 @@
    ],
    [
     "Adımızı dedik",
-    "name_badge"
+    "speech_balloon"
    ]
   ],
   "question": "Sənin adın nədir?",
@@ -291,7 +291,7 @@
   "hero": "kangaroo",
   "row": [
    "footprints",
-   "name_badge",
+   "speech_balloon",
    "clapping_hands"
   ],
   "notes": "Hoppa hər uşağa ad nişanı verir: \"Artıq hamınızı tanıyıram!\""

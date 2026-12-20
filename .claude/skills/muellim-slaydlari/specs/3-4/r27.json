@@ -20,7 +20,7 @@
    "egg",
    "semeni",
    "candle",
-   "cookie"
+   "shekerbura"
   ],
   "deco": "sparkles"
  },
@@ -51,7 +51,7 @@
    ]
   ],
   "goal": "uşaq 3 əşyanı ölçüsünə görə müqayisə edir və sıraya düzür: böyükdən kiçiyə, kiçikdən böyüyə; \"böyük\", \"orta\", \"kiçik\", \"ən böyük\", \"ən kiçik\" sözlərini işlədir; Novruz bayramının əlamətlərini adlandırır.",
-  "materials": "Kosa papağı, 3 ölçüdə boyanmış yumurta (taxta və ya karton), 3 ölçüdə səməni (stəkan, kasa, boşqab), xonça (sini), 3 ölçüdə karton peçenye, səbət.",
+  "materials": "Kosa papağı, 3 ölçüdə boyanmış yumurta (taxta və ya karton), 3 ölçüdə səməni (stəkan, kasa, boşqab), xonça (sini), 3 ölçüdə karton şəkərbura, səbət.",
   "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Sıralamada hər dəfə \"ən böyük\"ü tapıb başlayırıq. Təhlükəsizlik: şamı yalnız böyüklər yandırır, uşaqlar odun yanına getmir; çiy yumurtadan istifadə etmirik; oyunda gizlədilən əşyanı axtaranda qaçmırıq."
  },
  "motivation": {
@@ -123,7 +123,7 @@
    ],
    [
     "Novruzda nə bişiririk?",
-    "cookie"
+    "shekerbura"
    ],
    [
     "Xonçaya nə qoyuruq?",
@@ -218,8 +218,8 @@
     "Ortada böyük səməni."
    ],
    [
-    "cookie",
-    "Peçenye",
+    "shekerbura",
+    "Şəkərbura",
     "Böyük, orta, kiçik — sıra ilə."
    ],
    [
@@ -275,7 +275,7 @@
    [
     "Xonçanı bəzədik",
     "xoncha_tray",
-    "cookie"
+    "shekerbura"
    ],
    [
     "Novruz — bahar bayramı",

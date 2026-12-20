@@ -53,7 +53,7 @@
   ],
   "goal": "uşaq kubları bir-birinin üstünə düz qoyub divar qurur; divarın üstünə dam (prizma) qoyur; \"üstünə\", \"yanına\", \"divar\", \"dam\", \"qapı\" sözlərini işlədir; tikilini oyunda istifadə edir.",
   "materials": "taxta və ya plastik kublar, prizmalar (dam üçün), kərpiclər, kiçik oyuncaqlar (ayıcıq, maşın), nümunə ev şəkli.",
-  "notes": "Həftənin mövzusu: «Mənim ailəm / Böyüyəndə mən». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Əvvəl müəllim nümunə tikir. Hər uşağa 6–8 detal verilir. Tikilini sonda dağıtmırıq — oyun üçün saxlayırıq. Təhlükəsizlik: kubları atmırıq, tikilini yoldaşın üstünə yıxmırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
+  "notes": "Həftənin mövzusu: «Mənim ailəm / Böyüyəndə mən». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Əvvəl müəllim nümunə tikir. Hər uşağa 6–8 detal verilir. Tikilini sonda dağıtmırıq — oyun üçün saxlayırıq. Təhlükəsizlik: kubları atmırıq, tikilini yoldaşın üstünə yıxmırıq; kiçik detalları ağıza almırıq; tikilinin yanında qaçmırıq."
  },
  "motivation": {
   "title": "Ayıcığın evi yoxdur",
@@ -91,7 +91,7 @@
     "Divar"
    ],
    [
-    "house",
+    "triangle_shape",
     "Dam"
    ],
    [
@@ -172,8 +172,8 @@
     "Quş — yuvada"
    ],
    [
-    "hut",
-    "Daxma"
+    "beehive",
+    "Arı — pətəkdə"
    ],
    [
     "dog",
@@ -281,7 +281,7 @@
     "teddy_bear"
    ]
   ],
-  "question": "Sənin evin neçə kubdan oldu?",
+  "question": "Sənin evində kim yaşayır?",
   "teacher": "tikililərə baxır, hər uşağı tərifləyir.",
   "child": "öz evini göstərir, hissələrini adlandırır.",
   "notes": "Tikililəri \"Ayıcıqlar şəhəri\" kimi bir yerə yığın. Valideynlərə: evdə qutulardan ev tiksinlər."

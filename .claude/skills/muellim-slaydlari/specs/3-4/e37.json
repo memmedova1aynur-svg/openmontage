@@ -163,7 +163,7 @@
   "items": [
    [
     "fish",
-    "Çay balığı"
+    "Dəniz balığı"
    ],
    [
     "tropical_fish",
@@ -174,12 +174,12 @@
     "Tikanlı balıq"
    ],
    [
-    "fishing_pole",
-    "Balıqçı"
+    "goldfish",
+    "Qızıl balıq"
    ]
   ],
   "teacher": "şəkilləri göstərir: \"Bu balıq böyükdür, bu balıq rənglidir.\"",
-  "child": "şəklə baxır, balığın rəngini deyir, balıqçını göstərir.",
+  "child": "şəklə baxır, balığın rəngini deyir, qızıl balığı göstərir.",
   "notes": "Bu həftə \"Qızıl balıq\" nağılını oxuyuruq — müəllim xatırladır: \"Nağılda da balıq suda yaşayırdı.\" Rəsmdə akvarium balıqlarını çəkəcəyik."
  },
  "task1": {
@@ -195,7 +195,7 @@
    [
     "fish",
     "Yem",
-    "Az-az, böyük verir."
+    "Az-az, müəllim verir."
    ],
    [
     "prohibited",
