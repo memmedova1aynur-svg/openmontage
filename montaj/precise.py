@@ -344,7 +344,7 @@ def clean_audio(src: Path, mutes, atten=20.0):
     gain = np.ones(len(y), np.float32)
     low, ramp = 10 ** (-24 / 20), int(0.012 * SR)
     for a, b in mutes:
-        i0, i1 = int(a * SR), int(b * SR)
+        i0, i1 = max(0, int(a * SR)), min(len(y), int(b * SR))  # fayl sərhədini keçməsin
         if i1 - i0 <= 2 * ramp:
             continue
         gain[i0 + ramp:i1 - ramp] = low
@@ -445,7 +445,10 @@ def map_time(t, keep, fps):
     return acc
 
 
-def subtitle_blocks(words, keep, fps, max_chars=26, max_lines=2):
+SUB_SCALE, SUB_CHARS = 0.068, 20  # altyazı: 1080-də ~73 px, sətirdə ≤20 simvol (istifadəçi: əvvəlki 54 px çox kiçik idi)
+
+
+def subtitle_blocks(words, keep, fps, max_chars=SUB_CHARS, max_lines=2):
     blocks, cur = [], []
 
     def flush():
@@ -476,7 +479,7 @@ def subtitle_blocks(words, keep, fps, max_chars=26, max_lines=2):
     return out
 
 
-def wrap(text, max_chars=26):
+def wrap(text, max_chars=SUB_CHARS):
     words, lines, cur = text.split(), [], ""
     for w in words:
         if cur and len(cur) + 1 + len(w) > max_chars:
@@ -493,7 +496,8 @@ def wrap(text, max_chars=26):
 
 
 def ass_file(blocks, face, path, W=1080, H=1920, title=None):
-    size = round(W * 0.05)
+    size = round(W * SUB_SCALE)
+    tsize = round(W * 0.0525)  # başlıq ölçüsü dəyişmir
     chin = face["bottom"] if face else 0.42
     yc = float(np.clip(chin + 0.08 + 0.04, 0.58, 0.72))  # blokun mərkəzi
     if face and yc - 0.04 < face["bottom"] + 0.02:
@@ -513,8 +517,8 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,Montserrat,{size},&H00FFFFFF,&H00FFFFFF,&H64000000,&H8C000000,-1,0,0,0,100,100,0,0,1,2.2,2.5,5,60,60,0,1
-Style: Title,Montserrat,{round(size * 1.05)},&H00FFFFFF,&H00FFFFFF,&H64000000,&H8C000000,-1,0,0,0,100,100,0,0,1,2.4,3,8,60,60,0,1
+Style: Sub,Montserrat,{size},&H00FFFFFF,&H00FFFFFF,&H64000000,&H8C000000,-1,0,0,0,100,100,0,0,1,3,3,5,50,50,0,1
+Style: Title,Montserrat,{tsize},&H00FFFFFF,&H00FFFFFF,&H64000000,&H8C000000,-1,0,0,0,100,100,0,0,1,2.4,3,8,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -571,7 +575,7 @@ def render(src, out, keep, fps, wav, vf_extra, ass, info):
 
 
 def process(src, out, subs=False, frame=False, title=None, extra_cut=(), extra_keep=(), text_file=None,
-            do_cut=True, hotwords=None, words_json=None, mms_check=False):
+            do_cut=True, hotwords=None, words_json=None, mms_check=False, no_retakes=False):
     src, out = Path(src), Path(out)
     info = probe(src)
     fps = info["fps"]
@@ -591,7 +595,7 @@ def process(src, out, subs=False, frame=False, title=None, extra_cut=(), extra_k
     all_words = list(words)
     rt = []
     if do_cut:
-        rt = retakes(words, prot)
+        rt = [] if no_retakes else retakes(words, prot)
         keep, cuts, mutes, review = plan(words, prot, speech, info["dur"], fps,
                                          extra_cut=list(extra_cut) + [(a, b) for a, b, _ in rt], extra_keep=extra_keep,
                                          a16=a16)
@@ -641,10 +645,11 @@ def main():
     ap.add_argument("--words")
     ap.add_argument("--hotwords")
     ap.add_argument("--no-cut", action="store_true")
+    ap.add_argument("--no-retakes", action="store_true", help="təkrar çəkiliş axtarma (qəsdən təkrarlanan ifadələr üçün)")
     ap.add_argument("--mms-check", action="store_true", help="Meta MMS ilə ikinci transkript (mətn yoxlaması üçün)")
     a = ap.parse_args()
     rep = process(a.src, a.out, a.subs, a.frame, a.title, _ranges(a.cut), _ranges(a.keep), a.text,
-                  not a.no_cut, a.hotwords, a.words, a.mms_check)
+                  not a.no_cut, a.hotwords, a.words, a.mms_check, a.no_retakes)
     print(json.dumps({k: rep[k] for k in ("retakes", "src_dur", "out_dur", "cuts", "mutes", "review", "framing", "subs")},
                      ensure_ascii=False))
 
