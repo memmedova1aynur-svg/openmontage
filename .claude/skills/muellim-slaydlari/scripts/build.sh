@@ -20,6 +20,17 @@ node "$HERE/icons.js" "$SPEC" | while IFS= read -r name; do
   base="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/$enc"
   curl -sf --max-time 12 -o "$FL/$sn.png" "$base/3D/${fn}_3d.png" || curl -sf --max-time 12 -o "$FL/$sn.png" "$base/Default/3D/${fn}_3d_default.png" || { rm -f "$FL/$sn.png"; echo "icon not found: $name" >&2; }
 done
+# HD=1 → ikonlar pulsuz lokal Real-ESRGAN ilə itiləşdirilir (scripts/upscale.py, keşlənir)
+if [ "${HD:-0}" = 1 ]; then
+  M="$CACHE/models/RealESRGAN_x4plus.pth"
+  [ -s "$M" ] || { mkdir -p "$CACHE/models"; curl -sfL --max-time 180 -o "$M" https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth || rm -f "$M"; }
+  HDD="$FL-hd"; mkdir -p "$HDD/src"
+  node "$HERE/icons.js" "$SPEC" | while IFS= read -r name; do
+    sn=$(echo "$name" | tr 'A-Z' 'a-z' | sed -E 's/[^a-z0-9]+/_/g; s/^_|_$//g')
+    [ -s "$HDD/$sn.png" ] || { [ -s "$FL/$sn.png" ] && ln -sf "$FL/$sn.png" "$HDD/src/$sn.png"; }
+  done
+  [ -s "$M" ] && python3 "$HERE/upscale.py" "$HDD/src" "$HDD" "$M" >/dev/null && rm -f "$HDD/src/"*.png && FL="$HDD"
+fi
 FLUENT_DIR="$FL" node "$HERE/gen.js" "$SPEC" "$OUT"
 SLUG=$(node -e "console.log(require('$SPEC').slug)")
 cd "$OUT" && zip -dq "$SLUG.pptx" '*/' 2>/dev/null || true
