@@ -14,14 +14,27 @@ sess = new_session('isnet-general-use')
 from scipy import ndimage
 cut_all = np.array(remove(im, session=sess, post_process_mask=True))
 alpha = cut_all[..., 3] > 20
-lab, k = ndimage.label(ndimage.binary_dilation(alpha, iterations=6))  # yaxın hissələri (ip, konfeti) birləşdir
-cells = {i: [] for i in range(len(names))}
+lab, k = ndimage.label(ndimage.binary_dilation(alpha, iterations=2))
+comps = []
 for j, sl in enumerate(ndimage.find_objects(lab), 1):
-    m = lab[sl] == j
-    if m.sum() < 400: continue
-    ys, xs = np.nonzero(m); cy = (ys.mean() + sl[0].start) / H; cx = (xs.mean() + sl[1].start) / W
-    idx = min(int(cy * rows), rows - 1) * cols + min(int(cx * cols), cols - 1)
-    if idx in cells: cells[idx].append(j)
+    m = lab[sl] == j; area = int(m.sum())
+    if area < 150: continue
+    ys, xs = np.nonzero(m); comps.append((j, area, ys.mean() + sl[0].start, xs.mean() + sl[1].start))
+med = np.median([c[1] for c in comps]); big = [c for c in comps if c[1] >= 0.15 * med]; small = [c for c in comps if c[1] < 0.15 * med]
+big.sort(key=lambda c: c[2])
+# sıralara böl: ən böyük y-boşluqları
+gaps = sorted(range(1, len(big)), key=lambda i: big[i][2] - big[i - 1][2], reverse=True)[:rows - 1]
+cuts = [0] + sorted(gaps) + [len(big)]
+order = []
+for r in range(len(cuts) - 1):
+    order += sorted(big[cuts[r]:cuts[r + 1]], key=lambda c: c[3])
+if len(order) != len(names):
+    print(f'WARN: {len(order)} obyekt tapıldı, {len(names)} gözlənirdi')
+cells = {i: [order[i][0]] for i in range(min(len(order), len(names)))}
+for c in small:  # kiçik hissələri (ip, konfeti) ən yaxın böyük obyektə əlavə et
+    d = [((c[2] - o[2]) ** 2 + (c[3] - o[3]) ** 2, i) for i, o in enumerate(order[:len(names)])]
+    if d: cells[min(d)[1]].append(c[0])
+cells = {i: cells.get(i, []) for i in range(len(names))}
 for i, n in enumerate(names):
     if not cells[i]: print('EMPTY', n); continue
     mask = np.isin(lab, cells[i]) & alpha
@@ -30,5 +43,5 @@ for i, n in enumerate(names):
     obj = Image.fromarray(rgba, 'RGBA').crop(bb); s = max(obj.size) + 16
     sq = Image.new('RGBA', (s, s)); sq.paste(obj, ((s - obj.width) // 2, (s - obj.height) // 2))
     edge = bb[0] < 3 or bb[1] < 3 or bb[2] > W - 3 or bb[3] > H - 3
-    sq.resize((512, 512), Image.LANCZOS).save(os.path.join(out, n + '.png'))
+    (sq if os.environ.get('NATIVE') else sq.resize((512, 512), Image.LANCZOS)).save(os.path.join(out, n + '.png'))
     print(('EDGE ' if edge else 'ok ') + n)
