@@ -103,7 +103,7 @@ def plan():
             else: mg.append([a, b])
         # tight mode: also remove every quiet stretch INSIDE a region (breaths, clicks, 0.1-0.3 s hesitations).
         # cut only where the clean signal is below the audible threshold, keep 40 ms after / 20 ms before speech.
-        SPLIT = C.get('split_gap', 0.07); tight = []
+        SPLIT = C.get('split_gap', 0.09); tight = []
         for a, b in mg:
             t = a; k = int(a * 100); kb = min(int(b * 100), len(e))
             while k < kb:
@@ -148,7 +148,13 @@ def plan():
     if C.get('text') and C.get('mms', True):
         al = mms_align(f'{WD}/cut.wav', C['text'])
         if al:
-            n = protect_tails(keep, al)
+            n = 0
+            for _ in range(3):  # heal joints inside words, re-align, repeat until clean
+                h = heal_inside_words(keep, al)
+                if not h: break
+                log('MMS: merged', h, 'cut(s) that fell inside a word'); n += h
+                build_audio(keep); al = mms_align(f'{WD}/cut.wav', C['text'])
+            n += protect_tails(keep, al)
             if n:
                 log('MMS: extended', n, 'cut(s) that ended inside a word')
                 json.dump(keep, open(f'{WD}/keep.json', 'w')); build_audio(keep)
@@ -229,6 +235,22 @@ def mms_align(path, text):
         w = owner[k]; a, b = s.start * fr, s.end * fr
         out[w] = [a, b] if out[w] is None else [out[w][0], b]
     return out
+
+def heal_inside_words(keep, align):
+    """a joint that falls inside an aligned word (e.g. the silent closure before t/k/p) is undone:
+    the two pieces are merged back into one continuous piece of the source."""
+    acc = offsets(keep); spans = [a for a in align if a]; merge = set()
+    for i in range(len(acc) - 1):
+        a, b, o = acc[i]; j = o + b - a
+        if keep[i][2] != keep[i + 1][2]: continue
+        if any(ws + 0.02 < j < we - 0.02 for ws, we in spans): merge.add(i)
+    if not merge: return 0
+    nk = []
+    for i, k in enumerate(keep):
+        if nk and (i - 1) in merge: nk[-1][1] = k[1]
+        else: nk.append(list(k))
+    keep[:] = nk
+    return len(merge)
 
 def protect_tails(keep, align):
     """if an aligned word ends in the last 60 ms of a piece, the cut is probably inside the word: extend it."""
