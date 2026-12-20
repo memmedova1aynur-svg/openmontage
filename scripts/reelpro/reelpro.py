@@ -31,6 +31,10 @@ os.makedirs(WD, exist_ok=True)
 SRC = C['src']; W, H, FPS = 1080, 1920, 30
 PREVIEW = C.get('preview', False)  # 750x1334 fast draft for approval
 OW, OH = (750, 1334) if PREVIEW else (W, H)
+# optional top crop (fraction of the 9:16 frame removed from the TOP only, bottom untouched)
+CT = float(C.get('crop_top', 0.0))
+H2 = int(round(H * (1 - CT))) // 2 * 2; OH2 = int(round(OH * (1 - CT))) // 2 * 2
+SUBPOS = C.get('sub_pos', 'chest')  # 'chest' (under the chin) or 'wall' (free space above the head)
 DATA = os.path.expanduser('~/montaj-data')
 SR = 48000
 
@@ -395,25 +399,30 @@ def subtitles(keep, fr, words):
         if n + 1 < len(cs): e = min(e + 0.25, ts[cs[n + 1][0]][0])
         g = fr[seg_at(s)]
         # centre of the text block on the upper chest: 1.5 face-heights under the chin, safe band 0.66..0.80
-        cy = min(max(g['chin'] + 1.5 * g['face'], 0.66), 0.80)
+        if SUBPOS == 'wall':
+            # top of head ~ half a face-height above the forehead landmark; text block centre 0.12 above it
+            head_top = (g['chin'] - 1.5 * g['face'] - CT) / (1 - CT)
+            cy = min(max(head_top - 0.12, 0.14), 0.24)
+        else:
+            cy = (min(max(g['chin'] + 1.5 * g['face'], 0.66), 0.80) - CT) / (1 - CT)
         ev.append((s, e, two_lines([toks[j] for j in c]), cy))
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
-PlayResY: {H}
+PlayResY: {H2}
 WrapStyle: 2
 ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: S,Montserrat Thin SemiBold,{FS},&H00FFFFFF,&H00FFFFFF,&H64000000,&H8C000000,0,0,0,0,100,100,0,0,1,1.4,2.5,5,90,90,0,1
-Style: T,Montserrat Thin SemiBold,62,&H00222222,&H00222222,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,3,22,0,8,120,120,{int(H * 0.10)},1
+Style: T,Montserrat Thin SemiBold,62,&H00222222,&H00222222,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,3,22,0,8,120,120,{int(H2 * 0.10)},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     for s, e, t, cy in ev:
-        head += f"Dialogue: 0,{at(s)},{at(e)},S,,0,0,0,,{{\\pos({W // 2},{int(cy * H)})\\blur0.6}}{t}\n"
+        head += f"Dialogue: 0,{at(s)},{at(e)},S,,0,0,0,,{{\\pos({W // 2},{int(cy * H2)})\\blur0.6}}{t}\n"
     if C.get('title'): head += f"Dialogue: 1,{at(0)},{at(L)},T,,0,0,0,,{C['title']}\n"
     open(f'{WD}/subs.ass', 'w').write(head)
     return L, ev
@@ -434,7 +443,7 @@ def render():
     for i, (a, b, si) in enumerate(keep):
         cw, ch, cl, ct = fr[si]['box']
         crop = '' if fr[si]['zoom'] == 1.0 and (cw, ch) == (sw, sh) else f'crop={cw}:{ch}:{cl}:{ct},'
-        vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{crop}scale={OW}:{OH}:flags=bicubic,setsar=1[v{i}]")
+        vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{crop}scale={OW}:{OH}:flags=bicubic,crop={OW}:{OH2}:0:{OH - OH2},setsar=1[v{i}]")
     n = len(keep)
     vf.append(''.join(f'[v{i}]' for i in range(n)) + f"concat=n={n}:v=1:a=0,ass={WD}/subs.ass:fontsdir={DATA}/fonts,format=yuv420p[vo]")
     inputs = sum([['-ss', f'{a:.4f}', '-t', f'{b - a + 0.2:.4f}', '-i', SRC] for a, b, _ in keep], [])
