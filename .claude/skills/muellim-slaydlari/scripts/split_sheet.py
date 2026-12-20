@@ -25,12 +25,18 @@ big.sort(key=lambda c: c[2])
 # sıralara böl: ən böyük y-boşluqları
 gaps = sorted(range(1, len(big)), key=lambda i: big[i][2] - big[i - 1][2], reverse=True)[:rows - 1]
 cuts = [0] + sorted(gaps) + [len(big)]
-order = []
+order = []; extra = {}
 for r in range(len(cuts) - 1):
-    order += sorted(big[cuts[r]:cuts[r + 1]], key=lambda c: c[3])
+    row = sorted(big[cuts[r]:cuts[r + 1]], key=lambda c: c[3])
+    want = min(cols, len(names) - r * cols)
+    while len(row) > want:  # bir obyekt iki hissəyə bölünübsə — ən yaxın qonşuları birləşdir
+        i = min(range(len(row) - 1), key=lambda i: row[i + 1][3] - row[i][3])
+        a, b = row[i], row[i + 1]; extra.setdefault(a[0], []).extend([b[0]] + extra.pop(b[0], []))
+        row[i] = (a[0], a[1] + b[1], (a[2] + b[2]) / 2, (a[3] + b[3]) / 2); del row[i + 1]
+    order += row
 if len(order) != len(names):
     print(f'WARN: {len(order)} obyekt tapıldı, {len(names)} gözlənirdi')
-cells = {i: [order[i][0]] for i in range(min(len(order), len(names)))}
+cells = {i: [order[i][0]] + extra.get(order[i][0], []) for i in range(min(len(order), len(names)))}
 for c in small:  # kiçik hissələri (ip, konfeti) ən yaxın böyük obyektə əlavə et
     d = [((c[2] - o[2]) ** 2 + (c[3] - o[3]) ** 2, i) for i, o in enumerate(order[:len(names)])]
     if d: cells[min(d)[1]].append(c[0])
