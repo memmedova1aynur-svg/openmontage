@@ -340,7 +340,8 @@ def framing(fs, sw, sh):
     return res
 
 # ---------------------------------------------------------------- subtitles
-FS = 74          # one size for every reel (1080x1920)
+FS = int(C.get('sub_size', 78))   # one size for every reel (1080x1920)
+SUBFONT = C.get('sub_font', 'Montserrat Reel Bold')  # plain white, bold enough to stand out on a light wall
 MAXC = 22        # characters per line
 def chunks(toks):
     out = []; cur = []
@@ -415,7 +416,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: S,Montserrat Thin SemiBold,{FS},&H00FFFFFF,&H00FFFFFF,&H64000000,&H8C000000,0,0,0,0,100,100,0,0,1,1.4,2.5,5,90,90,0,1
+Style: S,{SUBFONT},{FS},&H00FFFFFF,&H00FFFFFF,&H50000000,&H78000000,0,0,0,0,100,100,0,0,1,1.8,2.5,5,90,90,0,1
 Style: T,Montserrat Thin SemiBold,62,&H00222222,&H00222222,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,3,22,0,8,120,120,{int(H2 * 0.10)},1
 
 [Events]
