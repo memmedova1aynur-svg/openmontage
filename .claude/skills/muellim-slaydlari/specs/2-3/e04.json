@@ -5,7 +5,7 @@
  "plan": { "icons": ["Giraffe", "Light bulb", "Teddy bear", "Trophy"],
    "stages": [["Zürafə Uzunboy gəldi"], ["Bu nədir?", "Nə üçündür?", "Gəlin, danışaq"], ["Əşyanı tap", "Yerinə qoy", "Oyun: \"Nə itdi?\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq qrup otağındakı əşyaları (oyuncaq, kitab, karandaş, güzgü, saat, gül dibçəyi) adlandırır və göstərir; hər əşyanın nə üçün olduğunu bir sözlə deyir; əşyanı yerinə qoymağı öyrənir.",
-   "materials": "oyuncaq zürafə, qrupdakı real əşyalar (kitab, karandaş, kiçik güzgü, saat, gül, oyuncaq), parça örtük (\"Nə itdi?\" oyunu üçün), səbət.",
+   "materials": "oyuncaq zürafə, qrupdakı real əşyalar (kitab, karandaş, kiçik güzgü, saat, gül, oyuncaq; güzgü sınmayan olsun), parça örtük (\"Nə itdi?\" oyunu üçün), səbət.",
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Real əşyalar şəkildən daha yaxşıdır — uşaq toxunsun. Bir məşğələdə 5–6 yeni söz kifayətdir." },
  "motivation": { "title": "Zürafə Uzunboy gəldi!", "sub": "Onun boynu uzundur — hər şeyi görür.", "scene": ["Giraffe", "Eyes", "Sparkles"], "bubble": "Qrupunuzda nə qədər əşya var!",
    "steps": [["Salamlaşırıq", "Zürafə: \"Salam, balaca dostlar!\""], ["Baxırıq", "\"Mən yuxarıdan hər şeyi görürəm!\""], ["Soruşur", "\"Bunların adı nədir?\""]],
@@ -22,7 +22,7 @@
  "more": { "title": "Nə üçündür?", "sub": "Hər əşyanın işi.",
    "cols": [["Books", "Kitab", "Baxırıq, oxuyuruq."], ["Alarm clock", "Saat", "Tıq-tıq edir."], ["Potted plant", "Gül", "Su veririk."]],
    "teacher": "əşyanı göstərir, onunla nə etdiyimizi hərəkətlə göstərir.", "child": "kitab — vərəqləyir, saat — \"tıq-tıq\", gül — \"su tökür\".",
-   "notes": "Söz-hərəkət: \"Kitab — vərəq-vərəq, saat — tıq-tıq, gül — su ver!\" Fel + isim birlikdə öyrənilir." },
+   "notes": "Söz-hərəkət: \"Kitab — vərəq-vərəq, saat — tıq-tıq, gül — su ver!\" Feil + isim birlikdə öyrənilir." },
  "life": { "title": "Qrupumuzda daha nə var?", "sub": "Uzunboy tapdı!",
    "items": [["Window", "Pəncərə"], ["Alarm clock", "Saat"], ["Potted plant", "Gül"], ["Wastebasket", "Zibil qabı"]],
    "teacher": "şəkli göstərir, sonra qrupda real əşyanı göstərir: \"Bax, bizdə də var!\"", "child": "şəklə baxır, qrupda əşyanı tapıb göstərir.",
@@ -41,7 +41,7 @@
    "notes": "Başlanğıcda 2 əşya ilə, sonra 3 əşya ilə. Tapanda zürafə sevinir — hamı qalib." },
  "summary": { "rows": [["Əşyaların adını öyrəndik", "Books"], ["Nə üçün olduğunu bildik", "Crayon"], ["Əşyaları yerinə qoyduq", "Teddy bear"], ["Uzunboya kömək etdik", "Giraffe", "Eyes"]],
    "question": "Qrupumuzda nə var?", "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.", "child": "təkrar edir, bir əşyanın adını deyir.",
-   "notes": "Refleksiya: \"Karandaşla nə edirik? (rəsm çəkirik) Kitab harada yaşayır? (kitab guşəsində) Oyuncaqları oynadıqdan sonra nə edirik? (yerinə qoyuruq)\"" },
+   "notes": "Refleksiya: \"Karandaşla nə edirik? (rəsm çəkirik) Kitabın yeri haradadır? (kitab guşəsində) Oyuncaqları oynadıqdan sonra nə edirik? (yerinə qoyuruq)\"" },
  "final": { "line1": "Sən səliqəli", "line2": "uşaqsan!", "chant": "\"Oynadım, baxdım — yerinə qoydum!\"", "hero": "Giraffe", "row": ["Books", "Teddy bear", "Clapping hands"],
    "notes": "Uzunboy boynunu əyib hamıya \"sağ olun, indi hər şeyin adını bilirəm!\" deyir." }
 }

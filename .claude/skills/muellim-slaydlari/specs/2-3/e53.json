@@ -26,7 +26,7 @@
  "life": { "title": "Bayramda nə edirik?", "sub": "Novruz adətləri.",
    "items": [["Broom", "Evi təmizləyirik"], ["Wrapped gift", "Qonaq gedirik"], ["Basket", "Xonça düzürük"], ["Fire", "Tonqal — uzaqdan baxırıq"]],
    "teacher": "şəkilləri göstərir, hər adəti sadə sözlə izah edir.", "child": "şəklə baxır, adını deyir.",
-   "notes": "Tonqal haqqında: \"Böyüklər tonqal yandırır, biz uzaqdan baxırıq — od yandırır!\" Novruzda qapıya papaq atmaq adətini də danışa bilərsiniz." },
+   "notes": "Tonqal haqqında: \"Böyüklər tonqal yandırır, biz uzaqdan baxırıq — od yandırır!\" Bayramdan əvvəl dörd Çərşənbə olur: Su, Od, Yel, Torpaq." },
  "task1": { "title": "Yumurta bəzəyək", "sub": "Rəngli bayram yumurtası.", "corner": "Egg",
    "cards": [["Egg", "Yumurtanı götür", "Kağız şablon."], ["Writing hand", "Boya", "Sevdiyin rənglə."], ["Sparkles", "Bəzə", "Stiker yapışdır."]],
    "teacher": "hər uşağa kağız yumurta verir, rəngləri uzadır.", "child": "yumurtanı boyayır, stiker yapışdırır, rəngini deyir.",

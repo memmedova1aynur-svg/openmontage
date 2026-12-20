@@ -15,8 +15,8 @@
    "visual": [["Cloud", "Bulud gəldi"], ["Cloud with rain", "Yağış yağdı"], ["Mushroom", "Nənni gizləndi"], ["Rainbow", "Göy qurşağı çıxdı"]],
    "facts": ["Nənni gəzirdi. Bulud gəldi. Tıp-tıp — yağış yağdı!", "Nənni göbələyin altına girdi. Günəş çıxdı — göy qurşağı!"],
    "teacher": "hekayəni danışır, hər hissədə şəkli göstərir, \"tıp-tıp\" deyir.", "child": "dinləyir, şəklə baxır, \"tıp-tıp\" deyir.",
-   "notes": "HEKAYƏ: \"İlbiz Nənni bağçada gəzirdi. Göydə qara bulud gəldi. Tıp-tıp-tıp — yağış yağdı! Nənni dedi: — Harda gizlənim? Bax, göbələk! Nənni göbələyin altına girdi. Yağış dayandı. Günəş çıxdı. Göydə göy qurşağı göründü! Nənni sevindi: — Salam, göy qurşağı!\"" },
- "dialog": { "q": [["Hekayədə kim var?", "Snail"], ["Göydən nə yağdı?", "Cloud with rain"], ["Nənni harda gizləndi?", "Mushroom"], ["Sonda nə çıxdı?", "Rainbow"]],
+   "notes": "Proqramdakı \"Yağış\" hekayəsinin orijinal mətnini kitabdan oxuyun. Bu, 2–3 yaş üçün sadə uyğunlaşmadır: \"İlbiz Nənni gəzirdi. Qara bulud gəldi. Tıp-tıp — yağış yağdı! Nənni göbələyin altına girdi. Yağış dayandı, günəş çıxdı. Göy qurşağı göründü! Nənni sevindi.\"" },
+ "dialog": { "q": [["Hekayədə kim var?", "Snail"], ["Göydən nə yağdı?", "Cloud with rain"], ["Nənni harada gizləndi?", "Mushroom"], ["Sonda nə çıxdı?", "Rainbow"]],
    "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.", "child": "bir-iki sözlə cavab verir, şəkli göstərir.",
    "notes": "Cavablar: 1) İlbiz Nənni. 2) Yağış. 3) Göbələyin altında. 4) Günəş, göy qurşağı. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },
  "more": { "title": "Yağışın səsi", "sub": "Yağış necə yağır?",
@@ -33,8 +33,8 @@
    "notes": "Müəllim cümləni başlayır, uşaq son sözü deyir. Bacaran uşaqlar şəkli özü göstərib bir sözlə danışır." },
  "task2": { "title": "Barmaq yağışı", "sub": "Söz və hərəkət.",
    "cards": [["Cloud", "Bulud gəldi", "Əllər başın üstündə."], ["Droplet", "Tıp-tıp-tıp", "Barmaqlar aşağı enir."], ["Sun behind cloud", "Günəş çıxdı", "Əllər açılır."]],
-   "teacher": "şeiri deyir, hərəkəti göstərir: \"Bulud gəldi, tıp-tıp-tıp...\"", "child": "hərəkəti təkrar edir, \"tıp-tıp\" deyir.",
-   "notes": "Barmaq oyunu: \"Bulud gəldi göy üzünə, / Tıp-tıp-tıp — damcı düşür. / Günəş çıxdı, gülümsədi, / Göy qurşağı bizə düşür!\" 2–3 dəfə təkrar edin." },
+   "teacher": "barmaq oyununu deyir, hərəkəti göstərir: \"Bulud gəldi, tıp-tıp-tıp...\"", "child": "hərəkəti təkrar edir, \"tıp-tıp\" deyir.",
+   "notes": "Barmaq oyunu: \"Bulud gəldi göy üzünə, / Tıp-tıp-tıp — damcı düşür. / Günəş çıxdı, gülümsədi, / Göy qurşağı görünür!\" 2–3 dəfə təkrar edin." },
  "game": { "title": "Oyun: \"Günəş və yağış\"", "sub": "Gəz — gizlən! · 3–4 dəqiqə", "scene": ["Sun with face", "Cloud with rain", "Umbrella with rain drops", "Snail"], "caption": "Uşaqlar — ilbizlər, müəllim çətiri tutur",
    "steps": [["\"Günəş!\"", "Sərbəst gəzirik, \"la-la\" deyirik."], ["\"Yağış!\"", "Çətirin altına qaçırıq."], ["\"Tıp-tıp!\"", "Çətirin altında barmaqla yağış edirik."]], "rule": "çətirə yavaş gəlirik, itələşmirik.",
    "teacher": "\"günəş\" və \"yağış\" deyir, dəfi yavaş-güclü çalır, çətiri açır.", "child": "gəzir, çətirin altına gəlir, \"tıp-tıp\" deyir.",
@@ -43,5 +43,5 @@
    "question": "Yağış necə yağır?", "teacher": "şəkilləri sıra ilə göstərir, uşaqları tərifləyir.", "child": "təkrar edir, \"tıp-tıp\" deyir.",
    "notes": "Refleksiya: \"Hekayə kim haqqında idi? (ilbiz) Yağışda nə tuturuq? (çətir) Sonda göydə nə çıxdı? (göy qurşağı)\" Hekayəni evdə valideynlərə danışmağı tapşırın." },
  "final": { "line1": "Tıp-tıp,", "line2": "yağış yağır!", "chant": "\"Bulud gəldi — tıp-tıp-tıp, günəş çıxdı — göy qurşağı!\"", "hero": "Snail", "row": ["Umbrella with rain drops", "Rainbow", "Clapping hands"],
-   "notes": "İlbiz Nənni uşaqlara əl edir: \"Sağ olun! Yağışı mənimlə birlikdə dinlədiniz!\"" }
+   "notes": "İlbiz Nənni uşaqlara əl yelləyir: \"Sağ olun! Yağışı mənimlə birlikdə dinlədiniz!\"" }
 }

@@ -8,7 +8,7 @@
    "materials": "bağban oyuncağı və ya şəkli, sərçə, göyərçin, bayquş şəkilləri, qutudan və ya butulkadan yemlik, dən/çörək qırıntısı (yalnız müəllimdə), pambıq \"qar\".",
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Dəni ağıza aparmırıq; işdən sonra əllər yuyulur. Gəzintidə quşlara uzaqdan baxırıq, qaçıb qorxutmuruq. Quşlara duzlu, ədviyyatlı yemək vermirik." },
  "motivation": { "title": "Gülnarə xala gəldi!", "sub": "Onun əlində nə var?", "scene": ["Woman farmer", "Hut", "Bird"], "bubble": "Balalar, qışda quşlar acdır. Kömək edək!",
-   "steps": [["Salamlaşırıq", "\"Salam, Gülnarə xala!\""], ["Yemliyə baxırıq", "\"Bu — quşların evi, yeməyi!\""], ["Kim gəlir?", "\"Cik-cik — sərçə!\""]],
+   "steps": [["Salamlaşırıq", "\"Salam, Gülnarə xala!\""], ["Yemliyə baxırıq", "\"Bu — quşların süfrəsi!\""], ["Kim gəlir?", "\"Cik-cik — sərçə!\""]],
    "teacher": "bağban rolunda yemliyi göstərir, sərçə şəklini çıxarır.", "child": "salam verir, \"cik-cik\" deyir.",
    "notes": "Müəllim: \"Payızda bəzi quşlar isti yerlərə uçdu. Amma bəziləri bizimlə qaldı. Onlar qışda üşüyür, ac qalır. Gəlin, onlara kömək edək!\"" },
  "concept": { "title": "Kim qışda qalır?", "sub": "Qışlayan quşlar.",

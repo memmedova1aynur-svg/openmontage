@@ -26,7 +26,7 @@
  "life": { "title": "Küçüyün əşyaları", "sub": "Küçüyə nə lazımdır?",
    "items": [["Bone", "Sümük"], ["Bowl with spoon", "Qab"], ["Bed", "Yataq"], ["Ribbon", "Boyunbağı"]],
    "teacher": "əşyaları göstərir: \"Küçük qabdan yeyir, yataqda yatır.\"", "child": "əşyanı göstərir, adını deyir.",
-   "notes": "Evdə iti olan uşaqdan soruşun: \"Sənin itinin adı nədir? O, harda yatır?\" İtə qayğı: yedizdiririk, gəzdiririk, sevirik." },
+   "notes": "Evdə iti olan uşaqdan soruşun: \"Sənin itinin adı nədir? O, harada yatır?\" İtə qayğı: yediririk, gəzdiririk, sevirik." },
  "task1": { "title": "Küçüyə ad ver", "sub": "Gözəl ad seçək!", "corner": "Speech balloon",
    "cards": [["Guide dog", "Küçüyə bax", "Rəngi necədir?"], ["Speech balloon", "Ad de", "\"Topik!\""], ["Red heart", "Küçük sevindi", "\"Hav-hav!\""]],
    "teacher": "uşaqlardan ad təklif istəyir, 2–3 adı təkrar edir, birlikdə birini seçirlər.", "child": "ad təklif edir, küçüyü adı ilə çağırır.",
@@ -36,12 +36,12 @@
    "teacher": "2 müxtəlif oyuncaq iti qoyur: \"Bu necədir? Bəs bu?\"", "child": "rəngini, ölçüsünü deyir, sığallayıb \"yumşaq\" deyir.",
    "notes": "Hər itə ayrıca ad verin. Müəllim cümləni başlayır: \"Topik — ...\", uşaq tamamlayır: \"...ağ!\"" },
  "game": { "title": "Oyun: \"Küçük, gəl!\"", "sub": "Adını çağır — gəlsin! · 3–4 dəqiqə", "scene": ["Guide dog", "Dog face", "Bone", "Bed"], "caption": "Uşaqlar küçükləri adı ilə çağırır",
-   "steps": [["\"Topik, gəl!\"", "Küçüyü adı ilə çağırırıq."], ["\"Hav-hav!\"", "Küçük \"qaçıb\" gəlir."], ["\"Afərin, Topik!\"", "Sığallayıb sümük veririk."]], "rule": "küçüyü yavaşca tutur, atmırıq.",
+   "steps": [["\"Topik, gəl!\"", "Küçüyü adı ilə çağırırıq."], ["\"Hav-hav!\"", "Küçük \"qaçıb\" gəlir."], ["\"Afərin, Topik!\"", "Sığallayıb sümük veririk."]], "rule": "küçüyü yavaşca tuturuq, atmırıq.",
    "teacher": "küçüyü uşaqdan uşağa \"qaçırır\", hər uşaq onu adı ilə çağırır.", "child": "küçüyü adı ilə çağırır, sığallayır, sümük verir.",
    "notes": "Variant: uşaqlar özləri küçük olur, müəllim adlarını deyir — adını eşidən \"hav!\" deyib gəlir. Hamı qalib." },
  "summary": { "rows": [["Küçüyə ad verdik", "Speech balloon", "Guide dog"], ["Qulaq, burun, quyruq, pəncə", "Dog face", "Paw prints"], ["Küçük hürür, qaçır, yatır", "Sleeping face"], ["Küçüyü sevirik", "Red heart"]],
    "question": "Küçüyümüzün adı nədir?", "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.", "child": "küçüyün adını deyir, \"hav-hav\" deyir.",
-   "notes": "Refleksiya: \"Küçüyün quyruğu harda? Küçük nə edir? (hürür, qaçır)\" Küçüyü oyun guşəsində saxlayın — uşaqlar onu adı ilə çağırsın." },
+   "notes": "Refleksiya: \"Küçüyün quyruğu harada? Küçük nə edir? (hürür, qaçır)\" Küçüyü oyun guşəsində saxlayın — uşaqlar onu adı ilə çağırsın." },
  "final": { "line1": "Salam,", "line2": "küçük dostum!", "chant": "\"Küçüyün adı var, küçük hürür — hav-hav, quyruğu — yellə-yellə!\"", "hero": "Guide dog", "row": ["Bone", "Red heart", "Clapping hands"],
    "notes": "Küçük sevinclə deyir: \"Hav-hav! İndi mənim də adım var! Sağ olun!\"" }
 }

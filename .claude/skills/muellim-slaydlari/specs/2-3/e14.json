@@ -24,7 +24,7 @@
    "teacher": "əvvəl yavaş, sonra güclü üfürür, yarpağın necə tərpəndiyini göstərir.", "child": "yavaş və güclü üfürür, \"yavaş\", \"güclü\" deyir.",
    "notes": "Hərəkət: yavaş külək — ağac kimi yavaşca yırğalanırıq; güclü külək — qolları sürətlə yelləyirik. Çox güclü küləkdə bayıra çıxmırıq — evdə qalırıq." },
  "life": { "title": "Küləklə oyuncaqlar", "sub": "Külək nələri oynadır?",
-   "items": [["Kite", "Uçurtma"], ["Balloon", "Şar"], ["Carp streamer", "Bayraqcıq"], ["Bubbles", "Köpüklər"]],
+   "items": [["Kite", "Uçurtma"], ["Balloon", "Şar"], ["Triangular flag", "Bayraqcıq"], ["Bubbles", "Köpüklər"]],
    "teacher": "şəkilləri göstərir: \"Külək şarı da uçurur!\"", "child": "şəklə baxır, adını deyir, \"uçur\" deyir.",
    "notes": "Gəzintidə küləkli havada şarı, köpükləri, bayraqcığı müşahidə etmək olar: \"Bax, külək hara aparır?\"" },
  "task1": { "title": "Lələyi üfürək", "sub": "Lələk uçsun!", "corner": "Feather",
@@ -43,5 +43,5 @@
    "question": "Külək nə edir?", "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.", "child": "təkrar edir, \"fuuu\" üfürür.",
    "notes": "Refleksiya: \"Lələyi nə uçurdu? (külək — biz üfürdük) Yavaş külək necədir? (fuu) Güclü külək? (FUUU!)\" Gəzintidə ağacların tərpənməsinə baxmaq olar." },
  "final": { "line1": "Külək,", "line2": "əs-əs!", "chant": "\"Külək əsir — fuuu, yarpaq uçur — vıjjj, uçurtma — göyə!\"", "hero": "Kite", "row": ["Feather", "Wind face", "Clapping hands"],
-   "notes": "Uçurtma Uçan göyə \"uçur\" və uşaqlara əl edir: \"Sağ olun, mənim küləklərim!\"" }
+   "notes": "Uçurtma Uçan göyə \"uçur\" və uşaqlara əl yelləyir: \"Sağ olun, mənim küləklərim!\"" }
 }

@@ -6,7 +6,7 @@
    "stages": [["Qumcuq gəldi"], ["Qum necədir?", "Quru və yaş qum", "Gəlin, danışaq"], ["Qumda izlər", "Qəliblə fiqur", "Oyun: \"Qum tökülür\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq qumu əli ilə tanıyır, onun xüsusiyyətlərini sadə sözlərlə deyir: quru qum tökülür, yaş qum yapışır; qumda iz qoyur, qəliblə fiqur düzəldir; qumla təhlükəsiz oynamaq qaydalarını (ağıza, gözə atmırıq) öyrənir.",
    "materials": "iki qab təmiz qum (biri quru, biri bir az isladılmış), qəliblər, kürəkcik, vedrəcik, ələk, qum saatı (varsa), balıqqulağı, yaş salfetlər, dəsmal, süfrə.",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Qum təmiz və ələnmiş olmalıdır (aptek və ya oyuncaq mağazasından). Təhlükəsizlik: qumu ağıza, gözə aparmırıq, bir-birinə atmırıq; qumlu əllə gözü ovuşdurmuruq; oyundan sonra əllər yuyulur. Göz-burun allergiyası olan uşaqlara diqqət edin." },
+   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Qum təmiz və ələnmiş olmalıdır (uşaq oyunu üçün xüsusi qum). Təhlükəsizlik: qumu ağıza, gözə aparmırıq, bir-birinə atmırıq; qumlu əllə gözü ovuşdurmuruq; oyundan sonra əllər yuyulur. Göz-burun allergiyası olan uşaqlara diqqət edin." },
  "motivation": { "title": "Qumcuq gəldi!", "sub": "Bu nədir? İçində nə tökülür?", "scene": ["Hourglass not done", "Desert island", "Sun"], "bubble": "Salam, balalar! Mənim içimdə qum var. Baxın — xış-xış tökülür!",
    "steps": [["Baxırıq", "Qum saatında qum tökülür."], ["Salamlaşırıq", "\"Salam, Qumcuq!\""], ["Qulaq asırıq", "Qum qabını silkələyirik — xış-xış."]],
    "teacher": "qum saatını çevirir, qumun tökülməsini göstərir.", "child": "baxır, salam verir, \"xış-xış\" deyir.",

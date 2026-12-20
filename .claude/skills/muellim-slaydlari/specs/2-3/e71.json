@@ -3,7 +3,7 @@
  "title": "Günəşi müşahidə edək", "slug": "e71-gunesi-musahide-edek-2-3-yas",
  "cover": { "line1": "Günəşi", "line2": "müşahidə edək", "size": 42, "sub": "Günəş Nurlu gülümsəyir — isti, işıqlı!", "icons": ["Sun with face", "Sunflower", "Girl", "Boy"], "row": ["Sunrise", "Sun behind small cloud", "Sunset", "Sunglasses"], "deco": "Glowing star" },
  "plan": { "icons": ["Sun with face", "Light bulb", "Ice", "Trophy"],
-   "stages": [["Günəş Nurlu gəldi"], ["Günəş necədir?", "Səhər — axşam", "Gəlin, danışaq"], ["Buz əriyir", "Kölgə ilə oyun", "Oyun: \"Günəş və bulud\""], ["Nə öyrəndik?", "Afərin!"]],
+   "stages": [["Günəş Nurlu gəldi"], ["Günəş necədir?", "Səhər — gündüz — axşam", "Gəlin, danışaq"], ["Buz əriyir", "Kölgə ilə oyun", "Oyun: \"Günəş və bulud\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq pəncərədən və ya həyətdə günəşi müşahidə edir; günəşin isti və işıqlı olduğunu deyir; günəşin səhər çıxdığını, axşam batdığını bilir; buzun günəşdə əridiyini görür; günəşə birbaşa baxmamaq, papaq geyinmək qaydasını öyrənir.",
    "materials": "günəş şəkli və ya sarı kağız günəş, iki kiçik buz parçası (biri günəşdə, biri kölgədə), iki boşqab, fənər (kölgə üçün), papaq, günəbaxan şəkli, sarı lentlər (\"şüalar\").",
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Mümkünsə gəzinti zamanı və ya pəncərə önündə keçirin. Təhlükəsizlik: GÜNƏŞƏ BİRBAŞA BAXMIRIQ — gözə zərərdir! Yayda papaq geyinirik, su içirik, kölgədə dincəlirik. Buz parçaları kiçik uşaqların ağzına getməsin." },

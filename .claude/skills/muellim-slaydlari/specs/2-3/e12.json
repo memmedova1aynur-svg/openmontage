@@ -26,7 +26,7 @@
  "life": { "title": "Hansı güllər var?", "sub": "Vız-vızın sevimliləri.",
    "items": [["Tulip", "Lalə"], ["Rose", "Qızılgül"], ["Sunflower", "Günəbaxan"], ["Cactus", "Kaktus"]],
    "teacher": "şəkilləri göstərir: \"Güllər müxtəlif olur.\"", "child": "şəklə baxır, adını deyir, rəngini deyir.",
-   "notes": "Kaktusa toxunmuruq — tikanlıdır! Qızılgülün də tikanı var. Lalə — Azərbaycanın sevimli gülüdür." },
+   "notes": "Kaktusa toxunmuruq — tikanlıdır! Qızılgülün də tikanı var. Lalə yazda açır, qızılgül — yayda." },
  "task1": { "title": "Gülə su verək", "sub": "Az-az, damcı-damcı.", "corner": "Droplet",
    "cards": [["Droplet", "Su qabını götür", "İki əllə."], ["Potted plant", "Torpağa tök", "Yavaşca, az."], ["Smiling face with smiling eyes", "Gül sevindi!", "\"Sağ ol!\" deyir."]],
    "teacher": "kiçik qabda az su verir, uşağın əlini tutub tökməyə kömək edir.", "child": "suyu yavaşca torpağa tökür, \"su verdim\" deyir.",

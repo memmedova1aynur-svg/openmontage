@@ -9,7 +9,7 @@
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Yarpaqları əvvəlcədən yuyub qurudun. Kiçik təbii materialları (palıd qozası, toxum) vermirik — boğulma təhlükəsi. Mümkünsə, məşğələdən sonra həyətdə payız ağacına baxın." },
  "motivation": { "title": "Quş Cikcik gəldi!", "sub": "O, sağollaşmağa gəlib.", "scene": ["Bird", "Deciduous tree", "Leaf fluttering in wind"], "bubble": "Cik-cik! Hava soyudu, mən isti yerə uçuram!",
    "steps": [["Salamlaşırıq", "Cikcik: \"Cik-cik, salam!\""], ["Ağaca baxırıq", "\"Bax, yarpaqlar sarıdır!\""], ["Sağollaşırıq", "\"Yazda qayıdacağam!\""]],
-   "teacher": "quşu ağac şəklinin üstündə \"uçurdur\", sarı yarpaqları göstərir.", "child": "\"cik-cik\" deyir, əl edir.",
+   "teacher": "quşu ağac şəklinin üstündə \"uçurdur\", sarı yarpaqları göstərir.", "child": "\"cik-cik\" deyir, əl yelləyir.",
    "notes": "Müəllim: \"Cikcik deyir: payız gəldi, hava soyudu. Quşlar isti yerlərə uçur. Gəlin, payızda təbiətə nə olduğuna baxaq!\"" },
  "concept": { "title": "Ağaclar və güllər", "sub": "Payızda nə dəyişir?",
    "visual": [["Deciduous tree", "Ağac"], ["Fallen leaf", "Yarpaq saralır"], ["Leaf fluttering in wind", "Yarpaq düşür"], ["Wilted flower", "Gül solur"]],
@@ -19,7 +19,7 @@
  "dialog": { "q": [["Bu kimdir?", "Bird"], ["Yarpaq hansı rəngdədir?", "Fallen leaf"], ["Quşlar hara gedir?", "Sun behind cloud"], ["Kirpi nə yığır?", "Hedgehog"]],
    "teacher": "sual verir, cavabı birlikdə təkrar edir.", "child": "bir-iki sözlə cavab verir, göstərir.",
    "notes": "Cavablar: 1) Quş Cikcik. 2) Sarı (qırmızı). 3) İsti yerlərə. 4) Yarpaq, göbələk (yuvasına). Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },
- "more": { "title": "Heyvanlar nə edir?", "sub": "Payıza hazırlaşırlar.",
+ "more": { "title": "Heyvanlar nə edir?", "sub": "Qışa hazırlaşırlar.",
    "cols": [["Bird", "Quşlar", "İsti yerə uçur."], ["Hedgehog", "Kirpi", "Yuva hazırlayır."], ["Chipmunk", "Sincab", "Qoz yığır."]],
    "teacher": "şəkilləri göstərir, hərəkəti göstərir: quş — qanad çalır; kirpi — yığır.", "child": "hərəkəti təkrar edir, \"uçur\", \"yığır\" deyir.",
    "notes": "Feil + isim cütləri: \"quş uçur\", \"kirpi yığır\", \"sincab gizlədir\". Hər birini jestlə 2 dəfə təkrar edin." },
@@ -43,5 +43,5 @@
    "question": "Payızda yarpaqlar nə edir?", "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.", "child": "təkrar edir, \"düşür\" deyir.",
    "notes": "Refleksiya: \"Quşlar hara uçdu? (isti yerə) Kirpiyə nə apardıq? (yarpaq) Gül nə oldu? (soldu)\" Gəzintidə payız ağaclarına baxın." },
  "final": { "line1": "Gözəl payız,", "line2": "sağ ol!", "chant": "\"Yarpaq düşür — sarı, sarı; quş uçur — cik-cik; kirpi yatır — puf-puf!\"", "hero": "Bird", "row": ["Fallen leaf", "Hedgehog", "Clapping hands"],
-   "notes": "Quş Cikcik uşaqlara əl edir: \"Sağ olun! Yazda qayıdacağam, cik-cik!\"" }
+   "notes": "Quş Cikcik uşaqlara əl yelləyir: \"Sağ olun! Yazda qayıdacağam, cik-cik!\"" }
 }

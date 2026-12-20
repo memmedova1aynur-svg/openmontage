@@ -22,7 +22,7 @@
  "more": { "title": "Böyük və kiçik", "sub": "Ana və balalar.",
    "cols": [["Black cat", "Ana pişik", "Böyükdür — \"MİYAV!\""], ["Grinning cat", "Pişik balası", "Kiçikdir — \"miyav\""], ["Red heart", "Ana sevir", "Balalarını yalayır."]],
    "teacher": "böyük pişiyi yuxarı, balanı aşağı tutur: \"Böyük — kiçik.\"", "child": "qolları açıb \"böyük\", ovucları yaxınlaşdırıb \"kiçik\" deyir.",
-   "notes": "Səs məşqi: ana pişik — yoğun, ucadan \"MİYAV\"; bala — incə, yavaş \"miyav\". Uşaqlar növbə ilə hər ikisini təqlid edir." },
+   "notes": "Səs məşqi: ana pişik — qalın, ucadan \"MİYAV\"; bala — incə, yavaş \"miyav\". Uşaqlar növbə ilə hər ikisini təqlid edir." },
  "life": { "title": "Pişik nə sevir?", "sub": "Pişiyin günü.",
    "items": [["Glass of milk", "Süd"], ["Fish", "Balıq"], ["Yarn", "Yumaq"], ["Basket", "Yuva"]],
    "teacher": "şəkilləri göstərir: \"Pişik süd içir, yumaqla oynayır.\"", "child": "şəklə baxır, adını deyir.",

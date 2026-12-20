@@ -6,7 +6,7 @@
    "stages": [["Quzu Yumşaq gəldi"], ["Dilimiz dadı bilir", "Şirin və turş", "Gəlin, danışaq"], ["Dad et — de", "Gözlərini yum — tap", "Oyun: \"Dadından tanı\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq tanış meyvə-tərəvəzi (alma, banan, yerkökü) dadından tanıyır və adlandırır; \"şirin\" və \"turş\" sözlərini düzgün işlədir; dadına baxmazdan əvvəl əlləri yumağın və ayrıca qaşıq/çubuqdan istifadənin vacibliyini bilir.",
    "materials": "oyuncaq quzu (və ya şəkli), kiçik doğranmış alma, banan, yerkökü (yumşaq bişmiş və ya rəndələnmiş) və limon dilimi, hər uşağa ayrıca birdəfəlik qaşıq/çubuq, salfet, su.",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. VACİB: allergiyanı valideyndən öncədən öyrənin. Parçalar çox kiçik və yumşaq olsun (boğulma təhlükəsi). Hər uşağa ayrıca qaşıq. Uşaq istəmirsə, dadmağa məcbur etmirik — iyləyə bilər." },
+   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. VACİB: allergiyanı valideyndən əvvəlcədən öyrənin. Parçalar çox kiçik və yumşaq olsun (boğulma təhlükəsi). Hər uşağa ayrıca qaşıq. Uşaq istəmirsə, dadmağa məcbur etmirik — iyləyə bilər." },
  "motivation": { "title": "Quzu Yumşaq gəldi!", "sub": "O, bizə dadlı sürpriz gətirib.", "scene": ["Ewe", "Basket", "Face savoring food"], "bubble": "Me-e! Bu gün dadına baxıb tapacağıq!",
    "steps": [["Salamlaşırıq", "Yumşaq: \"Me-e, salam!\""], ["Əlləri yuyuruq", "\"Şır-şır — təmiz!\""], ["Masaya otururuq", "Hər kəsin qaşığı var."]],
    "teacher": "quzunu göstərir, uşaqları əl yumağa aparır, masaya oturdur.", "child": "\"me-e\" deyir, əllərini yuyur, oturur.",
@@ -20,7 +20,7 @@
    "teacher": "sual verir, cavabı birlikdə təkrar edir.", "child": "bir-iki sözlə cavab verir, jestlə göstərir.",
    "notes": "Cavablar: 1) Quzu Yumşaq. 2) Dillə. 3) Şirin. 4) Turş. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },
  "more": { "title": "Şirin və turş", "sub": "Dadlar müxtəlifdir.",
-   "cols": [["Banana", "Şirin", "Banan, alma."], ["Lemon", "Turş", "Limon."], ["Carrot", "Xırtıldayır", "Yerkökü — xırt!"]],
+   "cols": [["Banana", "Şirin", "Banan, alma."], ["Lemon", "Turş", "Limon."], ["Carrot", "Şirintəhər", "Rəndələnmiş yerkökü."]],
    "teacher": "hər dadı jestlə göstərir, dad etməyi təklif edir.", "child": "dad edir, \"şirin\", \"turş\" deyir, jesti təkrar edir.",
    "notes": "Limon dilimi çox kiçik olsun, yalnız dilin ucu ilə. Uşağın üz ifadəsini adlandırın: \"Turşdur! Gözlərini qıydın!\"" },
  "life": { "title": "Nəyi dadırıq?", "sub": "Bu gün səbətdə.",
@@ -42,6 +42,6 @@
  "summary": { "rows": [["Dil dadı bilir", "Face with tongue"], ["Alma, banan — şirin", "Red apple", "Banana"], ["Limon — turş", "Lemon"], ["Əvvəl əlləri yuyuruq", "Droplet"]],
    "question": "Banan necədir — şirin, yoxsa turş?", "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.", "child": "təkrar edir, \"şirin\" deyir.",
    "notes": "Refleksiya: \"Nəyi dadından tapdın? Limon necə idi? (turş) Dad etmədən əvvəl nə etdik? (əl yuduq)\" Evdə yeməyin dadını adlandırmağı tövsiyə edin." },
- "final": { "line1": "Dilim", "line2": "dadı tapır!", "chant": "\"Alma — şirin, limon — turş, yerkökü — xırt-xırt!\"", "hero": "Ewe", "row": ["Lemon", "Red apple", "Clapping hands"],
+ "final": { "line1": "Dilim", "line2": "dadı tapır!", "chant": "\"Alma — şirin, limon — turş, yerkökü — şirintəhər!\"", "hero": "Ewe", "row": ["Lemon", "Red apple", "Clapping hands"],
    "notes": "Quzu Yumşaq deyir: \"Me-e! Hamınız dadı tapdınız! Sağ olun!\"" }
 }

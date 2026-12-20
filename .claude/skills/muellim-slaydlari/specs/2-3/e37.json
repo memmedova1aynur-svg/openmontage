@@ -16,7 +16,7 @@
    "facts": ["Quşun dimdiyi, qanadları, lələkləri var", "Quş yuvada yaşayır, yumurta qoyur"],
    "teacher": "şəkildə hər hissəni göstərir, adını iki dəfə deyir: \"Qanad. Qanad.\"", "child": "göstərir, sözü təkrar edir, qanad çalır.",
    "notes": "Əsas sözlər: QUŞ, DİMDİK, QANAD, LƏLƏK, YUVA. Söz + jest: qanad — qolları yelləyirik; dimdik — iki barmaqla \"çık-çık\"." },
- "dialog": { "q": [["Bu kimdir?", "Front-facing baby chick"], ["Quş nə ilə uçur?", "Dove"], ["Quş harda yaşayır?", "Nest with eggs"], ["Quş nə yeyir?", "Sheaf of rice"]],
+ "dialog": { "q": [["Bu kimdir?", "Front-facing baby chick"], ["Quş nə ilə uçur?", "Dove"], ["Quş harada yaşayır?", "Nest with eggs"], ["Quş nə yeyir?", "Sheaf of rice"]],
    "teacher": "sual verir, cavabı birlikdə təkrar edir.", "child": "bir-iki sözlə cavab verir, jestlə göstərir.",
    "notes": "Cavablar: 1) Quşcuq Sarıbaş. 2) Qanadla. 3) Yuvada. 4) Dən, çörək qırıntısı. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },
  "more": { "title": "Quş nə edir?", "sub": "Söz və hərəkət.",

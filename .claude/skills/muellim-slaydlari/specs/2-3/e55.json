@@ -26,7 +26,7 @@
  "life": { "title": "Mən də səliqəliyəm", "sub": "Bədənim də təmiz.",
    "items": [["Soap", "Əllərimi yuyuram"], ["Toothbrush", "Dişimi fırçalayıram"], ["T-shirt", "Paltarım təmiz"], ["Wastebasket", "Zibili qutuya atıram"]],
    "teacher": "şəkilləri göstərir: \"Səliqəli uşaq əllərini yuyur.\"", "child": "şəklə baxır, hərəkəti göstərir, təkrar edir.",
-   "notes": "Uşaqlardan soruşun: \"Sən evdə oyuncaqlarını kim yığır?\" Özü yığan uşağı tərifləyin, yığmayana: \"Bu gün birlikdə yığaq!\"" },
+   "notes": "Uşaqlardan soruşun: \"Evdə sənin oyuncaqlarını kim yığır?\" Özü yığan uşağı tərifləyin, yığmayana: \"Bu gün birlikdə yığaq!\"" },
  "task1": { "title": "Oyuncaqları yığaq", "sub": "Cımcıma kömək.", "corner": "Basket",
    "cards": [["Teddy bear", "Ayıcıq", "Səbətə qoy."], ["Puzzle piece", "Pazl", "Qutuya yığ."], ["Books", "Kitab", "Rəfə qoy."]],
    "teacher": "oyuncaqları otağa səpələyir: \"Cımcımın otağı dağınıqdır!\"", "child": "oyuncağı götürür, adını deyib yerinə qoyur.",
@@ -43,5 +43,5 @@
    "question": "Oyuncağı oynayandan sonra nə edirik?", "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.", "child": "\"yığırıq\", \"yerinə qoyuruq\" deyir.",
    "notes": "Refleksiya: \"Cımcım niyə ağlayırdı? (ayıcığı itmişdi) Nə etdi? (yığdı, tapdı)\" Valideynlərə tövsiyə: evdə \"oynadım — yığdım\" qaydasını birlikdə tətbiq etsinlər." },
  "final": { "line1": "Biz", "line2": "səliqəliyik!", "chant": "\"Oynadım — yığdım, hər şey yerində — mən səliqəliyəm!\"", "hero": "Mouse", "row": ["Basket", "Sparkles", "Clapping hands"],
-   "notes": "Cımcım deyir: \"Afərin, balalar! Ayıcığımı tapdım — daha həmişə səliqəli olacağam!\"" }
+   "notes": "Cımcım deyir: \"Afərin, balalar! Ayıcığımı tapdım — indi həmişə səliqəli olacağam!\"" }
 }

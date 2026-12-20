@@ -32,7 +32,7 @@
    "teacher": "uşaqları pəncərəyə aparır, \"Göydə nə görürük?\" soruşur.", "child": "göyə baxır, gördüyünü bir sözlə deyir.",
    "notes": "Hava buludludursa — \"bu gün bulud çoxdur\", günəşlidirsə — \"günəş parlayır\". Günəşə baxmırıq, yalnız buludlara və göyə." },
  "task2": { "title": "Səmanı bəzəyək", "sub": "Mavi parçaya günəş və bulud!",
-   "cards": [["Sun", "Günəşi qoy", "Sarı dairə."], ["Cloud", "Bulud qoy", "Ağ pambıq."], ["Dove", "Quşu uçur", "Göyə qoy."]],
+   "cards": [["Sun", "Günəşi qoy", "Sarı dairə."], ["Cloud", "Bulud qoy", "Ağ pambıq."], ["Dove", "Quşu uçurt", "Göyə qoy."]],
    "teacher": "mavi parçanı stola və ya divara sərir, hissələri paylayır.", "child": "günəş, bulud, quşu \"səmaya\" yapışdırır, adını deyir.",
    "notes": "Hər uşaq bir hissə qoyur. Sonda birlikdə baxırıq: \"Bax, bizim səmamız necə gözəldir!\"" },
  "game": { "title": "Oyun: \"Günəş və bulud\"", "sub": "Kartı gör — hərəkət et · 3–4 dəqiqə", "scene": ["Sun", "Cloud", "Dove", "Night with stars"], "caption": "Uşaqlar zalda sərbəst",

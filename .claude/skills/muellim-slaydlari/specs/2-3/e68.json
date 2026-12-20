@@ -15,7 +15,7 @@
    "visual": [["Rooster", "Xoruz həyətdə gəzir"], ["Wolf", "Çaqqal gəlir"], ["Face with open mouth", "Çaqqal ağzını açır"], ["Deciduous tree", "Xoruz ağaca uçur!"]],
    "facts": ["Çaqqal xoruzu tutmaq istədi", "Ağıllı xoruz qaçıb ağaca uçdu"],
    "teacher": "nağılı yavaş danışır, hər hissədə şəkli göstərir, səsləri çıxarır.", "child": "qulaq asır, şəkillərə baxır, səsləri təkrar edir.",
-   "notes": "Sadə mətn: \"Xoruz həyətdə gəzirdi: quqquluqu! Çaqqal gəldi, xoruzu tutdu. Xoruz dedi: — Çaqqal, bir ucadan ulayıb hamını qorxut! Çaqqal ağzını açdı: auuu! Xoruz pırr — uçdu ağaca! Çaqqal ac qaldı, xoruz qurtuldu.\"" },
+   "notes": "Nümunə danışma: \"Xoruz həyətdə gəzirdi: quqquluqu! Çaqqal gəldi, xoruzu tutdu. Xoruz dedi: — Çaqqal, bir ucadan ulayıb hamını qorxut! Çaqqal ağzını açdı: auuu! Xoruz pırr — uçdu ağaca! Çaqqal ac qaldı, xoruz qurtuldu.\"" },
  "dialog": { "q": [["Bu kimdir?", "Rooster"], ["Xoruz necə banlayır?", "Rooster"], ["Bu kimdir?", "Wolf"], ["Xoruz hara uçdu?", "Deciduous tree"]],
    "teacher": "sual verir, cavabı birlikdə təkrar edir.", "child": "bir sözlə cavab verir və ya səsi təqlid edir.",
    "notes": "Cavablar: 1) Xoruz. 2) Quqquluqu! 3) Çaqqal. 4) Ağaca. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },

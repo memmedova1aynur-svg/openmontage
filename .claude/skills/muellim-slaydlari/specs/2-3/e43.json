@@ -6,7 +6,7 @@
    "stages": [["Yunlu üşüyür"], ["Qışda nə geyinirik?", "Bu nə üçündür?", "Gəlin, danışaq"], ["Kuklanı geyindirək", "Sıra ilə geyinirik", "Oyun: \"Gəzintiyə hazırıq!\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq qış geyimlərini (gödəkcə, papaq, şərf, əlcək, çəkmə) tanıyır və adlandırır; hansı geyimin bədənin hansı hissəsinə geyildiyini göstərir; \"qışda isti geyinirik\" fikrini deyir; kuklanı müəllimlə birlikdə geyindirir.",
    "materials": "qoç oyuncağı və ya şəkli, kukla və onun qış geyimləri, uşaqların öz gödəkcə, papaq, şərf, əlcəkləri, qış geyimləri şəkilləri, pambıq \"qar\".",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Slaydda papaq şəkli yoxdur — papağı uşaqlara təbii əşya ilə göstərin. Şərfi boyuna sıx bağlamırıq, uşaqlar bir-birinə şərf bağlamır. Otaqda isti olmasın deyə geyinmə oyununu qısa saxlayın." },
+   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Slaydda papaq şəkli yoxdur — papağı uşaqlara təbii əşya ilə göstərin. Şərfi boyuna sıx bağlamırıq, uşaqlar bir-birinə şərf bağlamır. Uşaqlar tərləməsin deyə geyinmə oyununu qısa saxlayın." },
  "motivation": { "title": "Yunlu üşüyür!", "sub": "Qoça nə olub?", "scene": ["Ram", "Snowflake", "Cold face"], "bubble": "Me-e! Bayırda qar yağır. Mən nə geyinim?",
    "steps": [["Salamlaşırıq", "\"Salam, Yunlu!\""], ["Yunlu üşüyür", "\"Brrr — soyuqdur!\""], ["Kömək edək", "\"Gəl, isti geyindirək!\""]],
    "teacher": "qoç rolunda titrəyir, pəncərəni — qarı göstərir.", "child": "salam verir, \"brrr\" deyib titrəyir.",

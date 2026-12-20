@@ -30,7 +30,7 @@
  "task1": { "title": "Nağılı səhnələşdirək", "sub": "Biz də keçi balalarıyıq.", "corner": "Open book",
    "cards": [["Goat", "Ana gedir", "Əl yelləyirik: \"Sağ ol!\""], ["Door", "Tıq-tıq!", "\"Açmırıq!\" — başı yelləyirik."], ["Red heart", "Ana gəldi", "Qucaqlaşırıq."]],
    "teacher": "keçi ana və canavar rolunu növbə ilə oynayır.", "child": "\"bala\" olur, \"açmırıq\" deyir, sonda müəllimi qucaqlayır.",
-   "notes": "Canavar rolunu müəllim oynayır. Səsi çox qorxulu etmirik. Sonda hamı keçi ananı qucaqlayır — sevinc ilə bitiririk." },
+   "notes": "Canavar rolunu müəllim oynayır. Səsi çox qorxulu etmirik. Sonda hamı keçi ananı qucaqlayır — sevinclə bitiririk." },
  "task2": { "title": "Səsindən tanı", "sub": "Kim danışır?",
    "cards": [["Goat", "İncə səs", "\"Me-e — anan gəlib!\""], ["Wolf", "Qalın səs", "\"Uuu — mən gəlmişəm!\""], ["Ear", "Diqqətlə dinlə", "Kimdir — göstər!"]],
    "teacher": "gözü örtülü uşaqlar üçün gah incə, gah qalın səslə danışır.", "child": "dinləyir, \"keçi!\" və ya \"canavar!\" deyir.",

@@ -3,7 +3,7 @@
  "title": "Ev heyvanları", "slug": "e57-ev-heyvanlari-2-3-yas",
  "cover": { "line1": "Ev", "line2": "heyvanları", "size": 48, "sub": "Kənddə Səməd babanın həyətinə qonaq gedirik!", "icons": ["Old man", "Hut", "Girl", "Boy"], "row": ["Cat face", "Dog face", "Cow", "Horse"], "deco": "Red heart" },
  "plan": { "icons": ["Old man", "Light bulb", "Hut", "Trophy"],
-   "stages": [["Babanın həyəti"], ["Kimlər yaşayır?", "Kim nə verir?", "Gəlin, danışaq"], ["Kim nə yeyir?", "Ana və balası", "Oyun: \"Həyətdə\""], ["Nə öyrəndik?", "Afərin!"]],
+   "stages": [["Babanın həyəti"], ["Kimlər yaşayır?", "Kim nə verir?", "Gəlin, danışaq"], ["Kimə nə verək?", "Ana və balası", "Oyun: \"Həyətdə\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq ev heyvanlarını (pişik, it, inək, at, qoyun, keçi) tanıyır və adlandırır; səslərini təqlid edir; insanın onlara qulluq etdiyini, onların da insana fayda verdiyini sadə sözlə deyir (inək süd verir, it evi qoruyur).",
    "materials": "baba kuklası və ya şəkli, ev heyvanları oyuncaqları və ya şəkilləri, oyuncaq tövlə/ev, süd, sümük, ot, balıq şəkilləri, heyvan balalarının şəkilləri.",
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Təhlükəsizlik: tanımadığımız itə, pişiyə əl vurmuruq; heyvanı yalnız böyüklə birlikdə sığallayırıq; yemək yeyən heyvana yaxınlaşmırıq. Heyvana toxunduqdan sonra əllər yuyulur." },

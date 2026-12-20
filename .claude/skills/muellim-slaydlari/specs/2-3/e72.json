@@ -5,7 +5,7 @@
  "plan": { "icons": ["Potted plant", "Light bulb", "Wastebasket", "Trophy"],
    "stages": [["Gülcan gəldi"], ["Təbiətdə nə var?", "Təbiəti necə qoruyuruq?", "Gəlin, danışaq"], ["Gülü sulayaq", "Düz, yoxsa səhv?", "Oyun: \"Ağaclar və külək\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq təbiətdə ağac, çiçək, quş, kəpənəyin olduğunu bilir; təbiətə qayğı göstərməyin sadə yollarını deyir və göstərir: çiçəyi qırmırıq, gülə su veririk, zibili qutuya atırıq, quşlara dən veririk; şəkildə düz və səhv hərəkəti ayırır.",
-   "materials": "dibçəkdə gül, kiçik qab su (və ya kiçik suvaran qab), zibil qutusu və kağız \"zibil\" (təmiz kağız topları), quş yemliyi və dən, təbiət şəkilləri, \"düz-səhv\" kartları (gülən və kədərli üz).",
+   "materials": "dibçəkdə gül, kiçik qab su (və ya kiçik suvarma qabı), zibil qutusu və kağız \"zibil\" (təmiz kağız topları), quş yemliyi və dən, təbiət şəkilləri, \"düz-səhv\" kartları (gülən və kədərli üz).",
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Bu, Ətraf mühit bölməsinin yekun mövzusudur — əvvəlki mövzuları (günəş, qum, heyvanlar, fəsillər) xatırladın. Təhlükəsizlik: həyətdə tanımadığımız giləmeyvəni, göbələyi yemirik; arıya, böcəyə əl vurmuruq; zibili yalnız təmiz \"oyun zibili\" ilə məşq edirik, həyətdə yerdən zibil götürmürük — böyüklər götürür." },
  "motivation": { "title": "Gülcan gəldi!", "sub": "Gülcan bir az kədərlidir — niyə?", "scene": ["Potted plant", "Worried face", "Droplet"], "bubble": "Salam, balalar! Mən susamışam. Mənə kömək edərsiniz?",
    "steps": [["Gülə baxırıq", "\"Gülcan susayıb.\""], ["Salamlaşırıq", "\"Salam, Gülcan!\""], ["Kömək edirik", "Su veririk — şır-şır. Gülcan güldü!"]],

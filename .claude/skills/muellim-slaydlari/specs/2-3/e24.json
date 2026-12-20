@@ -6,9 +6,9 @@
    "stages": [["Meşəyə gəzinti"], ["Nağılı dinləyirik", "Tülkü necədir?", "Gəlin, danışaq"], ["Şəkillərlə danış", "Bölüşək", "Oyun: \"Meşədə gəzinti\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq qısa nağılı dinləyir; tülkü və çaqqalı şəkildə tanıyır, adlandırır; tülkünün əlamətlərini (qırmızı, uzun quyruq) göstərir; nağıldakı hadisəyə aid suallara bir-iki sözlə cavab verir; bölüşməyin yaxşı olduğunu anlayır.",
    "materials": "oyuncaq və ya şəkil: tülkü, çaqqal; meşə şəkli; oyuncaq üzüm salxımı; 3–4 nağıl şəkli; səbət.",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Nağılın orijinal mətni müəllimin kitabından oxuna bilər; bu materialda 2–3 yaş üçün qısa, sadələşdirilmiş variant verilib. Qorxulu səhnələr danışmırıq. Səsi ifadəli dəyişin: tülkü — incə, çaqqal — qalın." },
+   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Nağılın orijinal mətnini kitabdan oxuyun; burada 2–3 yaş üçün sadə uyğunlaşmadır, süjet fərqlidirsə, orijinala uyğunlaşdırın. Qorxulu səhnələr danışmırıq. Səsi ifadəli dəyişin: tülkü — incə, çaqqal — qalın." },
  "motivation": { "title": "Meşəyə gəzinti", "sub": "Meşədə kim yaşayır?", "scene": ["Evergreen tree", "Fox", "Wolf"], "bubble": "Sss... meşədə kimsə var!",
-   "steps": [["Meşəyə gedirik", "\"Ayaq-ayaq, yavaş-yavaş.\""], ["Kim var orda?", "\"Bax — tülkü!\""], ["Bəs bu kim?", "\"Bu — çaqqal!\""]],
+   "steps": [["Meşəyə gedirik", "\"Ayaq-ayaq, yavaş-yavaş.\""], ["Kim var orada?", "\"Bax — tülkü!\""], ["Bəs bu kim?", "\"Bu — çaqqal!\""]],
    "teacher": "uşaqlarla otaqda \"meşəyə\" gedir, ağac arxasından tülkü və çaqqalı çıxarır.", "child": "yavaşca gəzir, heyvanları görüb adını deyir.",
    "notes": "Müəllim: \"Meşədə iki heyvan yaşayır: Tülkü Qızılquyruq və Çaqqal Boz. Gəlin, oturaq — onların nağılını dinləyək.\"" },
  "concept": { "title": "Nağıl: \"Tülkü və çaqqal\"", "sub": "Dinləyək və baxaq.",
@@ -43,5 +43,5 @@
    "question": "Tülkü və çaqqal nə etdilər?", "teacher": "şəkilləri sıra ilə göstərir, uşaqları tərifləyir.", "child": "təkrar edir, \"bölüşdülər\" deyir.",
    "notes": "Refleksiya: \"Tülkü hansı rəngdədir? (qırmızı) Onlar üzümü nə etdilər? (bölüşdülər) Biz də oyuncaqlarımızı bölüşürük?\" Nağılı evdə valideynə danışmağı tapşırın." },
  "final": { "line1": "Bölüşmək", "line2": "gözəldir!", "chant": "\"Yarısı sənə, yarısı mənə — biz dostuq!\"", "hero": "Wolf", "row": ["Fox", "Grapes", "Clapping hands"],
-   "notes": "Çaqqal Boz və Tülkü Qızılquyruq uşaqlara əl edir: \"Sağ olun! Siz də dostlarınızla bölüşün!\"" }
+   "notes": "Çaqqal Boz və Tülkü Qızılquyruq uşaqlara əl yelləyir: \"Sağ olun! Siz də dostlarınızla bölüşün!\"" }
 }

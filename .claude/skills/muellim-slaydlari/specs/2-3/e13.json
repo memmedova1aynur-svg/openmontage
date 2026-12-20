@@ -6,7 +6,7 @@
    "stages": [["Porsuq Xəzan gəldi"], ["Yarpaqlar saralır", "Yağış yağır", "Gəlin, danışaq"], ["Payız səbəti", "Payızda geyinirik", "Oyun: \"Yarpaqlar və külək\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq payızın əlamətlərini (sarı yarpaq, yağış, külək) şəkildə tanıyır; \"payız\", \"yarpaq\", \"yağış\", \"çətir\" sözlərini təkrar edir; payız meyvələrini (alma, armud, üzüm) göstərir; payızda isti geyindiyimizi bilir.",
    "materials": "oyuncaq porsuq (və ya şəkli), səbət, quru sarı-qırmızı yarpaqlar (təmiz), alma, armud, üzüm (real və ya oyuncaq), çətir, gödəkcə, şərf, yağış səsi (istəyə görə).",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Yarpaqları əvvəlcədən yuyub qurudun. Uşaqlar yarpaqları ağıza aparmasın. Meyvələri dadmaq üçün yuyulmuş, kiçik doğranmış dilimlər verilə bilər (allergiyanı yoxlayın)." },
+   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Yarpaqları əvvəlcədən yuyub qurudun. Uşaqlar yarpaqları ağıza aparmasın. Meyvələri dadmaq üçün yuyulmuş, kiçik doğranmış dilimlər verilə bilər (üzümü dördə bölün, allergiyanı yoxlayın)." },
  "motivation": { "title": "Porsuq Xəzan gəldi!", "sub": "O, meşədən səbət gətirib.", "scene": ["Badger", "Basket", "Fallen leaf"], "bubble": "Salam! Səbətimdə payız var!",
    "steps": [["Salamlaşırıq", "Porsuq: \"Salam, balalar!\""], ["Səbətə baxırıq", "\"Bax, nə var burda?\""], ["Yarpaq çıxarırıq", "\"Sarı yarpaq! Payız gəldi!\""]],
    "teacher": "porsuğu göstərir, səbətdən yarpaq çıxarır.", "child": "salam verir, səbətə baxır, yarpağa toxunur.",
