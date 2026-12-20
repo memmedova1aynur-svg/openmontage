@@ -16,6 +16,7 @@
 from __future__ import annotations
 
 import argparse
+import difflib
 import json
 import re
 import subprocess
@@ -274,6 +275,9 @@ def build_chunks(words: list[dict[str, Any]], size_px: int, max_w: int) -> list[
             cur = trial
     if cur:
         chunks.append(cur)
+    for i in range(1, len(chunks)):      # tək sözlük 0,2 s-lik “yanıb-sönən” altyazı olmasın
+        if len(chunks[i]) == 1 and len(chunks[i - 1]) >= 3 and chunks[i][0]["s"] - chunks[i - 1][-1]["e"] < 0.45:
+            chunks[i].insert(0, chunks[i - 1].pop())
     return [{"lines": lines_of(ws), "s": ws[0]["s"], "e": ws[-1]["e"]} for ws in chunks]
 
 
@@ -307,7 +311,37 @@ def clean_voice(src: Path, dst: Path) -> dict[str, Any]:
     return {"gain_db": round(20 * np.log10(gain), 1), "removed_rms": round(removed, 5)}
 
 
-def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False) -> dict[str, Any]:
+def overlays_ranges(overlays: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    return [{"t0": o["states"][0]["t"] + 0.1, "t1": o["t1"]} for o in overlays]
+
+
+def drop_retakes(words: list[dict[str, Any]], n: int = 7) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Eyni cümlə/blok iki dəfə çəkilibsə (≥n söz eyni ardıcıllıq), ƏVVƏLKİ nüsxə atılır, sonuncu (yaxşılaşdırılmış) qalır."""
+    ns = [norm(w["w"]) for w in words]
+    keep = [True] * len(words)
+    dropped = []
+    i = 0
+    while i < len(words) - n:
+        j_found = None
+        for j in range(i + n, len(words) - n + 1):
+            if ns[i:i + n] == ns[j:j + n] and all(ns[i:i + n]):
+                j_found = j
+                break
+        if j_found is not None:
+            i0, j0 = i, j_found
+            while i0 > 0 and keep[i0 - 1] and i0 - 1 > (dropped[-1]["_j"] if dropped else -1) and difflib.SequenceMatcher(None, ns[i0 - 1], ns[j0 - 1]).ratio() >= 0.75 and i0 < j0:
+                i0 -= 1
+                j0 -= 1
+            for k in range(i0, j0):
+                keep[k] = False
+            dropped.append({"from": words[i0]["s"], "to": words[j0]["s"], "words": " ".join(w["w"] for w in words[i0:i0 + n]) + " ...", "_j": j0})
+            i = j_found
+        else:
+            i += 1
+    return [w for w, k in zip(words, keep) if k], dropped
+
+
+def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False, overlays: list[dict[str, Any]] | None = None) -> dict[str, Any]:
     work = out.parent / (out.stem + "_work")
     work.mkdir(parents=True, exist_ok=True)
     info = probe(src)
@@ -327,7 +361,9 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
         tail = w["w"][len(core):]
         if core in fix:
             w["w"] = fix[core] + tail
+    words, retakes = drop_retakes(words)
     keep, rep = plan_cuts(words, db, info["dur"])
+    rep["retakes_dropped"] = [{k: v for k, v in r.items() if k != "_j"} for r in retakes]
     try:
         from montaj import asr2
         mc = work / "mms.json"
@@ -387,7 +423,32 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
     n = len(segs)
     cat = "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[vc][ac]"
     flip = "hflip," if hflip else ""
-    vf = f"[vc]{flip}crop={cw}:{ch}:{cx}:{cy},scale={W}:{H}:flags=lanczos,fps=30,ass={ass}:fontsdir={FONT_DIR}[vout]"
+    ov_inputs: list[str] = []
+    if overlays:
+        cards, wins = [], []
+        for o in overlays:
+            for k, st in enumerate(o["states"]):
+                nxt = o["states"][k + 1]["t"] if k + 1 < len(o["states"]) else o["t1"]
+                cards.append({"file": f"{o['id']}_{k}.png", "kind": o["kind"], "tag": o.get("tag", ""), "title": o.get("title", ""),
+                              "items": o.get("items", []), "show": st["show"], "value": o.get("value", ""), "label": o.get("label", ""), "sub": o.get("sub", "")})
+                wins.append({"file": f"{o['id']}_{k}.png", "t0": st["t"], "t1": nxt, "first": k == 0, "last": k + 1 == len(o["states"])})
+        (work / "cards.json").write_text(json.dumps({"cards": cards}, ensure_ascii=False))
+        sh(["node", str(Path(__file__).with_name("cards_render.js")), str(work / "cards.json"), str(work / "cards")])
+        base = 2 if clean else 1
+        chain = "[vs0]split[vb][vsrc];[vsrc]crop=600:600:240:340,scale=300:300,format=yuva420p," \
+                "geq=lum='p(X,Y)':cb='p(X,Y)':cr='p(X,Y)':a='if(lte(hypot(X-150,Y-150),150),255,0)'[sp]"
+        cur = "vb"
+        for i, wd in enumerate(wins):
+            ov_inputs += ["-loop", "1", "-framerate", "30", "-t", f"{total:.3f}", "-i", str(work / "cards" / wd["file"])]
+            fi = f",fade=t=in:st={wd['t0']:.2f}:d=0.2:alpha=1" if wd["first"] else ""
+            fo = f",fade=t=out:st={wd['t1'] - 0.2:.2f}:d=0.2:alpha=1" if wd["last"] else ""
+            chain += f";[{base + i}:v]format=rgba{fi}{fo}[c{i}];[{cur}][c{i}]overlay=enable='between(t,{wd['t0']:.2f},{wd['t1']:.2f})':eof_action=pass[o{i}]"
+            cur = f"o{i}"
+        en = "+".join(f"between(t,{o['t0']:.2f},{o['t1']:.2f})" for o in overlays_ranges(overlays))
+        chain += f";[{cur}][sp]overlay=60+0:1492:enable='{en}'[vs1]"
+        vf = f"[vc]{flip}crop={cw}:{ch}:{cx}:{cy},scale={W}:{H}:flags=lanczos,fps=30[vs0];{chain};[vs1]ass={ass}:fontsdir={FONT_DIR}[vout]"
+    else:
+        vf = f"[vc]{flip}crop={cw}:{ch}:{cx}:{cy},scale={W}:{H}:flags=lanczos,fps=30,ass={ass}:fontsdir={FONT_DIR}[vout]"
     if music:
         af = ("[ac]highpass=f=70,aformat=sample_rates=48000:channel_layouts=stereo,asplit[vo][vs];"
               f"amovie={music},aloop=loop=-1:size=2000000000,atrim=0:{total + 1:.2f},"
@@ -405,12 +466,12 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
         aparts = [x.replace("[0:a]", "[1:a]") for x in aparts]
     fc = ";".join(vparts + aparts + [cat, vf, af])
     tmp = work / "pass1.mp4"
-    sh(["ffmpeg", "-y", "-v", "error", "-i", str(src)] + (["-i", str(cl)] if cl else []) + ["-filter_complex", fc, "-map", "[vout]", "-map", "[mix]",
+    sh(["ffmpeg", "-y", "-v", "error", "-i", str(src)] + (["-i", str(cl)] if cl else []) + ov_inputs + ["-filter_complex", fc, "-map", "[vout]", "-map", "[mix]",
         "-c:v", "libx264", "-crf", "17", "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "pcm_s16le", "-t", f"{total:.3f}", str(tmp)])
-    r = subprocess.run(["ffmpeg", "-v", "info", "-i", str(tmp), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+    r = subprocess.run(["ffmpeg", "-v", "info", "-i", str(tmp), "-af", "loudnorm=I=-14:TP=-2.0:LRA=11:print_format=json", "-f", "null", "-"],
                        capture_output=True, text=True)
     j = json.loads(r.stderr[r.stderr.rfind("{"):r.stderr.rfind("}") + 1])
-    ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:"
+    ln = (f"loudnorm=I=-14:TP=-2.0:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:"
           f"measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
     sh(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-af", ln, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
         "-movflags", "+faststart", str(out)])
@@ -470,10 +531,11 @@ def main() -> None:
     ap.add_argument("--music")
     ap.add_argument("--fix", help="json: {'yanlış':'düzgün'}")
     ap.add_argument("--no-flip", action="store_true")
+    ap.add_argument("--overlays", help="json: ekran qrafikaları (çıxış vaxtı ilə)")
     ap.add_argument("--clean", action="store_true", help="arxa fon xışıltı/uğultu təmizləmə (DeepFilterNet3)")
     a = ap.parse_args()
     fix = json.loads(Path(a.fix).read_text()) if a.fix else {}
-    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean)
+    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean, overlays=json.loads(Path(a.overlays).read_text()) if a.overlays else None)
     probs = qa(Path(a.src), Path(a.out), meta)
     Path(a.out).with_suffix(".report.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     print(json.dumps({"duration": round(meta["duration"], 1), "plan": meta["plan"], "frame": {k: round(v, 3) for k, v in meta["frame"].items()},
