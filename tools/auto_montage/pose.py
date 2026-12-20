@@ -28,15 +28,17 @@ def tilt(fr, mask=None):
     if mask is not None: e[cv2.dilate((mask > 0.3).astype(np.uint8), np.ones((41, 41)), 1) > 0] = 0
     ls = cv2.HoughLinesP(e, 1, np.pi / 720, 120, minLineLength=220, maxLineGap=12)
     if ls is None: return 0.0, 0
-    ang, wt = [], []
+    H, V = [], []
     for x1, y1, x2, y2 in ls.reshape(-1, 4):
         a = np.degrees(np.arctan2(y2 - y1, x2 - x1)); L = np.hypot(x2 - x1, y2 - y1)
         a = (a + 90) % 180 - 90
-        if abs(a) < 8: ang.append(a); wt.append(L)                     # üfüqi
-        elif abs(abs(a) - 90) < 8: ang.append((a - 90 if a > 0 else a + 90)); wt.append(L * 0.7)  # şaquli
-    if not ang: return 0.0, 0
-    o = np.argsort(ang); ang = np.array(ang)[o]; wt = np.array(wt)[o]; c = np.cumsum(wt)
-    return float(ang[np.searchsorted(c, c[-1] / 2)]), len(o)
+        if abs(a) < 8: H.append((a, L))                                  # üfüqi (perspektivdən təsirlənir)
+        elif abs(abs(a) - 90) < 8: V.append((a - 90 if a > 0 else a + 90, L))   # şaquli (etibarlı)
+    def wmed(z):
+        z = sorted(z); c = np.cumsum([q[1] for q in z]); return float(z[int(np.searchsorted(c, c[-1] / 2))][0])
+    if sum(q[1] for q in V) >= 600: return wmed(V), len(V)               # şaquli xətlər kifayətdirsə, yalnız onlar
+    if V or H: return wmed(V + H), len(V) + len(H)
+    return 0.0, 0
 def vbottom(fr, L):
     """dekoltenin (V yaxadakı açıq dəri) ən aşağı nöqtəsi, piksel y. Dəri rəngi üzdən götürülür."""
     ycc = cv2.cvtColor(fr, cv2.COLOR_RGB2YCrCb).astype(np.float32)

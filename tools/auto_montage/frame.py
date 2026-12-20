@@ -18,28 +18,35 @@ def analyse(src, segs, flip=True):
     """segs: [(a,b),...] -> hər seqment üçün göz/çiyin nöqtələri + bütün video üçün əyilmə"""
     out, tilts = [], []
     for a, b in segs:
-        pts = []; vbs = []
+        pts = []; vbs = []; st = []
         for t in np.linspace(a + 0.2, max(a + 0.25, b - 0.2), max(3, int((b - a) / 0.7))):
             fr = P.frame(src, t, flip); L = P.landmarks(fr)
             if L is None or L['vis_sh'] < 0.5: continue
-            pts.append(L); tilts.append(P.tilt(fr, L['mask'])[0])
+            tv, nl = P.tilt(fr, L['mask']); pts.append(L)
+            if nl: tilts.append(tv); st.append(tv)
             vb = P.vbottom(fr, L)
             if vb is not None: vbs.append(np.array([(L['lsh'][0] + L['rsh'][0]) / 2, vb]))
         if not pts: out.append(None); continue
+        seg_tilt = float(np.median(st)) if st else None
         med = lambda k: np.median([p[k] for p in pts], 0)
         out.append({'eye': (med('leye') + med('reye')) / 2, 'lsh': med('lsh'), 'rsh': med('rsh'), 'vb': vbs,
-                    'mouth': max([(p['lmouth'] + p['rmouth']) / 2 for p in pts], key=lambda m: m[1])})
+                    'mouth': max([(p['lmouth'] + p['rmouth']) / 2 for p in pts], key=lambda m: m[1]), 'tilt': seg_tilt})
     ang = float(np.median(tilts)) if tilts else 0.0
     if abs(ang) < 0.4: ang = 0.0
     return out, round(ang, 2)
 def params(src, segs, card=False, flip=True):
-    lm, ang = analyse(src, segs, flip); R = rot(ang)
+    lm, ang = analyse(src, segs, flip)
+    angs = []
+    for l in lm:   # hər hissənin öz bucağı (kamera tərpənə bilər); 0.4°-dən kiçik fərq = video bucağı
+        a_ = l['tilt'] if l and l.get('tilt') is not None else ang
+        angs.append(round(a_ if abs(a_ - ang) > 0.4 else ang, 2))
+    angs = [0.0 if abs(a_) < 0.3 else a_ for a_ in angs]
     good = [l for l in lm if l is not None]
     sw = np.median([np.linalg.norm(l['lsh'] - l['rsh']) for l in good])
     H = float(np.clip(H_PER_SW * sw, 1100, 1900)); Wd = H * 9 / 16; S = 1920 / H
     crops, shm_o, sw_o, vb_o, mo_o = [], [], [], [], []
-    for l in lm:
-        l = l or good[0]
+    for si, l in enumerate(lm):
+        l = l or good[0]; R = rot(angs[si])
         r = lambda p: (R @ [p[0], p[1], 1])[:2]
         eye, ls, rs = r(l['eye']), r(l['lsh']), r(l['rsh']); cx = (eye[0] + (ls[0] + rs[0]) / 2) / 2
         x0 = float(np.clip(cx - Wd / 2, 8, 1080 - 8 - Wd)); y0 = float(np.clip(eye[1] - EYE_Y * H, 8, 1920 - 8 - H))
@@ -62,4 +69,4 @@ def params(src, segs, card=False, flip=True):
     else:
         y = int(np.clip(shm[1] + CAP_DY * swo, 1300, 1620))
         ev.update({'capy': y, 'capw': 880, 'capfs': CAP_FS, 'capx': 540})
-    return {'angle': ang, 'H': H, 'crops': crops, 'ev': ev, 'sw_out': round(swo), 'shm_out': shm.round().tolist()}
+    return {'angle': ang, 'angles': angs, 'H': H, 'crops': crops, 'ev': ev, 'sw_out': round(swo), 'shm_out': shm.round().tolist()}
