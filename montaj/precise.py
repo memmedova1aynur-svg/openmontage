@@ -6,7 +6,8 @@ dili daxil) ilə səsə məcburi hizalanır, söz sonu səsin özü sönənə q�
 kənar hər şey ya kəsilir, ya da susdurulur.
 
 Addımlar (hamısı avtomatik, hər videoda eyni):
-  1. Mətn:     faster-whisper large-v3-turbo (+ müştəri lüğəti, `az_fix.json` düzəlişləri).
+  1. Mətn:     faster-whisper large-v3-turbo (+ müştəri lüğəti, `az_fix.json` düzəlişləri);
+               `--mms-check` → Meta MMS-1b-all (azj-script_latin) ikinci transkript, fərqlər hesabatda.
   2. Hizalama: MMS forced aligner → hər sözün dəqiq başlanğıc/sonu (20 ms).
   3. Qoruma:   söz sonu enerji + yüksək tezlik (sürtünən samit) sönənə qədər uzadılır (≤150 ms) + 60 ms ehtiyat;
                söz başlanğıcı geriyə ≤120 ms + 40 ms.
@@ -43,6 +44,7 @@ import numpy as np
 FPS_DEFAULT = 30
 SR = 48000
 ALIGN_REPO = "MahmoudAshraf/mms-300m-1130-forced-aligner"
+MMS_ASR_REPO = "facebook/mms-1b-all"
 FONT_DIR = "/root/montaj-data/fonts"
 FIX_FILE = Path(__file__).with_name("az_fix.json")
 
@@ -105,6 +107,31 @@ def transcribe_words(src: Path, dur: float, hotwords: str | None = None) -> list
     r = transcribe(src, 0.0, dur, hotwords=hotwords)
     fixes = load_fixes()
     return [{"w": apply_fixes(w["w"].strip(), fixes), "s": w["s"], "e": w["e"]} for w in r["words"] if w["w"].strip()]
+
+
+def mms_transcribe(a16: np.ndarray) -> str:
+    """Meta MMS-1b-all (Azərbaycan adapteri azj-script_latin) — whisperdən asılı olmayan ikinci rəy.
+    CTC modelidir: "İzlədiyiniz üçün təşəkkürlər" kimi uydurma cümlə yazmır, amma durğu işarəsi qoymur."""
+    import importlib.util as iu
+    import torch
+    _fs = iu.find_spec
+    iu.find_spec = lambda n, *a, **k: None if n.split(".")[0] == "torchvision" else _fs(n, *a, **k)
+    try:
+        from transformers import AutoProcessor, Wav2Vec2ForCTC
+    finally:
+        iu.find_spec = _fs
+    proc = AutoProcessor.from_pretrained(MMS_ASR_REPO, target_lang="azj-script_latin")
+    model = Wav2Vec2ForCTC.from_pretrained(MMS_ASR_REPO, target_lang="azj-script_latin",
+                                           ignore_mismatched_sizes=True).eval()
+    out, step = [], 16000 * 20
+    with torch.inference_mode():
+        for i in range(0, len(a16), step):
+            seg = a16[i:i + step]
+            if len(seg) < 1600:
+                continue
+            lg = model(**proc(seg, sampling_rate=16000, return_tensors="pt")).logits
+            out.append(proc.decode(lg[0].argmax(-1)))
+    return " ".join(" ".join(out).split())
 
 
 # ---------------------------------------------------------------- hizalama
@@ -544,7 +571,7 @@ def render(src, out, keep, fps, wav, vf_extra, ass, info):
 
 
 def process(src, out, subs=False, frame=False, title=None, extra_cut=(), extra_keep=(), text_file=None,
-            do_cut=True, hotwords=None, words_json=None):
+            do_cut=True, hotwords=None, words_json=None, mms_check=False):
     src, out = Path(src), Path(out)
     info = probe(src)
     fps = info["fps"]
@@ -590,6 +617,9 @@ def process(src, out, subs=False, frame=False, title=None, extra_cut=(), extra_k
            "cuts": [(round(a, 2), round(b, 2)) for a, b in cuts], "mutes": len(mutes), "review": review,
            "framing": face, "subs": sub_info, "blocks": blocks,
            "words": [{k: w[k] for k in ("w", "s", "e")} for w in all_words]}
+    if mms_check:  # whisper mətni ilə MMS mətnini yan-yana: fərqli yerlər = yoxlanacaq sözlər
+        rep["mms_text"] = mms_transcribe(a16)
+        rep["whisper_text"] = " ".join(w["w"] for w in all_words)
     Path(str(out) + ".json").write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
     return rep
 
@@ -611,9 +641,10 @@ def main():
     ap.add_argument("--words")
     ap.add_argument("--hotwords")
     ap.add_argument("--no-cut", action="store_true")
+    ap.add_argument("--mms-check", action="store_true", help="Meta MMS ilə ikinci transkript (mətn yoxlaması üçün)")
     a = ap.parse_args()
     rep = process(a.src, a.out, a.subs, a.frame, a.title, _ranges(a.cut), _ranges(a.keep), a.text,
-                  not a.no_cut, a.hotwords, a.words)
+                  not a.no_cut, a.hotwords, a.words, a.mms_check)
     print(json.dumps({k: rep[k] for k in ("retakes", "src_dur", "out_dur", "cuts", "mutes", "review", "framing", "subs")},
                      ensure_ascii=False))
 

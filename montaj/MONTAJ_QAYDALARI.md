@@ -12,6 +12,7 @@ Kəsim, kafe səsi, kadraj və altyazı əl ilə yox, həmişə `python -m monta
   Energi həddi ilə "kor" kəsim QADAĞANDIR (söz sonlarını, x/s/ş samitlərini qırır).
 - **Fasilə/nəfəs ≥ 0.10 s** kəsilir; daha qısa boşluqda kafe səsi −24 dB susdurulur. Səs: DeepFilterNet 20 dB, −14 LUFS, −1.5 dBTP.
 - **Təkrar çəkiliş** (eyni ≥4 söz yenidən deyilir) → son cəhd saxlanılır. Yarımçıq cəhd / whisperin eşitmədiyi söz: `--cut a:b`.
+- **İkinci transkript (`--mms-check`):** Meta MMS-1b-all (Azərbaycan adapteri) whisperdən asılı olmayan mətn verir; whisper ilə fərqli sözlər altyazı yoxlamasında birinci baxılır.
 - **review:** kəsiləcək yerdə danışıq varsa (whisper sözü buraxıb) kəsilmir, hesabatdakı `review` siyahısına düşür — hər birini dinləyib qərar ver.
 - **Kadraj (`--frame`):** baş üfüqi mərkəzdə, kamera əyriliyi fondakı şaquli xətlərə görə düzəldilir (başın əyilməsinə görə yox),
   göz xətti 33–42 % arası, yaxınlaşma ≤1.15x və yalnız lazım olanda; kənarda qara zolaq qalmır.
