@@ -90,8 +90,10 @@ def plan():
             b = min(b, s1 - s0)
             # tail protection: walk forward while clean signal is still above threshold (max 0.4 s)
             k = int(b * 100)
-            while k < len(e) - 1 and e[k] > thr and (k / 100 - b) < 0.40: k += 1
-            b = k / 100
+            cap = 0.15 if b >= s1 - s0 - 0.01 else 0.40  # past a hand-picked end only a word tail, never a new word
+            while k < len(e) - 1 and e[k] > thr and (k / 100 - b) < cap: k += 1
+            if k / 100 - b < cap - 0.005: b = k / 100  # signal decayed: that was the tail
+            elif b >= s1 - s0 - 0.01: b = s1 - s0     # still talking: a new word starts, stay at the chosen end
             k = int(a * 100)
             while k > 0 and e[k - 1] > thr and (a - k / 100) < 0.20: k -= 1
             a = k / 100
