@@ -1,5 +1,5 @@
 """Kadraj variantları (şəkil): perspektiv düzəlişi + rəf dirəyindən uzaq kəsim"""
-import sys, glob, json, subprocess, numpy as np, cv2
+import sys, os, glob, json, subprocess, numpy as np, cv2
 sys.path.insert(0, '/root/adwork/auto'); import pose as P
 F = 1450.0  # telefon kamerası fokus (px, 1920 hündürlük üçün təxmini)
 def warp(fr, deg):
@@ -27,7 +27,7 @@ def render(fr, ang, deg, H, eye_y, out, grade):
     ok = cv2.warpPerspective(m, Hm, (1080, 1920)) > 250        # fırlatma + perspektivdən sonra dolu sahə
     L = P.landmarks(fw); eye = (L['leye'] + L['reye']) / 2; cx = (eye[0] + (L['lsh'][0] + L['rsh'][0]) / 2) / 2
     p0 = post_x(fr)                       # dirəyi düzəlişdən əvvəl tap, sonra perspektivlə köçür
-    px = min(((Hm @ [p0, y, 1])[0] / (Hm @ [p0, y, 1])[2]) for y in range(300, 1900, 100)) if p0 < 1080 else 1080
+    px = 1080 if os.environ.get('NOPOST') else min(((Hm @ [p0, y, 1])[0] / (Hm @ [p0, y, 1])[2]) for y in range(300, 1900, 100)) if p0 < 1080 else 1080
     W = H * 9 / 16
     x0 = min(cx - W / 2, px - 14 - W); x0 = max(x0, 0)
     y0 = float(np.clip(eye[1] - eye_y * H, 0, 1920 - H))
@@ -40,7 +40,7 @@ def render(fr, ang, deg, H, eye_y, out, grade):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/_v.png', '-vf', grade, out])
     return {'H': round(H), 'x0': round(x0), 'y0': round(y0), 'post': px, 'cx_out': round((cx - x0) / W, 2)}
 if __name__ == '__main__':
-    src = glob.glob('/root/adwork/newvid/D9A3DE0B/*.mp4')[0]
+    src = glob.glob(os.environ.get('SRC', '/root/adwork/newvid/D9A3DE0B/*.mp4'))[0]
     t, ang, tag = float(sys.argv[1]), float(sys.argv[2]), sys.argv[3]
     grade = 'colortemperature=temperature=7400:mix=0.75,eq=gamma=1.10:saturation=0.95'
     fr = P.frame(src, t, flip=True)

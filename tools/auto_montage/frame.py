@@ -69,7 +69,7 @@ def fit(R, x0, y0, W, H):
         if inside(R, x0 + (cx - x0) * m, y0 + (cy - y0) * m, W, H): hi = m
         else: lo = m
     return x0 + (cx - x0) * hi, y0 + (cy - y0) * hi
-def params(src, segs, card=False, flip=True, persp_deg=0, H_fix=None, eye_y=None, avoid_post=False, angle=None):
+def params(src, segs, card=False, flip=True, persp_deg=0, H_fix=None, eye_y=None, avoid_post=False, angle=None, cxf=0.5):
     lm, ang = analyse(src, segs, flip)
     if angle is not None:   # real şaquli (rəf dirəyi) ilə ölçülmüş bucaq
         ang = float(angle); lm = [dict(l, tilt=None) if l else l for l in lm]
@@ -100,7 +100,7 @@ def params(src, segs, card=False, flip=True, persp_deg=0, H_fix=None, eye_y=None
         xmax = 1080 - 8 - Wd
         if avoid_post and l.get('post', 1080) < 1080:   # rəf dirəyi kadra girməsin
             xmax = min(xmax, min(ap(R, (l['post'], y))[0] for y in range(300, 1900, 100)) - 16 - Wd)
-        x0 = float(np.clip(cx - Wd / 2, 8, max(8, xmax))); y0 = float(np.clip(eye[1] - EY * H, 8, 1920 - 8 - H))
+        x0 = float(np.clip(cx - cxf * Wd, 8, max(8, xmax))); y0 = float(np.clip(eye[1] - EY * H, 8, 1920 - 8 - H))
         x0, y0 = fit(R, x0, y0, Wd, H)
         if avoid_post and x0 > xmax + 1: print('XƏBƏRDARLIQ: seg', si, 'rəf dirəyi kənardan tam çıxmadı', round(x0 - xmax))
         crops.append({'x0': x0, 'y0': y0, 'M3': R.tolist()})
