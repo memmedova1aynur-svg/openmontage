@@ -381,7 +381,7 @@ def drop_retakes(words: list[dict[str, Any]], n: int = 7) -> tuple[list[dict[str
     return [w for w, k in zip(words, keep) if k], dropped
 
 
-def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False, sharp: float = 0.0, soft_sharp: bool = False, crf: int = 17, dynamic: bool = False, tags: list[dict[str, Any]] | None = None, overlays: list[dict[str, Any]] | None = None) -> dict[str, Any]:
+def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False, sharp: float = 0.0, soft_sharp: bool = False, crf: int = 17, dynamic: bool = False, extend: dict[str, float] | None = None, tags: list[dict[str, Any]] | None = None, overlays: list[dict[str, Any]] | None = None) -> dict[str, Any]:
     work = out.parent / (out.stem + "_work")
     work.mkdir(parents=True, exist_ok=True)
     info = probe(src)
@@ -420,6 +420,15 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
         rep["removed_tags"] = [{"error": str(e)}]
     fr = frame_plan(src, info, posture, hflip)
 
+    for ew, by in (extend or {}).items():          # nöqtəvi düzəliş: sözün son hecası kəsilibsə, həmin kəsimin sonunu uzat
+        tgt = [w for w in words if norm(ew) in norm(w["w"])]
+        if not tgt:
+            raise SystemExit(f"EXTEND XƏTASI: “{ew}” sözü tapılmadı")
+        se = tgt[0]["e"]
+        i_ = min(range(len(keep)), key=lambda k: abs(keep[k][1] - se))
+        nxt_a = keep[i_ + 1][0] if i_ + 1 < len(keep) else info["dur"]
+        keep[i_] = (keep[i_][0], round(min(keep[i_][1] + by, nxt_a - 0.02, info["dur"]), 3))
+        rep.setdefault("extended", []).append({"word": ew, "seg_end": keep[i_][1], "by": by})
     segs, t = [], 0.0
     for a, b in keep:
         segs.append({"a": a, "b": b, "o": t})
@@ -622,10 +631,11 @@ def main() -> None:
     ap.add_argument("--crf", type=int, default=17)
     ap.add_argument("--dynamic", action="store_true", help="reklam: jump-cut yaxınlaşdırma + qızılı söz vurğusu")
     ap.add_argument("--tags", help="json: [{text,t0,t1,pos}] qısa yazı etiketləri")
+    ap.add_argument("--extend", action="append", help="söz=saniyə: həmin sözün kəsim sonunu uzat (məs. mənimsəyəcəksiniz=0.18)")
     ap.add_argument("--clean", action="store_true", help="arxa fon xışıltı/uğultu təmizləmə (DeepFilterNet3)")
     a = ap.parse_args()
     fix = json.loads(Path(a.fix).read_text()) if a.fix else {}
-    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean, sharp=a.sharp, soft_sharp=a.soft_sharp, crf=a.crf, dynamic=a.dynamic, tags=json.loads(Path(a.tags).read_text()) if a.tags else None, overlays=json.loads(Path(a.overlays).read_text()) if a.overlays else None)
+    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean, sharp=a.sharp, soft_sharp=a.soft_sharp, crf=a.crf, dynamic=a.dynamic, extend={k: float(v) for k, v in (x.split('=') for x in a.extend)} if a.extend else None, tags=json.loads(Path(a.tags).read_text()) if a.tags else None, overlays=json.loads(Path(a.overlays).read_text()) if a.overlays else None)
     probs = qa(Path(a.src), Path(a.out), meta)
     Path(a.out).with_suffix(".report.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     print(json.dumps({"duration": round(meta["duration"], 1), "plan": meta["plan"], "frame": {k: round(v, 3) for k, v in meta["frame"].items()},
