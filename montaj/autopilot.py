@@ -37,6 +37,8 @@ PAUSE_MAX = 0.32          # bundan uzun pauza kəsilir (qalan ~0.2-0.3 s)
 FILLER_MIN = 0.16         # boşluqdakı səsli hissə bu qədər uzundursa — doldurucu
 VOICED_DB = 10.0          # floor-dan bu qədər yüksək = səsli
 EDGE_DB = 6.0             # söz sonu uzatma həddi
+DYN_MIN = 2.2             # dinamik rejim: kəsimlər arası minimum (s)
+DYN_ZOOM = 1.16           # dinamik rejim: növbəti kəsimdə yaxınlaşdırma
 XFADE = 0.012             # kəsimdə fade (s)
 
 CAP_SIZE = 0.041          # kadr hündürlüyünün payı
@@ -239,7 +241,7 @@ def frame_plan(src: Path, info: dict[str, Any], posture: str, hflip: bool) -> di
     head_top = ft - 0.35 * fh
     y0 = float(min(max(head_top - P["head"] * S, 0.0), 1 - S))
     x0 = float(min(max(cx - S / 2, 0.0), 1 - S))
-    return {"S": S, "x0": x0, "y0": y0, "head_out": (head_top - y0) / S, "chin_out": (ft + fh * 1.15 - y0) / S,
+    return {"cx": cx, "head_top": head_top, "head_t": P["head"], "S": S, "x0": x0, "y0": y0, "head_out": (head_top - y0) / S, "chin_out": (ft + fh * 1.15 - y0) / S,
             "face_cx_out": (cx - x0) / S, "face_h_out": fh / S, "face_h_src": fh}
 
 
@@ -278,7 +280,17 @@ def build_chunks(words: list[dict[str, Any]], size_px: int, max_w: int) -> list[
     for i in range(1, len(chunks)):      # tək sözlük 0,2 s-lik “yanıb-sönən” altyazı olmasın
         if len(chunks[i]) == 1 and len(chunks[i - 1]) >= 3 and chunks[i][0]["s"] - chunks[i - 1][-1]["e"] < 0.45:
             chunks[i].insert(0, chunks[i - 1].pop())
-    return [{"lines": lines_of(ws), "s": ws[0]["s"], "e": ws[-1]["e"]} for ws in chunks]
+    def lines_w(ws: list[dict[str, Any]]) -> list[list[dict[str, Any]]]:
+        ls: list[list[dict[str, Any]]] = [[]]
+        for w in ws:
+            t = " ".join(x["w"] for x in ls[-1] + [w])
+            if ls[-1] and f.getlength(t) > max_w:
+                ls.append([w])
+            else:
+                ls[-1].append(w)
+        return ls
+
+    return [{"lines": lines_of(ws), "lw": lines_w(ws), "s": ws[0]["s"], "e": ws[-1]["e"]} for ws in chunks]
 
 
 def ass_time(t: float) -> str:
@@ -295,6 +307,34 @@ def write_ass(path: Path, chunks: list[dict[str, Any]], size_px: int, y_frac: fl
     for c in chunks:
         txt = r"\N".join(c["lines"])
         ev.append(f"Dialogue: 0,{ass_time(c['s'])},{ass_time(c['e'])},Cap,,0,0,0,,{{\\pos({W // 2},{int(H * y_frac)})}}{txt}")
+    path.write_text(hdr + "\n".join(ev) + "\n", encoding="utf-8")
+
+
+def write_ass_dynamic(path: Path, chunks: list[dict[str, Any]], size_px: int, y_frac: float, W: int, H: int) -> None:
+    """Reklam üçün: danışılan söz qızılı rəngə keçir və yüngül “pop” edir (qutusuz, qara kənarlı)."""
+    hdr = (f"[Script Info]\nScriptType: v4.00+\nPlayResX: {W}\nPlayResY: {H}\nWrapStyle: 2\n\n[V4+ Styles]\n"
+           "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,"
+           "ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
+           f"Style: Cap,Montserrat,{size_px},&H00FFFFFF,&H00FFFFFF,&H00000000,&H66000000,-1,0,0,0,100,100,0,0,1,6,2,5,40,40,40,1\n\n"
+           "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
+    ev = []
+    for c in chunks:
+        allw = [w for ln in c["lw"] for w in ln]
+        for k, aw in enumerate(allw):
+            t0 = aw["s"] if k else c["s"]
+            t1 = allw[k + 1]["s"] if k + 1 < len(allw) else c["e"]
+            if t1 - t0 < 0.05:
+                continue
+            lines = []
+            for ln in c["lw"]:
+                parts = []
+                for w in ln:
+                    if w is aw:
+                        parts.append(r"{\1c&H30B1E3&\fscx112\fscy112}" + w["w"] + r"{\1c&HFFFFFF&\fscx100\fscy100}")
+                    else:
+                        parts.append(w["w"])
+                lines.append(" ".join(parts))
+            ev.append(f"Dialogue: 0,{ass_time(t0)},{ass_time(t1)},Cap,,0,0,0,,{{\\pos({W // 2},{int(H * y_frac)})}}" + r"\N".join(lines))
     path.write_text(hdr + "\n".join(ev) + "\n", encoding="utf-8")
 
 
@@ -341,7 +381,7 @@ def drop_retakes(words: list[dict[str, Any]], n: int = 7) -> tuple[list[dict[str
     return [w for w, k in zip(words, keep) if k], dropped
 
 
-def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False, sharp: float = 0.0, soft_sharp: bool = False, crf: int = 17, overlays: list[dict[str, Any]] | None = None) -> dict[str, Any]:
+def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False, sharp: float = 0.0, soft_sharp: bool = False, crf: int = 17, dynamic: bool = False, tags: list[dict[str, Any]] | None = None, overlays: list[dict[str, Any]] | None = None) -> dict[str, Any]:
     work = out.parent / (out.stem + "_work")
     work.mkdir(parents=True, exist_ok=True)
     info = probe(src)
@@ -409,12 +449,37 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
     if y - (CAP_LINES * line_h / 2) / H <= fr["chin_out"]:
         raise SystemExit(f"ALTYAZI XƏTASI: altyazı çənə ilə toqquşur (y={y:.2f}, çənə={fr['chin_out']:.2f}).")
     ass = work / "cap.ass"
-    write_ass(ass, chunks, size_px, y, W, H)
+    (write_ass_dynamic if dynamic else write_ass)(ass, chunks, size_px, y, W, H)
 
     S, x0, y0 = fr["S"], fr["x0"], fr["y0"]
     cw, ch = int(round(info["w"] * S / 2) * 2), int(round(info["h"] * S / 2) * 2)
     cx, cy = int(round(info["w"] * x0)), int(round(info["h"] * y0))
     vparts, aparts = [], []
+    dyn_vparts: list[str] = []
+    if dynamic:
+        # video yarım-kəsimləri: uzun hissələr cümlə sonlarında bölünür, hər kəsimdə yaxınlaşdırma dəyişir (jump-cut ritmi)
+        subs: list[tuple[float, float]] = []
+        ends = sorted(w["e"] for w in real if re.search(r"[.?!,]$", w["w"]))
+        for sg in segs:
+            a_, b_ = sg["a"], sg["b"]
+            cuts = [a_]
+            for e_ in ends:
+                if a_ + 0.5 < e_ < b_ - 0.5 and e_ - cuts[-1] >= DYN_MIN and b_ - e_ >= 1.2:
+                    t_c = min_energy_point(db, e_ + 0.04, e_ + 0.22)
+                    if b_ - t_c >= 1.0:
+                        cuts.append(t_c)
+            cuts.append(b_)
+            subs += [(cuts[k], cuts[k + 1]) for k in range(len(cuts) - 1)]
+        for k, (a_, b_) in enumerate(subs):
+            z = 1.0 if k % 2 == 0 else DYN_ZOOM
+            Sz = fr["S"] / z
+            xz = min(max(fr["cx"] - Sz / 2, 0.0), 1 - Sz)
+            yz = min(max(fr["head_top"] - fr["head_t"] * Sz, 0.0), 1 - Sz)
+            cwz, chz = int(round(info["w"] * Sz / 2) * 2), int(round(info["h"] * Sz / 2) * 2)
+            fl = "hflip," if hflip else ""
+            dyn_vparts.append(f"[0:v]trim={a_:.3f}:{b_:.3f},setpts=PTS-STARTPTS,{fl}crop={cwz}:{chz}:{int(round(info['w'] * xz))}:{int(round(info['h'] * yz))},"
+                              f"scale={W}:{H}:flags=lanczos,setsar=1[dv{k}]")
+        rep["dynamic_cuts"] = len(subs)
     for i, sg in enumerate(segs):
         d = sg["b"] - sg["a"]
         vparts.append(f"[0:v]trim={sg['a']:.3f}:{sg['b']:.3f},setpts=PTS-STARTPTS[v{i}]")
@@ -422,6 +487,11 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
                       f"afade=t=out:st={max(d - XFADE, 0):.3f}:d={XFADE}[a{i}]")
     n = len(segs)
     cat = "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[vc][ac]"
+    if dynamic:
+        vparts = dyn_vparts
+        nk = len(dyn_vparts)
+        cat = ("".join(f"[dv{k}]" for k in range(nk)) + f"concat=n={nk}:v=1:a=0[vc2];"
+               + "".join(f"[a{i}]" for i in range(n)) + f"concat=n={n}:v=0:a=1[ac]")
     flip = "hflip," if hflip else ""
     sp = f",unsharp=3:3:{1.0 * sharp:.2f}:3:3:0,unsharp=7:7:{0.5 * sharp:.2f}:7:7:0" if sharp > 0 else ""
     if soft_sharp:   # qoruyucu: yüngül səs-küy azaltma + çox zəif adaptiv kəskinlik
@@ -450,6 +520,18 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
         en = "+".join(f"between(t,{o['t0']:.2f},{o['t1']:.2f})" for o in overlays_ranges(overlays))
         chain += f";[{cur}][sp]overlay=60+0:1492:enable='{en}'[vs1]"
         vf = f"[vc]{flip}crop={cw}:{ch}:{cx}:{cy},scale={W}:{H}:flags=lanczos{sp},fps=30[vs0];{chain};[vs1]ass={ass}:fontsdir={FONT_DIR}[vout]"
+    elif dynamic:
+        chain, cur = f"[vc2]{sp.lstrip(',') or 'null'},fps=30[vs0]", "vs0"
+        if tags:
+            (work / "tags.json").write_text(json.dumps({"cards": [{"file": f"tag{i}.png", "kind": "pill", "text": t["text"], "pos": t.get("pos", "top")} for i, t in enumerate(tags)]}, ensure_ascii=False))
+            sh(["node", str(Path(__file__).with_name("cards_render.js")), str(work / "tags.json"), str(work / "tags")])
+            base = 2 if clean else 1
+            for i, t in enumerate(tags):
+                ov_inputs += ["-loop", "1", "-framerate", "30", "-t", f"{total:.3f}", "-i", str(work / "tags" / f"tag{i}.png")]
+                chain += (f";[{base + i}:v]format=rgba,fade=t=in:st={t['t0']:.2f}:d=0.2:alpha=1,fade=t=out:st={t['t1'] - 0.2:.2f}:d=0.2:alpha=1[tg{i}]"
+                          f";[{cur}][tg{i}]overlay=enable='between(t,{t['t0']:.2f},{t['t1']:.2f})':eof_action=pass[ot{i}]")
+                cur = f"ot{i}"
+        vf = f"{chain};[{cur}]ass={ass}:fontsdir={FONT_DIR}[vout]"
     else:
         vf = f"[vc]{flip}crop={cw}:{ch}:{cx}:{cy},scale={W}:{H}:flags=lanczos{sp},fps=30,ass={ass}:fontsdir={FONT_DIR}[vout]"
     if music:
@@ -479,7 +561,7 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
     sh(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-af", ln, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
         "-movflags", "+faststart", str(out)])
     return {"plan": rep, "frame": fr, "segments": segs, "caption_y": y, "caption_px": size_px, "chunks": chunks,
-            "low_conf": [w["w"] for w in real if w.get("p", 1) < 0.6], "duration": total}
+            "low_conf": [w["w"] for w in real if w.get("p", 1) < 0.6], "duration": total, "cwords": cwords}
 
 
 def qa(src: Path, out: Path, meta: dict[str, Any]) -> list[str]:
@@ -538,10 +620,12 @@ def main() -> None:
     ap.add_argument("--sharp", type=float, default=0.0, help="kəskinlik gücü (1.0 = normal, 1.4 = güclü)")
     ap.add_argument("--soft-sharp", action="store_true")
     ap.add_argument("--crf", type=int, default=17)
+    ap.add_argument("--dynamic", action="store_true", help="reklam: jump-cut yaxınlaşdırma + qızılı söz vurğusu")
+    ap.add_argument("--tags", help="json: [{text,t0,t1,pos}] qısa yazı etiketləri")
     ap.add_argument("--clean", action="store_true", help="arxa fon xışıltı/uğultu təmizləmə (DeepFilterNet3)")
     a = ap.parse_args()
     fix = json.loads(Path(a.fix).read_text()) if a.fix else {}
-    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean, sharp=a.sharp, soft_sharp=a.soft_sharp, crf=a.crf, overlays=json.loads(Path(a.overlays).read_text()) if a.overlays else None)
+    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean, sharp=a.sharp, soft_sharp=a.soft_sharp, crf=a.crf, dynamic=a.dynamic, tags=json.loads(Path(a.tags).read_text()) if a.tags else None, overlays=json.loads(Path(a.overlays).read_text()) if a.overlays else None)
     probs = qa(Path(a.src), Path(a.out), meta)
     Path(a.out).with_suffix(".report.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     print(json.dumps({"duration": round(meta["duration"], 1), "plan": meta["plan"], "frame": {k: round(v, 3) for k, v in meta["frame"].items()},

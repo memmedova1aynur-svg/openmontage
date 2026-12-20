@@ -25,6 +25,13 @@ h1{position:absolute;left:80px;right:80px;top:230px;font-size:76px;line-height:1
 (async () => {
   const br = await chromium.launch(); const pg = await br.newPage({ viewport: { width: 1080, height: 1920 } });
   for (const c of spec.cards) {
+    if (c.kind === 'pill') {
+      const top = c.pos === 'bottom' ? 1640 : 250;
+      await pg.setContent(`<html><head><meta charset="utf-8"><style>${css}body{background:transparent!important}.pill{position:absolute;left:0;right:0;top:${top}px;display:flex;justify-content:center}.pill span{background:#E3B130;color:#013A3C;font-weight:800;font-size:50px;letter-spacing:.03em;white-space:nowrap;padding:20px 44px;border-radius:60px;box-shadow:0 8px 24px rgba(0,0,0,.35)}</style></head><body><div class="pill"><span>${esc(c.text)}</span></div></body></html>`);
+      await pg.evaluate(() => document.fonts.ready);
+      await pg.screenshot({ path: path.join(out, c.file), omitBackground: true });
+      continue;
+    }
     let body = `<div class="top">${esc(c.tag || '')}<i></i></div><div class="ring"></div>`;
     if (c.kind === 'stat') {
       body += `<div class="big">${esc(c.value)}</div><div class="cap1">${esc(c.label)}</div><div class="cap2">${esc(c.sub || '')}</div>`;
