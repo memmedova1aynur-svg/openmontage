@@ -12,8 +12,8 @@ Addımlar (hamısı avtomatik, hər videoda eyni):
                söz başlanğıcı geriyə ≤120 ms + 40 ms.
   4. Kəsim:    qorunan sözlər arası boşluq ≥ 0.10 s → kəsilir (kadr sərhədinə yuvarlaqlaşdırılır,
                həmişə səs tərəfə — söz heç vaxt qısalmır). Daha qısa boşluq → −24 dB susdurma (kafe səsi gedir).
-  5. Nəzarət:  Silero VAD — kəsilən hissədə hizalanmamış danışıq varsa (whisper sözü buraxıb) kəsilmir,
-               `review` siyahısına düşür.
+  5. Nəzarət:  Silero VAD — kəsilən hissədə hizalanmamış SƏSLİ danışıq varsa (whisper sözü buraxıb) kəsilmir,
+               `review` siyahısına düşür; səssiz (nəfəs, kafe səsi) isə kəsilir.
   6. Səs:      DeepFilterNet (20 dB, 2–8 kHz itkisi yoxlanır) + iki keçidli −14 LUFS / −1.5 dBTP.
   7. Kadraj:   üz → baş mərkəzdə; kamera əyriliyi fondakı şaquli xətlərdən düzəldilir (≤4°);
                göz xətti kadrın 33–42 %-ində (başın üstündə başlıq üçün yer);
@@ -227,7 +227,22 @@ def retakes(words, prot, n=4, window=30):
     return cuts
 
 
-def plan(words, prot, speech, dur, fps, min_gap=0.10, extra_cut=(), extra_keep=()):
+def voiced_frac(a16, a, b):
+    """Boşluqda səsli (tonal, 50–400 Hz) kadrların payı. Nəfəs/kafe səsi ≈ 0, danışıq ≥ 0.3."""
+    x = a16[int(a * 16000):int(b * 16000)]
+    v = []
+    for i in range(0, len(x) - 640, 320):
+        f = x[i:i + 640] - x[i:i + 640].mean()
+        e = (f ** 2).sum()
+        if e < 1e-6:
+            v.append(0.0)
+            continue
+        ac = np.correlate(f, f, "full")[639:] / e
+        v.append(ac[40:320].max())
+    return float((np.array(v) > 0.5).mean()) if v else 0.0
+
+
+def plan(words, prot, speech, dur, fps, min_gap=0.10, extra_cut=(), extra_keep=(), a16=None):
     """Saxlanacaq kadr aralıqları + susdurulacaq qısa boşluqlar + nəzarət siyahısı."""
     isl = []
     for s, e in sorted(prot):
@@ -247,7 +262,7 @@ def plan(words, prot, speech, dur, fps, min_gap=0.10, extra_cut=(), extra_keep=(
             continue
         # hizalanmamış danışıq? (whisper sözü buraxıbsa kəsmə)
         sp = sum(max(0, min(g1, b) - max(g0, a)) for a, b in speech)
-        if sp > 0.25 and g1 - g0 > 0.3:
+        if sp > 0.25 and g1 - g0 > 0.3 and (a16 is None or voiced_frac(a16, g0, g1) >= 0.25):
             review.append({"from": round(g0, 2), "to": round(g1, 2), "speech": round(sp, 2)})
             continue
         if g1 - g0 >= min_gap:
@@ -551,7 +566,8 @@ def process(src, out, subs=False, frame=False, title=None, extra_cut=(), extra_k
     if do_cut:
         rt = retakes(words, prot)
         keep, cuts, mutes, review = plan(words, prot, speech, info["dur"], fps,
-                                         extra_cut=list(extra_cut) + [(a, b) for a, b, _ in rt], extra_keep=extra_keep)
+                                         extra_cut=list(extra_cut) + [(a, b) for a, b, _ in rt], extra_keep=extra_keep,
+                                         a16=a16)
         # subtitrdə atılan sözlər görünməsin
         words = [w for w in words if not any(a <= w["s"] and w["e"] <= b + 0.05 for a, b, _ in rt)]
     else:
