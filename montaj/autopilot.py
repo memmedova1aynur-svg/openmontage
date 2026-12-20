@@ -312,6 +312,15 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
     info = probe(src)
     db = energy_db(load_audio(src))
     words = transcribe(src, work / "words.json")
+    for key, val in [(k, v) for k, v in fix.items() if " " in k]:     # çoxsözlü düzəliş: "hazır ki" -> "hazırkı"
+        parts = key.split()
+        i = 0
+        while i <= len(words) - len(parts):
+            if all(words[i + j]["w"].rstrip(".,?!:;") == parts[j] for j in range(len(parts))):
+                last = words[i + len(parts) - 1]
+                tail = last["w"][len(last["w"].rstrip(".,?!:;")):]
+                words[i:i + len(parts)] = [{**words[i], "w": val + tail, "e": last["e"]}]
+            i += 1
     for w in words:
         core = w["w"].rstrip(".,?!:;")
         tail = w["w"][len(core):]
