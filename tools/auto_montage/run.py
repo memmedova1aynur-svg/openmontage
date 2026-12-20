@@ -54,9 +54,10 @@ for t in np.arange(0.3, ev['dur'] - 0.3, 2.0):
         if vb is not None and vb < top - 8: fails.append(f'{t:.1f}s: dekolte kartın üstündə açıq qalır ({top - vb:.0f}px)')  # dəri kartın kənarına qədərdirsə = örtülüb
     else:
         if ev['capy'] < shy + 0.3 * sw: fails.append(f'{t:.1f}s: alt yazı sinədən çox yuxarıdır')
-    for side in (fr[:, :4], fr[:, -4:]):
+    for side, inner in ((fr[:, :4], fr[:, 6:14]), (fr[:, -4:], fr[:, -14:-6])):
         col = side.astype(float).mean(1)                      # hər sətirdə kənar rəngi
-        if np.abs(np.diff(side.astype(float), axis=1)).mean() < 0.6 and np.abs(np.diff(col, axis=0)).mean() > 0.3:
+        dx, dxi = np.abs(np.diff(side.astype(float), axis=1)).mean(), np.abs(np.diff(inner.astype(float), axis=1)).mean()
+        if dx < 0.6 and dxi > max(1.5, 3 * dx) and np.abs(np.diff(col, axis=0)).mean() > 0.3:   # düz divar yox: içəridə tekstura var, kənarda yoxdur
             fails.append(f'{t:.1f}s: kənarda uzadılmış piksel zolağı'); break
     chk.append(t)
 # kadr zolağı
