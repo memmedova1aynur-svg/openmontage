@@ -6,9 +6,9 @@
    "stages": [["Su samuru Şıllaq gəldi"], ["Skamya — körpü", "Necə yeriyirik?", "Gəlin, danışaq"], ["Müəllimin əli ilə", "Təkbaşına", "Oyun: \"Çaydan keçid\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq gimnastika skamyasının üzəri ilə qollarını yanlara açaraq müvazinəti saxlayıb yeriyir; skamyanın sonunda ehtiyatla iki ayaqla aşağı düşür.",
    "materials": "gimnastika skamyası (hündürlüyü 25–30 sm), ətrafında yumşaq döşəkçələr, mavi parça (\"çay\"), oyuncaq balıqlar, səbət, su samuru şəkli.",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Müəllim skamyanın yanında yeriyib sığortalayır. Skamyada eyni anda bir uşaq." },
+   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Müəllim skamyanın yanında yeriyib sığortalayır. Skamyada eyni anda yalnız bir uşaq olur." },
  "motivation": { "title": "Su samuru Şıllaq gəldi!", "sub": "O, çayın o tayına keçmək istəyir.", "scene": ["Otter", "Wood", "Sparkles"], "bubble": "Körpüdən birlikdə keçək!",
-   "steps": [["Salamlaşırıq", "Şıllaq: \"Şıp-şıp, salam!\""], ["Körpüyə baxırıq", "\"Bax, çayın üstündə körpü!\""], ["Hazırıq", "\"Ehtiyatla keçək!\""]],
+   "steps": [["Salamlaşırıq", "Şıllaq: \"Şıp-şıp, salam!\""], ["Körpüyə baxırıq", "\"Baxın, çayın üstündə körpü!\""], ["Hazırıq", "\"Ehtiyatla keçək!\""]],
    "teacher": "su samurunu göstərir, mavi parçanı (çay) və skamyanı (körpü) göstərir.", "child": "\"şıp-şıp\" deyir, əlləri ilə üzmə hərəkəti edir.",
    "notes": "Müəllim: \"Su samuru çayda yaşayır, balıq tutmağı sevir. Bu gün o, körpüdən keçib dostlarına balıq aparmaq istəyir. Gəlin, kömək edək!\"" },
  "concept": { "title": "Körpüdən necə keçirik?", "sub": "Qollar yanlara, addım-addım.",
@@ -34,7 +34,7 @@
  "task2": { "title": "Təkbaşına", "sub": "Balığı Şıllağa apar!",
    "cards": [["Fish", "Balığı götür", "Bir balıq."], ["Footprints", "Körpüdən keç", "Qollar yanlara."], ["Basket", "Səbətə qoy", "Şıllaq sevinir!"]],
    "teacher": "skamyanın əvvəlində balıqlar, sonunda səbət qoyur, yanında sığortalayır.", "child": "balığı götürür, skamyanın üstü ilə keçir, düşüb balığı səbətə qoyur.",
-   "notes": "Balığı skamyaya çıxmadan əvvəl cibə və ya qoltuğa qoymaq olar — qollar müvazinət üçün sərbəst qalsın." },
+   "notes": "Balıq kiçik və yüngül olsun: uşaq onu bir əlində tutur, hər iki qol yenə yanlara açılır." },
  "game": { "title": "Oyun: \"Çaydan keçid\"", "sub": "Körpüdən bir-bir · 3–4 dəqiqə", "scene": ["Otter", "Wood", "Water wave", "Fish"], "caption": "Skamya — körpü, mavi parça — çay",
    "steps": [["\"Şıllaq, yola!\"", "Növbəti uşaq körpüyə çıxır."], ["\"Şıp-şıp!\"", "Qollar açıq, yavaş keçir."], ["\"O taydayıq!\"", "Düşür, hamı əl çalır."]], "rule": "körpüdə bir uşaq olur, qalanlar sahildə gözləyir.",
    "teacher": "hər uşağı adı ilə çağırır, sığortalayır, tərifləyir.", "child": "növbəsini gözləyir, körpüdən keçir, dostları üçün əl çalır.",
@@ -42,6 +42,6 @@
  "summary": { "rows": [["Körpüyə çıxdıq", "Footprints"], ["Qolları yanlara açdıq", "Airplane"], ["Yavaş yeridik", "Wood"], ["Şıllağa balıq apardıq", "Otter", "Fish"]],
    "question": "Körpüdən keçmək qorxulu idi?", "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.", "child": "təkrar edir, \"şıp-şıp\" deyir.",
    "notes": "Refleksiya: \"Körpüdə necə yeridik? (yavaş) Qollarımız harada idi? (yanlarda) Necə düşdük? (iki ayaqla)\"" },
- "final": { "line1": "Sən cəsur", "line2": "keçidçisən!", "chant": "\"Qollar açıq, baş dik, addım-addım, körpüdən keç!\"", "hero": "Otter", "row": ["Fish", "Water wave", "Clapping hands"],
+ "final": { "line1": "Sən cəsur", "line2": "su samurusan!", "chant": "\"Qollar açıq, baş dik, addım-addım, körpüdən keç!\"", "hero": "Otter", "row": ["Fish", "Water wave", "Clapping hands"],
    "notes": "Şıllaq balıqları dostlarına paylayır və hamıya \"şıp-şıp, sağ olun!\" deyir." }
 }

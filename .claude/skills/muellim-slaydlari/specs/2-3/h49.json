@@ -5,7 +5,7 @@
  "plan": { "icons": ["Raccoon", "Light bulb", "Door", "Trophy"],
    "stages": [["Yenot Zolaq gecə gəzir"], ["Altından necə keçirik?", "Baş aşağı, əl-diz", "Gəlin, danışaq"], ["Bir qövs", "Qövslər yolu", "Oyun: \"Yenotlar yuvaya\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq hündürlüyü 40 sm olan qövsün (dirəklər arası lent, halqa) altından əl-dizlə, başını aşağı salaraq qövsə toxunmadan sürünüb keçir.",
-   "materials": "3–4 qövs (40 sm hündürlükdə: idman qövsü, iki stul arası lent və ya dik tutulmuş halqa), idman döşəkləri, oyuncaq yenot (və ya şəkil), karton almalar, \"yuva\" üçün çadır və ya masa altı.",
+   "materials": "3–4 qövs (40 sm hündürlükdə: idman qövsü, iki stul arası lent və ya dayağa bərkidilmiş halqa), idman döşəkləri, oyuncaq yenot (və ya şəkil), karton almalar, \"yuva\" üçün çadır və ya masa altı.",
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Qövslər möhkəm dayanmalı, yıxılmamalıdır; aralarında 1–1,5 m məsafə." },
  "motivation": { "title": "Yenot Zolaq gəldi!", "sub": "O, alçaq qapılardan keçə bilir.", "scene": ["Raccoon", "Crescent moon", "Sparkles"], "bubble": "Qapıdan sürün, gəl!",
    "steps": [["Salamlaşırıq", "Yenot: \"Salam, balacalar!\""], ["Qapıya baxırıq", "\"Bax, qapı çox alçaqdır!\""], ["Sürünməyə hazırıq", "\"Gəlin, yenot olaq!\""]],
@@ -24,7 +24,7 @@
    "teacher": "əvvəlcə hündür qapıdan yeriyir, sonra alçaq qövsdən sürünür.", "child": "\"hündür\", \"alçaq\" deyib uyğun keçidi göstərir.",
    "notes": "Hündür-alçaq anlayışını bədənlə hiss etdirin: əllərini yuxarı uzadıb \"hündür\", çömbəlib \"alçaq\"." },
  "life": { "title": "Kimlər alçaqdan keçir?", "sub": "Gecə dostları və balacalar.",
-   "items": [["Raccoon", "Yenot"], ["Hamster", "Xomyak"], ["Badger", "Porsuq"], ["Cat", "Pişik"]],
+   "items": [["Raccoon", "Yenot"], ["Hamster", "Xomyak"], ["Badger", "Porsuq"], ["Cat face", "Pişik"]],
    "teacher": "şəkilləri göstərir: \"Pişik hasarın altından sürünür.\"", "child": "şəklə baxır, adını deyir, döşəkdə sürünür.",
    "notes": "Hər heyvandan sonra döşəkdə 5–6 saniyə sürünmə; pişik kimi \"miyav\", xomyak kimi \"ciy\"." },
  "task1": { "title": "Bir qövs", "sub": "Alçaq qapıdan sürün!", "corner": "Door",
@@ -41,7 +41,7 @@
    "notes": "Çadır yoxdursa, masanın altı \"yuva\" ola bilər. 2–3 dəfə; hər dəfə almalar yenidən səpilir." },
  "summary": { "rows": [["Yenot olduq", "Raccoon"], ["Qövsün altından süründük", "Door"], ["Başı aşağı saldıq", "Down arrow"], ["Alma gətirdik", "Green apple"]],
    "question": "Yenot olmaq xoşunuza gəldi?", "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.", "child": "təkrar edir, \"şş-ş\" deyir.",
-   "notes": "Refleksiya: \"Kim olduq? (yenot) Qövsün necə keçdik? (altından) Başı necə saldıq? (aşağı)\"" },
+   "notes": "Refleksiya: \"Kim olduq? (yenot) Qövsdən necə keçdik? (altından) Başı necə saldıq? (aşağı)\"" },
  "final": { "line1": "Sən çevik", "line2": "yenotsan!", "chant": "\"Baş aşağı — sürün-sürün, qövsə dəymə — keç!\"", "hero": "Raccoon", "row": ["Door", "Green apple", "Clapping hands"],
-   "notes": "Zolaq yuvasında yatır; uşaqlar ona \"gecən xeyrə\" deyib pıçıltı ilə vidalaşır." }
+   "notes": "Zolaq yuvasında yatır; uşaqlar ona \"gecən xeyrə qalsın\" deyib pıçıltı ilə vidalaşır." }
 }

@@ -3,7 +3,7 @@
 Mənbə: istifadəçinin göndərdiyi perspektiv plan (Körpələr qrupu, 2–3 yaş). Kurikulum standartları lazım deyil.
 Qayda: sənəddəki sıra ilə, hər mövzu ayrıca 12 səhifəlik A4 üfüqi PDF + PPTX. Bir yaş qrupu bitəndən sonra, istifadəçi deyəndə növbəti yaş qrupuna keçilir.
 Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə Ətraf mühit 17 və 58 nömrələri yoxdur.
-"Niyyət üzrə" (sərbəst seçim) mövzuları üçün istifadəçidən mövzu soruşulur və ya ötürülür.
+"Niyyət üzrə" (sərbəst seçim) mövzuları üçün material hazırlanmır — istifadəçi qərarı (2026-12-20).
 
 ## 1. Hərəkətlərin inkişafı (72)
 - [x] 1. Ritmlə yeriş
@@ -197,12 +197,12 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 5. Yarpağı rənglə
 - [x] 6. Rəngli toplar
 - [x] 7. Yağış
-- [ ] 8. Niyyət üzrə (gil işi)
-- [ ] 9. Niyyət üzrə (rəsm)
+- [–] 8. Niyyət üzrə (gil işi) — buraxıldı (istifadəçi qərarı)
+- [–] 9. Niyyət üzrə (rəsm) — buraxıldı (istifadəçi qərarı)
 - [x] 10. Top
 - [x] 11. Yol
-- [ ] 12. Niyyət üzrə (gil işi)
-- [ ] 13. Niyyət üzrə (rəsm)
+- [–] 12. Niyyət üzrə (gil işi) — buraxıldı (istifadəçi qərarı)
+- [–] 13. Niyyət üzrə (rəsm) — buraxıldı (istifadəçi qərarı)
 - [x] 14. Dovşanı kökə qonaq edək
 - [x] 15. Dəniz
 - [x] 16. Gəlinciklər üçün peçenye hazırlayaq
@@ -218,11 +218,11 @@ Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə
 - [x] 26. Almaları öz rəngində olan səbətə yığaq
 - [x] 27. Körpü tikmək
 - [x] 28. Tumurcuqlanmış ağac
-- [ ] 29. Niyyət üzrə (gil işi)
+- [–] 29. Niyyət üzrə (gil işi) — buraxıldı (istifadəçi qərarı)
 - [x] 30. Çəmənlikdə göbələklər
 - [x] 31. Qüllə qurmaq
 - [x] 32. Ot, çəmən
 - [x] 33. Çiyələk
-- [ ] 34. Niyyət üzrə (quraşdırma)
-- [ ] 35. Niyyət üzrə (applikasiya)
-- [ ] 36. Niyyət üzrə (gil işi)
+- [–] 34. Niyyət üzrə (quraşdırma) — buraxıldı (istifadəçi qərarı)
+- [–] 35. Niyyət üzrə (applikasiya) — buraxıldı (istifadəçi qərarı)
+- [–] 36. Niyyət üzrə (gil işi) — buraxıldı (istifadəçi qərarı)

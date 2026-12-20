@@ -33,7 +33,7 @@
    "notes": "Hər cüt 2 dəfə. Tələsən cütə: \"Yavaş, dostun da çatsın!\" Gəmidə kapitan hər cütü \"Xoş gəldiniz!\" deyə qarşılayır." },
  "task2": { "title": "Bayrağa qədər", "sub": "Bayraq hara — biz ora!",
    "cards": [["Triangular flag", "Bayrağa bax", "Müəllim bayrağı qaldırır."], ["People hugging", "Cüt-cüt get", "Əlləri buraxmırıq."], ["Clapping hands", "Çatdıq!", "Birlikdə əl çalırıq."]],
-   "teacher": "otağın müxtəlif tərəflərində 2 rəngli bayraq tutur, birini qaldırır.", "child": "qaldırılan bayrağa doğru dostu ilə cüt halda yeriyir.",
+   "teacher": "otağın iki tərəfinə 2 rəngli bayraq qoyur, birini qaldırıb göstərir.", "child": "qaldırılan bayrağa doğru dostu ilə cüt halda yeriyir.",
    "notes": "Bayraq dəyişdikcə istiqamət dəyişir (3–4 dəfə). Bu, diqqəti və istiqaməti gözləməyi öyrədir. Toqquşmamaq üçün cütlər bir-birindən aralı." },
  "game": { "title": "Oyun: \"Gəmiyə minək\"", "sub": "Heyvan cütləri gəmiyə gedir · 3–4 dəqiqə", "scene": ["Zebra", "Zebra", "Ship", "Anchor"], "caption": "Stullardan gəmi, kapitan — müəllim",
    "steps": [["Heyvan ol", "Hər cüt bir heyvan şəklini alır."], ["\"Gəmi gedir!\"", "Cütlər əl-ələ gəmiyə yeriyir."], ["Gəmidə otur", "\"Ü-ü-ü!\" — gəmi üzür."]], "rule": "dostun əlini buraxmırıq, itələmirik.",
@@ -43,5 +43,5 @@
    "question": "Dostunla getmək xoşuna gəldi?", "teacher": "hər fikri göstərir, cütləri adları ilə tərifləyir.", "child": "təkrar edir, dostuna \"sağ ol\" deyir.",
    "notes": "Refleksiya: \"Kimlə getdin? Hara getdik? (gəmiyə) Əllərimizi buraxdıqmı? (yox)\"" },
  "final": { "line1": "Siz yaxşı", "line2": "dostsunuz!", "chant": "\"Bir-iki, əl-ələ, gedirik gəmiyə!\"", "hero": "Ship", "row": ["Zebra", "Handshake", "Clapping hands"],
-   "notes": "Kapitan hər cütə \"Ən yaxşı dənizçilər!\" deyir; gəmi \"ü-ü-ü\" deyib limandan ayrılır." }
+   "notes": "Kapitan hər cütə \"Siz əla dənizçisiniz!\" deyir; gəmi \"ü-ü-ü\" deyib limandan ayrılır." }
 }

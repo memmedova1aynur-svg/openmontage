@@ -1,14 +1,14 @@
 {
  "n": 72, "section": "Hərəkətlərin inkişafı", "age": "2–3 yaş", "minutes": 15,
  "title": "Müvazinət tapşırıqları", "slug": "h72-muvazinet-tapsiriqlari-2-3-yas",
- "cover": { "line1": "Müvazinət", "line2": "tapşırıqları", "size": 44, "sub": "Qu quşu Ağca ilə balet gölündə!", "icons": ["Swan", "Ballet shoes", "Girl", "Boy"], "row": ["Swan", "Ballet shoes", "Lotus", "Musical notes"], "deco": "Sun" },
+ "cover": { "line1": "Müvazinət", "line2": "tapşırıqları", "size": 44, "sub": "Qu quşu Ağca ilə zərif rəqs edirik!", "icons": ["Swan", "Ballet shoes", "Girl", "Boy"], "row": ["Swan", "Ballet shoes", "Lotus", "Musical notes"], "deco": "Sun" },
  "plan": { "icons": ["Swan", "Light bulb", "Ballet shoes", "Trophy"],
    "stages": [["Qu quşu Ağca gəldi"], ["Müvazinət nədir?", "Düz dur, yıxılma", "Gəlin, danışaq"], ["Barmaq ucunda", "Başda kisə ilə yeriş", "Oyun: \"Qu quşları gölündə\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq barmaqlarının ucunda qalxıb 3–5 saniyə durur; başında yüngül kisə ilə düz xətt boyu yeriyir; dəstəklə bir ayaq üstə qısa müddət dayanmağa çalışır.",
    "materials": "yüngül parça kisələr (qum/dən dolu, 100–150 q, hər uşağa), döşəmədə düz xətt (lent, 3 m), mavi parça (\"göl\"), kağız lotuslar, sakit musiqi, qu quşu şəkli.",
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Bir ayaq üstə yalnız dəstəklə (divar, müəllimin əli). Kisə düşsə — gülümsəyib yenidən qoyuruq." },
  "motivation": { "title": "Qu quşu Ağca gəldi!", "sub": "O, göldə zərif rəqs edir.", "scene": ["Swan", "Lotus", "Sparkles"], "bubble": "Mənimlə rəqs edərsiniz?",
-   "steps": [["Salamlaşırıq", "Ağca baş əyir: \"Salam!\""], ["Gölə baxırıq", "\"Bax, gölüm necə sakitdir!\""], ["Hazırıq", "\"Zərif hərəkət edək!\""]],
+   "steps": [["Salamlaşırıq", "Ağca baş əyir: \"Salam!\""], ["Gölə baxırıq", "\"Baxın, gölüm necə sakitdir!\""], ["Hazırıq", "\"Zərif hərəkət edək!\""]],
    "teacher": "qu quşunu göstərir, qollarını qanad kimi yavaşca yelləyir.", "child": "qollarını yavaşca yelləyir, baş əyib salam verir.",
    "notes": "Müəllim: \"Qu quşu çox zərifdir — boynu düz, qanadları gözəl. O, rəqs edəndə heç vaxt yıxılmır. Bu gün biz də yıxılmadan, düz durmağı öyrənəcəyik!\"" },
  "concept": { "title": "Müvazinət nədir?", "sub": "Düz durmaq və yıxılmamaq.",
@@ -36,12 +36,12 @@
    "teacher": "hər uşağın başına kisə qoyur, xəttin sonunda gözləyir.", "child": "başında kisə ilə xətt boyu yavaş yeriyir, sonda kisəni götürür.",
    "notes": "Kisə düşsə — götürüb yenidən qoyuruq, davam edirik. Əllərlə kisəni tutmamağa çalışırıq. 2–3 dəfə." },
  "game": { "title": "Oyun: \"Qu quşları gölündə\"", "sub": "Musiqi — rəqs, susdu — dur · 3–4 dəqiqə", "scene": ["Swan", "Lotus", "Musical notes", "Water wave"], "caption": "Hamı \"gölün\" ətrafında",
-   "steps": [["Musiqi çalır", "Qanadlar yellənir, \"üzürük\"."], ["Musiqi susdu", "Barmaq ucunda dururuq."], ["\"Qu quşu yatır!\"", "Çöməlib başı qanada qoyuruq."]], "rule": "yavaş və zərif hərəkət edirik, dostumuza toxunmuruq.",
+   "steps": [["Musiqi çalır", "Qanadlar yellənir, \"üzürük\"."], ["Musiqi susdu", "Barmaq ucunda dururuq."], ["\"Qu quşu yatır!\"", "Çöməlib başımızı \"qanada\" qoyuruq."]], "rule": "yavaş və zərif hərəkət edirik, dostumuza toxunmuruq.",
    "teacher": "musiqini çalıb dayandırır, siqnalları deyir, hamını tərifləyir.", "child": "musiqidə zərif hərəkət edir, susanda barmaq ucunda durur.",
    "notes": "Durma 3–4 saniyə. Yıxılan və ya tərpənən olsa — gülümsəyirik, oyundan çıxan yoxdur — hamı qalib." },
  "summary": { "rows": [["Barmaq ucunda durduq", "Ballet shoes"], ["Başda kisə ilə yeridik", "Crown"], ["Qolları yanlara açdıq", "Airplane"], ["Qu quşu kimi zərif olduq", "Swan", "Lotus"]],
    "question": "Hansı tapşırıq çətin idi?", "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.", "child": "təkrar edir, barmaq ucunda qalxır.",
    "notes": "Refleksiya: \"Yıxılmamaq üçün nə etdik? (qolları açdıq, yavaş hərəkət etdik) Başımızda nə vardı? (kisə — tac)\"" },
  "final": { "line1": "Sən zərif", "line2": "qu quşusan!", "chant": "\"Düz dur, qollar aç, yuxarı qalx — qu quşu ol!\"", "hero": "Swan", "row": ["Ballet shoes", "Lotus", "Clapping hands"],
-   "notes": "Ağca baş əyib təşəkkür edir və gölünə üzür." }
+   "notes": "Ağca baş əyib təşəkkür edir və gölə üzüb gedir." }
 }

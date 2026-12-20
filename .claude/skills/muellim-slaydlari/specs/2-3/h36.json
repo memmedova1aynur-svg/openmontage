@@ -20,7 +20,7 @@
    "teacher": "sual verir, cavabı birlikdə təkrar edir. Cavablar: panda; yumru; iki əllə.", "child": "bir-iki sözlə cavab verir, göstərir, diyirlədir.",
    "notes": "Cavablar: 1) Panda. 2) Yumru. 3) İki əllə. 4) Uşaq topu darvazaya diyirlədir." },
  "more": { "title": "Hara gedir?", "sub": "Topu istədiyimiz yerə göndəririk.",
-   "cols": [["Goal net", "Darvazaya", "İki kubik arasından."], ["People hugging", "Dosta", "Dostun qarşıda oturub."], ["Panda", "Pandaya", "Oyuncağa dəysin!"]],
+   "cols": [["Goal net", "Darvazaya", "İki kubik arasından."], ["People hugging", "Dosta", "Dost qarşıda oturub."], ["Panda", "Pandaya", "Oyuncağa dəysin!"]],
    "teacher": "hədəfi göstərir: \"İndi dosta!\", \"İndi pandaya!\"", "child": "göstərilən hədəfə baxıb topu ora diyirlədir.",
    "notes": "Hədəf hər dəfə görünən əşya olsun. Top hədəfə çatmasa: \"Bir az güclü itələ!\"" },
  "life": { "title": "Nələr diyirlənir?", "sub": "Yumru əşyalar.",
@@ -43,5 +43,5 @@
    "question": "Topla oynamaq xoşunuza gəldi?", "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.", "child": "təkrar edir, \"diyir-diyir\" deyir.",
    "notes": "Refleksiya: \"Topu necə itələdik? (iki əllə) Hara göndərdik? (darvazaya, dosta) Top niyə diyirlənir? (yumrudur)\"" },
  "final": { "line1": "Sən əla", "line2": "oyunçusan!", "chant": "\"Bax — darvazaya, itələ — topu, diyir-diyir — qol!\"", "hero": "Panda", "row": ["Soccer ball", "Goal net", "Clapping hands"],
-   "notes": "Panda hər uşağa \"beşlik\" verir və topunu götürüb meşəyə qayıdır." }
+   "notes": "Panda hər uşaqla əl-ələ vurur və topunu götürüb meşəyə qayıdır." }
 }

@@ -3,7 +3,7 @@
  "title": "İlanvari yeriş", "slug": "h51-ilanvari-yeris-ejdaha-2-3-yas",
  "cover": { "line1": "İlanvari", "line2": "yeriş", "size": 44, "sub": "Mehriban əjdaha qıvrılan cığırla gedir!", "icons": ["Dragon", "Thread", "Girl", "Boy"], "row": ["Dragon", "Ribbon", "Footprints", "Castle"], "deco": "Sun" },
  "plan": { "icons": ["Dragon", "Light bulb", "Thread", "Trophy"],
-   "stages": [["Əjdaha Qığılcım gəldi"], ["İlanvari cığır", "Ip üzrə, qıvrıla-qıvrıla", "Gəlin, danışaq"], ["Ip cığırı", "Lentlə əjdaha", "Oyun: \"Uzun əjdaha\""], ["Nə öyrəndik?", "Afərin!"]],
+   "stages": [["Əjdaha Qığılcım gəldi"], ["İlanvari cığır", "İp üzrə, qıvrıla-qıvrıla", "Gəlin, danışaq"], ["İp cığırı", "Lentlə əjdaha", "Oyun: \"Uzun əjdaha\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq yerə ilanvari qoyulmuş ip (cığır) üzrə və müəllimin arxasınca ilanvari xətt boyu yeriyir, istiqaməti sağa-sola dəyişərək cığırdan çıxmır.",
    "materials": "uzun ip və ya enli lent (yerə ilanvari qoyulur, 4–5 m), rəngli lentlər (\"əjdahanın quyruğu\"), əjdaha şəkli və ya oyuncağı, qəsr şəkli (yolun sonu).",
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Mövzu 30-da əşyalar arasından keçdik; indi yerə çəkilmiş ilanvari cığır üzrə gedirik." },
@@ -34,14 +34,14 @@
  "task2": { "title": "Lentlə əjdaha", "sub": "Quyruq lentdən — əjdaha uçur!",
    "cards": [["Ribbon", "Lenti götür", "Bu — quyruq."], ["Dragon", "Qıvrılaraq get", "Lent dalğalanır."], ["Clapping hands", "Bacardım!", "Pıf-pıf!"]],
    "teacher": "hər uşağa rəngli lent verir, özü qabaqda ilanvari yeriyir.", "child": "lenti yelləyərək müəllimin arxasınca ilanvari yeriyir.",
-   "notes": "Lent əl hərəkətini də cəlb edir. Ipsiz — müəllimin izi ilə. 2 dövrə." },
+   "notes": "Lentlə əllər də hərəkət edir. İpsiz — müəllimin izi ilə. 2 dövrə." },
  "game": { "title": "Oyun: \"Uzun əjdaha\"", "sub": "Hamı birlikdə bir uzun əjdaha olur · 3–4 dəqiqə", "scene": ["Dragon", "Dragon", "Thread", "Castle"], "caption": "Müəllim — əjdahanın başı, uşaqlar — bədəni",
-   "steps": [["Əjdaha qur", "Bir-birinin çiyninə toxun."], ["\"Pıf-pıf!\"", "Baş qıvrılaraq gedir, hamı dalınca."], ["Qəsrə çat", "Əjdaha \"yatır\" — hamı oturur."]], "rule": "itələmirik, qabaqdakının dalınca gedirik.",
-   "teacher": "\"baş\" olur, zal boyu ilanvari yavaş gedir, döngələri elan edir.", "child": "cərgədə qabaqdakının dalınca ilanvari yeriyir.",
+   "steps": [["Əjdaha qur", "Qabaqdakının çiyninə toxun."], ["\"Pıf-pıf!\"", "Baş qıvrılaraq gedir, hamı dalınca."], ["Qəsrə çat", "Əjdaha \"yatır\" — hamı oturur."]], "rule": "itələmirik, qabaqdakının dalınca gedirik.",
+   "teacher": "\"baş\" olur, zal boyu ilanvari yavaş gedir, döngədə \"dönürük!\" deyir.", "child": "cərgədə qabaqdakının dalınca ilanvari yeriyir.",
    "notes": "Cərgə 4–5 uşaqdan uzun olmasın; çiyinə toxunmaq çətindirsə, hər kəs ayrıca gedir. 2–3 dəfə." },
  "summary": { "rows": [["Əjdaha olduq", "Dragon"], ["Qıvrım cığırla getdik", "Thread"], ["Sağa, sola döndük", "Left arrow", "Right arrow"], ["Qəsrə çatdıq", "Castle"]],
    "question": "Əjdaha olmaq xoşunuza gəldi?", "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.", "child": "təkrar edir, \"pıf-pıf\" deyir.",
    "notes": "Refleksiya: \"Kim olduq? (əjdaha) Cığır necə idi? (qıvrım) Hara çatdıq? (qəsrə)\"" },
  "final": { "line1": "Sən mehriban", "line2": "əjdahasan!", "chant": "\"Qıvrıl-qıvrıl, pıf-pıf, əjdaha gedir qəsrə!\"", "hero": "Dragon", "row": ["Castle", "Ribbon", "Clapping hands"],
-   "notes": "Qığılcım qəsrində yatmağa gedir; uşaqlar \"pıf\" deyib ona \"şam söndürürlər\"." }
+   "notes": "Qığılcım qəsrində yatmağa gedir; uşaqlar \"pıf\" deyib qəsrdəki şamı \"söndürür\"." }
 }

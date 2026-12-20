@@ -3,14 +3,14 @@
  "title": "Maili taxta lövhənin üzəri ilə sürünmə", "slug": "h37-maili-lovhede-surunme-2-3-yas",
  "cover": { "line1": "Maili lövhədə", "line2": "sürünürük", "size": 44, "sub": "Tısbağa kimi təpəyə dırmaşırıq!", "icons": ["Turtle", "Mountain", "Girl", "Boy"], "row": ["Turtle", "Mountain", "Triangular flag", "Sunrise over mountains"], "deco": "Sun" },
  "plan": { "icons": ["Turtle", "Light bulb", "Mountain", "Trophy"],
-   "stages": [["Tısbağa Yavaşca təpəyə gedir"], ["Necə sürünürük?", "Əllər, dizlər", "Gəlin, danışaq"], ["Təpəyə dırmaş", "Bayrağı götür", "Oyun: \"Tısbağalar evə\""], ["Nə öyrəndik?", "Afərin!"]],
+   "stages": [["Tısbağa təpəyə gedir"], ["Necə sürünürük?", "Əllər, dizlər", "Gəlin, danışaq"], ["Təpəyə dırmaş", "Bayrağı götür", "Oyun: \"Tısbağalar evə\""], ["Nə öyrəndik?", "Afərin!"]],
    "goal": "uşaq bir ucu 20–30 sm qaldırılmış enli taxta lövhənin üzəri ilə əlləri və dizləri üstündə yuxarı sürünür, sonunda müəllimin köməyi ilə düşür.",
    "materials": "enli taxta lövhə (və ya maili idman döşəyi), bir ucunu qaldırmaq üçün skamya/pillə, lövhənin ətrafında döşəklər, kiçik bayraqlar, oyuncaq tısbağa.",
    "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Lövhə möhkəm bərkidilməlidir; maillik kiçik olsun, müəllim lövhənin yanında." },
  "motivation": { "title": "Tısbağa təpəyə gedir!", "sub": "O, yavaş, amma inadkardır.", "scene": ["Turtle", "Mountain", "Sparkles"], "bubble": "Mənimlə təpəyə gəl!",
    "steps": [["Salamlaşırıq", "Tısbağa: \"Salam, balacalar!\""], ["Təpəyə baxırıq", "\"Bax, yol yuxarı qalxır!\""], ["Sürünməyə hazırıq", "\"Gəlin, tısbağa olaq!\""]],
-   "teacher": "oyuncaq tısbağanı lövhənin üzəri ilə yavaşca yuxarı \"sürünür\".", "child": "tısbağaya baxır, \"yuxarı\" deyir, əllərini yerə qoyur.",
-   "notes": "Müəllim: \"Tısbağa Yavaşca təpənin başında günəşi görmək istəyir. O, tələsmir — addım-addım qalxır. Biz də ona qoşulaq?\"" },
+   "teacher": "oyuncaq tısbağanı lövhənin üzəri ilə yavaşca yuxarı aparır.", "child": "tısbağaya baxır, \"yuxarı\" deyir, əllərini yerə qoyur.",
+   "notes": "Müəllim: \"Tısbağa təpənin başında günəşi görmək istəyir. O, tələsmir — addım-addım qalxır. Biz də ona qoşulaq?\"" },
  "concept": { "title": "Necə sürünürük?", "sub": "Əllər, dizlər — yavaş-yavaş yuxarı!",
    "visual": [["Open hands", "Əllər lövhədə"], ["Person kneeling", "Dizlər lövhədə"], ["Up arrow", "Yuxarı sürün"], ["Turtle", "Yavaş, tələsmə"]],
    "facts": ["Əllərlə möhkəm tuturuq", "Başı qaldırıb qabağa baxırıq"],
@@ -33,7 +33,7 @@
    "notes": "Hər uşaq 2 dəfə. Lövhədə eyni anda bir uşaq. Qorxan uşaq əvvəlcə düz lövhədə sürünür." },
  "task2": { "title": "Bayrağı götür", "sub": "Zirvədə bayraq gözləyir.",
    "cards": [["Triangular flag", "Bayrağa bax", "Lövhənin başındadır."], ["Up arrow", "Sürün, qalx", "Əllər, dizlər."], ["Flag in hole", "Götür, gətir", "Bayrağı səbətə qoy."]],
-   "teacher": "lövhənin yuxarı ucuna kiçik bayraq qoyur.", "child": "sürünüb bayrağı götürür, müəllimin köməyi ilə düşüb səbətə qoyur.",
+   "teacher": "lövhənin yuxarı ucuna kiçik bayraq qoyur.", "child": "sürünüb bayrağa çatır, düşəndə bayrağı alıb səbətə qoyur.",
    "notes": "Sürünərkən əllər boş olsun: bayrağı müəllim yuxarıda götürür, uşaq düşəndə ona verir. 2 dövrə." },
  "game": { "title": "Oyun: \"Tısbağalar evə\"", "sub": "Tısbağalar təpədən keçib evə gedir · 3–4 dəqiqə", "scene": ["Turtle", "Turtle", "Mountain", "Tent"], "caption": "Lövhə — təpə, çadır — tısbağa evi",
    "steps": [["Çəmənlikdə gəz", "Tısbağalar döşəkdə sürünür."], ["\"Evə!\"", "Növbə ilə təpəyə dırmaşırıq."], ["Evdə gizlən", "Başı \"çanağa\" çək."]], "rule": "tələsmirik, təpədə bir tısbağa.",
@@ -43,5 +43,5 @@
    "question": "Tısbağa olmaq xoşunuza gəldi?", "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.", "child": "təkrar edir, başını \"çanağa\" çəkir.",
    "notes": "Refleksiya: \"Kim olduq? (tısbağa) Necə süründük? (əl-diz) Yol düz idi, yoxsa yuxarı? (yuxarı)\"" },
  "final": { "line1": "Sən güclü", "line2": "tısbağasan!", "chant": "\"Əl — diz, əl — diz, təpəyə qalxdıq biz!\"", "hero": "Turtle", "row": ["Mountain", "Triangular flag", "Clapping hands"],
-   "notes": "Yavaşca zirvədə günəşi görür və uşaqlara \"sağ olun\" deyir." }
+   "notes": "Tısbağa zirvədə günəşi görür və uşaqlara \"sağ olun\" deyir." }
 }
