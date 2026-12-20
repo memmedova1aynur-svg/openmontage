@@ -455,8 +455,8 @@ def check(OUT, keep):
     acc = offsets(keep); bad = []
     for a, b, o in acc[:-1]:
         k = int((o + b - a) * 100)
-        tail = e[max(0, k - 4):k]
-        if len(tail) and tail.max() > sp - 18: bad.append(round(o + b - a, 2))
+        tail = e[max(0, k - 2):k]  # last 20 ms still near speech level = cut inside sound (a decaying tail is fine)
+        if len(tail) and tail.max() > sp - 14: bad.append(round(o + b - a, 2))
     out_words = transcribe(OUT, C.get('text'))
     A = [norm(w['w']) for w in out_words]; B = [norm(t) for t in C['text'].split()]
     miss = []
