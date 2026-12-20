@@ -302,6 +302,14 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
     for w in words:
         w["w"] = fix.get(w["w"], fix.get(w["w"].strip(".,?!"), w["w"]))
     keep, rep = plan_cuts(words, db, info["dur"])
+    try:
+        from montaj import asr2
+        mc = work / "mms.json"
+        mm = json.loads(mc.read_text()) if mc.is_file() else asr2.transcribe(load_audio(src))
+        mc.write_text(json.dumps(mm, ensure_ascii=False))
+        rep["review_words"] = asr2.compare(words, mm)   # Whisper ≠ MMS: yoxlanmalı sözlər
+    except Exception as e:  # noqa: BLE001
+        rep["review_words"] = [{"error": str(e)}]
     real = rep.pop("real_words")
     try:
         from montaj import audiotag
@@ -435,7 +443,7 @@ def main() -> None:
     probs = qa(Path(a.src), Path(a.out), meta)
     Path(a.out).with_suffix(".report.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     print(json.dumps({"duration": round(meta["duration"], 1), "plan": meta["plan"], "frame": {k: round(v, 3) for k, v in meta["frame"].items()},
-                      "caption_y": meta["caption_y"], "low_conf_words": meta["low_conf"], "qa": meta["qa"]}, ensure_ascii=False, indent=1))
+                      "caption_y": meta["caption_y"], "low_conf_words": meta["low_conf"], "review_words": meta["plan"].get("review_words"), "qa": meta["qa"]}, ensure_ascii=False, indent=1))
     sys.exit(1 if probs else 0)
 
 
