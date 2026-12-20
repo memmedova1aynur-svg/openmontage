@@ -284,7 +284,7 @@ def write_ass(path: Path, chunks: list[dict[str, Any]], size_px: int, y_frac: fl
     hdr = (f"[Script Info]\nScriptType: v4.00+\nPlayResX: {W}\nPlayResY: {H}\nWrapStyle: 2\n\n[V4+ Styles]\n"
            "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,"
            "ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
-           f"Style: Cap,Montserrat,{size_px},&H00FFFFFF,&H00FFFFFF,&HD9000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,5,40,40,40,1\n\n"
+           f"Style: Cap,Montserrat,{size_px},&H00FFFFFF,&H00FFFFFF,&H00000000,&H66000000,-1,0,0,0,100,100,0,0,1,6,2,5,40,40,40,1\n\n"
            "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
     ev = []
     for c in chunks:
@@ -293,7 +293,20 @@ def write_ass(path: Path, chunks: list[dict[str, Any]], size_px: int, y_frac: fl
     path.write_text(hdr + "\n".join(ev) + "\n", encoding="utf-8")
 
 
-def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True) -> dict[str, Any]:
+def clean_voice(src: Path, dst: Path) -> dict[str, Any]:
+    """DeepFilterNet3: xışıltı/uğultu azaldılır, səs dəyişmir (maks. 20 dB azaltma, danışıq səviyyəsi orijinala bərabərləşdirilir)."""
+    from montaj import voiceclean as vc
+
+    x = vc._read(src)
+    y = vc.enhance(x, vc.DEFAULT_ATTEN_DB)
+    gain = float(np.clip(vc._speech_rms(x, y) / max(vc._speech_rms(y, y), 1e-7), 0.7, 1.6))
+    y = np.clip(y * gain, -0.99, 0.99).astype(np.float32)
+    sh(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(vc.SR), "-ac", "1", "-i", "-", "-af", "pan=stereo|c0=c0|c1=c0", "-c:a", "pcm_s16le", str(dst)], input=y.tobytes())
+    removed = float(np.sqrt(((x - y / gain) ** 2).mean()))
+    return {"gain_db": round(20 * np.log10(gain), 1), "removed_rms": round(removed, 5)}
+
+
+def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False) -> dict[str, Any]:
     work = out.parent / (out.stem + "_work")
     work.mkdir(parents=True, exist_ok=True)
     info = probe(src)
@@ -373,9 +386,16 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
               "[vo][mud]amix=inputs=2:duration=first:normalize=0[mix]")
     else:
         af = "[ac]highpass=f=70,aformat=sample_rates=48000:channel_layouts=stereo[mix]"
+    cl = None
+    if clean:
+        cw_ = work / "clean.wav"
+        if not cw_.is_file():
+            rep["clean"] = clean_voice(src, cw_)
+        cl = cw_
+        aparts = [x.replace("[0:a]", "[1:a]") for x in aparts]
     fc = ";".join(vparts + aparts + [cat, vf, af])
     tmp = work / "pass1.mp4"
-    sh(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-filter_complex", fc, "-map", "[vout]", "-map", "[mix]",
+    sh(["ffmpeg", "-y", "-v", "error", "-i", str(src)] + (["-i", str(cl)] if cl else []) + ["-filter_complex", fc, "-map", "[vout]", "-map", "[mix]",
         "-c:v", "libx264", "-crf", "17", "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "pcm_s16le", "-t", f"{total:.3f}", str(tmp)])
     r = subprocess.run(["ffmpeg", "-v", "info", "-i", str(tmp), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
                        capture_output=True, text=True)
@@ -440,9 +460,10 @@ def main() -> None:
     ap.add_argument("--music")
     ap.add_argument("--fix", help="json: {'yanlış':'düzgün'}")
     ap.add_argument("--no-flip", action="store_true")
+    ap.add_argument("--clean", action="store_true", help="arxa fon xışıltı/uğultu təmizləmə (DeepFilterNet3)")
     a = ap.parse_args()
     fix = json.loads(Path(a.fix).read_text()) if a.fix else {}
-    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip)
+    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean)
     probs = qa(Path(a.src), Path(a.out), meta)
     Path(a.out).with_suffix(".report.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     print(json.dumps({"duration": round(meta["duration"], 1), "plan": meta["plan"], "frame": {k: round(v, 3) for k, v in meta["frame"].items()},
