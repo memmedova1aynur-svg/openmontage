@@ -16,6 +16,18 @@ fails, notes = [], []
 # 1) səs: ssenari ilə eşidilən müqayisəsi (itən/yarımçıq söz, aha/a/ım)
 iss, hyp = qa.compare(' '.join(x[3] for x in spec), f'{O}/audio.wav')
 for i in iss: (fails if i['op'] in ('delete', 'insert') or len(i['script']) > 3 else notes).append(f"səs: {i}")
+# 1b) Meta MMS (hərfbəhərf CTC): Whisper-in atdığı "a / ım / aha / hə" səsləri
+import re as _re, mms_asr
+FILL = _re.compile(r'^(a+h?a*|ı+m*|i+m+|ə+|e+|hə+|ha+|ah+|hm+|m+|ee+|aha+|ıh+|eh+)$')
+mt, mw = mms_asr.transcribe(f'{O}/audio.wav')
+sw_ = set(qa.norm(' '.join(x[3] for x in spec)))
+for w in mw:
+    ww = w['w'].replace('i̇', 'i').lower()
+    if FILL.match(ww) and ww not in sw_: fails.append(f"səs: {w['s']:.2f}s-də artıq səs '{ww}' (MMS)")
+# 1c) ssenari sözlərinə aid olmayan səsli parçalar (ASR-ın eşitmədiyi zəif "aha" da daxil)
+import stray
+for a_, b_, lv in stray.find(f'{O}/audio.wav', json.load(open(f'{O}/meta.json'))['words']):
+    fails.append(f'səs: {a_:.2f}-{b_:.2f}s arasında sözə aid olmayan səs (aha/a/ım ola bilər)')
 # 2) alt yazı: maks 2 sətir, sabit ölçü
 f = ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Black.otf', ev['capfs']); d = ImageDraw.Draw(Image.new('RGBA', (9, 9)))
 for c in ev['chunks']:
@@ -49,7 +61,7 @@ ts = np.linspace(0.5, ev['dur'] - 0.5, 6)
 for i, t in enumerate(ts): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t:.2f}', '-i', f'/root/adwork/final/{name}.mp4', '-frames:v', '1', '-vf', 'scale=270:-1', f'/root/adwork/qa/_{i}.png'])
 subprocess.run(['ffmpeg', '-v', 'error', '-y'] + sum([['-i', f'/root/adwork/qa/_{i}.png'] for i in range(6)], []) + ['-filter_complex', 'hstack=6', f'/root/adwork/qa/{name}.png'])
 print('\n==== YOXLAMA:', name, '====')
-print('Eşidilən:', ' '.join(h[0] for h in hyp))
+print('Eşidilən (Whisper):', ' '.join(h[0] for h in hyp)); print('Eşidilən (MMS):', mt)
 for x in notes: print('  qeyd:', x)
 print('NƏTİCƏ:', 'KEÇDİ ✅' if not fails else 'XƏTA ❌'); [print('  ❌', x) for x in fails]
 print('kadr zolağı:', f'/root/adwork/qa/{name}.png')
