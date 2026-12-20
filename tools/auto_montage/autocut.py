@@ -85,7 +85,32 @@ class Seg:
         voiced = loud & (self.lf[i0:i1] > 0.6) & (self.flat[i0:i1] < 0.2)
         if voiced.sum() >= 8: return 'filler', int(voiced.sum())
         return 'breath', int(loud.sum())
-def plan(src, a, b, text, hard_start=False, hard_end=False):
+
+FILL = {'o','və','elə','a','ə','hə','aha','ım','mm','ee','yəni','e','ha','ah','eh','ı','i'}
+def extras(src, a, b, text):
+    """MMS-in eşitdiyi, ssenaridə olmayan qısa sözlər -> [(s,e,w)] mənbə vaxtında"""
+    import difflib, re, mms_asr, align as A
+    nz = lambda t: [w for w in re.sub(r"[^\wəıöüçşğ' -]", ' ', t.lower().replace('-', ' ')).split() if w]
+    ref = []
+    for w in text.split(): ref += nz(A.spoken(w))
+    _, hw = mms_asr.transcribe(src, max(0, a - 0.3), b + 0.3)
+    hyp = [(nz(w['w']) or [''])[0] for w in hw]
+    out = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ref, hyp, autojunk=False).get_opcodes():
+        if op in ('insert', 'replace'):
+            for j in range(j1, j2):
+                w = hyp[j]
+                if op == 'replace' and w not in ref[i1:i2]:
+                    for r in ref[i1:i2]:
+                        for f in ('o', 'a', 'ə', 'və', 'elə', 'hə'):
+                            if w.startswith(f) and difflib.SequenceMatcher(None, w[len(f):], r).ratio() >= 0.75 and not r.startswith(f):
+                                _, sw = mms_asr.transcribe(src, hw[j]['s'] - 1.6, hw[j]['e'] + 0.6)
+                                out += [(z['s'] - 0.03, z['e'] + 0.03, z['w']) for z in sw if z['w'] == f and hw[j]['s'] - 0.3 <= z['s'] <= hw[j]['e']]
+                if ((op == 'insert' and (w in FILL or len(w) <= 3)) or (op == 'replace' and j2 - j1 > i2 - i1 and w in FILL)) and w not in ref[max(0, i1 - 1):i2 + 1]:
+                    out.append((hw[j]['s'] - 0.03, hw[j]['e'] + 0.03, w))
+    return out
+
+def plan(src, a, b, text, hard_start=False, hard_end=False, forbid=()):
     """qaytarır: pieces [[s,e],...], words (çıxış vaxt xəttində), report"""
     S = Seg(src, a, b, text); W = S.words; rep = []
     ends, starts = [], []
@@ -93,12 +118,21 @@ def plan(src, a, b, text, hard_start=False, hard_end=False):
         nxt = W[j + 1]['s'] if j + 1 < len(W) else min(w['e'] + 0.8, b + 0.3)
         prv = W[j - 1]['e'] if j else w['s'] - 0.8
         ends.append(S.word_end(w, nxt)); starts.append(S.word_start(w, prv))
+    for f in forbid:                                   # artıq söz qonşu sözün quyruğuna/başına qarışmasın
+        for j, w in enumerate(W):
+            if w['e'] <= f[0] + 0.05 and ends[j] > f[0]: ends[j] = max(w['e'], f[0])
+            if w['s'] >= f[1] - 0.05 and starts[j] < f[1]: starts[j] = min(w['s'], f[1])
     pcs = [[starts[0] - PRE, None]]
     for j in range(len(W) - 1):
         g0, g1 = ends[j], starts[j + 1]; kind, n = S.classify(g0, g1)
         punct = W[j]['w'][-1] in ',;:'; stop = W[j]['w'][-1] in '.?!'
         want = STOP_PAUSE if stop else COMMA_PAUSE if punct else WORD_PAUSE
         gap = g1 - g0
+        fb = [f for f in forbid if f[1] > ends[j] - 0.06 and f[0] < starts[j + 1] + 0.06]
+        if fb:
+            fs = min(f[0] for f in fb); fe = max(f[1] for f in fb)
+            pcs[-1][1] = max(ends[j] - 0.03, min(ends[j] + TAIL, fs)); pcs.append([max(starts[j + 1] - PRE, fe), None])
+            rep.append({'after': W[j]['w'], 'kind': 'extra:' + ','.join(f[2] for f in fb), 'removed': round(fe - fs, 2)}); continue
         if kind == 'silent' and gap <= want + TAIL + PRE + 0.12:
             continue                                   # təbii, qısa boşluq: toxunma
         # kəs: əvvəlki söz + quyruq (+ pauzanın səssiz hissəsi), sonrakı söz - PRE
@@ -112,6 +146,10 @@ def plan(src, a, b, text, hard_start=False, hard_end=False):
     ie = S.i(ends[-1]); n = 0
     while n < (4 if hard_end else 16) and ie + n < len(S.db) - 1 and S.quiet(ie + n, 10): n += 1   # sonda yalnız səssizlik saxlanır, nəfəs yox
     pcs[-1][1] = ends[-1] + max(0.03, min(TAIL + 0.1, n / 100 - 0.01))
+    if hard_end: pcs[-1][1] = min(pcs[-1][1], max(b + 0.02, W[-1]['s'] + 0.15))
+    for f in forbid:
+        if f[1] <= starts[0] + 0.06 and f[1] > pcs[0][0]: pcs[0][0] = min(starts[0] - 0.02, f[1])
+        if f[0] >= ends[-1] - 0.06 and f[0] < pcs[-1][1]: pcs[-1][1] = max(ends[-1] + 0.02, f[0])
     if hard_start: pcs[0][0] = min(pcs[0][0], a) if a > pcs[0][0] - 0.3 else pcs[0][0]
     # çıxış vaxt xəttində söz vaxtları
     out, T = [], 0.0

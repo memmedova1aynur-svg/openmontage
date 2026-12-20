@@ -21,7 +21,7 @@ def landmarks(fr):
            'lsh': P(11), 'rsh': P(12), 'vis_sh': min(L[11].visibility, L[12].visibility)}
     out['mask'] = r.segmentation_masks[0].numpy_view()[:, :, 0] if r.segmentation_masks else None
     return out
-def tilt(fr, mask=None):
+def tilt(fr, mask=None, strict=False):
     """fon xətlərinin (divar, rəf, karniz) mediana bucağı; şaquli xətlər də nəzərə alınır. Müsbət = saat əqrəbi əksinə çevir."""
     g = cv2.cvtColor(fr, cv2.COLOR_RGB2GRAY)
     e = cv2.Canny(cv2.GaussianBlur(g, (5, 5), 0), 40, 120)
@@ -37,6 +37,7 @@ def tilt(fr, mask=None):
     def wmed(z):
         z = sorted(z); c = np.cumsum([q[1] for q in z]); return float(z[int(np.searchsorted(c, c[-1] / 2))][0])
     if sum(q[1] for q in V) >= 600: return wmed(V), len(V)               # şaquli xətlər kifayətdirsə, yalnız onlar
+    if strict: return 0.0, 0                                              # yoxlamada: etibarlı şaquli yoxdursa ölçmə
     if V or H: return wmed(V + H), len(V) + len(H)
     return 0.0, 0
 def vbottom(fr, L):

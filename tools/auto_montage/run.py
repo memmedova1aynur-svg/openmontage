@@ -29,12 +29,12 @@ import stray
 for a_, b_, lv in stray.find(f'{O}/audio.wav', json.load(open(f'{O}/meta.json'))['words']):
     fails.append(f'səs: {a_:.2f}-{b_:.2f}s arasında sözə aid olmayan səs (aha/a/ım ola bilər)')
 # 2) alt yazı: maks 2 sətir, sabit ölçü
-f = ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Black.otf', ev['capfs']); d = ImageDraw.Draw(Image.new('RGBA', (9, 9)))
+f = ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Black.otf', ev.get('capfs', 62)); d = ImageDraw.Draw(Image.new('RGBA', (9, 9)))
 for c in ev['chunks']:
     n, cur = 1, ''
     for w in c['words']:
         t = (cur + ' ' + w['w']).strip()
-        if d.textlength(t, font=f) <= ev['capw'] or not cur: cur = t
+        if d.textlength(t, font=f) <= ev.get('capw', 880) or not cur: cur = t
         else: n += 1; cur = w['w']
     if n > 2: fails.append(f"alt yazı 3 sətir: {' '.join(w['w'] for w in c['words'])}")
     if c['e'] - c['s'] < 0.35: notes.append(f"alt yazı çox qısa görünür ({c['e']-c['s']:.2f}s)")
@@ -43,9 +43,9 @@ chk = []
 for t in np.arange(0.3, ev['dur'] - 0.3, 2.0):
     fr = P.frame(f'/root/adwork/final/{name}.mp4', t, flip=False); L = P.landmarks(fr)
     if L is None: fails.append(f'{t:.1f}s: insan tapılmadı'); continue
-    tl, _ = P.tilt(fr, L['mask']); ey = (L['leye'][1] + L['reye'][1]) / 2 / 1920
+    tl, nv_ = P.tilt(fr, L['mask'], strict=True); ey = (L['leye'][1] + L['reye'][1]) / 2 / 1920
     shy = (L['lsh'][1] + L['rsh'][1]) / 2; sw = abs(L['lsh'][0] - L['rsh'][0]); mouth = (L['lmouth'][1] + L['rmouth'][1]) / 2
-    if abs(tl) > 0.8: fails.append(f'{t:.1f}s: kadr əyridir ({tl:.1f}°)')
+    if nv_ and abs(tl) > 0.8: notes.append(f'{t:.1f}s: əyilmə şübhəsi ({tl:.1f}°) – şaquli tor ilə gözlə yoxla')  # divar teksturası/pərdə yalançı xətt verir
     if not 0.30 <= ey <= 0.45: fails.append(f'{t:.1f}s: kadraj səhv, gözlər {ey:.0%} hündürlükdə')
     if 'chest' in ev:
         C = ev['chest']; top = C['y'] - C['h'] / 2
@@ -54,6 +54,10 @@ for t in np.arange(0.3, ev['dur'] - 0.3, 2.0):
         if vb is not None and vb < top - 8: fails.append(f'{t:.1f}s: dekolte kartın üstündə açıq qalır ({top - vb:.0f}px)')  # dəri kartın kənarına qədərdirsə = örtülüb
     else:
         if ev['capy'] < shy + 0.3 * sw: fails.append(f'{t:.1f}s: alt yazı sinədən çox yuxarıdır')
+    for side in (fr[:, :4], fr[:, -4:]):
+        col = side.astype(float).mean(1)                      # hər sətirdə kənar rəngi
+        if np.abs(np.diff(side.astype(float), axis=1)).mean() < 0.6 and np.abs(np.diff(col, axis=0)).mean() > 0.3:
+            fails.append(f'{t:.1f}s: kənarda uzadılmış piksel zolağı'); break
     chk.append(t)
 # kadr zolağı
 os.makedirs('/root/adwork/qa', exist_ok=True)

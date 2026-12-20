@@ -34,6 +34,22 @@ def analyse(src, segs, flip=True):
     ang = float(np.median(tilts)) if tilts else 0.0
     if abs(ang) < 0.4: ang = 0.0
     return out, round(ang, 2)
+def inside(R, x0, y0, W, H, pad=2):
+    Ri = np.linalg.inv(R)
+    for cx, cy in ((x0, y0), (x0 + W, y0), (x0, y0 + H), (x0 + W, y0 + H)):
+        sx, sy = (Ri @ [cx, cy, 1])[:2]
+        if not (pad <= sx <= 1080 - pad and pad <= sy <= 1920 - pad): return False
+    return True
+def fit(R, x0, y0, W, H):
+    """kəsim çərçivəsini fırladılmış kadrın dolu hissəsinə sığdır (boş künc / uzadılmış piksel zolağı olmasın)"""
+    if inside(R, x0, y0, W, H): return x0, y0
+    cx, cy = 540 - W / 2, 960 - H / 2
+    lo, hi = 0.0, 1.0                       # 0 = istənən yer, 1 = mərkəz
+    for _ in range(20):
+        m = (lo + hi) / 2
+        if inside(R, x0 + (cx - x0) * m, y0 + (cy - y0) * m, W, H): hi = m
+        else: lo = m
+    return x0 + (cx - x0) * hi, y0 + (cy - y0) * hi
 def params(src, segs, card=False, flip=True):
     lm, ang = analyse(src, segs, flip)
     angs = []
@@ -43,13 +59,16 @@ def params(src, segs, card=False, flip=True):
     angs = [0.0 if abs(a_) < 0.3 else a_ for a_ in angs]
     good = [l for l in lm if l is not None]
     sw = np.median([np.linalg.norm(l['lsh'] - l['rsh']) for l in good])
-    H = float(np.clip(H_PER_SW * sw, 1100, 1900)); Wd = H * 9 / 16; S = 1920 / H
+    H = float(np.clip(H_PER_SW * sw, 1100, 1900))
+    while any(not inside(rot(a_), 540 - H * 9 / 32, 960 - H / 2, H * 9 / 16, H) for a_ in angs) and H > 900: H *= 0.98   # fırlanmada boş künc qalmasın
+    Wd = H * 9 / 16; S = 1920 / H
     crops, shm_o, sw_o, vb_o, mo_o = [], [], [], [], []
     for si, l in enumerate(lm):
         l = l or good[0]; R = rot(angs[si])
         r = lambda p: (R @ [p[0], p[1], 1])[:2]
         eye, ls, rs = r(l['eye']), r(l['lsh']), r(l['rsh']); cx = (eye[0] + (ls[0] + rs[0]) / 2) / 2
         x0 = float(np.clip(cx - Wd / 2, 8, 1080 - 8 - Wd)); y0 = float(np.clip(eye[1] - EYE_Y * H, 8, 1920 - 8 - H))
+        x0, y0 = fit(R, x0, y0, Wd, H)
         crops.append({'x0': x0, 'y0': y0})
         o = lambda p: (p - [x0, y0]) * S
         shm_o.append(o((ls + rs) / 2)); sw_o.append(np.linalg.norm(o(ls) - o(rs)))
