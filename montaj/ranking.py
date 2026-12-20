@@ -128,8 +128,12 @@ def static_events(spec, events, ts, font_path, W, H, card_y, t_list):
     for it, t_in, t_num in events:
         label = it.get("label", it["say"])
         lx, ym, maxw = geo[it["slot"]]
-        lines = _wrap(label, font, maxw)
-        lfs = fs if len(lines) == 1 else int(fs * 0.86)
+        lw = font.getlength(label)
+        if lw > maxw and lw * 0.82 <= maxw:  # bir az kiçik şriftlə bir sətrə sığırsa, bölmə
+            lines, lfs = [label], int(fs * maxw / lw)
+        else:
+            lines = _wrap(label, font, maxw)
+            lfs = fs if len(lines) == 1 else int(fs * 0.86)
         sw = max(ImageFont.truetype(str(font_path), lfs).getlength(l) for l in lines)
         tw = cfont.getlength(label)
         bw, bh = int(tw + 60), int(cfs * 1.62)
