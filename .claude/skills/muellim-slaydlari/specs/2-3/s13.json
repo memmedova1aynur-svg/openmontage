@@ -1,47 +1,301 @@
 {
- "n": 13, "section": "Sensor tərbiyə", "age": "2–3 yaş", "minutes": 15,
- "title": "Məkana bələdlilik", "slug": "s13-mekana-beledlilik-2-3-yas",
- "cover": { "line1": "Yuxarı,", "line2": "aşağı, altında", "size": 42, "sub": "Parapara uğurböcəyi gizlənir — harada?", "icons": ["Lady beetle", "Chair", "Girl", "Boy"], "row": ["Up arrow", "Down arrow", "Chair", "Teddy bear"], "deco": "Sparkles" },
- "plan": { "icons": ["Lady beetle", "Light bulb", "Chair", "Trophy"],
-   "stages": [["Parapara gəldi"], ["Yuxarı — aşağı", "Üstündə — altında", "Gəlin, danışaq"], ["Ayıcığı yerləşdir", "Parapara haradadır?", "Oyun: \"Yuxarı — aşağı\""], ["Nə öyrəndik?", "Afərin!"]],
-   "goal": "uşaq məkan anlayışlarını sözlə və hərəkətlə göstərir: yuxarı — aşağı, üstündə — altında, yanında; oyuncağı müəllimin dediyi yerə qoyur (stulun üstünə, stolun altına); \"harada?\" sualına göstərərək və ya bir sözlə cavab verir.",
-   "materials": "oyuncaq uğurböcəyi (və ya kiçik oyuncaq), ayıcıq, stul, stol, qutu, rəf, iki kart (yuxarı və aşağı ox).",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. 2–3 yaşda əvvəl \"yuxarı — aşağı\" və \"üstündə — altında\" cütlərini öyrədin; \"qabağında — arxasında\" sonra əlavə olunur. Təhlükəsizlik: stula, stola çıxmırıq — oyuncağı biz qoyuruq; stolun altına girəndə başımızı ehtiyatla əyirik; qaçmırıq." },
- "motivation": { "title": "Parapara gəldi!", "sub": "Uğurböcəyi gizlənqaç oynayır.", "scene": ["Lady beetle", "Chair", "Sparkles"], "bubble": "Salam, balalar! Mən gizlənirəm — gah yuxarıda, gah aşağıda! Məni tapın!",
-   "steps": [["Salamlaşırıq", "\"Salam, Parapara!\""], ["Yuxarı baxırıq", "Parapara rəfin üstündədir!"], ["Aşağı baxırıq", "İndi stulun altındadır!"]],
-   "teacher": "uğurböcəyini əvvəl rəfin üstünə, sonra stulun altına qoyur.", "child": "salam verir, yuxarı və aşağı baxıb uğurböcəyini göstərir.",
-   "notes": "Müəllim: \"Parapara harada gizləndi? Gəlin, öyrənək: yuxarı, aşağı, üstündə, altında!\" Hər yeri barmaqla göstərin." },
- "concept": { "title": "Yuxarı — aşağı", "sub": "Başımızı qaldırırıq, endiririk.",
-   "visual": [["Up arrow", "Yuxarı"], ["Sun", "Günəş yuxarıdadır"], ["Down arrow", "Aşağı"], ["Footprints", "Ayaqlar aşağıdadır"]],
-   "facts": ["Yuxarı — göy, tavan", "Aşağı — yer, döşəmə"],
-   "teacher": "əlini yuxarı qaldırır: \"Yuxarı!\", əlini aşağı endirir: \"Aşağı!\"", "child": "hərəkəti təkrar edir, sözü deyir.",
-   "notes": "Əsas sözlər: YUXARI, AŞAĞI, ÜSTÜNDƏ, ALTINDA, YANINDA, HARADA? Söz + jest: yuxarı — əllər yuxarı, barmaq ucunda; aşağı — çömbəlirik, əllər yerə." },
- "dialog": { "q": [["Günəş haradadır?", "Sun"], ["Ayaqlarımız haradadır?", "Footprints"], ["Ayıcıq haradadır?", "Teddy bear"], ["Parapara haradadır?", "Lady beetle"]],
-   "teacher": "sual verir, oyuncağı göstərib cavabı birlikdə təkrar edir.", "child": "bir sözlə cavab verir və ya barmaqla göstərir.",
-   "notes": "Cavablar: 1) Yuxarıda. 2) Aşağıda. 3) Stulun üstündə (və ya altında). 4) Uşaq göstərir: \"Burada!\" Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },
- "more": { "title": "Üstündə — altında — yanında", "sub": "Stul ilə öyrənirik.",
-   "cols": [["Chair", "Üstündə", "Ayıcıq stulun üstündədir."], ["Down arrow", "Altında", "Ayıcıq stulun altındadır."], ["Backhand index pointing right", "Yanında", "Ayıcıq stulun yanındadır."]],
-   "teacher": "ayıcığı stulun üstünə, altına, yanına qoyur, hər dəfə sözü deyir.", "child": "ayıcığın yerini göstərir, sözü təkrar edir.",
-   "notes": "Söz + jest: üstündə — ovuc ovucun üstündə; altında — ovuc ovucun altında; yanında — iki ovuc yan-yana. Hər dəfə eyni stuldan istifadə edin." },
- "life": { "title": "Qrupda nə harada?", "sub": "Ətrafa baxaq.",
-   "items": [["Light bulb", "Lampa — yuxarıda"], ["Footprints", "Xalça — aşağıda"], ["Teddy bear", "Ayıcıq — rəfin üstündə"], ["Mans shoe", "Ayaqqabı — stulun altında"]],
-   "teacher": "şəkli göstərir, sonra qrupda real yeri göstərir.", "child": "real əşyanın yerini göstərir, sözü deyir.",
-   "notes": "Gün ərzində təkrarlayın: \"Ayaqqabını rəfin altına qoy.\" \"Papağı yuxarı as.\" Məkan sözləri gündəlik həyatda möhkəmlənir." },
- "task1": { "title": "Ayıcığı yerləşdir", "sub": "Müəllim deyir — sən qoyursan.", "corner": "Teddy bear",
-   "cards": [["Chair", "Stulun üstünə", "\"Ayıcığı stulun üstünə qoy.\""], ["Down arrow", "Stulun altına", "\"İndi altına qoy.\""], ["Backhand index pointing right", "Stulun yanına", "\"İndi yanına qoy.\""]],
-   "teacher": "göstəriş verir, uşaq yerinə yetirəndə sözü təkrar edir.", "child": "ayıcığı deyilən yerə qoyur, \"üstündə!\", \"altında!\" deyir.",
-   "notes": "Əvvəl jestlə kömək edin, sonra yalnız sözlə göstəriş verin. Hər uşaq bir göstərişi yerinə yetirsin. Doğru olanda: \"Afərin! Ayıcıq stulun altındadır!\"" },
- "task2": { "title": "Parapara haradadır?", "sub": "Tap və de.",
-   "cards": [["Lady beetle", "Gizlənir", "Müəllim uğurböcəyini gizlədir."], ["Eyes", "Axtar", "Yuxarıda? Aşağıda?"], ["Raised hand", "Tapdım!", "\"Qutunun altında!\""]],
-   "teacher": "uşaqlar gözlərini yumanda uğurböcəyini qutunun altına, stulun üstünə gizlədir.", "child": "axtarır, tapır, yerini deyir.",
-   "notes": "Uşaq yerini deyə bilməsə, müəllim tam cümlə ilə deyir, uşaq təkrar edir: \"Parapara qutunun altındadır.\" Gizlətmə yerləri asan olsun." },
- "game": { "title": "Oyun: \"Yuxarı — aşağı\"", "sub": "Hərəkətli oyun · 3–4 dəqiqə", "scene": ["Lady beetle", "Up arrow", "Down arrow", "Sparkles"], "caption": "Uşaqlar — uğurböcəkləri",
-   "steps": [["\"Yuxarı!\"", "Əllər yuxarı, barmaq ucunda dururuq."], ["\"Aşağı!\"", "Çömbəlirik, əllər yerə."], ["\"Parapara uçur!\"", "Qolları açıb yavaş fırlanırıq — vız-vız!"]], "rule": "yerimizdə hərəkət edirik, bir-birimizə dəymirik.",
-   "teacher": "ox kartlarını qaldırır, siqnalları deyir, uşaqlarla hərəkət edir.", "child": "siqnala görə yuxarı qalxır, aşağı çömbəlir, \"uçur\".",
-   "notes": "Əvvəl yavaş, sonra bir az tez siqnal verin. Bəzən səhv hərəkət edin — uşaqlar düzəltsin, çox gülməli olur. Hamı qalib! 3–4 dəfə təkrar edin." },
- "summary": { "rows": [["Yuxarı — aşağı", "Up arrow", "Down arrow"], ["Üstündə — altında", "Chair"], ["Yanında", "Backhand index pointing right"], ["Parapara harada gizləndi?", "Lady beetle", "Eyes"]],
-   "question": "Ayıcıq haradadır?", "teacher": "ayıcığı bir yerə qoyur, uşaqları adı ilə tərifləyir.", "child": "\"stulun üstündə!\" deyir və ya göstərir.",
-   "notes": "Refleksiya: \"Lampa haradadır? Ayaqlarımız?\" Valideynlərə tövsiyə: evdə oyuncaqları yığarkən məkan sözlərini işlətsinlər: \"Topu stolun altından götür\", \"Kitabı rəfin üstünə qoy\"." },
- "final": { "line1": "Yuxarı,", "line2": "aşağı!", "chant": "\"Yuxarı göy, aşağı yer — üstündə, altında, yanında — tapdıq hər yer!\"", "hero": "Lady beetle", "row": ["Up arrow", "Down arrow", "Clapping hands"],
-   "notes": "Parapara deyir: \"Afərin, balalar! Harada gizlənsəm, məni tapırsınız!\"" }
+ "n": 13,
+ "section": "Sensor tərbiyə",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "title": "Məkana bələdlilik",
+ "slug": "s13-mekana-beledlilik-2-3-yas",
+ "cover": {
+  "line1": "Yuxarı,",
+  "line2": "aşağı, altında",
+  "size": 42,
+  "sub": "Parapara uğurböcəyi gizlənir — harada?",
+  "icons": [
+   "Lady beetle",
+   "Chair",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Up arrow",
+   "Down arrow",
+   "Chair",
+   "Teddy bear"
+  ],
+  "deco": "Sparkles"
+ },
+ "plan": {
+  "icons": [
+   "Lady beetle",
+   "Light bulb",
+   "Chair",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Parapara gəldi"
+   ],
+   [
+    "Yuxarı — aşağı",
+    "Üstündə — altında",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ayıcığı yerləşdir",
+    "Parapara haradadır?",
+    "Oyun: \"Yuxarı — aşağı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq məkan anlayışlarını sözlə və hərəkətlə göstərir: yuxarı — aşağı, üstündə — altında, yanında; oyuncağı müəllimin dediyi yerə qoyur (stulun üstünə, stolun altına); \"harada?\" sualına göstərərək və ya bir sözlə cavab verir.",
+  "materials": "oyuncaq uğurböcəyi (və ya kiçik oyuncaq), ayıcıq, stul, stol, qutu, rəf, iki kart (yuxarı və aşağı ox).",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. 2–3 yaşda əvvəl \"yuxarı — aşağı\" və \"üstündə — altında\" cütlərini öyrədin; \"qabağında — arxasında\" sonra əlavə olunur. Təhlükəsizlik: stula, stola çıxmırıq — oyuncağı biz qoyuruq; stolun altına girəndə başımızı ehtiyatla əyirik; qaçmırıq."
+ },
+ "motivation": {
+  "title": "Parapara gəldi!",
+  "sub": "Uğurböcəyi gizlənqaç oynayır.",
+  "scene": [
+   "Lady beetle",
+   "Chair",
+   "Sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən gizlənirəm — gah yuxarıda, gah aşağıda! Məni tapın!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Parapara!\""
+   ],
+   [
+    "Yuxarı baxırıq",
+    "Parapara rəfin üstündədir!"
+   ],
+   [
+    "Aşağı baxırıq",
+    "İndi stulun altındadır!"
+   ]
+  ],
+  "teacher": "uğurböcəyini əvvəl rəfin üstünə, sonra stulun altına qoyur.",
+  "child": "salam verir, yuxarı və aşağı baxıb uğurböcəyini göstərir.",
+  "notes": "Müəllim: \"Parapara harada gizləndi? Gəlin, öyrənək: yuxarı, aşağı, üstündə, altında!\" Hər yeri barmaqla göstərin."
+ },
+ "concept": {
+  "title": "Yuxarı — aşağı",
+  "sub": "Başımızı qaldırırıq, endiririk.",
+  "visual": [
+   [
+    "Up arrow",
+    "Yuxarı"
+   ],
+   [
+    "Sun",
+    "Günəş yuxarıdadır"
+   ],
+   [
+    "Down arrow",
+    "Aşağı"
+   ],
+   [
+    "Footprints",
+    "Ayaqlar aşağıdadır"
+   ]
+  ],
+  "facts": [
+   "Yuxarı — göy, tavan",
+   "Aşağı — yer, döşəmə"
+  ],
+  "teacher": "əlini yuxarı qaldırır: \"Yuxarı!\", əlini aşağı endirir: \"Aşağı!\"",
+  "child": "hərəkəti təkrar edir, sözü deyir.",
+  "notes": "Əsas sözlər: YUXARI, AŞAĞI, ÜSTÜNDƏ, ALTINDA, YANINDA, HARADA? Söz + jest: yuxarı — əllər yuxarı, barmaq ucunda; aşağı — çömbəlirik, əllər yerə."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Günəş haradadır?",
+    "Sun"
+   ],
+   [
+    "Ayaqlarımız haradadır?",
+    "Footprints"
+   ],
+   [
+    "Ayıcıq haradadır?",
+    "Teddy bear"
+   ],
+   [
+    "Parapara haradadır?",
+    "Lady beetle"
+   ]
+  ],
+  "teacher": "sual verir, oyuncağı göstərib cavabı birlikdə təkrar edir.",
+  "child": "bir sözlə cavab verir və ya barmaqla göstərir.",
+  "notes": "Cavablar: 1) Yuxarıda. 2) Aşağıda. 3) Stulun üstündə (və ya altında). 4) Uşaq göstərir: \"Burada!\" Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Üstündə — altında — yanında",
+  "sub": "Stul ilə öyrənirik.",
+  "cols": [
+   [
+    "Chair",
+    "Üstündə",
+    "Ayıcıq stulun üstündədir."
+   ],
+   [
+    "Down arrow",
+    "Altında",
+    "Ayıcıq stulun altındadır."
+   ],
+   [
+    "Backhand index pointing right",
+    "Yanında",
+    "Ayıcıq stulun yanındadır."
+   ]
+  ],
+  "teacher": "ayıcığı stulun üstünə, altına, yanına qoyur, hər dəfə sözü deyir.",
+  "child": "ayıcığın yerini göstərir, sözü təkrar edir.",
+  "notes": "Söz + jest: üstündə — ovuc ovucun üstündə; altında — ovuc ovucun altında; yanında — iki ovuc yan-yana. Hər dəfə eyni stuldan istifadə edin."
+ },
+ "life": {
+  "title": "Qrupda nə harada?",
+  "sub": "Ətrafa baxaq.",
+  "items": [
+   [
+    "Light bulb",
+    "Lampa — yuxarıda"
+   ],
+   [
+    "Rug",
+    "Xalça — aşağıda"
+   ],
+   [
+    "Teddy bear",
+    "Ayıcıq — rəfin üstündə"
+   ],
+   [
+    "Mans shoe",
+    "Ayaqqabı — stulun altında"
+   ]
+  ],
+  "teacher": "şəkli göstərir, sonra qrupda real yeri göstərir.",
+  "child": "real əşyanın yerini göstərir, sözü deyir.",
+  "notes": "Gün ərzində təkrarlayın: \"Ayaqqabını rəfin altına qoy.\" \"Papağı yuxarı as.\" Məkan sözləri gündəlik həyatda möhkəmlənir."
+ },
+ "task1": {
+  "title": "Ayıcığı yerləşdir",
+  "sub": "Müəllim deyir — sən qoyursan.",
+  "corner": "Teddy bear",
+  "cards": [
+   [
+    "Chair",
+    "Stulun üstünə",
+    "\"Ayıcığı stulun üstünə qoy.\""
+   ],
+   [
+    "Down arrow",
+    "Stulun altına",
+    "\"İndi altına qoy.\""
+   ],
+   [
+    "Backhand index pointing right",
+    "Stulun yanına",
+    "\"İndi yanına qoy.\""
+   ]
+  ],
+  "teacher": "göstəriş verir, uşaq yerinə yetirəndə sözü təkrar edir.",
+  "child": "ayıcığı deyilən yerə qoyur, \"üstündə!\", \"altında!\" deyir.",
+  "notes": "Əvvəl jestlə kömək edin, sonra yalnız sözlə göstəriş verin. Hər uşaq bir göstərişi yerinə yetirsin. Doğru olanda: \"Afərin! Ayıcıq stulun altındadır!\""
+ },
+ "task2": {
+  "title": "Parapara haradadır?",
+  "sub": "Tap və de.",
+  "cards": [
+   [
+    "Lady beetle",
+    "Gizlənir",
+    "Müəllim uğurböcəyini gizlədir."
+   ],
+   [
+    "Eyes",
+    "Axtar",
+    "Yuxarıda? Aşağıda?"
+   ],
+   [
+    "Raised hand",
+    "Tapdım!",
+    "\"Qutunun altında!\""
+   ]
+  ],
+  "teacher": "uşaqlar gözlərini yumanda uğurböcəyini qutunun altına, stulun üstünə gizlədir.",
+  "child": "axtarır, tapır, yerini deyir.",
+  "notes": "Uşaq yerini deyə bilməsə, müəllim tam cümlə ilə deyir, uşaq təkrar edir: \"Parapara qutunun altındadır.\" Gizlətmə yerləri asan olsun."
+ },
+ "game": {
+  "title": "Oyun: \"Yuxarı — aşağı\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "Lady beetle",
+   "Up arrow",
+   "Down arrow",
+   "Sparkles"
+  ],
+  "caption": "Uşaqlar — uğurböcəkləri",
+  "steps": [
+   [
+    "\"Yuxarı!\"",
+    "Əllər yuxarı, barmaq ucunda dururuq."
+   ],
+   [
+    "\"Aşağı!\"",
+    "Çömbəlirik, əllər yerə."
+   ],
+   [
+    "\"Parapara uçur!\"",
+    "Qolları açıb yavaş fırlanırıq — vız-vız!"
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, bir-birimizə dəymirik.",
+  "teacher": "ox kartlarını qaldırır, siqnalları deyir, uşaqlarla hərəkət edir.",
+  "child": "siqnala görə yuxarı qalxır, aşağı çömbəlir, \"uçur\".",
+  "notes": "Əvvəl yavaş, sonra bir az tez siqnal verin. Bəzən səhv hərəkət edin — uşaqlar düzəltsin, çox gülməli olur. Hamı qalib! 3–4 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yuxarı — aşağı",
+    "Up arrow",
+    "Down arrow"
+   ],
+   [
+    "Üstündə — altında",
+    "Chair"
+   ],
+   [
+    "Yanında",
+    "Backhand index pointing right"
+   ],
+   [
+    "Parapara harada gizləndi?",
+    "Lady beetle",
+    "Eyes"
+   ]
+  ],
+  "question": "Ayıcıq haradadır?",
+  "teacher": "ayıcığı bir yerə qoyur, uşaqları adı ilə tərifləyir.",
+  "child": "\"stulun üstündə!\" deyir və ya göstərir.",
+  "notes": "Refleksiya: \"Lampa haradadır? Ayaqlarımız?\" Valideynlərə tövsiyə: evdə oyuncaqları yığarkən məkan sözlərini işlətsinlər: \"Topu stolun altından götür\", \"Kitabı rəfin üstünə qoy\"."
+ },
+ "final": {
+  "line1": "Yuxarı,",
+  "line2": "aşağı!",
+  "chant": "\"Yuxarı göy, aşağı yer — üstündə, altında, yanında — tapdıq hər yer!\"",
+  "hero": "Lady beetle",
+  "row": [
+   "Up arrow",
+   "Down arrow",
+   "Clapping hands"
+  ],
+  "notes": "Parapara deyir: \"Afərin, balalar! Harada gizlənsəm, məni tapırsınız!\""
+ }
 }

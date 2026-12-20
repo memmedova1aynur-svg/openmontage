@@ -1,47 +1,303 @@
 {
- "n": 2, "section": "Sensor tərbiyə", "age": "2–3 yaş", "minutes": 15, "neutralLabels": true,
- "title": "Şarları diyirlət", "slug": "s02-sarlari-diyirlet-2-3-yas",
- "cover": { "line1": "Şarları", "line2": "diyirlət!", "size": 46, "sub": "Panda Pıtı ilə şarları diyirlədək — dığır-dığır!", "icons": ["Panda", "Red circle", "Girl", "Boy"], "row": ["Red circle", "Yellow circle", "Goal net", "Bowling"], "deco": "Sparkles" },
- "plan": { "icons": ["Panda", "Light bulb", "Goal net", "Trophy"],
-   "stages": [["Panda Pıtı gəldi"], ["Şar necə diyirlənir?", "Yavaş — sürətli", "Gəlin, danışaq"], ["Dostuna diyirlət", "Darvazaya diyirlət", "Oyun: \"Kegli\""], ["Nə öyrəndik?", "Afərin!"]],
-   "goal": "uşaq şarı bir istiqamətdə diyirlətməyi öyrənir: dostuna, darvazaya, kegliyə; şarın dəyirmi olduğu üçün diyirləndiyini görür; qırmızı və sarı şarı seçir; hərəkətlərini sözlə müşayiət edir: \"diyirlət\", \"tut\", \"ver\".",
-   "materials": "orta ölçülü rəngli şarlar (qırmızı, sarı — ağıza girməyəcək ölçüdə), kiçik darvaza (və ya iki kub arasında açıq yer), 3–4 plastik kegli (və ya boş plastik şüşə), oyuncaq panda, kub (müqayisə üçün), xalça.",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Uşaqlar xalçada ayaqları açıq oturur — şar ayaqların arasından keçməsin. Təhlükəsizlik: şarı atmırıq — yalnız yerdə diyirlədirik; şarın arxasınca qaçarkən başqasına dəymirik; yerə düşən şarın üstünə basmırıq — sürüşkəndir." },
- "motivation": { "title": "Panda Pıtı gəldi!", "sub": "Pandanın şarı qaçır!", "scene": ["Panda", "Red circle", "Sparkles"], "bubble": "Salam, balalar! Mənim şarım qaçır — dığır-dığır! Tutun!",
-   "steps": [["Baxırıq", "Şar xalçada diyirlənir."], ["Salamlaşırıq", "\"Salam, Panda!\""], ["Tuturuq", "\"Tutdum!\" — şarı pandaya veririk."]],
-   "teacher": "pandanı göstərir, şarı yavaşca uşaqlara tərəf diyirlədir.", "child": "salam verir, şarı tutur, \"tutdum!\" deyir.",
-   "notes": "Müəllim: \"Şar niyə qaçır? Çünki dəyirmidir! Bu gün şarları diyirlədəcəyik.\"" },
- "concept": { "title": "Şar necə diyirlənir?", "sub": "Əllə itələyirik.",
-   "visual": [["Red circle", "Şar dəyirmidir"], ["Open hands", "Əllə itələyirik"], ["Softball", "Diyirlənir"], ["Package", "Kub diyirlənmir"]],
-   "facts": ["Şar dəyirmidir — diyirlənir", "Kubun küncü var — diyirlənmir"],
-   "teacher": "şarı və kubu diyirlətməyi sınayır, nəticəni göstərir.", "child": "baxır, özü də sınayır, \"diyirlənir!\", \"yox!\" deyir.",
-   "notes": "Əsas sözlər: DİYİRLƏT, İTƏLƏ, TUT, VER, YAVAŞ, SÜRƏTLİ. Kubu da sınamaq çox maraqlıdır — uşaq özü görsün ki, kub diyirlənmir." },
- "dialog": { "q": [["Bu nədir?", "Red circle"], ["Şar nə edir?", "Softball"], ["Kub diyirlənir?", "Package"], ["Sarı şarı ver!", "Yellow circle"]],
-   "teacher": "sual verir, cavabı birlikdə təkrar edir.", "child": "bir sözlə cavab verir və ya şarı göstərir.",
-   "notes": "Cavablar: 1) Şar. 2) Diyirlənir. 3) Yox. 4) Uşaq sarı şarı tapıb verir. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },
- "more": { "title": "Yavaş — sürətli", "sub": "Necə itələyirik?",
-   "cols": [["Snail", "Yavaş", "Yüngül itələ — şar yavaş gedir."], ["Rabbit face", "Sürətli", "Bərk itələ — şar tez gedir."], ["Raised hand", "Dayan!", "Əllə tut — şar dayandı."]],
-   "teacher": "şarı yavaş, sonra sürətli diyirlədir, sonra əli ilə saxlayır.", "child": "sözləri təkrar edir, şarı özü yavaş və sürətli itələyir.",
-   "notes": "Söz + jest: yavaş — ilbiz kimi yavaş addım; sürətli — dovşan kimi tullanır; dayan — əl qabağa. Yalnız yerdə diyirlədirik!" },
- "life": { "title": "Başqa nə diyirlənir?", "sub": "Dəyirmi əşyalar.",
-   "items": [["Soccer ball", "Top"], ["Automobile", "Maşının təkəri"], ["Tangerine", "Naringi"], ["Basketball", "Böyük top"]],
-   "teacher": "şəkilləri göstərir: \"Top da diyirlənir!\"", "child": "şəklə baxır, \"dığır-dığır\" deyir.",
-   "notes": "Qrupda yoxlayın: naringi diyirlənir, kitab diyirlənmir. \"Niyə? Çünki naringi dəyirmidir!\"" },
- "task1": { "title": "Dostuna diyirlət", "sub": "Ver — tut — qaytar.", "corner": "Open hands",
-   "cards": [["Open hands", "Otur, ayaqları aç", "Dostunla üz-üzə."], ["Red circle", "Diyirlət", "\"Al, Ayan!\""], ["Raised hand", "Tut və qaytar", "\"Tutdum! Al!\""]],
-   "teacher": "uşaqları cüt oturdur, birinci cütlə özü oynayıb göstərir.", "child": "şarı dostuna diyirlədir, dostunun adını deyir, şarı tutur.",
-   "notes": "Məsafə əvvəl 1 metr olsun, sonra bir az uzaqlaşdırın. Uşaq dostunun adını desin — bu nitqi və ünsiyyəti inkişaf etdirir." },
- "task2": { "title": "Darvazaya diyirlət", "sub": "Şar darvazadan keçsin!",
-   "cards": [["Red circle", "Qırmızı şarı götür", "\"Belə şar!\""], ["Goal net", "Darvazaya diyirlət", "Düz — irəli!"], ["Clapping hands", "Keçdi!", "Əl çalırıq — afərin!"]],
-   "teacher": "darvazanı uşaqdan 1 metr məsafədə qoyur, birinci dəfə özü diyirlədir.", "child": "şarı seçir, darvazaya diyirlədir, sevinir.",
-   "notes": "Keçməsə: \"Eybi yoxdur, yenidən!\" Darvazanı genişləndirin ki, hər uşaq uğur qazansın. Hər uşağa 2–3 cəhd verin." },
- "game": { "title": "Oyun: \"Kegli\"", "sub": "Diyirlət — yıx! · 3–4 dəqiqə", "scene": ["Bowling", "Red circle", "Panda", "Sparkles"], "caption": "Növbə ilə şarı kegliyə diyirlədirik",
-   "steps": [["\"Keglilər durub!\"", "Müəllim 3 kegli qoyur."], ["\"Diyirlət!\"", "Uşaq şarı kegliyə diyirlədir."], ["\"Yıxıldı!\"", "Hamı əl çalır: \"Bum!\" — kegliləri yenə qoyuruq."]], "rule": "növbə ilə oynayırıq, şarı atmırıq — diyirlədirik.",
-   "teacher": "kegliləri qoyur, növbəni idarə edir, hər uşağı tərifləyir.", "child": "şarı diyirlədir, \"bum!\" deyir, kegliləri qoymağa kömək edir.",
-   "notes": "Kegli yoxdursa, boş plastik şüşələr olar. Hamı yıxa bilməyə bilər — hər cəhdə əl çalırıq. Hamı oynadı — hamı qalib!" },
- "summary": { "rows": [["Şar dəyirmidir — diyirlənir", "Red circle", "Softball"], ["Kub diyirlənmir", "Package"], ["Yavaş və sürətli diyirlətdik", "Snail", "Rabbit face"], ["Dostuna, darvazaya diyirlətdik", "Open hands", "Goal net"]],
-   "question": "Şar niyə diyirlənir?", "teacher": "hər şəkli göstərir, uşaqları adı ilə tərifləyir.", "child": "\"dəyirmidir!\" deyir, havada dairə çəkir.",
-   "notes": "Refleksiya: \"Kub diyirləndi? (yox) Şarı kimə diyirlətdin?\" Valideynlərə tövsiyə: evdə uşaqla üz-üzə oturub topu diyirlətsinlər, \"al — ver\" desinlər." },
- "final": { "line1": "Dığır-dığır", "line2": "şar gedir!", "chant": "\"Dığır-dığır, dəyirmi şar — dostuma gedir, gəl, tut onu!\"", "hero": "Panda", "row": ["Red circle", "Bowling", "Clapping hands"],
-   "notes": "Panda Pıtı deyir: \"Afərin, balalar! Şarlarım daha qaçmır — siz onları tutdunuz!\"" }
+ "n": 2,
+ "section": "Sensor tərbiyə",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "neutralLabels": true,
+ "title": "Şarları diyirlət",
+ "slug": "s02-sarlari-diyirlet-2-3-yas",
+ "cover": {
+  "line1": "Şarları",
+  "line2": "diyirlət!",
+  "size": 46,
+  "sub": "Panda Pıtı ilə şarları diyirlədək — dığır-dığır!",
+  "icons": [
+   "Panda",
+   "Red circle",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Red circle",
+   "Yellow circle",
+   "Goal net",
+   "Bowling"
+  ],
+  "deco": "Sparkles"
+ },
+ "plan": {
+  "icons": [
+   "Panda",
+   "Light bulb",
+   "Goal net",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Panda Pıtı gəldi"
+   ],
+   [
+    "Şar necə diyirlənir?",
+    "Yavaş — sürətli",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dostuna diyirlət",
+    "Darvazaya diyirlət",
+    "Oyun: \"Kegli\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şarı bir istiqamətdə diyirlətməyi öyrənir: dostuna, darvazaya, kegliyə; şarın dəyirmi olduğu üçün diyirləndiyini görür; qırmızı və sarı şarı seçir; hərəkətlərini sözlə müşayiət edir: \"diyirlət\", \"tut\", \"ver\".",
+  "materials": "orta ölçülü rəngli şarlar (qırmızı, sarı — ağıza girməyəcək ölçüdə), kiçik darvaza (və ya iki kub arasında açıq yer), 3–4 plastik kegli (və ya boş plastik şüşə), oyuncaq panda, kub (müqayisə üçün), xalça.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Uşaqlar xalçada ayaqları açıq oturur — şar ayaqların arasından keçməsin. Təhlükəsizlik: şarı atmırıq — yalnız yerdə diyirlədirik; şarın arxasınca qaçarkən başqasına dəymirik; yerə düşən şarın üstünə basmırıq — sürüşkəndir."
+ },
+ "motivation": {
+  "title": "Panda Pıtı gəldi!",
+  "sub": "Pandanın şarı qaçır!",
+  "scene": [
+   "Panda",
+   "Red circle",
+   "Sparkles"
+  ],
+  "bubble": "Salam, balalar! Mənim şarım qaçır — dığır-dığır! Tutun!",
+  "steps": [
+   [
+    "Baxırıq",
+    "Şar xalçada diyirlənir."
+   ],
+   [
+    "Salamlaşırıq",
+    "\"Salam, Panda!\""
+   ],
+   [
+    "Tuturuq",
+    "\"Tutdum!\" — şarı pandaya veririk."
+   ]
+  ],
+  "teacher": "pandanı göstərir, şarı yavaşca uşaqlara tərəf diyirlədir.",
+  "child": "salam verir, şarı tutur, \"tutdum!\" deyir.",
+  "notes": "Müəllim: \"Şar niyə qaçır? Çünki dəyirmidir! Bu gün şarları diyirlədəcəyik.\""
+ },
+ "concept": {
+  "title": "Şar necə diyirlənir?",
+  "sub": "Əllə itələyirik.",
+  "visual": [
+   [
+    "Red circle",
+    "Şar dəyirmidir"
+   ],
+   [
+    "Open hands",
+    "Əllə itələyirik"
+   ],
+   [
+    "Softball",
+    "Diyirlənir"
+   ],
+   [
+    "Toy cube",
+    "Kub diyirlənmir"
+   ]
+  ],
+  "facts": [
+   "Şar dəyirmidir — diyirlənir",
+   "Kubun küncü var — diyirlənmir"
+  ],
+  "teacher": "şarı və kubu diyirlətməyi sınayır, nəticəni göstərir.",
+  "child": "baxır, özü də sınayır, \"diyirlənir!\", \"yox!\" deyir.",
+  "notes": "Əsas sözlər: DİYİRLƏT, İTƏLƏ, TUT, VER, YAVAŞ, SÜRƏTLİ. Kubu da sınamaq çox maraqlıdır — uşaq özü görsün ki, kub diyirlənmir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "Red circle"
+   ],
+   [
+    "Şar nə edir?",
+    "Softball"
+   ],
+   [
+    "Kub diyirlənir?",
+    "Toy cube"
+   ],
+   [
+    "Sarı şarı ver!",
+    "Yellow circle"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "bir sözlə cavab verir və ya şarı göstərir.",
+  "notes": "Cavablar: 1) Şar. 2) Diyirlənir. 3) Yox. 4) Uşaq sarı şarı tapıb verir. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Yavaş — sürətli",
+  "sub": "Necə itələyirik?",
+  "cols": [
+   [
+    "Snail",
+    "Yavaş",
+    "Yüngül itələ — şar yavaş gedir."
+   ],
+   [
+    "Rabbit face",
+    "Sürətli",
+    "Bərk itələ — şar tez gedir."
+   ],
+   [
+    "Raised hand",
+    "Dayan!",
+    "Əllə tut — şar dayandı."
+   ]
+  ],
+  "teacher": "şarı yavaş, sonra sürətli diyirlədir, sonra əli ilə saxlayır.",
+  "child": "sözləri təkrar edir, şarı özü yavaş və sürətli itələyir.",
+  "notes": "Söz + jest: yavaş — ilbiz kimi yavaş addım; sürətli — dovşan kimi tullanır; dayan — əl qabağa. Yalnız yerdə diyirlədirik!"
+ },
+ "life": {
+  "title": "Başqa nə diyirlənir?",
+  "sub": "Dəyirmi əşyalar.",
+  "items": [
+   [
+    "Soccer ball",
+    "Top"
+   ],
+   [
+    "Automobile",
+    "Maşının təkəri"
+   ],
+   [
+    "Tangerine",
+    "Naringi"
+   ],
+   [
+    "Basketball",
+    "Böyük top"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Top da diyirlənir!\"",
+  "child": "şəklə baxır, \"dığır-dığır\" deyir.",
+  "notes": "Qrupda yoxlayın: naringi diyirlənir, kitab diyirlənmir. \"Niyə? Çünki naringi dəyirmidir!\""
+ },
+ "task1": {
+  "title": "Dostuna diyirlət",
+  "sub": "Ver — tut — qaytar.",
+  "corner": "Open hands",
+  "cards": [
+   [
+    "Open hands",
+    "Otur, ayaqları aç",
+    "Dostunla üz-üzə."
+   ],
+   [
+    "Red circle",
+    "Diyirlət",
+    "\"Al, Ayan!\""
+   ],
+   [
+    "Raised hand",
+    "Tut və qaytar",
+    "\"Tutdum! Al!\""
+   ]
+  ],
+  "teacher": "uşaqları cüt oturdur, birinci cütlə özü oynayıb göstərir.",
+  "child": "şarı dostuna diyirlədir, dostunun adını deyir, şarı tutur.",
+  "notes": "Məsafə əvvəl 1 metr olsun, sonra bir az uzaqlaşdırın. Uşaq dostunun adını desin — bu nitqi və ünsiyyəti inkişaf etdirir."
+ },
+ "task2": {
+  "title": "Darvazaya diyirlət",
+  "sub": "Şar darvazadan keçsin!",
+  "cards": [
+   [
+    "Red circle",
+    "Qırmızı şarı götür",
+    "\"Belə şar!\""
+   ],
+   [
+    "Goal net",
+    "Darvazaya diyirlət",
+    "Düz — irəli!"
+   ],
+   [
+    "Clapping hands",
+    "Keçdi!",
+    "Əl çalırıq — afərin!"
+   ]
+  ],
+  "teacher": "darvazanı uşaqdan 1 metr məsafədə qoyur, birinci dəfə özü diyirlədir.",
+  "child": "şarı seçir, darvazaya diyirlədir, sevinir.",
+  "notes": "Keçməsə: \"Eybi yoxdur, yenidən!\" Darvazanı genişləndirin ki, hər uşaq uğur qazansın. Hər uşağa 2–3 cəhd verin."
+ },
+ "game": {
+  "title": "Oyun: \"Kegli\"",
+  "sub": "Diyirlət — yıx! · 3–4 dəqiqə",
+  "scene": [
+   "Bowling",
+   "Red circle",
+   "Panda",
+   "Sparkles"
+  ],
+  "caption": "Növbə ilə şarı kegliyə diyirlədirik",
+  "steps": [
+   [
+    "\"Keglilər durub!\"",
+    "Müəllim 3 kegli qoyur."
+   ],
+   [
+    "\"Diyirlət!\"",
+    "Uşaq şarı kegliyə diyirlədir."
+   ],
+   [
+    "\"Yıxıldı!\"",
+    "Hamı əl çalır: \"Bum!\" — kegliləri yenə qoyuruq."
+   ]
+  ],
+  "rule": "növbə ilə oynayırıq, şarı atmırıq — diyirlədirik.",
+  "teacher": "kegliləri qoyur, növbəni idarə edir, hər uşağı tərifləyir.",
+  "child": "şarı diyirlədir, \"bum!\" deyir, kegliləri qoymağa kömək edir.",
+  "notes": "Kegli yoxdursa, boş plastik şüşələr olar. Hamı yıxa bilməyə bilər — hər cəhdə əl çalırıq. Hamı oynadı — hamı qalib!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Şar dəyirmidir — diyirlənir",
+    "Red circle",
+    "Softball"
+   ],
+   [
+    "Kub diyirlənmir",
+    "Toy cube"
+   ],
+   [
+    "Yavaş və sürətli diyirlətdik",
+    "Snail",
+    "Rabbit face"
+   ],
+   [
+    "Dostuna, darvazaya diyirlətdik",
+    "Open hands",
+    "Goal net"
+   ]
+  ],
+  "question": "Şar niyə diyirlənir?",
+  "teacher": "hər şəkli göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"dəyirmidir!\" deyir, havada dairə çəkir.",
+  "notes": "Refleksiya: \"Kub diyirləndi? (yox) Şarı kimə diyirlətdin?\" Valideynlərə tövsiyə: evdə uşaqla üz-üzə oturub topu diyirlətsinlər, \"al — ver\" desinlər."
+ },
+ "final": {
+  "line1": "Dığır-dığır",
+  "line2": "şar gedir!",
+  "chant": "\"Dığır-dığır, dəyirmi şar — dostuma gedir, gəl, tut onu!\"",
+  "hero": "Panda",
+  "row": [
+   "Red circle",
+   "Bowling",
+   "Clapping hands"
+  ],
+  "notes": "Panda Pıtı deyir: \"Afərin, balalar! Şarlarım daha qaçmır — siz onları tutdunuz!\""
+ }
 }

@@ -1,47 +1,300 @@
 {
- "n": 40, "section": "Ətraf mühitlə tanışlıq və nitq inkişafı", "age": "2–3 yaş", "minutes": 15,
- "title": "Kök və cuğundur", "slug": "e40-kok-ve-cugundur-2-3-yas",
- "cover": { "line1": "Kök və", "line2": "cuğundur", "size": 48, "sub": "Aşpaz Rəşad əmi şorba bişirmək istəyir!", "icons": ["Man cook", "Carrot", "Girl", "Boy"], "row": ["Carrot", "Purple circle", "Basket", "Pot of food"], "deco": "Leafy green" },
- "plan": { "icons": ["Man cook", "Light bulb", "Carrot", "Trophy"],
-   "stages": [["Rəşad əmi gəldi"], ["Bu kökdür, bu cuğundur", "Rəngi, forması", "Gəlin, danışaq"], ["Hansı hansıdır?", "Boyayaq", "Oyun: \"Kökü çək!\""], ["Nə öyrəndik?", "Afərin!"]],
-   "goal": "uşaq kök və cuğunduru tanıyır, adlandırır; rəngini deyir (kök — narıncı, cuğundur — tünd qırmızı); ikisinin də torpağın altında bitdiyini bilir; iki tərəvəzi bir-birindən ayırır.",
-   "materials": "aşpaz papağı və ya şəkli, təbii kök və cuğundur (yuyulmuş), qazan, iki səbət, kök və cuğundur şəkilləri, narıncı və tünd qırmızı karandaş, ip və ya dəsmal (\"kökü çək\" oyunu üçün).",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Slaydda cuğundur bənövşəyi dairə işarəsi ilə göstərilir — uşağa mütləq təbii cuğunduru göstərin. Çiy cuğundur əli boyayır: toxunduqdan sonra əllər yuyulur. Tərəvəzi ağıza aparmırıq." },
- "motivation": { "title": "Rəşad əmi gəldi!", "sub": "Qazanda nə bişəcək?", "scene": ["Man cook", "Pot of food", "Carrot"], "bubble": "Balalar, şorba üçün iki tərəvəz lazımdır!",
-   "steps": [["Salamlaşırıq", "\"Salam, Rəşad əmi!\""], ["Qazana baxırıq", "\"Qazan boşdur!\""], ["Tərəvəz çıxır", "\"Kök! Cuğundur!\""]],
-   "teacher": "aşpaz rolunda boş qazanı göstərir, kök və cuğunduru çıxarır.", "child": "salam verir, tərəvəzlərə baxır.",
-   "notes": "Müəllim: \"Mən şorba bişirəcəyəm. Mənə kök və cuğundur lazımdır. Kömək edərsiniz?\"" },
- "concept": { "title": "Bu kökdür, bu cuğundur", "sub": "İki tərəvəz.",
-   "visual": [["Carrot", "Kök"], ["Purple circle", "Cuğundur"], ["Seedling", "Torpaqda bitir"], ["Leafy green", "Yaşıl yarpağı var"]],
-   "facts": ["Kök narıncıdır, uzundur", "Cuğundur tünd qırmızıdır, yumrudur"],
-   "teacher": "hər tərəvəzi göstərir, adını iki dəfə deyir: \"Kök, kök. Cuğundur, cuğundur.\"", "child": "tərəvəzi göstərir, adını təkrar edir.",
-   "notes": "Əsas sözlər: KÖK, CUĞUNDUR, NARINCI, QIRMIZI, UZUN, YUMRU. \"Cuğundur\" sözü çətindir — hecalarla deyin: cu-ğun-dur." },
- "dialog": { "q": [["Bu kimdir?", "Man cook"], ["Bu nədir?", "Carrot"], ["Kök hansı rəngdədir?", "Orange circle"], ["Cuğundur necədir — uzun, yumru?", "Purple circle"]],
-   "teacher": "sual verir, cavabı birlikdə təkrar edir.", "child": "bir-iki sözlə cavab verir, göstərir.",
-   "notes": "Cavablar: 1) Rəşad əmi (aşpaz). 2) Kök. 3) Narıncı. 4) Yumru. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },
- "more": { "title": "Rəngi, forması", "sub": "Baxırıq, toxunuruq.",
-   "cols": [["Carrot", "Kök — uzun", "Narıncıdır, bərkdir."], ["Purple circle", "Cuğundur — yumru", "Tünd qırmızıdır, ağırdır."], ["Seedling", "Torpaqda", "İkisi də yerin altında böyüyür."]],
-   "teacher": "uşağa iki tərəvəzi növbə ilə tutdurur: \"Hansı uzundur? Hansı yumrudur?\"", "child": "toxunur, \"uzun\", \"yumru\" deyir.",
-   "notes": "Söz + jest: uzun — əlləri aralayırıq; yumru — əllə top düzəldirik; ağır — əlimizi aşağı salırıq." },
- "life": { "title": "Bunlardan nə olur?", "sub": "Evdə necə yeyirik?",
-   "items": [["Pot of food", "Şorba"], ["Green salad", "Salat"], ["Cup with straw", "Şirə"], ["Face savoring food", "Dadlıdır!"]],
-   "teacher": "şəkilləri göstərir: \"Kökdən şirə, cuğundurdan salat olur.\"", "child": "şəklə baxır, \"şorba\", \"salat\" deyir.",
-   "notes": "Müəllim: \"Kök gözlərə faydalıdır. Cuğundur bizi güclü edir.\" Uşaqlardan soruşun: \"Evdə kök yeyirsən?\"" },
- "task1": { "title": "Hansı hansıdır?", "sub": "Tərəvəzi öz səbətinə qoy.", "corner": "Basket",
-   "cards": [["Carrot", "Kök", "Narıncı səbətə."], ["Purple circle", "Cuğundur", "Qırmızı səbətə."], ["Basket", "Yoxlayırıq", "\"Hamısı yerində!\""]],
-   "teacher": "iki səbəti göstərir: \"Kökü buraya, cuğunduru buraya.\"", "child": "tərəvəzi götürür, adını deyib səbətə qoyur.",
-   "notes": "Səbətlərə rəngli kağız yapışdırın (narıncı, tünd qırmızı). Şəkil kartları ilə də oynamaq olar. Səhv olanda: \"Gəl baxaq — bu uzundur, yoxsa yumru?\"" },
- "task2": { "title": "Boyayaq", "sub": "Öz rəngi ilə.",
-   "cards": [["Carrot", "Kökü boya", "Narıncı karandaşla."], ["Purple circle", "Cuğunduru boya", "Tünd qırmızı karandaşla."], ["Leafy green", "Yarpaq", "Yaşıl ilə — istəyən."]],
-   "teacher": "kontur şəkli verir, karandaşı uzadır: \"Kök — narıncı.\"", "child": "rəngi seçir, şəkli boyayır.",
-   "notes": "Boyamanın səliqəsi vacib deyil — rəngi düzgün seçmək vacibdir. Hər uşağı tərifləyin, işləri qazanın yanına asın." },
- "game": { "title": "Oyun: \"Kökü çək!\"", "sub": "Bir, iki — çək! · 3–4 dəqiqə", "scene": ["Carrot", "Seedling", "Man cook", "Clapping hands"], "caption": "Uşaqlar — köməkçilər",
-   "steps": [["\"Kök torpaqdadır!\"", "Bir uşaq çöməlir — \"kök\"."], ["\"Bir, iki — çək!\"", "Hamı dəsmalı yavaşca çəkir."], ["\"Çıxdı!\"", "\"Kök\" qalxır, hamı əl çalır."]], "rule": "yavaş çəkirik, itələmirik.",
-   "teacher": "siqnalları deyir, dəsmalı tutur, sırayla \"kök\" seçir.", "child": "çöməlir və ya çəkir, \"bir, iki — çək!\" deyir.",
-   "notes": "Növbə ilə hər uşaq \"kök\" və ya \"cuğundur\" olur. Dəsmalı yalnız yavaşca çəkirik. Hamı qalib — tərəvəzlər qazana gedir!" },
- "summary": { "rows": [["Kök — narıncı, uzun", "Carrot"], ["Cuğundur — tünd qırmızı, yumru", "Purple circle"], ["İkisi də torpaqda bitir", "Seedling"], ["Şorbaya kömək etdik", "Pot of food", "Red heart"]],
-   "question": "Hansı tərəvəzi tanıdıq?", "teacher": "iki tərəvəzi göstərir, uşaqları adı ilə tərifləyir.", "child": "\"kök\", \"cuğundur\" deyir.",
-   "notes": "Refleksiya: \"Bu nədir? (kök) Hansı rəngdədir? (narıncı) Bu nədir? (cuğundur)\" Valideynlərə tövsiyə: bazarda, mətbəxdə uşağa kök və cuğunduru göstərib adını dedirtsinlər." },
- "final": { "line1": "Kök və", "line2": "cuğundur!", "chant": "\"Kök — narıncı, cuğundur — qırmızı, şorbaya gedir — dadlıdır!\"", "hero": "Man cook", "row": ["Carrot", "Pot of food", "Clapping hands"],
-   "notes": "Rəşad əmi deyir: \"Afərin, balalar! Şorba hazırdır — sağ olun, köməkçilərim!\"" }
+ "n": 40,
+ "section": "Ətraf mühitlə tanışlıq və nitq inkişafı",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "title": "Kök və cuğundur",
+ "slug": "e40-kok-ve-cugundur-2-3-yas",
+ "cover": {
+  "line1": "Kök və",
+  "line2": "cuğundur",
+  "size": 48,
+  "sub": "Aşpaz Rəşad əmi şorba bişirmək istəyir!",
+  "icons": [
+   "Man cook",
+   "Carrot",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Carrot",
+   "Beet",
+   "Basket",
+   "Pot of food"
+  ],
+  "deco": "Leafy green"
+ },
+ "plan": {
+  "icons": [
+   "Man cook",
+   "Light bulb",
+   "Carrot",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Rəşad əmi gəldi"
+   ],
+   [
+    "Bu kökdür, bu cuğundur",
+    "Rəngi, forması",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Hansı hansıdır?",
+    "Boyayaq",
+    "Oyun: \"Kökü çək!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kök və cuğunduru tanıyır, adlandırır; rəngini deyir (kök — narıncı, cuğundur — tünd qırmızı); ikisinin də torpağın altında bitdiyini bilir; iki tərəvəzi bir-birindən ayırır.",
+  "materials": "aşpaz papağı və ya şəkli, təbii kök və cuğundur (yuyulmuş), qazan, iki səbət, kök və cuğundur şəkilləri, narıncı və tünd qırmızı karandaş, ip və ya dəsmal (\"kökü çək\" oyunu üçün).",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Slaydda cuğundur bənövşəyi dairə işarəsi ilə göstərilir — uşağa mütləq təbii cuğunduru göstərin. Çiy cuğundur əli boyayır: toxunduqdan sonra əllər yuyulur. Tərəvəzi ağıza aparmırıq."
+ },
+ "motivation": {
+  "title": "Rəşad əmi gəldi!",
+  "sub": "Qazanda nə bişəcək?",
+  "scene": [
+   "Man cook",
+   "Pot of food",
+   "Carrot"
+  ],
+  "bubble": "Balalar, şorba üçün iki tərəvəz lazımdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Rəşad əmi!\""
+   ],
+   [
+    "Qazana baxırıq",
+    "\"Qazan boşdur!\""
+   ],
+   [
+    "Tərəvəz çıxır",
+    "\"Kök! Cuğundur!\""
+   ]
+  ],
+  "teacher": "aşpaz rolunda boş qazanı göstərir, kök və cuğunduru çıxarır.",
+  "child": "salam verir, tərəvəzlərə baxır.",
+  "notes": "Müəllim: \"Mən şorba bişirəcəyəm. Mənə kök və cuğundur lazımdır. Kömək edərsiniz?\""
+ },
+ "concept": {
+  "title": "Bu kökdür, bu cuğundur",
+  "sub": "İki tərəvəz.",
+  "visual": [
+   [
+    "Carrot",
+    "Kök"
+   ],
+   [
+    "Beet",
+    "Cuğundur"
+   ],
+   [
+    "Seedling",
+    "Torpaqda bitir"
+   ],
+   [
+    "Leafy green",
+    "Yaşıl yarpağı var"
+   ]
+  ],
+  "facts": [
+   "Kök narıncıdır, uzundur",
+   "Cuğundur tünd qırmızıdır, yumrudur"
+  ],
+  "teacher": "hər tərəvəzi göstərir, adını iki dəfə deyir: \"Kök, kök. Cuğundur, cuğundur.\"",
+  "child": "tərəvəzi göstərir, adını təkrar edir.",
+  "notes": "Əsas sözlər: KÖK, CUĞUNDUR, NARINCI, QIRMIZI, UZUN, YUMRU. \"Cuğundur\" sözü çətindir — hecalarla deyin: cu-ğun-dur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "Man cook"
+   ],
+   [
+    "Bu nədir?",
+    "Carrot"
+   ],
+   [
+    "Kök hansı rəngdədir?",
+    "Orange circle"
+   ],
+   [
+    "Cuğundur necədir — uzun, yumru?",
+    "Beet"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "bir-iki sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Rəşad əmi (aşpaz). 2) Kök. 3) Narıncı. 4) Yumru. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Rəngi, forması",
+  "sub": "Baxırıq, toxunuruq.",
+  "cols": [
+   [
+    "Carrot",
+    "Kök — uzun",
+    "Narıncıdır, bərkdir."
+   ],
+   [
+    "Beet",
+    "Cuğundur — yumru",
+    "Tünd qırmızıdır, ağırdır."
+   ],
+   [
+    "Seedling",
+    "Torpaqda",
+    "İkisi də yerin altında böyüyür."
+   ]
+  ],
+  "teacher": "uşağa iki tərəvəzi növbə ilə tutdurur: \"Hansı uzundur? Hansı yumrudur?\"",
+  "child": "toxunur, \"uzun\", \"yumru\" deyir.",
+  "notes": "Söz + jest: uzun — əlləri aralayırıq; yumru — əllə top düzəldirik; ağır — əlimizi aşağı salırıq."
+ },
+ "life": {
+  "title": "Bunlardan nə olur?",
+  "sub": "Evdə necə yeyirik?",
+  "items": [
+   [
+    "Pot of food",
+    "Şorba"
+   ],
+   [
+    "Green salad",
+    "Salat"
+   ],
+   [
+    "Cup with straw",
+    "Şirə"
+   ],
+   [
+    "Face savoring food",
+    "Dadlıdır!"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kökdən şirə, cuğundurdan salat olur.\"",
+  "child": "şəklə baxır, \"şorba\", \"salat\" deyir.",
+  "notes": "Müəllim: \"Kök gözlərə faydalıdır. Cuğundur bizi güclü edir.\" Uşaqlardan soruşun: \"Evdə kök yeyirsən?\""
+ },
+ "task1": {
+  "title": "Hansı hansıdır?",
+  "sub": "Tərəvəzi öz səbətinə qoy.",
+  "corner": "Basket",
+  "cards": [
+   [
+    "Carrot",
+    "Kök",
+    "Narıncı səbətə."
+   ],
+   [
+    "Beet",
+    "Cuğundur",
+    "Qırmızı səbətə."
+   ],
+   [
+    "Basket",
+    "Yoxlayırıq",
+    "\"Hamısı yerində!\""
+   ]
+  ],
+  "teacher": "iki səbəti göstərir: \"Kökü buraya, cuğunduru buraya.\"",
+  "child": "tərəvəzi götürür, adını deyib səbətə qoyur.",
+  "notes": "Səbətlərə rəngli kağız yapışdırın (narıncı, tünd qırmızı). Şəkil kartları ilə də oynamaq olar. Səhv olanda: \"Gəl baxaq — bu uzundur, yoxsa yumru?\""
+ },
+ "task2": {
+  "title": "Boyayaq",
+  "sub": "Öz rəngi ilə.",
+  "cards": [
+   [
+    "Carrot",
+    "Kökü boya",
+    "Narıncı karandaşla."
+   ],
+   [
+    "Beet",
+    "Cuğunduru boya",
+    "Tünd qırmızı karandaşla."
+   ],
+   [
+    "Leafy green",
+    "Yarpaq",
+    "Yaşıl ilə — istəyən."
+   ]
+  ],
+  "teacher": "kontur şəkli verir, karandaşı uzadır: \"Kök — narıncı.\"",
+  "child": "rəngi seçir, şəkli boyayır.",
+  "notes": "Boyamanın səliqəsi vacib deyil — rəngi düzgün seçmək vacibdir. Hər uşağı tərifləyin, işləri qazanın yanına asın."
+ },
+ "game": {
+  "title": "Oyun: \"Kökü çək!\"",
+  "sub": "Bir, iki — çək! · 3–4 dəqiqə",
+  "scene": [
+   "Carrot",
+   "Seedling",
+   "Man cook",
+   "Clapping hands"
+  ],
+  "caption": "Uşaqlar — köməkçilər",
+  "steps": [
+   [
+    "\"Kök torpaqdadır!\"",
+    "Bir uşaq çöməlir — \"kök\"."
+   ],
+   [
+    "\"Bir, iki — çək!\"",
+    "Hamı dəsmalı yavaşca çəkir."
+   ],
+   [
+    "\"Çıxdı!\"",
+    "\"Kök\" qalxır, hamı əl çalır."
+   ]
+  ],
+  "rule": "yavaş çəkirik, itələmirik.",
+  "teacher": "siqnalları deyir, dəsmalı tutur, sırayla \"kök\" seçir.",
+  "child": "çöməlir və ya çəkir, \"bir, iki — çək!\" deyir.",
+  "notes": "Növbə ilə hər uşaq \"kök\" və ya \"cuğundur\" olur. Dəsmalı yalnız yavaşca çəkirik. Hamı qalib — tərəvəzlər qazana gedir!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kök — narıncı, uzun",
+    "Carrot"
+   ],
+   [
+    "Cuğundur — tünd qırmızı, yumru",
+    "Beet"
+   ],
+   [
+    "İkisi də torpaqda bitir",
+    "Seedling"
+   ],
+   [
+    "Şorbaya kömək etdik",
+    "Pot of food",
+    "Red heart"
+   ]
+  ],
+  "question": "Hansı tərəvəzi tanıdıq?",
+  "teacher": "iki tərəvəzi göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"kök\", \"cuğundur\" deyir.",
+  "notes": "Refleksiya: \"Bu nədir? (kök) Hansı rəngdədir? (narıncı) Bu nədir? (cuğundur)\" Valideynlərə tövsiyə: bazarda, mətbəxdə uşağa kök və cuğunduru göstərib adını dedirtsinlər."
+ },
+ "final": {
+  "line1": "Kök və",
+  "line2": "cuğundur!",
+  "chant": "\"Kök — narıncı, cuğundur — qırmızı, şorbaya gedir — dadlıdır!\"",
+  "hero": "Man cook",
+  "row": [
+   "Carrot",
+   "Pot of food",
+   "Clapping hands"
+  ],
+  "notes": "Rəşad əmi deyir: \"Afərin, balalar! Şorba hazırdır — sağ olun, köməkçilərim!\""
+ }
 }

@@ -1,47 +1,302 @@
 {
- "n": 63, "section": "Ətraf mühitlə tanışlıq və nitq inkişafı", "age": "2–3 yaş", "minutes": 15, "neutralLabels": true,
- "title": "Avtomobil", "slug": "e63-avtomobil-2-3-yas",
- "cover": { "line1": "Avto-", "line2": "mobil", "size": 48, "sub": "Taksi Bibi şəhəri gəzir — bip-bip!", "icons": ["Taxi", "Automobile", "Girl", "Boy"], "row": ["Automobile", "Bus", "Delivery truck", "Fire engine"], "deco": "Vertical traffic light" },
- "plan": { "icons": ["Taxi", "Light bulb", "Automobile", "Trophy"],
-   "stages": [["Bibi gəldi"], ["Avtomobilin hissələri", "Hansı maşınlar var?", "Gəlin, danışaq"], ["Maşını tap", "Svetofor", "Oyun: \"Sürücülər\""], ["Nə öyrəndik?", "Afərin!"]],
-   "goal": "uşaq avtomobili tanıyır, hissələrini (təkər, sükan, qapı, fara) göstərir və adlandırır; bir neçə maşın növünü (avtobus, yük maşını, yanğın maşını) tanıyır; \"bip-bip\", \"vıj-vıj\" səslərini təqlid edir; maşında xüsusi uşaq oturacağında oturduğunu və yola tək çıxmadığını bilir.",
-   "materials": "oyuncaq maşınlar (minik, avtobus, yük, yanğın maşını), böyük maşın şəkli, kartondan sükan (hər uşağa və ya bir neçəsi), svetofor şəkli (qırmızı, sarı, yaşıl), uşaq oturacağı şəkli.",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Təhlükəsizlik: yola tək çıxmırıq, böyüyün əlindən tuturuq; maşında uşaq oturacağında oturub kəmər bağlayırıq; dayanan maşının arxasında oynamırıq." },
- "motivation": { "title": "Bibi gəldi!", "sub": "Bu nə səsdir?", "scene": ["Taxi", "Vertical traffic light", "House"], "bubble": "Bip-bip! Salam, balalar! Mən taksi Bibiyəm — insanları aparıram!",
-   "steps": [["Səsə qulaq asırıq", "\"Bip-bip!\""], ["Salamlaşırıq", "\"Salam, Bibi!\""], ["Baxırıq", "\"Maşın! Təkərləri var!\""]],
-   "teacher": "oyuncaq taksini \"sürür\", \"bip-bip\" deyir, uşaqların qarşısında dayanır.", "child": "\"bip-bip\" təkrar edir, salam verir, maşına baxır.",
-   "notes": "Müəllim: \"Avtomobil bizi uzaq yerlərə aparır: bağçaya, nənəyə, mağazaya. Gəlin, Bibi ilə tanış olaq!\"" },
- "concept": { "title": "Avtomobilin hissələri", "sub": "Baxırıq, göstəririk.",
-   "visual": [["Automobile", "Təkərlər"], ["Taxi", "Qapı, pəncərə"], ["Oncoming automobile", "Faralar"], ["Seat", "Oturacaq"]],
-   "facts": ["Avtomobilin dörd təkəri var", "Maşını sürücü sürür"],
-   "teacher": "böyük şəkildə və oyuncaqda hissələri göstərir, adını iki dəfə deyir.", "child": "oyuncaqda göstərir, adını təkrar edir.",
-   "notes": "Əsas sözlər: AVTOMOBİL, MAŞIN, TƏKƏR, SÜKAN, SÜRÜCÜ, BİP-BİP. Təkərləri birlikdə sayın: bir, iki, üç, dörd." },
- "dialog": { "q": [["Bu nədir?", "Taxi"], ["Maşının neçə təkəri var?", "Automobile"], ["Maşın necə səs çıxarır?", "Oncoming automobile"], ["Maşını kim sürür?", "Man"]],
-   "teacher": "sual verir, cavabı birlikdə təkrar edir.", "child": "bir sözlə cavab verir və ya səsi təqlid edir.",
-   "notes": "Cavablar: 1) Maşın, taksi. 2) Dörd. 3) Bip-bip, vıj-vıj. 4) Sürücü. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },
- "more": { "title": "Hansı maşınlar var?", "sub": "Hər maşının öz işi.",
-   "cols": [["Bus", "Avtobus", "Çox adam aparır."], ["Delivery truck", "Yük maşını", "Yük daşıyır."], ["Fire engine", "Yanğın maşını", "Odu söndürür — viu-viu!"]],
-   "teacher": "oyuncaq maşınları göstərir, səslərini çıxarır.", "child": "maşının adını deyir, səsini təqlid edir.",
-   "notes": "Təcili yardım maşını da \"viu-viu\" deyir — xəstəyə kömək edir. Uşaqlardan soruşun: \"Sən avtobusa minmisən?\"" },
- "life": { "title": "Maşında təhlükəsizlik", "sub": "Necə otururuq?",
-   "items": [["Seat", "Uşaq oturacağı"], ["Person gesturing ok", "Kəmər bağlı — hazırıq"], ["Woman", "Böyüklə gedirik"], ["Prohibited", "Yolda oynamırıq"]],
-   "teacher": "şəkilləri göstərir: \"Maşında xüsusi oturacaqda otururuq, kəməri bağlayırıq.\"", "child": "şəklə baxır, \"kəmər\", \"oturacaq\" deyir.",
-   "notes": "Söz + jest: kəmər — əllə çiyindən belə \"bağlayırıq\", \"çıq!\"; yol — dayan, əlini ver. Valideynlərə: uşaq hər səfərdə oturacaqda olsun." },
- "task1": { "title": "Maşını tap", "sub": "Adını de, səsini çıxar.", "corner": "Automobile",
-   "cards": [["Bus", "Avtobusu tap", "\"Avtobus — budur!\""], ["Fire engine", "Yanğın maşını", "\"Viu-viu!\""], ["Delivery truck", "Yük maşını", "\"Yük aparır!\""]],
-   "teacher": "oyuncaq maşınları stola düzür: \"Avtobusu gətir!\"", "child": "maşını tapır, adını və səsini deyir.",
-   "notes": "Əvvəl 2 maşınla başlayın, sonra 3-ə keçin. Hər tapışdan sonra maşını \"qaraja\" — qutuya \"sürüb\" qoyur." },
- "task2": { "title": "Svetofor", "sub": "Rəngə görə dayan — get.",
-   "cards": [["Red circle", "Qırmızı", "Dayan!"], ["Yellow circle", "Sarı", "Hazırlaş!"], ["Green circle", "Yaşıl", "Get!"]],
-   "teacher": "svetofor şəklində rəngləri növbə ilə göstərir.", "child": "qırmızıda dayanır, yaşılda yerində \"gedir\".",
-   "notes": "2–3 yaş üçün əsas: qırmızı — dayan, yaşıl — get. Sarını yalnız tanış edin. Yolu həmişə böyüklə, əl-ələ keçirik." },
- "game": { "title": "Oyun: \"Sürücülər\"", "sub": "Sükanı tut — sür! · 3–4 dəqiqə", "scene": ["Automobile", "Vertical traffic light", "Taxi", "Bus"], "caption": "Uşaqlar — sürücülər",
-   "steps": [["\"Yaşıl — sür!\"", "Sükanı tutub yavaş \"sürürük\" — vıj-vıj."], ["\"Qırmızı — dayan!\"", "Yerində dayanırıq."], ["\"Bip-bip!\"", "Siqnal veririk, yenə sürürük."]], "rule": "yavaş sürürük, bir-birinə toxunmuruq.",
-   "teacher": "svetofor kartını qaldırır, siqnalları deyir.", "child": "karton sükanla gəzir, rəngə görə dayanır, \"bip-bip\" deyir.",
-   "notes": "Yolu yerə lentlə çəkə bilərsiniz. Sonda hamı \"qaraja\" — xalçaya qayıdır. Hamı qalib! 3 dəfə təkrar edin." },
- "summary": { "rows": [["Avtomobilin təkəri, qapısı var", "Automobile", "Taxi"], ["Avtobus, yük, yanğın maşını", "Bus", "Fire engine"], ["Maşında kəmər bağlayırıq", "Seat"], ["Qırmızı — dayan, yaşıl — get", "Vertical traffic light"]],
-   "question": "Maşının neçə təkəri var?", "teacher": "hər şəkli göstərir, uşaqları adı ilə tərifləyir.", "child": "\"dörd\" deyir, \"bip-bip\" təkrar edir.",
-   "notes": "Refleksiya: \"Odu kim söndürür? (yanğın maşını) Qırmızıda nə edirik? (dayanırıq)\" Valideynlərə tövsiyə: gəzintidə maşınların adlarını birlikdə desinlər." },
- "final": { "line1": "Bip-bip,", "line2": "avtomobil!", "chant": "\"Təkərlər fırlanır, sükan dönür — bip-bip, biz ehtiyatlı sürücüyük!\"", "hero": "Taxi", "row": ["Automobile", "Vertical traffic light", "Clapping hands"],
-   "notes": "Bibi deyir: \"Bip-bip! Afərin, balalar! Yolda həmişə böyüyün əlindən tutun!\"" }
+ "n": 63,
+ "section": "Ətraf mühitlə tanışlıq və nitq inkişafı",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "neutralLabels": true,
+ "title": "Avtomobil",
+ "slug": "e63-avtomobil-2-3-yas",
+ "cover": {
+  "line1": "Avto-",
+  "line2": "mobil",
+  "size": 48,
+  "sub": "Taksi Bibi şəhəri gəzir — bip-bip!",
+  "icons": [
+   "Taxi",
+   "Automobile",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Automobile",
+   "Bus",
+   "Delivery truck",
+   "Fire engine"
+  ],
+  "deco": "Vertical traffic light"
+ },
+ "plan": {
+  "icons": [
+   "Taxi",
+   "Light bulb",
+   "Automobile",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Bibi gəldi"
+   ],
+   [
+    "Avtomobilin hissələri",
+    "Hansı maşınlar var?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Maşını tap",
+    "Svetofor",
+    "Oyun: \"Sürücülər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq avtomobili tanıyır, hissələrini (təkər, sükan, qapı, fara) göstərir və adlandırır; bir neçə maşın növünü (avtobus, yük maşını, yanğın maşını) tanıyır; \"bip-bip\", \"vıj-vıj\" səslərini təqlid edir; maşında xüsusi uşaq oturacağında oturduğunu və yola tək çıxmadığını bilir.",
+  "materials": "oyuncaq maşınlar (minik, avtobus, yük, yanğın maşını), böyük maşın şəkli, kartondan sükan (hər uşağa və ya bir neçəsi), svetofor şəkli (qırmızı, sarı, yaşıl), uşaq oturacağı şəkli.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Təhlükəsizlik: yola tək çıxmırıq, böyüyün əlindən tuturuq; maşında uşaq oturacağında oturub kəmər bağlayırıq; dayanan maşının arxasında oynamırıq."
+ },
+ "motivation": {
+  "title": "Bibi gəldi!",
+  "sub": "Bu nə səsdir?",
+  "scene": [
+   "Taxi",
+   "Vertical traffic light",
+   "House"
+  ],
+  "bubble": "Bip-bip! Salam, balalar! Mən taksi Bibiyəm — insanları aparıram!",
+  "steps": [
+   [
+    "Səsə qulaq asırıq",
+    "\"Bip-bip!\""
+   ],
+   [
+    "Salamlaşırıq",
+    "\"Salam, Bibi!\""
+   ],
+   [
+    "Baxırıq",
+    "\"Maşın! Təkərləri var!\""
+   ]
+  ],
+  "teacher": "oyuncaq taksini \"sürür\", \"bip-bip\" deyir, uşaqların qarşısında dayanır.",
+  "child": "\"bip-bip\" təkrar edir, salam verir, maşına baxır.",
+  "notes": "Müəllim: \"Avtomobil bizi uzaq yerlərə aparır: bağçaya, nənəyə, mağazaya. Gəlin, Bibi ilə tanış olaq!\""
+ },
+ "concept": {
+  "title": "Avtomobilin hissələri",
+  "sub": "Baxırıq, göstəririk.",
+  "visual": [
+   [
+    "Automobile",
+    "Təkərlər"
+   ],
+   [
+    "Taxi",
+    "Qapı, pəncərə"
+   ],
+   [
+    "Oncoming automobile",
+    "Faralar"
+   ],
+   [
+    "Seat",
+    "Oturacaq"
+   ]
+  ],
+  "facts": [
+   "Avtomobilin dörd təkəri var",
+   "Maşını sürücü sürür"
+  ],
+  "teacher": "böyük şəkildə və oyuncaqda hissələri göstərir, adını iki dəfə deyir.",
+  "child": "oyuncaqda göstərir, adını təkrar edir.",
+  "notes": "Əsas sözlər: AVTOMOBİL, MAŞIN, TƏKƏR, SÜKAN, SÜRÜCÜ, BİP-BİP. Təkərləri birlikdə sayın: bir, iki, üç, dörd."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "Taxi"
+   ],
+   [
+    "Maşının neçə təkəri var?",
+    "Automobile"
+   ],
+   [
+    "Maşın necə səs çıxarır?",
+    "Oncoming automobile"
+   ],
+   [
+    "Maşını kim sürür?",
+    "Driver"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "bir sözlə cavab verir və ya səsi təqlid edir.",
+  "notes": "Cavablar: 1) Maşın, taksi. 2) Dörd. 3) Bip-bip, vıj-vıj. 4) Sürücü. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Hansı maşınlar var?",
+  "sub": "Hər maşının öz işi.",
+  "cols": [
+   [
+    "Bus",
+    "Avtobus",
+    "Çox adam aparır."
+   ],
+   [
+    "Delivery truck",
+    "Yük maşını",
+    "Yük daşıyır."
+   ],
+   [
+    "Fire engine",
+    "Yanğın maşını",
+    "Odu söndürür — viu-viu!"
+   ]
+  ],
+  "teacher": "oyuncaq maşınları göstərir, səslərini çıxarır.",
+  "child": "maşının adını deyir, səsini təqlid edir.",
+  "notes": "Təcili yardım maşını da \"viu-viu\" deyir — xəstəyə kömək edir. Uşaqlardan soruşun: \"Sən avtobusa minmisən?\""
+ },
+ "life": {
+  "title": "Maşında təhlükəsizlik",
+  "sub": "Necə otururuq?",
+  "items": [
+   [
+    "Seat",
+    "Uşaq oturacağı"
+   ],
+   [
+    "Person gesturing ok",
+    "Kəmər bağlı — hazırıq"
+   ],
+   [
+    "Woman",
+    "Böyüklə gedirik"
+   ],
+   [
+    "Prohibited",
+    "Yolda oynamırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Maşında xüsusi oturacaqda otururuq, kəməri bağlayırıq.\"",
+  "child": "şəklə baxır, \"kəmər\", \"oturacaq\" deyir.",
+  "notes": "Söz + jest: kəmər — əllə çiyindən belə \"bağlayırıq\", \"çıq!\"; yol — dayan, əlini ver. Valideynlərə: uşaq hər səfərdə oturacaqda olsun."
+ },
+ "task1": {
+  "title": "Maşını tap",
+  "sub": "Adını de, səsini çıxar.",
+  "corner": "Automobile",
+  "cards": [
+   [
+    "Bus",
+    "Avtobusu tap",
+    "\"Avtobus — budur!\""
+   ],
+   [
+    "Fire engine",
+    "Yanğın maşını",
+    "\"Viu-viu!\""
+   ],
+   [
+    "Delivery truck",
+    "Yük maşını",
+    "\"Yük aparır!\""
+   ]
+  ],
+  "teacher": "oyuncaq maşınları stola düzür: \"Avtobusu gətir!\"",
+  "child": "maşını tapır, adını və səsini deyir.",
+  "notes": "Əvvəl 2 maşınla başlayın, sonra 3-ə keçin. Hər tapışdan sonra maşını \"qaraja\" — qutuya \"sürüb\" qoyur."
+ },
+ "task2": {
+  "title": "Svetofor",
+  "sub": "Rəngə görə dayan — get.",
+  "cards": [
+   [
+    "Red circle",
+    "Qırmızı",
+    "Dayan!"
+   ],
+   [
+    "Yellow circle",
+    "Sarı",
+    "Hazırlaş!"
+   ],
+   [
+    "Green circle",
+    "Yaşıl",
+    "Get!"
+   ]
+  ],
+  "teacher": "svetofor şəklində rəngləri növbə ilə göstərir.",
+  "child": "qırmızıda dayanır, yaşılda yerində \"gedir\".",
+  "notes": "2–3 yaş üçün əsas: qırmızı — dayan, yaşıl — get. Sarını yalnız tanış edin. Yolu həmişə böyüklə, əl-ələ keçirik."
+ },
+ "game": {
+  "title": "Oyun: \"Sürücülər\"",
+  "sub": "Sükanı tut — sür! · 3–4 dəqiqə",
+  "scene": [
+   "Automobile",
+   "Vertical traffic light",
+   "Taxi",
+   "Bus"
+  ],
+  "caption": "Uşaqlar — sürücülər",
+  "steps": [
+   [
+    "\"Yaşıl — sür!\"",
+    "Sükanı tutub yavaş \"sürürük\" — vıj-vıj."
+   ],
+   [
+    "\"Qırmızı — dayan!\"",
+    "Yerində dayanırıq."
+   ],
+   [
+    "\"Bip-bip!\"",
+    "Siqnal veririk, yenə sürürük."
+   ]
+  ],
+  "rule": "yavaş sürürük, bir-birinə toxunmuruq.",
+  "teacher": "svetofor kartını qaldırır, siqnalları deyir.",
+  "child": "karton sükanla gəzir, rəngə görə dayanır, \"bip-bip\" deyir.",
+  "notes": "Yolu yerə lentlə çəkə bilərsiniz. Sonda hamı \"qaraja\" — xalçaya qayıdır. Hamı qalib! 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Avtomobilin təkəri, qapısı var",
+    "Automobile",
+    "Taxi"
+   ],
+   [
+    "Avtobus, yük, yanğın maşını",
+    "Bus",
+    "Fire engine"
+   ],
+   [
+    "Maşında kəmər bağlayırıq",
+    "Seat"
+   ],
+   [
+    "Qırmızı — dayan, yaşıl — get",
+    "Vertical traffic light"
+   ]
+  ],
+  "question": "Maşının neçə təkəri var?",
+  "teacher": "hər şəkli göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"dörd\" deyir, \"bip-bip\" təkrar edir.",
+  "notes": "Refleksiya: \"Odu kim söndürür? (yanğın maşını) Qırmızıda nə edirik? (dayanırıq)\" Valideynlərə tövsiyə: gəzintidə maşınların adlarını birlikdə desinlər."
+ },
+ "final": {
+  "line1": "Bip-bip,",
+  "line2": "avtomobil!",
+  "chant": "\"Təkərlər fırlanır, sükan dönür — bip-bip, biz ehtiyatlı sürücüyük!\"",
+  "hero": "Taxi",
+  "row": [
+   "Automobile",
+   "Vertical traffic light",
+   "Clapping hands"
+  ],
+  "notes": "Bibi deyir: \"Bip-bip! Afərin, balalar! Yolda həmişə böyüyün əlindən tutun!\""
+ }
 }

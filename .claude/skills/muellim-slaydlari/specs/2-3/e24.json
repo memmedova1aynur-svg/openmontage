@@ -1,47 +1,300 @@
 {
- "n": 24, "section": "Ətraf mühitlə tanışlıq və nitq inkişafı", "age": "2–3 yaş", "minutes": 15,
- "title": "\"Tülkü və çaqqal\"", "slug": "e24-tulku-ve-caqqal-2-3-yas",
- "cover": { "line1": "\"Tülkü", "line2": "və çaqqal\"", "size": 48, "sub": "Meşədə iki dost: Tülkü Qızılquyruq və Çaqqal Boz!", "icons": ["Wolf", "Fox", "Girl", "Boy"], "row": ["Open book", "Evergreen tree", "Grapes", "Red heart"], "deco": "Paw prints" },
- "plan": { "icons": ["Wolf", "Open book", "Fox", "Trophy"],
-   "stages": [["Meşəyə gəzinti"], ["Nağılı dinləyirik", "Tülkü necədir?", "Gəlin, danışaq"], ["Şəkillərlə danış", "Bölüşək", "Oyun: \"Meşədə gəzinti\""], ["Nə öyrəndik?", "Afərin!"]],
-   "goal": "uşaq qısa nağılı dinləyir; tülkü və çaqqalı şəkildə tanıyır, adlandırır; tülkünün əlamətlərini (qırmızı, uzun quyruq) göstərir; nağıldakı hadisəyə aid suallara bir-iki sözlə cavab verir; bölüşməyin yaxşı olduğunu anlayır.",
-   "materials": "oyuncaq və ya şəkil: tülkü, çaqqal; meşə şəkli; oyuncaq üzüm salxımı; 3–4 nağıl şəkli; səbət.",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Nağılın orijinal mətnini kitabdan oxuyun; burada 2–3 yaş üçün sadə uyğunlaşmadır, süjet fərqlidirsə, orijinala uyğunlaşdırın. Qorxulu səhnələr danışmırıq. Səsi ifadəli dəyişin: tülkü — incə, çaqqal — qalın." },
- "motivation": { "title": "Meşəyə gəzinti", "sub": "Meşədə kim yaşayır?", "scene": ["Evergreen tree", "Fox", "Wolf"], "bubble": "Sss... meşədə kimsə var!",
-   "steps": [["Meşəyə gedirik", "\"Ayaq-ayaq, yavaş-yavaş.\""], ["Kim var orada?", "\"Bax — tülkü!\""], ["Bəs bu kim?", "\"Bu — çaqqal!\""]],
-   "teacher": "uşaqlarla otaqda \"meşəyə\" gedir, ağac arxasından tülkü və çaqqalı çıxarır.", "child": "yavaşca gəzir, heyvanları görüb adını deyir.",
-   "notes": "Müəllim: \"Meşədə iki heyvan yaşayır: Tülkü Qızılquyruq və Çaqqal Boz. Gəlin, oturaq — onların nağılını dinləyək.\"" },
- "concept": { "title": "Nağıl: \"Tülkü və çaqqal\"", "sub": "Dinləyək və baxaq.",
-   "visual": [["Fox", "Tülkü"], ["Wolf", "Çaqqal"], ["Grapes", "Üzüm tapdılar"], ["Red heart", "Bölüşdülər"]],
-   "facts": ["Tülkü və çaqqal üzüm tapdılar. İkisi də dedi: \"Mənimdir!\"", "Sonra yarı-yarı bölüşdülər və dost oldular."],
-   "teacher": "nağılı danışır, şəkilləri göstərir, səsləri dəyişir.", "child": "dinləyir, şəklə baxır, \"mənimdir!\" deyir.",
-   "notes": "SADƏ VARİANT: \"Tülkü meşədə gəzirdi. Çaqqal da gəzirdi. Onlar böyük üzüm salxımı tapdılar. Tülkü dedi: — Mənimdir! Çaqqal dedi: — Yox, mənimdir! Mübahisə etdilər, heç kim yemədi. Sonra tülkü dedi: — Gəl, bölüşək! Yarısı sənə, yarısı mənə. Onlar birlikdə yedilər və dost oldular.\"" },
- "dialog": { "q": [["Nağılda kim var?", "Fox"], ["Bu kimdir?", "Wolf"], ["Onlar nə tapdılar?", "Grapes"], ["Sonda nə etdilər?", "Red heart"]],
-   "teacher": "şəkli göstərib sual verir, cavabı birlikdə təkrar edir.", "child": "bir-iki sözlə cavab verir, şəkli göstərir.",
-   "notes": "Cavablar: 1) Tülkü və çaqqal. 2) Çaqqal. 3) Üzüm. 4) Bölüşdülər, dost oldular. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },
- "more": { "title": "Tülkü və çaqqal necədir?", "sub": "Gəlin, baxaq.",
-   "cols": [["Fox", "Tülkü", "Qırmızı, quyruğu uzun."], ["Wolf", "Çaqqal", "Boz, qulaqları şiş."], ["Evergreen tree", "Meşə", "Onların evi."]],
-   "teacher": "tülkünün quyruğunu, çaqqalın qulaqlarını göstərir.", "child": "\"qırmızı\", \"boz\" deyir, quyruğu əllə göstərir.",
-   "notes": "Söz + jest: tülkü — yumşaq addımlarla, quyruğu yelləyərək gəzir; çaqqal — qulaqlarını (əlləri) başın üstünə qaldırır. Rənglər: qırmızı, boz." },
- "life": { "title": "Meşədə kimlər yaşayır?", "sub": "Meşə dostları.",
-   "items": [["Fox", "Tülkü"], ["Wolf", "Çaqqal"], ["Hedgehog", "Kirpi"], ["Bear", "Ayı"]],
-   "teacher": "şəkilləri göstərir: \"Bunlar meşədə yaşayır — vəhşi heyvanlardır.\"", "child": "şəklə baxır, adını deyir.",
-   "notes": "Vəhşi heyvanlar meşədə yaşayır, evdə yaşamır. Onlara yaxınlaşmırıq — uzaqdan, şəkildə baxırıq." },
- "task1": { "title": "Şəkillərlə danış", "sub": "Nağılı birlikdə danışaq.", "corner": "Open book",
-   "cards": [["Grapes", "Əvvəl", "Üzüm tapdılar."], ["Speech balloon", "Sonra", "\"Mənimdir!\" dedilər."], ["Red heart", "Sonda", "Bölüşdülər."]],
-   "teacher": "şəkilləri sıra ilə göstərir, cümləni başlayır: \"Onlar üzüm...\"", "child": "cümləni tamamlayır: \"...tapdılar!\", şəkli göstərir.",
-   "notes": "Bacaran uşaqlar tülkü və ya çaqqalın sözlərini deyir: \"Mənimdir!\", \"Gəl, bölüşək!\" Səsi dəyişməyə həvəsləndirin." },
- "task2": { "title": "Bölüşək", "sub": "Yarısı sənə, yarısı mənə!",
-   "cards": [["Grapes", "Üzüm var", "Bir salxım."], ["Busts in silhouette", "İki dost", "Tülkü və çaqqal."], ["Handshake", "Bölüşdük!", "\"Sənə də, mənə də.\""]],
-   "teacher": "oyuncaq üzümü iki boşqaba bölməyi göstərir: \"Bu — tülküyə, bu — çaqqala.\"", "child": "\"sənə\", \"mənə\" deyib bölür.",
-   "notes": "Uşaqlar cüt-cüt oturub oyuncaqları bölüşür: \"Bu sənə!\" Müəllim tərifləyir: \"Bölüşmək — yaxşıdır!\"" },
- "game": { "title": "Oyun: \"Meşədə gəzinti\"", "sub": "Tülkü ol — çaqqal ol! · 3–4 dəqiqə", "scene": ["Fox", "Wolf", "Evergreen tree", "Grapes"], "caption": "Uşaqlar — tülkü və çaqqallar",
-   "steps": [["\"Tülkülər!\"", "Yavaş, yumşaq addımlarla gəzirik."], ["\"Çaqqallar!\"", "Əllər başda — qulaqlar şiş."], ["\"Üzüm tapdıq!\"", "Oturub \"bölüşürük\": \"Sənə!\""]], "rule": "yavaş gəzirik, bir-birinə dəymirik.",
-   "teacher": "siqnalları deyir, ortaya \"üzüm\" qoyur.", "child": "tülkü və çaqqal kimi gəzir, \"bölüşür\".",
-   "notes": "Sonda hamı dairəvi oturur, üzüm şəklini bir-birinə ötürür: \"Sənə!\" Hamı bölüşür — hamı qalib." },
- "summary": { "rows": [["Tülkü və çaqqal meşədə yaşayır", "Fox", "Wolf"], ["Onlar üzüm tapdılar", "Grapes"], ["Əvvəl \"mənimdir!\" dedilər", "Speech balloon"], ["Sonra bölüşüb dost oldular", "Handshake"]],
-   "question": "Tülkü və çaqqal nə etdilər?", "teacher": "şəkilləri sıra ilə göstərir, uşaqları tərifləyir.", "child": "təkrar edir, \"bölüşdülər\" deyir.",
-   "notes": "Refleksiya: \"Tülkü hansı rəngdədir? (qırmızı) Onlar üzümü nə etdilər? (bölüşdülər) Biz də oyuncaqlarımızı bölüşürük?\" Nağılı evdə valideynə danışmağı tapşırın." },
- "final": { "line1": "Bölüşmək", "line2": "gözəldir!", "chant": "\"Yarısı sənə, yarısı mənə — biz dostuq!\"", "hero": "Wolf", "row": ["Fox", "Grapes", "Clapping hands"],
-   "notes": "Çaqqal Boz və Tülkü Qızılquyruq uşaqlara əl yelləyir: \"Sağ olun! Siz də dostlarınızla bölüşün!\"" }
+ "n": 24,
+ "section": "Ətraf mühitlə tanışlıq və nitq inkişafı",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "title": "\"Tülkü və çaqqal\"",
+ "slug": "e24-tulku-ve-caqqal-2-3-yas",
+ "cover": {
+  "line1": "\"Tülkü",
+  "line2": "və çaqqal\"",
+  "size": 48,
+  "sub": "Meşədə iki dost: Tülkü Qızılquyruq və Çaqqal Boz!",
+  "icons": [
+   "Jackal",
+   "Fox",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Open book",
+   "Evergreen tree",
+   "Grapes",
+   "Red heart"
+  ],
+  "deco": "Paw prints"
+ },
+ "plan": {
+  "icons": [
+   "Jackal",
+   "Open book",
+   "Fox",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Meşəyə gəzinti"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Tülkü necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Şəkillərlə danış",
+    "Bölüşək",
+    "Oyun: \"Meşədə gəzinti\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qısa nağılı dinləyir; tülkü və çaqqalı şəkildə tanıyır, adlandırır; tülkünün əlamətlərini (qırmızı, uzun quyruq) göstərir; nağıldakı hadisəyə aid suallara bir-iki sözlə cavab verir; bölüşməyin yaxşı olduğunu anlayır.",
+  "materials": "oyuncaq və ya şəkil: tülkü, çaqqal; meşə şəkli; oyuncaq üzüm salxımı; 3–4 nağıl şəkli; səbət.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Nağılın orijinal mətnini kitabdan oxuyun; burada 2–3 yaş üçün sadə uyğunlaşmadır, süjet fərqlidirsə, orijinala uyğunlaşdırın. Qorxulu səhnələr danışmırıq. Səsi ifadəli dəyişin: tülkü — incə, çaqqal — qalın."
+ },
+ "motivation": {
+  "title": "Meşəyə gəzinti",
+  "sub": "Meşədə kim yaşayır?",
+  "scene": [
+   "Evergreen tree",
+   "Fox",
+   "Jackal"
+  ],
+  "bubble": "Sss... meşədə kimsə var!",
+  "steps": [
+   [
+    "Meşəyə gedirik",
+    "\"Ayaq-ayaq, yavaş-yavaş.\""
+   ],
+   [
+    "Kim var orada?",
+    "\"Bax — tülkü!\""
+   ],
+   [
+    "Bəs bu kim?",
+    "\"Bu — çaqqal!\""
+   ]
+  ],
+  "teacher": "uşaqlarla otaqda \"meşəyə\" gedir, ağac arxasından tülkü və çaqqalı çıxarır.",
+  "child": "yavaşca gəzir, heyvanları görüb adını deyir.",
+  "notes": "Müəllim: \"Meşədə iki heyvan yaşayır: Tülkü Qızılquyruq və Çaqqal Boz. Gəlin, oturaq — onların nağılını dinləyək.\""
+ },
+ "concept": {
+  "title": "Nağıl: \"Tülkü və çaqqal\"",
+  "sub": "Dinləyək və baxaq.",
+  "visual": [
+   [
+    "Fox",
+    "Tülkü"
+   ],
+   [
+    "Jackal",
+    "Çaqqal"
+   ],
+   [
+    "Grapes",
+    "Üzüm tapdılar"
+   ],
+   [
+    "Red heart",
+    "Bölüşdülər"
+   ]
+  ],
+  "facts": [
+   "Tülkü və çaqqal üzüm tapdılar. İkisi də dedi: \"Mənimdir!\"",
+   "Sonra yarı-yarı bölüşdülər və dost oldular."
+  ],
+  "teacher": "nağılı danışır, şəkilləri göstərir, səsləri dəyişir.",
+  "child": "dinləyir, şəklə baxır, \"mənimdir!\" deyir.",
+  "notes": "SADƏ VARİANT: \"Tülkü meşədə gəzirdi. Çaqqal da gəzirdi. Onlar böyük üzüm salxımı tapdılar. Tülkü dedi: — Mənimdir! Çaqqal dedi: — Yox, mənimdir! Mübahisə etdilər, heç kim yemədi. Sonra tülkü dedi: — Gəl, bölüşək! Yarısı sənə, yarısı mənə. Onlar birlikdə yedilər və dost oldular.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağılda kim var?",
+    "Fox"
+   ],
+   [
+    "Bu kimdir?",
+    "Jackal"
+   ],
+   [
+    "Onlar nə tapdılar?",
+    "Grapes"
+   ],
+   [
+    "Sonda nə etdilər?",
+    "Red heart"
+   ]
+  ],
+  "teacher": "şəkli göstərib sual verir, cavabı birlikdə təkrar edir.",
+  "child": "bir-iki sözlə cavab verir, şəkli göstərir.",
+  "notes": "Cavablar: 1) Tülkü və çaqqal. 2) Çaqqal. 3) Üzüm. 4) Bölüşdülər, dost oldular. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Tülkü və çaqqal necədir?",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "Fox",
+    "Tülkü",
+    "Qırmızı, quyruğu uzun."
+   ],
+   [
+    "Jackal",
+    "Çaqqal",
+    "Boz, qulaqları şiş."
+   ],
+   [
+    "Evergreen tree",
+    "Meşə",
+    "Onların evi."
+   ]
+  ],
+  "teacher": "tülkünün quyruğunu, çaqqalın qulaqlarını göstərir.",
+  "child": "\"qırmızı\", \"boz\" deyir, quyruğu əllə göstərir.",
+  "notes": "Söz + jest: tülkü — yumşaq addımlarla, quyruğu yelləyərək gəzir; çaqqal — qulaqlarını (əlləri) başın üstünə qaldırır. Rənglər: qırmızı, boz."
+ },
+ "life": {
+  "title": "Meşədə kimlər yaşayır?",
+  "sub": "Meşə dostları.",
+  "items": [
+   [
+    "Fox",
+    "Tülkü"
+   ],
+   [
+    "Jackal",
+    "Çaqqal"
+   ],
+   [
+    "Hedgehog",
+    "Kirpi"
+   ],
+   [
+    "Bear",
+    "Ayı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar meşədə yaşayır — vəhşi heyvanlardır.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Vəhşi heyvanlar meşədə yaşayır, evdə yaşamır. Onlara yaxınlaşmırıq — uzaqdan, şəkildə baxırıq."
+ },
+ "task1": {
+  "title": "Şəkillərlə danış",
+  "sub": "Nağılı birlikdə danışaq.",
+  "corner": "Open book",
+  "cards": [
+   [
+    "Grapes",
+    "Əvvəl",
+    "Üzüm tapdılar."
+   ],
+   [
+    "Speech balloon",
+    "Sonra",
+    "\"Mənimdir!\" dedilər."
+   ],
+   [
+    "Red heart",
+    "Sonda",
+    "Bölüşdülər."
+   ]
+  ],
+  "teacher": "şəkilləri sıra ilə göstərir, cümləni başlayır: \"Onlar üzüm...\"",
+  "child": "cümləni tamamlayır: \"...tapdılar!\", şəkli göstərir.",
+  "notes": "Bacaran uşaqlar tülkü və ya çaqqalın sözlərini deyir: \"Mənimdir!\", \"Gəl, bölüşək!\" Səsi dəyişməyə həvəsləndirin."
+ },
+ "task2": {
+  "title": "Bölüşək",
+  "sub": "Yarısı sənə, yarısı mənə!",
+  "cards": [
+   [
+    "Grapes",
+    "Üzüm var",
+    "Bir salxım."
+   ],
+   [
+    "Busts in silhouette",
+    "İki dost",
+    "Tülkü və çaqqal."
+   ],
+   [
+    "Handshake",
+    "Bölüşdük!",
+    "\"Sənə də, mənə də.\""
+   ]
+  ],
+  "teacher": "oyuncaq üzümü iki boşqaba bölməyi göstərir: \"Bu — tülküyə, bu — çaqqala.\"",
+  "child": "\"sənə\", \"mənə\" deyib bölür.",
+  "notes": "Uşaqlar cüt-cüt oturub oyuncaqları bölüşür: \"Bu sənə!\" Müəllim tərifləyir: \"Bölüşmək — yaxşıdır!\""
+ },
+ "game": {
+  "title": "Oyun: \"Meşədə gəzinti\"",
+  "sub": "Tülkü ol — çaqqal ol! · 3–4 dəqiqə",
+  "scene": [
+   "Fox",
+   "Jackal",
+   "Evergreen tree",
+   "Grapes"
+  ],
+  "caption": "Uşaqlar — tülkü və çaqqallar",
+  "steps": [
+   [
+    "\"Tülkülər!\"",
+    "Yavaş, yumşaq addımlarla gəzirik."
+   ],
+   [
+    "\"Çaqqallar!\"",
+    "Əllər başda — qulaqlar şiş."
+   ],
+   [
+    "\"Üzüm tapdıq!\"",
+    "Oturub \"bölüşürük\": \"Sənə!\""
+   ]
+  ],
+  "rule": "yavaş gəzirik, bir-birinə dəymirik.",
+  "teacher": "siqnalları deyir, ortaya \"üzüm\" qoyur.",
+  "child": "tülkü və çaqqal kimi gəzir, \"bölüşür\".",
+  "notes": "Sonda hamı dairəvi oturur, üzüm şəklini bir-birinə ötürür: \"Sənə!\" Hamı bölüşür — hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Tülkü və çaqqal meşədə yaşayır",
+    "Fox",
+    "Jackal"
+   ],
+   [
+    "Onlar üzüm tapdılar",
+    "Grapes"
+   ],
+   [
+    "Əvvəl \"mənimdir!\" dedilər",
+    "Speech balloon"
+   ],
+   [
+    "Sonra bölüşüb dost oldular",
+    "Handshake"
+   ]
+  ],
+  "question": "Tülkü və çaqqal nə etdilər?",
+  "teacher": "şəkilləri sıra ilə göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, \"bölüşdülər\" deyir.",
+  "notes": "Refleksiya: \"Tülkü hansı rəngdədir? (qırmızı) Onlar üzümü nə etdilər? (bölüşdülər) Biz də oyuncaqlarımızı bölüşürük?\" Nağılı evdə valideynə danışmağı tapşırın."
+ },
+ "final": {
+  "line1": "Bölüşmək",
+  "line2": "gözəldir!",
+  "chant": "\"Yarısı sənə, yarısı mənə — biz dostuq!\"",
+  "hero": "Wolf",
+  "row": [
+   "Fox",
+   "Grapes",
+   "Clapping hands"
+  ],
+  "notes": "Çaqqal Boz və Tülkü Qızılquyruq uşaqlara əl yelləyir: \"Sağ olun! Siz də dostlarınızla bölüşün!\""
+ }
 }

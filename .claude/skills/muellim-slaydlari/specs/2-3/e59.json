@@ -1,47 +1,302 @@
 {
- "n": 59, "section": "Ətraf mühitlə tanışlıq və nitq inkişafı", "age": "2–3 yaş", "minutes": 15,
- "title": "“Dovşanın ad günü”", "slug": "e59-dovsanin-ad-gunu-2-3-yas",
- "cover": { "line1": "Dovşanın", "line2": "ad günü", "size": 48, "sub": "Dovşan Ağquyruq dostlarını ad gününə çağırır!", "icons": ["Rabbit", "Birthday cake", "Girl", "Boy"], "row": ["Bear", "Hedgehog", "Chipmunk", "Wrapped gift"], "deco": "Balloon" },
- "plan": { "icons": ["Rabbit", "Light bulb", "Wrapped gift", "Trophy"],
-   "stages": [["Ağquyruğun dəvəti"], ["Kim gəldi?", "Kim nə gətirdi?", "Gəlin, danışaq"], ["Hədiyyə hazırlayaq", "Təbrik edək", "Oyun: \"Ad günü dairəsi\""], ["Nə öyrəndik?", "Afərin!"]],
-   "goal": "uşaq hekayəni dinləyir, qonaqları (ayı, kirpi, sincab) tanıyır və adlandırır; kimin nə hədiyyə gətirdiyini şəkilə əsasən deyir; \"Ad günün mübarək!\" deyə təbrik edir; dostuna hədiyyə verməyin sevinc olduğunu anlayır.",
-   "materials": "dovşan oyuncağı və ya şəkli, ayı, kirpi, sincab oyuncaqları, oyuncaq tort, LED şam, hədiyyə qutuları, yerkökü, bal, alma, şabalıd şəkilləri, rəngli kağız, stikerlər.",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Hekayənin orijinal mətni əlimizdə olmadığı üçün slaydda sadələşdirilmiş təkrar danışma verilib — orijinalı kitabdan oxuyun. Yanan şam yox, LED şam istifadə edin. Uşaqlara şirniyyat verilsə, allergiyanı yoxlayın." },
- "motivation": { "title": "Ağquyruğun dəvəti", "sub": "Bu gün nə bayramıdır?", "scene": ["Rabbit", "Birthday cake", "Balloon"], "bubble": "Salam, balalar! Bu gün mənim ad günümdür — siz də gəlin!",
-   "steps": [["Salamlaşırıq", "\"Salam, Ağquyruq!\""], ["Tortu görürük", "\"Tort! Şam!\""], ["Təbrik edirik", "\"Ad günün mübarək!\""]],
-   "teacher": "dovşan rolunda tortu göstərir, hoppanır, sevinir.", "child": "salam verir, \"ad günün mübarək\" deyir, əl çalır.",
-   "notes": "Müəllim: \"Ağquyruq bir yaş böyüdü! O, meşədəki dostlarını qonaq çağırdı. Görək, kimlər gəldi, nə gətirdi?\"" },
- "concept": { "title": "Kim gəldi?", "sub": "Ad gününün qonaqları.",
-   "visual": [["Rabbit", "Dovşan"], ["Bear", "Ayı"], ["Hedgehog", "Kirpi"], ["Chipmunk", "Sincab"]],
-   "facts": ["Dostlar ad gününə gəldi", "Hamı hədiyyə gətirdi"],
-   "teacher": "hər qonağı \"qapıdan\" gətirir, adını iki dəfə deyir: \"Ayı, ayı.\"", "child": "şəkli göstərir, adını təkrar edir, \"xoş gəldin\" deyir.",
-   "notes": "Əsas sözlər: AD GÜNÜ, TORT, HƏDİYYƏ, QONAQ, MÜBARƏK. Hər qonaq gələndə: \"Tıq-tıq! Kimdir?\" — uşaqlar adını deyir." },
- "dialog": { "q": [["Bu kimdir?", "Rabbit"], ["Bu gün nə bayramıdır?", "Birthday cake"], ["Ayı nə gətirdi?", "Honey pot"], ["Ad günündə nə deyirik?", "Party popper"]],
-   "teacher": "sual verir, cavabı birlikdə təkrar edir.", "child": "bir-iki sözlə cavab verir, göstərir.",
-   "notes": "Cavablar: 1) Dovşan Ağquyruq. 2) Ad günü. 3) Bal. 4) Ad günün mübarək! Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },
- "more": { "title": "Kim nə gətirdi?", "sub": "Sadələşdirilmiş təkrar danışma.",
-   "cols": [["Honey pot", "Ayı", "Bal gətirdi — şirin-şirin."], ["Red apple", "Kirpi", "Alma gətirdi — qırmızı."], ["Chestnut", "Sincab", "Şabalıd gətirdi — bərk-bərk."]],
-   "teacher": "hekayəni danışır, hər hədiyyəni qutudan çıxarır.", "child": "hədiyyənin adını deyir, \"sağ ol\" deyir.",
-   "notes": "Bu mətn müəllim üçün nümunədir — kitabdakı orijinal hekayəni oxuyun. Qonaqları və hədiyyələri orijinal mətnə uyğun dəyişin." },
- "life": { "title": "Ad günündə", "sub": "Bayram necə keçir?",
-   "items": [["Birthday cake", "Tort, şam"], ["Balloon", "Şarlar"], ["Wrapped gift", "Hədiyyələr"], ["Hugging face", "Qucaqlaşırıq"]],
-   "teacher": "şəkilləri göstərir: \"Ad günündə tort olur, şam üfürülür.\"", "child": "şəklə baxır, adını deyir.",
-   "notes": "Uşaqlardan soruşun: \"Sənin ad günün olub? Nə hədiyyə aldın?\" Hər uşağın cavabını dinləyin və tərifləyin." },
- "task1": { "title": "Hədiyyə hazırlayaq", "sub": "Ağquyruğa sürpriz.", "corner": "Wrapped gift",
-   "cards": [["Wrapped gift", "Qutu", "Kağız qutunu götür."], ["Sparkles", "Bəzə", "Stiker yapışdır."], ["Ribbon", "Lent", "Müəllimlə bağla."]],
-   "teacher": "hər uşağa kiçik qutu və stikerlər verir.", "child": "qutunu bəzəyir, Ağquyruğa verir, \"mübarək\" deyir.",
-   "notes": "İçinə kağız yerkökü qoya bilərsiniz. Lenti müəllim bağlayır. Hər hədiyyəni Ağquyruq \"sevinclə\" qəbul edir." },
- "task2": { "title": "Təbrik edək", "sub": "Şamı üfürək, mahnı oxuyaq.",
-   "cards": [["Birthday cake", "Tort", "\"Bir yaş böyüdü!\""], ["Wind face", "Üflə", "Yavaşca — fuuu."], ["Clapping hands", "Əl çal", "\"Ad günün mübarək!\""]],
-   "teacher": "LED şamı göstərir, \"üfürəndə\" söndürür, mahnı başlayır.", "child": "şamı üfürür, əl çalır, təbrik edir.",
-   "notes": "Hamı birlikdə \"Ad günün mübarək\" mahnısını oxuyur. Üfürmə nəfəs üçün faydalıdır. Şam həqiqi deyil — təhlükəsizdir." },
- "game": { "title": "Oyun: \"Ad günü dairəsi\"", "sub": "Dövrə vuraq! · 3–4 dəqiqə", "scene": ["Rabbit", "Birthday cake", "Balloon", "Party popper"], "caption": "Uşaqlar — qonaqlar",
-   "steps": [["\"Dairə quraq!\"", "Əl-ələ tuturuq, ortada dovşan."], ["\"Dövrə vuraq!\"", "Yavaş gəzirik: \"Ad günün mübarək!\""], ["\"Hoppan, dovşan!\"", "Hamı yerində hoppanır."]], "rule": "əli yavaş tuturuq, çəkmirik.",
-   "teacher": "dovşan oyuncağını ortaya qoyur, sözləri deyir.", "child": "dairədə gəzir, təbrik edir, hoppanır.",
-   "notes": "Sonra uşaqlar növbə ilə ortaya keçib \"dovşan\" olur — istəyən. Hamı qalib! 2–3 dəfə təkrar edin." },
- "summary": { "rows": [["Ağquyruğun ad günü", "Rabbit", "Birthday cake"], ["Ayı, kirpi, sincab gəldi", "Bear", "Hedgehog"], ["Hədiyyə hazırladıq", "Wrapped gift"], ["Ad günün mübarək!", "Party popper", "Red heart"]],
-   "question": "Ayı nə gətirdi?", "teacher": "hər qonağı göstərir, uşaqları adı ilə tərifləyir.", "child": "\"bal\" deyir, qonaqların adını deyir.",
-   "notes": "Refleksiya: \"Kim ad günü idi? (dovşan) Ad günündə nə deyirik? (mübarək!)\" Valideynlərə tövsiyə: ailədə ad günlərində uşaq özü təbrik etsin." },
- "final": { "line1": "Ad günün", "line2": "mübarək!", "chant": "\"Ad günün mübarək, Ağquyruq — biz sənin dostunuq!\"", "hero": "Rabbit", "row": ["Birthday cake", "Balloon", "Clapping hands"],
-   "notes": "Ağquyruq deyir: \"Sağ olun, dostlarım! Bu, ən gözəl ad günüm oldu!\"" }
+ "n": 59,
+ "section": "Ətraf mühitlə tanışlıq və nitq inkişafı",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "title": "“Dovşanın ad günü”",
+ "slug": "e59-dovsanin-ad-gunu-2-3-yas",
+ "cover": {
+  "line1": "Dovşanın",
+  "line2": "ad günü",
+  "size": 48,
+  "sub": "Dovşan Ağquyruq dostlarını ad gününə çağırır!",
+  "icons": [
+   "Rabbit",
+   "Birthday cake",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Bear",
+   "Hedgehog",
+   "Squirrel",
+   "Wrapped gift"
+  ],
+  "deco": "Balloon"
+ },
+ "plan": {
+  "icons": [
+   "Rabbit",
+   "Light bulb",
+   "Wrapped gift",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Ağquyruğun dəvəti"
+   ],
+   [
+    "Kim gəldi?",
+    "Kim nə gətirdi?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Hədiyyə hazırlayaq",
+    "Təbrik edək",
+    "Oyun: \"Ad günü dairəsi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni dinləyir, qonaqları (ayı, kirpi, sincab) tanıyır və adlandırır; kimin nə hədiyyə gətirdiyini şəkilə əsasən deyir; \"Ad günün mübarək!\" deyə təbrik edir; dostuna hədiyyə verməyin sevinc olduğunu anlayır.",
+  "materials": "dovşan oyuncağı və ya şəkli, ayı, kirpi, sincab oyuncaqları, oyuncaq tort, LED şam, hədiyyə qutuları, yerkökü, bal, alma, şabalıd şəkilləri, rəngli kağız, stikerlər.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Hekayənin orijinal mətni əlimizdə olmadığı üçün slaydda sadələşdirilmiş təkrar danışma verilib — orijinalı kitabdan oxuyun. Yanan şam yox, LED şam istifadə edin. Uşaqlara şirniyyat verilsə, allergiyanı yoxlayın."
+ },
+ "motivation": {
+  "title": "Ağquyruğun dəvəti",
+  "sub": "Bu gün nə bayramıdır?",
+  "scene": [
+   "Rabbit",
+   "Birthday cake",
+   "Balloon"
+  ],
+  "bubble": "Salam, balalar! Bu gün mənim ad günümdür — siz də gəlin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağquyruq!\""
+   ],
+   [
+    "Tortu görürük",
+    "\"Tort! Şam!\""
+   ],
+   [
+    "Təbrik edirik",
+    "\"Ad günün mübarək!\""
+   ]
+  ],
+  "teacher": "dovşan rolunda tortu göstərir, hoppanır, sevinir.",
+  "child": "salam verir, \"ad günün mübarək\" deyir, əl çalır.",
+  "notes": "Müəllim: \"Ağquyruq bir yaş böyüdü! O, meşədəki dostlarını qonaq çağırdı. Görək, kimlər gəldi, nə gətirdi?\""
+ },
+ "concept": {
+  "title": "Kim gəldi?",
+  "sub": "Ad gününün qonaqları.",
+  "visual": [
+   [
+    "Rabbit",
+    "Dovşan"
+   ],
+   [
+    "Bear",
+    "Ayı"
+   ],
+   [
+    "Hedgehog",
+    "Kirpi"
+   ],
+   [
+    "Squirrel",
+    "Sincab"
+   ]
+  ],
+  "facts": [
+   "Dostlar ad gününə gəldi",
+   "Hamı hədiyyə gətirdi"
+  ],
+  "teacher": "hər qonağı \"qapıdan\" gətirir, adını iki dəfə deyir: \"Ayı, ayı.\"",
+  "child": "şəkli göstərir, adını təkrar edir, \"xoş gəldin\" deyir.",
+  "notes": "Əsas sözlər: AD GÜNÜ, TORT, HƏDİYYƏ, QONAQ, MÜBARƏK. Hər qonaq gələndə: \"Tıq-tıq! Kimdir?\" — uşaqlar adını deyir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "Rabbit"
+   ],
+   [
+    "Bu gün nə bayramıdır?",
+    "Birthday cake"
+   ],
+   [
+    "Ayı nə gətirdi?",
+    "Honey pot"
+   ],
+   [
+    "Ad günündə nə deyirik?",
+    "Party popper"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "bir-iki sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Dovşan Ağquyruq. 2) Ad günü. 3) Bal. 4) Ad günün mübarək! Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Kim nə gətirdi?",
+  "sub": "Sadələşdirilmiş təkrar danışma.",
+  "cols": [
+   [
+    "Honey pot",
+    "Ayı",
+    "Bal gətirdi — şirin-şirin."
+   ],
+   [
+    "Red apple",
+    "Kirpi",
+    "Alma gətirdi — qırmızı."
+   ],
+   [
+    "Chestnut",
+    "Sincab",
+    "Şabalıd gətirdi — bərk-bərk."
+   ]
+  ],
+  "teacher": "hekayəni danışır, hər hədiyyəni qutudan çıxarır.",
+  "child": "hədiyyənin adını deyir, \"sağ ol\" deyir.",
+  "notes": "Bu mətn müəllim üçün nümunədir — kitabdakı orijinal hekayəni oxuyun. Qonaqları və hədiyyələri orijinal mətnə uyğun dəyişin."
+ },
+ "life": {
+  "title": "Ad günündə",
+  "sub": "Bayram necə keçir?",
+  "items": [
+   [
+    "Birthday cake",
+    "Tort, şam"
+   ],
+   [
+    "Balloon",
+    "Şarlar"
+   ],
+   [
+    "Wrapped gift",
+    "Hədiyyələr"
+   ],
+   [
+    "Hugging face",
+    "Qucaqlaşırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ad günündə tort olur, şam üfürülür.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Uşaqlardan soruşun: \"Sənin ad günün olub? Nə hədiyyə aldın?\" Hər uşağın cavabını dinləyin və tərifləyin."
+ },
+ "task1": {
+  "title": "Hədiyyə hazırlayaq",
+  "sub": "Ağquyruğa sürpriz.",
+  "corner": "Wrapped gift",
+  "cards": [
+   [
+    "Wrapped gift",
+    "Qutu",
+    "Kağız qutunu götür."
+   ],
+   [
+    "Sparkles",
+    "Bəzə",
+    "Stiker yapışdır."
+   ],
+   [
+    "Ribbon",
+    "Lent",
+    "Müəllimlə bağla."
+   ]
+  ],
+  "teacher": "hər uşağa kiçik qutu və stikerlər verir.",
+  "child": "qutunu bəzəyir, Ağquyruğa verir, \"mübarək\" deyir.",
+  "notes": "İçinə kağız yerkökü qoya bilərsiniz. Lenti müəllim bağlayır. Hər hədiyyəni Ağquyruq \"sevinclə\" qəbul edir."
+ },
+ "task2": {
+  "title": "Təbrik edək",
+  "sub": "Şamı üfürək, mahnı oxuyaq.",
+  "cards": [
+   [
+    "Birthday cake",
+    "Tort",
+    "\"Bir yaş böyüdü!\""
+   ],
+   [
+    "Wind face",
+    "Üflə",
+    "Yavaşca — fuuu."
+   ],
+   [
+    "Clapping hands",
+    "Əl çal",
+    "\"Ad günün mübarək!\""
+   ]
+  ],
+  "teacher": "LED şamı göstərir, \"üfürəndə\" söndürür, mahnı başlayır.",
+  "child": "şamı üfürür, əl çalır, təbrik edir.",
+  "notes": "Hamı birlikdə \"Ad günün mübarək\" mahnısını oxuyur. Üfürmə nəfəs üçün faydalıdır. Şam həqiqi deyil — təhlükəsizdir."
+ },
+ "game": {
+  "title": "Oyun: \"Ad günü dairəsi\"",
+  "sub": "Dövrə vuraq! · 3–4 dəqiqə",
+  "scene": [
+   "Rabbit",
+   "Birthday cake",
+   "Balloon",
+   "Party popper"
+  ],
+  "caption": "Uşaqlar — qonaqlar",
+  "steps": [
+   [
+    "\"Dairə quraq!\"",
+    "Əl-ələ tuturuq, ortada dovşan."
+   ],
+   [
+    "\"Dövrə vuraq!\"",
+    "Yavaş gəzirik: \"Ad günün mübarək!\""
+   ],
+   [
+    "\"Hoppan, dovşan!\"",
+    "Hamı yerində hoppanır."
+   ]
+  ],
+  "rule": "əli yavaş tuturuq, çəkmirik.",
+  "teacher": "dovşan oyuncağını ortaya qoyur, sözləri deyir.",
+  "child": "dairədə gəzir, təbrik edir, hoppanır.",
+  "notes": "Sonra uşaqlar növbə ilə ortaya keçib \"dovşan\" olur — istəyən. Hamı qalib! 2–3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ağquyruğun ad günü",
+    "Rabbit",
+    "Birthday cake"
+   ],
+   [
+    "Ayı, kirpi, sincab gəldi",
+    "Bear",
+    "Hedgehog"
+   ],
+   [
+    "Hədiyyə hazırladıq",
+    "Wrapped gift"
+   ],
+   [
+    "Ad günün mübarək!",
+    "Party popper",
+    "Red heart"
+   ]
+  ],
+  "question": "Ayı nə gətirdi?",
+  "teacher": "hər qonağı göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"bal\" deyir, qonaqların adını deyir.",
+  "notes": "Refleksiya: \"Kim ad günü idi? (dovşan) Ad günündə nə deyirik? (mübarək!)\" Valideynlərə tövsiyə: ailədə ad günlərində uşaq özü təbrik etsin."
+ },
+ "final": {
+  "line1": "Ad günün",
+  "line2": "mübarək!",
+  "chant": "\"Ad günün mübarək, Ağquyruq — biz sənin dostunuq!\"",
+  "hero": "Rabbit",
+  "row": [
+   "Birthday cake",
+   "Balloon",
+   "Clapping hands"
+  ],
+  "notes": "Ağquyruq deyir: \"Sağ olun, dostlarım! Bu, ən gözəl ad günüm oldu!\""
+ }
 }

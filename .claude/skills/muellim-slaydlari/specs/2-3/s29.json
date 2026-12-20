@@ -1,47 +1,301 @@
 {
- "n": 29, "section": "Sensor tərbiyə", "age": "2–3 yaş", "minutes": 15, "neutralLabels": true,
- "title": "Heyvan balaları (oyuncaq)", "slug": "s29-heyvan-balalari-2-3-yas",
- "cover": { "line1": "Heyvan", "line2": "balaları", "size": 46, "sub": "İnək Mələş balasını axtarır!", "icons": ["Cow face", "Baby chick", "Girl", "Boy"], "row": ["Cow", "Horse", "Ewe", "Chicken"], "deco": "Sparkles" },
- "plan": { "icons": ["Cow face", "Light bulb", "Baby chick", "Trophy"],
-   "stages": [["İnək balasını axtarır"], ["Ana böyük, bala kiçik", "Kim necə səslənir?", "Gəlin, danışaq"], ["Balanı anasına apar", "Böyük — kiçik səs", "Oyun: \"Ana və bala\""], ["Nə öyrəndik?", "Afərin!"]],
-   "goal": "uşaq ev heyvanlarını və onların balalarını tanıyır (inək — buzov, at — dayça, qoyun — quzu, toyuq — cücə); oyuncaq balanı anasının yanına qoyur; ana — böyük, bala — kiçik olduğunu müəyyən edir; heyvan səslərini təqlid edir.",
-   "materials": "ev heyvanlarının oyuncaqları — böyük (ana) və kiçik (bala) cütlər: inək və buzov, at və dayça, qoyun və quzu, toyuq və cücə; bağlı torba və ya qutu; heyvan şəkilləri.",
-   "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Şəkillərdə ana və bala eyni görünə bilər — mütləq REAL oyuncaq cütləri (böyük və kiçik) ilə işləyin. 2–3 cütlə başlayın. Təhlükəsizlik: kiçik oyuncaqları ağıza almırıq; oyuncaqları atmırıq."},
- "motivation": { "title": "İnək balasını axtarır!", "sub": "Mö-ö! Balam haradadır?", "scene": ["Cow face", "Package", "Sparkles"], "bubble": "Mö-ö! Salam, balalar! Mən İnək Mələşəm. Balam — buzovum itib. Onu tapmağa kömək edərsiniz?",
-   "steps": [["Salamlaşırıq", "\"Mö-ö!\" — inək kimi deyirik."], ["Qutuya baxırıq", "İçində kiçik heyvanlar var!"], ["Balanı tapırıq", "\"Budur, buzov!\""]],
-   "teacher": "inək oyuncağını göstərir, qutudan buzovu çıxarır.", "child": "\"mö-ö\" deyir, qutuya baxır, balanı tapır.",
-   "notes": "İnəyi kədərli, buzovu tapanda sevincli səslə səsləndirin: \"Mö-ö! Balam! Sağ olun!\"" },
- "concept": { "title": "Ana böyük, bala kiçik", "sub": "Hər heyvanın balası var.",
-   "visual": [["Cow", "İnək — buzov"], ["Horse", "At — dayça"], ["Ewe", "Qoyun — quzu"], ["Chicken", "Toyuq — cücə"]],
-   "facts": ["Ana böyükdür", "Bala kiçikdir"],
-   "teacher": "hər cütü (oyuncaq) yan-yana qoyur: \"Bu ana — böyük. Bu bala — kiçik.\"", "child": "jestlə göstərir, \"ana!\", \"bala!\" deyir.",
-   "notes": "Əsas sözlər: ANA, BALA, BUZOV, DAYÇA, QUZU, CÜCƏ. Balaların adları yenidir — hər birini iki dəfə deyin, uşaq təkrar etsin." },
- "dialog": { "q": [["Bu kimdir?", "Cow"], ["İnəyin balası kimdir?", "Cow face"], ["Toyuğun balası kimdir?", "Baby chick"], ["Kim böyükdür — ana, yoxsa bala?", "Horse"]],
-   "teacher": "sual verir, oyuncaqları göstərir.", "child": "bir sözlə cavab verir və ya göstərir.",
-   "notes": "Cavablar: 1) İnək. 2) Buzov. 3) Cücə. 4) Ana. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir." },
- "more": { "title": "Kim necə səslənir?", "sub": "Ana qalın, bala incə səslə.",
-   "cols": [["Cow", "İnək", "\"Mö-ö!\" — qalın səs."], ["Ewe", "Qoyun", "\"Mee!\" — balası incə: \"mee\"."], ["Baby chick", "Cücə", "\"Cik-cik!\" — incə səs."]],
-   "teacher": "ana səsini qalın, bala səsini incə deyir.", "child": "səsləri təqlid edir: qalın və incə.",
-   "notes": "Səsin qalın-incə olması da \"böyük-kiçik\" hissidir. Uşaqlar səsini dəyişməyi çox sevir." },
- "life": { "title": "Heyvanlar harada yaşayır?", "sub": "Kənddə, həyətdə.",
-   "items": [["Hut", "Tövlədə"], ["Sheaf of rice", "Otlaqda"], ["Nest with eggs", "Hində"], ["Droplet", "Su içirlər"]],
-   "teacher": "şəkilləri göstərir: \"İnək və buzov tövlədə yaşayır.\"", "child": "şəklə baxır, heyvan səsini təqlid edir.",
-   "notes": "Kənddə nənəsi olan uşaqlardan soruşun: \"Nənənin inəyi var? Buzovu var?\" Uşağın təcrübəsinə söykənin." },
- "task1": { "title": "Balanı anasına apar", "sub": "Hər balanı öz anasının yanına.", "corner": "Cow face",
-   "cards": [["Package", "Qutudan bala götür", "Kimdir bu?"], ["Magnifying glass tilted left", "Anasını tap", "\"Buzov — inəyin yanına!\""], ["Clapping hands", "Tapdı!", "Ana sevindi: \"Mö-ö!\""]],
-   "teacher": "ana heyvanları stola düzür, balaları qutuya qoyur.", "child": "qutudan bala çıxarır, adını deyir, anasının yanına qoyur.",
-   "notes": "Hər doğru cütdə ana \"təşəkkür edir\" (müəllim səsləndirir). Səhv olanda: \"Mö-ö, bu mənim balam deyil — bu cücədir!\" — uşaq gülür, düzəldir." },
- "task2": { "title": "Böyük — kiçik", "sub": "Ana və balanı müqayisə edirik.",
-   "cards": [["Horse", "At — böyük", "Dayça — kiçik."], ["Ewe", "Qoyun — böyük", "Quzu — kiçik."], ["Sparkles", "Hamısı tapıldı!", "Ana və bala yan-yana."]],
-   "teacher": "hər cütü yan-yana qoyub soruşur: \"Hansı böyükdür?\"", "child": "böyüyü (ananı) göstərir, sonra kiçiyi (balanı).",
-   "notes": "Bacaran uşaq üçün: anaları böyük qutuya, balaları kiçik qutuya ayırmaq (\"Əşyaları böyük və kiçikliyinə görə ayırmaq\" mövzusu ilə əlaqə)." },
- "game": { "title": "Oyun: \"Ana və bala\"", "sub": "Hərəkətli oyun · 3 dəqiqə", "scene": ["Chicken", "Baby chick", "Cow face", "Sparkles"], "caption": "Müəllim — ana, uşaqlar — balalar",
-   "steps": [["\"Balalar oynayır!\"", "Uşaqlar quzu kimi yavaş tullanır, \"mee\" deyir."], ["Ana çağırır: \"Mee!\"", "Balalar anasının yanına gəlir."], ["Yeni heyvan", "İndi cücələr: \"cik-cik\" — toyuq çağırır."]], "rule": "yavaş gəlirik, itələmirik.",
-   "teacher": "ana olur, heyvan səsi ilə balaları çağırır.", "child": "bala kimi hərəkət edir, səsi təqlid edir, ananın yanına gəlir.",
-   "notes": "Hər dəfə başqa heyvan: quzu, cücə, buzov. Ana balalarını \"qucaqlayır\". Hamı qalib!" },
- "summary": { "rows": [["İnəyin balası — buzov", "Cow"], ["Toyuğun balası — cücə", "Chicken", "Baby chick"], ["Ana böyük, bala kiçik", "Horse"], ["Balaları anaya apardıq", "Cow face"]],
-   "question": "Toyuğun balası kimdir?", "teacher": "hər şəkli göstərir, uşaqları adı ilə tərifləyir.", "child": "\"cücə!\" deyir, \"cik-cik\" edir.",
-   "notes": "Refleksiya: \"Sən kimin balasısan?\" (Ananın!) Valideynlərə tövsiyə: heyvan oyuncaqları ilə \"ana və bala\" oynasınlar." },
- "final": { "line1": "Hər balaya —", "line2": "öz anası!", "chant": "\"Mö-ö — buzov, mee — quzu, cik-cik — cücə, ananın yanına!\"", "hero": "Cow face", "row": ["Baby chick", "Ewe", "Clapping hands"],
-   "notes": "Mələş deyir: \"Mö-ö! Sağ olun, balalar! Bütün balalar anasını tapdı!\"" }
+ "n": 29,
+ "section": "Sensor tərbiyə",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "neutralLabels": true,
+ "title": "Heyvan balaları (oyuncaq)",
+ "slug": "s29-heyvan-balalari-2-3-yas",
+ "cover": {
+  "line1": "Heyvan",
+  "line2": "balaları",
+  "size": 46,
+  "sub": "İnək Mələş balasını axtarır!",
+  "icons": [
+   "Cow face",
+   "Baby chick",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Cow",
+   "Horse",
+   "Ewe",
+   "Chicken"
+  ],
+  "deco": "Sparkles"
+ },
+ "plan": {
+  "icons": [
+   "Cow face",
+   "Light bulb",
+   "Baby chick",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "İnək balasını axtarır"
+   ],
+   [
+    "Ana böyük, bala kiçik",
+    "Kim necə səslənir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Balanı anasına apar",
+    "Böyük — kiçik səs",
+    "Oyun: \"Ana və bala\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ev heyvanlarını və onların balalarını tanıyır (inək — buzov, at — dayça, qoyun — quzu, toyuq — cücə); oyuncaq balanı anasının yanına qoyur; ana — böyük, bala — kiçik olduğunu müəyyən edir; heyvan səslərini təqlid edir.",
+  "materials": "ev heyvanlarının oyuncaqları — böyük (ana) və kiçik (bala) cütlər: inək və buzov, at və dayça, qoyun və quzu, toyuq və cücə; bağlı torba və ya qutu; heyvan şəkilləri.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Şəkillərdə ana və bala eyni görünə bilər — mütləq REAL oyuncaq cütləri (böyük və kiçik) ilə işləyin. 2–3 cütlə başlayın. Təhlükəsizlik: kiçik oyuncaqları ağıza almırıq; oyuncaqları atmırıq."
+ },
+ "motivation": {
+  "title": "İnək balasını axtarır!",
+  "sub": "Mö-ö! Balam haradadır?",
+  "scene": [
+   "Cow face",
+   "Package",
+   "Sparkles"
+  ],
+  "bubble": "Mö-ö! Salam, balalar! Mən İnək Mələşəm. Balam — buzovum itib. Onu tapmağa kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Mö-ö!\" — inək kimi deyirik."
+   ],
+   [
+    "Qutuya baxırıq",
+    "İçində kiçik heyvanlar var!"
+   ],
+   [
+    "Balanı tapırıq",
+    "\"Budur, buzov!\""
+   ]
+  ],
+  "teacher": "inək oyuncağını göstərir, qutudan buzovu çıxarır.",
+  "child": "\"mö-ö\" deyir, qutuya baxır, balanı tapır.",
+  "notes": "İnəyi kədərli, buzovu tapanda sevincli səslə səsləndirin: \"Mö-ö! Balam! Sağ olun!\""
+ },
+ "concept": {
+  "title": "Ana böyük, bala kiçik",
+  "sub": "Hər heyvanın balası var.",
+  "visual": [
+   [
+    "Cow",
+    "İnək — buzov"
+   ],
+   [
+    "Horse",
+    "At — dayça"
+   ],
+   [
+    "Ewe",
+    "Qoyun — quzu"
+   ],
+   [
+    "Chicken",
+    "Toyuq — cücə"
+   ]
+  ],
+  "facts": [
+   "Ana böyükdür",
+   "Bala kiçikdir"
+  ],
+  "teacher": "hər cütü (oyuncaq) yan-yana qoyur: \"Bu ana — böyük. Bu bala — kiçik.\"",
+  "child": "jestlə göstərir, \"ana!\", \"bala!\" deyir.",
+  "notes": "Əsas sözlər: ANA, BALA, BUZOV, DAYÇA, QUZU, CÜCƏ. Balaların adları yenidir — hər birini iki dəfə deyin, uşaq təkrar etsin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "Cow"
+   ],
+   [
+    "İnəyin balası kimdir?",
+    "Calf"
+   ],
+   [
+    "Toyuğun balası kimdir?",
+    "Baby chick"
+   ],
+   [
+    "Kim böyükdür — ana, yoxsa bala?",
+    "Horse"
+   ]
+  ],
+  "teacher": "sual verir, oyuncaqları göstərir.",
+  "child": "bir sözlə cavab verir və ya göstərir.",
+  "notes": "Cavablar: 1) İnək. 2) Buzov. 3) Cücə. 4) Ana. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Kim necə səslənir?",
+  "sub": "Ana qalın, bala incə səslə.",
+  "cols": [
+   [
+    "Cow",
+    "İnək",
+    "\"Mö-ö!\" — qalın səs."
+   ],
+   [
+    "Ewe",
+    "Qoyun",
+    "\"Mee!\" — balası incə: \"mee\"."
+   ],
+   [
+    "Baby chick",
+    "Cücə",
+    "\"Cik-cik!\" — incə səs."
+   ]
+  ],
+  "teacher": "ana səsini qalın, bala səsini incə deyir.",
+  "child": "səsləri təqlid edir: qalın və incə.",
+  "notes": "Səsin qalın-incə olması da \"böyük-kiçik\" hissidir. Uşaqlar səsini dəyişməyi çox sevir."
+ },
+ "life": {
+  "title": "Heyvanlar harada yaşayır?",
+  "sub": "Kənddə, həyətdə.",
+  "items": [
+   [
+    "Barn",
+    "Tövlədə"
+   ],
+   [
+    "Sheaf of rice",
+    "Otlaqda"
+   ],
+   [
+    "Chicken coop",
+    "Hində"
+   ],
+   [
+    "Droplet",
+    "Su içirlər"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"İnək və buzov tövlədə yaşayır.\"",
+  "child": "şəklə baxır, heyvan səsini təqlid edir.",
+  "notes": "Kənddə nənəsi olan uşaqlardan soruşun: \"Nənənin inəyi var? Buzovu var?\" Uşağın təcrübəsinə söykənin."
+ },
+ "task1": {
+  "title": "Balanı anasına apar",
+  "sub": "Hər balanı öz anasının yanına.",
+  "corner": "Cow face",
+  "cards": [
+   [
+    "Package",
+    "Qutudan bala götür",
+    "Kimdir bu?"
+   ],
+   [
+    "Magnifying glass tilted left",
+    "Anasını tap",
+    "\"Buzov — inəyin yanına!\""
+   ],
+   [
+    "Clapping hands",
+    "Tapdı!",
+    "Ana sevindi: \"Mö-ö!\""
+   ]
+  ],
+  "teacher": "ana heyvanları stola düzür, balaları qutuya qoyur.",
+  "child": "qutudan bala çıxarır, adını deyir, anasının yanına qoyur.",
+  "notes": "Hər doğru cütdə ana \"təşəkkür edir\" (müəllim səsləndirir). Səhv olanda: \"Mö-ö, bu mənim balam deyil — bu cücədir!\" — uşaq gülür, düzəldir."
+ },
+ "task2": {
+  "title": "Böyük — kiçik",
+  "sub": "Ana və balanı müqayisə edirik.",
+  "cards": [
+   [
+    "Horse",
+    "At — böyük",
+    "Dayça — kiçik."
+   ],
+   [
+    "Ewe",
+    "Qoyun — böyük",
+    "Quzu — kiçik."
+   ],
+   [
+    "Sparkles",
+    "Hamısı tapıldı!",
+    "Ana və bala yan-yana."
+   ]
+  ],
+  "teacher": "hər cütü yan-yana qoyub soruşur: \"Hansı böyükdür?\"",
+  "child": "böyüyü (ananı) göstərir, sonra kiçiyi (balanı).",
+  "notes": "Bacaran uşaq üçün: anaları böyük qutuya, balaları kiçik qutuya ayırmaq (\"Əşyaları böyük və kiçikliyinə görə ayırmaq\" mövzusu ilə əlaqə)."
+ },
+ "game": {
+  "title": "Oyun: \"Ana və bala\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "Chicken",
+   "Baby chick",
+   "Cow face",
+   "Sparkles"
+  ],
+  "caption": "Müəllim — ana, uşaqlar — balalar",
+  "steps": [
+   [
+    "\"Balalar oynayır!\"",
+    "Uşaqlar quzu kimi yavaş tullanır, \"mee\" deyir."
+   ],
+   [
+    "Ana çağırır: \"Mee!\"",
+    "Balalar anasının yanına gəlir."
+   ],
+   [
+    "Yeni heyvan",
+    "İndi cücələr: \"cik-cik\" — toyuq çağırır."
+   ]
+  ],
+  "rule": "yavaş gəlirik, itələmirik.",
+  "teacher": "ana olur, heyvan səsi ilə balaları çağırır.",
+  "child": "bala kimi hərəkət edir, səsi təqlid edir, ananın yanına gəlir.",
+  "notes": "Hər dəfə başqa heyvan: quzu, cücə, buzov. Ana balalarını \"qucaqlayır\". Hamı qalib!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "İnəyin balası — buzov",
+    "Cow"
+   ],
+   [
+    "Toyuğun balası — cücə",
+    "Chicken",
+    "Baby chick"
+   ],
+   [
+    "Ana böyük, bala kiçik",
+    "Horse"
+   ],
+   [
+    "Balaları anaya apardıq",
+    "Cow face"
+   ]
+  ],
+  "question": "Toyuğun balası kimdir?",
+  "teacher": "hər şəkli göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"cücə!\" deyir, \"cik-cik\" edir.",
+  "notes": "Refleksiya: \"Sən kimin balasısan?\" (Ananın!) Valideynlərə tövsiyə: heyvan oyuncaqları ilə \"ana və bala\" oynasınlar."
+ },
+ "final": {
+  "line1": "Hər balaya —",
+  "line2": "öz anası!",
+  "chant": "\"Mö-ö — buzov, mee — quzu, cik-cik — cücə, ananın yanına!\"",
+  "hero": "Cow face",
+  "row": [
+   "Baby chick",
+   "Ewe",
+   "Clapping hands"
+  ],
+  "notes": "Mələş deyir: \"Mö-ö! Sağ olun, balalar! Bütün balalar anasını tapdı!\""
+ }
 }
