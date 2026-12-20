@@ -653,6 +653,7 @@ def process(src, out, subs=False, frame=False, title=None, extra_cut=(), extra_k
     rep = {"retakes": [t for _, _, t in rt] if do_cut else [], "src": str(src), "src_dur": round(info["dur"], 2), "out_dur": round(sum(b - a for a, b in keep) / fps, 2),
            "cuts": [(round(a, 2), round(b, 2)) for a, b in cuts], "mutes": len(mutes), "review": review,
            "framing": face, "subs": sub_info, "blocks": blocks,
+           "ranking": __import__("montaj.ranking", fromlist=["TIMES"]).TIMES if ranking else [],
            "words": [{k: w[k] for k in ("w", "s", "e")} for w in all_words]}
     if mms_check:  # whisper mətni ilə MMS mətnini yan-yana: fərqli yerlər = yoxlanacaq sözlər
         rep["mms_text"] = mms_transcribe(a16)

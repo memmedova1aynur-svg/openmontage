@@ -168,7 +168,33 @@ def build(spec, words, map_t, ts, font_path, W=1080, H=1920, head_top=0.36, card
         hide.append((t_in - 0.05, t_end + 0.05))
         i = b + 1
     ev = static_events(spec, events, ts, font_path, W, H, card_y, events[0][1] - 0.35)
+    tt = spec.get("title")
+    if tt:  # giriş başlığı: "from" sözlərindən birinci karta qədər, verilən hündürlükdə
+        a = _find(words, tt["from"].split(), 0)
+        if a is None:
+            raise SystemExit(f"sıralama: başlıq üçün '{tt['from']}' tapılmadı")
+        ev += title_box(tt["text"], map_t(words[a]["s"]), events[0][1] - 0.1, tt.get("y", 0.8), ts, font_path, W, H)
+    TIMES[:] = [(it["slot"], t_in, t_num + 0.45) for it, t_in, t_num in events]
     return ev, hide
+
+
+TIMES = []  # son build: (yer, kart çıxır, yerinə çatır) — səs effektləri üçün
+
+
+def title_box(text, t0, t1, yc, ts, font_path, W, H, size=64):
+    font = ImageFont.truetype(str(font_path), size)
+    lines = text.split("|")
+    lh = size * 1.22
+    bw = int(max(font.getlength(l) for l in lines) + 76)
+    bh = int(len(lines) * lh + 56)
+    x0, y0 = (W - bw) // 2, int(yc * H - bh / 2)
+    fad = "\\fad(220,220)"
+    out = [f"Dialogue: 8,{ts(t0)},{ts(t1)},Rank,,0,0,0,,{{\\an7\\pos({x0},{y0})\\1c{PINK}\\1a&H08&\\bord0\\shad0"
+           f"{fad}\\p1}}{_box(bw, bh, 44)}"]
+    for i, l in enumerate(lines):
+        out.append(f"Dialogue: 9,{ts(t0)},{ts(t1)},Rank,,0,0,0,,{{\\an5\\pos({W // 2},{int(y0 + 28 + lh * (i + 0.5))})"
+                   f"\\fs{size}\\1c&HFFFFFF&\\bord0\\shad0{fad}}}{l}")
+    return out
 
 
 def load(path):
