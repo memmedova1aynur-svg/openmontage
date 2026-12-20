@@ -72,7 +72,8 @@ def plan():
     PAD_HEAD, PAD_TAIL = C.get('pad', [0.05, 0.09])
     keep = []
     for si, (s0, s1) in enumerate(C['segs']):
-        x = read_audio(SRC, SR, s0, s1 - s0)
+        TAILX = 0.45  # rough segment ends are hand-picked: allow the last word to finish past them
+        x = read_audio(SRC, SR, s0, s1 - s0 + TAILX)
         y = dn(x)
         write_wav(f'{WD}/seg{si}.wav', y, SR)
         y16 = y[::3].copy()
@@ -83,6 +84,8 @@ def plan():
         regs = []
         for t in ts:
             a, b = t['start'] / 16000, t['end'] / 16000
+            if a >= s1 - s0 - 0.03: continue  # speech that starts after the chosen end is not ours
+            b = min(b, s1 - s0)
             # tail protection: walk forward while clean signal is still above threshold (max 0.4 s)
             k = int(b * 100)
             while k < len(e) - 1 and e[k] > thr and (k / 100 - b) < 0.40: k += 1
@@ -90,7 +93,7 @@ def plan():
             k = int(a * 100)
             while k > 0 and e[k - 1] > thr and (a - k / 100) < 0.20: k -= 1
             a = k / 100
-            regs.append([max(0, a - PAD_HEAD), min(s1 - s0, b + PAD_TAIL)])
+            regs.append([max(0, a - PAD_HEAD), min(s1 - s0 + TAILX, b + PAD_TAIL)])
         # merge overlapping / tiny gaps
         mg = []
         for a, b in regs:
@@ -224,7 +227,7 @@ def protect_tails(keep, align):
         if hit and i + 1 < len(keep):
             nb = b + 0.12
             if keep[i + 1][2] != keep[i][2] or nb < keep[i + 1][0]:
-                lim = C['segs'][keep[i][2]][1]
+                lim = C['segs'][keep[i][2]][1] + 0.45
                 keep[i][1] = round(min(nb, lim), 3); changed += 1
     return changed
 
