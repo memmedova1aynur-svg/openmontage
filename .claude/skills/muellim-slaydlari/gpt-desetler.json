@@ -744,10 +744,9 @@
   ]
  },
  "Dəst Ş": {
-  "cols": 2,
+  "cols": 1,
   "names": [
-   "doll",
-   "maiden_tower"
+   "doll"
   ]
  }
 }
