@@ -325,6 +325,16 @@ def face_stats(keep):
 def framing(fs, sw, sh):
     """returns per-segment crop box (w,h,x,y) in source px and face geometry in OUTPUT coords"""
     res = {}
+    if C.get('framing') == 'zoom':
+        # fixed closer shot straight to the final (top-cropped) frame: eyes at eye_to of the frame height
+        z = float(C.get('zoom', 1.15)); et = float(C.get('eye_to', 0.40))
+        for si, (eye, chin, fh, fx) in fs.items():
+            cw = sw / z; ch = cw * OH2 / OW
+            top = min(max(eye * sh - et * ch, 0), sh - ch); left = min(max(fx * sw - cw / 2, 0), sw - cw)
+            o = lambda y: CT + (1 - CT) * (y * sh - top) / ch   # pre-top-crop coords, as the subtitle code expects
+            res[si] = dict(box=(int(cw) // 2 * 2, int(ch) // 2 * 2, int(left), int(top)), zoom=round(z, 3), direct=True,
+                           eye=o(eye), chin=o(chin), face=o(chin) - o(fh))
+        return res
     for si, (eye, chin, fh, fx) in fs.items():
         z = 1.0
         if C.get('framing', 'auto') == 'auto':
@@ -405,7 +415,7 @@ def subtitles(keep, fr, words):
             # top of head ~ half a face-height above the forehead landmark; text block centre 0.12 above it
             head_top = (g['chin'] - 1.5 * g['face'] - CT) / (1 - CT)
             if C.get('title'):  # title box sits at the very top; text goes between title and head
-                cy = min(max(head_top - 0.09, 0.245), 0.30)
+                cy = min(max(head_top - 0.09, 0.212), 0.30)
             else:
                 cy = min(max(head_top - 0.12, 0.14), 0.24)
         else:
@@ -466,7 +476,8 @@ def render():
     for i, (a, b, si) in enumerate(keep):
         cw, ch, cl, ct = fr[si]['box']
         crop = '' if fr[si]['zoom'] == 1.0 and (cw, ch) == (sw, sh) else f'crop={cw}:{ch}:{cl}:{ct},'
-        vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{crop}{GRADE}scale={OW}:{OH}:flags=bicubic,crop={OW}:{OH2}:0:{OH - OH2},setsar=1[v{i}]")
+        tail = f"scale={OW}:{OH2}:flags=lanczos" if fr[si].get('direct') else f"scale={OW}:{OH}:flags=bicubic,crop={OW}:{OH2}:0:{OH - OH2}"
+        vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{crop}{GRADE}{tail},setsar=1[v{i}]")
     n = len(keep)
     inputs = sum([['-ss', f'{a:.4f}', '-t', f'{b - a + 0.2:.4f}', '-i', SRC] for a, b, _ in keep], [])
     if C.get('title') and C.get('title_style'):
