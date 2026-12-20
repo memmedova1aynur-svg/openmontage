@@ -50,6 +50,7 @@ CAP_MIN_Y, CAP_MAX_Y = 0.68, 0.80
 POSTURE = {               # S: kəsimin kadra nisbəti (zoom = 1/S); head: baş üstünün çıxışdakı hədəf yeri
     "standing": {"S": 0.73, "head": 0.20},
     "seated": {"S": 0.645, "head": 0.16},
+    "close": {"S": 1/1.16, "head": 0.0},     # oturaq: sabit yaxın kadr (reklam 2-nin bəyənilən kadrı)
     "original": {"S": 1.0, "head": 0.0},     # yaxınlaşdırma yox: çəkildiyi kimi (yalnız güzgü)
 }
 FONT_DIR = Path(__file__).resolve().parent.parent / ".claude/skills/ig-carousel/fonts"
@@ -239,6 +240,8 @@ def frame_plan(src: Path, info: dict[str, Any], posture: str, hflip: bool) -> di
         cx = 1 - cx
     S = P["S"]
     head_top = ft - 0.35 * fh
+    if posture == "close":
+        head_top = 1.0          # kəsim həmişə aşağıdan hizalı: tavan/boşluq kəsilir (bəyənilən kadr)
     y0 = float(min(max(head_top - P["head"] * S, 0.0), 1 - S))
     x0 = float(min(max(cx - S / 2, 0.0), 1 - S))
     return {"cx": cx, "head_top": head_top, "head_t": P["head"], "S": S, "x0": x0, "y0": y0, "head_out": (head_top - y0) / S, "chin_out": (ft + fh * 1.15 - y0) / S,
@@ -381,7 +384,7 @@ def drop_retakes(words: list[dict[str, Any]], n: int = 7) -> tuple[list[dict[str
     return [w for w, k in zip(words, keep) if k], dropped
 
 
-def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False, sharp: float = 0.0, soft_sharp: bool = False, crf: int = 17, dynamic: bool = False, extend: dict[str, float] | None = None, tags: list[dict[str, Any]] | None = None, overlays: list[dict[str, Any]] | None = None) -> dict[str, Any]:
+def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False, sharp: float = 0.0, soft_sharp: bool = False, crf: int = 17, dynamic: bool = False, dyn_close_first: bool = False, extend: dict[str, float] | None = None, tags: list[dict[str, Any]] | None = None, overlays: list[dict[str, Any]] | None = None) -> dict[str, Any]:
     work = out.parent / (out.stem + "_work")
     work.mkdir(parents=True, exist_ok=True)
     info = probe(src)
@@ -480,7 +483,7 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
             cuts.append(b_)
             subs += [(cuts[k], cuts[k + 1]) for k in range(len(cuts) - 1)]
         for k, (a_, b_) in enumerate(subs):
-            z = 1.0 if k % 2 == 0 else DYN_ZOOM
+            z = (DYN_ZOOM if k % 2 == 0 else 1.0) if dyn_close_first else (1.0 if k % 2 == 0 else DYN_ZOOM)
             Sz = fr["S"] / z
             xz = min(max(fr["cx"] - Sz / 2, 0.0), 1 - Sz)
             yz = min(max(fr["head_top"] - fr["head_t"] * Sz, 0.0), 1 - Sz)
@@ -629,13 +632,14 @@ def main() -> None:
     ap.add_argument("--sharp", type=float, default=0.0, help="kəskinlik gücü (1.0 = normal, 1.4 = güclü)")
     ap.add_argument("--soft-sharp", action="store_true")
     ap.add_argument("--crf", type=int, default=17)
+    ap.add_argument("--dyn-close-first", action="store_true", help="dinamik: ilk kəsim yaxın kadrla başlasın")
     ap.add_argument("--dynamic", action="store_true", help="reklam: jump-cut yaxınlaşdırma + qızılı söz vurğusu")
     ap.add_argument("--tags", help="json: [{text,t0,t1,pos}] qısa yazı etiketləri")
     ap.add_argument("--extend", action="append", help="söz=saniyə: həmin sözün kəsim sonunu uzat (məs. mənimsəyəcəksiniz=0.18)")
     ap.add_argument("--clean", action="store_true", help="arxa fon xışıltı/uğultu təmizləmə (DeepFilterNet3)")
     a = ap.parse_args()
     fix = json.loads(Path(a.fix).read_text()) if a.fix else {}
-    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean, sharp=a.sharp, soft_sharp=a.soft_sharp, crf=a.crf, dynamic=a.dynamic, extend={k: float(v) for k, v in (x.split('=') for x in a.extend)} if a.extend else None, tags=json.loads(Path(a.tags).read_text()) if a.tags else None, overlays=json.loads(Path(a.overlays).read_text()) if a.overlays else None)
+    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean, sharp=a.sharp, soft_sharp=a.soft_sharp, crf=a.crf, dynamic=a.dynamic, dyn_close_first=a.dyn_close_first, extend={k: float(v) for k, v in (x.split('=') for x in a.extend)} if a.extend else None, tags=json.loads(Path(a.tags).read_text()) if a.tags else None, overlays=json.loads(Path(a.overlays).read_text()) if a.overlays else None)
     probs = qa(Path(a.src), Path(a.out), meta)
     Path(a.out).with_suffix(".report.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     print(json.dumps({"duration": round(meta["duration"], 1), "plan": meta["plan"], "frame": {k: round(v, 3) for k, v in meta["frame"].items()},
