@@ -1,0 +1,352 @@
+"""reelpro: automatic talking-head reel editor (free, local, CPU).
+
+What it fixes compared with plain energy cutting:
+  * Background noise (cafe, AC, hum) is removed with DeepFilterNet before anything else,
+    so pauses are real silence and cut points are measured on clean speech.
+  * Speech is found with Silero VAD (neural), not a loudness threshold.
+  * Word tails are protected: every cut end is pushed forward until the clean signal has
+    actually decayed (final consonants such as -q, -k, -t, -r survive), then padded.
+  * Fillers (ııı, əəə, hmm ...) transcribed by Whisper are cut out.
+  * Framing is decided from MediaPipe face landmarks (eye line, face size), conservatively.
+  * Subtitles: one fixed size for every video, max 2 lines, chunked by characters, and placed
+    on the upper chest from the measured chin position, clamped to a safe band.
+  * Self-check: after rendering it transcribes the result and lists script words that are
+    missing, plus any cut whose last 40 ms is still loud.
+
+usage:
+  python3 -I reelpro.py plan   cfg.json      # denoise + VAD + cut list + transcript of the cut
+  python3 -I reelpro.py render cfg.json      # subtitles, framing, render, self-check
+cfg keys: src, segs [[a,b],..] (rough source seconds), text (spoken script, corrected),
+          title (optional, \\N for line break), music [file, offset] | null, out,
+          framing "auto"|"none" (default auto), maxzoom (default 1.12), lufs (default -15),
+          drop [[a,b],..] extra source ranges to remove, workdir (default: next to cfg)
+"""
+import sys, os, json, re, subprocess, difflib, unicodedata, types
+import numpy as np
+
+MODE, CF = sys.argv[1], sys.argv[2]
+C = json.load(open(CF))
+WD = C.get('workdir') or os.path.join(os.path.dirname(os.path.abspath(CF)), 'reelpro_' + os.path.splitext(os.path.basename(CF))[0])
+os.makedirs(WD, exist_ok=True)
+SRC = C['src']; W, H, FPS = 1080, 1920, 30
+DATA = os.path.expanduser('~/montaj-data')
+SR = 48000
+
+def run(c, **k): return subprocess.run(c, check=True, **k)
+def log(*a): print('[reelpro]', *a, flush=True)
+
+def read_audio(path, sr, ss=None, t=None, mono=True):
+    cmd = ['ffmpeg', '-v', 'error']
+    if ss is not None: cmd += ['-ss', f'{ss:.4f}']
+    if t is not None: cmd += ['-t', f'{t:.4f}']
+    cmd += ['-i', path, '-map', '0:a:0', '-ac', '1' if mono else '2', '-ar', str(sr), '-f', 'f32le', '-']
+    return np.frombuffer(subprocess.run(cmd, capture_output=True, check=True).stdout, np.float32).copy()
+
+def write_wav(path, x, sr):
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(sr), '-ac', '1', '-i', '-', '-c:a', 'pcm_s16le', path], stdin=subprocess.PIPE)
+    p.communicate(np.clip(x, -1, 1).astype(np.float32).tobytes())
+
+def db10(x, sr):  # 10 ms RMS in dBFS
+    n = sr // 100; m = len(x) // n
+    return 20 * np.log10(np.sqrt((x[:m * n].reshape(m, n) ** 2).mean(1)) + 1e-7)
+
+# ---------------------------------------------------------------- denoise
+def denoiser():
+    m = types.ModuleType('torchaudio.backend'); c = types.ModuleType('torchaudio.backend.common')
+    class AudioMetaData: pass
+    c.AudioMetaData = AudioMetaData; m.common = c
+    sys.modules.setdefault('torchaudio.backend', m); sys.modules.setdefault('torchaudio.backend.common', c)
+    from df.enhance import enhance, init_df
+    model, st, _ = init_df(log_level='ERROR')
+    import torch
+    def f(x):
+        y = enhance(model, st, torch.from_numpy(x)[None], atten_lim_db=C.get('atten_db', 40))
+        return y[0].numpy()
+    return f
+
+# ---------------------------------------------------------------- plan
+def plan():
+    import torch
+    from silero_vad import load_silero_vad, get_speech_timestamps
+    vad = load_silero_vad(); dn = denoiser()
+    PAD_HEAD, PAD_TAIL = C.get('pad', [0.05, 0.09])
+    keep = []
+    for si, (s0, s1) in enumerate(C['segs']):
+        x = read_audio(SRC, SR, s0, s1 - s0)
+        y = dn(x)
+        write_wav(f'{WD}/seg{si}.wav', y, SR)
+        y16 = y[::3].copy()
+        ts = get_speech_timestamps(torch.from_numpy(y16), vad, sampling_rate=16000, threshold=C.get('vad_th', 0.45),
+                                   min_silence_duration_ms=C.get('min_sil_ms', 160), min_speech_duration_ms=120, speech_pad_ms=0)
+        e = db10(y, SR); sp = np.percentile(e, 90); floor = max(np.percentile(e, 10), sp - 60)
+        thr = floor + 0.35 * (sp - floor)  # "still audible" level on clean audio
+        regs = []
+        for t in ts:
+            a, b = t['start'] / 16000, t['end'] / 16000
+            # tail protection: walk forward while clean signal is still above threshold (max 0.4 s)
+            k = int(b * 100)
+            while k < len(e) - 1 and e[k] > thr and (k / 100 - b) < 0.40: k += 1
+            b = k / 100
+            k = int(a * 100)
+            while k > 0 and e[k - 1] > thr and (a - k / 100) < 0.20: k -= 1
+            a = k / 100
+            regs.append([max(0, a - PAD_HEAD), min(s1 - s0, b + PAD_TAIL)])
+        # merge overlapping / tiny gaps
+        mg = []
+        for a, b in regs:
+            if mg and a - mg[-1][1] < C.get('min_gap', 0.14): mg[-1][1] = max(mg[-1][1], b)
+            else: mg.append([a, b])
+        # give sentence-level pauses a little air
+        for i in range(1, len(mg)):
+            gap = mg[i][0] - mg[i - 1][1]
+            if gap > 0.6:
+                mg[i - 1][1] = min(mg[i - 1][1] + 0.08, mg[i][0]); mg[i][0] = max(mg[i][0] - 0.04, mg[i - 1][1])
+        for a, b in mg: keep.append([round(s0 + a, 3), round(s0 + b, 3), si])
+    # explicit drops
+    for d0, d1 in C.get('drop', []):
+        nk = []
+        for a, b, si in keep:
+            if d1 <= a or d0 >= b: nk.append([a, b, si]); continue
+            if a < d0: nk.append([a, round(d0, 3), si])
+            if d1 < b: nk.append([round(d1, 3), b, si])
+        keep = nk
+    keep = [k for k in keep if k[1] - k[0] > 0.12]
+    json.dump(keep, open(f'{WD}/keep.json', 'w'))
+    build_audio(keep); words = transcribe(f'{WD}/cut.wav', C.get('text'))
+    # filler removal: map filler words back to source and drop them
+    FILL = re.compile(r'^(ı+|ə+|e{2,}|a{2,}|h?m+|hı+|eh+|ıı+m*)$')
+    acc = offsets(keep); fills = []
+    for w in words:
+        if FILL.match(norm(w['w'])):
+            s, e2 = o2s(acc, w['s']), o2s(acc, w['e'])
+            if s is not None and e2 is not None and e2 > s: fills.append((s - 0.02, e2 + 0.02)); log('filler', w['w'], round(s, 2))
+    if fills:
+        nk = []
+        for a, b, si in keep:
+            t = a
+            for f0, f1 in sorted(fills):
+                if a <= f0 < b and f0 > t: nk.append([t, round(f0, 3), si]); t = min(b, round(f1, 3))
+            if b - t > 0.12: nk.append([t, b, si])
+        keep = nk; json.dump(keep, open(f'{WD}/keep.json', 'w'))
+        build_audio(keep); words = transcribe(f'{WD}/cut.wav', C.get('text'))
+    json.dump(words, open(f'{WD}/words.json', 'w'), ensure_ascii=False)
+    L = sum(b - a for a, b, _ in keep)
+    log('pieces', len(keep), 'length', round(L, 2), 'removed', round(sum(b - a for a, b in C['segs']) - L, 2))
+    print(' '.join(w['w'] for w in words))
+
+def offsets(keep):
+    acc = []; o = 0
+    for a, b, si in keep: acc.append((a, b, o)); o += b - a
+    return acc
+
+def o2s(acc, t):
+    for a, b, o in acc:
+        if o - 1e-6 <= t <= o + (b - a) + 1e-6: return a + t - o
+    return None
+
+def build_audio(keep):
+    """clean speech for the kept pieces, 10 ms fades at every joint"""
+    segs = {}
+    out = []
+    for a, b, si in keep:
+        if si not in segs: segs[si] = read_audio(f'{WD}/seg{si}.wav', SR)
+        s0 = C['segs'][si][0]; x = segs[si][int((a - s0) * SR):int((b - s0) * SR)].copy()
+        n = int(0.010 * SR); r = np.linspace(0, 1, n, dtype=np.float32)
+        if len(x) > 2 * n: x[:n] *= r; x[-n:] *= r[::-1]
+        out.append(x)
+    y = np.concatenate(out); write_wav(f'{WD}/cut.wav', y, SR)
+    return y
+
+_WM = None
+def transcribe(path, prompt=None):
+    global _WM
+    from faster_whisper import WhisperModel
+    if _WM is None: _WM = WhisperModel(C.get('whisper', 'large-v3-turbo'), device='cpu', compute_type='int8')
+    x = read_audio(path, 16000)
+    pr = (prompt or '') + ' ııı, əəə.'
+    seg, _ = _WM.transcribe(x, language='az', word_timestamps=True, condition_on_previous_text=False, initial_prompt=pr)
+    return [{'w': w.word.strip(), 's': round(w.start, 2), 'e': round(w.end, 2)} for s in seg for w in s.words]
+
+def norm(s): return re.sub(r'[^\wəöüğıçş]', '', unicodedata.normalize('NFC', s.lower().replace('i̇', 'i')))
+
+# ---------------------------------------------------------------- framing
+def face_stats(keep):
+    import mediapipe as mp
+    from mediapipe.tasks.python import vision, BaseOptions
+    lm = vision.FaceLandmarker.create_from_options(vision.FaceLandmarkerOptions(
+        base_options=BaseOptions(model_asset_path=f'{DATA}/models/face_landmarker.task'), num_faces=1))
+    per = {}
+    for a, b, si in keep:
+        for t in np.arange(a + 0.2, b, 1.5):
+            raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{t:.2f}', '-i', SRC, '-frames:v', '1', '-vf', 'scale=540:960',
+                                  '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+            if len(raw) != 540 * 960 * 3: continue
+            r = lm.detect(mp.Image(image_format=mp.ImageFormat.SRGB, data=np.frombuffer(raw, np.uint8).reshape(960, 540, 3).copy()))
+            if not r.face_landmarks: continue
+            p = r.face_landmarks[0]
+            per.setdefault(si, []).append([(p[33].y + p[263].y) / 2, p[152].y, p[10].y, p[1].x])
+    st = {si: np.median(np.array(v), 0).tolist() for si, v in per.items()}  # eye, chin, forehead, x
+    allv = np.median(np.array(sum(per.values(), [])), 0).tolist() if per else [0.4, 0.5, 0.33, 0.5]
+    return {si: st.get(si, allv) for si in range(len(C['segs']))}
+
+def framing(fs, sw, sh):
+    """returns per-segment crop box (w,h,x,y) in source px and face geometry in OUTPUT coords"""
+    res = {}
+    for si, (eye, chin, fh, fx) in fs.items():
+        z = 1.0
+        if C.get('framing', 'auto') == 'auto':
+            face = chin - fh
+            # zoom in only when the face is small or the eyes sit low; never beyond maxzoom
+            want = max(0.145 / max(face, 1e-3), 1.0) if face < 0.13 else 1.0
+            if eye > 0.47: want = max(want, 1.06)
+            z = float(min(want, C.get('maxzoom', 1.12)))
+        ch = sh / z; cw = ch * W / H
+        top = min(max(eye * sh - 0.40 * ch, 0), sh - ch); left = min(max(fx * sw - cw / 2, 0), sw - cw)
+        o = lambda y: (y * sh - top) / ch
+        res[si] = dict(box=(int(cw) // 2 * 2, int(ch) // 2 * 2, int(left), int(top)), zoom=round(z, 3),
+                       eye=o(eye), chin=o(chin), face=o(chin) - o(fh))
+    return res
+
+# ---------------------------------------------------------------- subtitles
+FS = 74          # one size for every reel (1080x1920)
+MAXC = 22        # characters per line
+def chunks(toks):
+    out = []; cur = []
+    def flush():
+        nonlocal cur
+        if cur: out.append(cur); cur = []
+    for j, t in enumerate(toks):
+        line = ' '.join(toks[k] for k in cur + [j])
+        if cur and len(line) > MAXC * 2 - 4: flush()
+        cur.append(j)
+        if re.search(r'[.?!…]$', t) or (re.search(r'[,:;]$', t) and len(' '.join(toks[k] for k in cur)) >= MAXC * 0.8): flush()
+    flush()
+    # glue orphans (single short word) to the neighbour
+    g = []
+    for c in out:
+        if g and len(c) == 1 and len(' '.join(toks[k] for k in g[-1] + c)) <= MAXC * 2 and not re.search(r'[.?!]$', toks[g[-1][-1]]): g[-1] += c
+        else: g.append(c)
+    return g
+
+def two_lines(ws):
+    s = ' '.join(ws)
+    if len(s) <= MAXC: return s
+    best = min(range(1, len(ws)), key=lambda i: abs(len(' '.join(ws[:i])) - len(' '.join(ws[i:]))))
+    return ' '.join(ws[:best]) + r'\N' + ' '.join(ws[best:])
+
+def subtitles(keep, fr, words):
+    acc = offsets(keep); L = acc[-1][2] + acc[-1][1] - acc[-1][0]
+    toks = C['text'].split()
+    A = [norm(w['w']) for w in words]; B = [norm(t) for t in toks]
+    ts = [None] * len(B)
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, A, B, autojunk=False).get_opcodes():
+        if tag == 'equal':
+            for k in range(i2 - i1): ts[j1 + k] = (words[i1 + k]['s'], words[i1 + k]['e'])
+        elif tag == 'replace':
+            s0, e0 = words[i1]['s'], words[i2 - 1]['e']; n = j2 - j1
+            for k in range(n): ts[j1 + k] = (s0 + (e0 - s0) * k / n, s0 + (e0 - s0) * (k + 1) / n)
+    for j in range(len(B)):
+        if ts[j] is None:
+            p = next((ts[k][1] for k in range(j - 1, -1, -1) if ts[k]), 0.0)
+            q = next((ts[k][0] for k in range(j + 1, len(B)) if ts[k]), L)
+            ts[j] = (p, max(p + 0.05, min(q, p + 0.3)))
+    def seg_at(t):
+        for a, b, o in acc:
+            if t <= o + b - a: return next(si for (x, y, si) in keep if x == a and y == b)
+        return keep[-1][2]
+    def at(t):
+        t = max(0, t); return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
+    ev = []; cs = chunks(toks)
+    for n, c in enumerate(cs):
+        s = ts[c[0]][0]; e = ts[c[-1]][1] + 0.15
+        if n + 1 < len(cs): e = min(e + 0.25, ts[cs[n + 1][0]][0])
+        g = fr[seg_at(s)]
+        # centre of the text block on the upper chest: 1.5 face-heights under the chin, safe band 0.66..0.80
+        cy = min(max(g['chin'] + 1.5 * g['face'], 0.66), 0.80)
+        ev.append((s, e, two_lines([toks[j] for j in c]), cy))
+    head = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {W}
+PlayResY: {H}
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Montserrat Thin SemiBold,{FS},&H00FFFFFF,&H00FFFFFF,&H64000000,&H8C000000,0,0,0,0,100,100,0,0,1,1.4,2.5,5,90,90,0,1
+Style: T,Montserrat Thin SemiBold,62,&H00222222,&H00222222,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,3,22,0,8,120,120,{int(H * 0.10)},1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    for s, e, t, cy in ev:
+        head += f"Dialogue: 0,{at(s)},{at(e)},S,,0,0,0,,{{\\pos({W // 2},{int(cy * H)})\\blur0.6}}{t}\n"
+    if C.get('title'): head += f"Dialogue: 1,{at(0)},{at(L)},T,,0,0,0,,{C['title']}\n"
+    open(f'{WD}/subs.ass', 'w').write(head)
+    return L, ev
+
+# ---------------------------------------------------------------- render
+def lufs(p):
+    o = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', p, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', o)[-1])
+
+def render():
+    keep = json.load(open(f'{WD}/keep.json')); words = json.load(open(f'{WD}/words.json'))
+    info = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'json', SRC]))['streams'][0]
+    sw, sh = info['width'], info['height']
+    fr = framing(face_stats(keep), sw, sh)
+    for si, g in fr.items(): log(f'seg{si} zoom {g["zoom"]} eyes@{g["eye"]:.2f} chin@{g["chin"]:.2f}')
+    L, ev = subtitles(keep, fr, words)
+    vf = []
+    for i, (a, b, si) in enumerate(keep):
+        cw, ch, cl, ct = fr[si]['box']
+        crop = '' if fr[si]['zoom'] == 1.0 and (cw, ch) == (sw, sh) else f'crop={cw}:{ch}:{cl}:{ct},'
+        vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{crop}scale={W}:{H}:flags=lanczos,setsar=1[v{i}]")
+    n = len(keep)
+    vf.append(''.join(f'[v{i}]' for i in range(n)) + f"concat=n={n}:v=1:a=0,ass={WD}/subs.ass:fontsdir={DATA}/fonts,format=yuv420p[vo]")
+    inputs = sum([['-ss', f'{a:.4f}', '-t', f'{b - a + 0.2:.4f}', '-i', SRC] for a, b, _ in keep], [])
+    speech = f'{WD}/cut.wav'; inputs += ['-i', speech]; si_ = n
+    sl = lufs(speech); gain = C.get('lufs', -15) - sl
+    af = [f"[{si_}:a]aresample=48000,aformat=channel_layouts=stereo,volume={gain:.2f}dB[sp]"]
+    if C.get('music'):
+        mus, off = C['music']; mus = mus if os.path.isabs(mus) else f"{C.get('musicdir', DATA + '/music')}/{mus}"
+        g = (C.get('lufs', -15) - C.get('musdb', 22)) - lufs(mus)
+        inputs += ['-ss', str(off), '-i', mus]
+        af += ["[sp]asplit=2[s1][sc]",
+               f"[{si_ + 1}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{L:.3f},volume={g:.2f}dB,afade=t=in:d=1.2,afade=t=out:st={L - 2:.3f}:d=2[m0]",
+               "[m0][sc]sidechaincompress=threshold=0.03:ratio=3:attack=80:release=600[md]",
+               "[s1][md]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.89:attack=3:release=60:latency=1[ao]"]
+    else:
+        af += ["[sp]alimiter=limit=0.89:attack=3:release=60:latency=1[ao]"]
+    open(f'{WD}/graph.fc', 'w').write(';'.join(vf + af))
+    OUT = C['out']; os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    run(['ffmpeg', '-v', 'error', '-y'] + inputs + ['-filter_complex_script', f'{WD}/graph.fc', '-map', '[vo]', '-map', '[ao]',
+         '-r', '30', '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-profile:v', 'high', '-pix_fmt', 'yuv420p',
+         '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
+         '-movflags', '+faststart', OUT])
+    check(OUT, keep)
+
+def check(OUT, keep):
+    y = read_audio(f'{WD}/cut.wav', SR); e = db10(y, SR); sp = np.percentile(e, 90)
+    acc = offsets(keep); bad = []
+    for a, b, o in acc[:-1]:
+        k = int((o + b - a) * 100)
+        tail = e[max(0, k - 4):k]
+        if len(tail) and tail.max() > sp - 18: bad.append(round(o + b - a, 2))
+    out_words = transcribe(OUT, C.get('text'))
+    A = [norm(w['w']) for w in out_words]; B = [norm(t) for t in C['text'].split()]
+    miss = []
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, A, B, autojunk=False).get_opcodes():
+        if tag in ('delete', 'replace') and j2 - j1 > 0 and (tag == 'delete' or (i2 - i1) < (j2 - j1) - 1):
+            miss.append(' '.join(C['text'].split()[j1:j2]))
+    rep = dict(out=OUT, lufs=lufs(OUT), length=round(acc[-1][2] + acc[-1][1] - acc[-1][0], 2), loud_cut_ends=bad, script_words_not_heard=miss,
+               heard=' '.join(w['w'] for w in out_words))
+    json.dump(rep, open(f'{WD}/report.json', 'w'), ensure_ascii=False, indent=1)
+    log('LUFS', rep['lufs'], 'length', rep['length'])
+    log('cuts still loud at the end:', bad or 'none')
+    log('script words not heard:', miss or 'none')
+    print(rep['heard'])
+
+if MODE == 'plan': plan()
+elif MODE == 'render': render()
+else: sys.exit(__doc__)
