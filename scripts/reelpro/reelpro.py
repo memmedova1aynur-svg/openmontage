@@ -29,6 +29,8 @@ C = json.load(open(CF))
 WD = C.get('workdir') or os.path.join(os.path.dirname(os.path.abspath(CF)), 'reelpro_' + os.path.splitext(os.path.basename(CF))[0])
 os.makedirs(WD, exist_ok=True)
 SRC = C['src']; W, H, FPS = 1080, 1920, 30
+PREVIEW = C.get('preview', False)  # 750x1334 fast draft for approval
+OW, OH = (750, 1334) if PREVIEW else (W, H)
 DATA = os.path.expanduser('~/montaj-data')
 SR = 48000
 
@@ -69,7 +71,7 @@ def plan():
     import torch
     from silero_vad import load_silero_vad, get_speech_timestamps
     vad = load_silero_vad(); dn = denoiser()
-    PAD_HEAD, PAD_TAIL = C.get('pad', [0.05, 0.09])
+    PAD_HEAD, PAD_TAIL = C.get('pad', [0.03, 0.06])
     keep = []
     for si, (s0, s1) in enumerate(C['segs']):
         TAILX = 0.45  # rough segment ends are hand-picked: allow the last word to finish past them
@@ -78,7 +80,7 @@ def plan():
         write_wav(f'{WD}/seg{si}.wav', y, SR)
         y16 = y[::3].copy()
         ts = get_speech_timestamps(torch.from_numpy(y16), vad, sampling_rate=16000, threshold=C.get('vad_th', 0.45),
-                                   min_silence_duration_ms=C.get('min_sil_ms', 160), min_speech_duration_ms=120, speech_pad_ms=0)
+                                   min_silence_duration_ms=C.get('min_sil_ms', 80), min_speech_duration_ms=120, speech_pad_ms=0)
         e = db10(y, SR); sp = np.percentile(e, 90); floor = max(np.percentile(e, 10), sp - 60)
         thr = floor + 0.35 * (sp - floor)  # "still audible" level on clean audio
         regs = []
@@ -94,16 +96,27 @@ def plan():
             while k > 0 and e[k - 1] > thr and (a - k / 100) < 0.20: k -= 1
             a = k / 100
             regs.append([max(0, a - PAD_HEAD), min(s1 - s0 + TAILX, b + PAD_TAIL)])
-        # merge overlapping / tiny gaps
+        # merge overlapping regions
         mg = []
         for a, b in regs:
-            if mg and a - mg[-1][1] < C.get('min_gap', 0.14): mg[-1][1] = max(mg[-1][1], b)
+            if mg and a - mg[-1][1] < C.get('min_gap', 0.04): mg[-1][1] = max(mg[-1][1], b)
             else: mg.append([a, b])
-        # give sentence-level pauses a little air
-        for i in range(1, len(mg)):
-            gap = mg[i][0] - mg[i - 1][1]
-            if gap > 0.6:
-                mg[i - 1][1] = min(mg[i - 1][1] + 0.08, mg[i][0]); mg[i][0] = max(mg[i][0] - 0.04, mg[i - 1][1])
+        # tight mode: also remove every quiet stretch INSIDE a region (breaths, clicks, 0.1-0.3 s hesitations).
+        # cut only where the clean signal is below the audible threshold, keep 40 ms after / 20 ms before speech.
+        SPLIT = C.get('split_gap', 0.07); tight = []
+        for a, b in mg:
+            t = a; k = int(a * 100); kb = min(int(b * 100), len(e))
+            while k < kb:
+                if e[k] < thr:
+                    j = k
+                    while j < kb and e[j] < thr: j += 1
+                    q0, q1 = k / 100 + 0.04, j / 100 - 0.02
+                    if j < kb and q1 - q0 >= SPLIT - 0.06 and (j - k) / 100 >= SPLIT and q0 > t:
+                        tight.append([t, q0]); t = q1
+                    k = j
+                else: k += 1
+            tight.append([t, b])
+        mg = [r for r in tight if r[1] - r[0] > 0.06]
         for a, b in mg: keep.append([round(s0 + a, 3), round(s0 + b, 3), si])
     # explicit drops
     for d0, d1 in C.get('drop', []):
@@ -239,7 +252,7 @@ def face_stats(keep):
         base_options=BaseOptions(model_asset_path=f'{DATA}/models/face_landmarker.task'), num_faces=1))
     per = {}
     for a, b, si in keep:
-        for t in np.arange(a + 0.2, b, 1.5):
+        for t in np.arange(a + 0.2, b, 4.0):
             raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{t:.2f}', '-i', SRC, '-frames:v', '1', '-vf', 'scale=540:960',
                                   '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
             if len(raw) != 540 * 960 * 3: continue
@@ -368,7 +381,7 @@ def render():
     for i, (a, b, si) in enumerate(keep):
         cw, ch, cl, ct = fr[si]['box']
         crop = '' if fr[si]['zoom'] == 1.0 and (cw, ch) == (sw, sh) else f'crop={cw}:{ch}:{cl}:{ct},'
-        vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{crop}scale={W}:{H}:flags=lanczos,setsar=1[v{i}]")
+        vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{crop}scale={OW}:{OH}:flags=bicubic,setsar=1[v{i}]")
     n = len(keep)
     vf.append(''.join(f'[v{i}]' for i in range(n)) + f"concat=n={n}:v=1:a=0,ass={WD}/subs.ass:fontsdir={DATA}/fonts,format=yuv420p[vo]")
     inputs = sum([['-ss', f'{a:.4f}', '-t', f'{b - a + 0.2:.4f}', '-i', SRC] for a, b, _ in keep], [])
@@ -388,7 +401,7 @@ def render():
     open(f'{WD}/graph.fc', 'w').write(';'.join(vf + af))
     OUT = C['out']; os.makedirs(os.path.dirname(OUT), exist_ok=True)
     run(['ffmpeg', '-v', 'error', '-y'] + inputs + ['-filter_complex_script', f'{WD}/graph.fc', '-map', '[vo]', '-map', '[ao]',
-         '-r', '30', '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-profile:v', 'high', '-pix_fmt', 'yuv420p',
+         '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast' if PREVIEW else 'slow', '-crf', '21' if PREVIEW else '16', '-profile:v', 'high', '-pix_fmt', 'yuv420p',
          '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
          '-movflags', '+faststart', OUT])
     check(OUT, keep)
