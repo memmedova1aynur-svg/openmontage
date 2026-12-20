@@ -341,7 +341,7 @@ def drop_retakes(words: list[dict[str, Any]], n: int = 7) -> tuple[list[dict[str
     return [w for w, k in zip(words, keep) if k], dropped
 
 
-def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False, sharp: float = 0.0, overlays: list[dict[str, Any]] | None = None) -> dict[str, Any]:
+def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, str], hflip: bool = True, clean: bool = False, sharp: float = 0.0, soft_sharp: bool = False, crf: int = 17, overlays: list[dict[str, Any]] | None = None) -> dict[str, Any]:
     work = out.parent / (out.stem + "_work")
     work.mkdir(parents=True, exist_ok=True)
     info = probe(src)
@@ -424,6 +424,8 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
     cat = "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[vc][ac]"
     flip = "hflip," if hflip else ""
     sp = f",unsharp=3:3:{1.0 * sharp:.2f}:3:3:0,unsharp=7:7:{0.5 * sharp:.2f}:7:7:0" if sharp > 0 else ""
+    if soft_sharp:   # qoruyucu: yüngül səs-küy azaltma + çox zəif adaptiv kəskinlik
+        sp = ",hqdn3d=1.5:1.2:3:3,cas=0.35"
     ov_inputs: list[str] = []
     if overlays:
         cards, wins = [], []
@@ -468,7 +470,7 @@ def run(src: Path, out: Path, posture: str, music: Path | None, fix: dict[str, s
     fc = ";".join(vparts + aparts + [cat, vf, af])
     tmp = work / "pass1.mp4"
     sh(["ffmpeg", "-y", "-v", "error", "-i", str(src)] + (["-i", str(cl)] if cl else []) + ov_inputs + ["-filter_complex", fc, "-map", "[vout]", "-map", "[mix]",
-        "-c:v", "libx264", "-crf", "17", "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "pcm_s16le", "-t", f"{total:.3f}", str(tmp)])
+        "-c:v", "libx264", "-crf", str(crf), "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "pcm_s16le", "-t", f"{total:.3f}", str(tmp)])
     r = subprocess.run(["ffmpeg", "-v", "info", "-i", str(tmp), "-af", "loudnorm=I=-14:TP=-2.0:LRA=11:print_format=json", "-f", "null", "-"],
                        capture_output=True, text=True)
     j = json.loads(r.stderr[r.stderr.rfind("{"):r.stderr.rfind("}") + 1])
@@ -534,10 +536,12 @@ def main() -> None:
     ap.add_argument("--no-flip", action="store_true")
     ap.add_argument("--overlays", help="json: ekran qrafikaları (çıxış vaxtı ilə)")
     ap.add_argument("--sharp", type=float, default=0.0, help="kəskinlik gücü (1.0 = normal, 1.4 = güclü)")
+    ap.add_argument("--soft-sharp", action="store_true")
+    ap.add_argument("--crf", type=int, default=17)
     ap.add_argument("--clean", action="store_true", help="arxa fon xışıltı/uğultu təmizləmə (DeepFilterNet3)")
     a = ap.parse_args()
     fix = json.loads(Path(a.fix).read_text()) if a.fix else {}
-    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean, sharp=a.sharp, overlays=json.loads(Path(a.overlays).read_text()) if a.overlays else None)
+    meta = run(Path(a.src), Path(a.out), a.posture, Path(a.music) if a.music else None, fix, hflip=not a.no_flip, clean=a.clean, sharp=a.sharp, soft_sharp=a.soft_sharp, crf=a.crf, overlays=json.loads(Path(a.overlays).read_text()) if a.overlays else None)
     probs = qa(Path(a.src), Path(a.out), meta)
     Path(a.out).with_suffix(".report.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     print(json.dumps({"duration": round(meta["duration"], 1), "plan": meta["plan"], "frame": {k: round(v, 3) for k, v in meta["frame"].items()},
