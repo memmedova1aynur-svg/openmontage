@@ -6,6 +6,9 @@ Spec JSON:
  "layout": {"mode": "grid" | "column" | "split", ...},
  "items": [{"say": "Didaktik oyunlar", "num": "üç", "slot": 3, "label": "Didaktik oyunlar"}, ...]}
 `say` və `num` — mətn faylındakı sözlərlə eyni (durğu işarəsiz) yazılır.
+`num` yoxdursa nömrə səslə deyilmir: kart addan `after` saniyə sonra yerinə uçur (səs effekti: ding).
+Əlavə: "list_from" (siyahı nə vaxt görünür, s), "header" {"x","y","fs","lines":[{"text","color"}]} —
+siyahının üstündə çəhrayı qutuda başlıq, "subs_pos" {"x","y","chars"} — altyazının yeri və sətir eni.
 
 layout:
   grid   — 2 sütun x 5 sətir, kartın altında bir ağ paneldə (bədən hissəsi)
@@ -160,21 +163,42 @@ def build(spec, words, map_t, ts, font_path, W=1080, H=1920, head_top=0.36, card
         a = _find(words, it["say"].split(), i)
         if a is None:
             raise SystemExit(f"sıralama: '{it['say']}' mətndə tapılmadı")
-        b = _find(words, [it["num"]], a + len(it["say"].split()))
-        if b is None:
-            raise SystemExit(f"sıralama: '{it['say']}' üçün '{it['num']}' tapılmadı")
-        t_in, t_num, t_end = map_t(words[a]["s"]), map_t(words[b]["s"]), map_t(words[b]["e"])
+        last = a + len(it["say"].split()) - 1
+        if it.get("num"):
+            b = _find(words, [it["num"]], last + 1)
+            if b is None:
+                raise SystemExit(f"sıralama: '{it['say']}' üçün '{it['num']}' tapılmadı")
+            t_in, t_num, t_end = map_t(words[a]["s"]), map_t(words[b]["s"]), map_t(words[b]["e"])
+        else:  # nömrə səslə deyilmir: addan "after" saniyə sonra ekranda açılır
+            b = last
+            t_in = map_t(words[a]["s"])
+            t_num = map_t(words[last]["e"]) + it.get("after", 1.0)
+            t_end = t_num
         events.append((it, t_in, t_num))
         hide.append((t_in - 0.05, t_end + 0.05))
         i = b + 1
-    ev = static_events(spec, events, ts, font_path, W, H, card_y, events[0][1] - 0.35)
+    t_list = spec.get("list_from", events[0][1] - 0.35)
+    ev = static_events(spec, events, ts, font_path, W, H, card_y, t_list)
+    hd = spec.get("header")
+    if hd:  # siyahının üstündə sabit başlıq: çəhrayı qutuda ağ yazı; (x, y) — qutunun sol-yuxarı küncü
+        size = hd.get("fs", 34)
+        f = ImageFont.truetype(str(font_path), size)
+        lh = size * 1.2
+        bw = int(max(f.getlength(l["text"]) for l in hd["lines"]) + 52)
+        bh = int(len(hd["lines"]) * lh + 30)
+        x0, y0 = int(hd["x"] * W), int(hd["y"] * H)
+        ev.append(f"Dialogue: 4,{ts(t_list)},{ts(END)},Rank,,0,0,0,,{{\\an7\\pos({x0},{y0})\\1c{PINK}\\1a&H08&"
+                  f"\\bord0\\shad0\\fad(300,0)\\p1}}{_box(bw, bh, 30)}")
+        for j, ln in enumerate(hd["lines"]):
+            ev.append(f"Dialogue: 5,{ts(t_list)},{ts(END)},Rank,,0,0,0,,{{\\an4\\pos({x0 + 26},{int(y0 + 15 + lh * (j + 0.5))})"
+                      f"\\fs{size}\\1c&HFFFFFF&\\bord0\\shad0\\fad(300,0)}}{ln['text']}")
     tt = spec.get("title")
     if tt:  # giriş başlığı: "from" sözlərindən birinci karta qədər, verilən hündürlükdə
         a = _find(words, tt["from"].split(), 0)
         if a is None:
             raise SystemExit(f"sıralama: başlıq üçün '{tt['from']}' tapılmadı")
         ev += title_box(tt["text"], map_t(words[a]["s"]), events[0][1] - 0.1, tt.get("y", 0.8), ts, font_path, W, H)
-    TIMES[:] = [(it["slot"], t_in, t_num + 0.45) for it, t_in, t_num in events]
+    TIMES[:] = [(it["slot"], t_in, t_num + 0.45, 0 if it.get("num") else 1) for it, t_in, t_num in events]
     return ev, hide
 
 

@@ -552,16 +552,20 @@ Style: Rank,Montserrat,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,1
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     ev, hide = [], []
+    sx, nch = W // 2, SUB_CHARS
     if ranking:  # sıralama qrafikası; ad+nömrə deyilən anlarda altyazı gizlənir
         from montaj import ranking as R
         rev, hide = R.build(R.load(ranking), words, map_t, ts, Path(FONT_DIR) / "montserrat-wght-700.ttf",
                             W, H, head_top=head_top, card_y=yc)
         ev += rev
+        _sp = R.load(ranking).get("subs_pos")
+        if _sp:  # altyazının yeri (siyahı ilə toqquşmasın deyə)
+            sx, yc, nch = int(_sp["x"] * W), _sp["y"], _sp.get("chars", SUB_CHARS)
     for b in blocks:
         if any(b["s"] < e and b["e"] > s for s, e in hide):
             continue
-        lines = wrap(b["text"])
-        ev.append(f"Dialogue: 0,{ts(b['s'])},{ts(b['e'])},Sub,,0,0,0,,{{\\pos({W // 2},{int(yc * H)})\\blur1}}"
+        lines = wrap(b["text"], nch)
+        ev.append(f"Dialogue: 0,{ts(b['s'])},{ts(b['e'])},Sub,,0,0,0,,{{\\pos({sx},{int(yc * H)})\\blur1}}"
                   + "\\N".join(lines))
     if title:
         ev += title_card(title, head_top, W, H, ts)
@@ -644,7 +648,8 @@ def process(src, out, subs=False, frame=False, title=None, extra_cut=(), extra_k
         vf = "scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920"
     ass, sub_info, blocks = None, None, []
     if subs or title or ranking:
-        blocks = subtitle_blocks(words, keep, fps) if subs else []
+        _ch = (__import__("montaj.ranking", fromlist=["load"]).load(ranking).get("subs_pos") or {}).get("chars", SUB_CHARS) if ranking else SUB_CHARS
+        blocks = subtitle_blocks(words, keep, fps, max_chars=_ch) if subs else []
         ass = str(out) + ".ass"
         sub_info = ass_file(blocks, face, ass, title=title, ranking=ranking, words=words,
                             map_t=lambda t: map_time(t, keep, fps))
