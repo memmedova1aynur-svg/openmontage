@@ -1,0 +1,301 @@
+{
+ "n": 58,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Hansı heyvan necə səs çıxarır?\"",
+ "slug": "e58-hansi-heyvan-nece-ses-cixarir-3-4-yas",
+ "cover": {
+  "line1": "Hansı heyvan",
+  "line2": "necə səs çıxarır?",
+  "size": 40,
+  "sub": "Qaban Xırıltı səs konserti açır!",
+  "icons": [
+   "boar",
+   "musical_notes",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cat",
+   "dog",
+   "cow",
+   "rooster"
+  ],
+  "deco": "ear"
+ },
+ "plan": {
+  "icons": [
+   "boar",
+   "light_bulb",
+   "ear",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xırıltının konserti"
+   ],
+   [
+    "Kim necə deyir?",
+    "Səs nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Səsə görə tap",
+    "Ana və bala səsi",
+    "Oyun: \"Kim çağırdı?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq heyvanların səslərini təqlid edir (miyov, hav-hav, möö, mee, quqquluqu, vak-vak, xor-xor); səsi eşidib heyvanı tapır; səsi bildirən felləri (miyovlayır, hürür, banlayır, mələyir) eşidir və təkrar edir; səsini qalın-nazik, uca-alçaq dəyişir.",
+  "materials": "oyuncaq qaban, heyvan şəkilləri, heyvan səslərinin yazısı (olarsa), arakəsmə, kiçik zəng, \"konsert\" üçün səhnə (xalça).",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Səsləri çox bağırmadan çıxarırıq — qulaqlarımızı qoruyuruq. Nitq orqanları üçün artikulyasiya məşqi: dodaqlar, dil."
+ },
+ "motivation": {
+  "title": "Xırıltının konserti",
+  "sub": "Bütün heyvanlar dəvətlidir.",
+  "scene": [
+   "boar",
+   "musical_notes",
+   "sparkles"
+  ],
+  "bubble": "Xor-xor! Konsertə xoş gəldiniz!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Xırıltı: \"Xor-xor, salam!\""
+   ],
+   [
+    "Dəvəti eşidirik",
+    "\"Hər heyvan öz mahnısını oxuyacaq!\""
+   ],
+   [
+    "Qulaq asırıq",
+    "Arakəsmənin arxasından səs gəlir."
+   ]
+  ],
+  "teacher": "qabanı göstərir, arakəsmənin arxasından \"miyov\" deyir.",
+  "child": "salamlaşır, səsi dinləyir, \"Pişik!\" deyir.",
+  "notes": "Müəllim: \"Xırıltı meşənin kənarında konsert açıb. Hər heyvan öz səsi ilə oxuyacaq. Kim oxuduğunu tapacağıq!\""
+ },
+ "concept": {
+  "title": "Kim necə deyir?",
+  "sub": "Hər heyvanın öz səsi var.",
+  "visual": [
+   [
+    "cat",
+    "Miyov!"
+   ],
+   [
+    "dog",
+    "Hav-hav!"
+   ],
+   [
+    "cow",
+    "Möö!"
+   ],
+   [
+    "frog",
+    "Qur-qur!"
+   ]
+  ],
+  "facts": [
+   "Heyvanlar səslə danışır",
+   "Səsindən heyvanı tanımaq olar"
+  ],
+  "teacher": "heyvanı göstərir, səsini çıxarır, sonra feli deyir: \"Pişik miyovlayır.\"",
+  "child": "səsi təkrar edir, sonra cümləni deyir.",
+  "notes": "Əsas sözlər: MİYOVLAYIR, HÜRÜR, BÖYÜRÜR, QURULDAYIR. Felləri hecalarla deyirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Xoruz səhər nə deyir?",
+    "rooster"
+   ],
+   [
+    "Qoyun necə mələyir?",
+    "ewe"
+   ],
+   [
+    "Ördək necə səs çıxarır?",
+    "duck"
+   ],
+   [
+    "Arı necə vızıldayır?",
+    "honeybee"
+   ]
+  ],
+  "teacher": "sual verir, cavabı səs və cümlə ilə təkrar edir.",
+  "child": "səsi çıxarır, sonra 2–4 sözlə deyir: \"Xoruz banlayır.\"",
+  "notes": "Cavablar: 1) \"Quqquluqu!\" — banlayır. 2) \"Mee!\" 3) \"Vak-vak!\" 4) \"Vızz!\" Hər səsi 2 dəfə — əvvəl yavaş, sonra hamı birlikdə."
+ },
+ "more": {
+  "title": "Səs nə edir?",
+  "sub": "Heyvanlar səslə xəbər verir.",
+  "cols": [
+   [
+    "dog",
+    "İt hürür",
+    "Evi qoruyur."
+   ],
+   [
+    "rooster",
+    "Xoruz banlayır",
+    "Səhər oyadır."
+   ],
+   [
+    "cat",
+    "Pişik miyovlayır",
+    "Yemək istəyir."
+   ]
+  ],
+  "teacher": "soruşur: \"İt niyə hürür? Xoruz niyə banlayır?\"",
+  "child": "səbəbi deyir, səsi çıxarır.",
+  "notes": "Heyvan qorxanda, ac olanda, balasını çağıranda səs çıxarır. Hürən itə yaxınlaşmırıq — o, bizi tanımır."
+ },
+ "life": {
+  "title": "Daha kim səslənir?",
+  "sub": "Həyətdə, meşədə, gölün yanında.",
+  "items": [
+   [
+    "horse",
+    "At — i-hi-hi!"
+   ],
+   [
+    "goat",
+    "Keçi — me-me!"
+   ],
+   [
+    "owl",
+    "Bayquş — hu-hu!"
+   ],
+   [
+    "wolf",
+    "Canavar — uuu!"
+   ]
+  ],
+  "teacher": "şəkli göstərir, səsi çıxarır: \"At kişnəyir.\"",
+  "child": "səsi təkrar edir, heyvanı adlandırır.",
+  "notes": "Artikulyasiya: \"i-hi-hi\" — dodaqlar gülümsəyir; \"uuu\" — dodaqlar irəli; \"hu-hu\" — dərin nəfəs."
+ },
+ "task1": {
+  "title": "Səsə görə tap",
+  "sub": "Gözlə yox, qulaqla!",
+  "corner": "boar",
+  "cards": [
+   [
+    "ear",
+    "Dinlə",
+    "Arakəsmədən səs gəlir."
+   ],
+   [
+    "thinking_face",
+    "Fikirləş",
+    "Kimdir?"
+   ],
+   [
+    "raised_hand",
+    "Tap!",
+    "Şəkli qaldır."
+   ]
+  ],
+  "teacher": "arakəsmənin arxasından heyvan səsi çıxarır, uşaqların qarşısında 4 şəkil var.",
+  "child": "dinləyir, şəkli tapıb qaldırır, cümlə deyir.",
+  "notes": "Səslər: möö, mee, vak-vak, quqquluqu. Uşaq səhv etsə, səs bir daha təkrarlanır. Hər uşaq ən azı bir dəfə tapır."
+ },
+ "task2": {
+  "title": "Ana və bala səsi",
+  "sub": "Qalın və nazik.",
+  "cards": [
+   [
+    "cow",
+    "İnək",
+    "Qalın: \"MÖÖ!\""
+   ],
+   [
+    "calf",
+    "Buzov",
+    "Nazik: \"möö\"."
+   ],
+   [
+    "baby_chick",
+    "Cücə",
+    "Nazik: \"cik-cik\"."
+   ]
+  ],
+  "teacher": "əvvəl qalın, sonra nazik səslə göstərir.",
+  "child": "səsini dəyişir: böyük heyvan — qalın, bala — nazik.",
+  "notes": "Böyük heyvan — qalın, uca səs; balaca — nazik, alçaq səs. Hər cütü 2 dəfə edirik. Bağırmırıq — səsi dəyişirik."
+ },
+ "game": {
+  "title": "Oyun: \"Kim çağırdı?\"",
+  "sub": "Dostunu səsindən tanı · 4 dəqiqə",
+  "scene": [
+   "boar",
+   "ear",
+   "cat",
+   "dog"
+  ],
+  "caption": "Bir uşaq arxası dönük oturur",
+  "steps": [
+   [
+    "Arxası dönük otur",
+    "Sürücü gözlərini yumur."
+   ],
+   [
+    "Səs ver",
+    "Bir uşaq heyvan kimi çağırır: \"Miyov!\""
+   ],
+   [
+    "Tap",
+    "\"Pişik idi! Bu, Nərmindir!\""
+   ]
+  ],
+  "rule": "səs verəndə yavaş çağırırıq, sürücü baxmır.",
+  "teacher": "səs verəcək uşağı işarə ilə seçir.",
+  "child": "heyvan səsi çıxarır və ya kimin çağırdığını tapır.",
+  "notes": "Sürücü həm heyvanı, həm dostunu tapmalıdır. 4–5 dəfə rolları dəyişin. Sonda Xırıltı hamını konsertdə birlikdə oxumağa çağırır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Pişik miyovlayır, it hürür",
+    "cat",
+    "dog"
+   ],
+   [
+    "Xoruz banlayır, inək böyürür",
+    "rooster",
+    "cow"
+   ],
+   [
+    "Səsindən heyvanı tapdıq",
+    "ear"
+   ],
+   [
+    "Ana — qalın, bala — nazik",
+    "calf"
+   ]
+  ],
+  "question": "Sən hansı heyvanın səsini çıxarmağı sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "səsi çıxarır, heyvanı adlandırır.",
+  "notes": "Refleksiya: \"Xoruz nə edir? (banlayır) Kim \"mee\" deyir? (qoyun, keçi)\" Evdə valideynlə \"Kim belə deyir?\" oyununu oynamağı tapşırın."
+ },
+ "final": {
+  "line1": "Konsert",
+  "line2": "əla keçdi!",
+  "chant": "\"Miyov, hav-hav, möö, mee — xor-xor, hamı birlikdə!\"",
+  "hero": "boar",
+  "row": [
+   "musical_notes",
+   "rooster",
+   "clapping_hands"
+  ],
+  "notes": "Xırıltı deyir: \"Siz ən yaxşı heyvan xorusunuz!\" Uşaqlar təzim edir."
+ }
+}

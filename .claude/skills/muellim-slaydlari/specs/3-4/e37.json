@@ -1,0 +1,300 @@
+{
+ "n": 37,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Balıqlar suda yaşayır\"",
+ "slug": "e37-baliqlar-suda-yasayir-3-4-yas",
+ "cover": {
+  "line1": "Balıqlar",
+  "line2": "suda yaşayır",
+  "size": 44,
+  "sub": "Su samuru Çaybəy çaydan salam gətirdi!",
+  "icons": [
+   "otter",
+   "aquarium",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "fish",
+   "tropical_fish",
+   "blowfish",
+   "water_wave"
+  ],
+  "deco": "bubbles"
+ },
+ "plan": {
+  "icons": [
+   "otter",
+   "light_bulb",
+   "fish",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çaybəy qonaq gəldi"
+   ],
+   [
+    "Balıq suda yaşayır",
+    "Balığın bədəni",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Akvariuma qulluq",
+    "Balıq kimi üzək",
+    "Oyun: \"Akvariumda balıqlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq balığın suda yaşadığını bilir; balığın bədən hissələrini (gözlər, üzgəclər, quyruq) göstərib adlandırır; balığın necə hərəkət etdiyini deyir; akvarium balığına necə qulluq edildiyini bilir.",
+  "materials": "oyuncaq su samuru, akvarium (və ya balıq şəkilləri), oyuncaq balıqlar, balığın böyük şəkli, balıq yemi qutusu, ip (\"akvarium\" dairəsi), yaşıl parça (\"su bitkiləri\").",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Akvariuma əl salmırıq, şüşəni döyəcləmirik. Yemi yalnız müəllim verir. Oyunda qaçmırıq — yavaş \"üzürük\", bir-birimizə toxunmuruq."
+ },
+ "motivation": {
+  "title": "Çaybəy qonaq gəldi!",
+  "sub": "Onun dostları suda yaşayır.",
+  "scene": [
+   "otter",
+   "aquarium",
+   "bubbles"
+  ],
+  "bubble": "Salam! Dostlarım suda üzür!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Çaybəy: \"Salam, balalar!\""
+   ],
+   [
+    "Akvariuma baxırıq",
+    "\"Bax, kim üzür?\""
+   ],
+   [
+    "Tapırıq",
+    "\"Balıqlar!\""
+   ]
+  ],
+  "teacher": "su samurunu göstərir, uşaqları akvariumun yanına aparır.",
+  "child": "salamlaşır, akvariuma baxır, balıqları barmağı ilə göstərir.",
+  "notes": "Müəllim: \"Su samuru çayda yaşayır, yaxşı üzür. Onun dostları — balıqlar. Gəlin, balıqlar haqqında öyrənək. Onlar harada yaşayır?\""
+ },
+ "concept": {
+  "title": "Balıq suda yaşayır",
+  "sub": "Balığa su lazımdır.",
+  "visual": [
+   [
+    "fish",
+    "Balıq"
+   ],
+   [
+    "water_wave",
+    "Su"
+   ],
+   [
+    "aquarium",
+    "Akvarium"
+   ],
+   [
+    "tropical_fish",
+    "Rəngli balıq"
+   ]
+  ],
+  "facts": [
+   "Balıqlar dənizdə, çayda, göldə yaşayır",
+   "Evdə balıq akvariumda yaşayır"
+  ],
+  "teacher": "balığı göstərir, sözləri aydın deyir: \"Balıq. Su. Akvarium.\"",
+  "child": "sözləri təkrar edir, şəkildə balığı və suyu göstərir.",
+  "notes": "Əsas sözlər: BALIQ, SU, AKVARİUM, ÜZÜR. Müəllim: \"Balıq sudan çıxsa, nəfəs ala bilməz. Ona həmişə su lazımdır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "otter"
+   ],
+   [
+    "Balıq harada yaşayır?",
+    "water_wave"
+   ],
+   [
+    "Balıq nə edir?",
+    "fish"
+   ],
+   [
+    "Evdə balıq harada yaşayır?",
+    "aquarium"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Balıq suda yaşayır.\"",
+  "notes": "Cavablar: 1) Su samuru Çaybəy. 2) Suda. 3) Üzür. 4) Akvariumda. Uşaq bir sözlə cavab versə, müəllim cümləni tamamlayır, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Balığın bədəni",
+  "sub": "Hər hissə nəyə lazımdır?",
+  "cols": [
+   [
+    "fish",
+    "Üzgəclər",
+    "Onlarla üzür."
+   ],
+   [
+    "tropical_fish",
+    "Quyruq",
+    "Sağa-sola döndərir."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "Suyun içində görür."
+   ]
+  ],
+  "teacher": "böyük şəkildə hissələri göstərir: \"Bu — quyruq. Bu — üzgəc.\"",
+  "child": "öz bədənində oxşar yeri göstərir: əllər — üzgəc kimi.",
+  "notes": "Balığın bədəni pulcuqlarla örtülüb — parlayır. Müəllim şəkildə pulcuqları göstərir. Söz + jest: üzgəc — ovucları tərpədirik; quyruq — əli yelləyirik."
+ },
+ "life": {
+  "title": "Balıqlar müxtəlifdir",
+  "sub": "Böyük, kiçik, rəngli.",
+  "items": [
+   [
+    "fish",
+    "Çay balığı"
+   ],
+   [
+    "tropical_fish",
+    "Rəngli balıq"
+   ],
+   [
+    "blowfish",
+    "Tikanlı balıq"
+   ],
+   [
+    "fishing_pole",
+    "Balıqçı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu balıq böyükdür, bu balıq rənglidir.\"",
+  "child": "şəklə baxır, balığın rəngini deyir, balıqçını göstərir.",
+  "notes": "Bu həftə \"Qızıl balıq\" nağılını oxuyuruq — müəllim xatırladır: \"Nağılda da balıq suda yaşayırdı.\" Rəsmdə akvarium balıqlarını çəkəcəyik."
+ },
+ "task1": {
+  "title": "Akvariuma qulluq",
+  "sub": "Balığa necə kömək edirik?",
+  "corner": "aquarium",
+  "cards": [
+   [
+    "droplet",
+    "Təmiz su",
+    "Su təmiz olmalıdır."
+   ],
+   [
+    "fish",
+    "Yem",
+    "Az-az, böyük verir."
+   ],
+   [
+    "prohibited",
+    "Döymürük",
+    "Şüşəni döyəcləmirik."
+   ]
+  ],
+  "teacher": "yem qutusunu göstərir, bir çimdik yem verir: \"Az verirəm — balıq çox yeməz.\"",
+  "child": "baxır, qaydanı təkrar edir: \"Şüşəni döymürəm.\"",
+  "notes": "Hər uşaq bir qaydanı deyir. Uşaqlar özləri yem vermir — yalnız baxırlar. Müəllim: \"Balıq qorxmasın deyə sakit danışırıq.\""
+ },
+ "task2": {
+  "title": "Balıq kimi üzək!",
+  "sub": "Bədənimizlə göstəririk.",
+  "cards": [
+   [
+    "open_hands",
+    "Üzgəclər",
+    "Əlləri yanda tərpət."
+   ],
+   [
+    "left_right_arrow",
+    "Quyruq",
+    "Bədəni sağa-sola."
+   ],
+   [
+    "bubbles",
+    "Qabarcıq",
+    "Üflə: \"pu-pu-pu\"."
+   ]
+  ],
+  "teacher": "hərəkəti göstərir: \"Əvvəl dur, sonra əlləri tərpət, sonra üflə.\"",
+  "child": "yerində dayanıb balıq kimi \"üzür\", qabarcıq üfləyir.",
+  "notes": "Nəfəs məşqi: burnu ilə dərindən nəfəs al, ağızdan yavaş \"pu-pu-pu\" ilə burax. 3 dəfə təkrar. Uşaqlar bir-birindən bir addım aralı durur."
+ },
+ "game": {
+  "title": "Oyun: \"Akvariumda balıqlar\"",
+  "sub": "Siqnala qulaq as · 4 dəqiqə",
+  "scene": [
+   "aquarium",
+   "fish",
+   "tropical_fish",
+   "bubbles"
+  ],
+  "caption": "İp dairəsi — akvarium, uşaqlar — balıqlar",
+  "steps": [
+   [
+    "\"Yem verdim!\"",
+    "Balıqlar yuxarı — pəncə üstə."
+   ],
+   [
+    "\"Gecə oldu!\"",
+    "Balıqlar dibə — çömbəlir."
+   ],
+   [
+    "\"Qonaq gəldi!\"",
+    "Bitkilərin arxasında gizlənir."
+   ]
+  ],
+  "rule": "dairədən çıxmırıq, yavaş üzürük, itələşmirik.",
+  "teacher": "siqnalları növbə ilə verir, sürəti dəyişir.",
+  "child": "balıq kimi üzür, siqnala uyğun hərəkət edir.",
+  "notes": "Oyunu 2–3 dəfə oynayın. Sonda: \"Akvarium sakit oldu, balıqlar yatdı.\" Çaybəy hamını tərifləyir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Balıq suda yaşayır",
+    "fish",
+    "water_wave"
+   ],
+   [
+    "Balıq üzgəclə üzür",
+    "tropical_fish"
+   ],
+   [
+    "Evdə balıq akvariumda yaşayır",
+    "aquarium"
+   ],
+   [
+    "Balığa qayğı göstəririk",
+    "droplet"
+   ]
+  ],
+  "question": "Sən hansı balığı çəkmək istərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "balığın rəngini və harada yaşadığını deyir.",
+  "notes": "Refleksiya: \"Balıq harada yaşayır? (suda) Nə ilə üzür? (üzgəclə) Akvariumda nə etmirik? (şüşəni döymürük)\""
+ },
+ "final": {
+  "line1": "Balıqlar",
+  "line2": "suyu sevir!",
+  "chant": "\"Balıq üzür — şıp-şıp-şıp, quyruğu — fır-fır-fır!\"",
+  "hero": "otter",
+  "row": [
+   "fish",
+   "bubbles",
+   "clapping_hands"
+  ],
+  "notes": "Çaybəy uşaqlara təşəkkür edir: \"Dostlarımı qoruyun!\" — və hər uşağa kağız balıq hədiyyə edir."
+ }
+}

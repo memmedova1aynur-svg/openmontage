@@ -730,5 +730,17 @@
    "water_tap",
    "watering_can"
   ]
+ },
+ "Dəst Ç": {
+  "cols": 4,
+  "names": [
+   "magpie",
+   "nightingale",
+   "stork",
+   "plastic_bottle",
+   "qogal",
+   "measuring_tape",
+   "trowel"
+  ]
  }
 }

@@ -1,0 +1,301 @@
+{
+ "n": 54,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Bayram xonçası\"",
+ "slug": "e54-bayram-xoncasi-3-4-yas",
+ "cover": {
+  "line1": "Bayram",
+  "line2": "xonçası",
+  "size": 48,
+  "sub": "Dinozavr Şirinbala xonçanı tək yemək istəyir!",
+  "icons": [
+   "xoncha_tray",
+   "t_rex",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "semeni",
+   "shekerbura",
+   "pakhlava",
+   "qogal"
+  ],
+  "deco": "candle"
+ },
+ "plan": {
+  "icons": [
+   "t_rex",
+   "light_bulb",
+   "xoncha_tray",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şirinbalanın səhvi"
+   ],
+   [
+    "Xonçada nə var?",
+    "Şirniyyatın forması",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Xonçaya nə qoyaq?",
+    "Sayaq, bölək",
+    "Oyun: \"Bayram payı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bayram xonçasının hissələrini (səməni, şam, boyalı yumurta, şəkərbura, paxlava, qoğal, qoz-fındıq) adlandırır; şirniyyatın formasını deyir; xonçanın qonaq və qonşu ilə bölüşmək üçün olduğunu bilir.",
+  "materials": "oyuncaq dinozavr, böyük məcməyi (\"xonça\"), səməni, LED və ya yandırılmamış şam, taxta yumurtalar, kağız və ya oyuncaq şəkərbura, paxlava, qoğal, qoz-fındıq şəkli, kiçik boşqablar.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Şam yandırılmır. Qoz-fındığı kiçik uşaqlar bütöv yemir — boğulma təhlükəsi; allergiyanı əvvəlcədən yoxlayın. Əsl şirniyyat dadılırsa, yalnız valideyn icazəsi ilə."
+ },
+ "motivation": {
+  "title": "Şirinbalanın səhvi",
+  "sub": "Xonça kimin üçündür?",
+  "scene": [
+   "t_rex",
+   "xoncha_tray",
+   "sparkles"
+  ],
+  "bubble": "Hamısını özüm yeyəcəyəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şirinbala: \"Salam! Bax, nə tapdım!\""
+   ],
+   [
+    "Problemi görürük",
+    "Dinozavr xonçadan şirniyyat götürür."
+   ],
+   [
+    "Düzəldirik",
+    "\"Şirinbala, xonça bölüşmək üçündür!\""
+   ]
+  ],
+  "teacher": "dinozavrı xonçanın yanına qoyur, onun adından danışır.",
+  "child": "dinozavra izah edir: \"Tək yemək olmaz, paylaşırıq.\"",
+  "notes": "Müəllim: \"Novruzda xonça bəzəyib qonşulara, qohumlara aparırıq. Gəlin, Şirinbalaya xonçanın sirrini öyrədək.\""
+ },
+ "concept": {
+  "title": "Xonçada nə var?",
+  "sub": "Bayram məcməyisi.",
+  "visual": [
+   [
+    "semeni",
+    "Səməni — ortada"
+   ],
+   [
+    "candle",
+    "Şam"
+   ],
+   [
+    "egg",
+    "Boyalı yumurta"
+   ],
+   [
+    "shekerbura",
+    "Şəkərbura"
+   ]
+  ],
+  "facts": [
+   "Səməni xonçanın ortasına qoyulur",
+   "Ətrafına şirniyyat, qoz-fındıq düzülür"
+  ],
+  "teacher": "xonçadakı hər şeyi göstərib adlandırır.",
+  "child": "adları təkrar edir, xonçada tapıb göstərir.",
+  "notes": "Əsas sözlər: XONÇA, SƏMƏNİ, ŞAM, ŞƏKƏRBURA, PAXLAVA, QOĞAL. Xonçanın ortasında səməni — baharın rəmzi."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "xoncha_tray"
+   ],
+   [
+    "Xonçanın ortasında nə var?",
+    "semeni"
+   ],
+   [
+    "Bu şirniyyatın adı nədir?",
+    "pakhlava"
+   ],
+   [
+    "Şirinbala nə etməlidir?",
+    "t_rex"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir: \"Ortada səməni var.\"",
+  "notes": "Cavablar: 1) Bayram xonçası. 2) Səməni. 3) Paxlava. 4) Paylaşmalıdır, dostlarına da verməlidir."
+ },
+ "more": {
+  "title": "Şirniyyatın forması",
+  "sub": "Baxaq, müqayisə edək.",
+  "cols": [
+   [
+    "shekerbura",
+    "Şəkərbura",
+    "Yarımay kimi, naxışlı."
+   ],
+   [
+    "pakhlava",
+    "Paxlava",
+    "Dördkünc, üstündə qoz."
+   ],
+   [
+    "qogal",
+    "Qoğal",
+    "Yumru, qatlı."
+   ]
+  ],
+  "teacher": "şirniyyatı göstərir, formasını barmaqla havada çəkir.",
+  "child": "formanı deyir, havada çəkir: \"Yumru!\"",
+  "notes": "Şəkərbura yarımaya, qoğal günəşə bənzəyir. Yumurta — oval. Riyaziyyatda fiqurları müqayisə edirik — burada xatırladırıq."
+ },
+ "life": {
+  "title": "Xonçanı kimə aparırıq?",
+  "sub": "Bayram sevinci bölüşdükcə artır.",
+  "items": [
+   [
+    "old_woman",
+    "Nənəyə"
+   ],
+   [
+    "houses",
+    "Qonşulara"
+   ],
+   [
+    "people_hugging",
+    "Qohumlara"
+   ],
+   [
+    "busts_in_silhouette",
+    "Qonaqlara"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sizin evdən kimə bayram payı aparırlar?\"",
+  "child": "danışır: \"Qonşumuza apardıq.\"",
+  "notes": "Qonşu da boş qab qaytarmır — içinə öz şirniyyatını qoyur. Bu, dostluq adətidir."
+ },
+ "task1": {
+  "title": "Xonçaya nə qoyaq?",
+  "sub": "Hər şeyin öz yeri var.",
+  "corner": "xoncha_tray",
+  "cards": [
+   [
+    "semeni",
+    "Ortaya",
+    "Səməni."
+   ],
+   [
+    "candle",
+    "Yanına",
+    "Şamlar."
+   ],
+   [
+    "shekerbura",
+    "Ətrafa",
+    "Şirniyyat, yumurta."
+   ]
+  ],
+  "teacher": "boş məcməyini qoyur: \"Əvvəl nə qoyaq?\"",
+  "child": "növbə ilə əşyanı götürür, adını deyib xonçaya qoyur.",
+  "notes": "Ardıcıllıq: səməni — şam — yumurta — şirniyyat — qoz-fındıq. Şirinbala izləyir və öyrənir. Sonda: \"Bax, necə gözəl xonça oldu!\""
+ },
+ "task2": {
+  "title": "Sayaq, bölək",
+  "sub": "Hər dosta bir pay.",
+  "cards": [
+   [
+    "shekerbura",
+    "Şəkərbura",
+    "Neçədir? Sayaq."
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Boşqablar",
+    "Hər boşqaba bir."
+   ],
+   [
+    "handshake",
+    "Paylaş",
+    "\"Buyur, dostum!\""
+   ]
+  ],
+  "teacher": "3 şəkərbura və 3 boşqab qoyur: \"Hər boşqaba bir qoy.\"",
+  "child": "sayır, hər boşqaba bir şirniyyat qoyur, dostuna uzadır.",
+  "notes": "Cavab: 3 şəkərbura — 3 boşqab, hər birinə bir, çatdı. Müəllim soruşur: \"Şirinbalaya da çatdı?\" — uşaqlar ona da pay verir."
+ },
+ "game": {
+  "title": "Oyun: \"Bayram payı\"",
+  "sub": "Qonşuya xonça aparaq · 4 dəqiqə",
+  "scene": [
+   "xoncha_tray",
+   "houses",
+   "t_rex",
+   "semeni"
+  ],
+  "caption": "Stullar — qonşu evləri, uşaqlar — qonaq və ev sahibi",
+  "steps": [
+   [
+    "Xonçanı götür",
+    "Kiçik məcməyini iki əllə tut."
+   ],
+   [
+    "Qapını döy",
+    "\"Bayramınız mübarək!\""
+   ],
+   [
+    "Cavab",
+    "\"Sağ ol, sizin də bayramınız mübarək!\""
+   ]
+  ],
+  "rule": "xonçanı yavaş aparırıq, qaçmırıq, nəzakətli danışırıq.",
+  "teacher": "cütləri təyin edir, təbrik sözlərini pıçıltı ilə xatırladır.",
+  "child": "xonçanı aparır, təbrik edir və ya cavab verir.",
+  "notes": "Rolları dəyişin — hər uşaq həm aparan, həm qarşılayan olsun. Şirinbala da bir qonşuya pay aparır — artıq tək yemir!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Xonçada səməni, şam, yumurta",
+    "semeni",
+    "candle"
+   ],
+   [
+    "Şəkərbura, paxlava, qoğal",
+    "shekerbura",
+    "pakhlava"
+   ],
+   [
+    "Hər dosta bir pay",
+    "handshake"
+   ],
+   [
+    "Bayram sevincini bölüşürük",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən xonçanı kimə aparmaq istərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "deyir: \"Nənəmə aparardım.\"",
+  "notes": "Refleksiya: \"Xonçanın ortasında nə var? (səməni) Şirinbala nə öyrəndi? (paylaşmağı)\" Evdə bayram xonçasının şəklini çəkməyi tapşırın."
+ },
+ "final": {
+  "line1": "Bölüşəndə",
+  "line2": "bayram şirin olur!",
+  "chant": "\"Şəkərbura, paxlava, qoğal — xonça dolu, hamıya pay!\"",
+  "hero": "t_rex",
+  "row": [
+   "xoncha_tray",
+   "semeni",
+   "clapping_hands"
+  ],
+  "notes": "Şirinbala deyir: \"Bayramınız mübarək! İndi bilirəm — paylaşmaq daha şirindir!\""
+ }
+}

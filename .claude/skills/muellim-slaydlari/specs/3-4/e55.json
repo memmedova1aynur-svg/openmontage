@@ -1,0 +1,300 @@
+{
+ "n": 55,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Yaz fəsli\"",
+ "slug": "e55-yaz-fesli-3-4-yas",
+ "cover": {
+  "line1": "Yaz",
+  "line2": "fəsli",
+  "size": 48,
+  "sub": "Çərpələng Rəngbərəng uçmaq istəyir!",
+  "icons": [
+   "kite",
+   "cherry_blossom",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sun",
+   "tulip",
+   "swallow_bird",
+   "butterfly"
+  ],
+  "deco": "rainbow"
+ },
+ "plan": {
+  "icons": [
+   "kite",
+   "light_bulb",
+   "cherry_blossom",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Rəngbərəng oyandı"
+   ],
+   [
+    "Yaz gəldi",
+    "Yazın rəngləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yazın əlamətini tap",
+    "Ağac oyanır",
+    "Oyun: \"Quşlar qayıdır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yazın əlamətlərini (günəş isidir, qar əriyir, ağaclar çiçək açır, quşlar qayıdır, həşəratlar oyanır) deyir; yazın aylarını (mart, aprel, may) eşidir və təkrar edir; təbiətdəki dəyişikliyi sadə cümlə ilə təsvir edir.",
+  "materials": "çərpələng (uçurtma), fəsil şəkilləri, çiçək açmış budaq (və ya şəkli), kağız çiçəklər, \"yuva\" üçün halqalar və ya parçalar.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Bu həftə \"Gülümsəyən çiçəklər\" hekayəsini oxuyuruq. Oyunda \"uçanda\" bir-birimizə toxunmuruq. Çiçəklərin tozcuğuna allergiyası olan uşaqları nəzərə alın."
+ },
+ "motivation": {
+  "title": "Rəngbərəng oyandı!",
+  "sub": "Bütün qışı şkafda yatıb.",
+  "scene": [
+   "kite",
+   "blossom",
+   "sun"
+  ],
+  "bubble": "Külək əsir! Hava isinib! Nə oldu?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Rəngbərəng: \"Salam, dostlar!\""
+   ],
+   [
+    "Sualı eşidirik",
+    "\"Bu hansı fəsildir?\""
+   ],
+   [
+    "Cavab veririk",
+    "\"Yaz gəlib!\""
+   ]
+  ],
+  "teacher": "çərpələngi göstərir, onu yavaşca yelləyir.",
+  "child": "yazın gəldiyini deyir, çərpələngə üfürür.",
+  "notes": "Müəllim: \"Qışda soyuq idi, Rəngbərəng şkafda gözləyirdi. Yazda günəş isidir, mülayim külək əsir — çərpələng uçurmaq vaxtıdır! Gəlin, ona yazı göstərək.\""
+ },
+ "concept": {
+  "title": "Yaz gəldi!",
+  "sub": "Təbiət oyanır.",
+  "visual": [
+   [
+    "sun",
+    "Günəş isidir"
+   ],
+   [
+    "droplet",
+    "Qar əriyir"
+   ],
+   [
+    "cherry_blossom",
+    "Ağaclar çiçəkləyir"
+   ],
+   [
+    "swallow_bird",
+    "Quşlar qayıdır"
+   ]
+  ],
+  "facts": [
+   "Yazın ayları: mart, aprel, may",
+   "Qışdan sonra yaz gəlir"
+  ],
+  "teacher": "şəkilləri göstərir, hər əlaməti bir cümlə ilə deyir.",
+  "child": "cümləni təkrar edir: \"Günəş isidir.\"",
+  "notes": "Əsas sözlər: YAZ, ƏRİYİR, ÇİÇƏKLƏYİR, QAYIDIR, GÖYƏRİR. İsti ölkələrə gedən qaranquşlar yazda geri qayıdır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "İndi hansı fəsildir?",
+    "cherry_blossom"
+   ],
+   [
+    "Yazda günəş necədir?",
+    "sun"
+   ],
+   [
+    "Yazda kim qayıdır?",
+    "swallow_bird"
+   ],
+   [
+    "Yazda kim oyanır?",
+    "butterfly"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Günəş isti olur.\"",
+  "notes": "Cavablar: 1) Yaz. 2) İsti, parlaq. 3) Quşlar, qaranquş. 4) Həşəratlar: kəpənək, arı. Uşaq pəncərədən baxıb öz gördüyünü deyir."
+ },
+ "more": {
+  "title": "Yazın rəngləri",
+  "sub": "Təbiət rənglənir.",
+  "cols": [
+   [
+    "seedling",
+    "Yaşıl",
+    "Ot göyərir."
+   ],
+   [
+    "tulip",
+    "Qırmızı",
+    "Lalələr açır."
+   ],
+   [
+    "cherry_blossom",
+    "Çəhrayı, ağ",
+    "Ağaclar çiçəkləyir."
+   ]
+  ],
+  "teacher": "rəngi göstərir: \"Yazda nə yaşıl olur?\"",
+  "child": "rəngi deyir, otaqda həmin rəngi tapır.",
+  "notes": "Qışla müqayisə: qışda hər yer ağ idi, yazda rəngbərəngdir. Hekayəni xatırlayırıq: \"Çiçəklər niyə gülümsəyirdi?\""
+ },
+ "life": {
+  "title": "Yazda nə geyinirik, nə edirik?",
+  "sub": "Yaz həyatımızı dəyişir.",
+  "items": [
+   [
+    "closed_umbrella",
+    "Çətir götürürük"
+   ],
+   [
+    "coat",
+    "Yüngül gödəkçə"
+   ],
+   [
+    "seedling",
+    "Ağac əkirik"
+   ],
+   [
+    "kite",
+    "Çərpələng uçururuq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yazda qış papağı geyinirik?\"",
+  "child": "cavab verir, yazda nə etdiyini danışır.",
+  "notes": "Yazda tez-tez yağış yağır — çətir lazımdır. Hava dəyişkəndir: səhər sərin, günorta isti. Kosa papağını da yazda — Novruzda xatırlayırıq."
+ },
+ "task1": {
+  "title": "Yazın əlamətini tap",
+  "sub": "Rəngbərəngə kömək et.",
+  "corner": "kite",
+  "cards": [
+   [
+    "snowman",
+    "Qardan adam",
+    "Yox — qışdır."
+   ],
+   [
+    "tulip",
+    "Lalə",
+    "Bəli — yazdır!"
+   ],
+   [
+    "fallen_leaf",
+    "Sarı yarpaq",
+    "Yox — payızdır."
+   ]
+  ],
+  "teacher": "qarışıq fəsil şəkillərini qoyur: \"Yaz şəkillərini Rəngbərəngin quyruğuna qoyaq.\"",
+  "child": "şəkli seçir, \"bəli, yazdır\" və ya \"yox\" deyir, səbəbini deyir.",
+  "notes": "Hər uşaq 1–2 şəkil seçir. Doğru yaz şəkilləri: lalə, çiçəkli ağac, qaranquş, kəpənək. Səhvdə müəllim soruşur: \"Qardan adam yazda əriyir, ya yox?\""
+ },
+ "task2": {
+  "title": "Ağac oyanır",
+  "sub": "Bədənimizlə göstərək.",
+  "cards": [
+   [
+    "deciduous_tree",
+    "Ağac yatır",
+    "Çömbəl, yumul."
+   ],
+   [
+    "seedling",
+    "Tumurcuq",
+    "Yavaş qalx, yumruq."
+   ],
+   [
+    "cherry_blossom",
+    "Çiçək açdı!",
+    "Əlləri yuxarı aç."
+   ]
+  ],
+  "teacher": "hər mərhələni göstərir və sözlə müşayiət edir.",
+  "child": "çömbəlir, yavaş qalxır, barmaqlarını \"çiçək\" kimi açır.",
+  "notes": "Nəfəs: qalxanda burundan nəfəs alırıq, \"çiçək açanda\" yavaş buraxırıq. 3 dəfə təkrar. Təsviri fəaliyyətdə çiçək açmış ağac düzəldəcəyik."
+ },
+ "game": {
+  "title": "Oyun: \"Quşlar qayıdır\"",
+  "sub": "Yuvanı tap! · 4 dəqiqə",
+  "scene": [
+   "swallow_bird",
+   "nest_with_eggs",
+   "sun",
+   "kite"
+  ],
+  "caption": "Yerdə halqalar — yuvalar, uşaqlar — quşlar",
+  "steps": [
+   [
+    "Quşlar uzaqdadır",
+    "Otağın o başında \"isti ölkə\"."
+   ],
+   [
+    "\"Yaz gəldi!\"",
+    "Qanad çalıb yavaş \"uçuruq\"."
+   ],
+   [
+    "Yuvanı tap",
+    "Halqaya gir, \"cik-cik\" de."
+   ]
+  ],
+  "rule": "uçanda bir-birimizə toxunmuruq, yuvaya ikimiz girə bilərik.",
+  "teacher": "\"Yaz gəldi!\" deyir, halqaları sayır.",
+  "child": "quş kimi \"uçur\", yuva tapır, səs çıxarır.",
+  "notes": "Hər dəfə bir halqanı götürün — yuvanı dostla bölüşürük. 3 dəfə oynayın. Sonda: \"Quşlar evə qayıtdı!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yaz gəldi — günəş isidir",
+    "sun"
+   ],
+   [
+    "Ağaclar çiçək açır",
+    "cherry_blossom"
+   ],
+   [
+    "Quşlar qayıdır, həşəratlar oyanır",
+    "swallow_bird",
+    "butterfly"
+   ],
+   [
+    "Mart, aprel, may — yaz ayları",
+    "tulip"
+   ]
+  ],
+  "question": "Yazda sən nə etməyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "deyir: \"Parkda gəzməyi sevirəm.\"",
+  "notes": "Refleksiya: \"Yazda qar nə olur? (əriyir) Kim qayıdır? (quşlar)\" Gəzintidə tumurcuqlara və ilk çiçəklərə baxacağıq."
+ },
+ "final": {
+  "line1": "Xoş gəldin,",
+  "line2": "yaz!",
+  "chant": "\"Günəş isti, çiçək gülür, quşlar gəlir — yaz gəlir!\"",
+  "hero": "kite",
+  "row": [
+   "tulip",
+   "sun",
+   "clapping_hands"
+  ],
+  "notes": "Rəngbərəng uşaqlara təşəkkür edir: \"Gəzintidə məni uçurun!\" Uşaqlar ona əl yelləyir."
+ }
+}

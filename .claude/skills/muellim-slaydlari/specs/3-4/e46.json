@@ -1,0 +1,300 @@
+{
+ "n": 46,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Həşəratlar\"",
+ "slug": "e46-hesaratlar-3-4-yas",
+ "cover": {
+  "line1": "Həşəratlar",
+  "line2": "",
+  "size": 48,
+  "sub": "Kərtənkələ Cəld qonşularını tanıdır!",
+  "icons": [
+   "lizard",
+   "butterfly",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "honeybee",
+   "lady_beetle",
+   "ant",
+   "grasshopper"
+  ],
+  "deco": "blossom"
+ },
+ "plan": {
+  "icons": [
+   "lizard",
+   "light_bulb",
+   "honeybee",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Cəldin qonşuları"
+   ],
+   [
+    "Kim həşəratdır?",
+    "Həşəratın bədəni",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Həşəratın işi",
+    "Böyüdücü ilə bax",
+    "Oyun: \"Qarışqalar yük daşıyır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq həşəratları (arı, kəpənək, qarışqa, uğur böcəyi, cırcırama, çəyirtkə) tanıyır və adlandırır; onların kiçik olduğunu, çoxunun qanadı olduğunu bilir; həşəratları incitməməyi, arıya toxunmamağı öyrənir.",
+  "materials": "oyuncaq kərtənkələ, həşərat şəkilləri, böyüdücü şüşə, həşərat oyuncaqları olan qutu, kiçik yumşaq kublar, \"yuva\" üçün parça.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Arı sancır — ona əl uzatmırıq. Həşəratları tutmuruq, öldürmürük. Oyunda yükü yavaş daşıyırıq, qaçmırıq."
+ },
+ "motivation": {
+  "title": "Cəldin qonşuları",
+  "sub": "Onun qonşuları balaca həşəratlardır.",
+  "scene": [
+   "lizard",
+   "blossom",
+   "sparkles"
+  ],
+  "bubble": "Qonşularım çox balacadır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cəld: \"Salam! Mən kərtənkələyəm.\""
+   ],
+   [
+    "Daşın altına baxırıq",
+    "Qonşular gizlənib."
+   ],
+   [
+    "Tanıyırıq",
+    "\"Kimdir bunlar?\""
+   ]
+  ],
+  "teacher": "kərtənkələni göstərir, daş şəklinin altından həşərat şəkillərini çıxarır.",
+  "child": "salamlaşır, həşəratları göstərir, tanıdığını adlandırır.",
+  "notes": "Müəllim: \"Cəld isti daşların üstündə yaşayır. Onun yanında çoxlu balaca qonşu var — həşəratlar. Gəlin, onları tanıyaq!\""
+ },
+ "concept": {
+  "title": "Kim həşəratdır?",
+  "sub": "Kiçik, çoxu qanadlı canlılar.",
+  "visual": [
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "ant",
+    "Qarışqa"
+   ],
+   [
+    "lady_beetle",
+    "Uğur böcəyi"
+   ]
+  ],
+  "facts": [
+   "Həşəratlar kiçikdir",
+   "Çoxunun qanadı var, uça bilir"
+  ],
+  "teacher": "şəkilləri göstərir, adları deyir.",
+  "child": "adları təkrar edir, kimin uçduğunu göstərir.",
+  "notes": "Əsas sözlər: HƏŞƏRAT, ARI, KƏPƏNƏK, QARIŞQA, UĞUR BÖCƏYİ. Qarışqanın qanadı yoxdur — o, yeriyir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "lady_beetle"
+   ],
+   [
+    "Kim bal verir?",
+    "honeybee"
+   ],
+   [
+    "Kəpənəyin qanadı necədir?",
+    "butterfly"
+   ],
+   [
+    "Arıya toxunmaq olar?",
+    "prohibited"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Arı bal verir.\"",
+  "notes": "Cavablar: 1) Uğur böcəyi. 2) Arı. 3) Rəngli, gözəl. 4) Yox, arı sancar. Müəllim: \"Arı yaxınlaşsa, əl yelləmirik, sakit dururuq.\""
+ },
+ "more": {
+  "title": "Həşəratın bədəni",
+  "sub": "Kiçikdir, amma hər şeyi var.",
+  "cols": [
+   [
+    "butterfly",
+    "Qanadlar",
+    "Uçmaq üçün."
+   ],
+   [
+    "ant",
+    "Ayaqlar",
+    "Altı ayaq."
+   ],
+   [
+    "lady_beetle",
+    "Bığcıqlar",
+    "Hiss etmək üçün."
+   ]
+  ],
+  "teacher": "böyük şəkildə hissələri göstərir, ayaqları uşaqlarla sayır.",
+  "child": "hissəni göstərir, adını deyir, müəllimlə ayaqları sayır.",
+  "notes": "Ayaqları hər tərəfdə 3 sayırıq: 1, 2, 3 — və o biri tərəfdə 1, 2, 3. Söz + jest: bığcıq — iki barmağı başın üstündə tərpədirik."
+ },
+ "life": {
+  "title": "Daha kimlər var?",
+  "sub": "Çəməndə və gölün yanında.",
+  "items": [
+   [
+    "dragonfly",
+    "Cırcırama"
+   ],
+   [
+    "grasshopper",
+    "Çəyirtkə"
+   ],
+   [
+    "bug",
+    "Tırtıl"
+   ],
+   [
+    "honeybee",
+    "Arı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Cırcırama suyun üstündə uçur. Çəyirtkə hoppanır.\"",
+  "child": "adı təkrar edir, çəyirtkə kimi bir dəfə hoppanır.",
+  "notes": "Tırtıl böyüyüb kəpənəyə çevrilir — müəllim bunu sadə deyir. Uşaqlar əlləri ilə \"barama\" qurub \"kəpənək\" kimi açılır."
+ },
+ "task1": {
+  "title": "Həşəratın işi",
+  "sub": "Hər həşəratın öz işi var.",
+  "corner": "lizard",
+  "cards": [
+   [
+    "honeybee",
+    "Arı",
+    "Çiçəkdən bal yığır."
+   ],
+   [
+    "ant",
+    "Qarışqa",
+    "Yuva tikir, yük daşıyır."
+   ],
+   [
+    "butterfly",
+    "Kəpənək",
+    "Çiçəkdən-çiçəyə uçur."
+   ]
+  ],
+  "teacher": "soruşur: \"Kim yük daşıyır? Kim bal yığır?\"",
+  "child": "kartı tapır, cümlə ilə cavab verir.",
+  "notes": "Qarışqa çox çalışqandır — özündən ağır yük daşıyır. Arı çiçəklərə kömək edir. Hər uşaq bir cümlə deyir."
+ },
+ "task2": {
+  "title": "Böyüdücü ilə bax",
+  "sub": "Kiçik şeyi böyük görürük.",
+  "cards": [
+   [
+    "magnifying_glass_tilted_left",
+    "Böyüdücü",
+    "Şəklə yaxın tut."
+   ],
+   [
+    "eyes",
+    "Bax",
+    "Nə gördün?"
+   ],
+   [
+    "speech_balloon",
+    "Danış",
+    "\"Ayaqları var!\""
+   ]
+  ],
+  "teacher": "böyüdücünü necə tutmağı göstərir, kiçik həşərat şəkli verir.",
+  "child": "növbə ilə baxır, gördüyünü deyir.",
+  "notes": "Böyüdücü ilə günəşə baxmırıq! Riyaziyyatda böyüdücü ilə tədqiqat aparacağıq — bu, ilk tanışlıqdır. Böyüdücünü ehtiyatla ötürürük."
+ },
+ "game": {
+  "title": "Oyun: \"Qarışqalar yük daşıyır\"",
+  "sub": "Birlikdə daşıyırıq · 4 dəqiqə",
+  "scene": [
+   "ant",
+   "package",
+   "house",
+   "sparkles"
+  ],
+  "caption": "Kublar — yük, parça — yuva",
+  "steps": [
+   [
+    "Cüt ol",
+    "İki qarışqa yan-yana durur."
+   ],
+   [
+    "Yükü götür",
+    "Kubu iki nəfər tutur."
+   ],
+   [
+    "Yuvaya apar",
+    "Yavaş-yavaş, düşürmədən."
+   ]
+  ],
+  "rule": "yükü yavaş daşıyırıq, itələşmirik.",
+  "teacher": "cütləri qurur, \"Yük gəldi!\" işarəsini verir.",
+  "child": "dostu ilə kubu yuvaya aparır, kubları sayır.",
+  "notes": "Sonda yuvadakı kubları sayırıq: 1, 2, 3. Müəllim: \"Qarışqalar birlikdə çalışanda yük yüngül olur!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Arı, kəpənək, qarışqa, uğur böcəyi",
+    "honeybee",
+    "ant"
+   ],
+   [
+    "Həşəratlar kiçikdir, çoxu uçur",
+    "butterfly"
+   ],
+   [
+    "Böyüdücü ilə baxdıq",
+    "magnifying_glass_tilted_left"
+   ],
+   [
+    "Həşəratları incitmirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Yazda hansı həşəratı görmək istəyirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "həşəratın adını deyir.",
+  "notes": "Refleksiya: \"Kim bal verir? (arı) Arıya toxunuruq? (yox)\" Yazda gəzintidə həşəratları müşahidə edəcəyik."
+ },
+ "final": {
+  "line1": "Kiçik dostları",
+  "line2": "qoruyuruq!",
+  "chant": "\"Arı — vızz, kəpənək — pırr, qarışqa — çalışqan!\"",
+  "hero": "lizard",
+  "row": [
+   "honeybee",
+   "butterfly",
+   "clapping_hands"
+  ],
+  "notes": "Cəld deyir: \"Qonşularımı incitməyin! Yazda görüşənədək!\" Uşaqlar ona əl yelləyir."
+ }
+}

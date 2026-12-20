@@ -1,0 +1,301 @@
+{
+ "n": 41,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Mətbəx əşyaları\"",
+ "slug": "e41-metbex-esyalari-3-4-yas",
+ "cover": {
+  "line1": "Mətbəx",
+  "line2": "əşyaları",
+  "size": 48,
+  "sub": "Begemot Toppuş mətbəxdə nə tapdı?",
+  "icons": [
+   "hippopotamus",
+   "teapot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "hot_beverage",
+   "spoon",
+   "pot_of_food",
+   "fork_and_knife_with_plate"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hippopotamus",
+   "light_bulb",
+   "teapot",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Toppuşun səbəti"
+   ],
+   [
+    "Qab-qacaq",
+    "Nə nəyə lazımdır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qabları qruplaşdır",
+    "Qabları yuyaq",
+    "Oyun: \"Aşpazın köməkçiləri\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq mətbəx əşyalarını (çaydan, fincan, nəlbəki, boşqab, qaşıq, çəngəl, qazan, tava) tanıyır və adlandırır; hər əşyanın nəyə lazım olduğunu deyir; bıçaq və isti qabın təhlükəli olduğunu bilir.",
+  "materials": "oyuncaq begemot, oyuncaq qab-qacaq dəsti (çaydan, fincan, nəlbəki, boşqab, qaşıq, çəngəl, qazan, tava), səbət, kiçik süfrə, ekran (arakəsmə), su qabı, süngər.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Bıçağa yalnız böyüklər toxunur. İsti çaydana, sobaya yaxınlaşmırıq. Şüşə qab əvəzinə plastik qablar işlədilir."
+ },
+ "motivation": {
+  "title": "Toppuşun səbəti",
+  "sub": "Begemot mətbəxdə nələr tapıb?",
+  "scene": [
+   "hippopotamus",
+   "basket",
+   "teapot"
+  ],
+  "bubble": "Ham-ham! Bunlar nədir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Toppuş: \"Salam, balalar!\""
+   ],
+   [
+    "Səbəti açırıq",
+    "\"Bax, nə gətirmişəm!\""
+   ],
+   [
+    "Adlandırırıq",
+    "\"Çaydan! Qaşıq!\""
+   ]
+  ],
+  "teacher": "begemotu göstərir, səbətdən əşyaları bir-bir çıxarır.",
+  "child": "salamlaşır, əşyanı tanıyır, adını deyir.",
+  "notes": "Müəllim: \"Toppuş mətbəxdə gəzib, çox şey tapıb, amma adlarını bilmir. Gəlin, ona öyrədək!\""
+ },
+ "concept": {
+  "title": "Qab-qacaq",
+  "sub": "Mətbəxdə yaşayan əşyalar.",
+  "visual": [
+   [
+    "teapot",
+    "Çaydan"
+   ],
+   [
+    "hot_beverage",
+    "Fincan, nəlbəki"
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Boşqab"
+   ],
+   [
+    "pot_of_food",
+    "Qazan"
+   ]
+  ],
+  "facts": [
+   "Qab-qacaq mətbəxdə saxlanılır",
+   "Onları yuyub təmiz saxlayırıq"
+  ],
+  "teacher": "hər əşyanı göstərir, adını aydın deyir.",
+  "child": "əşyanı əlinə alır, adını təkrar edir.",
+  "notes": "Əsas sözlər: QAB-QACAQ, ÇAYDAN, FİNCAN, NƏLBƏKİ, BOŞQAB, QAZAN, TAVA. Gil işində nəlbəki və fincan düzəldəcəyik — müəllim formasına diqqət çəkir: nəlbəki yastıdır, fincanın qulpu var."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "teapot"
+   ],
+   [
+    "Şorbanı nə ilə yeyirik?",
+    "spoon"
+   ],
+   [
+    "Yeməyi harada bişiririk?",
+    "pot_of_food"
+   ],
+   [
+    "Bıçağı kim götürür?",
+    "kitchen_knife"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə deyir.",
+  "child": "2–4 sözlə cavab verir: \"Qaşıqla yeyirik.\"",
+  "notes": "Cavablar: 1) Çaydan. 2) Qaşıqla. 3) Qazanda, tavada. 4) Böyüklər — uşaqlar bıçağa toxunmur."
+ },
+ "more": {
+  "title": "Nə nəyə lazımdır?",
+  "sub": "Hər qabın öz işi var.",
+  "cols": [
+   [
+    "teapot",
+    "Çaydan",
+    "Çay dəmləyirik."
+   ],
+   [
+    "cooking",
+    "Tava",
+    "Yumurta qızardırıq."
+   ],
+   [
+    "bowl_with_spoon",
+    "Kasa",
+    "Şorba tökürük."
+   ]
+  ],
+  "teacher": "soruşur: \"Çayı nəyə tökürük? Yumurtanı harada bişiririk?\"",
+  "child": "əşyanı göstərir, işini deyir.",
+  "notes": "Söz + jest: çay tökürük — əli əyirik; qaşıqla yeyirik — ağıza aparırıq. Tava və qazan sobada isti olur — toxunmuruq!"
+ },
+ "life": {
+  "title": "Mətbəxdə kim işləyir?",
+  "sub": "Evdə və bağçada.",
+  "items": [
+   [
+    "woman_cook",
+    "Aşpaz xala"
+   ],
+   [
+    "woman",
+    "Anam"
+   ],
+   [
+    "shallow_pan_of_food",
+    "Plov bişir"
+   ],
+   [
+    "sponge",
+    "Qabları yuyur"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bağçada bizə kim yemək bişirir?\"",
+  "child": "aşpazın adını deyir, evdə anasına necə kömək etdiyini danışır.",
+  "notes": "Bu həftə \"Təmizlik\" şeirini oxuyuruq — müəllim xatırladır: təmizlik mətbəxdə də vacibdir. Aşpaza \"Sağ olun!\" deməyi öyrədirik."
+ },
+ "task1": {
+  "title": "Qabları qruplaşdır",
+  "sub": "Hansı qab nəyə lazımdır?",
+  "corner": "hippopotamus",
+  "cards": [
+   [
+    "hot_beverage",
+    "Çay üçün",
+    "Çaydan, fincan."
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Yemək üçün",
+    "Boşqab, qaşıq."
+   ],
+   [
+    "pot_of_food",
+    "Bişirmək üçün",
+    "Qazan, tava."
+   ]
+  ],
+  "teacher": "üç qrup kartını qoyur, qabları qarışıq verir.",
+  "child": "qabı götürür, adını deyib qrupuna qoyur: \"Fincan — çay üçün.\"",
+  "notes": "Hər uşaq 1–2 qab qoyur. Müəllim soruşur: \"Tava nə üçündür? (bişirmək üçün)\" Toppuş öyrənir və sevinir."
+ },
+ "task2": {
+  "title": "Qabları yuyaq",
+  "sub": "Təmiz qab — sağlam uşaq.",
+  "cards": [
+   [
+    "droplet",
+    "Su",
+    "Qabı islat."
+   ],
+   [
+    "sponge",
+    "Süngər",
+    "Sil-sil, ov."
+   ],
+   [
+    "check_mark_button",
+    "Təmiz!",
+    "Qurut, yerinə qoy."
+   ]
+  ],
+  "teacher": "plastik boşqabı süngərlə yumağı göstərir.",
+  "child": "oyuncaq qabı süngərlə \"yuyur\", ardıcıllığı deyir.",
+  "notes": "Ardıcıllıq: islat — sil — qurut. Su azdır, uşaqlar qolunu çirmələyir. Sonra əllər dəsmalla qurulanır."
+ },
+ "game": {
+  "title": "Oyun: \"Aşpazın köməkçiləri\"",
+  "sub": "Aşpaz nə istəyir? · 4 dəqiqə",
+  "scene": [
+   "cook",
+   "pot_of_food",
+   "spoon",
+   "hippopotamus"
+  ],
+  "caption": "Müəllim — aşpaz, uşaqlar — köməkçilər",
+  "steps": [
+   [
+    "Aşpaz istəyir",
+    "\"Şorba bişirirəm — qazan lazımdır!\""
+   ],
+   [
+    "Köməkçi gətirir",
+    "Rəfdən qazanı götürür."
+   ],
+   [
+    "Təşəkkür",
+    "\"Sağ ol, köməkçim!\""
+   ]
+  ],
+  "rule": "rəfə növbə ilə gedirik, qabı iki əllə aparırıq.",
+  "teacher": "aşpaz papağı taxır, nə lazım olduğunu deyir.",
+  "child": "uyğun qabı tapıb gətirir, adını deyir.",
+  "notes": "İstəklər: çay üçün fincan, yumurta üçün tava, şorba üçün kasa və qaşıq. Sonra bir uşaq aşpaz olur. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Çaydan, fincan, boşqab, qazan",
+    "teapot",
+    "pot_of_food"
+   ],
+   [
+    "Hər qabın öz işi var",
+    "cooking"
+   ],
+   [
+    "Qabları qruplaşdırdıq, yuduq",
+    "hot_beverage",
+    "sponge"
+   ],
+   [
+    "Bıçaq və isti qab — təhlükəli",
+    "warning"
+   ]
+  ],
+  "question": "Evdə mətbəxdə anana necə kömək edirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "köməyini danışır: \"Qaşıqları düzürəm.\"",
+  "notes": "Refleksiya: \"Çayı nəyə tökürük? (fincana) Bıçağı kim götürür? (böyüklər)\" Evdə süfrəyə qaşıq düzməyi tapşırın."
+ },
+ "final": {
+  "line1": "Mətbəxdə",
+  "line2": "köməkçiyəm!",
+  "chant": "\"Çaydan — çay, qazan — şorba, qaşıq — ham-ham, sağ ol, aşpaz!\"",
+  "hero": "hippopotamus",
+  "row": [
+   "teapot",
+   "spoon",
+   "clapping_hands"
+  ],
+  "notes": "Toppuş deyir: \"İndi bütün qabların adını bilirəm!\" — və mətbəxə qayıdır."
+ }
+}

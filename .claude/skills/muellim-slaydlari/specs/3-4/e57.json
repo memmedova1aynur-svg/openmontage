@@ -1,0 +1,301 @@
+{
+ "n": 57,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Hansı heyvan nə yeyir?\" (didaktik oyun)",
+ "slug": "e57-hansi-heyvan-ne-yeyir-3-4-yas",
+ "cover": {
+  "line1": "Hansı heyvan",
+  "line2": "nə yeyir?",
+  "size": 44,
+  "sub": "Lama Tükcük nahar paylayır!",
+  "icons": [
+   "llama",
+   "basket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "bone",
+   "honey_pot",
+   "banana"
+  ],
+  "deco": "fork_and_knife"
+ },
+ "plan": {
+  "icons": [
+   "llama",
+   "light_bulb",
+   "carrot",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tükcüyün səbəti"
+   ],
+   [
+    "Kimin sevimli yeməyi?",
+    "Ot yeyən, ət yeyən",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kimə nə verək?",
+    "Səhv yeməyi tap",
+    "Oyun: \"Heyvanları yemləyək\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ev və vəhşi heyvanların nə yediyini bilir və cümlə ilə deyir: \"Dovşan kök yeyir.\"; heyvanla yeməyi uyğunlaşdırır; səhv uyğunluğu tapıb düzəldir; didaktik oyunun qaydasına əməl edir.",
+  "materials": "oyuncaq lama, heyvan şəkilləri (pişik, it, inək, dovşan, ayı, meymun, dələ, toyuq), yemək kartları (süd, sümük, ot, kök, bal, banan, şabalıd, dən), səbət, lotto lövhələri.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Noyabrda \"Dovşan nə yeyir?\" mövzusunu keçmişik — indi çox heyvanla didaktik oyun qururuq. Zooparkda və küçədə heyvanlara özbaşına yem vermirik."
+ },
+ "motivation": {
+  "title": "Tükcüyün səbəti",
+  "sub": "Nahar kimə çatacaq?",
+  "scene": [
+   "llama",
+   "basket",
+   "sparkles"
+  ],
+  "bubble": "Dostlarım acdır! Kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tükcük: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Səbətə baxırıq",
+    "Kök, sümük, bal, banan..."
+   ],
+   [
+    "Qarışıqlıq",
+    "\"Kimə nə verim, bilmirəm!\""
+   ]
+  ],
+  "teacher": "lamanı göstərir, səbətdən yemək kartlarını çıxarır.",
+  "child": "salamlaşır, yeməkləri adlandırır.",
+  "notes": "Müəllim: \"Tükcük bu gün aşpazdır. Amma heyvanların nə yediyini qarışdırır. Gəlin, ona kömək edək!\""
+ },
+ "concept": {
+  "title": "Kimin sevimli yeməyi?",
+  "sub": "Hər heyvan öz yeməyini sevir.",
+  "visual": [
+   [
+    "rabbit",
+    "Dovşan — kök"
+   ],
+   [
+    "dog",
+    "İt — sümük"
+   ],
+   [
+    "bear",
+    "Ayı — bal"
+   ],
+   [
+    "monkey",
+    "Meymun — banan"
+   ]
+  ],
+  "facts": [
+   "Heyvanlar müxtəlif yemək yeyir",
+   "Ev heyvanına insan yem verir"
+  ],
+  "teacher": "heyvanı və yeməyini göstərir, cümlə deyir.",
+  "child": "cümləni təkrar edir: \"Ayı bal yeyir.\"",
+  "notes": "Əsas sözlər: YEM, YEYİR, SEVİR, ACDIR, TOXDUR. Cümlə modeli: \"... ... yeyir.\" Uşaq heyvanın adını və yeməyini birləşdirir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pişik nə içir?",
+    "cat"
+   ],
+   [
+    "İnək nə yeyir?",
+    "cow"
+   ],
+   [
+    "Dələ nə yeyir?",
+    "squirrel"
+   ],
+   [
+    "Toyuq nə dənləyir?",
+    "chicken"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "cümlə ilə cavab verir: \"İnək ot yeyir.\"",
+  "notes": "Cavablar: 1) Süd içir (balıq da yeyir). 2) Ot, saman. 3) Qoz, fındıq, şabalıd, göbələk. 4) Dən."
+ },
+ "more": {
+  "title": "Ot yeyən, ət yeyən",
+  "sub": "Heyvanlar fərqli yeyir.",
+  "cols": [
+   [
+    "cow",
+    "Ot yeyir",
+    "İnək, at, dovşan."
+   ],
+   [
+    "lion",
+    "Ət yeyir",
+    "Şir, canavar."
+   ],
+   [
+    "bear",
+    "Hər şey yeyir",
+    "Bal, giləmeyvə, balıq."
+   ]
+  ],
+  "teacher": "üç qrupu göstərir, hər qrupa bir heyvan əlavə edir.",
+  "child": "heyvanın şəklini qrupa qoyur, deyir: \"At ot yeyir.\"",
+  "notes": "3–4 yaş üçün sadə ayırırıq: ot, ət, hər şey. Söz + jest: ot yeyən — yavaş çeynəyir; ət yeyən — \"rrr\" — dişləri göstəririk."
+ },
+ "life": {
+  "title": "Evdə heyvanı necə yemləyirik?",
+  "sub": "Böyüklə birlikdə.",
+  "items": [
+   [
+    "cat",
+    "Pişiyə qabda süd"
+   ],
+   [
+    "dog",
+    "İtə öz yemi"
+   ],
+   [
+    "fish",
+    "Balığa azca yem"
+   ],
+   [
+    "bird",
+    "Quşa dən"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Evdə heyvanınıza kim yem verir?\"",
+  "child": "evdəki heyvanının nə yediyini danışır.",
+  "notes": "Heyvanı öz qabından yemləyirik. Bizim şirniyyat, çips heyvana ziyandır. Yem verəndən sonra əllər yuyulur."
+ },
+ "task1": {
+  "title": "Kimə nə verək?",
+  "sub": "Lotto: yeməyi sahibinə qoy.",
+  "corner": "llama",
+  "cards": [
+   [
+    "honey_pot",
+    "Bal",
+    "Ayıya."
+   ],
+   [
+    "banana",
+    "Banan",
+    "Meymuna."
+   ],
+   [
+    "sheaf_of_rice",
+    "Dən",
+    "Toyuğa."
+   ]
+  ],
+  "teacher": "hər uşağa heyvanlı lotto lövhəsi verir, yemək kartını göstərir: \"Bal kimindir?\"",
+  "child": "kartı öz heyvanına qoyur, cümlə deyir: \"Ayı bal yeyir.\"",
+  "notes": "Lövhədə 3 heyvan var. Kartı götürən uşaq cümlə deməlidir. Lövhəsi dolan \"Doydum!\" deyir — Tükcük alqışlayır."
+ },
+ "task2": {
+  "title": "Səhv yeməyi tap",
+  "sub": "Tükcük qarışdırıb.",
+  "cards": [
+   [
+    "rabbit",
+    "Dovşana sümük?",
+    "Yox — kök!"
+   ],
+   [
+    "dog",
+    "İtə bal?",
+    "Yox — sümük!"
+   ],
+   [
+    "monkey",
+    "Meymuna ot?",
+    "Yox — banan!"
+   ]
+  ],
+  "teacher": "heyvanların yanına səhv yemək qoyur: \"Hər şey düzdür?\"",
+  "child": "səhvi tapır, \"Yox!\" deyir, yeməyi dəyişir.",
+  "notes": "Uşaqlar səhvi tapanda gülür — bu, yaxşıdır. Hər uşaq düzəldib cümlə deyir: \"Meymun banan yeyir.\""
+ },
+ "game": {
+  "title": "Oyun: \"Heyvanları yemləyək\"",
+  "sub": "Kim acdır? · 4 dəqiqə",
+  "scene": [
+   "llama",
+   "basket",
+   "carrot",
+   "rabbit"
+  ],
+  "caption": "Otaqda heyvan şəkilləri, ortada yemək səbəti",
+  "steps": [
+   [
+    "\"Ayı acdır!\"",
+    "Müəllim heyvanı çağırır."
+   ],
+   [
+    "Yeməyi tap",
+    "Səbətdən balı götür."
+   ],
+   [
+    "Apar",
+    "Ayının şəklinə qoy, \"Nuş olsun!\" de."
+   ]
+  ],
+  "rule": "səbətə növbə ilə gəlirik, yeriyərək aparırıq.",
+  "teacher": "heyvanı çağırır, uşağı adı ilə seçir.",
+  "child": "yeməyi tapır, aparır, \"Nuş olsun!\" deyir.",
+  "notes": "Hər uşaq 1 dəfə gedir. Sonda bütün heyvanlar \"tox\" olur. Tükcük də öz yeməyini istəyir: \"Mən ot, meyvə yeyirəm!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dovşan kök, ayı bal yeyir",
+    "rabbit",
+    "bear"
+   ],
+   [
+    "İnək ot, toyuq dən yeyir",
+    "cow",
+    "chicken"
+   ],
+   [
+    "Səhvləri tapdıq",
+    "magnifying_glass_tilted_left"
+   ],
+   [
+    "Heyvana öz yemini veririk",
+    "bowl_with_spoon"
+   ]
+  ],
+  "question": "Sənin sevimli heyvanın nə yeyir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə deyir: \"Pişiyim balıq yeyir.\"",
+  "notes": "Refleksiya: \"Kim bal sevir? (ayı) Meymun nə yeyir? (banan)\" Gələn məşğələdə heyvanların səslərini öyrənəcəyik."
+ },
+ "final": {
+  "line1": "Hamı",
+  "line2": "toxdur!",
+  "chant": "\"Dovşan — kök, ayı — bal, meymun — banan, nuş olsun!\"",
+  "hero": "llama",
+  "row": [
+   "carrot",
+   "honey_pot",
+   "clapping_hands"
+  ],
+  "notes": "Tükcük deyir: \"Sizin sayənizdə hamını doyurdum!\" — və başını əyib \"sağ ol\" deyir."
+ }
+}

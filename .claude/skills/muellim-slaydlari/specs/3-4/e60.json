@@ -1,0 +1,300 @@
+{
+ "n": 60,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Təhlükəli əşyalar\"",
+ "slug": "e60-tehlukeli-esyalar-3-4-yas",
+ "cover": {
+  "line1": "Təhlükəli",
+  "line2": "əşyalar",
+  "size": 48,
+  "sub": "Dinozavr Uzunboyun hər şeyə toxunur!",
+  "icons": [
+   "sauropod",
+   "warning",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "scissors",
+   "kitchen_knife",
+   "matchbox",
+   "pill"
+  ],
+  "deco": "prohibited"
+ },
+ "plan": {
+  "icons": [
+   "sauropod",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Uzunboyun nə tapdı?"
+   ],
+   [
+    "Təhlükəli əşyalar",
+    "Niyə təhlükəlidir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Oyuncaq, yoxsa təhlükəli?",
+    "Qayçını ötürək",
+    "Oyun: \"Toxunma — oyna!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq təhlükəli əşyaları (bıçaq, qayçı, iynə, kibrit, dərman, ütü, isti çaydan, rozetka) tanıyır və adlandırır; onların niyə təhlükəli olduğunu sadə cümlə ilə deyir; belə əşyanı görəndə toxunmayıb böyüyə deməyi bilir; uşaq qayçısını düzgün ötürür.",
+  "materials": "oyuncaq dinozavr, təhlükəli əşyaların şəkilləri, oyuncaq şəkilləri, iki qutu (\"oyuncaq qutusu\" və \"böyüyün rəfi\"), uşaq qayçıları (ucu küt), qırmızı və yaşıl kartlar.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Əsl bıçaq, iynə, kibrit, dərman məşğələyə gətirilmir — yalnız şəkillər. Uşaq qayçısı müəllimin nəzarəti ilə işlədilir."
+ },
+ "motivation": {
+  "title": "Uzunboyun nə tapdı?",
+  "sub": "Uzunboyun hündür rəfdən şeylər götürüb.",
+  "scene": [
+   "sauropod",
+   "scissors",
+   "warning"
+  ],
+  "bubble": "Bax! Bu parlaq şey nədir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Uzunboyun: \"Salam, dostlar!\""
+   ],
+   [
+    "Tapıntıya baxırıq",
+    "\"Mən qayçı, dərman tapdım!\""
+   ],
+   [
+    "Dayandırırıq",
+    "\"Toxunma, Uzunboyun!\""
+   ]
+  ],
+  "teacher": "dinozavrı göstərir, yanına təhlükəli əşya şəkillərini qoyur.",
+  "child": "dinozavra \"toxunma!\" deyir, səbəbini düşünür.",
+  "notes": "Müəllim: \"Uzunboyunun boynu uzundur — ən hündür rəfə də çatır. O, hər şeyi bilmək istəyir. Bu yaxşıdır, amma bəzi əşyalar təhlükəlidir. Gəlin, ona öyrədək!\""
+ },
+ "concept": {
+  "title": "Təhlükəli əşyalar",
+  "sub": "Bunlarla yalnız böyüklər işləyir.",
+  "visual": [
+   [
+    "kitchen_knife",
+    "Bıçaq"
+   ],
+   [
+    "sewing_needle",
+    "İynə"
+   ],
+   [
+    "matchbox",
+    "Kibrit"
+   ],
+   [
+    "pill",
+    "Dərman"
+   ]
+  ],
+  "facts": [
+   "Təhlükəli əşyaya toxunmuruq",
+   "Görəndə böyüyə deyirik"
+  ],
+  "teacher": "şəkilləri göstərir, adını deyir.",
+  "child": "adını təkrar edir, \"toxunmuram\" deyir.",
+  "notes": "Əsas sözlər: TƏHLÜKƏLİ, İTİ, İSTİ, KƏSİR, YANDIRIR. Dərman konfet deyil — onu yalnız böyük verir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "matchbox"
+   ],
+   [
+    "Bıçaq niyə təhlükəlidir?",
+    "kitchen_knife"
+   ],
+   [
+    "Dərmanı kim verir?",
+    "pill"
+   ],
+   [
+    "İsti çaydana toxunmaq olar?",
+    "teapot"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir: \"Bıçaq kəsir.\"",
+  "notes": "Cavablar: 1) Kibrit. 2) İtidir, əli kəsir. 3) Anam, həkim — böyüklər. 4) Yox, əli yandırır."
+ },
+ "more": {
+  "title": "Niyə təhlükəlidir?",
+  "sub": "Üç səbəb.",
+  "cols": [
+   [
+    "kitchen_knife",
+    "İtidir",
+    "Kəsir, deşir."
+   ],
+   [
+    "fire",
+    "İstidir",
+    "Yandırır."
+   ],
+   [
+    "electric_plug",
+    "Elektrik",
+    "Vurur."
+   ]
+  ],
+  "teacher": "hər səbəbi göstərir, əşyaları qruplara ayırır.",
+  "child": "əşyanı səbəbinə görə qoyur: \"Ütü istidir.\"",
+  "notes": "Qruplar: iti — bıçaq, iynə, qayçı; isti — kibrit, ütü, çaydan, soba; elektrik — rozetka, naqil. Hər qrupa bir uşaq əşya əlavə edir."
+ },
+ "life": {
+  "title": "Evdə nə edirik?",
+  "sub": "Ehtiyatlı uşaq qaydaları.",
+  "items": [
+   [
+    "electric_plug",
+    "Rozetkaya toxunmuram"
+   ],
+   [
+    "teapot",
+    "İsti çaydana toxunmuram"
+   ],
+   [
+    "pill",
+    "Dərmanı yemirəm"
+   ],
+   [
+    "woman",
+    "Anama deyirəm"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Evdə ütü işləyir. Nə edirsən?\"",
+  "child": "qaydanı deyir.",
+  "notes": "Hər uşaq bir qayda deyir. Valideynlərə: təhlükəli əşyalar uşağın əli çatmayan yerdə saxlanmalıdır."
+ },
+ "task1": {
+  "title": "Oyuncaq, yoxsa təhlükəli?",
+  "sub": "İki qutuya ayır.",
+  "corner": "sauropod",
+  "cards": [
+   [
+    "teddy_bear",
+    "Ayıcıq",
+    "Oyuncaq qutusuna."
+   ],
+   [
+    "scissors",
+    "Böyük qayçı",
+    "Böyüyün rəfinə."
+   ],
+   [
+    "sewing_needle",
+    "İynə",
+    "Böyüyün rəfinə."
+   ]
+  ],
+  "teacher": "iki qutu qoyur: \"Bu — oyuncaq qutusu, bu — böyüyün rəfi.\"",
+  "child": "şəkli götürür, adını deyir, qutuya qoyur.",
+  "notes": "Hər uşaq 1–2 şəkil yerləşdirir. Əlavə şəkillər: top, kub, kibrit, dərman. Uzunboyun izləyir: \"İndi bilirəm, hansına toxunmaq olar!\""
+ },
+ "task2": {
+  "title": "Qayçını ötürək",
+  "sub": "Uşaq qayçısı da ehtiyat istəyir.",
+  "cards": [
+   [
+    "scissors",
+    "Bağla",
+    "Qayçının ağzı bağlı."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Tutacaqla ver",
+    "Ucu səndə qalsın."
+   ],
+   [
+    "chair",
+    "Otur",
+    "Qayçı ilə gəzmirik."
+   ]
+  ],
+  "teacher": "uşaq qayçısını necə ötürməyi göstərir.",
+  "child": "cütlə qayçını bağlı, tutacağı irəli ötürür, \"buyur\" deyir.",
+  "notes": "Hər uşaq bir dəfə ötürür və alır. Qayçı ilə qaçmırıq, oynamırıq. Kəsib-yapışdırma məşğələlərində bu qayda ilə işləyəcəyik."
+ },
+ "game": {
+  "title": "Oyun: \"Toxunma — oyna!\"",
+  "sub": "Tez fikirləş! · 4 dəqiqə",
+  "scene": [
+   "sauropod",
+   "red_circle",
+   "green_circle",
+   "teddy_bear"
+  ],
+  "caption": "Təhlükəli — əllər arxada, oyuncaq — əl çal",
+  "steps": [
+   [
+    "Şəkilə bax",
+    "Müəllim şəkil göstərir."
+   ],
+   [
+    "Təhlükəlidirsə",
+    "Əlləri arxada gizlədirik."
+   ],
+   [
+    "Oyuncaqdırsa",
+    "Əl çalırıq: \"Oyna!\""
+   ]
+  ],
+  "rule": "yerimizdə dururuq, cavabı hərəkətlə veririk.",
+  "teacher": "şəkilləri qarışıq, əvvəl yavaş, sonra tez göstərir.",
+  "child": "əllərini gizlədir və ya əl çalır, adını deyir.",
+  "notes": "Şəkillər: top, bıçaq, kub, kibrit, kukla, dərman, maşın, ütü. Sonda Uzunboyun da oynayır və heç səhv etmir!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bıçaq, iynə, kibrit, dərman",
+    "kitchen_knife",
+    "matchbox"
+   ],
+   [
+    "İti kəsir, isti yandırır",
+    "fire"
+   ],
+   [
+    "Görəndə böyüyə deyirik",
+    "woman"
+   ],
+   [
+    "Qayçını bağlı ötürürük",
+    "scissors"
+   ]
+  ],
+  "question": "Evdə hansı təhlükəli əşyaya toxunmursan?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "əşyanın adını və səbəbini deyir.",
+  "notes": "Refleksiya: \"Dərmanı kim verir? (böyüklər) Kibriti görsən? (toxunmuram, böyüyə deyirəm)\""
+ },
+ "final": {
+  "line1": "Toxunmuram,",
+  "line2": "böyüyə deyirəm!",
+  "chant": "\"Bıçaq — yox, kibrit — yox, oyuncaq — bəli, oynayaq!\"",
+  "hero": "sauropod",
+  "row": [
+   "teddy_bear",
+   "prohibited",
+   "clapping_hands"
+  ],
+  "notes": "Uzunboyun deyir: \"İndi mən də ehtiyatlı dinozavram!\""
+ }
+}

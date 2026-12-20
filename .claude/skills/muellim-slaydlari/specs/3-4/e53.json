@@ -1,0 +1,300 @@
+{
+ "n": 53,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Bahar bayramı\"",
+ "slug": "e53-bahar-bayrami-3-4-yas",
+ "cover": {
+  "line1": "Bahar",
+  "line2": "bayramı",
+  "size": 48,
+  "sub": "Bahar qızı Novruzgül bayram xəbəri gətirdi!",
+  "icons": [
+   "woman_dancing",
+   "semeni",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "kosa_hat",
+   "egg",
+   "candle",
+   "shekerbura"
+  ],
+  "deco": "sun_with_face"
+ },
+ "plan": {
+  "icons": [
+   "woman_dancing",
+   "light_bulb",
+   "semeni",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bahar qızı gəldi"
+   ],
+   [
+    "Novruz nədir?",
+    "Dörd çərşənbə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Səməni göyərdək",
+    "Yumurta döyüşdürək",
+    "Oyun: \"Tonqaldan tullanaq\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Novruz bayramının baharın gəlişi bayramı olduğunu bilir; bayram adətlərini (səməni, tonqal, boyanmış yumurta, Kosa və Keçəl) adlandırır; \"Bayramınız mübarək!\" deyib təbrik etməyi öyrənir.",
+  "materials": "Bahar qızı kuklası (və ya gül çələngi), Kosa papağı, göyərmiş səməni, buğda dənləri, nəlbəki, boyanmış taxta (və ya plastik) yumurtalar, qırmızı lent (\"tonqal\"), şam (yandırılmamış), bayram şəkilləri.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Əsl tonqala və yanan şama böyüksüz yaxınlaşmırıq. Buğda dənlərini ağıza, buruna salmırıq. \"Tonqal\" yerdə düz sərilmiş lentdir — üstündən addımlayıb hoppanırıq."
+ },
+ "motivation": {
+  "title": "Bahar qızı gəldi!",
+  "sub": "O, bahar xəbəri gətirib.",
+  "scene": [
+   "woman_dancing",
+   "semeni",
+   "sparkles"
+  ],
+  "bubble": "Bayram gəlir! Bahar gəlir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Novruzgül: \"Salam, balalar!\""
+   ],
+   [
+    "Xəbəri eşidirik",
+    "\"Novruz bayramı gəlir!\""
+   ],
+   [
+    "Sevinirik",
+    "Hamı əl çalır."
+   ]
+  ],
+  "teacher": "gül çələngini taxır, şən səslə danışır, səmənini göstərir.",
+  "child": "salamlaşır, səmənini görür, əl çalır.",
+  "notes": "Müəllim: \"Bahar qızı Novruzgül hər il yazla gəlir. Novruz — baharın gəlişi bayramıdır. Bayramda Kosa və Keçəl də uşaqları güldürür. Gəlin, bu bayramı tanıyaq!\""
+ },
+ "concept": {
+  "title": "Novruz nədir?",
+  "sub": "Bahar bayramı — yeni ilin başlanğıcı.",
+  "visual": [
+   [
+    "semeni",
+    "Səməni"
+   ],
+   [
+    "fire",
+    "Tonqal"
+   ],
+   [
+    "egg",
+    "Boyalı yumurta"
+   ],
+   [
+    "kosa_hat",
+    "Kosa və Keçəl"
+   ]
+  ],
+  "facts": [
+   "Novruz martda, yaz gələndə qeyd olunur",
+   "Evlər təmizlənir, süfrə bəzənir"
+  ],
+  "teacher": "şəkilləri göstərir, hər adəti bir cümlə ilə deyir.",
+  "child": "sözü təkrar edir: \"Səməni. Tonqal.\"",
+  "notes": "Əsas sözlər: NOVRUZ, BAHAR, SƏMƏNİ, TONQAL, KOSA, KEÇƏL. Təbrik: \"Bayramınız mübarək!\" Cavab: \"Sizin də bayramınız mübarək!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "kosa_hat"
+   ],
+   [
+    "Səməni hansı rəngdədir?",
+    "semeni"
+   ],
+   [
+    "Bayramda yumurtanı nə edirik?",
+    "egg"
+   ],
+   [
+    "Bayramda nə deyirik?",
+    "speech_balloon"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Səməni yaşıldır.\"",
+  "notes": "Cavablar: 1) Kosa. 2) Yaşıl. 3) Boyayırıq, döyüşdürürük. 4) \"Bayramınız mübarək!\""
+ },
+ "more": {
+  "title": "Dörd çərşənbə",
+  "sub": "Bayramdan əvvəl dörd çərşənbə.",
+  "cols": [
+   [
+    "droplet",
+    "Su çərşənbəsi",
+    "Su təzələnir."
+   ],
+   [
+    "fire",
+    "Od çərşənbəsi",
+    "Günəş isidir."
+   ],
+   [
+    "seedling",
+    "Torpaq çərşənbəsi",
+    "Torpaq oyanır."
+   ]
+  ],
+  "teacher": "hər çərşənbəni şəkillə göstərir, sadə cümlə deyir.",
+  "child": "sözü təkrar edir, hərəkətlə göstərir.",
+  "notes": "Dördüncüsü — Yel çərşənbəsi: külək ağacları oyadır (wind_face şəkli). Söz + jest: su — əllərlə dalğa; od — barmaqları titrədib yuxarı; yel — üfürürük; torpaq — çömbəlib qalxırıq."
+ },
+ "life": {
+  "title": "Bayramda nə edirik?",
+  "sub": "Evdə və bağçada.",
+  "items": [
+   [
+    "broom",
+    "Evi təmizləyirik"
+   ],
+   [
+    "candle",
+    "Şam yandırırıq"
+   ],
+   [
+    "shekerbura",
+    "Şirniyyat bişiririk"
+   ],
+   [
+    "people_hugging",
+    "Qohumlara gedirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sizin evdə bayrama necə hazırlaşırlar?\"",
+  "child": "evdəki hazırlığı danışır: \"Anam şəkərbura bişirir.\"",
+  "notes": "Şamı böyüklər yandırır, biz uzaqdan baxırıq. Hər uşaq bir cümlə deyir. Bu həftə \"Bahar mənəm\" şeirini oxuyuruq."
+ },
+ "task1": {
+  "title": "Səməni göyərdək",
+  "sub": "Bayramın yaşıl rəmzi.",
+  "corner": "semeni",
+  "cards": [
+   [
+    "sheaf_of_rice",
+    "Buğda",
+    "Nəlbəkiyə sərilir."
+   ],
+   [
+    "droplet",
+    "Su",
+    "Hər gün azca su."
+   ],
+   [
+    "semeni",
+    "Səməni",
+    "Yaşıl göyərir!"
+   ]
+  ],
+  "teacher": "nəlbəkiyə islanmış buğda sərir, artıq göyərmiş səmənini göstərir.",
+  "child": "növbə ilə buğdanın üstünə azca su tökür.",
+  "notes": "Səməni 7–10 günə göyərir — hər gün baxacağıq. Bayramda səmənini qırmızı lentlə bağlayırıq. İşdən sonra əllər yuyulur."
+ },
+ "task2": {
+  "title": "Yumurta döyüşdürək",
+  "sub": "Kimin yumurtası möhkəmdir?",
+  "cards": [
+   [
+    "egg",
+    "Yumurtanı tut",
+    "Ucu yuxarı."
+   ],
+   [
+    "handshake",
+    "Cütünü tap",
+    "Dostunla üz-üzə."
+   ],
+   [
+    "trophy",
+    "Kim qalib?",
+    "Yavaşca vur: \"Tıq!\""
+   ]
+  ],
+  "teacher": "taxta yumurtalarla nümunə göstərir, yavaş vurmağı öyrədir.",
+  "child": "cütlə yumurtaları yavaşca toqquşdurur, rəngini deyir.",
+  "notes": "Taxta və ya plastik yumurta işlədilir. Müəllim: \"Bayramda böyüklər bişmiş yumurtanı boyayır, uşaqlar döyüşdürür.\" Hamı qalib — hamı gülür."
+ },
+ "game": {
+  "title": "Oyun: \"Tonqaldan tullanaq\"",
+  "sub": "Ağırlığım-uğurluğum! · 4 dəqiqə",
+  "scene": [
+   "fire",
+   "kosa_hat",
+   "semeni",
+   "sun_with_face"
+  ],
+  "caption": "Yerdəki qırmızı lent — \"tonqal\"",
+  "steps": [
+   [
+    "Növbəyə dururuq",
+    "Bir-birinin ardınca."
+   ],
+   [
+    "Lentdən hoppanırıq",
+    "\"Ağırlığım-uğurluğum bu odda yansın!\""
+   ],
+   [
+    "Novruzgül alqışlayır",
+    "\"Afərin!\""
+   ]
+  ],
+  "rule": "itələşmirik, öndəki keçəndən sonra hoppanırıq.",
+  "teacher": "lenti yerə sərir, uşaqları növbə ilə keçirir, əlindən tutur.",
+  "child": "sözü deyib lentin üstündən hoppanır.",
+  "notes": "Lent yerə düz sərilir — hündürlük yoxdur. Əsl tonqalın üstündən uşaqlar hoppanmır — yalnız böyüklərlə, uzaqdan baxırıq. 2 dairə oynayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Novruz — bahar bayramıdır",
+    "sun_with_face"
+   ],
+   [
+    "Səməni, tonqal, boyalı yumurta",
+    "semeni",
+    "egg"
+   ],
+   [
+    "Kosa və Keçəl uşaqları güldürür",
+    "kosa_hat"
+   ],
+   [
+    "\"Bayramınız mübarək!\"",
+    "speech_balloon"
+   ]
+  ],
+  "question": "Bayramda kimi təbrik edəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "deyir: \"Nənəmi. Bayramınız mübarək!\"",
+  "notes": "Refleksiya: \"Novruz hansı fəslin bayramıdır? (yazın) Səməni nədən göyərir? (buğdadan)\" Növbəti məşğələdə bayram xonçası hazırlayacağıq."
+ },
+ "final": {
+  "line1": "Bayramınız",
+  "line2": "mübarək!",
+  "chant": "\"Səməni yaşıl, yumurta qırmızı — gəl, bahar, gəl, Novruz!\"",
+  "hero": "woman_dancing",
+  "row": [
+   "semeni",
+   "egg",
+   "clapping_hands"
+  ],
+  "notes": "Novruzgül hər uşağa \"bayram payı\" — kağız şəkərbura verir və rəqs edib gedir."
+ }
+}

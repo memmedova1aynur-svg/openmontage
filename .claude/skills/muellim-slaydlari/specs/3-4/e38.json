@@ -1,0 +1,302 @@
+{
+ "n": 38,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Canlı və cansız təbiət\"",
+ "slug": "e38-canli-ve-cansiz-tebiet-3-4-yas",
+ "cover": {
+  "line1": "Canlı və",
+  "line2": "cansız təbiət",
+  "size": 44,
+  "sub": "Oyuncaq at Yelquyruq soruşur: \"Mən canlıyam?\"",
+  "icons": [
+   "carousel_horse",
+   "fish",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cat",
+   "seedling",
+   "rock",
+   "teddy_bear"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "carousel_horse",
+   "light_bulb",
+   "seedling",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Yelquyruğun sualı"
+   ],
+   [
+    "Canlı nədir?",
+    "Canlı nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Canlı, yoxsa cansız?",
+    "Gülə qulluq edək",
+    "Oyun: \"Kuklam canlandı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq canlını (insan, heyvan, bitki) cansızdan (daş, oyuncaq, stul) ayırır; canlının nəfəs aldığını, yediyini, böyüdüyünü bilir; sadə cümlə ilə deyir: \"Pişik canlıdır.\"",
+  "materials": "oyuncaq at (yelləncək at), dibçəkdə gül, akvarium və ya balıq şəkli, daş, oyuncaq ayı, stul şəkli, iki səbət (yaşıl — canlı, boz — cansız), kiçik su qabı.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Daşları və kiçik əşyaları ağıza almırıq. Oyunda bir-birimizə toxunmadan hərəkət edirik."
+ },
+ "motivation": {
+  "title": "Yelquyruğun sualı",
+  "sub": "\"Mən də canlıyam?\"",
+  "scene": [
+   "carousel_horse",
+   "seedling",
+   "sparkles"
+  ],
+  "bubble": "Mən gözəl atam! Mən canlıyam?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yelquyruq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Sualı eşidirik",
+    "\"Mən canlıyam, ya yox?\""
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, birlikdə öyrənək!\""
+   ]
+  ],
+  "teacher": "oyuncaq atı göstərir, onun adından danışır.",
+  "child": "salam verir, fikrini deyir: \"Canlıdır!\" və ya \"Yox!\"",
+  "notes": "Müəllim: \"Yelquyruğun gözləri, ayaqları, quyruğu var. Amma o, ot yeyirmi? Böyüyürmü? Gəlin, canlı nədir — öyrənək, sonra Yelquyruğa cavab verək.\""
+ },
+ "concept": {
+  "title": "Canlı nədir?",
+  "sub": "Canlı nəfəs alır, yeyir, böyüyür.",
+  "visual": [
+   [
+    "child",
+    "İnsan"
+   ],
+   [
+    "cat",
+    "Heyvan"
+   ],
+   [
+    "fish",
+    "Balıq"
+   ],
+   [
+    "potted_plant",
+    "Bitki"
+   ]
+  ],
+  "facts": [
+   "İnsan, heyvan, bitki — canlıdır",
+   "Daş, oyuncaq, stul — cansızdır"
+  ],
+  "teacher": "şəkilləri bir-bir göstərir: \"Pişik canlıdır. O, nəfəs alır.\"",
+  "child": "təkrar edir: \"Pişik canlıdır.\" Əlini sinəsinə qoyub nəfəs alır.",
+  "notes": "Əsas sözlər: CANLI, CANSIZ, NƏFƏS ALIR, YEYİR, BÖYÜYÜR. Bitki də canlıdır — su içir, böyüyür, amma yeriyə bilmir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pişik canlıdır?",
+    "cat"
+   ],
+   [
+    "Daş böyüyürmü?",
+    "rock"
+   ],
+   [
+    "Gül nə içir?",
+    "potted_plant"
+   ],
+   [
+    "Oyuncaq at ot yeyirmi?",
+    "carousel_horse"
+   ]
+  ],
+  "teacher": "sual verir, cavabı \"çünki\" sözü ilə tamamlayır.",
+  "child": "2–4 sözlə cavab verir: \"Bəli, canlıdır.\"",
+  "notes": "Cavablar: 1) Bəli — nəfəs alır. 2) Yox, daş böyümür. 3) Su içir. 4) Yox — oyuncaq at cansızdır. Müəllim: \"Yelquyruq, sən oyuncaqsan, amma biz səni sevirik!\""
+ },
+ "more": {
+  "title": "Canlı nə edir?",
+  "sub": "Üç əlamət.",
+  "cols": [
+   [
+    "face_exhaling",
+    "Nəfəs alır",
+    "Pişik də, biz də."
+   ],
+   [
+    "bowl_with_spoon",
+    "Yeyir, içir",
+    "Gül də su içir."
+   ],
+   [
+    "seedling",
+    "Böyüyür",
+    "Toxum ağac olur."
+   ]
+  ],
+  "teacher": "hər əlaməti hərəkətlə göstərir: nəfəs alır, \"yeyir\", əlləri yuxarı qaldırıb \"böyüyür\".",
+  "child": "hərəkəti təkrar edir, sözü deyir.",
+  "notes": "Söz + jest: nəfəs alır — sinəni şişirdirik; yeyir — qaşığı ağıza aparırıq; böyüyür — çömbəlirik, yavaş-yavaş qalxırıq."
+ },
+ "life": {
+  "title": "Ətrafımızda nə var?",
+  "sub": "Pəncərədən baxaq.",
+  "items": [
+   [
+    "deciduous_tree",
+    "Ağac — canlı"
+   ],
+   [
+    "bird",
+    "Quş — canlı"
+   ],
+   [
+    "rock",
+    "Daş — cansız"
+   ],
+   [
+    "automobile",
+    "Maşın — cansız"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, soruşur: \"Ağac böyüyürmü? Maşın böyüyürmü?\"",
+  "child": "şəklə baxır, \"canlı\" və ya \"cansız\" deyir.",
+  "notes": "Pəncərədən baxıb canlıları tapırıq: ağac, quş, pişik. Maşın hərəkət edir, amma canlı deyil — onu insan sürür."
+ },
+ "task1": {
+  "title": "Canlı, yoxsa cansız?",
+  "sub": "Hər şəkil öz səbətinə.",
+  "corner": "basket",
+  "cards": [
+   [
+    "dog",
+    "İt",
+    "Yaşıl səbətə."
+   ],
+   [
+    "teddy_bear",
+    "Ayıcıq",
+    "Boz səbətə."
+   ],
+   [
+    "tulip",
+    "Lalə",
+    "Yaşıl səbətə."
+   ]
+  ],
+  "teacher": "iki səbət qoyur: \"Yaşıl — canlılar, boz — cansızlar.\"",
+  "child": "şəkli götürür, adını deyib səbətə qoyur: \"İt canlıdır.\"",
+  "notes": "Hər uşaq 1–2 şəkil qoyur. Səhv olanda müəllim soruşur: \"Ayıcıq yemək yeyir? Böyüyür? Deməli...\" — uşaq özü düzəldir."
+ },
+ "task2": {
+  "title": "Gülə qulluq edək",
+  "sub": "Canlıya su lazımdır.",
+  "cards": [
+   [
+    "potted_plant",
+    "Bax",
+    "Torpaq qurudur?"
+   ],
+   [
+    "droplet",
+    "Su ver",
+    "Az-az tökürük."
+   ],
+   [
+    "sun",
+    "İşığa qoy",
+    "Gül günəşi sevir."
+   ]
+  ],
+  "teacher": "dibçəyi göstərir, su qabından azca tökməyi öyrədir.",
+  "child": "növbə ilə torpağa toxunur, azca su tökür.",
+  "notes": "Müəllim: \"Daşa su töksək, böyüyəcək? Yox! Gül isə canlıdır — su içib böyüyəcək.\" Sonra uşaqlar əllərini yuyur."
+ },
+ "game": {
+  "title": "Oyun: \"Kuklam canlandı\"",
+  "sub": "Cütlərlə oynayırıq · 4 dəqiqə",
+  "scene": [
+   "nesting_dolls",
+   "child",
+   "cat",
+   "rock"
+  ],
+  "caption": "Bir uşaq — kukla, biri — sahibi",
+  "steps": [
+   [
+    "Kukla durur",
+    "Kukla özü tərpənmir."
+   ],
+   [
+    "Sahibi tərpədir",
+    "Kuklanın qolunu yavaşca qaldırır."
+   ],
+   [
+    "\"Canlan!\"",
+    "Kukla uşağa çevrilir — atılıb-düşür."
+   ]
+  ],
+  "rule": "dostumuzun qolunu yavaş tərpədirik, dartmırıq.",
+  "teacher": "cütləri qurur, \"Canlan!\" işarəsini verir.",
+  "child": "kukla kimi donur, sonra \"canlanır\"; rolları dəyişir.",
+  "notes": "Sual: \"Kukla özü yeriyə bilir? (yox) Bəs sən? (bəli — mən canlıyam!)\" Rolları 2 dəfə dəyişin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Canlı nəfəs alır, yeyir, böyüyür",
+    "face_exhaling",
+    "seedling"
+   ],
+   [
+    "İnsan, heyvan, bitki — canlıdır",
+    "child",
+    "cat"
+   ],
+   [
+    "Daş, oyuncaq — cansızdır",
+    "rock",
+    "teddy_bear"
+   ],
+   [
+    "Canlılara qayğı göstəririk",
+    "droplet"
+   ]
+  ],
+  "question": "Evdə hansı canlı var?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "evdəki canlını adlandırır: \"Pişiyim var.\"",
+  "notes": "Refleksiya: \"Kukla canlıdır? (yox) Gül canlıdır? (bəli) Niyə? (su içir, böyüyür)\" Evdə valideynlə canlıları saymağı tapşırın."
+ },
+ "final": {
+  "line1": "Canlılar",
+  "line2": "böyüyür!",
+  "chant": "\"Nəfəs alır, yeyir, böyüyür — demək canlıdır!\"",
+  "hero": "carousel_horse",
+  "row": [
+   "seedling",
+   "cat",
+   "clapping_hands"
+  ],
+  "notes": "Yelquyruq deyir: \"Mən cansızam, amma sizin dostunuzam!\" Uşaqlar oyuncaq ata əl yelləyir."
+ }
+}

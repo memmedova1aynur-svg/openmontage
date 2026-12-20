@@ -1,0 +1,301 @@
+{
+ "n": 43,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Zooparkda\"",
+ "slug": "e43-zooparkda-3-4-yas",
+ "cover": {
+  "line1": "Zooparkda",
+  "line2": "",
+  "size": 48,
+  "sub": "Dəvə Hörgüclü bizi zooparka çağırır!",
+  "icons": [
+   "camel",
+   "elephant",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "lion",
+   "giraffe",
+   "monkey",
+   "penguin"
+  ],
+  "deco": "ticket"
+ },
+ "plan": {
+  "icons": [
+   "camel",
+   "light_bulb",
+   "giraffe",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Hörgüclünın dəvəti"
+   ],
+   [
+    "Zooparkda kim yaşayır?",
+    "Kim necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "İsti və soyuq yerlər",
+    "Heyvan kimi yeri",
+    "Oyun: \"Zooparka ekskursiya\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq zoopark heyvanlarını (şir, fil, zürafə, meymun, zebra, ağ ayı, pinqvin) tanıyır və adlandırır; hər birinin bir xüsusiyyətini deyir; zooparkda davranış qaydalarını bilir; 3-ə qədər heyvanları sayır.",
+  "materials": "oyuncaq dəvə, zoopark heyvanlarının şəkilləri və ya oyuncaqları, \"bilet\" kartları, \"qəfəs\" üçün stullar, mavi və sarı parça (soyuq və isti yer).",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Riyaziyyatda 3 ədədini keçirik — heyvanları 3-ə qədər sayırıq. Hərəkətli tapşırıqda bir-birimizdən aralı dururuq."
+ },
+ "motivation": {
+  "title": "Hörgüclünın dəvəti",
+  "sub": "Bilet hər kəsə çatır!",
+  "scene": [
+   "camel",
+   "ticket",
+   "sparkles"
+  ],
+  "bubble": "Zooparkıma gəlin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Hörgüclü: \"Salam, dostlar!\""
+   ],
+   [
+    "Bilet alırıq",
+    "Hər uşağa bir bilet."
+   ],
+   [
+    "Yola düşürük",
+    "\"Zooparka gedirik!\""
+   ]
+  ],
+  "teacher": "dəvəni göstərir, hər uşağa \"bilet\" verir.",
+  "child": "bileti alır, \"sağ ol\" deyir.",
+  "notes": "Müəllim: \"Zooparkda çox heyvan yaşayır. Onlar uzaq ölkələrdən gəlib. İnsanlar onlara qulluq edir.\""
+ },
+ "concept": {
+  "title": "Zooparkda kim yaşayır?",
+  "sub": "Vəhşi heyvanlar.",
+  "visual": [
+   [
+    "lion",
+    "Şir"
+   ],
+   [
+    "elephant",
+    "Fil"
+   ],
+   [
+    "giraffe",
+    "Zürafə"
+   ],
+   [
+    "monkey",
+    "Meymun"
+   ]
+  ],
+  "facts": [
+   "Zooparkda heyvanlara insanlar qulluq edir",
+   "Onlar vəhşi heyvanlardır — onlara yaxınlaşmırıq"
+  ],
+  "teacher": "şəkilləri göstərir, adı aydın deyir.",
+  "child": "adını təkrar edir, şəkli göstərir.",
+  "notes": "Əsas sözlər: ZOOPARK, ŞİR, FİL, ZÜRAFƏ, MEYMUN, VƏHŞİ. Zooparkda heyvanlara baxan adama baxıcı deyirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "zebra"
+   ],
+   [
+    "Kimin boynu uzundur?",
+    "giraffe"
+   ],
+   [
+    "Kimin xortumu var?",
+    "elephant"
+   ],
+   [
+    "Neçə meymun var? (3)",
+    "monkey"
+   ]
+  ],
+  "teacher": "sual verir, 3 meymun şəklini sayır.",
+  "child": "2–4 sözlə cavab verir, barmaqla sayır.",
+  "notes": "Cavablar: 1) Zebra. 2) Zürafənin. 3) Filin. 4) Üç meymun — 1, 2, 3. Müəllim tam cümlə ilə təkrar edir: \"Zürafənin boynu uzundur.\""
+ },
+ "more": {
+  "title": "Kim necədir?",
+  "sub": "Hər heyvanın bir xüsusiyyəti var.",
+  "cols": [
+   [
+    "elephant",
+    "Fil",
+    "İri, xortumlu."
+   ],
+   [
+    "lion",
+    "Şir",
+    "Yallı, güclü."
+   ],
+   [
+    "zebra",
+    "Zebra",
+    "Ağ-qara zolaqlı."
+   ]
+  ],
+  "teacher": "heyvanı göstərir: \"Fil necədir? İri. Nəyi var? Xortumu.\"",
+  "child": "\"necədir\" sualına cavab verir, əllə göstərir.",
+  "notes": "Söz + jest: iri — əlləri geniş açırıq; xortum — qolu burnun qabağında yelləyirik; yal — əllə başın ətrafını göstəririk."
+ },
+ "life": {
+  "title": "Zooparkda qaydalar",
+  "sub": "Heyvanlar da, biz də salamat.",
+  "items": [
+   [
+    "prohibited",
+    "Yem vermirik"
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Əl uzatmırıq"
+   ],
+   [
+    "shushing_face",
+    "Qışqırmırıq"
+   ],
+   [
+    "people_holding_hands",
+    "Böyüklə gəzirik"
+   ]
+  ],
+  "teacher": "qaydanı göstərir, səbəbini sadə deyir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Səbəblər: yemimiz heyvana ziyandır; heyvan dişləyə bilər; səs-küy heyvanı qorxudur; böyükdən aralananda itə bilərik."
+ },
+ "task1": {
+  "title": "İsti və soyuq yerlər",
+  "sub": "Kim harada yaşayır?",
+  "corner": "camel",
+  "cards": [
+   [
+    "polar_bear",
+    "Ağ ayı",
+    "Soyuq yerdə, buzda."
+   ],
+   [
+    "camel",
+    "Dəvə",
+    "İsti səhrada."
+   ],
+   [
+    "penguin",
+    "Pinqvin",
+    "Soyuq yerdə, suda üzür."
+   ]
+  ],
+  "teacher": "mavi (soyuq) və sarı (isti) parçanı yerə sərir.",
+  "child": "heyvanın şəklini uyğun parçaya qoyur: \"Ağ ayı soyuqda.\"",
+  "notes": "Zooparkda heyvanlar üçün öz yerlərinə oxşar şərait yaradırlar. Şir, fil, zürafə, meymun — isti yerlərdən gəlib (sarı parça)."
+ },
+ "task2": {
+  "title": "Heyvan kimi yeri",
+  "sub": "Göstər — dostun tapsın!",
+  "cards": [
+   [
+    "elephant",
+    "Fil",
+    "Ağır, yavaş addım."
+   ],
+   [
+    "giraffe",
+    "Zürafə",
+    "Pəncə üstə, boyunu uzat."
+   ],
+   [
+    "penguin",
+    "Pinqvin",
+    "Ləngər vur, əllər yanda."
+   ]
+  ],
+  "teacher": "hər hərəkəti göstərir, sonra uşaqlardan birini seçir.",
+  "child": "heyvan kimi yeriyir, başqaları kim olduğunu tapır.",
+  "notes": "Hərəkət yerində və ya 3–4 addım edilir. Pəncə üstə yeriyəndə müvazinət üçün əllər yanda. Bir-birimizə toxunmuruq."
+ },
+ "game": {
+  "title": "Oyun: \"Zooparka ekskursiya\"",
+  "sub": "Biletlə içəri! · 4 dəqiqə",
+  "scene": [
+   "ticket",
+   "lion",
+   "giraffe",
+   "monkey"
+  ],
+  "caption": "Stullar — qəfəslər, müəllim — bələdçi",
+  "steps": [
+   [
+    "Bileti göstər",
+    "Hər uşaq qapıda bileti verir."
+   ],
+   [
+    "Qəfəsə yaxınlaş",
+    "Bələdçi tapmaca deyir."
+   ],
+   [
+    "Tap və say",
+    "\"Meymun! Bir, iki, üç!\""
+   ]
+  ],
+  "rule": "bələdçinin ardınca gedirik, qəfəsə əl uzatmırıq.",
+  "teacher": "bələdçi olur, hər \"qəfəsdə\" tapmaca deyir.",
+  "child": "tapmacanı tapır, heyvanları sayır, qaydanı xatırlayır.",
+  "notes": "Tapmacalar: \"Uzun boynu var, ağacdan yarpaq yeyir.\" (zürafə) \"Ağacda atılır, banan sevir.\" (meymun) Hər qəfəsdə 1–3 oyuncaq heyvan olur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Şir, fil, zürafə, meymun",
+    "lion",
+    "elephant"
+   ],
+   [
+    "Ağ ayı və pinqvin soyuğu sevir",
+    "polar_bear",
+    "penguin"
+   ],
+   [
+    "Heyvanlara yem vermirik",
+    "prohibited"
+   ],
+   [
+    "Heyvanları 3-ə qədər saydıq",
+    "monkey"
+   ]
+  ],
+  "question": "Zooparkda hansı heyvanı görmək istəyirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "heyvanın adını və bir xüsusiyyətini deyir.",
+  "notes": "Refleksiya: \"Kimin xortumu var? (filin) Zooparkda nə etmirik? (yem vermirik, qışqırmırıq)\""
+ },
+ "final": {
+  "line1": "Zooparkda",
+  "line2": "nə gözəldir!",
+  "chant": "\"Fil — iri, zürafə — uzun, zebra — zolaq-zolaq!\"",
+  "hero": "camel",
+  "row": [
+   "elephant",
+   "giraffe",
+   "clapping_hands"
+  ],
+  "notes": "Hörgüclü deyir: \"Gəldiyiniz üçün sağ olun! Yenə gəlin!\" Uşaqlar biletləri xatirə kimi saxlayır."
+ }
+}

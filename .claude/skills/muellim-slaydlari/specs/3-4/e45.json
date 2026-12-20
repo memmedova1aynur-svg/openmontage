@@ -1,0 +1,300 @@
+{
+ "n": 45,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Meşədəki heyvanlar (ayı, tülkü, canavar)\"",
+ "slug": "e45-mesedeki-heyvanlar-3-4-yas",
+ "cover": {
+  "line1": "Meşədəki",
+  "line2": "heyvanlar",
+  "size": 46,
+  "sub": "Bəbir Xaldar meşəni göstərir!",
+  "icons": [
+   "leopard",
+   "bear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "fox",
+   "wolf",
+   "squirrel",
+   "hedgehog"
+  ],
+  "deco": "evergreen_tree"
+ },
+ "plan": {
+  "icons": [
+   "leopard",
+   "light_bulb",
+   "bear",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xaldarın meşəsi"
+   ],
+   [
+    "Ayı, tülkü, canavar",
+    "Necədirlər?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Quyruğundan tanı",
+    "Qışda meşədə",
+    "Oyun: \"Ayı yatıb\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq meşə heyvanlarını (ayı, tülkü, canavar, dələ, kirpi) tanıyır və adlandırır; onların görünüşünü (rəng, ölçü, quyruq) təsvir edir; vəhşi heyvanların meşədə yaşadığını və qışda necə yaşadığını bilir.",
+  "materials": "oyuncaq bəbir (və ya şəkli), ayı, tülkü, canavar, dələ, kirpi şəkilləri, quyruq kartları, ayı maskası, kağız \"giləmeyvələr\", səbətlər, şam ağacı şəkli.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Oyunda \"evə\" qaçarkən bir-birimizi itələmirik, yerdə əşya qoymuruq — yıxılmamaq üçün. Bu həftə \"Ayı və dostları\" hekayəsini oxuyuruq."
+ },
+ "motivation": {
+  "title": "Xaldarın meşəsi",
+  "sub": "Meşədə kimlər yaşayır?",
+  "scene": [
+   "leopard",
+   "evergreen_tree",
+   "paw_prints"
+  ],
+  "bubble": "Salam! Meşəmə xoş gəldiniz!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Xaldar: \"Salam, uşaqlar!\""
+   ],
+   [
+    "İzləri görürük",
+    "\"Bu izlər kimindir?\""
+   ],
+   [
+    "Meşəyə gedirik",
+    "Pəncə üstə, səssiz."
+   ]
+  ],
+  "teacher": "bəbiri göstərir, yerdəki kağız izləri göstərir.",
+  "child": "salamlaşır, izlərə baxır, fikir söyləyir.",
+  "notes": "Müəllim: \"Bəbir Azərbaycanın meşələrində, dağlarında yaşayır. Meşədə səssiz gəzirik ki, heyvanları qorxutmayaq. Gəlin, Xaldarın qonşularını tanıyaq.\""
+ },
+ "concept": {
+  "title": "Ayı, tülkü, canavar",
+  "sub": "Onlar meşədə yaşayır — vəhşi heyvanlardır.",
+  "visual": [
+   [
+    "bear",
+    "Ayı"
+   ],
+   [
+    "fox",
+    "Tülkü"
+   ],
+   [
+    "wolf",
+    "Canavar"
+   ],
+   [
+    "evergreen_tree",
+    "Meşə"
+   ]
+  ],
+  "facts": [
+   "Vəhşi heyvanlar özləri yem tapır",
+   "İnsandan uzaqda, meşədə yaşayır"
+  ],
+  "teacher": "şəkli göstərir, adını iki dəfə deyir.",
+  "child": "adını təkrar edir, heyvanı göstərir.",
+  "notes": "Əsas sözlər: MEŞƏ, VƏHŞİ, AYI, TÜLKÜ, CANAVAR. Ev heyvanlarından fərqi: onlara insan qulluq etmir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "leopard"
+   ],
+   [
+    "Kim bal sevir?",
+    "bear"
+   ],
+   [
+    "Tülkü hansı rəngdədir?",
+    "fox"
+   ],
+   [
+    "Canavar necə səs çıxarır?",
+    "wolf"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Ayı bal sevir.\"",
+  "notes": "Cavablar: 1) Bəbir Xaldar. 2) Ayı. 3) Qırmızı (kürən). 4) \"Uuu!\" — ulayır. Uşaq tam cümlə ilə deyir: \"Canavar ulayır.\""
+ },
+ "more": {
+  "title": "Necədirlər?",
+  "sub": "Görünüşlərinə baxaq.",
+  "cols": [
+   [
+    "bear",
+    "Ayı",
+    "İri, qəhvəyi, ağır yeriyir."
+   ],
+   [
+    "fox",
+    "Tülkü",
+    "Kürən, quyruğu uzun, tüklü."
+   ],
+   [
+    "wolf",
+    "Canavar",
+    "Boz, dişləri iti."
+   ]
+  ],
+  "teacher": "soruşur: \"Ayı necədir? Böyük, yoxsa kiçik?\"",
+  "child": "rəngi və ölçünü deyir, ayı kimi ağır addımlayır.",
+  "notes": "Müqayisə: ayı — iri, tülkü — kiçik. Söz + jest: ağır — ayaqları yavaş qoyuruq; tüklü quyruq — əli arxada yelləyirik."
+ },
+ "life": {
+  "title": "Meşədə daha kim var?",
+  "sub": "Xaldarın digər qonşuları.",
+  "items": [
+   [
+    "squirrel",
+    "Dələ"
+   ],
+   [
+    "hedgehog",
+    "Kirpi"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "owl",
+    "Bayquş"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dələ ağacda yaşayır.\"",
+  "child": "şəkli adlandırır, kimin balaca olduğunu deyir.",
+  "notes": "Hekayəni xatırlayırıq: \"Ayının dostları kim idi?\" Uşaqlar meşə heyvanlarını sayır: 1, 2, 3."
+ },
+ "task1": {
+  "title": "Quyruğundan tanı",
+  "sub": "Quyruğu sahibinə qaytar.",
+  "corner": "leopard",
+  "cards": [
+   [
+    "fox",
+    "Tülkü",
+    "Uzun, tüklü quyruq."
+   ],
+   [
+    "rabbit",
+    "Dovşan",
+    "Qısa, yumru quyruq."
+   ],
+   [
+    "squirrel",
+    "Dələ",
+    "Qabarıq, qıvrım quyruq."
+   ]
+  ],
+  "teacher": "quyruq kartlarını qarışıq qoyur: \"Bu uzun quyruq kimindir?\"",
+  "child": "quyruğu heyvanın şəklinə qoyur, \"uzun — qısa\" deyir.",
+  "notes": "Hər uşaq bir quyruğu tapır. Müəllim müqayisə sualı verir: \"Kimin quyruğu uzundur? Kiminki qısadır?\""
+ },
+ "task2": {
+  "title": "Qışda meşədə",
+  "sub": "Heyvanlar qışı necə keçirir?",
+  "cards": [
+   [
+    "bear",
+    "Ayı",
+    "Yuvasında yatır."
+   ],
+   [
+    "squirrel",
+    "Dələ",
+    "Yığdığı qozu yeyir."
+   ],
+   [
+    "wolf",
+    "Canavar",
+    "Yem axtarır."
+   ]
+  ],
+  "teacher": "qış şəklini göstərir, hər heyvan haqqında bir cümlə deyir.",
+  "child": "cümləni təkrar edir, ayı kimi \"yatmağı\" göstərir.",
+  "notes": "İndi qışdır — ayı yazadək yatır. Dovşan qışda kürkünü dəyişir, ağarır — qarda görünmür. Səs-küy salmırıq ki, ayı oyanmasın!"
+ },
+ "game": {
+  "title": "Oyun: \"Ayı yatıb\"",
+  "sub": "Ayı oyananda — evə! · 4 dəqiqə",
+  "scene": [
+   "bear",
+   "zzz",
+   "blueberries",
+   "house"
+  ],
+  "caption": "Müəllim — ayı, uşaqlar — meşə heyvanları",
+  "steps": [
+   [
+    "Giləmeyvə yığırıq",
+    "\"Ayı yatıb, səs salmayaq...\""
+   ],
+   [
+    "Ayı oyanır",
+    "\"Rrr! Kim gəzir?\""
+   ],
+   [
+    "Evə!",
+    "Hamı sakitcə \"evə\" gedir."
+   ]
+  ],
+  "rule": "evə tələsmədən gedirik, itələşmirik, yıxılmırıq.",
+  "teacher": "ayı maskası taxır, \"yatır\", sonra yavaşca \"oyanır\".",
+  "child": "pəncə üstə gəzir, kağız giləmeyvə yığır, işarədə evə qayıdır.",
+  "notes": "Ayı uşaqları tutmur — sadəcə \"Rrr!\" deyir. 2–3 dəfə oynayın. Sonda ayı deyir: \"Mən də giləmeyvə istəyirəm!\" — uşaqlar onu qonaq edir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ayı, tülkü, canavar meşədə yaşayır",
+    "bear",
+    "fox"
+   ],
+   [
+    "Ayı — iri, tülkü — kürən",
+    "wolf"
+   ],
+   [
+    "Qışda ayı yatır",
+    "zzz"
+   ],
+   [
+    "Meşədə səs-küy salmırıq",
+    "shushing_face"
+   ]
+  ],
+  "question": "Sən hansı meşə heyvanını çəkmək istərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "heyvanı seçir, rəngini deyir.",
+  "notes": "Refleksiya: \"Kim qışda yatır? (ayı) Tülkünün quyruğu necədir? (uzun, tüklü)\" Rəsm məşğələsində seçdiyi heyvanı çəkəcək."
+ },
+ "final": {
+  "line1": "Meşə —",
+  "line2": "heyvanların evidir!",
+  "chant": "\"Ayı — iri, tülkü — kürən, canavar — boz, hamısı meşədə!\"",
+  "hero": "leopard",
+  "row": [
+   "bear",
+   "fox",
+   "clapping_hands"
+  ],
+  "notes": "Xaldar uşaqları yola salır: \"Meşəyə yenə gəlin, amma sakit gəlin!\""
+ }
+}

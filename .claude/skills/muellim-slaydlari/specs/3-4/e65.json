@@ -1,0 +1,300 @@
+{
+ "n": 65,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Peşələr\"",
+ "slug": "e65-peseler-3-4-yas",
+ "cover": {
+  "line1": "Peşələr",
+  "line2": "",
+  "size": 48,
+  "sub": "Pələng Bacarıqlı peşə seçə bilmir!",
+  "icons": [
+   "tiger",
+   "health_worker",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cook",
+   "firefighter",
+   "driver",
+   "teacher"
+  ],
+  "deco": "toolbox"
+ },
+ "plan": {
+  "icons": [
+   "tiger",
+   "light_bulb",
+   "health_worker",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bacarıqlının sualı"
+   ],
+   [
+    "Kim işləyir?",
+    "Kim nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Peşənin paltarı",
+    "Kim harada işləyir?",
+    "Oyun: \"Topu at — peşəni de\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq peşələri (həkim, aşpaz, sürücü, müəllim, yanğınsöndürən, fermer, rəssam) adlandırır; hər peşə sahibinin nə etdiyini fel ilə deyir (müalicə edir, bişirir, sürür); peşəyə lazım olan aləti tapır; hər işə hörmət etməyi öyrənir.",
+  "materials": "oyuncaq pələng, peşə şəkilləri, paltar kartları (ağ xalat, dəbilqə, kaska), iş yeri şəkilləri (xəstəxana, məktəb, yanğın maşını), yumşaq top, peşə papaqları.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Bu həftə \"Mən kiməm?\" şeirini oxuyuruq — müəllim şeiri kitabdan ifadəli oxuyur. Top yumşaqdır, üzə atılmır, aşağıdan diyirlədilir və ya ötürülür."
+ },
+ "motivation": {
+  "title": "Bacarıqlının sualı",
+  "sub": "Böyüyəndə kim olsun?",
+  "scene": [
+   "tiger",
+   "thinking_face",
+   "sparkles"
+  ],
+  "bubble": "Hamısını bacarmaq istəyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bacarıqlı: \"Salam, dostlar!\""
+   ],
+   [
+    "Sualı eşidirik",
+    "\"Hansı iş ən yaxşıdır?\""
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, peşələri tanıyaq!\""
+   ]
+  ],
+  "teacher": "pələngi göstərir, papaqları bir-bir onun başına qoyur.",
+  "child": "salamlaşır, papağa görə peşəni təxmin edir.",
+  "notes": "Müəllim: \"Bacarıqlı böyüyəndə işləmək istəyir, amma hansı işi seçəcəyini bilmir. Peşə — insanın işidir. Gəlin, ona peşələri göstərək.\""
+ },
+ "concept": {
+  "title": "Kim işləyir?",
+  "sub": "Hər peşənin adı var.",
+  "visual": [
+   [
+    "health_worker",
+    "Həkim"
+   ],
+   [
+    "cook",
+    "Aşpaz"
+   ],
+   [
+    "driver",
+    "Sürücü"
+   ],
+   [
+    "firefighter",
+    "Yanğınsöndürən"
+   ]
+  ],
+  "facts": [
+   "Peşə — insanın işidir",
+   "Bütün peşələr lazımdır"
+  ],
+  "teacher": "şəkilləri göstərir, peşəni adlandırır.",
+  "child": "adını təkrar edir: \"Ya-nğın-sön-dü-rən.\"",
+  "notes": "Əsas sözlər: PEŞƏ, HƏKİM, AŞPAZ, SÜRÜCÜ, YANĞINSÖNDÜRƏN, FERMER. Uzun sözü hecalarla, əl çalaraq deyirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "tiger"
+   ],
+   [
+    "Həkim nə edir?",
+    "health_worker"
+   ],
+   [
+    "Aşpaz nə edir?",
+    "cook"
+   ],
+   [
+    "Bağçada sizə kim dərs keçir?",
+    "teacher"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Həkim müalicə edir.\"",
+  "notes": "Cavablar: 1) Pələng Bacarıqlı. 2) Xəstələri müalicə edir. 3) Yemək bişirir. 4) Müəllim (tərbiyəçi). Fellərə diqqət: edir, bişirir, sürür, söndürür."
+ },
+ "more": {
+  "title": "Kim nə edir?",
+  "sub": "Peşə və iş.",
+  "cols": [
+   [
+    "driver",
+    "Sürücü",
+    "Avtobus sürür."
+   ],
+   [
+    "man_farmer",
+    "Fermer",
+    "Tarlada işləyir."
+   ],
+   [
+    "artist_palette",
+    "Rəssam",
+    "Şəkil çəkir."
+   ]
+  ],
+  "teacher": "peşəni deyir, işini hərəkətlə göstərir.",
+  "child": "hərəkəti təkrar edir, cümlə deyir.",
+  "notes": "Söz + jest: sürür — sükanı fırladırıq; əkir — çömbəlib toxum qoyuruq; çəkir — havada fırça ilə. Valideynlərin peşəsini soruşuruq."
+ },
+ "life": {
+  "title": "Valideynlərimizin peşəsi",
+  "sub": "Mənim anam, atam kimdir?",
+  "items": [
+   [
+    "health_worker",
+    "Həkim"
+   ],
+   [
+    "teacher",
+    "Müəllim"
+   ],
+   [
+    "construction_worker",
+    "İnşaatçı"
+   ],
+   [
+    "police_officer",
+    "Polis"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sənin anan harada işləyir?\"",
+  "child": "cavab verir: \"Anam həkimdir.\"",
+  "notes": "Valideynin peşəsini bilməyən uşağa ev tapşırığı: soruşub öyrənmək. Hər işə hörmət edirik — süpürgəçinin də, həkimin də."
+ },
+ "task1": {
+  "title": "Peşənin paltarı",
+  "sub": "Kim nə geyinir?",
+  "corner": "tiger",
+  "cards": [
+   [
+    "lab_coat",
+    "Ağ xalat",
+    "Həkim geyinir."
+   ],
+   [
+    "rescue_workers_helmet",
+    "Dəbilqə",
+    "Yanğınsöndürən taxır."
+   ],
+   [
+    "military_helmet",
+    "Kaska",
+    "Əsgər taxır."
+   ]
+  ],
+  "teacher": "paltar kartını göstərir: \"Bunu kim geyinir?\"",
+  "child": "kartı peşə şəklinin yanına qoyur, cümlə deyir: \"Həkim ağ xalat geyinir.\"",
+  "notes": "Peşə sahibini paltarından tanıyırıq. Bacarıqlı paltarları bir-bir \"geyinir\" — uşaqlar onun kim olduğunu deyir."
+ },
+ "task2": {
+  "title": "Kim harada işləyir?",
+  "sub": "İş yerini tap.",
+  "cards": [
+   [
+    "hospital",
+    "Xəstəxana",
+    "Həkim işləyir."
+   ],
+   [
+    "school",
+    "Məktəb",
+    "Müəllim işləyir."
+   ],
+   [
+    "fire_engine",
+    "Yanğın maşını",
+    "Yanğınsöndürən gəlir."
+   ]
+  ],
+  "teacher": "iş yeri şəklini göstərir: \"Burada kim işləyir?\"",
+  "child": "peşəni tapır, cümlə deyir: \"Həkim xəstəxanada işləyir.\"",
+  "notes": "Əlavə sual: \"Aşpaz harada işləyir? (mətbəxdə) Sürücü? (avtobusda)\" Hər uşaq bir cümlə deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Topu at — peşəni de\"",
+  "sub": "Kim nə edir? · 4 dəqiqə",
+  "scene": [
+   "tiger",
+   "soccer_ball",
+   "cook",
+   "driver"
+  ],
+  "caption": "Dairədə otururuq, top gəzir",
+  "steps": [
+   [
+    "Müəllim topu diyirlədir",
+    "\"Aşpaz!\""
+   ],
+   [
+    "Uşaq tutur",
+    "\"Aşpaz bişirir!\""
+   ],
+   [
+    "Topu qaytarır",
+    "Növbəti peşə."
+   ]
+  ],
+  "rule": "topu yerlə diyirlədirik, atmırıq, növbə ilə danışırıq.",
+  "teacher": "topu diyirlədir, peşəni deyir.",
+  "child": "topu tutur, peşə sahibinin işini fel ilə deyir.",
+  "notes": "Peşələr: həkim — müalicə edir; sürücü — sürür; fermer — əkir; müəllim — öyrədir; rəssam — çəkir. Çətinlik çəkən uşağa dostu kömək edir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Həkim, aşpaz, sürücü, müəllim",
+    "health_worker",
+    "cook"
+   ],
+   [
+    "Peşəni paltarından tanıyırıq",
+    "lab_coat"
+   ],
+   [
+    "Yanğınsöndürən yanğını söndürür",
+    "firefighter"
+   ],
+   [
+    "Bütün peşələr lazımdır",
+    "red_heart"
+   ]
+  ],
+  "question": "Böyüyəndə kim olmaq istəyirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "deyir: \"Mən həkim olmaq istəyirəm.\"",
+  "notes": "Refleksiya: \"Ağ xalatı kim geyinir? (həkim) Sürücü nə edir? (sürür)\" Gələn məşğələdə bənna və dərzi peşəsini şəkil üzrə öyrənəcəyik."
+ },
+ "final": {
+  "line1": "Hər peşə",
+  "line2": "gözəldir!",
+  "chant": "\"Həkim — müalicə, aşpaz — bişir, sürücü — sür, mən də öyrənirəm!\"",
+  "hero": "tiger",
+  "row": [
+   "health_worker",
+   "cook",
+   "clapping_hands"
+  ],
+  "notes": "Bacarıqlı deyir: \"İndi bilirəm — əvvəl yaxşı öyrənməliyəm, sonra peşə seçəcəyəm!\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 67,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Ulu öndər\"",
+ "slug": "e67-ulu-onder-3-4-yas",
+ "cover": {
+  "line1": "Ulu",
+  "line2": "öndər",
+  "size": 48,
+  "sub": "Bülbül Nəğməkar Gül bayramına dəvət edir!",
+  "icons": [
+   "azerbaijan_flag",
+   "nightingale",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bouquet",
+   "tulip",
+   "rose",
+   "books"
+  ],
+  "deco": "glowing_star"
+ },
+ "plan": {
+  "icons": [
+   "nightingale",
+   "light_bulb",
+   "azerbaijan_flag",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Nəğməkarın xəbəri"
+   ],
+   [
+    "Ulu öndər kimdir?",
+    "Gül bayramı",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bayrağa çiçək",
+    "Vətəni sevən uşaq",
+    "Oyun: \"Bayrağı quraq\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Heydər Əliyevin xalqımızın ulu öndəri olduğunu eşidir və adını hörmətlə deyir; 10 Mayın onun doğum günü olduğunu və bu gün Gül bayramı keçirildiyini bilir; Vətəni sevməyin sadə əlamətlərini deyir.",
+  "materials": "oyuncaq bülbül, Azərbaycan bayrağı (kiçik bayraqcıqlar), kağız güllər (qırmızı, sarı, ağ), güldan, bayram şəkilləri (Gül bayramı, çiçəklər, uşaqlar), sakit musiqi.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Mövzu sadə, hörmətli tonda, siyasi şərhsiz keçirilir. Lazım gələrsə bağçanın rəsmi guşəsindəki şəkil göstərilir. Bayraqcıqlarla oynamırıq, yerə atmırıq."
+ },
+ "motivation": {
+  "title": "Nəğməkarın xəbəri",
+  "sub": "May ayında böyük bayram var.",
+  "scene": [
+   "nightingale",
+   "bouquet",
+   "sparkles"
+  ],
+  "bubble": "Gül bayramı gəlir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Nəğməkar: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Xəbəri eşidirik",
+    "\"10 May — Gül bayramıdır!\""
+   ],
+   [
+    "Maraqlanırıq",
+    "\"Niyə gül bayramı?\""
+   ]
+  ],
+  "teacher": "bülbülü göstərir, onun dimdiyində kağız gül var.",
+  "child": "salamlaşır, gülü görür, sual verir.",
+  "notes": "Müəllim: \"Bülbül gözəl oxuyan quşdur. Nəğməkar bizə gözəl bir bayram xəbəri gətirib. Gəlin, bu bayramı tanıyaq.\""
+ },
+ "concept": {
+  "title": "Ulu öndər kimdir?",
+  "sub": "Heydər Əliyev — xalqımızın ulu öndəri.",
+  "visual": [
+   [
+    "azerbaijan_flag",
+    "Vətən — Azərbaycan"
+   ],
+   [
+    "red_heart",
+    "Vətəni sevirdi"
+   ],
+   [
+    "child",
+    "Uşaqları sevirdi"
+   ],
+   [
+    "bouquet",
+    "10 May — doğum günü"
+   ]
+  ],
+  "facts": [
+   "Heydər Əliyev Naxçıvanda doğulub",
+   "Xalqımız onu hörmətlə yad edir"
+  ],
+  "teacher": "sakit, hörmətli səslə danışır, bayrağı göstərir.",
+  "child": "dinləyir, \"ulu öndər\" sözlərini təkrar edir.",
+  "notes": "Əsas sözlər: ULU ÖNDƏR, VƏTƏN, BAYRAQ, HÖRMƏT. Müəllim: \"Ulu öndər Azərbaycanı çox sevirdi. Uşaqları da çox sevirdi.\" Məlumat qısa və sadə olur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu quş kimdir?",
+    "nightingale"
+   ],
+   [
+    "Bizim Vətənimiz hansıdır?",
+    "azerbaijan_flag"
+   ],
+   [
+    "10 Mayda hansı bayramdır?",
+    "bouquet"
+   ],
+   [
+    "Bayrağımızın rəngləri hansıdır?",
+    "azerbaijan_flag"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Vətənimiz Azərbaycandır.\"",
+  "notes": "Cavablar: 1) Bülbül Nəğməkar. 2) Azərbaycan. 3) Gül bayramı. 4) Mavi, qırmızı, yaşıl. Rəngləri bayraqcıqda barmaqla göstəririk."
+ },
+ "more": {
+  "title": "Gül bayramı",
+  "sub": "Şəhər güllərlə bəzənir.",
+  "cols": [
+   [
+    "tulip",
+    "Lalələr",
+    "Qırmızı, sarı."
+   ],
+   [
+    "rose",
+    "Qızılgüllər",
+    "Ətirli."
+   ],
+   [
+    "people_hugging",
+    "İnsanlar",
+    "Gül gətirir, sevinir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu bayramda hər yerdə gül olur.\"",
+  "child": "gülləri adlandırır, rəngini deyir.",
+  "notes": "Hər il 10 May ərəfəsində Gül bayramı keçirilir — insanlar çiçəklərdən gözəl kompozisiyalar düzəldir. Uşaqlar da bayrama gül gətirir."
+ },
+ "life": {
+  "title": "Biz necə hörmət edirik?",
+  "sub": "Böyüklərdən öyrənirik.",
+  "items": [
+   [
+    "bouquet",
+    "Gül qoyuruq"
+   ],
+   [
+    "books",
+    "Şeir öyrənirik"
+   ],
+   [
+    "musical_notes",
+    "Mahnı oxuyuruq"
+   ],
+   [
+    "azerbaijan_flag",
+    "Bayrağı qoruyuruq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bağçada bayrama necə hazırlaşırıq?\"",
+  "child": "cavab verir: \"Gül gətiririk.\"",
+  "notes": "Bağçada bayram tədbiri olarsa, uşaqlar orada gül və şeirlə iştirak edir. Müəllim tədbirin vaxtını deyir."
+ },
+ "task1": {
+  "title": "Bayrağa çiçək",
+  "sub": "Üç rəngli çiçək düzək.",
+  "corner": "azerbaijan_flag",
+  "cards": [
+   [
+    "blue_circle",
+    "Mavi",
+    "Birinci cərgə."
+   ],
+   [
+    "red_circle",
+    "Qırmızı",
+    "İkinci cərgə."
+   ],
+   [
+    "green_circle",
+    "Yaşıl",
+    "Üçüncü cərgə."
+   ]
+  ],
+  "teacher": "böyük vərəqdə bayraq zolaqlarını göstərir, kağız çiçəkləri paylayır.",
+  "child": "çiçəyi rənginə uyğun zolağa yapışdırır, rəngi deyir.",
+  "notes": "Sıra: yuxarıda mavi, ortada qırmızı, aşağıda yaşıl. Ortaya ağ aypara və ulduz müəllim qoyur. Hazır \"çiçək bayrağı\" qrupun guşəsinə asılır."
+ },
+ "task2": {
+  "title": "Vətəni sevən uşaq",
+  "sub": "Biz nə edirik?",
+  "cards": [
+   [
+    "books",
+    "Öyrənirik",
+    "Yeni söz, yeni şeir."
+   ],
+   [
+    "folded_hands",
+    "Hörmət edirik",
+    "Böyüklərə, dostlara."
+   ],
+   [
+    "seedling",
+    "Qoruyuruq",
+    "Təbiəti, gülləri."
+   ]
+  ],
+  "teacher": "kartları göstərir, hər birinə bir nümunə deyir.",
+  "child": "özü haqqında cümlə deyir: \"Mən gülləri qoruyuram.\"",
+  "notes": "Vətəni sevmək — evimizi, bağçamızı, təbiəti qorumaq, yaxşı öyrənməkdir. Hər uşaq bir cümlə deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Bayrağı quraq\"",
+  "sub": "Rəngini eşit — gəl! · 4 dəqiqə",
+  "scene": [
+   "azerbaijan_flag",
+   "blue_square",
+   "red_square",
+   "green_square"
+  ],
+  "caption": "Hər uşaqda mavi, qırmızı və ya yaşıl lent",
+  "steps": [
+   [
+    "Lenti al",
+    "Mavi, qırmızı, yaşıl."
+   ],
+   [
+    "\"Mavilər, gəlin!\"",
+    "Mavi lentlilər yuxarıda durur."
+   ],
+   [
+    "\"Bayraq!\"",
+    "Mavi, qırmızı, yaşıl — sıra ilə."
+   ]
+  ],
+  "rule": "çağırılanda addımlayaraq gəlirik, öz rəngimizin yanında dururuq.",
+  "teacher": "rəngləri çağırır, sıranı birlikdə yoxlayır.",
+  "child": "rəngini eşidəndə gəlir, yerini tapır, rəngi deyir.",
+  "notes": "Sonda uşaqlar canlı bayraq olur, müəllim ortaya kağız ay-ulduz qoyur. Hamı birlikdə: \"Bayrağımız gözəldir!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Heydər Əliyev — ulu öndər",
+    "azerbaijan_flag"
+   ],
+   [
+    "10 May — Gül bayramı",
+    "bouquet",
+    "tulip"
+   ],
+   [
+    "Vətənimiz — Azərbaycan",
+    "red_heart"
+   ],
+   [
+    "Biz Vətəni sevirik, qoruyuruq",
+    "seedling"
+   ]
+  ],
+  "question": "Gül bayramına hansı gülü gətirərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "gülün adını və rəngini deyir.",
+  "notes": "Refleksiya: \"10 Mayda hansı bayramdır? (Gül bayramı) Vətənimiz hansıdır? (Azərbaycan)\" Valideynlərə: Gül bayramında uşaqla çiçəklərə baxmağa gedin."
+ },
+ "final": {
+  "line1": "Vətənimizi",
+  "line2": "sevirik!",
+  "chant": "\"Mavi, qırmızı, yaşıl — gül açır Vətənimdə!\"",
+  "hero": "nightingale",
+  "row": [
+   "bouquet",
+   "azerbaijan_flag",
+   "clapping_hands"
+  ],
+  "notes": "Nəğməkar uşaqlara təşəkkür edir və bayram dəstəsinə bir gül də o qoyur."
+ }
+}

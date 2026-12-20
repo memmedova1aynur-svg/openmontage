@@ -1,0 +1,301 @@
+{
+ "n": 59,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Təhlükəsizliyimizi qoruyaq\"",
+ "slug": "e59-tehlukesizliyimizi-qoruyaq-3-4-yas",
+ "cover": {
+  "line1": "Təhlükəsizliyimizi",
+  "line2": "qoruyaq",
+  "size": 38,
+  "sub": "Əjdaha Qığılcım ehtiyatlı olmağı öyrənir!",
+  "icons": [
+   "dragon",
+   "woman_teacher",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "window",
+   "water_wave",
+   "adhesive_bandage",
+   "warning"
+  ],
+  "deco": "glowing_star"
+ },
+ "plan": {
+  "icons": [
+   "dragon",
+   "light_bulb",
+   "warning",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qığılcımın macərası"
+   ],
+   [
+    "Təhlükə harada?",
+    "Yad adam gəlsə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Böyüdücü ilə tap",
+    "Yaralananda",
+    "Oyun: \"De: Yox!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq təhlükəli yerləri (açıq pəncərə, eyvan, dərin su, hündür nərdivan) tanıyır; yad adamla getməməyi, ondan hədiyyə almamağı bilir; yaralananda böyüyə deməyi öyrənir; bizi kimlərin qoruduğunu deyir.",
+  "materials": "oyuncaq əjdaha, təhlükəli vəziyyət şəkilləri, gizli təhlükələri olan böyük şəkil (otaq, park), böyüdücü şüşələr, yara bandı, oyuncaq telefon, papaq (\"yad adam\" rolu üçün).",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Uşaqları qorxutmuruq — sakit səslə, \"necə etmək lazımdır\" deyə öyrədirik. Böyüdücü ilə günəşə baxmırıq. Valideynlərə 112 nömrəsini xatırladın."
+ },
+ "motivation": {
+  "title": "Qığılcımın macərası",
+  "sub": "Əjdaha tək gəzməyə çıxıb!",
+  "scene": [
+   "dragon",
+   "window",
+   "sparkles"
+  ],
+  "bubble": "Pəncərədən baxmaq istəyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qığılcım: \"Salam, dostlar!\""
+   ],
+   [
+    "Macəranı eşidirik",
+    "\"Pəncərəyə dırmaşdım...\""
+   ],
+   [
+    "Dayandırırıq",
+    "\"Qığılcım, dur! Təhlükəlidir!\""
+   ]
+  ],
+  "teacher": "əjdahanı pəncərənin yanına qoyur, onun adından danışır.",
+  "child": "əjdahanı dayandırır, niyə təhlükəli olduğunu deyir.",
+  "notes": "Müəllim: \"Qığılcım çox maraqlıdır, amma ehtiyatlı olmağı bilmir. Gəlin, onu öyrədək — özümüzü necə qoruyaq.\""
+ },
+ "concept": {
+  "title": "Təhlükə harada?",
+  "sub": "Bu yerlərdə böyüksüz olmur.",
+  "visual": [
+   [
+    "window",
+    "Açıq pəncərə"
+   ],
+   [
+    "water_wave",
+    "Dərin su"
+   ],
+   [
+    "ladder",
+    "Hündür nərdivan"
+   ],
+   [
+    "motorway",
+    "Yol"
+   ]
+  ],
+  "facts": [
+   "Təhlükəli yerə böyüksüz getmirik",
+   "Böyükdən aralanmırıq"
+  ],
+  "teacher": "şəkli göstərir, sakit deyir: \"Açıq pəncərəyə yaxınlaşmırıq.\"",
+  "child": "qaydanı təkrar edir, \"yox\" jesti edir.",
+  "notes": "Əsas sözlər: TƏHLÜKƏ, EHTİYAT, BÖYÜK, KÖMƏK. Pəncərədən, eyvandan sallanmırıq; suya, dənizə yalnız böyüklə gedirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qığılcım hara dırmaşırdı?",
+    "window"
+   ],
+   [
+    "Suya kiminlə gedirik?",
+    "water_wave"
+   ],
+   [
+    "Yıxılıb yaralansan, nə edirsən?",
+    "adhesive_bandage"
+   ],
+   [
+    "Bağçada bizi kim qoruyur?",
+    "woman_teacher"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir: \"Böyüklə gedirik.\"",
+  "notes": "Cavablar: 1) Pəncərəyə. 2) Böyüklə, anamla. 3) Böyüyə deyirəm, göstərirəm. 4) Müəllim (tərbiyəçi)."
+ },
+ "more": {
+  "title": "Yad adam gəlsə",
+  "sub": "Tanımadığımız adam — yad adamdır.",
+  "cols": [
+   [
+    "prohibited",
+    "Getmirəm",
+    "Heç yerə."
+   ],
+   [
+    "wrapped_gift",
+    "Almıram",
+    "Şirniyyat, oyuncaq."
+   ],
+   [
+    "woman_teacher",
+    "Deyirəm",
+    "Müəllimə, anama."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, uşaqlarla birlikdə təkrar edir.",
+  "child": "\"Yox! Getmirəm!\" deyir, böyüyün yanına gəlir.",
+  "notes": "Yad adam mehriban danışa bilər — yenə getmirik. \"Anan səni çağırır\" desə də getmirik, müəllimə deyirik. Bağçadan bizi yalnız tanış böyük aparır."
+ },
+ "life": {
+  "title": "Bizi kim qoruyur?",
+  "sub": "Kömək lazım olanda.",
+  "items": [
+   [
+    "woman_teacher",
+    "Müəllim"
+   ],
+   [
+    "police_officer",
+    "Polis"
+   ],
+   [
+    "firefighter",
+    "Yanğınsöndürən"
+   ],
+   [
+    "health_worker",
+    "Həkim"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"İtəndə kimə deyirik? Yanğın olanda kim gəlir?\"",
+  "child": "köməkçinin adını deyir.",
+  "notes": "Bu həftə \"Yaxşılıq etmək\" nağılını oxuyuruq — başqasına kömək etmək də yaxşılıqdır. Kömək lazım olanda böyüyə deyirik."
+ },
+ "task1": {
+  "title": "Böyüdücü ilə tap",
+  "sub": "Şəkildə gizli təhlükələr.",
+  "corner": "magnifying_glass_tilted_left",
+  "cards": [
+   [
+    "window",
+    "Açıq pəncərə",
+    "Yanında stul var!"
+   ],
+   [
+    "ladder",
+    "Nərdivan",
+    "Uşaq dırmaşır!"
+   ],
+   [
+    "water_wave",
+    "Hovuz",
+    "Böyük yoxdur!"
+   ]
+  ],
+  "teacher": "böyük şəkli göstərir, böyüdücünü necə tutmağı xatırladır.",
+  "child": "böyüdücü ilə şəkli gəzir, təhlükəni tapıb deyir.",
+  "notes": "Riyaziyyatda böyüdücü ilə tədqiqat aparırıq — burada \"təhlükə detektivi\" oluruq. Tapılan təhlükə üçün uşaq düzgün qaydanı deyir."
+ },
+ "task2": {
+  "title": "Yaralananda",
+  "sub": "Üç addım.",
+  "cards": [
+   [
+    "speech_balloon",
+    "De",
+    "\"Müəllim, yıxıldım!\""
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Göstər",
+    "Yaranı göstər."
+   ],
+   [
+    "adhesive_bandage",
+    "Böyük bağlayır",
+    "Özün yaraya toxunma."
+   ]
+  ],
+  "teacher": "oyuncaq əjdahai \"yaralı\" edir, addımları birlikdə göstərir.",
+  "child": "əjdahanın adından danışır, böyüyə müraciət edir.",
+  "notes": "Ağlamaq olar, amma mütləq böyüyə deyirik. Yaranı özümüz yummuruq, ağıza aparmırıq. Bir neçə uşaq rolu təkrarlayır."
+ },
+ "game": {
+  "title": "Oyun: \"De: Yox!\"",
+  "sub": "Kimlə getmək olar? · 4 dəqiqə",
+  "scene": [
+   "dragon",
+   "woman_teacher",
+   "man",
+   "prohibited"
+  ],
+  "caption": "Müəllim cümlə deyir — uşaqlar cavab verir",
+  "steps": [
+   [
+    "Qulaq as",
+    "\"Müəllim çağırır: əl yuyaq!\""
+   ],
+   [
+    "Olar — get!",
+    "Müəllimin yanına addımlayırıq."
+   ],
+   [
+    "Olmaz — de!",
+    "\"Yad adam: gəl maşına!\" — \"Yox!\""
+   ]
+  ],
+  "rule": "\"Yox!\" deyib müəllimin yanına gəlirik, qaçmırıq.",
+  "teacher": "təhlükəsiz və təhlükəli dəvətləri qarışıq deyir.",
+  "child": "qərar verir: gedir və ya bərkdən \"Yox!\" deyir.",
+  "notes": "Dəvətlər: \"Anan gəldi\" (müəllim deyir — olar), \"Yad adam: sənə konfet verim\" (yox), \"Yad adam: gəl, it göstərim\" (yox). Hər \"Yox!\"dan sonra alqış."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Pəncərəyə, suya böyüksüz yox",
+    "window",
+    "water_wave"
+   ],
+   [
+    "Yad adamla getmirəm",
+    "prohibited"
+   ],
+   [
+    "Yaralananda böyüyə deyirəm",
+    "adhesive_bandage"
+   ],
+   [
+    "Bizi qoruyanlar var",
+    "woman_teacher",
+    "police_officer"
+   ]
+  ],
+  "question": "Qığılcımya hansı qaydanı öyrətdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "bir qaydanı öz sözləri ilə deyir.",
+  "notes": "Refleksiya: \"Yad adam çağırsa? (getmirəm, böyüyə deyirəm) Yaralansam? (böyüyə deyirəm)\" Valideynlərə: uşaqla evdə də bu qaydaları təkrarlayın."
+ },
+ "final": {
+  "line1": "Ehtiyatlıyam,",
+  "line2": "təhlükəsizəm!",
+  "chant": "\"Yad adam — yox! Pəncərə — yox! Böyüklə — bəli!\"",
+  "hero": "dragon",
+  "row": [
+   "woman_teacher",
+   "glowing_star",
+   "clapping_hands"
+  ],
+  "notes": "Qığılcım söz verir: \"Daha tək gəzmirəm!\" — və uşaqlara \"Ehtiyatlı dost\" ulduzu verir."
+ }
+}

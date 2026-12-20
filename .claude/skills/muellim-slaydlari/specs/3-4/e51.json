@@ -1,0 +1,300 @@
+{
+ "n": 51,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Toyuqlar və cücələr\"",
+ "slug": "e51-toyuqlar-ve-cuceler-3-4-yas",
+ "cover": {
+  "line1": "Toyuqlar",
+  "line2": "və cücələr",
+  "size": 46,
+  "sub": "Fermer Gülbahar xala bizi həyətinə çağırır!",
+  "icons": [
+   "woman_farmer",
+   "chicken",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "rooster",
+   "egg",
+   "hatching_chick",
+   "chicken_coop"
+  ],
+  "deco": "sheaf_of_rice"
+ },
+ "plan": {
+  "icons": [
+   "woman_farmer",
+   "light_bulb",
+   "baby_chick",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Gülbahar xalanın həyəti"
+   ],
+   [
+    "Toyuq ailəsi",
+    "Toyuq nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Cücə necə çıxır?",
+    "Neçə cücə?",
+    "Oyun: \"Dən yığaq\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq toyuq ailəsini (toyuq, xoruz, cücə) tanıyır, onların səsini və xarici görünüşünü deyir; cücənin yumurtadan çıxdığını bilir; cücələri 3-ə qədər sayır, \"bir artdı\", \"bir azaldı\" deyir.",
+  "materials": "fermer kuklası (və ya şəkli), oyuncaq toyuq, xoruz, 3 cücə, yumurta, sarı kağız cücələr, yuva (səbət), kağız qarğıdalı dənləri, kiçik səbətlər.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Riyaziyyatda artma-azalmanı keçirik — cücələrlə möhkəmləndiririk. Dən, noxud kimi kiçik əşyaları ağıza almırıq. Bu həftə \"Çil toyuq və siçan balaları\" nağılını oxuyuruq."
+ },
+ "motivation": {
+  "title": "Gülbahar xalanın həyəti",
+  "sub": "Həyətdə toyuqlar, cücələr var.",
+  "scene": [
+   "woman_farmer",
+   "chicken",
+   "nest_with_eggs"
+  ],
+  "bubble": "Toyuqlarımla tanış olun!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Gülbahar xala: \"Salam, balalar!\""
+   ],
+   [
+    "Səsi eşidirik",
+    "\"Qıt-qıt! Cik-cik!\""
+   ],
+   [
+    "Axtarırıq",
+    "Masanın altında cücə tapırıq."
+   ]
+  ],
+  "teacher": "fermer kuklasını göstərir, bir cücəni əvvəlcədən gizlədir.",
+  "child": "\"qıt-qıt\" deyir, cücəni axtarıb tapır.",
+  "notes": "Müəllim: \"Gülbahar xala kənddə yaşayır, toyuqlara qulluq edir. Bir cücəsi gizlənib! Tapaq, sonra onun toyuq ailəsi ilə tanış olaq.\""
+ },
+ "concept": {
+  "title": "Toyuq ailəsi",
+  "sub": "Ana, ata və balalar.",
+  "visual": [
+   [
+    "chicken",
+    "Toyuq — ana"
+   ],
+   [
+    "rooster",
+    "Xoruz — ata"
+   ],
+   [
+    "baby_chick",
+    "Cücə — bala"
+   ],
+   [
+    "chicken_coop",
+    "Hin — evi"
+   ]
+  ],
+  "facts": [
+   "Toyuq ev quşudur",
+   "Toyuq ailəsi hində yaşayır"
+  ],
+  "teacher": "şəkilləri göstərir, ailə üzvlərini adlandırır.",
+  "child": "adları təkrar edir, kimin böyük, kimin kiçik olduğunu göstərir.",
+  "notes": "Əsas sözlər: TOYUQ, XORUZ, CÜCƏ, HİN, YUMURTA. Xoruzun pipiyi qırmızı, quyruğu rəngbərəngdir. Cücə sarı və tüklüdür."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "chicken"
+   ],
+   [
+    "Xoruz səhər nə deyir?",
+    "rooster"
+   ],
+   [
+    "Cücə hansı rəngdədir?",
+    "baby_chick"
+   ],
+   [
+    "Toyuq nə qoyur?",
+    "egg"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Cücə sarıdır.\"",
+  "notes": "Cavablar: 1) Toyuq. 2) \"Quqquluqu!\" — banlayır. 3) Sarı. 4) Yumurta. Səslər: toyuq — qıt-qıt, cücə — cik-cik."
+ },
+ "more": {
+  "title": "Toyuq nə edir?",
+  "sub": "Toyuğun işləri.",
+  "cols": [
+   [
+    "sheaf_of_rice",
+    "Dən dənləyir",
+    "Dimdiyi ilə."
+   ],
+   [
+    "egg",
+    "Yumurta qoyur",
+    "Yuvada."
+   ],
+   [
+    "baby_chick",
+    "Cücələri qoruyur",
+    "Qanadının altında."
+   ]
+  ],
+  "teacher": "hərəkəti göstərir: barmaqla \"dənləyir\", qolları qanad kimi açır.",
+  "child": "hərəkəti təkrar edir, sözü deyir.",
+  "notes": "Toyuq ayaqları ilə torpağı eşir, qurd tapır. Söz + jest: dənləyir — barmaqla stola toxunuruq; qoruyur — qolları açıb \"qucaqlayırıq\"."
+ },
+ "life": {
+  "title": "Toyuq bizə nə verir?",
+  "sub": "Faydalı quşdur.",
+  "items": [
+   [
+    "egg",
+    "Yumurta"
+   ],
+   [
+    "feather",
+    "Lələk"
+   ],
+   [
+    "pancakes",
+    "Yumurtalı yemək"
+   ],
+   [
+    "rooster",
+    "Səhər oyadır"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Səhər yeməyində yumurta yeyirsən?\"",
+  "child": "şəklə baxır, sevdiyi yeməyi deyir.",
+  "notes": "Nağılı xatırlayırıq: \"Çil toyuq kimi qoruyurdu?\" Uşaqlar qısa cavab verir. Bişməmiş yumurtaya toxunandan sonra əllər yuyulur."
+ },
+ "task1": {
+  "title": "Cücə necə çıxır?",
+  "sub": "Ardıcıllığı düz.",
+  "corner": "chicken",
+  "cards": [
+   [
+    "egg",
+    "1. Yumurta",
+    "Toyuq üstündə oturur."
+   ],
+   [
+    "hatching_chick",
+    "2. Çat-çat!",
+    "Cücə qabığı sındırır."
+   ],
+   [
+    "baby_chick",
+    "3. Cücə",
+    "\"Cik-cik!\""
+   ]
+  ],
+  "teacher": "kartları qarışıq qoyur: \"Əvvəl nə idi?\"",
+  "child": "kartları sıra ilə düzür, \"əvvəl, sonra\" deyir.",
+  "notes": "Toyuq yumurtanın üstündə çox gün oturur — kürt yatır, yumurtanı isidir. Uşaqlar çömbəlib \"yumurta\" olur, yavaş qalxıb \"cücə\" kimi çıxır."
+ },
+ "task2": {
+  "title": "Neçə cücə?",
+  "sub": "Bir gəldi, bir getdi.",
+  "cards": [
+   [
+    "baby_chick",
+    "Bir cücə",
+    "Yuvada oturur."
+   ],
+   [
+    "front_facing_baby_chick",
+    "Biri gəldi",
+    "Neçə oldu?"
+   ],
+   [
+    "hatching_chick",
+    "Daha biri!",
+    "İndi neçədir?"
+   ]
+  ],
+  "teacher": "yuvaya sarı kağız cücələri bir-bir qoyur, sonra birini götürür.",
+  "child": "sayır, \"artdı\" və \"azaldı\" deyir.",
+  "notes": "Cavablar: 1 cücə; biri gəldi — 2 oldu, artdı; daha biri — 3 oldu. Sonra biri qaçdı — 2 qaldı, azaldı. Cavab slaydda yox, müəllimin sualında."
+ },
+ "game": {
+  "title": "Oyun: \"Dən yığaq\"",
+  "sub": "Neçə dən? · 4 dəqiqə",
+  "scene": [
+   "woman_farmer",
+   "ear_of_corn",
+   "baby_chick",
+   "basket"
+  ],
+  "caption": "Yerdə böyük kağız dənlər, hər cücədə səbət",
+  "steps": [
+   [
+    "Cücələr gəzir",
+    "\"Cik-cik\" deyib həyətdə gəzirik."
+   ],
+   [
+    "Xala sayı deyir",
+    "\"İki dən yığın!\""
+   ],
+   [
+    "Say, göstər",
+    "\"Bir, iki — iki dən!\""
+   ]
+  ],
+  "rule": "dənləri yavaş yığırıq, dostun dənini götürmürük.",
+  "teacher": "1, 2 və ya 3 deyir, səbətləri birlikdə yoxlayır.",
+  "child": "deyilən qədər dən yığır, sayıb göstərir.",
+  "notes": "Dənlər böyük kağızdandır — ağıza alınmır. 3 dəfə oynayın. Sonda: \"Kimin səbəti doludur? Toyuqlara dən apardıq!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Toyuq, xoruz, cücə — bir ailə",
+    "chicken",
+    "rooster"
+   ],
+   [
+    "Cücə yumurtadan çıxır",
+    "hatching_chick"
+   ],
+   [
+    "Cücələri 3-ə qədər saydıq",
+    "baby_chick"
+   ],
+   [
+    "Toyuq balalarını qoruyur",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən cücəni harada görmüsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "danışır: \"Nənəmgildə, kənddə.\"",
+  "notes": "Refleksiya: \"Cücə haradan çıxır? (yumurtadan) Xoruz nə deyir? (quqquluqu)\" Təsviri fəaliyyətdə toyuq və cücələri kəsib-yapışdıracağıq."
+ },
+ "final": {
+  "line1": "Cik-cik,",
+  "line2": "cücələr!",
+  "chant": "\"Toyuq — qıt-qıt, xoruz — quqquluqu, cücə — cik-cik!\"",
+  "hero": "woman_farmer",
+  "row": [
+   "chicken",
+   "baby_chick",
+   "clapping_hands"
+  ],
+  "notes": "Gülbahar xala deyir: \"Cücəmi tapdığınız üçün sağ olun!\" Hər uşağa kağız cücə verir."
+ }
+}

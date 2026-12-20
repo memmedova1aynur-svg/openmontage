@@ -1,0 +1,300 @@
+{
+ "n": 68,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Heydər baba və uşaqlar\" (şəkil üzrə)",
+ "slug": "e68-heyder-baba-ve-usaqlar-3-4-yas",
+ "cover": {
+  "line1": "Heydər baba",
+  "line2": "və uşaqlar",
+  "size": 44,
+  "sub": "Leylək Uzunayaq şəkilə baxmağa çağırır!",
+  "icons": [
+   "framed_picture",
+   "stork",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bouquet",
+   "smiling_face_with_smiling_eyes",
+   "red_heart",
+   "tulip"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "stork",
+   "light_bulb",
+   "framed_picture",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Uzunayağın şəkli"
+   ],
+   [
+    "Şəkildə kim var?",
+    "Uşaqlar nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Şəkli danışaq",
+    "Xoş sözlər",
+    "Oyun: \"Gül hədiyyəsi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq süjetli şəkilə baxır, suallara cavab verir: kim var, harada, nə edirlər, necə hiss edirlər; şəkil üzrə 2–3 cümləlik hekayə qurur; böyüklərə hörmətlə müraciət etməyi, gül verəndə xoş söz deməyi öyrənir.",
+  "materials": "oyuncaq leylək, bağçanın metodik dəstindən süjetli şəkil (Heydər Əliyev uşaqlarla), kağız güllər, sual kartları (göz, sual işarəsi, ürək), sakit musiqi.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Şəkil bağçanın rəsmi metodik dəstindən götürülür. Söhbət hörmətli, sadə və siyasi şərhsizdir. Şəkildə olmayan detalı uydurmuruq — yalnız gördüyümüzü danışırıq."
+ },
+ "motivation": {
+  "title": "Uzunayağın şəkli",
+  "sub": "Leylək uzaqdan bir şəkil gətirib.",
+  "scene": [
+   "stork",
+   "framed_picture",
+   "sparkles"
+  ],
+  "bubble": "Bax, nə gözəl şəkil!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Uzunayaq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Şəkli açırıq",
+    "Müəllim şəkli lövhəyə asır."
+   ],
+   [
+    "Baxırıq",
+    "\"Burada kimlər var?\""
+   ]
+  ],
+  "teacher": "leyləyi göstərir, şəkli yavaşca açıb lövhəyə asır.",
+  "child": "salamlaşır, şəkilə diqqətlə baxır.",
+  "notes": "Müəllim: \"Bu şəkildə ulu öndərimiz Heydər Əliyev uşaqlarla birlikdədir. Uşaqlar onu mehribanlıqla \"Heydər baba\" çağırırdılar. Gəlin, şəkilə baxaq.\""
+ },
+ "concept": {
+  "title": "Şəkildə kim var?",
+  "sub": "Diqqətlə baxırıq.",
+  "visual": [
+   [
+    "framed_picture",
+    "Şəkil"
+   ],
+   [
+    "girl",
+    "Qızlar"
+   ],
+   [
+    "boy",
+    "Oğlanlar"
+   ],
+   [
+    "bouquet",
+    "Güllər"
+   ]
+  ],
+  "facts": [
+   "Şəkildə Heydər baba uşaqlarla birlikdədir",
+   "Uşaqlar sevinir, gülümsəyir"
+  ],
+  "teacher": "şəkildə hər kəsi barmaqla göstərir: \"Bu — qız. Bu — oğlan.\"",
+  "child": "şəkildə göstərir, sözü təkrar edir.",
+  "notes": "Əsas sözlər: ŞƏKİL, UŞAQLAR, SEVİNİR, GÜLÜMSƏYİR, HƏDİYYƏ. Müəllim şəkildə görünənləri sayır: \"Neçə uşaq var?\" (3-ə qədər)."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şəkildə kimlər var?",
+    "framed_picture"
+   ],
+   [
+    "Uşaqların əlində nə var?",
+    "bouquet"
+   ],
+   [
+    "Uşaqlar necədir?",
+    "smiling_face_with_smiling_eyes"
+   ],
+   [
+    "Onlar harada ola bilər?",
+    "deciduous_tree"
+   ]
+  ],
+  "teacher": "şəkil üzrə sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "şəkilə baxıb 2–5 sözlə cavab verir.",
+  "notes": "Cavablar şəkildən asılıdır: 1) Heydər baba və uşaqlar. 2) Güllər (və ya nə görünürsə). 3) Şaddırlar, gülümsəyirlər. 4) Bağda, parkda, bayramda — şəkilə görə."
+ },
+ "more": {
+  "title": "Uşaqlar nə edir?",
+  "sub": "Hərəkətləri adlandıraq.",
+  "cols": [
+   [
+    "bouquet",
+    "Gül verir",
+    "Hədiyyə edir."
+   ],
+   [
+    "smiling_face_with_smiling_eyes",
+    "Gülümsəyir",
+    "Sevinir."
+   ],
+   [
+    "handshake",
+    "Salamlaşır",
+    "Hörmətlə."
+   ]
+  ],
+  "teacher": "şəkildəki hərəkəti göstərib felini deyir.",
+  "child": "feli təkrar edir, hərəkəti göstərir.",
+  "notes": "Fellərə diqqət: verir, gülümsəyir, salamlaşır, qucaqlayır. Uşaq cümlə qurur: \"Qız gül verir.\""
+ },
+ "life": {
+  "title": "Biz də hörmət edirik",
+  "sub": "Böyüklərə necə müraciət edirik?",
+  "items": [
+   [
+    "old_man",
+    "Babaya"
+   ],
+   [
+    "old_woman",
+    "Nənəyə"
+   ],
+   [
+    "woman_teacher",
+    "Müəllimə"
+   ],
+   [
+    "bouquet",
+    "Gül veririk"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Babana nə deyirsən?\"",
+  "child": "nəzakətli söz deyir: \"Baba, buyurun!\"",
+  "notes": "Böyüklərə \"Siz\" deyə müraciət edirik, salam veririk, yer veririk. Hər uşaq öz nənəsi, babası haqqında bir cümlə deyir."
+ },
+ "task1": {
+  "title": "Şəkli danışaq",
+  "sub": "Üç sual — kiçik hekayə.",
+  "corner": "framed_picture",
+  "cards": [
+   [
+    "eyes",
+    "Kim?",
+    "\"Şəkildə Heydər baba və uşaqlar var.\""
+   ],
+   [
+    "thinking_face",
+    "Nə edirlər?",
+    "\"Uşaqlar gül verir.\""
+   ],
+   [
+    "red_heart",
+    "Necədirlər?",
+    "\"Hamı sevinir.\""
+   ]
+  ],
+  "teacher": "sualları ardıcıl verir, sonra nümunə hekayə danışır.",
+  "child": "2–3 cümlə ilə şəkli danışır.",
+  "notes": "Model hekayə şəkildə gördüklərinizə uyğunlaşdırılır. Çətinlik çəkən uşağa müəllim cümlənin əvvəlini deyir: \"Uşaqlar ...\""
+ },
+ "task2": {
+  "title": "Xoş sözlər",
+  "sub": "Gül verəndə nə deyirik?",
+  "cards": [
+   [
+    "bouquet",
+    "\"Buyurun!\"",
+    "Gülü uzadırıq."
+   ],
+   [
+    "sparkles",
+    "\"Bayramınız mübarək!\"",
+    "Təbrik edirik."
+   ],
+   [
+    "folded_hands",
+    "\"Təşəkkür edirəm!\"",
+    "Gülü alan deyir."
+   ]
+  ],
+  "teacher": "bir uşağa gül verir, xoş sözü birlikdə deyirlər.",
+  "child": "cütlə gül verir və alır, sözləri deyir.",
+  "notes": "Hər cüt bir dəfə oynayır. Gülü iki əllə, gülümsəyərək veririk. Utancaq uşaq müəllimlə birlikdə deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Gül hədiyyəsi\"",
+  "sub": "Kimə gül çatacaq? · 4 dəqiqə",
+  "scene": [
+   "bouquet",
+   "stork",
+   "girl",
+   "boy"
+  ],
+  "caption": "Dairədə dururuq, gül əldən-ələ gəzir",
+  "steps": [
+   [
+    "Musiqi çalır",
+    "Gül əldən-ələ ötürülür."
+   ],
+   [
+    "Musiqi dayanır",
+    "Gül kimdədirsə, o danışır."
+   ],
+   [
+    "Xoş söz",
+    "\"Bu gülü anama verərdim, çünki...\""
+   ]
+  ],
+  "rule": "gülü atmırıq, yavaş ötürürük, danışanı dinləyirik.",
+  "teacher": "musiqini açıb-bağlayır, danışana kömək edir.",
+  "child": "gülü ötürür, növbəsi çatanda cümlə deyir.",
+  "notes": "Hər uşaq danışana qədər oynayın və ya 5–6 dəfə. Uzunayaq da dairədə \"uçur\" və gülümsəyir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Şəkilə diqqətlə baxdıq",
+    "framed_picture",
+    "eyes"
+   ],
+   [
+    "Uşaqlar Heydər babaya gül verir",
+    "bouquet"
+   ],
+   [
+    "Şəkil üzrə hekayə qurduq",
+    "speech_balloon"
+   ],
+   [
+    "Böyüklərə hörmət edirik",
+    "folded_hands"
+   ]
+  ],
+  "question": "Sən gülü kimə verərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "deyir: \"Nənəmə verərdim.\"",
+  "notes": "Refleksiya: \"Şəkildə kimlər var idi? Uşaqlar nə edirdi?\" Quraşdırmada iki mərtəbəli ev tikəcəyik — şəkildəki uşaqlar kimi şad olaq."
+ },
+ "final": {
+  "line1": "Gül ver,",
+  "line2": "sevinc gətir!",
+  "chant": "\"Gül verirəm, gülümsəyirəm — xoş söz deyirəm!\"",
+  "hero": "stork",
+  "row": [
+   "bouquet",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Uzunayaq uşaqlara təşəkkür edir və hər uşağa kağız gül qoyur."
+ }
+}

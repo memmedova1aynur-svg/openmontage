@@ -1,0 +1,300 @@
+{
+ "n": 56,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Davranış qaydaları\"",
+ "slug": "e56-davranis-qaydalari-3-4-yas",
+ "cover": {
+  "line1": "Davranış",
+  "line2": "qaydaları",
+  "size": 46,
+  "sub": "Kərgədan Kobud sehrli sözləri öyrənir!",
+  "icons": [
+   "rhinoceros",
+   "speech_balloon",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "waving_hand",
+   "folded_hands",
+   "handshake",
+   "teddy_bear"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rhinoceros",
+   "light_bulb",
+   "handshake",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kobudun sualı"
+   ],
+   [
+    "Sehrli sözlər",
+    "Qrupumuzun qaydaları",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Sehrli sözü tap",
+    "Növbə gözləyirik",
+    "Oyun: \"Nəzakətli əks-səda\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq sehrli sözləri (\"Salam\", \"Zəhmət olmasa\", \"Sağ ol\", \"Bağışla\") yerində işlədir; qrupda, parkda, avtobusda davranış qaydalarını bilir: növbə gözləyir, oyuncağı paylaşır, qışqırmır, itələmir.",
+  "materials": "oyuncaq kərgədan, vəziyyət şəkilləri, oyuncaqlar, karandaşlar, sürüşkən şəkli və ya kiçik stul cərgəsi (\"növbə\"), ulduz stikerlər.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Masa arxasında davranışı oktyabrda keçmişik — burada ümumi və ictimai yerlərdə qaydalara baxırıq. Uşağı danlamırıq, düzgün variantı göstəririk."
+ },
+ "motivation": {
+  "title": "Kobudun sualı",
+  "sub": "Dostları ondan küsüb.",
+  "scene": [
+   "rhinoceros",
+   "speech_balloon",
+   "sparkles"
+  ],
+  "bubble": "Mən \"Ver!\" dedim, dostum küsdü. Niyə?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kobud: \"Salam... yox, salam vermirəm!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Heç kim mənimlə oynamır.\""
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəl, sehrli sözləri öyrən!\""
+   ]
+  ],
+  "teacher": "kərgədanı göstərir, onun adından kobud danışır, sonra kədərlənir.",
+  "child": "Kobuda düzgün sözü deyir: \"Salam de!\"",
+  "notes": "Müəllim: \"Kobud güclüdür, amma sehrli sözləri bilmir. Ona görə dostları küsüb. Gəlin, ona nəzakətli sözləri öyrədək — sonra adını dəyişək!\""
+ },
+ "concept": {
+  "title": "Sehrli sözlər",
+  "sub": "Bu sözlər qapıları açır.",
+  "visual": [
+   [
+    "waving_hand",
+    "Salam!"
+   ],
+   [
+    "folded_hands",
+    "Zəhmət olmasa"
+   ],
+   [
+    "thumbs_up",
+    "Sağ ol!"
+   ],
+   [
+    "hugging_face",
+    "Bağışla"
+   ]
+  ],
+  "facts": [
+   "Sehrli sözlər insanı sevindirir",
+   "Onları gülümsəyərək deyirik"
+  ],
+  "teacher": "sözü deyir və jestlə göstərir.",
+  "child": "sözü jestlə təkrar edir.",
+  "notes": "Əsas sözlər: SALAM, ZƏHMƏT OLMASA, SAĞ OL, BAĞIŞLA. Söz + jest: salam — əl yellə; zəhmət olmasa — ovuclar birlikdə; bağışla — əl ürəkdə."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "rhinoceros"
+   ],
+   [
+    "Oyuncaq istəyəndə nə deyirik?",
+    "folded_hands"
+   ],
+   [
+    "Hədiyyə alanda nə deyirik?",
+    "thumbs_up"
+   ],
+   [
+    "Dostunu təsadüfən itələsən?",
+    "hugging_face"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir: \"Zəhmət olmasa, ver.\"",
+  "notes": "Cavablar: 1) Kərgədan Kobud. 2) \"Zəhmət olmasa.\" 3) \"Sağ ol!\" 4) \"Bağışla!\" deyirik."
+ },
+ "more": {
+  "title": "Qrupumuzun qaydaları",
+  "sub": "Hamımız üçün rahat olsun.",
+  "cols": [
+   [
+    "teddy_bear",
+    "Paylaşırıq",
+    "Oyuncaqla növbə ilə oynayırıq."
+   ],
+   [
+    "shushing_face",
+    "Sakit danışırıq",
+    "Qışqırmırıq."
+   ],
+   [
+    "wastebasket",
+    "Səliqəliyik",
+    "Zibili qutuya atırıq."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, birlikdə hərəkətlə təkrar edirlər.",
+  "child": "qaydanı deyir, jestlə göstərir.",
+  "notes": "Daha bir qayda: itələmirik, vurmuruq — sözlə deyirik: \"Mənə yer ver, zəhmət olmasa.\""
+ },
+ "life": {
+  "title": "Başqa yerlərdə də",
+  "sub": "Hər yerdə nəzakətliyik.",
+  "items": [
+   [
+    "bus",
+    "Avtobusda yer veririk"
+   ],
+   [
+    "playground_slide",
+    "Parkda növbə gözləyirik"
+   ],
+   [
+    "shopping_cart",
+    "Mağazada ayrılmırıq"
+   ],
+   [
+    "old_woman",
+    "Nənəyə kömək edirik"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Avtobusda nənə ayaq üstədir. Nə edərik?\"",
+  "child": "cavab verir: \"Yer verərik.\"",
+  "notes": "Hər şəkil üçün bir uşaq cavab verir. Müəllim cavabı tam cümlə ilə təkrar edir."
+ },
+ "task1": {
+  "title": "Sehrli sözü tap",
+  "sub": "Hansı söz lazımdır?",
+  "corner": "rhinoceros",
+  "cards": [
+   [
+    "crayon",
+    "Karandaş istəyirsən",
+    "\"Zəhmət olmasa.\""
+   ],
+   [
+    "wrapped_gift",
+    "Dostun hədiyyə verdi",
+    "\"Sağ ol!\""
+   ],
+   [
+    "face_with_hand_over_mouth",
+    "Dostunu itələdin",
+    "\"Bağışla!\""
+   ]
+  ],
+  "teacher": "vəziyyəti oyuncaqlarla göstərir: \"Ayı karandaş istəyir. Nə deməlidir?\"",
+  "child": "sehrli sözü deyir, Kobud təkrar edir.",
+  "notes": "Hər uşaq bir vəziyyətə cavab verir. Kobud sözü təkrar edir və sevinir: \"Belə daha gözəldir!\" — uşağa ulduz stiker."
+ },
+ "task2": {
+  "title": "Növbə gözləyirik",
+  "sub": "Sürüşkənə növbə ilə.",
+  "cards": [
+   [
+    "person_standing",
+    "Sıraya dur",
+    "Dostunun arxasında."
+   ],
+   [
+    "hourglass_not_done",
+    "Gözlə",
+    "Tələsmə, itələmə."
+   ],
+   [
+    "playground_slide",
+    "Növbən çatdı",
+    "Sürüş, \"sağ ol\" de."
+   ]
+  ],
+  "teacher": "stulları cərgə ilə qoyur, \"sürüşkəni\" göstərir.",
+  "child": "sıraya durur, növbəsini gözləyir, keçəndə \"sağ ol\" deyir.",
+  "notes": "Sürüşkən əvəzinə stulun yanından \"sürüşmə\" hərəkəti edirik. Növbə gözləmək çətindir — gözləyən uşağı tərifləyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Nəzakətli əks-səda\"",
+  "sub": "Yalnız gözəl sözləri! · 4 dəqiqə",
+  "scene": [
+   "mountain",
+   "speech_balloon",
+   "thumbs_up",
+   "folded_hands"
+  ],
+  "caption": "Uşaqlar — dağdakı əks-səda",
+  "steps": [
+   [
+    "Müəllim deyir",
+    "\"Zəhmət olmasa, top ver!\""
+   ],
+   [
+    "Nəzakətlidirsə",
+    "Əks-səda təkrarlayır, əl çalır."
+   ],
+   [
+    "Kobuddursa",
+    "\"Ver mənə!\" — susur, düzəldirik."
+   ]
+  ],
+  "rule": "kobud sözü təkrarlamırıq — onu sehrli sözlə düzəldirik.",
+  "teacher": "nəzakətli və kobud cümlələri qarışıq deyir.",
+  "child": "nəzakətli cümləni təkrarlayır, kobudu düzəldir.",
+  "notes": "Kobud cümlələr: \"Ver mənə!\", \"Get burdan!\" Düzəliş: \"Zəhmət olmasa, ver.\", \"Zəhmət olmasa, yer ver.\" 5–6 cümlə kifayətdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Salam, zəhmət olmasa, sağ ol, bağışla",
+    "waving_hand",
+    "folded_hands"
+   ],
+   [
+    "Oyuncağı paylaşırıq",
+    "teddy_bear"
+   ],
+   [
+    "Növbə gözləyirik",
+    "hourglass_not_done"
+   ],
+   [
+    "Hər yerdə nəzakətliyik",
+    "thumbs_up"
+   ]
+  ],
+  "question": "Bu gün hansı sehrli sözü işlədəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "sözü seçir və kimə deyəcəyini deyir.",
+  "notes": "Refleksiya: \"Bir şey istəyəndə nə deyirik? (zəhmət olmasa) Səhv edəndə? (bağışla)\" Gün ərzində sehrli söz işlədən uşağa ulduz veririk."
+ },
+ "final": {
+  "line1": "Sehrli sözlər",
+  "line2": "hər yerdə!",
+  "chant": "\"Salam, zəhmət olmasa, sağ ol, bağışla — dörd sehrli söz!\"",
+  "hero": "rhinoceros",
+  "row": [
+   "folded_hands",
+   "waving_hand",
+   "clapping_hands"
+  ],
+  "notes": "Kobud deyir: \"Sağ olun! İndi adım Nəzakətli olsun!\" Uşaqlar ona əl yelləyib \"Sağ ol!\" deyir."
+ }
+}
