@@ -462,9 +462,11 @@ def subtitle_blocks(words, keep, fps, max_chars=SUB_CHARS, max_lines=2):
             flush()
         cur.append(w)
         nxt = words[i + 1] if i + 1 < len(words) else None
-        if re.search(r"[.!?…]$", w["w"]) or (re.search(r"[,;:]$", w["w"]) and len(" ".join(x["w"] for x in cur)) > 14):
+        gap = nxt["s"] - w["e"] if nxt else 9.0
+        if re.search(r"[.!?…]$", w["w"]) or (re.search(r"[,;:]$", w["w"]) and len(" ".join(x["w"] for x in cur)) > 14
+                                             and not (nxt and re.search(r"[.!?…]$", nxt["w"]))):
             flush()
-        elif nxt and nxt["s"] - w["e"] > 0.6:
+        elif gap > 0.6 or (gap > 0.25 and len(" ".join(x["w"] for x in cur)) >= 10):  # danışıq pauzası = yeni blok
             flush()
     flush()
     out = []
@@ -473,9 +475,11 @@ def subtitle_blocks(words, keep, fps, max_chars=SUB_CHARS, max_lines=2):
         out.append({"s": s, "e": e, "text": " ".join(x["w"] for x in b)})
     for a, b in zip(out, out[1:]):  # boşluq olmasın, üst-üstə düşməsin
         a["e"] = min(max(a["e"], b["s"] - 0.25 if b["s"] - a["e"] < 0.25 else a["e"]), b["s"])
-    for o in out:
+    for i, o in enumerate(out):  # ən az 0.6 s, amma növbəti blokun üstünə çıxmasın
         if o["e"] - o["s"] < 0.6:
             o["e"] = o["s"] + 0.6
+        if i + 1 < len(out):
+            o["e"] = min(o["e"], out[i + 1]["s"])
     return out
 
 
