@@ -87,11 +87,11 @@
   "corner": "horse",
   "visual": [
    [
-    "ribbon",
+    "ribbon_s100",
     "Uzun lent"
    ],
    [
-    "ribbon",
+    "ribbon_s55",
     "Qısa lent"
    ],
    [

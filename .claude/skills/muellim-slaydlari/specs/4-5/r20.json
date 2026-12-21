@@ -87,15 +87,15 @@
   "corner": "polar_bear",
   "visual": [
    [
-    "scarf",
+    "scarf_s100",
     "Ən uzun"
    ],
    [
-    "scarf",
+    "scarf_s75",
     "Orta"
    ],
    [
-    "scarf",
+    "scarf_s50",
     "Ən qısa"
    ],
    [
@@ -139,17 +139,17 @@
   "sub": "Böyükdən kiçiyə.",
   "cols": [
    [
-    "snowman",
+    "snowman_s100",
     "Ən böyük",
     "Hamıdan hündür."
    ],
    [
-    "snowman",
+    "snowman_s75",
     "Orta",
     "Böyükdən kiçik."
    ],
    [
-    "snowman",
+    "snowman_s50",
     "Kiçik",
     "Ortadan kiçik."
    ]
@@ -189,17 +189,17 @@
   "corner": "polar_bear",
   "cards": [
    [
-    "scarf",
+    "scarf_s100",
     "Ən uzun",
     "Birinci qoy."
    ],
    [
-    "scarf",
+    "scarf_s75",
     "Orta",
     "İkinci qoy."
    ],
    [
-    "scarf",
+    "scarf_s50",
     "Ən qısa",
     "Üçüncü qoy."
    ]
@@ -213,17 +213,17 @@
   "sub": "Qar adamları.",
   "cards": [
    [
-    "snowman",
+    "snowman_s100",
     "Ən böyük",
     "Əvvəl qoy."
    ],
    [
-    "snowman",
+    "snowman_s70",
     "Kiçik",
     "Sonra qoy."
    ],
    [
-    "snowman",
+    "snowman_s45",
     "Ən kiçik",
     "Axırda qoy."
    ]

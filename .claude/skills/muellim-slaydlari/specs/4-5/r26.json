@@ -87,7 +87,7 @@
   "corner": "swallow_bird",
   "visual": [
    [
-    "red_circle",
+    "red_circle_x2",
     "2 qırmızı dairə"
    ],
    [
@@ -163,19 +163,19 @@
   "sub": "Qaranquş və bahar.",
   "items": [
    [
-    "swallow_bird",
+    "swallow_bird_x3",
     "Budaqda 3 quş, 1-i uçdu"
    ],
    [
-    "tulip",
+    "tulip_x4",
     "2 lalə və 2 lalə"
    ],
    [
-    "nest_with_eggs",
+    "egg_x4",
     "Yuvada 4 yumurta"
    ],
    [
-    "butterfly",
+    "butterfly_x2",
     "2 kəpənək gəldi"
    ]
   ],
@@ -189,7 +189,7 @@
   "corner": "red_circle",
   "cards": [
    [
-    "red_circle",
+    "red_circle_x2",
     "2 qırmızı",
     "Masaya 2 dairə qoy."
    ],
@@ -213,7 +213,7 @@
   "sub": "Neçə dairə qaldı?",
   "cards": [
    [
-    "blue_circle",
+    "blue_circle_x4",
     "4 mavi dairə",
     "Masaya düz."
    ],

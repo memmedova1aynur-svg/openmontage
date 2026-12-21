@@ -139,12 +139,12 @@
   "sub": "Üç ölçü, üç küzə.",
   "cols": [
    [
-    "kuze_jug",
+    "kuze_jug_s100",
     "Böyük küzə",
     "Su yığır."
    ],
    [
-    "kuze_jug",
+    "kuze_jug_s55",
     "Kiçik küzə",
     "Süd üçündür."
    ],
@@ -189,12 +189,12 @@
   "corner": "kuze_jug",
   "cards": [
    [
-    "kuze_jug",
+    "kuze_jug_s100",
     "Böyük küzə",
     "Böyük rəfə."
    ],
    [
-    "kuze_jug",
+    "kuze_jug_s55",
     "Kiçik küzə",
     "Kiçik rəfə."
    ],

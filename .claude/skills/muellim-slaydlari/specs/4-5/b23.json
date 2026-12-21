@@ -94,7 +94,7 @@
     "Dodaq"
    ],
    [
-    "tongue",
+    "face_with_tongue",
     "Dil"
    ],
    [
@@ -126,7 +126,7 @@
    ],
    [
     "Dilimiz dolaşsa nə edirik?",
-    "tongue"
+    "face_with_tongue"
    ]
   ],
   "teacher": "sual verir, cavabı birlikdə təkrar edir.",
@@ -138,7 +138,7 @@
   "sub": "Gəlin, baxaq.",
   "cols": [
    [
-    "tongue",
+    "face_with_tongue",
     "Dil",
     "Səsi düzəldir."
    ],
@@ -268,7 +268,7 @@
    ],
    [
     "Dil və dodaqlar işlədi",
-    "tongue",
+    "face_with_tongue",
     "mouth"
    ],
    [

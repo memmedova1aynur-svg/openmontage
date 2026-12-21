@@ -144,12 +144,12 @@
     "Rəqəm 4."
    ],
    [
-    "red_apple",
+    "red_apple_x4",
     "Dörd alma",
     "Qutuda dörd alma."
    ],
    [
-    "toy_cube",
+    "toy_cube_x4",
     "Dörd kub",
     "Kubları bir-bir sayırıq."
    ]
@@ -163,19 +163,19 @@
   "sub": "Dörd şey tap.",
   "items": [
    [
-    "chair",
+    "chair_x4",
     "Dörd stul"
    ],
    [
-    "books",
+    "books_x4",
     "Dörd kitab"
    ],
    [
-    "doll",
+    "doll_x4",
     "Dörd oyuncaq"
    ],
    [
-    "running_shoe",
+    "running_shoe_x4",
     "Dörd ayaqqabı"
    ]
   ],

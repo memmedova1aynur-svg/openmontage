@@ -163,19 +163,19 @@
   "sub": "Beş əşya tap.",
   "items": [
    [
-    "toy_cube",
+    "toy_cube_x5",
     "Beş kub"
    ],
    [
-    "pencil",
+    "pencil_x5",
     "Beş karandaş"
    ],
    [
-    "red_apple",
+    "red_apple_x5",
     "Beş alma"
    ],
    [
-    "balloon",
+    "balloon_x5",
     "Beş şar"
    ]
   ],
@@ -213,7 +213,7 @@
   "sub": "Dördə bir əlavə et.",
   "cards": [
    [
-    "toy_cube",
+    "toy_cube_x4",
     "4 kub",
     "Sayırıq."
    ],

@@ -91,11 +91,11 @@
     "1 qüllə"
    ],
    [
-    "motor_boat",
+    "motor_boat_x2",
     "2 qayıq"
    ],
    [
-    "oil_tanker",
+    "oil_tanker_x3",
     "3 tanker"
    ],
    [
@@ -144,12 +144,12 @@
     "Rəqəm 1."
    ],
    [
-    "motor_boat",
+    "motor_boat_x2",
     "2 qayıq",
     "Rəqəm 2."
    ],
    [
-    "oil_tanker",
+    "oil_tanker_x5",
     "5 tanker",
     "Rəqəm 5."
    ]
@@ -213,12 +213,12 @@
   "sub": "Delfin balıq tutur.",
   "cards": [
    [
-    "fish",
+    "fish_x3",
     "3 balıq",
     "Delfin 3 balıq tutdu."
    ],
    [
-    "goldfish",
+    "goldfish_x2",
     "Daha 2 balıq",
     "Daha 2 balıq gəldi."
    ],

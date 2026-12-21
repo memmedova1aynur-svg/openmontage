@@ -11,7 +11,7 @@
   "size": 54,
   "sub": "Bülbül Nəğməkar Şuşaya qayıdır!",
   "icons": [
-   "maiden_tower_45",
+   "mountain",
    "nightingale",
    "girl",
    "boy"
@@ -265,7 +265,7 @@
    [
     "Şuşa dağlar şəhəridir",
     "mountain",
-    "maiden_tower_45"
+    "mountain"
    ],
    [
     "Xarıbülbül Şuşanın gülüdür",

@@ -139,17 +139,17 @@
   "sub": "Balığı artırırıq, azaldırıq.",
   "cols": [
    [
-    "fish",
+    "fish_x4",
     "2 + 2",
     "Dörd balıq olur."
    ],
    [
-    "fish",
+    "fish_x3",
     "4 − 1",
     "Üç balıq qalır."
    ],
    [
-    "fish",
+    "fish_x2",
     "4 − 2",
     "İki balıq qalır."
    ]
@@ -189,7 +189,7 @@
   "corner": "penguin",
   "cards": [
    [
-    "fish",
+    "fish_x2",
     "2 balıq",
     "Üçüncü balığı əlavə et."
    ],
@@ -213,7 +213,7 @@
   "sub": "Pinqo balığı yeyir.",
   "cards": [
    [
-    "fish",
+    "fish_x4",
     "4 balıq",
     "Birini götür."
    ],

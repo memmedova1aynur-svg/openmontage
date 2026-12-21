@@ -91,16 +91,16 @@
     "Xonça"
    ],
    [
-    "pomegranate",
+    "pomegranate_s100",
     "Nar — böyük"
    ],
    [
-    "red_apple",
+    "red_apple_s75",
     "Alma — orta"
    ],
    [
-    "chestnut",
-    "Qoz — kiçik"
+    "chestnut_s50",
+    "Şabalıd — kiçik"
    ]
   ],
   "facts": [
@@ -139,17 +139,17 @@
   "sub": "Hər şeyin öz ölçüsü var.",
   "cols": [
    [
-    "watermelon",
+    "watermelon_s100",
     "Böyük",
     "Qarpız çox böyükdür."
    ],
    [
-    "tangerine",
+    "tangerine_s75",
     "Orta",
     "Naringi orta ölçülüdür."
    ],
    [
-    "cherries",
+    "cherries_s50",
     "Kiçik",
     "Gilas kiçikdir."
    ]
