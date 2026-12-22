@@ -1,0 +1,300 @@
+{
+ "n": 13,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Payız fəsli",
+ "slug": "e13-payiz-fesli-3-4-yas",
+ "cover": {
+  "line1": "Payız",
+  "line2": "fəsli",
+  "size": 48,
+  "sub": "Sincab Fındıq qışa hazırlaşır!",
+  "icons": [
+   "maple_leaf",
+   "squirrel",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "fallen_leaf",
+   "cloud_with_rain",
+   "umbrella",
+   "chestnut"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "maple_leaf",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sincab Fındıq gəldi"
+   ],
+   [
+    "Payız necədir?",
+    "Payızda necə geyinirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yarpaqları çeşidlə",
+    "Fındığa ehtiyat yığaq",
+    "Oyun: \"Yağış və yarpaqlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq payızın əsas əlamətlərini (yarpaqlar saralır və tökülür, yağış yağır, hava soyuyur, külək əsir) adlandırır; payızda insanların geyiminin dəyişdiyini bilir; \"payız\", \"sarı\", \"yağış\", \"soyuq\" sözlərini cümlədə işlədir; sincabın qışa hazırlaşdığını bilir.",
+  "materials": "oyuncaq sincab, payız şəkilləri, quru yarpaqlar (sarı, qırmızı, qəhvəyi), şabalıd və qoz (yalnız müəllimdə), çətir, payız geyimləri (gödəkçə, çəkmə).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Qoz və şabalıdı ağıza almırıq — yalnız baxırıq, müəllim saxlayır. Yarpaqları yığandan sonra əlləri yuyuruq. Bu həftə \"Şəngülüm, Şüngülüm, Məngülüm\" nağılı ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Sincab Fındıq gəldi!",
+  "sub": "Onun səbətində nə var?",
+  "scene": [
+   "squirrel",
+   "basket",
+   "chestnut"
+  ],
+  "bubble": "Payız gəlib, qışa ehtiyat yığıram!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Fındıq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Səbətə baxırıq",
+    "\"Qoz, şabalıd, yarpaq!\""
+   ],
+   [
+    "Soruşur",
+    "\"Bilirsiniz, indi hansı fəsildir?\""
+   ]
+  ],
+  "teacher": "sincabı göstərir, səbətdən yarpaq və qoz çıxarır.",
+  "child": "səbətə baxır, əşyaları adlandırır.",
+  "notes": "Müəllim: \"Fındıq qış üçün ehtiyat yığır, çünki payız gəlib. Gəlin, payızın əlamətlərini öyrənək!\""
+ },
+ "concept": {
+  "title": "Payız necədir?",
+  "sub": "Payızda təbiət dəyişir.",
+  "visual": [
+   [
+    "fallen_leaf",
+    "Yarpaqlar saralır"
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq tökülür"
+   ],
+   [
+    "cloud_with_rain",
+    "Yağış yağır"
+   ],
+   [
+    "wind_face",
+    "Külək əsir"
+   ]
+  ],
+  "facts": [
+   "Payızda hava soyuyur",
+   "Günlər qısalır"
+  ],
+  "teacher": "şəkilləri göstərir, pəncərədən ağaclara baxmağı təklif edir.",
+  "child": "əlaməti adlandırır, cümlə qurur.",
+  "notes": "Əsas sözlər: PAYIZ, SARI, YAĞIŞ, KÜLƏK, SOYUQ. Uşaq cümlə qurur: \"Payızda yarpaqlar saralır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "squirrel"
+   ],
+   [
+    "Payızda yarpaqlar necə olur?",
+    "fallen_leaf"
+   ],
+   [
+    "Yağış yağanda nə götürürük?",
+    "umbrella"
+   ],
+   [
+    "Sincab nə yığır?",
+    "chestnut"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Sincab Fındıq. 2) Sarı, qırmızı olur, tökülür. 3) Çətir. 4) Qoz, şabalıd, fındıq."
+ },
+ "more": {
+  "title": "Payızda necə geyinirik?",
+  "sub": "Hava soyuyub.",
+  "cols": [
+   [
+    "coat",
+    "Gödəkçə",
+    "İsti saxlayır."
+   ],
+   [
+    "womans_boot",
+    "Çəkmə",
+    "Ayaq islanmır."
+   ],
+   [
+    "umbrella",
+    "Çətir",
+    "Yağışdan qoruyur."
+   ]
+  ],
+  "teacher": "payız geyimlərini göstərir, birini geyinib nümunə verir.",
+  "child": "geyimi adlandırır, nə üçün lazım olduğunu deyir.",
+  "notes": "Müqayisə: yayda nazik paltar geyinirdik, payızda isti gödəkçə geyinirik. Uşaq cümlə qurur: \"Payızda çəkmə geyinirəm.\""
+ },
+ "life": {
+  "title": "Payızda kim nə edir?",
+  "sub": "Heyvanlar da hazırlaşır.",
+  "items": [
+   [
+    "squirrel",
+    "Sincab ehtiyat yığır"
+   ],
+   [
+    "bird",
+    "Quşlar köçür"
+   ],
+   [
+    "hedgehog",
+    "Kirpi yuva qurur"
+   ],
+   [
+    "man_farmer",
+    "İnsanlar məhsul yığır"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Quşlar isti ölkələrə uçur.\"",
+  "child": "şəkli adlandırır, hərəkəti təqlid edir.",
+  "notes": "Söz + jest: quşlar uçur — qolları yelləyirik; sincab yığır — əllərlə \"toplayırıq\". Payız məhsul vaxtıdır."
+ },
+ "task1": {
+  "title": "Yarpaqları çeşidlə",
+  "sub": "Rənginə görə yığ!",
+  "corner": "maple_leaf",
+  "cards": [
+   [
+    "yellow_square",
+    "Sarı",
+    "Sarı səbətə."
+   ],
+   [
+    "red_square",
+    "Qırmızı",
+    "Qırmızı səbətə."
+   ],
+   [
+    "brown_square",
+    "Qəhvəyi",
+    "Qəhvəyi səbətə."
+   ]
+  ],
+  "teacher": "quru yarpaqları stola səpir, üç rəngli səbət qoyur.",
+  "child": "yarpağı götürür, rəngini deyib səbətə qoyur.",
+  "notes": "Hər uşaq 2–3 yarpaq qoyur. Sonda sayırıq: \"Sarı səbətdə neçə yarpaq var?\" (1–3)."
+ },
+ "task2": {
+  "title": "Fındığa ehtiyat yığaq",
+  "sub": "Qışa hazırlaşırıq.",
+  "cards": [
+   [
+    "chestnut",
+    "Şabalıd",
+    "Səbətə qoy."
+   ],
+   [
+    "peanuts",
+    "Fındıq",
+    "Qışa ehtiyat."
+   ],
+   [
+    "basket",
+    "Səbət doldu!",
+    "Fındıq sevinir."
+   ]
+  ],
+  "teacher": "kağız şabalıd, fındıq şəkillərini otaqda gizlədir.",
+  "child": "şəkli tapır, adını deyir, sincabın səbətinə qoyur.",
+  "notes": "Real qoz istifadə etmirik — boğulma təhlükəsi. Axtararkən qaçmırıq, yavaş yeriyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Yağış və yarpaqlar\"",
+  "sub": "Yarpaqlar uçur, yağış gəlir · 3–4 dəqiqə",
+  "scene": [
+   "squirrel",
+   "leaf_fluttering_in_wind",
+   "cloud_with_rain",
+   "umbrella"
+  ],
+  "caption": "Uşaqlar — yarpaqlar, müəllim — külək",
+  "steps": [
+   [
+    "\"Külək əsir!\"",
+    "Yarpaqlar fırlanır, uçur."
+   ],
+   [
+    "\"Yağış yağır!\"",
+    "Çətirin altına gəlirik."
+   ],
+   [
+    "\"Yarpaqlar düşür\"",
+    "Yavaşca çömbəlirik."
+   ]
+  ],
+  "rule": "fırlananda yoldaşa dəymirik, çətirin altına sakit gəlirik.",
+  "teacher": "\"külək\" olub işarə verir, çətiri açır.",
+  "child": "işarəyə görə \"uçur\", gizlənir, çömbəlir.",
+  "notes": "Fırlanma qısa olsun (3–4 saniyə) — başgicəllənmə olmasın. Oyunu 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yarpaqlar saralır, tökülür",
+    "fallen_leaf"
+   ],
+   [
+    "Yağış yağır, külək əsir",
+    "cloud_with_rain",
+    "wind_face"
+   ],
+   [
+    "İsti geyinirik",
+    "coat"
+   ],
+   [
+    "Sincab ehtiyat yığır",
+    "squirrel"
+   ]
+  ],
+  "question": "Payızda sənə nə xoş gəlir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"İndi hansı fəsildir? Payızda yarpaqlar necə olur? Payızda nə geyinirik?\" Gəzintidə payız yarpaqları yığmağı tapşırın."
+ },
+ "final": {
+  "line1": "Payız",
+  "line2": "gəldi!",
+  "chant": "\"Sarı yarpaq, yağış damcısı — payız gəldi, payız gəldi!\"",
+  "hero": "squirrel",
+  "row": [
+   "maple_leaf",
+   "umbrella",
+   "clapping_hands"
+  ],
+  "notes": "Fındıq səbətini doldurub təşəkkür edir: \"İndi qışa hazıram!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 14,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Bir halqadan digər halqaya bir ayaq üstə hoppanmaq",
+ "slug": "f14-halqadan-halqaya-bir-ayaq-uste-hoppanmaq-3-4-yas",
+ "cover": {
+  "line1": "Halqadan halqaya",
+  "line2": "bir ayaqla!",
+  "size": 38,
+  "sub": "Bayquş Bilici payız meşəsini göstərir!",
+  "icons": [
+   "owl",
+   "hoop",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "owl",
+   "maple_leaf",
+   "mushroom",
+   "clapping_hands"
+  ],
+  "deco": "crescent_moon"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "light_bulb",
+   "hoop",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bilici sınaq hazırlayıb"
+   ],
+   [
+    "İsinmə: \"Payız meşəsi\"",
+    "Bir ayaqla hoppanma",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Üç halqa",
+    "Yarpaq cığırı",
+    "Oyun: \"Gündüz və gecə\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bir ayaq üstə yan-yana düzülmüş 3 halqadan (arası 15–20 sm) ardıcıl hoppanır, ayağı dəyişir; payızda təbiətdə olan dəyişiklikləri deyir.",
+  "materials": "oyuncaq bayquş, 6 halqa (və ya dairə), rəngli kağız yarpaqlar, səbət, ay şəkli.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Bir ayaq üstə hoppanma yorucudur: hər ayaqla ən çox 3 halqa, sonra dincəlmə."
+ },
+ "motivation": {
+  "title": "Bilici sınaq hazırlayıb!",
+  "sub": "Meşəyə hoppanaraq giririk.",
+  "scene": [
+   "owl",
+   "deciduous_tree",
+   "fallen_leaf"
+  ],
+  "bubble": "Uhu-uhu! Bir ayaqla hoppana bilərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bilici: \"Uhu, salam!\""
+   ],
+   [
+    "Sınağı eşidirik",
+    "\"Halqalardan bir ayaqla keçin!\""
+   ],
+   [
+    "İsinirik",
+    "\"Payız meşəsi\": ağac ol, yellən."
+   ]
+  ],
+  "teacher": "bayquşu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "\"uhu\" deyir, ağac kimi yellənir.",
+  "notes": "İsinmə \"Payız meşəsi\": ağac kimi qolları yuxarı qaldırıb yellənirik, \"yarpaq yığırıq\" — əyilirik, bir ayaq üstə dayanırıq (hər ayaqla 3 saniyə), yerində hoppanırıq."
+ },
+ "concept": {
+  "title": "Bir ayaqla hoppan!",
+  "sub": "Bir ayaq yerdə, biri havada.",
+  "visual": [
+   [
+    "flamingo",
+    "Qızılqaz kimi"
+   ],
+   [
+    "open_hands",
+    "Qollar yanda"
+   ],
+   [
+    "hoop",
+    "Halqaya hoppan"
+   ],
+   [
+    "footprints",
+    "Ayağı dəyiş"
+   ]
+  ],
+  "facts": [
+   "Düşəndə dizi azca bükürük",
+   "Hər hoppanmada nəfəsi veririk"
+  ],
+  "teacher": "bir ayağını qaldırıb halqadan halqaya yavaş hoppanır.",
+  "child": "bir ayaq üstə dayanır, birinci halqaya hoppanır.",
+  "notes": "Müəllim: \"Bir ayağı bükürük, o biri ilə itələnirik. Qollar köməkçimizdir. Halqanın içinə düşürük.\" Çətin olan uşağı əlindən tuturuq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bilici kimdir?",
+    "owl"
+   ],
+   [
+    "Neçə ayaqla hoppanırıq?",
+    "foot"
+   ],
+   [
+    "Payızda yarpaqlar nə olur?",
+    "fallen_leaf"
+   ],
+   [
+    "Payızda meşədə nə tapırıq?",
+    "mushroom"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Bayquş. 2) Bir ayaqla. 3) Saralır, tökülür. 4) Göbələk, qoz, yarpaqlar."
+ },
+ "more": {
+  "title": "Bir ayaqla hoppanma",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "Növbəti halqaya baxırıq."
+   ],
+   [
+    "open_hands",
+    "Qollar",
+    "Yana açılır, müvazinət."
+   ],
+   [
+    "footprints",
+    "Dəyiş",
+    "Yorulanda ayağı dəyiş."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Bayquş qaydası: \"Bir halqa — bir hoppanma.\" Tələsmirik, hər halqada dayanıb nəfəs ala bilərik."
+ },
+ "life": {
+  "title": "Payızda təbiət",
+  "sub": "Nə dəyişir?",
+  "items": [
+   [
+    "maple_leaf",
+    "Yarpaqlar saralır"
+   ],
+   [
+    "mushroom",
+    "Göbələklər çıxır"
+   ],
+   [
+    "cloud_with_rain",
+    "Yağış yağır"
+   ],
+   [
+    "bird",
+    "Quşlar uçub gedir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Payızda quşlar isti ölkələrə uçur.\"",
+  "child": "şəklə baxır, nə dəyişdiyini deyir.",
+  "notes": "Tərbiyəvi an: payızda gəzintidə yarpaq yığırıq, ağac budaqlarını sındırmırıq."
+ },
+ "task1": {
+  "title": "Üç halqa!",
+  "sub": "Sağ ayaqla, sonra sol ayaqla.",
+  "corner": "owl",
+  "cards": [
+   [
+    "hoop",
+    "Sağ ayaq",
+    "3 halqa — hop, hop, hop."
+   ],
+   [
+    "footprints",
+    "Dincəl",
+    "İki ayaq üstə dur."
+   ],
+   [
+    "hoop",
+    "Sol ayaq",
+    "Yenə 3 halqa."
+   ]
+  ],
+  "teacher": "3 halqanı yan-yana, iki cərgə düzür.",
+  "child": "sağ, sonra sol ayaqla halqalardan hoppanır.",
+  "notes": "Hər uşaq 2 dəfə keçir. Bacarmayan uşaq bir halqa bir ayaqla, qalanını iki ayaqla keçir."
+ },
+ "task2": {
+  "title": "Yarpaq cığırı!",
+  "sub": "Hər halqada bir yarpaq.",
+  "cards": [
+   [
+    "hoop",
+    "Halqaya hoppan",
+    "Bir ayaqla."
+   ],
+   [
+    "maple_leaf",
+    "Yarpağı götür",
+    "Əyil, götür."
+   ],
+   [
+    "basket",
+    "Səbətə qoy",
+    "Bilicinin səbətinə."
+   ]
+  ],
+  "teacher": "halqaların içinə kağız yarpaq qoyur.",
+  "child": "bir ayaqla halqaya hoppanır, yarpağı götürür.",
+  "notes": "Yarpağı götürəndə iki ayaq üstə dayanmaq olar. Səbət dolanda: \"Bilicinin payız səbəti hazırdır!\""
+ },
+ "game": {
+  "title": "Oyun: \"Gündüz və gecə\"",
+  "sub": "Siqnala diqqət · 3–4 dəqiqə",
+  "scene": [
+   "owl",
+   "sun",
+   "crescent_moon",
+   "butterfly"
+  ],
+  "caption": "Uşaqlar — kəpənəklər, müəllim — bayquş",
+  "steps": [
+   [
+    "\"Gündüz!\"",
+    "Kəpənəklər hoppanır, uçur."
+   ],
+   [
+    "\"Gecə!\"",
+    "Hamı donur, tərpənmir."
+   ],
+   [
+    "Bayquş baxır",
+    "Tərpənən yuvaya gedir."
+   ]
+  ],
+  "rule": "\"gecə\" deyəndə səssiz dururuq.",
+  "teacher": "\"Gündüz!\", \"Gecə!\" deyir, bayquş olub baxır.",
+  "child": "gündüz hoppanıb uçur, gecə donur.",
+  "notes": "Yuvaya düşən uşaq növbəti dövrədə yenə oynayır. 3 dövrə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bir ayaqla hoppandıq",
+    "foot"
+   ],
+   [
+    "Halqadan halqaya keçdik",
+    "hoop"
+   ],
+   [
+    "Yarpaq yığdıq",
+    "maple_leaf",
+    "basket"
+   ],
+   [
+    "Payız təbiətini tanıdıq",
+    "mushroom",
+    "fallen_leaf"
+   ]
+  ],
+  "question": "Payızda təbiətdə nə dəyişir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Bayquş yatmağa gedir\" — uşaqlar oturub \"qanadları\" yavaş qaldırıb burundan nəfəs alır, endirib \"uhu\" deyə verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən cəsur",
+  "line2": "meşəbəyisən!",
+  "chant": "\"Uhu-uhu, hop-hop, payız meşəsi bizimdir!\"",
+  "hero": "owl",
+  "row": [
+   "hoop",
+   "maple_leaf",
+   "clapping_hands"
+  ],
+  "notes": "Bilici: \"Sınaqdan keçdiniz! Payız meşəsinə xoş gəldiniz!\""
+ }
+}

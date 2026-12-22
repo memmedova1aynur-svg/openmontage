@@ -1,0 +1,300 @@
+{
+ "n": 7,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Mənim Vətənim Azərbaycandır",
+ "slug": "e07-menim-vetenim-azerbaycandir-3-4-yas",
+ "cover": {
+  "line1": "Mənim Vətənim",
+  "line2": "Azərbaycandır",
+  "size": 40,
+  "sub": "Ceyran Ceyli Vətənimizi gəzməyə çağırır!",
+  "icons": [
+   "azerbaijan_flag",
+   "deer",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snow_capped_mountain",
+   "water_wave",
+   "pomegranate",
+   "rug"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "deer",
+   "light_bulb",
+   "world_map",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ceyran Ceyli gəldi"
+   ],
+   [
+    "Vətənimiz — Azərbaycan",
+    "Vətənimiz gözəldir",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ceyliyə Vətəni göstər",
+    "Xalçanı bəzəyək",
+    "Oyun: \"Ceyranlar və dağlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Vətəninin adını (Azərbaycan) və paytaxtını (Bakı) deyir; bayrağı tanıyır, rənglərini sadalayır; Vətənin gözəlliklərini (dağlar, Xəzər dənizi, meşələr, nar, xalça) adlandırır; \"Mən azərbaycanlıyam\", \"Vətənimi sevirəm\" cümlələrini deyir.",
+  "materials": "oyuncaq ceyran (və ya şəkli), Azərbaycan bayrağı (kiçik), Azərbaycan xəritəsi, dağ, dəniz, meşə şəkilləri, nar, kiçik xalça (və ya xalça şəkli), milli musiqi yazısı.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Bayrağa hörmətlə yanaşırıq: yerə atmırıq, üstünə basmırıq. Narı kəsib dadanda dənələri az-az veririk, allergiyanı yoxlayın. Bu həftə \"Ana Vətən\" şeiri ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Ceyran Ceyli gəldi!",
+  "sub": "O, çox gözəl bir yerdə yaşayır.",
+  "scene": [
+   "deer",
+   "snow_capped_mountain",
+   "sparkles"
+  ],
+  "bubble": "Mənim Vətənim — Azərbaycan!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ceyli: \"Salam, balalar!\""
+   ],
+   [
+    "Ceyli danışır",
+    "\"Mən düzlərdə qaçıram.\""
+   ],
+   [
+    "Soruşur",
+    "\"Sizin Vətəniniz haradır?\""
+   ]
+  ],
+  "teacher": "ceyranı göstərir, xəritəni açır.",
+  "child": "salam verir, xəritəyə baxır.",
+  "notes": "Müəllim: \"Ceyranlar bizim Vətənimizdə yaşayır. Ceyli soruşur: bizim Vətənimizin adı nədir? Azərbaycan! Gəlin, Vətənimizi gəzək.\""
+ },
+ "concept": {
+  "title": "Vətənimiz — Azərbaycan",
+  "sub": "Biz burada doğulmuşuq, burada yaşayırıq.",
+  "visual": [
+   [
+    "azerbaijan_flag",
+    "Bayrağımız"
+   ],
+   [
+    "world_map",
+    "Torpağımız"
+   ],
+   [
+    "classical_building",
+    "Paytaxt — Bakı"
+   ],
+   [
+    "speech_balloon",
+    "Dilimiz"
+   ]
+  ],
+  "facts": [
+   "Vətən — doğulduğumuz yerdir",
+   "Biz Azərbaycan dilində danışırıq"
+  ],
+  "teacher": "bayrağı, xəritəni göstərir: \"Bu — bizim Vətənimiz, Azərbaycan.\"",
+  "child": "\"Azərbaycan\" sözünü təkrar edir, bayrağı göstərir.",
+  "notes": "Əsas sözlər: VƏTƏN, AZƏRBAYCAN, BAKI, BAYRAQ. Cümlə: \"Mənim Vətənim Azərbaycandır.\" Hər uşaq cümləni təkrar edir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "deer"
+   ],
+   [
+    "Vətənimizin adı nədir?",
+    "world_map"
+   ],
+   [
+    "Bayrağımız neçə rənglidir?",
+    "azerbaijan_flag"
+   ],
+   [
+    "Paytaxtımız hansı şəhərdir?",
+    "classical_building"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ceyran Ceyli. 2) Azərbaycan. 3) Üç rəngli: mavi, qırmızı, yaşıl. 4) Bakı."
+ },
+ "more": {
+  "title": "Vətənimiz gözəldir",
+  "sub": "Burada nələr var?",
+  "cols": [
+   [
+    "snow_capped_mountain",
+    "Dağlar",
+    "Hündür, başı qarlı."
+   ],
+   [
+    "water_wave",
+    "Xəzər dənizi",
+    "Böyük, mavi dəniz."
+   ],
+   [
+    "evergreen_tree",
+    "Meşələr",
+    "Yaşıl, sıx meşələr."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər birini jestlə göstərir.",
+  "child": "adlandırır, jesti təkrarlayır.",
+  "notes": "Söz + jest: dağ — əlləri başın üstündə birləşdiririk; dəniz — əllərlə dalğa; meşə — qolları budaq kimi yuxarı. Müqayisə: dağ hündürdür, dəniz böyükdür."
+ },
+ "life": {
+  "title": "Vətənimizin sərvəti",
+  "sub": "Bunlarla fəxr edirik.",
+  "items": [
+   [
+    "pomegranate",
+    "Nar"
+   ],
+   [
+    "rug",
+    "Xalça"
+   ],
+   [
+    "musical_note",
+    "Musiqi"
+   ],
+   [
+    "sheaf_of_rice",
+    "Çörək, taxıl"
+   ]
+  ],
+  "teacher": "şəkilləri və əşyaları göstərir: \"Bu — bizim xalçamız, naxışlıdır.\"",
+  "child": "xalçaya toxunur, narı adlandırır, rəngini deyir.",
+  "notes": "Milli musiqi səsləndirilir, uşaqlar dinləyir. Nar dənələrini dadmaq olar (allergiyanı yoxlayın)."
+ },
+ "task1": {
+  "title": "Ceyliyə Vətəni göstər",
+  "sub": "Hansı şəkil Vətənimizdir?",
+  "corner": "deer",
+  "cards": [
+   [
+    "azerbaijan_flag",
+    "Bayraq",
+    "Üç rəngi tap."
+   ],
+   [
+    "snow_capped_mountain",
+    "Dağ",
+    "\"Bu — dağdır\" de."
+   ],
+   [
+    "water_wave",
+    "Dəniz",
+    "\"Bu — Xəzərdir\" de."
+   ]
+  ],
+  "teacher": "şəkilləri qarışıq qoyur, uşağı çağırır: \"Ceyliyə bayrağımızı göstər.\"",
+  "child": "şəkli tapır, Ceyliyə göstərir, cümlə ilə deyir.",
+  "notes": "Bayraq kartlarının arasında başqa rəngli bayraqlar da ola bilər — uşaq öz bayrağımızı tapır və rənglərini sayır."
+ },
+ "task2": {
+  "title": "Xalçanı bəzəyək",
+  "sub": "Naxışları yerinə qoy.",
+  "cards": [
+   [
+    "rug",
+    "Xalça",
+    "Kağız xalça."
+   ],
+   [
+    "red_circle",
+    "Naxış seç",
+    "Rəngli fiqur götür."
+   ],
+   [
+    "clapping_hands",
+    "Bəzə!",
+    "Gözəl oldu!"
+   ]
+  ],
+  "teacher": "böyük kağız xalça və rəngli kağız fiqurlar qoyur.",
+  "child": "fiquru xalçaya qoyur, rəngini deyir.",
+  "notes": "Hər uşaq 2–3 naxış qoyur. Müəllim: \"Azərbaycan xalçaları bütün dünyada məşhurdur!\" Xalçanı qrupda asırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Ceyranlar və dağlar\"",
+  "sub": "Ceyranlar qaçır · 3–4 dəqiqə",
+  "scene": [
+   "deer",
+   "snow_capped_mountain",
+   "water_wave",
+   "evergreen_tree"
+  ],
+  "caption": "Uşaqlar — ceyranlar, müəllim — bələdçi",
+  "steps": [
+   [
+    "\"Düzəndə qaçırıq!\"",
+    "Yüngül qaçırıq."
+   ],
+   [
+    "\"Dağa çıxırıq!\"",
+    "Dizləri qaldırıb yeriyirik."
+   ],
+   [
+    "\"Dənizdə üzürük!\"",
+    "Qollarla \"üzürük\"."
+   ]
+  ],
+  "rule": "bir-birimizə dəymirik, işarəyə qulaq asırıq.",
+  "teacher": "şəkli göstərib işarə verir, hərəkəti nümayiş etdirir.",
+  "child": "işarəyə görə hərəkəti dəyişir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Sonda \"Ceyranlar yorulub\" — sakit yeriyərək dairədə dayanırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Vətənim — Azərbaycan",
+    "world_map"
+   ],
+   [
+    "Bayrağım üç rənglidir",
+    "azerbaijan_flag"
+   ],
+   [
+    "Dağlar, dəniz, meşələr",
+    "snow_capped_mountain",
+    "water_wave"
+   ],
+   [
+    "Vətənimi sevirəm",
+    "red_heart"
+   ]
+  ],
+  "question": "Vətənimizdə nəyi daha çox sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Vətənimizin adı nədir? Paytaxtımız? Bayrağımızın rəngləri?\" Evdə valideynlərlə Azərbaycan haqqında şəkillərə baxmağı tapşırın."
+ },
+ "final": {
+  "line1": "Mənim Vətənim —",
+  "line2": "Azərbaycan!",
+  "chant": "\"Dağı var, dənizi var, bayrağı var — Vətənim Azərbaycan!\"",
+  "hero": "deer",
+  "row": [
+   "azerbaijan_flag",
+   "pomegranate",
+   "red_heart"
+  ],
+  "notes": "Ceyli hər uşağa kiçik kağız bayraq verir: \"Vətənimizi birlikdə sevək!\""
+ }
+}

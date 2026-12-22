@@ -1,0 +1,304 @@
+{
+ "n": 19,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "1–2 əşyanın müqayisəsi",
+ "slug": "r19-1-2-esyanin-muqayisesi-3-4-yas",
+ "cover": {
+  "line1": "Bir və iki:",
+  "line2": "müqayisə",
+  "size": 44,
+  "sub": "Balıq Pırıl dostlarını sayır!",
+  "icons": [
+   "tropical_fish",
+   "fish",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "water_wave",
+   "spiral_shell"
+  ],
+  "deco": "bubbles"
+ },
+ "plan": {
+  "icons": [
+   "tropical_fish",
+   "light_bulb",
+   "fish",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pırılın akvariumu"
+   ],
+   [
+    "Bir və iki",
+    "Harada çox, harada az?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Akvariumları müqayisə et",
+    "Bərabər et",
+    "Oyun: \"Balıqlar və tor\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bir və iki əşyadan ibarət qrupları müqayisə edir: \"harada çox?\", \"harada az?\" sualına cavab verir; qrupları qarşı-qarşıya düzüb yoxlayır; bir əşya əlavə edib qrupları bərabərləşdirir; canlı və cansız əşyanı fərqləndirir.",
+  "materials": "oyuncaq balıq, kağızdan balıqlar (hər uşağa 3), iki mavi kağız \"akvarium\", balıqqulağı və daşlar (iri), 1 və 2 rəqəm kartları, ip və ya halqa (\"tor\").",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Qruplar alt-alta, cüt-cüt düzülür: hər balığın qarşısında bir balıq. Təhlükəsizlik: balıqqulağı və daşları ağıza almırıq; oyunda \"tor\" olanda əl-ələ bərk dartmırıq."
+ },
+ "motivation": {
+  "title": "Balıq Pırıl darıxır!",
+  "sub": "Akvariumda dostları azdır.",
+  "scene": [
+   "tropical_fish",
+   "water_wave",
+   "bubbles"
+  ],
+  "bubble": "Kimin dostu çoxdur?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Pırıl!\""
+   ],
+   [
+    "Akvariumlara baxırıq",
+    "Birində bir balıq, birində iki."
+   ],
+   [
+    "Müqayisə edirik",
+    "\"Harada çoxdur?\""
+   ]
+  ],
+  "teacher": "iki kağız akvarium qoyur: birinə bir, birinə iki balıq.",
+  "child": "balıqları sayır, akvariumları göstərir.",
+  "notes": "Müəllim: \"Balıqlar suda yaşayır. Pırılın akvariumunda bir balıq var, qonşu akvariumda iki. Kimin dostu çoxdur? Gəlin, müqayisə edək!\""
+ },
+ "concept": {
+  "title": "Bir və iki",
+  "sub": "Qarşı-qarşıya düzürük.",
+  "corner": "tropical_fish",
+  "visual": [
+   [
+    "keycap_1",
+    "Bir balıq"
+   ],
+   [
+    "keycap_2",
+    "İki balıq"
+   ],
+   [
+    "fish",
+    "Cütü var"
+   ],
+   [
+    "tropical_fish",
+    "Cütü yoxdur"
+   ]
+  ],
+  "facts": [
+   "İki birdən çoxdur",
+   "Bir ikidən azdır"
+  ],
+  "teacher": "balıqları alt-alta düzür, cütü olmayan balığı göstərir.",
+  "child": "cütləri göstərir, \"iki çoxdur\" deyir.",
+  "notes": "Əsas sözlər: ÇOX, AZ, BƏRABƏR, CÜT. Cütü olmayan balıq qalan sıra — çoxdur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Harada balıq çoxdur?",
+    "fish"
+   ],
+   [
+    "Harada balıq azdır?",
+    "tropical_fish"
+   ],
+   [
+    "Balıq canlıdır?",
+    "tropical_fish"
+   ],
+   [
+    "Daş canlıdır?",
+    "rock"
+   ]
+  ],
+  "teacher": "sual verir, akvariumları göstərir.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) İki balıq olan akvariumda. 2) Bir balıq olanda. 3) Bəli, üzür, yeyir, böyüyür. 4) Yox, cansızdır."
+ },
+ "more": {
+  "title": "Canlı və cansız",
+  "sub": "Akvariumda nələr var?",
+  "cols": [
+   [
+    "tropical_fish",
+    "Canlı",
+    "Balıq üzür, yeyir, böyüyür."
+   ],
+   [
+    "rock",
+    "Cansız",
+    "Daş tərpənmir, yemir."
+   ],
+   [
+    "spiral_shell",
+    "Cansız",
+    "Balıqqulağı tərpənmir, yemir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Canlı tərpənir, yeyir, böyüyür.\"",
+  "child": "\"canlı\", \"cansız\" deyir.",
+  "notes": "Balığa qayğı: suyunu təmiz saxlayırıq, yemi az-az veririk, akvariumu döymürük."
+ },
+ "life": {
+  "title": "Suda yaşayanlar",
+  "sub": "Balıqların dostları.",
+  "items": [
+   [
+    "fish",
+    "Balıq"
+   ],
+   [
+    "dolphin",
+    "Delfin"
+   ],
+   [
+    "crab",
+    "Xərçəng"
+   ],
+   [
+    "octopus",
+    "Səkkizayaq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, adlarını deyir.",
+  "child": "adını təkrar edir, \"suda yaşayır\" deyir.",
+  "notes": "Soruşun: \"Bunlar harada yaşayır?\" Cavab: suda — dənizdə, çayda."
+ },
+ "task1": {
+  "title": "Akvariumları müqayisə et",
+  "sub": "Balıqları qarşı-qarşıya düz.",
+  "corner": "fish",
+  "cards": [
+   [
+    "keycap_1",
+    "Yuxarı sıra",
+    "Bir balıq qoy."
+   ],
+   [
+    "keycap_2",
+    "Aşağı sıra",
+    "İki balıq qoy."
+   ],
+   [
+    "index_pointing_up",
+    "Göstər",
+    "Harada çoxdur?"
+   ]
+  ],
+  "teacher": "hər uşağa iki akvarium və balıqlar verir.",
+  "child": "balıqları düzür, sayır, çox olanı göstərir.",
+  "notes": "Cavab: iki balıq olan akvariumda çoxdur. Uşaq desin: \"Burada iki, burada bir. İki çoxdur.\""
+ },
+ "task2": {
+  "title": "Bərabər et",
+  "sub": "Pırıla bir dost ver.",
+  "cards": [
+   [
+    "tropical_fish",
+    "Pırıl tək",
+    "Akvariumda bir balıq."
+   ],
+   [
+    "fish",
+    "Bir də qoy",
+    "Dost gəldi."
+   ],
+   [
+    "keycap_2",
+    "İndi necə?",
+    "Hər ikisində neçə?"
+   ]
+  ],
+  "teacher": "soruşur: \"Necə edək ki, bərabər olsun?\"",
+  "child": "az olan akvariuma bir balıq əlavə edir.",
+  "notes": "Cavab: hər ikisində iki balıq — bərabər. Başqa yol: çox olandan bir balıq götürmək — onda hər ikisində bir."
+ },
+ "game": {
+  "title": "Oyun: \"Balıqlar və tor\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "fish",
+   "tropical_fish",
+   "water_wave",
+   "child"
+  ],
+  "caption": "Uşaqlar — balıqlar, iki uşaq — tor",
+  "steps": [
+   [
+    "Balıqlar üzür",
+    "Qolları üzgəc kimi yelləyirik."
+   ],
+   [
+    "\"Tor gəlir!\"",
+    "İki uşaq əl-ələ tutub \"tor\" olur."
+   ],
+   [
+    "Say",
+    "Torda bir, yoxsa iki balıq?"
+   ]
+  ],
+  "rule": "torda bərk dartmırıq, yavaş qaçırıq.",
+  "teacher": "tor tutulanda soruşur: \"Torda neçə balıq? Çoxdur, azdır?\"",
+  "child": "\"üzür\", torda qalanları sayır.",
+  "notes": "Torda bir və ya iki balıq qalanda dayandırın, müqayisə edin. Balıqları sonra \"dənizə\" buraxırıq. 3 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İki birdən çoxdur",
+    "keycap_2",
+    "keycap_1"
+   ],
+   [
+    "Qarşı-qarşıya düzdük",
+    "fish",
+    "tropical_fish"
+   ],
+   [
+    "Bərabər etdik",
+    "keycap_2",
+    "keycap_2"
+   ],
+   [
+    "Balıq canlıdır, daş cansız",
+    "tropical_fish",
+    "rock"
+   ]
+  ],
+  "question": "Pırılın akvariumunu necə bərabər etdik?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, göstərir.",
+  "notes": "Refleksiya cavabı: bir balıq əlavə etdik. Valideynlərə: evdə \"sənin bir qaşığın var, mənim iki — kimdə çox?\" oynasınlar."
+ },
+ "final": {
+  "line1": "Çox da, az da —",
+  "line2": "bilirəm!",
+  "chant": "\"Bir balıq, iki balıq — hamısı dost, hamısı şad!\"",
+  "hero": "tropical_fish",
+  "row": [
+   "fish",
+   "water_wave",
+   "bubbles"
+  ],
+  "notes": "Balıq Pırıl deyir: \"Bul-bul! Sağ olun! İndi mənim də dostum var!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 31,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Düyməcik\" nağılı (Mətanət Ulu Şirvani)",
+ "slug": "b31-duymecik-3-4-yas",
+ "cover": {
+  "line1": "\"Düyməcik\"",
+  "line2": "",
+  "size": 48,
+  "sub": "Mətanət Ulu Şirvani · Çiçəkdən çıxan balaca qız!",
+  "icons": [
+   "thumbelina",
+   "swallow_bird",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "tulip",
+   "cherries",
+   "red_apple"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "thumbelina",
+   "open_book",
+   "swallow_bird",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çiçəyin içində kim var?"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Balaca və böyük",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Düyməciyə meyvə payı",
+    "Meyvələrin xeyiri",
+    "Oyun: \"Qaranquş və Düyməcik\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir, qəhrəmanları adlandırır; Düyməciyin çox balaca olduğunu müqayisə ilə göstərir; mehribanlığın — Düyməciyin qaranquşa köməyinin — dəyərini anlayır; meyvələri adlandırır, faydasını deyir.",
+  "materials": "Mətanət Ulu Şirvaninin \"Düyməcik\" nağılı olan kitab, kiçik kukla və ya şəkil (Düyməcik), lalə, qaranquş şəkli, düymə, meyvələr (alma, albalı, üzüm, armud).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılın mətnini kitabdan oxuyun; nağıl Andersenin məşhur süjeti əsasında yazılıb, detalları bu kitaba görə dəqiqləşdirin. Sözlük işi: düymə, balaca, qaranquş. Kiçik əşyaları (düymə, gilə) ağıza almırıq. Həftənin teması: \"Meyvələr\", \"Meyvələrin xeyiri\"."
+ },
+ "motivation": {
+  "title": "Çiçəyin içində kim var?",
+  "sub": "Lalə açılır...",
+  "scene": [
+   "tulip",
+   "thumbelina",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Düyməciyəm!",
+  "steps": [
+   [
+    "Çiçəyə baxırıq",
+    "Müəllim laləni \"açır\"."
+   ],
+   [
+    "İçində qız var!",
+    "\"Bu — Düyməcikdir!\""
+   ],
+   [
+    "Ölçürük",
+    "\"O, düymə boyda balacadır!\""
+   ]
+  ],
+  "teacher": "kağız lalənin içindən balaca kuklanı çıxarır, düymə ilə müqayisə edir.",
+  "child": "təəccüblənir, \"balaca\" deyir.",
+  "notes": "Müəllim: \"Bu qız o qədər balacadır ki, adını Düyməcik qoyublar. Gəlin, onun nağılını dinləyək.\""
+ },
+ "concept": {
+  "title": "Nağıl: \"Düyməcik\"",
+  "sub": "Mətanət Ulu Şirvani. Dinləyirik.",
+  "visual": [
+   [
+    "tulip",
+    "Çiçəkdən çıxdı"
+   ],
+   [
+    "thumbelina",
+    "Balaca Düyməcik"
+   ],
+   [
+    "swallow_bird",
+    "Qaranquşa kömək etdi"
+   ],
+   [
+    "sun",
+    "İsti ölkəyə uçdu"
+   ]
+  ],
+  "facts": [
+   "Düyməcik çox balaca və mehriban idi",
+   "O, qaranquşa kömək etdi, qaranquş da ona"
+  ],
+  "teacher": "nağılı ifadəli danışır, şəkilləri göstərir.",
+  "child": "dinləyir, qəhrəmanları göstərir.",
+  "notes": "Qısa məzmun (Andersen süjeti): Düyməcik çiçəkdən çıxan balaca qızdır. Başına çox iş gəlir. O, xəstə qaranquşa qayğı göstərir, qaranquş sağalır və Düyməciyi isti ölkəyə aparır. Kitabdakı qəhrəmanları və sonluğu kitaba görə danışın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Düyməcik haradan çıxdı?",
+    "tulip"
+   ],
+   [
+    "Düyməcik necə idi?",
+    "thumbelina"
+   ],
+   [
+    "Düyməcik kimə kömək etdi?",
+    "swallow_bird"
+   ],
+   [
+    "Qaranquş onu hara apardı?",
+    "sun"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Çiçəkdən. 2) Çox balaca, mehriban. 3) Qaranquşa. 4) İsti ölkəyə. Digər qəhrəmanları kitaba görə soruşun."
+ },
+ "more": {
+  "title": "Balaca və böyük",
+  "sub": "Düyməcik üçün hər şey böyükdür!",
+  "cols": [
+   [
+    "thumbelina",
+    "Düyməcik",
+    "Düymə boyda."
+   ],
+   [
+    "cherries",
+    "Albalı",
+    "Onun üçün top kimi!"
+   ],
+   [
+    "red_apple",
+    "Alma",
+    "Onun üçün dağ kimi!"
+   ]
+  ],
+  "teacher": "kuklanı meyvələrin yanına qoyur, müqayisə edir.",
+  "child": "\"balaca\", \"böyük\" deyir, əllə göstərir.",
+  "notes": "Gülməli müqayisə uşaqları maraqlandırır: \"Düyməcik almanı qucaqlaya bilər? Yox, alma ondan böyükdür!\""
+ },
+ "life": {
+  "title": "Meyvələrin xeyiri",
+  "sub": "Meyvədə vitamin var.",
+  "items": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "grapes",
+    "Üzüm"
+   ],
+   [
+    "cherries",
+    "Albalı"
+   ]
+  ],
+  "teacher": "meyvələri göstərir: \"Bu nədir? Necə dadır?\"",
+  "child": "adlandırır, dadını deyir: \"şirin\", \"turş\".",
+  "notes": "Həftənin teması: \"Meyvələr\". Meyvələr bizi sağlam edir. Meyvəni yuyub yeyirik, çəyirdəyi udmuruq."
+ },
+ "task1": {
+  "title": "Düyməciyə meyvə payı",
+  "sub": "Ona uyğun balaca pay.",
+  "corner": "thumbelina",
+  "cards": [
+   [
+    "cherries",
+    "Albalı",
+    "Düyməciyə bəs edər!"
+   ],
+   [
+    "grapes",
+    "Üzüm giləsi",
+    "Bu da olar."
+   ],
+   [
+    "watermelon",
+    "Qarpız",
+    "Çox böyükdür!"
+   ]
+  ],
+  "teacher": "kuklanı masaya qoyur, meyvə şəkillərini göstərir.",
+  "child": "balaca meyvəni seçir, səbəbini deyir.",
+  "notes": "Uşaq izah etsin: \"Qarpız böyükdür — Düyməcik qaldıra bilməz.\" Bu, \"böyük — kiçik\" müqayisəsini möhkəmləndirir."
+ },
+ "task2": {
+  "title": "Yaxşılıq geri qayıdır",
+  "sub": "Nağıldan dərs.",
+  "cards": [
+   [
+    "thumbelina",
+    "Düyməcik kömək etdi",
+    "Qaranquşu isitdi."
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş sağaldı",
+    "Güclü oldu."
+   ],
+   [
+    "red_heart",
+    "Qaranquş kömək etdi",
+    "Düyməciyi apardı."
+   ]
+  ],
+  "teacher": "şəkilləri sıra ilə göstərir, hadisəni danışır.",
+  "child": "şəkilləri sıra ilə düzür, 2–4 sözlə danışır.",
+  "notes": "Əsas fikir: kiçik olsan da, böyük yaxşılıq edə bilərsən. Uşaqlardan soruşun: \"Sən kimə kömək etmisən?\""
+ },
+ "game": {
+  "title": "Oyun: \"Qaranquş və Düyməcik\"",
+  "sub": "Cüt oyun · 3–4 dəqiqə",
+  "scene": [
+   "swallow_bird",
+   "thumbelina",
+   "sun",
+   "tulip"
+  ],
+  "caption": "Cütlər: qaranquş və Düyməcik",
+  "steps": [
+   [
+    "\"Qaranquş yorğundur\"",
+    "Bir uşaq çömbəlib \"yatır\"."
+   ],
+   [
+    "\"Düyməcik isidir\"",
+    "Dostu kürəyindən sığallayır."
+   ],
+   [
+    "\"Birlikdə uçuruq!\"",
+    "Əl-ələ tutub yavaş \"uçuruq\"."
+   ]
+  ],
+  "rule": "əl-ələ yavaş gedirik, dartmırıq.",
+  "teacher": "cütləri qurur, siqnalları deyir.",
+  "child": "qayğı göstərir, cütlə \"uçur\".",
+  "notes": "Rolları dəyişin. Sonda bütün \"qaranquşlar\" \"isti ölkəyə\" — xalçaya qonur. 2–3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Düyməcik\" nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Düyməcik çox balaca idi",
+    "thumbelina"
+   ],
+   [
+    "O, qaranquşa kömək etdi",
+    "swallow_bird",
+    "red_heart"
+   ],
+   [
+    "Meyvələr faydalıdır",
+    "red_apple",
+    "grapes"
+   ]
+  ],
+  "question": "Düyməcik kimə kömək etdi?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, \"balaca\" jestini göstərir.",
+  "notes": "Refleksiya: \"Düyməcik necə idi? Kimə kömək etdi?\" Valideynlərə: nağılı evdə oxusunlar, meyvələri birlikdə yuyub dadsınlar."
+ },
+ "final": {
+  "line1": "Balaca ol,",
+  "line2": "mehriban ol!",
+  "chant": "\"Düymə boyda Düyməcik — ürəyi böyük, mehriban!\"",
+  "hero": "thumbelina",
+  "row": [
+   "swallow_bird",
+   "tulip",
+   "clapping_hands"
+  ],
+  "notes": "Düyməcik deyir: \"Sağ olun! Siz də mənim kimi mehriban olun!\""
+ }
+}

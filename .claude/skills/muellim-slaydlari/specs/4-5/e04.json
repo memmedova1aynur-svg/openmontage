@@ -1,0 +1,300 @@
+{
+ "n": 4,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Masada davranış qaydaları",
+ "slug": "e04-masada-davranis-qaydalari-4-5-yas",
+ "cover": {
+  "line1": "Masada",
+  "line2": "davranış",
+  "size": 46,
+  "sub": "Ördək Qıqı süfrəyə dəvət edir!",
+  "icons": [
+   "duck",
+   "dining_table",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "soap",
+   "spoon",
+   "paper_napkin",
+   "glass_of_milk"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "duck",
+   "light_bulb",
+   "dining_table",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ördək Qıqı gəldi"
+   ],
+   [
+    "Masaya necə otururuq?",
+    "Yeməkdə qaydalar",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Masanı hazırla",
+    "Düzdür, ya yox?",
+    "Oyun: \"Qıqının qonaqlığı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq masada davranışın sadə qaydalarını (əl yumaq, düz oturmaq, qaşıqla yemək, ağız dolu danışmamaq, salfetdən istifadə etmək, \"Nuş olsun\" demək) bilir; yeməkdən sonra \"Sağ ol\" deyir.",
+  "materials": "oyuncaq ördək (və ya şəkli), oyuncaq qab-qacaq (boşqab, qaşıq, çəngəl, stəkan), kağız salfet, süfrə, əl yuma şəkilləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Yemək zamanı danışmırıq, boğula bilərik. İsti yeməyi üfürürük. Əsl bıçaq istifadə etmirik. Bu həftə \"Nə tökərsən aşına, o çıxar qaşığına\" hekayəsi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Ördək Qıqı gəldi!",
+  "sub": "O, çox acdır.",
+  "scene": [
+   "duck",
+   "dining_table",
+   "soap"
+  ],
+  "bubble": "Əllərim palçıqlıdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qıqı: \"Qaq-qaq, salam!\""
+   ],
+   [
+    "Qıqı acdır",
+    "\"Mən masaya oturum!\""
+   ],
+   [
+    "Düzək",
+    "\"Gəlin, qaydaları öyrənək!\""
+   ]
+  ],
+  "teacher": "ördəyi masaya yaxınlaşdırır, palçıqlı pəncələrini göstərir.",
+  "child": "Qıqıya əlini yumağı məsləhət görür.",
+  "notes": "Müəllim: \"Qıqı palçıqlı pəncələrlə masaya əyləşmək istəyir. Düzdürmü? Gəlin, ona masada davranışı öyrədək.\""
+ },
+ "concept": {
+  "title": "Yeməkdən əvvəl",
+  "sub": "Hazırlaşırıq.",
+  "visual": [
+   [
+    "soap",
+    "Əl yuyuruq"
+   ],
+   [
+    "chair",
+    "Düz otururuq"
+   ],
+   [
+    "paper_napkin",
+    "Salfet götürürük"
+   ],
+   [
+    "bread",
+    "Çörək, qaşıq"
+   ]
+  ],
+  "facts": [
+   "Təmiz əllərlə yemək yeyirik",
+   "Əyləşəndə arxanı düz saxlayırıq"
+  ],
+  "teacher": "şəkilləri göstərir, ardıcıllığı izah edir.",
+  "child": "şəkli adlandırır, hərəkəti göstərir.",
+  "notes": "Əsas sözlər: ƏL YUMAQ, SALFET, QAŞIQ, NUŞ OLSUN. Cümlə: \"Mən yeməkdən əvvəl əlimi yuyuram.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yeməkdən əvvəl nə edirik?",
+    "soap"
+   ],
+   [
+    "Əl ilə yeyirik, yoxsa qaşıqla?",
+    "spoon"
+   ],
+   [
+    "Yemək yeməzdən əvvəl nə deyirik?",
+    "face_savoring_food"
+   ],
+   [
+    "Yeməkdən sonra nə deyirik?",
+    "thumbs_up"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Əl yuyuruq. 2) Qaşıqla. 3) Nuş olsun. 4) Sağ ol."
+ },
+ "more": {
+  "title": "Masada alətlər",
+  "sub": "Hər alətin öz yeri var.",
+  "cols": [
+   [
+    "spoon",
+    "Qaşıq",
+    "Sorbanı, sıyığı yeyirik."
+   ],
+   [
+    "fork_and_knife",
+    "Çəngəl",
+    "Yeməyi çəngəllə götürürük."
+   ],
+   [
+    "glass_of_milk",
+    "Stəkan",
+    "İki əllə tuturuq."
+   ]
+  ],
+  "teacher": "əşyaları göstərir: \"Bununla nə edirik?\"",
+  "child": "əşyanı adlandırır, istifadəsini göstərir.",
+  "notes": "Tərbiyəvi an: stəkanı iki əllə tuturuq, çörəyi tullamırıq, qabda yemək qoymuruq."
+ },
+ "life": {
+  "title": "Masanı təmiz saxlayaq",
+  "sub": "Hamı kömək edir.",
+  "items": [
+   [
+    "paper_napkin",
+    "Salfet"
+   ],
+   [
+    "wastebasket",
+    "Zibil qabı"
+   ],
+   [
+    "broom",
+    "Süpürgə"
+   ],
+   [
+    "bread_basket",
+    "Çörək səbəti"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Çörək qırıntısı düşdü. Nə edək?\"",
+  "child": "hərəkəti seçir, nə edəcəyini deyir.",
+  "notes": "Uşaq deyir: \"Mən salfetlə əlimi silirəm.\" Növbətçi masanı silir."
+ },
+ "task1": {
+  "title": "Masanı hazırla",
+  "sub": "Qıqı üçün yer qoy.",
+  "corner": "duck",
+  "cards": [
+   [
+    "saucer",
+    "Boşqab",
+    "Ortada."
+   ],
+   [
+    "spoon",
+    "Qaşıq",
+    "Sağda."
+   ],
+   [
+    "paper_napkin",
+    "Salfet",
+    "Yanda."
+   ]
+  ],
+  "teacher": "oyuncaq qabları qarışıq qoyur: \"Qıqının yeri hazır deyil.\"",
+  "child": "əşyanı götürüb masada yerinə qoyur.",
+  "notes": "Hər uşaq bir əşyanı qoyur. Cümlə: \"Qaşığı boşqabın yanına qoyuram.\" Real qab-qacağı yalnız plastik götürün."
+ },
+ "task2": {
+  "title": "Düzdür, ya yox?",
+  "sub": "Qıqının hərəkəti nədir?",
+  "cards": [
+   [
+    "check_mark_button",
+    "Əl yuyur",
+    "Düz davranışdır."
+   ],
+   [
+    "prohibited",
+    "Ağzı dolu danışır",
+    "Düz deyil."
+   ],
+   [
+    "check_mark_button",
+    "\"Sağ ol\" deyir",
+    "Düz davranışdır."
+   ]
+  ],
+  "teacher": "səhnəcik göstərir: \"Qıqı düz edirmi?\"",
+  "child": "\"düzdür\" və ya \"düz deyil\" deyir, səbəbi izah edir.",
+  "notes": "Uşaq izah edir: \"Ağzı dolu danışmaq olmaz, çünki boğula bilərik.\" Düz hərəkəti birlikdə təkrar edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Qıqının qonaqlığı\"",
+  "sub": "Qonaq ol, qaydaları saxla! · 4–5 dəqiqə",
+  "scene": [
+   "duck",
+   "dining_table",
+   "spoon",
+   "glass_of_milk"
+  ],
+  "caption": "Uşaqlar — qonaqlar, müəllim — ev sahibi",
+  "steps": [
+   [
+    "Qonaqlar gəlir",
+    "Salam verib əl yuyuruq."
+   ],
+   [
+    "Masaya otururuq",
+    "Düz oturub \"Nuş olsun\" deyirik."
+   ],
+   [
+    "Sağ olun deyirik",
+    "Boşqabı yerinə qoyuruq."
+   ]
+  ],
+  "rule": "oyuncaq yeməyi ağıza aparmırıq.",
+  "teacher": "ev sahibi olur, qaydalara əməl edənləri tərifləyir.",
+  "child": "qonaq rolunu oynayır, sözləri deyir.",
+  "notes": "Oyunu rolları dəyişib təkrar edin. Qıqı: \"Qaq-qaq, nə gözəl qonaqlıqdır!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əlimizi yuyuruq",
+    "soap"
+   ],
+   [
+    "Düz oturub qaşıqla yeyirik",
+    "chair",
+    "spoon"
+   ],
+   [
+    "Nuş olsun və sağ ol deyirik",
+    "thumbs_up"
+   ],
+   [
+    "Masanı təmiz saxlayırıq",
+    "paper_napkin"
+   ]
+  ],
+  "question": "Sən masada hansı qaydanı yadda saxladın?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Yeməkdən əvvəl nə edirik? Qaşıq nə üçün lazımdır? Yeməkdən sonra nə deyirik?\" Evdə ailə ilə masada qaydalara əməl etməyi tapşırın."
+ },
+ "final": {
+  "line1": "Masada nəzakətli",
+  "line2": "uşaqlarıq!",
+  "chant": "\"Əl yuyuruq, düz otururuq, nuş olsun deyirik!\"",
+  "hero": "duck",
+  "row": [
+   "soap",
+   "spoon",
+   "clapping_hands"
+  ],
+  "notes": "Qıqı sevinir: \"Qaq-qaq, artıq təmiz əllərlə yeyirəm!\""
+ }
+}

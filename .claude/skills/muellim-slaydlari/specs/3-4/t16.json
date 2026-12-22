@@ -1,0 +1,302 @@
+{
+ "n": 16,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Payız meyvələri\" (kəsib-yapışdırma)",
+ "slug": "t16-payiz-meyveleri-kesib-yapisdirma-3-4-yas",
+ "cover": {
+  "line1": "Payız",
+  "line2": "meyvələri",
+  "size": 46,
+  "sub": "Hamster Tombul boşqabını meyvə ilə doldurmaq istəyir!",
+  "icons": [
+   "hamster",
+   "red_apple",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "pear",
+   "grapes",
+   "glue_stick"
+  ],
+  "deco": "basket"
+ },
+ "plan": {
+  "icons": [
+   "hamster",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Hamsterın boş boşqabı"
+   ],
+   [
+    "Payız meyvələri",
+    "Necə yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yarpaq kəs",
+    "Boşqabı doldur",
+    "Oyun: \"Bağban və meyvələr\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hazır meyvə formalarını (alma, armud, üzüm) tanıyır və adlandırır; yaşıl zolaqdan qayçı ilə yarpaq kəsir; meyvələri kağız boşqaba yapışdırır; meyvənin faydasını deyir.",
+  "materials": "rəngli kağızdan kəsilmiş alma (qırmızı dairə), armud (sarı), bənövşəyi üzüm dənələri (kiçik dairələr), yaşıl zolaqlar, kağız boşqab, yapışqan qələm, küt uclu qayçı, salfet; oyuncaq xomyak, real meyvələr.",
+  "notes": "Həftənin mövzusu: «Payız meyvələri / Meyvələrin faydası». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Üzüm dənələrini uşaq bir-bir yapışdırır — barmaq motorikası üçün faydalıdır. Formaları müəllim əvvəlcədən kəsir. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Hamsterın boş boşqabı",
+  "sub": "Tombul ac qalıb!",
+  "scene": [
+   "hamster",
+   "fork_and_knife_with_plate",
+   "basket"
+  ],
+  "bubble": "Salam! Mən Hamster Tombulam. Boşqabım boşdur, mən isə payız meyvələrini çox sevirəm! Boşqabımı doldurarsınız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yanaqları şişiririk."
+   ],
+   [
+    "Meyvə səbəti",
+    "Real meyvələrə baxırıq."
+   ],
+   [
+    "Boşqabı dolduraq",
+    "Formalara baxırıq."
+   ]
+  ],
+  "teacher": "xomyakı və boş boşqabı göstərir.",
+  "child": "meyvələrə baxır, adlarını deyir.",
+  "notes": "Müəllim: \"Payızda bağlarda alma, armud, üzüm yetişir.\""
+ },
+ "concept": {
+  "title": "Payız meyvələri",
+  "sub": "Rəngi və forması.",
+  "visual": [
+   [
+    "red_apple",
+    "Alma — yumru"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "grapes",
+    "Üzüm — salxım"
+   ],
+   [
+    "pomegranate",
+    "Nar"
+   ]
+  ],
+  "facts": [
+   "Meyvələr ağacda, kolda bitir",
+   "Meyvələrdə vitamin var"
+  ],
+  "teacher": "real meyvələri göstərib adlandırır.",
+  "child": "meyvəni əlinə alır, adını deyir.",
+  "notes": "Əsas sözlər: MEYVƏ, ALMA, ARMUD, ÜZÜM, SALXIM, VİTAMİN.",
+  "corner": "basket"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "red_apple"
+   ],
+   [
+    "Üzüm necə bitir?",
+    "grapes"
+   ],
+   [
+    "Meyvəni yeməzdən əvvəl nə edirik?",
+    "droplet"
+   ],
+   [
+    "Kim meyvə sevir?",
+    "hamster"
+   ]
+  ],
+  "teacher": "meyvəni göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Alma. 2) Salxımla. 3) Yuyuruq. 4) Hamster Tombul."
+ },
+ "more": {
+  "title": "Necə yapışdırırıq?",
+  "sub": "Meyvə → yarpaq → üzüm.",
+  "cols": [
+   [
+    "red_apple",
+    "1. Alma, armud",
+    "Boşqabın ortasına."
+   ],
+   [
+    "scissors",
+    "2. Yarpaq kəs",
+    "Yaşıl zolaq — çıq."
+   ],
+   [
+    "grapes",
+    "3. Üzüm dənələri",
+    "Bir-bir, yan-yana."
+   ]
+  ],
+  "teacher": "addım-addım nümunə göstərir.",
+  "child": "ardıcıllığı təkrar edir.",
+  "notes": "Üzüm dənələrini \"üçbucaq salxım\" şəklində düzməyi göstərin."
+ },
+ "life": {
+  "title": "Meyvə niyə faydalıdır?",
+  "sub": "Sağlam oluruq.",
+  "items": [
+   [
+    "flexed_biceps",
+    "Güclü oluruq"
+   ],
+   [
+    "smiling_face",
+    "Xəstələnmirik"
+   ],
+   [
+    "droplet",
+    "Yuyub yeyirik"
+   ],
+   [
+    "tooth",
+    "Dişlər möhkəm"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, qısa izah edir.",
+  "child": "təkrar edir: \"Meyvə faydalıdır!\"",
+  "notes": "Ətraf aləm mövzusu ilə bağlayın: \"Meyvələrin faydası\"."
+ },
+ "task1": {
+  "title": "Yarpaq kəs",
+  "sub": "Yaşıl zolaqdan.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı",
+    "Düzgün tut."
+   ],
+   [
+    "green_square",
+    "Zolaq",
+    "Bir dəfə kəs."
+   ],
+   [
+    "leafy_green",
+    "Yarpaq oldu",
+    "Almaya qoy."
+   ]
+  ],
+  "teacher": "kəsməyi göstərir, uşağın əlini yönəldir.",
+  "child": "zolağı kəsib yarpaq düzəldir.",
+  "notes": "Kəsilən hissəni almanın yuxarısına yapışdırırıq. Qayçını qutuya qaytarırıq."
+ },
+ "task2": {
+  "title": "Boşqabı doldur",
+  "sub": "Alma, armud, üzüm.",
+  "cards": [
+   [
+    "red_apple",
+    "Alma",
+    "Yapışdır."
+   ],
+   [
+    "pear",
+    "Armud",
+    "Yanına."
+   ],
+   [
+    "grapes",
+    "Üzüm",
+    "Dənə-dənə."
+   ]
+  ],
+  "teacher": "materialları paylayır, soruşur: \"Bu nədir?\"",
+  "child": "meyvələri boşqaba yapışdırır, adlarını deyir.",
+  "notes": "Sonda soruşun: \"Boşqabında neçə meyvə var?\" — 1, 2, 3 sayırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Bağban və meyvələr\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "hamster",
+   "red_apple",
+   "pear",
+   "basket"
+  ],
+  "caption": "Uşaqlarda meyvə şəkilləri",
+  "steps": [
+   [
+    "\"Meyvələr ağacda\"",
+    "Əllər yuxarı, yellənirik."
+   ],
+   [
+    "\"Almalar yetişdi!\"",
+    "Almalar səbətə qaçır."
+   ],
+   [
+    "\"Hamı səbətə!\"",
+    "Hamı dairəyə."
+   ]
+  ],
+  "rule": "adımızı eşidib gedirik.",
+  "teacher": "bağban olur, meyvələri çağırır.",
+  "child": "öz meyvəsini eşidəndə səbətə gedir.",
+  "notes": "Meyvələri dəyişib 2 dəfə oynayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Alma, armud, üzüm",
+    "red_apple",
+    "grapes"
+   ],
+   [
+    "Yarpaq kəsdik",
+    "scissors"
+   ],
+   [
+    "Boşqabı doldurduq",
+    "fork_and_knife_with_plate"
+   ],
+   [
+    "Meyvə faydalıdır",
+    "flexed_biceps"
+   ]
+  ],
+  "question": "Sənin boşqabında hansı meyvələr var?",
+  "teacher": "boşqabları \"süfrəyə\" düzür.",
+  "child": "meyvələrini adlandırır, sayır.",
+  "notes": "Sərgi: \"Payız süfrəsi\". Nahar zamanı meyvələri adlandırmağı tapşırın."
+ },
+ "final": {
+  "line1": "Alma, armud —",
+  "line2": "boşqab doldu!",
+  "chant": "\"Alma, armud, üzüm, nar — meyvə yeyən güclü olar!\"",
+  "hero": "basket",
+  "row": [
+   "hamster",
+   "glue_stick",
+   "clapping_hands"
+  ],
+  "notes": "Hamster Tombul: \"Ham-ham! Nə dadlı boşqab oldu!\""
+ }
+}

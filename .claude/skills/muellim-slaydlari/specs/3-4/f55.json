@@ -1,0 +1,303 @@
+{
+ "n": 55,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Skamyanın üstü ilə sürünmək",
+ "slug": "f55-skamyanin-ustu-ile-surunmek-3-4-yas",
+ "cover": {
+  "line1": "Skamyada",
+  "line2": "sürünmək",
+  "size": 46,
+  "sub": "Tırtıl Yaşılca kəpənək olmaq istəyir!",
+  "icons": [
+   "bug",
+   "butterfly",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "gym_bench",
+   "blossom",
+   "leaf_fluttering_in_wind",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "bug",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tırtıl Yaşılca gəldi",
+    "İsinmə: \"Yaz gəldi\""
+   ],
+   [
+    "Necə sürünürük?",
+    "Tırtıldan kəpənəyə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Skamyada sürün",
+    "Qövsün altından",
+    "Oyun: \"Tırtıl və kəpənək\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq gimnastika skamyası üzərində əllər və dizlər üstə sürünür, skamyadan enib qövsün altından keçir; hərəkəti dayanmadan, ardıcıl yerinə yetirir.",
+  "materials": "oyuncaq tırtıl və kəpənək, gimnastika skamyası, 1–2 qövs (hündürlüyü 40–50 sm), döşəkcik, kağız çiçəklər, kəpənək qanadları (və ya rəngli şərflər).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Müəllim skamyanın yanında yeriyir. Qövs möhkəm dayanmalıdır. Skamya ilə qövs arasında 1 m məsafə, döşəkcik."
+ },
+ "motivation": {
+  "title": "Tırtıl yaz gözləyir!",
+  "sub": "Yaz gəldi — tırtıl kəpənək olacaq.",
+  "scene": [
+   "bug",
+   "blossom",
+   "sun"
+  ],
+  "bubble": "Mən balaca tırtılam, amma tezliklə uçacağam!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yaşılca: \"Salam, dostlar!\""
+   ],
+   [
+    "Yazı xatırlayırıq",
+    "Günəş isidir, çiçəklər açır."
+   ],
+   [
+    "İsinirik",
+    "\"Çiçək açılır\": çöməlib yavaş qalxırıq."
+   ]
+  ],
+  "teacher": "tırtılı göstərir, isinmə aparır: \"çiçək açılır\", \"yarpaq uçur\".",
+  "child": "çiçək kimi \"açılır\", yarpaq kimi fırlanır.",
+  "notes": "\"Yazda təbiət oyanır. Tırtıl yarpaq yeyir, sonra pup olur, sonra kəpənəyə çevrilir.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Tırtıl kimi sürünürük",
+  "sub": "Skamyada — sonra qövsün altından.",
+  "visual": [
+   [
+    "bug",
+    "Əllər, dizlər"
+   ],
+   [
+    "gym_bench",
+    "Skamyada sürün"
+   ],
+   [
+    "arch_gate",
+    "Qövsdən keç"
+   ],
+   [
+    "butterfly",
+    "Kəpənək ol!"
+   ]
+  ],
+  "facts": [
+   "Skamyada başı qaldırıb qabağa baxırıq",
+   "Qövsün altında başı əyirik"
+  ],
+  "teacher": "bütün yolu yavaş göstərir: skamya — eniş — qövs.",
+  "child": "döşəmədə \"tırtıl\" kimi sürünür.",
+  "notes": "Başlanğıc: skamyada əllər və dizlər üstə. Hərəkət: əl — diz, ardıcıl. Enib qövsün altından sürünürük, başı əyirik. Nəfəs: sakit, tələsmədən."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Tırtıl nəyə çevrilir?",
+    "butterfly"
+   ],
+   [
+    "Yazda nə açır?",
+    "blossom"
+   ],
+   [
+    "Qövsdə başı necə tuturuq?",
+    "arch_gate"
+   ],
+   [
+    "Tırtıl nə yeyir?",
+    "leaf_fluttering_in_wind"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Kəpənəyə. 2) Çiçəklər, ağaclar. 3) Əyirik, aşağı salırıq. 4) Yarpaq."
+ },
+ "more": {
+  "title": "Tırtıldan kəpənəyə",
+  "sub": "Təbiətin möcüzəsi.",
+  "cols": [
+   [
+    "bug",
+    "Tırtıl",
+    "Sürünür, yarpaq yeyir."
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Pup",
+    "Yarpaqda gizlənir, yatır."
+   ],
+   [
+    "butterfly",
+    "Kəpənək",
+    "Qanad açıb uçur."
+   ]
+  ],
+  "teacher": "üç şəkli ardıcıl göstərir, hər mərhələni hərəkətlə təqlid edir.",
+  "child": "sürünür, \"yatır\", \"uçur\".",
+  "notes": "Bizim yolumuz da belədir: skamya — tırtıl, qövs — pup, sonra kəpənək kimi \"uçuruq\"."
+ },
+ "life": {
+  "title": "Yaz fəsli",
+  "sub": "Yazda təbiət oyanır.",
+  "items": [
+   [
+    "blossom",
+    "Çiçəklər açır"
+   ],
+   [
+    "butterfly",
+    "Kəpənəklər"
+   ],
+   [
+    "sun",
+    "Günəş isidir"
+   ],
+   [
+    "cloud_with_rain",
+    "Yaz yağışı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yazda nə dəyişir?\"",
+  "child": "bir yaz əlamətini deyir.",
+  "notes": "Həftənin mövzusu: yaz fəsli. Kəpənəyi tutmuruq — qanadları incədir, zədələnər."
+ },
+ "task1": {
+  "title": "Skamyada sürün!",
+  "sub": "Tırtıl kimi, əllər və dizlər üstə.",
+  "corner": "bug",
+  "cards": [
+   [
+    "gym_bench",
+    "Çıx",
+    "Skamyaya, dörd ayaq üstə."
+   ],
+   [
+    "bug",
+    "Sürün",
+    "Əl — diz, sona qədər."
+   ],
+   [
+    "footprints",
+    "En",
+    "Müəllimlə, yavaş."
+   ]
+  ],
+  "teacher": "skamyanın yanında yeriyir, uşağın enməsinə kömək edir.",
+  "child": "skamyada sürünür, yavaşca enir.",
+  "notes": "Hər uşaq 2 dəfə. Skamyada qorxan uşaq üçün müəllim əlini kürəyinə qoyur."
+ },
+ "task2": {
+  "title": "Qövsün altından!",
+  "sub": "Skamyadan sonra qövs — tırtıl pupa girir.",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamya",
+    "Sürünüb en."
+   ],
+   [
+    "arch_gate",
+    "Qövs",
+    "Başı əy, sürün."
+   ],
+   [
+    "butterfly",
+    "Kəpənək",
+    "Qalx, qanad çal!"
+   ]
+  ],
+  "teacher": "skamya və qövsü ardıcıl qoyur, yolu göstərir.",
+  "child": "skamyada sürünür, qövsdən keçib \"uçur\".",
+  "notes": "Bütün yol bir dəfəyə. Qövsə toxunsaq, dayanırıq, başı aşağı salıb davam edirik. 2 dövr."
+ },
+ "game": {
+  "title": "Oyun: \"Tırtıl və kəpənək\"",
+  "sub": "Tırtıllar sürünür, kəpənəklər uçur · 4 dəqiqə",
+  "scene": [
+   "bug",
+   "butterfly",
+   "blossom",
+   "arch_gate"
+  ],
+  "caption": "Zalda kağız çiçəklər — kəpənəklərin evi",
+  "steps": [
+   [
+    "\"Tırtıllar!\"",
+    "Döşəmədə dörd ayaq üstə sürünürük."
+   ],
+   [
+    "\"Pup!\"",
+    "Yumaq olub \"yatırıq\"."
+   ],
+   [
+    "\"Kəpənək!\"",
+    "Qalxıb qanad çalaraq çiçəyə qaçırıq."
+   ]
+  ],
+  "rule": "uçanda yoldaşa dəymirik, çiçəyi tapdalamırıq.",
+  "teacher": "siqnalları deyir, \"pup\"da sakitcə sayır: bir, iki, üç.",
+  "child": "sürünür, yumaq olur, kəpənək kimi uçur.",
+  "notes": "3 dövr. Hər çiçəyə bir kəpənək qonur — hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Skamyada süründük",
+    "gym_bench",
+    "bug"
+   ],
+   [
+    "Qövsün altından keçdik",
+    "arch_gate"
+   ],
+   [
+    "Kəpənək kimi uçduq",
+    "butterfly"
+   ],
+   [
+    "Yazı xatırladıq",
+    "blossom",
+    "sun"
+   ]
+  ],
+  "question": "Yazda nəyi daha çox sevirsən?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Kəpənək çiçəkdə dincəlir\" — oturub qolları yavaş qaldırıb endiririk, nəfəs al — ver (3 dəfə). Refleksiya: \"Tırtıl nəyə çevrildi?\""
+ },
+ "final": {
+  "line1": "Sən gözəl",
+  "line2": "kəpənəksən!",
+  "chant": "\"Sürünürəm tırtıl kimi, uçuram kəpənək kimi — yaz gəldi!\"",
+  "hero": "butterfly",
+  "row": [
+   "bug",
+   "blossom",
+   "clapping_hands"
+  ],
+  "notes": "Yaşılca deyir: \"Sizinlə məşq etdim — indi uça bilirəm!\""
+ }
+}

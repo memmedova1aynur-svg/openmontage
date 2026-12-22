@@ -1,0 +1,301 @@
+{
+ "n": 10,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Zəhmətsiz çörək yemək olmaz\" (nağıl)",
+ "slug": "b10-zehmetsiz-corek-yemek-olmaz-nagil-4-5-yas",
+ "cover": {
+  "line1": "\"Zəhmətsiz çörək",
+  "line2": "yemək olmaz\"",
+  "size": 36,
+  "sub": "Qarışqa Zirək ilə çörəyin yolunu öyrənirik!",
+  "icons": [
+   "ant",
+   "tandoor_bread",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "wheat_ears",
+   "flour_sack",
+   "dough_bowl",
+   "open_book"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "ant",
+   "open_book",
+   "wheat_ears",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qarışqa Zirək çörək istəyir"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Zəhmət nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Çörəyin yolu",
+    "Kim zəhmət çəkir?",
+    "Oyun: \"Xəmir yoğuruq\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyib qəhrəmanı adlandırır; \"zəhmət\" sözünün mənasını sadə sözlə deyir; çörəyin yolunu (buğda, un, xəmir, çörək) ardıcıllıqla göstərir; çörəyə hörmət edir.",
+  "materials": "nağıl olan kitab, oyuncaq qarışqa, buğda sünbülü, bir az un, oyuncaq xəmir qabı, çörək, ardıcıllıq kartları (buğda, un, xəmir, çörək).",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Nağılı kitabdan ifadəli oxuyun; süjeti burada uydurmayın, kitabla yoxlayın. Sözlük işi: zəhmət, buğda, un, xəmir. Həftənin teması: \"Taxıl elin sərvətidir!\", \"Süfrəmizin şahı çörək\". Təhlükəsizlik: un toz verir — nəfəsimizi üfürmürük, əl yuyuruq."
+ },
+ "motivation": {
+  "title": "Qarışqa Zirək çörək istəyir",
+  "sub": "Amma əlini işə vurmur.",
+  "scene": [
+   "ant",
+   "tandoor_bread",
+   "sparkles"
+  ],
+  "bubble": "Mənə çörək verin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Zirək!\""
+   ],
+   [
+    "Qarışqa istəyir",
+    "\"Mən çörək yemək istəyirəm.\""
+   ],
+   [
+    "Soruşuruq",
+    "\"Çörək haradan gəlir?\""
+   ]
+  ],
+  "teacher": "oyuncaq qarışqanı göstərir, çörək qoyur.",
+  "child": "qarışqanı salamlayır, çörəyin haradan gəldiyini düşünür.",
+  "notes": "Müəllim: \"Zirək çörək istəyir. Bəs çörək hazır yerdən gəlmir. Bu haqda nağıl var: zəhmətsiz çörək yemək olmaz. Gəlin, dinləyək!\""
+ },
+ "concept": {
+  "title": "Nağıl və atalar sözü",
+  "sub": "Dinləyirik, düşünürük.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "wheat_ears",
+    "Buğda"
+   ],
+   [
+    "dough_bowl",
+    "Xəmir"
+   ],
+   [
+    "tandoor_bread",
+    "Çörək"
+   ]
+  ],
+  "facts": [
+   "Çörək zəhmətlə hazırlanır",
+   "Zəhmətsiz çörək yemək olmaz"
+  ],
+  "teacher": "nağılı kitabdan oxuyur, sonra çörəyin yolunu göstərir.",
+  "child": "dinləyir, çörək şəklini göstərir.",
+  "notes": "Nağılı 2 dəfə oxuyun. Müəllim: \"Çörək üçün kim zəhmət çəkdi?\" Uşaq öz sözləri ilə desin; kitabdakı hadisələrlə yoxlayın. Atalar sözünü xorla deyin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağıl kim haqqındadır?",
+    "open_book"
+   ],
+   [
+    "Çörək nədən hazırlanır?",
+    "flour_sack"
+   ],
+   [
+    "Buğdanı kim əkir?",
+    "man_farmer"
+   ],
+   [
+    "Çörəyə necə yanaşırıq?",
+    "tandoor_bread"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, şəkli göstərir.",
+  "notes": "Cavablar: 1) Kitabdakı qəhrəmanlar (uşaq deyir). 2) Undan. 3) Əkinçi. 4) Hörmətlə, atmırıq. Cavabı tam cümlə ilə təkrar edin: \"Çörək undan hazırlanır.\""
+ },
+ "more": {
+  "title": "Zəhmət nədir?",
+  "sub": "Kim çörək üçün işləyir?",
+  "cols": [
+   [
+    "man_farmer",
+    "Əkinçi",
+    "Buğda əkir."
+   ],
+   [
+    "combine_harvester",
+    "Kombayn",
+    "Buğdanı biçir."
+   ],
+   [
+    "man_cook",
+    "Çörəkçi",
+    "Çörək bişirir."
+   ]
+  ],
+  "teacher": "hər adamı göstərir: \"Əkinçi nə edir?\"",
+  "child": "\"əkir\", \"biçir\", \"bişirir\" deyir.",
+  "notes": "Sözlük işi: zəhmət — çətin iş; biçmək — taxılı kəsib yığmaq. Söz + jest: əkir — əl toxum səpir; biçir — əl yanlara çevrilir; bişirir — əllər yoğurur."
+ },
+ "life": {
+  "title": "Çörəyin yolu",
+  "sub": "Əvvəl nə, sonra nə?",
+  "items": [
+   [
+    "wheat_ears",
+    "Buğda"
+   ],
+   [
+    "flour_sack",
+    "Un"
+   ],
+   [
+    "dough_bowl",
+    "Xəmir"
+   ],
+   [
+    "tandoor_bread",
+    "Çörək"
+   ]
+  ],
+  "teacher": "şəkilləri sıra ilə göstərir: \"Buğdadan un olur.\"",
+  "child": "sıranı təkrar edir: \"Buğda, un, xəmir, çörək.\"",
+  "notes": "Həftənin teması: \"Taxıl elin sərvətidir!\", \"Süfrəmizin şahı çörək\". Tərbiyəvi an: çörəyi atmırıq, qırıntını yerə tökmürük, çörəyə hörmət edirik."
+ },
+ "task1": {
+  "title": "Çörəyin yolunu düz",
+  "sub": "Kartları ardıcıl qoy.",
+  "corner": "wheat_ears",
+  "cards": [
+   [
+    "wheat_ears",
+    "1. Buğda",
+    "Tarlada böyüyür."
+   ],
+   [
+    "flour_sack",
+    "2. Un",
+    "Dəyirmanda üyüdülür."
+   ],
+   [
+    "tandoor_bread",
+    "3. Çörək",
+    "Təndirdə bişir."
+   ]
+  ],
+  "teacher": "kartları qarışıq qoyur: \"Əvvəl nə olur?\"",
+  "child": "kartları 1, 2, 3 sırası ilə düzür.",
+  "notes": "Uşaq hər kartı göstərib \"birinci, ikinci, üçüncü\" deyir. Çətin olsa, 2 kartla başlayın. Un və buğdanı uşaqlara ağıza almamağı xatırladın."
+ },
+ "task2": {
+  "title": "Kim zəhmət çəkir?",
+  "sub": "İşi adamla uyğunlaşdır.",
+  "corner": "tractor",
+  "cards": [
+   [
+    "tractor",
+    "Traktor",
+    "Torpağı şumlayır."
+   ],
+   [
+    "woman_farmer",
+    "Əkinçi",
+    "Buğda əkir və qoruyur."
+   ],
+   [
+    "man_cook",
+    "Çörəkçi",
+    "Xəmiri yoğurur."
+   ]
+  ],
+  "teacher": "iş kartlarını göstərir: \"Bu iş kimindir?\"",
+  "child": "işi adama uyğun seçib deyir: \"Traktor şumlayır.\"",
+  "notes": "Uşaq cütü qurur: iş və peşə. Əlavə sual: \"Zəhmət çəkənlərə nə deyirik?\" Cavab: \"Sağ olun.\""
+ },
+ "game": {
+  "title": "Oyun: \"Xəmir yoğuruq\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "ant",
+   "dough_bowl",
+   "wheat_ears",
+   "tandoor_bread"
+  ],
+  "caption": "Uşaqlar — çörəkçilər",
+  "steps": [
+   [
+    "\"Buğda əkirik!\"",
+    "Əllə toxum səpirik, çömbəlirik."
+   ],
+   [
+    "\"Xəmir yoğuruq!\"",
+    "Ovuclarla havada yoğururuq."
+   ],
+   [
+    "\"Çörək hazırdır!\"",
+    "Əllərlə böyük yumru çəkirik."
+   ]
+  ],
+  "rule": "qaçmırıq, mimikla göstəririk.",
+  "teacher": "mərhələləri ardıcıl deyir, özü göstərir.",
+  "child": "hərəkəti təkrar edir.",
+  "notes": "Əşyasız, jestlə keçin. 3 dəfə təkrar edin. Sonda Zirək deyir: \"İndi başa düşdüm: çörək zəhmətlə hazırlanır, sağ olun!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Nağılı dinlədik",
+    "open_book"
+   ],
+   [
+    "Zəhmətsiz çörək yemək olmaz",
+    "man_farmer"
+   ],
+   [
+    "Çörək buğdadan, undan hazırlanır",
+    "wheat_ears",
+    "flour_sack"
+   ],
+   [
+    "Çörəyə hörmət edirik",
+    "tandoor_bread"
+   ]
+  ],
+  "question": "Çörək nədən hazırlanır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, çörəyin yolunu göstərir.",
+  "notes": "Refleksiya: \"Çörək üçün kim zəhmət çəkir?\" Valideynlərə: evdə çörəyi atmamağı, qırıntını yığmağı uşaqla birlikdə təşviq etsinlər."
+ },
+ "final": {
+  "line1": "Zəhmət çək,",
+  "line2": "çörək ye!",
+  "chant": "\"Buğda, un, xəmir, çörək — zəhmət olsa, hər şey var!\"",
+  "hero": "tandoor_bread",
+  "row": [
+   "ant",
+   "wheat_ears",
+   "clapping_hands"
+  ],
+  "notes": "Zirək uşaqlara təşəkkür edir: \"Çörəyin yolunu öyrəndim! Sağ olun!\""
+ }
+}

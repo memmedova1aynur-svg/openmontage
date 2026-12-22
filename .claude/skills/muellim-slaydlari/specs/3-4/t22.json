@@ -1,0 +1,301 @@
+{
+ "n": 22,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Ağac\" (gil işi)",
+ "slug": "t22-agac-gil-isi-3-4-yas",
+ "cover": {
+  "line1": "Gildən",
+  "line2": "ağac",
+  "size": 46,
+  "sub": "Koala Yumşaq ağaca dırmaşmağı sevir!",
+  "icons": [
+   "koala",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "clay_ball",
+   "wood",
+   "leafy_green",
+   "brown_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "koala",
+   "light_bulb",
+   "clay_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Koalanın ağacı"
+   ],
+   [
+    "Qalın və nazik",
+    "Ağacı necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qalın, nazik çubuq",
+    "Koalaya ağac",
+    "Oyun: \"Qalın ağac, nazik budaq\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qəhvəyi plastilindən qalın çubuq (gövdə) və nazik çubuqlar (budaq) yuvarlayır; onları kartonda birləşdirir; yaşıl kiçik kürəcikləri basaraq yarpaq edir; \"qalın\", \"nazik\" sözlərini işlədir.",
+  "materials": "qəhvəyi və yaşıl plastilin, karton altlıq, lövhə, stek, nəm salfet; oyuncaq koala, ağac şəkli.",
+  "notes": "Həftənin mövzusu: «Təbiəti necə qoruyaq / Ağaclar və kollar». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Bu həftə riyaziyyatda \"qalın-nazik\" öyrənilir — gövdə qalın, budaq nazik olsun. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Koalanın ağacı",
+  "sub": "Ağacsız koala kədərlidir.",
+  "scene": [
+   "koala",
+   "deciduous_tree",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Koala Yumşaq. Ağacda yaşayıram, amma ağacım qurudu! Gildən mənə yeni ağac düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Koalanı qucaqlayırıq."
+   ],
+   [
+    "Quru ağac",
+    "Budaqlarına baxırıq."
+   ],
+   [
+    "Yeni ağac",
+    "Plastilini isidirik."
+   ]
+  ],
+  "teacher": "koalanı göstərir, ağac şəklini açır.",
+  "child": "koalanı qucaqlayır, ağaca baxır.",
+  "notes": "Müəllim: \"Ağaclar quşlara, heyvanlara ev olur.\""
+ },
+ "concept": {
+  "title": "Qalın və nazik",
+  "sub": "Gövdə və budaq.",
+  "visual": [
+   [
+    "wood",
+    "Gövdə — qalın"
+   ],
+   [
+    "wooden_stick",
+    "Budaq — nazik"
+   ],
+   [
+    "leafy_green",
+    "Yarpaq"
+   ],
+   [
+    "deciduous_tree",
+    "Ağac"
+   ]
+  ],
+  "facts": [
+   "Gövdə qalındır",
+   "Budaqlar nazikdir"
+  ],
+  "teacher": "qalın və nazik çubuğu yan-yana göstərir.",
+  "child": "qalını və nazikini göstərir.",
+  "notes": "Əsas sözlər: QALIN, NAZİK, GÖVDƏ, BUDAQ, YARPAQ.",
+  "corner": "wood"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hansı qalındır?",
+    "wood"
+   ],
+   [
+    "Budaq necədir?",
+    "wooden_stick"
+   ],
+   [
+    "Yarpaq hansı rəngdədir?",
+    "leafy_green"
+   ],
+   [
+    "Ağacda kim yaşayır?",
+    "koala"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Gövdə. 2) Nazik. 3) Yaşıl. 4) Koala, quş, dələ."
+ },
+ "more": {
+  "title": "Ağacı necə düzəldirik?",
+  "sub": "Gövdə → budaq → yarpaq.",
+  "cols": [
+   [
+    "wood",
+    "1. Gövdə",
+    "Qalın çubuq."
+   ],
+   [
+    "wooden_stick",
+    "2. Budaqlar",
+    "Nazik çubuqlar."
+   ],
+   [
+    "leafy_green",
+    "3. Yarpaqlar",
+    "Yaşıl kürə — bas."
+   ]
+  ],
+  "teacher": "addım-addım düzəldir.",
+  "child": "\"qalın\" və \"nazik\" sözlərini təkrar edir.",
+  "notes": "Nazik çubuq üçün az plastilin götürürük, barmaqlarla yuvarlayırıq."
+ },
+ "life": {
+  "title": "Ağacdan nə alırıq?",
+  "sub": "Ağac bizə dostdur.",
+  "items": [
+   [
+    "red_apple",
+    "Meyvə"
+   ],
+   [
+    "wood",
+    "Taxta"
+   ],
+   [
+    "chair",
+    "Stul"
+   ],
+   [
+    "bird",
+    "Quşa ev"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Stul da ağacdan olur.\"",
+  "child": "təkrar edir.",
+  "notes": "Qrupda taxtadan olan əşyaları axtarın."
+ },
+ "task1": {
+  "title": "Qalın, nazik çubuq",
+  "sub": "İki çubuq.",
+  "corner": "clay_ball",
+  "cards": [
+   [
+    "wood",
+    "Qalın",
+    "Çox plastilin."
+   ],
+   [
+    "wooden_stick",
+    "Nazik",
+    "Az plastilin."
+   ],
+   [
+    "thumbs_up",
+    "Müqayisə et",
+    "Hansı qalındır?"
+   ]
+  ],
+  "teacher": "iki çubuğu müqayisə edir.",
+  "child": "qalın və nazik çubuq yuvarlayır.",
+  "notes": "Uşaq səhv etsə, iki çubuğu yan-yana qoyub baxmağı təklif edin."
+ },
+ "task2": {
+  "title": "Koalaya ağac",
+  "sub": "Gövdə + budaq + yarpaq.",
+  "cards": [
+   [
+    "wood",
+    "Gövdə",
+    "Kartona bas."
+   ],
+   [
+    "wooden_stick",
+    "3 budaq",
+    "Yanlara."
+   ],
+   [
+    "leafy_green",
+    "Yarpaqlar",
+    "Bas-bas."
+   ]
+  ],
+  "teacher": "materialları paylayır.",
+  "child": "ağacı düzəldir, budaqları sayır.",
+  "notes": "Payızdırsa, sarı və qırmızı yarpaqlar da əlavə etmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Qalın ağac, nazik budaq\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "koala",
+   "deciduous_tree",
+   "wood",
+   "wind_face"
+  ],
+  "caption": "Uşaqlar sözə görə hərəkət edir",
+  "steps": [
+   [
+    "\"Qalın gövdə!\"",
+    "Qolları dairə edib dururuq."
+   ],
+   [
+    "\"Nazik budaq!\"",
+    "Qolları düz yuxarı."
+   ],
+   [
+    "\"Külək!\"",
+    "Budaqlar yellənir."
+   ]
+  ],
+  "rule": "yerimizdə qalırıq.",
+  "teacher": "sözləri qarışıq deyir.",
+  "child": "sözə uyğun poza alır.",
+  "notes": "Tempi artırın, sonda \"ağaclar yatdı\" — sakitcə otururuq. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Gövdə qalındır",
+    "wood"
+   ],
+   [
+    "Budaq nazikdir",
+    "wooden_stick"
+   ],
+   [
+    "Yarpaqları basdıq",
+    "leafy_green"
+   ],
+   [
+    "Koalanın ağacı var",
+    "koala"
+   ]
+  ],
+  "question": "Sənin ağacının neçə budağı var?",
+  "teacher": "ağacları bir \"meşəyə\" yığır.",
+  "child": "ağacını göstərir, budaqları sayır.",
+  "notes": "Gəzintidə qalın və nazik budaq tapmağı oynayın."
+ },
+ "final": {
+  "line1": "Qalın gövdə —",
+  "line2": "nazik budaq!",
+  "chant": "\"Gövdə qalın, budaq nazik, ağac oldu — yaşıl, yaşıl!\"",
+  "hero": "deciduous_tree",
+  "row": [
+   "koala",
+   "clay_ball",
+   "clapping_hands"
+  ],
+  "notes": "Koala Yumşaq: \"Yeni ağacım çox gözəldir! Sağ olun!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 20,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Skamya üzərində yeriş və qaçış",
+ "slug": "f20-skamya-uzerinde-yeris-ve-qacis-3-4-yas",
+ "cover": {
+  "line1": "Skamya üzərində",
+  "line2": "yeriş və qaçış",
+  "size": 38,
+  "sub": "Parabüzən Xallı bostana bələdçilik edir!",
+  "icons": [
+   "lady_beetle",
+   "gym_bench",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tomato",
+   "cucumber",
+   "carrot",
+   "potato"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "lady_beetle",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xallı bostana çağırır"
+   ],
+   [
+    "İsinmə: \"Bostanda\"",
+    "Skamyada yeriş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yeri, düş, qaç",
+    "Ortada çömbəl",
+    "Oyun: \"Tərəvəz dairəsi\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq gimnastika skamyası ilə qollarını yana açaraq yeriyir, sonda ehtiyatla düşüb qaçır; bostanda bitən tərəvəzləri adlandırır.",
+  "materials": "oyuncaq parabüzən, gimnastika skamyası (hündürlüyü 25–30 sm), döşəkcik, tərəvəz oyuncaqları və ya şəkilləri, səbət.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Skamyanın sonunda döşəkcik; müəllim skamya boyunca uşağın yanında gedir."
+ },
+ "motivation": {
+  "title": "Xallı bostana çağırır!",
+  "sub": "Bostana gedən yol — dar körpü.",
+  "scene": [
+   "lady_beetle",
+   "tomato",
+   "cucumber"
+  ],
+  "bubble": "Bostanda tərəvəzlər yetişib!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Xallı: \"Salam, dostlarım!\""
+   ],
+   [
+    "Dəvəti eşidirik",
+    "\"Körpüdən keçib bostana gəlin!\""
+   ],
+   [
+    "İsinirik",
+    "\"Bostanda\": bel, əkin, sulama."
+   ]
+  ],
+  "teacher": "parabüzəni göstərir, onun adından danışır, isinməni aparır.",
+  "child": "parabüzənlə salamlaşır, isinir.",
+  "notes": "İsinmə \"Bostanda\": \"bel vururuq\" — əyilib-qalxırıq, \"toxum səpirik\" — əllər yana, \"sulayırıq\" — sağa-sola, \"tərəvəz böyüyür\" — çömbəlib yavaş qalxırıq."
+ },
+ "concept": {
+  "title": "Körpüdən keç!",
+  "sub": "Skamya — dar körpü.",
+  "visual": [
+   [
+    "gym_bench",
+    "Skamyaya çıx"
+   ],
+   [
+    "open_hands",
+    "Qollar yana"
+   ],
+   [
+    "person_walking",
+    "Ortadan yeri"
+   ],
+   [
+    "person_running",
+    "Düş, qaç"
+   ]
+  ],
+  "facts": [
+   "Ayaq skamyanın ortasında",
+   "Yeriyəndə sakit, qaçanda tez nəfəs"
+  ],
+  "teacher": "skamyada qollarını yana açıb yeriyir, sonda döşəkciyə düşüb qaçır.",
+  "child": "müəllimin əlindən tutaraq skamyada yeriyir.",
+  "notes": "Müəllim: \"Qollar açıq, qabağa baxırıq, ayaq ortada. Skamyanın sonunda dayanırıq, iki ayaqla döşəkciyə düşürük, sonra bostana qaçırıq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Xallı kimdir?",
+    "lady_beetle"
+   ],
+   [
+    "Skamyada necə gedirik?",
+    "open_hands"
+   ],
+   [
+    "Bostanda nə bitir?",
+    "tomato"
+   ],
+   [
+    "Skamyadan necə düşürük?",
+    "person_kneeling"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Parabüzən. 2) Qollar yana, ortadan. 3) Pomidor, xiyar, kök, kartof. 4) Yavaş, dizləri bükərək."
+ },
+ "more": {
+  "title": "Körpü qaydası",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "Skamyanın sonuna."
+   ],
+   [
+    "open_hands",
+    "Müvazinət",
+    "Qollar yana açıq."
+   ],
+   [
+    "person_kneeling",
+    "Düşmə",
+    "İki ayaqla, yumşaq."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Skamyada qaçmırıq! Qaçış yalnız döşəmədə, skamyadan düşəndən sonra."
+ },
+ "life": {
+  "title": "Bostan və tərəvəzlər",
+  "sub": "Bostanda nə bitir?",
+  "items": [
+   [
+    "tomato",
+    "Pomidor"
+   ],
+   [
+    "cucumber",
+    "Xiyar"
+   ],
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "potato",
+    "Kartof"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kök torpağın altında, pomidor kolda bitir.\"",
+  "child": "tərəvəzi adlandırır, rəngini deyir.",
+  "notes": "Tərbiyəvi an: tərəvəz zəhmətlə yetişir — onu atmırıq, yuyub yeyirik."
+ },
+ "task1": {
+  "title": "Yeri, düş, qaç!",
+  "sub": "Körpüdən keç — bostana qaç.",
+  "corner": "lady_beetle",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamyada yeri",
+    "Qollar yana."
+   ],
+   [
+    "person_kneeling",
+    "Düş",
+    "Döşəkciyə yumşaq."
+   ],
+   [
+    "person_running",
+    "Bostana qaç",
+    "Bir tərəvəz götür."
+   ]
+  ],
+  "teacher": "skamyadan 3 m aralı \"bostan\" (tərəvəzlər) qoyur.",
+  "child": "skamyada yeriyir, düşür, qaçıb tərəvəz götürür.",
+  "notes": "Hər uşaq 2 dəfə keçir. Tərəvəzi səbətə qoyub skamyanın yanı ilə yeriyərək qayıdır."
+ },
+ "task2": {
+  "title": "Ortada çömbəl!",
+  "sub": "Tərəvəz körpünün ortasındadır.",
+  "cards": [
+   [
+    "person_walking",
+    "Yeri",
+    "Skamyanın ortasına."
+   ],
+   [
+    "person_kneeling",
+    "Çömbəl",
+    "Tərəvəzi götür."
+   ],
+   [
+    "basket",
+    "Davam et",
+    "Düş, səbətə qoy."
+   ]
+  ],
+  "teacher": "skamyanın ortasına bir tərəvəz qoyur, yanında durur.",
+  "child": "ortada çömbəlib tərəvəzi götürür, yeriyib düşür.",
+  "notes": "Çömbələndə müəllim uşağın əlindən tutur. Tərəvəz düşsə, eybi yox — yenə qoyuruq."
+ },
+ "game": {
+  "title": "Oyun: \"Tərəvəz dairəsi\"",
+  "sub": "Dairədə · 3–4 dəqiqə",
+  "scene": [
+   "lady_beetle",
+   "tomato",
+   "cucumber",
+   "carrot"
+  ],
+  "caption": "Hər uşaq bir tərəvəz şəkli tutur",
+  "steps": [
+   [
+    "Dairədə dur",
+    "Şəklini göstər."
+   ],
+   [
+    "\"Pomidorlar!\"",
+    "Pomidorlar yerini dəyişir — qaç."
+   ],
+   [
+    "\"Bostan!\"",
+    "Hamı yerini dəyişir."
+   ]
+  ],
+  "rule": "qaçanda ortada toqquşmuruq.",
+  "teacher": "tərəvəz adlarını deyir, oyunu idarə edir.",
+  "child": "adını eşidəndə qaçıb başqa yerə keçir.",
+  "notes": "3 tərəvəz kifayətdir: pomidor, xiyar, kök. Hər dövrədə şəkilləri dəyişin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Skamyada yeridik",
+    "gym_bench",
+    "person_walking"
+   ],
+   [
+    "Düşüb qaçdıq",
+    "person_running"
+   ],
+   [
+    "Ortada çömbəldik",
+    "person_kneeling"
+   ],
+   [
+    "Tərəvəzləri tanıdıq",
+    "tomato",
+    "carrot"
+   ]
+  ],
+  "question": "Bostanda nə bitir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, tərəvəzi deyir.",
+  "notes": "Sakitləşdirmə: \"Tərəvəzlər günəşdə dincəlir\" — uşaqlar xalçada uzanır, qolları yana açır, burundan sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən bacarıqlı",
+  "line2": "bağbansan!",
+  "chant": "\"Pomidor, xiyar, kök, kartof — bostanımız dolu!\"",
+  "hero": "lady_beetle",
+  "row": [
+   "tomato",
+   "basket",
+   "clapping_hands"
+  ],
+  "notes": "Xallı: \"Bostanım yığıldı! Sağ olun, köməkçilərim!\""
+ }
+}

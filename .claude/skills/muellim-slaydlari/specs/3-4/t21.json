@@ -1,0 +1,302 @@
+{
+ "n": 21,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Təbiət\" (rəsm)",
+ "slug": "t21-tebiet-resm-3-4-yas",
+ "cover": {
+  "line1": "Ağaclar",
+  "line2": "və kollar",
+  "size": 46,
+  "sub": "Quşcuq Cikcik yuva üçün ağac axtarır!",
+  "icons": [
+   "bird",
+   "evergreen_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "deciduous_tree",
+   "evergreen_tree",
+   "bush",
+   "artist_palette"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "bird",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Quşcuq yuva axtarır"
+   ],
+   [
+    "Ağac və kol",
+    "Guaşla necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Fırça məşqi",
+    "Ağac və kol çək",
+    "Oyun: \"Quşlar yuvaya\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hündür ağac və alçaq kol çəkir; ağacın bir gövdəsi, kolun çoxlu nazik budağı olduğunu bilir; guaşla fırçanı düzgün tutur (bütün tükü boyaya batırır, artığını silir); təbiəti qorumaq qaydalarını deyir.",
+  "materials": "albom vərəqləri, qəhvəyi və yaşıl guaş, yoğun və nazik fırçalar, su qabı, salfet, önlük; ağac və kol şəkilləri, oyuncaq quş.",
+  "notes": "Həftənin mövzusu: «Təbiəti necə qoruyaq / Ağaclar və kollar». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Bu dəfə guaşla işləyirik: tac — fırça ilə dairəvi \"ləkə\", kol — aşağıdan yuxarı çoxlu qısa xətlər. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Quşcuq yuva axtarır",
+  "sub": "Hansı ağac uyğundur?",
+  "scene": [
+   "bird",
+   "nest_with_eggs",
+   "deciduous_tree"
+  ],
+  "bubble": "Cik-cik! Mən Quşcuq Cikcik. Yuva qurmaq üçün hündür ağac, gizlənmək üçün sıx kol lazımdır. Mənə çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Quş kimi \"cik-cik\"."
+   ],
+   [
+    "Yuva",
+    "Quşun evinə baxırıq."
+   ],
+   [
+    "Ağac və kol",
+    "Şəkilləri müqayisə edirik."
+   ]
+  ],
+  "teacher": "quşu və yuva şəklini göstərir.",
+  "child": "quşla salamlaşır, şəkillərə baxır.",
+  "notes": "Müəllim: \"Ağaclar və kollar quşların evidir. Onları qoruyuruq.\""
+ },
+ "concept": {
+  "title": "Ağac və kol",
+  "sub": "Hündür və alçaq.",
+  "visual": [
+   [
+    "deciduous_tree",
+    "Ağac — hündür"
+   ],
+   [
+    "bush",
+    "Kol — alçaq"
+   ],
+   [
+    "wood",
+    "Bir gövdə"
+   ],
+   [
+    "evergreen_tree",
+    "Şam — iynəli"
+   ]
+  ],
+  "facts": [
+   "Ağacın bir gövdəsi var",
+   "Kolun çox budağı var"
+  ],
+  "teacher": "şəkillərdə gövdə və budaqları müqayisə edir.",
+  "child": "hündür və alçağı göstərir.",
+  "notes": "Əsas sözlər: AĞAC, KOL, GÖVDƏ, BUDAQ, HÜNDÜR, ALÇAQ.",
+  "corner": "deciduous_tree"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hansı hündürdür?",
+    "deciduous_tree"
+   ],
+   [
+    "Kolun neçə budağı var?",
+    "bush"
+   ],
+   [
+    "Quş harada yuva qurur?",
+    "nest_with_eggs"
+   ],
+   [
+    "Ağacı necə qoruyaq?",
+    "seedling"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Ağac. 2) Çox. 3) Ağacda. 4) Budaq sındırmırıq, su veririk, ağac əkirik."
+ },
+ "more": {
+  "title": "Guaşla necə çəkirik?",
+  "sub": "Gövdə → tac → kol.",
+  "cols": [
+   [
+    "wood",
+    "1. Gövdə",
+    "Qəhvəyi, aşağıdan yuxarı."
+   ],
+   [
+    "green_circle",
+    "2. Tac",
+    "Yaşıl — dairəvi ləkə."
+   ],
+   [
+    "bush",
+    "3. Kol",
+    "Qısa xətlər, sıx."
+   ]
+  ],
+  "teacher": "fırçanı batırıb artığını silir, addım-addım çəkir.",
+  "child": "havada fırça hərəkətini təkrar edir.",
+  "notes": "Fırçanı rəng dəyişəndə suda yuyub salfetlə qurudun."
+ },
+ "life": {
+  "title": "Təbiəti necə qoruyuruq?",
+  "sub": "Yaxşı əməllər.",
+  "items": [
+   [
+    "seedling",
+    "Ağac əkirik"
+   ],
+   [
+    "droplet",
+    "Su veririk"
+   ],
+   [
+    "wastebasket",
+    "Zibili qutuya"
+   ],
+   [
+    "bird",
+    "Quşlara yem"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər birini izah edir.",
+  "child": "təkrar edir, öz fikrini deyir.",
+  "notes": "Gəzintidə kol və ağacları müqayisə edin, quş yemliyi asın."
+ },
+ "task1": {
+  "title": "Fırça məşqi",
+  "sub": "Gövdə və ləkə.",
+  "corner": "paintbrush",
+  "cards": [
+   [
+    "paintbrush",
+    "Batır",
+    "Boyaya."
+   ],
+   [
+    "droplet",
+    "Sil",
+    "Qabın kənarında."
+   ],
+   [
+    "green_circle",
+    "Çək",
+    "Yaşıl ləkə."
+   ]
+  ],
+  "teacher": "fırça ilə işləməyi göstərir.",
+  "child": "qaralama vərəqdə gövdə və yaşıl ləkə çəkir.",
+  "notes": "Fırçanı karandaş kimi, metal hissədən yuxarı tuturuq."
+ },
+ "task2": {
+  "title": "Ağac və kol çək",
+  "sub": "Quşcuğa ev.",
+  "cards": [
+   [
+    "deciduous_tree",
+    "Ağac",
+    "Hündür."
+   ],
+   [
+    "bush",
+    "Kol",
+    "Yanında, alçaq."
+   ],
+   [
+    "bird",
+    "Quş",
+    "Ağaca qonsun."
+   ]
+  ],
+  "teacher": "vərəqləri paylayır, köməyə ehtiyacı olanlara yaxınlaşır.",
+  "child": "ağac və kol çəkir, hansının hündür olduğunu deyir.",
+  "notes": "Quşu sadə dairə + üçbucaq dimdiklə çəkmək olar və ya hazır şəkil yapışdırılır."
+ },
+ "game": {
+  "title": "Oyun: \"Quşlar yuvaya\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "bird",
+   "deciduous_tree",
+   "bush",
+   "nest_with_eggs"
+  ],
+  "caption": "Halqalar — yuvalar, uşaqlar — quşlar",
+  "steps": [
+   [
+    "\"Quşlar uçur\"",
+    "Qanad çalıb gəzirik."
+   ],
+   [
+    "\"Ağaca!\"",
+    "Barmaq ucunda dururuq."
+   ],
+   [
+    "\"Kola!\"",
+    "Çömbəlib gizlənirik."
+   ]
+  ],
+  "rule": "yavaş uçuruq, toxunmuruq.",
+  "teacher": "\"ağac\" və \"kol\" sözlərini qarışıq deyir.",
+  "child": "hündür və alçaq vəziyyət alır.",
+  "notes": "Sonda hər quş yuvasına (halqaya) qayıdır. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ağac hündür, kol alçaq",
+    "deciduous_tree",
+    "bush"
+   ],
+   [
+    "Guaşla çəkdik",
+    "paintbrush"
+   ],
+   [
+    "Quşlar ağacda yaşayır",
+    "bird"
+   ],
+   [
+    "Təbiəti qoruyuruq",
+    "seedling"
+   ]
+  ],
+  "question": "Sənin rəsmində hansı hündürdür?",
+  "teacher": "rəsmləri sərgiyə asır.",
+  "child": "ağac və kolu göstərir.",
+  "notes": "Valideynlərə: birlikdə ağaca su versinlər və ya quş yemliyi assınlar."
+ },
+ "final": {
+  "line1": "Ağac, kol —",
+  "line2": "quşların evi!",
+  "chant": "\"Ağac hündür, kol alçaq, quşlar üçün isti ocaq!\"",
+  "hero": "deciduous_tree",
+  "row": [
+   "bird",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Quşcuq Cikcik: \"Cik-cik! İndi yuvamı qura bilərəm!\""
+ }
+}

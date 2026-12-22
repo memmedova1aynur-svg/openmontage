@@ -1,0 +1,304 @@
+{
+ "n": 28,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Əşyalar və həndəsi fiqurlar",
+ "slug": "r28-esyalar-ve-hendesi-fiqurlar-3-4-yas",
+ "cover": {
+  "line1": "Əşyalar və",
+  "line2": "həndəsi fiqurlar",
+  "size": 40,
+  "sub": "Arı Vızvız yazda fiqur axtarır!",
+  "icons": [
+   "honeybee",
+   "tulip",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "blue_square",
+   "triangle_shape",
+   "sun"
+  ],
+  "deco": "blossom"
+ },
+ "plan": {
+  "icons": [
+   "honeybee",
+   "light_bulb",
+   "triangle_shape",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Vızvız oyandı"
+   ],
+   [
+    "Fiqurları xatırlayaq",
+    "Əşya hansı fiqura oxşayır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Fiqurdan çiçək",
+    "Uyğununu tap",
+    "Oyun: \"Arılar pətəyə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dairə, kvadrat və üçbucağı tanıyıb adlandırır; ətrafdakı əşyaları fiqurlarla müqayisə edir: \"günəş dairəyə oxşayır\"; fiqurlardan sadə təsvir — çiçək, ev — düzəldir; yazda təbiətdə davranış qaydalarını xatırlayır.",
+  "materials": "oyuncaq arı, rəngli karton dairə, kvadrat, üçbucaqlar (hər uşağa 3–4), əşya şəkilləri (günəş, pəncərə, bayraqcıq, top, qutu), yaşıl kağız \"çəmənlik\", yapışqan.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər əşyada fiquru barmaqla dolanıb yoxlayırıq. Təhlükəsizlik: real arıya toxunmuruq — sanca bilər; çiçəkləri qırmırıq; karton küncləri üzə tutmuruq; yapışqandan sonra əlləri yuyuruq."
+ },
+ "motivation": {
+  "title": "Arı Vızvız oyandı!",
+  "sub": "Yaz gəldi, çiçəklər açdı.",
+  "scene": [
+   "honeybee",
+   "blossom",
+   "sun"
+  ],
+  "bubble": "Vız-vız! Çiçəklər hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Vızvız!\""
+   ],
+   [
+    "Çəmənliyə baxırıq",
+    "Çiçək azdır."
+   ],
+   [
+    "Kömək edirik",
+    "\"Fiqurlardan çiçək düzəldək!\""
+   ]
+  ],
+  "teacher": "arını göstərir, boş çəmənliyi və fiqurları qoyur.",
+  "child": "fiqurlara baxır, adlarını deyir.",
+  "notes": "Müəllim: \"Yazda arılar oyanır, çiçəkdən-çiçəyə uçur. Vızvızın çəmənliyində çiçək azdır. Gəlin, fiqurlardan çiçəklər düzəldək!\""
+ },
+ "concept": {
+  "title": "Fiqurları xatırlayaq",
+  "sub": "Dairə, kvadrat, üçbucaq.",
+  "corner": "honeybee",
+  "visual": [
+   [
+    "red_circle",
+    "Dairə"
+   ],
+   [
+    "blue_square",
+    "Kvadrat"
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq"
+   ],
+   [
+    "index_pointing_up",
+    "Küncləri say"
+   ]
+  ],
+  "facts": [
+   "Dairənin küncü yoxdur",
+   "Kvadrat, üçbucaq — künclü"
+  ],
+  "teacher": "fiqurları göstərir, uşaqlar adlarını deyir.",
+  "child": "fiquru adlandırır, küncləri sayır.",
+  "notes": "Əsas sözlər: DAİRƏ, KVADRAT, ÜÇBUCAQ, OXŞAYIR. Üçbucağın üç küncünü birlikdə sayın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Günəş hansı fiqura oxşayır?",
+    "sun"
+   ],
+   [
+    "Pəncərə hansı fiqura oxşayır?",
+    "window"
+   ],
+   [
+    "Bayraqcıq hansı fiqura oxşayır?",
+    "triangular_flag"
+   ],
+   [
+    "Top hansı fiqura oxşayır?",
+    "soccer_ball"
+   ]
+  ],
+  "teacher": "şəkli göstərir, fiqurları yanında saxlayır.",
+  "child": "şəkli fiqurla müqayisə edir, cavab verir.",
+  "notes": "Cavablar: 1) Dairəyə. 2) Kvadrata. 3) Üçbucağa. 4) Dairəyə."
+ },
+ "more": {
+  "title": "Əşya hansı fiqura oxşayır?",
+  "sub": "Fiquru əşyanın yanına qoy.",
+  "cols": [
+   [
+    "sun",
+    "Günəş",
+    "Dairəni yanına qoy."
+   ],
+   [
+    "package",
+    "Qutu",
+    "Kvadratı yanına qoy."
+   ],
+   [
+    "triangular_flag",
+    "Bayraqcıq",
+    "Üçbucağı yanına qoy."
+   ]
+  ],
+  "teacher": "əşya şəkillərinin yanına fiqur qoyur, müqayisə edir.",
+  "child": "\"... dairəyə oxşayır\" deyir.",
+  "notes": "Qrupda da axtarın: saat — dairə, kub — kvadrat, dam şəkli — üçbucaq."
+ },
+ "life": {
+  "title": "Yaz fəsli",
+  "sub": "Təbiətdə necə davranırıq?",
+  "items": [
+   [
+    "blossom",
+    "Çiçəkləri qırmırıq"
+   ],
+   [
+    "butterfly",
+    "Kəpənəyi tutmuruq"
+   ],
+   [
+    "seedling",
+    "Fidanlara su veririk"
+   ],
+   [
+    "wastebasket",
+    "Zibili qutuya atırıq"
+   ]
+  ],
+  "teacher": "qaydaları şəkillərlə göstərir, qısa izah edir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Yazda təbiət oyanır. Biz təbiəti qoruyuruq: çiçəkləri qırmırıq, böcəkləri incitmirik."
+ },
+ "task1": {
+  "title": "Fiqurdan çiçək",
+  "sub": "Çəmənliyə çiçək düzəlt.",
+  "corner": "blossom",
+  "cards": [
+   [
+    "yellow_circle",
+    "Ortası",
+    "Dairə qoy."
+   ],
+   [
+    "triangle_shape",
+    "Ləçəklər",
+    "Üçbucaqları ətrafa düz."
+   ],
+   [
+    "green_square",
+    "Yarpaq",
+    "Kvadratı aşağı qoy."
+   ]
+  ],
+  "teacher": "hər uşağa fiqurlar verir, çiçək düzəltməyi göstərir.",
+  "child": "fiqurları düzür, hər birini adlandırır.",
+  "notes": "Uşaq ləçək üçün başqa fiqur da seçə bilər — sərbəst yaradıcılıq. Sonda soruşun: \"Çiçəyində hansı fiqurlar var?\""
+ },
+ "task2": {
+  "title": "Uyğununu tap",
+  "sub": "Əşya — fiqur cütü.",
+  "cards": [
+   [
+    "soccer_ball",
+    "Top",
+    "Hansı fiqur?"
+   ],
+   [
+    "window",
+    "Pəncərə",
+    "Hansı fiqur?"
+   ],
+   [
+    "house",
+    "Evin damı",
+    "Hansı fiqur?"
+   ]
+  ],
+  "teacher": "əşya kartlarını göstərir, uşaq uyğun fiquru qaldırır.",
+  "child": "fiquru qaldırır, adını deyir.",
+  "notes": "Cavablar: top — dairə; pəncərə — kvadrat; dam — üçbucaq."
+ },
+ "game": {
+  "title": "Oyun: \"Arılar pətəyə\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "honeybee",
+   "red_circle",
+   "blue_square",
+   "triangle_shape"
+  ],
+  "caption": "Yerdə üç pətək: dairə, kvadrat, üçbucaq",
+  "steps": [
+   [
+    "Arılar uçur",
+    "\"Vız-vız\" deyib uçuruq."
+   ],
+   [
+    "\"Üçbucaq pətəyə!\"",
+    "Hamı üçbucaq pətəyə gəlir."
+   ],
+   [
+    "Fiquru göstər",
+    "Pətəyin fiqurunu havada çəkirik."
+   ]
+  ],
+  "rule": "yavaş \"uçuruq\", pətəkdə itələmirik.",
+  "teacher": "pətəyin fiqurunu deyir, sonra yalnız fiquru göstərir.",
+  "child": "uyğun pətəyə gəlir, fiquru adlandırır.",
+  "notes": "Pətəkləri yerə lentlə çəkin. 4–5 dəfə. Sonda arılar çiçəklərə \"qonub\" dincəlir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dairə, kvadrat, üçbucaq",
+    "red_circle",
+    "triangle_shape"
+   ],
+   [
+    "Əşyalar fiqurlara oxşayır",
+    "sun",
+    "window"
+   ],
+   [
+    "Fiqurlardan çiçək düzəltdik",
+    "blossom",
+    "yellow_circle"
+   ],
+   [
+    "Təbiəti qoruyuruq",
+    "seedling",
+    "butterfly"
+   ]
+  ],
+  "question": "Günəş hansı fiqura oxşayır?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, fiquru göstərir.",
+  "notes": "Refleksiya cavabı: dairəyə. Valideynlərə: evdə əşyalara baxıb \"bu hansı fiqura oxşayır?\" oynasınlar."
+ },
+ "final": {
+  "line1": "Fiqurlar hər yerdə —",
+  "line2": "tapıram!",
+  "chant": "\"Dairə günəş, kvadrat pəncərə, üçbucaq bayraq — vız-vız!\"",
+  "hero": "honeybee",
+  "row": [
+   "red_circle",
+   "blue_square",
+   "triangle_shape"
+  ],
+  "notes": "Arı Vızvız deyir: \"Vız-vız! Çəmənliyim indi çiçəklərlə doludur!\""
+ }
+}

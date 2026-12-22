@@ -1,0 +1,301 @@
+{
+ "n": 16,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Topu ipin üstündən tərbiyəçiyə atmaq",
+ "slug": "f16-topu-ipin-ustunden-terbiyeciye-atmaq-3-4-yas",
+ "cover": {
+  "line1": "Topu ipin üstündən",
+  "line2": "atırıq!",
+  "size": 38,
+  "sub": "Meymun Bananço meyvə bağında oynayır!",
+  "icons": [
+   "monkey",
+   "beach_ball",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "banana",
+   "red_apple",
+   "jump_rope",
+   "clapping_hands"
+  ],
+  "deco": "palm_tree"
+ },
+ "plan": {
+  "icons": [
+   "monkey",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bananço güclənmək istəyir"
+   ],
+   [
+    "İsinmə: \"Meymun məşqi\"",
+    "İki əllə atmaq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Topu müəllimə at",
+    "Meyvə topları",
+    "Oyun: \"Faydalı — faydasız\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu iki əllə döş səviyyəsindən 1–1,5 m məsafədəki ipin (hündürlüyü uşağın boyu qədər) üstündən müəllimə atır; meyvələrin faydalı olduğunu bilir.",
+  "materials": "oyuncaq meymun, ip və iki dayaq (ip 90–100 sm hündürlükdə), orta ölçülü yüngül toplar, səbət, meyvə və şirniyyat şəkilləri.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Toplar yüngül və yumşaq olsun; atan uşaq ilə növbədəki uşaq arasında 1,5 m məsafə."
+ },
+ "motivation": {
+  "title": "Bananço güclü olmaq istəyir!",
+  "sub": "Meyvə yeyib, topla oynayaq.",
+  "scene": [
+   "monkey",
+   "banana",
+   "sparkles"
+  ],
+  "bubble": "Banan yedim — indi topla oynayaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bananço: \"U-a-a, salam!\""
+   ],
+   [
+    "Sirri eşidirik",
+    "\"Meyvə yeyən güclü olur!\""
+   ],
+   [
+    "İsinirik",
+    "\"Meymun məşqi\": dırmaş, yellən."
+   ]
+  ],
+  "teacher": "meymunu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "meymunla salamlaşır, onu təqlid edir.",
+  "notes": "İsinmə \"Meymun məşqi\": \"ağaca dırmaşırıq\" — qollar növbə ilə yuxarı, \"budaqda yellənirik\" — sağa-sola, \"banan dəririk\" — pəncə üstə, 3 dəfə çömbəlirik."
+ },
+ "concept": {
+  "title": "Topu necə atırıq?",
+  "sub": "İki əllə, döşdən, ipin üstündən.",
+  "visual": [
+   [
+    "person_standing",
+    "Düz dur"
+   ],
+   [
+    "open_hands",
+    "Topu döşə gətir"
+   ],
+   [
+    "jump_rope",
+    "İpə bax"
+   ],
+   [
+    "beach_ball",
+    "İtələ — at!"
+   ]
+  ],
+  "facts": [
+   "Topu atanda qollar düzəlir",
+   "Atanda nəfəsi veririk: \"Hop!\""
+  ],
+  "teacher": "topu iki əllə döşünə gətirib ipin üstündən irəli atır.",
+  "child": "topu döşünə gətirir, müəllimin ardınca hərəkəti edir.",
+  "notes": "Müəllim: \"Ayaqlar azca aralı. Topu iki əllə tuturuq, döşə gətiririk. İpə baxırıq — qolları irəli-yuxarı düzəldirik, top uçur!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bananço nə yeyir?",
+    "banana"
+   ],
+   [
+    "Topu necə atırıq?",
+    "open_hands"
+   ],
+   [
+    "Top haradan keçir?",
+    "jump_rope"
+   ],
+   [
+    "Meyvə bizə nə verir?",
+    "flexed_biceps"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Banan, meyvə. 2) İki əllə, döşdən. 3) İpin üstündən. 4) Güc verir, xəstələnmirik."
+ },
+ "more": {
+  "title": "Yaxşı atış",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "Müəllimə, ipin o tayına."
+   ],
+   [
+    "open_hands",
+    "İki əl",
+    "Top iki əllə tutulur."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Atanda \"hop!\" de."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir, topla hərəkəti məşq edir.",
+  "notes": "Top ipə dəyirsə, uşaq bir addım qabağa gəlir. Müəllim topu tutur, uşağa yerlə diyirlədib qaytarır."
+ },
+ "life": {
+  "title": "Meyvələrin faydası",
+  "sub": "Meyvə yeyən sağlam olur.",
+  "items": [
+   [
+    "banana",
+    "Banan — güc verir"
+   ],
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "tangerine",
+    "Naringi"
+   ],
+   [
+    "flexed_biceps",
+    "Güclü oluruq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Meyvə yeyən uşaq güclü olur, az xəstələnir.\"",
+  "child": "meyvəni adlandırır, \"güclü\" olduğunu göstərir.",
+  "notes": "Tərbiyəvi an: meyvəni yuyub yeyirik; şirniyyat yerinə meyvə seçirik."
+ },
+ "task1": {
+  "title": "Topu müəllimə at!",
+  "sub": "İpin o tayında müəllim gözləyir.",
+  "corner": "monkey",
+  "cards": [
+   [
+    "beach_ball",
+    "Topu götür",
+    "İki əllə tut."
+   ],
+   [
+    "jump_rope",
+    "İpin üstündən at",
+    "Döşdən, irəli."
+   ],
+   [
+    "palms_up_together",
+    "Müəllim tutdu",
+    "Top sənə qayıdır."
+   ]
+  ],
+  "teacher": "ipin o tayında durub topu tutur, geri diyirlədir.",
+  "child": "topu ipin üstündən atır, qayıdanı tutur.",
+  "notes": "Hər uşaq 3–4 dəfə atır. Uğurlu atışa: \"Bananço kimi güclü!\""
+ },
+ "task2": {
+  "title": "Meyvə topları!",
+  "sub": "Topu Banançonun səbətinə.",
+  "cards": [
+   [
+    "red_apple",
+    "Qırmızı top",
+    "Alma topu."
+   ],
+   [
+    "jump_rope",
+    "İpin üstündən",
+    "Səbətə at."
+   ],
+   [
+    "basket",
+    "Səbət doldu",
+    "Meyvə hazırdır!"
+   ]
+  ],
+  "teacher": "ipin o tayında səbəti tutur, qırmızı və sarı toplar verir.",
+  "child": "\"alma\", \"banan\" topunu adlandırıb ipin üstündən atır.",
+  "notes": "Səbəti müəllim tutur ki, top düşmədən içinə girsin. Rənglər: qırmızı — alma, sarı — banan."
+ },
+ "game": {
+  "title": "Oyun: \"Faydalı — faydasız\"",
+  "sub": "Diqqət oyunu · 3–4 dəqiqə",
+  "scene": [
+   "monkey",
+   "banana",
+   "doughnut",
+   "clapping_hands"
+  ],
+  "caption": "Meyvə — hoppan, əl çal; şirniyyat — çömbəl",
+  "steps": [
+   [
+    "Şəklə bax",
+    "Müəllim şəkil qaldırır."
+   ],
+   [
+    "Meyvədir?",
+    "Hoppan, əl çal!"
+   ],
+   [
+    "Şirniyyatdır?",
+    "Çömbəl, başını yırğala."
+   ]
+  ],
+  "rule": "səs salmırıq, şəklə diqqətlə baxırıq.",
+  "teacher": "meyvə və şirniyyat şəkillərini qarışıq göstərir.",
+  "child": "şəklə baxıb hoppanır və ya çömbəlir.",
+  "notes": "6–8 şəkil göstərin. Şirniyyatı tamam qadağan etmirik: \"Az-az yeyirik, meyvəni çox.\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu iki əllə atdıq",
+    "open_hands",
+    "beach_ball"
+   ],
+   [
+    "İpin üstündən keçirdik",
+    "jump_rope"
+   ],
+   [
+    "Səbəti doldurduq",
+    "basket"
+   ],
+   [
+    "Meyvə faydalıdır",
+    "banana",
+    "red_apple"
+   ]
+  ],
+  "question": "Meyvə bizə nə verir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Meymun budaqda dincəlir\" — uşaqlar oturub qolları sallayır, burundan nəfəs alıb çiyinləri qaldırır, verib endirir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən güclü",
+  "line2": "atıcısan!",
+  "chant": "\"Banan, alma, naringi — güclü edir bizləri!\"",
+  "hero": "monkey",
+  "row": [
+   "banana",
+   "beach_ball",
+   "clapping_hands"
+  ],
+  "notes": "Bananço hər uşağa bir meyvə şəkli verir: \"Meyvə yeyin, güclü olun!\""
+ }
+}

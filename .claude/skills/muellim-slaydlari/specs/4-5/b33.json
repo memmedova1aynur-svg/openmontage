@@ -1,0 +1,301 @@
+{
+ "n": 33,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Kəpənək\" (Nəbi Xəzri)",
+ "slug": "b33-kepenek-4-5-yas",
+ "cover": {
+  "line1": "\"Kəpənək\"",
+  "line2": "",
+  "size": 46,
+  "sub": "Nəbi Xəzri · Kəpənək Zərif çiçəyə qonur!",
+  "icons": [
+   "butterfly",
+   "blossom",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "sunflower",
+   "sun",
+   "dragonfly"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "butterfly",
+   "open_book",
+   "blossom",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kəpənək Zərif"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Kəpənək necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qanadlar eynidir",
+    "Kəpənək nə edir?",
+    "Oyun: \"Kəpənəklər uçur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun kəpənək haqqında olduğunu deyir; kəpənəyin əlamətlərini (qanad, rəng, çiçək) 2–4 sözlə sadalayır; iki qanadı müqayisə edir.",
+  "materials": "Nəbi Xəzrinin \"Kəpənək\" şeiri olan kitab, oyuncaq kəpənək və ya kağız kəpənək, çiçək şəkilləri, rəngli kağız qanadlar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: kəpənək, qanad, çiçək, nektar. Təhlükəsizlik: həşəratları ələ almırıq, yalnız şəkildə və ya oyuncaqda göstəririk."
+ },
+ "motivation": {
+  "title": "Kəpənək Zərif uçur",
+  "sub": "O, çiçək axtarır.",
+  "scene": [
+   "butterfly",
+   "blossom",
+   "sparkles"
+  ],
+  "bubble": "Hansı çiçək daha gözəldir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Zərif!\""
+   ],
+   [
+    "Kəpənək soruşur",
+    "\"Çiçəklər hardadır?\""
+   ],
+   [
+    "Biz kömək edirik",
+    "\"Mənim çiçəyim var!\""
+   ]
+  ],
+  "teacher": "kəpənəyi uçurur, onun adından danışır.",
+  "child": "kəpənəyi salamlayır, çiçək göstərir.",
+  "notes": "Müəllim: \"Kəpənək çiçəkləri sevir. Gəlin, şair Nəbi Xəzrinin \"Kəpənək\" şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Kəpənək\"",
+  "sub": "Nəbi Xəzri. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "sunflower",
+    "Çiçək"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ]
+  ],
+  "facts": [
+   "Şeir kəpənək haqqındadır",
+   "Kəpənək çiçəyə qonur"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur.",
+  "child": "dinləyir, kəpənəyi şəkildə göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə adı çəkilən rəngləri, çiçəkləri kitabdakı şəkillərdə uşaqlarla tapın. Müəllim: \"Kəpənəyin qanadları necədir?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir kim haqqındadır?",
+    "butterfly"
+   ],
+   [
+    "Kəpənək hara qonur?",
+    "sunflower"
+   ],
+   [
+    "Qanadları necədir?",
+    "rainbow"
+   ],
+   [
+    "Kəpənəyi sevirsən?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kəpənək haqqında. 2) Çiçəyə. 3) Rəngarəng, gözəl. 4) \"Bəli, sevirəm!\""
+ },
+ "more": {
+  "title": "Kəpənək və çiçək",
+  "sub": "Kəpənək nə edir?",
+  "cols": [
+   [
+    "butterfly",
+    "Uçur",
+    "Qanadlarını çırpır."
+   ],
+   [
+    "sunflower",
+    "Qonur",
+    "Çiçəyin üstünə."
+   ],
+   [
+    "sun",
+    "Isinir",
+    "Günəşdə qanadlanır."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kəpənək nə edir?\"",
+  "child": "hərəkətlə göstərir: uçur, qonur, isinir.",
+  "notes": "Hərəkətli söz: uçur — qollar qanad; qonur — çömbəlirik; isinir — qollar yanlara açılır."
+ },
+ "life": {
+  "title": "Çiçəklər və kəpənək",
+  "sub": "Hansı çiçək?",
+  "items": [
+   [
+    "sunflower",
+    "Günəbaxan"
+   ],
+   [
+    "tulip",
+    "Lalə"
+   ],
+   [
+    "rose",
+    "Gül"
+   ],
+   [
+    "chamomile",
+    "Çobanyastığı"
+   ]
+  ],
+  "teacher": "çiçəyi göstərir: \"Kəpənək hansına qonsun?\"",
+  "child": "adlandırır, rəngini deyir.",
+  "notes": "Hər uşaq sevdiyi çiçəyi seçir, rəngini deyir. Həftənin teması: kəpənək, bahar bağçası."
+ },
+ "task1": {
+  "title": "Qanadlar eynidir",
+  "sub": "Simmetriya oyunu.",
+  "corner": "butterfly",
+  "cards": [
+   [
+    "red_circle",
+    "Sağ qanad",
+    "Qırmızı dairə."
+   ],
+   [
+    "red_circle",
+    "Sol qanad",
+    "Qırmızı dairə."
+   ],
+   [
+    "butterfly",
+    "Kəpənək",
+    "Qanadlar oxşardır."
+   ]
+  ],
+  "teacher": "qanad şəkillərini göstərir: \"Hansı eyni rəngdir?\"",
+  "child": "sağ və sol qanadı cütləyir.",
+  "notes": "Uşaqlar kağız kəpənəyin hər iki qanadına eyni rəngli dairələr qoyurlar. Müəllim: \"Bir qanad — qırmızı. Digəri necə olsun?\""
+ },
+ "task2": {
+  "title": "Kəpənək nə edir?",
+  "sub": "Hərəkəti tapırıq.",
+  "corner": null,
+  "cards": [
+   [
+    "butterfly",
+    "Uçur",
+    "Havada."
+   ],
+   [
+    "sunflower",
+    "Qonur",
+    "Çiçəyə."
+   ],
+   [
+    "sleeping_face",
+    "Yatır",
+    "Gecə sakitdir."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Kəpənək nə edir?\"",
+  "child": "adlandırır, hərəkəti göstərir.",
+  "notes": "Uşaq tam cümlə qurmağa çalışsın: \"Kəpənək çiçəyə qonur.\" Oyuncaq kəpənəyi hərəkət etdirin."
+ },
+ "game": {
+  "title": "Oyun: \"Kəpənəklər uçur\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "butterfly",
+   "sunflower",
+   "sun",
+   "blossom"
+  ],
+  "caption": "Uşaqlar — kəpənəklər",
+  "steps": [
+   [
+    "\"Kəpənəklər oyandı\"",
+    "Qollar qanad kimi yavaş açılır."
+   ],
+   [
+    "\"Çiçəyə qonuruq\"",
+    "Çömbəlib dayanırıq."
+   ],
+   [
+    "\"Günəş çıxdı!\"",
+    "Qollar yuxarı, dərin nəfəs."
+   ]
+  ],
+  "rule": "yerimizdə uçuruq, bir-birimizə toxunmuruq.",
+  "teacher": "siqnal verir, hərəkətləri göstərir.",
+  "child": "kəpənək kimi hərəkət edir, siqnalda qonur.",
+  "notes": "Musiqi ilə 3 dəfə təkrar edin. Yavaş və tez uçuşu müqayisə edin. Sonda \"kəpənək yatır\" — sakit nəfəs."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Kəpənək\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Kəpənəyin nə etdiyini dedik",
+    "butterfly",
+    "sunflower"
+   ],
+   [
+    "Qanadları müqayisə etdik",
+    "red_circle"
+   ],
+   [
+    "Kəpənəyi sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Kəpənək hansı çiçəyə qonsun?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, çiçəyi seçir.",
+  "notes": "Refleksiya: \"Şeir kim haqqında idi? Kəpənək nə edir?\" Valideynlərə: bağda kəpənəyə birlikdə baxsınlar, ələ almasınlar."
+ },
+ "final": {
+  "line1": "Kəpənək,",
+  "line2": "uç, uç, uç!",
+  "chant": "\"Kəpənək, kəpənək, çiçəyə qon, bir az dayan!\"",
+  "hero": "butterfly",
+  "row": [
+   "sunflower",
+   "sun",
+   "clapping_hands"
+  ],
+  "notes": "Kəpənək Zərif deyir: \"Afərin! Siz də mənim kimi yüngül uçdunuz!\""
+ }
+}

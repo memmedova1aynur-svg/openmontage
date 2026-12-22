@@ -1,0 +1,301 @@
+{
+ "n": 23,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Ayı və dostları\" hekayəsi",
+ "slug": "b23-ayi-ve-dostlari-3-4-yas",
+ "cover": {
+  "line1": "\"Ayı",
+  "line2": "və dostları\"",
+  "size": 46,
+  "sub": "Ayı Qonur meşədə dostlarını çağırır!",
+  "icons": [
+   "bear",
+   "honey_pot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "rabbit",
+   "squirrel",
+   "honeybee"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "bear",
+   "open_book",
+   "busts_in_silhouette",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayı Qonur oyandı"
+   ],
+   [
+    "Hekayəni dinləyirik",
+    "Meşədə kim yaşayır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dosta kömək",
+    "Heyvan, yoxsa həşərat?",
+    "Oyun: \"Ayı meşədə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni dinləyir, qəhrəmanları adlandırır; dostluğun, kömək etməyin yaxşı olduğunu deyir; meşə heyvanlarını və həşəratları tanıyır, adlandırır.",
+  "materials": "\"Ayı və dostları\" hekayəsi olan kitab, oyuncaq ayı, meşə heyvanlarının (dovşan, sincab, tülkü, canavar) və həşəratların (arı, kəpənək, qarışqa, parabüzən) şəkilləri, bal qabı (boş).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hekayənin mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitaba görə yoxlayın. Sözlük işi: dost, kömək, meşə. Həftənin teması: \"Meşədəki heyvanlar\", \"Həşəratlar\"."
+ },
+ "motivation": {
+  "title": "Ayı Qonur oyandı",
+  "sub": "Dostlarını axtarır.",
+  "scene": [
+   "bear",
+   "evergreen_tree",
+   "sparkles"
+  ],
+  "bubble": "Dostlarım hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qonur!\""
+   ],
+   [
+    "Ayı soruşur",
+    "\"Mənim dostlarım hanı?\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, hekayəni dinləyək!\""
+   ]
+  ],
+  "teacher": "ayını göstərir, \"yuxudan oyadır\", qalın səslə danışır.",
+  "child": "ayını salamlayır, dostlarını adlandırmağa çalışır.",
+  "notes": "Müəllim: \"Qonurun meşədə çox dostu var. Onlar kimlərdir? Bir-birinə necə kömək edirlər? Gəlin, \"Ayı və dostları\" hekayəsini dinləyək.\""
+ },
+ "concept": {
+  "title": "Hekayə: \"Ayı və dostları\"",
+  "sub": "Diqqətlə dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Hekayəni dinləyirik"
+   ],
+   [
+    "bear",
+    "Ayı"
+   ],
+   [
+    "busts_in_silhouette",
+    "Dostlar"
+   ],
+   [
+    "handshake",
+    "Kömək"
+   ]
+  ],
+  "facts": [
+   "Hekayə ayı və onun dostları haqqındadır",
+   "Dostlar bir-birinə kömək edir"
+  ],
+  "teacher": "hekayəni kitabdan ifadəli oxuyur, səsləri dəyişir.",
+  "child": "dinləyir, qəhrəmanları göstərir.",
+  "notes": "Hekayəni 2 dəfə oxuyun. Hekayədə ayının hansı dostları olduğunu və kim kimə necə kömək etdiyini kitaba görə uşaqlarla birlikdə xatırlayın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hekayə kim haqqındadır?",
+    "bear"
+   ],
+   [
+    "Ayının dostları kimlərdir?",
+    "busts_in_silhouette"
+   ],
+   [
+    "Ayı nəyi sevir?",
+    "honey_pot"
+   ],
+   [
+    "Dostlar nə etdi?",
+    "handshake"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ayı haqqında. 2) Kitabdakı qəhrəmanlar. 3) Balı. 4) Bir-birinə kömək etdilər (kitaba görə)."
+ },
+ "more": {
+  "title": "Meşə sakinləri",
+  "sub": "Kim necədir?",
+  "cols": [
+   [
+    "bear",
+    "Ayı",
+    "Böyük, qonur, bal sevir."
+   ],
+   [
+    "fox",
+    "Tülkü",
+    "Qırmızı, hiyləgər."
+   ],
+   [
+    "wolf",
+    "Canavar",
+    "Boz, dişli."
+   ]
+  ],
+  "teacher": "heyvanları göstərir, yerişini təqlid edir.",
+  "child": "adlandırır, bir əlamət deyir.",
+  "notes": "Söz + jest: ayı — ağır addımlarla yırğalanır; tülkü — yumşaq addım; canavar — \"uu-u\". Vəhşi heyvanlar meşədə yaşayır, insandan uzaq."
+ },
+ "life": {
+  "title": "Həşəratlar",
+  "sub": "Balaca meşə dostları.",
+  "items": [
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "ant",
+    "Qarışqa"
+   ],
+   [
+    "lady_beetle",
+    "Parabüzən"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar balaca həşəratlardır.\"",
+  "child": "adlandırır, rəngini deyir.",
+  "notes": "Həftənin teması: \"Həşəratlar\". Arı bal verir — ayı balı sevir! Təhlükəsizlik: arıya əl vurmuruq — sancar."
+ },
+ "task1": {
+  "title": "Dosta kömək",
+  "sub": "Kim kimə kömək edir?",
+  "corner": "bear",
+  "cards": [
+   [
+    "bear",
+    "Ayı",
+    "Ağır şeyi qaldırır."
+   ],
+   [
+    "squirrel",
+    "Sincab",
+    "Qoz paylaşır."
+   ],
+   [
+    "rabbit",
+    "Dovşan",
+    "Xəbər gətirir."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Ayı dostuna necə kömək edə bilər?\"",
+  "child": "fikrini 2–4 sözlə deyir.",
+  "notes": "Sonra qrupda real kömək: uşaqlar cüt-cüt oyuncaq səbətini birlikdə daşıyır. \"Dostluq — kömək etməkdir.\""
+ },
+ "task2": {
+  "title": "Heyvan, yoxsa həşərat?",
+  "sub": "İki qrupa ayır.",
+  "cards": [
+   [
+    "bear",
+    "Heyvanlar",
+    "Böyük, tüklü."
+   ],
+   [
+    "honeybee",
+    "Həşəratlar",
+    "Balaca, ayaqları çox."
+   ],
+   [
+    "ant",
+    "Qarışqa hara?",
+    "Həşəratlara!"
+   ]
+  ],
+  "teacher": "şəkilləri paylayır, iki xalça qoyur.",
+  "child": "şəkli uyğun qrupa qoyur, adını deyir.",
+  "notes": "Şəkillər: ayı, tülkü, dovşan, sincab — heyvan; arı, kəpənək, qarışqa, parabüzən — həşərat. Uşaq səbəbini desin: \"Balacadır\"."
+ },
+ "game": {
+  "title": "Oyun: \"Ayı meşədə\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "bear",
+   "honey_pot",
+   "evergreen_tree",
+   "blueberries"
+  ],
+  "caption": "Bir uşaq — ayı, qalanları — meşə dostları",
+  "steps": [
+   [
+    "\"Ayı yatır\"",
+    "Dostlar yavaş giləmeyvə \"yığır\"."
+   ],
+   [
+    "\"Ayı oyandı!\"",
+    "Hamı deyir: \"Salam, Qonur!\""
+   ],
+   [
+    "\"Gəl, dost olaq!\"",
+    "Əl-ələ tutub dairə qururuq."
+   ]
+  ],
+  "rule": "qaçmırıq, əl-ələ yavaş tuturuq.",
+  "teacher": "siqnal verir, ayı rolunu seçir.",
+  "child": "giləmeyvə yığır, ayını salamlayır, dairəyə qoşulur.",
+  "notes": "Bu variantda ayı qorxutmur — dost olur. 3 dəfə təkrar edin, ayı rolunu dəyişin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Ayı və dostları\" hekayəsini dinlədik",
+    "open_book"
+   ],
+   [
+    "Dostlar bir-birinə kömək edir",
+    "handshake"
+   ],
+   [
+    "Meşə heyvanlarını tanıdıq",
+    "bear",
+    "fox"
+   ],
+   [
+    "Həşəratları tanıdıq",
+    "honeybee",
+    "ant"
+   ]
+  ],
+  "question": "Dost necə olur?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, dostunun əlini tutur.",
+  "notes": "Refleksiya: \"Hekayə kim haqqında idi? Dostlar nə etdi?\" Valideynlərə: hekayəni evdə oxusunlar, uşaqdan soruşsunlar: \"Sən dostuna necə kömək edirsən?\""
+ },
+ "final": {
+  "line1": "Dostluq —",
+  "line2": "gözəldir!",
+  "chant": "\"Ayı, dovşan, sincab, tülkü — meşədə hamı dostdur!\"",
+  "hero": "bear",
+  "row": [
+   "honey_pot",
+   "busts_in_silhouette",
+   "clapping_hands"
+  ],
+  "notes": "Ayı Qonur deyir: \"İndi sizin də mənim kimi çox dostunuz var!\""
+ }
+}

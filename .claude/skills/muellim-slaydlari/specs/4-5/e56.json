@@ -1,0 +1,300 @@
+{
+ "n": 56,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Su nəqliyyatı",
+ "slug": "e56-su-neqliyyati-4-5-yas",
+ "cover": {
+  "line1": "Su",
+  "line2": "nəqliyyatı",
+  "size": 50,
+  "sub": "Pinqvin Qar dənizdə üzmək istəyir!",
+  "icons": [
+   "penguin",
+   "passenger_ship",
+   "sailboat",
+   "girl"
+  ],
+  "row": [
+   "motor_boat",
+   "canoe",
+   "anchor",
+   "ring_buoy"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "passenger_ship",
+   "anchor",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qar sahilə gəlir"
+   ],
+   [
+    "Suda nə üzür?",
+    "Gəmi nə daşıyır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Üzür, yoxsa batır?",
+    "Gəminin hissələri",
+    "Oyun: \"Kapitan və dənizçilər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq su nəqliyyatı növlərini (gəmi, yelkənli, kater, qayıq) adlandırır; gəminin nə daşıdığını deyir; üzən və batan əşyaları fərqləndirir; \"Gəmi suda üzür\" cümləsini qurur.",
+  "materials": "oyuncaq pinqvin, gəmi, yelkənli, kater və qayıq şəkilləri, lövbər, xilas halqası, su ilə kasa, üzən və batan əşyalar (qoz qabığı, daş, lələk), mavi parça (dəniz).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Su ilə təcrübə müəllimin nəzarəti ilə aparılır, yerə su tökülərsə dərhal silinir. Su ətrafında yalnız böyüklərlə oynamağı xatırladın."
+ },
+ "motivation": {
+  "title": "Pinqvin Qar sahildədir!",
+  "sub": "O, dənizə baxır.",
+  "scene": [
+   "penguin",
+   "passenger_ship",
+   "water_wave"
+  ],
+  "bubble": "Nə üzür dənizdə?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qar: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Dənizə baxır",
+    "\"Suda nə üzür?\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, tapaq!\""
+   ]
+  ],
+  "teacher": "pinqvini göstərir, mavi parçanı dəniz kimi yayır.",
+  "child": "dənizdə nə gördüyünü deyir.",
+  "notes": "Müəllim: \"Qar suyu çox sevir. O, suda üzən böyük şeyləri görüb. Bunlar su nəqliyyatıdır. Hamısını tanıyaq.\""
+ },
+ "concept": {
+  "title": "Su nəqliyyatı",
+  "sub": "Suda üzür.",
+  "visual": [
+   [
+    "passenger_ship",
+    "Gəmi"
+   ],
+   [
+    "sailboat",
+    "Yelkənli"
+   ],
+   [
+    "motor_boat",
+    "Kater"
+   ],
+   [
+    "canoe",
+    "Qayıq"
+   ]
+  ],
+  "facts": [
+   "Su nəqliyyatı suda üzür",
+   "Xəzər dənizində gəmilər üzür"
+  ],
+  "teacher": "şəkilləri göstərir, hər birini adlandırır.",
+  "child": "adı təkrar edir, dalğa kimi əlini yelləyir.",
+  "notes": "Əsas sözlər: GƏMİ, YELKƏNLİ, KATER, QAYIQ. Cümlə: \"Gəmi suda üzür.\" Xəzər Azərbaycanın dənizidir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Gəmi harada üzür?",
+    "passenger_ship"
+   ],
+   [
+    "Yelkənliyi nə hərəkət etdirir?",
+    "sailboat"
+   ],
+   [
+    "Gəmini kim idarə edir?",
+    "man"
+   ],
+   [
+    "Lövbər nə üçündür?",
+    "anchor"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümlə ilə cavab verməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Suda. 2) Külək. 3) Kapitan. 4) Gəmini saxlayır."
+ },
+ "more": {
+  "title": "Gəmi nə daşıyır?",
+  "sub": "Gəmilərin növləri.",
+  "cols": [
+   [
+    "passenger_ship",
+    "Sərnişin gəmisi",
+    "İnsanları daşıyır."
+   ],
+   [
+    "cargo_ship",
+    "Yük gəmisi",
+    "Yük daşıyır."
+   ],
+   [
+    "oil_tanker",
+    "Tanker",
+    "Neft daşıyır."
+   ]
+  ],
+  "teacher": "gəmi şəkillərini göstərir: \"Bu nə daşıyır?\"",
+  "child": "gəmini adlandırır, daşıdığını deyir.",
+  "notes": "Uşaq deyir: \"Tanker neft daşıyır.\" Azərbaycan nefti Xəzərdən gəmilərlə daşınır."
+ },
+ "life": {
+  "title": "Suda kim işləyir?",
+  "sub": "Dənizdə lazım olanlar.",
+  "items": [
+   [
+    "anchor",
+    "Lövbər"
+   ],
+   [
+    "ring_buoy",
+    "Xilas halqası"
+   ],
+   [
+    "fishing_pole",
+    "Balıqçı"
+   ],
+   [
+    "fish",
+    "Balıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu nə üçündür?\"",
+  "child": "adlandırır, nə üçün lazım olduğunu deyir.",
+  "notes": "Uşaq deyir: \"Xilas halqası suda xilas edir.\" Su yanında həmişə böyüklərlə oluruq."
+ },
+ "task1": {
+  "title": "Üzür, yoxsa batır?",
+  "sub": "Təcrübə edək.",
+  "corner": "penguin",
+  "cards": [
+   [
+    "walnut_boat",
+    "Qoz qabığı",
+    "Üzür."
+   ],
+   [
+    "rock",
+    "Daş",
+    "Batır."
+   ],
+   [
+    "feather",
+    "Lələk",
+    "Üzür."
+   ]
+  ],
+  "teacher": "əşyaları suya buraxır: \"Üzəcək, yoxsa batacaq?\"",
+  "child": "əvvəl fikir deyir, sonra yoxlayır.",
+  "notes": "Uşaq deyir: \"Daş batır, çünki ağırdır.\" Təcrübəni 3 əşya ilə edin, kasa müəllimin nəzarətində qalır."
+ },
+ "task2": {
+  "title": "Gəminin hissələri",
+  "sub": "Hansı nə üçündür?",
+  "cards": [
+   [
+    "anchor",
+    "Lövbər",
+    "Gəmini saxlayır."
+   ],
+   [
+    "ring_buoy",
+    "Xilas halqası",
+    "Xilas edir."
+   ],
+   [
+    "sailboat",
+    "Yelkən",
+    "Küləklə üzür."
+   ]
+  ],
+  "teacher": "gəmi maketində hissəni göstərir: \"Bu nədir?\"",
+  "child": "hissəni adlandırır, işini deyir.",
+  "notes": "Uşaq deyir: \"Lövbər gəmini saxlayır.\" Gəminin burnu qabaqda, arxası arxadadır."
+ },
+ "game": {
+  "title": "Oyun: \"Kapitan və dənizçilər\"",
+  "sub": "Gəmi üzür! · 3–4 dəqiqə",
+  "scene": [
+   "passenger_ship",
+   "water_wave",
+   "anchor",
+   "sailboat"
+  ],
+  "caption": "Uşaqlar dənizçi, müəllim kapitan",
+  "steps": [
+   [
+    "Gəmi üzür",
+    "Bir-birimizin arxasınca gedirik."
+   ],
+   [
+    "Dalğa gəlir",
+    "Yavaş-yavaş yellənirik."
+   ],
+   [
+    "Lövbər atılır",
+    "\"Dayan!\" — durub gözləyirik."
+   ]
+  ],
+  "rule": "itələmirik, əl-ələ tuturuq.",
+  "teacher": "kapitandır, komanda verir: \"İrəli! Dayan!\"",
+  "child": "dənizçi kimi komandaya əməl edir.",
+  "notes": "Yerdə mavi parça dənizdir, uşaqlar ona basmır. Növbə ilə bir uşaq kapitan olur. 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Su nəqliyyatı suda üzür",
+    "passenger_ship",
+    "sailboat"
+   ],
+   [
+    "Gəmi yük və sərnişin daşıyır",
+    "cargo_ship"
+   ],
+   [
+    "Tanker neft daşıyır",
+    "oil_tanker"
+   ],
+   [
+    "Lövbər gəmini saxlayır",
+    "anchor"
+   ]
+  ],
+  "question": "Sən hansı gəmi ilə üzmək istəyirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Su nəqliyyatının hansılarını bilirik? Daş niyə batır?\" Qar sağollaşır: \"Dənizi sevin, ancaq ehtiyatlı olun!\""
+ },
+ "final": {
+  "line1": "Biz gəmi",
+  "line2": "tanıyırıq!",
+  "chant": "\"Gəmi, kater, yelkənli — suda üzürlər, dalğada gedirlər!\"",
+  "hero": "passenger_ship",
+  "row": [
+   "sailboat",
+   "anchor",
+   "ring_buoy"
+  ],
+  "notes": "Qar sevinir: \"Suda üzən nəqliyyatı tanıyırsınız!\""
+ }
+}

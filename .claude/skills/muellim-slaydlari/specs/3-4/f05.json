@@ -1,0 +1,300 @@
+{
+ "n": 5,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İrəli, geri, yanlara və yerində hoppanma",
+ "slug": "f05-ireli-geri-yanlara-yerinde-hoppanma-3-4-yas",
+ "cover": {
+  "line1": "İrəli, geri, yana",
+  "line2": "hoppanırıq!",
+  "size": 38,
+  "sub": "Sərçə Dəcəl bağçamıza qonaq gəlib!",
+  "icons": [
+   "sparrow",
+   "house_with_garden",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sparrow",
+   "hoop",
+   "playground_slide",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "sparrow",
+   "light_bulb",
+   "hoop",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dəcəl bağçaya gəlir"
+   ],
+   [
+    "İsinmə: \"Sərçələr\"",
+    "Dörd istiqamət",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yerində və irəli",
+    "Geri və yana",
+    "Oyun: \"Sərçələr və maşın\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayaqla yerində, irəli, geri və yanlara hoppanır, yumşaq yerə enir; \"irəli, geri, yan\" sözlərini başa düşür; bağçasını sevir.",
+  "materials": "oyuncaq sərçə, hər uşağa bir halqa (və ya yerə çəkilmiş dairə), oyuncaq maşın və ya sükan, fit.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Halqalar arası 1 m olsun ki, uşaqlar toqquşmasın; halqanın kənarına basmırıq — sürüşə bilər."
+ },
+ "motivation": {
+  "title": "Dəcəl bağçamıza gəldi!",
+  "sub": "Sərçələr iki ayaqla hoppanır.",
+  "scene": [
+   "sparrow",
+   "house_with_garden",
+   "sparkles"
+  ],
+  "bubble": "Çik-çirik! Bağçanız çox gözəldir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dəcəl: \"Çik-çirik, salam!\""
+   ],
+   [
+    "Bağçanı göstəririk",
+    "\"Burada oynayırıq, yatırıq, yeyirik.\""
+   ],
+   [
+    "İsinirik",
+    "\"Sərçələr\": qanad çal, dən dimdiklə."
+   ]
+  ],
+  "teacher": "sərçəni göstərir, onun adından danışır, isinməni aparır.",
+  "child": "sərçəyə bağçanı göstərir, isinir.",
+  "notes": "İsinmə \"Sərçələr\": qolları qanad kimi çalırıq, çömbəlib \"dən dimdikləyirik\", yerində yüngül hoppanırıq, başı sağa-sola çeviririk."
+ },
+ "concept": {
+  "title": "Hara hoppanırıq?",
+  "sub": "İki ayaq birgə — dörd tərəfə.",
+  "visual": [
+   [
+    "hoop",
+    "Yerində"
+   ],
+   [
+    "up_arrow",
+    "İrəli"
+   ],
+   [
+    "down_arrow",
+    "Geri"
+   ],
+   [
+    "left_right_arrow",
+    "Yana"
+   ]
+  ],
+  "facts": [
+   "Hər dəfə yumşaq düşürük",
+   "Hoppananda nəfəs veririk, dururkən alırıq"
+  ],
+  "teacher": "halqanın içində durub hər istiqaməti göstərir, sözünü deyir.",
+  "child": "sözü təkrar edir, müəllimlə birlikdə hoppanır.",
+  "notes": "Müəllim: \"İrəli — qabağa. Geri — arxaya, ehtiyatla. Yana — sağa, sola.\" Geri hoppananda arxaya baxırıq ki, heç kim olmasın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Sərçə necə hoppanır?",
+    "sparrow"
+   ],
+   [
+    "Bu ox hara göstərir?",
+    "up_arrow"
+   ],
+   [
+    "Geri hoppananda nə edirik?",
+    "eyes"
+   ],
+   [
+    "Bağçada nə edirik?",
+    "house_with_garden"
+   ]
+  ],
+  "teacher": "sual verir, oxu göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) İki ayaqla. 2) İrəli, qabağa. 3) Arxaya baxırıq. 4) Oynayırıq, yatırıq, yeyirik."
+ },
+ "more": {
+  "title": "Sərçə qaydaları",
+  "sub": "Hoppanmağın üç sirri.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Bükülü, yay kimi."
+   ],
+   [
+    "footprints",
+    "Ayaqlar",
+    "Həmişə birlikdə."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Hop — nəfəsi ver."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, \"yay kimi\" yaylanır.",
+  "child": "dizlərini bükür, birlikdə yaylanır.",
+  "notes": "Geriyə hoppanma ən çətindir — ancaq 1–2 dəfə və kiçik məsafəyə (10–15 sm)."
+ },
+ "life": {
+  "title": "Bağçamızda nə var?",
+  "sub": "Bağçamız ikinci evimizdir.",
+  "items": [
+   [
+    "playground_slide",
+    "Meydança"
+   ],
+   [
+    "toy_cube",
+    "Oyuncaqlar"
+   ],
+   [
+    "bed",
+    "Yataq otağı"
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Yeməkxana"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bağçada harada oynayırıq?\"",
+  "child": "şəklə baxır, adını deyir, sevdiyi yeri göstərir.",
+  "notes": "Tərbiyəvi an: bağçamızı təmiz saxlayırıq, oyuncaqları yerinə qoyuruq."
+ },
+ "task1": {
+  "title": "Yerində və irəli!",
+  "sub": "Halqanın yanında başla.",
+  "corner": "sparrow",
+  "cards": [
+   [
+    "hoop",
+    "Yerində",
+    "4 dəfə hoppan."
+   ],
+   [
+    "up_arrow",
+    "İrəli",
+    "Halqanın içinə hoppan."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "hər uşağa bir halqa qoyur, siqnal verir.",
+  "child": "yerində 4 dəfə, sonra halqaya irəli hoppanır.",
+  "notes": "Siqnal: bir fit — yerində, iki fit — irəli. 3 dəfə təkrar edirik."
+ },
+ "task2": {
+  "title": "Geri və yana!",
+  "sub": "Halqanın içindən çıx.",
+  "cards": [
+   [
+    "down_arrow",
+    "Geri",
+    "Arxaya, halqadan çıx."
+   ],
+   [
+    "left_right_arrow",
+    "Yana",
+    "Sağa, sonra sola."
+   ],
+   [
+    "hoop",
+    "Evə qayıt",
+    "Halqaya qayıt."
+   ]
+  ],
+  "teacher": "əvvəl göstərir, sonra sözlə istiqamət deyir.",
+  "child": "halqadan geri, yana hoppanıb çıxır və yenə içinə qayıdır.",
+  "notes": "Səhv tərəfə hoppanan uşağa düzəliş: \"Bu yan idi, indi geri edək.\" Tərifləyirik, danlamırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Sərçələr və maşın\"",
+  "sub": "Siqnala diqqət · 3–4 dəqiqə",
+  "scene": [
+   "sparrow",
+   "automobile",
+   "hoop",
+   "house_with_garden"
+  ],
+  "caption": "Halqalar — yuvalar, müəllim — maşın",
+  "steps": [
+   [
+    "Sərçələr uçur",
+    "Meydançada hoppanır, \"dən yeyir\"."
+   ],
+   [
+    "\"Bi-bip!\"",
+    "Maşın gəlir — yuvaya hoppan!"
+   ],
+   [
+    "Maşın getdi",
+    "Yenə çıxırıq."
+   ]
+  ],
+  "rule": "maşına toxunmuruq, öz yuvamıza gedirik.",
+  "teacher": "sükanla \"maşın\" olur, \"Bi-bip!\" deyir.",
+  "child": "sərçə kimi hoppanır, siqnalda yuvasına qayıdır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Maşın yavaş sürür — heç kimi tutmur, sadəcə diqqəti yoxlayır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yerində hoppandıq",
+    "hoop"
+   ],
+   [
+    "İrəli və geri hoppandıq",
+    "up_arrow",
+    "down_arrow"
+   ],
+   [
+    "Yanlara hoppandıq",
+    "left_right_arrow"
+   ],
+   [
+    "Bağçamızı göstərdik",
+    "house_with_garden"
+   ]
+  ],
+  "question": "Bağçada ən çox nəyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Sərçələr yuvada yatır\" — uşaqlar halqada çömbəlir, başı dizlərə qoyur, burundan sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "sərçəsən!",
+  "chant": "\"Çik-çirik, hop-hop — irəli, geri, yana!\"",
+  "hero": "sparrow",
+  "row": [
+   "hoop",
+   "house_with_garden",
+   "clapping_hands"
+  ],
+  "notes": "Dəcəl: \"Bağçanız çox gözəldir! Sabah dostlarımı da gətirəcəyəm.\""
+ }
+}

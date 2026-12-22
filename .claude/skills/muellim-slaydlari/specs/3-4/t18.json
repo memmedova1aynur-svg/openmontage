@@ -1,0 +1,302 @@
+{
+ "n": 18,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Bayraq\" (gil işi)",
+ "slug": "t18-bayraq-gil-isi-3-4-yas",
+ "cover": {
+  "line1": "Gildən",
+  "line2": "bayraq",
+  "size": 46,
+  "sub": "Qartal Cəsur dağların başına bayraq aparır!",
+  "icons": [
+   "eagle",
+   "azerbaijan_flag",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "clay_ball",
+   "blue_square",
+   "red_square",
+   "green_square"
+  ],
+  "deco": "star"
+ },
+ "plan": {
+  "icons": [
+   "eagle",
+   "light_bulb",
+   "clay_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qartalın tapşırığı"
+   ],
+   [
+    "Rənglər yerində",
+    "Necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Rəngli çubuqlar",
+    "Qartala bayraq",
+    "Oyun: \"Qartallar uçur\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq mavi, qırmızı, yaşıl plastilindən çubuqlar yuvarlayıb kartonda üç zolaq şəklində yastılayır; rənglərin ardıcıllığını müstəqil təkrarlayır; ağ plastilindən aypara düzəltməyə çalışır.",
+  "materials": "mavi, qırmızı, yaşıl, ağ plastilin, düzbucaqlı karton (bayraq ölçüsündə), çubuq (dirək), lövhə, stek, nəm salfet; Azərbaycan bayrağı, oyuncaq qartal.",
+  "notes": "Həftənin mövzusu: «Üç rəngin sehri / Dostluq». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Plastilini kartona barmaqla yayaraq \"rəngləyirik\" — bu üsul uşaqlar üçün asandır. Ulduzu müəllim hazırlayıb verir. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Qartalın tapşırığı",
+  "sub": "Dağların başına bayraq!",
+  "scene": [
+   "eagle",
+   "snow_capped_mountain",
+   "azerbaijan_flag"
+  ],
+  "bubble": "Salam! Mən Qartal Cəsuram. Dağların zirvəsinə bayraq sancmaq istəyirəm. Gildən möhkəm bayraq düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qartal kimi qanad açırıq."
+   ],
+   [
+    "Bayrağı xatırlayaq",
+    "Rəngləri deyirik."
+   ],
+   [
+    "Gildən düzəldək",
+    "Plastilini isidirik."
+   ]
+  ],
+  "teacher": "qartalı və bayrağı göstərir.",
+  "child": "rəngləri yuxarıdan aşağı deyir.",
+  "notes": "Müəllim: \"Ötən dərsdə bayraq çəkdik. Bu gün plastilinlə düzəldirik.\""
+ },
+ "concept": {
+  "title": "Rənglər yerində",
+  "sub": "Yuxarı, orta, aşağı.",
+  "visual": [
+   [
+    "blue_square",
+    "Mavi"
+   ],
+   [
+    "red_square",
+    "Qırmızı"
+   ],
+   [
+    "green_square",
+    "Yaşıl"
+   ],
+   [
+    "crescent_moon",
+    "Ağ aypara"
+   ]
+  ],
+  "facts": [
+   "Mavi həmişə yuxarıdadır",
+   "Yaşıl həmişə aşağıdadır"
+  ],
+  "teacher": "rəngli plastilinləri bayrağın yanına qoyur.",
+  "child": "plastilini uyğun zolağın yanına qoyur.",
+  "notes": "Əsas sözlər: ZOLAQ, YUXARI, ORTA, AŞAĞI, YAY (plastilini yaymaq).",
+  "corner": "azerbaijan_flag"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ortadakı rəng hansıdır?",
+    "red_square"
+   ],
+   [
+    "Aşağıdakı rəng hansıdır?",
+    "green_square"
+   ],
+   [
+    "Bayrağı nəyə taxırıq?",
+    "wooden_stick"
+   ],
+   [
+    "Bayrağı kim aparır?",
+    "eagle"
+   ]
+  ],
+  "teacher": "soruşur, bayrağı göstərir.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qırmızı. 2) Yaşıl. 3) Dirəyə, çubuğa. 4) Qartal Cəsur."
+ },
+ "more": {
+  "title": "Necə düzəldirik?",
+  "sub": "Çubuq → yay → bəzə.",
+  "cols": [
+   [
+    "palms_up_together",
+    "1. Çubuq",
+    "Hər rəngdən biri."
+   ],
+   [
+    "open_hands",
+    "2. Yay",
+    "Kartona barmaqla."
+   ],
+   [
+    "crescent_moon",
+    "3. Aypara",
+    "Ortaya ağ aypara."
+   ]
+  ],
+  "teacher": "zolaqları kartona barmaqla yayır.",
+  "child": "barmaqla \"yaymaq\" hərəkətini təkrar edir.",
+  "notes": "Yayanda soldan sağa basırıq, zolaqlar bir-birinə qarışmasın."
+ },
+ "life": {
+  "title": "Vətənimiz Azərbaycan",
+  "sub": "Biz fəxr edirik.",
+  "items": [
+   [
+    "azerbaijan_flag",
+    "Bayraq"
+   ],
+   [
+    "world_map",
+    "Xəritə"
+   ],
+   [
+    "musical_notes",
+    "Himn"
+   ],
+   [
+    "snow_capped_mountain",
+    "Dağlarımız"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, sadə izah edir.",
+  "child": "adını təkrar edir.",
+  "notes": "Himn səslənəndə ayağa qalxdığımızı deyin. Mətn sadə və hörmətli olsun."
+ },
+ "task1": {
+  "title": "Rəngli çubuqlar",
+  "sub": "Üç rəng — üç çubuq.",
+  "corner": "clay_ball",
+  "cards": [
+   [
+    "blue_square",
+    "Mavi çubuq",
+    "Yuvarla."
+   ],
+   [
+    "red_square",
+    "Qırmızı çubuq",
+    "Yuvarla."
+   ],
+   [
+    "green_square",
+    "Yaşıl çubuq",
+    "Yuvarla."
+   ]
+  ],
+  "teacher": "rəngləri paylayır: \"Hansı birinci?\"",
+  "child": "çubuqları yuvarlayır, ardıcıl düzür.",
+  "notes": "Çubuqlar kartonun eni qədər olsun."
+ },
+ "task2": {
+  "title": "Qartala bayraq",
+  "sub": "Üç zolaq + dirək.",
+  "cards": [
+   [
+    "open_hands",
+    "Zolaqları yay",
+    "Ardıcıl."
+   ],
+   [
+    "crescent_moon",
+    "Aypara qoy",
+    "Ortaya."
+   ],
+   [
+    "wooden_stick",
+    "Dirəyə tax",
+    "Bayraq hazır!"
+   ]
+  ],
+  "teacher": "köməyə ehtiyacı olanlara yaxınlaşır, ulduzu verir.",
+  "child": "zolaqları yayır, aypara qoyur, dirəyə taxır.",
+  "notes": "Ayparanı nazik çubuqdan əyərək düzəltmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Qartallar uçur\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "eagle",
+   "snow_capped_mountain",
+   "azerbaijan_flag",
+   "wind_face"
+  ],
+  "caption": "Uşaqlar — qartallar, stul — dağ",
+  "steps": [
+   [
+    "\"Qartallar uçur\"",
+    "Qolları açıb yavaş qaçırıq."
+   ],
+   [
+    "\"Dağa qon!\"",
+    "Stulun yanında dayanırıq."
+   ],
+   [
+    "\"Bayraq!\"",
+    "Əlimizi ürəyə qoyuruq."
+   ]
+  ],
+  "rule": "yavaş qaçırıq, toxunmuruq.",
+  "teacher": "işarə verir, bayrağı qaldırır.",
+  "child": "uçur, qonur, bayrağı salamlayır.",
+  "notes": "Sonda hamı birlikdə: \"Yaşasın Azərbaycan!\" Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Plastilini kartona yaydıq",
+    "open_hands"
+   ],
+   [
+    "Üç rəng ardıcıl",
+    "blue_square",
+    "green_square"
+   ],
+   [
+    "Aypara qoyduq",
+    "crescent_moon"
+   ],
+   [
+    "Qartal bayrağı apardı",
+    "eagle"
+   ]
+  ],
+  "question": "Bayrağın ən yuxarısında hansı rəng var?",
+  "teacher": "bayraqları bir yerə sancır.",
+  "child": "bayrağını göstərir, rəngləri deyir.",
+  "notes": "Bayraqları \"Bayraq meydanı\" sərgisində saxlayın. Valideynlərə: bayraq bayramında birlikdə bayraq çəksinlər."
+ },
+ "final": {
+  "line1": "Gildən bayraq —",
+  "line2": "ucalsın!",
+  "chant": "\"Mavi, qırmızı, yaşıl — üçrəngli bayrağımız!\"",
+  "hero": "azerbaijan_flag",
+  "row": [
+   "eagle",
+   "clay_ball",
+   "clapping_hands"
+  ],
+  "notes": "Qartal Cəsur: \"Bayraqları dağların başına aparıram! Sağ olun!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 72,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Təbiət bizim evimizdir\"",
+ "slug": "e72-tebiet-bizim-evimizdir-3-4-yas",
+ "cover": {
+  "line1": "Təbiət bizim",
+  "line2": "evimizdir",
+  "size": 44,
+  "sub": "Bizon Çöləbəy hamının evini soruşur!",
+  "icons": [
+   "bison",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snail",
+   "beehive",
+   "anthill",
+   "fish"
+  ],
+  "deco": "rainbow"
+ },
+ "plan": {
+  "icons": [
+   "bison",
+   "light_bulb",
+   "nest_with_eggs",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çöləbəyin sualı"
+   ],
+   [
+    "Kim harada yaşayır?",
+    "Təbiət bizə nə verir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kimin evi?",
+    "Təbiətə qonaq gedəndə",
+    "Oyun: \"İlbiz evini daşıyır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq təbiətin heyvanlar, quşlar, həşəratlar və insanlar üçün ortaq ev olduğunu bilir; kimin harada yaşadığını deyir (quş — yuvada, arı — pətəkdə, balıq — suda, qarışqa — qarışqa yuvasında, dələ — ağac koğuşunda); təbiətə qonaq gedəndə qaydaları bilir. İl boyu öyrəndiklərini xatırlayır.",
+  "materials": "oyuncaq bizon, heyvan və \"ev\" şəkilləri, böyük ağac şəkli, kiçik yumşaq yastıqlar və ya qum kisəcikləri (\"ilbizin evi\"), xalça, sakit təbiət səsləri.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. İlin son məşğələsidir — il boyu tanış olduğumuz heyvanları xatırlayırıq. Oyunda dizlərin üstündə yavaş iməkləyirik, bir-birimizə toxunmuruq."
+ },
+ "motivation": {
+  "title": "Çöləbəyin sualı",
+  "sub": "\"Sizin eviniz harada?\"",
+  "scene": [
+   "bison",
+   "house",
+   "sparkles"
+  ],
+  "bubble": "Mənim evim — geniş çöl! Bəs sizinki?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Çöləbəy: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Sualı eşidirik",
+    "\"Hamının evi var?\""
+   ],
+   [
+    "Cavab veririk",
+    "\"Bizim evimiz — şəhərdə, kənddə!\""
+   ]
+  ],
+  "teacher": "bizonu göstərir, çöl şəklini açır.",
+  "child": "salamlaşır, öz evi haqqında bir söz deyir.",
+  "notes": "Müəllim: \"Bizonun evi — geniş çöldür, ilbiz isə evini belində gəzdirir. Bəs quşun, arının, balığın evi harada? Gəlin, təbiətdə gəzək və görək.\""
+ },
+ "concept": {
+  "title": "Kim harada yaşayır?",
+  "sub": "Təbiətdə hamının evi var.",
+  "visual": [
+   [
+    "nest_with_eggs",
+    "Quş — yuvada"
+   ],
+   [
+    "beehive",
+    "Arı — pətəkdə"
+   ],
+   [
+    "fish",
+    "Balıq — suda"
+   ],
+   [
+    "anthill",
+    "Qarışqa — yuvada"
+   ]
+  ],
+  "facts": [
+   "Təbiət hamımızın ortaq evidir",
+   "Evini dağıtmaq olmaz"
+  ],
+  "teacher": "şəkli göstərir, cümlə deyir: \"Arı pətəkdə yaşayır.\"",
+  "child": "cümləni təkrar edir.",
+  "notes": "Əsas sözlər: TƏBİƏT, YUVA, PƏTƏK, KOĞUŞ, QARIŞQA YUVASI. Dələ ağacın koğuşunda yaşayır, dovşan kolun altında gizlənir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "İlbizin evi harada?",
+    "snail"
+   ],
+   [
+    "Dələ harada yaşayır?",
+    "squirrel"
+   ],
+   [
+    "Qarışqa yuvasını dağıtmaq olar?",
+    "anthill"
+   ],
+   [
+    "Bizim evimiz harada?",
+    "house"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir: \"Dələ ağacda yaşayır.\"",
+  "notes": "Cavablar: 1) Belində, çanağında. 2) Ağacın koğuşunda. 3) Yox, orada qarışqalar yaşayır. 4) Evdə, şəhərdə — həm də təbiətdə!"
+ },
+ "more": {
+  "title": "Təbiət bizə nə verir?",
+  "sub": "Təbiət bizim də evimizdir.",
+  "cols": [
+   [
+    "leaf_fluttering_in_wind",
+    "Təmiz hava",
+    "Ağaclar verir."
+   ],
+   [
+    "droplet",
+    "Su",
+    "Çaydan, buluddan."
+   ],
+   [
+    "red_apple",
+    "Qida",
+    "Meyvə, tərəvəz."
+   ]
+  ],
+  "teacher": "hər şəkli göstərir: \"Ağaclar bizə nə verir?\"",
+  "child": "cavab verir, dərindən nəfəs alıb \"təmiz hava\" deyir.",
+  "notes": "Nəfəs məşqi: burnu ilə gülün ətrini \"iyləyirik\", ağızdan yavaş buraxırıq. Təbiət bizə hər şey verir — biz də onu qoruyuruq."
+ },
+ "life": {
+  "title": "İl boyu kimləri tanıdıq?",
+  "sub": "Xatırlayaq!",
+  "items": [
+   [
+    "fish",
+    "Balıqlar"
+   ],
+   [
+    "bear",
+    "Meşə heyvanları"
+   ],
+   [
+    "butterfly",
+    "Həşəratlar"
+   ],
+   [
+    "swallow_bird",
+    "Quşlar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda kim yatırdı? Yazda kim qayıtdı?\"",
+  "child": "xatırlayır: \"Ayı yatırdı, qaranquş qayıtdı.\"",
+  "notes": "İl boyu öyrəndiklərimizi xatırlayırıq. Hər uşaq sevdiyi heyvanı və onun evini deyir."
+ },
+ "task1": {
+  "title": "Kimin evi?",
+  "sub": "Sakini evinə qaytar.",
+  "corner": "bison",
+  "cards": [
+   [
+    "honeybee",
+    "Arı",
+    "Pətəyə."
+   ],
+   [
+    "bird",
+    "Quş",
+    "Yuvaya."
+   ],
+   [
+    "squirrel",
+    "Dələ",
+    "Ağac koğuşuna."
+   ]
+  ],
+  "teacher": "böyük ağac şəklində evləri göstərir, sakinlərin kartlarını paylayır.",
+  "child": "kartı evin yanına qoyur, cümlə deyir: \"Arı pətəkdə yaşayır.\"",
+  "notes": "Əlavə kartlar: balıq — suya, qarışqa — qarışqa yuvasına, dovşan — kolun altına. Hər uşaq 1–2 kart yerləşdirir."
+ },
+ "task2": {
+  "title": "Təbiətə qonaq gedəndə",
+  "sub": "Biz qonağıq — ev sahibləri heyvanlardır.",
+  "cards": [
+   [
+    "shushing_face",
+    "Səs-küy salmırıq",
+    "Quşlar qorxmasın."
+   ],
+   [
+    "deciduous_tree",
+    "Budaq sındırmırıq",
+    "Ağac canlıdır."
+   ],
+   [
+    "backpack",
+    "Zibili aparırıq",
+    "Heç nə qoymuruq."
+   ]
+  ],
+  "teacher": "qaydanı göstərir, soruşur: \"Niyə?\"",
+  "child": "qaydanı və səbəbini deyir.",
+  "notes": "Qonaq gedəndə ev sahibinə hörmət edirik — təbiətdə də belə. Böcəyi, kəpənəyi tutmuruq, yuvaya toxunmuruq."
+ },
+ "game": {
+  "title": "Oyun: \"İlbiz evini daşıyır\"",
+  "sub": "Yavaş-yavaş, düşürmə! · 4 dəqiqə",
+  "scene": [
+   "snail",
+   "pillow",
+   "deciduous_tree",
+   "seedling"
+  ],
+  "caption": "Kürəkdə kiçik yastıq — \"ilbizin evi\"",
+  "steps": [
+   [
+    "İlbiz ol",
+    "Diz üstə dur, kürəyə yastıq qoyulur."
+   ],
+   [
+    "Yavaş iməklə",
+    "Ağacın şəklinə qədər."
+   ],
+   [
+    "Evini saxla",
+    "Düşsə — dayan, yenidən qoy."
+   ]
+  ],
+  "rule": "tələsmirik — ən yavaş və ehtiyatlı ilbiz qalibdir.",
+  "teacher": "yastıqları kürəyə qoyur, 3–4 m-lik yolu göstərir.",
+  "child": "iməkləyərək yavaş gedir, \"evini\" düşürmür.",
+  "notes": "Eyni vaxtda 3–4 uşaq, aralarında məsafə. Yastıq düşsə, uşaq özü yerinə qoyur. Sonda hamı \"Biz ilbizik — evimiz bizimlədir!\" deyir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Təbiət hamımızın evidir",
+    "deciduous_tree"
+   ],
+   [
+    "Quş — yuvada, arı — pətəkdə",
+    "nest_with_eggs",
+    "beehive"
+   ],
+   [
+    "Təbiət hava, su, qida verir",
+    "droplet",
+    "red_apple"
+   ],
+   [
+    "Təbiətdə qonaq kimiyik",
+    "shushing_face"
+   ]
+  ],
+  "question": "Yayda təbiətdə nəyə baxacaqsan?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "deyir: \"Kəpənəklərə baxacağam.\"",
+  "notes": "Refleksiya: \"Arı harada yaşayır? (pətəkdə) Təbiətdə nə etmirik? (səs-küy salmırıq, budaq sındırmırıq)\" Valideynlərə: yayda uşaqla təbiətdə müşahidə aparın."
+ },
+ "final": {
+  "line1": "Təbiət —",
+  "line2": "bizim evimiz!",
+  "chant": "\"Quş yuvada, balıq suda, biz təbiətdə — hamımız bir evdə!\"",
+  "hero": "bison",
+  "row": [
+   "deciduous_tree",
+   "nest_with_eggs",
+   "clapping_hands"
+  ],
+  "notes": "Çöləbəy deyir: \"Yay tətilində təbiəti qoruyun! Görüşənədək!\" Uşaqlar ona əl yelləyir."
+ }
+}

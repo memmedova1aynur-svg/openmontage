@@ -1,0 +1,303 @@
+{
+ "n": 41,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Cüt-cüt düzülmə",
+ "slug": "f41-cut-cut-duzulme-3-4-yas",
+ "cover": {
+  "line1": "Cüt-cüt",
+  "line2": "düzülmə",
+  "size": 48,
+  "sub": "Çaydan Fısfıs fincanlarına cüt axtarır!",
+  "icons": [
+   "teapot",
+   "teacup_without_handle",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "spoon",
+   "fork_and_knife",
+   "handshake",
+   "people_hugging"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teapot",
+   "light_bulb",
+   "handshake",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çaydan Fısfıs gəldi",
+    "İsinmə: \"Çaydan qaynayır\""
+   ],
+   [
+    "Cüt nədir?",
+    "Necə düzülürük?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Cütünü tap",
+    "Cüt-cüt yeriş",
+    "Oyun: \"Fincan və nəlbəki\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq siqnalla yoldaşını tapıb onunla cüt olur, əl-ələ tutaraq cüt-cüt kolonda düzülür, cütlükdə yeriyir və siqnalla dağılıb yenidən cüt olur.",
+  "materials": "oyuncaq çaydan, fincan və nəlbəki şəkilləri (cütlər), qaşıq-çəngəl şəkilləri, dəf, döşəmədə düzülmə xətti (lent).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Uşaq sayı tək olsa, müəllim cüt olur. Əl-ələ tutanda yoldaşı dartmırıq. Zalda maneə qalmasın."
+ },
+ "motivation": {
+  "title": "Fincanlar cütünü itirib!",
+  "sub": "Fincanlar nəlbəkisiz qalıb!",
+  "scene": [
+   "teapot",
+   "teacup_without_handle",
+   "sparkles"
+  ],
+  "bubble": "Fıs-fıs! Çay hazırdır, fincanlar hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Fısfıs: \"Fıs-fıs, salam!\""
+   ],
+   [
+    "Problemi görürük",
+    "Fincanlar bir yanda, nəlbəkilər o yanda."
+   ],
+   [
+    "İsinirik",
+    "\"Çaydan qaynayır\": əlləri yuxarı, aşağı."
+   ]
+  ],
+  "teacher": "çaydanı göstərir, isinmə aparır: yeriş, əl hərəkətləri, çöməlmə.",
+  "child": "\"fıs-fıs\" deyir, çaydan kimi qollarını qaldırır.",
+  "notes": "\"Fincan nəlbəkisiz olmaz — onlar cütdür. Biz də cüt-cüt düzüləcəyik.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Cüt nədir?",
+  "sub": "Cüt — iki: mən və yoldaşım.",
+  "visual": [
+   [
+    "girl",
+    "Mən"
+   ],
+   [
+    "boy",
+    "Yoldaşım"
+   ],
+   [
+    "handshake",
+    "Əl-ələ"
+   ],
+   [
+    "people_hugging",
+    "Biz — cüt!"
+   ]
+  ],
+  "facts": [
+   "Cüt — iki nəfər yan-yana",
+   "Cütlər bir-birinin arxasında durur"
+  ],
+  "teacher": "bir uşaqla əl-ələ tutub \"biz cütük\" deyir, kolonu göstərir.",
+  "child": "yoldaşının əlindən tutur, \"biz cütük\" deyir.",
+  "notes": "Başlanğıc: yoldaşla yan-yana, əl-ələ dururuq. Hərəkət: qabaqdakı cütün arxasına keçirik. Nəfəs: sakit. Söz: CÜT — iki."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Fincanın cütü nədir?",
+    "teacup_without_handle"
+   ],
+   [
+    "Cüt neçə nəfərdir?",
+    "victory_hand"
+   ],
+   [
+    "Cütümüzü necə tuturuq?",
+    "handshake"
+   ],
+   [
+    "Qaşığın yanında nə olur?",
+    "spoon"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, iki barmağını göstərir.",
+  "notes": "Cavablar: 1) Nəlbəki. 2) İki. 3) Əl-ələ. 4) Çəngəl (bıçaq). Barmaqla \"iki\" göstərmək."
+ },
+ "more": {
+  "title": "Tək və cüt",
+  "sub": "Tək durandan cüt olmağa.",
+  "cols": [
+   [
+    "person_standing",
+    "Tək",
+    "Bir nəfər — tək."
+   ],
+   [
+    "handshake",
+    "Cüt",
+    "İki nəfər — əl-ələ."
+   ],
+   [
+    "people_hugging",
+    "Cütlər",
+    "Cüt arxasında cüt."
+   ]
+  ],
+  "teacher": "əvvəl uşaqları tək, sonra cüt, sonra kolonda düzür.",
+  "child": "\"tək\", \"cüt\" deyib müvafiq dayanır.",
+  "notes": "Siqnal: bir dəf vuruşu — hamı təkdir, iki vuruş — cüt oluruq. Uşaq hər dəfə başqa yoldaş tapa bilər."
+ },
+ "life": {
+  "title": "Mətbəxdə cütlər",
+  "sub": "Hansı əşyalar birlikdə işlənir?",
+  "items": [
+   [
+    "teacup_without_handle",
+    "Fincan, nəlbəki"
+   ],
+   [
+    "fork_and_knife",
+    "Çəngəl, bıçaq"
+   ],
+   [
+    "teapot",
+    "Çaydan, stəkan"
+   ],
+   [
+    "socks",
+    "Corab cütü"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Fincan nəlbəki ilə cütdür.\"",
+  "child": "əşyanı adlandırır, cütünü deyir.",
+  "notes": "Həftənin mövzusu: mətbəx və məişət əşyaları. Bıçaqla oynamırıq — o böyüklər üçündür."
+ },
+ "task1": {
+  "title": "Cütünü tap!",
+  "sub": "Əlindəki şəklin cütü kimdədir?",
+  "corner": "teapot",
+  "cards": [
+   [
+    "teacup_without_handle",
+    "Şəklə bax",
+    "Fincan, yoxsa nəlbəki?"
+   ],
+   [
+    "eyes",
+    "Cütünü axtar",
+    "Yoldaşlara bax."
+   ],
+   [
+    "handshake",
+    "Əl-ələ tut",
+    "Cüt olduq!"
+   ]
+  ],
+  "teacher": "hər uşağa fincan və ya nəlbəki şəkli verir.",
+  "child": "cütünü tapır, yoldaşının əlindən tutur.",
+  "notes": "Cütlər tapılandan sonra lentin yanında kolon qururuq. 2 dəfə, şəkilləri dəyişərək."
+ },
+ "task2": {
+  "title": "Cüt-cüt yeriş",
+  "sub": "Kolonda, əl-ələ, bir-birinin arxasınca.",
+  "cards": [
+   [
+    "handshake",
+    "Əl-ələ",
+    "Cütünlə yan-yana."
+   ],
+   [
+    "person_walking",
+    "Yeri",
+    "Qabaqdakı cütün ardınca."
+   ],
+   [
+    "raised_hand",
+    "Dayan",
+    "Dəf səsində dur."
+   ]
+  ],
+  "teacher": "ən qabaqda gedir, dəf ilə yerişi və dayanmanı idarə edir.",
+  "child": "cütü ilə ayaqlaşaraq yeriyir, siqnalda dayanır.",
+  "notes": "Cütlər arası 1 addım. Dəf: tez-tez vurulsa — yeriş, bir dəfə güclü — dayanma. Cütün əlini buraxmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Fincan və nəlbəki\"",
+  "sub": "Tək gəz — cüt ol · 4 dəqiqə",
+  "scene": [
+   "teacup_without_handle",
+   "teapot",
+   "handshake",
+   "sparkles"
+  ],
+  "caption": "Zalda sərbəst gəzirik",
+  "steps": [
+   [
+    "Tək gəzirik",
+    "Musiqi ilə zalda sərbəst yeriyirik."
+   ],
+   [
+    "\"Cüt ol!\"",
+    "Yaxındakı yoldaşın əlindən tuturuq."
+   ],
+   [
+    "\"Çay hazırdır!\"",
+    "Cütlər kolon qurur."
+   ]
+  ],
+  "rule": "yoldaşı dartmırıq, sakitcə cüt oluruq.",
+  "teacher": "siqnalları deyir, tez cüt olanları tərifləyir.",
+  "child": "sərbəst yeriyir, siqnalda cüt olur, kolonda durur.",
+  "notes": "3–4 dövr. Hər dövrdə yeni yoldaş. Fısfıs \"çay süzür\" — hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Cüt-cüt düzüldük",
+    "handshake",
+    "people_hugging"
+   ],
+   [
+    "Cütümüzü tapdıq",
+    "teacup_without_handle"
+   ],
+   [
+    "Kolonda yeridik",
+    "person_walking"
+   ],
+   [
+    "Mətbəx əşyalarını tanıdıq",
+    "teapot",
+    "spoon"
+   ]
+  ],
+  "question": "Bu gün kiminlə cüt oldun?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, yoldaşının adını deyir.",
+  "notes": "Sakitləşmə: cütlər üz-üzə durur, əlləri birlikdə qaldırır — nəfəs al, endirir — ver (3 dəfə). Refleksiya: \"Cüt neçə nəfərdir? (iki)\""
+ },
+ "final": {
+  "line1": "Siz əla",
+  "line2": "cütlərsiniz!",
+  "chant": "\"Fincan — nəlbəki, sən və mən — biz cütük, biz dostuq!\"",
+  "hero": "teapot",
+  "row": [
+   "teacup_without_handle",
+   "handshake",
+   "clapping_hands"
+  ],
+  "notes": "Fısfıs bütün cütlərə \"çay süzür\": \"Sağ olun, fincanlarım cütünü tapdı!\""
+ }
+}

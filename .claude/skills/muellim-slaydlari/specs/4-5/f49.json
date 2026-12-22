@@ -1,0 +1,299 @@
+{
+ "n": 49,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Ayaq ucunda, topuqda və yan addımla yeriş",
+ "slug": "f49-ayaq-ucunda-topuqda-yan-yeris-4-5-yas",
+ "cover": {
+  "line1": "Ayıcıq Pəncə",
+  "line2": "anasına gül aparır!",
+  "size": 36,
+  "sub": "Analar bayramı yaxınlaşır, hədiyyə yolda!",
+  "icons": [
+   "teddy_bear",
+   "bouquet",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tulip",
+   "footprints",
+   "cone",
+   "red_heart"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "footprints",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pəncə gül bağında"
+   ],
+   [
+    "İsinmə: \"Bayram yolunda\"",
+    "Dörd cür yeriş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ayaq ucu və topuq",
+    "Yan addım",
+    "Oyun: \"Gül hədiyyəsi\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq düz xətt boyunca ayaq ucunda, topuqda və yan addımla yeriyir, qolları sərbəst yelləyir, başı dik tutur; anasına sevgi bildirir.",
+  "materials": "oyuncaq ayıcıq, 6 konus, yerə qoyulmuş 5 m-lik ip, kağız lalələr, kiçik səbət, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Uşaqlar arası 2 m olsun; ayaq ucunda yeriyəndə yıxılmamaq üçün baxışı irəli, ipin sonuna yönəldirik."
+ },
+ "motivation": {
+  "title": "Pəncə anasına gül aparır!",
+  "sub": "Yol uzundur, müxtəlif addımlarla gedək.",
+  "scene": [
+   "teddy_bear",
+   "bouquet",
+   "tulip"
+  ],
+  "bubble": "Gedək, anama gül aparaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pəncə: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Hədiyyəni göstərir",
+    "\"Anama gözəl gül aparıram.\""
+   ],
+   [
+    "İsinirik",
+    "\"Bayram yolunda\": düz yeriş, qollar yellənir."
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Pəncəyə salam verir, müəllimlə birlikdə isinir.",
+  "notes": "İsinmə \"Bayram yolunda\": adi addımla yeriyirik, sonra kiçik addımlarla, böyük addımlarla; qollar sərbəst yellənir, hər 10 addımdan sonra dərin nəfəs alırıq."
+ },
+ "concept": {
+  "title": "Dörd cür yeriş",
+  "sub": "Ayaqlarımız müxtəlif addımlar atır.",
+  "visual": [
+   [
+    "person_walking",
+    "Adi addım"
+   ],
+   [
+    "footprints",
+    "Ayaq ucunda"
+   ],
+   [
+    "right_arrow",
+    "Topuqda"
+   ],
+   [
+    "left_right_arrow",
+    "Yan addımla"
+   ]
+  ],
+  "facts": [
+   "Qollar yelləyir, baş dik durur",
+   "Burundan nəfəs alırıq, ağızdan veririk"
+  ],
+  "teacher": "hər yerişi ipin yanında göstərir, adını deyir.",
+  "child": "müəllimin ardınca eyni yerişi təkrar edir.",
+  "notes": "Müəllim: \"Ayaq ucunda: topuqlar yuxarıdadır. Topuqda: barmaqlar yuxarıdadır. Yan addım: bir ayaq yana, o biri onun yanına.\" Hər yerişi 5 m göstəririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pəncə anasına nə aparır?",
+    "bouquet"
+   ],
+   [
+    "Ayaq ucunda hansı hissə yerdədir?",
+    "footprints"
+   ],
+   [
+    "Yan addımla hara gedirik?",
+    "left_right_arrow"
+   ],
+   [
+    "Anamızı necə sevindiririk?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Gül aparır. 2) Barmaqlar yerdədir. 3) Sağa, sola. 4) Gül verib qucaqlayırıq."
+ },
+ "more": {
+  "title": "Yerişin qaydaları",
+  "sub": "Yaxşı yeriyən uşaq üç şeyi bilir.",
+  "cols": [
+   [
+    "person_standing",
+    "Duruş",
+    "Kürək düzdür."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "İrəliyə, ipin sonuna."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Tez-tez, sakit."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, birlikdə düz dayanır.",
+  "child": "dik durur, irəli baxır, nəfəsini sakit alır.",
+  "notes": "Ayaq ucunda yeriş çətindir: ilk dəfə 3–4 addım, sonra 8–10 addım. Yorulan uşaq adi addıma keçir."
+ },
+ "life": {
+  "title": "Anamıza nə hədiyyə edək?",
+  "sub": "Ana ən əziz insandır.",
+  "items": [
+   [
+    "bouquet",
+    "Gül"
+   ],
+   [
+    "red_heart",
+    "Ürək"
+   ],
+   [
+    "framed_picture",
+    "Rəsm"
+   ],
+   [
+    "hugging_face",
+    "Qucaq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Anamıza nə verə bilərik?\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Tərbiyəvi an: anaya \"ana, səni sevirəm\" deyirik, onun sözünə qulaq asırıq."
+ },
+ "task1": {
+  "title": "Ayaq ucunda və topuqda!",
+  "sub": "İpin üstündə dayan, yeri.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "footprints",
+    "Ayaq ucunda",
+    "İpin yanı ilə 5 m yeri."
+   ],
+   [
+    "right_arrow",
+    "Topuqda",
+    "Barmaqlar yuxarıda, 5 m."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "ipi qoyur, hər yerişi göstərir, fitlə başladır.",
+  "child": "ipin kənarı ilə ayaq ucunda, sonra topuqda gedir.",
+  "notes": "Fit: bir dəfə — ayaq ucunda, iki dəfə — topuqda. Yalnız 3 uşaq eyni anda gedir ki, toqquşma olmasın. Hər yerişi 2 dəfə təkrar edirik."
+ },
+ "task2": {
+  "title": "Yan addımla çiçək yolu!",
+  "sub": "Konuslar arasından keç.",
+  "cards": [
+   [
+    "cone",
+    "Konuslar",
+    "Yan addımla keç."
+   ],
+   [
+    "left_right_arrow",
+    "Sağa, sola",
+    "Hər konusdan sonra dəyiş."
+   ],
+   [
+    "bouquet",
+    "Gül ver",
+    "Səbətdən gül götür, Pəncəyə ver."
+   ]
+  ],
+  "teacher": "konusları 1,5 m aralıqla düzür, hərəkəti göstərir.",
+  "child": "yan addımla konusların arasından keçir, gülü Pəncəyə verir.",
+  "notes": "Yan addımda ayaqları çarpazlamırıq. Səhv edən uşağa: \"Bir ayaq yana, o biri yanına.\" deyirik, tərifləyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Gül hədiyyəsi\"",
+  "sub": "Düzgün yeriş · 4–5 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "tulip",
+   "cone",
+   "house"
+  ],
+  "caption": "Konuslar — yol, ev — ananın evi",
+  "steps": [
+   [
+    "Gülü götür",
+    "Səbətdən bir gül götür."
+   ],
+   [
+    "Yola çıx",
+    "Siqnala uyğun yeriş seç."
+   ],
+   [
+    "Evə çat",
+    "Gülü anaya (müəllimə) ver."
+   ]
+  ],
+  "rule": "siqnaldan əvvəl yola çıxmırıq, gülü yerə atmırıq.",
+  "teacher": "ana rolunda durur, yeriş növünü fitlə göstərir.",
+  "child": "gülü götürür, tapşırılan yerişlə aparır.",
+  "notes": "Siqnallar: bir fit — ayaq ucunda, iki fit — topuqda, uzun fit — yan addım. Oyunu 3 dəfə təkrar edin, hər dəfə növbəti uşaqlar çıxır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ayaq ucunda yeridik",
+    "footprints"
+   ],
+   [
+    "Topuqda yeridik",
+    "right_arrow"
+   ],
+   [
+    "Yan addımla getdik",
+    "left_right_arrow"
+   ],
+   [
+    "Anaya gül apardıq",
+    "bouquet"
+   ]
+  ],
+  "question": "Anana hansı gülü aparardın?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, yerişi göstərir.",
+  "notes": "Sakitləşdirmə: \"Pəncə yatır\" — uşaqlar yerdə yavaş addımlarla gəzir, dayanıb əlləri yuxarı qaldırır və aşağı salır, burundan nəfəs alırlar (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən gözəl",
+  "line2": "yeriyirsən!",
+  "chant": "\"Ayaq ucu, topuq, yan — anama gül aparıram!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "bouquet",
+   "tulip",
+   "clapping_hands"
+  ],
+  "notes": "Pəncə: \"Çox sağ olun! Anam gülləri çox sevəcək. Sabah yenə gələrəm.\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 24,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Payız yarpaqları\" (kəsib-yapışdırma)",
+ "slug": "t24-payiz-yarpaqlari-kesib-yapisdirma-3-4-yas",
+ "cover": {
+  "line1": "Payız",
+  "line2": "yarpaqları",
+  "size": 46,
+  "sub": "Yenot Maskalı ağacına yeni yarpaq istəyir!",
+  "icons": [
+   "raccoon",
+   "maple_leaf",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "maple_leaf",
+   "colored_paper",
+   "scissors",
+   "glue_stick"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "raccoon",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Yenotun sualı"
+   ],
+   [
+    "Dörd fəsil",
+    "Yarpaqları necə edirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Zolağı kəs",
+    "Ağacı bəzə",
+    "Oyun: \"Dörd qardaş\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq rəngli kağız zolaqlarını qayçı ilə kəsib \"yarpaqlar\" düzəldir; hazır ağac konturunun budaqlarına və altına yapışdırır; dörd fəsil haqqında sadə təsəvvürü möhkəmləndirir (payızda yarpaq tökülür).",
+  "materials": "ağac konturu çəkilmiş karton fon, sarı, qırmızı, narıncı kağız zolaqları (2 sm enində), hazır kəsilmiş yarpaq formaları, yapışqan qələm, küt uclu qayçı, salfet; oyuncaq yenot, fəsillər şəkli.",
+  "notes": "Həftənin mövzusu: «Yarpaq niyə saralır / 4 qardaş (fəsillər)». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Zolağı köndələn kəsəndə kiçik \"yarpaqcıqlar\" alınır. Bu həftə \"4 qardaş (fəsillər)\" mövzusudur. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Yenotun sualı",
+  "sub": "Yarpaqlar niyə tökülür?",
+  "scene": [
+   "raccoon",
+   "deciduous_tree",
+   "fallen_leaf"
+  ],
+  "bubble": "Salam! Mən Yenot Maskalıyam. Ağacımın yarpaqları töküldü! Rəngli kağızdan ona yeni yarpaqlar düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yenot kimi əllərimizi yuyuruq."
+   ],
+   [
+    "Çılpaq ağac",
+    "Fona baxırıq."
+   ],
+   [
+    "Yarpaq kəsək",
+    "Zolaqları alırıq."
+   ]
+  ],
+  "teacher": "yenotu və çılpaq ağac fonunu göstərir.",
+  "child": "ağaca baxır, \"yarpaq yoxdur\" deyir.",
+  "notes": "Müəllim: \"İlin dörd fəsli var. Payızda yarpaqlar saralır və tökülür.\""
+ },
+ "concept": {
+  "title": "Dörd fəsil",
+  "sub": "Dörd qardaş.",
+  "visual": [
+   [
+    "snowflake",
+    "Qış"
+   ],
+   [
+    "blossom",
+    "Yaz"
+   ],
+   [
+    "sun",
+    "Yay"
+   ],
+   [
+    "maple_leaf",
+    "Payız"
+   ]
+  ],
+  "facts": [
+   "Payızda yarpaqlar tökülür",
+   "Yazda yenidən bitir"
+  ],
+  "teacher": "fəsillər şəklini göstərir, payızı ayırır.",
+  "child": "payızı göstərir, əlamətini deyir.",
+  "notes": "Əsas sözlər: FƏSİL, PAYIZ, TÖKÜLÜR, ZOLAQ, KƏS.",
+  "corner": "maple_leaf"
+ },
+ "dialog": {
+  "q": [
+   [
+    "İndi hansı fəsildir?",
+    "maple_leaf"
+   ],
+   [
+    "Payızda yarpaq necə olur?",
+    "fallen_leaf"
+   ],
+   [
+    "Qışda nə yağır?",
+    "snowflake"
+   ],
+   [
+    "Kimin ağacı çılpaqdır?",
+    "raccoon"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Payız. 2) Sarı, qırmızı, tökülür. 3) Qar. 4) Yenot Maskalının."
+ },
+ "more": {
+  "title": "Yarpaqları necə edirik?",
+  "sub": "Kəs → yağla → yapışdır.",
+  "cols": [
+   [
+    "scissors",
+    "1. Kəs",
+    "Zolağı kiçik hissələrə."
+   ],
+   [
+    "glue_stick",
+    "2. Yağla",
+    "Arxasına."
+   ],
+   [
+    "deciduous_tree",
+    "3. Yapışdır",
+    "Budağa və yerə."
+   ]
+  ],
+  "teacher": "zolağı kəsməyi göstərir.",
+  "child": "qayçı hərəkətini havada təkrar edir.",
+  "notes": "Kəsiklər xəttsiz də ola bilər — hər hissə bir yarpaq."
+ },
+ "life": {
+  "title": "Payızda kim nə edir?",
+  "sub": "Heyvanlar hazırlaşır.",
+  "items": [
+   [
+    "squirrel",
+    "Dələ qoz yığır"
+   ],
+   [
+    "bear",
+    "Ayı yatmağa gedir"
+   ],
+   [
+    "bird",
+    "Quşlar köçür"
+   ],
+   [
+    "hedgehog",
+    "Kirpi yuva qurur"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, qısa izah edir.",
+  "child": "təkrar edir.",
+  "notes": "Quşlar isti ölkələrə uçur — xəritədə göstərmək olar."
+ },
+ "task1": {
+  "title": "Zolağı kəs",
+  "sub": "Yarpaqcıqlar.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı",
+    "Ucu aşağı."
+   ],
+   [
+    "colored_paper",
+    "Kəs",
+    "Çıq, çıq, çıq."
+   ],
+   [
+    "maple_leaf",
+    "3 yarpaq",
+    "Say!"
+   ]
+  ],
+  "teacher": "uşağın əlini yönəldir.",
+  "child": "zolaqdan 3 hissə kəsir, sayır.",
+  "notes": "Barmaqları kəsik yerindən uzaq saxlayırıq."
+ },
+ "task2": {
+  "title": "Ağacı bəzə",
+  "sub": "Rəngli yarpaqlar.",
+  "cards": [
+   [
+    "yellow_circle",
+    "Sarı",
+    "Budağa."
+   ],
+   [
+    "red_circle",
+    "Qırmızı",
+    "Budağa."
+   ],
+   [
+    "fallen_leaf",
+    "Yerə də",
+    "Töküldü!"
+   ]
+  ],
+  "teacher": "materialları paylayır, kömək edir.",
+  "child": "yarpaqları budaqlara və ağacın altına yapışdırır.",
+  "notes": "Kəsdiyi yarpaqlarla yanaşı hazır yarpaq formaları da verin."
+ },
+ "game": {
+  "title": "Oyun: \"Dörd qardaş\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "raccoon",
+   "snowflake",
+   "blossom",
+   "maple_leaf"
+  ],
+  "caption": "Müəllim fəsil şəklini göstərir",
+  "steps": [
+   [
+    "\"Qış!\"",
+    "Üşüyürük, özümüzü qucaqlayırıq."
+   ],
+   [
+    "\"Yaz!\"",
+    "Çiçək kimi açılırıq."
+   ],
+   [
+    "\"Payız!\"",
+    "Yarpaq kimi fırlanıb düşürük."
+   ]
+  ],
+  "rule": "yavaş fırlanırıq, yıxılmırıq.",
+  "teacher": "fəsil şəkillərini qarışıq göstərir.",
+  "child": "fəslə uyğun hərəkət edir.",
+  "notes": "\"Yay!\" — günəş kimi qolları açırıq. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dörd fəsil var",
+    "snowflake",
+    "blossom"
+   ],
+   [
+    "Payızda yarpaq tökülür",
+    "fallen_leaf"
+   ],
+   [
+    "Zolaqları kəsdik",
+    "scissors"
+   ],
+   [
+    "Yenotun ağacı bəzəndi",
+    "raccoon"
+   ]
+  ],
+  "question": "Sənin ağacında hansı rəngli yarpaqlar var?",
+  "teacher": "işləri sərgiyə asır.",
+  "child": "ağacını göstərir, rəngləri deyir.",
+  "notes": "Sərgi: \"Payız bağı\"."
+ },
+ "final": {
+  "line1": "Kəs, yapışdır —",
+  "line2": "payız gəldi!",
+  "chant": "\"Dörd qardaş var, biri payız — yarpaq tökür, sarı, qızıl!\"",
+  "hero": "maple_leaf",
+  "row": [
+   "raccoon",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Yenot Maskalı: \"Ağacım yenə rəngbərəng oldu! Sağ olun!\""
+ }
+}

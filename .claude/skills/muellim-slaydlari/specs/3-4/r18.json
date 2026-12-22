@@ -1,0 +1,304 @@
+{
+ "n": 18,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "2 dairəsində sadə riyazi əməliyyatlar",
+ "slug": "r18-2-dairesinde-sade-riyazi-emeliyyatlar-3-4-yas",
+ "cover": {
+  "line1": "2 dairəsində",
+  "line2": "əməliyyatlar",
+  "size": 42,
+  "sub": "Ağ ayı Buzik qar adamı düzəldir!",
+  "icons": [
+   "polar_bear",
+   "snowman",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "white_circle",
+   "keycap_1",
+   "keycap_2",
+   "gloves"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "polar_bear",
+   "light_bulb",
+   "white_circle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Buzik qar topu yığır"
+   ],
+   [
+    "Bir də gəldi — iki",
+    "Biri getdi — bir",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qar adamı qur",
+    "Əlcək itdi",
+    "Oyun: \"Qar topları\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 2 dairəsində sadə əməliyyat aparır: bir əşyaya bir əlavə edəndə iki olur, ikidən biri gedəndə bir qalır; \"əlavə etdik\", \"götürdük\", \"neçə oldu?\", \"neçə qaldı?\" suallarına cavab verir; nəticəni 1 və 2 rəqəm kartı ilə göstərir.",
+  "materials": "oyuncaq ağ ayı, pambıq və ya kağızdan ağ \"qar topları\" (hər uşağa 2), 1 və 2 rəqəm kartları, bir cüt əlcək, iki boşqab, qar adamı şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər əməliyyatı əşya ilə göstəririk, sonra rəqəm kartını qoyuruq. Təhlükəsizlik: pambıq topları ağıza, buruna aparmırıq; qar topu oyununda topları üzə atmırıq, yalnız səbətə."
+ },
+ "motivation": {
+  "title": "Ağ ayı Buzik gəldi!",
+  "sub": "Qar yağır — Buzik qar topu yığır.",
+  "scene": [
+   "polar_bear",
+   "cloud_with_snow",
+   "white_circle"
+  ],
+  "bubble": "Qar adamı düzəldək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Buzik!\""
+   ],
+   [
+    "Qara baxırıq",
+    "Qar yağır, hər yer ağappaq."
+   ],
+   [
+    "Plan qururuq",
+    "\"Qar adamı neçə topdan olur?\""
+   ]
+  ],
+  "teacher": "ağ ayını və qar topunu göstərir, qar adamı şəklini çıxarır.",
+  "child": "baxır, qar adamının topunu sayır.",
+  "notes": "Müəllim: \"Bayırda qar yağır! Buzik qar adamı düzəltmək istəyir. Bizim qar adamımız iki topdan olacaq: böyük və kiçik.\""
+ },
+ "concept": {
+  "title": "Bir də gəldi — iki oldu",
+  "sub": "Əlavə edirik.",
+  "corner": "polar_bear",
+  "visual": [
+   [
+    "white_circle",
+    "Bir top"
+   ],
+   [
+    "white_circle",
+    "Bir də gəldi"
+   ],
+   [
+    "keycap_2",
+    "Oldu iki"
+   ],
+   [
+    "snowman",
+    "Qar adamı"
+   ]
+  ],
+  "facts": [
+   "Birə bir əlavə et — iki",
+   "İkidən biri getsə — bir"
+  ],
+  "teacher": "boşqaba bir top qoyur, sonra bir də: \"Neçə oldu? İki!\"",
+  "child": "sayır, \"iki oldu\" deyir, 2 kartını göstərir.",
+  "notes": "Əsas sözlər: ƏLAVƏ ETDİK, GÖTÜRDÜK, NEÇƏ OLDU?, NEÇƏ QALDI? Əl jesti: əlavə — ovuclar birləşir; götürmək — bir əl uzaqlaşır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bir topa bir top qoysaq?",
+    "white_circle"
+   ],
+   [
+    "İki topdan birini götürsək?",
+    "white_circle"
+   ],
+   [
+    "Qar adamı neçə topdandır?",
+    "snowman"
+   ],
+   [
+    "Bir cütdə neçə əlcək var?",
+    "gloves"
+   ]
+  ],
+  "teacher": "sual verir, topları əlində göstərir.",
+  "child": "sayır, cavab verir.",
+  "notes": "Cavablar: 1) İki olar. 2) Bir qalar. 3) İki (bizim qar adamımız). 4) İki."
+ },
+ "more": {
+  "title": "Biri getdi — bir qaldı",
+  "sub": "Götürürük.",
+  "cols": [
+   [
+    "keycap_2",
+    "İki top",
+    "Boşqabda iki top var."
+   ],
+   [
+    "polar_bear",
+    "Biri getdi",
+    "Buzik birini götürdü."
+   ],
+   [
+    "keycap_1",
+    "Bir qaldı",
+    "Boşqabda bir top qaldı."
+   ]
+  ],
+  "teacher": "iki topdan birini ayıya verir: \"Neçə qaldı?\"",
+  "child": "qalan topu sayır, 1 kartını göstərir.",
+  "notes": "Bir neçə dəfə təkrar edin: \"İki idi — biri getdi — bir qaldı.\" Uşaq özü ayıya top versin."
+ },
+ "life": {
+  "title": "Qar yağır",
+  "sub": "Qışda nə edirik?",
+  "items": [
+   [
+    "snowman",
+    "Qar adamı"
+   ],
+   [
+    "sled",
+    "Xizək"
+   ],
+   [
+    "gloves",
+    "Əlcək"
+   ],
+   [
+    "winter_hat",
+    "Papaq"
+   ]
+  ],
+  "teacher": "qış şəkillərini göstərir, soruşur.",
+  "child": "adını deyir, \"qışda\" sözünü işlədir.",
+  "notes": "Qışda əlcək, papaq geyinirik. Qar yemirik! Gəzintidən sonra əlləri isti su ilə yuyuruq."
+ },
+ "task1": {
+  "title": "Qar adamı qur",
+  "sub": "Bir top, bir də top.",
+  "corner": "snowman",
+  "cards": [
+   [
+    "white_circle",
+    "Bir top qoy",
+    "Böyük top — aşağı."
+   ],
+   [
+    "white_circle",
+    "Bir də qoy",
+    "Kiçik top — üstə."
+   ],
+   [
+    "keycap_2",
+    "Neçə oldu?",
+    "Kartı qoy."
+   ]
+  ],
+  "teacher": "hər uşağa iki kağız dairə verir, qar adamı düzəltdirir.",
+  "child": "topları üst-üstə qoyur, sayır, 2 kartını qoyur.",
+  "notes": "Cavab: iki top. Qar adamına göz, burun çəkmək olar. Uşaq desin: \"Bir top idi, bir də qoydum — iki oldu.\""
+ },
+ "task2": {
+  "title": "Əlcək itdi",
+  "sub": "Buzik bir əlcəyini itirib.",
+  "cards": [
+   [
+    "gloves",
+    "İki əlcək",
+    "Bir cüt."
+   ],
+   [
+    "polar_bear",
+    "Biri itdi",
+    "Buzik itirdi."
+   ],
+   [
+    "keycap_1",
+    "Neçə qaldı?",
+    "Kartı göstər."
+   ]
+  ],
+  "teacher": "iki əlcək göstərir, birini gizlədir, soruşur.",
+  "child": "sayır, cavab verir, itən əlcəyi axtarıb tapır.",
+  "notes": "Cavab: bir qaldı. Əlcəyi tapanda: \"Bir idi, bir də tapdıq — yenə iki oldu!\""
+ },
+ "game": {
+  "title": "Oyun: \"Qar topları\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "white_circle",
+   "basket",
+   "polar_bear",
+   "child"
+  ],
+  "caption": "Pambıq topları səbətə atırıq",
+  "steps": [
+   [
+    "İki top götür",
+    "Hər uşaq iki top alır."
+   ],
+   [
+    "Birini at",
+    "Səbətə bir top atırıq."
+   ],
+   [
+    "Say",
+    "\"Əlimdə neçə qaldı?\""
+   ]
+  ],
+  "rule": "topu yalnız səbətə atırıq, üzə yox.",
+  "teacher": "tapşırıq verir: \"Bir top at!\", \"Bir top götür!\"",
+  "child": "atır, götürür, əlindəkini sayır.",
+  "notes": "Sonra əksinə: səbətdən bir top götürüb əlimizdəkinə əlavə edirik: \"Neçə oldu?\" 3–4 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Birə bir — iki",
+    "keycap_1",
+    "keycap_2"
+   ],
+   [
+    "İkidən biri getdi — bir",
+    "keycap_2",
+    "keycap_1"
+   ],
+   [
+    "Qar adamı qurduq",
+    "snowman",
+    "white_circle"
+   ],
+   [
+    "İtən əlcəyi tapdıq",
+    "gloves",
+    "polar_bear"
+   ]
+  ],
+  "question": "Əlində iki top var, birini versən, neçə qalar?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, kartı göstərir.",
+  "notes": "Refleksiya cavabı: bir. Valideynlərə: evdə \"bir alma var, bir də verirəm — neçə oldu?\" oyununu oynasınlar."
+ },
+ "final": {
+  "line1": "Bir də gəldi,",
+  "line2": "biri getdi!",
+  "chant": "\"Bir top, iki top — qar adamı hazır!\"",
+  "hero": "polar_bear",
+  "row": [
+   "snowman",
+   "white_circle",
+   "gloves"
+  ],
+  "notes": "Ağ ayı Buzik deyir: \"Sağ olun! Qar adamımız çox gözəl oldu!\""
+ }
+}

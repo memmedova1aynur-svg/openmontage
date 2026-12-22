@@ -1,0 +1,300 @@
+{
+ "n": 2,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Anamın arzusu\" (İsmayıl İmanzadə)",
+ "slug": "b02-anamin-arzusu-3-4-yas",
+ "cover": {
+  "line1": "\"Anamın",
+  "line2": "arzusu\"",
+  "size": 44,
+  "sub": "İsmayıl İmanzadə · Ayıcıq Məşə anasını sevir!",
+  "icons": [
+   "woman",
+   "teddy_bear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "red_heart",
+   "house",
+   "people_hugging"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "open_book",
+   "red_heart",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq Məşənin sualı"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Arzu nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ailə ağacı",
+    "Anaya xoş söz",
+    "Oyun: \"Ana və balalar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun ana və uşaq haqqında olduğunu deyir; \"arzu\" sözünün mənasını sadə şəkildə anlayır; ailə üzvlərini adlandırır; anaya xoş söz deyir.",
+  "materials": "İsmayıl İmanzadənin \"Anamın arzusu\" şeiri olan kitab, oyuncaq ayıcıq, ailə şəkilləri (ana, ata, nənə, baba, uşaq), kağızdan ağac və ürəkciklər.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: arzu, böyümək, sevinmək. Tərbiyəvi məqsəd: anaya sevgi, hörmət. Ailə vəziyyəti fərqli olan uşaqlara həssas yanaşın: \"Bizi sevən böyüklər\" deyə bilərsiniz."
+ },
+ "motivation": {
+  "title": "Ayıcıq Məşə düşünür",
+  "sub": "Anası nə arzulayır?",
+  "scene": [
+   "teddy_bear",
+   "thinking_face",
+   "red_heart"
+  ],
+  "bubble": "Anam nə istəyir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ayıcıq Məşə!\""
+   ],
+   [
+    "Ayıcığın sualı",
+    "\"Anam nə arzulayır?\""
+   ],
+   [
+    "Şeirdən öyrənək",
+    "\"Gəlin, şeiri dinləyək!\""
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, onun adından soruşur.",
+  "child": "ayıcığı salamlayır, fikrini 1–2 sözlə deyir.",
+  "notes": "Müəllim: \"Ayıcıq Məşə anasını çox sevir. O bilmək istəyir: anası nə arzulayır? Gəlin, şair İsmayıl İmanzadənin şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Anamın arzusu\"",
+  "sub": "İsmayıl İmanzadə. Diqqətlə dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "woman",
+    "Ana"
+   ],
+   [
+    "child",
+    "Bala"
+   ],
+   [
+    "red_heart",
+    "Sevgi"
+   ]
+  ],
+  "facts": [
+   "Şeir ana və uşaq haqqındadır",
+   "Ana balasına yaxşılıq arzulayır"
+  ],
+  "teacher": "şeiri kitabdan ifadəli, mehriban səslə oxuyur.",
+  "child": "dinləyir, ana şəklini göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Müəllim: \"Arzu — çox istədiyimiz şeydir. Analar balalarının sağlam və xoşbəxt olmasını istəyir.\" Şeirdəki konkret arzunu kitabdan oxuyub uşaqlarla birlikdə adlandırın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir kim haqqındadır?",
+    "woman"
+   ],
+   [
+    "Ana kimi sevir?",
+    "child"
+   ],
+   [
+    "Sənin anan nə edir?",
+    "house"
+   ],
+   [
+    "Anana nə deyirsən?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ana və bala haqqında. 2) Balasını. 3) Sərbəst cavab: yemək bişirir, işləyir. 4) \"Səni sevirəm, ana!\" Şeirdəki arzu barədə cavabı kitabdakı mətnə görə yoxlayın."
+ },
+ "more": {
+  "title": "Mənim ailəm",
+  "sub": "Ailədə kimlər var?",
+  "cols": [
+   [
+    "woman",
+    "Ana",
+    "Bizi qucaqlayır."
+   ],
+   [
+    "man",
+    "Ata",
+    "Bizi qoruyur."
+   ],
+   [
+    "old_woman",
+    "Nənə",
+    "Nağıl danışır."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu kimdir? Nə edir?\"",
+  "child": "adlandırır: \"Bu — ana. Ana qucaqlayır.\"",
+  "notes": "Həftənin teması: \"Mənim ailəm\", \"Böyüyəndə mən\". Uşaqlardan soruşun: \"Böyüyəndə sən kim olmaq istəyirsən?\" — bu da bir arzudur."
+ },
+ "life": {
+  "title": "Anaya necə kömək edirik?",
+  "sub": "Kiçik işlər — böyük sevinc.",
+  "items": [
+   [
+    "broom",
+    "Süpürürük"
+   ],
+   [
+    "teddy_bear",
+    "Oyuncaq yığırıq"
+   ],
+   [
+    "potted_plant",
+    "Gülü sulayırıq"
+   ],
+   [
+    "people_hugging",
+    "Qucaqlayırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ana sevinsin deyə nə edək?\"",
+  "child": "şəkli adlandırır, hərəkətlə göstərir.",
+  "notes": "Tərbiyəvi an: anaya kömək etmək onun arzusunu yerinə yetirmək kimidir. Uşaqlar evdə nə etdiklərini danışsın."
+ },
+ "task1": {
+  "title": "Ailə ağacı",
+  "sub": "Ağaca ürəkciklər taxırıq.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "deciduous_tree",
+    "Ağac",
+    "Bu — ailəmiz."
+   ],
+   [
+    "red_heart",
+    "Ürəkcik",
+    "\"Bu — anama!\""
+   ],
+   [
+    "clapping_hands",
+    "Hazırdır!",
+    "Ağac çiçəkləndi."
+   ]
+  ],
+  "teacher": "kağız ağacı lövhəyə qoyur, ürəkcikləri paylayır.",
+  "child": "ürəkciyi ağaca yapışdırır, kimə olduğunu deyir.",
+  "notes": "Hər uşaq ürəkciyi qoyanda deyir: \"Bu — anama\", \"Bu — nənəmə\". Ürəkciklər əvvəlcədən hazır olsun, uşaq yalnız yapışdırır."
+ },
+ "task2": {
+  "title": "Anaya xoş söz",
+  "sub": "Mehriban sözlər deyirik.",
+  "cards": [
+   [
+    "red_heart",
+    "\"Səni sevirəm!\"",
+    "Ürəkdən deyirik."
+   ],
+   [
+    "folded_hands",
+    "\"Sağ ol, ana!\"",
+    "Təşəkkür edirik."
+   ],
+   [
+    "people_hugging",
+    "Qucaqlayırıq",
+    "Ayıcığı da."
+   ]
+  ],
+  "teacher": "ayıcığı \"ana\" kimi tutur, uşaqları xoş söz deməyə dəvət edir.",
+  "child": "ayıcığa xoş söz deyir, onu qucaqlayır.",
+  "notes": "Uşaqlar növbə ilə ayıcığa (\"anaya\") bir xoş söz deyir. Utancaq uşağa müəllim pıçıltı ilə kömək edir."
+ },
+ "game": {
+  "title": "Oyun: \"Ana və balalar\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "woman",
+   "child",
+   "house",
+   "red_heart"
+  ],
+  "caption": "Müəllim — ana, uşaqlar — balalar",
+  "steps": [
+   [
+    "\"Balalar gəzir\"",
+    "Qrupda yavaş gəzirik."
+   ],
+   [
+    "\"Ana çağırır!\"",
+    "\"Ana!\" deyib yanına gəlirik."
+   ],
+   [
+    "\"Hamı evdə\"",
+    "Dairədə qucaqlaşırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, itələşmirik.",
+  "teacher": "\"ana\" olur, balaları mehriban səslə çağırır.",
+  "child": "gəzir, çağırışa gəlir, qucaqlaşır.",
+  "notes": "3 dəfə təkrar edin. Sonra bir uşaq \"ana\" olsun. Yavaş gəlin, bir-birinizə dəyməyin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Anamın arzusu\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Ana balasına yaxşılıq arzulayır",
+    "woman",
+    "child"
+   ],
+   [
+    "Ailəmizi adlandırdıq",
+    "house"
+   ],
+   [
+    "Anaya xoş söz dedik",
+    "red_heart"
+   ]
+  ],
+  "question": "Ana nə arzulayır?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, ürəyini göstərir.",
+  "notes": "Refleksiya: \"Şeir kim haqqında idi? Sən anana nə deyəcəksən?\" Valideynlərə: şeiri evdə birlikdə oxusunlar, uşağın arzusunu soruşsunlar."
+ },
+ "final": {
+  "line1": "Mən anamı",
+  "line2": "çox sevirəm!",
+  "chant": "\"Ana, ana, can ana — səni sevirəm, ana!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "woman",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Ayıcıq Məşə deyir: \"İndi bildim: anam mənim xoşbəxt olmağımı istəyir!\""
+ }
+}

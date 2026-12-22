@@ -1,0 +1,299 @@
+{
+ "n": 52,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Gölməçələr arasında hoppanma",
+ "slug": "f52-golmecheler-arasinda-hoppanma-4-5-yas",
+ "cover": {
+  "line1": "Qurbağa Qurbi",
+  "line2": "yağışda hoppanır!",
+  "size": 36,
+  "sub": "Yaz yağışı yağıb, gölməçələr çoxdur!",
+  "icons": [
+   "frog",
+   "puddle_rain",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "hoop",
+   "low_hurdle",
+   "cloud_with_rain",
+   "sun_behind_rain_cloud"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "hoop",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbi gölməçəni görür"
+   ],
+   [
+    "İsinmə: \"Yağış damcıları\"",
+    "Hoppanmanın qaydaları",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gölməçədən gölməçəyə",
+    "Çəpərdən aşmaq",
+    "Oyun: \"Qurbağalar və yağış\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayaqla halqadan halqaya (aralıq 30 sm), 10–15 sm hündürlükdə maneədən hoppanır, yumşaq düşür; yaz yağışını tanıyır.",
+  "materials": "oyuncaq qurbağa, 6 halqa (gölməçələr), yerə uzadılmış 3 ip, alçaq maneə (10–15 sm), fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Halqalar yerə bərkidilir. Maneədən hoppanma zamanı yan-yana 2 uşaq dayanmasın."
+ },
+ "motivation": {
+  "title": "Qurbi gölməçəni gördü!",
+  "sub": "Yağışdan sonra hər yer su olub.",
+  "scene": [
+   "frog",
+   "puddle_rain",
+   "cloud_with_rain"
+  ],
+  "bubble": "Kvak-kvak! Gölməçələrdən keçə bilmirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qurbi: \"Kvak, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Yağışdan sonra yol gölməçədir.\""
+   ],
+   [
+    "İsinirik",
+    "\"Yağış damcıları\": barmaqlarla damcı çal."
+   ]
+  ],
+  "teacher": "qurbağanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "\"kvak\" deyir, damcı kimi hoppanır.",
+  "notes": "İsinmə \"Yağış damcıları\": qollar yuxarıda barmaqlar tərpənir, yerində yüngül hoppanırıq, çömbəlib damcı kimi yerə düşürük."
+ },
+ "concept": {
+  "title": "Qurbağa kimi hoppan!",
+  "sub": "Bükül, itələn, yumşaq düş.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Dizləri bük"
+   ],
+   [
+    "up_arrow",
+    "İtələn"
+   ],
+   [
+    "hoop",
+    "Hoppan"
+   ],
+   [
+    "footprints",
+    "Yumşaq düş"
+   ]
+  ],
+  "facts": [
+   "İki ayaq birgə itələnir",
+   "Düşəndə dizlər bükülür"
+  ],
+  "teacher": "halqadan halqaya hoppanır, hər mərhələni göstərir.",
+  "child": "müəllimlə birlikdə qurbağa kimi hoppanır.",
+  "notes": "Müəllim: \"Dizləri bükürük — çömbəlirik. Qollarla yelləyirik — hop! Burunda düşürük, dizlər bükülür.\" Halqalar arası 30 sm."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qurbi kimdir?",
+    "frog"
+   ],
+   [
+    "Gölməçə nədir?",
+    "puddle_rain"
+   ],
+   [
+    "Hoppanarkən dizlər necə olur?",
+    "person_kneeling"
+   ],
+   [
+    "Yağış hardan yağır?",
+    "cloud_with_rain"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Qurbağa. 2) Yerdə su. 3) Bükülü. 4) Buluddan."
+ },
+ "more": {
+  "title": "Yumşaq düşmə",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Bükülü, yay kimi."
+   ],
+   [
+    "foot",
+    "Ayaqlar",
+    "Birgə, yan-yana."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Hoppananda ver."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, yay kimi yaylanır.",
+  "child": "dizlərini bükür, birlikdə yaylanır.",
+  "notes": "Maneədən hoppanma 10–15 sm hündürlükdə olur, ilk dəfə ip yerdə uzanır. Uşaq 2–3 dəfə cəhd edir, sonra maneəyə qalxır."
+ },
+ "life": {
+  "title": "Yaz yağışı nə verir?",
+  "sub": "Yağış təbiəti sulayır.",
+  "items": [
+   [
+    "cloud_with_rain",
+    "Yağış"
+   ],
+   [
+    "umbrella",
+    "Çətir"
+   ],
+   [
+    "seedling",
+    "Cücərti"
+   ],
+   [
+    "rainbow",
+    "Göy qurşağı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yağış yağanda nə olur?\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Tərbiyəvi an: yağışlı havada çətir götürürük, gölməçəyə girmirik ki, xəstələnməyək."
+ },
+ "task1": {
+  "title": "Gölməçədən gölməçəyə!",
+  "sub": "Halqadan halqaya hoppan.",
+  "corner": "frog",
+  "cards": [
+   [
+    "hoop",
+    "Halqa 1",
+    "İki ayaqla hoppan."
+   ],
+   [
+    "hoop",
+    "Halqa 2",
+    "Yumşaq düş."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "halqaları düzür, siqnal verir.",
+  "child": "iki ayaqla halqadan halqaya hoppanır.",
+  "notes": "Halqalar arası 30 sm. Uşaq 3 halqanı keçir, dönüb qayıdır. Hər uşaq 2 dəfə keçir. Düşəndə dizlər bükülür."
+ },
+ "task2": {
+  "title": "Çəpərdən aş!",
+  "sub": "İpi və maneəni keç.",
+  "cards": [
+   [
+    "wooden_stick",
+    "İp",
+    "Yerdəki ipdən hoppan."
+   ],
+   [
+    "low_hurdle",
+    "Maneə",
+    "10–15 sm hündürlükdə aş."
+   ],
+   [
+    "sun",
+    "Günəşə çat",
+    "Sonda əl çal."
+   ]
+  ],
+  "teacher": "maneəni qoyur, hoppanmanı göstərir.",
+  "child": "əvvəl ipdən, sonra maneədən iki ayaqla hoppanır.",
+  "notes": "Maneə yerə sabit qoyulur, uşaq əvvəl ipdən keçir. Çətinlik çəkən uşaq maneəni aşağı sala bilər. Tərifləyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Qurbağalar və yağış\"",
+  "sub": "Siqnala diqqət · 4–5 dəqiqə",
+  "scene": [
+   "frog",
+   "hoop",
+   "cloud_with_rain",
+   "sun"
+  ],
+  "caption": "Halqalar — gölməçələr",
+  "steps": [
+   [
+    "Qurbağalar hoppanır",
+    "Meydançada sərbəst hoppanırlar."
+   ],
+   [
+    "\"Yağış yağır!\"",
+    "Gölməçəyə (halqaya) hoppan!"
+   ],
+   [
+    "Günəş çıxdı",
+    "Yenə hoppanırıq."
+   ]
+  ],
+  "rule": "halqada toqquşmuruq, itələmirik.",
+  "teacher": "\"yağış\" və \"günəş\" siqnalları verir.",
+  "child": "qurbağa kimi hoppanır, siqnalda halqaya girir.",
+  "notes": "Halqa sayı uşaq sayına bərabərdir. Oyunu 3 dəfə təkrar edin. Hər dəfə hoppanmanın istiqamətini dəyişirik: irəli, yana."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Halqadan halqaya hoppandıq",
+    "hoop"
+   ],
+   [
+    "İpdən aşdıq",
+    "wooden_stick"
+   ],
+   [
+    "Maneədən keçdik",
+    "low_hurdle"
+   ],
+   [
+    "Yağışı tanıdıq",
+    "cloud_with_rain"
+   ]
+  ],
+  "question": "Qurbi ilə nə etməyi sevdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hoppanmanı göstərir.",
+  "notes": "Sakitləşdirmə: \"Qurbi yuxuya gedir\" — uşaqlar oturur, başları dizlərə qoyulur, burundan sakit nəfəs alırlar (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "qurbağasan!",
+  "chant": "\"Kvak-kvak, hop-hop — gölməçələr arasında!\"",
+  "hero": "frog",
+  "row": [
+   "hoop",
+   "puddle_rain",
+   "clapping_hands"
+  ],
+  "notes": "Qurbi: \"Gölməçələri keçdim! Sağ olun, uşaqlar.\""
+ }
+}

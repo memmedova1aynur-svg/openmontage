@@ -1,0 +1,302 @@
+{
+ "n": 12,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Fanar düzəltmək\" (quraşdırma)",
+ "slug": "t12-fanar-duzeltmek-qurasdirma-4-5-yas",
+ "cover": {
+  "line1": "Fanar",
+  "line2": "düzəldək",
+  "size": 48,
+  "sub": "Bayquş Gecə qaranlıqdan qorxur!",
+  "icons": [
+   "owl",
+   "flashlight",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "colored_paper",
+   "scissors",
+   "glue_stick",
+   "paper_strips"
+  ],
+  "deco": "night_with_stars"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "light_bulb",
+   "colored_paper",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bayquş qaranlıqdan qorxur"
+   ],
+   [
+    "Fanar nədir?",
+    "Kağız fanarı necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qat və kəs",
+    "Yapışdır və qulp tax",
+    "Oyun: \"Fanar yandı\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq rəngli kağızı uzununa qatlayır, qatdan xəttə qədər kəsiklər edir; kağızı silindr şəklində yapışdırır, qulp taxır; \"qat\", \"kəsik\", \"qulp\" sözlərini işlədir.",
+  "materials": "rəngli kağız (A4 yarım), kağız zolağı (qulp), uşaq qayçısı, yapışqan, salfet; oyuncaq bayquş, əl fənəri.",
+  "notes": "Həftənin mövzusu: «Mənim ailəm» — ailə axşam birlikdə. Motivasiya 4 dəq, Dərketmə 6 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Deyin: kağız fanarın içinə şam və ya od qoymuruq, o yalnız bəzəkdir. Təhlükəsizlik: qayçını oturub, ucu aşağıda tuturuq; yapışqanı dadmırıq; fənərlə gözə işıq tutmuruq."
+ },
+ "motivation": {
+  "title": "Bayquş qaranlıqdan qorxur",
+  "sub": "Axşam ailə ilə nə edirik?",
+  "scene": [
+   "owl",
+   "night_with_stars",
+   "flashlight"
+  ],
+  "bubble": "Uhu! Mən Bayquş Gecəyəm. Qaranlıqda yolumu görmürəm! Fanar düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bayquş kimi \"uhu-uhu\"."
+   ],
+   [
+    "Axşam olur",
+    "Qaranlıqda işıq lazımdır."
+   ],
+   [
+    "Fanar düzəldək",
+    "Rəngli kağızdan."
+   ]
+  ],
+  "teacher": "bayquşu göstərir, əl fənərini yandırıb söndürür.",
+  "child": "bayquşa \"kömək edək\" deyir, fənərə baxır.",
+  "notes": "Müəllim: \"Axşam ailə birlikdə oturur, işıq yandırır. Fanar işıq verir.\" Fənəri yalnız tavana və ya divara tuturuq."
+ },
+ "concept": {
+  "title": "Fanar nədir?",
+  "sub": "İşıq verir, qaranlıq gedir.",
+  "visual": [
+   [
+    "flashlight",
+    "Fənər"
+   ],
+   [
+    "light_bulb",
+    "İşıq"
+   ],
+   [
+    "crescent_moon",
+    "Axşam"
+   ],
+   [
+    "colored_paper",
+    "Rəngli kağız"
+   ]
+  ],
+  "facts": [
+   "Fənər qaranlıqda işıq verir",
+   "Kağız fanar bəzəkdir"
+  ],
+  "teacher": "fənəri və kağız fanar nümunəsini göstərir.",
+  "child": "fənərin işığını və fanarı göstərir.",
+  "notes": "Əsas sözlər: FANAR, İŞIQ, QAT, KƏSİK, QULP. Fərq: fənər işıq verir, kağız fanar bəzək üçündür.",
+  "corner": "flashlight"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "flashlight"
+   ],
+   [
+    "İşıq nə vaxt lazımdır?",
+    "night_with_stars"
+   ],
+   [
+    "Fanarı nədən düzəldirik?",
+    "colored_paper"
+   ],
+   [
+    "Kim qaranlıqdan qorxur?",
+    "owl"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Fənər. 2) Axşam, gecə. 3) Rəngli kağızdan. 4) Bayquş Gecə."
+ },
+ "more": {
+  "title": "Kağız fanarı necə düzəldirik?",
+  "sub": "Qat → kəs → yapışdır.",
+  "cols": [
+   [
+    "page_facing_up",
+    "1. Qatla",
+    "Kağızı uzununa ikiyə."
+   ],
+   [
+    "scissors",
+    "2. Kəs",
+    "Qatdan xəttə qədər."
+   ],
+   [
+    "glue_stick",
+    "3. Yapışdır",
+    "Silindr və qulp."
+   ]
+  ],
+  "teacher": "kağızı qatlayır, xətdən kəsir, silindr düzəldir.",
+  "child": "havada qatlayıb kəsmə hərəkəti göstərir.",
+  "notes": "Kəsiklər qatdan kənara doğru, üst kənara 2 sm qalmadan. Açanda kəsiklər çərçivəyə bənzəyəcək."
+ },
+ "life": {
+  "title": "İşıq verən əşyalar",
+  "sub": "Evdə və göydə.",
+  "items": [
+   [
+    "light_bulb",
+    "Lampa"
+   ],
+   [
+    "flashlight",
+    "Fənər"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "crescent_moon",
+    "Ay"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur: \"Hansı işıq verir?\"",
+  "child": "şəkli göstərib adını deyir.",
+  "notes": "Lampanı və fənəri biz yandırırıq. Günəş gündüz, Ay gecə görünür."
+ },
+ "task1": {
+  "title": "Qat və kəs",
+  "sub": "Qatdan xəttə qədər.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "page_facing_up",
+    "Qat",
+    "Uzununa ikiyə."
+   ],
+   [
+    "scissors",
+    "Kəs",
+    "Xətlərlə, yavaş."
+   ],
+   [
+    "paper_strips",
+    "Zolaqlar",
+    "Kəsiklər sıra ilə."
+   ]
+  ],
+  "teacher": "qatlayır, xətləri göstərir, kəsməyi nümayiş edir.",
+  "child": "kağızı qatlayıb 4–5 kəsik edir.",
+  "notes": "Qat xəttini barmaqla sığallayın. Kəsilməyən ucunu göstərin: \"Burada dayanırıq!\" "
+ },
+ "task2": {
+  "title": "Yapışdır və qulp tax",
+  "sub": "Silindr və qulp.",
+  "cards": [
+   [
+    "glue_stick",
+    "Yapışdır",
+    "Kağızı dairə et."
+   ],
+   [
+    "paper_strips",
+    "Qulp",
+    "Zolaq uclarını yapışdır."
+   ],
+   [
+    "flashlight",
+    "Fanar hazır",
+    "Asmağa hazırdır."
+   ]
+  ],
+  "teacher": "silindr düzəltməyi, qulpun yapışdırılmasını göstərir.",
+  "child": "fanarı yapışdırır, qulp taxır.",
+  "notes": "Silindr: iki ucu 1 sm üst-üstə. Qulpu müəllim möhkəmləndirir. Fanar bəzəkdir — içinə od qoymuruq."
+ },
+ "game": {
+  "title": "Oyun: \"Fanar yandı\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "owl",
+   "flashlight",
+   "night_with_stars",
+   "sparkles"
+  ],
+  "caption": "Gecə qaranlıq, bayquş fanar axtarır",
+  "steps": [
+   [
+    "\"Gecə oldu\"",
+    "Gözlər yumulur, sakit."
+   ],
+   [
+    "\"Fanar yandı!\"",
+    "Gözlər açılır, əl yelləyirik."
+   ],
+   [
+    "\"Bayquş uçur\"",
+    "Qollarla yavaş uçuruq."
+   ]
+  ],
+  "rule": "sakit oynayırıq, yerimizdən qalxmırıq.",
+  "teacher": "\"Gecə\" və \"Fanar yandı\" deyir, fənəri tavana tutur.",
+  "child": "gözlərini yumur, \"yandı\" deyəndə açıb əl yelləyir.",
+  "notes": "Fənərin işığını gözə yox, tavana tuturuq. 3–4 dəfə təkrarlayın, nəfəs məşqi ilə bitirin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Fanar işıq verir",
+    "flashlight"
+   ],
+   [
+    "Kağızı qatlayıb kəsdik",
+    "scissors"
+   ],
+   [
+    "Silindr düzəldib qulp yapışdırdıq",
+    "glue_stick"
+   ],
+   [
+    "Bayquş sevindi",
+    "owl",
+    "light_bulb"
+   ]
+  ],
+  "question": "Sənin fanarın hansı rəngdədir?",
+  "teacher": "fanarları sərgiyə düzür.",
+  "child": "fanarını göstərir, rəngini deyir.",
+  "notes": "Sərgi: \"Ailə fanarlarımız\". Evdə ailənizlə birlikdə fanarı göstərin."
+ },
+ "final": {
+  "line1": "Qat, kəs, yapışdır —",
+  "line2": "fanar hazır!",
+  "chant": "\"Fanar, fanar, işıq ver, bayquş yolunu tapsın!\"",
+  "hero": "flashlight",
+  "row": [
+   "owl",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Bayquş Gecə: \"Uhu-uhu! İndi qaranlıqdan qorxmuram, sağ olun!\""
+ }
+}

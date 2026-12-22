@@ -1,0 +1,301 @@
+{
+ "n": 4,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Böyüyəndə mən...",
+ "slug": "e04-boyuyende-men-3-4-yas",
+ "cover": {
+  "line1": "Böyüyəndə",
+  "line2": "mən...",
+  "size": 48,
+  "sub": "Robot Bilgic arzular kitabı gətirib!",
+  "icons": [
+   "rocket",
+   "robot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "health_worker",
+   "firefighter",
+   "cook",
+   "astronaut"
+  ],
+  "deco": "glowing_star"
+ },
+ "plan": {
+  "icons": [
+   "robot",
+   "light_bulb",
+   "glowing_star",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Robot Bilgic gəldi"
+   ],
+   [
+    "İnsan necə böyüyür?",
+    "Kim nə iş görür?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Əşyanı sahibinə ver",
+    "Arzu ulduzu",
+    "Oyun: \"Peşəni tap\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq insanın körpəlikdən böyüyə qədər dəyişdiyini bilir; 4–5 peşəni (həkim, aşpaz, yanğınsöndürən, müəllim, sürücü) adlandırır; \"Böyüyəndə mən ... olacağam\" cümləsini qurur; peşənin hərəkətini təqlid edir.",
+  "materials": "oyuncaq robot, peşə şəkilləri, peşə əşyaları (oyuncaq stetoskop, aşpaz papağı, sükan, kitab), uşaqların körpəlik fotoşəkilləri (istəyə görə), \"arzu ulduzları\" (kağız).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Oyuncaq alətləri yalnız oyunda istifadə edirik, kiçik əşyaları ağıza almırıq. Bu həftə \"Anamın arzusu\" şeiri və \"Arzuladığım ev\" işi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Robot Bilgic gəldi!",
+  "sub": "O, arzuları toplayır.",
+  "scene": [
+   "robot",
+   "open_book",
+   "glowing_star"
+  ],
+  "bubble": "Bip-bip! Sizin arzunuz nədir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Robot: \"Bip-bip, salam!\""
+   ],
+   [
+    "Kitabı açırıq",
+    "\"Bu — arzular kitabıdır.\""
+   ],
+   [
+    "Soruşur",
+    "\"Böyüyəndə kim olacaqsınız?\""
+   ]
+  ],
+  "teacher": "robotu göstərir, robot səsi ilə danışır, kitabı açır.",
+  "child": "\"Bip-bip\" deyib salam verir, kitaba baxır.",
+  "notes": "Müəllim: \"Bilgic bilmək istəyir: siz böyüyəndə kim olacaqsınız? Əvvəlcə görək, insan necə böyüyür.\""
+ },
+ "concept": {
+  "title": "İnsan necə böyüyür?",
+  "sub": "Biz hər gün bir az böyüyürük.",
+  "visual": [
+   [
+    "baby",
+    "Körpə"
+   ],
+   [
+    "child",
+    "Uşaq"
+   ],
+   [
+    "girl",
+    "Məktəbli"
+   ],
+   [
+    "woman",
+    "Böyük"
+   ]
+  ],
+  "facts": [
+   "Körpə idik — indi uşağıq",
+   "Böyüyüb iş görəcəyik"
+  ],
+  "teacher": "şəkilləri sırayla düzür, uşağın körpəlik fotoşəklini göstərir.",
+  "child": "\"Mən körpə idim, indi böyümüşəm\" deyir.",
+  "notes": "Əsas sözlər: BÖYÜYÜRƏM, PEŞƏ, ARZU. Uşaq əli ilə göstərir: körpə — kiçik, indi — böyük, sonra — çox böyük."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "robot"
+   ],
+   [
+    "Körpə necədir?",
+    "baby"
+   ],
+   [
+    "Həkim nə edir?",
+    "health_worker"
+   ],
+   [
+    "Sən kim olacaqsan?",
+    "glowing_star"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "\"Mən həkim olacağam\" deyir.",
+  "notes": "Cavablar: 1) Robot Bilgic. 2) Kiçikdir. 3) Xəstələri müalicə edir. 4) \"Böyüyəndə mən ... olacağam.\""
+ },
+ "more": {
+  "title": "Kim nə iş görür?",
+  "sub": "Hər peşə lazımdır.",
+  "cols": [
+   [
+    "health_worker",
+    "Həkim",
+    "Xəstələrə kömək edir."
+   ],
+   [
+    "cook",
+    "Aşpaz",
+    "Dadlı yemək bişirir."
+   ],
+   [
+    "firefighter",
+    "Yanğınsöndürən",
+    "Yanğını söndürür."
+   ]
+  ],
+  "teacher": "peşə şəklini göstərir, hərəkəti təqlid edir.",
+  "child": "peşəni adlandırır, hərəkəti təkrarlayır.",
+  "notes": "Söz + jest: həkim — \"qulaq asır\"; aşpaz — \"qarışdırır\"; yanğınsöndürən — \"şlanqla su tökür\". Hər peşəni 2 dəfə göstəririk."
+ },
+ "life": {
+  "title": "Daha hansı peşələr var?",
+  "sub": "Böyüklər işləyir.",
+  "items": [
+   [
+    "woman_teacher",
+    "Müəllim"
+   ],
+   [
+    "driver",
+    "Sürücü"
+   ],
+   [
+    "man_farmer",
+    "Fermer"
+   ],
+   [
+    "astronaut",
+    "Kosmonavt"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Müəllim uşaqları öyrədir.\"",
+  "child": "şəkilə baxır, peşəni deyir, valideyninin işini danışır.",
+  "notes": "Uşaq soruşulur: \"Anan, atan harada işləyir?\" Bilmirsə, \"Evdə soruşaq\" deyirik."
+ },
+ "task1": {
+  "title": "Əşyanı sahibinə ver",
+  "sub": "Kimə nə lazımdır?",
+  "corner": "toolbox",
+  "cards": [
+   [
+    "stethoscope",
+    "Stetoskop",
+    "Həkimə."
+   ],
+   [
+    "cooking",
+    "Tava",
+    "Aşpaza."
+   ],
+   [
+    "fire_extinguisher",
+    "Odsöndürən",
+    "Yanğınsöndürənə."
+   ]
+  ],
+  "teacher": "əşya şəkillərini stola düzür, peşə şəkillərini taxtaya asır.",
+  "child": "əşyanı götürür, düz peşənin yanına qoyur, adını deyir.",
+  "notes": "Uşaq cümlə qurur: \"Stetoskop həkimə lazımdır.\" Səhv qoyanda müəllim sual verir: \"Aşpaz bununla nə edər?\""
+ },
+ "task2": {
+  "title": "Arzu ulduzu",
+  "sub": "Arzunu de — ulduz yansın!",
+  "cards": [
+   [
+    "glowing_star",
+    "Ulduz götür",
+    "Bir ulduz seç."
+   ],
+   [
+    "speech_balloon",
+    "Arzunu de",
+    "\"Mən ... olacağam.\""
+   ],
+   [
+    "open_book",
+    "Kitaba qoy",
+    "Robotun kitabına."
+   ]
+  ],
+  "teacher": "kağız ulduzları paylayır, robotun kitabını açıq saxlayır.",
+  "child": "ulduzu kitaba qoyur, arzusunu bir cümlə ilə deyir.",
+  "notes": "Hər arzunu tərifləyirik, heç bir arzunu \"olmaz\" demirik. Müəllim ulduzun üstünə uşağın adını və arzusunu yazır."
+ },
+ "game": {
+  "title": "Oyun: \"Peşəni tap\"",
+  "sub": "Göstər — biz tapaq · 3–4 dəqiqə",
+  "scene": [
+   "robot",
+   "health_worker",
+   "cook",
+   "firefighter"
+  ],
+  "caption": "Bir uşaq göstərir, qalanları tapır",
+  "steps": [
+   [
+    "Karta gizlicə bax",
+    "Uşaq peşə kartı götürür."
+   ],
+   [
+    "Səssiz göstər",
+    "Hərəkətlə peşəni göstərir."
+   ],
+   [
+    "Tapın!",
+    "Uşaqlar: \"Aşpazdır!\""
+   ]
+  ],
+  "rule": "göstərənə mane olmuruq, əl qaldırıb cavab veririk.",
+  "teacher": "kartı uşağa gizli göstərir, lazım olsa pıçıltı ilə kömək edir.",
+  "child": "peşəni təqlid edir və ya tapıb adını deyir.",
+  "notes": "Oyunu 4–5 dəfə təkrar edin. Hərəkət edərkən yer açıq olsun, bir-birimizə dəymirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Körpə idim — böyüyürəm",
+    "baby",
+    "child"
+   ],
+   [
+    "Həkim, aşpaz, müəllim",
+    "health_worker",
+    "cook"
+   ],
+   [
+    "Hər peşə lazımdır",
+    "toolbox"
+   ],
+   [
+    "Mənim arzum var",
+    "glowing_star"
+   ]
+  ],
+  "question": "Böyüyəndə kim olmaq istəyirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "arzusunu cümlə ilə deyir.",
+  "notes": "Refleksiya: \"İnsan necə böyüyür? Həkim nə edir? Yanğınsöndürənə nə lazımdır?\" Evdə valideyndən işi haqqında soruşmağı tapşırın."
+ },
+ "final": {
+  "line1": "Arzum",
+  "line2": "böyükdür!",
+  "chant": "\"Bip-bip-bip — böyüyürəm, öyrənirəm, arzuma çatıram!\"",
+  "hero": "robot",
+  "row": [
+   "glowing_star",
+   "rocket",
+   "clapping_hands"
+  ],
+  "notes": "Robot Bilgic arzular kitabını qrupda saxlayır: \"İl sonunda yenə baxacağıq!\""
+ }
+}

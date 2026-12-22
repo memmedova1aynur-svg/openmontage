@@ -1,0 +1,300 @@
+{
+ "n": 13,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Mən də mən də\" (əyləncə, deyişmə)",
+ "slug": "b13-men-de-men-de-4-5-yas",
+ "cover": {
+  "line1": "Mən də,",
+  "line2": "mən də!",
+  "size": 50,
+  "sub": "Əyləncə və deyişmə: növbə ilə danışırıq!",
+  "icons": [
+   "teddy_bear",
+   "speech_balloon",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "doll",
+   "toy_car",
+   "spinning_top",
+   "kids_in_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "speech_balloon",
+   "kids_in_circle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq Mişa oyuncaq istəyir"
+   ],
+   [
+    "Əyləncəni dinləyirik",
+    "Kim nə istəyir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Oyuncaq kimindir?",
+    "Növbə ilə danışırıq",
+    "Oyun: \"Mən də, mən də\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq əyləncəni və deyişməni dinləyir, \"mən də\" ifadəsini yerində işlədir; oyuncaqları adlandırıb 2–4 sözlük cümlə qurur; növbə ilə danışır, dostunu dinləyir.",
+  "materials": "\"Mən də mən də\" əyləncəsi olan kitab, oyuncaq ayıcıq, oyuncaqlar (top, maşın, kukla, fırfıra), səbət, əl zəngi.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 9 dəq, Yekun 4 dəq. Əyləncənin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: deyişmə, növbə, paylaşmaq, oyuncaq. Həftənin teması: \"Oyuncaqlarım\", \"Aylar və həftələr\" (dekabr — ilin son ayı)."
+ },
+ "motivation": {
+  "title": "Ayıcıq Mişa oyuncaq istəyir",
+  "sub": "Hamı istəyir, amma növbə ilə!",
+  "scene": [
+   "teddy_bear",
+   "doll",
+   "sparkles"
+  ],
+  "bubble": "Mən də oynayım!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Mişa!\""
+   ],
+   [
+    "Mişa istəyir",
+    "\"Mən də oynayım!\""
+   ],
+   [
+    "Fikirləşirik",
+    "\"Necə paylaşaq?\""
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, onun adından danışır.",
+  "child": "Mişanı salamlayır, oyuncağını təklif edir.",
+  "notes": "Müəllim: \"Mişa deyir: mən də oynayım! Bəs oyuncaq bir dənədirsə, nə edək? Gəlin, bu barədə əyləncəyə qulaq asaq.\""
+ },
+ "concept": {
+  "title": "Əyləncə: \"Mən də mən də\"",
+  "sub": "Diqqətlə dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Dinləyirik"
+   ],
+   [
+    "speech_balloon",
+    "Deyişmə"
+   ],
+   [
+    "kids_in_circle",
+    "Dostlar"
+   ],
+   [
+    "clapping_hands",
+    "Əl çalırıq"
+   ]
+  ],
+  "facts": [
+   "Deyişmədə iki tərəf növbə ilə danışır",
+   "Dostumuzu sözünü kəsmədən dinləyirik"
+  ],
+  "teacher": "əyləncəni kitabdan ifadəli oxuyur, səsini dəyişir.",
+  "child": "dinləyir, tanış sözləri təkrar edir.",
+  "notes": "Mətni 2 dəfə oxuyun: əvvəl dinləsinlər, sonra təkrar sözləri uşaqlarla birlikdə deyin. Müəllim: \"Kim cavab verir? Növbə kimdədir?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu əyləncədə kimlər danışır?",
+    "busts_in_silhouette"
+   ],
+   [
+    "Növbə ilə kim danışır?",
+    "speech_balloon"
+   ],
+   [
+    "Sən nəyi sevirsən?",
+    "red_heart"
+   ],
+   [
+    "Oyuncağı necə paylaşırıq?",
+    "handshake"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kitabdakı mətnə görə. 2) İki nəfər növbə ilə. 3) Uşaq öz sevdiyi oyuncağı deyir. 4) \"Növbə ilə oynayırıq.\""
+ },
+ "more": {
+  "title": "Deyişmə nədir?",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "speech_balloon",
+    "Sual",
+    "Biri soruşur."
+   ],
+   [
+    "ear",
+    "Dinləmək",
+    "O biri qulaq asır."
+   ],
+   [
+    "raised_hand",
+    "Cavab",
+    "Növbə ilə deyir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər hərəkəti nümayiş etdirir.",
+  "child": "sual verir, dostunu dinləyir, cavab verir.",
+  "notes": "Cütlərlə kiçik məşq: biri \"Mənim oyuncağım topdur\" deyir, o biri \"Mən də!\" və ya öz oyuncağını deyir. Sözünü kəsmirik."
+ },
+ "life": {
+  "title": "Mənim oyuncaqlarım",
+  "sub": "Qrupda hansı oyuncaqlar var?",
+  "items": [
+   [
+    "toy_car",
+    "Maşın"
+   ],
+   [
+    "doll",
+    "Kukla"
+   ],
+   [
+    "spinning_top",
+    "Fırfıra"
+   ],
+   [
+    "building_blocks",
+    "Kublar"
+   ]
+  ],
+  "teacher": "oyuncağı göstərir: \"Bu nədir? Nə rəngdir?\"",
+  "child": "adlandırır: \"Bu — maşındır. O, qırmızıdır.\"",
+  "notes": "Həftənin teması: \"Oyuncaqlarım\". Hər uşaq sevdiyi oyuncağı seçib adını və rəngini deyir. Kiçik detalları ağıza almırıq."
+ },
+ "task1": {
+  "title": "Kimin oyuncağı?",
+  "sub": "Oyuncağı sahibinə ver.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "toy_car",
+    "Maşın",
+    "Oğlanın maşını."
+   ],
+   [
+    "doll",
+    "Kukla",
+    "Qızın kuklası."
+   ],
+   [
+    "teddy_bear",
+    "Ayıcıq",
+    "Mişanın oyuncağı."
+   ]
+  ],
+  "teacher": "oyuncaqları göstərir, sahiblərini soruşur.",
+  "child": "oyuncağı sahibinə verir: \"Bu — sənindir.\"",
+  "notes": "Uşaq oyuncağı verəndə \"Buyur!\", alanda \"Sağ ol!\" deyir. Səhv edərsə, müəllim sualı başqa sözlərlə təkrar edir."
+ },
+ "task2": {
+  "title": "Aylar və həftələr",
+  "sub": "Dekabr — qışın ilk ayı.",
+  "cards": [
+   [
+    "calendar",
+    "Təqvim",
+    "Ay və gün yazılır."
+   ],
+   [
+    "snowflake",
+    "Dekabr",
+    "Qar yağır."
+   ],
+   [
+    "christmas_tree",
+    "Yeni il",
+    "Tezliklə gəlir."
+   ]
+  ],
+  "teacher": "təqvimi göstərir: \"İndi hansı aydır?\"",
+  "child": "\"Dekabr\" deyir, qar dənəciyini göstərir.",
+  "notes": "Uşaqlarla ayın adını (dekabr) və bir həftənin 7 gün olduğunu qısa xatırladın. Bu, \"Aylar və həftələr\" mövzusuna hazırlıqdır."
+ },
+ "game": {
+  "title": "Oyun: \"Mən də, mən də\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "toy_car",
+   "doll",
+   "basket"
+  ],
+  "caption": "Uşaqlar növbə ilə oyuncaq seçir",
+  "steps": [
+   [
+    "Müəllim deyir",
+    "\"Mən topu götürürəm!\""
+   ],
+   [
+    "Uşaq cavab verir",
+    "\"Mən də! — Mən maşını.\""
+   ],
+   [
+    "Səbətə qoyuruq",
+    "Oyuncağı səbətə qoyuruq."
+   ]
+  ],
+  "rule": "növbə ilə danışırıq, oyuncağı dartışmırıq.",
+  "teacher": "oyuncağı göstərir, növbəni təyin edir.",
+  "child": "\"Mən də!\" deyir, oyuncağı götürüb səbətə qoyur.",
+  "notes": "4–5 oyuncaq kifayətdir. Hər uşaq iki dəfə növbə alsın. Sonda hamı oyuncaqları birlikdə yığır, Mişaya \"Sağ ol!\" deyir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əyləncəyə qulaq asdıq",
+    "open_book"
+   ],
+   [
+    "Növbə ilə danışdıq",
+    "speech_balloon"
+   ],
+   [
+    "Oyuncaqları adlandırdıq",
+    "toy_car",
+    "doll"
+   ],
+   [
+    "Paylaşmağı öyrəndik",
+    "handshake"
+   ]
+  ],
+  "question": "Oyuncağı necə paylaşırıq?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, öz sevdiyi oyuncağı deyir.",
+  "notes": "Refleksiya: \"Bu gün nə dinlədik? Mişa oyuncaqla necə oynadı?\" Valideynlərə: evdə uşağı qardaş-bacısı ilə növbə ilə oynamağa həvəsləndirsinlər."
+ },
+ "final": {
+  "line1": "Paylaşırıq,",
+  "line2": "dostluq edirik!",
+  "chant": "\"Mən də, mən də — növbə ilə, oynayarıq dostlarla!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "toy_car",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Ayıcıq Mişa deyir: \"İndi bilirəm, oyuncağı necə paylaşırlar! Sağ olun!\""
+ }
+}

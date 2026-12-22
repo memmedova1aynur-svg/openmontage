@@ -1,0 +1,301 @@
+{
+ "n": 69,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Butanın bəzədilməsi\" (rəsm)",
+ "slug": "t69-butanin-bezedilmesi-resm-4-5-yas",
+ "cover": {
+  "line1": "Butanın",
+  "line2": "bəzədilməsi",
+  "size": 44,
+  "sub": "Pişik Mırmır butanı bəzəyir!",
+  "icons": [
+   "cat",
+   "buta_motif",
+   "paintbrush",
+   "girl"
+  ],
+  "row": [
+   "buta_motif",
+   "red_circle",
+   "yellow_circle",
+   "blue_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "cat",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Mırmır buta tapır"
+   ],
+   [
+    "Buta nədir?",
+    "Necə bəzəyirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Butanı çək",
+    "Naxışla bəzə",
+    "Oyun: \"Naxışı davam et\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq buta formasını çəkir, içini xətt, nöqtə və dairə ilə bəzəyir; üç rəngdən istifadə edir; \"buta\", \"naxış\", \"xətt\", \"nöqtə\" sözlərini işlədir.",
+  "materials": "albom vərəqləri, buta şablonu (böyük), qırmızı, sarı, mavi, yaşıl karandaşlar və ya guaş, fırça, su qabı, salfet; buta naxışlı parça və ya xalça şəkli, oyuncaq pişik.",
+  "notes": "Həftənin mövzusu: «Yay fəsli; Bağban nə edir». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; oyunda itələmirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Mırmır buta tapır",
+  "sub": "Bu naxış nəyə bənzəyir?",
+  "scene": [
+   "cat",
+   "buta_motif",
+   "sparkles"
+  ],
+  "bubble": "Miyav! Mən Mırmıram. Parçada qəribə naxış tapdım. Bəs onu necə bəzəyək?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pişiyə əl yelləyirik."
+   ],
+   [
+    "Naxışa baxırıq",
+    "Formanı barmaqla izləyirik."
+   ],
+   [
+    "Butanı bəzəyək!",
+    "Mırmıra kömək edirik."
+   ]
+  ],
+  "teacher": "pişiyi və buta naxışlı parçanı göstərir.",
+  "child": "naxışa baxır, formanı barmağı ilə izləyir.",
+  "notes": "Müəllim: \"Buta Azərbaycanın milli naxışıdır. O, xalçada, parçada, qabda olur.\""
+ },
+ "concept": {
+  "title": "Buta nədir?",
+  "sub": "Milli naxışımız.",
+  "visual": [
+   [
+    "buta_motif",
+    "Buta"
+   ],
+   [
+    "carpet_xalca",
+    "Xalça"
+   ],
+   [
+    "curly_loop",
+    "Əyri xətt"
+   ],
+   [
+    "red_circle",
+    "Nöqtə"
+   ]
+  ],
+  "facts": [
+   "Buta damla kimidir",
+   "Ucu bir tərəfə əyilir"
+  ],
+  "teacher": "buta naxışını göstərir, ucunu və genişini izləyir.",
+  "child": "göstərir: \"buta\", \"ucu\".",
+  "notes": "Əsas sözlər: BUTA, NAXIŞ, XƏTT, NÖQTƏ, DAİRƏ. Butanı \"damla\" və ya \"qozalaq\" kimi izah edə bilərsiniz."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu naxış nədir?",
+    "buta_motif"
+   ],
+   [
+    "Buta harada olur?",
+    "carpet_xalca"
+   ],
+   [
+    "Butanı nə ilə bəzəyirik?",
+    "paintbrush"
+   ],
+   [
+    "Kim butanı tapıb?",
+    "cat"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Buta. 2) Xalçada, parçada. 3) Xətt, nöqtə, dairə ilə. 4) Pişik Mırmır."
+ },
+ "more": {
+  "title": "Necə bəzəyirik?",
+  "sub": "Kontur → xətt → nöqtə.",
+  "cols": [
+   [
+    "buta_motif",
+    "1. Kontur",
+    "Butanın xarici xətti."
+   ],
+   [
+    "curly_loop",
+    "2. Xətt",
+    "İçində dalğalı xətlər."
+   ],
+   [
+    "red_circle",
+    "3. Nöqtə",
+    "Aralara nöqtələr və dairələr."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım çəkir, hər hissəni adlandırır.",
+  "child": "barmağı ilə havada buta çəkir.",
+  "notes": "Naxışı \"xətt, nöqtə, xətt, nöqtə\" kimi ritmlə deyin. Rəngləri növbə ilə işlədin. Ağ yer qalmasın."
+ },
+ "life": {
+  "title": "Naxışda daha nə var?",
+  "sub": "Gözəl naxışlar.",
+  "items": [
+   [
+    "blossom",
+    "Çiçək"
+   ],
+   [
+    "leafy_green",
+    "Yarpaq"
+   ],
+   [
+    "red_circle",
+    "Dairə"
+   ],
+   [
+    "carpet_xalca",
+    "Xalça"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Naxışda çiçək və yarpaq da olur.\"",
+  "child": "adını deyir, rəngini göstərir.",
+  "notes": "Soruşun: \"Evdə hansı əşyada naxış gördün?\" (xalça, pərdə, süfrə)."
+ },
+ "task1": {
+  "title": "Butanı çək",
+  "sub": "Damla formasında.",
+  "corner": "buta_motif",
+  "cards": [
+   [
+    "paintbrush",
+    "Fırça",
+    "Üç barmaqla tut."
+   ],
+   [
+    "buta_motif",
+    "Buta formu",
+    "Böyük çək, ucu əyilsin."
+   ],
+   [
+    "sparkles",
+    "Kontur hazır!",
+    "Vərəqin ortasında."
+   ]
+  ],
+  "teacher": "butanı lövhədə çəkir: \"Əvvəl damla, sonra uc əyilir.\"",
+  "child": "butanın konturunu çəkir.",
+  "notes": "Zəif uşağa şablon verin, konturunu çəksin. Buta vərəqin ortasında, böyük olsun."
+ },
+ "task2": {
+  "title": "Naxışla bəzə",
+  "sub": "Xətt, nöqtə, dairə.",
+  "cards": [
+   [
+    "curly_loop",
+    "Xətt",
+    "İçini xətlərlə doldur."
+   ],
+   [
+    "red_circle",
+    "Nöqtə",
+    "Rəngli nöqtələr qoy."
+   ],
+   [
+    "artist_palette",
+    "3 rəng",
+    "Qırmızı, sarı, mavi."
+   ]
+  ],
+  "teacher": "nümunəni göstərir, rəngləri paylayır.",
+  "child": "butanı bəzəyir, rəngləri adlandırır.",
+  "notes": "Kim bacarırsa, ikinci buta da çəksin. Naxış ritmi: \"xətt — nöqtə — xətt — nöqtə\". Rəngləri qarışdırmayaq."
+ },
+ "game": {
+  "title": "Oyun: \"Naxışı davam et\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "buta_motif",
+   "red_circle",
+   "blue_circle",
+   "yellow_circle"
+  ],
+  "caption": "Rəngli dairələr cərgədə, uşaqlar naxışı davam etdirir",
+  "steps": [
+   [
+    "\"Naxışa bax\"",
+    "Qırmızı, mavi, qırmızı, mavi."
+   ],
+   [
+    "\"Növbəti hansıdır?\"",
+    "Rəngin kartını götür."
+   ],
+   [
+    "\"Cərgəyə qoy\"",
+    "Kartı sıraya düz."
+   ]
+  ],
+  "rule": "növbə ilə gəlirik, tələsmirik.",
+  "teacher": "2 rəngdən naxış düzür, birini boş qoyur.",
+  "child": "növbəti kartı tapıb yerinə qoyur.",
+  "notes": "Rənglər: qırmızı, mavi, sarı. Sayı 5-ə qədər. Hamı qalib. Sonda cərgəni birlikdə oxuyun."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Buta — milli naxışımızdır",
+    "buta_motif"
+   ],
+   [
+    "Naxış xətt, nöqtə, dairədən olur",
+    "curly_loop"
+   ],
+   [
+    "Butanı üç rənglə bəzədik",
+    "artist_palette"
+   ],
+   [
+    "Mırmır naxışı bəyəndi",
+    "cat",
+    "clapping_hands"
+   ]
+  ],
+  "question": "Sənin butanda hansı naxışlar var?",
+  "teacher": "rəsmləri sərgiyə qoyur.",
+  "child": "rəsmini göstərir, naxışları deyir.",
+  "notes": "Sərgi: \"Buta naxışları\". Uşaq rəngləri və naxışları adlandırsın."
+ },
+ "final": {
+  "line1": "Buta, buta —",
+  "line2": "naxış gözəl!",
+  "chant": "\"Buta, buta, nə qəşəng, xətt-nöqtəli naxış, xalçamıza yaraşıq!\"",
+  "hero": "buta_motif",
+  "row": [
+   "cat",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Pişik Mırmır: \"Mənim butam çox gözəldir, sağ olun!\""
+ }
+}

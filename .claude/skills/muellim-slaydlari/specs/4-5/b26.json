@@ -1,0 +1,302 @@
+{
+ "n": 26,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Yaz gəldi\" (T.Elçin)",
+ "slug": "b26-yaz-geldi-4-5-yas",
+ "cover": {
+  "line1": "\"Yaz",
+  "line2": "gəldi\"",
+  "size": 48,
+  "sub": "T.Elçin · Qaranquş Çıvıl isti ölkədən qayıtdı!",
+  "icons": [
+   "swallow_bird",
+   "spring_blossom_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "sun",
+   "snowdrop",
+   "butterfly"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "swallow_bird",
+   "open_book",
+   "snowdrop",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qaranquş qayıdır"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Yazın əlamətləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qışdan yaza",
+    "Yazda kim nə edir?",
+    "Oyun: \"Toxum boy atır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun yaz haqqında olduğunu deyir; yazın əlamətlərini (isti, çiçək, quş) 2–4 sözlə sadalayır; qış və yazı müqayisə edir.",
+  "materials": "T.Elçinin \"Yaz gəldi\" şeiri olan kitab, oyuncaq qaranquş, fəsil şəkilləri (qış, yaz), çiçək şəkilləri, yaşıl kağız yarpaqlar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: yaz, cücərti, yuva, isti. Təhlükəsizlik: oyunda yerimizdə hərəkət edirik, bir-birimizə toxunmuruq."
+ },
+ "motivation": {
+  "title": "Qaranquş Çıvıl qayıtdı",
+  "sub": "Uzaq yoldan gəldi.",
+  "scene": [
+   "swallow_bird",
+   "sun",
+   "sparkles"
+  ],
+  "bubble": "Çiv-çiv, yaz gəldi!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Xoş gəlmisən, Çıvıl!\""
+   ],
+   [
+    "Qaranquş danışır",
+    "\"Hava isinir!\""
+   ],
+   [
+    "Soruşur",
+    "\"Yazı sevirsiniz?\""
+   ]
+  ],
+  "teacher": "qaranquşu göstərir, onun adından danışır.",
+  "child": "qaranquşu salamlayır, \"sevirik!\" deyir.",
+  "notes": "Müəllim: \"Qaranquşlar yazda isti ölkələrdən qayıdırlar. Gəlin, şair T.Elçinin \"Yaz gəldi\" şeirinə qulaq asaq.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Yaz gəldi\"",
+  "sub": "T.Elçin. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "snowdrop",
+    "Qar çiçəyi"
+   ],
+   [
+    "swallow_bird",
+    "Quşlar"
+   ]
+  ],
+  "facts": [
+   "Şeir yaz haqqındadır",
+   "Yazda hava isinir"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur.",
+  "child": "dinləyir, şəkillərdə yazın əlamətini göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə hansı yaz əlamətlərinin adı çəkilirsə, onları kitabın şəklindən uşaqlarla tapın. Müəllim: \"Hələ nə dəyişir?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir hansı fəsil haqqındadır?",
+    "spring_blossom_tree"
+   ],
+   [
+    "Yazda hava necədir?",
+    "sun"
+   ],
+   [
+    "Yazda nə açır?",
+    "snowdrop"
+   ],
+   [
+    "Quşlar nə edir?",
+    "swallow_bird"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yaz haqqında. 2) İsti, günəşli. 3) Çiçəklər. 4) Yuva qurur, oxuyur."
+ },
+ "more": {
+  "title": "Yazda təbiət",
+  "sub": "Hər şey oyanır.",
+  "cols": [
+   [
+    "sun",
+    "Günəş",
+    "Hava isinir, qar əriyir."
+   ],
+   [
+    "spring_blossom_tree",
+    "Ağac",
+    "Çiçək açır."
+   ],
+   [
+    "swallow_bird",
+    "Quşlar",
+    "Geri qayıdır."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yazda nə dəyişir?\"",
+  "child": "hərəkətlə göstərir: isinirik, çiçək açırıq, uçuruq.",
+  "notes": "Hərəkətli söz: günəş — qollar yuxarı dairə; çiçək açır — ovuclar bağlıdan açılır; quşlar — qollar qanad. Qış və yazı müqayisə edin."
+ },
+ "life": {
+  "title": "Yazın əlamətləri",
+  "sub": "Yazı necə tanıyırıq?",
+  "items": [
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "snowdrop",
+    "Qar çiçəyi"
+   ],
+   [
+    "cloud_with_rain",
+    "Yağış"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ]
+  ],
+  "teacher": "əşyanı göstərir: \"Bu yazın əlamətidir?\"",
+  "child": "adlandırır: \"Bu — qar çiçəyidir.\"",
+  "notes": "Hər uşaq yazın bir əlamətini seçib deyir. Həftənin teması: yaz, fəsillər."
+ },
+ "task1": {
+  "title": "Qışdan yaza",
+  "sub": "Hansı fəsildir?",
+  "corner": "swallow_bird",
+  "cards": [
+   [
+    "snowman",
+    "Qış",
+    "Qar və soyuq."
+   ],
+   [
+    "seedling",
+    "Yaz",
+    "Cücərti və isti."
+   ],
+   [
+    "sun",
+    "Yay",
+    "Çox isti."
+   ]
+  ],
+  "teacher": "fəsil şəkillərini göstərir: \"Bu hansı fəsildir?\"",
+  "child": "fəsli seçir, əlamətini deyir.",
+  "notes": "Uşaqlar şəkilləri yaz və qış kartlarına ayırırlar. Müəllim: \"Qaranquş qışda hardadır? İsti ölkədə.\""
+ },
+ "task2": {
+  "title": "Yazda kim nə edir?",
+  "sub": "Cütünü tapırıq.",
+  "corner": null,
+  "cards": [
+   [
+    "swallow_bird",
+    "Qaranquş",
+    "Yuva qurur."
+   ],
+   [
+    "honeybee",
+    "Arı",
+    "Çiçəkdən şirə yığır."
+   ],
+   [
+    "man_farmer",
+    "Əkinçi",
+    "Toxum əkir."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu kimdir? Nə edir?\"",
+  "child": "adlandırır: \"Əkinçi toxum əkir.\"",
+  "notes": "Uşaq tam cümlə qurmağa çalışsın. Arıya və yuvaya yaxınlaşmırıq, yalnız şəkildə göstəririk."
+ },
+ "game": {
+  "title": "Oyun: \"Toxum boy atır\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "seedling",
+   "cloud_with_rain",
+   "sun",
+   "watering_can"
+  ],
+  "caption": "Uşaqlar — toxumlar",
+  "steps": [
+   [
+    "\"Toxum yatır\"",
+    "Çömbəlib başı dizə qoyuruq."
+   ],
+   [
+    "\"Yağış yağır\"",
+    "Barmaqlarla damcı çəkirik."
+   ],
+   [
+    "\"Boy atır!\"",
+    "Yavaş-yavaş ayağa qalxırıq."
+   ]
+  ],
+  "rule": "hərəkəti yavaş edirik, itələmirik.",
+  "teacher": "siqnal verir, hər addımı göstərir.",
+  "child": "toxum kimi çömbəlir, boy atır.",
+  "notes": "Boy atanda qolları yuxarı qaldırıb dərin nəfəs alırıq. 3 dəfə təkrar edin, sonda \"çiçək açırıq\" (ovuclar açılır)."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Yaz gəldi\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Yazın əlamətlərini tapdıq",
+    "sun",
+    "snowdrop"
+   ],
+   [
+    "Qış və yazı ayırdıq",
+    "snowman",
+    "seedling"
+   ],
+   [
+    "Yazı sevirik",
+    "smiling_face"
+   ]
+  ],
+  "question": "Yazda ən çox nəyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, sevdiyini deyir.",
+  "notes": "Refleksiya: \"Şeir hansı fəsil haqqında idi? Yazda nə açır?\" Valideynlərə: gəzintidə yazın əlamətlərini birlikdə axtarsınlar."
+ },
+ "final": {
+  "line1": "Yaz gəldi,",
+  "line2": "dünya şən!",
+  "chant": "\"Günəş çıxdı, çiçək açdı — yaz bizə şən gün gətirdi!\"",
+  "hero": "swallow_bird",
+  "row": [
+   "sun",
+   "snowdrop",
+   "clapping_hands"
+  ],
+  "notes": "Qaranquş Çıvıl deyir: \"Çiv-çiv! Afərin! Yazı çox gözəl qarşıladınız!\""
+ }
+}

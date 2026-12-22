@@ -1,0 +1,301 @@
+{
+ "n": 9,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İki xətt arasında yeriş və qaçış",
+ "slug": "f09-iki-xett-arasinda-yeris-ve-qacis-3-4-yas",
+ "cover": {
+  "line1": "İki xətt arasında",
+  "line2": "yeriş və qaçış",
+  "size": 36,
+  "sub": "Kirpi Tikan meşə dostlarına kömək edir!",
+  "icons": [
+   "hedgehog",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "hedgehog",
+   "squirrel",
+   "rabbit",
+   "clapping_hands"
+  ],
+  "deco": "fallen_leaf"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tikan kömək istəyir"
+   ],
+   [
+    "İsinmə: \"Meşə heyvanları\"",
+    "Yeriş və qaçış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yavaş və tez",
+    "Alma apar",
+    "Oyun: \"Yuvanı tap\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 25–30 sm enində cığırla əvvəl yeriyir, siqnalla qaçır, xəttə basmır; heyvanları qorumaq lazım olduğunu bilir.",
+  "materials": "oyuncaq kirpi, iki ip (cığır 4 m), bayraqcıq, kağız almalar, səbət, heyvan şəkilləri və onların evləri (quş yuvası, ağac oyuğu, kol).",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Qaçış cığırının sonunda 2 m boş yer olsun ki, uşaq yavaşlaya bilsin."
+ },
+ "motivation": {
+  "title": "Tikan qış üçün alma yığır!",
+  "sub": "Heyvanlara kömək edək, onları qoruyaq.",
+  "scene": [
+   "hedgehog",
+   "red_apple",
+   "fallen_leaf"
+  ],
+  "bubble": "Fıs-fıs! Almaları evimə daşıyım?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tikan: \"Fıs-fıs, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Meşə cığırı dardır, tək çatdıra bilmirəm.\""
+   ],
+   [
+    "İsinirik",
+    "\"Meşə heyvanları\": ayı, dovşan, quş."
+   ]
+  ],
+  "teacher": "kirpini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "kirpi ilə salamlaşır, heyvanları təqlid edir.",
+  "notes": "Müəllim: \"4 oktyabr — heyvanları qoruma günüdür.\" İsinmə: ayı kimi ağır yeriyirik, dovşan kimi hoppanırıq, quş kimi qanad çalırıq, kirpi kimi \"top\" olub çömbəlirik."
+ },
+ "concept": {
+  "title": "Cığırla yeri, sonra qaç!",
+  "sub": "Xətlərin arası — meşə cığırı.",
+  "visual": [
+   [
+    "person_walking",
+    "Yeri"
+   ],
+   [
+    "triangular_flag",
+    "Bayraq — siqnal"
+   ],
+   [
+    "person_running",
+    "Qaç"
+   ],
+   [
+    "straight_ruler",
+    "Xəttə basma"
+   ]
+  ],
+  "facts": [
+   "Qaçanda qollar dirsəkdən bükülü",
+   "Burundan nəfəs alırıq, ağızdan veririk"
+  ],
+  "teacher": "cığırla əvvəl yeriyir, bayraq qalxanda qaçaraq göstərir.",
+  "child": "müəllimin ardınca yeriyir, siqnalda qaçır.",
+  "notes": "Müəllim: \"Yerişdə addımlar sakit. Qaçışda pəncə üstə yüngül qaçırıq, qollar köməkdir. Cığırın ortası ilə!\" Cığırın eni 25–30 sm."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Tikan nə yığır?",
+    "red_apple"
+   ],
+   [
+    "Bayraq qalxanda nə edirik?",
+    "triangular_flag"
+   ],
+   [
+    "Xəttə basmaq olar?",
+    "raised_hand"
+   ],
+   [
+    "Heyvanları necə qoruyuruq?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Alma. 2) Qaçırıq. 3) Yox, ortadan gedirik. 4) İncitmirik, yemləyirik, evlərini dağıtmırıq."
+ },
+ "more": {
+  "title": "Yeriş və qaçış",
+  "sub": "Fərqi nədir?",
+  "cols": [
+   [
+    "person_walking",
+    "Yeriş",
+    "Sakit, bütün ayaqla."
+   ],
+   [
+    "person_running",
+    "Qaçış",
+    "Tez, pəncə üstə."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Qaçışdan sonra yavaşıyırıq."
+   ]
+  ],
+  "teacher": "hər ikisini göstərir, fərqi izah edir.",
+  "child": "\"yeriş\" və \"qaçış\" deyib hərəkətlə göstərir.",
+  "notes": "Qaçışdan birdən dayanmırıq — əvvəl yavaşıyırıq, sonra yeriyirik."
+ },
+ "life": {
+  "title": "Heyvanları qoruyaq",
+  "sub": "Onlar da evini sevir.",
+  "items": [
+   [
+    "hedgehog",
+    "Kirpi"
+   ],
+   [
+    "squirrel",
+    "Dələ"
+   ],
+   [
+    "bird",
+    "Quş"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dələnin evi ağacdadır, quşun — yuvada.\"",
+  "child": "heyvanı adlandırır, onun evini deyir.",
+  "notes": "Tərbiyəvi an: heyvanı incitmirik, quş yuvasına toxunmuruq, qışda quşlara dən səpirik."
+ },
+ "task1": {
+  "title": "Yavaş və tez!",
+  "sub": "Yeri — bayraq — qaç.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "person_walking",
+    "Yeri",
+    "Cığırın yarısına qədər."
+   ],
+   [
+    "triangular_flag",
+    "Bayraq",
+    "Müəllim qaldırır."
+   ],
+   [
+    "person_running",
+    "Qaç",
+    "Sona qədər tez."
+   ]
+  ],
+  "teacher": "cığırın ortasında bayraqla durur.",
+  "child": "yeriyir, bayraq qalxanda qaçır, sonda yavaşıyır.",
+  "notes": "Hər uşaq 2–3 dəfə keçir. Növbəti uşaq öndəki cığırdan çıxandan sonra başlayır."
+ },
+ "task2": {
+  "title": "Almanı kirpiyə apar!",
+  "sub": "Qaçaraq, xəttə basmadan.",
+  "cards": [
+   [
+    "red_apple",
+    "Almanı götür",
+    "Bir alma əlinə."
+   ],
+   [
+    "person_running",
+    "Cığırla qaç",
+    "Ortadan, yüngül."
+   ],
+   [
+    "basket",
+    "Səbətə qoy",
+    "Tikanın evinə."
+   ]
+  ],
+  "teacher": "cığırın başına kağız almalar, sonuna səbət qoyur.",
+  "child": "almanı götürüb cığırla qaçır, səbətə qoyur.",
+  "notes": "Səbət dolanda Tikan sevinir: \"Qışa hazıram!\" Uşaqlar geri cığırın kənarı ilə yeriyərək qayıdır."
+ },
+ "game": {
+  "title": "Oyun: \"Yuvanı tap\"",
+  "sub": "Musiqi ilə · 3–4 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "nest_with_eggs",
+   "squirrel",
+   "bird"
+  ],
+  "caption": "Hər uşaq bir heyvan, hər heyvanın evi var",
+  "steps": [
+   [
+    "Heyvan seç",
+    "Hərəyə bir heyvan şəkli."
+   ],
+   [
+    "Musiqi — gəzirik",
+    "Meşədə yeriyirik."
+   ],
+   [
+    "Musiqi susur",
+    "Evinə qaç!"
+   ]
+  ],
+  "rule": "evə qaçanda toqquşmuruq.",
+  "teacher": "şəkilləri paylayır, evləri otağın künclərinə qoyur.",
+  "child": "musiqi ilə yeriyir, susanda öz heyvanının evinə qaçır.",
+  "notes": "Oyunu 3 dəfə təkrar edin, şəkilləri dəyişərək."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Cığırla yeridik",
+    "person_walking"
+   ],
+   [
+    "Siqnalla qaçdıq",
+    "person_running",
+    "triangular_flag"
+   ],
+   [
+    "Kirpiyə alma apardıq",
+    "red_apple",
+    "basket"
+   ],
+   [
+    "Heyvanları qoruyuruq",
+    "red_heart"
+   ]
+  ],
+  "question": "Heyvanları necə qoruyuruq?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Kirpi yatır\" — uşaqlar çömbəlib özünü qucaqlayır, \"top\" olur, burundan sakit nəfəs alır, sonra yavaş açılır."
+ },
+ "final": {
+  "line1": "Sən heyvanların",
+  "line2": "dostusan!",
+  "chant": "\"Fıs-fıs, kirpi, qorxma — biz sənin dostunuq!\"",
+  "hero": "hedgehog",
+  "row": [
+   "red_apple",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Tikan: \"Almalarım evimdədir! Sağ olun, meşənin dostları!\""
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "n": 36,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Keçirilən mövzuların təkrarı",
+ "slug": "r36-kecirilen-movzularin-tekrari-3-4-yas",
+ "cover": {
+  "line1": "Böyük",
+  "line2": "təkrar",
+  "size": 50,
+  "sub": "Ördək Vaqi təbiəti qoruyur!",
+  "icons": [
+   "duck",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_3",
+   "wastebasket",
+   "red_circle",
+   "sun"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "duck",
+   "light_bulb",
+   "wastebasket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Vaqinin gölü"
+   ],
+   [
+    "Saymaq və müqayisə",
+    "Fiqurlar və zaman",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gölü təmizləyək",
+    "Təbiət tapmacaları",
+    "Oyun: \"Təmizlik dəstəsi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq il boyu öyrəndiklərini təkrar edir: 3-ə qədər sayır, qrupları müqayisə edir; əşyaları növünə görə qruplaşdırır; həndəsi fiqurları, fəsilləri və günün hissələrini adlandırır; təbiəti qorumaq qaydalarını deyir.",
+  "materials": "oyuncaq ördək, mavi parça (\"göl\"), kağız \"zibil\" (kağız kürəciklər, karton qutucuqlar, plastik qapaqlar), iki səbət, 1, 2, 3 rəqəm kartları, fiqurlar, fəsil və günün hissələri şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. \"Zibil\" təmiz, oyun üçün hazırlanmış əşyalardır. Təhlükəsizlik: çöldə zibilə əlcəksiz toxunmuruq — yalnız böyüklərlə; qapaqları ağıza almırıq; oyunda qaçmırıq."
+ },
+ "motivation": {
+  "title": "Ördək Vaqi kədərlidir!",
+  "sub": "Gölün kənarında zibil var.",
+  "scene": [
+   "duck",
+   "water_wave",
+   "wastebasket"
+  ],
+  "bubble": "Vak-vak! Gölümü təmizləyin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Vaqi!\""
+   ],
+   [
+    "Gölə baxırıq",
+    "Kənarda kağızlar, qapaqlar."
+   ],
+   [
+    "Söz veririk",
+    "\"Təbiəti qoruyacağıq!\""
+   ]
+  ],
+  "teacher": "ördəyi və \"göl\"ü göstərir, ətrafa kağız \"zibil\" səpir.",
+  "child": "baxır, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Təbiət bizim evimizdir. Vaqinin gölü çirklənib. Gəlin, həm gölü təmizləyək, həm də bu il öyrəndiklərimizi xatırlayaq!\""
+ },
+ "concept": {
+  "title": "Saymaq və müqayisə",
+  "sub": "Neçə? Harada çox?",
+  "corner": "duck",
+  "visual": [
+   [
+    "keycap_3",
+    "Üçə qədər sayırıq"
+   ],
+   [
+    "basket",
+    "Qruplara yığırıq"
+   ],
+   [
+    "duck",
+    "Bərabər, çox, az"
+   ],
+   [
+    "thinking_face",
+    "Fikirləşirik"
+   ]
+  ],
+  "facts": [
+   "Hər əşyaya bir dəfə toxunuruq",
+   "Cüt-cüt düzüb müqayisə edirik"
+  ],
+  "teacher": "\"zibil\"i qruplara ayırır, suallar verir.",
+  "child": "sayır, müqayisə edir, cavab verir.",
+  "notes": "Əsas sözlər: NEÇƏ?, ÇOX, AZ, BƏRABƏR, QRUP. Bu il öyrəndiyimiz sözləri uşaqlar özləri xatırlasın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Göldə neçə ördək var?",
+    "duck"
+   ],
+   [
+    "Hansı səbətdə zibil çoxdur?",
+    "wastebasket"
+   ],
+   [
+    "Günəş hansı fiqura oxşayır?",
+    "sun"
+   ],
+   [
+    "İndi hansı fəsildir?",
+    "blossom"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri və əşyaları göstərir.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Müəllimin qoyduğuna görə (1–3). 2) Saydıqdan sonra məlum olur. 3) Dairəyə. 4) Yaz, sonra yay gələcək."
+ },
+ "more": {
+  "title": "Fiqurlar və zaman",
+  "sub": "Xatırlayırıq.",
+  "cols": [
+   [
+    "triangle_shape",
+    "Fiqurlar",
+    "Dairə, kvadrat, üçbucaq."
+   ],
+   [
+    "sunrise",
+    "Günün hissələri",
+    "Səhər, günorta, axşam, gecə."
+   ],
+   [
+    "tulip",
+    "Fəsillər",
+    "Qış, yaz, yay, payız."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, uşaqlar adlandırır.",
+  "child": "adlandırır, nümunə deyir.",
+  "notes": "Hər mövzuya bir sual: \"Üçbucağın neçə küncü var?\", \"Gecə nə edirik?\", \"Yayda hava necədir?\""
+ },
+ "life": {
+  "title": "Təbiət bizim evimizdir",
+  "sub": "Necə qoruyuruq?",
+  "items": [
+   [
+    "wastebasket",
+    "Zibili qutuya atırıq"
+   ],
+   [
+    "seedling",
+    "Ağac əkirik"
+   ],
+   [
+    "droplet",
+    "Suya qənaət edirik"
+   ],
+   [
+    "bird",
+    "Quşlara yem veririk"
+   ]
+  ],
+  "teacher": "qaydaları şəkillərlə göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Uşaqlar desin: \"Mən təbiəti qoruyuram.\" Əl yuyanda kranı bağlı saxlamağı göstərin."
+ },
+ "task1": {
+  "title": "Gölü təmizləyək",
+  "sub": "Zibili növünə görə ayır.",
+  "corner": "wastebasket",
+  "cards": [
+   [
+    "page_facing_up",
+    "Kağız",
+    "Bir səbətə."
+   ],
+   [
+    "jar_lid",
+    "Qapaq",
+    "O biri səbətə."
+   ],
+   [
+    "keycap_3",
+    "Say",
+    "Hər səbətdə neçə?"
+   ]
+  ],
+  "teacher": "iki səbət qoyur: kağız və qapaqlar üçün.",
+  "child": "\"zibil\"i ayırır, sayır, müqayisə edir.",
+  "notes": "Hər səbətə 3-ə qədər əşya. Soruşun: \"Harada çoxdur? Necə bərabər edək?\""
+ },
+ "task2": {
+  "title": "Təbiət tapmacaları",
+  "sub": "Dinlə, tap.",
+  "cards": [
+   [
+    "sun",
+    "Səhər doğur, axşam batır",
+    "Bu nədir?"
+   ],
+   [
+    "duck",
+    "Suda üzür, vak-vak deyir",
+    "Bu kimdir?"
+   ],
+   [
+    "snowflake",
+    "Qışda göydən yağır",
+    "Bu nədir?"
+   ]
+  ],
+  "teacher": "tapmacanı deyir, şəkilləri gizli saxlayır.",
+  "child": "tapır, cavab verir.",
+  "notes": "Cavablar: günəş; ördək; qar. Uşaqlar özləri də sadə tapmaca qursun."
+ },
+ "game": {
+  "title": "Oyun: \"Təmizlik dəstəsi\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "wastebasket",
+   "duck",
+   "basket",
+   "child"
+  ],
+  "caption": "Uşaqlar cüt-cüt \"zibil\" yığır",
+  "steps": [
+   [
+    "Dəstə yola çıxır",
+    "Cüt-cüt, əl-ələ yeriyirik."
+   ],
+   [
+    "Yığırıq",
+    "Hər cüt 3 kağız kürəcik tapır."
+   ],
+   [
+    "Səbətə atırıq",
+    "Sayaraq: bir, iki, üç!"
+   ]
+  ],
+  "rule": "qaçmırıq, yalnız oyun \"zibil\"ini götürürük.",
+  "teacher": "\"zibil\"i qrupda səpələyir, siqnal verir.",
+  "child": "cütü ilə yığır, sayır, səbətə atır.",
+  "notes": "Sonda göl təmiz olur — Vaqi \"üzür\". Oyundan sonra əlləri yuyuruq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "3-ə qədər saydıq, müqayisə etdik",
+    "keycap_3",
+    "basket"
+   ],
+   [
+    "Fiqurları xatırladıq",
+    "red_circle",
+    "triangle_shape"
+   ],
+   [
+    "Zamanı, fəsilləri dedik",
+    "sunrise",
+    "tulip"
+   ],
+   [
+    "Təbiəti qoruyuruq",
+    "wastebasket",
+    "seedling"
+   ]
+  ],
+  "question": "Təbiəti qorumaq üçün sən nə edəcəksən?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, bir qayda deyir.",
+  "notes": "Refleksiya: hər uşaq bir cümlə desin. Valideynlərə: yayda gəzintidə saymaq, fiqur tapmaq, zibili qutuya atmaq vərdişini davam etdirsinlər."
+ },
+ "final": {
+  "line1": "Biz bacardıq —",
+  "line2": "il qurtardı!",
+  "chant": "\"Bir, iki, üç — təbiəti qoruyuruq, hamımız bir yerdə!\"",
+  "hero": "duck",
+  "row": [
+   "keycap_3",
+   "seedling",
+   "sun"
+  ],
+  "notes": "Ördək Vaqi deyir: \"Vak-vak! Gölüm təmizdir! Siz çox şey öyrəndiniz — afərin!\""
+ }
+}

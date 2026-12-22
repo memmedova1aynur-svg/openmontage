@@ -1,0 +1,304 @@
+{
+ "n": 15,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Kvadrat. Kvadratın dairədən fərqi",
+ "slug": "r15-kvadrat-kvadratin-daireden-ferqi-4-5-yas",
+ "cover": {
+  "line1": "Kvadrat",
+  "line2": "və dairə",
+  "size": 48,
+  "sub": "Ayıcıq Boz quşlar üçün ev tikir!",
+  "icons": [
+   "teddy_bear",
+   "birdhouse",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "blue_square",
+   "red_circle",
+   "toy_cube",
+   "window"
+  ],
+  "deco": "building_blocks"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "blue_square",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcığın evi"
+   ],
+   [
+    "Kvadrat nədir?",
+    "Dairədən fərqi nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kvadratı tap",
+    "Kvadrat düzəlt",
+    "Oyun: \"Yuvarlanır, yuvarlanmır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kvadratı tanıyır və adını deyir; kvadratın dairədən fərqini bilir (4 künc, düz tərəflər; dairədə künc yoxdur); ətrafda kvadrat formalı əşya tapır.",
+  "materials": "oyuncaq ayıcıq, kağızdan kvadrat və dairələr, kubiklər, kvadrat pəncərəli ev şəkli, kvadrat formalı salfet, top, qutu.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Kvadrat: 4 künc, 4 bərabər tərəf. Söz + hərəkət: barmaqla kvadratın tərəflərini sayırıq (1–4). Təhlükəsizlik: kubikləri ağıza almırıq; yuvarlanan topa tələsik qaçmırıq."
+ },
+ "motivation": {
+  "title": "Ayıcıq Boz ev tikir!",
+  "sub": "Quşlar üçün kvadrat pəncərə lazımdır.",
+  "scene": [
+   "teddy_bear",
+   "birdhouse",
+   "window"
+  ],
+  "bubble": "Pəncərə hansı formadadır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Boz!\""
+   ],
+   [
+    "Evə baxırıq",
+    "Pəncərə künclüdür."
+   ],
+   [
+    "Kömək edirik",
+    "\"Kvadrat pəncərə qoyaq!\""
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, kvadrat və dairə formalı kağızları qoyur.",
+  "child": "fiqurlara baxır, pəncərə üçün birini seçir.",
+  "notes": "Müəllim: \"Ayıcıq Boz quş evi tikir. Pəncərəsi kvadrat olmalıdır. Hansı fiqur kvadratdır?\""
+ },
+ "concept": {
+  "title": "Kvadrat və dairə",
+  "sub": "Kvadratın 4 küncü var.",
+  "corner": "teddy_bear",
+  "visual": [
+   [
+    "blue_square",
+    "Kvadrat"
+   ],
+   [
+    "red_circle",
+    "Dairə"
+   ],
+   [
+    "toy_cube",
+    "Kub"
+   ],
+   [
+    "window",
+    "Pəncərə"
+   ]
+  ],
+  "facts": [
+   "Kvadrat — 4 künc, 4 tərəf",
+   "Dairə — künc yoxdur, yuvarlanır"
+  ],
+  "teacher": "kvadratın tərəflərini barmağı ilə çəkir: \"Bir, iki, üç, dörd!\"",
+  "child": "barmağı ilə konturu izləyir, künclərə toxunur.",
+  "notes": "Əsas sözlər: KVADRAT, DAİRƏ, KÜNC, TƏRƏF. Tərəflər bərabərdir. Fərq: kvadratın 4 küncü var, dairənin yoxdur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kvadratın neçə küncü var?",
+    "blue_square"
+   ],
+   [
+    "Dairənin küncü varmı?",
+    "red_circle"
+   ],
+   [
+    "Hansı yuvarlanır?",
+    "beach_ball"
+   ],
+   [
+    "Pəncərə nə formadadır?",
+    "window"
+   ]
+  ],
+  "teacher": "fiqurları göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Dörd; 2) Yox; 3) Dairə (top); 4) Kvadrat (müəllimin pəncərəsinə görə)."
+ },
+ "more": {
+  "title": "Kvadrat harada var?",
+  "sub": "Ətrafa baxırıq.",
+  "cols": [
+   [
+    "toy_cube",
+    "Kub",
+    "Kubun üzü kvadratdır."
+   ],
+   [
+    "framed_picture",
+    "Şəkil çərçivəsi",
+    "Bəzisi kvadratdır."
+   ],
+   [
+    "paper_napkin",
+    "Salfet",
+    "Bükülmüş salfet kvadratdır."
+   ]
+  ],
+  "teacher": "əşyaları göstərib kvadratı axtarır.",
+  "child": "kvadrat tapır və göstərir.",
+  "notes": "Hər əşya kvadrat olmaya bilər, ona görə real əşyalara baxın. Uşaq barmaqla konturu izləyib yoxlayır."
+ },
+ "life": {
+  "title": "Qrupda kvadrat",
+  "sub": "Kvadrat formalı əşya tap.",
+  "items": [
+   [
+    "window",
+    "Pəncərə"
+   ],
+   [
+    "door",
+    "Qapı"
+   ],
+   [
+    "blue_book",
+    "Kitab"
+   ],
+   [
+    "beach_ball",
+    "Top"
+   ]
+  ],
+  "teacher": "qrupda kvadrat axtarır: \"Hansı kvadratdır?\"",
+  "child": "kvadrat tapır, adını deyir.",
+  "notes": "Bu şəkillər nümunədir; cavablar qrupa görədir. Kvadrat formalı döşəmə plitəsi, kub ola bilər. Top dairə (kürə) formasındadır, yuvarlanır."
+ },
+ "task1": {
+  "title": "Kvadratı tap",
+  "sub": "Dairələr arasında kvadratlar.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "blue_square",
+    "Kvadrat",
+    "Kvadratları ayır."
+   ],
+   [
+    "red_circle",
+    "Dairə",
+    "Dairələri ayır."
+   ],
+   [
+    "toy_cube",
+    "Kub",
+    "Kubdan kvadrat tap."
+   ]
+  ],
+  "teacher": "qarışıq fiqurları verir: \"Kvadratları ayır.\"",
+  "child": "kvadratı seçir, dörd küncünü göstərir.",
+  "notes": "Fiqurlar: 3 kvadrat və 2 dairə, cəmi 5. Uşaq səhv edəndə küncləri birlikdə sayın."
+ },
+ "task2": {
+  "title": "Kvadrat düzəlt",
+  "sub": "Dörd eyni çubuqdan.",
+  "cards": [
+   [
+    "wooden_stick",
+    "Çubuqlar",
+    "Eyni uzunluqda dörd çubuq."
+   ],
+   [
+    "building_blocks",
+    "Düzürük",
+    "Künc-künc birləşdiririk."
+   ],
+   [
+    "blue_square",
+    "Kvadrat",
+    "\"Bu kvadratdır!\""
+   ]
+  ],
+  "teacher": "dörd eyni çubuq verir, nümunə göstərir.",
+  "child": "çubuqlardan kvadrat düzəldir, sayır.",
+  "notes": "Çubuqlar eyni uzunluqdadır, ağır və iti olmasın. Uşaq 4 künc və 4 tərəfi göstərir."
+ },
+ "game": {
+  "title": "Oyun: \"Yuvarlanır, yuvarlanmır\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "beach_ball",
+   "toy_cube",
+   "child"
+  ],
+  "caption": "Uşaqlar top və kub gətirir",
+  "steps": [
+   [
+    "Topu yuvarladırıq",
+    "Top yuvarlanır — dairə."
+   ],
+   [
+    "Kubu yuvarladırıq",
+    "Kub yaxşı yuvarlanmır."
+   ],
+   [
+    "Hərəkət edirik",
+    "Dairə — fırlan, kvadrat — dayan."
+   ]
+  ],
+  "rule": "yerimizdə fırlanırıq, bir-birimizə dəymirik.",
+  "teacher": "\"dairə\" və \"kvadrat\" deyir.",
+  "child": "komandaya görə hərəkət edir.",
+  "notes": "Topu əvvəl müəllim yuvarladır, sonra uşaqlar sınayır. 4 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kvadrat — 4 künc",
+    "blue_square",
+    "toy_cube"
+   ],
+   [
+    "Dairədə künc yoxdur",
+    "red_circle",
+    "beach_ball"
+   ],
+   [
+    "Pəncərə — kvadrat",
+    "window",
+    "teddy_bear"
+   ],
+   [
+    "Kvadrat düzəltdik",
+    "wooden_stick",
+    "blue_square"
+   ]
+  ],
+  "question": "Kvadratla dairənin fərqi nədir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, fiqurları göstərir.",
+  "notes": "Cavab: kvadratın 4 küncü var, dairənin yoxdur. Valideynlərə: evdə kvadrat formalı əşyaları tapsınlar."
+ },
+ "final": {
+  "line1": "Kvadratı da, dairəni də",
+  "line2": "tanıyıram!",
+  "chant": "\"Dörd künc — kvadrat, künc yox — dairə!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "blue_square",
+   "red_circle",
+   "birdhouse"
+  ],
+  "notes": "Ayıcıq Boz deyir: \"Sağ olun! Quş evimin pəncərəsi gözəl oldu.\""
+ }
+}

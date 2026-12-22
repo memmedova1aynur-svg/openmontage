@@ -1,0 +1,300 @@
+{
+ "n": 5,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Nə üçün dovşanın quyruğu qısadır\" nağılı",
+ "slug": "b05-dovsanin-quyrugu-3-4-yas",
+ "cover": {
+  "line1": "Dovşanın",
+  "line2": "quyruğu",
+  "size": 44,
+  "sub": "Nə üçün qısadır? Nağıldan öyrənək!",
+  "icons": [
+   "rabbit",
+   "open_book",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "fox",
+   "paw_prints",
+   "deciduous_tree"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "open_book",
+   "straight_ruler",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan Pambıq kədərlidir"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Dovşan necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kimin quyruğu?",
+    "Uzun — qısa",
+    "Oyun: \"Dovşanlar çəmənlikdə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir, qəhrəmanı adlandırır; dovşanın xarici görünüşünü (uzun qulaq, qısa quyruq) təsvir edir; heyvanları quyruğuna görə tanıyır; heyvanları qorumağın vacibliyini anlayır.",
+  "materials": "\"Nə üçün dovşanın quyruğu qısadır\" nağılı olan kitab, oyuncaq dovşan, heyvan şəkilləri (dovşan, tülkü, pişik, it), ayrıca quyruq şəkilləri, kök, çəmən üçün yaşıl parça.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılın mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: quyruq, qısa, uzun, qorxaq, cəld. Həftənin teması: \"Heyvanları qoruyaq\" (4 oktyabr — Heyvanların Müdafiəsi Günü)."
+ },
+ "motivation": {
+  "title": "Dovşan Pambıq kədərlidir",
+  "sub": "Quyruğuna baxır.",
+  "scene": [
+   "rabbit",
+   "thinking_face",
+   "sparkles"
+  ],
+  "bubble": "Quyruğum niyə balacadır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Pambıq!\""
+   ],
+   [
+    "Dovşan soruşur",
+    "\"Quyruğum niyə qısadır?\""
+   ],
+   [
+    "Cavabı axtarırıq",
+    "\"Gəlin, nağılı dinləyək!\""
+   ]
+  ],
+  "teacher": "dovşanı göstərir, onun quyruğunu göstərir.",
+  "child": "dovşanı salamlayır, quyruğunu göstərir.",
+  "notes": "Müəllim: \"Pambıq tülkünün uzun quyruğunu görüb soruşur: bəs mənimki niyə qısadır? Bu barədə bir nağıl var. Gəlin, dinləyək!\""
+ },
+ "concept": {
+  "title": "Nağıl: dovşanın quyruğu",
+  "sub": "Diqqətlə dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "paw_prints",
+    "Nə baş verdi?"
+   ],
+   [
+    "thinking_face",
+    "Nə üçün?"
+   ]
+  ],
+  "facts": [
+   "Nağıl dovşanın quyruğu haqqındadır",
+   "Nağıl \"nə üçün?\" sualına cavab verir"
+  ],
+  "teacher": "nağılı kitabdan ifadəli oxuyur, səsini dəyişir.",
+  "child": "dinləyir, dovşan şəklini göstərir.",
+  "notes": "Nağılı 2 dəfə oxuyun: əvvəl dinləsinlər, sonra şəkillərlə. Hadisələri kitabdakı ardıcıllıqla 2–3 şəkil üzrə xatırladın. Müəllim: \"Nağılda dovşanın quyruğuna nə oldu?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağıl kim haqqındadır?",
+    "rabbit"
+   ],
+   [
+    "Dovşanın quyruğu necədir?",
+    "straight_ruler"
+   ],
+   [
+    "Quyruğu niyə qısaldı?",
+    "thinking_face"
+   ],
+   [
+    "Dovşanın qulaqları necədir?",
+    "ear"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Dovşan haqqında. 2) Qısa. 3) Kitabdakı mətnə görə — uşaq nağıldakı hadisəni öz sözləri ilə deyir. 4) Uzun."
+ },
+ "more": {
+  "title": "Dovşan necədir?",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "ear",
+    "Uzun qulaq",
+    "Hər şeyi eşidir."
+   ],
+   [
+    "rabbit",
+    "Qısa quyruq",
+    "Balaca, yumşaq."
+   ],
+   [
+    "foot",
+    "Güclü ayaq",
+    "Cəld qaçır, hoppanır."
+   ]
+  ],
+  "teacher": "dovşanın qulağını, quyruğunu, ayağını göstərir.",
+  "child": "\"uzun\", \"qısa\" deyir, jestlə göstərir.",
+  "notes": "Söz + jest: uzun qulaq — əllər başın üstündə; qısa quyruq — barmaqlar kiçik dairə; hoppanmaq — yerində tullanmaq. Dovşan kök, kələm, ot yeyir."
+ },
+ "life": {
+  "title": "Heyvanları qoruyaq",
+  "sub": "Biz heyvanlara necə kömək edirik?",
+  "items": [
+   [
+    "carrot",
+    "Yemləyirik"
+   ],
+   [
+    "house",
+    "Yuva qururuq"
+   ],
+   [
+    "dog",
+    "Sığallayırıq"
+   ],
+   [
+    "prohibited",
+    "İncitmirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Heyvanları incitmək olmaz.\"",
+  "child": "şəkli adlandırır: \"Dovşana kök veririk.\"",
+  "notes": "Həftənin teması: \"Heyvanları qoruyaq\", \"Ev heyvanları\". Tərbiyəvi an: tanımadığımız heyvana əl vurmuruq, böyüklərdən soruşuruq."
+ },
+ "task1": {
+  "title": "Kimin quyruğu?",
+  "sub": "Quyruğu heyvana ver.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "fox",
+    "Tülkü",
+    "Uzun, qalın quyruq."
+   ],
+   [
+    "cat",
+    "Pişik",
+    "Uzun, nazik quyruq."
+   ],
+   [
+    "rabbit",
+    "Dovşan",
+    "Qısa, yumru quyruq."
+   ]
+  ],
+  "teacher": "quyruq şəkillərini paylayır, heyvanları lövhəyə qoyur.",
+  "child": "quyruğu heyvanın yanına qoyur: \"Bu — tülkünün.\"",
+  "notes": "Uşaq quyruğu qoyanda \"uzun\" və ya \"qısa\" desin. Səhv edərsə, müəllim iki quyruğu yan-yana qoyub müqayisə etdirir."
+ },
+ "task2": {
+  "title": "Uzun — qısa",
+  "sub": "Müqayisə edirik.",
+  "cards": [
+   [
+    "fox",
+    "Uzun quyruq",
+    "Əllər geniş."
+   ],
+   [
+    "rabbit",
+    "Qısa quyruq",
+    "Əllər yaxın."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Göstər!",
+    "Əllərlə ölç."
+   ]
+  ],
+  "teacher": "iki şəkli göstərir: \"Hansı uzundur?\"",
+  "child": "əlləri ilə \"uzun\", \"qısa\" göstərir.",
+  "notes": "Əlavə: qrupda uzun və qısa əşya tapın (uzun ip — qısa karandaş). Bu, riyazi \"uzun — qısa\" mövzusuna hazırlıqdır."
+ },
+ "game": {
+  "title": "Oyun: \"Dovşanlar çəmənlikdə\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "rabbit",
+   "carrot",
+   "dog",
+   "deciduous_tree"
+  ],
+  "caption": "Uşaqlar — dovşanlar, oyuncaq it — gözətçi",
+  "steps": [
+   [
+    "\"Dovşanlar çəmənlikdə!\"",
+    "İki ayaqla yavaş hoppanırıq."
+   ],
+   [
+    "\"Kök tapdıq!\"",
+    "Çömbəlib kök \"yeyirik\"."
+   ],
+   [
+    "\"Hav-hav!\"",
+    "Yerimizdə donuruq."
+   ]
+  ],
+  "rule": "yavaş hoppanırıq, yerə yumşaq düşürük.",
+  "teacher": "siqnal verir, oyuncaq iti göstərir.",
+  "child": "dovşan kimi hoppanır, \"hav-hav\" eşidəndə donur.",
+  "notes": "Hoppanmalar alçaq olsun, döşəmə sürüşkən olmasın. 3 dəfə təkrar edin. Sonda hamı dovşan kimi qulaqlarını yelləyir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Nağılı dinlədik",
+    "open_book"
+   ],
+   [
+    "Qulağı uzun, quyruğu qısa",
+    "rabbit"
+   ],
+   [
+    "Heyvanları quyruğundan tanıdıq",
+    "fox",
+    "cat"
+   ],
+   [
+    "Heyvanları qoruyuruq",
+    "red_heart"
+   ]
+  ],
+  "question": "Dovşanın quyruğu niyə qısadır?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, nağıldan bir hadisə deyir.",
+  "notes": "Refleksiya: \"Nağıl kim haqqında idi? Dovşan necədir?\" Valideynlərə: nağılı evdə yenidən oxusunlar, uşaq hadisəni öz sözləri ilə danışsın."
+ },
+ "final": {
+  "line1": "Heyvanları",
+  "line2": "qoruyuruq!",
+  "chant": "\"Uzun qulaq, qısa quyruq — dovşanı biz qoruyuruq!\"",
+  "hero": "rabbit",
+  "row": [
+   "carrot",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Dovşan Pambıq deyir: \"İndi bilirəm, quyruğum niyə qısadır! Sağ olun!\""
+ }
+}

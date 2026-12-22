@@ -1,0 +1,302 @@
+{
+ "n": 2,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Çox – tək. Əşyaların qruplaşdırılması",
+ "slug": "r02-cox-tek-esyalarin-qruplasdirilmasi-3-4-yas",
+ "cover": {
+  "line1": "Çox – tək",
+  "line2": "Qruplaşdırma",
+  "size": 44,
+  "sub": "Kenquru ana ailəsini toplayır!",
+  "icons": [
+   "kangaroo",
+   "busts_in_silhouette",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "blue_circle",
+   "toy_cube",
+   "basket"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "kangaroo",
+   "light_bulb",
+   "basket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kenquru ana gəldi"
+   ],
+   [
+    "Tək nədir?",
+    "Çox nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Rənginə görə yığ",
+    "Ailəyə hədiyyə",
+    "Oyun: \"Evinə qaç!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq \"tək\" və \"çox\" sözlərini düzgün işlədir; əşyaları bir əlamətə — rənginə və ya növünə görə qruplara ayırır; qrupdan bir əşya götürür, qrupa əlavə edir; ailə üzvlərini \"tək\" və \"çox\" kimi fərqləndirir.",
+  "materials": "oyuncaq kenquru (çantalı), iki səbət, qırmızı və mavi toplar və ya kublar, oyuncaq maşınlar və ayıcıqlar, ailə şəkli, qırmızı və mavi halqa (oyun üçün).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Saymaq tələb olunmur — \"tək\" və \"çox\" fərqləndirilir. Qrupa ayırarkən yalnız bir əlamət seçilir. Təhlükəsizlik: kiçik əşyaları ağıza almırıq; oyunda halqaya qaçanda bir-birimizi itələmirik."
+ },
+ "motivation": {
+  "title": "Kenquru ana qarışıqlıq gördü!",
+  "sub": "Oyuncaqlar bir-birinə qarışıb.",
+  "scene": [
+   "kangaroo",
+   "basket",
+   "toy_cube"
+  ],
+  "bubble": "Oyuncaqları necə yığaq?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Kenquru ana!\""
+   ],
+   [
+    "Qarışıqlığa baxırıq",
+    "Toplar, maşınlar bir yerdə."
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, səliqə ilə yığaq!\""
+   ]
+  ],
+  "teacher": "stolun üstünə qarışıq oyuncaqlar tökür, kenqurunun adından danışır.",
+  "child": "oyuncaqlara baxır, adlarını deyir, kömək etməyə razılaşır.",
+  "notes": "Müəllim: \"Kenquru ananın balası oynayıb, hər şeyi qarışdırıb. Gəlin, hər oyuncağı öz yerinə yığaq!\""
+ },
+ "concept": {
+  "title": "Tək və çox",
+  "sub": "Tək — bir dənə. Çox — çoxlu.",
+  "corner": "kangaroo",
+  "visual": [
+   [
+    "red_circle",
+    "Tək top"
+   ],
+   [
+    "basket_of_balls",
+    "Çox top"
+   ],
+   [
+    "automobile",
+    "Tək maşın"
+   ],
+   [
+    "houses",
+    "Çox ev"
+   ]
+  ],
+  "facts": [
+   "Tək — bircə dənə",
+   "Çox — çoxlu, bir yerdə"
+  ],
+  "teacher": "bir topu, sonra dolu səbəti göstərir: \"Bu — tək. Bunlar — çox.\"",
+  "child": "barmağını qaldırır: \"tək\"; qollarını açır: \"çox\".",
+  "notes": "Əsas sözlər: TƏK, ÇOX, QRUP, HAMISI BİR YERDƏ. Jest: tək — bir barmaq; çox — qollar geniş açılır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Səbətdə toplar tək, yoxsa çox?",
+    "basket_of_balls"
+   ],
+   [
+    "Göydə günəş tək, yoxsa çox?",
+    "sun"
+   ],
+   [
+    "Ailədə ana tək, yoxsa çox?",
+    "woman"
+   ],
+   [
+    "Qrupda uşaqlar tək, yoxsa çox?",
+    "busts_in_silhouette"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "\"tək\" və ya \"çox\" deyir, jestlə göstərir.",
+  "notes": "Cavablar: 1) Çox. 2) Tək. 3) Tək, bir ana. 4) Çox. Uşaq tam cavab qursun: \"Toplar çoxdur.\""
+ },
+ "more": {
+  "title": "Mənim ailəm",
+  "sub": "Ailədə kim tək, kim çox?",
+  "cols": [
+   [
+    "man",
+    "Ata",
+    "Ailədə ata təkdir."
+   ],
+   [
+    "woman",
+    "Ana",
+    "Ailədə ana təkdir."
+   ],
+   [
+    "busts_in_silhouette",
+    "Ailə",
+    "Hamımız bir yerdə — çoxuq!"
+   ]
+  ],
+  "teacher": "ailə şəklini göstərir: \"Ata — tək, ana — tək. Hamısı birlikdə — çox!\"",
+  "child": "öz ailəsindən danışır: \"Mənim bir anam var.\"",
+  "notes": "Uşağın ailəsində bacı-qardaş varsa: \"Bacılar çoxdur.\" Ailəsi fərqli olan uşağa həssas yanaşın, heç kimi müqayisə etməyin."
+ },
+ "life": {
+  "title": "Qrupda qruplar",
+  "sub": "Əşyalar öz yerində dayanır.",
+  "items": [
+   [
+    "books",
+    "Kitablar rəfdə"
+   ],
+   [
+    "crayon",
+    "Karandaşlar qutuda"
+   ],
+   [
+    "teddy_bear",
+    "Ayıcıqlar küncdə"
+   ],
+   [
+    "automobile",
+    "Maşınlar qarajda"
+   ]
+  ],
+  "teacher": "qrupdakı guşələri göstərir: \"Kitablar bir yerdə — kitab qrupu.\"",
+  "child": "guşəyə baxır, əşyanın adını deyir.",
+  "notes": "Uşaqlara göstərin: səliqə — hər əşya öz qrupunda. Sonra soruşun: \"Rəfdə kitab çoxdur, yoxsa tək?\""
+ },
+ "task1": {
+  "title": "Rənginə görə yığ",
+  "sub": "Qırmızılar bir səbətə, mavilər digərinə.",
+  "corner": "basket",
+  "cards": [
+   [
+    "red_circle",
+    "Qırmızı top",
+    "Qırmızı səbətə qoy."
+   ],
+   [
+    "blue_circle",
+    "Mavi top",
+    "Mavi səbətə qoy."
+   ],
+   [
+    "basket",
+    "Səbətlərə bax",
+    "Harada çox oldu?"
+   ]
+  ],
+  "teacher": "iki səbət qoyur, uşaqlara növbə ilə top verir.",
+  "child": "topun rəngini deyir, uyğun səbətə qoyur.",
+  "notes": "Sonda bir top qırmızı səbətdən götürülür: \"Bu top — tək. Səbətdə — çox.\" Rəngləri qarışdıran uşağa topu səbətin yanına tutub müqayisə etdirin."
+ },
+ "task2": {
+  "title": "Kenquru çantası",
+  "sub": "Oyuncaqları növünə görə yığ.",
+  "cards": [
+   [
+    "teddy_bear",
+    "Ayıcıqlar",
+    "Bir qrupa yığ."
+   ],
+   [
+    "automobile",
+    "Maşınlar",
+    "Başqa qrupa yığ."
+   ],
+   [
+    "kangaroo",
+    "Çantaya qoy",
+    "\"Kenquruya tək oyuncaq ver.\""
+   ]
+  ],
+  "teacher": "ayıcıq və maşınları qarışıq qoyur, iki qrupa ayırmağı xahiş edir.",
+  "child": "oyuncaqları ayırır, kenqurunun çantasına bir oyuncaq qoyur.",
+  "notes": "Soruşun: \"Çantada neçə oyuncaq var?\" Cavab: tək, bir. \"Stolda?\" Cavab: çox."
+ },
+ "game": {
+  "title": "Oyun: \"Evinə qaç!\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "red_circle",
+   "blue_circle",
+   "kangaroo",
+   "child"
+  ],
+  "caption": "Qırmızı və mavi halqa — iki ev",
+  "steps": [
+   [
+    "Rəng seç",
+    "Hər uşaq qırmızı və ya mavi kart alır."
+   ],
+   [
+    "Gəzirik",
+    "Musiqi səslənir, sərbəst gəzirik."
+   ],
+   [
+    "\"Evinə qaç!\"",
+    "Hər kəs öz rəngli evinə qaçır."
+   ]
+  ],
+  "rule": "evə yavaş qaçırıq, itələmirik.",
+  "teacher": "siqnal verir, sonra soruşur: \"Hansı evdə uşaq çoxdur?\"",
+  "child": "öz rəngini tapır, evə qaçır, \"çox\" və ya \"tək\" deyir.",
+  "notes": "Bir dəfə yalnız bir uşağa başqa rəng verin: \"Bu evdə uşaq — tək!\" Oyunu 3 dəfə kartları dəyişərək təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Tək — bir dənə",
+    "index_pointing_up",
+    "red_circle"
+   ],
+   [
+    "Çox — çoxlu",
+    "basket_of_balls"
+   ],
+   [
+    "Rənginə görə yığdıq",
+    "red_circle",
+    "blue_circle"
+   ],
+   [
+    "Ailədə hamımız — çoxuq",
+    "busts_in_silhouette"
+   ]
+  ],
+  "question": "Səbətdə toplar tək idi, yoxsa çox?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "\"tək\", \"çox\" deyir, jestlə göstərir.",
+  "notes": "Refleksiya: \"Oyuncaqları necə yığdıq?\" Valideynlərə: evdə corabları, qaşıqları birlikdə qruplara ayırsınlar."
+ },
+ "final": {
+  "line1": "Tək və çox —",
+  "line2": "hər şey yerində!",
+  "chant": "\"Tək — bir barmaq, çox — qucaq dolu!\"",
+  "hero": "kangaroo",
+  "row": [
+   "basket",
+   "red_circle",
+   "blue_circle"
+  ],
+  "notes": "Kenquru ana deyir: \"Sağ olun! Oyuncaqlar indi səliqəli qruplardadır.\""
+ }
+}

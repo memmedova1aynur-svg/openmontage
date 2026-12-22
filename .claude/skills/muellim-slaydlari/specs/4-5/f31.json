@@ -1,0 +1,300 @@
+{
+ "n": 31,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qar topu kimi diyirlən",
+ "slug": "f31-qar-topu-kimi-diyirlen-4-5-yas",
+ "cover": {
+  "line1": "Qar topu",
+  "line2": "kimi diyirlən!",
+  "size": 38,
+  "sub": "Qarik Yeni il bayramına hazırlaşır!",
+  "icons": [
+   "snowman",
+   "gym_mat",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "christmas_tree",
+   "snowflake",
+   "gym_mat",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "snowman",
+   "light_bulb",
+   "gym_mat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qarik bayrama hazırlaşır"
+   ],
+   [
+    "İsinmə: \"Qar dənələri\"",
+    "Topa yığılma, diyirlənmə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Topa yığıl, diyirlən",
+    "Ayı yerişi",
+    "Oyun: \"Qar topları\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq döşəkcikdə topa yığılır, yan tərəfə düz diyirlənir, ayı yerişi ilə yeriyir; hərəkətləri təhlükəsiz yerinə yetirir.",
+  "materials": "oyuncaq qar adamı, hər uşağa döşəkcik, yolka şəkli, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Hər uşaq üçün ayrıca döşək, kənarlarda 1 m boş yer. Bəzək, saç sancaqları çıxarılır. Başın üstə dayanma yoxdur; müəllim yanda durub kömək edir."
+ },
+ "motivation": {
+  "title": "Qarik bayrama hazırlaşır!",
+  "sub": "Yeni il yaxınlaşır.",
+  "scene": [
+   "snowman",
+   "christmas_tree",
+   "snowflake"
+  ],
+  "bubble": "Salam, mən Qarikəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qarik: \"Salam, dostlar!\""
+   ],
+   [
+    "Yolkanı göstərir",
+    "\"Yeni il yolkası gəlir.\""
+   ],
+   [
+    "İsinirik",
+    "\"Qar dənələri\": fırlan, yavaş-yavaş yerə en."
+   ]
+  ],
+  "teacher": "qar adamını göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Qarikə salam verir, qar dənəsi kimi isinir.",
+  "notes": "İsinmə: uşaqlar qar dənəsi kimi yerində fırlanır, qolları yuxarı qaldırır, çömbəlib yavaşca yerə oturur, qalxır, dartınır (5 dəfə)."
+ },
+ "concept": {
+  "title": "Üç akrobatik hərəkət",
+  "sub": "Qarik göstərir.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Topa yığıl"
+   ],
+   [
+    "child_rolling",
+    "Yan diyirlən"
+   ],
+   [
+    "child_crawling",
+    "Ayı yerişi"
+   ],
+   [
+    "christmas_tree",
+    "Yolka duruşu"
+   ]
+  ],
+  "facts": [
+   "Çənə sinəyə, əllər dizlərdə",
+   "Diyirlənəndə bədən düz xətt kimi"
+  ],
+  "teacher": "hər hərəkəti döşəkdə göstərir.",
+  "child": "hərəkəti təkrar edir.",
+  "notes": "Müəllim: \"Topa yığılırıq — dizləri qucaqlayırıq. Diyirlənəndə qollar başın üstündə, ayaqlar birgə. Yolka duruşu: ayaqlar birgə, qollar yuxarı.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qarik kimdir?",
+    "snowman"
+   ],
+   [
+    "Yeni ildə nə qoyulur?",
+    "christmas_tree"
+   ],
+   [
+    "Topa necə yığılırıq?",
+    "person_kneeling"
+   ],
+   [
+    "Diyirlənəndə bədən necə olur?",
+    "child_rolling"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Qar adamı. 2) Yolka. 3) Dizləri qucaqlayırıq. 4) Düz, uzun."
+ },
+ "more": {
+  "title": "Təhlükəsiz akrobatika",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "gym_mat",
+    "Döşək",
+    "Yalnız döşəkdə."
+   ],
+   [
+    "kids_in_line",
+    "Növbə",
+    "Növbə ilə gedirik."
+   ],
+   [
+    "clapping_hands",
+    "Təriflə",
+    "Yoldaşa əl çal."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Boyun və baş sərbəst saxlanır, diyirlənmə yalnız yan tərəfə edilir."
+ },
+ "life": {
+  "title": "Yeni il gəlir",
+  "sub": "Bayramı gözləyirik.",
+  "items": [
+   [
+    "christmas_tree",
+    "Yolka"
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə"
+   ],
+   [
+    "santa_claus",
+    "Şaxta baba"
+   ],
+   [
+    "snowman",
+    "Qar adamı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yeni ildə nə olur?\"",
+  "child": "şəklin adını deyir.",
+  "notes": "Tərbiyəvi an: bayram günlərində hədiyyələri bölüşürük, bir-birimizi təbrik edirik."
+ },
+ "task1": {
+  "title": "Topa yığıl, diyirlən!",
+  "sub": "Qar topu kimi.",
+  "corner": "snowman",
+  "cards": [
+   [
+    "person_kneeling",
+    "Topa yığıl",
+    "Dizləri qucaqla."
+   ],
+   [
+    "child_rolling",
+    "Yan diyirlən",
+    "2 dəfə sağa."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Qalx və əl çal."
+   ]
+  ],
+  "teacher": "döşəkləri düzür, hərəkəti göstərir.",
+  "child": "topa yığılır, döşəkdə yan diyirlənir.",
+  "notes": "Diyirlənmədən əvvəl əllər başın üstündə uzanır, ayaqlar birləşir. Başı gicəllənən uşaq dincəlir."
+ },
+ "task2": {
+  "title": "Ayı yerişi!",
+  "sub": "Əllər və ayaqlar yerdə.",
+  "cards": [
+   [
+    "child_crawling",
+    "Əllər yerdə",
+    "Dizləri düz saxla."
+   ],
+   [
+    "footprints",
+    "Ayı kimi yeri",
+    "5 addım irəli."
+   ],
+   [
+    "christmas_tree",
+    "Yolka duruşu",
+    "Qalx, qolları aç."
+   ]
+  ],
+  "teacher": "ayı yerişini göstərir, \"yolka!\" deyir.",
+  "child": "ayı kimi yeriyir, yolka duruşunda dayanır.",
+  "notes": "Ayı yerişi: əllər və ayaqlar yerdə, sağrı yuxarı. 5 addımdan çox getmirik. Yolka duruşunda 3 saniyə dayanırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Qar topları\"",
+  "sub": "Cəldlik · 4–5 dəqiqə",
+  "scene": [
+   "snowman",
+   "christmas_tree",
+   "snowflake",
+   "gym_mat"
+  ],
+  "caption": "\"Qar topu!\" — yığıl, \"Yolka!\" — qalx",
+  "steps": [
+   [
+    "Qar yağır",
+    "Qar dənəsi kimi fırlanırıq."
+   ],
+   [
+    "\"Qar topu!\"",
+    "Döşəkdə topa yığılırıq."
+   ],
+   [
+    "\"Yolka!\"",
+    "Qalx, qolları yuxarı."
+   ]
+  ],
+  "rule": "döşək üstündə yalnız bir uşaq olur.",
+  "teacher": "\"Qar topu!\" və \"Yolka!\" siqnallarını verir.",
+  "child": "siqnala görə topa yığılır və ya yolka olur.",
+  "notes": "Siqnalları dəyişib 4–5 dəfə təkrar edin. Yorulan uşaq dincəlir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qar topuna çevrildik",
+    "person_kneeling"
+   ],
+   [
+    "Yan diyirləndik",
+    "child_rolling"
+   ],
+   [
+    "Ayı kimi yeridik",
+    "child_crawling"
+   ],
+   [
+    "Yeni ili gözləyirik",
+    "christmas_tree",
+    "snowman"
+   ]
+  ],
+  "question": "Yeni il bayramında nəyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Qar adamı yatır\" — uşaqlar döşəkdə arxası üstə uzanır, gözləri yumur, 4 yavaş nəfəs."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "qar topusan!",
+  "chant": "\"Top-top, diyirlən — Yeni il gəlir!\"",
+  "hero": "snowman",
+  "row": [
+   "christmas_tree",
+   "gym_mat",
+   "clapping_hands"
+  ],
+  "notes": "Qarik: \"Əla idi! Yeni ilə hazırıq.\""
+ }
+}

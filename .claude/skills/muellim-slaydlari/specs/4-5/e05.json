@@ -1,0 +1,300 @@
+{
+ "n": 5,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Mənim Vətənim Azərbaycan",
+ "slug": "e05-menim-vetenim-azerbaycan-4-5-yas",
+ "cover": {
+  "line1": "Mənim Vətənim",
+  "line2": "Azərbaycan",
+  "size": 40,
+  "sub": "Leylək Ləylə Vətənimizi göydən gəzir!",
+  "icons": [
+   "maiden_tower_45",
+   "stork",
+   "girl_national_dress",
+   "boy_national_dress"
+  ],
+  "row": [
+   "azerbaijan_flag_45",
+   "mountain",
+   "pomegranate_45",
+   "carpet_xalca"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "stork",
+   "light_bulb",
+   "maiden_tower_45",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Leylək Ləylə gəldi"
+   ],
+   [
+    "Vətən nədir?",
+    "Bakı — paytaxtımız",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Vətənimizin gözəllikləri",
+    "Bu hansı yerdir?",
+    "Oyun: \"Leyləklə uçuş\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Vətənin doğulduğu və yaşadığı yer olduğunu bilir; ölkəmizin adını (Azərbaycan), paytaxtını (Bakı) və dilini deyir; Vətənin 3–4 gözəlliyini (dağlar, dəniz, Qız qalası, xalça) adlandırır; \"Mənim Vətənim Azərbaycandır\" cümləsini qurur.",
+  "materials": "oyuncaq leylək (və ya şəkli), Azərbaycan xəritəsi, Bakı, dağ, dəniz, xalça şəkilləri, kiçik bayraq, milli geyimdə uşaq şəkilləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Oyunda qollarımızı yellədərkən yoldaşa toxunmuruq. Bu həftə \"Vətənim\" (Ə.Musa) şeiri ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Leylək Ləylə gəldi!",
+  "sub": "O, uzaq yoldan uçub.",
+  "scene": [
+   "stork",
+   "maiden_tower_45",
+   "sun"
+  ],
+  "bubble": "Bu yer nə gözəldir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ləylə: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Ləylə soruşur",
+    "\"Siz harada yaşayırsınız?\""
+   ],
+   [
+    "Danışaq",
+    "\"Gəlin, Vətənimizi tanıdaq!\""
+   ]
+  ],
+  "teacher": "leylək şəklini göstərir, qanadlarını yelləyir.",
+  "child": "salam verir, harada yaşadığını deyir.",
+  "notes": "Müəllim: \"Leylək Ləylə hər yaz bizim ölkəyə qayıdır. O, çoxlu yer görüb, amma ən çox Vətəni sevir. Bəs siz?\""
+ },
+ "concept": {
+  "title": "Vətən nədir?",
+  "sub": "Vətən — doğulduğumuz yerdir.",
+  "visual": [
+   [
+    "azerbaijan_flag_45",
+    "Azərbaycan"
+   ],
+   [
+    "maiden_tower_45",
+    "Qız qalası"
+   ],
+   [
+    "mountain",
+    "Dağlarımız"
+   ],
+   [
+    "pomegranate_45",
+    "Nar, meyvəmiz"
+   ]
+  ],
+  "facts": [
+   "Ölkəmizin adı Azərbaycandır",
+   "Paytaxtımız Bakı şəhəridir"
+  ],
+  "teacher": "şəkilləri göstərir: \"Bizim Vətənimiz — Azərbaycan.\"",
+  "child": "şəkli adlandırır, \"Mənim Vətənim Azərbaycandır\" deyir.",
+  "notes": "Əsas sözlər: VƏTƏN, AZƏRBAYCAN, BAKI, PAYTAXT. Cümlə: \"Mən Azərbaycanda yaşayıram.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bizim Vətənimiz hansıdır?",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Paytaxtımız hansı şəhərdir?",
+    "maiden_tower_45"
+   ],
+   [
+    "Hansı dildə danışırıq?",
+    "speech_balloon"
+   ],
+   [
+    "Vətənimizi sevirikmi?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Azərbaycan. 2) Bakı. 3) Azərbaycan dilində. 4) Bəli, çox sevirik."
+ },
+ "more": {
+  "title": "Vətənimizin gözəllikləri",
+  "sub": "Nələrimiz var?",
+  "cols": [
+   [
+    "mountain",
+    "Dağlar",
+    "Başı qarlı, hündür."
+   ],
+   [
+    "national_park",
+    "Meşə və göl",
+    "Təmiz hava, göy otlar."
+   ],
+   [
+    "carpet_xalca",
+    "Xalça",
+    "Nənələrimizin naxışı."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Vətənimizdə nə var?\"",
+  "child": "şəkli adlandırır, hansını sevdiyini deyir.",
+  "notes": "Tərbiyəvi an: təbiətə zərər vermirik, Vətəni qoruyuruq. Uşaq: \"Mən dağları sevirəm.\""
+ },
+ "life": {
+  "title": "Vətənimiz bizimlə",
+  "sub": "Biz Vətənin övladlarıyıq.",
+  "items": [
+   [
+    "girl_national_dress",
+    "Qız"
+   ],
+   [
+    "boy_national_dress",
+    "Oğlan"
+   ],
+   [
+    "old_woman",
+    "Nənə"
+   ],
+   [
+    "old_man",
+    "Baba"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Vətəni kimlər sevir?\"",
+  "child": "şəkli adlandırır, \"Hamımız Vətəni sevirik\" deyir.",
+  "notes": "Müəllim vurğulayır: Vətəni böyüklər də, uşaqlar da sevir. Uşaq cümlə qurur: \"Mən Vətəni sevirəm.\""
+ },
+ "task1": {
+  "title": "Bu hansı yerdir?",
+  "sub": "Ləylə üçün tap.",
+  "corner": "stork",
+  "cards": [
+   [
+    "maiden_tower_45",
+    "Qız qalası",
+    "Bakıdadır."
+   ],
+   [
+    "oil_derrick",
+    "Neft buruğu",
+    "Bakı yaxınlığındadır."
+   ],
+   [
+    "pomegranate_45",
+    "Nar",
+    "Bağda yetişir."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu nədir? Haradadır?\"",
+  "child": "şəkli adlandırır, harada olduğunu deyir.",
+  "notes": "Qız qalası haqqında yalnız qısa məlumat verin: o, Bakıda qədim qaladır. Uşaq cümlə qurur: \"Qız qalası Bakıdadır.\""
+ },
+ "task2": {
+  "title": "Vətənin rəmzləri",
+  "sub": "Hansı bizimdir?",
+  "cards": [
+   [
+    "azerbaijan_flag_45",
+    "Bayraq",
+    "Bayrağımızdır."
+   ],
+   [
+    "carpet_xalca",
+    "Xalça",
+    "Milli sənətimizdir."
+   ],
+   [
+    "tar_instrument",
+    "Tar",
+    "Milli alətimizdir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar bizim nəyimizdir?\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Uşaq cümlə qurur: \"Tar bizim milli alətimizdir.\" Səhv olanda yoldaşlar kömək edir."
+ },
+ "game": {
+  "title": "Oyun: \"Leyləklə uçuş\"",
+  "sub": "Uç, Vətəni gəz! · 4–5 dəqiqə",
+  "scene": [
+   "stork",
+   "mountain",
+   "maiden_tower_45",
+   "azerbaijan_flag_45"
+  ],
+  "caption": "Otağın küncündə dağ, qala və bayraq şəkilləri",
+  "steps": [
+   [
+    "Leyləklər uçur",
+    "Qolları qanad edib gəzirik."
+   ],
+   [
+    "Şəkil deyirik",
+    "Müəllim yerin adını deyir."
+   ],
+   [
+    "Qonuruq",
+    "Şəklin yanında dayanırıq."
+   ]
+  ],
+  "rule": "yoldaşa toxunmuruq, yavaş uçuruq.",
+  "teacher": "yerin adını deyir, uşaqları yoxlayır.",
+  "child": "yerə \"qonur\", adını təkrar edir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Sonda Ləylə: \"Bu yerlərin hamısı bizim Vətənimizdir!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Vətənimiz Azərbaycandır",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Paytaxtımız Bakıdır",
+    "maiden_tower_45"
+   ],
+   [
+    "Dağlarımız və bağlarımız gözəldir",
+    "mountain",
+    "pomegranate_45"
+   ],
+   [
+    "Vətəni sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Sənin Vətənin harasıdır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Ölkəmizin adı nədir? Paytaxtımız hansıdır? Vətənimizdə nə var?\" Evdə ailə ilə Vətən haqqında danışmağı tapşırın."
+ },
+ "final": {
+  "line1": "Vətənimiz",
+  "line2": "Azərbaycandır!",
+  "chant": "\"Mənim Vətənim Azərbaycandır, onu çox sevirəm!\"",
+  "hero": "stork",
+  "row": [
+   "azerbaijan_flag_45",
+   "maiden_tower_45",
+   "clapping_hands"
+  ],
+  "notes": "Ləylə sevinir: \"Sağ olun, uşaqlar! Vətənimizi hər yerdə sevin!\""
+ }
+}

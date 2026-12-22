@@ -1,0 +1,302 @@
+{
+ "n": 47,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Sevdiyim maşın\" (kəsib-yapışdırma)",
+ "slug": "t47-sevdiyim-masin-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Sevdiyim",
+  "line2": "maşın",
+  "size": 50,
+  "sub": "Pişik Mırmır maşın qarajı açır!",
+  "icons": [
+   "cat",
+   "automobile",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_square",
+   "yellow_circle",
+   "blue_square",
+   "wheel"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "cat",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pişik Mırmır qaraj açır"
+   ],
+   [
+    "Maşın hansı fiqurlardan ibarətdir?",
+    "Fiqurları necə yerləşdiririk?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdəni və təkərləri kəs",
+    "Maşını yapışdır",
+    "Oyun: \"Maşın qarajda\""
+   ],
+   [
+    "Maşın sərgisi",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq düzbucaqlı gövdə, 2 dairəvi təkər və kvadrat pəncərələrdən maşın kəsib yapışdırır; rəngi seçir; \"maşın\", \"təkər\", \"pəncərə\", \"gövdə\" sözlərini işlədir.",
+  "materials": "rəngli kağız (düzbucaqlılar, dairələr, kvadratlar), boz fon vərəqi (yol), uşaq qayçısı, yapışqan, salfet; oyuncaq pişik, oyuncaq maşınlar, 3 rəngli qaraj döşəkçəsi.",
+  "notes": "Həftənin mövzusu: «Nəqliyyat vasitələri / Yol hərəkəti qaydaları». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: uşaq qayçısı yalnız oturarkən, ucu aşağı; yapışqan ağıza alınmır; oyuncaq maşınlarla yerdə qaçmırıq; maşın yaxınlığında yolun kənarında dayanırıq."
+ },
+ "motivation": {
+  "teacher": "oyuncaq pişiyi və maşın şəklini göstərir.",
+  "child": "pişiyə baxır, \"maşın düzəldək\" deyir.",
+  "notes": "Müəllim: \"Pişik Mırmır maşın qarajı açıb. Amma qarajda maşın yoxdur. Maşın düzəldək!\"",
+  "title": "Pişik qaraj açır",
+  "sub": "Qaraj boşdur.",
+  "scene": [
+   "cat",
+   "automobile",
+   "sparkles"
+  ],
+  "bubble": "Miyav! Mən Pişik Mırmıram. Qarajım boşdur, maşın düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Miyav\" deyirik."
+   ],
+   [
+    "Qaraj boşdur",
+    "Başımızı yelləyirik."
+   ],
+   [
+    "Maşın düzəldək",
+    "Kağızdan kəsirik."
+   ]
+  ]
+ },
+ "concept": {
+  "teacher": "maşın şəklini göstərir, hissələrini fiqurla bağlayır.",
+  "child": "göstərir: \"təkər\", \"pəncərə\".",
+  "notes": "Əsas sözlər: MAŞIN, GÖVDƏ, TƏKƏR, PƏNCƏRƏ, RƏNG. Gövdə — düzbucaqlı, təkər — dairə, pəncərə — kvadrat.",
+  "title": "Maşın nədən düzəlir?",
+  "sub": "Fiqurlardan.",
+  "visual": [
+   [
+    "automobile",
+    "Maşın"
+   ],
+   [
+    "red_square",
+    "Gövdə — düzbucaqlı"
+   ],
+   [
+    "wheel",
+    "Təkər — dairə"
+   ],
+   [
+    "blue_square",
+    "Pəncərə — kvadrat"
+   ]
+  ],
+  "facts": [
+   "Gövdə düzbucaqlıdır",
+   "Təkərlər dairədir"
+  ],
+  "corner": "automobile"
+ },
+ "dialog": {
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Maşın. 2) Dairə. 3) İki. 4) Pişik Mırmır.",
+  "q": [
+   [
+    "Bu nədir?",
+    "automobile"
+   ],
+   [
+    "Təkər hansı fiqurdur?",
+    "wheel"
+   ],
+   [
+    "Maşının neçə təkəri görünür?",
+    "keycap_2"
+   ],
+   [
+    "Kim qaraj açıb?",
+    "cat"
+   ]
+  ]
+ },
+ "more": {
+  "teacher": "gövdə, təkər, pəncərənin yerini göstərir.",
+  "child": "yerini göstərir: aşağıda, yuxarıda.",
+  "notes": "Təkərlər aşağıda, pəncərə yuxarıda, gövdə ortada. Uşaq \"aşağıda\", \"yuxarıda\" sözlərini işlətsin.",
+  "title": "Maşını necə yığırıq?",
+  "sub": "Gövdə → təkər → pəncərə.",
+  "cols": [
+   [
+    "red_square",
+    "1. Gövdə",
+    "Düzbucaqlı, ortada."
+   ],
+   [
+    "wheel",
+    "2. Təkər",
+    "İki dairə, aşağıda."
+   ],
+   [
+    "blue_square",
+    "3. Pəncərə",
+    "Kvadrat, yuxarıda."
+   ]
+  ]
+ },
+ "life": {
+  "teacher": "şəkilləri göstərir: \"Başqa maşınlar da var.\"",
+  "child": "adını deyir, rəngini göstərir.",
+  "notes": "Söhbət: \"Hər maşının öz işi var: avtobus insan daşıyır, yük maşını yük.\"",
+  "title": "Başqa maşınlar",
+  "sub": "Yolda nə gedir?",
+  "items": [
+   [
+    "bus",
+    "Avtobus"
+   ],
+   [
+    "taxi",
+    "Taksi"
+   ],
+   [
+    "fire_engine",
+    "Yanğın maşını"
+   ],
+   [
+    "delivery_truck",
+    "Yük maşını"
+   ]
+  ]
+ },
+ "task1": {
+  "teacher": "qayçını düzgün tutmağı göstərir.",
+  "child": "gövdə, təkər və pəncərələri kəsir.",
+  "notes": "Düzbucaqlını düz xətlə kəsirik. Dairəni küncləri yumrulayaraq. Qırıntıları qutuya yığırıq.",
+  "title": "Fiqurları kəs",
+  "sub": "Qayçı ehtiyatla.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Uşaq qayçısı",
+    "Ucu aşağıda."
+   ],
+   [
+    "red_square",
+    "Gövdə",
+    "Düzbucaqlı kəs."
+   ],
+   [
+    "wheel",
+    "2 təkər",
+    "Dairəni yumrula."
+   ]
+  ]
+ },
+ "task2": {
+  "teacher": "nümunəni göstərir, yapışqan paylayır.",
+  "child": "maşını yapışdırır, rəngini deyir.",
+  "notes": "Əvvəl gövdə, sonra təkər, sonra pəncərələr. Uşaq özü rəng seçir. Yola xətt çəkmək olar. Kim bacarırsa, ikinci maşın düzəldir.",
+  "title": "Maşını yapışdır",
+  "sub": "Aşağıdan yuxarı.",
+  "cards": [
+   [
+    "glue_stick",
+    "Gövdəni qoy",
+    "Yolun üstündə."
+   ],
+   [
+    "wheel",
+    "Təkərlər",
+    "Aşağıda, yan-yana."
+   ],
+   [
+    "window",
+    "Pəncərə, rəng",
+    "Öz maşınını bəzə."
+   ]
+  ]
+ },
+ "game": {
+  "teacher": "üç rəngli qaraj döşəkçəsini yerə qoyur.",
+  "child": "maşın şəklini götürüb eyni rəngli qaraja qoyur.",
+  "notes": "Hər uşaq bir maşın şəkli (qırmızı, mavi, sarı) götürür, eyni rəngli qaraja qoyur: \"Mavi maşın mavi qarajdadır\". Qaçmırıq.",
+  "title": "Oyun: \"Maşın qarajda\"",
+  "sub": "Rəng oyunu · 3 dəqiqə",
+  "scene": [
+   "cat",
+   "automobile",
+   "racing_car",
+   "toy_car"
+  ],
+  "caption": "3 rəngli qaraj döşəkçəsi, maşın kartları",
+  "steps": [
+   [
+    "\"Maşın götür\"",
+    "Bir kart seçirik."
+   ],
+   [
+    "\"Rəngini de\"",
+    "Rəngini söyləyirik."
+   ],
+   [
+    "\"Qaraja qoy\"",
+    "Eyni rəngli qaraja qoyuruq."
+   ]
+  ],
+  "rule": "yeriyirik, bir kart götürürük."
+ },
+ "summary": {
+  "teacher": "maşın işlərini \"böyük qaraj\" sərgisinə düzür.",
+  "child": "maşınını göstərir, hissələrini deyir.",
+  "notes": "Sərgi: \"Böyük qaraj\". Hər uşaq: \"Mənim maşınım qırmızıdır, iki təkəri var.\" Növbəti dərsdə qayıq düzəldəcəyik.",
+  "rows": [
+   [
+    "Maşının gövdəsi, təkəri, pəncərəsi var",
+    "automobile"
+   ],
+   [
+    "Gövdə düzbucaqlıdır, təkər dairədir",
+    "wheel"
+   ],
+   [
+    "Qayçı ilə ehtiyatla kəsirik",
+    "scissors"
+   ],
+   [
+    "Pişik Mırmırın qarajı doldu",
+    "cat",
+    "racing_car"
+   ]
+  ],
+  "question": "Sənin maşının hansı rəngdədir?"
+ },
+ "final": {
+  "line1": "Gövdə, təkər —",
+  "line2": "maşın hazır!",
+  "chant": "\"Bip-bip, təkər dönür, maşın yolda gedir!\"",
+  "hero": "automobile",
+  "row": [
+   "cat",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Pişik Mırmır: \"Miyav! Qarajım doldu, sağ olun!\""
+ }
+}

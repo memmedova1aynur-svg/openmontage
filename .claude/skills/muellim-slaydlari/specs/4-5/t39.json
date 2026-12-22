@@ -1,0 +1,302 @@
+{
+ "n": 39,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Qar adamı\" (kəsib-yapışdırma)",
+ "slug": "t39-qar-adami-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Qar adamı",
+  "line2": "",
+  "size": 50,
+  "sub": "Pinqvin Pıtı qar adamı istəyir!",
+  "icons": [
+   "penguin",
+   "snowman",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "white_circle",
+   "carrot",
+   "top_hat",
+   "scarf"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pinqvin Pıtı qar adamı istəyir"
+   ],
+   [
+    "Qar adamı nədən düzəlir?",
+    "Böyük, orta, kiçik dairə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dairələri kəs",
+    "Qar adamını yapışdır",
+    "Oyun: \"Qar topu yuvarlanır\""
+   ],
+   [
+    "Sərgi: qar adamları ailəsi",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq üç dairəni (böyük, orta, kiçik) kəsib böyükdən kiçiyə yapışdırır; qar adamına papaq, şərf və kök burun əlavə edir; \"böyük\", \"orta\", \"kiçik\", \"şərf\" sözlərini işlədir.",
+  "materials": "ağ rəngli kağızdan hazır dairələr (3 ölçüdə), rəngli kağız (papaq, şərf, kök), mavi fon vərəqi, uşaq qayçısı, yapışqan, salfet; oyuncaq pinqvin, qar adamı şəkli.",
+  "notes": "Həftənin mövzusu: «Şaxta baba / Qış geyimləri». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: uşaq qayçısı yalnız oturarkən işlənir, ucu aşağı tutulur; yapışqan ağıza alınmır; kağız qırıntıları qutuya atılır. Qeyd: bu iş salfetdən qar adamı işindən fərqlənir — burada rəngli kağız dairələr kəsilir."
+ },
+ "motivation": {
+  "teacher": "pinqvin oyuncağı göstərir və boş mavi vərəq açır.",
+  "child": "pinqvinə baxır, \"düzəldək\" deyir.",
+  "notes": "Müəllim: \"Qış gəldi, qar yağdı. Pinqvin Pıtı qar adamı düzəltmək istəyir, amma bacarmır.\"",
+  "title": "Pinqvin qar adamı istəyir",
+  "sub": "Pıtı kömək gözləyir.",
+  "scene": [
+   "penguin",
+   "snowman",
+   "snowflake"
+  ],
+  "bubble": "Mən Pinqvin Pıtıyam! Qar adamı istəyirəm. Mənə kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pıtıya əl yelləyirik."
+   ],
+   [
+    "Qar yağır",
+    "Barmaqlarla qar yağdırırıq."
+   ],
+   [
+    "Qar adamı düzəldək",
+    "Kağızdan düzəldirik."
+   ]
+  ]
+ },
+ "concept": {
+  "teacher": "üç ölçüdə dairə göstərir: \"Bu böyük, bu orta, bu kiçik\".",
+  "child": "dairələri göstərib adlarını deyir.",
+  "notes": "Əsas sözlər: QAR ADAMI, DAİRƏ, BÖYÜK, ORTA, KİÇİK, ŞƏRF. Hər uşaq dairələri əlində tutub müqayisə etsin.",
+  "title": "Qar adamı nədən düzəlir?",
+  "sub": "Üç dairədən.",
+  "visual": [
+   [
+    "snowman",
+    "Qar adamı"
+   ],
+   [
+    "white_circle",
+    "Üç dairə"
+   ],
+   [
+    "top_hat",
+    "Papaq — başda"
+   ],
+   [
+    "carrot",
+    "Burun — kök"
+   ]
+  ],
+  "facts": [
+   "Üç dairə: böyük, orta, kiçik",
+   "Böyük aşağıda, kiçik yuxarıda"
+  ],
+  "corner": "snowman"
+ },
+ "dialog": {
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qar adamı. 2) Kök. 3) Papaq. 4) Şərf, boyunda.",
+  "q": [
+   [
+    "Bu kimdir?",
+    "snowman"
+   ],
+   [
+    "Qar adamının burnu nədir?",
+    "carrot"
+   ],
+   [
+    "Başında nə var?",
+    "top_hat"
+   ],
+   [
+    "Boynunda nə var?",
+    "scarf"
+   ]
+  ]
+ },
+ "more": {
+  "teacher": "hər dairəni qaldırıb ölçüsünü deyir.",
+  "child": "\"böyük\", \"orta\", \"kiçik\" deyir.",
+  "notes": "Dairələri yan-yana qoyun, uşaq ən böyüyü tapıb göstərsin. Yerini soruşun: \"Böyük dairə aşağıdadır, çünki...\"",
+  "title": "Dairələri necə qoyuruq?",
+  "sub": "Böyükdən kiçiyə.",
+  "cols": [
+   [
+    "white_circle",
+    "1. Böyük dairə",
+    "Aşağıda — gövdə."
+   ],
+   [
+    "white_circle",
+    "2. Orta dairə",
+    "Ortada — qarın."
+   ],
+   [
+    "white_circle",
+    "3. Kiçik dairə",
+    "Yuxarıda — baş."
+   ]
+  ]
+ },
+ "life": {
+  "teacher": "şəkilləri göstərir: \"Qışda isti geyinirik.\"",
+  "child": "adını deyir, geyinmə hərəkəti göstərir.",
+  "notes": "Söhbət: \"Qar adamı soyuqda donmur, biz isə şərf və əlcək taxırıq.\"",
+  "title": "Qışda nə var?",
+  "sub": "Qış əşyaları.",
+  "items": [
+   [
+    "snowflake",
+    "Qar dənəsi"
+   ],
+   [
+    "winter_hat",
+    "Qış papağı"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ],
+   [
+    "gloves",
+    "Əlcək"
+   ]
+  ]
+ },
+ "task1": {
+  "teacher": "qayçını düzgün tutmağı göstərir.",
+  "child": "qayçı ilə kağızı xətt boyu kəsir.",
+  "notes": "Hazır dairələr olmasa, çevrənin xəttinə baxıb yavaş kəsin. Kəsməyən uşaq cırma üsulundan istifadə edə bilər.",
+  "title": "Papaq və şərfi kəs",
+  "sub": "Qayçı ehtiyatla.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Uşaq qayçısı",
+    "Ucu aşağıda."
+   ],
+   [
+    "colored_paper",
+    "Rəngli kağız",
+    "Papaq, şərf, kök."
+   ],
+   [
+    "white_circle",
+    "Üç dairə",
+    "Böyük, orta, kiçik."
+   ]
+  ]
+ },
+ "task2": {
+  "teacher": "nümunəni göstərir, yapışqanı paylayır.",
+  "child": "dairələri yapışdırır, hissələri deyir.",
+  "notes": "Yapışqanı dairənin arxasına çəkirik. Sıra: böyük, orta, kiçik, sonra papaq, şərf, kök. Düymələr üçün qara dairə.",
+  "title": "Qar adamını yapışdır",
+  "sub": "Aşağıdan yuxarı.",
+  "cards": [
+   [
+    "glue_stick",
+    "Yapışqan",
+    "Dairənin arxasına."
+   ],
+   [
+    "snowman",
+    "Böyükdən kiçiyə",
+    "Aşağıdan yuxarı."
+   ],
+   [
+    "carrot",
+    "Üz və papaq",
+    "Kök, düymə, papaq."
+   ]
+  ]
+ },
+ "game": {
+  "teacher": "\"Qar topu yuvarlanır\" deyir, ölçünü göstərir.",
+  "child": "əlləri ilə qar topu düzəldir, \"dondu\" deyəndə dayanır.",
+  "notes": "Müəllim əlləri çevirib deyir: \"Qar topu böyüyür!\" Uşaqlar əllərini açır. \"Dondu!\" deyəndə hamı qar adamı kimi dayanır.",
+  "title": "Oyun: \"Qar topu yuvarlanır\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "penguin",
+   "snowman",
+   "snowflake",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — qar adamları, Pıtı — oyun aparıcısı",
+  "steps": [
+   [
+    "\"Qar topu yuvarlanır\"",
+    "Əllərlə dairə çəkirik."
+   ],
+   [
+    "\"Böyük, orta, kiçik\"",
+    "Əlləri açıb yığırıq."
+   ],
+   [
+    "\"Dondu!\"",
+    "Qar adamı kimi dururuq."
+   ]
+  ],
+  "rule": "itələşmirik, yerimizdə dururuq."
+ },
+ "summary": {
+  "teacher": "qar adamlarını sərgiyə qoyur.",
+  "child": "qar adamını göstərir, hissələrini deyir.",
+  "notes": "Sərgi: \"Qar adamları ailəsi\". Növbəti dərsdə xizək düzəldəcəyik.",
+  "rows": [
+   [
+    "Qar adamı üç dairədən düzəlir",
+    "snowman"
+   ],
+   [
+    "Böyük dairə aşağıda, kiçik yuxarıda",
+    "white_circle"
+   ],
+   [
+    "Papaq, şərf və kök əlavə etdik",
+    "top_hat",
+    "scarf"
+   ],
+   [
+    "Qayçı ilə ehtiyatla kəsirik",
+    "scissors"
+   ]
+  ],
+  "question": "Qar adamının neçə dairəsi var?"
+ },
+ "final": {
+  "line1": "Üç dairə —",
+  "line2": "qar adamı hazır!",
+  "chant": "\"Böyük, orta, kiçik — qar adamı çox gözəl!\"",
+  "hero": "snowman",
+  "row": [
+   "penguin",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Pinqvin Pıtı: \"Hurra! Mənim də qar adamım var, sağ olun!\""
+ }
+}

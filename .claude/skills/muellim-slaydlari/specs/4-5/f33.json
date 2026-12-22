@@ -1,0 +1,300 @@
+{
+ "n": 33,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qarda ağ ayı ilə yeriş",
+ "slug": "f33-qarda-ag-ayi-ile-yeris-4-5-yas",
+ "cover": {
+  "line1": "Ağ ayı ilə",
+  "line2": "qarda yeriş!",
+  "size": 38,
+  "sub": "Ağbaş qışda qarlı yolla gedir!",
+  "icons": [
+   "polar_bear",
+   "snowman",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "paw_prints",
+   "ice",
+   "snowflake",
+   "clapping_hands"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "polar_bear",
+   "light_bulb",
+   "paw_prints",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağbaş qarda gəzir"
+   ],
+   [
+    "İsinmə: \"Ayı balaları\"",
+    "Qarda yerişin növləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dərin qarda yeriş",
+    "Buz zolağında yeriş",
+    "Oyun: \"Ağbaşın izləri\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dizləri qaldırıb \"dərin qarda\", kiçik addımla \"buz\" zolağında yeriyir, izlərə düzgün basır; qış geyimlərini bilir.",
+  "materials": "oyuncaq ağ ayı, ağ kağız \"qar\" parçaları, kağızdan 8 ayaq izi, mavi lent (\"buz\"), fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. İzlər arası 30 sm. Buz zolağı yerə yapışdırılmış lentdir, real sürüşkən səth yoxdur. Uşaqlar idman ayaqqabısında olsun."
+ },
+ "motivation": {
+  "title": "Ağbaş qarda gəzir!",
+  "sub": "Ağ ayı soyuğu sevir.",
+  "scene": [
+   "polar_bear",
+   "snowman",
+   "snowflake"
+  ],
+  "bubble": "Hmm-hmm! Qar nə gözəldir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağbaş: \"Salam, dostlar!\""
+   ],
+   [
+    "Qarı göstərir",
+    "\"Qar dizə çatır, yeriyin!\""
+   ],
+   [
+    "İsinirik",
+    "\"Ayı balaları\": yellən, qolları yelləyib addımla."
+   ]
+  ],
+  "teacher": "ayını göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Ağbaşa salam verir, ayı kimi isinir.",
+  "notes": "İsinmə: ayı kimi yellənirik, qolları irəli-geri yelləyirik, yerində 8 ağır addım atırıq, əlləri ovuşdururuq."
+ },
+ "concept": {
+  "title": "Qarda necə yeriyirik?",
+  "sub": "Ağbaş göstərir.",
+  "visual": [
+   [
+    "person_walking",
+    "Yüksək addım"
+   ],
+   [
+    "footprints",
+    "Kiçik addım"
+   ],
+   [
+    "paw_prints",
+    "İzə bas"
+   ],
+   [
+    "ice",
+    "Buzda ehtiyat"
+   ]
+  ],
+  "facts": [
+   "Dərin qarda dizi yüksək qaldırırıq",
+   "Buzda kiçik addımla, qolları açıb yeriyirik"
+  ],
+  "teacher": "hər yerişi göstərir.",
+  "child": "yerində yeriyişi təkrar edir.",
+  "notes": "Müəllim: \"Qar dərindir — dizləri qaldırıb irəli bas. Buz sürüşkəndir — kiçik addımlar, qollar yanlara açıq.\" Əvvəl yerində sınayırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ağbaş kimdir?",
+    "polar_bear"
+   ],
+   [
+    "Qar dərin olanda necə yeriyirik?",
+    "person_walking"
+   ],
+   [
+    "Buzda necə yeriyirik?",
+    "ice"
+   ],
+   [
+    "Qışda nə geyinirik?",
+    "coat"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Ağ ayı. 2) Dizləri qaldırırıq. 3) Kiçik addımla, ehtiyatla. 4) Palto, şapka, əlcək."
+ },
+ "more": {
+  "title": "Qışda ehtiyat",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "coat",
+    "Geyim",
+    "İsti geyin."
+   ],
+   [
+    "ice",
+    "Buz",
+    "Qaçmırıq."
+   ],
+   [
+    "raised_hand",
+    "Qollar",
+    "Yanlara aç."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Qışda çölə çıxanda isti geyinirik, buz üstündə qaçmırıq, ayaqlar quru olur."
+ },
+ "life": {
+  "title": "Qış geyimləri",
+  "sub": "Soyuqda isti geyinirik.",
+  "items": [
+   [
+    "coat",
+    "Palto"
+   ],
+   [
+    "winter_hat",
+    "Şapka"
+   ],
+   [
+    "gloves",
+    "Əlcək"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunu nə vaxt geyinirik?\"",
+  "child": "geyimin adını deyir.",
+  "notes": "Tərbiyəvi an: geyimimizi özümüz seçib geyinirik; ayaqlarımız isti olsun."
+ },
+ "task1": {
+  "title": "Dərin qarda yeri!",
+  "sub": "Dizləri qaldır.",
+  "corner": "polar_bear",
+  "cards": [
+   [
+    "snowflake",
+    "Qar zolağı",
+    "Ağ kağızlar."
+   ],
+   [
+    "person_walking",
+    "Yeri",
+    "Dizləri qaldır."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "zolağı ağ kağızla düzür, yerişi göstərir.",
+  "child": "kağızların üstündən dizləri qaldırıb yeriyir.",
+  "notes": "6 m-lik zolaqda ağ kağız parçaları səpilir. Hər uşaq 2 dəfə yeriyir."
+ },
+ "task2": {
+  "title": "Buzda ehtiyatla!",
+  "sub": "Kiçik addımlarla.",
+  "cards": [
+   [
+    "ice",
+    "Buz zolağı",
+    "Mavi lent."
+   ],
+   [
+    "footprints",
+    "Kiçik addım",
+    "Ayaq-ayaq yanında."
+   ],
+   [
+    "raised_hand",
+    "Qolları aç",
+    "Tarazlıq saxla."
+   ]
+  ],
+  "teacher": "lenti yapışdırır, kiçik addımı göstərir.",
+  "child": "lent boyunca kiçik addımla yeriyir.",
+  "notes": "Buz zolağı yerdə mavi lentlə (eni 20–30 sm). Lentdən çıxmırıq. Tarazlığı itirən uşağa əl uzadın."
+ },
+ "game": {
+  "title": "Oyun: \"Ağbaşın izləri\"",
+  "sub": "Diqqət · 4–5 dəqiqə",
+  "scene": [
+   "polar_bear",
+   "paw_prints",
+   "snowflake",
+   "footprints"
+  ],
+  "caption": "İzlər — Ağbaşın yolu",
+  "steps": [
+   [
+    "İzləri düzürük",
+    "Yerdə 8 iz."
+   ],
+   [
+    "İzdən-izə basırıq",
+    "Ağbaş kimi yeriyirik."
+   ],
+   [
+    "Ağbaşın evinə çatırıq",
+    "Buz yurduna çatdıq."
+   ]
+  ],
+  "rule": "izdən çıxmırıq, yalnız yeriyirik.",
+  "teacher": "izləri düzür, siqnal verir.",
+  "child": "izlərə basaraq yeriyir.",
+  "notes": "İzlərin sayı 8-dir, uşaqlar birlikdə sayır. İkinci dəfə izlər arasını artırırıq (35 sm). 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dərin qarda yeridik",
+    "person_walking"
+   ],
+   [
+    "Buzda ehtiyatla yeridik",
+    "ice"
+   ],
+   [
+    "İzlərə basdıq",
+    "paw_prints"
+   ],
+   [
+    "Qış geyimlərini tanıdıq",
+    "coat",
+    "winter_hat"
+   ]
+  ],
+  "question": "Qışda necə geyinirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Cavab: isti, qat-qat geyinirik. Sakitləşdirmə: \"Ağbaş yuxuya gedir\" — uşaqlar yavaş addımla gəzib oturur, gözləri yumub 4 dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən qışın",
+  "line2": "qəhrəmanısan!",
+  "chant": "\"Hmm-hmm, bas-bas — qarda yeriyirik!\"",
+  "hero": "polar_bear",
+  "row": [
+   "paw_prints",
+   "snowflake",
+   "clapping_hands"
+  ],
+  "notes": "Ağbaş: \"Əla yeridiniz! Qış çox gözəldir.\""
+ }
+}

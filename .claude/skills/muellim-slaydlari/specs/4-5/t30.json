@@ -1,0 +1,301 @@
+{
+ "n": 30,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Yarpaqda parabüzən\" (gil işi)",
+ "slug": "t30-yarpaqda-parabuzen-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Yarpaqda",
+  "line2": "parabüzən",
+  "size": 44,
+  "sub": "Qurbağa Qurri yarpaqda qonaq axtarır!",
+  "icons": [
+   "dragonfly",
+   "fallen_leaf",
+   "frog",
+   "girl"
+  ],
+  "row": [
+   "plasticine",
+   "herb",
+   "droplet",
+   "sparkles"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbağa Qurri gəlir"
+   ],
+   [
+    "Parabüzən necədir?",
+    "Yarpağı və gövdəni düzəldirik",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və baş",
+    "Qanadlar",
+    "Oyun: \"Parabüzən qonur\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən parabüzənin gövdəsini (uzun çubuq), başını və dörd qanadını düzəldib yarpağa yerləşdirir; \"yarpaq\", \"qanad\", \"göz\", \"gövdə\" sözlərini işlədir; qanadları sayır (4).",
+  "materials": "yaşıl və qəhvəyi karton yarpaq (altlıq), plastilin (yaşıl, göy, ağ), plastilin lövhəsi, stek, nəm salfet; oyuncaq qurbağa, parabüzən şəkli.",
+  "notes": "Həftənin mövzusu: «Qışlayan və köçəri quşlar / «Ana quşun yuxusu»». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Yarpağı əvvəlcədən kartondan kəsin. Qanadlar üçün plastilini nazik yastılatmaq lazımdır. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Qurbağa Qurri gəlir",
+  "sub": "Gölməçənin yanında.",
+  "scene": [
+   "frog",
+   "dragonfly",
+   "sparkles"
+  ],
+  "bubble": "Quə-quə! Mən Qurbağa Qurriyəm. Yarpaqda uçan bir dost axtarıram!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Quə-quə\" deyirik."
+   ],
+   [
+    "Qurri axtarır",
+    "Ətrafa baxırıq."
+   ],
+   [
+    "Dost düzəldək",
+    "Parabüzən düzəldək."
+   ]
+  ],
+  "teacher": "qurbağanı və yarpağı göstərir.",
+  "child": "qurbağaya baxır, səsi təqlid edir.",
+  "notes": "Müəllim: \"Parabüzən suyun yanında yaşayır, uçur, yarpağa qonur.\" (Parabüzən yayda görünür.)"
+ },
+ "concept": {
+  "title": "Parabüzən necədir?",
+  "sub": "Dörd qanadı, böyük gözü var.",
+  "visual": [
+   [
+    "dragonfly",
+    "Parabüzən"
+   ],
+   [
+    "fallen_leaf",
+    "Yarpaq"
+   ],
+   [
+    "droplet",
+    "Su damlası"
+   ],
+   [
+    "eyes",
+    "Böyük gözlər"
+   ]
+  ],
+  "facts": [
+   "Parabüzənin dörd qanadı var",
+   "Gövdəsi uzun və nazikdir"
+  ],
+  "teacher": "şəkildə hissələri göstərir.",
+  "child": "göstərir: \"qanad\", \"göz\".",
+  "notes": "Əsas sözlər: PARABÜZƏN, YARPAQ, QANAD, GÖZ, GÖVDƏ. Parabüzən 6 ayaqlıdır — ayaqları kiçikdir, düzəltməyə ehtiyac yoxdur.",
+  "corner": "sparkles"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "dragonfly"
+   ],
+   [
+    "Neçə qanadı var?",
+    "keycap_4"
+   ],
+   [
+    "Parabüzən harada qonur?",
+    "fallen_leaf"
+   ],
+   [
+    "Parabüzənlə kim dostdur?",
+    "frog"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Parabüzən. 2) Dörd. 3) Yarpaqda, otda. 4) Qurbağa Qurri. Sual 2 üçün qanadları göstərib sayın."
+ },
+ "more": {
+  "title": "Yarpağı və gövdəni düzəldirik",
+  "sub": "Uzun çubuq və kürə.",
+  "cols": [
+   [
+    "plasticine",
+    "1. Çubuq",
+    "Gövdə — uzun."
+   ],
+   [
+    "clay_ball",
+    "2. Kürə",
+    "Baş — kiçik."
+   ],
+   [
+    "clay_lump",
+    "3. Qanad",
+    "Yastı və nazik."
+   ]
+  ],
+  "teacher": "addım-addım parabüzən düzəldir.",
+  "child": "barmaqları ilə çubuq yoğurur.",
+  "notes": "Çubuğu stolun üstündə ovuc ilə yuvarlayın. Qanadı barmaq ucu ilə yastılayın."
+ },
+ "life": {
+  "title": "Gölməçədə kimlər var?",
+  "sub": "Su yanındakı sakinlər.",
+  "items": [
+   [
+    "frog",
+    "Qurbağa"
+   ],
+   [
+    "dragonfly",
+    "Parabüzən"
+   ],
+   [
+    "duck",
+    "Ördək"
+   ],
+   [
+    "fish",
+    "Balıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ördək suda üzür.\"",
+  "child": "adını deyir, sevdiyini göstərir.",
+  "notes": "Soruşun: \"Suyun yanında nə yaşayır?\" Hər cavab qəbul edilir."
+ },
+ "task1": {
+  "title": "Gövdə və baş",
+  "sub": "Çubuq + göz.",
+  "corner": "dragonfly",
+  "cards": [
+   [
+    "plasticine",
+    "Gövdə",
+    "Uzun yaşıl çubuq."
+   ],
+   [
+    "clay_ball",
+    "Baş",
+    "Kiçik kürə."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "İki ağ nöqtə."
+   ]
+  ],
+  "teacher": "çubuğu yoğurub başı birləşdirir.",
+  "child": "gövdə və baş düzəldir.",
+  "notes": "Başı gövdənin bir ucuna yüngülcə basın. Gözlər iri olur — parabüzənin gözləri böyükdür."
+ },
+ "task2": {
+  "title": "Qanadlar",
+  "sub": "Dörd yastı qanad.",
+  "cards": [
+   [
+    "clay_lump",
+    "Qanad düzəlt",
+    "Yastı oval."
+   ],
+   [
+    "dragonfly",
+    "Dörd qanad",
+    "İki sağda, iki solda."
+   ],
+   [
+    "fallen_leaf",
+    "Yarpağa qoy",
+    "Altlığa yerləşdir."
+   ]
+  ],
+  "teacher": "qanadı gövdəyə basaraq göstərir.",
+  "child": "dörd qanad düzəldir, yarpağa qoyur.",
+  "notes": "Qanadı çox nazik etməyin, yoxsa qopar. Rənglərini dəyişə bilər (göy, ağ)."
+ },
+ "game": {
+  "title": "Oyun: \"Parabüzən qonur\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "dragonfly",
+   "fallen_leaf",
+   "frog",
+   "herb"
+  ],
+  "caption": "Yarpaq şəkilləri yerdə, uşaqlar — parabüzənlər",
+  "steps": [
+   [
+    "\"Parabüzən uçur\"",
+    "Əllərimizi qanad edirik."
+   ],
+   [
+    "\"Yarpaq!\"",
+    "Yarpağın üstünə gedirik."
+   ],
+   [
+    "\"Qonur!\"",
+    "Çömbələ otururuq."
+   ]
+  ],
+  "rule": "itələmirik, bir yarpaqda 2 uşaq ola bilər.",
+  "teacher": "yarpaq şəkillərini yerə qoyur.",
+  "child": "uçub yarpaqda qonur.",
+  "notes": "Yarpaq sayını azaltmayın. Qurri: \"Quə! Hamı qondu!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Parabüzənin dörd qanadı var",
+    "dragonfly"
+   ],
+   [
+    "Qanadları gildən düzəltdik",
+    "plasticine"
+   ],
+   [
+    "Parabüzən yarpaqda qonur",
+    "fallen_leaf"
+   ],
+   [
+    "Qurbağa dostunu tapdı",
+    "frog"
+   ]
+  ],
+  "question": "Sənin parabüzənin nə rəngdədir?",
+  "teacher": "işləri sərgiyə qoyur.",
+  "child": "parabüzənini göstərir, qanadları sayır.",
+  "notes": "Sərgi: \"Gölməçənin sakinləri\". Növbəti dərsdə heyvanları başqa materialla düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Qanad, göz —",
+  "line2": "parabüzən hazır!",
+  "chant": "\"Uç, parabüzən, yarpağa qon, Qurri deyir: sağ ol, dostum!\"",
+  "hero": "dragonfly",
+  "row": [
+   "frog",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Qurbağa Qurri: \"Quə-quə! Dostumu tapdım, sağ olun!\""
+ }
+}

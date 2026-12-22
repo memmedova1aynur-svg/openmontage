@@ -1,0 +1,296 @@
+{
+ "n": 40,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qış geyimləri",
+ "slug": "e40-qis-geyimleri-4-5-yas",
+ "cover": {
+  "line1": "Qış",
+  "line2": "geyimləri",
+  "size": 50,
+  "sub": "Pinqvin Pingi isti geyinmək istəyir!",
+  "icons": [
+   "penguin",
+   "coat",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "winter_hat",
+   "scarf",
+   "gloves",
+   "hiking_boot"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "coat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pinqvin Pingi üşüyür"
+   ],
+   [
+    "Qışda nə geyinirik?",
+    "Qış və yay geyimləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Pingini geyindirək",
+    "Qış, yoxsa yay?",
+    "Oyun: \"Geyin və getdik\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qış geyimlərini (palto, papaq, şərf, əlcək, çəkmə, corab) adlandırır və təyinatını bilir; qış və yay geyimini ayırır; \"Qışda ... geyinirik, çünki ...\" cümləsini qurur.",
+  "materials": "oyuncaq pinqvin, qış və yay geyimlərinin şəkilləri (və ya oyuncaq geyimlər), palto, papaq, şərf, əlcək, çəkmə, iki səbət.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Həftənin mövzusu: «Şaxta baba / Qış». Təhlükəsizlik: geyinəndə bir-birimizə kömək edirik, tələsib itələmirik, ayaqqabı bağlarına diqqət. Gigiyena: başqasının papağını geyinmirik. Şərf boynu sıxmasın."
+ },
+ "motivation": {
+  "title": "Pinqvin Pingi üşüyür",
+  "sub": "Qarlı küçədə nə edək?",
+  "scene": [
+   "penguin",
+   "cold_face",
+   "snowflake"
+  ],
+  "bubble": "Brr, üşüyürəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pingi: \"Brr! Salam...\""
+   ],
+   [
+    "Nə olub?",
+    "\"Çox soyuqdur, üşüyürəm.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, isti geyindirək!\""
+   ]
+  ],
+  "teacher": "pinqvini göstərir, üşüyən kimi titrəyir.",
+  "child": "Pingiyə təsəlli verir, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Pingi qarlı küçəyə çıxıb, amma isti geyimi yoxdur. Gəlin, ona qış geyimləri seçək.\""
+ },
+ "concept": {
+  "title": "Qışda nə geyinirik?",
+  "sub": "İsti geyimlər.",
+  "corner": "coat",
+  "visual": [
+   [
+    "coat",
+    "Palto"
+   ],
+   [
+    "winter_hat",
+    "Papaq"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ],
+   [
+    "gloves",
+    "Əlcək"
+   ]
+  ],
+  "facts": [
+   "Qışda soyuqdur, isti geyinirik",
+   "Geyim bizi üşütməkdən qoruyur"
+  ],
+  "teacher": "geyimi göstərir, bədənin hansı yerində geyildiyini soruşur.",
+  "child": "geyimi adlandırır, geyinmə hərəkətini göstərir.",
+  "notes": "Əsas sözlər: PALTO, PAPAQ, ŞƏRF, ƏLCƏK, ÇƏKMƏ. Cümlə: \"Papaq başımı qoruyur.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pingi niyə üşüyür?",
+    "cold_face"
+   ],
+   [
+    "Başımıza nə qoyuruq?",
+    "winter_hat"
+   ],
+   [
+    "Əlimizə nə geyinirik?",
+    "gloves"
+   ],
+   [
+    "Ayağımıza nə geyinirik?",
+    "hiking_boot"
+   ]
+  ],
+  "teacher": "sual verir, geyimi şəkildə göstərir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Hava soyuqdur. 2) Papaq. 3) Əlcək. 4) Çəkmə və corab."
+ },
+ "more": {
+  "title": "Qış və yay geyimləri",
+  "sub": "Fərqi tapaq.",
+  "cols": [
+   [
+    "coat",
+    "Qış",
+    "Soyuq olur: palto, şərf, çəkmə geyinirik."
+   ],
+   [
+    "t_shirt",
+    "Yay",
+    "İsti olur: köynək, şort geyinirik."
+   ]
+  ],
+  "teacher": "iki səbət göstərir: \"Qış geyimi hansıdır?\"",
+  "child": "geyimi səbətə qoyur, izah edir.",
+  "notes": "Cümlə: \"Qışda palto geyinirik, çünki soyuqdur.\" Fərq: qalın və nazik geyim."
+ },
+ "life": {
+  "title": "Geyimə qulluq",
+  "sub": "Səliqəli olaq.",
+  "items": [
+   [
+    "wardrobe",
+    "Şkafa yığırıq"
+   ],
+   [
+    "washing_machine",
+    "Yuyuruq"
+   ],
+   [
+    "socks",
+    "Cütünü tapırıq"
+   ],
+   [
+    "coat",
+    "Səliqə ilə asırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Geyimi qoruyuruq.\"",
+  "child": "şəkli adlandırır, \"Mən ...\" deyir.",
+  "notes": "Uşaq deyir: \"Mən paltomu asıram. Mən corabın cütünü tapıram.\""
+ },
+ "task1": {
+  "title": "Pingini geyindirək",
+  "sub": "Başdan ayağa.",
+  "corner": "penguin",
+  "cards": [
+   [
+    "winter_hat",
+    "Papaq",
+    "Başına geyin."
+   ],
+   [
+    "scarf",
+    "Şərf",
+    "Boynuna sar."
+   ],
+   [
+    "hiking_boot",
+    "Çəkmə",
+    "Ayağına geyin."
+   ]
+  ],
+  "teacher": "geyimləri göstərir, addımları sıralayır.",
+  "child": "geyimi Pingiyə “geyindirir”, adlandırır.",
+  "notes": "Uşaq deyir: \"Pingiyə papaq geyindirdim.\" Sonda Pingi: \"İndi isti oldu!\""
+ },
+ "task2": {
+  "title": "Qış, yoxsa yay?",
+  "sub": "Hansı geyim hansı fəsildə?",
+  "cards": [
+   [
+    "coat",
+    "Qış",
+    "Soyuqda geyinirik."
+   ],
+   [
+    "shorts",
+    "Yay",
+    "İsti havada geyinirik."
+   ],
+   [
+    "sunglasses",
+    "Yay",
+    "Günəşdən qorunuruq."
+   ]
+  ],
+  "teacher": "kartı göstərir: \"Bu geyim hansı fəsil üçündür?\"",
+  "child": "fəsli seçir, səbət seçimi ilə izah edir.",
+  "notes": "Uşaq deyir: \"Şort yay üçündür, çünki isti olur.\" Səhv seçəndə Pingi \"Brr!\" deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Geyin və getdik\"",
+  "sub": "Tez, amma səliqəli! · 4–5 dəqiqə",
+  "scene": [
+   "penguin",
+   "coat",
+   "winter_hat",
+   "gloves"
+  ],
+  "caption": "Qış geyimləri yığını, Pingi yanında",
+  "steps": [
+   [
+    "Geyimi seç",
+    "Qış geyimini tap."
+   ],
+   [
+    "Geyin",
+    "Papaq, şərf, əlcək."
+   ],
+   [
+    "\"Getdik!\"",
+    "Pingi ilə gəzirik."
+   ]
+  ],
+  "rule": "tələsib itələmirik, bir-birimizə kömək edirik.",
+  "teacher": "işarə verir, seçimi yoxlayır.",
+  "child": "geyim seçir, geyinir, adlandırır.",
+  "notes": "Hər uşaq 1–2 geyim seçir; yay geyimi seçsə, Pingi \"Brr!\" deyir. 3 dəfə təkrar."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qışda isti geyinirik",
+    "coat"
+   ],
+   [
+    "Papaq, şərf, əlcək, çəkmə",
+    "winter_hat",
+    "scarf"
+   ],
+   [
+    "Yay geyimi qışda yaramır",
+    "t_shirt"
+   ],
+   [
+    "Geyimə səliqə ilə baxırıq",
+    "wardrobe"
+   ]
+  ],
+  "question": "Sən qışda nə geyinirsən?",
+  "teacher": "hər geyimi göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Qışda nə geyinirik? Başımıza nə qoyuruq? Niyə?\" Növbə ilə geyim təsvir edirik."
+ },
+ "final": {
+  "line1": "Biz isti",
+  "line2": "geyinirik!",
+  "chant": "\"Papaq, şərf, əlcək — qış bizə qorxulu deyil!\"",
+  "hero": "penguin",
+  "row": [
+   "winter_hat",
+   "scarf",
+   "gloves"
+  ],
+  "notes": "Pingi sevinir: \"İndi çox istidir! Sağ olun, uşaqlar!\""
+ }
+}

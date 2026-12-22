@@ -1,0 +1,303 @@
+{
+ "n": 13,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Qızıl payız\" (rəsm)",
+ "slug": "t13-qizil-payiz-resm-4-5-yas",
+ "cover": {
+  "line1": "Qızıl",
+  "line2": "payız",
+  "size": 50,
+  "sub": "Sincab Qəşəng payız rənglərini axtarır!",
+  "icons": [
+   "squirrel",
+   "autumn_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "maple_leaf",
+   "fallen_leaf",
+   "paintbrush",
+   "artist_palette"
+  ],
+  "deco": "sun_behind_cloud"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sincab payızı axtarır"
+   ],
+   [
+    "Payız nə rəngdədir?",
+    "Ağacı necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və budaqlar",
+    "Barmaqla yarpaqlar",
+    "Oyun: \"Yarpaq rəqsi\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ağacın gövdəsini və budaqlarını qəhvəyi fırça ilə çəkir; yarpaqları barmaq izi ilə sarı, narıncı, qırmızı rəngdə vurur; \"payız\", \"yarpaq\", \"gövdə\", \"budaq\" sözlərini işlədir.",
+  "materials": "albom vərəqləri, qəhvəyi guaş, sarı, narıncı, qırmızı guaş, yoğun fırça, hər rəng üçün ayrı qab, nəm salfet, önlük; oyuncaq sincab, real payız yarpaqları, səbət.",
+  "notes": "Həftənin mövzusu: «Payız / Payızda təbiət». Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Barmaq izi: barmağı boyaya batırıb vərəqə yüngül basırıq, sürtmürük. Hər rəngdən sonra barmağı salfetlə silirik. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Sincab payızı axtarır",
+  "sub": "Meşədə yarpaqlar qızılı oldu.",
+  "scene": [
+   "squirrel",
+   "autumn_tree",
+   "sparkles"
+  ],
+  "bubble": "Çıq-çıq! Mən Sincab Qəşəngəm. Meşə qızıl oldu! Mənə payızı çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sincab kimi quyruq yelləyirik."
+   ],
+   [
+    "Meşə qızıl olub",
+    "Yarpaqlar sarı və qırmızıdır."
+   ],
+   [
+    "Payızı çəkək!",
+    "Sincab şəkil gözləyir."
+   ]
+  ],
+  "teacher": "sincabı və payız yarpaqlarını göstərir.",
+  "child": "yarpaqlara baxır, rəngini deyir.",
+  "notes": "Müəllim: \"Payızda yarpaqlar rəngini dəyişir və yerə düşür.\" Soruşun: \"Hansı rəngi görürsən?\""
+ },
+ "concept": {
+  "title": "Payız nə rəngdədir?",
+  "sub": "Sarı, narıncı, qırmızı.",
+  "visual": [
+   [
+    "yellow_circle",
+    "Sarı"
+   ],
+   [
+    "orange_circle",
+    "Narıncı"
+   ],
+   [
+    "red_circle",
+    "Qırmızı"
+   ],
+   [
+    "brown_circle",
+    "Qəhvəyi gövdə"
+   ]
+  ],
+  "facts": [
+   "Yayda yarpaq yaşıl olur",
+   "Payızda sarı, qırmızı olur"
+  ],
+  "teacher": "yarpaqları rəngə görə düzür: \"Bu sarıdır.\"",
+  "child": "rəngi göstərib adını deyir.",
+  "notes": "Əsas sözlər: PAYIZ, YARPAQ, GÖVDƏ, BUDAQ, SARI, NARINCI, QIRMIZI. Müqayisə edin: yaşıl yarpaq — yay, sarı yarpaq — payız.",
+  "corner": "autumn_tree"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yarpaqlar hansı rəngdədir?",
+    "maple_leaf"
+   ],
+   [
+    "Gövdə hansı rəngdədir?",
+    "wood"
+   ],
+   [
+    "Sincab nə yığır?",
+    "chestnut"
+   ],
+   [
+    "Yarpaq yerə necə düşür?",
+    "leaf_fluttering_in_wind"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Sarı, narıncı, qırmızı. 2) Qəhvəyi. 3) Qoz, fındıq. 4) Yavaş-yavaş, küləklə."
+ },
+ "more": {
+  "title": "Ağacı necə çəkirik?",
+  "sub": "Gövdə → budaq → yarpaq.",
+  "cols": [
+   [
+    "wood",
+    "1. Gövdə",
+    "Qəhvəyi — aşağıdan yuxarı."
+   ],
+   [
+    "paintbrush",
+    "2. Budaq",
+    "Gövdədən yanlara."
+   ],
+   [
+    "maple_leaf",
+    "3. Yarpaq",
+    "Barmaq izi ilə."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım göstərir, hər hissəni adlandırır.",
+  "child": "barmağı ilə havada gövdə çəkir.",
+  "notes": "Gövdə vərəqin aşağısından başlasın. Budaqları \"ağacın qolları\" adlandırın."
+ },
+ "life": {
+  "title": "Payızda meşədə nə var?",
+  "sub": "Sincabın payız yığımı.",
+  "items": [
+   [
+    "maple_leaf",
+    "Sarı yarpaq"
+   ],
+   [
+    "pine_cone",
+    "Küknar qozası"
+   ],
+   [
+    "chestnut",
+    "Şabalıd"
+   ],
+   [
+    "mushroom",
+    "Göbələk"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sincab qoz yığır.\"",
+  "child": "adını deyir, birini seçir.",
+  "notes": "Gəzintidə yerdən yarpaq və qozalar toplayın, rəngə görə düzün. Yerdən yığılan heç nəyi ağıza almırıq."
+ },
+ "task1": {
+  "title": "Gövdə və budaqlar",
+  "sub": "Qəhvəyi fırça ilə.",
+  "corner": "wood",
+  "cards": [
+   [
+    "paintbrush",
+    "Qəhvəyi fırça",
+    "Üç barmaqla tut."
+   ],
+   [
+    "wood",
+    "Gövdə",
+    "Aşağıdan yuxarı."
+   ],
+   [
+    "deciduous_tree",
+    "Budaqlar",
+    "Yanlara və yuxarı."
+   ]
+  ],
+  "teacher": "vərəqdə gövdə və iki budaq çəkir.",
+  "child": "gövdə və 2–3 budaq çəkir.",
+  "notes": "Gövdə vərəqin ortasında olsun. Boya qurusun (2 dəq): bu vaxt rəngləri təkrar edin."
+ },
+ "task2": {
+  "title": "Barmaqla yarpaqlar",
+  "sub": "Sarı, narıncı, qırmızı.",
+  "corner": "maple_leaf",
+  "cards": [
+   [
+    "yellow_circle",
+    "Sarı iz",
+    "Barmağı boyaya batır."
+   ],
+   [
+    "orange_circle",
+    "Narıncı iz",
+    "Budağın yanına bas."
+   ],
+   [
+    "red_circle",
+    "Qırmızı iz",
+    "Çox yarpaq olsun!"
+   ]
+  ],
+  "teacher": "bir barmaq izi basıb göstərir.",
+  "child": "üç rəngdə barmaq izi ilə yarpaq vurur.",
+  "notes": "Hər rəng üçün ayrı qab. Barmağı salfetlə silib rəngi dəyişirik. İstəyən yerə düşən yarpaq da çəkir."
+ },
+ "game": {
+  "title": "Oyun: \"Yarpaq rəqsi\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "squirrel",
+   "maple_leaf",
+   "wind_face",
+   "fallen_leaf"
+  ],
+  "caption": "Uşaqlar — payız yarpaqlarıdır",
+  "steps": [
+   [
+    "\"Yarpaqlar budaqda\"",
+    "Əllər yuxarıda, yellənirik."
+   ],
+   [
+    "\"Külək əsdi!\"",
+    "Fırlanıb yavaş enirik."
+   ],
+   [
+    "\"Yerə düşdük\"",
+    "Çömbəlib sakitləşirik."
+   ]
+  ],
+  "rule": "fırlananda yoldaşa toxunmuruq, yavaş enirik.",
+  "teacher": "sincab olur, \"külək\" və \"sakit\" sözlərini deyir.",
+  "child": "yarpaq kimi yellənir, yavaş yerə enir.",
+  "notes": "2 dəfə oynayın: güclü külək, zəif külək. Sonda sincab \"yarpaqları\" sayır: \"Bir, iki, üç, dörd, beş...\" Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Payızda yarpaqlar sarı, qırmızı olur",
+    "maple_leaf"
+   ],
+   [
+    "Gövdə qəhvəyidir, budaqlar yanlara gedir",
+    "wood"
+   ],
+   [
+    "Yarpaqları barmaq izi ilə çəkdik",
+    "paintbrush"
+   ],
+   [
+    "Sincab qoz yığır",
+    "squirrel",
+    "chestnut"
+   ]
+  ],
+  "question": "Sən hansı rəngi daha çox sevdin?",
+  "teacher": "rəsmləri \"Qızıl payız\" sərgisinə düzür.",
+  "child": "rəsmini göstərir, rəngləri deyir.",
+  "notes": "Sərgi: \"Qızıl payız\". Növbəti dərsdə göbələyi plastilindən düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Sarı, qırmızı —",
+  "line2": "qızıl payız hazır!",
+  "chant": "\"Yarpaq düşdü, yarpaq düşdü, qızıl payız gəlib çatdı!\"",
+  "hero": "autumn_tree",
+  "row": [
+   "squirrel",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Sincab Qəşəng: \"Çıq-çıq! Meşə qızıl oldu, sağ olun!\""
+ }
+}

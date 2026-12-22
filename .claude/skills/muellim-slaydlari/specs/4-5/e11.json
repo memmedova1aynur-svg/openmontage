@@ -1,0 +1,301 @@
+{
+ "n": 11,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Mənim ailəm",
+ "slug": "e11-menim-ailem-4-5-yas",
+ "cover": {
+  "line1": "Mənim",
+  "line2": "ailəm",
+  "size": 56,
+  "sub": "Kirpi Tikan ailəsini təqdim edir!",
+  "icons": [
+   "hedgehog",
+   "house_with_garden",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "woman",
+   "man",
+   "old_woman",
+   "old_man"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "house_with_garden",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpi Tikan gəldi"
+   ],
+   [
+    "Ailəmdə kimlər var?",
+    "Ailə nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ailəyə kömək",
+    "Kim nə edir?",
+    "Oyun: \"Ailə evi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ailəsinin üzvlərini (ana, ata, nənə, baba, qardaş, bacı) adlandırır; ailədə bir-birimizə qayğı göstərdiyimizi bilir; ailədə kiçik işlərdə kömək edir; \"Mənim ailəmdə ... var\" cümləsini qurur.",
+  "materials": "oyuncaq kirpi (və ya şəkli), ailə üzvlərinin şəkilləri, ev şəkli, ailə şəkilləri (uşağın gətirdiyi, istəyə görə), kiçik oyuncaq ev.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Ailə mövzusunda hər uşağın ailəsinə hörmətlə yanaşırıq; ailəsi tam olmayan uşağı narahat etmirik, ailə — sevən insanlardır. Bu həftə \"Analar və balalar\" hekayəsi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Kirpi Tikan gəldi!",
+  "sub": "O, ailəsi haqqında danışır.",
+  "scene": [
+   "hedgehog",
+   "house_with_garden",
+   "red_heart"
+  ],
+  "bubble": "Mənim ailəm böyükdür!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tikan: \"Salam, dostlar!\""
+   ],
+   [
+    "Tikan danışır",
+    "\"Mənim ailəm var.\""
+   ],
+   [
+    "Danışaq",
+    "\"Sizin ailənizdə kimlər var?\""
+   ]
+  ],
+  "teacher": "kirpini yumşaq tutur, ailə şəklini göstərir.",
+  "child": "kirpiyə ailəsi haqqında danışmağa başlayır.",
+  "notes": "Müəllim: \"Kirpi Tikan ailəsini çox sevir. Tikanları iynə kimidir, amma ürəyi yumşaqdır. Gəlin, öz ailələrimizdən danışaq.\""
+ },
+ "concept": {
+  "title": "Ailəmdə kimlər var?",
+  "sub": "Ailə — bir evdə yaşayan doğma insanlardır.",
+  "visual": [
+   [
+    "woman",
+    "Ana"
+   ],
+   [
+    "man",
+    "Ata"
+   ],
+   [
+    "old_woman",
+    "Nənə"
+   ],
+   [
+    "old_man",
+    "Baba"
+   ]
+  ],
+  "facts": [
+   "Ailədə hamı bir-birini sevir",
+   "Ailə — ən əziz yerimizdir"
+  ],
+  "teacher": "şəkilləri göstərir, hər üzvü adlandırır.",
+  "child": "şəkli adlandırır, ailəsindən danışır.",
+  "notes": "Əsas sözlər: AİLƏ, ANA, ATA, NƏNƏ, BABA. Cümlə: \"Mənim anam mehribandır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Sənin anan kimdir?",
+    "woman"
+   ],
+   [
+    "Atan nə edir?",
+    "man"
+   ],
+   [
+    "Nənən sənə nə danışır?",
+    "old_woman"
+   ],
+   [
+    "Ailənlə nə edirsən?",
+    "people_holding_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar uşağın ailəsinə görə dəyişir: \"Anam yemək bişirir. Atam işləyir. Nənəm nağıl danışır.\""
+ },
+ "more": {
+  "title": "Qardaş və bacı",
+  "sub": "Ailədə uşaqlar da var.",
+  "cols": [
+   [
+    "girl",
+    "Bacı",
+    "Bir ailənin qızıdır."
+   ],
+   [
+    "boy",
+    "Qardaş",
+    "Bir ailənin oğludur."
+   ],
+   [
+    "baby",
+    "Körpə",
+    "Ona qayğı göstəririk."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sənin qardaşın, bacın varmı?\"",
+  "child": "varsa, adını deyir, ona necə baxdığını danışır.",
+  "notes": "Qeyd: qardaşı və bacısı olmayan uşaq üçün: \"Mənim qardaşım yoxdur, amma dostlarım var.\" Körpəyə nəzakətlə yanaşırıq."
+ },
+ "life": {
+  "title": "Ailədə nə edirik?",
+  "sub": "Birlikdə vaxt keçiririk.",
+  "items": [
+   [
+    "dining_table",
+    "Birlikdə yeyirik"
+   ],
+   [
+    "open_book",
+    "Kitab oxuyuruq"
+   ],
+   [
+    "people_hugging",
+    "Qucaqlaşırıq"
+   ],
+   [
+    "house",
+    "Evdə dincəlirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Siz ailədə nə edirsiniz?\"",
+  "child": "hərəkəti seçir, öz ailəsində nə etdiyini deyir.",
+  "notes": "Uşaq deyir: \"Biz birlikdə yemək yeyirik.\" Müəllim ailədə ünsiyyətin vacibliyini vurğulayır."
+ },
+ "task1": {
+  "title": "Kim nə edir?",
+  "sub": "Ailə üzvlərinə uyğun işi seç.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "woman",
+    "Ana",
+    "Yemək bişirir."
+   ],
+   [
+    "man",
+    "Ata",
+    "İşləyir, kömək edir."
+   ],
+   [
+    "old_woman",
+    "Nənə",
+    "Nağıl danışır."
+   ]
+  ],
+  "teacher": "üzvün şəklini göstərir: \"Bu kimdir? Nə edir?\"",
+  "child": "üzvü adlandırır, nə etdiyini deyir.",
+  "notes": "Uşaq cümlə qurur: \"Nənəm nağıl danışır.\" Cavablar uşağın ailəsinə uyğun dəyişə bilər."
+ },
+ "task2": {
+  "title": "Ailəyə kömək",
+  "sub": "Sən necə kömək edirsən?",
+  "cards": [
+   [
+    "broom",
+    "Süpürgə",
+    "Anaya kömək."
+   ],
+   [
+    "watering_can",
+    "Gül suvar",
+    "Nənəyə kömək."
+   ],
+   [
+    "books",
+    "Kitabları yığ",
+    "Özümüz yığırıq."
+   ]
+  ],
+  "teacher": "əşyaları göstərir: \"Bununla kimə kömək edirsən?\"",
+  "child": "əşyanı seçir, kimə necə kömək etdiyini deyir.",
+  "notes": "Uşaq cümlə qurur: \"Mən kitabları yığıram.\" Təhlükəli əşyaları (bıçaq, isti qab) uşaqlara vermirik."
+ },
+ "game": {
+  "title": "Oyun: \"Ailə evi\"",
+  "sub": "Rolunu seç, evi qur! · 4–5 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "house_with_garden",
+   "woman",
+   "man"
+  ],
+  "caption": "Kiçik oyuncaq ev, uşaqlar — ailə üzvləri",
+  "steps": [
+   [
+    "Rol seçirik",
+    "Ana, ata, nənə və ya baba."
+   ],
+   [
+    "Evi qururuq",
+    "Oyuncaqlarla masa qururuq."
+   ],
+   [
+    "Danışırıq",
+    "Rola uyğun cümlə deyirik."
+   ]
+  ],
+  "rule": "oyuncaqları dağıtmırıq, növbə gözləyirik.",
+  "teacher": "rolları paylayır, yardımçı suallar verir.",
+  "child": "rola uyğun hərəkət edir, cümlə deyir.",
+  "notes": "Rolları dəyişib təkrar edin. Tikan: \"Mənim ailəm çox mehribandır!\" Rol ayırarkən heç kimi məcbur etməyin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ailədə ana, ata, nənə, baba var",
+    "woman",
+    "man"
+   ],
+   [
+    "Bacı və qardaş da ailədir",
+    "girl",
+    "boy"
+   ],
+   [
+    "Ailədə bir-birimizə kömək edirik",
+    "broom"
+   ],
+   [
+    "Ailəmizi sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən ailəni nə üçün sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Ailəmizdə kimlər var? Ailədə nə edirik? Ailəyə necə kömək edirik?\" Evdə ailə ilə birlikdə şəkil çəkməyi tapşırın."
+ },
+ "final": {
+  "line1": "Ailəm mənim",
+  "line2": "ən əzizimdir!",
+  "chant": "\"Ana, ata, nənə, baba — mənim ailəm!\"",
+  "hero": "hedgehog",
+  "row": [
+   "woman",
+   "man",
+   "clapping_hands"
+  ],
+  "notes": "Tikan sevinir: \"Sağ olun! Mən ailəmi çox sevirəm!\""
+ }
+}

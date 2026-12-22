@@ -1,0 +1,95 @@
+{
+ "cone": {
+  "desc": "small orange plastic sports training cone",
+  "used": [
+   "f37",
+   "f38"
+  ]
+ },
+ "gym_bench": {
+  "desc": "long low wooden gymnastics bench for kindergarten",
+  "used": [
+   "f43",
+   "f47",
+   "f49",
+   "f55"
+  ]
+ },
+ "hoop": {
+  "desc": "colorful plastic gymnastics hoop lying flat on the floor",
+  "used": [
+   "f60",
+   "f62",
+   "f69"
+  ]
+ },
+ "jump_rope": {
+  "desc": "children's skipping rope with wooden handles",
+  "used": [
+   "f50"
+  ]
+ },
+ "sandbag": {
+  "desc": "small colorful fabric sandbag for throwing",
+  "used": [
+   "f40"
+  ]
+ },
+ "arch_gate": {
+  "desc": "low colorful plastic arch gate for children to crawl under",
+  "used": [
+   "f55",
+   "f67"
+  ]
+ },
+ "whistle": {
+  "desc": "silver sports whistle on a cord",
+  "used": [
+   "f57"
+  ]
+ },
+ "floor_plank": {
+  "desc": "flat wide wooden plank lying on the floor for balance walking",
+  "used": [
+   "f40"
+  ]
+ },
+ "low_step": {
+  "desc": "low wooden step platform about 10 cm high",
+  "used": [
+   "f58",
+   "f72"
+  ]
+ },
+ "kosa_hat": {
+  "desc": "Azerbaijani Novruz Kosa character's tall felt hat",
+  "used": [
+   "f53"
+  ]
+ },
+ "xoncha_tray": {
+  "desc": "Azerbaijani Novruz holiday tray with semeni, sweets and painted eggs",
+  "used": [
+   "f54"
+  ]
+ },
+ "semeni": {
+  "desc": "green sprouted wheat (semeni) in a small dish with red ribbon",
+  "used": [
+   "f53",
+   "f54"
+  ]
+ },
+ "swallow_bird": {
+  "desc": "barn swallow bird with forked tail",
+  "used": [
+   "f69"
+  ]
+ },
+ "sparrow": {
+  "desc": "small brown house sparrow",
+  "used": [
+   "f69"
+  ]
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 53,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Milli bayramlarımız",
+ "slug": "e53-milli-bayramlarimiz-4-5-yas",
+ "cover": {
+  "line1": "Milli",
+  "line2": "bayramlarımız",
+  "size": 40,
+  "sub": "Sərçə Çimçik bayrama dəvət edir!",
+  "icons": [
+   "sparrow_45",
+   "semeni_plate",
+   "girl_national_dress",
+   "boy_national_dress"
+  ],
+  "row": [
+   "azerbaijan_flag_45",
+   "xoncha_tray_45",
+   "pakhlava_45",
+   "party_popper"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "sparrow_45",
+   "party_popper",
+   "treasure_chest",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çimçik dəvətnamə gətirir"
+   ],
+   [
+    "Bayramlarımız",
+    "Bayramda nə edirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bayramı tap",
+    "Təbrik et",
+    "Oyun: \"Bayram sandığı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3–4 bayramı adlandırır (Novruz, Yeni il, 28 May, Zəfər Günü); bayramın nişanəsini göstərir; \"Bayramınız mübarək!\" kimi təbrik sözü deyir; bayramın sevinc günü olduğunu bilir.",
+  "materials": "oyuncaq sərçə, bayram şəkilləri (səməni, yolka, bayraq), dəvətnamə kartı, kiçik sandıq, xonça şəkli, rəngli lent.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Bayramları sadə və hörmətli tonda izah edin. Uşaqların ailə ənənələrini də eşidin. Bu həftə \"Bahar bayramı\" şeiri (M.Dilbazi) ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Sərçə Çimçik dəvətnamə gətirib!",
+  "sub": "Hansı bayrama?",
+  "scene": [
+   "sparrow_45",
+   "envelope",
+   "party_popper"
+  ],
+  "bubble": "Bayram gəlir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Çimçik: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Dəvətnamə",
+    "\"Bayrama dəvət olunmusunuz!\""
+   ],
+   [
+    "Hansı bayram?",
+    "\"Gəlin, bayramları tanıyaq!\""
+   ]
+  ],
+  "teacher": "sərçəni və zərfi göstərir, şən danışır.",
+  "child": "zərfə baxır, bayram haqqında nə bildiyini deyir.",
+  "notes": "Müəllim: \"Çimçik bayrama dəvət edir. Bayram sevincli gündür: hamı gülümsəyir, bir-birini təbrik edir. Hansı bayramlarımız var?\""
+ },
+ "concept": {
+  "title": "Bayramlarımız",
+  "sub": "Sevinc və şənlik.",
+  "visual": [
+   [
+    "semeni_plate",
+    "Novruz"
+   ],
+   [
+    "christmas_tree",
+    "Yeni il"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "28 May"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Zəfər Günü"
+   ]
+  ],
+  "facts": [
+   "Bayram — sevinc günüdür",
+   "Bayramda bir-birini təbrik edirik"
+  ],
+  "teacher": "hər bayram şəklini göstərir, adını deyir.",
+  "child": "bayramın adını təkrar edir.",
+  "notes": "Əsas sözlər: BAYRAM, NOVRUZ, BAYRAQ, TƏBRİK. 28 May — Müstəqillik Günü, 8 Noyabr — Zəfər Günü. Cümlə: \"Novruz yaz bayramıdır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hansı bayramı bilirsən?",
+    "party_popper"
+   ],
+   [
+    "Novruzda nə olur?",
+    "semeni_plate"
+   ],
+   [
+    "Bayraq hansı bayramda olur?",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Bayramda nə deyirik?",
+    "speech_balloon"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümlə ilə cavab verməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Novruz, Yeni il. 2) Səməni, xonça. 3) 28 May, Zəfər Günü. 4) Bayramınız mübarək!"
+ },
+ "more": {
+  "title": "Bayramda nə edirik?",
+  "sub": "Birlikdə sevinirik.",
+  "cols": [
+   [
+    "xoncha_tray_45",
+    "Xonça hazırlayırıq",
+    "Şirniyyat qoyuruq."
+   ],
+   [
+    "people_holding_hands",
+    "Qonaq gedirik",
+    "Bir-birimizi təbrik edirik."
+   ],
+   [
+    "party_popper",
+    "Şənlənirik",
+    "Oyun oynayırıq."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayramda nə edirik?\"",
+  "child": "şəkli adlandırır, ailədə nə etdiyini deyir.",
+  "notes": "Uşaq deyir: \"Biz bayramda qonaq gedirik.\" Böyükləri ehtiramla təbrik etməyi xatırladın."
+ },
+ "life": {
+  "title": "Bayram nişanələri",
+  "sub": "Hansı bayramın nişanəsidir?",
+  "items": [
+   [
+    "semeni_plate",
+    "Səməni"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "christmas_tree",
+    "Yolka"
+   ],
+   [
+    "pakhlava_45",
+    "Paxlava"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu hansı bayramdadır?\"",
+  "child": "nişanəni adlandırır, bayramı deyir.",
+  "notes": "Uşaq deyir: \"Səməni Novruzda olur.\" Paxlava Novruz süfrəsinin şirniyyatıdır."
+ },
+ "task1": {
+  "title": "Bayramı tap",
+  "sub": "Şəkil hansı bayramdır?",
+  "corner": "sparrow_45",
+  "cards": [
+   [
+    "semeni_plate",
+    "Səməni",
+    "Novruz bayramıdır."
+   ],
+   [
+    "christmas_tree",
+    "Yolka",
+    "Yeni il bayramıdır."
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq",
+    "28 May bayramıdır."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu hansı bayramdır?\"",
+  "child": "bayramı deyir, səbəbini izah edir.",
+  "notes": "Uşaq deyir: \"Bu Novruzdur, çünki səməni var.\" Səhv olarsa, birlikdə düzəldirik."
+ },
+ "task2": {
+  "title": "Təbrik et",
+  "sub": "Xoş söz de.",
+  "cards": [
+   [
+    "handshake",
+    "Əl veririk",
+    "\"Təbrik edirəm!\""
+   ],
+   [
+    "people_hugging",
+    "Qucaqlaşırıq",
+    "\"Bayramınız mübarək!\""
+   ],
+   [
+    "speech_balloon",
+    "Xoş söz",
+    "\"Sağlıq olsun!\""
+   ]
+  ],
+  "teacher": "uşağı yanına çağırır, təbrik nümunəsi göstərir.",
+  "child": "yoldaşını təbrik edir, əl verir.",
+  "notes": "Hər uşaq iki nəfəri təbrik edir. Uşaqlar bir-birinin üzünə baxıb gülümsəyir. Zərərsiz yaxınlıq: yüngül qucaq."
+ },
+ "game": {
+  "title": "Oyun: \"Bayram sandığı\"",
+  "sub": "Sandıqdan şəkil çək! · 3–4 dəqiqə",
+  "scene": [
+   "treasure_chest",
+   "semeni_plate",
+   "azerbaijan_flag_45",
+   "xoncha_tray_45"
+  ],
+  "caption": "Sandıqda bayram şəkilləri",
+  "steps": [
+   [
+    "Sandığa gəlirik",
+    "Növbə ilə gəlirik."
+   ],
+   [
+    "Şəkil çəkirik",
+    "Sandıqdan bir şəkil götürürük."
+   ],
+   [
+    "Bayramı deyirik",
+    "\"Bu Novruzdur!\""
+   ]
+  ],
+  "rule": "növbə gözləyirik, şəkli əlimizdə tuturuq.",
+  "teacher": "sandığı açır, uşağı dəvət edir.",
+  "child": "şəkli götürüb bayramı deyir.",
+  "notes": "Düzgün cavabdan sonra bayram şəkli panoya yapışdırılır. Oyunu 6–8 uşaqla təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bayram sevinc günüdür",
+    "party_popper"
+   ],
+   [
+    "Novruz yaz bayramıdır",
+    "semeni_plate",
+    "xoncha_tray_45"
+   ],
+   [
+    "28 May Bayraq bayramıdır",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Bayramda təbrik edirik",
+    "handshake"
+   ]
+  ],
+  "question": "Sən hansı bayramı sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Hansı bayramları öyrəndik? Bayramda nə deyirik?\" Çimçik sevinir: \"Mən də bayrama gedirəm!\""
+ },
+ "final": {
+  "line1": "Bayramımız",
+  "line2": "mübarək!",
+  "chant": "\"Bayram gəldi, sevinək, hamını təbrik edək!\"",
+  "hero": "sparrow_45",
+  "row": [
+   "party_popper",
+   "azerbaijan_flag_45",
+   "xoncha_tray_45"
+  ],
+  "notes": "Çimçik oxuyur: \"Bayramınız mübarək, uşaqlar!\""
+ }
+}

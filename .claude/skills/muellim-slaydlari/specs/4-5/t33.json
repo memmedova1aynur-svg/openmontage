@@ -1,0 +1,301 @@
+{
+ "n": 33,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Qar dənəciyi\" (dekorativ rəsm)",
+ "slug": "t33-qar-denesi-dekorativ-resm-4-5-yas",
+ "cover": {
+  "line1": "Qar",
+  "line2": "dənəciyi",
+  "size": 56,
+  "sub": "Pinqvin Pingi qar dənəsi axtarır!",
+  "icons": [
+   "snowflake",
+   "penguin",
+   "cloud_with_snow",
+   "girl"
+  ],
+  "row": [
+   "blue_circle",
+   "white_circle",
+   "snowman",
+   "sparkles"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pinqvin Pingi gəlir"
+   ],
+   [
+    "Qar dənəsi necədir?",
+    "Qar dənəsini necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Mərkəzi xətlər",
+    "Naxışları əlavə et",
+    "Oyun: \"Qar yağır\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq tünd göy vərəqdə ağ rənglə qar dənəsini çəkir: ortada xaç, sonra şüalar və naxışlar; \"qar dənəsi\", \"şüa\", \"naxış\" sözlərini işlədir; naxışları simmetrik yerləşdirir.",
+  "materials": "tünd göy və ya mavi vərəqlər, ağ guaş (və ya ağ mum karandaş), fırça, su qabı, salfet; oyuncaq pinqvin, qar dənəsi şəkilləri, pambıq.",
+  "notes": "Həftənin mövzusu: «Biz qışı sevirik / Buz niyə əriyir?». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Ağ boya göy fonda yaxşı görünür. Qar dənəsinin 6 şüası var — uşaqlara 4 və ya 6 şüa çəkmək kifayətdir. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Pinqvin Pingi gəlir",
+  "sub": "Qar yağır.",
+  "scene": [
+   "penguin",
+   "snowflake",
+   "sparkles"
+  ],
+  "bubble": "Mən Pinqvin Pingiyəm! Göydən çox qar dənəsi düşür. Onları çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pinqvinə əl yelləyirik."
+   ],
+   [
+    "Qar yağır",
+    "Barmaqlarla qar təsvir edirik."
+   ],
+   [
+    "Qar dənəsi çəkək",
+    "Ağ rənglə çəkirik."
+   ]
+  ],
+  "teacher": "pinqvini və qar dənəsi şəklini göstərir.",
+  "child": "qara baxır, \"qar\" deyir.",
+  "notes": "Müəllim: \"Qar dənəsi çox kiçikdir, amma çox gözəldir. Hər qar dənəsi fərqlidir.\""
+ },
+ "concept": {
+  "title": "Qar dənəsi necədir?",
+  "sub": "Şüaları var, simmetrikdir.",
+  "visual": [
+   [
+    "snowflake",
+    "Qar dənəsi"
+   ],
+   [
+    "white_circle",
+    "Ağ rəng"
+   ],
+   [
+    "blue_circle",
+    "Mavi fon"
+   ],
+   [
+    "sparkles",
+    "Naxış"
+   ]
+  ],
+  "facts": [
+   "Qar dənəsinin 6 şüası var",
+   "Hər şüa eyni olur"
+  ],
+  "teacher": "qar dənəsinin şəklini göstərir.",
+  "child": "göstərir: \"şüa\", \"naxış\".",
+  "notes": "Əsas sözlər: QAR, QAR DƏNƏSİ, ŞÜA, NAXIŞ. Simmetriya — iki tərəf eyni. Uşağa sadə izah: \"Sağ və sol eynidir.\"",
+  "corner": "sparkles"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "snowflake"
+   ],
+   [
+    "Qar dənəsi hansı rəngdədir?",
+    "white_circle"
+   ],
+   [
+    "Qar haradan yağır?",
+    "cloud_with_snow"
+   ],
+   [
+    "Pingi nə axtarır?",
+    "penguin"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qar dənəsi. 2) Ağ. 3) Buluddan, göydən. 4) Qar dənələrini."
+ },
+ "more": {
+  "title": "Qar dənəsini necə çəkirik?",
+  "sub": "Xaç → şüa → naxış.",
+  "cols": [
+   [
+    "snowflake",
+    "1. Xaç",
+    "Ortada böyük."
+   ],
+   [
+    "snowflake",
+    "2. Şüalar",
+    "Hər tərəfə."
+   ],
+   [
+    "sparkles",
+    "3. Naxış",
+    "Xal və xətlər."
+   ]
+  ],
+  "teacher": "lövhədə qar dənəsini addım-addım çəkir.",
+  "child": "barmağı ilə havada xaç çəkir.",
+  "notes": "Əvvəlcə xaç: bir uzun xətt aşağı, bir yana. Sonra yana kiçik xətlər."
+ },
+ "life": {
+  "title": "Qışda daha nə var?",
+  "sub": "Qış gözəlliyi.",
+  "items": [
+   [
+    "snowman",
+    "Qardan adam"
+   ],
+   [
+    "icicles",
+    "Buz sallaq"
+   ],
+   [
+    "frosted_window",
+    "Don bağlamış pəncərə"
+   ],
+   [
+    "sled",
+    "Xizək-kirşə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Buz sallaq damdan asılır.\"",
+  "child": "adını deyir, sevdiyini göstərir.",
+  "notes": "Soruşun: \"Qışda nə edirsən?\" Hər uşaq bir cümlə desin."
+ },
+ "task1": {
+  "title": "Mərkəzi xətlər",
+  "sub": "Xaç çəkirik.",
+  "corner": "snowflake",
+  "cards": [
+   [
+    "paintbrush",
+    "Fırça tut",
+    "Üç barmaqla."
+   ],
+   [
+    "white_circle",
+    "Ağ rəng",
+    "Fırçanı batır."
+   ],
+   [
+    "up_arrow",
+    "Xaç çək",
+    "Vərəqin ortasında."
+   ]
+  ],
+  "teacher": "xaçı çəkib göstərir.",
+  "child": "vərəqin ortasında xaç çəkir.",
+  "notes": "Xaç böyük olsun, vərəqin dörd yanına çatsın. Fırça az su ilə olsun."
+ },
+ "task2": {
+  "title": "Naxışları əlavə et",
+  "sub": "Kiçik xətlər və xallar.",
+  "cards": [
+   [
+    "sparkles",
+    "Kiçik xətlər",
+    "Hər şüaya."
+   ],
+   [
+    "white_circle",
+    "Xallar",
+    "Uclara nöqtə."
+   ],
+   [
+    "penguin",
+    "Pinqvinə göstər",
+    "Qar dənəsi hazırdır!"
+   ]
+  ],
+  "teacher": "nümunəni göstərir, fırçaları paylayır.",
+  "child": "qar dənəsinə xətt və xal əlavə edir.",
+  "notes": "Hər şüaya eyni naxışı çəkməyə çalışın. Bir qar dənəsi də iki ola bilər."
+ },
+ "game": {
+  "title": "Oyun: \"Qar yağır\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "snowflake",
+   "penguin",
+   "cloud_with_snow",
+   "snowman"
+  ],
+  "caption": "Uşaqlar qar dənələri kimi gəzir",
+  "steps": [
+   [
+    "\"Qar yağır\"",
+    "Barmaqlarla aşağı enirik."
+   ],
+   [
+    "\"Külək əsir\"",
+    "Yerimizdə dönürük."
+   ],
+   [
+    "\"Qar yığıldı\"",
+    "Yerə çökürük."
+   ]
+  ],
+  "rule": "dönəndə bir-birinə toxunmuruq.",
+  "teacher": "əmrlər verir, pambıq \"qar\" səpir.",
+  "child": "qar dənəsi kimi hərəkət edir.",
+  "notes": "Pinqvin: \"Qar yığıldı — indi qardan adam düzəldək!\" Pambığı uşaqlara paylamayın (ağıza salmasınlar)."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qar dənəsinin şüaları var",
+    "snowflake"
+   ],
+   [
+    "Ağ rənglə çəkdik",
+    "white_circle"
+   ],
+   [
+    "Naxış əlavə etdik",
+    "sparkles"
+   ],
+   [
+    "Pinqvin sevindi",
+    "penguin"
+   ]
+  ],
+  "question": "Sənin qar dənəsində neçə şüa var?",
+  "teacher": "rəsmləri pəncərəyə asır.",
+  "child": "rəsmini göstərir, şüaları sayır.",
+  "notes": "Sərgi: \"Qar dənələri\". Növbəti dərsdə qışda yatan heyvanı düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Şüa, naxış —",
+  "line2": "qar dənəsi hazır!",
+  "chant": "\"Qar dənəsi, gözəl nəsi, hər biri bir naxış!\"",
+  "hero": "snowflake",
+  "row": [
+   "penguin",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Pinqvin Pingi: \"Qar dənələrim çox gözəldir, sağ olun!\""
+ }
+}

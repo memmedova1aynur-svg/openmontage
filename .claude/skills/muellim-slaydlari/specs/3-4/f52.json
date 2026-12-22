@@ -1,0 +1,303 @@
+{
+ "n": 52,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İşarə üzrə dayanmaq və istiqaməti dəyişmək",
+ "slug": "f52-isare-uzre-dayanmaq-ve-istiqameti-deyismek-3-4-yas",
+ "cover": {
+  "line1": "Dayan,",
+  "line2": "istiqaməti dəyiş!",
+  "size": 40,
+  "sub": "Svetofor İşıqlı yolda qayda öyrədir!",
+  "icons": [
+   "vertical_traffic_light",
+   "children_crossing",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "stop_sign",
+   "automobile",
+   "left_right_arrow",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "vertical_traffic_light",
+   "light_bulb",
+   "left_right_arrow",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Svetofor İşıqlı gəldi",
+    "İsinmə: \"Maşınlar\""
+   ],
+   [
+    "Dayanmaq",
+    "İstiqaməti dəyişmək",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qırmızıda dur",
+    "Oxa bax, dön",
+    "Oyun: \"Svetofor\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq zalda yeriyərkən qırmızı işarədə dərhal dayanır, yaşılda hərəkətə davam edir; müəllimin göstərdiyi oxa görə hərəkət istiqamətini (geri, sağa, sola) dəyişir.",
+  "materials": "svetofor oyuncağı və ya qırmızı, sarı, yaşıl dairə kartları, ox kartı (böyük), oyuncaq sükan (2–3 ədəd), \"zebra\" (ağ zolaqlı lent).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. İstiqamət dəyişəndə uşaqlar toqquşmasın deyə əvvəl dayanır, sonra dönür. Zalın ortasında maneə olmur."
+ },
+ "motivation": {
+  "title": "Svetofor İşıqlı gəldi!",
+  "sub": "Yolu ehtiyatla keçməyi öyrədəcək.",
+  "scene": [
+   "vertical_traffic_light",
+   "children_crossing",
+   "sparkles"
+  ],
+  "bubble": "Qırmızı — dur, yaşıl — keç! Yadda saxlayın!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "İşıqlı: \"Salam, piyadalar!\""
+   ],
+   [
+    "Üç rəng",
+    "Qırmızı, sarı, yaşıl."
+   ],
+   [
+    "İsinirik",
+    "\"Maşınlar\": sükanla yeriyirik, yavaşıyırıq."
+   ]
+  ],
+  "teacher": "svetoforu göstərir, isinmə aparır: \"sükan\" çevirərək yeriş, yüngül qaçış.",
+  "child": "\"sükan\" çevirib yeriyir, \"bip-bip\" deyir.",
+  "notes": "\"Yolu yalnız böyüklə, yaşıl işıqda keçirik.\" İsinmə 1,5 dəq: yeriş, qaçış, dayanma."
+ },
+ "concept": {
+  "title": "İşarəyə baxırıq",
+  "sub": "Qırmızı — dur. Ox — istiqaməti dəyiş.",
+  "visual": [
+   [
+    "red_circle",
+    "Qırmızı — dur"
+   ],
+   [
+    "green_circle",
+    "Yaşıl — yeri"
+   ],
+   [
+    "left_arrow",
+    "Ox — dön"
+   ],
+   [
+    "eyes",
+    "Müəllimə bax"
+   ]
+  ],
+  "facts": [
+   "İşarəni görən kimi dərhal dayanırıq",
+   "Dönməzdən əvvəl dayanırıq"
+  ],
+  "teacher": "kartları qaldırır, hər işarədə hərəkəti göstərir.",
+  "child": "kartı adlandırır, hərəkəti təkrar edir.",
+  "notes": "Başlanğıc: sərbəst yeriş. Hərəkət: qırmızıda dayanırıq; oxda əvvəl dururuq, sonra oxun göstərdiyi tərəfə dönüb yeriyirik. Nəfəs: sakit."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qırmızı işıq nə deyir?",
+    "red_circle"
+   ],
+   [
+    "Yaşıl işıq nə deyir?",
+    "green_circle"
+   ],
+   [
+    "Yolu kiminlə keçirik?",
+    "woman"
+   ],
+   [
+    "Ox nəyi göstərir?",
+    "right_arrow"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Dur! 2) Keç! 3) Böyüklə, anamla, atamla. 4) Hara getməyi."
+ },
+ "more": {
+  "title": "Üç işıq",
+  "sub": "Svetoforun dili.",
+  "cols": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Dayan, gözlə."
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "Hazırlaş."
+   ],
+   [
+    "green_circle",
+    "Yaşıl",
+    "Yeri, keç."
+   ]
+  ],
+  "teacher": "kartları növbə ilə göstərir, hər rəngin mənasını deyir.",
+  "child": "rəngi adlandırır, hərəkətini edir.",
+  "notes": "Sarı işıqda yerində addımlayırıq — \"hazırlaşırıq\". Bu, uşağa dayanmadan hərəkətə keçməyi öyrədir."
+ },
+ "life": {
+  "title": "Yolu ehtiyatla keçirəm",
+  "sub": "Küçədə qaydalar.",
+  "items": [
+   [
+    "children_crossing",
+    "Zebradan"
+   ],
+   [
+    "vertical_traffic_light",
+    "Yaşılda"
+   ],
+   [
+    "handshake",
+    "Böyüklə"
+   ],
+   [
+    "eyes",
+    "Sağa-sola bax"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yolu harada keçirik?\"",
+  "child": "qaydanı bir-iki sözlə deyir.",
+  "notes": "Həftənin mövzusu: \"Mən yolu ehtiyatla keçirəm\". Yolda qaçmırıq, top oynamırıq."
+ },
+ "task1": {
+  "title": "Qırmızıda dur!",
+  "sub": "Zalda yeriyirik, işarəyə baxırıq.",
+  "corner": "vertical_traffic_light",
+  "cards": [
+   [
+    "green_circle",
+    "Yaşıl",
+    "Yeri."
+   ],
+   [
+    "red_circle",
+    "Qırmızı",
+    "Dərhal dur."
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "Yerində addımla."
+   ]
+  ],
+  "teacher": "kartları qarışıq qaydada qaldırır, hər 6–8 saniyədən bir dəyişir.",
+  "child": "işarəyə uyğun yeriyir, dayanır, addımlayır.",
+  "notes": "5–6 siqnal. Dayana bilməyən uşağa: \"Svetofor sənə baxır!\" Danlamırıq, yenidən cəhd edirik."
+ },
+ "task2": {
+  "title": "Oxa bax, dön!",
+  "sub": "Ox geri, sağa, sola göstərir.",
+  "cards": [
+   [
+    "right_arrow",
+    "Ox sağa",
+    "Dur, sağa dön, yeri."
+   ],
+   [
+    "left_arrow",
+    "Ox sola",
+    "Dur, sola dön, yeri."
+   ],
+   [
+    "down_arrow",
+    "Ox geri",
+    "Dur, geri dön."
+   ]
+  ],
+  "teacher": "böyük ox kartını müxtəlif tərəfə çevirir.",
+  "child": "dayanır, oxun tərəfinə dönüb yeriyir.",
+  "notes": "Bu yaşda sağ-sol çaşdırıla bilər — əsas odur ki, uşaq oxa baxıb ora getsin. Hər dönüşdən əvvəl dayanmaq vacibdir."
+ },
+ "game": {
+  "title": "Oyun: \"Svetofor\"",
+  "sub": "Maşınlar və piyadalar · 4 dəqiqə",
+  "scene": [
+   "vertical_traffic_light",
+   "automobile",
+   "children_crossing",
+   "stop_sign"
+  ],
+  "caption": "Uşaqların yarısı — maşın, yarısı — piyada",
+  "steps": [
+   [
+    "Qırmızı — piyada durur",
+    "\"Maşınlar\" sükanla yeriyir."
+   ],
+   [
+    "Yaşıl — piyada keçir",
+    "Maşınlar durur, piyadalar \"zebra\"dan keçir."
+   ],
+   [
+    "Ox",
+    "Maşınlar istiqaməti dəyişir."
+   ]
+  ],
+  "rule": "piyada qırmızıda durur, yaşılda keçir.",
+  "teacher": "svetofor olur, kartları qaldırır, rolları dəyişir.",
+  "child": "rola görə hərəkət edir, işarəyə tabe olur.",
+  "notes": "2 dövr, sonra rollar dəyişir. Qəza olmadı — hamı qalibdir: \"Siz düzgün sürücü və piyadasınız!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "İşarədə dayandıq",
+    "red_circle",
+    "raised_hand"
+   ],
+   [
+    "Oxa baxıb döndük",
+    "left_right_arrow"
+   ],
+   [
+    "Svetoforun rənglərini bildik",
+    "vertical_traffic_light"
+   ],
+   [
+    "Yolu böyüklə keçirik",
+    "children_crossing",
+    "handshake"
+   ]
+  ],
+  "question": "Qırmızı işıqda nə edirik?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, \"dururuq\" deyir.",
+  "notes": "Sakitləşmə: \"Maşınlar qaraja gəlir\" — yavaş yeriş, oturub \"mühərriki söndürürük\": 3 dərin nəfəs. Refleksiya: \"Ox göstərəndə nə etdik? (döndük)\""
+ },
+ "final": {
+  "line1": "Sən diqqətli",
+  "line2": "piyadasan!",
+  "chant": "\"Qırmızı — dur, yaşıl — keç, oxa bax, yolunu seç!\"",
+  "hero": "vertical_traffic_light",
+  "row": [
+   "children_crossing",
+   "stop_sign",
+   "clapping_hands"
+  ],
+  "notes": "İşıqlı deyir: \"Siz yol qaydalarını bilirsiniz — afərin!\""
+ }
+}

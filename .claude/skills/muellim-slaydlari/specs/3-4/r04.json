@@ -1,0 +1,302 @@
+{
+ "n": 4,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "1 ədədi ilə tanışlıq",
+ "slug": "r04-1-ededi-ile-tanisliq-3-4-yas",
+ "cover": {
+  "line1": "1 ədədi",
+  "line2": "ilə tanışlıq",
+  "size": 46,
+  "sub": "Tutuquşu Tuti şəhərimizi gəzir!",
+  "icons": [
+   "parrot",
+   "keycap_1",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sun",
+   "full_moon",
+   "classical_building",
+   "index_pointing_up"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "parrot",
+   "light_bulb",
+   "keycap_1",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tuti səyahətə çıxır"
+   ],
+   [
+    "Bir — 1 rəqəmi",
+    "Vətənimizdə bir",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Birini götür",
+    "1 rəqəmini tap",
+    "Oyun: \"Bircə dənə!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq \"bir\" sözünü 1 rəqəmi ilə əlaqələndirir; 1 rəqəmini başqa rəqəmlər arasında tanıyır; tapşırıqla bir əşya götürür və ya bir hərəkət edir; ətrafda tək olan əşyaları tapır: bir günəş, bir ay.",
+  "materials": "oyuncaq tutuquşu, böyük 1 rəqəmi kartı (qumlu kağızdan və ya qabarıq), 1, 2, 3 rəqəm kartları, kublar, bayraqcıqlar, şəhər şəkilləri, səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Rəqəmi barmaqla üstündən çəkdirin: \"yuxarı — aşağı düz xətt\". Təhlükəsizlik: bayraqcıq çubuğunu üzə tərəf tutmuruq; kubları ağıza almırıq; oyunda qaçmırıq, yeriyirik."
+ },
+ "motivation": {
+  "title": "Tutuquşu Tuti gəzintidədir!",
+  "sub": "Tuti Bakını gəzir.",
+  "scene": [
+   "parrot",
+   "classical_building",
+   "keycap_1"
+  ],
+  "bubble": "Bir məktub gətirmişəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tuti!\""
+   ],
+   [
+    "Məktubu açırıq",
+    "İçində bir kart var."
+   ],
+   [
+    "Tanış oluruq",
+    "\"Bu — 1 rəqəmidir!\""
+   ]
+  ],
+  "teacher": "tutuquşunu göstərir, zərfdən 1 rəqəmi kartını çıxarır.",
+  "child": "salam verir, karta baxır, \"bir\" deyir.",
+  "notes": "Müəllim: \"Tuti bizim gözəl şəhərimizi gəzir. O, bizə bir məktub gətirib. İçində nə var? Bu, 1 rəqəmidir — bir!\""
+ },
+ "concept": {
+  "title": "Bir — 1 rəqəmi",
+  "sub": "Bir əşya — 1 rəqəmi.",
+  "corner": "keycap_1",
+  "visual": [
+   [
+    "keycap_1",
+    "1 rəqəmi"
+   ],
+   [
+    "index_pointing_up",
+    "Bir barmaq"
+   ],
+   [
+    "toy_cube",
+    "Bir kub"
+   ],
+   [
+    "sun",
+    "Bir günəş"
+   ]
+  ],
+  "facts": [
+   "1 — düz çubuq kimi",
+   "Bir əşya — 1 rəqəmi"
+  ],
+  "teacher": "rəqəmi göstərir, barmağı ilə havada çəkir, yanına bir kub qoyur.",
+  "child": "barmağı ilə rəqəmin üstündən keçir, \"bir\" deyir.",
+  "notes": "Əsas sözlər: BİR, RƏQƏM, 1. Uşaq qabarıq rəqəmin üstündən barmağı ilə keçsin: \"Bu — bir.\" Rəqəmi əsgərə, çubuğa bənzədin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Göydə neçə günəş var?",
+    "sun"
+   ],
+   [
+    "Gecə göydə neçə ay var?",
+    "full_moon"
+   ],
+   [
+    "Sənin neçə burnun var?",
+    "nose"
+   ],
+   [
+    "Bu hansı rəqəmdir?",
+    "keycap_1"
+   ]
+  ],
+  "teacher": "sual verir, cavabı 1 kartı ilə göstərir.",
+  "child": "cavab verir, barmağını qaldırır.",
+  "notes": "Cavablar: 1) Bir. 2) Bir. 3) Bir. 4) Bir, 1 rəqəmi. Uşaq tam cümlə qursun: \"Göydə bir günəş var.\""
+ },
+ "more": {
+  "title": "Mənim Vətənim",
+  "sub": "Bizim bir Vətənimiz var.",
+  "cols": [
+   [
+    "azerbaijan_flag",
+    "Vətən",
+    "Bizim Vətənimiz — Azərbaycan."
+   ],
+   [
+    "classical_building",
+    "Şəhər",
+    "Mən bu şəhərdə yaşayıram."
+   ],
+   [
+    "house",
+    "Ev",
+    "Hər ailənin öz evi var."
+   ]
+  ],
+  "teacher": "xəritəni, şəhər şəklini göstərir: \"Vətənimiz birdir — Azərbaycan!\"",
+  "child": "\"Vətənim — Azərbaycan\" deyir, şəhərinin adını deyir.",
+  "notes": "Uşaqların yaşadığı şəhərin, kəndin adını soruşun. Vətən sözü hörmətlə, sevgi ilə deyilir."
+ },
+ "life": {
+  "title": "Bir dənə nə var?",
+  "sub": "Ətrafda tək olanı tap.",
+  "items": [
+   [
+    "door",
+    "Qrupun qapısı"
+   ],
+   [
+    "teacher",
+    "Müəllim"
+   ],
+   [
+    "alarm_clock",
+    "Saat"
+   ],
+   [
+    "rug",
+    "Xalça"
+   ]
+  ],
+  "teacher": "şəkli göstərir, qrupda həmin əşyanı tapdırır, soruşur: \"Neçədir?\"",
+  "child": "əşyanı tapır, sayır, \"bir\" deyir.",
+  "notes": "Qrupda bunlar birdən çoxdursa, başqa tək əşya seçin. Uşaqlar özləri də tək əşya tapsın: \"Bir lampa!\""
+ },
+ "task1": {
+  "title": "Birini götür",
+  "sub": "Tuti xahiş edir — bir dənə!",
+  "corner": "parrot",
+  "cards": [
+   [
+    "toy_cube",
+    "Kub",
+    "Səbətdən birini götür."
+   ],
+   [
+    "triangular_flag",
+    "Bayraqcıq",
+    "Bir bayraqcıq qaldır."
+   ],
+   [
+    "red_apple",
+    "Alma",
+    "Tutiyə bir alma ver."
+   ]
+  ],
+  "teacher": "səbəti uzadır: \"Bir kub götür. Neçə götürdün?\"",
+  "child": "bir əşya götürür, göstərir: \"Mən bir kub götürdüm.\"",
+  "notes": "Uşaq bir neçə götürsə, sayaraq yoxlayın: \"Bir, iki — bu çoxdur. Bircə dənə saxla.\""
+ },
+ "task2": {
+  "title": "1 rəqəmini tap",
+  "sub": "Kartların içində axtarırıq.",
+  "cards": [
+   [
+    "keycap_1",
+    "Bu rəqəm",
+    "Tutinin kartı."
+   ],
+   [
+    "keycap_2",
+    "Başqa rəqəm",
+    "Bu deyil."
+   ],
+   [
+    "keycap_3",
+    "Başqa rəqəm",
+    "Bu da deyil."
+   ]
+  ],
+  "teacher": "üç kartı qarışıq düzür: \"1 rəqəmini tap, yanına bir kub qoy.\"",
+  "child": "1 rəqəmini tapır, yanına bir kub qoyur.",
+  "notes": "2 və 3 rəqəmlərinin adını hələ öyrətmirik — sadəcə \"bu bir deyil\" deyirik. Kartları 3 dəfə qarışdırın."
+ },
+ "game": {
+  "title": "Oyun: \"Bircə dənə!\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "parrot",
+   "keycap_1",
+   "child",
+   "bell"
+  ],
+  "caption": "1 kartını görən — bir hərəkət edir",
+  "steps": [
+   [
+    "Kartı qaldırırıq",
+    "Müəllim 1 kartını göstərir."
+   ],
+   [
+    "Bir dəfə",
+    "Bir dəfə əl çalırıq və ya hoppanırıq."
+   ],
+   [
+    "Tuti uçur",
+    "Qolları açıb bir dəfə fırlanırıq."
+   ]
+  ],
+  "rule": "yalnız bir dəfə! Artıq etmirik.",
+  "teacher": "1 kartını qaldırıb tapşırıq deyir: \"Bir dəfə əl çal!\"",
+  "child": "tapşırığı bir dəfə yerinə yetirir, \"bir\" deyir.",
+  "notes": "Diqqət oyunu: bəzən kartı qaldırmayın — o zaman heç kim hərəkət etmir. 5–6 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "1 rəqəmi ilə tanış olduq",
+    "keycap_1"
+   ],
+   [
+    "Bir — bircə dənə",
+    "index_pointing_up",
+    "sun"
+   ],
+   [
+    "Vətənimiz birdir",
+    "azerbaijan_flag"
+   ],
+   [
+    "1 rəqəmini tapdıq",
+    "keycap_1",
+    "toy_cube"
+   ]
+  ],
+  "question": "Göydə neçə günəş var? Hansı rəqəmlə göstərək?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, 1 rəqəmini göstərir.",
+  "notes": "Refleksiya: \"Tuti bizə hansı rəqəmi gətirdi?\" Valideynlərə: evdə \"bir qaşıq ver\", \"bir alma götür\" tapşırıqları versinlər."
+ },
+ "final": {
+  "line1": "Mən 1 rəqəmini",
+  "line2": "tanıyıram!",
+  "chant": "\"Bir günəş, bir ay, bir Vətən — Azərbaycan!\"",
+  "hero": "parrot",
+  "row": [
+   "keycap_1",
+   "sun",
+   "full_moon"
+  ],
+  "notes": "Tutuquşu Tuti deyir: \"Afərin, balalar! Mən uçuram, sizə yenə məktub gətirəcəyəm!\""
+ }
+}

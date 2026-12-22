@@ -1,0 +1,228 @@
+# 2–3 yaş · Perspektiv plan 2024–2025 — mövzular və gediş
+
+Mənbə: istifadəçinin göndərdiyi perspektiv plan (Körpələr qrupu, 2–3 yaş). Kurikulum standartları lazım deyil.
+Qayda: sənəddəki sıra ilə, hər mövzu ayrıca 12 səhifəlik A4 üfüqi PDF + PPTX. Bir yaş qrupu bitəndən sonra, istifadəçi deyəndə növbəti yaş qrupuna keçilir.
+Musiqi üçün material HAZIRLANMIR (musiqi müəllimi özü keçir). Sənəddə Ətraf mühit 17 və 58 nömrələri yoxdur.
+"Niyyət üzrə" (sərbəst seçim) mövzuları üçün material hazırlanmır — istifadəçi qərarı (2026-12-20).
+
+## 1. Hərəkətlərin inkişafı (72)
+- [x] 1. Ritmlə yeriş
+- [x] 2. Dağınıq halda qaçış
+- [x] 3. Topu diyirlətmək
+- [x] 4. Yerində hoppanma
+- [x] 5. İki xətt arasından addımlama
+- [x] 6. Qalxıb-oturmaq
+- [x] 7. 3-4 metr məsafədə qaçış
+- [x] 8. Topu iki əllə bir-birinə diyirlətmə.
+- [x] 9. Sərbəst yeriş
+- [x] 10. Bir-birinin ardınca dağınıq yeriş.
+- [x] 11. İrəli,geri,yanlara və yerində hoppanma.
+- [x] 12. İpin altından sürünmə
+- [x] 13. Sərbəst düzülmə
+- [x] 14. Pəncə üstü bir-birinin ardınca qaçış
+- [x] 15. topu kim tez götürər
+- [x] 16. Bayrağın yanına kim tez çatar
+- [x] 17. Qatarla səyahət
+- [x] 18. Halqadan keç
+- [x] 19. Topu tut
+- [x] 20. Halqanı tut
+- [x] 21. 30.sm ölçüdə olan əşyanı əlində daşıyaraq yeriyir.
+- [x] 22. İki ayaqla irəli hoppanma
+- [x] 23. Qövsün altından topu diyilətmə
+- [x] 24. Halqalar arasi yeriş
+- [x] 25. Ayaq və Əllə iməkləmək
+- [x] 26. Əl-ələ tutaraq yeriş
+- [x] 27. Hündürlükdən tullanma.
+- [x] 28. Topu hədəfə diyirlətmə
+- [x] 29. Yerindən uzununa tullanma.
+- [x] 30. 3-4 əşya arasından ilanvari yeriş.
+- [x] 31. Müəyyən istiqamətdə cüt-cüt yeriş.
+- [x] 32. Əşyalar arasından qaçış
+- [x] 33. Böyüklərin köməyi ilə pilləkənlə qalxıb -düşmək.
+- [x] 34. Gimnastika skamyası üzəri ilə yeriş.
+- [x] 35. Yerindən uzununa hoppanma.
+- [x] 36. İstiqaməti gözləməklə topu diyirlətmə.
+- [x] 37. Maili taxta lövhənin üzəri ilə sürünmə.
+- [x] 38. Yarımdairə düzülmə
+- [x] 39. Müxtəlif istiqamətə yeriş.
+- [x] 40. Cərgədə qaçış
+- [x] 41. Müvazinət tapşırıqları
+- [x] 42. Yerindən iki ayaqla uzununa hoppanma.
+- [x] 43. Skamyanın üzəri ilə sürünmə.
+- [x] 44. Dairə üzrə yeriş.
+- [x] 45. Müxtəlif istiqamətə qaçış
+- [x] 46. Müvazinət tapşırıqları
+- [x] 47. Əşyalar ətrafında və arası ilə yeriş, ensiz, kiçik əşyaların üstündən addımlama
+- [x] 48. Topu yuxarı və bir-birinə atma.
+- [x] 49. Qövsün altından (40sm.) sürünmə.
+- [x] 50. Dairədə düzülmə.
+- [x] 51. İlanvari yeriş
+- [x] 52. Düzünə və ilanvari yeriş.
+- [x] 53. Maili taxtanın üzəri ilə yeriş.
+- [x] 54. Xəttin üzərində bir ayaqla tullanma.
+- [x] 55. Topla tapşırıqlar
+- [x] 56. İlanvari qaçış.
+- [x] 57. Topu döşəməyə, divara vurmaq.
+- [x] 58. Qövsün altından sürünmə.
+- [x] 59. Cüt-cüt düzülmə.
+- [x] 60. Əllər müxtəlif vəziyyətdə yeriş.
+- [x] 61. Sürətli və asta yeriş
+- [x] 62. Ensiz cığırın üstü ilə yürüş
+- [x] 63. Növbə ilə xətlərin üstündən hoppanmaq.
+- [x] 64. Hər iki əllə topu diyirlətmə.
+- [x] 65. Gimnastika skamyası üzərində sürünmə.
+- [x] 66. Bir-birinin ardınca düzülmə.
+- [x] 67. Tapşırıqlarla (dayanmaq, çöməlmək) yeriş
+- [x] 68. Asta tempdə qaçış
+- [x] 69. Gimnastika skamyasının üzəri ilə yeriş
+- [x] 70. Topla tapşırıqlar
+- [x] 71. Qövsün və digər əşyaların altından sürünmə.
+- [x] 72. Müvazinət tapşırıqları
+
+## 2. Ətraf mühitlə tanışlıq və nitq inkişafı (70)
+- [x] 1. Mənim bağçam
+- [x] 2. Mənim qrupum
+- [x] 3. Tərbiyəçi və dayə ilə tanışlıq.
+- [x] 4. Qrup otağında olan əşyalarla tanışlıq.
+- [x] 5. Səma necədir?
+- [x] 6. Kuklanın oyuncaqları
+- [x] 7. Geyimlərim
+- [x] 8. Qrup otağında olan mebellərlə tanışlıq
+- [x] 9. Bağça daxilində gəzinti.
+- [x] 10. Dayənin əməyi ilə Tanışlıq
+- [x] 11. İlkin ünsiyyət bacarıqları.(salam ,sağ ol )
+- [x] 12. Güllərə qulluq edək
+- [x] 13. Payız fəsli ilə tanışlıq
+- [x] 14. Külək necədir?
+- [x] 15. "Yağış" hekayəsi
+- [x] 16. Yemək dəstindən istifadə
+- [x] 18. Pişik və balaları
+- [x] 19. Payızda təbiət
+- [x] 20. "İt və keçi"
+- [x] 21. "Meyvələr"
+- [x] 22. “Dadından tanı “oyunu
+- [x] 23. İti adlandır (didaktik oyun)
+- [x] 24. "Tülkü və çaqqal"
+- [x] 25. Səma və buludların müşahidəsi
+- [x] 26. Keçim (əyləncə)
+- [x] 27. Akvariumda nə yaşayır
+- [x] 28. Şəxsi gigiyena qaydaları
+- [x] 29. Qaşıq və fincandan istifadə
+- [x] 30. Elementar təhlükəsizlik qaydaları.
+- [x] 31. Akvariumda nə yaşayır
+- [x] 32. Balığın nəyi var
+- [x] 33. Yolka oyuncaqları
+- [x] 34. "Lovğa tülkü" nağılı
+- [x] 35. Qış fəsli ilə tanışlıq
+- [x] 36. “Qış” şeiri
+- [x] 37. Quşlar bizim dostumuzdur
+- [x] 38. Qışlayan quşlar
+- [x] 39. Tərəvəzlərlə tanışlıq
+- [x] 40. Kök və cuğundur
+- [x] 41. “Səsindən tanı” oyunu
+- [x] 42. Daha uşaq deyiləm şeiri
+- [x] 43. Qış geyimləri
+- [x] 44. “Qar” şeirinin oxunması
+- [x] 45. Məişət əşyaları
+- [x] 46. Tərəvəzlərdən salat hazırlayaq
+- [x] 47. “Günəş nə boydadı “ hekayəsi M.Namaz
+- [x] 48. Keçi və balalar
+- [x] 49. Barmaqlar (əyləncə)
+- [x] 50. Bədən üzvlərim
+- [x] 51. Yaz gəlir
+- [x] 52. Xoruz,toyuq və cücələri
+- [x] 53. Novruz bayramı
+- [x] 54. “Bahardır” şeir
+- [x] 55. “Səliqəli olmaq lazımdır” (hekayə)
+- [x] 56. Mən rəngləri tanıyıram-şeiri
+- [x] 57. Ev heyvanları
+- [x] 59. “Dovşanın ad günü”
+- [x] 60. “Ayı və bal arısı“ nağılı
+- [x] 61. Lalə hekayəsi
+- [x] 62. Gül güllükdə
+- [x] 63. Avtomobil
+- [x] 64. Hansı nəqliyyat növü suda üzür?
+- [x] 65. Aşpaz peşəsi ilə tanışlıq
+- [x] 66. Həkimin işi ilə tanışlıq
+- [x] 67. Qumla tanışlıq
+- [x] 68. Çaqqal və xoruz
+- [x] 69. Ana yurdumuz-şeiri Ə.Musa
+- [x] 70. “Heyvanlar harda yaşayir” oyun
+- [x] 71. Günəşi müşahidə edək
+- [x] 72. Təbiət bizim dostumuzdur
+
+## 3. Sensor tərbiyə (36)
+- [x] 1. Şarlarla tanışlıq
+- [x] 2. Şarları diyirlət
+- [x] 3. Tap gətir
+- [x] 4. Bu rəngdə şarı diyirlət
+- [x] 5. Bir və çox anlayışları
+- [x] 6. Qabların ağzını ört
+- [x] 7. Ölçü anlayışları
+- [x] 8. Bayraqları gətir
+- [x] 9. Fiqurları yuvaya qoy
+- [x] 10. Oxşar rəngli şarları seç
+- [x] 11. Kubları bir-birinin üzərinə qoy
+- [x] 12. Parlaq rənglərə görə əşyaları göstər.
+- [x] 13. Məkana bələdlilik
+- [x] 14. Rəngli toplar
+- [x] 15. Topları səbətə yığ
+- [x] 16. Bayraqlarla oyun
+- [x] 17. İki oxşar əşyanın seçilməsi
+- [x] 18. Kubiklərin bir-birinin yanına düzülməsi.
+- [x] 19. Böyük və kiçik
+- [x] 20. Saplara bağlanmış şarlar.
+- [x] 21. Əşyaları böyük və kiçikliyinə görə ayırmaq.
+- [x] 22. Gizlədilən nədir ?
+- [x] 23. Halqalar
+- [x] 24. Domino (meyvələr)
+- [x] 25. Dadından tanı (oyun)
+- [x] 26. Mənim sarı cücələrim
+- [x] 27. Tap gətir
+- [x] 28. Ayıları çaya qonaq edək
+- [x] 29. Heyvan balaları (oyuncaq)
+- [x] 30. Qəribə torba
+- [x] 31. Rəngli papaqlar
+- [x] 32. Gizlədilən nədir?
+- [x] 33. Oxşar əşyaların seçilməsi.
+- [x] 34. Domino (tərəvəzlər)
+- [x] 35. Böyük ,kiçik anlayışları
+- [x] 36. "Bir" və "Çox" anlayışları
+
+## 4. Təsviri fəaliyyət (36)
+- [x] 1. Rəngbərəng karandaşlar (rəsm)
+- [x] 2. Rəngbərəng karandaşlar (gil işi)
+- [x] 3. Qırmızı və sarı şarlar
+- [x] 4. Böyük və kiçik halqalar
+- [x] 5. Yarpağı rənglə
+- [x] 6. Rəngli toplar
+- [x] 7. Yağış
+- [–] 8. Niyyət üzrə (gil işi) — buraxıldı (istifadəçi qərarı)
+- [–] 9. Niyyət üzrə (rəsm) — buraxıldı (istifadəçi qərarı)
+- [x] 10. Top
+- [x] 11. Yol
+- [–] 12. Niyyət üzrə (gil işi) — buraxıldı (istifadəçi qərarı)
+- [–] 13. Niyyət üzrə (rəsm) — buraxıldı (istifadəçi qərarı)
+- [x] 14. Dovşanı kökə qonaq edək
+- [x] 15. Dəniz
+- [x] 16. Gəlinciklər üçün peçenye hazırlayaq
+- [x] 17. Yolka oyuncaqları
+- [x] 18. Yolkanın bəzədilməsi (applikasiya)
+- [x] 19. Hasar tikmək
+- [x] 20. Qar
+- [x] 21. Qar topası
+- [x] 22. Şam ağacı (applikasiya)
+- [x] 23. Qaraj qurmaq
+- [x] 24. Akvariumda üzən balıqlar
+- [x] 25. Rəngli yumurtalar
+- [x] 26. Almaları öz rəngində olan səbətə yığaq
+- [x] 27. Körpü tikmək
+- [x] 28. Tumurcuqlanmış ağac
+- [–] 29. Niyyət üzrə (gil işi) — buraxıldı (istifadəçi qərarı)
+- [x] 30. Çəmənlikdə göbələklər
+- [x] 31. Qüllə qurmaq
+- [x] 32. Ot, çəmən
+- [x] 33. Çiyələk
+- [–] 34. Niyyət üzrə (quraşdırma) — buraxıldı (istifadəçi qərarı)
+- [–] 35. Niyyət üzrə (applikasiya) — buraxıldı (istifadəçi qərarı)
+- [–] 36. Niyyət üzrə (gil işi) — buraxıldı (istifadəçi qərarı)

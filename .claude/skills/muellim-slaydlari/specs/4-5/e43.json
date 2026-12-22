@@ -1,0 +1,302 @@
+{
+ "n": 43,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qab-qacaq",
+ "slug": "e43-qab-qacaq-4-5-yas",
+ "cover": {
+  "line1": "Qab-qacaq",
+  "line2": "dünyası",
+  "size": 50,
+  "sub": "Pişik Mırmır süfrə açır!",
+  "icons": [
+   "cat_face",
+   "teapot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "armudu_tea_glass",
+   "spoon",
+   "bowl_with_spoon",
+   "saucer"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "cat_face",
+   "light_bulb",
+   "teapot",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pişik Mırmır qonaq çağırır"
+   ],
+   [
+    "Qab-qacaq nədir?",
+    "Nə üçün lazımdır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Çay süfrəsi",
+    "Hansı qabda?",
+    "Oyun: \"Süfrəni düzək\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qab-qacağı (çaydan, stəkan, nəlbəki, qaşıq, kasa, qazan) adlandırır və nə üçün lazım olduğunu bilir; qabı ehtiyatla tutur; \"Çayı stəkanda içirik\" kimi 3–4 sözlük cümlə qurur.",
+  "materials": "oyuncaq pişik, uşaq qabları (plastik, qırılmayan): çaydan, stəkan, nəlbəki, qaşıq, kasa, qazan; süfrə; qab şəkilləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Həftənin mövzusu: «Ev əşyaları». Təhlükəsizlik: şüşə və sınan qab əvəzinə plastik qab işlədirik; bıçağı və isti qabı uşağa vermirik; isti çaydana yaxınlaşmırıq; qabı iki əllə, ehtiyatla tuturuq."
+ },
+ "motivation": {
+  "title": "Pişik Mırmır qonaq çağırır",
+  "sub": "Süfrədə nə lazımdır?",
+  "scene": [
+   "cat_face",
+   "teapot",
+   "saucer"
+  ],
+  "bubble": "Çay süfrəsi açaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Mırmır: \"Mjau, salam!\""
+   ],
+   [
+    "Qonaq çağırır",
+    "\"Dostlarım gələcək.\""
+   ],
+   [
+    "Kömək istəyir",
+    "\"Qabları seçək!\""
+   ]
+  ],
+  "teacher": "pişiyi və çaydanı göstərir, qonaq çağırır.",
+  "child": "kömək təklif edir, qabı adlandırır.",
+  "notes": "Müəllim: \"Mırmır qonaq gözləyir, amma süfrə boşdur. Gəlin, hansı qablar lazımdır, öyrənək.\""
+ },
+ "concept": {
+  "title": "Qab-qacaq",
+  "sub": "Hər qabın öz işi var.",
+  "corner": "teapot",
+  "visual": [
+   [
+    "teapot",
+    "Çaydan"
+   ],
+   [
+    "armudu_tea_glass",
+    "Stəkan"
+   ],
+   [
+    "saucer",
+    "Nəlbəki"
+   ],
+   [
+    "bowl_with_spoon",
+    "Kasa"
+   ]
+  ],
+  "facts": [
+   "Qabda yemək və içmək veririk",
+   "Qabı ehtiyatla tuturuq"
+  ],
+  "teacher": "qabı göstərir, işini bir cümlə ilə deyir.",
+  "child": "qabın adını və işini təkrar edir.",
+  "notes": "Əsas sözlər: ÇAYDAN, STƏKAN, NƏLBƏKİ, QAŞIQ, KASA. Cümlə: \"Çaydanda çay olur.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Çayı nədə içirik?",
+    "armudu_tea_glass"
+   ],
+   [
+    "Şorbanı nə ilə yeyirik?",
+    "spoon"
+   ],
+   [
+    "Çaydan nə üçündür?",
+    "teapot"
+   ],
+   [
+    "Qabı necə tuturuq?",
+    "open_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı cümlə ilə təkrarlayır.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Stəkanda. 2) Qaşıqla. 3) Çay dəmləmək üçün. 4) İki əllə, ehtiyatla."
+ },
+ "more": {
+  "title": "Qazan, tava, çömçə",
+  "sub": "Yemək hazırlayırıq.",
+  "cols": [
+   [
+    "cooking_pot",
+    "Qazan",
+    "Şorba bişir."
+   ],
+   [
+    "frying_pan",
+    "Tava",
+    "Yumurta qızardır."
+   ],
+   [
+    "ladle",
+    "Çömçə",
+    "Şorba çəkir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar mətbəxdə lazımdır.\"",
+  "child": "qabı adlandırır, işini deyir.",
+  "notes": "Bunlar böyüklərin işidir: isti qaba toxunmuruq, mətbəxdə qaçmırıq."
+ },
+ "life": {
+  "title": "Süfrədə nə var?",
+  "sub": "Hər şey yerindədir.",
+  "items": [
+   [
+    "dining_table",
+    "Stol"
+   ],
+   [
+    "paper_napkin",
+    "Salfet"
+   ],
+   [
+    "fork_and_knife",
+    "Çəngəl-bıçaq"
+   ],
+   [
+    "bread_basket",
+    "Çörək"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Süfrəni səliqə ilə düzürük.\"",
+  "child": "şəkli adlandırır, \"Mən ... qoyuram\" deyir.",
+  "notes": "Uşaq deyir: \"Mən salfet qoyuram.\" Bıçaq uşaq üçün yalnız şəkildədir."
+ },
+ "task1": {
+  "title": "Çay süfrəsi",
+  "sub": "Hər qonağa bir dənə.",
+  "corner": "teapot",
+  "cards": [
+   [
+    "armudu_tea_glass",
+    "Stəkan",
+    "Hər qonağa bir."
+   ],
+   [
+    "saucer",
+    "Nəlbəki",
+    "Stəkanın altına."
+   ],
+   [
+    "spoon",
+    "Qaşıq",
+    "Yanına qoy."
+   ]
+  ],
+  "teacher": "qabları göstərir, sayı soruşur.",
+  "child": "hər qonağa qab qoyur, adlandırır.",
+  "notes": "Uşaq deyir: \"Mən stəkanı qoydum.\" Plastik qabı iki əllə tuturuq."
+ },
+ "task2": {
+  "title": "Hansı qabda?",
+  "sub": "Yeməyi qaba uyğunlaşdır.",
+  "cards": [
+   [
+    "bowl_with_spoon",
+    "Şorba",
+    "Kasada verilir."
+   ],
+   [
+    "glass_of_milk",
+    "Süd",
+    "Stəkanda verilir."
+   ],
+   [
+    "plov",
+    "Plov",
+    "Boşqabda verilir."
+   ]
+  ],
+  "teacher": "yeməyi göstərir: \"Bunu nəyə qoyaq?\"",
+  "child": "yeməyi qaba uyğun seçir.",
+  "notes": "Uşaq deyir: \"Südü stəkana tökürük.\" Seçimi izah etməyi xahiş edin."
+ },
+ "game": {
+  "title": "Oyun: \"Süfrəni düzək\"",
+  "sub": "Hər qonağa qab qoy! · 4–5 dəqiqə",
+  "scene": [
+   "cat_face",
+   "dining_table",
+   "armudu_tea_glass",
+   "spoon"
+  ],
+  "caption": "Stol, oyuncaq qonaqlar, plastik qablar",
+  "steps": [
+   [
+    "Qonağı seç",
+    "Oyuncaq oturur."
+   ],
+   [
+    "Qab götür",
+    "Stəkan, nəlbəki, qaşıq."
+   ],
+   [
+    "Qoy",
+    "\"Buyurun!\" de."
+   ]
+  ],
+  "rule": "qabı ehtiyatla qoyuruq, atmırıq.",
+  "teacher": "qonaq təyin edir, qabı yoxlayır.",
+  "child": "qab seçir, qonağa qoyur, \"Buyurun!\" deyir.",
+  "notes": "Hər qonağa 3 əşya. Sonda Mırmır: \"Çox sağ olun, süfrə gözəldir!\" 2–3 dəfə təkrar."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Çayı stəkanda içirik",
+    "armudu_tea_glass"
+   ],
+   [
+    "Şorbanı qaşıqla yeyirik",
+    "bowl_with_spoon",
+    "spoon"
+   ],
+   [
+    "Qazan və tavada yemək bişir",
+    "cooking_pot",
+    "frying_pan"
+   ],
+   [
+    "Qabı ehtiyatla tuturuq",
+    "open_hands"
+   ]
+  ],
+  "question": "Sən evdə hansı qablardan istifadə edirsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Stəkan nə üçündür? Qaşıq nə üçündür? Qazanda nə bişir?\""
+ },
+ "final": {
+  "line1": "Qabı qoruyuruq,",
+  "line2": "səliqə sevirik!",
+  "chant": "\"Stəkan, qaşıq, nəlbəki — süfrəmiz hazırdır, buyurun!\"",
+  "hero": "teapot",
+  "row": [
+   "armudu_tea_glass",
+   "spoon",
+   "saucer"
+  ],
+  "notes": "Mırmır sevinir: \"Qonaqlar gəldi, süfrə gözəldir! Sağ olun, uşaqlar!\""
+ }
+}

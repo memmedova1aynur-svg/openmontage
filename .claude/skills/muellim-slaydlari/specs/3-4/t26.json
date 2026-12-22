@@ -1,0 +1,302 @@
+{
+ "n": 26,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Ördək\" (gil işi)",
+ "slug": "t26-ordek-gil-isi-3-4-yas",
+ "cover": {
+  "line1": "Gildən",
+  "line2": "ördək",
+  "size": 46,
+  "sub": "Qaz Qaqqa gölə dost axtarır!",
+  "icons": [
+   "goose",
+   "duck",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "clay_ball",
+   "yellow_circle",
+   "orange_circle",
+   "water_wave"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "goose",
+   "light_bulb",
+   "clay_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qazın dostu yoxdur"
+   ],
+   [
+    "Ördək necədir?",
+    "Ördəyi necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Böyük və kiçik kürə",
+    "Qaza dost",
+    "Oyun: \"Ördək balaları\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq böyük kürə (bədən) və kiçik kürə (baş) yuvarlayır; onları birləşdirir; bədəni bir tərəfdən sıxıb quyruq, narıncı kiçik parçadan dimdik düzəldir; \"böyük\", \"kiçik\", \"dimdik\" sözlərini işlədir.",
+  "materials": "sarı və narıncı plastilin, lövhə, stek, mavi karton \"göl\" altlığı, nəm salfet; oyuncaq qaz və ördək, ördək şəkli.",
+  "notes": "Həftənin mövzusu: «Geyimlər / Necə geyinim». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Bədən üçün parça baş üçün olandan iki dəfə böyük olsun. Gözü stekin ucu ilə basırıq. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Qazın dostu yoxdur",
+  "sub": "Göldə tək üzür.",
+  "scene": [
+   "goose",
+   "water_wave",
+   "duck"
+  ],
+  "bubble": "Qa-qa! Mən Qaz Qaqqayam. Göldə tək üzürəm, darıxıram! Mənə ördək dostlar düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qaz kimi \"qa-qa\"."
+   ],
+   [
+    "Göl",
+    "Mavi altlığa baxırıq."
+   ],
+   [
+    "Ördək düzəldək",
+    "Plastilini isidirik."
+   ]
+  ],
+  "teacher": "qazı göstərir, \"tək qalıb\" deyir.",
+  "child": "qazla salamlaşır, \"dost düzəldək\" deyir.",
+  "notes": "Müəllim: \"Ördək də qaz kimi suda üzür.\""
+ },
+ "concept": {
+  "title": "Ördək necədir?",
+  "sub": "Böyük bədən, kiçik baş.",
+  "visual": [
+   [
+    "duck",
+    "Ördək"
+   ],
+   [
+    "yellow_circle",
+    "Bədən — böyük"
+   ],
+   [
+    "orange_circle",
+    "Dimdik — narıncı"
+   ],
+   [
+    "water_wave",
+    "Suda üzür"
+   ]
+  ],
+  "facts": [
+   "Ördəyin dimdiyi yastıdır",
+   "Ördək \"vak-vak\" deyir"
+  ],
+  "teacher": "ördək şəklində hissələri göstərir.",
+  "child": "hissəni göstərir, adını deyir.",
+  "notes": "Əsas sözlər: ÖRDƏK, BƏDƏN, BAŞ, DİMDİK, QUYRUQ, BÖYÜK, KİÇİK.",
+  "corner": "duck"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "duck"
+   ],
+   [
+    "Ördək necə səs çıxarır?",
+    "speech_balloon"
+   ],
+   [
+    "Ördək harada üzür?",
+    "water_wave"
+   ],
+   [
+    "Kim dost istəyir?",
+    "goose"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Ördək. 2) Vak-vak. 3) Göldə, suda. 4) Qaz Qaqqa."
+ },
+ "more": {
+  "title": "Ördəyi necə düzəldirik?",
+  "sub": "Bədən → baş → dimdik.",
+  "cols": [
+   [
+    "yellow_circle",
+    "1. Bədən",
+    "Böyük kürə, quyruğu sıx."
+   ],
+   [
+    "clay_ball",
+    "2. Baş",
+    "Kiçik kürə, üstünə."
+   ],
+   [
+    "orange_circle",
+    "3. Dimdik",
+    "Narıncı yastı parça."
+   ]
+  ],
+  "teacher": "addım-addım düzəldir.",
+  "child": "\"böyük\", \"kiçik\" deyib ovucla göstərir.",
+  "notes": "Başı bədənə yüngülcə basıb birləşdiririk."
+ },
+ "life": {
+  "title": "Ev quşları",
+  "sub": "Hansını tanıyırsan?",
+  "items": [
+   [
+    "duck",
+    "Ördək"
+   ],
+   [
+    "goose",
+    "Qaz"
+   ],
+   [
+    "chicken",
+    "Toyuq"
+   ],
+   [
+    "turkey",
+    "Hinduşka"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, səslərini təqlid edir.",
+  "child": "adını və səsini deyir.",
+  "notes": "Quşları səsinə görə tapmaq oyunu oynayın."
+ },
+ "task1": {
+  "title": "Böyük və kiçik kürə",
+  "sub": "Müqayisə edək.",
+  "corner": "clay_ball",
+  "cards": [
+   [
+    "yellow_circle",
+    "Böyük kürə",
+    "Bədən üçün."
+   ],
+   [
+    "clay_ball",
+    "Kiçik kürə",
+    "Baş üçün."
+   ],
+   [
+    "thumbs_up",
+    "Yoxla",
+    "Hansı böyükdür?"
+   ]
+  ],
+  "teacher": "iki kürəni yan-yana qoyur.",
+  "child": "böyük və kiçik kürə yuvarlayır, göstərir.",
+  "notes": "Plastilini əvvəlcədən iki hissəyə bölün: böyük və kiçik."
+ },
+ "task2": {
+  "title": "Qaza dost",
+  "sub": "Ördək düzəlt.",
+  "cards": [
+   [
+    "duck",
+    "Birləşdir",
+    "Baş + bədən."
+   ],
+   [
+    "orange_circle",
+    "Dimdik",
+    "Narıncı."
+   ],
+   [
+    "water_wave",
+    "Gölə qoy",
+    "Üzsün!"
+   ]
+  ],
+  "teacher": "materialları paylayır.",
+  "child": "ördəyi düzəldir, gölə qoyur, \"vak-vak\" deyir.",
+  "notes": "Bacaran uşaq ikinci, kiçik ördək (bala) düzəldir."
+ },
+ "game": {
+  "title": "Oyun: \"Ördək balaları\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "goose",
+   "duck",
+   "water_wave",
+   "sparkles"
+  ],
+  "caption": "Müəllim — ana ördək, uşaqlar — balalar",
+  "steps": [
+   [
+    "\"Gölə gedirik\"",
+    "Bir-birimizin ardınca yeriyirik."
+   ],
+   [
+    "\"Üzürük\"",
+    "Qolları qanad kimi tərpədirik."
+   ],
+   [
+    "\"Vak-vak!\"",
+    "Dayanıb \"vak-vak\" deyirik."
+   ]
+  ],
+  "rule": "ardınca gedirik, itələşmirik.",
+  "teacher": "ana ördək olur, qabaqda gedir.",
+  "child": "ardınca yeriyir, səsi təqlid edir.",
+  "notes": "Ördək yerişi: çömbəlmiş halda bir neçə addım (az). Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Böyük və kiçik kürə",
+    "yellow_circle",
+    "clay_ball"
+   ],
+   [
+    "Ördək düzəltdik",
+    "duck"
+   ],
+   [
+    "Dimdik narıncıdır",
+    "orange_circle"
+   ],
+   [
+    "Qazın dostları oldu",
+    "goose"
+   ]
+  ],
+  "question": "Sənin ördəyinin dimdiyi hansı rəngdədir?",
+  "teacher": "ördəkləri \"gölə\" yığır.",
+  "child": "ördəyini göstərir, hissələrini adlandırır.",
+  "notes": "Sərgi: \"Ördək gölü\"."
+ },
+ "final": {
+  "line1": "Vak-vak —",
+  "line2": "ördək üzür!",
+  "chant": "\"Ördək, ördək, vak-vak-vak, gölə gedək, şap-şap-şap!\"",
+  "hero": "duck",
+  "row": [
+   "goose",
+   "clay_ball",
+   "clapping_hands"
+  ],
+  "notes": "Qaz Qaqqa: \"Qa-qa! İndi gölümdə çoxlu dostum var!\""
+ }
+}

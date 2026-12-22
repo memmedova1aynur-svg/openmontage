@@ -1,0 +1,302 @@
+{
+ "n": 51,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Fəsil ağacı\" (kəsib-yapışdırma)",
+ "slug": "t51-fesil-agaci-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Fəsil",
+  "line2": "ağacı",
+  "size": 54,
+  "sub": "Sincab Fındıq ağacı bəzəyir!",
+  "icons": [
+   "squirrel",
+   "spring_blossom_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "scissors",
+   "glue_stick",
+   "colored_paper",
+   "summer_apple_tree"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sincabın ağacı"
+   ],
+   [
+    "Ağac fəsillərdə necədir?",
+    "Necə kəsib yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və budaqlar",
+    "Yaz yarpaqları",
+    "Oyun: \"Sincab fəsil seçir\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qəhvəyi kağızdan gövdə kəsib yapışdırır, yaşıl və çəhrayı kağız parçalarını (yarpaq, çiçək) ağacın budaqlarına yapışdırır; \"yaz\", \"yay\", \"payız\", \"qış\" sözlərini işlədir; yarpaqları 5-ə qədər sayır.",
+  "materials": "rəngli kağız (qəhvəyi, yaşıl, çəhrayı), uşaq qayçısı, yapışqan çubuq, albom vərəqi, salfet; oyuncaq sincab, dörd fəsil ağacı şəkilləri.",
+  "notes": "Həftənin mövzusu: «Yaz gəldi». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Yaz ağacı üzərində işləyirik, qalan fəsillər şəkillə göstərilir. Təhlükəsizlik: qayçını küt ucu ilə və yalnız oturub işlədirik, qayçını əlimizdə gəzdirmirik; yapışqanı ağıza almırıq; kağız parçalarını yerə tökmürük."
+ },
+ "motivation": {
+  "title": "Sincabın ağacı",
+  "sub": "Ağac hər fəsildə dəyişir.",
+  "scene": [
+   "squirrel",
+   "spring_blossom_tree",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Sincab Fındığam. Mənim ağacım qışda çılpaq idi. İndi yazdır! Ağacımı bəzəməyə kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sincab kimi quyruq yellədirik."
+   ],
+   [
+    "Ağac çılpaqdır",
+    "Yarpaq yoxdur."
+   ],
+   [
+    "Yaz gəldi!",
+    "Kəsib yapışdıraq."
+   ]
+  ],
+  "teacher": "sincab oyuncağını və çılpaq ağac şəklini göstərir.",
+  "child": "sincaba baxır, \"yarpaq yapışdıraq\" deyir.",
+  "notes": "Müəllim: \"Yazda ağaclar oyanır, tumurcuq və çiçək açır.\""
+ },
+ "concept": {
+  "title": "Ağac fəsillərdə necədir?",
+  "sub": "Dörd fəsil — dörd ağac.",
+  "visual": [
+   [
+    "spring_blossom_tree",
+    "Yaz — çiçək açır"
+   ],
+   [
+    "summer_apple_tree",
+    "Yay — yaşıl, meyvə"
+   ],
+   [
+    "autumn_tree",
+    "Payız — sarı yarpaq"
+   ],
+   [
+    "winter_snow_tree",
+    "Qış — qar, yarpaq yox"
+   ]
+  ],
+  "facts": [
+   "Yazda ağac çiçək açır",
+   "Ağacın gövdəsi və budaqları var"
+  ],
+  "teacher": "dörd ağacı göstərib müqayisə edir.",
+  "child": "göstərir və fəsli deyir.",
+  "notes": "Əsas sözlər: YAZ, YAY, PAYIZ, QIŞ, GÖVDƏ, BUDAQ, YARPAQ.",
+  "corner": "spring_blossom_tree"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qışda ağac necədir?",
+    "winter_snow_tree"
+   ],
+   [
+    "Payızda yarpaq hansı rəngdədir?",
+    "fallen_leaf"
+   ],
+   [
+    "Yazda ağac nə açır?",
+    "spring_blossom_tree"
+   ],
+   [
+    "Kim ağacı bəzəyir?",
+    "squirrel"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Çılpaq, qarlı. 2) Sarı. 3) Çiçək. 4) Sincab Fındıq."
+ },
+ "more": {
+  "title": "Necə kəsib yapışdırırıq?",
+  "sub": "Kəs → sür → yapışdır.",
+  "cols": [
+   [
+    "scissors",
+    "1. Kəs",
+    "Qayçı ilə kağızı kəs."
+   ],
+   [
+    "glue_stick",
+    "2. Sür",
+    "Yapışqanı arxasına sür."
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "3. Yapışdır",
+    "Budağa bas."
+   ]
+  ],
+  "teacher": "addım-addım göstərir, qayçını düzgün tutur.",
+  "child": "\"kəs\", \"sür\", \"bas\" hərəkətlərini təkrar edir.",
+  "notes": "Qayçını iki barmaqla (baş və orta) tuturuq. Yapışqanı nazik sürürük."
+ },
+ "life": {
+  "title": "Yazın əlamətləri",
+  "sub": "Təbiət oyanır.",
+  "items": [
+   [
+    "spring_blossom_tree",
+    "Ağac çiçək açır"
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş gəlir"
+   ],
+   [
+    "snowdrop",
+    "Çiçək çıxır"
+   ],
+   [
+    "sun",
+    "Günəş isidir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yazda qaranquş gəlir.\"",
+  "child": "adını deyir.",
+  "notes": "Həyətdə yazın əlamətlərini tapın."
+ },
+ "task1": {
+  "title": "Gövdə və budaqlar",
+  "sub": "Qəhvəyi kağız.",
+  "corner": "wooden_stick",
+  "cards": [
+   [
+    "colored_paper",
+    "Qəhvəyi kağız",
+    "Uzun zolaq kəs."
+   ],
+   [
+    "glue_stick",
+    "Yapışdır",
+    "Vərəqin ortasına."
+   ],
+   [
+    "wooden_stick",
+    "Budaqlar",
+    "Yanlara iki zolaq."
+   ]
+  ],
+  "teacher": "gövdə kəsməyi və yapışdırmağı göstərir.",
+  "child": "gövdəni kəsir, budaqları yapışdırır.",
+  "notes": "Kağızı qabaqcadan zolaqlara bölmək olar. Qayçı ilə ehtiyat!"
+ },
+ "task2": {
+  "title": "Yaz yarpaqları",
+  "sub": "Yaşıl və çəhrayı.",
+  "cards": [
+   [
+    "leaf_fluttering_in_wind",
+    "Yaşıl yarpaq",
+    "Kəs və yapışdır."
+   ],
+   [
+    "spring_blossom_tree",
+    "Çəhrayı çiçək",
+    "Kiçik dairələr."
+   ],
+   [
+    "squirrel",
+    "Sincaba ver",
+    "Ağac bəzəndi!"
+   ]
+  ],
+  "teacher": "nümunəni göstərir, kağızları paylayır.",
+  "child": "1–5 yarpaq və çiçək yapışdırır, sayır.",
+  "notes": "Yarpaqları budaqlara bərabər yapışdırın. Qalan kağız parçalarını qutuya yığırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Sincab fəsil seçir\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "squirrel",
+   "autumn_tree",
+   "winter_snow_tree",
+   "sparkles"
+  ],
+  "caption": "Dörd fəsil şəkli — dörd küncdə",
+  "steps": [
+   [
+    "\"Sincab gəzir\"",
+    "Sincab kimi yeriyirik."
+   ],
+   [
+    "\"Qış!\"",
+    "Qar ağacının küncünə gedirik."
+   ],
+   [
+    "\"Yaz!\"",
+    "Çiçəkli ağaca gedirik."
+   ]
+  ],
+  "rule": "qaçmırıq, küncdə dayanırıq.",
+  "teacher": "fəsil adını deyir, şəkli göstərir.",
+  "child": "fəsli eşidib küncə gedir.",
+  "notes": "Fəsilləri qarışıq deyin. Səhv edən yenidən cəhd edir. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ağac fəsillərdə dəyişir",
+    "spring_blossom_tree",
+    "winter_snow_tree"
+   ],
+   [
+    "Qayçı ilə kəsdik",
+    "scissors"
+   ],
+   [
+    "Yapışqanla yapışdırdıq",
+    "glue_stick"
+   ],
+   [
+    "Sincab ağaca sevindi",
+    "squirrel"
+   ]
+  ],
+  "question": "Sənin ağacında neçə yarpaq var?",
+  "teacher": "ağacları sərgiyə qoyur.",
+  "child": "ağacını göstərir, yarpaqları sayır.",
+  "notes": "Sərgi: \"Yaz ağacları\". Növbəti dəfə payız ağacı edə bilərik."
+ },
+ "final": {
+  "line1": "Kəs, yapışdır —",
+  "line2": "ağac açdı!",
+  "chant": "\"Yaz gəldi, çiçək açdı, ağac yaşıl geyindi!\"",
+  "hero": "spring_blossom_tree",
+  "row": [
+   "squirrel",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Sincab Fındıq: \"Ağacım yenə gözəldir! Sağ olun!\""
+ }
+}

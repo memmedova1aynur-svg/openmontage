@@ -1,0 +1,299 @@
+{
+ "n": 14,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Dörd ayaq üstə və qarın üstə sürünmə",
+ "slug": "f14-dord-ayaq-uste-ve-qarin-uste-surunme-4-5-yas",
+ "cover": {
+  "line1": "Meşədə",
+  "line2": "sürünürük!",
+  "size": 38,
+  "sub": "Sincab Ləpə göbələk və qoz axtarır!",
+  "icons": [
+   "squirrel",
+   "mushroom",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "chestnut",
+   "mushrooms_group",
+   "crawl_tunnel",
+   "clapping_hands"
+  ],
+  "deco": "fallen_leaf"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "crawl_tunnel",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sincab Ləpə meşədə"
+   ],
+   [
+    "İsinmə: \"Meşə yolu\"",
+    "Necə sürünürük?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dörd ayaq üstə",
+    "Tunel və arxın altı",
+    "Oyun: \"Ləpənin qoz yolu\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq əllərini və dizlərini istifadə edərək dörd ayaq üstə və tunelin altından sürünür; başı yuxarı tutur; payız meşəsini tanıyır.",
+  "materials": "hər uşağa bir mat, 2 tunel və ya qövs, oyuncaq qozlar, oyuncaq sincab, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Mat sürüşməsin; tunelin hündürlüyü 50 sm-dən az olmasın; dizlərə baxırıq, ağrıyan uşağı dayandırırıq."
+ },
+ "motivation": {
+  "title": "Ləpə meşədə qozu axtarır!",
+  "sub": "Payızda sincab ehtiyat yığır.",
+  "scene": [
+   "squirrel",
+   "chestnut",
+   "mushroom"
+  ],
+  "bubble": "Salam! Qozlarım hardadır? Kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ləpə: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Meşəni göstəririk",
+    "Ağaclar, göbələklər, yarpaqlar."
+   ],
+   [
+    "İsinirik",
+    "\"Meşə yolu\": yerində addımla, əyil, qalx."
+   ]
+  ],
+  "teacher": "sincabı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "sincaba salam verir, meşə yolu ilə addımlayır.",
+  "notes": "İsinmə \"Meşə yolu\": yerində addımlayırıq, qolları budaq kimi yellədirik, əyilib göbələyə uzanırıq, çiyinləri fırladırıq."
+ },
+ "concept": {
+  "title": "Necə sürünürük?",
+  "sub": "Əllər və dizlər yerdədir.",
+  "visual": [
+   [
+    "child_crawling",
+    "Dörd ayaq"
+   ],
+   [
+    "crawl_tunnel",
+    "Tunel"
+   ],
+   [
+    "gym_mat",
+    "Mat"
+   ],
+   [
+    "footprints",
+    "İz"
+   ]
+  ],
+  "facts": [
+   "Baş yuxarıdır, gözlər irəlidədir",
+   "Sürünəndə sakit nəfəs alırıq"
+  ],
+  "teacher": "mat üstündə sürünməni göstərir.",
+  "child": "müəllimlə birlikdə dörd ayaq üstə dayanır.",
+  "notes": "Müəllim: \"Əllər çiyin altında, dizlər çanaq altında. Əvvəl sağ əl, sonra sol diz.\" Mat üstündə 2 metrlik yol göstəririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ləpə nəyi axtarır?",
+    "squirrel"
+   ],
+   [
+    "Sürünəndə əllər harada olur?",
+    "child_crawling"
+   ],
+   [
+    "Meşədə nə böyüyür?",
+    "mushroom"
+   ],
+   [
+    "Tunelin altından necə keçirik?",
+    "crawl_tunnel"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qozu. 2) Yerdə, çiyin altında. 3) Göbələk. 4) Başı aşağı, yavaş."
+ },
+ "more": {
+  "title": "Sincab qaydaları",
+  "sub": "Üç sakit addım.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Yerdə, matda."
+   ],
+   [
+    "open_hands",
+    "Əllər",
+    "Çiyin altında."
+   ],
+   [
+    "eyes",
+    "Baş",
+    "İrəliyə baxır."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı göstərir, təkrar edir.",
+  "notes": "Uşaqlar bir-birinin arxasınca sürünmürlər, hər kəs öz matında. Aralıq 1 m."
+ },
+ "life": {
+  "title": "Meşədə nə var?",
+  "sub": "Meşəni qoruyuruq.",
+  "items": [
+   [
+    "mushroom",
+    "Göbələk"
+   ],
+   [
+    "chestnut",
+    "Qoz"
+   ],
+   [
+    "deciduous_tree",
+    "Ağac"
+   ],
+   [
+    "fallen_leaf",
+    "Yarpaq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar meşədə nə edir?\"",
+  "child": "adını deyir, sevdiyini göstərir.",
+  "notes": "Tərbiyəvi an: meşədə göbələyi yalnız böyüklər yığır. Uşaq heç nəyi ağıza almır."
+ },
+ "task1": {
+  "title": "Dörd ayaq üstə!",
+  "sub": "Matın üstündə sürün.",
+  "corner": "squirrel",
+  "cards": [
+   [
+    "child_crawling",
+    "Sürün",
+    "Əl-diz ilə irəli get."
+   ],
+   [
+    "gym_mat",
+    "Mat",
+    "Matın axırına çat."
+   ],
+   [
+    "chestnut",
+    "Qoz",
+    "Qozu götür, qayıt."
+   ]
+  ],
+  "teacher": "matları düzür, sürünməyi göstərir.",
+  "child": "matın üstündə qoz yığır.",
+  "notes": "Hər uşaq 2 dəfə sürünür. Əlini və dizini yumşaq qoyur. Yorulanı dincəltmək üçün otururuq."
+ },
+ "task2": {
+  "title": "Tunelin altından!",
+  "sub": "Başı aşağı sal.",
+  "cards": [
+   [
+    "crawl_tunnel",
+    "Tunel",
+    "Başı aşağı sal."
+   ],
+   [
+    "arch_gate",
+    "Qövs",
+    "Altından keç."
+   ],
+   [
+    "mushroom",
+    "Göbələk",
+    "Göbələyi götür."
+   ]
+  ],
+  "teacher": "tunel və qövsü düzür, nümunə göstərir.",
+  "child": "tunelin və qövsün altından keçir.",
+  "notes": "Qövsün hündürlüyü uşağın boyundan 10 sm az olsun. Hər dəfə təkcə bir uşaq keçir. Tuneldə dayanmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Ləpənin qoz yolu\"",
+  "sub": "Çeviklik · 3–4 dəqiqə",
+  "scene": [
+   "squirrel",
+   "chestnut",
+   "crawl_tunnel",
+   "deciduous_tree"
+  ],
+  "caption": "Matlar — yol, qövs — ağacın kökü",
+  "steps": [
+   [
+    "Qozlar yoldadır",
+    "Hər matda bir qoz var."
+   ],
+   [
+    "\"Yola düş!\"",
+    "Sürünüb qozu götür."
+   ],
+   [
+    "Ağaca çat",
+    "Qozu səbətə qoy."
+   ]
+  ],
+  "rule": "bir-birini itələmirik, öz yolumuzla gedirik.",
+  "teacher": "sincab olur, qozları sayır.",
+  "child": "sürünür, qozu daşıyır.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Hər uşaq 3 qoz yığır, sonda birlikdə sayırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dörd ayaq üstə süründük",
+    "child_crawling"
+   ],
+   [
+    "Tunelin altından keçdik",
+    "crawl_tunnel"
+   ],
+   [
+    "Qozları yığdıq",
+    "chestnut"
+   ],
+   [
+    "Meşəni tanıdıq",
+    "deciduous_tree"
+   ]
+  ],
+  "question": "Meşədə ən çox nə sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Sincab yuxuya gedir\" — uşaqlar matda uzanır, gözləri yumur, 3 dərin nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "sincabsan!",
+  "chant": "\"Əl-diz, əl-diz — qoz yığırıq!\"",
+  "hero": "squirrel",
+  "row": [
+   "chestnut",
+   "mushroom",
+   "clapping_hands"
+  ],
+  "notes": "Ləpə: \"Qozlarım tamdır! Sağ olun, dostlar!\""
+ }
+}

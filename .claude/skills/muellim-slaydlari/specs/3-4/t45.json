@@ -1,0 +1,304 @@
+{
+ "n": 45,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Meşə heyvanı Ayı\" (rəsm)",
+ "slug": "t45-mese-heyvani-ayi-resm-3-4-yas",
+ "cover": {
+  "line1": "Meşə heyvanı",
+  "line2": "Ayı",
+  "size": 42,
+  "sub": "Yenot Gözlüklü meşə dostu Ayının şəklini istəyir!",
+  "icons": [
+   "raccoon",
+   "bear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "brown_circle",
+   "crayon",
+   "evergreen_tree",
+   "honey_pot"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "raccoon",
+   "light_bulb",
+   "crayon",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Yenotun meşə albomu"
+   ],
+   [
+    "Ayı necədir?",
+    "Ayını necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ayı kimi hərəkət",
+    "Ayını çək",
+    "Oyun: \"Ayının yanında\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ayının bədən hissələrini (baş, gövdə, qulaq, pəncə) tanıyır; böyük dairə (gövdə) və kiçik dairə (baş) çəkir, qulaqları və pəncələri əlavə edir; qəhvəyi rəngi seçir; ayının meşədə yaşadığını, qışda yatdığını, bal sevdiyini deyir.",
+  "materials": "albom vərəqləri (yaşıl \"meşə\" fonlu), qəhvəyi və qara yoğun karandaşlar və ya guaş, yoğun fırça, su qabı, salfet, önlük; oyuncaq yenot (və ya şəkli), ayı şəkli.",
+  "notes": "Həftənin mövzusu: «Meşədəki heyvanlar (ayı, tülkü, canavar) / Həşəratlar». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Əvvəl böyük dairə (gövdə), sonra üstə kiçik dairə (baş) — dairələr bir-birinə toxunur. Qulaqlar — iki kiçik yarımdairə. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Yenotun meşə albomu",
+  "sub": "Albomda Ayının şəkli yoxdur.",
+  "scene": [
+   "raccoon",
+   "evergreen_tree",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Yenot Gözlüklüyəm. Meşə dostlarımın şəklini yığıram. Ayının şəkli yoxdur! Çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ayı kimi ağır-ağır yeriyirik."
+   ],
+   [
+    "Meşə dostları",
+    "Tülkü, canavar, ayı."
+   ],
+   [
+    "Ayını çəkək",
+    "Qəhvəyi karandaşla!"
+   ]
+  ],
+  "teacher": "oyuncaq yenotu və boş albom vərəqini göstərir.",
+  "child": "yenotla salamlaşır, meşə heyvanlarının adını deyir.",
+  "notes": "Müəllim: \"Meşədə ayı, tülkü, canavar yaşayır. Bu gün ayını çəkəcəyik.\""
+ },
+ "concept": {
+  "title": "Ayı necədir?",
+  "sub": "Böyük, qəhvəyi, tüklü.",
+  "visual": [
+   [
+    "bear",
+    "Ayı"
+   ],
+   [
+    "brown_circle",
+    "Qəhvəyi"
+   ],
+   [
+    "paw_prints",
+    "Pəncələr"
+   ],
+   [
+    "honey_pot",
+    "Bal sevir"
+   ]
+  ],
+  "facts": [
+   "Ayı meşədə yaşayır",
+   "Qışda yuvasında yatır"
+  ],
+  "teacher": "ayı şəklində başı, gövdəni, qulaqları, pəncələri göstərir.",
+  "child": "hissələri göstərir, adını təkrar edir.",
+  "notes": "Əsas sözlər: AYI, MEŞƏ, QƏHVƏYİ, PƏNCƏ, YUVA. Ayının yuvasına \"ayı yuvası\" deyilir.",
+  "corner": "raccoon"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "bear"
+   ],
+   [
+    "Ayı harada yaşayır?",
+    "evergreen_tree"
+   ],
+   [
+    "Ayı nəyi sevir?",
+    "honey_pot"
+   ],
+   [
+    "Ayı qışda nə edir?",
+    "sleeping_face"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib sual verir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ayı. 2) Meşədə. 3) Balı, moruğu. 4) Yatır. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Ayını necə çəkirik?",
+  "sub": "Böyük dairə — kiçik dairə.",
+  "cols": [
+   [
+    "brown_circle",
+    "1. Gövdə",
+    "Böyük dairə."
+   ],
+   [
+    "bear",
+    "2. Baş və qulaqlar",
+    "Kiçik dairə, iki qulaq."
+   ],
+   [
+    "paw_prints",
+    "3. Pəncələr",
+    "4 oval, içini rənglə."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım ayı çəkir, hər addımı deyir.",
+  "child": "barmağı ilə havada böyük və kiçik dairə \"çəkir\".",
+  "notes": "Göz və burun üçün qara nöqtələr. Tüklü görünsün deyə qəhvəyi karandaşla qısa xətlər çəkmək olar."
+ },
+ "life": {
+  "title": "Meşədə kimlər yaşayır?",
+  "sub": "Meşə heyvanları.",
+  "items": [
+   [
+    "bear",
+    "Ayı"
+   ],
+   [
+    "fox",
+    "Tülkü"
+   ],
+   [
+    "wolf",
+    "Canavar"
+   ],
+   [
+    "hedgehog",
+    "Kirpi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar meşə heyvanlarıdır.\"",
+  "child": "şəklə baxır, adını və rəngini deyir.",
+  "notes": "Müqayisə edin: \"Ayı böyükdür, kirpi kiçikdir.\" Uşaq iki heyvanı müqayisə edib desin."
+ },
+ "task1": {
+  "title": "Ayı kimi hərəkət",
+  "sub": "Böyük və kiçik dairə.",
+  "corner": "bear",
+  "cards": [
+   [
+    "bear",
+    "Ayı yerişi",
+    "Ağır-ağır."
+   ],
+   [
+    "index_pointing_up",
+    "Böyük dairə",
+    "Barmaqla stolda."
+   ],
+   [
+    "brown_circle",
+    "Kiçik dairə",
+    "Üstə — baş."
+   ]
+  ],
+  "teacher": "hərəkəti göstərir: \"Böyük dairə — gövdə, kiçik dairə — baş!\"",
+  "child": "ayı kimi yeriyir, sonra barmaqla stolda dairələr çəkir.",
+  "notes": "Dairələrin ölçüsünü müqayisə etdirin: \"Hansı böyükdür?\" Bu hərəkət əli rəsmə hazırlayır."
+ },
+ "task2": {
+  "title": "Ayını çək",
+  "sub": "Meşədə qəhvəyi ayı.",
+  "corner": "honey_pot",
+  "cards": [
+   [
+    "page_facing_up",
+    "Meşə vərəqi",
+    "Yaşıl fon."
+   ],
+   [
+    "crayon",
+    "Dairələr",
+    "Qəhvəyi karandaşla."
+   ],
+   [
+    "raccoon",
+    "Albom doldu!",
+    "Yenota bağışla."
+   ]
+  ],
+  "teacher": "vərəqləri paylayır, qəhvəyi və qara karandaş verir.",
+  "child": "ayı çəkir, içini rəngləyir, göz və burun qoyur.",
+  "notes": "Bacaran uşaq ayının yanında sarı dairə ilə bal küpü çəksin. Hər işi tərifləyin."
+ },
+ "game": {
+  "title": "Oyun: \"Ayının yanında\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "bear",
+   "evergreen_tree",
+   "honey_pot",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — meşə heyvanları, müəllim — ayı",
+  "steps": [
+   [
+    "\"Ayı yatır\"",
+    "Barmaq ucunda sakit yeriyirik."
+   ],
+   [
+    "\"Ayı oyandı!\"",
+    "Yerimizdə donuruq."
+   ],
+   [
+    "\"Ayı bal tapdı\"",
+    "Hamı əl çalır."
+   ]
+  ],
+  "rule": "qışqırmırıq, ayını qorxutmuruq.",
+  "teacher": "\"ayı\" olub yatır, sonra oyanıb \"mırıldayır\".",
+  "child": "sakit yeriyir, işarəyə görə donur və əl çalır.",
+  "notes": "Ayı \"oyananda\" hərəkət edən uşaq da oyunda qalır — sadəcə yenə donmağa çalışır. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ayı meşədə yaşayır",
+    "bear",
+    "evergreen_tree"
+   ],
+   [
+    "Ayı qəhvəyidir, bal sevir",
+    "honey_pot"
+   ],
+   [
+    "Böyük və kiçik dairə çəkdik",
+    "crayon",
+    "brown_circle"
+   ],
+   [
+    "Yenotun albomu doldu",
+    "raccoon"
+   ]
+  ],
+  "question": "Sənin ayının qulaqları necədir?",
+  "teacher": "rəsmləri \"Meşə albomu\" sərgisinə asır, hər uşağı tərifləyir.",
+  "child": "öz ayısını göstərir, hissələrini adlandırır.",
+  "notes": "Sərgi: \"Yenotun meşə albomu\". Valideynlərə: \"Üç ayı\" nağılını birlikdə oxusunlar."
+ },
+ "final": {
+  "line1": "Ayı gəldi —",
+  "line2": "meşə sevindi!",
+  "chant": "\"Ayı, ayı, balaca, bal yeyir yavaşca!\"",
+  "hero": "bear",
+  "row": [
+   "brown_circle",
+   "crayon",
+   "clapping_hands"
+  ],
+  "notes": "Yenot Gözlüklü deyir: \"Sağ olun! Albomuma ən gözəl ayıları yapışdıracağam!\""
+ }
+}

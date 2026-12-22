@@ -1,0 +1,302 @@
+{
+ "n": 50,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Yerindən hündürlüyə hoppanmaq",
+ "slug": "f50-yerinden-hundurluye-hoppanmaq-3-4-yas",
+ "cover": {
+  "line1": "Hündürə",
+  "line2": "hoppanmaq",
+  "size": 46,
+  "sub": "Polis iti Reks maneələri keçməyi öyrədir!",
+  "icons": [
+   "dog",
+   "police_officer",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "vertical_traffic_light",
+   "jump_rope",
+   "up_arrow",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dog",
+   "light_bulb",
+   "jump_rope",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Polis iti Reks gəldi",
+    "İsinmə: \"Polis məşqi\""
+   ],
+   [
+    "Yuxarı hoppanmaq",
+    "İpin üstündən",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yerində hoppan",
+    "Maneəni keç",
+    "Oyun: \"Yol polisi\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yerində iki ayaqla yuxarı hoppanır; yerindən iki ayaqla təkan verib 5 sm hündürlükdə tutulan ipin üstündən hoppanır, dizlərini büküb yumşaq yerə düşür.",
+  "materials": "oyuncaq it (polis iti), polis papağı və ya fit, ip (2–3 m), ipi 5 sm hündürlükdə saxlamaq üçün iki kub, svetofor şəkli, döşəkcik.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. İp bərk bağlanmır — kubların üstünə qoyulur ki, ayaq ilişəndə düşsün. Hoppanma döşəkcikdə və ya rezin örtükdə. Uşaqlar bir-bir hoppanır."
+ },
+ "motivation": {
+  "title": "Reks polisə kömək edir!",
+  "sub": "Polis bizim dostumuzdur.",
+  "scene": [
+   "dog",
+   "police_officer",
+   "vertical_traffic_light"
+  ],
+  "bubble": "Hav-hav! Polis itləri çox çevikdir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Reks: \"Hav-hav, salam!\""
+   ],
+   [
+    "Polis kimdir?",
+    "Yolda qaydanı qoruyur, kömək edir."
+   ],
+   [
+    "İsinirik",
+    "Polis məşqi: yeriş, qol, çöməlmə."
+   ]
+  ],
+  "teacher": "iti göstərir, polis papağını taxır, isinmə aparır.",
+  "child": "\"hav-hav\" deyir, polis kimi addımlayır.",
+  "notes": "\"Polis əmi bizə yolu keçməyə kömək edir. Reks də hər gün məşq edir.\" İsinmə 1,5 dəq: yeriş, 5 dəfə yerində hoppanma."
+ },
+ "concept": {
+  "title": "Necə hoppanırıq?",
+  "sub": "Yerindən — yuxarı və ipin üstündən.",
+  "visual": [
+   [
+    "person_standing",
+    "Ayaqlar bitişik"
+   ],
+   [
+    "down_arrow",
+    "Dizləri bük"
+   ],
+   [
+    "up_arrow",
+    "Yuxarı — hop!"
+   ],
+   [
+    "footprints",
+    "Yumşaq düş"
+   ]
+  ],
+  "facts": [
+   "Qollar təkan verməyə kömək edir",
+   "Düşəndə dizlər bükülür"
+  ],
+  "teacher": "yerində və ipin üstündən hoppanaraq mərhələləri adlandırır.",
+  "child": "dizlərini büküb qollarını yelləyir, \"hop!\" deyir.",
+  "notes": "Başlanğıc: ayaqlar bitişik, dizlər yarı bükülü, qollar arxada. Hərəkət: qolları qabağa-yuxarı atıb iki ayaqla təkan. Nəfəs: \"hop!\" deyib veririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Polis nə edir?",
+    "police_officer"
+   ],
+   [
+    "Svetoforun qırmızısı nə deyir?",
+    "vertical_traffic_light"
+   ],
+   [
+    "Neçə ayaqla hoppanırıq?",
+    "foot"
+   ],
+   [
+    "Necə düşürük?",
+    "footprints"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Qaydanı qoruyur, kömək edir. 2) Dur! 3) İki ayaqla. 4) Yumşaq, dizləri büküb."
+ },
+ "more": {
+  "title": "Hündür və alçaq",
+  "sub": "İp nə qədər hündürdür?",
+  "cols": [
+   [
+    "down_arrow",
+    "Yerdə",
+    "İp yerdə — asandır."
+   ],
+   [
+    "up_arrow",
+    "5 sm",
+    "Kubların üstündə — hop!"
+   ],
+   [
+    "prohibited",
+    "Çox hündür",
+    "Bizim üçün hələ tezdir."
+   ]
+  ],
+  "teacher": "ipi əvvəl yerə, sonra kubların üstünə qoyur.",
+  "child": "\"alçaq\", \"hündür\" deyib əli ilə göstərir.",
+  "notes": "Əvvəl yerdəki ipin üstündən, sonra 5 sm hündürlükdən. İp düşsə — eybi yoxdur, yenidən qoyuruq."
+ },
+ "life": {
+  "title": "Polis bizim dostumuzdur",
+  "sub": "Yolda kömək edir.",
+  "items": [
+   [
+    "police_officer",
+    "Polis"
+   ],
+   [
+    "vertical_traffic_light",
+    "Svetofor"
+   ],
+   [
+    "children_crossing",
+    "Piyada keçidi"
+   ],
+   [
+    "dog",
+    "Polis iti"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Azdıqda polisə müraciət edirik.\"",
+  "child": "şəkli adlandırır, \"dost\" deyir.",
+  "notes": "Həftənin mövzusu: yol polisi. Yolu yalnız böyüklə, yaşıl işıqda, piyada keçidindən keçirik."
+ },
+ "task1": {
+  "title": "Yerində hoppan!",
+  "sub": "Yuxarı — iki ayaqla, yerindən.",
+  "corner": "dog",
+  "cards": [
+   [
+    "person_standing",
+    "Hazır ol",
+    "Dizlər bükülü."
+   ],
+   [
+    "up_arrow",
+    "Hop!",
+    "İki ayaqla yuxarı."
+   ],
+   [
+    "footprints",
+    "Düş",
+    "Yumşaq, səssiz."
+   ]
+  ],
+  "teacher": "\"bir, iki, hop!\" deyə saya-saya göstərir.",
+  "child": "yerində 5–6 dəfə yuxarı hoppanır.",
+  "notes": "Hər 3 hoppanmadan sonra qısa fasilə — nəfəs dərmək üçün. Düz ayaqla \"gup\" düşən uşağa yumşaq düşməyi yenidən göstərin."
+ },
+ "task2": {
+  "title": "Maneəni keç!",
+  "sub": "İp — şlaqbaum, 5 sm hündürlükdə.",
+  "cards": [
+   [
+    "jump_rope",
+    "İpin önündə dur",
+    "Ayaqlar bitişik."
+   ],
+   [
+    "up_arrow",
+    "Hoppan",
+    "İki ayaqla üstündən."
+   ],
+   [
+    "dog",
+    "Reksə çat",
+    "\"Hav-hav!\" de."
+   ]
+  ],
+  "teacher": "ipi iki kubun üstünə qoyur, uşaqları bir-bir çağırır.",
+  "child": "ipin üstündən hoppanır, yumşaq düşür.",
+  "notes": "Hər uşaq 3–4 dəfə. İp ilişsə, düşür — zərbə olmur. Qorxan uşaq əvvəl yerdəki ipin üstündən hoppanır."
+ },
+ "game": {
+  "title": "Oyun: \"Yol polisi\"",
+  "sub": "Svetoforun işığına bax · 4 dəqiqə",
+  "scene": [
+   "police_officer",
+   "vertical_traffic_light",
+   "dog",
+   "jump_rope"
+  ],
+  "caption": "Müəllim — polis, uşaqlar — polis itləri",
+  "steps": [
+   [
+    "Yaşıl işıq",
+    "Zalda yeriyirik, hoppanırıq."
+   ],
+   [
+    "Qırmızı işıq",
+    "Dərhal dayanırıq."
+   ],
+   [
+    "\"Maneə!\"",
+    "Növbə ilə ipin üstündən hoppanırıq."
+   ]
+  ],
+  "rule": "qırmızıda dayanırıq, növbəni gözləyirik.",
+  "teacher": "svetofor kartlarını qaldırır, \"Maneə!\" deyəndə ipi göstərir.",
+  "child": "işığa uyğun hərəkət edir, ipdən hoppanır.",
+  "notes": "3 dövr. Polis hər \"iti\" tərifləyir: \"Əla xidmət!\" Hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yerində yuxarı hoppandıq",
+    "up_arrow"
+   ],
+   [
+    "İpin üstündən hoppandıq",
+    "jump_rope"
+   ],
+   [
+    "Yumşaq düşdük",
+    "footprints"
+   ],
+   [
+    "Polis bizim dostumuzdur",
+    "police_officer",
+    "vertical_traffic_light"
+   ]
+  ],
+  "question": "Qırmızı işıqda nə edirik?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Reks dincəlir\" — oturub əllərə söykənirik, yavaş nəfəs (3 dəfə). Refleksiya: \"Neçə ayaqla hoppandıq? (iki) Necə düşdük? (yumşaq)\""
+ },
+ "final": {
+  "line1": "Sən cəld",
+  "line2": "hoppanansan!",
+  "chant": "\"Hav-hav, hop-hop — maneəni keçirəm, yumşaq düşürəm!\"",
+  "hero": "dog",
+  "row": [
+   "police_officer",
+   "jump_rope",
+   "clapping_hands"
+  ],
+  "notes": "Reks deyir: \"Siz əsl polis köməkçilərisiniz!\""
+ }
+}

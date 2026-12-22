@@ -1,0 +1,301 @@
+{
+ "n": 62,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Meyvələrin xeyiri\"",
+ "slug": "e62-meyvelerin-xeyiri-3-4-yas",
+ "cover": {
+  "line1": "Meyvələrin",
+  "line2": "xeyiri",
+  "size": 46,
+  "sub": "Supervitamin niyə belə güclüdür?",
+  "icons": [
+   "man_superhero",
+   "basket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "tangerine",
+   "cup_with_straw",
+   "jar"
+  ],
+  "deco": "flexed_biceps"
+ },
+ "plan": {
+  "icons": [
+   "man_superhero",
+   "light_bulb",
+   "flexed_biceps",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Supervitaminin sirri"
+   ],
+   [
+    "Rəngli vitaminlər",
+    "Hər fəslin meyvəsi",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Faydalı qəlyanaltı",
+    "Meyvə salatı",
+    "Oyun: \"Sağlamlıq qatarı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq meyvələrin faydalı olduğunu bilir: güc verir, xəstəlikdən qoruyur, dişləri, dərini sağlam saxlayır; meyvədən nə hazırlandığını (şirə, kompot, mürəbbə, salat) deyir; şirniyyat əvəzinə meyvə seçməyi öyrənir; meyvəni yuyub yeməyin vacibliyini bilir.",
+  "materials": "oyuncaq superqəhrəman, meyvələr (alma, naringi, banan, yaşıl alma), fəsil meyvələrinin şəkilləri, faydalı və ziyanlı qəlyanaltı şəkilləri, plastik kasa, qaşıq, su qabı.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Meyvəni yalnız müəllim kəsir, uşaqlar bıçağa toxunmur. Salat dadılarsa — valideyn icazəsi və allergiya yoxlanılır. Payızdakı \"Meyvələrin faydası\"nı salat hazırlamaqla möhkəmləndiririk."
+ },
+ "motivation": {
+  "title": "Supervitaminin sirri",
+  "sub": "Heç xəstələnmir, çox güclüdür!",
+  "scene": [
+   "man_superhero",
+   "basket",
+   "sparkles"
+  ],
+  "bubble": "Mənim gücüm — meyvələrdədir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Supervitamin: \"Salam, balalar!\""
+   ],
+   [
+    "Sirri eşidirik",
+    "\"Heç xəstələnmirəm!\""
+   ],
+   [
+    "Soruşuruq",
+    "\"Necə? Niyə?\""
+   ]
+  ],
+  "teacher": "superqəhrəmanı göstərir, səbəti açır, meyvələri çıxarır.",
+  "child": "salamlaşır, səbətdəki meyvələri adlandırır.",
+  "notes": "Müəllim: \"Supervitamin hər gün meyvə yeyir, ona görə güclü və şəndir. Meyvələrin bizə nə verdiyini öyrənək!\""
+ },
+ "concept": {
+  "title": "Rəngli vitaminlər",
+  "sub": "Hər rəngdə fayda var.",
+  "visual": [
+   [
+    "red_apple",
+    "Qırmızı"
+   ],
+   [
+    "tangerine",
+    "Narıncı"
+   ],
+   [
+    "banana",
+    "Sarı"
+   ],
+   [
+    "green_apple",
+    "Yaşıl"
+   ]
+  ],
+  "facts": [
+   "Meyvədə vitaminlər var",
+   "Vitamin güc verir, xəstəlikdən qoruyur"
+  ],
+  "teacher": "meyvəni rənginə görə göstərir: \"Narıncı vitamin — naringi.\"",
+  "child": "rəngi və meyvəni deyir, \"güclüyəm\" deyib qolunu göstərir.",
+  "notes": "Əsas sözlər: VİTAMİN, FAYDALI, SAĞLAM, GÜCLÜ. Naringi, limon qışda soyuqdəymədən qoruyur. Boşqabda nə qədər çox rəng, o qədər çox fayda."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Supervitamin niyə güclüdür?",
+    "man_superhero"
+   ],
+   [
+    "Hansı meyvə narıncıdır?",
+    "tangerine"
+   ],
+   [
+    "Meyvəni yemədən əvvəl nə edirik?",
+    "droplet"
+   ],
+   [
+    "Hansı meyvə turşdur?",
+    "lemon"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir: \"Meyvə yeyir.\"",
+  "notes": "Cavablar: 1) Hər gün meyvə yeyir. 2) Naringi. 3) Yuyuruq. 4) Limon. Müəllim əlavə edir: \"Limonu çaya qoyuruq.\""
+ },
+ "more": {
+  "title": "Hər fəslin meyvəsi",
+  "sub": "Təbiət hər fəsildə hədiyyə verir.",
+  "cols": [
+   [
+    "tangerine",
+    "Qışda",
+    "Naringi, limon."
+   ],
+   [
+    "cherries",
+    "Yazda",
+    "Gilas, çiyələk."
+   ],
+   [
+    "watermelon",
+    "Yayda",
+    "Qarpız, şaftalı."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Qışda hansı meyvəni yeyirik?\"",
+  "child": "fəsli və meyvəni deyir: \"Yayda qarpız.\"",
+  "notes": "Payız meyvələrini (alma, armud, nar, üzüm) payızda keçmişik — uşaqlar özləri xatırlasın. Qarpızı yuyub, böyük kəsir."
+ },
+ "life": {
+  "title": "Meyvəli yeməklər",
+  "sub": "Dadlı və faydalı.",
+  "items": [
+   [
+    "cup_with_straw",
+    "Təzə şirə"
+   ],
+   [
+    "bowl_with_spoon",
+    "Meyvəli sıyıq"
+   ],
+   [
+    "pancakes",
+    "Meyvəli blinçik"
+   ],
+   [
+    "glass_of_milk",
+    "Bananlı süd"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sən səhər nə yeyirsən?\"",
+  "child": "sevdiyi yeməyi deyir: \"Mən meyvəli sıyıq yeyirəm.\"",
+  "notes": "Yuyulmamış meyvədə mikrob olur — qarnımız ağrıya bilər. Üzüm dənəsini, gilası çəyirdəyi ilə udmuruq."
+ },
+ "task1": {
+  "title": "Faydalı qəlyanaltı",
+  "sub": "Supervitaminlə birlikdə seç.",
+  "corner": "man_superhero",
+  "cards": [
+   [
+    "red_apple",
+    "Alma",
+    "Faydalı — tez-tez ye."
+   ],
+   [
+    "doughnut",
+    "Ponçik",
+    "Çox şirin — az ye."
+   ],
+   [
+    "banana",
+    "Banan",
+    "Faydalı — güc verir."
+   ]
+  ],
+  "teacher": "şəkilləri qoyur: \"Supervitamin gəzintiyə nə aparsın?\"",
+  "child": "faydalı olanı seçir, səbəbini deyir.",
+  "notes": "Şirniyyat qadağan deyil, amma azca yeyirik. Meyvə — hər gün. Hər uşaq seçimini cümlə ilə deyir: \"Mən alma seçirəm, çünki faydalıdır.\""
+ },
+ "task2": {
+  "title": "Meyvə salatı",
+  "sub": "Birlikdə hazırlayaq.",
+  "cards": [
+   [
+    "droplet",
+    "Yu",
+    "Meyvəni suda yu."
+   ],
+   [
+    "kitchen_knife",
+    "Müəllim doğrayır",
+    "Biz baxırıq."
+   ],
+   [
+    "bowl_with_spoon",
+    "Qarışdır",
+    "Qaşıqla, yavaş."
+   ]
+  ],
+  "teacher": "meyvəni yuyur, kiçik doğrayır, kasaya tökür.",
+  "child": "növbə ilə meyvəni yuyur, kasaya qoyur, qaşıqla qarışdırır.",
+  "notes": "Əllər əvvəlcədən yuyulur. Banan və alma kifayətdir. Dadmaq yalnız icazəli uşaqlar üçün. Supervitamin ilk dadı uşaqlara verir: \"Nuş olsun!\""
+ },
+ "game": {
+  "title": "Oyun: \"Sağlamlıq qatarı\"",
+  "sub": "Çux-çux, vitamin! · 4 dəqiqə",
+  "scene": [
+   "train",
+   "red_apple",
+   "tangerine",
+   "banana"
+  ],
+  "caption": "Müəllim — lokomotiv, uşaqlar — vaqonlar",
+  "steps": [
+   [
+    "Bilet — söz",
+    "Meyvənin adını və faydasını de."
+   ],
+   [
+    "Vaqona qoşul",
+    "Öndəkinin çiynindən tut."
+   ],
+   [
+    "Qatar gedir",
+    "\"Çux-çux, vitamin!\""
+   ]
+  ],
+  "rule": "qatar yavaş gedir, vaqonlar bir-birini itələmir.",
+  "teacher": "lokomotiv olur, \"bilet\" soruşur: \"Hansı meyvə? Nə verir?\"",
+  "child": "\"Alma — güc verir!\" deyib qatara qoşulur.",
+  "notes": "Hər uşaq bir cümlə deyir. Qatar otaqda dairə vurur və \"Sağlamlıq stansiyası\"nda dayanır. Hamı əl çalır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Meyvədə vitamin var",
+    "red_apple",
+    "tangerine"
+   ],
+   [
+    "Güc verir, xəstəlikdən qoruyur",
+    "flexed_biceps"
+   ],
+   [
+    "Hər fəslin öz meyvəsi var",
+    "cherries",
+    "watermelon"
+   ],
+   [
+    "Yuyub, boşqabda yeyirik",
+    "droplet"
+   ]
+  ],
+  "question": "Sabah bağçaya hansı meyvəni gətirərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "meyvəni və faydasını deyir.",
+  "notes": "Refleksiya: \"Meyvə nə verir? (güc, vitamin) Yemədən əvvəl nə edirik? (yuyuruq)\" Valideynlərə: uşağa qəlyanaltı üçün meyvə verin."
+ },
+ "final": {
+  "line1": "Meyvə ye,",
+  "line2": "sağlam ol!",
+  "chant": "\"Alma, banan, naringi — vitamin, güc, sağlamlıq!\"",
+  "hero": "man_superhero",
+  "row": [
+   "red_apple",
+   "flexed_biceps",
+   "clapping_hands"
+  ],
+  "notes": "Supervitamin hər uşağa kağız meyvə — \"vitamin\" hədiyyə edir: \"Sağlam olun!\""
+ }
+}

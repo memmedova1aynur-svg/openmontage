@@ -1,0 +1,300 @@
+{
+ "n": 6,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qövsün altından və maili taxtada sürünmə",
+ "slug": "f06-kerten-kele-gunese-surunme-4-5-yas",
+ "cover": {
+  "line1": "Günəşə doğru",
+  "line2": "sürünürük!",
+  "size": 38,
+  "sub": "Kərtənkələ Zümrüd günəşə can atır!",
+  "icons": [
+   "lizard",
+   "rock",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sun",
+   "arch_gate",
+   "gym_mat",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "lizard",
+   "light_bulb",
+   "arch_gate",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zümrüd daşda donub"
+   ],
+   [
+    "İsinmə: \"Kərtənkələlər\"",
+    "Dörd ayaq üstündə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qövsün altından",
+    "Maili taxtada",
+    "Oyun: \"Günəşə çat\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dörd ayaq üstündə və qarnı üstündə sürünür, 50–60 sm hündürlükdə qövsün altından keçir; Günəşin istilik verdiyini bilir.",
+  "materials": "oyuncaq kərtənkələ, 2 qövs, yumşaq mat, maili taxta (hündürlük 20 sm), sarı Günəş şəkli, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Mat sürüşməyən olmalıdır. Qövsün hündürlüyü uşağın dörd ayaq üstündə keçməsinə kifayət etsin. Dirsəkdə və dizdə ehtiyat."
+ },
+ "motivation": {
+  "title": "Zümrüd günəşi gözləyir!",
+  "sub": "Günəş bizi və kərtənkələni isidir.",
+  "scene": [
+   "lizard",
+   "rock",
+   "sun"
+  ],
+  "bubble": "Üşüyürəm! Günəşə çatmaq istəyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Zümrüd: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Daşın altından keçib Günəşə çatmaq lazımdır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Kərtənkələlər\": dörd ayaq üstündə yellənirik."
+   ]
+  ],
+  "teacher": "kərtənkələni göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Zümrüdə kömək edir, isinir.",
+  "notes": "İsinmə \"Kərtənkələlər\": dörd ayaq üstündə durub kürəyi yuxarı-aşağı edirik, bir qolu irəli uzadırıq, yavaş nəfəs alıb verir."
+ },
+ "concept": {
+  "title": "Necə sürünürük?",
+  "sub": "İki cür sürünmə.",
+  "visual": [
+   [
+    "child_crawling",
+    "Dörd ayaq üstündə"
+   ],
+   [
+    "arch_gate",
+    "Qövsün altından"
+   ],
+   [
+    "inclined_board",
+    "Maili taxtada"
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs ver"
+   ]
+  ],
+  "facts": [
+   "Başımızı qaldırmırıq, qövsə dəyməsin",
+   "Dirsək və dizlərlə irəli gedirik"
+  ],
+  "teacher": "mat üstündə sürünmə nümunəsini göstərir.",
+  "child": "baxır, müəllimlə birlikdə sürünür.",
+  "notes": "Başlanğıc: dörd ayaq üstündə, baxış qabağa. Hərəkət: sağ əl — sol diz, sonra tərsinə. Nəfəs sakit. Maili taxta 20 sm hündürlük, mat altına qoyulur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Zümrüd kimdir?",
+    "lizard"
+   ],
+   [
+    "Günəş nə verir?",
+    "sun"
+   ],
+   [
+    "Hansı yolla keçirik?",
+    "arch_gate"
+   ],
+   [
+    "Kərtənkələ necə hərəkət edir?",
+    "child_crawling"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kərtənkələ. 2) İstilik, işıq. 3) Qövsün altından. 4) Sürünür."
+ },
+ "more": {
+  "title": "Sürünmə qaydaları",
+  "sub": "Üç qayda — rahat keçirik.",
+  "cols": [
+   [
+    "hand_with_fingers_splayed",
+    "Əllər",
+    "Yerdə möhkəm."
+   ],
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Növbə ilə irəli."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "Qabağa baxır."
+   ]
+  ],
+  "teacher": "qaydaları göstərir.",
+  "child": "əllərini yerə qoyur, dizləri ilə göstərir.",
+  "notes": "Geyim rahat olsun, ayaqqabısız və ya corabla. Əl və dizləri qeyd edirik."
+ },
+ "life": {
+  "title": "Günəş bizi isidir",
+  "sub": "Günəş işıq və istilik verir.",
+  "items": [
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "sunflower",
+    "Günəbaxan"
+   ],
+   [
+    "hot_face",
+    "İsti"
+   ],
+   [
+    "seedling",
+    "Cücərti"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Günəş olmasa nə olar?\"",
+  "child": "şəklə baxır, fikir bildirir.",
+  "notes": "Tərbiyəvi an: Günəşin altında uzun qalmırıq, papaq taxırıq."
+ },
+ "task1": {
+  "title": "Qövsün altından!",
+  "sub": "Başını qaldırma.",
+  "corner": "lizard",
+  "cards": [
+   [
+    "arch_gate",
+    "Qövs",
+    "Dörd ayaq üstünə dur."
+   ],
+   [
+    "child_crawling",
+    "Sürün",
+    "Dəyməmək üçün başı aşağı."
+   ],
+   [
+    "sun",
+    "Günəşə çat",
+    "Matdan qalx."
+   ]
+  ],
+  "teacher": "uşaqları qövsün qarşısında düzür, nümunə göstərir.",
+  "child": "qövsün altından dörd ayaq üstündə keçir.",
+  "notes": "Hər uşaq 2 dəfə sürünür. Hər dəfə sayırıq: \"Bir, iki, üç, dörd, beş\" (5 ədəd hərəkət)."
+ },
+ "task2": {
+  "title": "Maili taxta və mat",
+  "sub": "Yuxarı qalxırıq.",
+  "cards": [
+   [
+    "inclined_board",
+    "Maili taxta",
+    "Dirsəklərlə qalx."
+   ],
+   [
+    "gym_mat",
+    "Mat",
+    "Qarnın üstündə sürün."
+   ],
+   [
+    "trophy",
+    "Finiş",
+    "Günəşə çat."
+   ]
+  ],
+  "teacher": "taxtanı tutub uşağa yaxından kömək edir.",
+  "child": "maili taxtada və matda sürünür.",
+  "notes": "Maili taxta alçaq, mat altında. Uşaq qorxarsa, dörd ayaq üstündə qalxır. Hər kəs 2 dəfə."
+ },
+ "game": {
+  "title": "Oyun: \"Günəşə çat\"",
+  "sub": "Siqnala diqqət · 4 dəqiqə",
+  "scene": [
+   "lizard",
+   "arch_gate",
+   "gym_mat",
+   "sun"
+  ],
+  "caption": "Qövs — mağara, mat — daş, Günəş — finiş",
+  "steps": [
+   [
+    "Mağaradan çıx",
+    "Qövsün altından sürün."
+   ],
+   [
+    "Daşın üstündən",
+    "Mat üstündə dörd ayaq."
+   ],
+   [
+    "Günəşə çat",
+    "Finişdə oturub əl çal."
+   ]
+  ],
+  "rule": "bir-birini ötmürük, növbə ilə gedirik.",
+  "teacher": "fitlə start verir.",
+  "child": "növbə ilə sürünüb Günəşə çatır.",
+  "notes": "Oyun 3 dövrə. Hər dəfə yeni uşaq birinci başlayır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dörd ayaq üstündə süründük",
+    "child_crawling"
+   ],
+   [
+    "Qövsün altından keçdik",
+    "arch_gate"
+   ],
+   [
+    "Maili taxtada qalxdıq",
+    "inclined_board"
+   ],
+   [
+    "Günəşi sevdik",
+    "sun",
+    "lizard"
+   ]
+  ],
+  "question": "Günəş bizə nə verir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir.",
+  "notes": "Sakitləşdirmə: \"Kərtənkələ daşda\" — uşaqlar matda üzü yuxarı uzanıb gözləri yumur, 3 dəfə yavaş nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "kərtənkələsən!",
+  "chant": "\"Sür-sür, yavaş-yavaş, Günəşə çatdıq!\"",
+  "hero": "lizard",
+  "row": [
+   "sun",
+   "arch_gate",
+   "clapping_hands"
+  ],
+  "notes": "Zümrüd: \"İsindim! Günəşə çatdım, sağ olun!\""
+ }
+}

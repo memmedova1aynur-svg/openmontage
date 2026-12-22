@@ -1,0 +1,300 @@
+{
+ "n": 28,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Cücə kimi hoppanma",
+ "slug": "f28-cuce-kimi-hoppanma-4-5-yas",
+ "cover": {
+  "line1": "Cücə kimi",
+  "line2": "hoppan!",
+  "size": 40,
+  "sub": "Cücə Çiçi dənləri axtarır!",
+  "icons": [
+   "baby_chick",
+   "chicken_coop",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "low_hurdle",
+   "jump_rope",
+   "chicken",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "baby_chick",
+   "light_bulb",
+   "low_hurdle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çiçi dən axtarır"
+   ],
+   [
+    "İsinmə: \"Cücələr\"",
+    "İki ayaqla hoppanma",
+    "Gəlin, danışaq"
+   ],
+   [
+    "İpdən hoppanmaq",
+    "Maneədən aşmaq",
+    "Oyun: \"Toyuq və cücələr\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayaqla yerində, ipdən və alçaq maneədən (10 sm) hoppanır, dizləri bükərək yumşaq düşür.",
+  "materials": "oyuncaq cücə, 3 alçaq maneə (10 sm), 2 ip, halqalar (\"yuva\"), kağız \"dənlər\", fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Maneələr arası 1,5 m, döşəkcik üzərindədir. İp yerə uzadılır, yüksəklik yoxdur."
+ },
+ "motivation": {
+  "title": "Çiçi dən axtarır!",
+  "sub": "Dənlər maneənin o üzündədir.",
+  "scene": [
+   "baby_chick",
+   "chicken_coop",
+   "sparkles"
+  ],
+  "bubble": "Çip-çip! Mənə kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Çiçi: \"Çip-çip, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Dənlər maneənin o tərəfindədir!\""
+   ],
+   [
+    "İsinirik",
+    "\"Cücələr\": çömbəl, qalx, qanad çal."
+   ]
+  ],
+  "teacher": "cücəni göstərir, onun adından danışır, isinməni aparır.",
+  "child": "\"çip-çip\" deyir, cücə kimi isinir.",
+  "notes": "İsinmə: çömbəlib dən dimdikləyirik, qalxıb qanad çalırıq, ayaq ucunda 5 addım atırıq, yerində 4 dəfə yüngül hoppanırıq."
+ },
+ "concept": {
+  "title": "Necə hoppanırıq?",
+  "sub": "Dörd addım.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Dizləri bük"
+   ],
+   [
+    "raising_hands",
+    "Qolları yelləyirik"
+   ],
+   [
+    "baby_chick",
+    "Hoppan"
+   ],
+   [
+    "footprints",
+    "Yumşaq düş"
+   ]
+  ],
+  "facts": [
+   "Hər iki ayaq birlikdə yerdən qalxır",
+   "Düşəndə dizlər bükülür, səssiz"
+  ],
+  "teacher": "hoppanmanı göstərir, hər addımı deyir.",
+  "child": "hər addımı təkrar edir, yerində hoppanır.",
+  "notes": "Müəllim: \"Dizləri bükürük, qolları yelləyirik, yuxarı qalxırıq — hop! Barmaq üstündə düşürük, dizləri bükürük.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Çiçi kimdir?",
+    "baby_chick"
+   ],
+   [
+    "Cücənin anası kimdir?",
+    "chicken"
+   ],
+   [
+    "Cücələr harada yaşayır?",
+    "chicken_coop"
+   ],
+   [
+    "Düşəndə dizləri necə edirik?",
+    "person_kneeling"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Cücə. 2) Toyuq. 3) Toyuqxanada. 4) Bükürük."
+ },
+ "more": {
+  "title": "Cücə qaydaları",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Bükülü, yay kimi."
+   ],
+   [
+    "footprints",
+    "Ayaqlar",
+    "Birlikdə qalxır."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Hop — nəfəsi ver."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, \"yay kimi\" yaylanır.",
+  "child": "dizlərini bükür, birlikdə yaylanır.",
+  "notes": "Maneə 10 sm-dir. Ayağı maneəyə vuran uşağa kömək edin, əvvəl ipdən hoppanır."
+ },
+ "life": {
+  "title": "Ev quşları",
+  "sub": "Kənd həyətində kimlər var?",
+  "items": [
+   [
+    "chicken",
+    "Toyuq"
+   ],
+   [
+    "rooster",
+    "Xoruz"
+   ],
+   [
+    "duckling",
+    "Ördək balası"
+   ],
+   [
+    "goose",
+    "Qaz"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu quş necə səs çıxarır?\"",
+  "child": "quşun adını və səsini deyir.",
+  "notes": "Tərbiyəvi an: ev quşlarına dən və su veririk, onları qorxutmuruq."
+ },
+ "task1": {
+  "title": "İpdən hoppan!",
+  "sub": "İki ayaq birlikdə.",
+  "corner": "baby_chick",
+  "cards": [
+   [
+    "jump_rope",
+    "İpin qabağında dur",
+    "Ayaqlar birgə."
+   ],
+   [
+    "baby_chick",
+    "Hoppan",
+    "İpdən aş."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "ipi yerə uzadır, hoppanmanı göstərir.",
+  "child": "ipin qabağında durub hoppanır.",
+  "notes": "İp yerə uzadılır, hər uşaq 4 dəfə hoppanır. Qabağa, geriyə və yana dəyişə bilərsiniz."
+ },
+ "task2": {
+  "title": "Maneədən aş!",
+  "sub": "Dənlərə doğru.",
+  "cards": [
+   [
+    "low_hurdle",
+    "Maneə",
+    "10 sm hündürdür."
+   ],
+   [
+    "baby_chick",
+    "Hoppan",
+    "Hər iki ayaqla."
+   ],
+   [
+    "wheat_ears",
+    "Dəni götür",
+    "Səbətə at."
+   ]
+  ],
+  "teacher": "maneələri düzür, dənləri göstərir.",
+  "child": "maneədən hoppanır, dəni götürür.",
+  "notes": "Kağız dənlər 3 ədəddir; hər uşaq 1 dəni götürüb səbətə atır."
+ },
+ "game": {
+  "title": "Oyun: \"Toyuq və cücələr\"",
+  "sub": "Siqnal və hoppanma · 4–5 dəqiqə",
+  "scene": [
+   "chicken",
+   "baby_chick",
+   "hoop",
+   "whistle"
+  ],
+  "caption": "Halqa — yuva, fit — yuvaya!",
+  "steps": [
+   [
+    "Cücələr gəzir",
+    "Hoppanıb dən axtarırlar."
+   ],
+   [
+    "Toyuq çağırır",
+    "\"Qaq-qaq!\" — yuvaya hoppan."
+   ],
+   [
+    "Yuvada dincəlirik",
+    "Çömbəl, 3-ə qədər say."
+   ]
+  ],
+  "rule": "halqaya toxunuruq, yoldaşı itələmirik.",
+  "teacher": "toyuğun səsini çıxarır, fit çalır.",
+  "child": "cücə kimi hoppanır, yuvaya qayıdır.",
+  "notes": "Halqalar 2 m aralıdır. 3 dəfə təkrar edin, hər dəfə hoppanma növünü dəyişin: yerində, irəli, yana."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yerində hoppandıq",
+    "baby_chick"
+   ],
+   [
+    "İpdən hoppandıq",
+    "jump_rope"
+   ],
+   [
+    "Maneədən aşdıq",
+    "low_hurdle"
+   ],
+   [
+    "Ev quşlarını tanıdıq",
+    "chicken",
+    "rooster"
+   ]
+  ],
+  "question": "Cücənin anası kimdir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Cavab: toyuq. Sakitləşdirmə: \"Cücələr yuvada yatır\" — uşaqlar halqada çömbəlib başı dizə qoyur, sakit nəfəs (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "cücəsən!",
+  "chant": "\"Çip-çip, hop-hop — maneədən aşdıq!\"",
+  "hero": "baby_chick",
+  "row": [
+   "low_hurdle",
+   "jump_rope",
+   "clapping_hands"
+  ],
+  "notes": "Çiçi: \"Dənləri tapdıq! Sağ olun, dostlar!\""
+ }
+}

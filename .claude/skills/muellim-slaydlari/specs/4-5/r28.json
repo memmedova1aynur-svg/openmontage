@@ -1,0 +1,304 @@
+{
+ "n": 28,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Maqnitlə tədqiqat",
+ "slug": "r28-maqnitle-tedqiqat-4-5-yas",
+ "cover": {
+  "line1": "Maqnit",
+  "line2": "nəyi çəkir?",
+  "size": 46,
+  "sub": "Dələ Fındıq maqnitlə balıq tutur!",
+  "icons": [
+   "squirrel",
+   "magnet",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "paper_clip",
+   "wooden_stick",
+   "plastic_bottle",
+   "fishing_pole"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "magnet",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Fındığın maqniti"
+   ],
+   [
+    "Maqnit nə edir?",
+    "Çəkir, çəkmir",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Çəkir, çəkmir",
+    "Balıq tut",
+    "Oyun: \"Maqnit və qısqaclar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq maqnitlə sadə sınaq aparır; maqnitin bəzi əşyaları çəkdiyini, bəzilərini çəkmədiyini görür; \"çəkir\", \"çəkmir\" sözlərini işlədir və sınaq nəticəsini qısa cümlə ilə deyir.",
+  "materials": "oyuncaq dələ, iri təhlükəsiz maqnit, kağız qısqaclar, taxta çubuq, plastik butulka qapağı, kağız, maqnitli çubuq (qarmaq), qısqaclı kağız balıqlar, vedrə.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Əşyaları əvvəlcədən maqnitlə yoxlayın: paslanmayan polad bəzən çəkilmir. Sınaq nəticəsini uşaq özü görsün. Təhlükəsizlik: maqnitləri və kiçik qısqacları ağıza almırıq; iki maqniti barmaqla sıxmırıq; maqniti telefon və kartlardan uzaq tuturuq."
+ },
+ "motivation": {
+  "title": "Dələ Fındıq gəldi!",
+  "sub": "Fındığın maqniti var.",
+  "scene": [
+   "squirrel",
+   "magnet",
+   "paper_clip"
+  ],
+  "bubble": "Maqnit nəyi çəkir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Fındıq!\""
+   ],
+   [
+    "Maqnitə baxırıq",
+    "Əlimizlə tuturuq."
+   ],
+   [
+    "Sınayırıq",
+    "\"Gəlin, yoxlayaq!\""
+   ]
+  ],
+  "teacher": "dələni göstərir, maqniti qısqacın yanına gətirir.",
+  "child": "maqnitə baxır, nə olduğunu deyir.",
+  "notes": "Müəllim: \"Fındığın maqniti çox maraqlıdır. Maqnit hər əşyanı çəkir? Gəlin, yoxlayaq. Əvvəl qısqacı sınayırıq, sonra başqa əşyaları.\""
+ },
+ "concept": {
+  "title": "Maqnit çəkir",
+  "sub": "Hansı əşya yapışır?",
+  "corner": "squirrel",
+  "visual": [
+   [
+    "magnet",
+    "Maqnit"
+   ],
+   [
+    "paper_clip",
+    "Qısqac — çəkir"
+   ],
+   [
+    "wooden_stick",
+    "Taxta — çəkmir"
+   ],
+   [
+    "plastic_bottle",
+    "Plastik — çəkmir"
+   ]
+  ],
+  "facts": [
+   "Maqnit dəmir əşyanı çəkir",
+   "Taxta və plastik yapışmır"
+  ],
+  "teacher": "maqniti hər əşyaya yaxınlaşdırır, nəticəni deyir.",
+  "child": "nəticəni görür, \"çəkir\" və ya \"çəkmir\" deyir.",
+  "notes": "Əsas sözlər: MAQNİT, ÇƏKİR, ÇƏKMİR. Sınaq 3 əşya ilə aparılır. Uşaq əvvəl təxmin edir, sonra yoxlayır, sonra nəticəni söyləyir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Maqnit qısqacı çəkəcək?",
+    "paper_clip"
+   ],
+   [
+    "Taxta çubuğa nə olacaq?",
+    "wooden_stick"
+   ],
+   [
+    "Plastik butulka çəkiləcək?",
+    "plastic_bottle"
+   ],
+   [
+    "Maqnit hansı əşyaları çəkir?",
+    "magnet"
+   ]
+  ],
+  "teacher": "sual verir, sonra sınaq edir.",
+  "child": "təxmin edir, nəticəni deyir.",
+  "notes": "Cavablar: 1) Bəli, çəkəcək. 2) Çəkməyəcək. 3) Çəkilməyəcək. 4) Qısqac kimi dəmir əşyaları. Təxmin səhv olsa, tərifləyin: \"Yoxlamaq yaxşıdır!\""
+ },
+ "more": {
+  "title": "Çəkir, çəkmir",
+  "sub": "Üç sınaq.",
+  "cols": [
+   [
+    "paper_clip",
+    "Çəkir",
+    "Qısqac maqnitə yapışır."
+   ],
+   [
+    "wooden_stick",
+    "Çəkmir",
+    "Taxta yapışmır."
+   ],
+   [
+    "plastic_bottle",
+    "Çəkmir",
+    "Plastik yapışmır."
+   ]
+  ],
+  "teacher": "hər sınağı göstərib nəticəni söyləyir.",
+  "child": "sınağı təkrar edir, nəticəni deyir.",
+  "notes": "Əlavə sual: \"Neçə əşya yapışdı?\" Cavab: 1. \"Neçə əşya yapışmadı?\" Cavab: 2. Sayı 3 əşya ilə məhdudlaşdırın."
+ },
+ "life": {
+  "title": "Maqnit harada?",
+  "sub": "Maqnit bizə kömək edir.",
+  "items": [
+   [
+    "fishing_pole",
+    "Maqnitli qarmaq"
+   ],
+   [
+    "fish",
+    "Kağız balıq"
+   ],
+   [
+    "refrigerator",
+    "Soyuducu maqniti"
+   ],
+   [
+    "bucket",
+    "Vedrə"
+   ]
+  ],
+  "teacher": "maqnitin həyatda istifadəsini göstərir.",
+  "child": "şəkildə maqniti tapır, nə etdiyini deyir.",
+  "notes": "Soyuducu maqniti kağızı divara yapışdırır. Uşaqlar evdə soyuducuda maqnit olub-olmadığını yadda saxlasın. Cavablar uşağın təcrübəsinə görədir."
+ },
+ "task1": {
+  "title": "Çəkir, çəkmir",
+  "sub": "Əşyanı maqnitlə yoxla.",
+  "corner": "magnet",
+  "cards": [
+   [
+    "paper_clip",
+    "Qısqac",
+    "Maqnit çəkir?"
+   ],
+   [
+    "wooden_stick",
+    "Çubuq",
+    "Maqnit çəkir?"
+   ],
+   [
+    "plastic_bottle",
+    "Qapaq",
+    "Maqnit çəkir?"
+   ]
+  ],
+  "teacher": "əşyaları verir: \"Əvvəl de, sonra yoxla.\"",
+  "child": "təxmin edir, yoxlayır, cavab verir.",
+  "notes": "Nəticə: qısqac — çəkir; çubuq — çəkmir; plastik qapaq — çəkmir. Uşaq cümlə qursun: \"Maqnit qısqacı çəkir.\""
+ },
+ "task2": {
+  "title": "Balıq tut",
+  "sub": "Fındıq balıq tutur.",
+  "cards": [
+   [
+    "fishing_pole",
+    "Qarmaq",
+    "Maqnitli çubuq."
+   ],
+   [
+    "fish",
+    "Balıqlar",
+    "Qısqaclı balıqları tut."
+   ],
+   [
+    "bucket",
+    "Vedrə",
+    "Tutduğunu vedrəyə at, say."
+   ]
+  ],
+  "teacher": "qarmağı göstərir, balıqları döşəməyə düzür.",
+  "child": "balıq tutur, vedrəyə atıb sayır.",
+  "notes": "Döşəməyə 5 kağız balıq qoyun, 3-nə qısqac keçirin. Cavab: 3 balıq tutuldu, 2 balıq qaldı."
+ },
+ "game": {
+  "title": "Oyun: \"Maqnit və qısqaclar\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "magnet",
+   "paper_clip",
+   "squirrel",
+   "child"
+  ],
+  "caption": "Uşaqlar maqnit və qısqac olur",
+  "steps": [
+   [
+    "Rollar bölünür",
+    "Bir uşaq maqnit, qalanlar qısqac."
+   ],
+   [
+    "Maqnit gəlir",
+    "Qısqaclar yavaş-yavaş ona yapışır."
+   ],
+   [
+    "Taxta uşaq",
+    "Taxta olan uşaq yapışmır."
+   ]
+  ],
+  "rule": "yavaş yaxınlaşırıq, tutmuruq, itələşmirik.",
+  "teacher": "rolları paylayır, nəticəni soruşur.",
+  "child": "rolu yerinə yetirir, nə olduğunu deyir.",
+  "notes": "2–3 rol dəyişməsi edin. Sonda soruşun: \"Kim yapışdı, kim yapışmadı? Niyə?\" Cavab: qısqaclar yapışdı, taxta yapışmadı."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Maqnit qısqacı çəkir",
+    "magnet",
+    "paper_clip"
+   ],
+   [
+    "Taxta çəkilmir",
+    "wooden_stick",
+    "prohibited"
+   ],
+   [
+    "Plastik çəkilmir",
+    "plastic_bottle",
+    "prohibited"
+   ],
+   [
+    "Balıq tutduq",
+    "fishing_pole",
+    "fish"
+   ]
+  ],
+  "question": "Maqnit taxta çubuğu çəkir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əşyanı göstərir.",
+  "notes": "Cavab: yox, çəkmir. Refleksiya: \"Nəyi yoxladıq?\" Valideynlərə: evdə soyuducu maqniti ilə hansı əşyaların yapışdığını yoxlamağı xahiş edin."
+ },
+ "final": {
+  "line1": "Maqnit nəyi",
+  "line2": "çəkir, bilirəm!",
+  "chant": "\"Qısqac çəkilir, taxta çəkilmir — maqnit belə bilir!\"",
+  "hero": "squirrel",
+  "row": [
+   "magnet",
+   "paper_clip",
+   "fish"
+  ],
+  "notes": "Dələ Fındıq deyir: \"Sağ olun, çox balıq tutduq!\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 40,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Xizək düzəltmək\" (quraşdırma)",
+ "slug": "t40-xizek-duzeltmek-4-5-yas",
+ "cover": {
+  "line1": "Xizək",
+  "line2": "düzəldək",
+  "size": 50,
+  "sub": "Sincab Fındıq xizəyə çıxır!",
+  "icons": [
+   "squirrel",
+   "skis_poles",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "building_blocks",
+   "wooden_stick",
+   "plasticine",
+   "skier"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "building_blocks",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sincab Fındıq xizək axtarır"
+   ],
+   [
+    "Xizək nədən ibarətdir?",
+    "Yan-yana, bərabər",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Xizəyin gövdəsini yığ",
+    "Ucunu qaldır, çubuq əlavə et",
+    "Oyun: \"Xizəkçi sincab\""
+   ],
+   [
+    "Xizək yarışı sərgisi",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki eyni uzunluqlu hissəni yan-yana qoyub xizək quraşdırır; ucunu plastilinlə qaldırır; \"uzun\", \"bərabər\", \"xizək\", \"çubuq\" sözlərini işlədir.",
+  "materials": "uzun kublar və ya taxta lövhəciklər (hər uşağa 2 ədəd), plastilin, taxta çubuqlar, kiçik oyuncaq fiqur, qırmızı və mavi kağız zolaqlar; oyuncaq sincab.",
+  "notes": "Həftənin mövzusu: «Şaxta baba / Qış geyimləri». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: kublar və plastilin ağıza alınmır, çubuqla göz və üzə toxunmuruq; oyuncaqlar yerə atılmır; masada oturaraq işləyirik."
+ },
+ "motivation": {
+  "teacher": "oyuncaq sincabı və qarlı təpə şəklini göstərir.",
+  "child": "sincaba baxır, \"kömək edək\" deyir.",
+  "notes": "Müəllim: \"Sincab Fındıq qarlı təpədə gəzmək istəyir. Qar dərindir, ayaqları batır. Ona nə lazımdır?\"",
+  "title": "Sincab xizək axtarır",
+  "sub": "Qar dərindir.",
+  "scene": [
+   "squirrel",
+   "snow_capped_mountain",
+   "snowflake"
+  ],
+  "bubble": "Mən Sincab Fındıqam! Qar dərindir, mənə xizək lazımdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sincaba əl yelləyirik."
+   ],
+   [
+    "Qar dərindir",
+    "Ayaqlarımızı qaldırırıq."
+   ],
+   [
+    "Xizək düzəldək",
+    "Kublardan quraşdırırıq."
+   ]
+  ]
+ },
+ "concept": {
+  "teacher": "xizək şəklini göstərir, hissələrini sadalayır.",
+  "child": "göstərir: \"xizək\", \"çubuq\".",
+  "notes": "Əsas sözlər: XİZƏK, ÇUBUQ, UZUN, BƏRABƏR, UC. İki xizək eyni uzunluqda olmalıdır — uşaq yan-yana qoyub yoxlayır.",
+  "title": "Xizək nədir?",
+  "sub": "Qarda sürüşmək üçün.",
+  "visual": [
+   [
+    "skis_poles",
+    "Xizək və çubuq"
+   ],
+   [
+    "skier",
+    "Xizəkçi"
+   ],
+   [
+    "snow_capped_mountain",
+    "Qarlı dağ"
+   ],
+   [
+    "sled",
+    "Xana"
+   ]
+  ],
+  "facts": [
+   "İki xizək eyni uzunluqda",
+   "Ucu azacıq qalxıb"
+  ],
+  "corner": "skier"
+ },
+ "dialog": {
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Xizək. 2) İki. 3) Qarda. 4) Sincab Fındıq.",
+  "q": [
+   [
+    "Bu nədir?",
+    "skis_poles"
+   ],
+   [
+    "Xizək neçə dənədir?",
+    "keycap_2"
+   ],
+   [
+    "Xizək harada sürüşür?",
+    "snow_capped_mountain"
+   ],
+   [
+    "Kim xizək istəyir?",
+    "squirrel"
+   ]
+  ]
+ },
+ "more": {
+  "teacher": "kubları yan-yana qoyub göstərir.",
+  "child": "kubları yan-yana qoyur, uzunluğa baxır.",
+  "notes": "Hissələrin ucu bir xəttdə olsun. Uşaq barmaqla yoxlasın: \"Biri uzundur, biri qısadır — dəyişək!\"",
+  "title": "Xizəyi necə yığırıq?",
+  "sub": "Hissə-hissə.",
+  "cols": [
+   [
+    "building_blocks",
+    "1. Gövdə",
+    "İki uzun hissə."
+   ],
+   [
+    "plasticine",
+    "2. Uc",
+    "Plastilinlə qaldır."
+   ],
+   [
+    "wooden_stick",
+    "3. Çubuq",
+    "Əl üçün iki çubuq."
+   ]
+  ]
+ },
+ "life": {
+  "teacher": "şəkilləri göstərir: \"Qışda biz nə ilə oynayırıq?\"",
+  "child": "adını deyir, hərəkət göstərir.",
+  "notes": "Söhbət: \"Xizəklə dağa çıxırıq, xana ilə qardan sürüşürük.\"",
+  "title": "Qışda nə edirik?",
+  "sub": "Qış əyləncələri.",
+  "items": [
+   [
+    "skier",
+    "Xizək sürmək"
+   ],
+   [
+    "sled",
+    "Xana"
+   ],
+   [
+    "snowman",
+    "Qar adamı"
+   ],
+   [
+    "ice_skate",
+    "Konki"
+   ]
+  ]
+ },
+ "task1": {
+  "teacher": "uzun hissələri paylayır, ölçüsünü göstərir.",
+  "child": "iki bərabər hissə seçir.",
+  "notes": "İki hissənin ucunu stola vurub bərabərləşdirin. Çətinlik çəkənə kömək edin: əl-əl.",
+  "title": "Eyni uzunluğu tap",
+  "sub": "İki hissə bərabər.",
+  "corner": "building_blocks",
+  "cards": [
+   [
+    "building_blocks",
+    "Uzun kublar",
+    "İki dənə seç."
+   ],
+   [
+    "straight_ruler",
+    "Yoxla",
+    "Uclar bir xəttdə."
+   ],
+   [
+    "wooden_stick",
+    "İki çubuq",
+    "Xizək çubuqları."
+   ]
+  ]
+ },
+ "task2": {
+  "teacher": "nümunəni göstərir, plastilin paylayır.",
+  "child": "xizəyi yığır, ucunu qaldırır.",
+  "notes": "Plastilini yuvarlayıb xizəyin ön ucuna qoyun — \"xizək qalxıb\". Sonda fiqurla yoxlayın: xizəyin üstündə dayanır?",
+  "title": "Xizəyi quraşdır",
+  "sub": "Yan-yana yığ.",
+  "cards": [
+   [
+    "building_blocks",
+    "Yan-yana qoy",
+    "Aralarında boşluq."
+   ],
+   [
+    "plasticine",
+    "Ucunu qaldır",
+    "Plastilin əlavə et."
+   ],
+   [
+    "skier",
+    "Çubuq qoy",
+    "Fiqur xizəyə çıxır."
+   ]
+  ]
+ },
+ "game": {
+  "teacher": "\"Xizəkçi sincab\" deyir, addımları göstərir.",
+  "child": "xizəkçi kimi yavaş addımlayır.",
+  "notes": "Əllər irəli-geri yellənir, ayaqlar yerdən qalxmır. Sürüşmürük, çünki yer sürüşkən ola bilər. Sakit \"Dayan!\" siqnalı.",
+  "title": "Oyun: \"Xizəkçi sincab\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "squirrel",
+   "skier",
+   "snowflake",
+   "snow_capped_mountain"
+  ],
+  "caption": "Uşaqlar — xizəkçilər, Fındıq — rəhbər",
+  "steps": [
+   [
+    "\"Qarlı təpə\"",
+    "Yavaş addımlayırıq."
+   ],
+   [
+    "\"Çubuqları it!\"",
+    "Əllər irəli-geri."
+   ],
+   [
+    "\"Dayan!\"",
+    "Dayanıb nəfəs alırıq."
+   ]
+  ],
+  "rule": "yerdən qalxmırıq, itələşmirik."
+ },
+ "summary": {
+  "teacher": "xizəkləri \"yarış start xəttində\" düzür.",
+  "child": "xizəyini göstərir, nə yığdığını deyir.",
+  "notes": "Sərgi: \"Xizək yarışı\". Növbəti dərsdə meyvələr haqqında danışacağıq.",
+  "rows": [
+   [
+    "Xizək iki uzun hissədən düzəlir",
+    "skis_poles"
+   ],
+   [
+    "Xizəyin ucu qalxıb",
+    "plasticine"
+   ],
+   [
+    "Çubuqla xizəkçi qarda gedir",
+    "skier",
+    "wooden_stick"
+   ],
+   [
+    "Qarda isti geyinirik",
+    "winter_hat"
+   ]
+  ],
+  "question": "Sən neçə xizək düzəltdin?"
+ },
+ "final": {
+  "line1": "Uzun, bərabər —",
+  "line2": "xizək hazır!",
+  "chant": "\"Qar, qar, qar — xizək yoldadır, tər!\"",
+  "hero": "skier",
+  "row": [
+   "squirrel",
+   "building_blocks",
+   "clapping_hands"
+  ],
+  "notes": "Sincab Fındıq: \"Əhsən! Xizəklə təpəyə çıxdım, sağ olun!\""
+ }
+}

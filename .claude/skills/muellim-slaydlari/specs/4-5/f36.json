@@ -1,0 +1,300 @@
+{
+ "n": 36,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Quzu kimi uzağa hoppan",
+ "slug": "f36-quzu-kimi-uzaga-hoppan-4-5-yas",
+ "cover": {
+  "line1": "Quzu kimi",
+  "line2": "uzağa hoppan!",
+  "size": 40,
+  "sub": "Quzu Pambıq otlağa getmək istəyir!",
+  "icons": [
+   "ewe",
+   "meadow_flowers",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "gym_ribbon",
+   "low_step",
+   "hoop",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "ewe",
+   "light_bulb",
+   "low_step",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pambıq otlağa gedir"
+   ],
+   [
+    "İsinmə: \"Quzular\"",
+    "Uzağa hoppanma",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dərədən hoppanmaq",
+    "Pilləyə çıx, hoppan",
+    "Oyun: \"Quzular otlaqda\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yerindən iki ayaqla 30–40 sm uzağa hoppanır, alçaq pillədən (15 sm) yumşaq düşür; quzunu və qoyunun faydasını bilir.",
+  "materials": "oyuncaq quzu, iki rəngli lent (\"dərə\"), alçaq pillə (15 sm), 4 halqa (\"otlaq\"), döşəkcik, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Lentlər arası əvvəlcə 25 sm, sonra 35 sm. Döşəkcik pillənin qarşısındadır. Düşəndə dizlər bükülür."
+ },
+ "motivation": {
+  "title": "Pambıq otlağa gedir!",
+  "sub": "Qarşıda dərə var.",
+  "scene": [
+   "ewe",
+   "meadow_flowers",
+   "sparkles"
+  ],
+  "bubble": "Bəəə! Dərədən keçək?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pambıq: \"Bəəə, salam!\""
+   ],
+   [
+    "Dərəni göstərir",
+    "\"Otlağa getmək üçün dərədən hoppan.\""
+   ],
+   [
+    "İsinirik",
+    "\"Quzular\": yerində hoppan, başı yellət."
+   ]
+  ],
+  "teacher": "quzunu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "quzuya salam verir, quzu kimi isinir.",
+  "notes": "İsinmə: quzu kimi yerində 5 dəfə yüngül hoppanırıq, ayaq ucunda dartınırıq, çömbəlib qalxırıq, qolları silkələyirik."
+ },
+ "concept": {
+  "title": "Uzağa necə hoppanırıq?",
+  "sub": "Bir, iki, hop!",
+  "visual": [
+   [
+    "foot",
+    "Xəttdə dur"
+   ],
+   [
+    "person_kneeling",
+    "Dizləri bük"
+   ],
+   [
+    "raising_hands",
+    "Qolları yelləyib hoppan"
+   ],
+   [
+    "footprints",
+    "İki ayaqla düş"
+   ]
+  ],
+  "facts": [
+   "Qollar arxadan irəli yellənir",
+   "Düşəndə dizlər bükülür"
+  ],
+  "teacher": "hoppanmanı göstərir, hər addımı deyir.",
+  "child": "hər addımı təkrar edir.",
+  "notes": "Müəllim: \"Ayaqlar birgə, dizləri bükürük, qolları arxadan irəli yelləyirik — hop! Hər iki ayaqla yumşaq düşürük.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pambıq kimdir?",
+    "ewe"
+   ],
+   [
+    "Pambıq hara getmək istəyir?",
+    "meadow_flowers"
+   ],
+   [
+    "Qolları necə yelləyirik?",
+    "raising_hands"
+   ],
+   [
+    "Necə düşürük?",
+    "person_kneeling"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Quzu. 2) Otlağa. 3) Arxadan irəli. 4) İki ayaqla, dizləri bükərək."
+ },
+ "more": {
+  "title": "Hoppanma qaydaları",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "foot",
+    "Ayaqlar",
+    "Birgə, xəttin arxasında."
+   ],
+   [
+    "raising_hands",
+    "Qollar",
+    "Arxadan irəli."
+   ],
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Düşəndə bükülü."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir, yaylanır.",
+  "notes": "Lenti basmırıq, xəttin arxasında dururuq. Uzağa hoppanmağa məcbur etmirik, hər uşaq özünə uyğun məsafədən başlayır."
+ },
+ "life": {
+  "title": "Qoyun bizə nə verir?",
+  "sub": "Heyvanlar bizə kömək edir.",
+  "items": [
+   [
+    "yarn",
+    "Yun"
+   ],
+   [
+    "glass_of_milk",
+    "Süd"
+   ],
+   [
+    "cheese_wedge",
+    "Pendir"
+   ],
+   [
+    "scarf",
+    "Yun şərf"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunu kim verir?\"",
+  "child": "şəklin adını deyir.",
+  "notes": "Tərbiyəvi an: heyvanlara qulluq edirik, onları incitmirik."
+ },
+ "task1": {
+  "title": "Dərədən hoppan!",
+  "sub": "Lentin üstündən.",
+  "corner": "ewe",
+  "cards": [
+   [
+    "gym_ribbon",
+    "Dərə",
+    "İki lent arası 25 sm."
+   ],
+   [
+    "ewe",
+    "Hoppan",
+    "İki ayaqla uzağa."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "lentləri yerə qoyur, hoppanmanı göstərir.",
+  "child": "lentlərin üstündən iki ayaqla hoppanır.",
+  "notes": "Dərə 25 sm-dən başlayır, bacaran uşaq üçün 35 sm. Hər uşaq 3 dəfə hoppanır."
+ },
+ "task2": {
+  "title": "Pilləyə çıx, hoppan!",
+  "sub": "Aşağıya yumşaq düş.",
+  "cards": [
+   [
+    "low_step",
+    "Pilləyə çıx",
+    "Hündürlük 15 sm."
+   ],
+   [
+    "ewe",
+    "Hoppan",
+    "İki ayaqla."
+   ],
+   [
+    "hoop",
+    "Halqaya düş",
+    "Dizləri bük."
+   ]
+  ],
+  "teacher": "pillənin yanında durub sığortalayır.",
+  "child": "pillədən halqaya hoppanır.",
+  "notes": "Pillə 15 sm; qarşıda döşəkcik, halqa onun üstündədir. Hər uşaq 2 dəfə hoppanır."
+ },
+ "game": {
+  "title": "Oyun: \"Quzular otlaqda\"",
+  "sub": "Siqnal · 4–5 dəqiqə",
+  "scene": [
+   "ewe",
+   "meadow_flowers",
+   "hoop",
+   "whistle"
+  ],
+  "caption": "Halqa — otlaq, lent — dərə",
+  "steps": [
+   [
+    "Quzular dərədədir",
+    "Lentin arxasında dayanırıq."
+   ],
+   [
+    "Fit çalınır",
+    "Dərədən hoppan, otlağa get."
+   ],
+   [
+    "Otlaqda ot yeyirik",
+    "Halqada çömbəlirik."
+   ]
+  ],
+  "rule": "növbəni gözləyirik, itələmirik.",
+  "teacher": "fit çalır, növbəni göstərir.",
+  "child": "dərədən hoppanır, halqaya düşür.",
+  "notes": "Dəstələrlə: hər dəfə 4 uşaq. 3 dəfə təkrar edin, dərənin eni artır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dərədən hoppandıq",
+    "gym_ribbon"
+   ],
+   [
+    "Pilləyə çıxıb hoppandıq",
+    "low_step"
+   ],
+   [
+    "Halqaya yumşaq düşdük",
+    "hoop"
+   ],
+   [
+    "Qoyunu tanıdıq",
+    "ewe",
+    "yarn"
+   ]
+  ],
+  "question": "Qoyun bizə nə verir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Cavab: yun, süd. Sakitləşdirmə: \"Quzular otlaqda dincəlir\" — uşaqlar halqada oturur, qolları dizdə, 4 yavaş nəfəs."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "quzusan!",
+  "chant": "\"Bəəə, hop-hop — dərədən keçdik!\"",
+  "hero": "ewe",
+  "row": [
+   "gym_ribbon",
+   "hoop",
+   "clapping_hands"
+  ],
+  "notes": "Pambıq: \"Otlağa çatdıq! Sağ olun!\""
+ }
+}

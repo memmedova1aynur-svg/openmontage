@@ -1,0 +1,303 @@
+{
+ "n": 20,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Kibrit qutularından ev\" (quraşdırma)",
+ "slug": "t20-kibrit-qutularindan-ev-qurasdirma-4-5-yas",
+ "cover": {
+  "line1": "Qutulardan",
+  "line2": "ev quraq",
+  "size": 42,
+  "sub": "Qunduz Bənna ev tikir!",
+  "icons": [
+   "beaver",
+   "house",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "matchbox",
+   "brick",
+   "door",
+   "window"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "beaver",
+   "light_bulb",
+   "matchbox",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qunduz bənna ev tikir"
+   ],
+   [
+    "Ev nədən tikilir?",
+    "Divarı necə qururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Divar tikirik",
+    "Dam və qapı",
+    "Oyun: \"Kərpic zənciri\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq boş kibrit qutularını yan-yana və üst-üstə düzərək divar qurur; kağız dam və qapı yerləşdirir; qutuları 5-ə qədər sayır; \"divar\", \"dam\", \"qapı\", \"üst-üstə\" sözlərini işlədir.",
+  "materials": "boş kibrit qutuları (hər uşağa 5–6 ədəd, içi tam boş və təmiz), kağız dam, kağız qapı, yapışqan lent, rəngli kağız; oyuncaq qunduz, taxta kərpic və ev şəkli.",
+  "notes": "Həftənin mövzusu: «Çörək, taxıl / Kənd həyatı». Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. VACİB: yalnız boş qutular işlədilir, içində kibrit çöpü olmamalıdır. Müəllim qutuları əvvəlcədən yoxlayıb təmizləyir. Kibritlə oynamaq olmaz — uşaqlara bunu mütləq deyin. Təhlükəsizlik: hissələri atmırıq, tikilini yoldaşın üstünə yıxmırıq; kiçik detalları ağıza, burna, qulağa salmırıq; tikilinin yanında qaçmırıq."
+ },
+ "motivation": {
+  "title": "Qunduz bənna ev tikir",
+  "sub": "Hər kərpic yerində olmalıdır.",
+  "scene": [
+   "beaver",
+   "brick",
+   "sparkles"
+  ],
+  "bubble": "Şap-şap! Mən Qunduz Bənnayam. Ev tikirəm, amma kərpiclər yetmir! Kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qunduz kimi dişləri göstəririk."
+   ],
+   [
+    "Kərpiclərə baxırıq",
+    "Qutular kərpic olur."
+   ],
+   [
+    "Ev tikək!",
+    "Qutudan divar."
+   ]
+  ],
+  "teacher": "qunduzu və boş qutuları göstərir.",
+  "child": "qutulara baxır: \"kərpic\" deyir.",
+  "notes": "Müəllim: \"Bənna kərpicdən ev tikir. Bu gün qutular bizim kərpicimizdir.\" Kibrit çöpü yoxdur — qutular boşdur."
+ },
+ "concept": {
+  "title": "Divar necə tikilir?",
+  "sub": "Qutular yan-yana, üst-üstə.",
+  "visual": [
+   [
+    "matchbox",
+    "Qutu — kərpic"
+   ],
+   [
+    "right_arrow",
+    "Yan-yana"
+   ],
+   [
+    "up_arrow",
+    "Üst-üstə"
+   ],
+   [
+    "house",
+    "Ev"
+   ]
+  ],
+  "facts": [
+   "Alt cərgə möhkəm olmalıdır",
+   "Qutuları dəqiq üst-üstə qoyuruq"
+  ],
+  "teacher": "iki qutunu yan-yana, sonra üstünə üçüncünü qoyur.",
+  "child": "qutuları yan-yana və üst-üstə qoyur.",
+  "notes": "Əsas sözlər: QUTU, KƏRPİC, DİVAR, DAM, QAPI, ÜST-ÜSTƏ. Alt cərgə düz və möhkəm olsun.",
+  "corner": "matchbox"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qutu nəyə oxşayır?",
+    "brick"
+   ],
+   [
+    "Divar necə tikilir?",
+    "building_blocks"
+   ],
+   [
+    "Ev üçün nə lazımdır?",
+    "door"
+   ],
+   [
+    "Evi kim tikir?",
+    "beaver"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kərpicə. 2) Qutular yan-yana, üst-üstə. 3) Dam, qapı. 4) Bənna (qunduz)."
+ },
+ "more": {
+  "title": "Evi necə quraşdırırıq?",
+  "sub": "Alt cərgə → üst cərgə → dam.",
+  "cols": [
+   [
+    "matchbox",
+    "1. Alt cərgə",
+    "3 qutu yan-yana."
+   ],
+   [
+    "brick",
+    "2. Üst cərgə",
+    "2 qutu üstə."
+   ],
+   [
+    "house",
+    "3. Dam",
+    "Kağız üçbucaq."
+   ]
+  ],
+  "teacher": "bir divar tikib göstərir.",
+  "child": "qutuları addım-addım düzür.",
+  "notes": "Uşaqlar 5 qutuya qədər işləyir: 3 aşağıda, 2 yuxarıda. Qutular yıxılsa — birlikdə yenidən düzürük."
+ },
+ "life": {
+  "title": "Evlər nədən tikilir?",
+  "sub": "Kərpic, daş, taxta.",
+  "items": [
+   [
+    "brick",
+    "Kərpic"
+   ],
+   [
+    "wood",
+    "Taxta"
+   ],
+   [
+    "rock",
+    "Daş"
+   ],
+   [
+    "hammer",
+    "Çəkic"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bənna kərpicdən ev tikir.\"",
+  "child": "adını deyir, birini göstərir.",
+  "notes": "Çəkicin də lazım olduğunu deyin, amma uşaqlar çəkicə toxunmur — yalnız şəkildə göstərilir."
+ },
+ "task1": {
+  "title": "Divar tikirik",
+  "sub": "Qutu üstə qutu.",
+  "corner": "matchbox",
+  "cards": [
+   [
+    "matchbox",
+    "Alt cərgə",
+    "3 qutu yan-yana."
+   ],
+   [
+    "brick",
+    "Üst cərgə",
+    "2 qutu üstə qoy."
+   ],
+   [
+    "building_blocks",
+    "Divar hazır",
+    "Say: 5 qutu."
+   ]
+  ],
+  "teacher": "divarın bir hissəsini tikir.",
+  "child": "5 qutudan divar qurur, sayır.",
+  "notes": "Qutular dəqiq üst-üstə düşsün. Möhkəmlik üçün altı yapışqan lentlə yapışdırıla bilər."
+ },
+ "task2": {
+  "title": "Dam və qapı",
+  "sub": "Evi tamamla.",
+  "corner": "door",
+  "cards": [
+   [
+    "triangle_shape",
+    "Dam",
+    "Divarın üstünə qoy."
+   ],
+   [
+    "door",
+    "Qapı",
+    "Aşağı ortada."
+   ],
+   [
+    "window",
+    "Pəncərə",
+    "Yan tərəfə yapışdır."
+   ]
+  ],
+  "teacher": "dam və qapını yerinə qoyur.",
+  "child": "dam və qapı qoyur.",
+  "notes": "Kağız dam və qapı hazır verilir; uşaq yalnız yerinə yapışdırır. Sonda ev şəklini tamamlamaq üçün ağac çəkmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Kərpic zənciri\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "beaver",
+   "brick",
+   "matchbox",
+   "hammer"
+  ],
+  "caption": "Uşaqlar sıra ilə dururlar, qutu ötürürlər",
+  "steps": [
+   [
+    "\"Zəncir qurulur\"",
+    "Bir sırada dururuq."
+   ],
+   [
+    "\"Kərpic gedir!\"",
+    "Qutunu yoldaşa ötürürük."
+   ],
+   [
+    "\"Divar hazır\"",
+    "Qutular bir yerə yığılır."
+   ]
+  ],
+  "rule": "qutunu atmırıq, yavaş ötürürük.",
+  "teacher": "qunduz olur, \"kərpic gedir\" deyir.",
+  "child": "qutunu ötürür, divar qurur.",
+  "notes": "Sonda qutuları birlikdə sayın. Zəncir 2 komanda ilə də ola bilər. Qaçmırıq. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qutular kərpic kimidir",
+    "matchbox"
+   ],
+   [
+    "Alt cərgə, üst cərgə, dam",
+    "house"
+   ],
+   [
+    "Divarı 5 qutudan tikdik",
+    "building_blocks"
+   ],
+   [
+    "Kibrit çöpü ilə oynamırıq",
+    "prohibited",
+    "matchbox"
+   ]
+  ],
+  "question": "Sənin divarında neçə qutu var?",
+  "teacher": "evləri \"bizim küçə\" lövhəsinə düzür.",
+  "child": "evini göstərir, qutuları sayır.",
+  "notes": "Sərgi: \"Bizim küçə\". Növbəti dərsdə təbiət mənzərəsi çəkəcəyik."
+ },
+ "final": {
+  "line1": "Qutu üstə qutu —",
+  "line2": "ev hazır!",
+  "chant": "\"Tik-tik, tikirik, kərpic-kərpic düzürük!\"",
+  "hero": "house",
+  "row": [
+   "beaver",
+   "matchbox",
+   "clapping_hands"
+  ],
+  "notes": "Qunduz Bənna: \"Şap-şap! Evimiz hazırdır, sağ olun!\""
+ }
+}

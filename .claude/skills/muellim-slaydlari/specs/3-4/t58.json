@@ -1,0 +1,303 @@
+{
+ "n": 58,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Ev heyvanı pişik\" (gil işi)",
+ "slug": "t58-ev-heyvani-pisik-gil-3-4-yas",
+ "cover": {
+  "line1": "Plastilin",
+  "line2": "pişik",
+  "size": 46,
+  "sub": "İt Alabaş pişiklə dost olmaq istəyir!",
+  "icons": [
+   "dog",
+   "cat",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "plasticine",
+   "cat_face",
+   "glass_of_milk",
+   "yarn"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dog",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Alabaşın arzusu"
+   ],
+   [
+    "Pişik necədir?",
+    "Pişiyi necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Böyük top, kiçik top",
+    "Pişik düzəlt",
+    "Oyun: \"Pişik və siçanlar\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq pişiyin hissələrini (baş, gövdə, qulaq, quyruq, bığ) tanıyır; böyük və kiçik top yumrulayıb birləşdirir; qulaqları çimdikləyir; \"kolbasa\" quyruq yapışdırır; stek ilə bığ çəkir; pişiyin \"miyav\" dediyini, süd içdiyini deyir.",
+  "materials": "plastilin (boz, qara, narıncı, ağ), plastilin taxtası, stek, salfet, önlük; oyuncaq it və pişik (və ya şəkilləri), yun yumağı.",
+  "notes": "Həftənin mövzusu: «\"Hansı heyvan nə yeyir?\" / Hansı heyvan necə səs çıxarır». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Gövdə — böyük top, baş — kiçik top. Başı gövdəyə yaxşıca basırıq. Qulaqları başın üstündən iki barmaqla çimdikləyirik. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları udmuruq; stek ilə yavaş işləyirik, onu yoldaşa tərəf tutmuruq; işdən sonra əllər salfetlə silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Alabaşın arzusu",
+  "sub": "İt və pişik dost ola bilər?",
+  "scene": [
+   "dog",
+   "cat",
+   "sparkles"
+  ],
+  "bubble": "Hav-hav! Salam, balalar! Mən İt Alabaşam. Mən pişiklə dost olmaq istəyirəm! Mənə plastilin pişik düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "İt kimi \"hav-hav\" deyirik."
+   ],
+   [
+    "Pişik necə deyir?",
+    "\"Miyav!\""
+   ],
+   [
+    "Dost düzəldək",
+    "Plastilindən pişik!"
+   ]
+  ],
+  "teacher": "oyuncaq iti göstərir, \"dost axtarır\" deyir.",
+  "child": "itin və pişiyin səsini təqlid edir.",
+  "notes": "Müəllim: \"İt də, pişik də ev heyvanıdır. Onlar insanın yanında yaşayır, biz onlara qulluq edirik.\""
+ },
+ "concept": {
+  "title": "Pişik necədir?",
+  "sub": "Yumşaq, tüklü, bığlı.",
+  "visual": [
+   [
+    "cat",
+    "Pişik"
+   ],
+   [
+    "cat_face",
+    "Qulaqlar, bığ"
+   ],
+   [
+    "glass_of_milk",
+    "Süd içir"
+   ],
+   [
+    "paw_prints",
+    "Pəncələr"
+   ]
+  ],
+  "facts": [
+   "Pişik \"miyav\" deyir, mırıldayır",
+   "Pişik siçan tutur, süd içir"
+  ],
+  "teacher": "pişik şəklində qulaqları, bığı, quyruğu göstərir.",
+  "child": "hissələri göstərir, \"miyav\" deyir.",
+  "notes": "Əsas sözlər: PİŞİK, BIĞ, QUYRUQ, QULAQ, MİYAV. Pişiyin balasına bala pişik deyilir.",
+  "corner": "dog"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "cat"
+   ],
+   [
+    "Pişik nə içir?",
+    "glass_of_milk"
+   ],
+   [
+    "Pişik necə səs çıxarır?",
+    "cat_face"
+   ],
+   [
+    "İt necə səs çıxarır?",
+    "dog"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Pişik. 2) Süd. 3) Miyav. 4) Hav-hav. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Pişiyi necə düzəldirik?",
+  "sub": "İki top — qulaq — quyruq.",
+  "cols": [
+   [
+    "plasticine",
+    "1. Gövdə və baş",
+    "Böyük top, kiçik top."
+   ],
+   [
+    "cat_face",
+    "2. Qulaqlar",
+    "Çimdiklə, bığ çək."
+   ],
+   [
+    "curly_loop",
+    "3. Quyruq",
+    "Kolbasa, arxaya."
+   ]
+  ],
+  "teacher": "addım-addım düzəldir, hər addımı deyir.",
+  "child": "baxır, ovucunda böyük və kiçik top \"yumrulayır\".",
+  "notes": "Bığları stek ilə üç xətt çəkərək edirik. Göz üçün kiçik qara toplar."
+ },
+ "life": {
+  "title": "Ev heyvanları necə səs çıxarır?",
+  "sub": "Səsindən tanı.",
+  "items": [
+   [
+    "cat",
+    "Miyav"
+   ],
+   [
+    "dog",
+    "Hav-hav"
+   ],
+   [
+    "cow",
+    "Mö-ö"
+   ],
+   [
+    "rooster",
+    "Quq-qulu-qu"
+   ]
+  ],
+  "teacher": "səsi deyir, uşaqlar heyvanı tapır.",
+  "child": "səsi eşidir, şəkli göstərir, adını deyir.",
+  "notes": "Rolu dəyişin: uşaq səsi desin, yoldaşları tapsın."
+ },
+ "task1": {
+  "title": "Böyük top, kiçik top",
+  "sub": "Müqayisə edirik.",
+  "corner": "plasticine",
+  "cards": [
+   [
+    "plasticine",
+    "Böyük top",
+    "Gövdə üçün."
+   ],
+   [
+    "pinching_hand",
+    "Kiçik top",
+    "Baş üçün."
+   ],
+   [
+    "cat_face",
+    "Birləşdir",
+    "Bas — pişik başı!"
+   ]
+  ],
+  "teacher": "plastilini paylayır, iki parçanı müqayisə etdirir.",
+  "child": "böyük və kiçik top düzəldir, \"böyük\", \"kiçik\" deyir.",
+  "notes": "Plastilini əvvəlcədən böyük və kiçik parçaya bölün. Kiçik parçaları ağıza almırıq."
+ },
+ "task2": {
+  "title": "Pişik düzəlt",
+  "sub": "Alabaşın dostu.",
+  "corner": "cat",
+  "cards": [
+   [
+    "cat_face",
+    "Baş və qulaqlar",
+    "Çimdiklə."
+   ],
+   [
+    "curly_loop",
+    "Quyruq",
+    "Uzun kolbasa."
+   ],
+   [
+    "dog",
+    "Dostlar!",
+    "İtin yanına qoy."
+   ]
+  ],
+  "teacher": "plastilini paylayır, çətinlik çəkənə kömək edir.",
+  "child": "pişik düzəldir, bığ çəkir, pişiyin rəngini deyir.",
+  "notes": "Pişikləri itin yanına düzün: \"Bax, dost oldular!\" Bacaran uşaq kiçik yun yumağı (top) əlavə etsin."
+ },
+ "game": {
+  "title": "Oyun: \"Pişik və siçanlar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "cat",
+   "mouse",
+   "yarn",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — siçanlar, müəllim — pişik",
+  "steps": [
+   [
+    "\"Pişik yatır\"",
+    "Siçanlar barmaq ucunda gəzir."
+   ],
+   [
+    "\"Pişik oyandı — miyav!\"",
+    "Siçanlar \"yuvaya\" qaçır."
+   ],
+   [
+    "\"Pişik yenə yatdı\"",
+    "Siçanlar çıxır, oynayır."
+   ]
+  ],
+  "rule": "yuvaya qaçanda itələmirik.",
+  "teacher": "pişik olub yatır, oyanıb \"miyav\" deyir.",
+  "child": "siçan kimi gəzir, işarəyə görə yuvaya qaçır.",
+  "notes": "\"Yuva\" — stullar və ya xalça. Tutulan yoxdur — hamı yuvaya çatır. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Pişik ev heyvanıdır",
+    "cat"
+   ],
+   [
+    "Pişik miyav deyir, süd içir",
+    "glass_of_milk"
+   ],
+   [
+    "Böyük və kiçik top birləşdirdik",
+    "plasticine"
+   ],
+   [
+    "İt və pişik dost oldu",
+    "dog",
+    "cat"
+   ]
+  ],
+  "question": "Sənin pişiyin hansı rəngdədir?",
+  "teacher": "pişikləri sərgiyə düzür, hər uşağı adı ilə tərifləyir.",
+  "child": "öz pişiyini göstərir, rəngini deyir.",
+  "notes": "Sərgi: \"Dost pişiklər\". Valideynlərə: ev heyvanlarına necə qulluq etmək lazım olduğunu danışsınlar."
+ },
+ "final": {
+  "line1": "Miyav, hav-hav —",
+  "line2": "dost olduq!",
+  "chant": "\"Pişik deyir miyav-miyav, it deyir hav-hav!\"",
+  "hero": "cat",
+  "row": [
+   "dog",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "İt Alabaş deyir: \"Hav-hav! Sağ olun! İndi mənim pişik dostlarım var!\""
+ }
+}

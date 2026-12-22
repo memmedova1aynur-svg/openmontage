@@ -1,0 +1,300 @@
+{
+ "n": 55,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Hava nəqliyyatı",
+ "slug": "e55-hava-neqliyyati-4-5-yas",
+ "cover": {
+  "line1": "Hava",
+  "line2": "nəqliyyatı",
+  "size": 46,
+  "sub": "Panda Bambuk göydə uçmaq istəyir!",
+  "icons": [
+   "panda",
+   "airplane",
+   "helicopter",
+   "boy"
+  ],
+  "row": [
+   "rocket",
+   "parachute",
+   "balloon",
+   "cloud"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "panda",
+   "airplane",
+   "package",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bambuk göyə baxır"
+   ],
+   [
+    "Göydə nə uçur?",
+    "Təyyarə necə uçur?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Hava nəqliyyatını tap",
+    "Hava limanı",
+    "Oyun: \"Təyyarələr uçur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hava nəqliyyatı növlərini (təyyarə, vertolyot, raket, şar) adlandırır; təyyarənin hissələrini (qanad, təkər) deyir; hava nəqliyyatını yer nəqliyyatından seçir; \"Təyyarə göydə uçur\" cümləsini qurur.",
+  "materials": "oyuncaq panda, təyyarə, vertolyot, raket şəkilləri, avtomobil və gəmi şəkilləri, bilet və çanta şəkilləri, kiçik təyyarə maketi, mavi parça (göy).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Oyunda qollar yana açıldığı üçün uşaqlar arasında məsafə saxlanılır. Bu mövzu \"Su nəqliyyatı\" ilə birlikdə keçilir."
+ },
+ "motivation": {
+  "title": "Panda Bambuk göyə baxır!",
+  "sub": "Göydə nə uçur?",
+  "scene": [
+   "panda",
+   "airplane",
+   "cloud"
+  ],
+  "bubble": "Mən də uçmaq istəyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bambuk: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Göyə baxır",
+    "\"Göydə nə uçur?\""
+   ],
+   [
+    "Kömək edək",
+    "\"Mən də uçmaq istəyirəm!\""
+   ]
+  ],
+  "teacher": "pandanı göstərir, əlini göyə doğru uzadır.",
+  "child": "göyə baxır, uçan şeyləri deyir.",
+  "notes": "Müəllim: \"Bambuk göydə uçan şeyləri görüb. Onlar hava nəqliyyatıdır. Hamısını tanıyaq!\""
+ },
+ "concept": {
+  "title": "Hava nəqliyyatı",
+  "sub": "Göydə uçur.",
+  "visual": [
+   [
+    "airplane",
+    "Təyyarə"
+   ],
+   [
+    "helicopter",
+    "Vertolyot"
+   ],
+   [
+    "rocket",
+    "Raket"
+   ],
+   [
+    "parachute",
+    "Paraşüt"
+   ]
+  ],
+  "facts": [
+   "Hava nəqliyyatı göydə uçur",
+   "Təyyarə sərnişin daşıyır"
+  ],
+  "teacher": "şəkilləri göstərir, hər birini ayrıca adlandırır.",
+  "child": "adı təkrar edir, səsini və hərəkətini təqlid edir.",
+  "notes": "Əsas sözlər: TƏYYARƏ, VERTOLYOT, RAKET, PARAŞÜT. Səs təqlidi: vız-z-z (təyyarə), tıq-tıq-tıq (vertolyot)."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Təyyarə harada uçur?",
+    "airplane"
+   ],
+   [
+    "Vertolyotun nəyi var?",
+    "helicopter"
+   ],
+   [
+    "Raket hara uçur?",
+    "rocket"
+   ],
+   [
+    "Təyyarəni kim idarə edir?",
+    "man"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümlə ilə cavab verməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Göydə. 2) Pərləri var. 3) Kosmosa. 4) Pilot."
+ },
+ "more": {
+  "title": "Təyyarə necə uçur?",
+  "sub": "Hissələri tanıyaq.",
+  "cols": [
+   [
+    "wing",
+    "Qanad",
+    "Havada saxlayır."
+   ],
+   [
+    "wheel",
+    "Təkər",
+    "Yerdə yüyürür."
+   ],
+   [
+    "man",
+    "Pilot",
+    "Təyyarəni idarə edir."
+   ]
+  ],
+  "teacher": "təyyarə maketində hissələri göstərir.",
+  "child": "hissəni göstərir, adını deyir.",
+  "notes": "Uşaq deyir: \"Təyyarənin qanadı var.\" Pilotun işi: təyyarəni təhlükəsiz uçurmaq."
+ },
+ "life": {
+  "title": "Bu da göydə uçur",
+  "sub": "Hansı nəqliyyatdır?",
+  "items": [
+   [
+    "bird",
+    "Quş"
+   ],
+   [
+    "kite",
+    "Uçurtma"
+   ],
+   [
+    "balloon",
+    "Şar"
+   ],
+   [
+    "airplane",
+    "Təyyarə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Hansı nəqliyyatdır?\"",
+  "child": "nəqliyyatı seçir, səbəbini deyir.",
+  "notes": "Nəticə: quş canlıdır, uçurtma və şar oyuncaqdır, təyyarə nəqliyyatdır."
+ },
+ "task1": {
+  "title": "Hava nəqliyyatını tap",
+  "sub": "Hansı göydə uçur?",
+  "corner": "panda",
+  "cards": [
+   [
+    "airplane",
+    "Təyyarə",
+    "Göydə uçur."
+   ],
+   [
+    "automobile",
+    "Avtomobil",
+    "Yolda gedir."
+   ],
+   [
+    "helicopter",
+    "Vertolyot",
+    "Göydə uçur."
+   ]
+  ],
+  "teacher": "üç şəkli göstərir: \"Hansılar göydə uçur?\"",
+  "child": "hava nəqliyyatını seçib ayırır.",
+  "notes": "Cavab: təyyarə və vertolyot. Avtomobil yer nəqliyyatıdır. Uşaq deyir: \"Avtomobil yolda gedir.\""
+ },
+ "task2": {
+  "title": "Hava limanı",
+  "sub": "Uçuşa hazırlaşırıq.",
+  "cards": [
+   [
+    "ticket",
+    "Bilet",
+    "Sərnişin alır."
+   ],
+   [
+    "backpack",
+    "Çanta",
+    "Əşyaları qoyur."
+   ],
+   [
+    "airplane",
+    "Təyyarə",
+    "Sərnişini aparır."
+   ]
+  ],
+  "teacher": "oyun hava limanı qurur, bilet verir.",
+  "child": "bileti alır, \"təyyarəyə\" minir.",
+  "notes": "Uşaq deyir: \"Mən təyyarə ilə uçuram.\" Rollar: sərnişin, pilot, hava limanı işçisi."
+ },
+ "game": {
+  "title": "Oyun: \"Təyyarələr uçur\"",
+  "sub": "Uç və yerə en! · 3–4 dəqiqə",
+  "scene": [
+   "airplane",
+   "cloud",
+   "helicopter",
+   "parachute"
+  ],
+  "caption": "Uşaqlar təyyarədir, yerdə hava limanı",
+  "steps": [
+   [
+    "Havalanırıq",
+    "Qollar yana açılır."
+   ],
+   [
+    "Dairə vururuq",
+    "Yavaş gəzirik."
+   ],
+   [
+    "Yerə enirik",
+    "Halqada dayanırıq."
+   ]
+  ],
+  "rule": "toxunmuruq, yavaş \"uçuruq\".",
+  "teacher": "\"Uçuş!\" və \"Eniş!\" komandası verir.",
+  "child": "komandaya uyğun hərəkət edir.",
+  "notes": "Hər turda yeni nəqliyyat: vertolyot (qollar fırlanır), raket (yuxarı sıçrayış yox, əllər yuxarı). Qaçmaq qadağandır. 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Hava nəqliyyatı göydə uçur",
+    "airplane",
+    "helicopter"
+   ],
+   [
+    "Təyyarənin qanadı var",
+    "wing"
+   ],
+   [
+    "Pilot təyyarəni idarə edir",
+    "man"
+   ],
+   [
+    "Raket kosmosa uçur",
+    "rocket"
+   ]
+  ],
+  "question": "Sən hansı nəqliyyatla uçmaq istəyirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Hansı hava nəqliyyatlarını bilirik? Təyyarəni kim idarə edir?\" Bambuk sevinir: \"Mən böyüyəndə pilot olacağam!\""
+ },
+ "final": {
+  "line1": "Biz göydə",
+  "line2": "uçuruq!",
+  "chant": "\"Təyyarə, vertolyot, raket — göydə uçurlar, hamı baxır!\"",
+  "hero": "airplane",
+  "row": [
+   "helicopter",
+   "rocket",
+   "parachute"
+  ],
+  "notes": "Bambuk sevinir: \"Uçan nəqliyyatı tanıyırsınız! Afərin!\""
+ }
+}

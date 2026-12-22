@@ -1,0 +1,302 @@
+{
+ "n": 3,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Bəzəkli kasa\" (kəsib-yapışdırma)",
+ "slug": "t03-bezekli-kasa-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Bəzəkli",
+  "line2": "kasa",
+  "size": 50,
+  "sub": "Sincab Fındıq təmiz kasa istəyir!",
+  "icons": [
+   "squirrel",
+   "bowl_with_spoon",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "yellow_circle",
+   "green_circle",
+   "blue_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sincabın kasası"
+   ],
+   [
+    "Kasa necədir?",
+    "Necə kəsib yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Zolaqları kəs",
+    "Kasanı bəzə",
+    "Oyun: \"Kasanı doldur\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq uşaq qayçısı ilə kağız zolaqları düz xətt üzrə kəsir; zolaq və dairələri kasa formasına ardıcıl yapışdırır; rəng nizamını (qırmızı, sarı, qırmızı, sarı) davam etdirir.",
+  "materials": "karton kasa forması, rəngli kağız zolaqları və dairələr, uşaq qayçısı, yapışqan, salfet; oyuncaq sincab, real kasa və qaşıq.",
+  "notes": "Həftənin mövzusu: «Davranış qaydaları». Motivasiya 4 dəq, Dərketmə 6 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Deyin: süfrədə yeməyi tökmürük, qaşığı düzgün tuturuq («Nə tökərsən aşına, o çıxar qaşığına»). Təhlükəsizlik: qayçını oturub, ucu aşağıda tuturuq, yoldaşa uzatmırıq; yapışqanı dadmırıq; kağız parçalarını ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Sincabın kasası",
+  "sub": "Kasa necə olsun?",
+  "scene": [
+   "squirrel",
+   "bowl_with_spoon",
+   "sparkles"
+  ],
+  "bubble": "Mən Sincab Fındığam. Yeməyi kasadan yeyirəm, tökmürəm! Kasamı bəzərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sincab kimi qoz çatlayırıq."
+   ],
+   [
+    "Kasaya baxırıq",
+    "Kasada yemək yeyirik."
+   ],
+   [
+    "Bəzəyək!",
+    "Rəngli kağızla bəzəyək."
+   ]
+  ],
+  "teacher": "sincabı və kasanı göstərir.",
+  "child": "kasaya baxır, \"bəzəyək\" deyir.",
+  "notes": "Müəllim: \"Yeməyi kasada yeyirik, süfrəyə tökmürük. Nə tökərsən aşına, o çıxar qaşığına.\""
+ },
+ "concept": {
+  "title": "Kasa necədir?",
+  "sub": "Dərin və yumrudur.",
+  "visual": [
+   [
+    "bowl_with_spoon",
+    "Kasa"
+   ],
+   [
+    "spoon",
+    "Qaşıq"
+   ],
+   [
+    "red_circle",
+    "Dairə"
+   ],
+   [
+    "paper_strips",
+    "Zolaq"
+   ]
+  ],
+  "facts": [
+   "Kasaya yemək qoyuruq",
+   "Zolaq uzun, dairə yumrudur"
+  ],
+  "teacher": "kasanı, zolağı və dairəni göstərir.",
+  "child": "göstərib adını deyir.",
+  "notes": "Əsas sözlər: KASA, QAŞIQ, ZOLAQ, DAİRƏ, YAPIŞDIR. Müqayisə: zolaq uzundur, dairə yumrudur.",
+  "corner": "bowl_with_spoon"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "bowl_with_spoon"
+   ],
+   [
+    "Yeməyi nə ilə yeyirik?",
+    "spoon"
+   ],
+   [
+    "Bu hansı fiqurdur?",
+    "red_circle"
+   ],
+   [
+    "Kağızı nə ilə kəsirik?",
+    "scissors"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Kasa. 2) Qaşıqla. 3) Dairə. 4) Qayçı ilə."
+ },
+ "more": {
+  "title": "Necə kəsib yapışdırırıq?",
+  "sub": "Kəs → yaxala → yapışdır.",
+  "cols": [
+   [
+    "scissors",
+    "1. Kəs",
+    "Düz xətt üzrə, yavaş."
+   ],
+   [
+    "glue_stick",
+    "2. Yaxala",
+    "Arxasına azca yapışqan."
+   ],
+   [
+    "colored_paper",
+    "3. Yapışdır",
+    "Kasanın üstünə bas."
+   ]
+  ],
+  "teacher": "qayçını düzgün tutmağı, yapışqan sürməyi göstərir.",
+  "child": "barmaqlarını qayçı kimi açıb-bağlayır.",
+  "notes": "Qayçı: baş barmaq yuxarı, kəsilən kağız solda. Yapışqanı az sürtün, kağızı barmaqla 2 saniyə basın."
+ },
+ "life": {
+  "title": "Süfrədə qaydalar",
+  "sub": "Necə davranırıq?",
+  "items": [
+   [
+    "bowl_with_spoon",
+    "Qaşıqla yeyirik"
+   ],
+   [
+    "paper_napkin",
+    "Salfet işlədirik"
+   ],
+   [
+    "soap",
+    "Əl yuyuruq"
+   ],
+   [
+    "thumbs_up",
+    "Sağ ol deyirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Düzgün davranan kimdir?\"",
+  "child": "şəkli göstərib qaydanı deyir.",
+  "notes": "Qaydaları hərəkətlə də göstərin: \"Əlimi yuyuram. Qaşığı düz tuturam.\""
+ },
+ "task1": {
+  "title": "Zolaqları kəs",
+  "sub": "Düz xətt — kiçik kəsiklər.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı",
+    "İki barmaqla tut."
+   ],
+   [
+    "paper_strips",
+    "Zolaq",
+    "Xəttin üstündən kəs."
+   ],
+   [
+    "colored_paper",
+    "3 rəng",
+    "Qırmızı, sarı, yaşıl."
+   ]
+  ],
+  "teacher": "zolağın üstündəki xətti göstərir, qayçını necə tutmağı nümayiş edir.",
+  "child": "3–4 zolağı kəsir.",
+  "notes": "Zolaqlar əvvəlcədən xətlənib. Kəsilənləri qutuya yığırıq. Tələsən uşağa yavaş kəsməyi xatırladın."
+ },
+ "task2": {
+  "title": "Kasanı bəzə",
+  "sub": "Zolaq, dairə, zolaq, dairə.",
+  "cards": [
+   [
+    "glue_stick",
+    "Yapışqan",
+    "Arxasına azca sürt."
+   ],
+   [
+    "paper_strips",
+    "Zolaqlar",
+    "Kasanın boyunca düz."
+   ],
+   [
+    "yellow_circle",
+    "Dairələr",
+    "Zolaqların arasına."
+   ]
+  ],
+  "teacher": "nizamı göstərir: \"Qırmızı zolaq, sarı dairə.\"",
+  "child": "nizamı davam etdirib kasanı bəzəyir.",
+  "notes": "Nizam 4–5 yaş üçün uyğundur: qırmızı-sarı-qırmızı-sarı. Rəngləri uşaq özü də seçə bilər."
+ },
+ "game": {
+  "title": "Oyun: \"Kasanı doldur\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "squirrel",
+   "bowl_with_spoon",
+   "chestnut",
+   "sparkles"
+  ],
+  "caption": "Qoz şəkilləri yerdə, uşaqlar — sincablar",
+  "steps": [
+   [
+    "\"Sincablar yeriyir\"",
+    "Ayaq ucunda yeriyirik."
+   ],
+   [
+    "\"Qoz tap!\"",
+    "Bir qoz şəkli götür."
+   ],
+   [
+    "\"Kasaya qoy\"",
+    "Kasada sayırıq: 1–5."
+   ]
+  ],
+  "rule": "bir dəfəyə bir qoz götürürük, süfrəyə tökmürük.",
+  "teacher": "yerə qoz şəkilləri səpir, kasanı tutur.",
+  "child": "sincab kimi yeriyir, qozu kasaya qoyur.",
+  "notes": "Sonda kasada qozları sayırıq. Qoz tökülübsə: \"Gəl yığaq!\" — qaydaya diqqət."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qayçı ilə zolaq kəsdik",
+    "scissors"
+   ],
+   [
+    "Zolaq və dairə yapışdırdıq",
+    "glue_stick"
+   ],
+   [
+    "Kasanı rəngli bəzədik",
+    "bowl_with_spoon"
+   ],
+   [
+    "Sincab sevindi",
+    "squirrel",
+    "thumbs_up"
+   ]
+  ],
+  "question": "Sənin kasan hansı rənglərdədir?",
+  "teacher": "kasaları sərgiyə qoyur.",
+  "child": "kasasını göstərir, rəngləri deyir.",
+  "notes": "Sərgi: \"Bəzəkli kasalarımız\". Növbəti dərsdə albom düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Zolaq, dairə —",
+  "line2": "kasa hazırdır!",
+  "chant": "\"Kəs, yapışdır, bəzə, sincab kasası gözəl!\"",
+  "hero": "bowl_with_spoon",
+  "row": [
+   "squirrel",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Sincab Fındıq: \"Sağ olun! Yeməyi bu kasada yeyəcəm.\""
+ }
+}

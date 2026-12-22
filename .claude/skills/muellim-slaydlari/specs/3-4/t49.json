@@ -1,0 +1,303 @@
+{
+ "n": 49,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"8 Mart. Gül dəstəsi\" (rəsm)",
+ "slug": "t49-8-mart-gul-destesi-resm-3-4-yas",
+ "cover": {
+  "line1": "Anama",
+  "line2": "gül dəstəsi",
+  "size": 46,
+  "sub": "Parabüzən Xallı anaya hədiyyə axtarır!",
+  "icons": [
+   "lady_beetle",
+   "bouquet",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tulip",
+   "rose",
+   "paintbrush",
+   "red_heart"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "lady_beetle",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Parabüzənin hədiyyəsi"
+   ],
+   [
+    "Gül dəstəsi",
+    "Gülü necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Fırça ilə ləçək",
+    "Anaya gül dəstəsi çək",
+    "Oyun: \"Güllər açılır\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 8 Mart bayramının analar bayramı olduğunu bilir; fırçanı \"basma\" üsulu ilə işlədib ləçəklər çəkir; yaşıl xətlərlə saplaq çəkir; 3 gül çəkib sayır; anasına xoş söz deyir (\"anacan, səni sevirəm\").",
+  "materials": "albom vərəqləri (açıq fonlu, altda lent çəkilmiş), guaş (qırmızı, sarı, çəhrayı, yaşıl), yoğun fırça, su qabı, salfet, önlük; oyuncaq parabüzən, real və ya süni gül dəstəsi.",
+  "notes": "Həftənin mövzusu: «Anamı çox sevirəm / \"Polis bizim dostumuzdur\"». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Ləçək: fırçanı boyaya batırıb kağıza yatıq basırıq və qaldırırıq — iz ləçək olur. Ortaya bir nöqtə, ətrafına 4–5 ləçək. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Parabüzənin hədiyyəsi",
+  "sub": "Analar bayramı gəlir.",
+  "scene": [
+   "lady_beetle",
+   "bouquet",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Parabüzən Xallıyam. Bu gün analar bayramıdır! Anama gül dəstəsi vermək istəyirəm. Siz də anaya gül çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Parabüzən kimi qanad açırıq."
+   ],
+   [
+    "Gül dəstəsi",
+    "Güllərə baxırıq, iyləyirik."
+   ],
+   [
+    "Anaya hədiyyə",
+    "Gül çəkək!"
+   ]
+  ],
+  "teacher": "parabüzəni və gül dəstəsini göstərir.",
+  "child": "güllərə baxır, iyləyir, rəngləri deyir.",
+  "notes": "Müəllim: \"8 Mart — analar, nənələr, bacılar bayramıdır. Biz onlara gül, şəkil hədiyyə edirik.\""
+ },
+ "concept": {
+  "title": "Gül dəstəsi",
+  "sub": "Bir neçə gül birlikdə.",
+  "visual": [
+   [
+    "tulip",
+    "Lalə"
+   ],
+   [
+    "rose",
+    "Qızılgül"
+   ],
+   [
+    "blossom",
+    "Ləçəklər"
+   ],
+   [
+    "ribbon",
+    "Lent"
+   ]
+  ],
+  "facts": [
+   "Gülün ləçəkləri, saplağı, yarpağı var",
+   "Bir neçə gül — dəstə olur"
+  ],
+  "teacher": "gülün ləçəklərini, saplağını, yarpağını göstərir.",
+  "child": "hissələri göstərir, adını təkrar edir.",
+  "notes": "Əsas sözlər: GÜL, LƏÇƏK, SAPLAQ, DƏSTƏ, ANA. Gül dəstəsini lentlə bağlayırıq.",
+  "corner": "lady_beetle"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bunlar nədir?",
+    "bouquet"
+   ],
+   [
+    "Gülün nəyi var?",
+    "blossom"
+   ],
+   [
+    "8 Mart kimin bayramıdır?",
+    "woman"
+   ],
+   [
+    "Anana nə deyəcəksən?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Gül dəstəsi. 2) Ləçəkləri, saplağı. 3) Anaların, nənələrin. 4) \"Səni sevirəm, bayramın mübarək.\" Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Gülü necə çəkirik?",
+  "sub": "Nöqtə — ləçəklər — saplaq.",
+  "cols": [
+   [
+    "yellow_circle",
+    "1. Orta",
+    "Sarı nöqtə."
+   ],
+   [
+    "paintbrush",
+    "2. Ləçəklər",
+    "Fırçanı bas — qaldır."
+   ],
+   [
+    "herb",
+    "3. Saplaq",
+    "Yaşıl xətt aşağı, lentə."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım gül çəkir, hər addımı deyir.",
+  "child": "fırçasız, barmağı ilə havada \"bas — qaldır\" edir.",
+  "notes": "Saplaqları aşağıda lentin yanında birləşdirin — dəstə alınır. Rəngi dəyişəndə fırçanı yuyub salfetlə silirik."
+ },
+ "life": {
+  "title": "Anaya nə hədiyyə edək?",
+  "sub": "Sevgi ilə hədiyyə.",
+  "items": [
+   [
+    "bouquet",
+    "Gül dəstəsi"
+   ],
+   [
+    "framed_picture",
+    "Şəkil"
+   ],
+   [
+    "red_heart",
+    "Ürək"
+   ],
+   [
+    "people_hugging",
+    "Qucaqlamaq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ən gözəl hədiyyə — öz əlimizlə düzəltdiyimizdir.\"",
+  "child": "şəklə baxır, anasına nə edəcəyini deyir.",
+  "notes": "Uşaqlar analarına xoş söz desin: \"Anacan, sən ən gözəlsən!\""
+ },
+ "task1": {
+  "title": "Fırça ilə ləçək",
+  "sub": "Bas — qaldır.",
+  "corner": "paintbrush",
+  "cards": [
+   [
+    "paintbrush",
+    "Batır",
+    "Boyaya az."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Bas",
+    "Fırçanı yatır."
+   ],
+   [
+    "blossom",
+    "Qaldır",
+    "Ləçək oldu!"
+   ]
+  ],
+  "teacher": "qaralama vərəqində \"bas — qaldır\" üsulunu göstərir.",
+  "child": "qaralamada 3–4 ləçək izi qoyur.",
+  "notes": "Fırçanı sürtmürük, yalnız basırıq. Artıq boyanı qabın kənarında silirik."
+ },
+ "task2": {
+  "title": "Anaya gül dəstəsi çək",
+  "sub": "Üç gül, bir lent.",
+  "corner": "bouquet",
+  "cards": [
+   [
+    "page_facing_up",
+    "Vərəq",
+    "Altda lent var."
+   ],
+   [
+    "tulip",
+    "3 gül",
+    "Bir, iki, üç."
+   ],
+   [
+    "lady_beetle",
+    "Hədiyyə hazır!",
+    "Anaya bağışla."
+   ]
+  ],
+  "teacher": "vərəqləri və boyaları paylayır.",
+  "child": "gülləri çəkir, saplaqları lentə birləşdirir, gülləri sayır.",
+  "notes": "Hər uşaq güllər üçün istədiyi rəngi seçsin. İş quruyandan sonra ataya və ya nənəyə də göstərmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Güllər açılır\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "tulip",
+   "sun",
+   "lady_beetle",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — güllər, müəllim — günəş",
+  "steps": [
+   [
+    "\"Gecədir\"",
+    "Çömbəlib əlləri başımızın üstündə birləşdiririk."
+   ],
+   [
+    "\"Günəş çıxdı!\"",
+    "Yavaş qalxıb əlləri açırıq — gül açıldı."
+   ],
+   [
+    "\"Külək əsdi\"",
+    "Yavaşca yellənirik."
+   ]
+  ],
+  "rule": "yavaş qalxırıq, yoldaşa toxunmuruq.",
+  "teacher": "günəş olub \"isidir\", sonra \"külək\" olur.",
+  "child": "gül kimi açılır, yellənir.",
+  "notes": "Sonda: \"Güllər anaya gedir!\" — uşaqlar qucaqlaşır. 2–3 dəfə təkrarlayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "8 Mart — analar bayramı",
+    "woman",
+    "red_heart"
+   ],
+   [
+    "Fırça ilə ləçək basdıq",
+    "paintbrush"
+   ],
+   [
+    "Gül dəstəsi çəkdik",
+    "bouquet"
+   ],
+   [
+    "Parabüzən sevindi",
+    "lady_beetle"
+   ]
+  ],
+  "question": "Sənin dəstəndə neçə gül var?",
+  "teacher": "rəsmləri sərgiyə asır, hər uşağı adı ilə tərifləyir.",
+  "child": "öz dəstəsini göstərir, gülləri sayır.",
+  "notes": "Rəsmləri analara bayram hədiyyəsi kimi evə verin. Valideynlərə: uşaqla birlikdə hədiyyəni təqdim etsinlər."
+ },
+ "final": {
+  "line1": "Anacan, bayramın",
+  "line2": "mübarək!",
+  "chant": "\"Bir gül, iki gül, üç gül — anama gözəl gül!\"",
+  "hero": "bouquet",
+  "row": [
+   "tulip",
+   "paintbrush",
+   "red_heart"
+  ],
+  "notes": "Parabüzən Xallı deyir: \"Sağ olun! Analarınız çox sevinəcək!\""
+ }
+}

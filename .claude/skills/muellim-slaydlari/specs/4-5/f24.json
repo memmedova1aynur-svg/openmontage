@@ -1,0 +1,299 @@
+{
+ "n": 24,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Hündürlüyə görə düzülmə və cüt-cüt yeriş",
+ "slug": "f24-hundurluye-gore-duzulme-ve-cut-cut-yeris-4-5-yas",
+ "cover": {
+  "line1": "Böyüyəndə",
+  "line2": "kim olacağam?",
+  "size": 38,
+  "sub": "Zürafə Hündür peşələri tanıdır!",
+  "icons": [
+   "giraffe",
+   "construction_worker",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "kids_in_line",
+   "cone",
+   "whistle",
+   "clapping_hands"
+  ],
+  "deco": "star"
+ },
+ "plan": {
+  "icons": [
+   "giraffe",
+   "light_bulb",
+   "kids_in_line",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zürafə Hündür peşələri göstərir"
+   ],
+   [
+    "İsinmə: \"Peşə karvanı\"",
+    "Necə düzülürük?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Hündürlüyə görə sıra",
+    "Cüt-cüt yeriş",
+    "Oyun: \"Peşə karvanı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq siqnalla hündürlüyə görə düzülür, cüt-cüt yeriyir, dairəyə qayıdır; peşələri tanıyır və \"böyüyəndə mən...\" cümləsini qurur.",
+  "materials": "oyuncaq zürafə, 6 konus, fit, peşə şəkilləri, uzun ip və ya lent.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Sıra qurarkən boyları müqayisə edərkən uşağı incitmirik; cüt seçimini uşaqlar özləri edir; uşaqlar arasında bir qol məsafəsi."
+ },
+ "motivation": {
+  "title": "Hündür peşələri göstərir!",
+  "sub": "Hər kəs böyüyüb nə olacaq?",
+  "scene": [
+   "giraffe",
+   "construction_worker",
+   "health_worker"
+  ],
+  "bubble": "Salam! Mən hamıdan hündürəm! Siz kim olacaqsınız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Hündür: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Peşələri göstəririk",
+    "Tikinti, həkim, aşpaz, müəllim."
+   ],
+   [
+    "İsinirik",
+    "\"Peşə karvanı\": yerində yeriyib dayan."
+   ]
+  ],
+  "teacher": "zürafəni göstərir, onun adından danışır, isinməni aparır.",
+  "child": "zürafəyə salam verir, \"mən ... olacağam\" deyir.",
+  "notes": "İsinmə \"Peşə karvanı\": yerində addımlayırıq, qollarla çəkic, qaşıq, stetoskop hərəkətlərini göstəririk."
+ },
+ "concept": {
+  "title": "Necə düzülürük?",
+  "sub": "Boyumuza görə sıra.",
+  "visual": [
+   [
+    "kids_in_line",
+    "Sıra"
+   ],
+   [
+    "giraffe",
+    "Hündür"
+   ],
+   [
+    "cone",
+    "Konus"
+   ],
+   [
+    "whistle",
+    "Siqnal"
+   ]
+  ],
+  "facts": [
+   "Sıra boy-boya düzülür",
+   "Cüt-cüt: iki-iki yan-yana"
+  ],
+  "teacher": "uşaqları hündürlüyə görə düzür.",
+  "child": "qonşusuna baxıb yerini tapır.",
+  "notes": "Müəllim: \"Hündür uşaq irəlidə, alçaq arxada. İkimiz yan-yana — cüt.\" Uşağın boyunu şərh etmirik, sadəcə sıra göstəririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Zürafə necədir?",
+    "giraffe"
+   ],
+   [
+    "Peşələr hansılardır?",
+    "construction_worker"
+   ],
+   [
+    "Sıra necə düzülür?",
+    "kids_in_line"
+   ],
+   [
+    "Siqnal nə üçündür?",
+    "whistle"
+   ]
+  ],
+  "teacher": "sual verir, cavabı göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Hündür. 2) Həkim, aşpaz, müəllim. 3) Boy-boya. 4) Düzülmək üçün."
+ },
+ "more": {
+  "title": "Sıra qaydaları",
+  "sub": "Üç sakit qayda.",
+  "cols": [
+   [
+    "person_standing",
+    "Dik dur",
+    "Bədən düzdür."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "İrəliyə."
+   ],
+   [
+    "footprints",
+    "Məsafə",
+    "Bir qol aralığı."
+   ]
+  ],
+  "teacher": "qaydaları göstərir.",
+  "child": "qaydanı göstərir, təkrar edir.",
+  "notes": "Sıra qurarkən itələmirik. Cüt-cüt yeriyəndə əl-ələ verməyə məcbur etmirik, tələsmirik."
+ },
+ "life": {
+  "title": "Peşələr kimdir?",
+  "sub": "Hər peşə lazımdır.",
+  "items": [
+   [
+    "construction_worker",
+    "Bənna"
+   ],
+   [
+    "health_worker",
+    "Həkim"
+   ],
+   [
+    "cook",
+    "Aşpaz"
+   ],
+   [
+    "teacher",
+    "Müəllim"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar kimdir?\"",
+  "child": "sevdiyi peşəni göstərir.",
+  "notes": "Tərbiyəvi an: hər peşəyə hörmət edirik, valideynlərin işini qiymətləndiririk."
+ },
+ "task1": {
+  "title": "Boyuna görə düz!",
+  "sub": "Sıranın yerini tap.",
+  "corner": "giraffe",
+  "cards": [
+   [
+    "kids_in_line",
+    "Sıra",
+    "Boy-boya düzül."
+   ],
+   [
+    "whistle",
+    "Siqnal",
+    "Fit səsində dayan."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "uşaqları sıraya düzür, siqnal verir.",
+  "child": "hündürlüyə görə sıraya düzülür.",
+  "notes": "Fit: bir fit — dağıl, iki fit — sıraya düz. 3 dəfə təkrar edirik. Hər dəfə sıra başqa olsun."
+ },
+ "task2": {
+  "title": "Cüt-cüt yeriş!",
+  "sub": "Dostunla yan-yana dur.",
+  "cards": [
+   [
+    "people_holding_hands",
+    "Cüt",
+    "Dostunla yan-yana."
+   ],
+   [
+    "person_walking",
+    "Yeriş",
+    "Eyni addımla."
+   ],
+   [
+    "cone",
+    "Konus",
+    "Konusa çat."
+   ]
+  ],
+  "teacher": "cütləri seçməyi uşaqlara buraxır.",
+  "child": "cüt-cüt yeriyir.",
+  "notes": "Konuslar arası 4 m. Cütlər əl-ələ verməsə də yan-yana yeriyir. Tələsmirik, bir-birimizi gözləyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Peşə karvanı\"",
+  "sub": "Düzülmə · 3–4 dəqiqə",
+  "scene": [
+   "giraffe",
+   "construction_worker",
+   "cook",
+   "health_worker"
+  ],
+  "caption": "Konuslar — dayanacaqlar, uşaqlar — peşəkarlar",
+  "steps": [
+   [
+    "Karvan düzülür",
+    "Hamı öz sırasında."
+   ],
+   [
+    "Dayanacaq",
+    "Peşə şəklini göstər."
+   ],
+   [
+    "Yola davam",
+    "Cüt-cüt yeriyirik."
+   ]
+  ],
+  "rule": "karvanı qırmırıq, bir-birinin arxasında qalırıq.",
+  "teacher": "zürafə olur, karvanı aparır.",
+  "child": "karvanda yeriyir, peşə adı deyir.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Hər dayanacaqda başqa peşə şəkli göstərilir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sıraya düzüldük",
+    "kids_in_line"
+   ],
+   [
+    "Cüt-cüt yeridik",
+    "people_holding_hands"
+   ],
+   [
+    "Peşələri tanıdıq",
+    "construction_worker"
+   ],
+   [
+    "Siqnala uyğun hərəkət etdik",
+    "whistle"
+   ]
+  ],
+  "question": "Böyüyəndə kim olmaq istəyirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Karvan dincəlir\" — uşaqlar dairədə oturur, əlləri dizlərə qoyur, 3 dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən gələcəyin",
+  "line2": "peşəkarısan!",
+  "chant": "\"Sıraya düz, cüt-cüt yeri — mən də peşəkaram!\"",
+  "hero": "giraffe",
+  "row": [
+   "construction_worker",
+   "kids_in_line",
+   "clapping_hands"
+  ],
+  "notes": "Hündür: \"Hamınız əla peşəkarsınız! Sağ olun!\""
+ }
+}

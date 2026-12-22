@@ -1,0 +1,302 @@
+{
+ "n": 10,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Sevdiyin heyvanlar\" (gil işi)",
+ "slug": "t10-sevdiyin-heyvanlar-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Sevdiyin",
+  "line2": "heyvanlar",
+  "size": 44,
+  "sub": "Quzu Pambıq gil dostlar istəyir!",
+  "icons": [
+   "ewe",
+   "cow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "dog",
+   "cat",
+   "rabbit",
+   "duck"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "ewe",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Quzu dostlarını axtarır"
+   ],
+   [
+    "Hansını sevirsən?",
+    "Heyvanı necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və baş",
+    "Ayaq və əlamət",
+    "Oyun: \"Heyvan fermasında\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən sevdiyi heyvanın gövdəsini və başını düzəldir; ayaq, qulaq, quyruğu əlavə edir; heyvanın adını deyir və niyə sevdiyini qısa cümləylə söyləyir.",
+  "materials": "müxtəlif rəngli plastilin, plastilin lövhəsi, nəm salfet; oyuncaq quzu, ev heyvanlarının şəkilləri (inək, it, pişik, ördək).",
+  "notes": "Həftənin mövzusu: «Heyvanlar aləmi». Motivasiya 4 dəq, Dərketmə 6 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Uşaq heyvanı özü seçir. Hissələri yüngül basıb birləşdirin; ayaq düşürsə, gövdəyə bir az çevirib basın. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Quzu dostlarını axtarır",
+  "sub": "Hansı heyvanlar sevimlidir?",
+  "scene": [
+   "ewe",
+   "dog",
+   "sparkles"
+  ],
+  "bubble": "Mə-mə! Mən Quzu Pambığam. Dostlarım azdır! Gildən heyvan düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Quzu kimi \"mə-mə\" deyirik."
+   ],
+   [
+    "Heyvanları sevirik",
+    "Hansını sevirsən?"
+   ],
+   [
+    "Gil heyvan düzəldək",
+    "Plastilindən işləyək."
+   ]
+  ],
+  "teacher": "quzunu göstərir, heyvan şəkillərini düzür.",
+  "child": "sevdiyi heyvanı göstərir: \"Mən pişiyi sevirəm.\"",
+  "notes": "Müəllim: \"Heyvanlar bizim dostlarımızdır. Onları qoruyuruq, incitmirik.\""
+ },
+ "concept": {
+  "title": "Hansını sevirsən?",
+  "sub": "Hər heyvanın öz forması var.",
+  "visual": [
+   [
+    "cow",
+    "İnək"
+   ],
+   [
+    "dog",
+    "İt"
+   ],
+   [
+    "cat",
+    "Pişik"
+   ],
+   [
+    "duck",
+    "Ördək"
+   ]
+  ],
+  "facts": [
+   "Heyvanı şəkildən tanıyırıq",
+   "Hər heyvan başqa səs çıxarır"
+  ],
+  "teacher": "heyvanları göstərib səslərini soruşur.",
+  "child": "heyvanı tapıb səsini təqlid edir.",
+  "notes": "Əsas sözlər: HEYVAN, QULAQ, QUYRUQ, AYAQ. Səslər: inək \"mö\", it \"hav\", pişik \"miyav\", ördək \"vak\".",
+  "corner": "ewe"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "dog"
+   ],
+   [
+    "Pişik necə səs çıxarır?",
+    "cat"
+   ],
+   [
+    "İnək nə verir?",
+    "glass_of_milk"
+   ],
+   [
+    "Ördək harada üzür?",
+    "water_wave"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) İt. 2) Miyav. 3) Süd. 4) Suda."
+ },
+ "more": {
+  "title": "Heyvanı necə düzəldirik?",
+  "sub": "Top → hissələr → birləşdir.",
+  "cols": [
+   [
+    "clay_ball",
+    "1. Gövdə",
+    "Böyük top və ya oval."
+   ],
+   [
+    "orange_circle",
+    "2. Baş",
+    "Kiçik top, gövdəyə."
+   ],
+   [
+    "paw_prints",
+    "3. Ayaq, qulaq",
+    "Kiçik hissələr əlavə."
+   ]
+  ],
+  "teacher": "plastilindən heyvanı addım-addım düzəldir.",
+  "child": "ovucda top yuvarlayır.",
+  "notes": "Hissələri sadəcə basıb birləşdiririk. Hər heyvanın əlaməti: pişiyin bığı, ördəyin dimdiyi."
+ },
+ "life": {
+  "title": "Mənim sevimli heyvanım",
+  "sub": "Kim hansını sevir?",
+  "items": [
+   [
+    "dog",
+    "İt"
+   ],
+   [
+    "cat",
+    "Pişik"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "hamster",
+    "Hamster"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sən hansını sevirsən?\"",
+  "child": "sevdiyi heyvanı göstərib adını deyir.",
+  "notes": "Cavab modeli: \"Mən it sevirəm, çünki o, mehribandır.\" Uşağı qısa izah etməyə həvəsləndirin."
+ },
+ "task1": {
+  "title": "Gövdə və baş",
+  "sub": "Top və oval.",
+  "corner": "plasticine",
+  "cards": [
+   [
+    "plasticine",
+    "Rəng seç",
+    "Heyvanın öz rəngi."
+   ],
+   [
+    "clay_ball",
+    "Gövdə",
+    "Ovuclarda yuvarla."
+   ],
+   [
+    "orange_circle",
+    "Baş",
+    "Kiçik, yumru."
+   ]
+  ],
+  "teacher": "gövdə və başı düzəldib birləşdirir.",
+  "child": "sevdiyi heyvan üçün gövdə və baş düzəldir.",
+  "notes": "Gövdə böyük, baş kiçik olsun. Bütün heyvanlar eyni formalarla başlayır."
+ },
+ "task2": {
+  "title": "Ayaq və əlamət",
+  "sub": "Heyvanı tanıt.",
+  "cards": [
+   [
+    "paw_prints",
+    "Ayaq",
+    "Kiçik çubuqlar."
+   ],
+   [
+    "ear",
+    "Qulaq, quyruq",
+    "Heyvanın əlaməti."
+   ],
+   [
+    "sparkles",
+    "Heyvan hazır",
+    "Ona ad ver."
+   ]
+  ],
+  "teacher": "heyvanın əlamətlərini göstərir, uşaqlara kömək edir.",
+  "child": "ayaq, qulaq, quyruq əlavə edib heyvana ad verir, ayaqları sayır.",
+  "notes": "Uşaq heyvanın adını və səsini desin: \"Bu mənim pişiyimdir. Miyav!\""
+ },
+ "game": {
+  "title": "Oyun: \"Heyvan fermasında\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "ewe",
+   "cow",
+   "dog",
+   "sparkles"
+  ],
+  "caption": "Heyvan fermasında səslər və hərəkətlər",
+  "steps": [
+   [
+    "\"Heyvan səsi\"",
+    "Müəllim səs çıxarır."
+   ],
+   [
+    "\"Kimdir bu?\"",
+    "Heyvanın adını de."
+   ],
+   [
+    "\"Hərəkət et\"",
+    "Heyvan kimi yeri."
+   ]
+  ],
+  "rule": "növbə ilə cavab veririk, bir-birinə toxunmuruq.",
+  "teacher": "heyvan səsi çıxarır, şəkil göstərir.",
+  "child": "heyvanı tanıyır, hərəkət edir.",
+  "notes": "Heyvanlar: quzu (hoppanma), inək (yavaş yeriş), it (dördayaq), pişik (sakit addım). Yerə yıxılmamağa diqqət edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sevdiyimiz heyvanı seçdik",
+    "dog"
+   ],
+   [
+    "Gövdə və başı düzəltdik",
+    "clay_ball"
+   ],
+   [
+    "Ayaq və quyruq əlavə etdik",
+    "paw_prints"
+   ],
+   [
+    "Quzunun dostları çoxaldı",
+    "ewe",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən hansı heyvanı düzəltdin?",
+  "teacher": "heyvanları sərgiyə qoyur.",
+  "child": "heyvanını göstərir, adını və səsini deyir.",
+  "notes": "Sərgi: \"Gil heyvan fermamız\". Növbəti dərsdə ailə üzvlərini kəsib-yapışdıracağıq."
+ },
+ "final": {
+  "line1": "Top, oval, ayaq —",
+  "line2": "heyvan hazır!",
+  "chant": "\"Mə-mə, hav-hav, miyav-miyav, heyvan dostlar sevimli!\"",
+  "hero": "ewe",
+  "row": [
+   "dog",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Quzu Pambıq: \"Mə-mə! Dostlarım çoxdur, sağ olun!\""
+ }
+}

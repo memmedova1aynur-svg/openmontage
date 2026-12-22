@@ -1,0 +1,26 @@
+{
+ "oil_barrel": {
+  "desc": "black metal oil barrel, single object",
+  "used": [
+   "e61"
+  ]
+ },
+ "cotton_boll": {
+  "desc": "open white fluffy cotton boll on a short green branch, single object",
+  "used": [
+   "e62"
+  ]
+ },
+ "caterpillar": {
+  "desc": "green cute caterpillar with segmented body, single object",
+  "used": [
+   "e65"
+  ]
+ },
+ "cocoon": {
+  "desc": "brown butterfly chrysalis hanging from a small twig, single object",
+  "used": [
+   "e65"
+  ]
+ }
+}

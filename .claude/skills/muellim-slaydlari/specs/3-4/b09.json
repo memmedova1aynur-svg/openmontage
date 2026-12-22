@@ -1,0 +1,299 @@
+{
+ "n": 9,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Gözəl Şuşa\" şeiri (Zahid Xəlil)",
+ "slug": "b09-gozel-susa-3-4-yas",
+ "cover": {
+  "line1": "\"Gözəl",
+  "line2": "Şuşa\"",
+  "size": 48,
+  "sub": "Zahid Xəlil · Bülbül Nəğməkar Şuşadan gəldi!",
+  "icons": [
+   "bird",
+   "xaribulbul_flower",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "mountain",
+   "azerbaijan_flag",
+   "red_heart"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "bird",
+   "open_book",
+   "mountain",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bülbül Nəğməkar oxuyur"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Şuşa necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Şuşa nə ilə gözəldir?",
+    "Bülbül kimi oxu",
+    "Oyun: \"Bülbül və çiçəklər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir; Şuşanın Azərbaycanın gözəl şəhəri olduğunu deyir; şeirdə adı çəkilən gözəllikləri (dağ, çiçək, bulaq) şəkillər üzrə adlandırır; Vətənə sevgi bildirən sözlər işlədir.",
+  "materials": "Zahid Xəlilin \"Gözəl Şuşa\" şeiri olan kitab, oyuncaq və ya şəkil quş (bülbül), xarıbülbül çiçəyi şəkli, dağ, meşə, bulaq şəkilləri, Azərbaycan bayrağı.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: Şuşa, dağ, bulaq, xarıbülbül. Mətn sadə və siyasi şərhsiz olsun: \"Şuşa bizim gözəl şəhərimizdir.\" Həftənin teması: \"Üç rəngin sehri\", \"Ordumuz\"."
+ },
+ "motivation": {
+  "title": "Bülbül Nəğməkar oxuyur",
+  "sub": "Haradan gəlib?",
+  "scene": [
+   "bird",
+   "mountain",
+   "sparkles"
+  ],
+  "bubble": "Cəh-cəh! Şuşadan gəldim!",
+  "steps": [
+   [
+    "Dinləyirik",
+    "Müəllim bülbül səsini təqlid edir."
+   ],
+   [
+    "Salamlaşırıq",
+    "\"Salam, Nəğməkar!\""
+   ],
+   [
+    "Bülbül danışır",
+    "\"Şuşa çox gözəldir!\""
+   ]
+  ],
+  "teacher": "quşu göstərir, cəh-cəh səsini təqlid edir.",
+  "child": "dinləyir, quşu salamlayır.",
+  "notes": "Müəllim: \"Bülbül Nəğməkar Şuşa dağlarından uçub gəlib. Şuşa çox gözəl şəhərdir. Gəlin, şair Zahid Xəlilin şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Gözəl Şuşa\"",
+  "sub": "Zahid Xəlil. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "mountain",
+    "Uca dağlar"
+   ],
+   [
+    "xaribulbul_flower",
+    "Xarıbülbül"
+   ],
+   [
+    "fountain",
+    "Bulaqlar"
+   ]
+  ],
+  "facts": [
+   "Şuşa — Azərbaycanın gözəl şəhəridir",
+   "Şuşa dağların üstündədir"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, şəkilləri göstərir.",
+  "child": "dinləyir, dağ və çiçək şəklini göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə adı çəkilən gözəllikləri (kitaba görə) şəkillərlə göstərin. Fakt: xarıbülbül — Şuşa dağlarında bitən çiçəkdir, Şuşanın rəmzidir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "mountain"
+   ],
+   [
+    "Şuşada nə var?",
+    "fountain"
+   ],
+   [
+    "Bu hansı çiçəkdir?",
+    "xaribulbul_flower"
+   ],
+   [
+    "Şuşa necə şəhərdir?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Şuşa haqqında. 2) Dağlar, bulaqlar, meşələr (kitaba görə). 3) Xarıbülbül. 4) Gözəl, doğma."
+ },
+ "more": {
+  "title": "Xarıbülbül çiçəyi",
+  "sub": "Şuşanın çiçəyi.",
+  "cols": [
+   [
+    "xaribulbul_flower",
+    "Çiçək",
+    "Bülbülə oxşayır."
+   ],
+   [
+    "bird",
+    "Bülbül",
+    "Çiçəyin üstündə quş kimi."
+   ],
+   [
+    "mountain",
+    "Dağlarda bitir",
+    "Şuşa dağlarında."
+   ]
+  ],
+  "teacher": "çiçəyin şəklini göstərir: \"Çiçəyin ortası quşa oxşayır.\"",
+  "child": "çiçəyə baxır, \"xarıbülbül\" sözünü təkrar edir.",
+  "notes": "Sözü hecalarla təkrar edin: xa-rı-bül-bül. Xarıbülbül qorunan çiçəkdir — onu dərmirik."
+ },
+ "life": {
+  "title": "Üç rəngin sehri",
+  "sub": "Bayrağımız və əsgərlərimiz.",
+  "items": [
+   [
+    "azerbaijan_flag",
+    "Bayraq"
+   ],
+   [
+    "military_helmet",
+    "Əsgər"
+   ],
+   [
+    "dove",
+    "Sülh"
+   ],
+   [
+    "red_heart",
+    "Vətən sevgisi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Əsgərlər Vətəni qoruyur.\"",
+  "child": "şəkli adlandırır, bayrağın rənglərini deyir.",
+  "notes": "Həftənin teması: \"Üç rəngin sehri\" (9 noyabr — Dövlət Bayrağı Günü), \"Ordumuz\". Sadə və hörmətli danışın, siyasi şərh vermirik."
+ },
+ "task1": {
+  "title": "Şuşa nə ilə gözəldir?",
+  "sub": "Şəkilləri tap, adını de.",
+  "corner": "bird",
+  "cards": [
+   [
+    "mountain",
+    "Dağlar",
+    "Uca, yaşıl."
+   ],
+   [
+    "evergreen_tree",
+    "Meşələr",
+    "Sıx ağaclar."
+   ],
+   [
+    "fountain",
+    "Bulaqlar",
+    "Sərin su."
+   ]
+  ],
+  "teacher": "şəkilləri masaya qoyur: \"Şeirdə nə var idi?\"",
+  "child": "şəkli seçir, adlandırır: \"Dağlar ucadır.\"",
+  "notes": "Hər uşaq bir şəkil seçib bir sifət desin: uca, yaşıl, sərin, gözəl. Sifətləri uşaqlarla birlikdə toplayın."
+ },
+ "task2": {
+  "title": "Bülbül kimi oxu",
+  "sub": "Səsimizlə oynayırıq.",
+  "cards": [
+   [
+    "bird",
+    "Cəh-cəh",
+    "Zil səslə."
+   ],
+   [
+    "shushing_face",
+    "Sakit",
+    "Pıçıltı ilə."
+   ],
+   [
+    "musical_notes",
+    "Uca",
+    "Şən və bərkdən."
+   ]
+  ],
+  "teacher": "bülbül səsini müxtəlif cür təqlid edir.",
+  "child": "təkrar edir: sakit, uca, zil.",
+  "notes": "Bu tapşırıq nitqin ifadəliliyini inkişaf etdirir. Bərk qışqırmırıq — \"uca\" səs də gözəl olmalıdır."
+ },
+ "game": {
+  "title": "Oyun: \"Bülbül və çiçəklər\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "bird",
+   "xaribulbul_flower",
+   "mountain",
+   "evergreen_tree"
+  ],
+  "caption": "Bir uşaq — bülbül, qalanları — çiçəklər",
+  "steps": [
+   [
+    "\"Çiçəklər yatır\"",
+    "Çömbəlib gözləri yumuruq."
+   ],
+   [
+    "\"Bülbül oxuyur!\"",
+    "Yavaş qalxıb \"açılırıq\"."
+   ],
+   [
+    "\"Bülbül uçdu!\"",
+    "Yenə çömbəlirik."
+   ]
+  ],
+  "rule": "yavaş qalxırıq, bir-birimizə dəymirik.",
+  "teacher": "siqnalları deyir, bülbülü seçir.",
+  "child": "bülbül cəh-cəh edir, çiçəklər açılır.",
+  "notes": "Hər dəfə başqa uşaq bülbül olsun. 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Gözəl Şuşa\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Şuşa — gözəl şəhərimiz",
+    "mountain"
+   ],
+   [
+    "Xarıbülbül çiçəyini tanıdıq",
+    "xaribulbul_flower"
+   ],
+   [
+    "Bülbül kimi oxuduq",
+    "bird"
+   ]
+  ],
+  "question": "Şuşa necə şəhərdir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, bülbül kimi cəh-cəh edir.",
+  "notes": "Refleksiya: \"Şeir hansı şəhər haqqında idi? Şuşada nə var?\" Valideynlərə: şeiri evdə oxusunlar, Şuşanın şəkillərinə birlikdə baxsınlar."
+ },
+ "final": {
+  "line1": "Gözəl Şuşa —",
+  "line2": "doğma yurdum!",
+  "chant": "\"Cəh-cəh, bülbül, oxu — Şuşa, gözəl Şuşa!\"",
+  "hero": "bird",
+  "row": [
+   "xaribulbul_flower",
+   "azerbaijan_flag",
+   "clapping_hands"
+  ],
+  "notes": "Bülbül Nəğməkar deyir: \"Siz Şuşanı tanıdınız. Mən də sizə mahnı oxuyacağam!\""
+ }
+}

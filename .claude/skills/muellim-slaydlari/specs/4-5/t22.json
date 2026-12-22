@@ -1,0 +1,303 @@
+{
+ "n": 22,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Səbətdə meyvələr\" (gil işi)",
+ "slug": "t22-sebetde-meyveler-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Səbətdə",
+  "line2": "meyvələr",
+  "size": 46,
+  "sub": "Meymun Şən meyvə bazarı açır!",
+  "icons": [
+   "monkey",
+   "fruit_basket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "pear",
+   "pomegranate",
+   "grapes"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "monkey",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Meymun meyvə istəyir"
+   ],
+   [
+    "Meyvələr necədir?",
+    "Plastilindən necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Alma və armud",
+    "Nar, üzüm, səbət",
+    "Oyun: \"Meyvə bazarı\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən yumru (alma, nar), uzunsov (armud) və xırda topcuq (üzüm) formaları düzəldir; 4–5 meyvəni səbətə yığıb sayır; meyvələrin adını deyir; \"yumru\", \"uzunsov\" sözlərini işlədir.",
+  "materials": "plastilin (qırmızı, sarı, yaşıl, bənövşəyi, qəhvəyi), lövhə, stek, kiçik kağız səbət və ya boşqab, nəm salfet, önlük; oyuncaq meymun, real və ya plastik meyvələr.",
+  "notes": "Həftənin mövzusu: «Ağaclar və kollar / Təbiəti qoruyaq». Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Həftənin mövzusu ilə bağlayın: meyvə ağaclarını qoruyuruq. Azərbaycan payız meyvələri: alma, armud, nar, heyva, üzüm. Meyvələri yumurlayıb sürtmədən formalayırıq. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Meymun meyvə istəyir",
+  "sub": "Şən bazar işləyir.",
+  "scene": [
+   "monkey",
+   "fruit_basket",
+   "sparkles"
+  ],
+  "bubble": "Ui-ui! Mən Meymun Şənəm. Meyvə bazarı açmışam, amma səbətim boşdur! Kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Meymun kimi şən hoppanırıq."
+   ],
+   [
+    "Səbət boşdur",
+    "Meyvələr çatmır."
+   ],
+   [
+    "Plastilindən düzəldək!",
+    "Alma, armud, üzüm."
+   ]
+  ],
+  "teacher": "meymunu və boş səbəti göstərir.",
+  "child": "səbətə baxır: \"meyvə düzəldək\" deyir.",
+  "notes": "Müəllim: \"Payızda ağaclarda meyvə yetişir. Biz bu gün plastilindən meyvə düzəldirik, onları yemirik.\""
+ },
+ "concept": {
+  "title": "Meyvələr necədir?",
+  "sub": "Yumru, uzunsov, xırda.",
+  "visual": [
+   [
+    "red_apple",
+    "Alma — yumru"
+   ],
+   [
+    "pear",
+    "Armud — uzunsov"
+   ],
+   [
+    "grapes",
+    "Üzüm — xırda dənələr"
+   ],
+   [
+    "pomegranate",
+    "Nar — qırmızı"
+   ]
+  ],
+  "facts": [
+   "Alma yumru, armud uzunsovdur",
+   "Meyvələr ağacda yetişir"
+  ],
+  "teacher": "meyvələri göstərib formasını deyir.",
+  "child": "göstərir: \"yumru\", \"uzunsov\".",
+  "notes": "Əsas sözlər: MEYVƏ, ALMA, ARMUD, NAR, ÜZÜM, SƏBƏT, YUMRU, UZUNSOV. Müqayisə: alma yumrudur, armud uzundur.",
+  "corner": "fruit_basket"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu hansı meyvədir?",
+    "red_apple"
+   ],
+   [
+    "Hansı meyvə uzunsovdur?",
+    "pear"
+   ],
+   [
+    "Üzüm necədir?",
+    "grapes"
+   ],
+   [
+    "Meymun nə satır?",
+    "monkey"
+   ]
+  ],
+  "teacher": "meyvələri göstərib soruşur.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Alma. 2) Armud. 3) Xırda dənələrdən, salxım. 4) Meyvə."
+ },
+ "more": {
+  "title": "Meyvəni necə düzəldirik?",
+  "sub": "Top → forma → bəzək.",
+  "cols": [
+   [
+    "clay_ball",
+    "1. Top",
+    "Ovucda yuvarla."
+   ],
+   [
+    "pear",
+    "2. Forma",
+    "Alma yumru, armud uzun."
+   ],
+   [
+    "leafy_green",
+    "3. Yarpaq",
+    "Yaşıl kiçik yarpaq."
+   ]
+  ],
+  "teacher": "plastilindən alma və armud düzəldir.",
+  "child": "ovucda yuvarlayır, forma verir.",
+  "notes": "Alma üçün topu bir az basırıq. Armud üçün topun bir ucunu uzadırıq. Yarpağı ən axırda yapışdırırıq."
+ },
+ "life": {
+  "title": "Bazarda daha nə var?",
+  "sub": "Meyvələr və tərəvəzlər.",
+  "items": [
+   [
+    "tangerine",
+    "Naringi"
+   ],
+   [
+    "lemon",
+    "Limon"
+   ],
+   [
+    "banana",
+    "Banan"
+   ],
+   [
+    "strawberry",
+    "Çiyələk"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar da meyvədir.\"",
+  "child": "adını deyir, rəngini göstərir.",
+  "notes": "Soruşun: \"Hansı meyvəni sevirsən?\" Meyvələri yumazdan yeməyin deyin."
+ },
+ "task1": {
+  "title": "Alma və armud",
+  "sub": "Yumru və uzunsov.",
+  "corner": "red_apple",
+  "cards": [
+   [
+    "red_circle",
+    "Alma",
+    "Qırmızı top, bir az bas."
+   ],
+   [
+    "pear",
+    "Armud",
+    "Top → uzat."
+   ],
+   [
+    "leafy_green",
+    "Yarpaq",
+    "Yaşıl, üstə qoy."
+   ]
+  ],
+  "teacher": "bir alma və bir armud düzəldir.",
+  "child": "alma və armud düzəldir.",
+  "notes": "Meyvələri ayrı-ayrı rənglərdə edin. Çətin olarsa, yalnız alma düzəldin."
+ },
+ "task2": {
+  "title": "Üzüm və səbət",
+  "sub": "Say və yığ.",
+  "corner": "grapes",
+  "cards": [
+   [
+    "purple_circle",
+    "Üzüm dənəsi",
+    "5 kiçik top düzəlt."
+   ],
+   [
+    "pomegranate",
+    "Nar",
+    "Qırmızı top, üstdə tac."
+   ],
+   [
+    "fruit_basket",
+    "Səbətə qoy",
+    "Hamısını say."
+   ]
+  ],
+  "teacher": "kiçik topcuqlardan üzüm salxımı yığır.",
+  "child": "üzüm və nar düzəldir, səbətə qoyur, sayır.",
+  "notes": "Üzüm dənələrini 3–5 ədəd edin. Sonda səbətdəki bütün meyvələri birlikdə sayın."
+ },
+ "game": {
+  "title": "Oyun: \"Meyvə bazarı\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "monkey",
+   "fruit_basket",
+   "red_apple",
+   "basket"
+  ],
+  "caption": "Masada meyvələr, uşaqlar — alıcılar",
+  "steps": [
+   [
+    "\"Salam, satıcı!\"",
+    "Alıcı bazara gəlir."
+   ],
+   [
+    "\"Mənə alma ver\"",
+    "Meyvəni adı ilə istəyir."
+   ],
+   [
+    "\"Sağ ol!\"",
+    "Meymun səbətə qoyur."
+   ]
+  ],
+  "rule": "bir dəfəyə bir meyvə alırıq, növbə gözləyirik.",
+  "teacher": "meymun-satıcı olur, adlarını təkrar edir.",
+  "child": "alıcı olur, meyvəni adı ilə istəyir.",
+  "notes": "Alıcı 2–3 meyvə istəyir, satıcı sayır. Rolları dəyişin. Sonda \"bazar bağlandı\" deyin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Alma yumru, armud uzunsovdur",
+    "red_apple",
+    "pear"
+   ],
+   [
+    "Üzüm xırda dənələrdən ibarətdir",
+    "grapes"
+   ],
+   [
+    "Meyvələri səbətə yığdıq",
+    "fruit_basket"
+   ],
+   [
+    "Meyvəni plastilindən düzəltdik",
+    "plasticine"
+   ]
+  ],
+  "question": "Sənin səbətində neçə meyvə var?",
+  "teacher": "səbətləri \"bazar\" masasında düzür.",
+  "child": "səbətini göstərir, meyvələri sayır.",
+  "notes": "Sərgi: \"Meymunun bazarı\". Növbəti dərsdə kirpini kəsib yapışdıracağıq."
+ },
+ "final": {
+  "line1": "Səbət dolu —",
+  "line2": "meyvələr hazır!",
+  "chant": "\"Alma, armud, nar, üzüm — səbətimdə dolu düzüm!\"",
+  "hero": "fruit_basket",
+  "row": [
+   "monkey",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Meymun Şən: \"Ui-ui! Bazarım açıldı, sağ olun!\""
+ }
+}

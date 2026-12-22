@@ -1,0 +1,300 @@
+{
+ "n": 3,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Skamyada yük ilə müvazinət saxlama",
+ "slug": "f03-supre-yolunda-muvazinet-4-5-yas",
+ "cover": {
+  "line1": "Nahar",
+  "line2": "daşıyırıq!",
+  "size": 42,
+  "sub": "Kirpi Tikan süfrəyə yemək aparır!",
+  "icons": [
+   "hedgehog",
+   "gym_bench",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bowl_with_spoon",
+   "bread_basket",
+   "dining_table",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tikan süfrə hazırlayır"
+   ],
+   [
+    "İsinmə: \"Aşpaz\"",
+    "Müvazinətin sirləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Skamyada addımlar",
+    "Yük ilə yeriş",
+    "Oyun: \"Süfrə qur\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 15–20 sm hündürlüyündə skamyada qolları yana açıb yeriyir, başda yüngül qum kisəciyi ilə 3–4 addım atır; süfrə qaydalarını xatırlayır.",
+  "materials": "oyuncaq kirpi, gimnastika skamyası, 5–6 kiçik qum kisəciyi, yumşaq mat, kağız boşqab və qaşıqlar, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Skamyanın ətrafında mat qoyulur. Hər uşağı müəllim yanında müşayiət edir. Qum kisəcikləri yüngül (100–150 q) olsun."
+ },
+ "motivation": {
+  "title": "Tikan süfrə hazırlayır!",
+  "sub": "Masada yemək üçün tarazlıq da lazımdır.",
+  "scene": [
+   "hedgehog",
+   "dining_table",
+   "bowl_with_spoon"
+  ],
+  "bubble": "Köməyə ehtiyacım var! Boşqabları necə daşıyım?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tikan: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Boşqabı düşürmədən daşımaq lazımdır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Aşpaz\": qollar yana, ayaq ucunda dur."
+   ]
+  ],
+  "teacher": "kirpini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "kirpiyə kömək edir, isinir.",
+  "notes": "İsinmə \"Aşpaz\": boşqabı iki əllə tutub yerində yavaş fırlanırıq, bir ayaq üstündə 3 saniyə dururuq (dəyişirik), nəfəsi saxlamırıq."
+ },
+ "concept": {
+  "title": "Müvazinətin sirləri",
+  "sub": "Tarazlıq — düz dayanmaq.",
+  "visual": [
+   [
+    "gym_bench",
+    "Skamya"
+   ],
+   [
+    "person_standing",
+    "Düz dur"
+   ],
+   [
+    "raised_hand",
+    "Qollar yana"
+   ],
+   [
+    "eyes",
+    "Qabağa bax"
+   ]
+  ],
+  "facts": [
+   "Addımlar kiçik və yavaşdır",
+   "Düşsək, ehtiyatla matın üstünə çıxırıq"
+  ],
+  "teacher": "skamyada durub hər sirri göstərir.",
+  "child": "baxır, sözü təkrar edir.",
+  "notes": "Başlanğıc: skamyanın başında dayan, qollar yanlarda. Hərəkət: ayaq ayağın qabağına. Nəfəs sakit, baxış qabaqda."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Tikan kimdir?",
+    "hedgehog"
+   ],
+   [
+    "Masada nə var?",
+    "dining_table"
+   ],
+   [
+    "Skamyada qollar necə olur?",
+    "raised_hand"
+   ],
+   [
+    "Hara baxırıq?",
+    "eyes"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kirpi. 2) Boşqab, qaşıq, çörək. 3) Yana açıq. 4) Qabağa."
+ },
+ "more": {
+  "title": "Süfrə qaydaları",
+  "sub": "Yemək yeyəndə də düz otururuq.",
+  "cols": [
+   [
+    "chair",
+    "Düz otur",
+    "Kürək stulda."
+   ],
+   [
+    "spoon",
+    "Qaşıq",
+    "Sağ əldə tut."
+   ],
+   [
+    "bread",
+    "Çörək",
+    "Yerə tökmürük."
+   ]
+  ],
+  "teacher": "qaydaları göstərir, nümunə verir.",
+  "child": "stulda düz oturub əlləri ilə göstərir.",
+  "notes": "Qısa söhbət: \"Nə tökərsən aşına, o çıxar qaşığına\" — çörəyi, yeməyi yerə tökmürük."
+ },
+ "life": {
+  "title": "Masada nə var?",
+  "sub": "Hər şey öz yerində.",
+  "items": [
+   [
+    "dining_table",
+    "Stol"
+   ],
+   [
+    "bowl_with_spoon",
+    "Qab və qaşıq"
+   ],
+   [
+    "bread_basket",
+    "Çörək"
+   ],
+   [
+    "glass_of_milk",
+    "Süd"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Süfrədə nə var?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: yeməkdən əvvəl əlləri yuyuruq, ağızda yeməklə danışmırıq."
+ },
+ "task1": {
+  "title": "Skamyada addımlar",
+  "sub": "Düz xətt boyu.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamyada yeri",
+    "Qollar yana, addımlar kiçik."
+   ],
+   [
+    "footprints",
+    "Ayaq-ayağın qabağına",
+    "Yavaş-yavaş."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Matın üstünə çıx."
+   ]
+  ],
+  "teacher": "skamyanın yanında dayanıb uşaqlara əl uzadır.",
+  "child": "skamyada 4–5 addım yeriyir.",
+  "notes": "Skamya yerdə, 15–20 sm hündürlükdə. Hər uşaq 2 dəfə keçir. Qorxan uşağa əlindən tutub kömək edirik."
+ },
+ "task2": {
+  "title": "Yük ilə yeriş",
+  "sub": "Qum kisəciyini daşıyırıq.",
+  "cards": [
+   [
+    "sandbag",
+    "Başında",
+    "Kisəcik başın üstündə."
+   ],
+   [
+    "gym_bench",
+    "Skamyada",
+    "3–4 addım."
+   ],
+   [
+    "dining_table",
+    "Süfrəyə qoy",
+    "Kisəciyi stola qoy."
+   ]
+  ],
+  "teacher": "kisəciyi başa qoyub göstərir.",
+  "child": "kisəciyi başında saxlayıb 3–4 addım atır.",
+  "notes": "Kisəcik düşsə, uşaq danlanmır, yenidən qoyuruq. Çətinlik olarsa, kisəciyi əlində daşıyır."
+ },
+ "game": {
+  "title": "Oyun: \"Süfrə qur\"",
+  "sub": "Sakit və ehtiyatlı · 4 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "gym_bench",
+   "dining_table",
+   "bowl_with_spoon"
+  ],
+  "caption": "Skamya — körpü, stol — süfrə",
+  "steps": [
+   [
+    "Qab götür",
+    "Kağız boşqabı əlinə al."
+   ],
+   [
+    "Körpüdən keç",
+    "Skamyada yavaş yeri."
+   ],
+   [
+    "Süfrəni qur",
+    "Boşqabı stola qoy."
+   ]
+  ],
+  "rule": "tələsmirik, düşsək, yenə başlayırıq.",
+  "teacher": "Tikan adından təşəkkür edir.",
+  "child": "boşqabı daşıyıb süfrəni qurur.",
+  "notes": "Hər uşaq 1 boşqab daşıyır. Sonda süfrədə 5 boşqab olur, birlikdə sayırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Skamyada yeridik",
+    "gym_bench"
+   ],
+   [
+    "Qum kisəciyi daşıdıq",
+    "sandbag"
+   ],
+   [
+    "Düz dayandıq",
+    "person_standing"
+   ],
+   [
+    "Süfrə qaydalarını dedik",
+    "bowl_with_spoon",
+    "bread"
+   ]
+  ],
+  "question": "Süfrədə nəyi tökmürük?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, cavab verir.",
+  "notes": "Sakitləşdirmə: \"Kirpi yatır\" — uşaqlar çömbəlib başını dizinə qoyur, yavaş nəfəs alıb verir."
+ },
+ "final": {
+  "line1": "Sən tarazsan,",
+  "line2": "kirpi kimi!",
+  "chant": "\"Yavaş-yavaş, düz-düz, boşqab düşmədi!\"",
+  "hero": "hedgehog",
+  "row": [
+   "dining_table",
+   "bread_basket",
+   "clapping_hands"
+  ],
+  "notes": "Tikan: \"Süfrəni birlikdə qurduq! Sağ olun, balalar.\""
+ }
+}

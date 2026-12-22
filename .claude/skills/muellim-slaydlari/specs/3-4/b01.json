@@ -1,0 +1,300 @@
+{
+ "n": 1,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Balaca günəş\" şeiri (Mina Rəşid)",
+ "slug": "b01-balaca-gunes-seiri-3-4-yas",
+ "cover": {
+  "line1": "\"Balaca",
+  "line2": "günəş\"",
+  "size": 44,
+  "sub": "Mina Rəşid · Cücə Sarı ilə şeir dinləyirik!",
+  "icons": [
+   "sun_with_face",
+   "baby_chick",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "sun",
+   "sunflower",
+   "smiling_face"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "baby_chick",
+   "open_book",
+   "sun",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Cücə Sarı üşüyür"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Günəş necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Günəşə şüa taxaq",
+    "Şeirin əhvalı",
+    "Oyun: \"Günəş və bulud\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri diqqətlə dinləyir, onun günəş haqqında olduğunu deyir; günəşi təsvir edən sözləri (isti, parlaq, sarı) işlədir; suallara 2–4 sözlə cavab verir; şeirin şən əhvalını üz ifadəsi ilə göstərir.",
+  "materials": "Mina Rəşidin \"Balaca günəş\" şeiri olan kitab, oyuncaq cücə, mavi parça, sarı kağız dairə (günəş), sarı kağız zolaqlar (şüalar), boz bulud şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Şeiri 2 dəfə oxuyun. Sözlük işi: şüa, parlaq, isidir. Təhlükəsizlik: günəşə birbaşa baxmırıq — gözə ziyandır."
+ },
+ "motivation": {
+  "title": "Cücə Sarı üşüyür!",
+  "sub": "Günəş harada gizlənib?",
+  "scene": [
+   "baby_chick",
+   "sun_behind_cloud",
+   "sparkles"
+  ],
+  "bubble": "Cik-cik, günəş hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Cücə Sarı!\""
+   ],
+   [
+    "Cücə üşüyür",
+    "\"Günəş buludun arxasındadır.\""
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, günəşi çağıraq!\""
+   ]
+  ],
+  "teacher": "oyuncaq cücəni göstərir, onun adından danışır.",
+  "child": "cücəni salamlayır, \"Günəş, çıx!\" deyir.",
+  "notes": "Müəllim: \"Cücə Sarı üşüyür. Günəş çıxsa, onu isidər. Gəlin, günəş haqqında gözəl bir şeir dinləyək — bəlkə günəş eşidib çıxdı!\""
+ },
+ "concept": {
+  "title": "Şeir: \"Balaca günəş\"",
+  "sub": "Mina Rəşid. Dinləyirik və baxırıq.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "sun_with_face",
+    "Balaca günəş"
+   ],
+   [
+    "sun",
+    "Şüa saçır"
+   ],
+   [
+    "smiling_face",
+    "Hamı sevinir"
+   ]
+  ],
+  "facts": [
+   "Şeir günəş haqqındadır",
+   "Günəş isidir, işıq verir"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, sonra şəkilləri göstərir.",
+  "child": "sakit oturub dinləyir, günəş şəklini göstərir.",
+  "notes": "Əvvəl uşaqlar sadəcə dinləsin, ikinci dəfə şəkillərə baxaraq. Müəllim: \"Şeir kim haqqındadır? Günəş necədir?\" Əzbərləmək tələb olunmur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir kim haqqındadır?",
+    "sun_with_face"
+   ],
+   [
+    "Günəş hansı rəngdədir?",
+    "yellow_circle"
+   ],
+   [
+    "Günəş bizə nə verir?",
+    "sun"
+   ],
+   [
+    "Günəş çıxanda necə oluruq?",
+    "smiling_face"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, şəkli göstərir.",
+  "notes": "Cavablar: 1) Günəş haqqında. 2) Sarı. 3) İşıq, istilik. 4) Şad oluruq, gülürük. Cavabı tam cümlə ilə təkrar edin: \"Günəş sarıdır.\""
+ },
+ "more": {
+  "title": "Günəş necədir?",
+  "sub": "Günəşə aid sözlər.",
+  "cols": [
+   [
+    "sun",
+    "Parlaq",
+    "Göydə işıq saçır."
+   ],
+   [
+    "hot_face",
+    "İsti",
+    "Bizi və cücəni isidir."
+   ],
+   [
+    "sunflower",
+    "Sarı",
+    "Günəbaxan kimi sarı."
+   ]
+  ],
+  "teacher": "hər sözü jestlə göstərir: \"parlaq\" — barmaqları açır.",
+  "child": "\"parlaq\", \"isti\", \"sarı\" deyir, jesti təkrarlayır.",
+  "notes": "Sözlük işi: şüa — günəşin işıq zolağı; parlaq — çox işıqlı. Söz + jest: parlaq — barmaqlar açılır; isti — ovuclar yanaqlara."
+ },
+ "life": {
+  "title": "Günəş bizi isidir",
+  "sub": "Günəş kimə lazımdır?",
+  "items": [
+   [
+    "baby_chick",
+    "Cücəyə"
+   ],
+   [
+    "sunflower",
+    "Çiçəyə"
+   ],
+   [
+    "seedling",
+    "Bitkiyə"
+   ],
+   [
+    "child",
+    "Uşaqlara"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Günəş çiçəyi böyüdür.\"",
+  "child": "şəkli adlandırır: \"Günəş çiçəyə lazımdır.\"",
+  "notes": "Həftənin teması: \"Günəş bizi isidir\". Tərbiyəvi an: günəşli gündə papaq geyinirik, günəşə birbaşa baxmırıq."
+ },
+ "task1": {
+  "title": "Günəşə şüa taxaq",
+  "sub": "Hər uşaq bir şüa gətirir.",
+  "corner": "sun_with_face",
+  "cards": [
+   [
+    "yellow_circle",
+    "Günəş",
+    "Mavi parçada sarı dairə."
+   ],
+   [
+    "paper_strips",
+    "Şüa qoy",
+    "Sarı zolaq — şüa."
+   ],
+   [
+    "clapping_hands",
+    "Günəş güldü!",
+    "Şüalar hazırdır."
+   ]
+  ],
+  "teacher": "mavi parçaya sarı dairə qoyur, zolaqları paylayır.",
+  "child": "zolağı dairənin yanına qoyur, \"Bu — şüa!\" deyir.",
+  "notes": "Hər uşaq şüanı qoyanda bir söz deyir: \"isti\", \"parlaq\", \"sarı\". Sonda: \"Baxın, çox şüa oldu — günəş parlayır!\""
+ },
+ "task2": {
+  "title": "Şeirin əhvalı",
+  "sub": "Şeir şəndir, yoxsa kədərli?",
+  "cards": [
+   [
+    "smiling_face",
+    "Şən",
+    "Günəş çıxdı — gülürük."
+   ],
+   [
+    "sun_behind_cloud",
+    "Kədərli",
+    "Günəş gizləndi."
+   ],
+   [
+    "raising_hands",
+    "Göstər!",
+    "Üz və əllərlə."
+   ]
+  ],
+  "teacher": "şeirdən bir hissəni yenidən oxuyur: \"Necə səslənir?\"",
+  "child": "üz ifadəsi ilə göstərir: gülür və ya qaşqabaq salır.",
+  "notes": "İzah edin: şeiri oxuyanda səs də onun əhvalına uyğun olur. Bacaran uşaq şeirdən bir sözü ifadəli təkrar etsin."
+ },
+ "game": {
+  "title": "Oyun: \"Günəş və bulud\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "sun_with_face",
+   "cloud",
+   "baby_chick",
+   "sunflower"
+  ],
+  "caption": "Uşaqlar — cücələr",
+  "steps": [
+   [
+    "\"Günəş çıxdı!\"",
+    "Cücələr gəzir, qanad çalır."
+   ],
+   [
+    "\"Bulud gəldi!\"",
+    "Çömbəlib \"yuvada\" gizlənirik."
+   ],
+   [
+    "\"Günəş yenə çıxdı!\"",
+    "Qalxıb əl çalırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, bir-birimizə dəymirik.",
+  "teacher": "sarı və boz kartları qaldırıb siqnal verir.",
+  "child": "siqnala görə gəzir, çömbəlir, sevinir.",
+  "notes": "3 dəfə təkrar edin. Çömbələndə yavaş oturun, yıxılmayın. Sonda Cücə Sarı deyir: \"Artıq üşümürəm!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Balaca günəş\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Günəş sarı, parlaq, istidir",
+    "sun_with_face"
+   ],
+   [
+    "Günəş hamıya lazımdır",
+    "sunflower",
+    "baby_chick"
+   ],
+   [
+    "Günəşə şüa taxdıq",
+    "paper_strips"
+   ]
+  ],
+  "question": "Şeir kim haqqında idi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, günəşi əlləri ilə göstərir.",
+  "notes": "Refleksiya: \"Günəş necədir? Kimə lazımdır?\" Valideynlərə: şeiri evdə yenidən oxusunlar, gəzintidə günəşin istisini birlikdə hiss etsinlər."
+ },
+ "final": {
+  "line1": "Günəş kimi",
+  "line2": "parlaq ol!",
+  "chant": "\"Günəş, günəş, parla — bizi isit, bizi sevindir!\"",
+  "hero": "sun_with_face",
+  "row": [
+   "baby_chick",
+   "sunflower",
+   "clapping_hands"
+  ],
+  "notes": "Cücə Sarı uşaqlara təşəkkür edir: \"Günəş çıxdı, mən də isindim! Sağ olun!\""
+ }
+}

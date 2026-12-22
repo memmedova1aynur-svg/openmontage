@@ -1,0 +1,300 @@
+{
+ "n": 18,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Maili taxtanın üzəri ilə yeriş",
+ "slug": "f18-maili-taxtanin-uzeri-ile-yeris-3-4-yas",
+ "cover": {
+  "line1": "Maili taxta",
+  "line2": "üzəri ilə yeriş",
+  "size": 40,
+  "sub": "Qartal Cəsur bizi əsgər məşqinə çağırır!",
+  "icons": [
+   "eagle",
+   "inclined_board",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "military_helmet",
+   "airplane",
+   "ship",
+   "triangular_flag"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "eagle",
+   "light_bulb",
+   "inclined_board",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Cəsur məşqə çağırır"
+   ],
+   [
+    "İsinmə: \"Əsgər məşqi\"",
+    "Maili taxtada yeriş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dağa çıx",
+    "Yuxarı və aşağı",
+    "Oyun: \"Pilotlar\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq maili taxta (eni 25–30 sm, bir ucu 30 sm hündür) ilə qollarını yana açaraq yuxarı çıxır və ehtiyatla düşür; ordumuzun Vətəni qoruduğunu bilir.",
+  "materials": "oyuncaq və ya şəkil qartal, maili taxta, döşəkciklər, bayraqcıq, oyuncaq təyyarə, halqalar.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Taxtanın ucları bərkidilir, ətrafında döşəkcik; müəllim uşağın yanında gedir."
+ },
+ "motivation": {
+  "title": "Cəsur bizi məşqə çağırır!",
+  "sub": "Əsgərlər dağ yolu ilə gedir.",
+  "scene": [
+   "eagle",
+   "mountain",
+   "triangular_flag"
+  ],
+  "bubble": "Gəlin, əsgərlər kimi güclü olaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cəsur: \"Salam, gələcək əsgərlər!\""
+   ],
+   [
+    "Tapşırığı eşidirik",
+    "\"Dağa çıxıb bayrağı sancaq!\""
+   ],
+   [
+    "İsinirik",
+    "\"Əsgər məşqi\": addımla, əl qaldır."
+   ]
+  ],
+  "teacher": "qartalı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "salam verir, əsgər kimi düz durur, isinir.",
+  "notes": "İsinmə \"Əsgər məşqi\": düz durub addımlayırıq, \"sol-sağ\", əlləri yanlara-yuxarı qaldırırıq, \"dağa çıxırıq\" — dizlər yuxarı, 3 dəfə çömbəlirik."
+ },
+ "concept": {
+  "title": "Dağ yolu ilə get!",
+  "sub": "Taxta yuxarı qalxır — ehtiyatla.",
+  "visual": [
+   [
+    "inclined_board",
+    "Taxtaya bax"
+   ],
+   [
+    "open_hands",
+    "Qollar yana"
+   ],
+   [
+    "person_walking",
+    "Yuxarı addımla"
+   ],
+   [
+    "person_standing",
+    "Ehtiyatla düş"
+   ]
+  ],
+  "facts": [
+   "Ayağı taxtanın ortasına qoyuruq",
+   "Sakit nəfəs alırıq, tələsmirik"
+  ],
+  "teacher": "qollarını yana açıb taxta ilə yavaş yuxarı çıxır, sonda döşəkciyə düşür.",
+  "child": "müəllimin əlindən tutaraq taxtaya çıxır.",
+  "notes": "Müəllim: \"Qollar təyyarə kimi açıq. Ayaq taxtanın ortasında. Qabağa baxırıq. Yuxarıda dayanırıq, sonra döşəkciyə yavaş düşürük.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Cəsur kimdir?",
+    "eagle"
+   ],
+   [
+    "Taxtada necə gedirik?",
+    "open_hands"
+   ],
+   [
+    "Əsgərlər nə edir?",
+    "military_helmet"
+   ],
+   [
+    "Yuxarıda nə edirik?",
+    "triangular_flag"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Qartal. 2) Qollar yana açıq, yavaş. 3) Vətəni qoruyur. 4) Bayrağı sancırıq, düşürük."
+ },
+ "more": {
+  "title": "Cəsur əsgər qaydası",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "Qabağa, taxtanın sonuna."
+   ],
+   [
+    "open_hands",
+    "Müvazinət",
+    "Qollar yana açıq."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Burundan, sakit."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir, yerində qollarını açır.",
+  "notes": "Qorxan uşağı məcbur etmirik — əvvəl əlindən tutub keçiririk, sonra bir əlini buraxırıq."
+ },
+ "life": {
+  "title": "Ordumuz",
+  "sub": "Vətəni qoruyur.",
+  "items": [
+   [
+    "military_helmet",
+    "Əsgər"
+   ],
+   [
+    "airplane",
+    "Pilot"
+   ],
+   [
+    "ship",
+    "Dənizçi"
+   ],
+   [
+    "azerbaijan_flag",
+    "Bayraq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Əsgər torpağı, pilot göyü, dənizçi dənizi qoruyur.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: əsgərlər güclü və cəsurdur — onlar kimi idman edirik, düz dururuq."
+ },
+ "task1": {
+  "title": "Dağa çıx!",
+  "sub": "Taxta ilə yuxarı — bayrağa.",
+  "corner": "eagle",
+  "cards": [
+   [
+    "inclined_board",
+    "Taxtaya çıx",
+    "Aşağı ucdan başla."
+   ],
+   [
+    "person_walking",
+    "Yuxarı get",
+    "Qollar yanda."
+   ],
+   [
+    "triangular_flag",
+    "Bayrağı sanc",
+    "Bayraqcığı qoy, düş."
+   ]
+  ],
+  "teacher": "taxtanın yuxarı ucunun yanına bayraqcıq dayağı qoyur.",
+  "child": "taxta ilə yuxarı çıxır, bayraqcığı sancır, döşəkciyə düşür.",
+  "notes": "Hər uşaq 2 dəfə keçir. Sıra taxtanın aşağı ucunda, 2 m aralıda gözləyir."
+ },
+ "task2": {
+  "title": "Yuxarı və aşağı!",
+  "sub": "Dağdan enmək də çətindir.",
+  "cards": [
+   [
+    "up_arrow",
+    "Yuxarı",
+    "Taxtanın ucuna çıx."
+   ],
+   [
+    "person_standing",
+    "Dön",
+    "Yuxarıda yavaş dön."
+   ],
+   [
+    "down_arrow",
+    "Aşağı",
+    "Yavaş-yavaş en."
+   ]
+  ],
+  "teacher": "yanında gedir, dönəndə uşağı əlindən tutur.",
+  "child": "taxta ilə yuxarı çıxır, dönüb yavaş enir.",
+  "notes": "Enmək üçün taxtanı 20–25 sm-ə endirin. Enəndə addımlar kiçik, bədən azca arxaya."
+ },
+ "game": {
+  "title": "Oyun: \"Pilotlar\"",
+  "sub": "Siqnala diqqət · 3–4 dəqiqə",
+  "scene": [
+   "eagle",
+   "airplane",
+   "hoop",
+   "triangular_flag"
+  ],
+  "caption": "Uşaqlar — təyyarələr, halqalar — aerodrom",
+  "steps": [
+   [
+    "\"Uçuş!\"",
+    "Qollar yana — otaqda qaç."
+   ],
+   [
+    "\"Hava dəyişdi!\"",
+    "Yavaş, əyilərək uç."
+   ],
+   [
+    "\"Aerodrom!\"",
+    "Öz halqana \"en\"."
+   ]
+  ],
+  "rule": "təyyarələr toqquşmur — aralı uçur.",
+  "teacher": "siqnalları verir, oyuncaq təyyarəni qaldırır.",
+  "child": "qollarını açıb qaçır, siqnalda halqasına qayıdır.",
+  "notes": "3 dəfə təkrar edin. Sonuncu \"uçuş\" yavaş — sakitləşməyə keçid."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Maili taxta ilə yeridik",
+    "inclined_board"
+   ],
+   [
+    "Qollarla müvazinət saxladıq",
+    "open_hands"
+   ],
+   [
+    "Bayrağı sancdıq",
+    "triangular_flag"
+   ],
+   [
+    "Ordumuzu tanıdıq",
+    "military_helmet",
+    "airplane"
+   ]
+  ],
+  "question": "Əsgərlər nə edir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Əsgərlər dincəlir\" — uşaqlar xalçada uzanır, gözlər yumulu, burundan 3 dəfə dərin nəfəs alıb ağızdan yavaş verir."
+ },
+ "final": {
+  "line1": "Sən cəsur",
+  "line2": "əsgərsən!",
+  "chant": "\"Bir-iki, bir-iki, güclü olaq, cəsur olaq!\"",
+  "hero": "eagle",
+  "row": [
+   "military_helmet",
+   "triangular_flag",
+   "clapping_hands"
+  ],
+  "notes": "Cəsur hər uşağa \"Cəsur balaca əsgər\" ulduzu verir."
+ }
+}

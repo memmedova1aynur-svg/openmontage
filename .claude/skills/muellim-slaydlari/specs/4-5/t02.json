@@ -1,0 +1,302 @@
+{
+ "n": 2,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Dovşan kök yeyir\" (gil işi)",
+ "slug": "t02-dovsan-kok-yeyir-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Dovşan",
+  "line2": "kök yeyir",
+  "size": 46,
+  "sub": "Dovşan Ağca bağçada kök tapıb!",
+  "icons": [
+   "rabbit",
+   "carrot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "herb",
+   "orange_circle",
+   "white_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan acıb"
+   ],
+   [
+    "Dovşan necədir?",
+    "Dovşanı necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və baş",
+    "Qulaq və kök",
+    "Oyun: \"Dovşan kök yığır\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən oval gövdə və yumru baş düzəldir; uzun qulaq və kök (konus) yaradıb hissələri birləşdirir; \"gövdə\", \"baş\", \"qulaq\" sözlərini işlədir.",
+  "materials": "ağ, narıncı, yaşıl plastilin, plastilin lövhəsi, nəm salfet; oyuncaq dovşan, kök şəkli.",
+  "notes": "Həftənin mövzusu: «Yay». Motivasiya 4 dəq, Dərketmə 6 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Hissələri yüngül basaraq birləşdirin; qulaq düşürsə, baş ilə birləşən yeri barmaqla möhkəmlədin. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; lövhənin üstündə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Dovşan acıb",
+  "sub": "Bağçada nə bitib?",
+  "scene": [
+   "rabbit",
+   "carrot",
+   "sparkles"
+  ],
+  "bubble": "Mən Dovşan Ağcayam. Qarnım acdır! Kök yemək istəyirəm. Kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dovşan kimi hoppanırıq."
+   ],
+   [
+    "Dovşan nə yeyir?",
+    "Kök, kələm, ot."
+   ],
+   [
+    "Gildən düzəldək",
+    "Dovşan və kök."
+   ]
+  ],
+  "teacher": "dovşanı göstərir, kök şəklini qaldırır.",
+  "child": "dovşan kimi hoppanır, kökü göstərir.",
+  "notes": "Müəllim: \"Dovşan yayda bağçada ot və kök yeyir.\" Qeyd edin: kökü yuyub yeyirik."
+ },
+ "concept": {
+  "title": "Dovşan necədir?",
+  "sub": "Uzun qulaqları var.",
+  "visual": [
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "white_circle",
+    "Baş — yumru"
+   ],
+   [
+    "ear",
+    "Qulaq — uzun"
+   ],
+   [
+    "carrot",
+    "Kök"
+   ]
+  ],
+  "facts": [
+   "Dovşanın qulağı uzundur",
+   "Dovşan kök yeyir"
+  ],
+  "teacher": "dovşanın hissələrini göstərir.",
+  "child": "qulağını, başını göstərir.",
+  "notes": "Əsas sözlər: DOVŞAN, QULAQ, GÖVDƏ, KÖK. Müqayisə: \"Qulaq uzun, quyruq qısadır.\"",
+  "corner": "rabbit_face"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "rabbit"
+   ],
+   [
+    "Dovşan nə yeyir?",
+    "carrot"
+   ],
+   [
+    "Qulağı necədir?",
+    "ear"
+   ],
+   [
+    "Kök hansı rəngdədir?",
+    "orange_circle"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Dovşan. 2) Kök. 3) Uzun. 4) Narıncı."
+ },
+ "more": {
+  "title": "Dovşanı necə düzəldirik?",
+  "sub": "Top → oval → qulaq.",
+  "cols": [
+   [
+    "clay_ball",
+    "1. Gövdə",
+    "Ovuclarda oval yuvarla."
+   ],
+   [
+    "white_circle",
+    "2. Baş",
+    "Kiçik top, gövdəyə bas."
+   ],
+   [
+    "ear",
+    "3. Qulaq",
+    "İki uzun çubuq."
+   ]
+  ],
+  "teacher": "plastilindən addım-addım dovşan düzəldir.",
+  "child": "ovuclar arasında havada top yuvarlayır.",
+  "notes": "Plastilini əvvəlcə ovucda yumşaldırıq. Qulaqların ucunu barmaqla bir az yastılayın."
+ },
+ "life": {
+  "title": "Dovşan nə yeyir?",
+  "sub": "Dovşanın sevdikləri.",
+  "items": [
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "cabbage",
+    "Kələm"
+   ],
+   [
+    "herb",
+    "Ot"
+   ],
+   [
+    "leafy_green",
+    "Kahı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dovşan bunları sevir.\"",
+  "child": "adını deyir, rəngini göstərir.",
+  "notes": "Dovşan şirniyyat yemir. Evdə dovşanı yalnız böyüklərlə qidalandırırıq."
+ },
+ "task1": {
+  "title": "Gövdə və baş",
+  "sub": "Top və oval.",
+  "corner": "plasticine",
+  "cards": [
+   [
+    "white_circle",
+    "Ağ plastilin",
+    "Ovucda yumşalt."
+   ],
+   [
+    "clay_ball",
+    "Oval gövdə",
+    "İrəli-geri yuvarla."
+   ],
+   [
+    "white_circle",
+    "Yumru baş",
+    "Kiçik top düzəlt."
+   ]
+  ],
+  "teacher": "gövdənin və başın necə yuvarlandığını göstərir.",
+  "child": "plastilindən oval gövdə və yumru baş düzəldir.",
+  "notes": "Baş gövdədən kiçik olsun. Yapışmırsa, barmağı azca nəmləndirin."
+ },
+ "task2": {
+  "title": "Qulaq və kök",
+  "sub": "Uzun qulaq, narıncı kök.",
+  "cards": [
+   [
+    "ear",
+    "Qulaqlar",
+    "İki uzun çubuq."
+   ],
+   [
+    "carrot",
+    "Kök",
+    "Narıncı konus düzəlt."
+   ],
+   [
+    "rabbit",
+    "Dovşan hazır",
+    "Hissələri birləşdir."
+   ]
+  ],
+  "teacher": "nümunəni göstərir, hissələri birləşdirməyə kömək edir.",
+  "child": "qulaq və kök düzəldib dovşana birləşdirir, kökləri sayır (1–3).",
+  "notes": "Kim bacarırsa, 2–3 kök düzəltsin. Kökü dovşanın yanına qoyub sayırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Dovşan kök yığır\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "rabbit",
+   "carrot",
+   "basket",
+   "sparkles"
+  ],
+  "caption": "Kök şəkilləri yerdə, uşaqlar — dovşanlar",
+  "steps": [
+   [
+    "\"Dovşanlar hoppanır\"",
+    "Kiçik hoppanışla gedirik."
+   ],
+   [
+    "\"Kök tap!\"",
+    "Bir kök şəkli götür."
+   ],
+   [
+    "\"Səbətə qoy\"",
+    "Səbətdə sayırıq: 1–5."
+   ]
+  ],
+  "rule": "bir dəfəyə bir kök götürürük, yoldaşa toxunmuruq.",
+  "teacher": "yerə 5 kök şəkli düzür, səbəti tutur.",
+  "child": "dovşan kimi hoppanıb kök götürür, səbətə qoyur.",
+  "notes": "Hoppanma hündürlüyü kiçik olsun (10 sm kimi). Sonda sayırıq: \"Bir, iki, üç, dörd, beş kök!\" Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dovşanın uzun qulaqları var",
+    "rabbit"
+   ],
+   [
+    "Gövdəni oval düzəltdik",
+    "clay_ball"
+   ],
+   [
+    "Kökü narıncı plastilindən düzəltdik",
+    "carrot"
+   ],
+   [
+    "Dovşanın qarnı doydu",
+    "rabbit",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən neçə kök düzəltdin?",
+  "teacher": "işləri sərgiyə qoyur.",
+  "child": "dovşanını göstərir, kökləri sayır.",
+  "notes": "Sərgi: \"Dovşan bağçası\". Növbəti dərsdə kəsib-yapışdırma ilə kasa bəzəyəcəyik."
+ },
+ "final": {
+  "line1": "Gövdə, baş, qulaq —",
+  "line2": "dovşan hazır!",
+  "chant": "\"Dovşan, dovşan, hoppanır, bağçada kök axtarır!\"",
+  "hero": "rabbit",
+  "row": [
+   "carrot",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Dovşan Ağca: \"Sağ olun! Qarnım doydu!\""
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "walnut": {
+  "desc": "single whole walnut in its brown shell",
+  "used": [
+   "t13"
+  ]
+ },
+ "black_square": {
+  "desc": "flat solid black square, simple geometric shape",
+  "used": [
+   "t16"
+  ]
+ }
+}

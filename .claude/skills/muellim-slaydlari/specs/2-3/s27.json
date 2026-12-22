@@ -1,0 +1,301 @@
+{
+ "n": 27,
+ "section": "Sensor tərbiyə",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "neutralLabels": true,
+ "title": "Tap gətir",
+ "slug": "s27-tap-getir-2-2-3-yas",
+ "cover": {
+  "line1": "Tap,",
+  "line2": "gətir!",
+  "size": 48,
+  "sub": "Tülkü Fındıq şəkilli kartlarla gəlib!",
+  "icons": [
+   "Fox",
+   "Card index",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Red circle",
+   "Package",
+   "Teddy bear",
+   "Yellow square"
+  ],
+  "deco": "Sparkles"
+ },
+ "plan": {
+  "icons": [
+   "Fox",
+   "Light bulb",
+   "Card index",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Tülkü Fındıq gəldi"
+   ],
+   [
+    "Karta bax — tap",
+    "Rəng + ölçü",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Nümunəyə görə tap",
+    "Toxunub tap",
+    "Oyun: \"Tülküyə gətir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şəkilli kartdakı (nümunədəki) əşyanı qrupda tapıb gətirir; əşyanı iki əlamətə görə seçir (rəng + ölçü: \"böyük qırmızı top\"); toxunub yumşaq və bərk əşyanı fərqləndirir; \"tapdım\", \"gətirdim\", \"budur\" sözlərini deyir.",
+  "materials": "şəkilli kartlar (top, kub, ayı, maşın — müxtəlif rəngdə), qrupda görünən yerlərə qoyulmuş eyni əşyalar (böyük və kiçik variantları ilə), yumşaq (ayı, pambıq) və bərk (kub, qaşıq) əşyalar, bağlı torba, oyuncaq tülkü və ya şəkli.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Bu, \"Tap gətir\" oyununun ikinci, bir az çətin variantıdır: birinci dəfə bir əlamətə görə axtardıq, indi karta (nümunəyə) və iki əlamətə görə axtarırıq. Mətn sadələşdirilmiş variantdır — orijinal fərqli olarsa, kitabdan oxuyun. Təhlükəsizlik: qrupda qaçmırıq; əşyaları rəflərdən dartmırıq; ağır əşya vermirik."
+ },
+ "motivation": {
+  "title": "Tülkü Fındıq gəldi!",
+  "sub": "Fındığın sehrli kartları var.",
+  "scene": [
+   "Fox",
+   "Card index",
+   "Sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Fındığam. Kartlarımda şəkillər var. Şəkildəki əşyanı tapıb mənə gətirərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tülkü kimi yavaş, səssiz yeriyirik."
+   ],
+   [
+    "Kartlara baxırıq",
+    "Kartda — qırmızı top!"
+   ],
+   [
+    "Qrupa baxırıq",
+    "Haradadır o top?"
+   ]
+  ],
+  "teacher": "kartı göstərir, sonra qrupda eyni əşyanı axtarır kimi baxır.",
+  "child": "salam verir, kartdakı şəkli adlandırır.",
+  "notes": "Tülkü quyruğunu tərpədib danışsın. Kartı uşağın gözü səviyyəsində tutun."
+ },
+ "concept": {
+  "title": "Karta bax — tap",
+  "sub": "Şəkildəki kimi əşyanı tapırıq.",
+  "visual": [
+   [
+    "Card index",
+    "Karta bax"
+   ],
+   [
+    "Magnifying glass tilted left",
+    "Axtar"
+   ],
+   [
+    "Red circle",
+    "Tapdım — eynidir!"
+   ],
+   [
+    "Fox",
+    "Tülküyə gətir"
+   ]
+  ],
+  "facts": [
+   "Şəkildə nə var — onu tapırıq",
+   "Rənginə və ölçüsünə baxırıq"
+  ],
+  "teacher": "kartı göstərir, əşyanı tapır, kartın yanına qoyur: \"Eynidir!\"",
+  "child": "baxır, \"eyni!\" deyir.",
+  "notes": "Əsas sözlər: KART, TAP, GƏTİR, EYNİ, BUDUR. Əvvəlcə müəllim nümunə göstərir, sonra uşaqlar edir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kartda nə var?",
+    "Card index"
+   ],
+   [
+    "Top hansı rəngdədir?",
+    "Red circle"
+   ],
+   [
+    "Top böyükdür, yoxsa kiçik?",
+    "Basketball"
+   ],
+   [
+    "Topu kimə gətirirsən?",
+    "Fox"
+   ]
+  ],
+  "teacher": "sual verir, kartı göstərir.",
+  "child": "bir sözlə cavab verir və ya göstərir.",
+  "notes": "Cavablar: 1) Top (kartdakı əşya). 2) Qırmızı. 3) Uşaq kartdakı ölçüyə baxır. 4) Tülküyə! Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Rəng + ölçü",
+  "sub": "İki şeyə birdən baxırıq.",
+  "cols": [
+   [
+    "Red circle",
+    "Böyük qırmızı top",
+    "Böyükdür və qırmızıdır."
+   ],
+   [
+    "Yellow square",
+    "Kiçik sarı kub",
+    "Kiçikdir və sarıdır."
+   ],
+   [
+    "Teddy bear",
+    "Böyük ayı",
+    "Yumşaqdır, böyükdür."
+   ]
+  ],
+  "teacher": "iki qırmızı top (böyük və kiçik) göstərir: \"Mənə BÖYÜK qırmızı top lazımdır.\"",
+  "child": "iki topu müqayisə edir, böyüyünü verir.",
+  "notes": "Real əşyalarla işləyin — şəkildə ölçü tam görünmür. İki əlamət 2–3 yaşda çətindir: əvvəl rəng, sonra ölçü soruşun."
+ },
+ "life": {
+  "title": "Evdə tap, gətir",
+  "sub": "Anaya kömək edirik.",
+  "items": [
+   [
+    "Running shoe",
+    "Ayaqqabını gətir"
+   ],
+   [
+    "Spoon",
+    "Qaşığı gətir"
+   ],
+   [
+    "Teddy bear",
+    "Ayını gətir"
+   ],
+   [
+    "Gloves",
+    "Əlcəkləri gətir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ana deyir: ayaqqabını gətir!\"",
+  "child": "şəklə baxır, \"gətirərəm!\" deyir.",
+  "notes": "Valideynlərə ideya: evdə \"tap, gətir\" tapşırıqları versinlər — uşaq kömək etdiyi üçün qürur duyur."
+ },
+ "task1": {
+  "title": "Nümunəyə görə tap",
+  "sub": "Kartdakı əşyanı qrupda tap.",
+  "corner": "Card index",
+  "cards": [
+   [
+    "Card index",
+    "Kartı al",
+    "Şəklə bax."
+   ],
+   [
+    "Magnifying glass tilted left",
+    "Axtar, tap",
+    "Qrupda gəz, bax."
+   ],
+   [
+    "Fox",
+    "Fındığa gətir",
+    "\"Budur! Eynidir!\""
+   ]
+  ],
+  "teacher": "hər uşağa bir kart verir; əşyalar qrupda görünən yerlərdədir.",
+  "child": "karta baxır, eyni əşyanı tapıb gətirir, kartın yanına qoyur.",
+  "notes": "Əşyalar görünən yerdə olsun (gizli yox). Bacaran uşağa \"böyük\" və ya \"kiçik\" sözü əlavə edin: \"Kiçik sarı kubu gətir.\""
+ },
+ "task2": {
+  "title": "Toxunub tap",
+  "sub": "Torbadan yumşağı, bərki tap.",
+  "cards": [
+   [
+    "Teddy bear",
+    "Yumşaq",
+    "Ayı — yumşaq-yumşaq."
+   ],
+   [
+    "Toy cube",
+    "Bərk",
+    "Kub — bərk-bərk."
+   ],
+   [
+    "Hand with fingers splayed",
+    "Torbaya əl sal",
+    "\"Yumşağı gətir!\""
+   ]
+  ],
+  "teacher": "bağlı torbaya yumşaq və bərk əşyalar qoyur, tapşırıq verir.",
+  "child": "torbaya əlini salır, toxunub yumşaq (və ya bərk) əşyanı çıxarır.",
+  "notes": "Torbanın içinə baxmırıq — yalnız əllə! Əvvəlcə hər iki əşyaya açıq toxunun: \"Bu yumşaq, bu bərk.\" Sonra torbada tapın."
+ },
+ "game": {
+  "title": "Oyun: \"Tülküyə gətir\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "Fox",
+   "Basket",
+   "Red circle",
+   "Sparkles"
+  ],
+  "caption": "Tülkü səbəti ortada, əşyalar qrupda",
+  "steps": [
+   [
+    "\"Tülkü deyir: top gətir!\"",
+    "Uşaqlar yavaş gedib top tapır."
+   ],
+   [
+    "\"Səbətə qoy!\"",
+    "Topu Tülkünün səbətinə qoyurlar."
+   ],
+   [
+    "\"İndi — ayı!\"",
+    "Yeni əşya, yeni axtarış."
+   ]
+  ],
+  "rule": "qaçmırıq, yavaş gəzirik; əşyanı dostumuzun əlindən almırıq.",
+  "teacher": "Tülkü adından tapşırıq verir, səbəti tutur.",
+  "child": "əşyanı tapır, səbətə qoyur, \"gətirdim!\" deyir.",
+  "notes": "Hər tapşırıqda əşyanın sayı uşaqların sayı qədər olsun (hər kəs tapa bilsin). Tülkü hər əşya üçün \"təşəkkür\" edir. Hamı qalib!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Karta baxıb tapdıq",
+    "Card index"
+   ],
+   [
+    "Rəngə və ölçüyə baxdıq",
+    "Red circle",
+    "Yellow square"
+   ],
+   [
+    "Toxunub tapdıq",
+    "Hand with fingers splayed"
+   ],
+   [
+    "Tülküyə gətirdik",
+    "Fox"
+   ]
+  ],
+  "question": "Tülküyə nə gətirdin?",
+  "teacher": "hər şəkli göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "əşyanın adını deyir: \"top!\", \"ayı!\"",
+  "notes": "Refleksiya: \"Yumşaq nə idi? Bərk nə idi?\" Valideynlərə tövsiyə: evdə şəkil göstərib \"bunu tap, gətir\" oynasınlar."
+ },
+ "final": {
+  "line1": "Tapdıq,",
+  "line2": "gətirdik!",
+  "chant": "\"Fındıq deyir: tap, gətir! Biz tapdıq — budur, budur!\"",
+  "hero": "Fox",
+  "row": [
+   "Card index",
+   "Basket",
+   "Clapping hands"
+  ],
+  "notes": "Fındıq deyir: \"Siz ən yaxşı köməkçilərsiniz! Sağ olun, balalar!\""
+ }
+}

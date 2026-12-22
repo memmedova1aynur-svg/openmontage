@@ -1,0 +1,300 @@
+{
+ "n": 1,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yay təəssüratları",
+ "slug": "e01-yay-teessuratlari-4-5-yas",
+ "cover": {
+  "line1": "Yay",
+  "line2": "təəssüratları",
+  "size": 46,
+  "sub": "Qurbağa Qurri yayı necə keçirdiyini soruşur!",
+  "icons": [
+   "sun_with_face",
+   "frog",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "watermelon",
+   "beach_with_umbrella",
+   "butterfly",
+   "sunflower"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "sun",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbağa Qurri gəldi"
+   ],
+   [
+    "Yay necə fəsildir?",
+    "Yayda nə edirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yayda nə lazımdır?",
+    "Qışda olmayanı tap",
+    "Oyun: \"Qurbağalar gölməçədə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yayın əlamətlərini (isti hava, uzun gün, çoxlu meyvə və gül) deyir; yayda nə edildiyini (çimirik, gəzirik, meyvə yeyirik) danışır; 2–4 sözlük cümlə ilə yay təəssüratını bölüşür.",
+  "materials": "oyuncaq qurbağa (və ya şəkli), yay şəkilləri (dəniz, günəş, qarpız), kepka, günəş eynəyi, mavi parça (gölməçə), halqalar, qışa aid şəkillər.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Yayda günəşdə kepkasız qalmırıq, çox su içirik. Bu həftə \"Yay\" (N.Sladkov) hekayəsi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Qurbağa Qurri gəldi!",
+  "sub": "O, yay haqqında soruşur.",
+  "scene": [
+   "frog",
+   "sun_with_face",
+   "watermelon"
+  ],
+  "bubble": "Yay nə gözəl idi!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qurri: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Qurri soruşur",
+    "\"Yayda nə etdiniz?\""
+   ],
+   [
+    "Danışaq",
+    "\"Gəlin, yayı xatırlayaq!\""
+   ]
+  ],
+  "teacher": "qurbağanı göstərir, \"quruldayır\" və gölməçədən danışır.",
+  "child": "salam verir, yayda harada olduğunu deyir.",
+  "notes": "Müəllim: \"Qurri bütün yayı gölməçədə keçirib. Bəs siz yayda nələr gördünüz? Gəlin, ona danışaq.\""
+ },
+ "concept": {
+  "title": "Yay necə fəsildir?",
+  "sub": "Yayda hava isti olur.",
+  "visual": [
+   [
+    "sun_with_face",
+    "Günəş isidir"
+   ],
+   [
+    "beach_with_umbrella",
+    "Dənizdə çimirik"
+   ],
+   [
+    "watermelon",
+    "Qarpız yetişir"
+   ],
+   [
+    "butterfly",
+    "Kəpənəklər uçur"
+   ]
+  ],
+  "facts": [
+   "Yayda gün uzun, gecə qısa olur",
+   "Yay — iyun, iyul, avqust aylarıdır"
+  ],
+  "teacher": "şəkilləri göstərir, hər şəkil üçün bir cümlə deyir.",
+  "child": "şəkli adlandırır, \"Yayda ...\" cümləsi qurur.",
+  "notes": "Əsas sözlər: YAY, İSTİ, GÜNƏŞ, DƏNİZ. Cümlə: \"Yayda hava isti olur.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yayda hava necə olur?",
+    "sun"
+   ],
+   [
+    "Yayda nə geyinirik?",
+    "t_shirt"
+   ],
+   [
+    "Hansı meyvə yetişir?",
+    "watermelon"
+   ],
+   [
+    "Yayda harada oynayırıq?",
+    "sand_pile_spade"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) İsti olur. 2) Köynək, şort. 3) Qarpız, üzüm. 4) Həyətdə, çimərlikdə."
+ },
+ "more": {
+  "title": "Yayda necə qorunuruq?",
+  "sub": "Günəş çox qızdırır.",
+  "cols": [
+   [
+    "billed_cap",
+    "Kepka taxırıq",
+    "Başı günəşdən qoruyur."
+   ],
+   [
+    "droplet",
+    "Su içirik",
+    "İsti havada susayırıq."
+   ],
+   [
+    "deciduous_tree",
+    "Kölgədə dincəlirik",
+    "Günorta kölgədə oynayırıq."
+   ]
+  ],
+  "teacher": "kepka və su şüşəsi göstərir: \"İsti olanda nə edirik?\"",
+  "child": "kepkanı taxır, su içmək hərəkətini göstərir.",
+  "notes": "Tərbiyəvi an: günorta saatlarında çölə kepkasız çıxmırıq, yalnız təmiz su içirik."
+ },
+ "life": {
+  "title": "Yay meyvələri",
+  "sub": "Yayda nə yetişir?",
+  "items": [
+   [
+    "watermelon",
+    "Qarpız"
+   ],
+   [
+    "grapes",
+    "Üzüm"
+   ],
+   [
+    "peach",
+    "Şaftalı"
+   ],
+   [
+    "cherries",
+    "Albalı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Hansını sevirsən?\"",
+  "child": "sevdiyi meyvəni adlandırır, rəngini deyir.",
+  "notes": "Uşaq cümlə qurur: \"Mən şaftalı sevirəm.\" Meyvələri yeməzdən əvvəl yuyuruq."
+ },
+ "task1": {
+  "title": "Yayda nə lazımdır?",
+  "sub": "Qurri üçün seç.",
+  "corner": "frog",
+  "cards": [
+   [
+    "billed_cap",
+    "Kepka",
+    "Başı qoru."
+   ],
+   [
+    "sunglasses",
+    "Eynək",
+    "Gözü qoru."
+   ],
+   [
+    "beach_ball",
+    "Top",
+    "Çimərlikdə oyna."
+   ]
+  ],
+  "teacher": "Qurrinin istəyini deyir: \"Qurri çimərliyə gedir. Ona nə lazımdır?\"",
+  "child": "əşyanı seçir, Qurriyə verir.",
+  "notes": "Uşaq izah edir: \"Kepka lazımdır, çünki gün qızdırır.\" Hər uşaq bir əşyanı seçir."
+ },
+ "task2": {
+  "title": "Qışda olanı tap",
+  "sub": "Yayda olmayanı göstər.",
+  "cards": [
+   [
+    "snowman",
+    "Qar adamı",
+    "Qışda olur."
+   ],
+   [
+    "sunflower",
+    "Günəbaxan",
+    "Yayda olur."
+   ],
+   [
+    "winter_hat",
+    "Qalın papaq",
+    "Yayda geymirik."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Hansı yayda olmur?\"",
+  "child": "yayda olmayanı seçir, səbəbi deyir.",
+  "notes": "Cümlə nümunəsi: \"Qar adamı yayda olmur, çünki hava isti olur.\" Səhv olanda yoldaşlar kömək edir."
+ },
+ "game": {
+  "title": "Oyun: \"Qurbağalar gölməçədə\"",
+  "sub": "Hoppan, gölməçəyə dayan! · 4–5 dəqiqə",
+  "scene": [
+   "frog",
+   "water_wave",
+   "sun_with_face",
+   "sunflower"
+  ],
+  "caption": "Mavi parça — gölməçə, uşaqlar — qurbağalar",
+  "steps": [
+   [
+    "Qurbağalar hoppanır",
+    "Gölməçənin ətrafında gəzirik."
+   ],
+   [
+    "\"Günəş!\"",
+    "Gölməçəyə girib otururuq."
+   ],
+   [
+    "\"Yay!\"",
+    "Yayla bağlı bir söz deyirik."
+   ]
+  ],
+  "rule": "itələmirik, kiçik addımlarla hoppanırıq.",
+  "teacher": "işarə verir: \"Günəş çıxdı!\" və sözləri yoxlayır.",
+  "child": "hoppanır, dayanır, yay sözü deyir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Söz nümunələri: dəniz, qarpız, kəpənək. Yerdə sürüşkən əşya qoymuruq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yay isti və uzun fəsildir",
+    "sun_with_face"
+   ],
+   [
+    "Yayda dənizdə çimirik",
+    "beach_with_umbrella"
+   ],
+   [
+    "Yayda meyvələr yetişir",
+    "watermelon",
+    "grapes"
+   ],
+   [
+    "Kepka taxırıq, su içirik",
+    "billed_cap"
+   ]
+  ],
+  "question": "Sən yayda ən çox nəyi sevdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə danışır.",
+  "notes": "Refleksiya: \"Yayda hava necə olur? Hansı meyvələr yetişir? Günəşdən necə qorunuruq?\" Evdə yay şəklinə baxıb danışmağı tapşırın."
+ },
+ "final": {
+  "line1": "Yay çox",
+  "line2": "gözəldir!",
+  "chant": "\"Yay istidir, günəş parlayır, meyvə şirindir!\"",
+  "hero": "frog",
+  "row": [
+   "sun_with_face",
+   "watermelon",
+   "clapping_hands"
+  ],
+  "notes": "Qurri sevinir: \"Sağ olun, mən yayı indi daha yaxşı bilirəm!\""
+ }
+}

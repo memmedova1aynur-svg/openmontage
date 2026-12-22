@@ -1,0 +1,301 @@
+{
+ "n": 35,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Vəhşi heyvanlar",
+ "slug": "e35-vehsi-heyvanlar-4-5-yas",
+ "cover": {
+  "line1": "Vəhşi",
+  "line2": "heyvanlar",
+  "size": 50,
+  "sub": "Dələ Cəld meşə sakinlərini tanıdır!",
+  "icons": [
+   "squirrel",
+   "wolf",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bear",
+   "fox",
+   "deer",
+   "boar"
+  ],
+  "deco": "paw_prints"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "wolf",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dələ Cəld gəldi"
+   ],
+   [
+    "Vəhşi heyvanlar kimdir?",
+    "Qidası və yaşayış yeri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Heyvanı tap",
+    "Meşədə qaydalar",
+    "Oyun: \"Kimin izidir?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq vəhşi heyvanları (canavar, tülkü, ayı, maral) adlandırır; onların meşədə yaşadığını, nə yediyini deyir; vəhşi heyvana yaxınlaşmamağın qaydasını bilir; \"Canavar meşədə yaşayır\" kimi cümlə qurur.",
+  "materials": "oyuncaq dələ (və ya şəkli), vəhşi heyvan şəkilləri, iz şəkilləri, meşə şəkli, halqalar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Vəhşi heyvana heç vaxt yaxınlaşmırıq, yem vermirik; meşəyə böyüksüz getmirik. Oyunda yüngül hərəkət edirik. Bu həftə \"Keçi və qoyunun dostluğu\" nağılı ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Dələ Cəld gəldi!",
+  "sub": "Meşədə kim yaşayır?",
+  "scene": [
+   "squirrel",
+   "deciduous_tree",
+   "paw_prints"
+  ],
+  "bubble": "Gəlin, meşəyə baxaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cəld: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Meşəni göstərir",
+    "\"Burada çox heyvan var.\""
+   ],
+   [
+    "Sual",
+    "\"Kimləri tanıyırsınız?\""
+   ]
+  ],
+  "teacher": "dələni göstərir, meşə şəklini açır.",
+  "child": "dələyə baxır, tanıdığı heyvanı deyir.",
+  "notes": "Müəllim: \"Cəld meşənin bələdçisidir. Gəlin, meşə sakinləri ilə tanış olaq!\""
+ },
+ "concept": {
+  "title": "Vəhşi heyvanlar",
+  "sub": "Meşədə yaşayırlar.",
+  "visual": [
+   [
+    "wolf",
+    "Canavar"
+   ],
+   [
+    "fox",
+    "Tülkü"
+   ],
+   [
+    "bear",
+    "Ayı"
+   ],
+   [
+    "deer",
+    "Maral"
+   ]
+  ],
+  "facts": [
+   "Vəhşi heyvanları insan bəsləmir",
+   "Onlar meşədə yaşayır"
+  ],
+  "teacher": "şəkli göstərir, adını deyir, səsini və hərəkətini təqlid edir.",
+  "child": "adı deyir, hərəkətini göstərir.",
+  "notes": "Əsas sözlər: MEŞƏ, VƏHŞİ, İN. Nümunə: \"Tülkü quyruğu tüklüdür.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bələdçimiz kimdir?",
+    "squirrel"
+   ],
+   [
+    "Canavar harada yaşayır?",
+    "wolf"
+   ],
+   [
+    "Tülkü hansı rəngdədir?",
+    "fox"
+   ],
+   [
+    "Maral nə yeyir?",
+    "deer"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümləyə yönəldir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Dələ Cəld. 2) Meşədə. 3) Qırmızı-narıncı. 4) Ot, yarpaq."
+ },
+ "more": {
+  "title": "Nə yeyirlər?",
+  "sub": "Hər heyvanın qidası.",
+  "cols": [
+   [
+    "wolf",
+    "Canavar",
+    "Ət yeyir."
+   ],
+   [
+    "bear",
+    "Ayı",
+    "Giləmeyvə, bal, ət."
+   ],
+   [
+    "deer",
+    "Maral",
+    "Ot, yarpaq yeyir."
+   ]
+  ],
+  "teacher": "şəkli göstərir, qidanı sadə sözlə izah edir.",
+  "child": "heyvanı qidası ilə əlaqələndirir.",
+  "notes": "Sözlər: ət, ot, bal. Uşaq: \"Maral ot yeyir.\" Qidaları dostluq çərçivəsində izah edin, qorxutmayın."
+ },
+ "life": {
+  "title": "Heyvanların evi",
+  "sub": "Hər kəsin yeri var.",
+  "items": [
+   [
+    "hole",
+    "İn"
+   ],
+   [
+    "deciduous_tree",
+    "Ağac kovuğu"
+   ],
+   [
+    "evergreen_tree",
+    "Meşə"
+   ],
+   [
+    "mountain",
+    "Dağ"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Tülkü ində yaşayır.\"",
+  "child": "şəkli adlandırır, yaşayış yerini deyir.",
+  "notes": "Uşaq: \"Dələ ağac kovuğunda yaşayır.\" Evlərini dağıtmağın pis olduğunu izah edin."
+ },
+ "task1": {
+  "title": "Heyvanı tap",
+  "sub": "Əlamətinə görə.",
+  "corner": "squirrel",
+  "cards": [
+   [
+    "wolf",
+    "Canavar",
+    "Boz, ulayır."
+   ],
+   [
+    "fox",
+    "Tülkü",
+    "Quyruğu tüklü."
+   ],
+   [
+    "bear",
+    "Ayı",
+    "Qışda yatır."
+   ]
+  ],
+  "teacher": "əlaməti deyir: \"Bu kimdir?\"",
+  "child": "əlamətə görə heyvanı tapır.",
+  "notes": "Uşaq: \"Bu ayıdır, qışda yatır.\" Əlamətləri öz sözləri ilə təkrarlatdırın."
+ },
+ "task2": {
+  "title": "Meşədə qaydalar",
+  "sub": "Təhlükəsiz davranaq.",
+  "cards": [
+   [
+    "prohibited",
+    "Yaxınlaşma",
+    "Təhlükəlidir."
+   ],
+   [
+    "paw_prints",
+    "İz",
+    "Uzaqdan baxırıq."
+   ],
+   [
+    "eyes",
+    "Müşahidə",
+    "Səssiz baxırıq."
+   ]
+  ],
+  "teacher": "qaydaları göstərir: \"Vəhşi heyvan görsək nə edək?\"",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Uşaq: \"Mən uzaqdan baxıram, böyüyə deyirəm.\" Heyvana yem verməyin, qorxutmağın təhlükəsini izah edin."
+ },
+ "game": {
+  "title": "Oyun: \"Kimin izidir?\"",
+  "sub": "İzi tap! · 4–5 dəqiqə",
+  "scene": [
+   "paw_prints",
+   "wolf",
+   "fox",
+   "bear"
+  ],
+  "caption": "İz kartları və heyvan şəkilləri",
+  "steps": [
+   [
+    "İzə baxırıq",
+    "Kimin izidir?"
+   ],
+   [
+    "Təqlid edirik",
+    "Ayı ağır, tülkü yüngül."
+   ],
+   [
+    "Tapırıq",
+    "Düz cavab — alqış."
+   ]
+  ],
+  "rule": "yüngül hərəkət edirik, toqquşmuruq.",
+  "teacher": "iz kartını göstərir, cavabı yoxlayır.",
+  "child": "heyvanı təqlid edir, iz kartını heyvana uyğunlaşdırır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Sonda Cəld: \"Heyvanlar meşədə sağ-salamat qaldı!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Vəhşi heyvanlar: canavar, tülkü, ayı, maral",
+    "wolf",
+    "fox"
+   ],
+   [
+    "Meşədə yaşayırlar",
+    "evergreen_tree"
+   ],
+   [
+    "Ət, bal və ot yeyirlər",
+    "bear",
+    "deer"
+   ],
+   [
+    "Yaxınlaşmırıq, uzaqdan baxırıq",
+    "prohibited"
+   ]
+  ],
+  "question": "Sən hansı vəhşi heyvanı tanıyırsan?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Vəhşi heyvan harada yaşayır? Görsək nə edirik?\" Evdə vəhşi heyvanlardan birini rəsm etməyi tapşırın."
+ },
+ "final": {
+  "line1": "Meşənin",
+  "line2": "sakinləri!",
+  "chant": "\"Canavar, tülkü, ayı, maral — meşədə yaşayır, biz uzaqdan baxırıq!\"",
+  "hero": "squirrel",
+  "row": [
+   "wolf",
+   "fox",
+   "clapping_hands"
+  ],
+  "notes": "Cəld sevinir: \"Meşə sakinlərini tanıdınız, afərin!\""
+ }
+}

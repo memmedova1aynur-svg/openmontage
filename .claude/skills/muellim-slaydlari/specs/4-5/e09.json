@@ -1,0 +1,301 @@
+{
+ "n": 9,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Heyvanlar aləmi",
+ "slug": "e09-heyvanlar-alemi-4-5-yas",
+ "cover": {
+  "line1": "Heyvanlar",
+  "line2": "aləmi",
+  "size": 50,
+  "sub": "Tısbağa Tosqa heyvanları gəzməyə çağırır!",
+  "icons": [
+   "turtle",
+   "fox",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bear",
+   "rabbit",
+   "fish",
+   "eagle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "light_bulb",
+   "fox",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tısbağa Tosqa gəldi"
+   ],
+   [
+    "Heyvanlar harada yaşayır?",
+    "Kim nə yeyir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kimin evi?",
+    "Kim nə yeyir?",
+    "Oyun: \"Heyvanlar necə gedir?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq heyvanların yaşayış yerlərini (meşə, su, hava, ferma) bilir; heyvanları yeməyinə görə (ot yeyən, ət yeyən) fərqləndirir; 5–6 heyvanı adı ilə deyir; \"... meşədə yaşayır\" cümləsini qurur.",
+  "materials": "oyuncaq tısbağa (və ya şəkli), heyvan şəkilləri (tülkü, ayı, balıq, qartal, inək), yaşayış yeri şəkilləri, yem şəkilləri, cədvəl.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Heyvan səslərini yüngül təqlid edirik. Əsl heyvana yaxınlaşanda əl vurmadan baxırıq. Bu həftə \"Xoruz\" (xalq nağılı) ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Tısbağa Tosqa gəldi!",
+  "sub": "O, çoxlu heyvan görüb.",
+  "scene": [
+   "turtle",
+   "fox",
+   "fish"
+  ],
+  "bubble": "Mən çox heyvan tanıyıram!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tosqa: \"Salam, dostlar!\""
+   ],
+   [
+    "Tosqa danışır",
+    "\"Meşədə, suda, göydə...\""
+   ],
+   [
+    "Tanıyaq",
+    "\"Gəlin, heyvanları tanıyaq!\""
+   ]
+  ],
+  "teacher": "tısbağanı yavaş-yavaş yeritdirir, heyvan şəkillərini göstərir.",
+  "child": "tısbağaya salam verir, tanıdığı heyvanı deyir.",
+  "notes": "Müəllim: \"Tosqa yavaş gedir, amma hər yerdə olub. O, meşədə tülkü, göldə balıq, göydə qartal görüb. Gəlin, siz də deyin.\""
+ },
+ "concept": {
+  "title": "Heyvanlar harada yaşayır?",
+  "sub": "Hər heyvanın öz evi var.",
+  "visual": [
+   [
+    "fox",
+    "Meşədə"
+   ],
+   [
+    "fish",
+    "Suda"
+   ],
+   [
+    "eagle",
+    "Göydə"
+   ],
+   [
+    "cow",
+    "Fermada"
+   ]
+  ],
+  "facts": [
+   "Heyvanlar yeyir, böyüyür, hərəkət edir",
+   "Hər heyvan öz yerində yaşayır"
+  ],
+  "teacher": "şəkilləri göstərir: \"Tülkü harada yaşayır?\"",
+  "child": "heyvanı adlandırır, yerini deyir.",
+  "notes": "Əsas sözlər: HEYVAN, MEŞƏ, SU, FERMA. Cümlə: \"Balıq suda yaşayır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Tülkü harada yaşayır?",
+    "fox"
+   ],
+   [
+    "Balıq harada üzür?",
+    "fish"
+   ],
+   [
+    "Qartal haradan uçur?",
+    "eagle"
+   ],
+   [
+    "İnək bizə nə verir?",
+    "glass_of_milk"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Meşədə. 2) Suda. 3) Göydə. 4) Süd."
+ },
+ "more": {
+  "title": "Heyvanlar nə yeyir?",
+  "sub": "Hər heyvanın yeməyi başqadır.",
+  "cols": [
+   [
+    "rabbit",
+    "Ot yeyənlər",
+    "Dovşan, inək, qoyun."
+   ],
+   [
+    "wolf",
+    "Ət yeyənlər",
+    "Canavar, aslan."
+   ],
+   [
+    "bear",
+    "Hər şey yeyənlər",
+    "Ayı: bal, giləmeyvə, balıq."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dovşan nə yeyir?\"",
+  "child": "heyvanı seçir, yeməyini deyir.",
+  "notes": "Cümlə nümunəsi: \"Dovşan kök yeyir.\" Bu mərhələdə \"yırtıcı\" sözü sadə izah olunur: başqa heyvanı yeyən."
+ },
+ "life": {
+  "title": "Heyvan balaları",
+  "sub": "Kim kimin balasıdır?",
+  "items": [
+   [
+    "calf",
+    "Buzov"
+   ],
+   [
+    "goat_kids",
+    "Oğlaq"
+   ],
+   [
+    "duckling",
+    "Ördək balası"
+   ],
+   [
+    "front_facing_baby_chick",
+    "Cücə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Buzov kimin balasıdır?\"",
+  "child": "balanı adlandırır, anasını deyir.",
+  "notes": "Cavablar: inək — buzov, keçi — oğlaq, ördək — ördək balası, toyuq — cücə. Uşaq: \"Cücə toyuğun balasıdır.\""
+ },
+ "task1": {
+  "title": "Kimin evi?",
+  "sub": "Heyvanı evinə apar.",
+  "corner": "turtle",
+  "cards": [
+   [
+    "beehive",
+    "Pətək",
+    "Arının evidir."
+   ],
+   [
+    "nest_with_eggs",
+    "Yuva",
+    "Quşun evidir."
+   ],
+   [
+    "barn",
+    "Tövlə",
+    "İnəyin evidir."
+   ]
+  ],
+  "teacher": "evlərin şəklini göstərir: \"Bu kimin evidir?\"",
+  "child": "heyvanı evinə aparır, adını deyir.",
+  "notes": "Uşaq cümlə qurur: \"Pətək arının evidir.\" Hər uşaq bir heyvanı evinə aparır."
+ },
+ "task2": {
+  "title": "Kim nə yeyir?",
+  "sub": "Yeməyi heyvana ver.",
+  "cards": [
+   [
+    "carrot",
+    "Kök",
+    "Dovşan yeyir."
+   ],
+   [
+    "bone",
+    "Sümük",
+    "İt yeyir."
+   ],
+   [
+    "honey_pot",
+    "Bal",
+    "Ayı yeyir."
+   ]
+  ],
+  "teacher": "yem şəkillərini göstərir: \"Bunu kim yeyir?\"",
+  "child": "yemi heyvana verir, cümlə qurur.",
+  "notes": "Cümlə nümunəsi: \"Ayı bal yeyir.\" Səhv olanda yoldaşlar kömək edir."
+ },
+ "game": {
+  "title": "Oyun: \"Heyvanlar necə gedir?\"",
+  "sub": "Heyvan kimi hərəkət et! · 4–5 dəqiqə",
+  "scene": [
+   "turtle",
+   "rabbit",
+   "fish",
+   "eagle"
+  ],
+  "caption": "Uşaqlar — heyvanlar, müəllim — meşəbəyi",
+  "steps": [
+   [
+    "Heyvan deyirik",
+    "Müəllim heyvanın adını deyir."
+   ],
+   [
+    "Hərəkət edirik",
+    "Hoppanır, sürünür, uçuruq."
+   ],
+   [
+    "Səs çıxarırıq",
+    "Heyvanın səsini təqlid edirik."
+   ]
+  ],
+  "rule": "yoldaşa toxunmuruq, yavaş hərəkət edirik.",
+  "teacher": "heyvan deyir, hərəkəti yoxlayır.",
+  "child": "heyvan kimi hərəkət edir, səsi təqlid edir.",
+  "notes": "Oyunu 3–4 heyvanla təkrar edin: tısbağa — yavaş, dovşan — hoppanır, qartal — qanad açır. Yer sürüşkən olmamalıdır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Heyvanlar meşədə, suda, göydə yaşayır",
+    "fox",
+    "fish"
+   ],
+   [
+    "Ot yeyən, ət yeyən heyvanlar var",
+    "rabbit",
+    "wolf"
+   ],
+   [
+    "Heyvan balaları var",
+    "calf"
+   ],
+   [
+    "Heyvanları sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən hansı heyvanı sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Tülkü harada yaşayır? Dovşan nə yeyir? Buzov kimin balasıdır?\" Evdə sevdiyi heyvanı çəkməyi tapşırın."
+ },
+ "final": {
+  "line1": "Heyvanlar aləmi",
+  "line2": "maraqlıdır!",
+  "chant": "\"Meşədə, suda, göydə — hər heyvanın öz evi var!\"",
+  "hero": "turtle",
+  "row": [
+   "fox",
+   "fish",
+   "clapping_hands"
+  ],
+  "notes": "Tosqa sevinir: \"Sağ olun! İndi siz də heyvanları tanıyırsınız!\""
+ }
+}

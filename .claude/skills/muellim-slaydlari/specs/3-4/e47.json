@@ -1,0 +1,303 @@
+{
+ "n": 47,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Ev heyvanları\"",
+ "slug": "e47-ev-heyvanlari-3-4-yas",
+ "cover": {
+  "line1": "Ev heyvanları",
+  "line2": "qışda",
+  "size": 44,
+  "sub": "Qoç Qıvrım bizi tövləyə dəvət edir!",
+  "icons": [
+   "ram",
+   "cow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "goat",
+   "ewe",
+   "cat",
+   "dog"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "ram",
+   "light_bulb",
+   "barn",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qıvrımın dəvəti"
+   ],
+   [
+    "Kim necədir?",
+    "Qışda heyvanlar",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kimin hissəsi?",
+    "Heyvana qulluq",
+    "Oyun: \"Hasar və heyvanlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ev heyvanlarını (at, inək, keçi, qoyun, it, pişik) tanıyır, hər birini 2–3 sözlə təsvir edir (yal, buynuz, bığ, yun); qışda insanın heyvanlara necə qulluq etdiyini deyir; heyvanlara qayğı göstərməyi öyrənir.",
+  "materials": "oyuncaq qoç, ev heyvanlarının şəkilləri, heyvan hissələrinin kartları (buynuz, yal, quyruq, bığ), oyuncaq tövlə və ya ip (\"hasar\"), ot dəstəsi, kiçik su qabı, heyvan maskaları.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Bu, payızda keçdiyimiz mövzunun möhkəmləndirilməsidir — indi qış və qulluq üzərində dururuq. Yad heyvanı sığallamırıq. Heyvana toxunandan sonra əlləri yuyuruq."
+ },
+ "motivation": {
+  "title": "Qıvrımın dəvəti",
+  "sub": "Tövlədə isti və rahatdır.",
+  "scene": [
+   "ram",
+   "barn",
+   "snowflake"
+  ],
+  "bubble": "Mee! Tövləmə gəlin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qıvrım: \"Salam, dostlar!\""
+   ],
+   [
+    "Qışı xatırlayırıq",
+    "\"Çöldə soyuqdur, qar yağır.\""
+   ],
+   [
+    "Tövləyə giririk",
+    "\"Dostlarımla tanış olun!\""
+   ]
+  ],
+  "teacher": "qoçu göstərir, onun adından danışır, qıvrım yununu göstərir.",
+  "child": "salamlaşır, qoçun yununu sığallayır, adını deyir.",
+  "notes": "Müəllim: \"Qıvrımın yunu qıvrım-qıvrımdır, buynuzları burulub. Qışda o, dostları ilə tövlədə yaşayır. Gəlin, görək orada kimlər var.\""
+ },
+ "concept": {
+  "title": "Kim necədir?",
+  "sub": "Hər heyvanın öz görünüşü var.",
+  "visual": [
+   [
+    "horse",
+    "At — yallı"
+   ],
+   [
+    "cow",
+    "İnək — buynuzlu"
+   ],
+   [
+    "ewe",
+    "Qoyun — yunlu"
+   ],
+   [
+    "cat",
+    "Pişik — bığlı"
+   ]
+  ],
+  "facts": [
+   "Ev heyvanları insanın yanında yaşayır",
+   "İnsan onlara qulluq edir"
+  ],
+  "teacher": "heyvanı göstərir: \"At necədir? Yallıdır.\"",
+  "child": "təkrar edir: \"İnək buynuzludur.\"",
+  "notes": "Əsas sözlər: YAL, BUYNUZ, YUN, BIĞ, QUYRUQ. Söz + jest: buynuz — barmaqlar başın üstündə; bığ — barmaqla yanaqda xətt çəkirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "ram"
+   ],
+   [
+    "Kimin buynuzu var?",
+    "cow"
+   ],
+   [
+    "Qoyunun nəyi var?",
+    "ewe"
+   ],
+   [
+    "İt evi necə qoruyur?",
+    "dog"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Qoyunun yunu var.\"",
+  "notes": "Cavablar: 1) Qoç Qıvrım. 2) İnəyin, keçinin. 3) Yunu. 4) Hürür — \"hav-hav\". Uşaq tam cümlə deyir: \"İnəyin buynuzu var.\""
+ },
+ "more": {
+  "title": "Qışda heyvanlar",
+  "sub": "Soyuqda harada yaşayırlar?",
+  "cols": [
+   [
+    "barn",
+    "Tövlədə",
+    "İnək, at, qoyun."
+   ],
+   [
+    "hut",
+    "İtxanada",
+    "İt evi qoruyur."
+   ],
+   [
+    "house",
+    "Evdə",
+    "Pişik isti yerdə."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda inək harada yaşayır?\"",
+  "child": "heyvanın evini tapır, cümlə deyir: \"İnək tövlədədir.\"",
+  "notes": "Qışda çöldə ot yoxdur — insan heyvanlar üçün yayda ot yığıb saxlayır. Tövlənin qapısını bağlayırlar ki, içəri soyuq girməsin."
+ },
+ "life": {
+  "title": "Heyvan bizə kömək edir",
+  "sub": "Biz də ona kömək edirik.",
+  "items": [
+   [
+    "glass_of_milk",
+    "İnək süd verir"
+   ],
+   [
+    "yarn",
+    "Qoyun yun verir"
+   ],
+   [
+    "dog",
+    "İt evi qoruyur"
+   ],
+   [
+    "horse",
+    "At yük daşıyır"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, sual verir: \"Corab nədən toxunur?\"",
+  "child": "heyvanı tapır: \"Qoyunun yunundan.\"",
+  "notes": "Bu, payızdan tanış məlumatdır — uşaqlar özləri xatırlasın. Müəllim yalnız yönəldir: \"Bəs at nə edir?\""
+ },
+ "task1": {
+  "title": "Kimin hissəsi?",
+  "sub": "Hissəyə bax — heyvanı tap.",
+  "corner": "ram",
+  "cards": [
+   [
+    "horse_face",
+    "Yal",
+    "Atındır."
+   ],
+   [
+    "cow_face",
+    "Buynuz",
+    "İnəyindir."
+   ],
+   [
+    "cat_face",
+    "Bığ",
+    "Pişiyindir."
+   ]
+  ],
+  "teacher": "hissə kartını göstərir: \"Bu yal kimindir?\"",
+  "child": "heyvanı tapır, cümlə deyir: \"Bu, atın yalıdır.\"",
+  "notes": "Hər uşaq bir kart götürür. Çətinlik olanda müəllim tapmaca deyir: \"Uzun yalı var, kişnəyir.\" (at)"
+ },
+ "task2": {
+  "title": "Heyvana qulluq",
+  "sub": "Qışda nə edirik?",
+  "cards": [
+   [
+    "sheaf_of_rice",
+    "Ot veririk",
+    "Yayda yığılan ot."
+   ],
+   [
+    "droplet",
+    "Su veririk",
+    "İlıq, təmiz su."
+   ],
+   [
+    "broom",
+    "Tövləni təmizləyirik",
+    "Təmiz, isti olsun."
+   ]
+  ],
+  "teacher": "oyuncaq heyvanları göstərir: \"Qıvrıma nə lazımdır?\"",
+  "child": "oyuncaq qaba ot, su qoyur, işini deyir.",
+  "notes": "Bu həftə \"Təmizkar pişik\" şeirini oxuyuruq — pişik də təmizliyi sevir. Evdə heyvanı olan uşaqlar qulluğu danışır."
+ },
+ "game": {
+  "title": "Oyun: \"Hasar və heyvanlar\"",
+  "sub": "Qapı açıldı! · 4 dəqiqə",
+  "scene": [
+   "horse",
+   "cow",
+   "goat",
+   "barn"
+  ],
+  "caption": "Əl-ələ tutan uşaqlar — hasar",
+  "steps": [
+   [
+    "Heyvanlar gəzir",
+    "Maska ilə çəməndə gəzirik."
+   ],
+   [
+    "\"Qar yağır!\"",
+    "Hasarın qapısı açılır."
+   ],
+   [
+    "Tövləyə qaç",
+    "Hamı içəri, qapı bağlanır."
+   ]
+  ],
+  "rule": "qapıdan növbə ilə keçirik, itələşmirik.",
+  "teacher": "\"Qar yağır!\" deyir, hasarın qapısını açır.",
+  "child": "heyvan kimi gəzir, səsini çıxarır, tövləyə girir.",
+  "notes": "Hasarda 4–5 uşaq dayanır, qalanları heyvandır. Sonra rollar dəyişir. Sonda tövlədəki heyvanları sayırıq: 1, 2, 3."
+ },
+ "summary": {
+  "rows": [
+   [
+    "At, inək, qoyun, keçi, it, pişik",
+    "horse",
+    "cow"
+   ],
+   [
+    "At yallı, inək buynuzlu",
+    "horse_face",
+    "cow_face"
+   ],
+   [
+    "Qışda heyvanlar tövlədə",
+    "barn",
+    "snowflake"
+   ],
+   [
+    "Heyvanlara qulluq edirik",
+    "sheaf_of_rice",
+    "droplet"
+   ]
+  ],
+  "question": "Sən hansı heyvana qulluq etmək istərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "heyvanın adını və qulluğunu deyir.",
+  "notes": "Refleksiya: \"Pişik necədir? (bığlı) Qışda inək harada yaşayır? (tövlədə)\" Evdə valideynlə heyvanlar haqqında danışmağı tapşırın."
+ },
+ "final": {
+  "line1": "Heyvanlara",
+  "line2": "qulluq edirik!",
+  "chant": "\"At — ihaha, inək — möö, tövlə isti, qış gözəl!\"",
+  "hero": "ram",
+  "row": [
+   "horse",
+   "cow",
+   "clapping_hands"
+  ],
+  "notes": "Qıvrım deyir: \"Sağ olun, dostlar! Tövləmiz isti oldu.\" Uşaqlar ona ot verib əl yelləyir."
+ }
+}

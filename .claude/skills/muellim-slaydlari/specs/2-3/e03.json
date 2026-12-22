@@ -1,0 +1,300 @@
+{
+ "n": 3,
+ "section": "Ətraf mühitlə tanışlıq və nitq inkişafı",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "title": "Tərbiyəçi və dayə ilə tanışlıq",
+ "slug": "e03-terbiyeci-ve-daye-2-3-yas",
+ "cover": {
+  "line1": "Tərbiyəçi",
+  "line2": "və dayə",
+  "size": 46,
+  "sub": "Tutuquşu Danışqan bizə kömək edənləri tanıyır!",
+  "icons": [
+   "Parrot",
+   "Woman teacher",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Woman teacher",
+   "Broom",
+   "Bowl with spoon",
+   "Red heart"
+  ],
+  "deco": "Sun"
+ },
+ "plan": {
+  "icons": [
+   "Parrot",
+   "Light bulb",
+   "Woman teacher",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Tutuquşu Danışqan gəldi"
+   ],
+   [
+    "Tərbiyəçi kimdir?",
+    "Dayə kimdir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kim nə edir?",
+    "Dayəyə kömək",
+    "Oyun: \"Tutuquşu soruşur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq tərbiyəçisinin və dayəsinin adını deyir (və ya göstərir); tərbiyəçinin oynatdığını, öyrətdiyini, dayənin yemək verdiyini, təmizlik etdiyini bilir; onlara \"sağ ol\" deməyi öyrənir.",
+  "materials": "oyuncaq tutuquşu, tərbiyəçi və dayənin fotoları (və ya şəkilləri), oyuncaq qab-qacaq, kiçik süpürgə, salfet, səbət.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Mümkünsə dayəni məşğələyə dəvət edin — uşaqlar onu salamlayır. Adları hörmətlə, tam deyin: \"Səbinə müəllimə\", \"Gülnarə xala\"."
+ },
+ "motivation": {
+  "title": "Tutuquşu Danışqan gəldi!",
+  "sub": "O, hər sözü təkrar etməyi sevir.",
+  "scene": [
+   "Parrot",
+   "Speech balloon",
+   "Sparkles"
+  ],
+  "bubble": "Bağçada sizə kim kömək edir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tutuquşu: \"Salam! Salam!\""
+   ],
+   [
+    "Soruşur",
+    "\"Bu xanım kimdir?\""
+   ],
+   [
+    "Təkrar edir",
+    "\"Müəllimə! Müəllimə!\""
+   ]
+  ],
+  "teacher": "tutuquşunu göstərir, onun səsi ilə sözləri iki dəfə təkrar edir.",
+  "child": "tutuquşunun ardınca sözləri təkrar edir, gülür.",
+  "notes": "Müəllim: \"Danışqan çox maraqlı quşdur — eşitdiyini təkrar edir. Gəlin, ona bağçada bizə kömək edənlərin adını öyrədək!\""
+ },
+ "concept": {
+  "title": "Bizə kim kömək edir?",
+  "sub": "Tərbiyəçi və dayə.",
+  "visual": [
+   [
+    "Woman teacher",
+    "Tərbiyəçi"
+   ],
+   [
+    "Puzzle piece",
+    "Oynadır, öyrədir"
+   ],
+   [
+    "Nanny",
+    "Dayə"
+   ],
+   [
+    "Broom",
+    "Təmizləyir, yedirir"
+   ]
+  ],
+  "facts": [
+   "Tərbiyəçi bizimlə oynayır",
+   "Dayə bizə yemək verir"
+  ],
+  "teacher": "fotoları göstərir: \"Bu — Səbinə müəllimədir. Bu — Gülnarə xaladır.\"",
+  "child": "fotoları göstərir, adları təkrar edir.",
+  "notes": "Əsas sözlər: TƏRBİYƏÇİ (müəllimə), DAYƏ (xala). Uşaq adı tam deyə bilməsə, \"müəllimə\", \"xala\" demək kifayətdir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "Woman teacher"
+   ],
+   [
+    "Müəllimə nə edir?",
+    "Puzzle piece"
+   ],
+   [
+    "Dayə nə edir?",
+    "Bowl with spoon"
+   ],
+   [
+    "\"Sağ ol\" de!",
+    "Red heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir. Cavablar: müəllimə; oynadır; yemək verir.",
+  "child": "bir-iki sözlə cavab verir, göstərir, \"sağ ol\" deyir.",
+  "notes": "Cavablar: 1) Müəllimə (adı). 2) Oynadır, öyrədir, nağıl danışır. 3) Yemək verir, təmizləyir. 4) Uşaq \"sağ ol\" deyir."
+ },
+ "more": {
+  "title": "Dayə nə edir?",
+  "sub": "Gülnarə xalanın işi.",
+  "cols": [
+   [
+    "Bowl with spoon",
+    "Yemək verir",
+    "Dadlı yemək."
+   ],
+   [
+    "Broom",
+    "Süpürür",
+    "Otaq təmiz olur."
+   ],
+   [
+    "Bed",
+    "Yataq düzəldir",
+    "Rahat yatırıq."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər işi hərəkətlə göstərir.",
+  "child": "yemək verir — qaşıq, süpürür — süpürgə, yataq düzəldir — əllərlə hamarlayır.",
+  "notes": "Söz-hərəkət: \"Yemək verir — qaşıq, süpürür — süpür-süpür, yataq düzəldir — hamar-hamar!\""
+ },
+ "life": {
+  "title": "Bağçada kimlər işləyir?",
+  "sub": "Bizə kömək edənlər.",
+  "items": [
+   [
+    "Woman teacher",
+    "Tərbiyəçi"
+   ],
+   [
+    "Cook",
+    "Aşpaz"
+   ],
+   [
+    "Woman health worker",
+    "Tibb bacısı"
+   ],
+   [
+    "Broom",
+    "Dayə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Onların hamısı bizə kömək edir.\"",
+  "child": "şəklə baxır, adını deyir, \"sağ ol\" deyir.",
+  "notes": "Hər şəkildən sonra uşaqlar əlini ürəyinə qoyub \"sağ ol\" deyir — minnətdarlıq vərdişi."
+ },
+ "task1": {
+  "title": "Kim nə edir?",
+  "sub": "Şəkli düz yerə qoy!",
+  "corner": "Woman teacher",
+  "cards": [
+   [
+    "Woman teacher",
+    "Müəllimə",
+    "Oyuncaq, kitab."
+   ],
+   [
+    "Nanny",
+    "Dayə",
+    "Qab, süpürgə."
+   ],
+   [
+    "Basket",
+    "Səbətə qoy",
+    "Düz səbətə."
+   ]
+  ],
+  "teacher": "iki səbət qoyur (müəllimə və dayə fotoları ilə), əşyaları paylayır.",
+  "child": "əşyanı götürür, uyğun səbətə qoyur: qab — dayəyə, kitab — müəllimə.",
+  "notes": "4–6 əşya kifayətdir. Uşaq qoyanda soruşun: \"Bu kimindir? Niyə?\" — bir sözlə cavab da yaxşıdır."
+ },
+ "task2": {
+  "title": "Dayəyə kömək",
+  "sub": "Biz də kömək edə bilərik!",
+  "cards": [
+   [
+    "Spoon",
+    "Qaşıqları düz",
+    "Masaya."
+   ],
+   [
+    "Roll of paper",
+    "Salfet qoy",
+    "Hər boşqaba."
+   ],
+   [
+    "Teddy bear",
+    "Oyuncaqları yığ",
+    "Səbətə."
+   ]
+  ],
+  "teacher": "oyuncaq masada qab-qacaq qoyur, uşaqlara kiçik tapşırıq verir.",
+  "child": "qaşıq və salfet düzür, oyuncaqları səbətə yığır.",
+  "notes": "Uşaqlar dayəyə kömək etməyin xoş olduğunu hiss etsin: \"Gülnarə xala sevinəcək!\" Sonra hamı \"Sağ ol, xala!\" deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Tutuquşu soruşur\"",
+  "sub": "De və təkrar et · 3–4 dəqiqə",
+  "scene": [
+   "Parrot",
+   "Woman teacher",
+   "Nanny",
+   "Speech balloon"
+  ],
+  "caption": "Tutuquşu müəllimin əlində",
+  "steps": [
+   [
+    "Tutuquşu soruşur",
+    "\"Bu kimdir?\" (foto)"
+   ],
+   [
+    "Uşaq cavab verir",
+    "\"Müəllimə!\" / \"Dayə!\""
+   ],
+   [
+    "Tutuquşu təkrar edir",
+    "Hamı birlikdə — 2 dəfə."
+   ]
+  ],
+  "rule": "bir-birimizi dinləyirik, növbə ilə danışırıq.",
+  "teacher": "tutuquşu ilə fotoları göstərir, cavabdan sonra tutuquşunun səsi ilə təkrar edir.",
+  "child": "cavab verir, sonra hamı ilə birlikdə sözü təkrar edir.",
+  "notes": "Sözləri fərqli tonla təkrarlayın: pıçıltı, ucadan, yavaş — uşaqlar çox sevir. Hər cavab tərif alır — hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Tərbiyəçimizi tanıdıq",
+    "Woman teacher"
+   ],
+   [
+    "Dayəmizi tanıdıq",
+    "Nanny"
+   ],
+   [
+    "Dayəyə kömək etdik",
+    "Spoon"
+   ],
+   [
+    "\"Sağ ol\" dedik",
+    "Red heart",
+    "Parrot"
+   ]
+  ],
+  "question": "Müəlliməmizin adı nədir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, müəllimənin və dayənin adını deyir.",
+  "notes": "Refleksiya: \"Bizimlə kim oynayır? (müəllimə) Kim yemək verir? (dayə) Onlara nə deyirik? (sağ ol!)\""
+ },
+ "final": {
+  "line1": "Sağ ol,",
+  "line2": "köməkçilərimiz!",
+  "chant": "\"Müəlliməm oynadır, xalam yedirir — sağ olun!\"",
+  "hero": "Parrot",
+  "row": [
+   "Woman teacher",
+   "Red heart",
+   "Clapping hands"
+  ],
+  "notes": "Tutuquşu Danışqan təkrar edir: \"Sağ olun! Sağ olun!\" — hamı gülür və əl çalır."
+ }
+}

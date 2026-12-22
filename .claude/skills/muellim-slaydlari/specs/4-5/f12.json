@@ -1,0 +1,300 @@
+{
+ "n": 12,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Ardıcıl hoppanma və ipin üstündən hoppanma",
+ "slug": "f12-kenquru-ana-bala-hoppanma-4-5-yas",
+ "cover": {
+  "line1": "Ana və bala",
+  "line2": "hoppanır!",
+  "size": 42,
+  "sub": "Kenquru ana balası ilə oynayır!",
+  "icons": [
+   "kangaroo",
+   "house_with_garden",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "hoop",
+   "jump_rope",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "kangaroo",
+   "light_bulb",
+   "hoop",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kenquru ana balasını çağırır"
+   ],
+   [
+    "İsinmə: \"Kenquru bala\"",
+    "Ardıcıl hoppanma",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Halqalardan halqaya",
+    "İpin üstündən",
+    "Oyun: \"Ana kenquru\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayaqla 4 halqadan ardıcıl hoppanır, yerə qoyulmuş ipin üstündən hoppanır; ana və balaların əlaqəsi haqqında danışır.",
+  "materials": "oyuncaq kenquru, 4 halqa, yerə qoyulmuş uzun ip (hündürlüyü 0), 5 qum kisəciyi, fit, mat.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Halqalar mat üzərində, arası 20–30 sm. İp yerdə düz uzanır, hündürlük yoxdur. Hoppanma hündürlüyü 10 sm-dən çox deyil."
+ },
+ "motivation": {
+  "title": "Kenquru ana balasını çağırır!",
+  "sub": "Analar balalarını qoruyur.",
+  "scene": [
+   "kangaroo",
+   "house_with_garden",
+   "red_heart"
+  ],
+  "bubble": "Balam, gəl! Birlikdə hoppanaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kenquru: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Ana və bala",
+    "\"Ana balasını çantasında gəzdirir.\""
+   ],
+   [
+    "İsinirik",
+    "\"Kenquru bala\": yerində yüngül hoppan."
+   ]
+  ],
+  "teacher": "kenquruyu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "kenquru ilə salamlaşır, isinir.",
+  "notes": "İsinmə \"Kenquru bala\": qollar sinədə, dizləri bükürük, yerində 5 dəfə yüngül hoppanırıq, nəfəs alıb verir."
+ },
+ "concept": {
+  "title": "Ardıcıl hoppanma",
+  "sub": "Halqadan halqaya.",
+  "visual": [
+   [
+    "hoop",
+    "Halqa"
+   ],
+   [
+    "up_arrow",
+    "Hoppan"
+   ],
+   [
+    "footprints",
+    "İki ayaq birgə"
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs ver"
+   ]
+  ],
+  "facts": [
+   "Dizlər bükülü, yumşaq enirik",
+   "Qollar irəli, bədən düz"
+  ],
+  "teacher": "halqada durub göstərir.",
+  "child": "baxır, birlikdə hoppanır.",
+  "notes": "Başlanğıc: ayaqlar birgə, dizlər bükülü. Hərəkət: qollar irəli, iki ayaqla hop. Enmə yumşaq. Ardıcıl 4 hop, sonra dincəlmə."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kenquru kimdir?",
+    "kangaroo"
+   ],
+   [
+    "Balası harada olur?",
+    "red_heart"
+   ],
+   [
+    "Halqaya necə hoppanırıq?",
+    "hoop"
+   ],
+   [
+    "Yerə necə düşürük?",
+    "footprints"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kenquru. 2) Anasının yanında. 3) İki ayaqla. 4) Yumşaq."
+ },
+ "more": {
+  "title": "Hoppanma qaydaları",
+  "sub": "Kenquru bala kimi.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Bükülü."
+   ],
+   [
+    "footprints",
+    "Ayaqlar",
+    "Birlikdə."
+   ],
+   [
+    "raised_hand",
+    "Qollar",
+    "Tarazlıq saxlayır."
+   ]
+  ],
+  "teacher": "qaydaları göstərir.",
+  "child": "dizlərini bükür.",
+  "notes": "Halqaların kənarında basmaq olmaz, sürüşə bilər. Hər 4 hopdan sonra dincəlmə."
+ },
+ "life": {
+  "title": "Analar və balalar",
+  "sub": "Hər ananın balası var.",
+  "items": [
+   [
+    "cow",
+    "İnək və buzov"
+   ],
+   [
+    "goat",
+    "Keçi və oğlaq"
+   ],
+   [
+    "chicken",
+    "Toyuq və cücə"
+   ],
+   [
+    "woman",
+    "Ana və uşaq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kimin balası kimdir?\"",
+  "child": "şəklə baxır, ana və balanı tapır.",
+  "notes": "Tərbiyəvi an: ana balalarını sevir və qoruyur, biz də anamızı sevirik."
+ },
+ "task1": {
+  "title": "Halqalardan halqaya!",
+  "sub": "Kenquru kimi hoppan.",
+  "corner": "kangaroo",
+  "cards": [
+   [
+    "hoop",
+    "Halqa",
+    "Birinci halqada dur."
+   ],
+   [
+    "up_arrow",
+    "Hoppan",
+    "İki ayaqla növbəti halqaya."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Sonuncuda əl çal."
+   ]
+  ],
+  "teacher": "halqaları düzür, əvvəl özü hoppanır.",
+  "child": "4 halqadan ardıcıl hoppanır.",
+  "notes": "Hər uşaq 2 dəfə keçir. Sayırıq: \"Bir, iki, üç, dörd!\" (4 halqa)."
+ },
+ "task2": {
+  "title": "İpin üstündən",
+  "sub": "Yerdə uzanan ip.",
+  "cards": [
+   [
+    "jump_rope",
+    "İp",
+    "Düz uzanır, dayan."
+   ],
+   [
+    "up_arrow",
+    "Hoppan",
+    "Üstündən iki ayaqla."
+   ],
+   [
+    "sandbag",
+    "Kisəcik",
+    "Sonda götür."
+   ]
+  ],
+  "teacher": "ipi yerə düz qoyur, nümunə verir.",
+  "child": "ipin üstündən hoppanır, sonda kisəcik götürür.",
+  "notes": "İp yerdə, hündürlüyü yoxdur. Hər uşaq 3 dəfə. Kisəcik balaca \"bala\" kimi ananın yanına qoyulur."
+ },
+ "game": {
+  "title": "Oyun: \"Ana kenquru\"",
+  "sub": "Siqnala diqqət · 4 dəqiqə",
+  "scene": [
+   "kangaroo",
+   "hoop",
+   "sandbag",
+   "house_with_garden"
+  ],
+  "caption": "Halqa — ananın yanı, kisəcik — bala",
+  "steps": [
+   [
+    "Balanı tap",
+    "Kisəciyi götür."
+   ],
+   [
+    "Ana yanına hoppan",
+    "Halqalarla hoppan."
+   ],
+   [
+    "Anaya ver",
+    "Kisəciyi anaya təhvil ver."
+   ]
+  ],
+  "rule": "bir halqada bir uşaq, kisəciyi atmırıq.",
+  "teacher": "ana kenquru rolunda halqada dayanır.",
+  "child": "balanı (kisəciyi) anaya aparır.",
+  "notes": "Oyun 3 dövrə. Balalar 5 ədəddir, birlikdə sayırıq. Hər dəfə yeni uşaq ana olur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Halqalardan hoppandıq",
+    "hoop"
+   ],
+   [
+    "İpin üstündən keçdik",
+    "jump_rope"
+   ],
+   [
+    "Yumşaq düşdük",
+    "footprints"
+   ],
+   [
+    "Ana və balaları tapdıq",
+    "kangaroo",
+    "red_heart"
+   ]
+  ],
+  "question": "Anan sənə nə edir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, anası barədə danışır.",
+  "notes": "Sakitləşdirmə: \"Bala anasının yanında\" — uşaqlar çömbəlib başı dizlərinə qoyur, burundan sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "kenqurusan!",
+  "chant": "\"Hop-hop, halqadan halqaya, anamın yanına!\"",
+  "hero": "kangaroo",
+  "row": [
+   "hoop",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Kenquru: \"Balam sizinlə hoppanmağı öyrəndi! Sağ olun.\""
+ }
+}

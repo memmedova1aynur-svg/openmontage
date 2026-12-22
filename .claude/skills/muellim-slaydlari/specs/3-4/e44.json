@@ -1,0 +1,300 @@
+{
+ "n": 44,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Sirkdə\"",
+ "slug": "e44-sirkde-3-4-yas",
+ "cover": {
+  "line1": "Sirkdə",
+  "line2": "",
+  "size": 48,
+  "sub": "Pudel Fırfır tamaşaya dəvət edir!",
+  "icons": [
+   "poodle",
+   "circus_tent",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "person_juggling",
+   "seal",
+   "balloon",
+   "ticket"
+  ],
+  "deco": "confetti_ball"
+ },
+ "plan": {
+  "icons": [
+   "poodle",
+   "light_bulb",
+   "circus_tent",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Fırfırın dəvəti"
+   ],
+   [
+    "Sirk nədir?",
+    "Sirkdə necə otururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kim nə edir?",
+    "Təlxəyin üzü",
+    "Oyun: \"Bizim sirk\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq sirki, arenanı, sirk artistlərini (təlxək, akrobat, jonqlyor) tanıyır və adlandırır; artistin nə etdiyini sadə cümlə ilə deyir; tamaşada özünü necə aparmağı bilir.",
+  "materials": "oyuncaq pudel, təlxək şəkli, sirk şəkilləri, \"bilet\" kartları, kiçik toplar, rəngli lentlər, şarlar, təlxək burnu (köpük), dairə üçün ip (\"arena\").",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Mayallaq və təhlükəli hərəkətləri təkrar etmirik — yalnız müəllimin göstərdiyini edirik. Şar partlasa, qorxmamaq üçün əvvəlcədən xəbərdarlıq edin."
+ },
+ "motivation": {
+  "title": "Fırfırın dəvəti",
+  "sub": "Sirk şəhərimizə gəlib!",
+  "scene": [
+   "poodle",
+   "circus_tent",
+   "balloon"
+  ],
+  "bubble": "Hav! Tamaşa başlayır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Fırfır: \"Salam, balaca tamaşaçılar!\""
+   ],
+   [
+    "Bilet alırıq",
+    "\"Biletsiz girmək olmaz!\""
+   ],
+   [
+    "Oturuşuruq",
+    "Arenanın ətrafında yer tuturuq."
+   ]
+  ],
+  "teacher": "pudeli göstərir, bilet paylayır, uşaqları dairə ətrafında oturdur.",
+  "child": "bileti alır, yerini tapır, əl çalır.",
+  "notes": "Müəllim: \"Pudel Fırfır sirkdə çıxış edir — o, hoppanır, rəqs edir. Bu gün biz sirkdəyik! Gəlin, görək orada daha kimlər var.\""
+ },
+ "concept": {
+  "title": "Sirk nədir?",
+  "sub": "Şən tamaşa evi.",
+  "visual": [
+   [
+    "circus_tent",
+    "Sirk"
+   ],
+   [
+    "clown_face",
+    "Təlxək"
+   ],
+   [
+    "person_juggling",
+    "Jonqlyor"
+   ],
+   [
+    "seal",
+    "Suiti"
+   ]
+  ],
+  "facts": [
+   "Sirkdə artistlər arenada çıxış edir",
+   "Tamaşaçılar ətrafda oturub baxır"
+  ],
+  "teacher": "şəkilləri göstərir, adları deyir: \"Arena — dəyirmi meydançadır.\"",
+  "child": "sözləri təkrar edir: \"Sirk. Arena. Təlxək.\"",
+  "notes": "Əsas sözlər: SİRK, ARENA, ARTİST, TƏLXƏK, TAMAŞAÇI. Arena dəyirmidir — yerdəki ipi göstəririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "clown_face"
+   ],
+   [
+    "Bu nə edir?",
+    "person_juggling"
+   ],
+   [
+    "Suiti harada üzür?",
+    "seal"
+   ],
+   [
+    "Tamaşa xoşumuza gələndə nə edirik?",
+    "clapping_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Topları atır.\"",
+  "notes": "Cavablar: 1) Təlxək. 2) Jonqlyor topları atıb tutur. 3) Suda. 4) Əl çalırıq. Uşaq cümlə qurur: \"Təlxək güldürür.\""
+ },
+ "more": {
+  "title": "Sirkdə necə otururuq?",
+  "sub": "Biz nəzakətli tamaşaçıyıq.",
+  "cols": [
+   [
+    "seat",
+    "Yerimizdə",
+    "Qalxmırıq, qaçmırıq."
+   ],
+   [
+    "shushing_face",
+    "Sakit",
+    "Musiqini dinləyirik."
+   ],
+   [
+    "clapping_hands",
+    "Əl çalırıq",
+    "Artistə \"sağ ol\"."
+   ]
+  ],
+  "teacher": "qaydaları göstərir, uşaqlarla birlikdə məşq edir.",
+  "child": "düz oturur, sakit olur, sonra əl çalır.",
+  "notes": "Arenaya girmirik — orada artistlər işləyir. Müəllim: \"Artistlər çox məşq edir. Biz onlara alqışla təşəkkür edirik.\""
+ },
+ "life": {
+  "title": "Sirkdə daha kimlər var?",
+  "sub": "Hamı çalışır.",
+  "items": [
+   [
+    "person_cartwheeling",
+    "Akrobat"
+   ],
+   [
+    "horse",
+    "At"
+   ],
+   [
+    "poodle",
+    "Hoppanan it"
+   ],
+   [
+    "musical_notes",
+    "Musiqiçilər"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Akrobat çox çevikdir.\"",
+  "child": "şəkli adlandırır, kimi bəyəndiyini deyir.",
+  "notes": "Sirkdə heyvanlara təlimçi qulluq edir. Akrobat mayallaq aşır — biz bunu təkrar etmirik, o, uzun illər məşq edib."
+ },
+ "task1": {
+  "title": "Kim nə edir?",
+  "sub": "Artisti işinə görə tap.",
+  "corner": "circus_tent",
+  "cards": [
+   [
+    "person_juggling",
+    "Jonqlyor",
+    "Topları atır, tutur."
+   ],
+   [
+    "clown_face",
+    "Təlxək",
+    "Hamını güldürür."
+   ],
+   [
+    "person_cartwheeling",
+    "Akrobat",
+    "Mayallaq aşır."
+   ]
+  ],
+  "teacher": "işi deyir: \"Kim hamını güldürür?\"",
+  "child": "kartı tapır, cümlə ilə cavab verir: \"Təlxək güldürür.\"",
+  "notes": "Hər uşaq bir artist haqqında cümlə deyir. Müəllim \"nə edir?\" sualını təkrarlayır — fel işlətməyi öyrədirik."
+ },
+ "task2": {
+  "title": "Təlxəyin üzü",
+  "sub": "Duyğunu göstər!",
+  "cards": [
+   [
+    "smiling_face_with_smiling_eyes",
+    "Sevinir",
+    "Gülümsəyirik."
+   ],
+   [
+    "crying_face",
+    "Kədərlənir",
+    "Dodaqları büzürük."
+   ],
+   [
+    "face_with_open_mouth",
+    "Təəccüblənir",
+    "\"Ooo!\" deyirik."
+   ]
+  ],
+  "teacher": "təlxək burnunu taxır, duyğunu göstərir, adını deyir.",
+  "child": "duyğunu üzündə göstərir, adını deyir.",
+  "notes": "Sual: \"Təlxək niyə kədərləndi? (şarı uçdu)\" — uşaq səbəb düşünür. Sonda hamı birlikdə sevinir: \"Şar tapıldı!\""
+ },
+ "game": {
+  "title": "Oyun: \"Bizim sirk\"",
+  "sub": "Hər kəs artistdir! · 4 dəqiqə",
+  "scene": [
+   "clown_face",
+   "person_juggling",
+   "balloon",
+   "ribbon"
+  ],
+  "caption": "İp — arena, qrup — tamaşaçılar",
+  "steps": [
+   [
+    "Rol seç",
+    "Təlxək, jonqlyor, fil."
+   ],
+   [
+    "Çıxış et",
+    "Arenaya çıx, göstər."
+   ],
+   [
+    "Alqış!",
+    "Tamaşaçılar əl çalır."
+   ]
+  ],
+  "rule": "artistə gülmürük, alqışlayırıq; arenaya növbə ilə çıxırıq.",
+  "teacher": "aparıcı olur: \"Arenada — jonqlyor Aysu!\"",
+  "child": "kiçik topu atıb tutur, lentlə rəqs edir, fil kimi yeriyir.",
+  "notes": "Hər uşaq 20–30 saniyə \"çıxış\" edir. Utancaq uşaq müəllimlə birlikdə çıxır. Sonda hamı birlikdə təzim edir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sirkdə arena var",
+    "circus_tent"
+   ],
+   [
+    "Təlxək, akrobat, jonqlyor",
+    "clown_face",
+    "person_juggling"
+   ],
+   [
+    "Tamaşaçı sakit oturur, əl çalır",
+    "clapping_hands"
+   ],
+   [
+    "Duyğuları göstərdik",
+    "smiling_face_with_smiling_eyes"
+   ]
+  ],
+  "question": "Sən sirkdə kim olmaq istərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "seçdiyi artisti deyir: \"Mən təlxək olaram.\"",
+  "notes": "Refleksiya: \"Jonqlyor nə edir? (topları atır) Sirkdə necə otururuq? (sakit)\""
+ },
+ "final": {
+  "line1": "Sirk",
+  "line2": "şənlikdir!",
+  "chant": "\"Təlxək gülür — ha-ha-ha, biz alqışlayırıq — şap-şap-şap!\"",
+  "hero": "poodle",
+  "row": [
+   "balloon",
+   "confetti_ball",
+   "clapping_hands"
+  ],
+  "notes": "Fırfır uşaqlara təzim edir: \"Ən yaxşı tamaşaçılar sizsiniz!\" Hər uşaq ona əl yelləyir."
+ }
+}

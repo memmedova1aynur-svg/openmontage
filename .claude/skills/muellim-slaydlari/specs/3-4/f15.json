@@ -1,0 +1,302 @@
+{
+ "n": 15,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Skamyanın üzəri ilə sürünmək",
+ "slug": "f15-skamyanin-uzeri-ile-surunmek-3-4-yas",
+ "cover": {
+  "line1": "Skamya üzəri ilə",
+  "line2": "sürünürük",
+  "size": 38,
+  "sub": "Qurdcuq Yaşılca almaya çatmaq istəyir!",
+  "icons": [
+   "worm",
+   "red_apple",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "pear",
+   "grapes",
+   "gym_bench"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "worm",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Yaşılca budaqdadır"
+   ],
+   [
+    "İsinmə: \"Bağçada\"",
+    "Skamyada sürünmə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dördayaq skamyada",
+    "Qarın üstə dartın",
+    "Oyun: \"Meyvə yığaq\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq gimnastika skamyası üzərində dördayaq, sonra qarın üstə əllərlə dartınaraq sürünür, düşmədən sona çatır; payız meyvələrini adlandırır.",
+  "materials": "oyuncaq qurd (və ya şəkli), gimnastika skamyası (hündürlüyü 25–30 sm), döşəkciklər, meyvə şəkilləri (alma, armud, üzüm, naringi), səbət.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Skamyanın hər iki yanında döşəkcik; müəllim yanda gedib sığortalayır. Skamyada yalnız bir uşaq."
+ },
+ "motivation": {
+  "title": "Yaşılca almaya çata bilmir!",
+  "sub": "Budaq uzundur — onunla birlikdə sürünək.",
+  "scene": [
+   "worm",
+   "red_apple",
+   "deciduous_tree"
+  ],
+  "bubble": "Almaya çatmaq istəyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yaşılca: \"Salam, dostlar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Alma budağın o başındadır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Bağçada\": dart, əyil, yığ."
+   ]
+  ],
+  "teacher": "qurdu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "qurdla salamlaşır, isinir.",
+  "notes": "İsinmə \"Bağçada\": pəncə üstə \"alma dəririk\", çömbəlib \"armud yığırıq\", sağa-sola əyilib \"səbəti daşıyırıq\", yerində hoppanırıq."
+ },
+ "concept": {
+  "title": "Skamyada necə sürünürük?",
+  "sub": "Budaq — skamya, düşmürük.",
+  "visual": [
+   [
+    "gym_bench",
+    "Skamyaya çıx"
+   ],
+   [
+    "person_kneeling",
+    "Dördayaq"
+   ],
+   [
+    "open_hands",
+    "Kənardan tut"
+   ],
+   [
+    "worm",
+    "İrəli sürün"
+   ]
+  ],
+  "facts": [
+   "Gözlərimiz qabağa baxır",
+   "Sakit nəfəs alırıq, tələsmirik"
+  ],
+  "teacher": "skamyaya dördayaq çıxıb yavaş sürünərək göstərir.",
+  "child": "skamyaya çıxır, müəllimin köməyi ilə sürünür.",
+  "notes": "Müəllim: \"Əllər skamyanın kənarlarından tutur, dizlər ortada. Əl — diz, əl — diz. Sonda ehtiyatla düşürük.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yaşılca hara gedir?",
+    "red_apple"
+   ],
+   [
+    "Skamyada necə sürünürük?",
+    "person_kneeling"
+   ],
+   [
+    "Payızda hansı meyvələr yetişir?",
+    "pear"
+   ],
+   [
+    "Skamyadan necə düşürük?",
+    "person_standing"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Almaya. 2) Dördayaq, əllə tutaraq. 3) Alma, armud, üzüm, naringi. 4) Yavaş, yan tərəfdən."
+ },
+ "more": {
+  "title": "İki cür sürünmə",
+  "sub": "Skamyada.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dördayaq",
+    "Əllər və dizlər üstə."
+   ],
+   [
+    "worm",
+    "Qarın üstə",
+    "Əllərlə dartınırıq."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Hər dartınmada ver."
+   ]
+  ],
+  "teacher": "hər iki üsulu göstərir.",
+  "child": "əvvəl dördayaq, sonra qarın üstə sınayır.",
+  "notes": "Qarın üstə sürünəndə əllər skamyanın kənarından tutub bədəni irəli dartır, ayaqlar düz."
+ },
+ "life": {
+  "title": "Payız meyvələri",
+  "sub": "Dadlı və faydalı.",
+  "items": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "grapes",
+    "Üzüm"
+   ],
+   [
+    "tangerine",
+    "Naringi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Payızda bağlarda meyvə yetişir.\"",
+  "child": "meyvəni adlandırır, rəngini deyir.",
+  "notes": "Tərbiyəvi an: meyvəni yuyub yeyirik; ağacdan meyvəni yalnız böyüklərlə dəririk."
+ },
+ "task1": {
+  "title": "Dördayaq skamyada!",
+  "sub": "Budaqla almaya çat.",
+  "corner": "worm",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamyaya çıx",
+    "Başlanğıcda."
+   ],
+   [
+    "person_kneeling",
+    "Sürün",
+    "Əllərlə kənardan tut."
+   ],
+   [
+    "red_apple",
+    "Almanı götür",
+    "Sonda düş, al."
+   ]
+  ],
+  "teacher": "skamyanın sonuna meyvə şəkilləri qoyur, yanında gedir.",
+  "child": "dördayaq sürünür, sonda düşüb meyvə götürür.",
+  "notes": "Hər uşaq 2 dəfə keçir. Növbəti uşaq öndəki skamyadan düşəndən sonra başlayır."
+ },
+ "task2": {
+  "title": "Qarın üstə dartın!",
+  "sub": "Qurd kimi sürünürük.",
+  "cards": [
+   [
+    "worm",
+    "Uzan",
+    "Qarın üstə skamyada."
+   ],
+   [
+    "open_hands",
+    "Dartın",
+    "Əllərlə kənarlardan."
+   ],
+   [
+    "basket",
+    "Meyvəni qoy",
+    "Səbətə — Yaşılcaya."
+   ]
+  ],
+  "teacher": "uşağın yanında gedir, lazım olsa kömək edir.",
+  "child": "qarın üstə əlləri ilə dartınaraq sürünür.",
+  "notes": "Skamyanın uzunluğunun yarısı da kifayətdir. Yorulan uşaq dördayaq davam edə bilər."
+ },
+ "game": {
+  "title": "Oyun: \"Meyvə yığaq\"",
+  "sub": "Musiqi ilə · 3–4 dəqiqə",
+  "scene": [
+   "worm",
+   "red_apple",
+   "grapes",
+   "basket"
+  ],
+  "caption": "Müəllim meyvə adı deyir — uşaq hərəkət edir",
+  "steps": [
+   [
+    "\"Alma!\"",
+    "Pəncə üstə dartınıb yuxarıdan dər."
+   ],
+   [
+    "\"Armud!\"",
+    "Çömbəl, yerdən yığ."
+   ],
+   [
+    "\"Üzüm!\"",
+    "Yanlara əyil, salxım dər."
+   ]
+  ],
+  "rule": "bir-birimizə mane olmuruq.",
+  "teacher": "musiqi zamanı meyvə adlarını növbə ilə deyir.",
+  "child": "musiqi ilə gəzir, meyvə adına uyğun hərəkət edir.",
+  "notes": "Tempi tədricən artırın, sonda yenə yavaşladın. 3 dövrə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Skamyada dördayaq süründük",
+    "gym_bench",
+    "person_kneeling"
+   ],
+   [
+    "Qarın üstə dartındıq",
+    "worm"
+   ],
+   [
+    "Meyvələri yığdıq",
+    "red_apple",
+    "basket"
+   ],
+   [
+    "Payız meyvələrini tanıdıq",
+    "pear",
+    "grapes"
+   ]
+  ],
+  "question": "Sən hansı payız meyvəsini sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, meyvəni deyir.",
+  "notes": "Sakitləşdirmə: \"Qurdcuq almada yatır\" — uşaqlar xalçada qıvrılıb uzanır, burundan sakit nəfəs alır, sonra yavaş dartınıb qalxır."
+ },
+ "final": {
+  "line1": "Sən güclü",
+  "line2": "və cəsursan!",
+  "chant": "\"Yavaş-yavaş, budaq-budaq, almaya çatdıq!\"",
+  "hero": "worm",
+  "row": [
+   "red_apple",
+   "gym_bench",
+   "clapping_hands"
+  ],
+  "notes": "Yaşılca: \"Almaya çatdım! Hamınıza bir dadlı meyvə!\""
+ }
+}

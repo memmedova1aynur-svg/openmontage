@@ -1,0 +1,302 @@
+{
+ "n": 36,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Ev heyvanları",
+ "slug": "e36-ev-heyvanlari-4-5-yas",
+ "cover": {
+  "line1": "Ev heyvanları",
+  "line2": "",
+  "size": 52,
+  "sub": "Buzov Nazlı həyətdə dostlarını gözləyir!",
+  "icons": [
+   "calf",
+   "cow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "dog",
+   "cat",
+   "horse",
+   "goat"
+  ],
+  "deco": "paw_prints"
+ },
+ "plan": {
+  "icons": [
+   "calf",
+   "light_bulb",
+   "cow",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Buzov Nazlı gəldi"
+   ],
+   [
+    "Ev heyvanları kimdir?",
+    "Bizə nə verir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kim necə səs çıxarır?",
+    "Kimin evi hardadır?",
+    "Oyun: \"Həyət sakinləri\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ev heyvanlarını (inək, at, qoyun, it, pişik) adlandırır; səslərini təqlid edir; onların insana verdiyi faydanı (süd, yun, qoruma) deyir; heyvana qayğı göstərməyin qaydalarını bilir.",
+  "materials": "oyuncaq buzov (və ya şəkli), ev heyvanlarının şəkilləri, süd, yun və sümük şəkli, halqalar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Tanımadığı heyvana toxunmuruq, onu qorxutmuruq; heyvana toxunandan sonra əllər yuyulur. Bu həftə \"Pambıqdan quzu\" quraşdırması ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Buzov Nazlı gəldi!",
+  "sub": "Həyət sakinləri.",
+  "scene": [
+   "calf",
+   "cow",
+   "house"
+  ],
+  "bubble": "Mö-ö! Dostlarım hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Nazlı: \"Mö-ö, salam!\""
+   ],
+   [
+    "Nə olub?",
+    "\"Həyətdə dostlarımı axtarıram.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, tapaq!\""
+   ]
+  ],
+  "teacher": "buzovu göstərir, yumşaq səslə danışır.",
+  "child": "buzova salam verir, kömək edir.",
+  "notes": "Müəllim: \"Nazlı ev heyvanlarının adını bilmir. Gəlin, ona öyrədək!\""
+ },
+ "concept": {
+  "title": "Ev heyvanları kimdir?",
+  "sub": "Onları insan bəsləyir.",
+  "visual": [
+   [
+    "cow",
+    "İnək"
+   ],
+   [
+    "horse",
+    "At"
+   ],
+   [
+    "ewe",
+    "Qoyun"
+   ],
+   [
+    "dog",
+    "İt"
+   ]
+  ],
+  "facts": [
+   "Ev heyvanlarını insan bəsləyir",
+   "Onlar bizə fayda verir"
+  ],
+  "teacher": "şəkli göstərir, adını deyir, səsini təqlid edir.",
+  "child": "adı deyir, səsini təkrar edir.",
+  "notes": "Əsas sözlər: İNƏK, AT, QOYUN, İT, PİŞİK. Nümunə: \"İnək süd verir.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nazlı kimdir?",
+    "calf"
+   ],
+   [
+    "İnək bizə nə verir?",
+    "glass_of_milk"
+   ],
+   [
+    "İt evi nə edir?",
+    "dog"
+   ],
+   [
+    "Pişik kimi tutur?",
+    "mouse"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümləyə yönəldir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Buzov. 2) Süd. 3) Evi qoruyur. 4) Siçanı."
+ },
+ "more": {
+  "title": "Bizə nə verir?",
+  "sub": "Faydalı dostlar.",
+  "cols": [
+   [
+    "glass_of_milk",
+    "Süd",
+    "İnək verir."
+   ],
+   [
+    "yarn",
+    "Yun",
+    "Qoyundan alırıq."
+   ],
+   [
+    "horse",
+    "Güc",
+    "At yük daşıyır."
+   ]
+  ],
+  "teacher": "şəkli göstərir, faydanı sadə sözlə izah edir.",
+  "child": "heyvanı faydası ilə əlaqələndirir.",
+  "notes": "Sözlər: süd, yun, yük. Real yun ipi uşaqlara toxunmağa verin, ağıza almırıq."
+ },
+ "life": {
+  "title": "Heyvanlara kim baxır?",
+  "sub": "Qayğı göstərək.",
+  "items": [
+   [
+    "man_farmer",
+    "Fermer"
+   ],
+   [
+    "droplet",
+    "Su"
+   ],
+   [
+    "bone",
+    "Sümük"
+   ],
+   [
+    "wheat_ears",
+    "Yem"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"İtə sümük veririk.\"",
+  "child": "şəkli adlandırır, kimə lazımdır deyir.",
+  "notes": "Uşaq: \"Heyvanlara yem və su veririk.\" Tanımadığı heyvana yem vermirik."
+ },
+ "task1": {
+  "title": "Kim necə səs çıxarır?",
+  "sub": "Səsi tap.",
+  "corner": "calf",
+  "cards": [
+   [
+    "cow",
+    "İnək",
+    "Mö-ö!"
+   ],
+   [
+    "dog",
+    "İt",
+    "Hav-hav!"
+   ],
+   [
+    "cat",
+    "Pişik",
+    "Miyav!"
+   ]
+  ],
+  "teacher": "heyvanı göstərir, səs çıxarır.",
+  "child": "heyvanın adını və səsini deyir.",
+  "notes": "Uşaq: \"İt hav-hav edir.\" Səsləri bir-bir təkrarlayın, hər uşaq bir heyvan seçir."
+ },
+ "task2": {
+  "title": "Kimin evi hardadır?",
+  "sub": "Yerini tap.",
+  "cards": [
+   [
+    "barn",
+    "Tövlə",
+    "İnək və at."
+   ],
+   [
+    "house",
+    "Ev",
+    "Pişik burada."
+   ],
+   [
+    "hut",
+    "İt damı",
+    "İt həyətdə."
+   ]
+  ],
+  "teacher": "evi göstərir: \"Bu kimin evidir?\"",
+  "child": "heyvanı evinə uyğunlaşdırır.",
+  "notes": "Uşaq: \"İnək tövlədə yaşayır.\" Çətinlik çəkənə şəkildən ipucu verin."
+ },
+ "game": {
+  "title": "Oyun: \"Həyət sakinləri\"",
+  "sub": "Səsini çıxar! · 4–5 dəqiqə",
+  "scene": [
+   "cow",
+   "dog",
+   "cat",
+   "horse"
+  ],
+  "caption": "Halqalar — heyvanların evləri",
+  "steps": [
+   [
+    "Heyvan seç",
+    "Kartı götür."
+   ],
+   [
+    "Səsini çıxar",
+    "Digərləri tapır."
+   ],
+   [
+    "Evinə get",
+    "Tövləyə, evə, həyətə."
+   ]
+  ],
+  "rule": "yavaş yeriyirik, itələşmirik.",
+  "teacher": "kartları paylayır, halqaları göstərir.",
+  "child": "heyvanın səsini çıxarır, evini tapır.",
+  "notes": "Oyunu 3 dəfə təkrar edin, kartları dəyişin. Sonda Nazlı: \"Dostlarımı tapdım!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ev heyvanları: inək, at, qoyun, it, pişik",
+    "cow",
+    "horse"
+   ],
+   [
+    "İnək süd verir",
+    "glass_of_milk"
+   ],
+   [
+    "Qoyun yun verir",
+    "ewe",
+    "yarn"
+   ],
+   [
+    "Heyvanlara yem və su veririk",
+    "wheat_ears",
+    "droplet"
+   ]
+  ],
+  "question": "Sənin evində hansı heyvan var?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"İnək nə verir? Heyvana necə qayğı göstəririk?\" Evdə və ya kənddə gördüyü heyvanı danışmağı tapşırın."
+ },
+ "final": {
+  "line1": "Heyvanlara",
+  "line2": "qayğı göstərək!",
+  "chant": "\"İnək süd verir, qoyun yun verir — heyvanlar bizim dostumuzdur!\"",
+  "hero": "calf",
+  "row": [
+   "cow",
+   "dog",
+   "clapping_hands"
+  ],
+  "notes": "Nazlı sevinir: \"Mö-ö! Hamı mənim dostumdur!\""
+ }
+}

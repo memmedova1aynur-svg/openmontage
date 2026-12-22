@@ -1,0 +1,302 @@
+{
+ "n": 27,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Skamyanın üstündən uzağa hoppanmaq",
+ "slug": "f27-skamyanin-ustunden-uzaga-hoppanmaq-3-4-yas",
+ "cover": {
+  "line1": "Skamyadan",
+  "line2": "uzağa hoppan!",
+  "size": 40,
+  "sub": "İtcik Ağbaş duyğuları yoxlayır!",
+  "icons": [
+   "dog",
+   "gym_bench",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "eye",
+   "ear",
+   "nose",
+   "tongue"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dog",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağbaşın sirri"
+   ],
+   [
+    "İsinmə: \"Duyğular\"",
+    "Hündürdən uzağa",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Lentdən o yana",
+    "Zəngi eşit — hoppan",
+    "Oyun: \"Tez göstər\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq alçaq skamyadan (15 sm) iki ayaqla irəli, uzağa hoppanır, yumşaq düşür; göz, qulaq, burun, dilin nə üçün lazım olduğunu deyir.",
+  "materials": "oyuncaq it, alçaq skamya və ya pillə (15 sm), döşəkcik, 2–3 rəngli lent (30, 40, 50 sm məsafədə), zəng.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Düşmə yeri yalnız döşəkcik; müəllim skamyanın yanında sığortalayır."
+ },
+ "motivation": {
+  "title": "Ağbaşın sirri var!",
+  "sub": "İtin burnu çox yaxşı iyləyir.",
+  "scene": [
+   "dog",
+   "nose",
+   "sparkles"
+  ],
+  "bubble": "Hav-hav! Mən hər şeyi iyləyə bilirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağbaş: \"Hav-hav, salam!\""
+   ],
+   [
+    "Sirri eşidirik",
+    "\"Burnum — köməkçimdir. Bəs sizinki?\""
+   ],
+   [
+    "İsinirik",
+    "\"Duyğular\": bax, eşit, iylə."
+   ]
+  ],
+  "teacher": "iti göstərir, onun adından danışır, isinməni aparır.",
+  "child": "\"hav-hav\" deyir, duyğu hərəkətlərini edir.",
+  "notes": "İsinmə \"Duyğular\": \"baxırıq\" — başı sağa-sola, \"eşidirik\" — əli qulağa qoyub əyilirik, \"iyləyirik\" — dərin nəfəs, \"dadırıq\" — dodaqları yalayırıq, yerində hoppanırıq."
+ },
+ "concept": {
+  "title": "Skamyadan uzağa!",
+  "sub": "Dizlər bükülü, qollar yellənir.",
+  "visual": [
+   [
+    "gym_bench",
+    "Kənarda dur"
+   ],
+   [
+    "person_kneeling",
+    "Dizləri bük"
+   ],
+   [
+    "dog",
+    "İrəli tullan"
+   ],
+   [
+    "footprints",
+    "Yumşaq düş"
+   ]
+  ],
+  "facts": [
+   "Qollar arxadan qabağa yellənir",
+   "Tullananda nəfəsi veririk"
+  ],
+  "teacher": "skamyanın kənarında durub əllərini yelləyir, irəli-uzağa hoppanır.",
+  "child": "skamyaya çıxır, müəllimin əlindən tutub hoppanır.",
+  "notes": "Müəllim: \"Barmaqlar kənarda. Dizlər bükülür, qollar arxaya — sonra qabağa, uzağa! Düşəndə dizlər yenə bükülür.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ağbaş nə ilə iyləyir?",
+    "nose"
+   ],
+   [
+    "Nə ilə görürük?",
+    "eye"
+   ],
+   [
+    "Nə ilə eşidirik?",
+    "ear"
+   ],
+   [
+    "Necə düşürük?",
+    "person_kneeling"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, orqanı göstərir.",
+  "notes": "Cavablar: 1) Burnu ilə. 2) Gözlə. 3) Qulaqla. 4) Yumşaq, dizləri bükərək."
+ },
+ "more": {
+  "title": "Uzağa tullanmaq",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Yay",
+    "Dizlər bükülür."
+   ],
+   [
+    "raising_hands",
+    "Qollar",
+    "Qabağa yellənir."
+   ],
+   [
+    "footprints",
+    "Birgə",
+    "İki ayaq birlikdə düşür."
+   ]
+  ],
+  "teacher": "hər sirri göstərir.",
+  "child": "yerində təkrar edir.",
+  "notes": "Yuxarıya yox, irəliyə tullanırıq. Düşəndə əlləri yerə qoymaq olmaz — dizlər yumşaldır."
+ },
+ "life": {
+  "title": "Duyğu orqanlarımız",
+  "sub": "Bizə dünyanı tanıdır.",
+  "items": [
+   [
+    "eye",
+    "Gözlə görürük"
+   ],
+   [
+    "ear",
+    "Qulaqla eşidirik"
+   ],
+   [
+    "nose",
+    "Burunla iyləyirik"
+   ],
+   [
+    "tongue",
+    "Dillə dadırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər orqanı uşağın özündə göstərir.",
+  "child": "orqanı özündə göstərir, adını deyir.",
+  "notes": "Tərbiyəvi an: gözü ovuşdurmuruq, qulağa əşya salmırıq — duyğu orqanlarımızı qoruyuruq."
+ },
+ "task1": {
+  "title": "Lentdən o yana!",
+  "sub": "Hər dəfə bir az uzağa.",
+  "corner": "dog",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamyada dur",
+    "Kənarda."
+   ],
+   [
+    "dog",
+    "Tullan",
+    "Birinci lentdən o yana."
+   ],
+   [
+    "ribbon",
+    "Uzağa",
+    "İkinci lentə çalış."
+   ]
+  ],
+  "teacher": "döşəkciyə 2–3 lent qoyur (30, 40, 50 sm).",
+  "child": "skamyadan tullanır, lentdən o yana düşməyə çalışır.",
+  "notes": "Hər uşaq 3 dəfə hoppanır. Hamını tərifləyirik: \"Bu dəfə daha uzağa!\""
+ },
+ "task2": {
+  "title": "Zəngi eşit — hoppan!",
+  "sub": "Qulaqlar diqqətlidir.",
+  "cards": [
+   [
+    "ear",
+    "Qulaq as",
+    "Skamyada dayan."
+   ],
+   [
+    "bell",
+    "Zəng!",
+    "Zəng çalanda tullan."
+   ],
+   [
+    "clapping_hands",
+    "Əl çalanda",
+    "Tullanma, gözlə."
+   ]
+  ],
+  "teacher": "zəngi və ya əl çalmanı növbə ilə edir.",
+  "child": "yalnız zəngi eşidəndə hoppanır.",
+  "notes": "Qulaq oyunu: əl çalanda tullanan uşaq gülür, yenidən skamyaya çıxır. Diqqət — əsas."
+ },
+ "game": {
+  "title": "Oyun: \"Tez göstər\"",
+  "sub": "Musiqi ilə · 3–4 dəqiqə",
+  "scene": [
+   "dog",
+   "eye",
+   "ear",
+   "nose"
+  ],
+  "caption": "Musiqi — qaçırıq, sus — orqanı göstər",
+  "steps": [
+   [
+    "Musiqi çalır",
+    "İtciklər yüngül qaçır."
+   ],
+   [
+    "Musiqi susur",
+    "Müəllim: \"Qulaq!\""
+   ],
+   [
+    "Tez göstər",
+    "Qulağına toxun, \"eşidirəm!\" de."
+   ]
+  ],
+  "rule": "bir-birimizə toxunmuruq.",
+  "teacher": "musiqini dayandırıb orqan adını deyir.",
+  "child": "qaçır, siqnalda orqanı tez göstərib adını deyir.",
+  "notes": "4–5 dövrə. Göz, qulaq, burun, dil, əl."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Skamyadan uzağa tullandıq",
+    "gym_bench",
+    "dog"
+   ],
+   [
+    "Yumşaq düşdük",
+    "person_kneeling"
+   ],
+   [
+    "Zəngi eşidib hoppandıq",
+    "bell",
+    "ear"
+   ],
+   [
+    "Duyğu orqanlarını tanıdıq",
+    "eye",
+    "nose"
+   ]
+  ],
+  "question": "Burnumuz nə üçün lazımdır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, orqanı göstərir.",
+  "notes": "Sakitləşdirmə: \"Gülü iylə\" — uşaqlar oturur, burundan yavaş nəfəs alır (\"gülü iyləyirik\"), ağızdan verir (\"şamı söndürürük\") — 3 dəfə."
+ },
+ "final": {
+  "line1": "Sən diqqətli",
+  "line2": "itciksən!",
+  "chant": "\"Gözlə baxırıq, qulaqla eşidirik, burunla iyləyirik!\"",
+  "hero": "dog",
+  "row": [
+   "eye",
+   "ear",
+   "nose"
+  ],
+  "notes": "Ağbaş: \"Sizin də gözəl köməkçiləriniz var! Hav-hav, sağ olun!\""
+ }
+}

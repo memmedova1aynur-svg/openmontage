@@ -1,0 +1,300 @@
+{
+ "n": 33,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Biz qışı sevirik",
+ "slug": "e33-biz-qisi-sevirik-4-5-yas",
+ "cover": {
+  "line1": "Biz qışı",
+  "line2": "sevirik!",
+  "size": 50,
+  "sub": "Dovşan Ağbaş qarda oynamaq istəyir!",
+  "icons": [
+   "rabbit",
+   "sled",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "skis_poles",
+   "ice_skate",
+   "snowman",
+   "snow_shovel"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "sled",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan Ağbaş gəldi"
+   ],
+   [
+    "Qış əyləncələri",
+    "Təhlükəsiz oynayaq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qar adamı düzəldək",
+    "Qardan sonra",
+    "Oyun: \"Qar topu\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qış əyləncələrini (kirşə, xizək, konki, qar adamı) adlandırır; qarda oynayanda isti geyinməyi və təhlükəsizlik qaydalarını deyir; qardan sonra əl yumağın və geyimi dəyişməyin vacibliyini izah edir.",
+  "materials": "oyuncaq dovşan (və ya şəkli), kirşə, xizək, konki şəkilləri, əlcək, kağız qar topları, səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Donmuş gölə, çaya çıxmırıq; qarı ağıza almırıq; uşaq çox islanmayıb üşüməsin. Bu həftə \"Qar dənəciyi\" təsviri işi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Dovşan Ağbaş gəldi!",
+  "sub": "Qar yağıb!",
+  "scene": [
+   "rabbit",
+   "snowflake",
+   "sled"
+  ],
+  "bubble": "Qar yağıb! Gedək oynayaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağbaş: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Sevinir",
+    "\"Qış mənim ən sevdiyim fəsildir!\""
+   ],
+   [
+    "Sual",
+    "\"Qışda nə ilə oynayırıq?\""
+   ]
+  ],
+  "teacher": "dovşanı göstərir, sevincini səsi ilə bildirir.",
+  "child": "dovşana baxır, qış oyunlarını xatırlayır.",
+  "notes": "Müəllim: \"Ağbaş qışı çox sevir. Gəlin, qış əyləncələrini öyrənək və təhlükəsiz oynayaq!\""
+ },
+ "concept": {
+  "title": "Qış əyləncələri",
+  "sub": "Qarda nə edirik?",
+  "visual": [
+   [
+    "sled",
+    "Kirşə"
+   ],
+   [
+    "skis_poles",
+    "Xizək"
+   ],
+   [
+    "ice_skate",
+    "Konki"
+   ],
+   [
+    "snowman",
+    "Qar adamı"
+   ]
+  ],
+  "facts": [
+   "Qışda qarla və buzla oynayırıq",
+   "Oynayanda isti geyinirik"
+  ],
+  "teacher": "şəkli göstərir, adını deyir, hərəkəti göstərir.",
+  "child": "adı deyir, hərəkəti təqlid edir.",
+  "notes": "Əsas sözlər: KİRŞƏ, XİZƏK, KONKİ. Nümunə: \"Kirşə təpədən sürüşür.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dovşanın adı nədir?",
+    "rabbit"
+   ],
+   [
+    "Təpədən nə ilə sürürük?",
+    "sled"
+   ],
+   [
+    "Qar adamı nədən olur?",
+    "snowman"
+   ],
+   [
+    "Qardan sonra nə edirik?",
+    "soap"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümləyə yönəldir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ağbaş. 2) Kirşə ilə. 3) Qardan. 4) Əl yuyuruq, geyimi dəyişirik."
+ },
+ "more": {
+  "title": "Təhlükəsiz oynayaq",
+  "sub": "Qaydalar.",
+  "cols": [
+   [
+    "gloves",
+    "Əlcək",
+    "Əlimiz üşüməsin."
+   ],
+   [
+    "coat",
+    "İsti geyim",
+    "Qarda üşümürük."
+   ],
+   [
+    "prohibited",
+    "Buz",
+    "Donmuş gölə çıxmırıq."
+   ]
+  ],
+  "teacher": "qaydaları şəkillə göstərir: \"Niyə əlcək geyinirik?\"",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Uşaq: \"Mən donmuş suya çıxmıram.\" Qarda oynayanda böyüklərdən aralanmırıq."
+ },
+ "life": {
+  "title": "Qış sevinci",
+  "sub": "Kim oynayır?",
+  "items": [
+   [
+    "child",
+    "Uşaqlar"
+   ],
+   [
+    "snowman",
+    "Qar adamı"
+   ],
+   [
+    "sled",
+    "Kirşə"
+   ],
+   [
+    "hot_beverage",
+    "İsti çay"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Oynadıqdan sonra isti çay içirik.\"",
+  "child": "şəkli adlandırır, cümlə qurur.",
+  "notes": "Uşaq: \"Mən kirşə ilə sürüşürəm.\" İsti içkini böyük verir."
+ },
+ "task1": {
+  "title": "Qar adamı düzəldək",
+  "sub": "Addım-addım.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "snowflake",
+    "Qar topları",
+    "Böyük top altda."
+   ],
+   [
+    "top_hat",
+    "Şapka",
+    "Başına qoy."
+   ],
+   [
+    "carrot",
+    "Yerkökü",
+    "Burun olur."
+   ]
+  ],
+  "teacher": "addımları göstərir, qar adamı şəklini taxtaya vurur.",
+  "child": "addımı adlandırır: \"Mən burun qoydum.\"",
+  "notes": "Real qarla çölə çıxmaq mümkündürsə, yalnız əlcəklə işləyin. Əks halda kağız və pambıqdan modelləşdirin."
+ },
+ "task2": {
+  "title": "Qardan sonra",
+  "sub": "Əl yuyaq, qurulanaq.",
+  "cards": [
+   [
+    "soap",
+    "Sabun",
+    "Əlləri yuyuruq."
+   ],
+   [
+    "hot_beverage",
+    "İsti çay",
+    "İsinirik."
+   ],
+   [
+    "socks",
+    "Quru corab",
+    "Islananı dəyiş."
+   ]
+  ],
+  "teacher": "addımları göstərir: \"Əvvəl nə edirik?\"",
+  "child": "addımı seçir, cümlə ilə deyir.",
+  "notes": "Uşaq: \"Əvvəl əl yuyuruq.\" Islanmış əlcək və corabı radiatorun üstünə qoymayın, ayrıca qurudun."
+ },
+ "game": {
+  "title": "Oyun: \"Qar topu\"",
+  "sub": "Səbətə at! · 4–5 dəqiqə",
+  "scene": [
+   "snowman",
+   "rabbit",
+   "basket",
+   "snowflake"
+  ],
+  "caption": "Kağız qar topları və səbət",
+  "steps": [
+   [
+    "Qar topu düzəldirik",
+    "Ağ kağızı əzirik."
+   ],
+   [
+    "Xəttdən atırıq",
+    "Səbətə atırıq."
+   ],
+   [
+    "Sayırıq",
+    "Neçə top düşdü?"
+   ]
+  ],
+  "rule": "yalnız səbətə atırıq, kimsəyə atmırıq.",
+  "teacher": "atış xəttini qoyur, düşən topları birlikdə sayır.",
+  "child": "topu səbətə atır, sayır (5-ə qədər).",
+  "notes": "Hər uşaq 3 top atır. Sayma 1–5 aralığında qalsın. Sonda Ağbaş: \"Əla atdınız!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qışda kirşə, xizək, konki var",
+    "sled",
+    "skis_poles"
+   ],
+   [
+    "Qar adamı düzəldirik",
+    "snowman"
+   ],
+   [
+    "Isti geyinirik, əlcək taxırıq",
+    "gloves"
+   ],
+   [
+    "Qardan sonra əl yuyuruq",
+    "soap"
+   ]
+  ],
+  "question": "Sən qışda nə ilə oynamağı sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Qışda nə ilə oynayırıq? Niyə əlcək taxırıq?\" Evdə sevdiyi qış oyununu rəsm etməyi tapşırın."
+ },
+ "final": {
+  "line1": "Biz qışı",
+  "line2": "sevirik!",
+  "chant": "\"Kirşə, xizək, qar adamı — qışın şənliyi!\"",
+  "hero": "rabbit",
+  "row": [
+   "sled",
+   "snowman",
+   "clapping_hands"
+  ],
+  "notes": "Ağbaş sevinir: \"Mən də sizinlə oynadım, sağ olun!\""
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "n": 12,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Əşyaların forma və rənginə görə müqayisəsi",
+ "slug": "r12-esyalarin-forma-ve-rengine-gore-muqayisesi-3-4-yas",
+ "cover": {
+  "line1": "Forma",
+  "line2": "və rəng",
+  "size": 48,
+  "sub": "Parabüzən Xallı yarpaq yığır!",
+  "icons": [
+   "lady_beetle",
+   "maple_leaf",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "green_apple",
+   "yellow_circle",
+   "red_circle"
+  ],
+  "deco": "fallen_leaf"
+ },
+ "plan": {
+  "icons": [
+   "lady_beetle",
+   "light_bulb",
+   "maple_leaf",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xallının yarpaqları"
+   ],
+   [
+    "Rəngi eyni, fərqli",
+    "Forması eyni, fərqli",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Rənginə görə yığ",
+    "Formasına görə tap",
+    "Oyun: \"Yarpaqlar uçur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq əşyaları rənginə görə (qırmızı, sarı, yaşıl) və formasına görə (yumru, uzunsov) müqayisə edir; \"eyni\", \"fərqli\" sözlərini işlədir; eyni rəngli və eyni formalı əşyaları seçir.",
+  "materials": "oyuncaq parabüzən, sarı, qırmızı, yaşıl payız yarpaqları (və ya kağızdan), qırmızı və yaşıl alma, armud, yerkökü, rəngli dairələr, üç rəngli səbət və ya qutu.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Bir tapşırıqda yalnız bir əlamət müqayisə edilir: ya rəng, ya forma. Təhlükəsizlik: yarpaqları ağıza almırıq; oyunda fırlananda yavaş fırlanırıq, başımız gicəllənməsin."
+ },
+ "motivation": {
+  "title": "Parabüzən Xallı gəldi!",
+  "sub": "Payızda yarpaqlar saralır.",
+  "scene": [
+   "lady_beetle",
+   "maple_leaf",
+   "fallen_leaf"
+  ],
+  "bubble": "Yarpaqlar niyə rəngbərəngdir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Xallı!\""
+   ],
+   [
+    "Yarpaqlara baxırıq",
+    "Sarı, qırmızı, yaşıl."
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, rənginə görə yığaq!\""
+   ]
+  ],
+  "teacher": "parabüzəni göstərir, rəngli yarpaqları xalçaya səpir.",
+  "child": "yarpaqlara baxır, rəngləri deyir.",
+  "notes": "Müəllim: \"Payız gəldi, yarpaqlar saraldı, qızardı. Xallı yarpaqları rənginə görə yığmaq istəyir. Kömək edək?\""
+ },
+ "concept": {
+  "title": "Rəngi eyni — rəngi fərqli",
+  "sub": "İki əşyanı yan-yana qoyub baxırıq.",
+  "corner": "lady_beetle",
+  "visual": [
+   [
+    "red_apple",
+    "Qırmızı alma"
+   ],
+   [
+    "red_circle",
+    "Qırmızı dairə"
+   ],
+   [
+    "green_apple",
+    "Yaşıl alma"
+   ],
+   [
+    "yellow_circle",
+    "Sarı dairə"
+   ]
+  ],
+  "facts": [
+   "Rəngi eyni — oxşar",
+   "Rəngi fərqli — başqa"
+  ],
+  "teacher": "qırmızı almanı qırmızı dairə ilə yan-yana qoyur: \"Rəngi eynidir!\"",
+  "child": "cütlərə baxır, \"eyni\" və ya \"fərqli\" deyir.",
+  "notes": "Əsas sözlər: EYNİ, FƏRQLİ, RƏNG, FORMA. Əvvəlcə rəngi müqayisə edirik, sonra formanı."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu almalar nə ilə fərqlənir?",
+    "green_apple"
+   ],
+   [
+    "Alma necə formadadır?",
+    "red_apple"
+   ],
+   [
+    "Yerkökü yumrudur?",
+    "carrot"
+   ],
+   [
+    "Bu yarpaq hansı rəngdədir?",
+    "maple_leaf"
+   ]
+  ],
+  "teacher": "sual verir, əşyaları əlində göstərir.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Rəngi ilə: biri qırmızı, biri yaşıl. 2) Yumru. 3) Yox, uzunsovdur. 4) Qırmızı, sarı (müəllimin göstərdiyinə görə)."
+ },
+ "more": {
+  "title": "Forması eyni — forması fərqli",
+  "sub": "Yumru və uzunsov.",
+  "cols": [
+   [
+    "red_apple",
+    "Yumru",
+    "Alma, top, pomidor."
+   ],
+   [
+    "carrot",
+    "Uzunsov",
+    "Yerkökü, xiyar."
+   ],
+   [
+    "red_circle",
+    "Dairə",
+    "Dairə də yumrudur."
+   ]
+  ],
+  "teacher": "əşyaları iki qrupa ayırır: yumrular və uzunsovlar.",
+  "child": "əşyanı əlinə alır, \"yumru\" və ya \"uzunsov\" deyir.",
+  "notes": "Yumru əşya yuvarlanır, uzunsov az yuvarlanır. Uşaq sınayıb görsün."
+ },
+ "life": {
+  "title": "Dörd qardaş — dörd fəsil",
+  "sub": "Hər fəslin öz rəngi var.",
+  "items": [
+   [
+    "snowflake",
+    "Qış — ağ"
+   ],
+   [
+    "tulip",
+    "Yaz — yaşıl, rəngli"
+   ],
+   [
+    "sun",
+    "Yay — sarı, isti"
+   ],
+   [
+    "fallen_leaf",
+    "Payız — sarı, qırmızı"
+   ]
+  ],
+  "teacher": "fəsilləri göstərir, hər birinin rəngini deyir.",
+  "child": "fəslin adını və rəngini təkrar edir.",
+  "notes": "Bu həftə \"4 qardaş\" — fəsillər haqqında danışırıq. Payızda yarpaqlar saralır, çünki havalar soyuyur."
+ },
+ "task1": {
+  "title": "Rənginə görə yığ",
+  "sub": "Yarpaqları öz qutusuna.",
+  "corner": "maple_leaf",
+  "cards": [
+   [
+    "yellow_circle",
+    "Sarı qutu",
+    "Sarı yarpaqlar."
+   ],
+   [
+    "red_circle",
+    "Qırmızı qutu",
+    "Qırmızı yarpaqlar."
+   ],
+   [
+    "green_circle",
+    "Yaşıl qutu",
+    "Yaşıl yarpaqlar."
+   ]
+  ],
+  "teacher": "üç qutunun üstünə rəngli dairə qoyur, yarpaqları verir.",
+  "child": "yarpağın rəngini deyir, uyğun qutuya qoyur.",
+  "notes": "Uşaq çaşanda yarpağı dairənin yanına tutub soruşun: \"Rəngi eynidir?\""
+ },
+ "task2": {
+  "title": "Formasına görə tap",
+  "sub": "Xallı yumrunu sevir.",
+  "cards": [
+   [
+    "tomato",
+    "Pomidor",
+    "Yumrudur?"
+   ],
+   [
+    "cucumber",
+    "Xiyar",
+    "Yumrudur?"
+   ],
+   [
+    "tangerine",
+    "Naringi",
+    "Yumrudur?"
+   ]
+  ],
+  "teacher": "əşyaları bir-bir göstərir: \"Yumrudur? Xallıya ver!\"",
+  "child": "yumruları seçib parabüzənin yanına qoyur.",
+  "notes": "Cavablar: pomidor — yumru; xiyar — uzunsov; naringi — yumru. Real tərəvəzlərdən istifadə etmək daha yaxşıdır."
+ },
+ "game": {
+  "title": "Oyun: \"Yarpaqlar uçur\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "maple_leaf",
+   "leaf_fluttering_in_wind",
+   "lady_beetle",
+   "child"
+  ],
+  "caption": "Uşaqların əlində rəngli yarpaq",
+  "steps": [
+   [
+    "Külək əsir",
+    "Yarpaqlarla yavaş fırlanırıq."
+   ],
+   [
+    "\"Sarı yarpaqlar!\"",
+    "Sarı yarpağı olanlar çömbəlir."
+   ],
+   [
+    "\"Qırmızı yarpaqlar!\"",
+    "Qırmızılar çömbəlir, sarılar qalxır."
+   ]
+  ],
+  "rule": "yavaş fırlanırıq, bir-birimizə dəymirik.",
+  "teacher": "rəngi deyir, sonra soruşur: \"Kimin yarpağı eyni rəngdədir?\"",
+  "child": "öz yarpağının rənginə görə hərəkət edir.",
+  "notes": "Sonda eyni rəngli yarpağı olanlar bir yerə toplanır. 3 dəfə yarpaqları dəyişib təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Rənginə görə müqayisə etdik",
+    "red_apple",
+    "green_apple"
+   ],
+   [
+    "Yumru və uzunsov",
+    "tomato",
+    "carrot"
+   ],
+   [
+    "Yarpaqları qutulara yığdıq",
+    "maple_leaf",
+    "fallen_leaf"
+   ],
+   [
+    "Hər fəslin öz rəngi var",
+    "snowflake",
+    "sun"
+   ]
+  ],
+  "question": "Alma ilə pomidor nə ilə oxşardır?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əşyaları göstərir.",
+  "notes": "Refleksiya cavabı: ikisi də yumru, ikisi də qırmızı ola bilər. Valideynlərə: evdə meyvələri rəng və formaya görə ayırsınlar."
+ },
+ "final": {
+  "line1": "Rəngi də, formanı da",
+  "line2": "tanıyıram!",
+  "chant": "\"Sarı, qırmızı, yaşıl — yarpaqlar rəqs edir!\"",
+  "hero": "lady_beetle",
+  "row": [
+   "maple_leaf",
+   "red_apple",
+   "tomato"
+  ],
+  "notes": "Parabüzən Xallı deyir: \"Siz çox diqqətlisiniz! Yarpaqlar indi səliqəli yığılıb.\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 46,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Akvariumda balıqlar",
+ "slug": "e46-akvariumda-baliqlar-4-5-yas",
+ "cover": {
+  "line1": "Akvariumda",
+  "line2": "balıqlar",
+  "size": 44,
+  "sub": "Qurbağa Qurran akvarium alıb!",
+  "icons": [
+   "aquarium",
+   "goldfish",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tropical_fish",
+   "clownfish",
+   "blowfish",
+   "seaweed_coral"
+  ],
+  "deco": "bubbles"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "aquarium",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurran akvarium gətirir"
+   ],
+   [
+    "Balıq necədir?",
+    "Balığa necə qayğı göstəririk?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Balığı tanıyaq",
+    "Akvariumu bəzəyək",
+    "Oyun: \"Balıq, dayan!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq akvarium balığının hissələrini (baş, quyruq, üzgəc) deyir; balığın suda yaşadığını, yem yediyini bilir; qayğı qaydalarını (az yem vermək, akvariuma vurmamaq) adlandırır.",
+  "materials": "oyuncaq qurbağa, akvarium (və ya şəkli), balıq şəkilləri, mavi lent, yem qabı (boş qutu), kağız balıqlar, yosun və daş şəkilləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Həftənin mövzusu: «Su aləmi». Təhlükəsizlik: akvariuma əl vurmuruq, şüşəni döyməyirik; elektrik cihazına (nasos, lampa) toxunmuruq; real balıqdan sonra əllər yuyulur. Yemi uşaq ağzına almır."
+ },
+ "motivation": {
+  "title": "Qurbağa Qurran akvarium alıb",
+  "sub": "Akvariumda kim var?",
+  "scene": [
+   "frog",
+   "aquarium",
+   "bubbles"
+  ],
+  "bubble": "Balıqlarım var!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qurran: \"Quak! Salam!\""
+   ],
+   [
+    "Akvariumu göstərir",
+    "\"Bu, mənim balıqlarımdır.\""
+   ],
+   [
+    "Kömək istəyir",
+    "\"Onlara necə baxım?\""
+   ]
+  ],
+  "teacher": "qurbağanı və akvariumu göstərir.",
+  "child": "akvariuma baxır, balığı adlandırır.",
+  "notes": "Müəllim: \"Qurran ilk dəfə akvarium alıb, amma balıqlara necə qulluq edəcəyini bilmir. Gəlin, ona kömək edək.\""
+ },
+ "concept": {
+  "title": "Balıq necədir?",
+  "sub": "Balığın hissələri.",
+  "corner": "goldfish",
+  "visual": [
+   [
+    "goldfish",
+    "Qızıl balıq"
+   ],
+   [
+    "tropical_fish",
+    "Rəngli balıq"
+   ],
+   [
+    "clownfish",
+    "Palyaço balığı"
+   ],
+   [
+    "blowfish",
+    "Kürə balığı"
+   ]
+  ],
+  "facts": [
+   "Balığın üzgəci və quyruğu var",
+   "Balıq suda yaşayır"
+  ],
+  "teacher": "balığı göstərir, hissələrini soruşur.",
+  "child": "hissəni göstərir, adlandırır.",
+  "notes": "Əsas sözlər: AKVARİUM, BALIQ, ÜZGƏC, QUYRUQ, PULCUQ. Cümlə: \"Balıq suda üzür.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Balıq harada yaşayır?",
+    "aquarium"
+   ],
+   [
+    "Balıq nə ilə üzür?",
+    "fish"
+   ],
+   [
+    "Balıq nə yeyir?",
+    "jar"
+   ],
+   [
+    "Akvariuma vurmaq olar?",
+    "prohibited"
+   ]
+  ],
+  "teacher": "sual verir, cavabı cümlə ilə təkrarlayır.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Akvariumda, suda. 2) Quyruq və üzgəclə. 3) Yem. 4) Yox, balıq qorxur."
+ },
+ "more": {
+  "title": "Balığa qayğı",
+  "sub": "Necə baxırıq?",
+  "cols": [
+   [
+    "jar",
+    "Yem veririk",
+    "Az-az, vaxtında."
+   ],
+   [
+    "droplet",
+    "Təmiz su",
+    "Suyu böyük dəyişir."
+   ],
+   [
+    "prohibited",
+    "Döyməyirik",
+    "Balıq qorxur."
+   ]
+  ],
+  "teacher": "qaydaları göstərir: \"Balığı belə qoruyuruq.\"",
+  "child": "qaydanı təkrar edir, jestlə göstərir.",
+  "notes": "Çox yem balığa zərərdir. Akvariumu yalnız böyük təmizləyir. Balığı əllə tutmuruq."
+ },
+ "life": {
+  "title": "Balığın evi",
+  "sub": "Akvariumda nə var?",
+  "items": [
+   [
+    "seaweed_coral",
+    "Yosun"
+   ],
+   [
+    "bubbles",
+    "Köpük"
+   ],
+   [
+    "rock",
+    "Daş"
+   ],
+   [
+    "light_bulb",
+    "İşıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Balığın evi belə olur.\"",
+  "child": "şəkli adlandırır, nə üçün lazım olduğunu deyir.",
+  "notes": "Yosun balığa gizlənməyə kömək edir. Daş və yosun akvariumu gözəlləşdirir."
+ },
+ "task1": {
+  "title": "Balığı tanıyaq",
+  "sub": "Hissələrini göstər.",
+  "corner": "goldfish",
+  "cards": [
+   [
+    "eye",
+    "Göz",
+    "Balıq baxır."
+   ],
+   [
+    "mouth",
+    "Ağız",
+    "Yemi tutur."
+   ],
+   [
+    "fish",
+    "Quyruq",
+    "Üzməyə kömək edir."
+   ]
+  ],
+  "teacher": "balıq şəklini göstərir, hissəni soruşur.",
+  "child": "hissəni göstərir, adını deyir.",
+  "notes": "Uşaq deyir: \"Balığın quyruğu var.\" Balıq qanadla yox, üzgəclə üzür."
+ },
+ "task2": {
+  "title": "Akvariumu bəzə",
+  "sub": "Nə qoyaq?",
+  "cards": [
+   [
+    "seaweed_coral",
+    "Yosun",
+    "Balıq gizlənir."
+   ],
+   [
+    "rock",
+    "Daş",
+    "Altına yerləşir."
+   ],
+   [
+    "bubbles",
+    "Köpük",
+    "Suda qalxır."
+   ]
+  ],
+  "teacher": "əşyaları göstərir, yerini soruşur.",
+  "child": "əşyanı akvarium şəklinə yapışdırır, adlandırır.",
+  "notes": "Hər uşaq bir əşya yapışdırır. Uşaq deyir: \"Mən yosun qoydum.\""
+ },
+ "game": {
+  "title": "Oyun: \"Balıq, dayan!\"",
+  "sub": "Üz, sonra donub qal! · 4–5 dəqiqə",
+  "scene": [
+   "goldfish",
+   "tropical_fish",
+   "aquarium",
+   "bubbles"
+  ],
+  "caption": "Yerdə mavi lentlə akvarium sahəsi",
+  "steps": [
+   [
+    "Balıq ol",
+    "Əllə üzgəc göstər."
+   ],
+   [
+    "Üzürük",
+    "Sakit və yavaş."
+   ],
+   [
+    "\"Yem!\" — dayan",
+    "Balıq donub qalır."
+   ]
+  ],
+  "rule": "sahədən çıxmırıq, toxunmuruq.",
+  "teacher": "\"Yem!\" işarəsi verir, dayananları tərifləyir.",
+  "child": "üzür, işarədə dayanır.",
+  "notes": "3 dəfə təkrar edin. Hərəkət yavaş olsun ki, yıxılma olmasın. Sonda Qurran: \"Balıqlarım xoşbəxtdir!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Balıq akvariumda yaşayır",
+    "aquarium"
+   ],
+   [
+    "Üzgəc və quyruqla üzür",
+    "goldfish"
+   ],
+   [
+    "Yemi az veririk",
+    "jar"
+   ],
+   [
+    "Akvariuma vurmuruq",
+    "prohibited"
+   ]
+  ],
+  "question": "Balığa necə qayğı göstərərsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Balıq harada yaşayır? Nə ilə üzür? Ona necə baxırıq?\""
+ },
+ "final": {
+  "line1": "Balıqlara",
+  "line2": "qayğı göstəririk!",
+  "chant": "\"Yem az-az, su təmiz — balıqlarımız xoşbəxtdir!\"",
+  "hero": "goldfish",
+  "row": [
+   "tropical_fish",
+   "seaweed_coral",
+   "bubbles"
+  ],
+  "notes": "Qurran sevinir: \"Quak! Artıq balıqlara necə baxacağımı bilirəm!\""
+ }
+}

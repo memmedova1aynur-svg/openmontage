@@ -1,0 +1,301 @@
+{
+ "n": 18,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Qış\" şeiri (Xanımana Əlibəyli)",
+ "slug": "b18-qis-seiri-3-4-yas",
+ "cover": {
+  "line1": "\"Qış\"",
+  "line2": "",
+  "size": 52,
+  "sub": "Xanımana Əlibəyli · Ağ ayı Buzlu qarı sevir!",
+  "icons": [
+   "snowflake",
+   "polar_bear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "snowman",
+   "sled",
+   "winter_hat"
+  ],
+  "deco": "cloud_with_snow"
+ },
+ "plan": {
+  "icons": [
+   "polar_bear",
+   "open_book",
+   "snowman",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağ ayı Buzlu gəldi"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Qar necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qar adamını yığaq",
+    "Qışda nə edirik?",
+    "Oyun: \"Qar dənələri\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun qış haqqında olduğunu deyir; qarı təsvir edir (ağ, soyuq, yumşaq); qar adamını böyükdən kiçiyə yığır; qış əyləncələrini adlandırır.",
+  "materials": "Xanımana Əlibəylinin \"Qış\" şeiri olan kitab, oyuncaq ağ ayı, ağ kağız qar dənələri, kağızdan 3 ağ dairə (böyük, orta, kiçik), qışda real qar (qabda).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: şaxta, qar dənəsi, ağappaq, kirşə. Qarı qabda gətirsəniz, əlləri tez quruladın; qarı ağıza almırıq. Həftənin teması: \"Qar yağır\", \"Qardan adam\"."
+ },
+ "motivation": {
+  "title": "Ağ ayı Buzlu gəldi!",
+  "sub": "Şimaldan, buzların arasından.",
+  "scene": [
+   "polar_bear",
+   "snowflake",
+   "sparkles"
+  ],
+  "bubble": "Brr! Mən qarı sevirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Buzlu!\""
+   ],
+   [
+    "Ayı danışır",
+    "\"Mənim evimdə həmişə qar var.\""
+   ],
+   [
+    "Soruşur",
+    "\"Sizdə qış necədir?\""
+   ]
+  ],
+  "teacher": "ağ ayını göstərir, \"brr\" deyib titrəyir.",
+  "child": "\"brr\" deyir, ayını salamlayır.",
+  "notes": "Müəllim: \"Buzlu bizim qışı görmək istəyir. Gəlin, ona şair Xanımana Əlibəylinin \"Qış\" şeirini oxuyaq.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Qış\"",
+  "sub": "Xanımana Əlibəyli. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "cloud_with_snow",
+    "Qar yağır"
+   ],
+   [
+    "snowflake",
+    "Qar dənəsi"
+   ],
+   [
+    "cold_face",
+    "Şaxta"
+   ]
+  ],
+  "facts": [
+   "Şeir qış haqqındadır",
+   "Qışda hər yer ağappaq olur"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, qar dənəsini göstərir.",
+  "child": "dinləyir, qar dənəsini əlində tutur.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə qışın hansı əlamətləri adlanır — kitaba görə uşaqlarla birlikdə sayın və şəkillərdə göstərin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "snowflake"
+   ],
+   [
+    "Qar hansı rəngdədir?",
+    "white_circle"
+   ],
+   [
+    "Qışda hava necədir?",
+    "cold_face"
+   ],
+   [
+    "Qışda nə geyinirik?",
+    "winter_hat"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qış haqqında. 2) Ağ. 3) Soyuq, şaxtalı. 4) Papaq, palto, əlcək."
+ },
+ "more": {
+  "title": "Qar necədir?",
+  "sub": "Toxunuruq, baxırıq.",
+  "cols": [
+   [
+    "white_circle",
+    "Ağ",
+    "Ağappaq, təmiz."
+   ],
+   [
+    "cold_face",
+    "Soyuq",
+    "Əlimiz üşüyür."
+   ],
+   [
+    "droplet",
+    "Əriyir",
+    "İstidə su olur."
+   ]
+  ],
+  "teacher": "qabda qarı (və ya şəklini) göstərir, əlinə götürür.",
+  "child": "toxunur, \"soyuq\", \"ağ\" deyir.",
+  "notes": "Kiçik təcrübə: qarı isti otaqda qabda qoyun, məşğələnin sonunda baxın — su olub! \"Qar istidə əriyir.\""
+ },
+ "life": {
+  "title": "Qışda nə edirik?",
+  "sub": "Qış əyləncələri.",
+  "items": [
+   [
+    "sled",
+    "Kirşə sürürük"
+   ],
+   [
+    "snowman",
+    "Qar adamı qururuq"
+   ],
+   [
+    "ice_skate",
+    "Konki sürürük"
+   ],
+   [
+    "skier",
+    "Xizək sürürük"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda nə ilə oynayırıq?\"",
+  "child": "şəkli adlandırır, hərəkətlə göstərir.",
+  "notes": "Təhlükəsizlik: buzun üstündə qaçmırıq, sürüşkən yerdə yavaş gedirik, böyüklərin yanında oynayırıq."
+ },
+ "task1": {
+  "title": "Qar adamını yığaq",
+  "sub": "Böyük, orta, kiçik.",
+  "corner": "polar_bear",
+  "cards": [
+   [
+    "white_circle",
+    "Böyük dairə",
+    "Aşağıya."
+   ],
+   [
+    "white_circle",
+    "Orta dairə",
+    "Ortaya."
+   ],
+   [
+    "snowman",
+    "Kiçik dairə",
+    "Başı — yuxarıya!"
+   ]
+  ],
+  "teacher": "üç ağ dairəni qarışıq qoyur.",
+  "child": "dairələri böyükdən kiçiyə üst-üstə qoyur.",
+  "notes": "Sonra uşaqlar qar adamına gözlər və burun (hazır kağız hissələr) qoyur. \"Böyük — orta — kiçik\" sözlərini təkrar edin."
+ },
+ "task2": {
+  "title": "Ayıya geyim seç",
+  "sub": "Qışda nə lazımdır?",
+  "cards": [
+   [
+    "winter_hat",
+    "Papaq",
+    "Başa."
+   ],
+   [
+    "scarf",
+    "Şərf",
+    "Boyuna."
+   ],
+   [
+    "shorts",
+    "Şort",
+    "Qışa yox!"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda hansını geyinirik?\"",
+  "child": "qış geyimini seçir, artıq olanı kənara qoyur.",
+  "notes": "Uşaq seçimini izah etsin: \"Şort yaydır, qışda soyuqdur.\""
+ },
+ "game": {
+  "title": "Oyun: \"Qar dənələri\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "snowflake",
+   "cloud_with_snow",
+   "wind_face",
+   "snowman"
+  ],
+  "caption": "Uşaqlar — qar dənələri",
+  "steps": [
+   [
+    "\"Qar yağır!\"",
+    "Yavaş fırlanıb \"uçuruq\"."
+   ],
+   [
+    "\"Külək əsdi!\"",
+    "Bir tərəfə yüngül qaçırıq."
+   ],
+   [
+    "\"Qar topa döndü!\"",
+    "Bir yerə yığılıb qar adamı oluruq."
+   ]
+  ],
+  "rule": "yavaş fırlanırıq, bir-birimizə dəymirik.",
+  "teacher": "\"külək\" olur, siqnalları deyir.",
+  "child": "qar dənəsi kimi hərəkət edir, sonda birləşir.",
+  "notes": "Fırlanmanı az edin ki, baş gicəllənməsin. 3 dəfə təkrar edin. Sonda qabdakı qara baxın — əriyib?"
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Qış\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Qar ağ və soyuqdur",
+    "snowflake"
+   ],
+   [
+    "Qar adamını yığdıq",
+    "snowman",
+    "white_circle"
+   ],
+   [
+    "Qışda isti geyinirik",
+    "winter_hat",
+    "scarf"
+   ]
+  ],
+  "question": "Qış necədir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, \"brr\" deyib titrəyir.",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Qar necədir?\" Valideynlərə: qarlı gündə uşaqla qar adamı düzəltsinlər, qar dənələrinə birlikdə baxsınlar."
+ },
+ "final": {
+  "line1": "Qış gəldi,",
+  "line2": "qar yağdı!",
+  "chant": "\"Ağ qar, ağ qar — qış gəldi, şən olaq!\"",
+  "hero": "polar_bear",
+  "row": [
+   "snowman",
+   "snowflake",
+   "clapping_hands"
+  ],
+  "notes": "Ağ ayı Buzlu deyir: \"Brr! Sizin qış da çox gözəldir!\""
+ }
+}

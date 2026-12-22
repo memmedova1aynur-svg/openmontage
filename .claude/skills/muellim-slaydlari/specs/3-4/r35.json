@@ -1,0 +1,303 @@
+{
+ "n": 35,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Hündürlüyünə görə 3 əşya arasında müqayisə",
+ "slug": "r35-hundurluyune-gore-3-esya-arasinda-muqayise-3-4-yas",
+ "cover": {
+  "line1": "Hündürlüyünə görə",
+  "line2": "3 əşya",
+  "size": 40,
+  "sub": "Sərçə Pırpır yuva axtarır!",
+  "icons": [
+   "sparrow",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "swallow_bird",
+   "dove",
+   "duck",
+   "house"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "sparrow",
+   "light_bulb",
+   "deciduous_tree",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pırpır yuva axtarır"
+   ],
+   [
+    "Ən hündür, ən alçaq",
+    "Sıraya düzürük",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qüllələr",
+    "Quşları ağaclara qondur",
+    "Oyun: \"Quşlar yuvaya\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq üç əşyanı hündürlüyünə görə müqayisə edir və sıraya düzür; \"hündür\", \"alçaq\", \"ən hündür\", \"ən alçaq\", \"ortaboy\" sözlərini işlədir; çöl və ev quşlarını adlandırır.",
+  "materials": "oyuncaq quş (sərçə), 3 karton ağac (hündür, orta, alçaq), kublar, 3 karton quş evi, çöl və ev quşları şəkilləri (sərçə, qaranquş, göyərçin, toyuq, ördək, qaz).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Müqayisədə əşyalar eyni səthdə, yan-yana dayanır. Təhlükəsizlik: kub qülləsini üzə tərəf yıxmırıq; ağaca, hündür yerə çıxmırıq; quş yuvalarına əl vurmuruq."
+ },
+ "motivation": {
+  "title": "Sərçə Pırpır yuva axtarır!",
+  "sub": "Üç ağac var — hansında yuva quraq?",
+  "scene": [
+   "sparrow",
+   "deciduous_tree",
+   "nest_with_eggs"
+  ],
+  "bubble": "Cik-cik! Hansı ağac ən hündürdür?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Pırpır!\""
+   ],
+   [
+    "Ağaclara baxırıq",
+    "Biri hündür, biri orta, biri alçaq."
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, müqayisə edək!\""
+   ]
+  ],
+  "teacher": "sərçəni və üç ağacı göstərir.",
+  "child": "ağaclara baxır, ən hündürünü göstərir.",
+  "notes": "Müəllim: \"Yazda quşlar yuva qurur. Pırpır yuvasını ən hündür ağacda qurmaq istəyir — orada pişik çata bilməz! Gəlin, ən hündür ağacı tapaq.\""
+ },
+ "concept": {
+  "title": "Ən hündür, ən alçaq",
+  "sub": "Üç əşyanı yan-yana qoyuruq.",
+  "corner": "sparrow",
+  "visual": [
+   [
+    "deciduous_tree",
+    "Ən hündür"
+   ],
+   [
+    "evergreen_tree",
+    "Ortaboy"
+   ],
+   [
+    "bush",
+    "Ən alçaq"
+   ],
+   [
+    "sparrow",
+    "Pırpır"
+   ]
+  ],
+  "facts": [
+   "Altlarını bərabər qoyuruq",
+   "Hansının başı yuxarıdadır?"
+  ],
+  "teacher": "üç ağacı yan-yana qoyur, əli ilə başlarını göstərir.",
+  "child": "\"ən hündür\", \"ortaboy\", \"ən alçaq\" deyir.",
+  "notes": "Əsas sözlər: HÜNDÜR, ALÇAQ, ORTABOY, ƏN HÜNDÜR, ƏN ALÇAQ. Payızda iki əşyanı müqayisə etmişdik, indi üç əşya."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pırpır yuvanı hansı ağacda qursun?",
+    "deciduous_tree"
+   ],
+   [
+    "Hansı ağac ən alçaqdır?",
+    "bush"
+   ],
+   [
+    "Qaranquş harada yuva qurur?",
+    "swallow_bird"
+   ],
+   [
+    "Ördək çöl quşudur, yoxsa ev quşu?",
+    "duck"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "göstərir, qısa cavab verir.",
+  "notes": "Cavablar: 1) Ən hündür ağacda. 2) Kol — ən alçaq. 3) Evlərin damı altında. 4) Ev quşu."
+ },
+ "more": {
+  "title": "Sıraya düzürük",
+  "sub": "Hündürdən alçağa.",
+  "cols": [
+   [
+    "deciduous_tree",
+    "Birinci",
+    "Ən hündür."
+   ],
+   [
+    "evergreen_tree",
+    "İkinci",
+    "Ortaboy."
+   ],
+   [
+    "bush",
+    "Üçüncü",
+    "Ən alçaq."
+   ]
+  ],
+  "teacher": "ağacları qarışdırır, uşaqla sıraya düzür.",
+  "child": "ağacları sıraya qoyur, hər birinin hündürlüyünü deyir.",
+  "notes": "Sonra əksinə: alçaqdan hündürə — \"pilləkən\" kimi. Pilləkənlə barmağı ilə yuxarı \"çıxsın\"."
+ },
+ "life": {
+  "title": "Çöl quşları və ev quşları",
+  "sub": "Kim harada yaşayır?",
+  "items": [
+   [
+    "sparrow",
+    "Sərçə"
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş"
+   ],
+   [
+    "chicken",
+    "Toyuq"
+   ],
+   [
+    "goose",
+    "Qaz"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, çöl və ev quşlarını ayırır.",
+  "child": "quşu adlandırır, \"çöl quşu\" və ya \"ev quşu\" deyir.",
+  "notes": "Sərçə, qaranquş — çöl quşları; toyuq, qaz, ördək — ev quşları. Quşlara qış-yaz yem veririk, yuvalarını dağıtmırıq."
+ },
+ "task1": {
+  "title": "Qüllələr",
+  "sub": "Üç qüllə qur və düz.",
+  "corner": "toy_cube",
+  "cards": [
+   [
+    "keycap_1",
+    "Alçaq qüllə",
+    "Bir kub."
+   ],
+   [
+    "keycap_2",
+    "Ortaboy qüllə",
+    "İki kub."
+   ],
+   [
+    "keycap_3",
+    "Hündür qüllə",
+    "Üç kub."
+   ]
+  ],
+  "teacher": "kubları verir, üç qüllə qurdurur.",
+  "child": "qüllələri qurur, sayır, sıraya düzür.",
+  "notes": "Soruşun: \"Ən hündür qüllədə neçə kub var?\" Cavab: üç. \"Ən alçaqda?\" Cavab: bir."
+ },
+ "task2": {
+  "title": "Quşları ağaclara qondur",
+  "sub": "Tapşırığa qulaq as.",
+  "cards": [
+   [
+    "sparrow",
+    "Sərçə",
+    "Ən hündür ağaca."
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş",
+    "Ortaboy ağaca."
+   ],
+   [
+    "dove",
+    "Göyərçin",
+    "Ən alçaq kola."
+   ]
+  ],
+  "teacher": "tapşırıq verir, uşaq quşu ağaca yapışdırır.",
+  "child": "quşu uyğun ağaca qoyur, cümlə qurur.",
+  "notes": "Uşaq desin: \"Sərçə ən hündür ağacdadır.\" Səhv olanda ağacları yenidən birlikdə müqayisə edin."
+ },
+ "game": {
+  "title": "Oyun: \"Quşlar yuvaya\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "sparrow",
+   "nest_with_eggs",
+   "swallow_bird",
+   "child"
+  ],
+  "caption": "Uşaqlar — quşlar",
+  "steps": [
+   [
+    "Quşlar uçur",
+    "Qolları qanad kimi yelləyirik."
+   ],
+   [
+    "\"Hündür yuvaya!\"",
+    "Pəncə üstə qalxıb əlləri yuxarı."
+   ],
+   [
+    "\"Alçaq yuvaya!\"",
+    "Çömbəlirik."
+   ]
+  ],
+  "rule": "yavaş \"uçuruq\", bir-birimizə dəymirik.",
+  "teacher": "\"hündür\", \"ortaboy\", \"alçaq\" siqnalı verir.",
+  "child": "siqnala görə hündür, orta və ya alçaq olur.",
+  "notes": "Ortaboy — dizləri azca bükürük. 5–6 dəfə. Sonda quşlar yuvada \"yatır\" — oturub dincəlirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ən hündür, ortaboy, ən alçaq",
+    "deciduous_tree",
+    "bush"
+   ],
+   [
+    "Üç qüllə qurduq",
+    "toy_cube"
+   ],
+   [
+    "Quşları ağaclara qondurduq",
+    "sparrow",
+    "swallow_bird"
+   ],
+   [
+    "Çöl və ev quşları",
+    "dove",
+    "chicken"
+   ]
+  ],
+  "question": "Pırpır yuvasını hansı ağacda qurdu?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, göstərir.",
+  "notes": "Refleksiya cavabı: ən hündür ağacda. Valideynlərə: gəzintidə üç ağacı, üç evi hündürlüyünə görə müqayisə etsinlər."
+ },
+ "final": {
+  "line1": "Ən hündür, ən alçaq —",
+  "line2": "tapıram!",
+  "chant": "\"Cik-cik, Pırpır — yuvası ən hündür budaqda!\"",
+  "hero": "sparrow",
+  "row": [
+   "swallow_bird",
+   "nest_with_eggs",
+   "deciduous_tree"
+  ],
+  "notes": "Sərçə Pırpır deyir: \"Cik-cik! Sağ olun! Yuvam indi təhlükəsizdir!\""
+ }
+}

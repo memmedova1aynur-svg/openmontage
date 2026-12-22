@@ -1,0 +1,301 @@
+{
+ "n": 36,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Dairədə düzülmə",
+ "slug": "f36-dairede-duzulme-3-4-yas",
+ "cover": {
+  "line1": "Dairədə",
+  "line2": "düzülürük!",
+  "size": 44,
+  "sub": "Qardan adam Yumru dostlarını çağırır!",
+  "icons": [
+   "snowman",
+   "busts_in_silhouette",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowman",
+   "snowflake",
+   "scarf",
+   "carrot"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "snowman",
+   "light_bulb",
+   "busts_in_silhouette",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Yumru tək qalıb"
+   ],
+   [
+    "İsinmə: \"Qardan adam düzəldirik\"",
+    "Dairədə düzülmə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yumrunun ətrafında",
+    "Qartopu böyüyür",
+    "Oyun: \"Qardan adam əriyir\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq siqnalla müəllimin ətrafında əl-ələ tutub dairə qurur, dairəni genişləndirir və daraldır; qardan adamın necə düzəldildiyini danışır.",
+  "materials": "oyuncaq və ya kağız qardan adam, şərf, kağız kök (\"burun\"), qar dənələri, musiqi.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Dairədə əlləri dartmırıq; daralanda yavaş, kiçik addımlarla gedirik."
+ },
+ "motivation": {
+  "title": "Yumru tək qalıb!",
+  "sub": "Qardan adamın dostu yoxdur.",
+  "scene": [
+   "snowman",
+   "snowflake",
+   "sparkles"
+  ],
+  "bubble": "Mənim ətrafımda dost dairəsi olsun!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yumru: \"Salam, balaca dostlar!\""
+   ],
+   [
+    "Arzunu eşidirik",
+    "\"Ətrafımda dairə qurun!\""
+   ],
+   [
+    "İsinirik",
+    "\"Qardan adam\": qartopu dığırla."
+   ]
+  ],
+  "teacher": "qardan adamı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "qardan adamla salamlaşır, isinir.",
+  "notes": "İsinmə \"Qardan adam düzəldirik\": çömbəlib \"qartopu dığırlayırıq\", qalxıb \"böyük top\" göstəririk, \"başını qoyuruq\" — əllər yuxarı, \"şərf bağlayırıq\" — boyunu fırladırıq."
+ },
+ "concept": {
+  "title": "Dairəni necə qururuq?",
+  "sub": "Əl-ələ, üzümüz ortaya.",
+  "visual": [
+   [
+    "snowman",
+    "Ortada Yumru"
+   ],
+   [
+    "person_walking",
+    "Ətrafına gəl"
+   ],
+   [
+    "handshake",
+    "Əl-ələ tut"
+   ],
+   [
+    "hollow_red_circle",
+    "Dairə hazırdır"
+   ]
+  ],
+  "facts": [
+   "Dairə yumrudur — düz dururuq",
+   "Sakit nəfəs alırıq"
+  ],
+  "teacher": "ortada durub uşaqları çağırır, əl-ələ tutmağı göstərir.",
+  "child": "müəllimin ətrafına gəlib qonşusunun əlindən tutur.",
+  "notes": "Müəllim: \"Üzümüz ortaya — Yumruya. Sağ əl, sol əl — dostların əlində. Dartmırıq, yumşaq tuturuq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yumru kimdir?",
+    "snowman"
+   ],
+   [
+    "Dairədə necə dururuq?",
+    "handshake"
+   ],
+   [
+    "Qardan adamın burnu nədir?",
+    "carrot"
+   ],
+   [
+    "Qardan adam nədən düzəlir?",
+    "snowflake"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Qardan adam. 2) Əl-ələ, üz ortaya. 3) Kök. 4) Qardan, qartopulardan."
+ },
+ "more": {
+  "title": "Qardan adam necə düzəlir?",
+  "sub": "Üç addım.",
+  "cols": [
+   [
+    "white_circle",
+    "1. Böyük top",
+    "Aşağıda."
+   ],
+   [
+    "white_circle",
+    "2. Orta top",
+    "Ortada."
+   ],
+   [
+    "white_circle",
+    "3. Kiçik top",
+    "Baş, kök — burun."
+   ]
+  ],
+  "teacher": "topları sıra ilə göstərir, sayır.",
+  "child": "\"böyük, orta, kiçik\" deyib əllərlə göstərir.",
+  "notes": "Ölçü: böyük — orta — kiçik. Sayırıq: bir, iki, üç top."
+ },
+ "life": {
+  "title": "Qardan adam",
+  "sub": "Qışın dostu.",
+  "items": [
+   [
+    "snowman",
+    "Qardan adam"
+   ],
+   [
+    "carrot",
+    "Kök — burun"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ],
+   [
+    "gloves",
+    "Əlcəklə düzəldirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qardan adama kök burun, şərf taxırıq.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: qarla oynayanda əlcək geyinirik, sonra əlləri isidirik."
+ },
+ "task1": {
+  "title": "Yumrunun ətrafında!",
+  "sub": "Siqnalla dairə qur.",
+  "corner": "snowman",
+  "cards": [
+   [
+    "person_walking",
+    "Gəz",
+    "Musiqi ilə sərbəst."
+   ],
+   [
+    "bell",
+    "Siqnal",
+    "Yumruya tərəf gəl."
+   ],
+   [
+    "handshake",
+    "Dairə qur",
+    "Əl-ələ tut."
+   ]
+  ],
+  "teacher": "musiqini dayandırıb zəngi çalır, qardan adamı ortaya qoyur.",
+  "child": "musiqi ilə gəzir, siqnalda dairə qurur.",
+  "notes": "3–4 dəfə. Hər dəfə qardan adam otağın başqa yerinə qoyulur."
+ },
+ "task2": {
+  "title": "Qartopu böyüyür!",
+  "sub": "Dairə genişlənir, daralır.",
+  "cards": [
+   [
+    "white_circle",
+    "Kiçik qartopu",
+    "Ortaya yaxın gəl."
+   ],
+   [
+    "hollow_red_circle",
+    "Böyük qartopu",
+    "Geri addımla."
+   ],
+   [
+    "handshake",
+    "Əlləri buraxma",
+    "Birlikdə hərəkət."
+   ]
+  ],
+  "teacher": "\"Qartopu böyüyür!\", \"Kiçilir!\" deyir.",
+  "child": "əl-ələ geri addımlayır, sonra ortaya yaxınlaşır.",
+  "notes": "Geri addımlar kiçik və yavaş. Dairə \"qırılsa\", birlikdə yenidən qururuq."
+ },
+ "game": {
+  "title": "Oyun: \"Qardan adam əriyir\"",
+  "sub": "Dairədə · 3–4 dəqiqə",
+  "scene": [
+   "snowman",
+   "sun",
+   "snowflake",
+   "busts_in_silhouette"
+  ],
+  "caption": "Uşaqlar — qardan adamlar, müəllim — günəş",
+  "steps": [
+   [
+    "Dairədə dur",
+    "Əl-ələ, qardan adam kimi."
+   ],
+   [
+    "\"Günəş çıxdı!\"",
+    "Yavaş-yavaş \"əri\", çömbəl."
+   ],
+   [
+    "\"Ayaz!\"",
+    "Qalx, yenə dairə qur."
+   ]
+  ],
+  "rule": "çömbələndə əlləri buraxmırıq.",
+  "teacher": "günəş olur, siqnalları verir.",
+  "child": "dairədə yavaş çömbəlir, siqnalla qalxır.",
+  "notes": "3 dəfə oynayın. Sonuncu dəfə \"ərimiş\" uşaqlar xalçaya oturur — sakitləşməyə keçid."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dairədə düzüldük",
+    "busts_in_silhouette",
+    "hollow_red_circle"
+   ],
+   [
+    "Əl-ələ tutduq",
+    "handshake"
+   ],
+   [
+    "Dairəni genişlətdik, daraltdıq",
+    "white_circle"
+   ],
+   [
+    "Qardan adamı tanıdıq",
+    "snowman",
+    "carrot"
+   ]
+  ],
+  "question": "Qardan adamı necə düzəldirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, \"böyük, orta, kiçik\" deyir.",
+  "notes": "Sakitləşdirmə: uşaqlar dairədə oturur, \"qar dənəsini üfürür\" — burundan nəfəs alıb ağızdan yavaş üfürür (3 dəfə), sonra qonşuya gülümsəyir."
+ },
+ "final": {
+  "line1": "Sən əsl",
+  "line2": "dostsan!",
+  "chant": "\"Bir, iki, üç — qardan adam, dairədə dostlar var!\"",
+  "hero": "snowman",
+  "row": [
+   "snowflake",
+   "scarf",
+   "clapping_hands"
+  ],
+  "notes": "Yumru: \"Artıq tək deyiləm! Mənim dairədə çoxlu dostum var!\""
+ }
+}

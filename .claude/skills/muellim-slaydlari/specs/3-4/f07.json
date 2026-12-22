@@ -1,0 +1,300 @@
+{
+ "n": 7,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Bir ayaq üstə ipin üstündən hoppanmaq",
+ "slug": "f07-bir-ayaq-uste-ipin-ustunden-hoppanmaq-3-4-yas",
+ "cover": {
+  "line1": "Bir ayaq üstə",
+  "line2": "ipin üstündən",
+  "size": 38,
+  "sub": "Qızılqaz Çəhrayı Vətənimizə uçub gəlib!",
+  "icons": [
+   "flamingo",
+   "jump_rope",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "flamingo",
+   "mountain",
+   "water_wave",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "flamingo",
+   "light_bulb",
+   "jump_rope",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çəhrayı Xəzərə gəlib"
+   ],
+   [
+    "İsinmə: \"Vətən yolu\"",
+    "Bir ayaq üstə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qızılqaz kimi dur",
+    "İpin üstündən",
+    "Oyun: \"Qızılqazlar gölə\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bir ayaq üstə 3–5 saniyə dayanır, yerə qoyulmuş ipin üstündən bir ayaqla hoppanır; Vətənimizin adını — Azərbaycan — deyir.",
+  "materials": "oyuncaq və ya şəkil qızılqaz, yerə qoyulmuş 3–4 ip, mavi parça (\"göl\"), Azərbaycan bayrağı, xalça.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. İp yerdə düz uzanır, qaldırılmır; çətinlik çəkən uşağı müəllim əlindən tutur."
+ },
+ "motivation": {
+  "title": "Çəhrayı Vətənimizə gəlib!",
+  "sub": "Qızılqazlar qışda Xəzərə gəlir.",
+  "scene": [
+   "flamingo",
+   "water_wave",
+   "sparkles"
+  ],
+  "bubble": "Salam! Azərbaycan çox isti və gözəldir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Çəhrayı: \"Salam, Azərbaycan balaları!\""
+   ],
+   [
+    "Tanış oluruq",
+    "\"Mən bir ayaq üstə dayanıram!\""
+   ],
+   [
+    "İsinirik",
+    "\"Vətən yolu\": dağa çıx, dənizdə üz."
+   ]
+  ],
+  "teacher": "qızılqazı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "salam verir, \"Azərbaycan\" deyir, isinir.",
+  "notes": "Müəllim: \"Bizim Vətənimiz — Azərbaycan. Qızılqazlar uzaqdan bizə qonaq gəlir.\" İsinmə: \"dağa çıxırıq\" — dizlər yuxarı, \"dənizdə üzürük\" — qollar, \"küləkdə əyilirik\" — sağa-sola."
+ },
+ "concept": {
+  "title": "Qızılqaz kimi dur!",
+  "sub": "Bir ayaq yerdə, biri havada.",
+  "visual": [
+   [
+    "person_standing",
+    "Düz dur"
+   ],
+   [
+    "flamingo",
+    "Qızılqaz kimi"
+   ],
+   [
+    "open_hands",
+    "Qollar yanda"
+   ],
+   [
+    "jump_rope",
+    "İpdən hoppan"
+   ]
+  ],
+  "facts": [
+   "Əllər yana açılır — yıxılmırıq",
+   "Dayananda sakit nəfəs alırıq"
+  ],
+  "teacher": "qollarını yana açıb bir ayağını qaldırır, ipin üstündən yavaş hoppanır.",
+  "child": "bir ayaq üstə dayanır, sonra ipin yanına gəlir.",
+  "notes": "Müəllim: \"Bir ayağı dizdən bükürük, o biri yerdə. Qollar qanad kimi açıq. Bir, iki, üç — dayandıq!\" Hoppanmadan əvvəl ayaqları dəyişib dincəlirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qızılqaz necə dayanır?",
+    "flamingo"
+   ],
+   [
+    "Bizim Vətənimiz?",
+    "world_map"
+   ],
+   [
+    "Necə yıxılmırıq?",
+    "open_hands"
+   ],
+   [
+    "İpin üstündən necə keçirik?",
+    "jump_rope"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Bir ayaq üstə. 2) Azərbaycan. 3) Qolları yana açırıq. 4) Bir ayaqla hoppanırıq."
+ },
+ "more": {
+  "title": "Müvazinət sirri",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "Bir nöqtəyə baxırıq."
+   ],
+   [
+    "open_hands",
+    "Qanadlar",
+    "Qollar yana açıq."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Burundan sakit."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, uşaqlarla birlikdə sayır.",
+  "child": "bir nöqtəyə baxıb bir ayaq üstə dayanır.",
+  "notes": "3–4 yaşda bir ayaq üstə 3–5 saniyə kifayətdir. Hər iki ayaqla növbə ilə məşq edirik."
+ },
+ "life": {
+  "title": "Vətənimiz Azərbaycan",
+  "sub": "Gözəl diyarımız.",
+  "items": [
+   [
+    "mountain",
+    "Dağlar"
+   ],
+   [
+    "water_wave",
+    "Xəzər dənizi"
+   ],
+   [
+    "deciduous_tree",
+    "Meşələr"
+   ],
+   [
+    "rug",
+    "Xalçalar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Vətənimizdə uca dağlar, böyük dəniz var.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: Vətənimizi sevirik, təbiətini qoruyuruq."
+ },
+ "task1": {
+  "title": "Qızılqaz kimi dur!",
+  "sub": "Kim çox dayanar?",
+  "corner": "flamingo",
+  "cards": [
+   [
+    "flamingo",
+    "Sağ ayaq",
+    "Sol ayağı qaldır."
+   ],
+   [
+    "flamingo",
+    "Sol ayaq",
+    "Sağ ayağı qaldır."
+   ],
+   [
+    "clapping_hands",
+    "Sayırıq",
+    "Bir, iki, üç!"
+   ]
+  ],
+  "teacher": "uşaqları xalçaya düzür, birlikdə sayır.",
+  "child": "növbə ilə hər ayaq üstə dayanır.",
+  "notes": "Hər ayaqla 3 dəfə. Yıxılan uşaq gülümsəyib yenidən başlayır — \"Qızılqaz da öyrənir!\""
+ },
+ "task2": {
+  "title": "İpin üstündən hoppan!",
+  "sub": "Bir ayaqla — o tərəfə.",
+  "cards": [
+   [
+    "jump_rope",
+    "İpin yanında dur",
+    "Bir ayaq üstə."
+   ],
+   [
+    "flamingo",
+    "Hoppan",
+    "İpin üstündən keç."
+   ],
+   [
+    "water_wave",
+    "Gölə çat",
+    "Mavi parçaya get."
+   ]
+  ],
+  "teacher": "yerə 3 ip qoyur (arası 60–70 sm), sonda \"göl\".",
+  "child": "ipləri bir ayaqla hoppanaraq keçir, gölə çatır.",
+  "notes": "İki ipdən sonra ayağı dəyişmək olar. Çətin olan uşaq iki ayaqla hoppanır — sonra yenidən cəhd edir."
+ },
+ "game": {
+  "title": "Oyun: \"Qızılqazlar gölə\"",
+  "sub": "Musiqi ilə · 3–4 dəqiqə",
+  "scene": [
+   "flamingo",
+   "water_wave",
+   "sun",
+   "musical_note"
+  ],
+  "caption": "Musiqi — uçuruq, sus — bir ayaq üstə",
+  "steps": [
+   [
+    "Musiqi çalır",
+    "Qızılqazlar \"uçur\" — qaçırıq."
+   ],
+   [
+    "Musiqi susur",
+    "Bir ayaq üstə donuruq."
+   ],
+   [
+    "\"Gölə!\"",
+    "Hamı \"gölə\" — mavi parçaya."
+   ]
+  ],
+  "rule": "bir-birimizə toxunmuruq.",
+  "teacher": "musiqini açıb-bağlayır, ən yaxşı dayananı tərifləyir.",
+  "child": "\"uçur\", musiqi susanda bir ayaq üstə dayanır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Hər dəfə ayağı dəyişirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bir ayaq üstə dayandıq",
+    "flamingo"
+   ],
+   [
+    "İpin üstündən hoppandıq",
+    "jump_rope"
+   ],
+   [
+    "Qollarla müvazinət saxladıq",
+    "open_hands"
+   ],
+   [
+    "Vətənimizi tanıdıq",
+    "world_map",
+    "mountain"
+   ]
+  ],
+  "question": "Bizim Vətənimizin adı nədir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"Azərbaycan!\" deyir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Qızılqazlar gölün kənarında dincəlir\" — uşaqlar oturub ayaqlarını uzadır, burundan nəfəs alıb qolları qaldırır, verib endirir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən Vətənin",
+  "line2": "balasısan!",
+  "chant": "\"Bir ayaq, iki qanad — qızılqaz gəlib bizə!\"",
+  "hero": "flamingo",
+  "row": [
+   "water_wave",
+   "mountain",
+   "clapping_hands"
+  ],
+  "notes": "Çəhrayı: \"Sizin Vətəniniz çox gözəldir! Hər qış qonaq gələcəyəm.\""
+ }
+}

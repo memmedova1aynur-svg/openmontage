@@ -1,0 +1,300 @@
+{
+ "n": 32,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yolka ətrafında düzülmə",
+ "slug": "f32-yolka-etrafinda-duzulme-4-5-yas",
+ "cover": {
+  "line1": "Yolka ətrafında",
+  "line2": "düzülürük!",
+  "size": 38,
+  "sub": "Pinqvin Pinqo karnavala gəlib!",
+  "icons": [
+   "penguin",
+   "christmas_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "kids_in_line",
+   "kids_in_circle",
+   "star",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "kids_in_line",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pinqo karnavala çağırır"
+   ],
+   [
+    "İsinmə: \"Pinqvinlər\"",
+    "Sıra və dairə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Sırada düzülmə",
+    "Dairədə düzülmə",
+    "Oyun: \"Karnaval\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq siqnalla bir cərgədə və dairədə düzülür, qonşusunun yanında dayanır; \"sıra\", \"dairə\", \"cütlük\" sözlərini bilir.",
+  "materials": "oyuncaq pinqvin, yolka şəkli, rəngli lent (dairə üçün), fit, bayraqcıqlar.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Dairə üçün yerdə lent, sıra üçün xətt. Uşaqlar qolu uzadıb məsafə saxlayır. Qaçmırıq, yalnız yeriyirik."
+ },
+ "motivation": {
+  "title": "Pinqo karnavala çağırır!",
+  "sub": "Yolkanın ətrafında düzülək.",
+  "scene": [
+   "penguin",
+   "christmas_tree",
+   "sparkles"
+  ],
+  "bubble": "Salam! Karnaval başlayır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pinqo: \"Salam, dostlar!\""
+   ],
+   [
+    "Karnavalı elan edir",
+    "\"Hamı yolkanın yanına!\""
+   ],
+   [
+    "İsinirik",
+    "\"Pinqvinlər\": balaca addımla yeri, qolları yanda tut."
+   ]
+  ],
+  "teacher": "pinqvini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "pinqvinə salam verir, pinqvin kimi yeriyir.",
+  "notes": "İsinmə: pinqvin kimi qolları yanda saxlayıb balaca addımlarla yeriyirik, yerində yellənirik, çiyinləri qaldırıb salırıq (5 dəfə)."
+ },
+ "concept": {
+  "title": "Necə düzülürük?",
+  "sub": "Pinqo göstərir.",
+  "visual": [
+   [
+    "kids_in_line",
+    "Sıra"
+   ],
+   [
+    "kids_in_circle",
+    "Dairə"
+   ],
+   [
+    "people_holding_hands",
+    "Cütlük"
+   ],
+   [
+    "christmas_tree",
+    "Mərkəz"
+   ]
+  ],
+  "facts": [
+   "Sırada biri o birinin arxasında dururuq",
+   "Dairədə qolu uzadıb məsafə saxlayırıq"
+  ],
+  "teacher": "hər düzülməni uşaqlarla göstərir.",
+  "child": "müəllimlə birlikdə düzülür.",
+  "notes": "Müəllim: \"Sıra — biri o birinin arxasında. Dairə — hamı yolkaya baxır. Cütlük — iki dost yan-yana.\" Əvvəl göstəririk, sonra uşaqlar edir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pinqo kimdir?",
+    "penguin"
+   ],
+   [
+    "Sırada uşaqlar necə dayanır?",
+    "kids_in_line"
+   ],
+   [
+    "Dairənin ortasında nə var?",
+    "christmas_tree"
+   ],
+   [
+    "Yoldaşa necə yaxınlaşırıq?",
+    "people_holding_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Pinqvin. 2) Biri o birinin arxasında. 3) Yolka. 4) Yavaş, itələmədən."
+ },
+ "more": {
+  "title": "Düzülmə qaydaları",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "ear",
+    "Qulaq",
+    "Siqnalı eşit."
+   ],
+   [
+    "person_walking",
+    "Addım",
+    "Yavaş yeri."
+   ],
+   [
+    "raised_hand",
+    "Məsafə",
+    "Qolu uzat."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Düzülmə zamanı uşaqları tələsdirmirik, hər kəs öz yerini tapana qədər gözləyirik."
+ },
+ "life": {
+  "title": "Karnaval gəlir",
+  "sub": "Bayramda hamı bir yerdədir.",
+  "items": [
+   [
+    "christmas_tree",
+    "Yolka"
+   ],
+   [
+    "balloon",
+    "Şar"
+   ],
+   [
+    "confetti_ball",
+    "Konfeti"
+   ],
+   [
+    "party_popper",
+    "Bayram"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Karnavalda nə var?\"",
+  "child": "şəklin adını deyir.",
+  "notes": "Tərbiyəvi an: bayramda sıra ilə hədiyyə alırıq, bir-birimizi itələmirik."
+ },
+ "task1": {
+  "title": "Sıraya düz!",
+  "sub": "Xətt boyunca.",
+  "corner": "penguin",
+  "cards": [
+   [
+    "whistle",
+    "Fit çalınır",
+    "Xəttə yaxınlaş."
+   ],
+   [
+    "kids_in_line",
+    "Sıraya düz",
+    "Biri o birinin arxasında."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "fit çalır, sıranın başında bayraqcıq tutur.",
+  "child": "xəttin üstündə düzülür.",
+  "notes": "Uşaqlar yerdəki xəttin üstündə dayanır. Sıranın başında bayraqcıq tutan uşaq olur. 3 dəfə təkrar edin."
+ },
+ "task2": {
+  "title": "Dairə yaradaq!",
+  "sub": "Yolkanın ətrafında.",
+  "cards": [
+   [
+    "christmas_tree",
+    "Yolkanı tap",
+    "Mərkəz budur."
+   ],
+   [
+    "kids_in_circle",
+    "Dairə",
+    "Qolu uzat."
+   ],
+   [
+    "people_holding_hands",
+    "Əlləri tut",
+    "Yavaş dövr et."
+   ]
+  ],
+  "teacher": "yolkanı ortaya qoyur, dairənin böyüklüyünü göstərir.",
+  "child": "əl-ələ tutub dairə yaradır.",
+  "notes": "Dairə 4–5 m diametrdə. Uşaqlar əl-ələ tutub yavaş gedirlər, sonra əllər buraxılır."
+ },
+ "game": {
+  "title": "Oyun: \"Karnaval\"",
+  "sub": "Siqnal · 4–5 dəqiqə",
+  "scene": [
+   "penguin",
+   "christmas_tree",
+   "kids_in_circle",
+   "whistle"
+  ],
+  "caption": "Bir fit — sıra, iki fit — dairə",
+  "steps": [
+   [
+    "Karnaval gəzintisi",
+    "Yolkanın ətrafında yeriyirik."
+   ],
+   [
+    "Bir fit",
+    "Tez sıraya düzülürük."
+   ],
+   [
+    "İki fit",
+    "Dairə yaradırıq."
+   ]
+  ],
+  "rule": "yalnız yeriyirik, qaçmırıq.",
+  "teacher": "fit çalır, siqnalları deyir.",
+  "child": "siqnala görə sıra və ya dairə yaradır.",
+  "notes": "Oyunu 4 dəfə təkrar edin. Düzülməni sakit yerinə yetirən dəstə təriflənir, heç kim itələnmir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sıraya düzüldük",
+    "kids_in_line"
+   ],
+   [
+    "Dairə yaratdıq",
+    "kids_in_circle"
+   ],
+   [
+    "Cütlüklə dayandıq",
+    "people_holding_hands"
+   ],
+   [
+    "Karnavalda iştirak etdik",
+    "penguin",
+    "christmas_tree"
+   ]
+  ],
+  "question": "Düzülməni hansı siqnalla edirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Cavab: fit çalınır. Sakitləşdirmə: \"Pinqvinlər dincəlir\" — uşaqlar dairədə oturur, qolları dizdə, dərin nəfəs (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən karnaval",
+  "line2": "iştirakçısısan!",
+  "chant": "\"Bir-iki, sıra-dairə — Yeni il bayramı!\"",
+  "hero": "penguin",
+  "row": [
+   "kids_in_line",
+   "christmas_tree",
+   "clapping_hands"
+  ],
+  "notes": "Pinqo: \"Gözəl düzüldünüz! Karnaval davam edir.\""
+ }
+}

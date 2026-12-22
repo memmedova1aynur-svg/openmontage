@@ -1,0 +1,301 @@
+{
+ "n": 71,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "28 May",
+ "slug": "e71-28-may-4-5-yas",
+ "cover": {
+  "line1": "28 May —",
+  "line2": "Respublika Günü",
+  "size": 40,
+  "sub": "Ceyran Nazlı bayram şənliyinə gedir!",
+  "icons": [
+   "azerbaijan_flag_45",
+   "gazelle",
+   "girl_national_dress",
+   "boy_national_dress"
+  ],
+  "row": [
+   "party_popper",
+   "carnation",
+   "azerbaijan_flag_45",
+   "kids_in_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "gazelle",
+   "light_bulb",
+   "azerbaijan_flag_45",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ceyran Nazlı bayrağı görür"
+   ],
+   [
+    "28 May nədir?",
+    "Bayrağımız necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bayrağı bəzə",
+    "Bayramı necə qeyd edirik?",
+    "Oyun: \"Bayram yürüşü\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 28 May-ın Respublika Günü olduğunu və bu gün ilk respublikanın yarandığını bilir; bayrağın rənglərini (mavi, qırmızı, yaşıl) və yerini sıralayır; bayramı necə qeyd etdiyimizi deyir; \"28 May bayramdır\" cümləsini qurur.",
+  "materials": "oyuncaq ceyran, dövlət bayrağı (kiçik), mavi, qırmızı, yaşıl kağız zolaqlar, gül, bayram şəkilləri, 3 şəkil kartı, bayram yürüşü üçün kiçik bayraqlar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Bayrağı yerə qoymuruq, ayaqla basmırıq. Yürüş oyununda tələsmirik, yeriyirik. Bu həftə \"28 May\" (R.Yusifoğlu) şeiri ilə əlaqələndirin; şeir kitabdan ifadəli oxunur."
+ },
+ "motivation": {
+  "title": "Ceyran Nazlı gəldi!",
+  "sub": "Əlində kiçik bayraq var.",
+  "scene": [
+   "gazelle",
+   "azerbaijan_flag_45",
+   "party_popper"
+  ],
+  "bubble": "Bu gün bayramdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Nazlı: \"Salam, dostlar!\""
+   ],
+   [
+    "Nazlı soruşur",
+    "\"28 May hansı bayramdır?\""
+   ],
+   [
+    "Öyrənək",
+    "\"Gəlin, bu günü tanıyaq!\""
+   ]
+  ],
+  "teacher": "ceyranı və bayrağı göstərir, şən danışır.",
+  "child": "salam verir, bayrağın rənglərini deyir.",
+  "notes": "Müəllim: \"Nazlı bayraq götürüb şənliyə gedir. 28 May Respublika Günüdür. Gəlin, bu gün haqqında öyrənək.\""
+ },
+ "concept": {
+  "title": "28 May nədir?",
+  "sub": "Respublika Günü.",
+  "visual": [
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "party_popper",
+    "Bayram"
+   ],
+   [
+    "carnation",
+    "Gül"
+   ],
+   [
+    "kids_in_circle",
+    "Xalq"
+   ]
+  ],
+  "facts": [
+   "28 May 1918-ci ildə ilk respublika yarandı",
+   "28 May Respublika Günüdür, bayramdır"
+  ],
+  "teacher": "şəkilləri göstərir, qısa və sadə izah edir.",
+  "child": "adlandırır, \"28 May bayramdır\" deyir.",
+  "notes": "Əsas sözlər: 28 MAY, RESPUBLİKA, BAYRAQ, BAYRAM. Cümlə: \"Biz 28 Mayı qeyd edirik.\" Tarixi uşaq səviyyəsində, qısa izah edin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "28 May hansı gündür?",
+    "party_popper"
+   ],
+   [
+    "Bayrağın rəngləri hansıdır?",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Bayrağın ən üst zolağı hansıdır?",
+    "blue_square"
+   ],
+   [
+    "Bu gün nə edirik?",
+    "carnation"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Respublika Günü. 2) Mavi, qırmızı, yaşıl. 3) Mavi. 4) Bayraq asır, gül qoyur, şənlik edirik."
+ },
+ "more": {
+  "title": "Bayrağımız necədir?",
+  "sub": "Üç rəngli.",
+  "cols": [
+   [
+    "blue_square",
+    "Mavi",
+    "Üst zolaq."
+   ],
+   [
+    "red_square",
+    "Qırmızı",
+    "Orta zolaq."
+   ],
+   [
+    "green_square",
+    "Yaşıl",
+    "Alt zolaq."
+   ]
+  ],
+  "teacher": "bayrağı göstərir: \"Zolaqlar yuxarıdan aşağı necə düzülüb?\"",
+  "child": "rəngləri sıra ilə deyir, ortada ay və ulduzu göstərir.",
+  "notes": "Bayrağın ortasında ağ aypara və səkkizguşəli ulduz var. Uşaq deyir: \"Yuxarı mavi, orta qırmızı, aşağı yaşıl.\""
+ },
+ "life": {
+  "title": "Bayram necə olur?",
+  "sub": "Hamı sevinir.",
+  "items": [
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "carnation",
+    "Gül"
+   ],
+   [
+    "party_popper",
+    "Şənlik"
+   ],
+   [
+    "balloon",
+    "Balon"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayramda nə görürük?\"",
+  "child": "adlandırır, bayramda nə etdiyini deyir.",
+  "notes": "Uşaq deyir: \"Bayramda bayraq asırıq, gül veririk.\" Bayram sevinci və dostluq barədə danışın."
+ },
+ "task1": {
+  "title": "Bayrağı bəzə",
+  "sub": "Rəngləri yerinə qoy.",
+  "corner": "gazelle",
+  "cards": [
+   [
+    "blue_square",
+    "Mavi zolaq",
+    "Yuxarıda."
+   ],
+   [
+    "red_square",
+    "Qırmızı zolaq",
+    "Ortada."
+   ],
+   [
+    "green_square",
+    "Yaşıl zolaq",
+    "Aşağıda."
+   ]
+  ],
+  "teacher": "zolaqları qarışdırır: \"Bayrağı düz yığ.\"",
+  "child": "zolaqları yuxarıdan aşağı düzür, adlandırır.",
+  "notes": "Uşaq deyir: \"Mavi yuxarıdadır, qırmızı ortada, yaşıl aşağıda.\" Sonda kağıza aypara və ulduz qoyun."
+ },
+ "task2": {
+  "title": "Bayramı necə qeyd edirik?",
+  "sub": "Düz seç.",
+  "cards": [
+   [
+    "carnation",
+    "Gül",
+    "Abidə önünə qoyuruq."
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq",
+    "Evə və küçəyə asırıq."
+   ],
+   [
+    "kids_in_circle",
+    "Şənlik",
+    "Dostlarla sevinirik."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Bunlardan hansı bayram üçündür?\"",
+  "child": "kartı seçir, nə üçün lazım olduğunu deyir.",
+  "notes": "Uşaq deyir: \"Bayramda bayraq asırıq.\" Əlavə sual: \"Siz bayramda nə edirsiniz?\""
+ },
+ "game": {
+  "title": "Oyun: \"Bayram yürüşü\"",
+  "sub": "Bayrağla addımla! · 3–4 dəqiqə",
+  "scene": [
+   "small_flag",
+   "kids_in_line",
+   "azerbaijan_flag_45",
+   "party_popper"
+  ],
+  "caption": "Kiçik bayraqlarla sıra ilə yürüş",
+  "steps": [
+   [
+    "Sıra",
+    "Bayraq tutub sıra ilə dururuq."
+   ],
+   [
+    "Yürüş",
+    "Sayla addımlayırıq: 1, 2, 3."
+   ],
+   [
+    "Salam",
+    "Bayraq yelləyib \"Bayramınız mübarək!\" deyirik."
+   ]
+  ],
+  "rule": "yeriyirik, qaçmırıq, bayrağı yerə salmırıq.",
+  "teacher": "sayı deyir, sıranı yoxlayır.",
+  "child": "bayraqla addımlayır, bayram salamı deyir.",
+  "notes": "Oyunu 2–3 dəfə təkrar edin, sayı 5-ə qədər artırın. Nazlı: \"Ən gözəl yürüş sizin oldu!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "28 May Respublika Günüdür",
+    "party_popper"
+   ],
+   [
+    "Bayrağımız üç rənglidir",
+    "azerbaijan_flag_45",
+    "blue_square"
+   ],
+   [
+    "Yuxarı mavi, orta qırmızı, aşağı yaşıl",
+    "red_square",
+    "green_square"
+   ],
+   [
+    "Bayram sevincdir",
+    "carnation"
+   ]
+  ],
+  "question": "Sən 28 Mayı necə qeyd edəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"28 May hansı gündür? Bayrağın rəngləri hansıdır? Bayramda nə edirik?\" Ailə ilə bayrağı rəsm etməyi təklif edin."
+ },
+ "final": {
+  "line1": "Respublika Günü",
+  "line2": "mübarək!",
+  "chant": "\"Mavi, qırmızı, yaşıl — bayrağımız bayramdadır!\"",
+  "hero": "azerbaijan_flag_45",
+  "row": [
+   "gazelle",
+   "carnation",
+   "clapping_hands"
+  ],
+  "notes": "Nazlı sevinir: \"Mən 28 Mayı çox sevirəm! Sağ olun, dostlar!\""
+ }
+}

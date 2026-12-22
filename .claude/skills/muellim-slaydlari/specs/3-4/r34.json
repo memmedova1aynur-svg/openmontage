@@ -1,0 +1,303 @@
+{
+ "n": 34,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Qalınlığına görə əşyalar arasında müqayisə",
+ "slug": "r34-qalinligina-gore-esyalar-arasinda-muqayise-3-4-yas",
+ "cover": {
+  "line1": "Qalınlığına görə",
+  "line2": "müqayisə",
+  "size": 40,
+  "sub": "Tısbağa Tosqun kitabxanada!",
+  "icons": [
+   "turtle",
+   "books",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "closed_book",
+   "blue_book",
+   "green_book",
+   "bouquet"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "light_bulb",
+   "books",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tosqun kitabxanada"
+   ],
+   [
+    "Ən qalın, ən nazik",
+    "Üç əşyanı sıraya düz",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kitab rəfi",
+    "Gül dəstəsi",
+    "Oyun: \"Qalın ağac, nazik ağac\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq üç əşyanı qalınlığına görə müqayisə edir və sıraya düzür; \"qalın\", \"nazik\", \"daha qalın\", \"ən qalın\", \"ən nazik\" sözlərini işlədir; baxaraq və tutaraq fərqi tapır.",
+  "materials": "oyuncaq tısbağa, 3 kitab (qalın, ortaqalın, nazik), 3 karandaş (qalın, orta, nazik), 3 ip (qalın, orta, nazik), kağız güllər (gövdələri müxtəlif qalınlıqda), rəf və ya qutu.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Sıralamada əvvəl ən qalını, sonra ən nazikini tapırıq, ortanı ortaya qoyuruq. Təhlükəsizlik: kitabları atmırıq, vərəqlərini cırmırıq; ipi boyna dolamırıq; karandaşın ucunu üzə tutmuruq."
+ },
+ "motivation": {
+  "title": "Tısbağa Tosqun kitabxanada!",
+  "sub": "Kitablar qarışıb.",
+  "scene": [
+   "turtle",
+   "books",
+   "open_book"
+  ],
+  "bubble": "Rəfi səliqəyə salaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tosqun!\""
+   ],
+   [
+    "Kitablara baxırıq",
+    "Biri qalın, biri nazik."
+   ],
+   [
+    "Kömək edirik",
+    "\"Sıraya düzək!\""
+   ]
+  ],
+  "teacher": "tısbağanı və üç kitabı göstərir.",
+  "child": "kitablara baxır, tutur, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Bu həftə Vətənimizin tarixindən danışırıq, kitablara baxırıq. Tosqun kitabxanaya gəlib, kitablar qarışıb. Gəlin, onları qalınlığına görə düzək!\""
+ },
+ "concept": {
+  "title": "Ən qalın, ən nazik",
+  "sub": "Üç əşyanı müqayisə edirik.",
+  "corner": "turtle",
+  "visual": [
+   [
+    "closed_book",
+    "Ən qalın"
+   ],
+   [
+    "green_book",
+    "Orta"
+   ],
+   [
+    "blue_book",
+    "Ən nazik"
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Tut, hiss et"
+   ]
+  ],
+  "facts": [
+   "Əvvəl ən qalını tapırıq",
+   "Sonra ən nazikini"
+  ],
+  "teacher": "üç kitabı yan tərəfdən göstərir, qalınlığını əllə ölçür.",
+  "child": "kitabları tutur, \"ən qalın\", \"ən nazik\" deyir.",
+  "notes": "Əsas sözlər: QALIN, NAZİK, DAHA QALIN, ƏN QALIN, ƏN NAZİK. Kitabı yan tərəfdən göstərmək fərqi aydın edir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hansı kitab ən qalındır?",
+    "closed_book"
+   ],
+   [
+    "Hansı karandaş ən nazikdir?",
+    "pencil"
+   ],
+   [
+    "Hansı ip qalındır?",
+    "thread"
+   ],
+   [
+    "Kitabla necə davranırıq?",
+    "open_book"
+   ]
+  ],
+  "teacher": "sual verir, əşyaları göstərir.",
+  "child": "göstərir, cavab verir.",
+  "notes": "Cavablar: 1–3) Müəllimin göstərdiyi əşyaya görə. 4) Ehtiyatla: cırmırıq, atmırıq, təmiz əllə vərəqləyirik."
+ },
+ "more": {
+  "title": "Üç əşyanı sıraya düz",
+  "sub": "Qalından naziyə.",
+  "cols": [
+   [
+    "crayon",
+    "Qalın karandaş",
+    "Birinci."
+   ],
+   [
+    "pencil",
+    "Orta karandaş",
+    "İkinci."
+   ],
+   [
+    "thread",
+    "Nazik sap",
+    "Üçüncü."
+   ]
+  ],
+  "teacher": "əşyaları qarışdırır, uşaqlarla sıraya düzür.",
+  "child": "əşyanı yerinə qoyur, qalınlığını deyir.",
+  "notes": "Sonra əksinə: nazikdən qalına. Uşaq hər addımda desin: \"Bu ondan qalındır.\""
+ },
+ "life": {
+  "title": "Kitablar və güllər",
+  "sub": "Bu həftə nələrə baxırıq?",
+  "items": [
+   [
+    "books",
+    "Kitablar"
+   ],
+   [
+    "bouquet",
+    "Gül dəstəsi"
+   ],
+   [
+    "azerbaijan_flag",
+    "Vətənimiz"
+   ],
+   [
+    "deciduous_tree",
+    "Parkda ağaclar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, qalın və nazik əşyaları axtarır.",
+  "child": "adını deyir, qalın və ya nazik olduğunu söyləyir.",
+  "notes": "Bu həftə ulu öndər haqqında danışırıq. Böyüklərlə birlikdə gül dəstəsi hazırlayırıq, kitablara hörmətlə baxırıq."
+ },
+ "task1": {
+  "title": "Kitab rəfi",
+  "sub": "Kitabları qalınlığına görə düz.",
+  "corner": "books",
+  "cards": [
+   [
+    "closed_book",
+    "Ən qalın",
+    "Rəfin başına."
+   ],
+   [
+    "green_book",
+    "Orta",
+    "Ortaya."
+   ],
+   [
+    "blue_book",
+    "Ən nazik",
+    "Sona."
+   ]
+  ],
+  "teacher": "hər qrupa 3 kitab verir.",
+  "child": "kitabları müqayisə edir, rəfə sıra ilə düzür.",
+  "notes": "Uşaq çaşanda iki-iki müqayisə etdirin. Sonda soruşun: \"Neçə kitab düzdün?\" Cavab: üç."
+ },
+ "task2": {
+  "title": "Gül dəstəsi",
+  "sub": "Gövdəsi qalın, nazik güllər.",
+  "cards": [
+   [
+    "sunflower",
+    "Qalın gövdə",
+    "Günəbaxan."
+   ],
+   [
+    "tulip",
+    "Orta gövdə",
+    "Lalə."
+   ],
+   [
+    "blossom",
+    "Nazik gövdə",
+    "Çöl çiçəyi."
+   ]
+  ],
+  "teacher": "kağız gülləri verir, gövdələrini müqayisə etdirir.",
+  "child": "gülləri qalınlığına görə düzür, dəstə bağlayır.",
+  "notes": "Hazır dəstələri qrupda gözəl yerə qoyuruq. Çiçəkləri qoruyuruq — çöldə qırmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Qalın ağac, nazik ağac\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "deciduous_tree",
+   "turtle",
+   "child",
+   "leaf_fluttering_in_wind"
+  ],
+  "caption": "Uşaqlar — ağacın gövdəsi",
+  "steps": [
+   [
+    "\"Nazik ağac!\"",
+    "Bir uşaq tək dayanır."
+   ],
+   [
+    "\"Orta ağac!\"",
+    "İki uşaq qucaqlaşır."
+   ],
+   [
+    "\"Qalın ağac!\"",
+    "Üç uşaq qucaqlaşır."
+   ]
+  ],
+  "rule": "yavaş qucaqlaşırıq, sıxmırıq.",
+  "teacher": "siqnal verir, ağacları müqayisə etdirir.",
+  "child": "qrup qurur, \"ən qalın\", \"ən nazik\" deyir.",
+  "notes": "Sonda soruşun: \"Hansı ağac ən qalındır? Neçə uşaqdan oldu?\" Cavab: üç uşaqdan. 3 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ən qalın və ən nazik",
+    "closed_book",
+    "blue_book"
+   ],
+   [
+    "Üç əşyanı sıraya düzdük",
+    "crayon",
+    "thread"
+   ],
+   [
+    "Gül dəstəsi bağladıq",
+    "bouquet",
+    "sunflower"
+   ],
+   [
+    "Kitablara hörmət edirik",
+    "open_book"
+   ]
+  ],
+  "question": "Sıraya düzəndə hansından başlayırıq?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, göstərir.",
+  "notes": "Refleksiya cavabı: ən qalından və ya ən nazikdən. Valideynlərə: evdə kitabları, dəftərləri qalınlığına görə düzsünlər."
+ },
+ "final": {
+  "line1": "Qalın, orta, nazik —",
+  "line2": "düzə bilirəm!",
+  "chant": "\"Qalın kitab, nazik kitab — hamısı rəfdə, hamısı səliqəli!\"",
+  "hero": "turtle",
+  "row": [
+   "books",
+   "bouquet",
+   "open_book"
+  ],
+  "notes": "Tısbağa Tosqun deyir: \"Sağ olun! Kitabxana indi çox səliqəlidir!\""
+ }
+}

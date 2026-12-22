@@ -1,0 +1,305 @@
+{
+ "n": 12,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Ölçü: böyük–kiçik",
+ "slug": "r12-olcu-boyuk-kicik-4-5-yas",
+ "cover": {
+  "line1": "Böyük",
+  "line2": "kiçik",
+  "size": 54,
+  "sub": "Dovşan Pamıq dulusçunun yanındadır!",
+  "icons": [
+   "rabbit",
+   "kuze_jug",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "elephant",
+   "mouse",
+   "fitness_ball",
+   "softball"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "kuze_jug",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pamıq dulusçuya gəlir"
+   ],
+   [
+    "Böyük nədir?",
+    "Kiçik nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Küzələri düz",
+    "Cütü tap",
+    "Oyun: \"Böyük və kiçik top\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki və üç əşyanı ölçüsünə görə müqayisə edir; \"böyük\", \"kiçik\", \"daha böyük\" sözlərini işlədir; \"Bu küzə daha böyükdür\" kimi cümlə qurur.",
+  "materials": "oyuncaq dovşan, böyük və kiçik küzə (yaxud qab), böyük və kiçik top, 3 müxtəlif ölçüdə qutu, fil və siçan oyuncaqları.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Müqayisədə əşyaları yan-yana qoyuruq: daha çox yer tutan böyükdür. Rəng və növ eyni olur, yalnız ölçü fərqlənir. Təhlükəsizlik: küzələri əlimizdən buraxmırıq, toplara qaçmırıq."
+ },
+ "motivation": {
+  "title": "Dovşan Pamıq dulusçunun yanında",
+  "sub": "Küzələrə baxır.",
+  "scene": [
+   "rabbit",
+   "kuze_jug",
+   "clay_lump"
+  ],
+  "bubble": "Hansı küzə böyükdür?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Pamıq!\""
+   ],
+   [
+    "Küzələrə baxırıq",
+    "Biri böyük, biri kiçik."
+   ],
+   [
+    "Müqayisə edirik",
+    "\"Birlikdə baxaq!\""
+   ]
+  ],
+  "teacher": "dovşanı iki küzənin yanında göstərir.",
+  "child": "küzələrə baxır, hansı böyükdür deyir.",
+  "notes": "Müəllim: \"Dulusçu gildən küzə düzəldir. Dulusçuluq ustanın əl işidir. Pamıq iki küzə görüb: biri böyükdür, o biri kiçikdir. Gəlin, yoxlayaq.\""
+ },
+ "concept": {
+  "title": "Böyük və kiçik",
+  "sub": "Yan-yana qoyub baxırıq.",
+  "corner": "rabbit",
+  "visual": [
+   [
+    "elephant",
+    "Böyük fil"
+   ],
+   [
+    "mouse",
+    "Kiçik siçan"
+   ],
+   [
+    "kuze_jug",
+    "Böyük küzə"
+   ],
+   [
+    "clay_lump",
+    "Kiçik gil parçası"
+   ]
+  ],
+  "facts": [
+   "Böyük — çox yer tutur",
+   "Kiçik — az yer tutur"
+  ],
+  "teacher": "böyük və kiçik küzəni yanaşı qoyub fərqi göstərir.",
+  "child": "göstərir: \"Bu böyükdür, bu kiçikdir\".",
+  "notes": "Əsas sözlər: BÖYÜK, KİÇİK, DAHA BÖYÜK, DAHA KİÇİK. Jest: böyük — qollar geniş açılır; kiçik — ovuclar yaxınlaşır. Ölçüləri yan-yana qoyub müqayisə edin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hansı küzə böyükdür?",
+    "kuze_jug"
+   ],
+   [
+    "Kim kiçikdir: fil, yoxsa siçan?",
+    "mouse"
+   ],
+   [
+    "Hansı top böyükdür?",
+    "fitness_ball"
+   ],
+   [
+    "Dovşan fildən böyükdür, yoxsa kiçik?",
+    "rabbit"
+   ]
+  ],
+  "teacher": "əşyaları göstərib soruşur.",
+  "child": "göstərir, qısa cavab verir.",
+  "notes": "Cavablar: 1) Müəllimin göstərdiyi iri küzə. 2) Siçan. 3) Fitnes topu. 4) Kiçik. Uşaq səhv edəndə əşyaları yan-yana qoyub yoxlayın."
+ },
+ "more": {
+  "title": "Dulusçunun küzələri",
+  "sub": "Üç ölçü, üç küzə.",
+  "cols": [
+   [
+    "kuze_jug_s100",
+    "Böyük küzə",
+    "Su yığır."
+   ],
+   [
+    "kuze_jug_s55",
+    "Kiçik küzə",
+    "Süd üçündür."
+   ],
+   [
+    "clay_lump",
+    "Gil",
+    "Küzə düzəldilir."
+   ]
+  ],
+  "teacher": "küzələrin ölçüsünü göstərir.",
+  "child": "deyir: \"Böyük küzə böyükdür\".",
+  "notes": "Faktlar: dulusçu gildən qab düzəldir; küzə Azərbaycanda su daşımaq üçün işlədilib. Gili ağıza almırıq, əlimizi yuyuruq."
+ },
+ "life": {
+  "title": "Qrupda böyük, kiçik",
+  "sub": "Tapıb müqayisə et.",
+  "items": [
+   [
+    "books",
+    "Kitablar"
+   ],
+   [
+    "chair",
+    "Stul"
+   ],
+   [
+    "teddy_bear",
+    "Oyuncaq ayı"
+   ],
+   [
+    "basketball",
+    "Top"
+   ]
+  ],
+  "teacher": "qrupda iki əşya göstərir: \"Hansı böyükdür?\"",
+  "child": "göstərir, \"böyük\", \"kiçik\" deyir.",
+  "notes": "Cavablar qrupa görədir: məsələn, böyük kitab və kiçik kitab; böyük stul və kiçik stul. Uşaq özü iki əşya seçib müqayisə etsin."
+ },
+ "task1": {
+  "title": "Küzələri düz",
+  "sub": "Ölçüsünə görə qoy.",
+  "corner": "kuze_jug",
+  "cards": [
+   [
+    "kuze_jug_s100",
+    "Böyük küzə",
+    "Böyük rəfə."
+   ],
+   [
+    "kuze_jug_s55",
+    "Kiçik küzə",
+    "Kiçik rəfə."
+   ],
+   [
+    "thinking_face",
+    "Hansı ortada?",
+    "Üç küzəni düz."
+   ]
+  ],
+  "teacher": "üç küzəni göstərir, rəfə düzməyi söyləyir.",
+  "child": "küzələri ölçüsünə görə düzür.",
+  "notes": "Üç ölçülü küzə (qab) olsun. Sıra: böyükdən kiçiyə. Orta küzə — nə ən böyük, nə ən kiçikdir. Küzələri ehtiyatla tuturuq, əlimizdən buraxmırıq."
+ },
+ "task2": {
+  "title": "Cütü tap",
+  "sub": "Hansı böyükdür?",
+  "corner": "elephant",
+  "cards": [
+   [
+    "elephant",
+    "Fil",
+    "Böyükdür."
+   ],
+   [
+    "mouse",
+    "Siçan",
+    "Kiçikdir."
+   ],
+   [
+    "rabbit",
+    "Dovşan",
+    "Müqayisə et."
+   ]
+  ],
+  "teacher": "heyvan oyuncaqlarını göstərir, soruşur.",
+  "child": "müqayisə edir: \"Dovşan fildən kiçikdir.\"",
+  "notes": "Cavablar: dovşan fildən kiçik, siçandan böyükdür. Oyuncaqları yan-yana qoyub yoxlayın. Uşaq iki heyvan seçib müqayisə etsin."
+ },
+ "game": {
+  "title": "Oyun: \"Böyük və kiçik top\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "rabbit",
+   "fitness_ball",
+   "softball",
+   "child"
+  ],
+  "caption": "Uşaqlar — dovşan balaları",
+  "steps": [
+   [
+    "Toplar yerdə",
+    "Böyük və kiçik top."
+   ],
+   [
+    "\"Böyük top!\"",
+    "İki əllə yuvarlayırıq."
+   ],
+   [
+    "\"Kiçik top!\"",
+    "Bir əllə yuvarlayırıq."
+   ]
+  ],
+  "rule": "topu atmırıq, yerdə yuvarlayırıq, qaçmırıq.",
+  "teacher": "\"böyük\" və ya \"kiçik\" top çağırır.",
+  "child": "düzgün topu seçir, yuvarlayır.",
+  "notes": "Uşaq cütlüklə top yuvarlayır. Hər dəfə soruşun: \"Hansı top yuvarlandı?\" Sonda toplar yerinə düzülür: böyük yanında kiçik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Böyük — çox yer tutur",
+    "elephant",
+    "kuze_jug"
+   ],
+   [
+    "Kiçik — az yer tutur",
+    "mouse",
+    "clay_lump"
+   ],
+   [
+    "Küzələri düzdük",
+    "kuze_jug",
+    "rabbit"
+   ],
+   [
+    "Toplarla oynadıq",
+    "fitness_ball",
+    "softball"
+   ]
+  ],
+  "question": "Fil siçandan böyükdür, yoxsa kiçik?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əlləri ilə göstərir.",
+  "notes": "Cavab: böyükdür. Refleksiya: \"Dovşan Pamıq hansı küzəni seçdi?\" Valideynlərə: evdə iki qaşıq, iki boşqab, iki kitabı ölçüsünə görə müqayisə etsinlər."
+ },
+ "final": {
+  "line1": "Böyüyü, kiçiyi",
+  "line2": "tanıyıram!",
+  "chant": "\"Böyük — çox yer tutur, kiçik — az yer tutur!\"",
+  "hero": "rabbit",
+  "row": [
+   "kuze_jug",
+   "elephant",
+   "mouse"
+  ],
+  "notes": "Dovşan Pamıq deyir: \"Sağ olun! Küzələrimi düz düzdünüz!\""
+ }
+}

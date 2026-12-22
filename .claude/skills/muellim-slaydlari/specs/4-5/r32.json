@@ -1,0 +1,304 @@
+{
+ "n": 32,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Məsələ tərtib etmək",
+ "slug": "r32-mesele-tertib-etmek-4-5-yas",
+ "cover": {
+  "line1": "Məsələ",
+  "line2": "qururuq",
+  "size": 48,
+  "sub": "Tısbağa Mehri xalça toxuyur!",
+  "icons": [
+   "turtle",
+   "carpet_xalca",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "buta_motif",
+   "yarn",
+   "maiden_tower_45",
+   "tulip"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "light_bulb",
+   "carpet_xalca",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Mehrinin xalçası"
+   ],
+   [
+    "Məsələ nədir?",
+    "Kim? Nə qədər? Sual",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Şəkildən məsələ",
+    "Məsələni tamamla",
+    "Oyun: \"Tısbağa danışır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şəkilə baxıb 2–3 cümləlik kiçik məsələ qurur (kim, nə qədər, sual); 5 dairəsində əlavə etmə və götürmə məsələlərini söyləyir; sualı özü formalaşdırır.",
+  "materials": "oyuncaq tısbağa, xalça naxışları (buta) şəkilləri, yun sap, Qız qalası şəkli, 1–5 rəqəm kartları, buta kartları (5-ə qədər).",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Məsələnin üç hissəsi: kim və nə var, nə dəyişdi, sual nədir. Say 5-dən artıq olmasın. Təhlükəsizlik: sapı boğaza dolamırıq, iynə vermirik; oyunda yavaş yeriyirik."
+ },
+ "motivation": {
+  "title": "Tısbağa Mehri gəldi!",
+  "sub": "Mehri xalça toxuyur.",
+  "scene": [
+   "turtle",
+   "carpet_xalca",
+   "buta_motif"
+  ],
+  "bubble": "Xalçamda nə var?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Mehri!\""
+   ],
+   [
+    "Xalçaya baxırıq",
+    "Buta naxışları var."
+   ],
+   [
+    "Danışırıq",
+    "\"Gəlin, məsələ deyək!\""
+   ]
+  ],
+  "teacher": "tısbağanı gətirir, xalça şəklini göstərir.",
+  "child": "xalçaya baxır, naxışları deyir.",
+  "notes": "Müəllim: \"Mehri xalçaya buta naxışları toxuyur. Biz bu şəkildən məsələ düzəldəcəyik. Məsələ — kiçik hekayədir və sualı olur.\""
+ },
+ "concept": {
+  "title": "Məsələ nədir?",
+  "sub": "Üç hissədən ibarətdir.",
+  "corner": "turtle",
+  "visual": [
+   [
+    "turtle",
+    "Mehri"
+   ],
+   [
+    "carpet_xalca",
+    "Xalça"
+   ],
+   [
+    "maiden_tower_45",
+    "Qız qalası"
+   ],
+   [
+    "thinking_face",
+    "Sual"
+   ]
+  ],
+  "facts": [
+   "Məsələdə kim və nə qədər var",
+   "Sonda sual verilir"
+  ],
+  "teacher": "şəkildən nümunə məsələ deyir.",
+  "child": "məsələni təkrar edir.",
+  "notes": "Nümunə: \"Mehrinin xalçasında 2 qırmızı buta var. Sonra 1 mavi buta toxudu. Xalçada neçə buta oldu?\" Cavab: 3. Sualı ayrıca vurğulayın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şəkildə kim var?",
+    "turtle"
+   ],
+   [
+    "Xalçada neçə buta var?",
+    "buta_motif"
+   ],
+   [
+    "Sonra nə oldu?",
+    "yarn"
+   ],
+   [
+    "Sualımız nə olsun?",
+    "thinking_face"
+   ]
+  ],
+  "teacher": "şəkil göstərir və soruşur.",
+  "child": "şəkildən cavab verir.",
+  "notes": "Müəllimin hazırladığı şəkil: tısbağa, xalçada 2 qırmızı və 1 mavi buta, sonra 1 buta daha toxundu. Cavablar: 1) Mehri. 2) 3 buta. 3) 1 buta daha toxundu. 4) Cəmi neçə buta oldu? (4)"
+ },
+ "more": {
+  "title": "Məsələnin hissələri",
+  "sub": "Üç sual.",
+  "cols": [
+   [
+    "turtle",
+    "Kim?",
+    "Məsələnin qəhrəmanı."
+   ],
+   [
+    "buta_motif",
+    "Nə qədər?",
+    "Əşyanın sayı."
+   ],
+   [
+    "thinking_face",
+    "Sual",
+    "Nəyi bilmək istəyirik?"
+   ]
+  ],
+  "teacher": "hər hissəni göstərib bir nümunə deyir.",
+  "child": "hər hissəni öz sözü ilə deyir.",
+  "notes": "Hər hissəni ayrıca soruşun. Uşaq tam cümləni birlikdə qurur: \"Mehrinin ... buta var. ... əlavə etdi. Neçə oldu?\""
+ },
+ "life": {
+  "title": "Naxışlar və tarix",
+  "sub": "Azərbaycanımızdan şəkillər.",
+  "items": [
+   [
+    "carpet_xalca",
+    "Xalça"
+   ],
+   [
+    "maiden_tower_45",
+    "Qız qalası"
+   ],
+   [
+    "buta_motif",
+    "Buta naxışı"
+   ],
+   [
+    "yarn",
+    "Yun sap"
+   ]
+  ],
+  "teacher": "şəkli göstərib məsələ qurmağa çağırır.",
+  "child": "şəkildən sadə cümlə deyir.",
+  "notes": "Qız qalası Bakıdadır, qədim abidədir. Uşaqlar şəkildən məsələ qurur, məsələn: \"Xalçada 3 buta var, 1 buta da toxudular.\" Cavablar uşağın qurduğuna görədir."
+ },
+ "task1": {
+  "title": "Məsələ danış",
+  "sub": "Şəkildən məsələ qur.",
+  "corner": "speech_balloon",
+  "cards": [
+   [
+    "carpet_xalca",
+    "Şəklə bax",
+    "Xalçada nə var?"
+   ],
+   [
+    "speech_balloon",
+    "Danış",
+    "2–3 cümlə de."
+   ],
+   [
+    "thinking_face",
+    "Sual ver",
+    "Sualı sən düşün."
+   ]
+  ],
+  "teacher": "şəkil göstərir, danışmağa kömək edir.",
+  "child": "şəkildən qısa məsələ deyir.",
+  "notes": "Uşaq çətinlik çəkəndə sual verin: \"Kim var? Neçə buta var? Nə oldu?\" Hər uşağın məsələsini tərifləyin."
+ },
+ "task2": {
+  "title": "Məsələni tamamla",
+  "sub": "Sonu sən tamamla.",
+  "cards": [
+   [
+    "buta_motif_x2",
+    "Başlanğıc",
+    "Xalçada 2 buta var."
+   ],
+   [
+    "buta_motif_x2",
+    "Əlavə",
+    "Daha 2 buta toxundu."
+   ],
+   [
+    "thinking_face",
+    "Sual?",
+    "Cəmi neçə?"
+   ]
+  ],
+  "teacher": "məsələnin başlanğıcını deyir.",
+  "child": "sualı tamamlayır, cavab verir.",
+  "notes": "Cavab: 4. Sonra uşaq özü məsələ qursun: \"3 buta var idi, 1-i ayrıldı. Neçə qaldı?\" Cavab: 2."
+ },
+ "game": {
+  "title": "Oyun: \"Tısbağa danışır\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "turtle",
+   "carpet_xalca",
+   "maiden_tower_45",
+   "child"
+  ],
+  "caption": "Yavaş-yavaş gəzirik, dayanırıq, danışırıq",
+  "steps": [
+   [
+    "Tısbağa addımı",
+    "Yavaş-yavaş gəzirik."
+   ],
+   [
+    "\"Dur!\"",
+    "Müəllim dayanma siqnalı verir."
+   ],
+   [
+    "Məsələ deyirik",
+    "Qonşuya kiçik məsələ söyləyirik."
+   ]
+  ],
+  "rule": "yavaş gəzirik, itələşmirik.",
+  "teacher": "siqnal verir, uşaqların məsələlərini dinləyir.",
+  "child": "qonşuya 2 cümləlik məsələ deyir.",
+  "notes": "3–4 dəfə təkrar edin. Nümunə: \"Mənim 2 gül var, 1 gül aldım. Neçə oldu?\" Cavabı qonşu verir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Məsələdə kim var",
+    "turtle",
+    "eyes"
+   ],
+   [
+    "Nə qədər var",
+    "buta_motif",
+    "keycap_2"
+   ],
+   [
+    "Sual verilir",
+    "thinking_face",
+    "speech_balloon"
+   ],
+   [
+    "Məsələ qurduq",
+    "carpet_xalca",
+    "turtle"
+   ]
+  ],
+  "question": "Məsələnin sonunda nə olur?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, öz sözlərini deyir.",
+  "notes": "Cavab: sual. Refleksiya: \"Bugünkü məsələ nə idi?\" Valideynlərə: evdə oyuncaqlarla bir-birinə məsələ deməyi xahiş edin."
+ },
+ "final": {
+  "line1": "Məsələ qurmağı",
+  "line2": "bacarıram!",
+  "chant": "\"Kim var? Neçə var? Sual nədir? — məsələ belə düzəlir!\"",
+  "hero": "turtle",
+  "row": [
+   "carpet_xalca",
+   "buta_motif",
+   "maiden_tower_45"
+  ],
+  "notes": "Tısbağa Mehri deyir: \"Sağ olun, xalçam tamam oldu!\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 18,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Keçi və qoyunun dostluğu\" (xalq nağılı)",
+ "slug": "b18-keci-ve-qoyunun-dostlugu-4-5-yas",
+ "cover": {
+  "line1": "Keçi və qoyunun",
+  "line2": "dostluğu",
+  "size": 36,
+  "sub": "Xalq nağılı · dostluq nədir?",
+  "icons": [
+   "goat",
+   "ewe",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "handshake",
+   "two_hearts",
+   "yarn",
+   "glass_of_milk"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "goat_kids",
+   "open_book",
+   "handshake",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Oğlaq Ağca dost axtarır"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Keçi və qoyun",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kim nə verir?",
+    "Dostluq nədir?",
+    "Oyun: \"Dostlar yolda\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir, qəhrəmanları (keçi, qoyun) adlandırır; keçi və qoyunun insana verdiyi faydanı (süd, yun) deyir; dostluğun, bir-birinə kömək etməyin vacibliyini anlayır.",
+  "materials": "\"Keçi və qoyunun dostluğu\" nağılı olan kitab, oyuncaq oğlaq, keçi, qoyun və ev heyvanı şəkilləri, yun ipliyi, süd qabı şəkli, ip (yol üçün).",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 9 dəq, Yekun 4 dəq. Nağılı kitabdan ifadəli danışın; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: keçi, qoyun, yun, dostluq. Həftənin teması: \"Vəhşi heyvanlar\", \"Ev heyvanları\"."
+ },
+ "motivation": {
+  "title": "Oğlaq Ağca dost axtarır",
+  "sub": "O, tək qalıb.",
+  "scene": [
+   "goat_kids",
+   "ewe",
+   "sparkles"
+  ],
+  "bubble": "Mənimlə oynayarsan?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağca!\""
+   ],
+   [
+    "Ağca soruşur",
+    "\"Dost nə deməkdir?\""
+   ],
+   [
+    "Cavabı axtarırıq",
+    "\"Nağıla qulaq asaq!\""
+   ]
+  ],
+  "teacher": "oyuncaq oğlağı göstərir, onun adından danışır.",
+  "child": "oğlağı salamlayır, onu qucaqlayır.",
+  "notes": "Müəllim: \"Ağca dostluq haqqında düşünür. Bu barədə xalq nağılı var: keçi və qoyun dost olub. Gəlin, dinləyək!\""
+ },
+ "concept": {
+  "title": "Nağıl: keçi və qoyun",
+  "sub": "Diqqətlə dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "goat",
+    "Keçi"
+   ],
+   [
+    "ewe",
+    "Qoyun"
+   ],
+   [
+    "handshake",
+    "Dostluq"
+   ]
+  ],
+  "facts": [
+   "Nağılın qəhrəmanları keçi və qoyundur",
+   "Nağıl dostluq haqqındadır"
+  ],
+  "teacher": "nağılı kitabdan ifadəli danışır, səsini dəyişir.",
+  "child": "dinləyir, keçini və qoyunu şəkildə göstərir.",
+  "notes": "Nağılı 2 dəfə danışın: əvvəl dinləsinlər, sonra şəkillərlə. Hadisələri kitabdakı ardıcıllıqla xatırladın. Müəllim: \"Keçi və qoyun nə etdi?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağılın qəhrəmanı kimdir?",
+    "goat"
+   ],
+   [
+    "Qoyun necə səs çıxarır?",
+    "ewe"
+   ],
+   [
+    "Dost nə edir?",
+    "handshake"
+   ],
+   [
+    "Sənin dostun kimdir?",
+    "two_hearts"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Keçi və qoyun. 2) \"Mə-ə-ə\" (uşaq təqlid edir). 3) Kömək edir, paylaşır. 4) Uşaq dostunun adını deyir. Nağıl hadisələrini kitabdakı mətnə görə yoxlayın."
+ },
+ "more": {
+  "title": "Keçi və qoyun",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "goat",
+    "Keçi",
+    "Süd verir."
+   ],
+   [
+    "ewe",
+    "Qoyun",
+    "Yun verir."
+   ],
+   [
+    "yarn",
+    "Yun",
+    "İp və corab olur."
+   ]
+  ],
+  "teacher": "heyvanları göstərir: \"Keçi nə verir? Qoyun nə verir?\"",
+  "child": "\"Süd\", \"yun\" deyir, jestlə göstərir.",
+  "notes": "Söz + jest: süd — stəkan tutmaq; yun — barmaqlarla ip yumaq; mələmək — \"mə-ə-ə\". Qoyunun bədəni qalın yunla örtülüdür, bunu qeyd edin."
+ },
+ "life": {
+  "title": "Dostluq",
+  "sub": "Dostlar nə edir?",
+  "items": [
+   [
+    "handshake",
+    "Salamlaşırıq"
+   ],
+   [
+    "open_hands",
+    "Paylaşırıq"
+   ],
+   [
+    "people_holding_hands",
+    "Əl-ələ"
+   ],
+   [
+    "two_hearts",
+    "Sevirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dost nə edir?\"",
+  "child": "adlandırır: \"Dost kömək edir.\"",
+  "notes": "Tərbiyəvi an: dostumuzu incitmirik, ona kömək edirik. Uşaq bu həftə kimə kömək etdiyini söyləyə bilər."
+ },
+ "task1": {
+  "title": "Kim nə verir?",
+  "sub": "Heyvanı faydası ilə uyğunlaşdır.",
+  "corner": "goat",
+  "cards": [
+   [
+    "goat",
+    "Keçi",
+    "Süd verir."
+   ],
+   [
+    "ewe",
+    "Qoyun",
+    "Yun verir."
+   ],
+   [
+    "cow",
+    "İnək",
+    "Süd verir."
+   ]
+  ],
+  "teacher": "heyvanı göstərir: \"Bu nə verir?\"",
+  "child": "heyvanı faydasına uyğun qoyur: \"Keçi süd verir.\"",
+  "notes": "Süd şəkli və yun şəkli lövhədə olsun. Uşaq hər heyvanı uyğun şəklin yanına qoyur. Səhv edərsə, nağıldakı qəhrəmanı xatırladın."
+ },
+ "task2": {
+  "title": "Bu kimin evidir?",
+  "sub": "Heyvanı evinə yönəlt.",
+  "cards": [
+   [
+    "goat_kids",
+    "Oğlaq",
+    "Keçinin balasıdır."
+   ],
+   [
+    "ewe",
+    "Qoyun",
+    "Quzunun anasıdır."
+   ],
+   [
+    "barn",
+    "Tövlə",
+    "Heyvanlar orada yaşayır."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Ana kimdir, bala kimdir?\"",
+  "child": "heyvanı ailəsi ilə uyğunlaşdırır.",
+  "notes": "Uşaqlar ana və bala sözlərini təkrar edir (keçi — oğlaq, qoyun — quzu). Tövlə şəklini göstərin."
+ },
+ "game": {
+  "title": "Oyun: \"Dostlar yolda\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "goat",
+   "ewe",
+   "handshake",
+   "meadow_flowers"
+  ],
+  "caption": "Uşaqlar cüt-cüt, yol — ip",
+  "steps": [
+   [
+    "Cütlərlə dayanırıq",
+    "Əl-ələ tuturuq."
+   ],
+   [
+    "Yolla gedirik",
+    "İpin üstü ilə yavaş gedirik."
+   ],
+   [
+    "Dostumuza kömək edirik",
+    "Əlindən tutub keçirik."
+   ]
+  ],
+  "rule": "qaçmırıq, dostumuzun əlindən möhkəm tuturuq.",
+  "teacher": "ipi döşəyir, cütlərə rəhbərlik edir.",
+  "child": "dostu ilə əl-ələ yolla gedir, ona kömək edir.",
+  "notes": "İp düz və qısa olsun (2–3 metr). Cütlərin dəyişməsi təklif olunur. Sonda hamı \"Biz dostuq!\" deyir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Nağılı dinlədik",
+    "open_book"
+   ],
+   [
+    "Keçi süd, qoyun yun verir",
+    "goat",
+    "ewe"
+   ],
+   [
+    "Dostlar bir-birinə kömək edir",
+    "handshake"
+   ],
+   [
+    "Dostumuzu sevirik",
+    "two_hearts"
+   ]
+  ],
+  "question": "Dostluq nə deməkdir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, dostuna necə kömək etdiyini deyir.",
+  "notes": "Refleksiya: \"Nağıl kim haqqında idi? Dost nə edir?\" Valideynlərə: evdə uşağa dostluğa aid bir nağıl oxuyun və \"kimə kömək etdin?\" soruşun."
+ },
+ "final": {
+  "line1": "Dostlarımızı",
+  "line2": "sevirik!",
+  "chant": "\"Keçi, qoyun dost oldu — biz də dostlarımızı sevək!\"",
+  "hero": "goat_kids",
+  "row": [
+   "handshake",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Oğlaq Ağca deyir: \"İndi bilirəm, dost nə deməkdir! Sağ olun!\""
+ }
+}

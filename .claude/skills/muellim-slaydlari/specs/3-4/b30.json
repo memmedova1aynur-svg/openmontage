@@ -1,0 +1,300 @@
+{
+ "n": 30,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Yaxşılıq etmək\" (Valentina Oseyeva)",
+ "slug": "b30-yaxsiliq-etmek-3-4-yas",
+ "cover": {
+  "line1": "\"Yaxşılıq",
+  "line2": "etmək\"",
+  "size": 44,
+  "sub": "Valentina Oseyeva · Tısbağa Yavaş yaxşılıq axtarır!",
+  "icons": [
+   "turtle",
+   "red_heart",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "handshake",
+   "warning",
+   "people_hugging"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "open_book",
+   "handshake",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tısbağanın sualı"
+   ],
+   [
+    "Hekayəni dinləyirik",
+    "Yaxşılıq nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yaxşı iş — pis iş",
+    "Təhlükəli əşyalar",
+    "Oyun: \"Yaxşılıq zənciri\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni dinləyir, qəhrəmanı adlandırır; yaxşılığın kiçik işlərdən başladığını anlayır; yaxşı və pis hərəkətləri fərqləndirir; təhlükəli əşyaları tanıyır, onlara toxunmamağı bilir.",
+  "materials": "Valentina Oseyevanın \"Yaxşılıq etmək\" hekayəsi olan kitab, oyuncaq tısbağa, yaxşı və pis hərəkət şəkilləri, təhlükəli əşya şəkilləri (qayçı, bıçaq, kibrit, rozetka), kağız ürək.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hekayənin mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: yaxşılıq, kömək, təhlükə. Real təhlükəli əşya gətirmirik — yalnız şəkillər. Həftənin teması: \"Təhlükəsizliyimizi qoruyaq\", \"Təhlükəli əşyalar\"."
+ },
+ "motivation": {
+  "title": "Tısbağa Yavaşın sualı",
+  "sub": "Yaxşılıq necə edilir?",
+  "scene": [
+   "turtle",
+   "thinking_face",
+   "sparkles"
+  ],
+  "bubble": "Yaxşılıq nədir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Yavaş!\""
+   ],
+   [
+    "Tısbağa soruşur",
+    "\"Mən yaxşılıq etmək istəyirəm.\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, hekayədən öyrənək!\""
+   ]
+  ],
+  "teacher": "tısbağanı göstərir, yavaş-yavaş \"gəzdirir\".",
+  "child": "tısbağanı salamlayır, fikrini deyir.",
+  "notes": "Müəllim: \"Yavaş böyük bir yaxşılıq etmək istəyir. Bəs yaxşılıq nədir? Gəlin, yazıçı Valentina Oseyevanın hekayəsini dinləyək.\""
+ },
+ "concept": {
+  "title": "Hekayə: \"Yaxşılıq etmək\"",
+  "sub": "Valentina Oseyeva. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Hekayəni dinləyirik"
+   ],
+   [
+    "child",
+    "Qəhrəman"
+   ],
+   [
+    "handshake",
+    "Kömək"
+   ],
+   [
+    "red_heart",
+    "Yaxşılıq"
+   ]
+  ],
+  "facts": [
+   "Hekayə yaxşılıq etmək haqqındadır",
+   "Yaxşılıq kiçik köməkdən başlayır"
+  ],
+  "teacher": "hekayəni kitabdan ifadəli oxuyur.",
+  "child": "dinləyir, şəkilləri göstərir.",
+  "notes": "Hekayəni 2 dəfə oxuyun. Sonra soruşun: \"Qəhrəman nə istəyirdi? Kim ondan kömək istədi? O nə etdi?\" Cavabları kitabdakı mətnə görə yoxlayın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hekayə nə haqqındadır?",
+    "red_heart"
+   ],
+   [
+    "Qəhrəman nə istəyirdi?",
+    "thinking_face"
+   ],
+   [
+    "Yaxşılıq nədir?",
+    "handshake"
+   ],
+   [
+    "Sən kimə kömək edirsən?",
+    "people_hugging"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yaxşılıq etmək haqqında. 2) Kitabdakı mətnə görə. 3) Kömək etmək, qayğı göstərmək. 4) Sərbəst: anaya, dosta, bacıya."
+ },
+ "more": {
+  "title": "Kiçik yaxşılıqlar",
+  "sub": "Hər gün edə bilərik.",
+  "cols": [
+   [
+    "handshake",
+    "Kömək edirik",
+    "Dostu qaldırırıq."
+   ],
+   [
+    "teddy_bear",
+    "Bölüşürük",
+    "Oyuncaq veririk."
+   ],
+   [
+    "folded_hands",
+    "Təşəkkür edirik",
+    "\"Sağ ol!\" deyirik."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər yaxşılığı danışır.",
+  "child": "yaxşılığı hərəkətlə göstərir.",
+  "notes": "Müəllim: \"Yaxşılıq üçün böyük iş lazım deyil. Dostuna oyuncaq vermək də yaxşılıqdır.\""
+ },
+ "life": {
+  "title": "Təhlükəli əşyalar",
+  "sub": "Toxunmuruq!",
+  "items": [
+   [
+    "scissors",
+    "Qayçı"
+   ],
+   [
+    "kitchen_knife",
+    "Bıçaq"
+   ],
+   [
+    "matchbox",
+    "Kibrit"
+   ],
+   [
+    "electric_plug",
+    "Rozetka"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlara toxunmaq olar?\"",
+  "child": "\"Olmaz!\" deyir, əlini arxada gizlədir.",
+  "notes": "Həftənin teması: \"Təhlükəli əşyalar\". Qayda: təhlükəli əşya görəndə toxunmuruq, böyüyə deyirik. Dostu xəbərdar etmək də yaxşılıqdır!"
+ },
+ "task1": {
+  "title": "Yaxşı iş — pis iş",
+  "sub": "Şəkilləri ayır.",
+  "corner": "turtle",
+  "cards": [
+   [
+    "red_heart",
+    "Yaxşı iş",
+    "Kömək, bölüşmək."
+   ],
+   [
+    "crying_face",
+    "Pis iş",
+    "İtələmək, cırmaq."
+   ],
+   [
+    "thumbs_up",
+    "Mən seçirəm",
+    "Yaxşılıq edirəm!"
+   ]
+  ],
+  "teacher": "vəziyyət şəkillərini paylayır, iki kart qoyur.",
+  "child": "şəkli uyğun karta qoyur, izah edir.",
+  "notes": "Vəziyyətlər: qocaya yer vermək, oyuncaq bölmək — yaxşı; itələmək, kitab cırmaq — pis. Danlamadan müzakirə edin."
+ },
+ "task2": {
+  "title": "Toxunmuram, deyirəm",
+  "sub": "Təhlükə görəndə nə edirik?",
+  "cards": [
+   [
+    "eyes",
+    "Gördüm",
+    "Qayçı yerdədir."
+   ],
+   [
+    "raised_hand",
+    "Toxunmuram",
+    "Əllər arxada."
+   ],
+   [
+    "woman_teacher",
+    "Böyüyə deyirəm",
+    "\"Müəllim, baxın!\""
+   ]
+  ],
+  "teacher": "vəziyyəti danışır, düzgün addımları göstərir.",
+  "child": "addımları sıra ilə deyir və göstərir.",
+  "notes": "Uşaqlar vəziyyəti oynayır: müəllim şəkil kartını \"yerə qoyur\", uşaq toxunmadan böyüyə xəbər verir."
+ },
+ "game": {
+  "title": "Oyun: \"Yaxşılıq zənciri\"",
+  "sub": "Dairədə oyun · 3–4 dəqiqə",
+  "scene": [
+   "red_heart",
+   "turtle",
+   "people_hugging",
+   "handshake"
+  ],
+  "caption": "Uşaqlar dairədə oturur",
+  "steps": [
+   [
+    "Ürəyi ötür",
+    "Kağız ürəyi yanındakına veririk."
+   ],
+   [
+    "Xoş söz de",
+    "\"Sən mehribansan!\""
+   ],
+   [
+    "Zəncir tamamlandı",
+    "Hamı əl-ələ tutur."
+   ]
+  ],
+  "rule": "ürəyi atmırıq, əldən-ələ veririk.",
+  "teacher": "oyunu başlayır, ilk xoş sözü deyir.",
+  "child": "ürəyi ötürür, dostuna xoş söz deyir.",
+  "notes": "Utancaq uşağa müəllim sözü pıçıldayır. Sonda: \"Baxın, yaxşılıq hamını birləşdirdi!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Yaxşılıq etmək\" hekayəsini dinlədik",
+    "open_book"
+   ],
+   [
+    "Yaxşılıq — kiçik köməkdir",
+    "handshake"
+   ],
+   [
+    "Yaxşını pisdən ayırdıq",
+    "red_heart"
+   ],
+   [
+    "Təhlükəli əşyaya toxunmuruq",
+    "scissors",
+    "warning"
+   ]
+  ],
+  "question": "Bu gün kimə yaxşılıq edəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, planını deyir.",
+  "notes": "Refleksiya: \"Yaxşılıq nədir? Təhlükəli əşya görəndə nə edirik?\" Valideynlərə: uşağın kiçik yaxşılıqlarını tərifləsinlər, təhlükəli əşyaları əli çatmayan yerdə saxlasınlar."
+ },
+ "final": {
+  "line1": "Yaxşılıq et,",
+  "line2": "sevinc tap!",
+  "chant": "\"Kiçik yaxşılıq — böyük sevinc!\"",
+  "hero": "turtle",
+  "row": [
+   "red_heart",
+   "handshake",
+   "clapping_hands"
+  ],
+  "notes": "Tısbağa Yavaş deyir: \"İndi bilirəm: yaxşılıq — kömək etməkdir! Sağ olun!\""
+ }
+}

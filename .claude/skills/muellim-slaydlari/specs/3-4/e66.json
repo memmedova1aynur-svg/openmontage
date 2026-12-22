@@ -1,0 +1,301 @@
+{
+ "n": 66,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Peşələr. Bənna, dərzi\" (şəkil üzrə)",
+ "slug": "e66-peseler-benna-derzi-3-4-yas",
+ "cover": {
+  "line1": "Bənna",
+  "line2": "və dərzi",
+  "size": 48,
+  "sub": "Kukla Düymə iki şəkil gətirdi!",
+  "icons": [
+   "nesting_dolls",
+   "construction_worker",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "brick",
+   "trowel",
+   "sewing_machine",
+   "thread"
+  ],
+  "deco": "framed_picture"
+ },
+ "plan": {
+  "icons": [
+   "nesting_dolls",
+   "light_bulb",
+   "framed_picture",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Düymənin şəkilləri"
+   ],
+   [
+    "Bənna nə edir?",
+    "Dərzi nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kimin aləti?",
+    "Şəkil üzrə danışaq",
+    "Oyun: \"Bənnalar ev tikir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şəklə baxıb bənna və dərzi peşəsini tanıyır; onların alətlərini (kərpic, mala; iynə, sap, qayçı, ölçü lenti, tikiş maşını) adlandırır; şəkil üzrə suallara cavab verir və 2–3 cümləlik kiçik hekayə qurur.",
+  "materials": "kukla (matryoşka), iki böyük süjetli şəkil (bənna ev tikir; dərzi paltar tikir), alət şəkilləri, oyuncaq kublar (\"kərpic\"), parça qırıqları, ölçü lenti, sap yumağı.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Əsl iynə və böyük qayçı gətirilmir — yalnız şəkildə. Kubları başdan yuxarı qaldırmırıq, atmırıq — ayağa düşə bilər."
+ },
+ "motivation": {
+  "title": "Düymənin şəkilləri",
+  "sub": "Kuklanın evi də, paltarı da köhnəlib!",
+  "scene": [
+   "nesting_dolls",
+   "framed_picture",
+   "sparkles"
+  ],
+  "bubble": "Evimi kim tikər? Paltarımı kim tikər?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Düymə: \"Salam, balaca ustalar!\""
+   ],
+   [
+    "Şəkillərə baxırıq",
+    "Birində ev, birində paltar."
+   ],
+   [
+    "Sual",
+    "\"Bunları kim düzəldir?\""
+   ]
+  ],
+  "teacher": "kuklanı göstərir, iki şəkli lövhəyə asır.",
+  "child": "salamlaşır, şəkillərə baxır, fikrini deyir.",
+  "notes": "Müəllim: \"Düymənin evi köhnəlib, paltarı cırılıb. Kim ona kömək edə bilər? Bu gün iki ustanı — bənnanı və dərzini tanıyacağıq.\""
+ },
+ "concept": {
+  "title": "Bənna nə edir?",
+  "sub": "Birinci şəkil.",
+  "visual": [
+   [
+    "construction_worker",
+    "Bənna"
+   ],
+   [
+    "brick",
+    "Kərpic"
+   ],
+   [
+    "trowel",
+    "Mala"
+   ],
+   [
+    "building_construction",
+    "Ev tikir"
+   ]
+  ],
+  "facts": [
+   "Bənna kərpicdən divar hörür",
+   "Başında dəbilqə var — onu qoruyur"
+  ],
+  "teacher": "şəkildə bənnanı, kərpici, malanı göstərir, adlarını deyir.",
+  "child": "şəkildə əşyanı tapıb göstərir, adını təkrar edir.",
+  "notes": "Əsas sözlər: BƏNNA, KƏRPİC, MALA, DİVAR, HÖRÜR, DƏBİLQƏ. Mala ilə kərpicin üstünə məhlul çəkir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şəkildə kim var?",
+    "construction_worker"
+   ],
+   [
+    "Bənna nədən divar hörür?",
+    "brick"
+   ],
+   [
+    "Dərzi nə tikir?",
+    "dress"
+   ],
+   [
+    "Dərzi nə ilə tikir?",
+    "sewing_machine"
+   ]
+  ],
+  "teacher": "şəkil üzrə sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "şəklə baxıb 2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Bənna. 2) Kərpicdən. 3) Paltar, don, şalvar. 4) Tikiş maşını ilə, iynə-sapla. Uşaq cavabı şəkildə göstərir."
+ },
+ "more": {
+  "title": "Dərzi nə edir?",
+  "sub": "İkinci şəkil.",
+  "cols": [
+   [
+    "measuring_tape",
+    "Ölçür",
+    "Ölçü lenti ilə."
+   ],
+   [
+    "scissors",
+    "Biçir",
+    "Parçanı kəsir."
+   ],
+   [
+    "sewing_machine",
+    "Tikir",
+    "Tikiş maşınında."
+   ]
+  ],
+  "teacher": "şəkildə dərzinin işini sıra ilə göstərir.",
+  "child": "felləri təkrar edir, hərəkətlə göstərir: ölçür, biçir, tikir.",
+  "notes": "Ardıcıllıq: əvvəl ölçür, sonra biçir, sonra tikir. Söz + jest: ölçür — əlləri açırıq; biçir — barmaqlar \"qayçı\"; tikir — əl \"iynə\" kimi."
+ },
+ "life": {
+  "title": "Onlar bizə nə verir?",
+  "sub": "Ustalara təşəkkür!",
+  "items": [
+   [
+    "house",
+    "Ev"
+   ],
+   [
+    "school",
+    "Bağça binası"
+   ],
+   [
+    "dress",
+    "Don"
+   ],
+   [
+    "coat",
+    "Palto"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bağçamızı kim tikib? Paltonu kim tikib?\"",
+  "child": "cavab verir: \"Bənna tikib. Dərzi tikib.\"",
+  "notes": "Quraşdırmada iki mərtəbəli ev tikəcəyik — biz də bənna olacağıq! Ustalara \"Əlinə sağlıq!\" deyirik."
+ },
+ "task1": {
+  "title": "Kimin aləti?",
+  "sub": "Bənnaya, yoxsa dərziyə?",
+  "corner": "nesting_dolls",
+  "cards": [
+   [
+    "trowel",
+    "Mala",
+    "Bənnaya."
+   ],
+   [
+    "sewing_needle",
+    "İynə",
+    "Dərziyə."
+   ],
+   [
+    "thread",
+    "Sap",
+    "Dərziyə."
+   ]
+  ],
+  "teacher": "iki şəkli yan-yana qoyur, alət kartlarını göstərir.",
+  "child": "aləti uyğun şəklin altına qoyur, cümlə deyir: \"Mala bənnaya lazımdır.\"",
+  "notes": "Əlavə kartlar: kərpic, ölçü lenti, qayçı, tikiş maşını. İynəni yalnız böyük işlədir — uşaqlar toxunmur."
+ },
+ "task2": {
+  "title": "Şəkil üzrə danışaq",
+  "sub": "Kiçik hekayə quraq.",
+  "cards": [
+   [
+    "eyes",
+    "Kim?",
+    "\"Bu, dərzidir.\""
+   ],
+   [
+    "writing_hand",
+    "Nə edir?",
+    "\"O, don tikir.\""
+   ],
+   [
+    "sparkles",
+    "Necə oldu?",
+    "\"Don gözəl oldu.\""
+   ]
+  ],
+  "teacher": "üç sualı ardıcıl verir, nümunə hekayə danışır.",
+  "child": "seçdiyi şəkil üzrə 2–3 cümlə deyir.",
+  "notes": "Model: \"Bu, bənnadır. O, ev tikir. Ev hündür oldu.\" Çətinlik çəkən uşağa müəllim cümlənin əvvəlini deyir, uşaq tamamlayır."
+ },
+ "game": {
+  "title": "Oyun: \"Bənnalar ev tikir\"",
+  "sub": "Kərpici ötür! · 4 dəqiqə",
+  "scene": [
+   "construction_worker",
+   "toy_cube",
+   "house",
+   "nesting_dolls"
+  ],
+  "caption": "Cərgədə dururuq, kubları əldən-ələ ötürürük",
+  "steps": [
+   [
+    "Cərgəyə dur",
+    "Hamı \"bənna\" olur."
+   ],
+   [
+    "Kərpici ötür",
+    "\"Buyur, usta!\" — \"Sağ ol!\""
+   ],
+   [
+    "Ev tikilir",
+    "Sonuncu uşaq divar hörür."
+   ]
+  ],
+  "rule": "kubu atmırıq, əldən-ələ veririk, aşağı tuturuq.",
+  "teacher": "kubları cərgənin başına qoyur, \"evin\" yerini göstərir.",
+  "child": "kubu ötürür, nəzakətli sözü deyir, divarı tikir.",
+  "notes": "Ev hazır olanda Düymə qəbul edir: \"Əlinizə sağlıq!\" Sonra uşaqlar dərzi kimi \"evə pərdə\" — parça qırığı asır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bənna kərpicdən ev tikir",
+    "construction_worker",
+    "brick"
+   ],
+   [
+    "Dərzi ölçür, biçir, tikir",
+    "measuring_tape",
+    "sewing_machine"
+   ],
+   [
+    "Aləti sahibinə verdik",
+    "trowel"
+   ],
+   [
+    "Şəkil üzrə hekayə qurduq",
+    "framed_picture"
+   ]
+  ],
+  "question": "Sən bənna olsan, nə tikərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "deyir: \"Böyük ev tikərdim.\"",
+  "notes": "Refleksiya: \"Bənnanın aləti nədir? (mala) Dərzi nə ilə ölçür? (ölçü lenti ilə)\" Evdə paltarını kimin tikdiyini soruşmağı tapşırın."
+ },
+ "final": {
+  "line1": "Ustaların",
+  "line2": "əlinə sağlıq!",
+  "chant": "\"Bənna — kərpic, dərzi — sap, hər iş gözəl, hər iş lazım!\"",
+  "hero": "nesting_dolls",
+  "row": [
+   "brick",
+   "thread",
+   "clapping_hands"
+  ],
+  "notes": "Düymə hər uşağa \"Balaca usta\" nişanı verir."
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "n": 55,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Gəmi, təyyarə və qayıq pozaları",
+ "slug": "f55-gemi-teyyare-qayiq-pozalari-4-5-yas",
+ "cover": {
+  "line1": "Pinqvin Pinqo",
+  "line2": "səyahətə çıxır!",
+  "size": 36,
+  "sub": "Gəmi, təyyarə və qayıq pozaları!",
+  "icons": [
+   "penguin",
+   "passenger_ship",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "airplane",
+   "sailboat",
+   "gym_mat",
+   "person_cartwheeling"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "gym_mat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pinqo səyahətə hazırlaşır"
+   ],
+   [
+    "İsinmə: \"Liman\"",
+    "Üç poza",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gəmi və təyyarə",
+    "Yan yuvarlanma",
+    "Oyun: \"Səyahət\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq gəmi, təyyarə pozalarını alır, döşəkdə yana yuvarlanır, bədənini idarə edir; su və hava nəqliyyatını tanıyır.",
+  "materials": "oyuncaq pinqvin, 4 gimnastika döşəyi, gəmi və təyyarə şəkilləri, yumşaq kisəciklər, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Baş aşağı yuvarlanma etmirik. Yan yuvarlanma yalnız yumşaq döşəkdə, uşaqlar arası 1,5 m. Müəllim hər uşağa yaxındır."
+ },
+ "motivation": {
+  "title": "Pinqo səyahətə çıxır!",
+  "sub": "Gəmi ilə dənizə, təyyarə ilə göyə.",
+  "scene": [
+   "penguin",
+   "passenger_ship",
+   "airplane"
+  ],
+  "bubble": "Mən dünyanı gəzmək istəyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pinqo: \"Salam, dostlar!\""
+   ],
+   [
+    "Səyahəti göstərir",
+    "\"Gəmi ilə dənizə, təyyarə ilə göyə.\""
+   ],
+   [
+    "İsinirik",
+    "\"Liman\": qolları dalğa kimi yelləyirik."
+   ]
+  ],
+  "teacher": "pinqvini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Pinqoya salam verir, dalğa kimi yellənir.",
+  "notes": "İsinmə \"Liman\": qolları dalğa kimi yelləyirik, yerində yan-yana yellənirik, çömbəlib dalğa altına düşürük, qalxıb qolları göyə açırıq."
+ },
+ "concept": {
+  "title": "Üç poza: gəmi, təyyarə, qayıq",
+  "sub": "Bədənimizlə nəqliyyat olarıq.",
+  "visual": [
+   [
+    "passenger_ship",
+    "Gəmi: V oturuş"
+   ],
+   [
+    "airplane",
+    "Təyyarə: qarın üstə"
+   ],
+   [
+    "sailboat",
+    "Qayıq: yan yuvarlanma"
+   ],
+   [
+    "gym_mat",
+    "Döşək"
+   ]
+  ],
+  "facts": [
+   "Hər pozanı 3 saniyə saxlayırıq",
+   "Qarın əzələsini gərir, nəfəs alırıq"
+  ],
+  "teacher": "hər pozanı döşəkdə göstərir, adını deyir.",
+  "child": "müəllimlə birlikdə pozanı alır.",
+  "notes": "Gəmi: otur, dizləri bük, ayaqları yerdən qaldır, qollar irəlidə. Təyyarə: qarın üstə uzan, qol və ayaqları qaldır. Qayıq: yan-yana uzanıb döşəkdə yuvarlan."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pinqo hara gedir?",
+    "penguin"
+   ],
+   [
+    "Gəmi harada üzür?",
+    "passenger_ship"
+   ],
+   [
+    "Təyyarə harada uçur?",
+    "airplane"
+   ],
+   [
+    "Qayıq necə yellənir?",
+    "sailboat"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Səyahətə. 2) Dənizdə. 3) Göydə. 4) Yan-yana, dalğa kimi."
+ },
+ "more": {
+  "title": "Təhlükəsiz poza",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "gym_mat",
+    "Döşək",
+    "Yalnız döşəkdə."
+   ],
+   [
+    "person_standing",
+    "Sakitlik",
+    "Yavaş və diqqətlə."
+   ],
+   [
+    "raised_hand",
+    "Köməyə",
+    "Çətin olanda de."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, birlikdə təkrar edir.",
+  "child": "döşəkdə sakit hərəkət edir, çətin olanda deyir.",
+  "notes": "Boyun və baş üçün təhlükəli hərəkətlər (baş aşağı yuvarlanma, körpü) edilmir. Əsas pozalar 5–10 saniyədən çox saxlanmır."
+ },
+ "life": {
+  "title": "Nəqliyyat hardadır?",
+  "sub": "Su və hava nəqliyyatı.",
+  "items": [
+   [
+    "passenger_ship",
+    "Gəmi"
+   ],
+   [
+    "sailboat",
+    "Yelkənli"
+   ],
+   [
+    "airplane",
+    "Təyyarə"
+   ],
+   [
+    "helicopter",
+    "Helikopter"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu nəqliyyat harada hərəkət edir?\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Tərbiyəvi an: nəqliyyatda sakit oturur, ətrafdakılara hörmət edirik."
+ },
+ "task1": {
+  "title": "Gəmi və təyyarə!",
+  "sub": "Döşəkdə poza al.",
+  "corner": "penguin",
+  "cards": [
+   [
+    "passenger_ship",
+    "Gəmi",
+    "V oturuşda 3 saniyə."
+   ],
+   [
+    "airplane",
+    "Təyyarə",
+    "Qarın üstə qolları aç."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "döşəkləri düzür, pozaları göstərir, sayır.",
+  "child": "gəmi və təyyarə pozasını alır, 3 saniyə saxlayır.",
+  "notes": "Uşaq pozanı saxlaya bilmirsə, diz bükülü qala bilər. Hər poza 2 dəfə təkrar olunur. Aralarında dincəlirik."
+ },
+ "task2": {
+  "title": "Yan yuvarlanma!",
+  "sub": "Qayıq dalğada.",
+  "cards": [
+   [
+    "sailboat",
+    "Başla",
+    "Döşəkdə yan uzan."
+   ],
+   [
+    "left_right_arrow",
+    "Yuvarlan",
+    "Sağa, sonra sola."
+   ],
+   [
+    "penguin",
+    "Pinqoya çat",
+    "Döşəyin sonuna."
+   ]
+  ],
+  "teacher": "döşəkdə yuvarlanmanı göstərir, yaxında durur.",
+  "child": "qolları başın üstündə yana yuvarlanır.",
+  "notes": "Qollar başın üstündə düz uzanır, bədən düz qalır. Hər uşaq 2 dəfə yuvarlanır. Baş gicəllənməsi olarsa, dayanıb dincəlirik."
+ },
+ "game": {
+  "title": "Oyun: \"Səyahət\"",
+  "sub": "Pozalar · 4–5 dəqiqə",
+  "scene": [
+   "penguin",
+   "passenger_ship",
+   "airplane",
+   "gym_mat"
+  ],
+  "caption": "Döşək — limanlar və hava yolu",
+  "steps": [
+   [
+    "Hazır ol",
+    "Döşəkdə dur."
+   ],
+   [
+    "Siqnalı dinlə",
+    "\"Gəmi!\" və ya \"Təyyarə!\""
+   ],
+   [
+    "Pozanı al",
+    "3 saniyə saxla."
+   ]
+  ],
+  "rule": "itələmirik, öz döşəyimizdə qalırıq.",
+  "teacher": "siqnal verir, poza göstərir.",
+  "child": "siqnala uyğun pozanı alır.",
+  "notes": "Siqnallar: \"gəmi\" — V oturuş, \"təyyarə\" — qarın üstə, \"qayıq\" — yan yuvarlanma. 6–8 siqnal verilir. Oyunu rəqabətsiz keçirin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Gəmi pozasını aldıq",
+    "passenger_ship"
+   ],
+   [
+    "Təyyarə pozasını aldıq",
+    "airplane"
+   ],
+   [
+    "Yana yuvarlandıq",
+    "sailboat"
+   ],
+   [
+    "Pinqoya kömək etdik",
+    "penguin"
+   ]
+  ],
+  "question": "Hansı poza daha çox xoşuna gəldi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, pozanı göstərir.",
+  "notes": "Sakitləşdirmə: \"Gəmi limanda\" — uşaqlar arxası üstə uzanır, əlləri qarında, burundan sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "səyyahsan!",
+  "chant": "\"Gəmi, təyyarə, qayıq — mən hamısını bacarıram!\"",
+  "hero": "penguin",
+  "row": [
+   "passenger_ship",
+   "airplane",
+   "clapping_hands"
+  ],
+  "notes": "Pinqo: \"Səyahət çox maraqlı idi! Sağ olun, sabah yenə gələrəm.\""
+ }
+}

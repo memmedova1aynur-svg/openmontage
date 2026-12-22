@@ -1,0 +1,304 @@
+{
+ "n": 46,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Tapşırıqlarla yeriş",
+ "slug": "f46-tapsiriqlarla-yeris-3-4-yas",
+ "cover": {
+  "line1": "Yeriş:",
+  "line2": "dayan, çömbəl!",
+  "size": 44,
+  "sub": "Arı Vızvız çiçəkdən-çiçəyə uçur!",
+  "icons": [
+   "honeybee",
+   "tulip",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "butterfly",
+   "lady_beetle",
+   "ant",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "honeybee",
+   "light_bulb",
+   "person_walking",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Arı Vızvız gəldi",
+    "İsinmə: \"Həşəratlar\""
+   ],
+   [
+    "Dayanmaq",
+    "Çömbəlmək",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Siqnalla yeri",
+    "Çiçəyə qon",
+    "Oyun: \"Arılar və külək\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq zalda sərbəst yeriyir, siqnalla dərhal dayanır və ya çömbəlir, sonra yenidən yerişə davam edir; çömbələndə dizlərini bükür, beli düz saxlayır.",
+  "materials": "oyuncaq arı, kağız çiçəklər (döşəmədə 6–8 ədəd), zınqırov və dəf, həşərat şəkilləri (arı, kəpənək, uğur böcəyi, qarışqa).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Kağız çiçəklər döşəməyə yapışdırılır ki, sürüşməsin. Uşaqlar bir-birinə toxunmadan, boş yerlə yeriyir."
+ },
+ "motivation": {
+  "title": "Arı Vızvız bal yığır!",
+  "sub": "Çiçəkdən-çiçəyə uçur, dayanır, qonur.",
+  "scene": [
+   "honeybee",
+   "tulip",
+   "sun"
+  ],
+  "bubble": "Vız-vız! Mənimlə uçmaq istəyirsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Vızvız: \"Vız-vız, salam!\""
+   ],
+   [
+    "Həşəratlar",
+    "Arı, kəpənək, qarışqa — balacadır."
+   ],
+   [
+    "İsinirik",
+    "Qanad çalırıq, yerində addımlayırıq."
+   ]
+  ],
+  "teacher": "arını göstərir, isinmə aparır: \"qanad\" yelləmə, yeriş, çöməlmə.",
+  "child": "\"vız-vız\" deyib qollarını yelləyir.",
+  "notes": "\"Arı çiçəyə qonanda dayanır, aşağı enir. Biz də siqnalla dayanıb çömbələcəyik!\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Dayan və çömbəl",
+  "sub": "Zınqırov — dayan, dəf — çömbəl.",
+  "visual": [
+   [
+    "person_walking",
+    "Yeri"
+   ],
+   [
+    "bell",
+    "Zınqırov — dayan"
+   ],
+   [
+    "drum",
+    "Dəf — çömbəl"
+   ],
+   [
+    "person_standing",
+    "Qalx, davam et"
+   ]
+  ],
+  "facts": [
+   "Çömbələndə dizlər bükülür, bel düz",
+   "Siqnalı eşidən kimi dərhal edirik"
+  ],
+  "teacher": "hər siqnalı səsləndirib hərəkəti göstərir.",
+  "child": "siqnala qulaq asır, dayanır, çömbəlir.",
+  "notes": "Başlanğıc: düz yeriş, qollar sərbəst. Hərəkət: zınqırovda dururuq; dəfdə çömbəlib əlləri dizə qoyuruq. Nəfəs: çömbələndə veririk, qalxanda alırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Arı nə yığır?",
+    "honey_pot"
+   ],
+   [
+    "Zınqırov çalanda nə edirik?",
+    "bell"
+   ],
+   [
+    "Dəf səsində nə edirik?",
+    "drum"
+   ],
+   [
+    "Daha hansı həşəratlar var?",
+    "butterfly"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Bal (çiçək şirəsi). 2) Dayanırıq. 3) Çömbəlirik. 4) Kəpənək, uğur böcəyi, qarışqa."
+ },
+ "more": {
+  "title": "Üç hərəkət",
+  "sub": "Yeriş, dayanma, çömbəlmə.",
+  "cols": [
+   [
+    "person_walking",
+    "Yeriş",
+    "Boş yerlə, sakit."
+   ],
+   [
+    "person_standing",
+    "Dayanma",
+    "Dərhal, yerində."
+   ],
+   [
+    "person_kneeling",
+    "Çömbəlmə",
+    "Dizlər bükülü, bel düz."
+   ]
+  ],
+  "teacher": "üç hərəkəti növbə ilə göstərir, uşaqlarla birlikdə adlandırır.",
+  "child": "hərəkətin adını deyib göstərir.",
+  "notes": "Çömbələndə dizləri yerə qoymuruq, pəncə üstə otururuq. Yıxılmamaq üçün əlləri dizə qoyuruq."
+ },
+ "life": {
+  "title": "Həşəratlar",
+  "sub": "Balaca, amma zəhmətkeş.",
+  "items": [
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "lady_beetle",
+    "Uğur böcəyi"
+   ],
+   [
+    "ant",
+    "Qarışqa"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Arı bal verir, qarışqa yuva tikir.\"",
+  "child": "həşəratı adlandırır, hərəkətini təqlid edir.",
+  "notes": "Həftənin mövzusu: həşəratlar. Arıya əl vurmuruq — sancar. Həşəratları incitmirik."
+ },
+ "task1": {
+  "title": "Siqnalla yeri!",
+  "sub": "Yeri — dayan — çömbəl — yenə yeri.",
+  "corner": "honeybee",
+  "cards": [
+   [
+    "person_walking",
+    "Yeri",
+    "Zalda sərbəst."
+   ],
+   [
+    "bell",
+    "Dayan",
+    "Zınqırov çaldı."
+   ],
+   [
+    "person_kneeling",
+    "Çömbəl",
+    "Dəf vurdu."
+   ]
+  ],
+  "teacher": "siqnalları qarışıq qaydada verir, dərhal dayananları tərifləyir.",
+  "child": "yeriyir, siqnala uyğun dayanır və ya çömbəlir.",
+  "notes": "Siqnallar arası 8–10 saniyə yeriş. 5–6 siqnal. Səhv edən uşaq danlanmır: \"Qulaqlarımız diqqətlidir!\""
+ },
+ "task2": {
+  "title": "Çiçəyə qon!",
+  "sub": "Yerdə çiçəklər var — arı kimi qonuruq.",
+  "cards": [
+   [
+    "honeybee",
+    "Uç",
+    "Qollarla yeri."
+   ],
+   [
+    "tulip",
+    "Çiçək tap",
+    "Yaxın çiçəyə get."
+   ],
+   [
+    "person_kneeling",
+    "Qon",
+    "Yanında çömbəl."
+   ]
+  ],
+  "teacher": "\"Çiçəyə qon!\" deyir, çiçəklərin sayını uşaqlardan az etmir.",
+  "child": "çiçək tapır, yanında çömbəlib \"bal yığır\".",
+  "notes": "Hər çiçəyə bir arı. 3–4 dəfə. Çiçəklər arası 1 m — uşaqlar toqquşmur."
+ },
+ "game": {
+  "title": "Oyun: \"Arılar və külək\"",
+  "sub": "Külək əsir — arılar gizlənir · 4 dəqiqə",
+  "scene": [
+   "honeybee",
+   "tulip",
+   "wind_face",
+   "butterfly"
+  ],
+  "caption": "Uşaqlar — arılar, müəllim — külək",
+  "steps": [
+   [
+    "Arılar uçur",
+    "\"Vız-vız\" deyib yeriyirik."
+   ],
+   [
+    "\"Külək!\"",
+    "Dərhal çömbəlib gizlənirik."
+   ],
+   [
+    "\"Günəş!\"",
+    "Qalxıb yenə uçuruq."
+   ]
+  ],
+  "rule": "siqnalda dərhal çömbəlirik, yoldaşa dəymirik.",
+  "teacher": "\"külək\" olur, \"vıyy\" deyib qollarını yelləyir.",
+  "child": "yeriyir, \"külək\"də çömbəlir, \"günəş\"də qalxır.",
+  "notes": "3–4 dövr. Külək arıları \"aparmır\" — hamı gizlənə bilir, hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Siqnalla yeridik",
+    "person_walking",
+    "bell"
+   ],
+   [
+    "Dayandıq və çömbəldik",
+    "person_kneeling"
+   ],
+   [
+    "Arı kimi çiçəyə qonduq",
+    "honeybee",
+    "tulip"
+   ],
+   [
+    "Həşəratları tanıdıq",
+    "butterfly",
+    "ant"
+   ]
+  ],
+  "question": "Hansı siqnal daha çətin idi?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Arılar pətəyə qayıdır\" — yavaş yeriş, oturub çiçəyi iyləyirik: burunla al, ağızla ver (3 dəfə). Refleksiya: \"Zınqırovda nə etdik? (dayandıq)\""
+ },
+ "final": {
+  "line1": "Sən diqqətli",
+  "line2": "arıcıqsan!",
+  "chant": "\"Vız-vız uçuram, zınq — dururam, dəf — çömbəlirəm!\"",
+  "hero": "honeybee",
+  "row": [
+   "tulip",
+   "bell",
+   "clapping_hands"
+  ],
+  "notes": "Vızvız deyir: \"Siz siqnalları çox yaxşı eşidirsiniz! Hamınıza bal!\""
+ }
+}

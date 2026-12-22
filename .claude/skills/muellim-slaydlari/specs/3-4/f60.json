@@ -1,0 +1,303 @@
+{
+ "n": 60,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Hər iki əllə topu döş səviyyəsindən yuxarı atmaq",
+ "slug": "f60-topu-dosden-yuxari-atmaq-3-4-yas",
+ "cover": {
+  "line1": "Topu",
+  "line2": "döşdən yuxarı at",
+  "size": 42,
+  "sub": "Meymun Şıltaq topla düzgün oynamağı öyrənir!",
+  "icons": [
+   "monkey",
+   "beach_ball",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "up_arrow",
+   "palms_up_together",
+   "prohibited",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "monkey",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Meymun Şıltaq gəldi",
+    "İsinmə: \"Meymunlar\""
+   ],
+   [
+    "Döşdən yuxarı",
+    "Təhlükəsiz oyun",
+    "Gəlin, danışaq"
+   ],
+   [
+    "At — sıçrasın — tut",
+    "Halqanı keçsin",
+    "Oyun: \"Şıltaq və top\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu iki əllə döş səviyyəsindən itələyərək yuxarı atır, top yerə düşüb sıçrayandan sonra tutur; topu başqasının üzünə atmamağı, ehtiyatla oynamağı bilir.",
+  "materials": "oyuncaq meymun, hər uşağa orta ölçülü rezin top, 1 böyük halqa (müəllim baş hündürlüyündə tutur), təhlükəli və təhlükəsiz oyun şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Uşaqlar bir-birindən 2 m aralı. Pəncərə, lampa altında top atılmır. Top çox yuxarı atılmır — başdan bir az hündür."
+ },
+ "motivation": {
+  "title": "Şıltaq topu hara atır?",
+  "sub": "Meymun topu hər yerə atır!",
+  "scene": [
+   "monkey",
+   "beach_ball",
+   "prohibited"
+  ],
+  "bubble": "Hi-hi! Mən topu pəncərəyə atdım... şüşə sındı!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şıltaq: \"Hi-hi, salam!\""
+   ],
+   [
+    "Problemi görürük",
+    "Top pəncərəyə, üzə dəyə bilər."
+   ],
+   [
+    "İsinirik",
+    "Meymun kimi tullanırıq, qolları fırladırıq."
+   ]
+  ],
+  "teacher": "meymunu göstərir, isinmə aparır: \"meymun\" hərəkətləri, qol fırlatma.",
+  "child": "meymun kimi tullanır, qollarını fırladır.",
+  "notes": "\"Topla oynamaq xoşdur, amma ehtiyatla! Şıltağa düzgün atmağı öyrədək.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Döşdən yuxarı",
+  "sub": "Topu döşdən itələyirik — yuxarı.",
+  "visual": [
+   [
+    "person_standing",
+    "Top döşdə"
+   ],
+   [
+    "up_arrow",
+    "Yuxarı itələ"
+   ],
+   [
+    "down_arrow",
+    "Yerə düşsün"
+   ],
+   [
+    "palms_up_together",
+    "Sıçrayanda tut"
+   ]
+  ],
+  "facts": [
+   "Dirsəklər aşağı, barmaqlar açıq",
+   "Topu yalnız yuxarı atırıq, yoldaşa yox"
+  ],
+  "teacher": "topu döşdən yuxarı itələyib, sıçrayandan sonra tutur.",
+  "child": "topu döşdə tutur, qollarını yuxarı düzəldir.",
+  "notes": "Başlanğıc: ayaqlar aralı, top döş qarşısında, dirsəklər aşağı. Hərəkət: qolları yuxarı düzəldib topu itələyirik. Nəfəs: atanda veririk. Top sıçrayanda iki əllə tuturuq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şıltaq nəyi sındırdı?",
+    "window"
+   ],
+   [
+    "Topu üzə atmaq olar?",
+    "prohibited"
+   ],
+   [
+    "Topu haradan atırıq?",
+    "beach_ball"
+   ],
+   [
+    "Top sıçrayanda nə edirik?",
+    "palms_up_together"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Pəncərəni. 2) Yox, olmaz. 3) Döşdən. 4) Tuturuq."
+ },
+ "more": {
+  "title": "Təhlükəsiz oyun",
+  "sub": "Topla harada, necə oynayırıq?",
+  "cols": [
+   [
+    "thumbs_up",
+    "Zalda, həyətdə",
+    "Boş yerdə oynayırıq."
+   ],
+   [
+    "prohibited",
+    "Yolda",
+    "Top yola qaçsa, böyüyə de."
+   ],
+   [
+    "window",
+    "Pəncərə yanında",
+    "Olmaz — şüşə sınar."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər yeri uşaqlarla müzakirə edir.",
+  "child": "\"olar\", \"olmaz\" deyir.",
+  "notes": "Həftənin mövzusu: təhlükəsizlik. Top yola yuvarlansa, ardınca qaçmırıq — böyüyə deyirik."
+ },
+ "life": {
+  "title": "Topla oyunlar",
+  "sub": "Hər oyunun öz yeri.",
+  "items": [
+   [
+    "soccer_ball",
+    "Futbol"
+   ],
+   [
+    "basketball",
+    "Basketbol"
+   ],
+   [
+    "volleyball",
+    "Voleybol"
+   ],
+   [
+    "beach_ball",
+    "Çimərlik topu"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Basketbolda topu yuxarı — səbətə atırlar.\"",
+  "child": "topun adını deyir, oyunu göstərir.",
+  "notes": "Basketbolçular da topu döşdən yuxarı atır. Biz də onlar kimi məşq edirik."
+ },
+ "task1": {
+  "title": "At — sıçrasın — tut",
+  "sub": "Hərə öz topu ilə, öz yerində.",
+  "corner": "monkey",
+  "cards": [
+   [
+    "up_arrow",
+    "At",
+    "Döşdən yuxarı."
+   ],
+   [
+    "down_arrow",
+    "Sıçrasın",
+    "Yerə dəysin."
+   ],
+   [
+    "palms_up_together",
+    "Tut",
+    "İki əllə."
+   ]
+  ],
+  "teacher": "\"bir — at, iki — gup, üç — tut!\" deyə ritm verir.",
+  "child": "topu atır, sıçrayandan sonra tutur, 5–6 dəfə.",
+  "notes": "Tuta bilməyən uşaq üçün: top iki dəfə sıçrasın. Top uzağa yuvarlansa — sakitcə gedib götürürük."
+ },
+ "task2": {
+  "title": "Halqanı keçsin!",
+  "sub": "Müəllim halqanı yuxarıda tutur — top içindən keçsin.",
+  "cards": [
+   [
+    "hoop",
+    "Halqa",
+    "Baş hündürlüyündə."
+   ],
+   [
+    "up_arrow",
+    "At",
+    "Döşdən, yuxarı."
+   ],
+   [
+    "clapping_hands",
+    "Keçdi!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "halqanı uşağın başından bir az yuxarıda, yaxında tutur.",
+  "child": "topu halqanın içinə yuxarı atır.",
+  "notes": "Hədəf topu düz yuxarı atmağa kömək edir. Hər uşaq 3 cəhd. Top keçmədisə də — tərif: \"Düz yuxarı atdın!\""
+ },
+ "game": {
+  "title": "Oyun: \"Şıltaq və top\"",
+  "sub": "Şıltaq səhv edir — biz düzəldirik · 4 dəqiqə",
+  "scene": [
+   "monkey",
+   "beach_ball",
+   "hoop",
+   "prohibited"
+  ],
+  "caption": "Uşaqlar dairədə, meymun ortada",
+  "steps": [
+   [
+    "Şıltaq atır",
+    "Müəllim meymunla \"səhv\" atış göstərir."
+   ],
+   [
+    "\"Olmaz!\"",
+    "Uşaqlar əllə \"dur\" işarəsi edir."
+   ],
+   [
+    "Düzgün göstər",
+    "Bir uşaq topu döşdən yuxarı atır."
+   ]
+  ],
+  "rule": "topu yalnız yuxarı atırıq, yoldaşa yox.",
+  "teacher": "meymunun adından gah düzgün, gah səhv atır.",
+  "child": "səhvi tapır, düzgün atışı göstərir.",
+  "notes": "Hər uşaq 1–2 dəfə \"müəllim\" olur. Sonda Şıltaq deyir: \"Daha pəncərəyə atmıram!\" Hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu döşdən yuxarı atdıq",
+    "beach_ball",
+    "up_arrow"
+   ],
+   [
+    "Sıçrayanda tutduq",
+    "palms_up_together"
+   ],
+   [
+    "Topu halqadan keçirdik",
+    "hoop"
+   ],
+   [
+    "Topla ehtiyatla oynayırıq",
+    "prohibited",
+    "window"
+   ]
+  ],
+  "question": "Topla harada oynamaq olmaz?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Meymun ağacda yatır\" — topu qucaqlayıb otururuq, 3 yavaş nəfəs. Refleksiya: \"Topu haradan atdıq? (döşdən)\""
+ },
+ "final": {
+  "line1": "Sən ehtiyatlı",
+  "line2": "oyunçusan!",
+  "chant": "\"Döşdən yuxarı — gup — tuturam, ehtiyatla oynayıram!\"",
+  "hero": "monkey",
+  "row": [
+   "beach_ball",
+   "hoop",
+   "clapping_hands"
+  ],
+  "notes": "Şıltaq deyir: \"İndi mən də düzgün oynayıram — sağ olun!\""
+ }
+}

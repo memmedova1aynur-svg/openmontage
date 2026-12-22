@@ -1,0 +1,303 @@
+{
+ "n": 70,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Hər iki əllə topu döş səviyyəsindən yuxarı atmaq",
+ "slug": "f70-topu-dosden-yuxari-atmaq-mohkemlendirme-3-4-yas",
+ "cover": {
+  "line1": "Topu",
+  "line2": "yuxarı at, tut!",
+  "size": 44,
+  "sub": "Qaz Qaqa topla yarış təşkil edir!",
+  "icons": [
+   "goose",
+   "beach_ball",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "duck",
+   "turkey",
+   "egg",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "goose",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qaz Qaqa gəldi",
+    "İsinmə: \"Ev quşları\""
+   ],
+   [
+    "Döşdən yuxarı",
+    "Sıçratmadan tut",
+    "Gəlin, danışaq"
+   ],
+   [
+    "At — tut",
+    "Bir, iki, üç",
+    "Oyun: \"Qazın yumurtası\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu iki əllə döş səviyyəsindən yuxarı atır və yerə düşməyə qoymadan iki əllə tutur; ardıcıl 2–3 dəfə atıb-tutmağa çalışır.",
+  "materials": "oyuncaq qaz, hər uşağa orta ölçülü yüngül top, ev quşları şəkilləri (qaz, ördək, hinduşka, toyuq), \"yuva\" (səbət).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Möhkəmləndirmə: aprelin dərsində top sıçrayırdı, indi sıçratmadan tuturuq. Uşaqlar arası 2 m, top başdan bir az yuxarı atılır."
+ },
+ "motivation": {
+  "title": "Qaz Qaqa yarış edir!",
+  "sub": "Kim topu yerə salmadan tutar?",
+  "scene": [
+   "goose",
+   "beach_ball",
+   "egg"
+  ],
+  "bubble": "Qa-qa-qa! Topu yumurta kimi qoruyun — düşməsin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qaqa: \"Qa-qa, salam!\""
+   ],
+   [
+    "Ev quşları",
+    "Qaz, ördək, hinduşka, toyuq."
+   ],
+   [
+    "İsinirik",
+    "Qaz kimi yeriyirik, boynumuzu uzadırıq."
+   ]
+  ],
+  "teacher": "qazı göstərir, isinmə aparır: \"qaz yerişi\", boyun, qol hərəkətləri.",
+  "child": "\"qa-qa\" deyib qaz kimi yeriyir.",
+  "notes": "\"Ev quşları insanın yanında yaşayır: yumurta, lələk verir.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Sıçratmadan tut",
+  "sub": "Atırıq — top havadan düşəndə tuturuq.",
+  "visual": [
+   [
+    "person_standing",
+    "Top döşdə"
+   ],
+   [
+    "up_arrow",
+    "Yuxarı itələ"
+   ],
+   [
+    "eyes",
+    "Topa bax"
+   ],
+   [
+    "palms_up_together",
+    "Havada tut"
+   ]
+  ],
+  "facts": [
+   "Top yerə dəymir — havada tuturuq",
+   "Az hündürə atırıq — tutmaq asandır"
+  ],
+  "teacher": "topu döşdən atıb havada tutmağı göstərir.",
+  "child": "əllərini \"səbət\" kimi hazırlayır.",
+  "notes": "Başlanğıc: ayaqlar aralı, top döşdə, dirsəklər aşağı. Hərəkət: qolları düzəldib topu yuxarı itələyirik, düşəndə barmaqlarla tuturuq. Nəfəs: atanda veririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qaz necə səslənir?",
+    "goose"
+   ],
+   [
+    "Qaz nə verir?",
+    "egg"
+   ],
+   [
+    "Topu haradan atırıq?",
+    "beach_ball"
+   ],
+   [
+    "Daha hansı ev quşu var?",
+    "turkey"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Qa-qa-qa. 2) Yumurta, lələk. 3) Döşdən. 4) Ördək, hinduşka, toyuq."
+ },
+ "more": {
+  "title": "Aprel və may",
+  "sub": "Necə öyrəndik, necə bacarırıq.",
+  "cols": [
+   [
+    "down_arrow",
+    "Əvvəl",
+    "At, sıçrasın, tut."
+   ],
+   [
+    "palms_up_together",
+    "İndi",
+    "At, havada tut."
+   ],
+   [
+    "trophy",
+    "Sonra",
+    "Bir neçə dəfə ardıcıl."
+   ]
+  ],
+  "teacher": "əvvəlki və indiki hərəkəti müqayisə edir.",
+  "child": "\"əvvəl\", \"indi\" deyib göstərir.",
+  "notes": "Uşaq öz inkişafını görür: \"Əvvəl top sıçrayırdı, indi havada tuturam!\" Bacarmayan uşaq sıçratmaqla davam edir."
+ },
+ "life": {
+  "title": "Ev quşları",
+  "sub": "Həyətimizin sakinləri.",
+  "items": [
+   [
+    "goose",
+    "Qaz"
+   ],
+   [
+    "duck",
+    "Ördək"
+   ],
+   [
+    "turkey",
+    "Hinduşka"
+   ],
+   [
+    "chicken",
+    "Toyuq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qaz və ördək üzməyi sevir.\"",
+  "child": "quşu adlandırır, səsini çıxarır.",
+  "notes": "Həftənin mövzusu: ev quşları. Qaz qorxanda fısıldayır — ona yaxınlaşmırıq."
+ },
+ "task1": {
+  "title": "At — havada tut!",
+  "sub": "Hərə öz topu ilə, öz yerində.",
+  "corner": "goose",
+  "cards": [
+   [
+    "beach_ball",
+    "Hazırla",
+    "Top döşdə."
+   ],
+   [
+    "up_arrow",
+    "At",
+    "Döşdən yuxarı."
+   ],
+   [
+    "palms_up_together",
+    "Tut",
+    "Yerə düşməsin."
+   ]
+  ],
+  "teacher": "\"at — tut!\" deyə ritm verir, uşaqları tək-tək izləyir.",
+  "child": "topu atıb havada tutmağa çalışır.",
+  "notes": "6–8 cəhd. Tuta bilməyən uşağa: \"Bir az alçaq at.\" Hər tutuş tərif olunur."
+ },
+ "task2": {
+  "title": "Bir, iki, üç!",
+  "sub": "Ardıcıl neçə dəfə tuta bilərsən?",
+  "cards": [
+   [
+    "index_pointing_up",
+    "Say",
+    "Hər tutuşda say."
+   ],
+   [
+    "beach_ball",
+    "At — tut",
+    "Düşürmədən."
+   ],
+   [
+    "trophy",
+    "Rekord",
+    "Üçə çatdın?"
+   ]
+  ],
+  "teacher": "uşaqlarla birlikdə ucadan sayır: \"bir, iki, üç!\"",
+  "child": "topu ardıcıl atıb-tutur, sayır.",
+  "notes": "Say 1–3 daxilində. Top düşsə, saymağa yenidən \"bir\"dən başlayırıq. Yarış deyil — hər kəs özünü üstələyir."
+ },
+ "game": {
+  "title": "Oyun: \"Qazın yumurtası\"",
+  "sub": "Topu yumurta kimi qoru · 4 dəqiqə",
+  "scene": [
+   "goose",
+   "egg",
+   "beach_ball",
+   "basket"
+  ],
+  "caption": "Uşaqlar dairədə, ortada \"yuva\" (səbət)",
+  "steps": [
+   [
+    "Yumurta al",
+    "Hər uşağın əlində top."
+   ],
+   [
+    "\"Qa-qa!\"",
+    "Hamı topu yuxarı atıb tutur."
+   ],
+   [
+    "Yuvaya qoy",
+    "Tutan uşaq topu səbətə qoyur, \"qa-qa\" deyir."
+   ]
+  ],
+  "rule": "topu yalnız yuxarı atırıq, yoldaşa yox.",
+  "teacher": "\"qa-qa!\" siqnalını verir, səbəti tutur.",
+  "child": "siqnalla topu atıb tutur, yuvaya qoyur.",
+  "notes": "Tuta bilməyən uşaq bir də cəhd edir. 2 dövr. Yuva doldu — Qaqa sevinir, hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu döşdən yuxarı atdıq",
+    "beach_ball",
+    "up_arrow"
+   ],
+   [
+    "Havada tutduq",
+    "palms_up_together"
+   ],
+   [
+    "Bir, iki, üç saydıq",
+    "index_pointing_up"
+   ],
+   [
+    "Ev quşlarını xatırladıq",
+    "goose",
+    "duck"
+   ]
+  ],
+  "question": "Neçə dəfə ardıcıl tuta bildin?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, sayını deyir.",
+  "notes": "Sakitləşmə: \"Qaz gölə gedir\" — yavaş yeriş, \"qanad\" yuxarı — nəfəs al, aşağı — ver (3 dəfə). Refleksiya: \"Top yerə dəydimi? (yox)\""
+ },
+ "final": {
+  "line1": "Sən usta",
+  "line2": "top tutansan!",
+  "chant": "\"Qa-qa-qa! Yuxarı atıram, havada tuturam!\"",
+  "hero": "goose",
+  "row": [
+   "beach_ball",
+   "egg",
+   "clapping_hands"
+  ],
+  "notes": "Qaqa deyir: \"Bir yumurta da düşmədi — afərin!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 3,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Arzuladığım ev\" (quraşdırma)",
+ "slug": "t03-arzuladigim-ev-qurasdirma-3-4-yas",
+ "cover": {
+  "line1": "Arzuladığım",
+  "line2": "ev",
+  "size": 44,
+  "sub": "Ayıcıq Topışın evi yoxdur — kublardan tikək!",
+  "icons": [
+   "teddy_bear",
+   "house",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "toy_cube",
+   "red_square",
+   "yellow_square",
+   "blue_square"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "toy_cube",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcığın evi yoxdur"
+   ],
+   [
+    "Evin hissələri",
+    "Evi necə tikirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Divar qur",
+    "Topışa ev tik",
+    "Oyun: \"Evinə qaç!\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kubları bir-birinin üstünə düz qoyub divar qurur; divarın üstünə dam (prizma) qoyur; \"üstünə\", \"yanına\", \"divar\", \"dam\", \"qapı\" sözlərini işlədir; tikilini oyunda istifadə edir.",
+  "materials": "taxta və ya plastik kublar, prizmalar (dam üçün), kərpiclər, kiçik oyuncaqlar (ayıcıq, maşın), nümunə ev şəkli.",
+  "notes": "Həftənin mövzusu: «Mənim ailəm / Böyüyəndə mən». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Əvvəl müəllim nümunə tikir. Hər uşağa 6–8 detal verilir. Tikilini sonda dağıtmırıq — oyun üçün saxlayırıq. Təhlükəsizlik: kubları atmırıq, tikilini yoldaşın üstünə yıxmırıq; kiçik detalları ağıza almırıq; tikilinin yanında qaçmırıq."
+ },
+ "motivation": {
+  "title": "Ayıcığın evi yoxdur",
+  "sub": "Yağış yağır — Topış harada yaşasın?",
+  "scene": [
+   "teddy_bear",
+   "cloud_with_rain",
+   "house"
+  ],
+  "bubble": "Salam, balalar! Mən Ayıcıq Topışam. Evim yoxdur, yağışda islanıram! Mənə ev tikərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ayıcığı qucaqlayırıq."
+   ],
+   [
+    "Topış islanıb",
+    "Ona necə kömək edək?"
+   ],
+   [
+    "Ev tikək!",
+    "Kubları gətiririk."
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, \"islanıb\" deyə üzülür.",
+  "child": "ayıcığa təsəlli verir, \"ev tikək\" deyir.",
+  "notes": "Müəllim: \"Hər kəsin evi olmalıdır. Ev bizi yağışdan, soyuqdan qoruyur.\""
+ },
+ "concept": {
+  "title": "Evin hissələri",
+  "sub": "Divar, dam, qapı, pəncərə.",
+  "visual": [
+   [
+    "brick",
+    "Divar"
+   ],
+   [
+    "triangle_shape",
+    "Dam"
+   ],
+   [
+    "door",
+    "Qapı"
+   ],
+   [
+    "window",
+    "Pəncərə"
+   ]
+  ],
+  "facts": [
+   "Divar kubdan qurulur",
+   "Dam yuxarıda — üstdə olur"
+  ],
+  "teacher": "ev şəklində hissələri göstərib adlandırır.",
+  "child": "hissəni göstərir, adını təkrar edir.",
+  "notes": "Əsas sözlər: EV, DİVAR, DAM, QAPI, ÜSTÜNƏ, YANINA. Kubu prizmadan fərqləndirin: \"Kub düzdür, prizmanın ucu var.\"",
+  "corner": "house"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "house"
+   ],
+   [
+    "Dam harada olur?",
+    "up_arrow"
+   ],
+   [
+    "Evə necə giririk?",
+    "door"
+   ],
+   [
+    "Kimin evi yoxdur?",
+    "teddy_bear"
+   ]
+  ],
+  "teacher": "ev şəklini göstərib soruşur.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Ev. 2) Yuxarıda, divarın üstündə. 3) Qapıdan. 4) Ayıcıq Topışın."
+ },
+ "more": {
+  "title": "Evi necə tikirik?",
+  "sub": "Aşağıdan yuxarı.",
+  "cols": [
+   [
+    "toy_cube",
+    "1. Divar",
+    "Kub yanına kub."
+   ],
+   [
+    "brick",
+    "2. Üstünə",
+    "Daha bir sıra."
+   ],
+   [
+    "house",
+    "3. Dam",
+    "Ən üstə prizma."
+   ]
+  ],
+  "teacher": "addım-addım nümunə tikir, hər addımı deyir.",
+  "child": "baxır, \"yanına\", \"üstünə\" sözlərini təkrar edir.",
+  "notes": "Kubu düz qoymağı göstərin: \"Kənarı kənarına — yıxılmasın!\""
+ },
+ "life": {
+  "title": "Kim harada yaşayır?",
+  "sub": "Hər kəsin evi var.",
+  "items": [
+   [
+    "house_with_garden",
+    "İnsan — evdə"
+   ],
+   [
+    "nest_with_eggs",
+    "Quş — yuvada"
+   ],
+   [
+    "beehive",
+    "Arı — pətəkdə"
+   ],
+   [
+    "dog",
+    "İt — itxanada"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Quşun evi — yuva.\"",
+  "child": "göstərir, kimin harada yaşadığını deyir.",
+  "notes": "Uşaqlardan soruşun: \"Sənin evin necədir? Neçə pəncərəsi var?\""
+ },
+ "task1": {
+  "title": "Divar qur",
+  "sub": "Kub yanına kub.",
+  "corner": "toy_cube",
+  "cards": [
+   [
+    "toy_cube",
+    "1 kub",
+    "Lövhəyə qoy."
+   ],
+   [
+    "toy_cube",
+    "2 kub",
+    "Yanına qoy."
+   ],
+   [
+    "brick",
+    "Divar oldu!",
+    "Düzdür, möhkəmdir."
+   ]
+  ],
+  "teacher": "kubları sayaraq qoyur: \"Bir, iki — divar!\"",
+  "child": "kubları yan-yana qoyur, sayır.",
+  "notes": "3–4 yaşda 3-ə qədər sayırıq. Kub yıxılsa, birlikdə yenidən qoyuruq."
+ },
+ "task2": {
+  "title": "Topışa ev tik",
+  "sub": "Divar + dam.",
+  "cards": [
+   [
+    "brick",
+    "Divar",
+    "İki sıra kub."
+   ],
+   [
+    "house",
+    "Dam",
+    "Üstünə prizma."
+   ],
+   [
+    "teddy_bear",
+    "Topışı yerləşdir",
+    "Ev hazırdır!"
+   ]
+  ],
+  "teacher": "uşaqlara detalları paylayır, köməyə ehtiyacı olanlara yaxınlaşır.",
+  "child": "divar qurur, dam qoyur, ayıcığı evinə \"köçürür\".",
+  "notes": "Arzuya görə kubun yanına qapı (kərpic) qoymaq olar. Uşaq öz evini təsvir edir: \"Mənim evim qırmızıdır.\""
+ },
+ "game": {
+  "title": "Oyun: \"Evinə qaç!\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "house",
+   "cloud_with_rain",
+   "sparkles"
+  ],
+  "caption": "Halqalar — evlər, uşaqlar — ayıcıqlar",
+  "steps": [
+   [
+    "\"Günəşli gün\"",
+    "Ayıcıqlar gəzir."
+   ],
+   [
+    "\"Yağış yağır!\"",
+    "Hər kəs evinə — halqaya qaçır."
+   ],
+   [
+    "\"Yağış kəsdi\"",
+    "Yenə gəzirik."
+   ]
+  ],
+  "rule": "evə yavaş qaçırıq, itələşmirik.",
+  "teacher": "işarə verir: \"Yağış!\", halqaları yerə qoyur.",
+  "child": "gəzir, işarədə halqaya girir.",
+  "notes": "Halqaların sayı uşaq sayı qədər olsun — hamının evi olsun. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ev divardan və damdan ibarətdir",
+    "house"
+   ],
+   [
+    "Kubu kubun üstünə qoyduq",
+    "toy_cube"
+   ],
+   [
+    "Dam ən üstdədir",
+    "up_arrow"
+   ],
+   [
+    "Topışın evi var",
+    "teddy_bear"
+   ]
+  ],
+  "question": "Sənin evində kim yaşayır?",
+  "teacher": "tikililərə baxır, hər uşağı tərifləyir.",
+  "child": "öz evini göstərir, hissələrini adlandırır.",
+  "notes": "Tikililəri \"Ayıcıqlar şəhəri\" kimi bir yerə yığın. Valideynlərə: evdə qutulardan ev tiksinlər."
+ },
+ "final": {
+  "line1": "Ev tikdik —",
+  "line2": "ayıcıq sevindi!",
+  "chant": "\"Kub-kub üstə — ev ucalır, ayıcıq evdə şad qalır!\"",
+  "hero": "house",
+  "row": [
+   "teddy_bear",
+   "toy_cube",
+   "clapping_hands"
+  ],
+  "notes": "Ayıcıq Topış: \"Sağ olun! İndi yağışdan qorxmuram!\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 60,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Cansız təbiət",
+ "slug": "e60-cansiz-tebiet-4-5-yas",
+ "cover": {
+  "line1": "Cansız",
+  "line2": "təbiət",
+  "size": 50,
+  "sub": "Yenot Maraq daşı, suyu, günəşi tədqiq edir!",
+  "icons": [
+   "raccoon",
+   "rock",
+   "sun",
+   "girl"
+  ],
+  "row": [
+   "droplet",
+   "cloud",
+   "wind_face",
+   "snowflake"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "raccoon",
+   "magnifying_glass_tilted_left",
+   "droplet",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Maraq tədqiqata çıxır"
+   ],
+   [
+    "Cansız təbiət nədir?",
+    "Cansızlar nə üçün lazımdır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Toxun və de",
+    "Suyun halları",
+    "Oyun: \"Damcının səyahəti\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq cansız təbiət obyektlərini adlandırır (günəş, su, daş, qum, külək, bulud); onların böyümədiyini və yeyib-içmədiyini deyir; canlı ilə cansızı fərqləndirir; suyun üç halını (buz, su, buxar/bulud) göstərir.",
+  "materials": "oyuncaq yenot, daş, qum, su qabı, buz parçası, bulud və günəş şəkilləri, böyüdücü şüşə (oyuncaq), canlı və cansız şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Qum və daşı ağıza almırıq, toxunduqdan sonra əllər yuyulur. Buz və su təcrübəsi müəllimin nəzarəti ilə aparılır. Əvvəlki \"Canlı təbiət\" mövzusuna əsaslanır."
+ },
+ "motivation": {
+  "title": "Yenot Maraq tədqiqatçıdır!",
+  "sub": "O, nə tapıb?",
+  "scene": [
+   "raccoon",
+   "rock",
+   "magnifying_glass_tilted_left"
+  ],
+  "bubble": "Bu canlıdır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Maraq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Daş tapır",
+    "\"Daş böyüyür?\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, birlikdə yoxlayaq!\""
+   ]
+  ],
+  "teacher": "yenotu və daşı göstərir, tədqiqatçı kimi danışır.",
+  "child": "daşa baxır, fikrini deyir.",
+  "notes": "Müəllim: \"Maraq daş, su, günəş tapıb və soruşur: bunlar canlıdırmı? Gəlin, yoxlayaq.\""
+ },
+ "concept": {
+  "title": "Cansız təbiət",
+  "sub": "Böyümür, yemir.",
+  "visual": [
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "droplet",
+    "Su"
+   ],
+   [
+    "rock",
+    "Daş"
+   ],
+   [
+    "wind_face",
+    "Külək"
+   ]
+  ],
+  "facts": [
+   "Cansızlar böyümür",
+   "Cansızlar yeyib-içmir"
+  ],
+  "teacher": "hər obyekti göstərir, nə edə bilmədiyini deyir.",
+  "child": "adı təkrar edir, \"böyümür\" deyir.",
+  "notes": "Əsas sözlər: CANSIZ, DAŞ, SU, KÜLƏK. Cümlə: \"Daş cansızdır, çünki böyümür.\" Canlı ilə müqayisə: dovşan böyüyür, daş böyümür."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Daş böyüyür?",
+    "rock"
+   ],
+   [
+    "Su canlıdır?",
+    "droplet"
+   ],
+   [
+    "Günəş nə verir?",
+    "sun"
+   ],
+   [
+    "Külək nə edir?",
+    "wind_face"
+   ]
+  ],
+  "teacher": "sual verir, uşağı canlı ilə müqayisə etməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Xeyr. 2) Xeyr, cansızdır. 3) İsıq və istilik. 4) Əsir, buludu aparır."
+ },
+ "more": {
+  "title": "Cansızlar nə üçün lazımdır?",
+  "sub": "Canlılara kömək edir.",
+  "cols": [
+   [
+    "sun",
+    "Günəş",
+    "İsidir, işıq verir."
+   ],
+   [
+    "droplet",
+    "Su",
+    "Hamı içir."
+   ],
+   [
+    "cloud",
+    "Bulud",
+    "Yağış gətirir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu canlılara necə kömək edir?\"",
+  "child": "obyekti adlandırır, faydasını deyir.",
+  "notes": "Uşaq deyir: \"Günəş bitkiləri isidir.\" Canlılar cansızlarsız yaşaya bilməz."
+ },
+ "life": {
+  "title": "Suyun halları",
+  "sub": "Su dəyişir.",
+  "items": [
+   [
+    "ice",
+    "Buz"
+   ],
+   [
+    "droplet",
+    "Su"
+   ],
+   [
+    "cloud",
+    "Bulud"
+   ],
+   [
+    "snowflake",
+    "Qar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar hamısı sudandır.\"",
+  "child": "adlandırır, hansının soyuq olduğunu deyir.",
+  "notes": "Uşaq deyir: \"Buz soyuqdur, əriyib su olur.\" Müqayisə: bərk, maye, buxar sözləri sadə şəkildə verilir."
+ },
+ "task1": {
+  "title": "Canlı, yoxsa cansız?",
+  "sub": "Seç və de.",
+  "corner": "raccoon",
+  "cards": [
+   [
+    "rock",
+    "Daş",
+    "Cansızdır."
+   ],
+   [
+    "rabbit",
+    "Dovşan",
+    "Canlıdır."
+   ],
+   [
+    "cloud",
+    "Bulud",
+    "Cansızdır."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu canlıdır, yoxsa cansız?\"",
+  "child": "qrupa ayırır, səbəbini deyir.",
+  "notes": "Uşaq deyir: \"Daş cansızdır, çünki böyümür.\" İki qutu (canlı, cansız) hazırlayın."
+ },
+ "task2": {
+  "title": "Toxun və de",
+  "sub": "Hansı necədir?",
+  "cards": [
+   [
+    "rock",
+    "Daş",
+    "Bərkdir."
+   ],
+   [
+    "sand_pile_spade",
+    "Qum",
+    "Yumşaqdır."
+   ],
+   [
+    "droplet",
+    "Su",
+    "Axır."
+   ]
+  ],
+  "teacher": "daş, qum və su qablarını göstərir.",
+  "child": "toxunur, xüsusiyyətini deyir.",
+  "notes": "Uşaq deyir: \"Qum yumşaqdır.\" Qum və daşı ağıza almırıq, sonra əllər yuyulur."
+ },
+ "game": {
+  "title": "Oyun: \"Damcının səyahəti\"",
+  "sub": "Yer, bulud, yağış! · 3–4 dəqiqə",
+  "scene": [
+   "droplet",
+   "cloud",
+   "sun",
+   "cloud_with_rain"
+  ],
+  "caption": "Uşaqlar su damcısıdır",
+  "steps": [
+   [
+    "Damcı göldədir",
+    "Yerdə otururuq."
+   ],
+   [
+    "Günəş qızdırır",
+    "Yavaş-yavaş qalxırıq."
+   ],
+   [
+    "Yağış yağır",
+    "Əllər aşağı enir."
+   ]
+  ],
+  "rule": "yavaş hərəkət edirik, toxunmuruq.",
+  "teacher": "hekayə danışır, hərəkətləri göstərir.",
+  "child": "damcı kimi hərəkət edir.",
+  "notes": "Hekayə: gölün suyu günəşdən qalxır, bulud olur, yağış yağır. 2–3 dəfə təkrar edin. Sonda uşaqlar \"Mən damcıyam!\" deyir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Daş, su, günəş cansızdır",
+    "rock",
+    "droplet"
+   ],
+   [
+    "Cansızlar böyümür",
+    "rock"
+   ],
+   [
+    "Cansızlar canlılara lazımdır",
+    "sun",
+    "cloud"
+   ],
+   [
+    "Su buz, su və bulud ola bilər",
+    "ice",
+    "cloud"
+   ]
+  ],
+  "question": "Sən hansı cansız təbiəti sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Cansızlar nə edir? Suyun hansı halları var?\" Maraq sağollaşır: \"Tədqiqat uğurlu oldu!\""
+ },
+ "final": {
+  "line1": "Biz təbiəti",
+  "line2": "tədqiq edirik!",
+  "chant": "\"Günəş, su, daş, külək — cansızdır, amma lazımdır!\"",
+  "hero": "raccoon",
+  "row": [
+   "sun",
+   "droplet",
+   "rock"
+  ],
+  "notes": "Maraq sevinir: \"Canlı ilə cansızı ayırd etdiniz! Afərin!\""
+ }
+}

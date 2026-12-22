@@ -1,0 +1,301 @@
+{
+ "n": 19,
+ "section": "Təsviri fəaliyyət",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "neutralLabels": true,
+ "title": "Hasar tikmək",
+ "slug": "t19-hasar-tikmek-2-3-yas",
+ "cover": {
+  "line1": "Qoyuna",
+  "line2": "hasar tikək",
+  "size": 44,
+  "sub": "Qoyun Mələşin hasarı yoxdur — kərpiclərdən tikək!",
+  "icons": [
+   "Ewe",
+   "Brick",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Brick",
+   "Red square",
+   "Wood",
+   "House with garden"
+  ],
+  "deco": "Sparkles"
+ },
+ "plan": {
+  "icons": [
+   "Ewe",
+   "Light bulb",
+   "Brick",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Qoyun qaçır!"
+   ],
+   [
+    "Hasar nədir?",
+    "Hasarı necə tikirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kərpicləri yan-yana düz",
+    "Qoyunu hasara sal",
+    "Oyun: \"Qoyunlar və hasar\""
+   ],
+   [
+    "Hasarlara baxırıq",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kərpicləri (tikinti materialını) dik vəziyyətdə yan-yana, bir-birinə yaxın düzərək hasar tikir; hasarı dairə şəklində qapadıb içinə oyuncaq heyvan qoyur; kərpici adlandırır, \"hasar\", \"yan-yana\", \"içində\" sözlərini deyir; konstruktiv bacarıqlar və diqqət inkişaf edir.",
+  "materials": "stolüstü tikinti dəsti (kərpiclər, kubiklər), hər uşağa 6–8 kərpic, kiçik oyuncaq heyvanlar (qoyun, inək, at), oyuncaq qoyun (və ya şəkli), nümunə hasar, hasar şəkli.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Mətn sadələşdirilmiş variantdır — kitabdakı orijinal tapşırıq fərqli olarsa, orijinalı kitabdan oxuyun. Bu quraşdırma (konstruksiya) məşğələsidir. Təhlükəsizlik: kərpicləri atmırıq, ağıza almırıq; masanın kənarına qoymuruq — ayağa düşməsin."
+ },
+ "motivation": {
+  "title": "Qoyun qaçır!",
+  "sub": "Qoyunun evi — hasarı yoxdur.",
+  "scene": [
+   "Ewe",
+   "House with garden",
+   "Sparkles"
+  ],
+  "bubble": "Mə-ə-ə! Salam, balalar! Mən Qoyun Mələşəm. Hasarım yoxdur, hər yerə qaçıram! Mənə hasar tikərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qoyun kimi \"mə-ə-ə\" deyirik."
+   ],
+   [
+    "Qoyun qaçır",
+    "Müəllim qoyunu masada \"qaçırdır\"."
+   ],
+   [
+    "Hasar lazımdır",
+    "Hasar olsa, qoyun qaçmaz."
+   ]
+  ],
+  "teacher": "oyuncaq qoyunu masanın üstündə o yan-bu yana aparır: \"Qaçdı!\"",
+  "child": "\"mə-ə-ə\" deyir, qoyunu tutmağa çalışır.",
+  "notes": "Problem situasiyası yaradın: \"Qoyunu necə saxlayaq?\" — sonra hasarı göstərin."
+ },
+ "concept": {
+  "title": "Hasar nədir?",
+  "sub": "Evin, bağın ətrafında olur.",
+  "visual": [
+   [
+    "House with garden",
+    "Hasarlı bağ"
+   ],
+   [
+    "Brick",
+    "Kərpic"
+   ],
+   [
+    "Wood",
+    "Taxta"
+   ],
+   [
+    "Ewe",
+    "İçində qoyun"
+   ]
+  ],
+  "facts": [
+   "Hasar kərpicdən və ya taxtadan olur",
+   "Hasarın içində heyvanlar qaçmır"
+  ],
+  "teacher": "nümunə hasarı göstərir, içinə qoyun qoyur: \"Qaçmır!\"",
+  "child": "baxır, qoyunu hasarın içində göstərir.",
+  "notes": "Əsas sözlər: HASAR, KƏRPİC, YAN-YANA, İÇİNDƏ, KƏNARDA. Kərpici əldə tutub \"dik\" və \"yatıq\" qoymağı göstərin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "Ewe"
+   ],
+   [
+    "Bu nədir?",
+    "Brick"
+   ],
+   [
+    "Hasar nə üçündür?",
+    "House with garden"
+   ],
+   [
+    "Qoyun harada qalır?",
+    "Ewe"
+   ]
+  ],
+  "teacher": "sual verir, kərpicləri və nümunə hasarı göstərir.",
+  "child": "bir sözlə cavab verir və ya göstərir.",
+  "notes": "Cavablar: 1) Qoyun. 2) Kərpic. 3) Qoyun qaçmasın deyə. 4) Hasarın içində. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Hasarı necə tikirik?",
+  "sub": "Kərpic — dik qoy — yan-yana.",
+  "cols": [
+   [
+    "Brick",
+    "Kərpici götür",
+    "Dik qoy — ayaq üstə."
+   ],
+   [
+    "Red square",
+    "Yanına qoy",
+    "Yan-yana, bitişik."
+   ],
+   [
+    "House with garden",
+    "Dövrə vur",
+    "Hasar bağlandı!"
+   ]
+  ],
+  "teacher": "kərpicləri bir-bir dik qoyur, hər dəfə \"yanına!\" deyir.",
+  "child": "baxır, sayırmış kimi təkrar edir: \"Bu, bu, bu!\"",
+  "notes": "Kərpiclər arasında boşluq qalsa: \"Qoyun buradan qaçar!\" deyib birlikdə düzəldin."
+ },
+ "life": {
+  "title": "Hasar harada olur?",
+  "sub": "Ətrafımızdakı hasarlar.",
+  "items": [
+   [
+    "House with garden",
+    "Evin hasarı"
+   ],
+   [
+    "Cow face",
+    "Fermada"
+   ],
+   [
+    "Barn",
+    "Atın tövləsi"
+   ],
+   [
+    "Tractor",
+    "Kənddə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kənddə inəklərin də hasarı var.\"",
+  "child": "şəklə baxır, heyvanın səsini çıxarır.",
+  "notes": "Bağçanın da hasarı olduğunu xatırladın: \"Hasar bizi qoruyur.\""
+ },
+ "task1": {
+  "title": "Kərpicləri yan-yana düz",
+  "sub": "Uzun hasar.",
+  "corner": "Brick",
+  "cards": [
+   [
+    "Brick",
+    "Birinci",
+    "Dik qoy."
+   ],
+   [
+    "Brick",
+    "İkinci",
+    "Yanına qoy."
+   ],
+   [
+    "Brick",
+    "Daha çox!",
+    "Yan-yana — hasar!"
+   ]
+  ],
+  "teacher": "hər uşağa 6–8 kərpic verir, birinci iki kərpici birlikdə qoyur.",
+  "child": "kərpicləri dik vəziyyətdə yan-yana düzür.",
+  "notes": "Kərpic yıxılsa, sakit deyin: \"Yenə qoyaq!\" Bacaran uşaq hasarı dairə kimi bağlasın."
+ },
+ "task2": {
+  "title": "Qoyunu hasara sal",
+  "sub": "İndi qaçmır!",
+  "cards": [
+   [
+    "House with garden",
+    "Hasarı bağla",
+    "Dövrə — dairə kimi."
+   ],
+   [
+    "Ewe",
+    "Qoyunu qoy",
+    "Hasarın içinə."
+   ],
+   [
+    "Sparkles",
+    "Qaçmır!",
+    "\"Qoyun içindədir!\""
+   ]
+  ],
+  "teacher": "hər uşağa kiçik oyuncaq heyvan verir, \"içində\" sözünü göstərir.",
+  "child": "heyvanı hasarın içinə qoyur, \"içində!\" deyir.",
+  "notes": "Sonra soruşun: \"Bəs indi qoyun kənarda, yoxsa içində?\" Heyvanı kənara çıxarıb yenidən içinə qoysun."
+ },
+ "game": {
+  "title": "Oyun: \"Qoyunlar və hasar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "Ewe",
+   "Brick",
+   "House with garden",
+   "Sparkles"
+  ],
+  "caption": "Uşaqlar — qoyunlar, əl-ələ verən uşaqlar — hasar",
+  "steps": [
+   [
+    "\"Qoyunlar otlayır!\"",
+    "Qoyunlar yavaş gəzir — mə-ə-ə."
+   ],
+   [
+    "\"Qoyunlar, evə!\"",
+    "Qoyunlar dairənin içinə girir."
+   ],
+   [
+    "\"Hasar bağlandı!\"",
+    "Hasar olan uşaqlar əl-ələ verir, qoyunlar oturur."
+   ]
+  ],
+  "rule": "yavaş gəzirik, itələşmirik.",
+  "teacher": "bir neçə uşağı \"hasar\" seçir, siqnalları deyir.",
+  "child": "qoyun kimi gəzir və hasarın içinə girir, ya da hasar olur.",
+  "notes": "Rolları dəyişin ki, hamı həm qoyun, həm hasar olsun. Hamı qalib!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qoyun qaçırdı",
+    "Ewe"
+   ],
+   [
+    "Kərpicləri yan-yana düzdük",
+    "Brick"
+   ],
+   [
+    "Hasar tikdik",
+    "House with garden"
+   ],
+   [
+    "Qoyun hasarın içində",
+    "Ewe",
+    "Sparkles"
+   ]
+  ],
+  "question": "Sənin hasarının içində kim var?",
+  "teacher": "hasarları gəzərək baxır, hər uşağı adı ilə tərifləyir.",
+  "child": "hasarını və heyvanını göstərir, heyvanın səsini çıxarır.",
+  "notes": "Hasarları dağıtmazdan əvvəl birlikdə baxın. Kərpicləri birlikdə yığın — səliqə öyrədin. Valideynlərə tövsiyə: evdə kubiklərlə heyvanlar üçün hasar tiksinlər, \"içində\", \"kənarda\" sözlərini işlətsinlər."
+ },
+ "final": {
+  "line1": "Mə-ə-ə —",
+  "line2": "hasar hazır!",
+  "chant": "\"Kərpic-kərpic, yan-yana — hasar tikdik qoyuna!\"",
+  "hero": "Ewe",
+  "row": [
+   "Brick",
+   "House with garden",
+   "Clapping hands"
+  ],
+  "notes": "Qoyun Mələş deyir: \"Sağ olun, balalar! Daha qaçmıram!\""
+ }
+}

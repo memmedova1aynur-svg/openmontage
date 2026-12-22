@@ -1,0 +1,302 @@
+{
+ "n": 26,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Qoğal nağılı\" (gil işi)",
+ "slug": "t26-qogal-nagili-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Qoğal",
+  "line2": "nağılı",
+  "size": 50,
+  "sub": "Nənə qoğal bişirdi!",
+  "icons": [
+   "qogal",
+   "old_woman",
+   "rabbit",
+   "fox"
+  ],
+  "row": [
+   "old_man",
+   "wolf",
+   "bear",
+   "plasticine"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "qogal",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Nənə qoğal bişirir"
+   ],
+   [
+    "Nağılın qəhrəmanları",
+    "Qoğal necə düzəlir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qoğalı yoğur",
+    "Qoğala üz düzəlt",
+    "Oyun: \"Qoğal qaçır\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən kürə düzəldib yastılayır (qoğal); göz və ağız əlavə edir; \"qoğal\", \"nənə\", \"dovşan\", \"tülkü\" sözlərini işlədir; nağılın qəhrəmanlarını sıra ilə deyir.",
+  "materials": "sarı plastilin, qara və qırmızı plastilin (göz, ağız), plastilin lövhəsi, stek, nəm salfet, karton boşqab; oyuncaq dovşan, tülkü, ayı, canavar; qoğal şəkilləri.",
+  "notes": "Həftənin mövzusu: «Aylar və həftələr / «Mən də mən də»». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Nağılı müəllim qısa, ifadə ilə danışır; qoğalın sonunu uşaqlarla söhbət edin. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Nənə qoğal bişirir",
+  "sub": "Bir varmış, bir yox idi...",
+  "scene": [
+   "old_woman",
+   "qogal",
+   "sparkles"
+  ],
+  "bubble": "Mən Nənəyəm. Bir qoğal bişirdim — ətirli, yumru! Siz də bişirərsiniz?",
+  "steps": [
+   [
+    "Nağıla qulaq asırıq",
+    "Müəllim nağılı danışır."
+   ],
+   [
+    "Qoğal qaçdı!",
+    "Qəhrəmanları sayırıq."
+   ],
+   [
+    "Gəlin bişirək",
+    "Qoğalı gildən düzəldək."
+   ]
+  ],
+  "teacher": "nağılı qısa danışır, oyuncaqları göstərir.",
+  "child": "qulaq asır, qəhrəmanların adını deyir.",
+  "notes": "Müəllim: \"Nağılda nənə, baba və qoğal var. Qoğal heyvanlara rast gəlir.\" Nağılı yalnız tanış xalq variantı ilə danışın."
+ },
+ "concept": {
+  "title": "Nağılın qəhrəmanları",
+  "sub": "Kim rast gəldi?",
+  "visual": [
+   [
+    "qogal",
+    "Qoğal"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "wolf",
+    "Canavar"
+   ],
+   [
+    "fox",
+    "Tülkü"
+   ]
+  ],
+  "facts": [
+   "Qoğal yumru və yastıdır",
+   "Qoğal sarı rəngdədir"
+  ],
+  "teacher": "oyuncaqları göstərib adlandırır.",
+  "child": "göstərir: \"dovşan\", \"tülkü\".",
+  "notes": "Əsas sözlər: QOĞAL, NƏNƏ, DOVŞAN, CANAVAR, TÜLKÜ, AYI. Qoğal Novruzda bişirilən xəmir məmulatıdır.",
+  "corner": "sparkles"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "qogal"
+   ],
+   [
+    "Qoğalı kim bişirdi?",
+    "old_woman"
+   ],
+   [
+    "Kim qoğalı gözləyir?",
+    "fox"
+   ],
+   [
+    "Qoğal hansı formadadır?",
+    "yellow_circle"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qoğal. 2) Nənə. 3) Tülkü, dovşan, canavar, ayı. 4) Yumru, dəyirmi."
+ },
+ "more": {
+  "title": "Qoğal necə düzəlir?",
+  "sub": "Kürə → yastı → üz.",
+  "cols": [
+   [
+    "clay_ball",
+    "1. Kürə",
+    "Əllərimizin arasında."
+   ],
+   [
+    "clay_lump",
+    "2. Yastı",
+    "Barmaqla basırıq."
+   ],
+   [
+    "qogal",
+    "3. Üz",
+    "Göz və ağız."
+   ]
+  ],
+  "teacher": "plastilindən qoğal düzəldib göstərir.",
+  "child": "barmaqları ilə havada kürə yoğurur.",
+  "notes": "\"Qoğalı çox basmırıq, yoxsa yarılır.\" Əllər təmiz və quru olsun."
+ },
+ "life": {
+  "title": "Nənənin mətbəxində",
+  "sub": "Qoğal üçün nə lazımdır?",
+  "items": [
+   [
+    "flour_sack",
+    "Un"
+   ],
+   [
+    "dough_bowl",
+    "Xəmir"
+   ],
+   [
+    "egg",
+    "Yumurta"
+   ],
+   [
+    "qogal_bun",
+    "Qoğal"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Xəmirdən qoğal bişirilir.\"",
+  "child": "adını deyir, sevdiyini göstərir.",
+  "notes": "Soruşun: \"Evdə kim xəmir yoğurur?\" Gil yeməli deyil, yalnız oyun üçündür."
+ },
+ "task1": {
+  "title": "Qoğalı yoğur",
+  "sub": "Kürə düzəldirik.",
+  "corner": "qogal",
+  "cards": [
+   [
+    "yellow_circle",
+    "Sarı gili götür",
+    "Bir ovuc."
+   ],
+   [
+    "clay_ball",
+    "Kürə yoğur",
+    "Əllər arasında."
+   ],
+   [
+    "clay_lump",
+    "Yastılaşdır",
+    "Barmaqla bas."
+   ]
+  ],
+  "teacher": "gil parçasını yoğurub göstərir.",
+  "child": "kürə yoğurur, yastılaşdırır.",
+  "notes": "Əvvəlcə yumşaltmaq üçün gili əllərdə isidin. Qoğal qalın olsun — nazik olsa yarılır."
+ },
+ "task2": {
+  "title": "Qoğala üz düzəlt",
+  "sub": "Göz, ağız, yanaq.",
+  "cards": [
+   [
+    "eyes",
+    "Gözlər",
+    "İki kiçik qara."
+   ],
+   [
+    "red_circle",
+    "Ağız",
+    "Qırmızı yarımdairə."
+   ],
+   [
+    "fox",
+    "Tülkü gəlir!",
+    "Qoğal gülür."
+   ]
+  ],
+  "teacher": "stekla gözün yerini göstərir.",
+  "child": "göz və ağız düzəldir, qoğalı lövhəyə qoyur.",
+  "notes": "Gözlər qoğalın ortasında yuxarıda, ağız aşağıda. İstəyən qoğalın yanına dovşan da düzəldə bilər."
+ },
+ "game": {
+  "title": "Oyun: \"Qoğal qaçır\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "qogal",
+   "rabbit",
+   "wolf",
+   "fox"
+  ],
+  "caption": "Uşaqlar qoğal, müəllim nağıl danışır",
+  "steps": [
+   [
+    "\"Qoğal qaçır\"",
+    "Kiçik addımlarla gedirik."
+   ],
+   [
+    "\"Dovşan göründü!\"",
+    "Dayanıb əl yelləyirik."
+   ],
+   [
+    "\"Tülkü gəldi\"",
+    "Yerimizdə otururuq."
+   ]
+  ],
+  "rule": "hamı qoğalla birlikdə yeriyir, qaçmırıq.",
+  "teacher": "nağılı danışır, qəhrəmanları göstərir.",
+  "child": "yerimə ilə hərəkət edir, qəhrəmanın adını deyir.",
+  "notes": "Hər qəhrəmanda dayanın: \"Salam, dovşan!\" Sonda hamı qoğalı \"qoruyur\" — qucaqlaşırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Nənə qoğal bişirdi",
+    "old_woman"
+   ],
+   [
+    "Qoğal yumru və sarıdır",
+    "qogal"
+   ],
+   [
+    "Nağılın qəhrəmanlarını saydıq",
+    "rabbit",
+    "fox"
+   ],
+   [
+    "Gildən qoğal düzəltdik",
+    "plasticine"
+   ]
+  ],
+  "question": "Sən qoğala hansı üzü düzəltdin?",
+  "teacher": "işləri sərgiyə qoyur.",
+  "child": "qoğalını göstərir, nağıl qəhrəmanını deyir.",
+  "notes": "Sərgi: \"Nənənin qoğalları\". Növbəti dərsdə qəhrəmanları rəsmdə çəkə bilərik."
+ },
+ "final": {
+  "line1": "Yumru qoğal,",
+  "line2": "sarı qoğal!",
+  "chant": "\"Qoğal-qoğal, yumru-yumru, nənə bişirdi, ətri xoşdur!\"",
+  "hero": "qogal",
+  "row": [
+   "old_woman",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Nənə: \"Qoğallar çox gözəldir, sağ olun!\""
+ }
+}

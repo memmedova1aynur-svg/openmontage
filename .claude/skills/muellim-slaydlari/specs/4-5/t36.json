@@ -1,0 +1,301 @@
+{
+ "n": 36,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Pambıqdan quzu\" (quraşdırma)",
+ "slug": "t36-pambiqdan-quzu-qurasdirma-4-5-yas",
+ "cover": {
+  "line1": "Pambıqdan",
+  "line2": "quzu",
+  "size": 50,
+  "sub": "Keçi Mələk quzu ilə dostlaşır!",
+  "icons": [
+   "ewe",
+   "goat",
+   "cotton_ball",
+   "girl"
+  ],
+  "row": [
+   "goat_kids",
+   "cotton_ball",
+   "glue_stick",
+   "meadow_flowers"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "goat",
+   "light_bulb",
+   "cotton_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Keçi Mələk gəlir"
+   ],
+   [
+    "Quzu necədir?",
+    "Quzunu necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və baş",
+    "Pambıq yun",
+    "Oyun: \"Keçi və quzu\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq pambıq toplarından quzunun gövdəsini düzəldir, kartondan baş və ayaqları yapışdırır; \"quzu\", \"yun\", \"pambıq\", \"ayaq\" sözlərini işlədir; ayaqları sayır (4).",
+  "materials": "ağ pambıq (kiçik toplar), karton quzu forması (baş, ayaq), yapışqan, qara karton (göz, burun), yaşıl altlıq (çəmən), salfet; oyuncaq keçi və quzu.",
+  "notes": "Həftənin mövzusu: «Vəhşi və ev heyvanları / Keçi və qoyunun dostluğu». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Pambığı əvvəlcədən kiçik toplara bölün. Yapışqan nazik sürtülsün, pambıq topu yüngül basılsın. Təhlükəsizlik: kiçik hissələri (qoza, muncuq, düymə) ağıza, buruna, qulağa salmırıq; yapışqanı ağıza almırıq; oyun zamanı qaçmırıq, yerdə əşya qoymuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Keçi Mələk gəlir",
+  "sub": "Çəmənlikdə dost axtarır.",
+  "scene": [
+   "goat",
+   "ewe",
+   "sparkles"
+  ],
+  "bubble": "Meh-meh! Mən Keçi Mələkəm. Qoyun balası ilə dostlaşmaq istəyirəm. Quzu düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Keçiyə \"meh\" deyirik."
+   ],
+   [
+    "Mələk tək qalıb",
+    "Dost axtarır."
+   ],
+   [
+    "Quzu düzəldək",
+    "Pambıqdan düzəldək."
+   ]
+  ],
+  "teacher": "keçini və qoyunu göstərir.",
+  "child": "keçiyə baxır, \"meh-meh\" deyir.",
+  "notes": "Müəllim: \"Keçi və qoyun dostdur. Qoyunun balası quzudur.\" (Nağılı sonra oxuyacağıq.)"
+ },
+ "concept": {
+  "title": "Quzu necədir?",
+  "sub": "Yunu yumşaqdır.",
+  "visual": [
+   [
+    "ewe",
+    "Qoyun"
+   ],
+   [
+    "cotton_ball",
+    "Pambıq — yun kimi"
+   ],
+   [
+    "goat",
+    "Keçi"
+   ],
+   [
+    "goat_kids",
+    "Bala"
+   ]
+  ],
+  "facts": [
+   "Quzunun yunu yumşaqdır",
+   "Quzunun dörd ayağı var"
+  ],
+  "teacher": "quzunun hissələrini göstərir.",
+  "child": "göstərir: \"yun\", \"ayaq\".",
+  "notes": "Əsas sözlər: QUZU, QOYUN, YUN, PAMBIQ, AYAQ, BAŞ. Qoyunun yunu qırxılır, ondan isti geyim toxunur.",
+  "corner": "sparkles"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "ewe"
+   ],
+   [
+    "Quzunun yunu necədir?",
+    "cotton_ball"
+   ],
+   [
+    "Quzunun neçə ayağı var?",
+    "footprints"
+   ],
+   [
+    "Keçi kimlə dostlaşır?",
+    "goat"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qoyun, quzu. 2) Yumşaq, ağ. 3) Dörd. 4) Quzu ilə."
+ },
+ "more": {
+  "title": "Quzunu necə düzəldirik?",
+  "sub": "Gövdə → baş → ayaq.",
+  "cols": [
+   [
+    "cotton_ball",
+    "1. Gövdə",
+    "Pambıq topları."
+   ],
+   [
+    "clay_ball",
+    "2. Baş",
+    "Karton baş."
+   ],
+   [
+    "footprints",
+    "3. Ayaqlar",
+    "Dörd ayaq."
+   ]
+  ],
+  "teacher": "addım-addım quzunu düzəldir.",
+  "child": "barmaqları ilə pambıq topu yoğurur.",
+  "notes": "Pambıq topları tək-tək yapışdırılır. Çox yapışqan olmasın — pambıq islanır."
+ },
+ "life": {
+  "title": "Heyvan balaları",
+  "sub": "Kim kimin balasıdır?",
+  "items": [
+   [
+    "goat_kids",
+    "Oğlaq"
+   ],
+   [
+    "calf",
+    "Buzov"
+   ],
+   [
+    "duckling",
+    "Ördək balası"
+   ],
+   [
+    "baby_chick",
+    "Cücə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Oğlaq keçinin balasıdır.\"",
+  "child": "adını deyir, anasını göstərir.",
+  "notes": "Soruşun: \"Quzu kimin balasıdır?\" Uşaq cavab desin: \"Qoyunun.\""
+ },
+ "task1": {
+  "title": "Gövdə və baş",
+  "sub": "Pambıq topları.",
+  "corner": "cotton_ball",
+  "cards": [
+   [
+    "cotton_ball",
+    "Pambıq topu",
+    "Kiçik və yumşaq."
+   ],
+   [
+    "glue_stick",
+    "Yapışqan",
+    "Nazik sürt."
+   ],
+   [
+    "ewe",
+    "Gövdə",
+    "Karton formada."
+   ]
+  ],
+  "teacher": "pambıq toplarını yapışdırmağı göstərir.",
+  "child": "gövdəni pambıqla doldurur.",
+  "notes": "Pambığı ağıza almırıq. Hər uşağa 6–8 pambıq topu bölün."
+ },
+ "task2": {
+  "title": "Ayaq və göz",
+  "sub": "Quzu hazırlanır.",
+  "cards": [
+   [
+    "footprints",
+    "Dörd ayaq",
+    "Kartondan."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "İki qara nöqtə."
+   ],
+   [
+    "goat",
+    "Keçiyə göstər",
+    "Dost tapdı!"
+   ]
+  ],
+  "teacher": "ayaq və gözü yapışdırır.",
+  "child": "4 ayaq və 2 göz əlavə edir.",
+  "notes": "Ayaqları aşağıdan, gövdənin altına yapışdırın. Quzunun adını da qoya bilərlər."
+ },
+ "game": {
+  "title": "Oyun: \"Keçi və quzu\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "goat",
+   "ewe",
+   "meadow_flowers",
+   "cotton_ball"
+  ],
+  "caption": "Uşaqlar — quzular, müəllim — keçi",
+  "steps": [
+   [
+    "\"Keçi gəzir\"",
+    "Quzular arxasınca gedir."
+   ],
+   [
+    "\"Meh-meh!\"",
+    "Səs çıxarırıq."
+   ],
+   [
+    "\"Çəmənə\"",
+    "Otun üstə otururuq."
+   ]
+  ],
+  "rule": "irəlidəkini itələmirik, sıra ilə gedirik.",
+  "teacher": "keçi rolunda uşaqları çəmənə aparır.",
+  "child": "quzu kimi arxasınca gedir, səs çıxarır.",
+  "notes": "Rolu dəyişin: bir uşaq keçi olsun. Sonda birlikdə sayın: \"Neçə quzu var?\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Quzu qoyunun balasıdır",
+    "ewe"
+   ],
+   [
+    "Yunu yumşaq və ağdır",
+    "cotton_ball"
+   ],
+   [
+    "Pambıqdan quzu düzəltdik",
+    "glue_stick"
+   ],
+   [
+    "Keçi dostunu tapdı",
+    "goat"
+   ]
+  ],
+  "question": "Sənin quzunun neçə ayağı var?",
+  "teacher": "quzuları çəmənliyə düzür.",
+  "child": "quzusunu göstərir, ayaqlarını sayır.",
+  "notes": "Sərgi: \"Çəmənlikdə quzular\". Növbəti həftə heyvanlar və nağıllar haqqında davam edirik."
+ },
+ "final": {
+  "line1": "Yun, ayaq —",
+  "line2": "quzu hazır!",
+  "chant": "\"Meh-meh-meh, quzu gəzir, keçi ilə dostlaşır!\"",
+  "hero": "ewe",
+  "row": [
+   "goat",
+   "cotton_ball",
+   "clapping_hands"
+  ],
+  "notes": "Keçi Mələk: \"Meh-meh! Dostum var, sağ olun!\""
+ }
+}

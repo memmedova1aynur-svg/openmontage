@@ -1,0 +1,300 @@
+{
+ "n": 31,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Mənim sağlamlığım",
+ "slug": "e31-menim-saglamligim-3-4-yas",
+ "cover": {
+  "line1": "Mənim",
+  "line2": "sağlamlığım",
+  "size": 44,
+  "sub": "Aslan Güclü sağlam olmağın sirrini bilir!",
+  "icons": [
+   "flexed_biceps",
+   "lion",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "soap",
+   "toothbrush",
+   "bed",
+   "person_running"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "lion",
+   "light_bulb",
+   "flexed_biceps",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Aslan Güclü gəldi"
+   ],
+   [
+    "Sağlamlığın sirləri",
+    "Xəstələnəndə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Əllərimizi yuyaq",
+    "Faydalı və zərərli",
+    "Oyun: \"Aslanla gimnastika\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq sağlam olmaq üçün nə etmək lazım olduğunu deyir (idman, əl yumaq, diş fırçalamaq, vaxtında yatmaq, təmiz havada gəzmək); xəstələnəndə həkimə müraciət edildiyini bilir; dərmanı yalnız böyüklərin verdiyini bilir; əl yumağın ardıcıllığını göstərir.",
+  "materials": "oyuncaq aslan, sağlamlıq vərdişləri şəkilləri, sabun, dəsmal, diş fırçası (nümunə), oyuncaq həkim çantası, gün rejimi şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Dərman, vitamin şüşələrinə toxunmuruq — yalnız şəkil. Gimnastikada yer açıq olsun. Bu həftə \"Dərman\" hekayəsi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Aslan Güclü gəldi!",
+  "sub": "O, niyə belə güclüdür?",
+  "scene": [
+   "lion",
+   "flexed_biceps",
+   "sparkles"
+  ],
+  "bubble": "Mən hər səhər idman edirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Güclü: \"Ar-rr, salam!\""
+   ],
+   [
+    "Sirr",
+    "\"Mən heç xəstələnmirəm.\""
+   ],
+   [
+    "Sual",
+    "\"Sirrimi öyrənmək istəyirsiniz?\""
+   ]
+  ],
+  "teacher": "aslanı göstərir, onun \"əzələsini\" göstərir.",
+  "child": "\"ar-rr\" deyir, əzələsini göstərir.",
+  "notes": "Müəllim: \"Güclü həmişə sağlamdır. Onun sirləri var. Gəlin, sağlam olmağı öyrənək!\""
+ },
+ "concept": {
+  "title": "Sağlamlığın sirləri",
+  "sub": "Hər gün edirik.",
+  "visual": [
+   [
+    "person_running",
+    "İdman edirik"
+   ],
+   [
+    "soap",
+    "Əl yuyuruq"
+   ],
+   [
+    "toothbrush",
+    "Diş fırçalayırıq"
+   ],
+   [
+    "bed",
+    "Vaxtında yatırıq"
+   ]
+  ],
+  "facts": [
+   "Təmiz havada gəzirik",
+   "Faydalı qida yeyirik"
+  ],
+  "teacher": "hər şəkli göstərir, hərəkəti təqlid edir.",
+  "child": "vərdişi adlandırır, hərəkətlə göstərir.",
+  "notes": "Əsas sözlər: SAĞLAM, İDMAN, GİGİYENA, HƏKİM. Cümlə: \"Mən sağlamam, çünki idman edirəm.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "lion"
+   ],
+   [
+    "Sağlam olmaq üçün nə edirik?",
+    "person_running"
+   ],
+   [
+    "Xəstələnəndə kimə gedirik?",
+    "health_worker"
+   ],
+   [
+    "Dərmanı özümüz içə bilərik?",
+    "pill"
+   ]
+  ],
+  "teacher": "sual verir, uşağı səbəb deməyə yönəldir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Aslan Güclü. 2) İdman edirik, əl yuyuruq. 3) Həkimə. 4) Yox! Dərmanı yalnız böyüklər verir."
+ },
+ "more": {
+  "title": "Xəstələnəndə",
+  "sub": "Nə edirik?",
+  "cols": [
+   [
+    "face_with_thermometer",
+    "Hərarət",
+    "Böyüyə deyirik."
+   ],
+   [
+    "health_worker",
+    "Həkim",
+    "Bizi müayinə edir."
+   ],
+   [
+    "pill",
+    "Dərman",
+    "Yalnız böyük verir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, həkim çantasından stetoskopu çıxarır.",
+  "child": "\"Başım ağrıyır — anama deyirəm\" cümləsini qurur.",
+  "notes": "Söz + jest: asqıranda dirsəyə asqırırıq. Tərbiyəvi an: həkimdən qorxmuruq, o, bizə kömək edir."
+ },
+ "life": {
+  "title": "Sağlam günüm",
+  "sub": "Səhərdən axşama.",
+  "items": [
+   [
+    "sunrise",
+    "Səhər gimnastika"
+   ],
+   [
+    "shower",
+    "Yuyunuram"
+   ],
+   [
+    "deciduous_tree",
+    "Gəzintiyə çıxıram"
+   ],
+   [
+    "zzz",
+    "Axşam yatıram"
+   ]
+  ],
+  "teacher": "şəkilləri sıra ilə düzür: \"Səhər nə edirik?\"",
+  "child": "gününü danışır: \"Səhər yuyunuram.\"",
+  "notes": "Uşaq \"səhər\", \"axşam\" sözlərini işlədir. Müqayisə: gündüz oynayırıq, gecə yatırıq."
+ },
+ "task1": {
+  "title": "Əllərimizi yuyaq",
+  "sub": "Addım-addım.",
+  "corner": "lion",
+  "cards": [
+   [
+    "droplet",
+    "İsladırıq",
+    "Əlləri suya tut."
+   ],
+   [
+    "soap",
+    "Sabunlayırıq",
+    "Köpük, ovuşdur."
+   ],
+   [
+    "paper_napkin",
+    "Qurulayırıq",
+    "Dəsmalla sil."
+   ]
+  ],
+  "teacher": "əl yumağı lavabonun yanında addım-addım göstərir.",
+  "child": "əllərini yuyur, hər addımı adlandırır.",
+  "notes": "Köpüklə ovuşdurarkən birlikdə 1-dən 10-a qədər sayırıq (müəllim sayır). Sonda kranı bağlayırıq."
+ },
+ "task2": {
+  "title": "Faydalı və zərərli",
+  "sub": "Sağlamlıq üçün nə edək?",
+  "cards": [
+   [
+    "person_running",
+    "Qaçmaq",
+    "Faydalı!"
+   ],
+   [
+    "night_with_stars",
+    "Gec yatmaq",
+    "Zərərli!"
+   ],
+   [
+    "soap",
+    "Əl yumaq",
+    "Faydalı!"
+   ]
+  ],
+  "teacher": "vərdiş şəkillərini göstərir: \"Bu, sağlamlığa faydalıdır?\"",
+  "child": "baş barmaqla göstərir, izah edir.",
+  "notes": "Uşaq səbəbi deyir: \"Gec yatanda səhər yorğun oluruq.\" Hər cavabı tərifləyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Aslanla gimnastika\"",
+  "sub": "Güclü olaq! · 3–4 dəqiqə",
+  "scene": [
+   "lion",
+   "person_running",
+   "flexed_biceps",
+   "sun"
+  ],
+  "caption": "Uşaqlar — aslan balaları, Güclü — məşqçi",
+  "steps": [
+   [
+    "\"Uzanırıq!\"",
+    "Əlləri yuxarı, pəncə üstə."
+   ],
+   [
+    "\"Əyilirik!\"",
+    "Sağa, sola yavaş əyilirik."
+   ],
+   [
+    "\"Nəfəs alırıq!\"",
+    "Burunla alıb ağızla veririk."
+   ]
+  ],
+  "rule": "yerimizdə edirik, yoldaşa dəymirik.",
+  "teacher": "hərəkətləri göstərir, sayır: \"Bir, iki, üç!\"",
+  "child": "hərəkətləri təkrarlayır, sonda \"ar-rr\" deyir.",
+  "notes": "Hər hərəkət 3 dəfə. Nəfəs məşqi sakit olsun, başgicəllənmə olmasın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İdman edirik",
+    "person_running"
+   ],
+   [
+    "Əl yuyuruq, diş fırçalayırıq",
+    "soap",
+    "toothbrush"
+   ],
+   [
+    "Vaxtında yatırıq",
+    "bed"
+   ],
+   [
+    "Dərmanı yalnız böyük verir",
+    "pill"
+   ]
+  ],
+  "question": "Sən sağlam olmaq üçün nə edirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Sağlam olmaq üçün nə edirik? Xəstələnəndə kimə gedirik? Dərmanı özümüz içə bilərik?\" Evdə səhər gimnastikası etməyi tapşırın."
+ },
+ "final": {
+  "line1": "Mən sağlam və",
+  "line2": "güclüyəm!",
+  "chant": "\"İdman edirəm, əl yuyuram, vaxtında yatıram — sağlamam!\"",
+  "hero": "lion",
+  "row": [
+   "flexed_biceps",
+   "soap",
+   "clapping_hands"
+  ],
+  "notes": "Güclü uşaqlara \"sağlamlıq medalı\" verir: \"Siz də aslan kimi güclüsünüz!\""
+ }
+}

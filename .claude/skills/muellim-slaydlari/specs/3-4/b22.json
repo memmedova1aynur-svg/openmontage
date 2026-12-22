@@ -1,0 +1,301 @@
+{
+ "n": 22,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Pişik\" şeiri (Mirmehdi Seyidzadə)",
+ "slug": "b22-pisik-seiri-3-4-yas",
+ "cover": {
+  "line1": "\"Pişik\"",
+  "line2": "",
+  "size": 52,
+  "sub": "Mirmehdi Seyidzadə · Pişik Mırmır bizə qonaq gəldi!",
+  "icons": [
+   "cat",
+   "yarn",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "lion",
+   "tiger",
+   "circus_tent"
+  ],
+  "deco": "paw_prints"
+ },
+ "plan": {
+  "icons": [
+   "cat",
+   "open_book",
+   "lion",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kim mırıldayır?"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Pişik necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Böyük pişik, kiçik pişik",
+    "Pişik nə sevir?",
+    "Oyun: \"Pişik və siçanlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun pişik haqqında olduğunu deyir; pişiyin xarici görünüşünü və vərdişlərini təsvir edir (yumşaq, bığlı, miyoldayır); pişik ailəsinin vəhşi heyvanlarını (şir, pələng) heyvanxanada tanıyır.",
+  "materials": "Mirmehdi Seyidzadənin \"Pişik\" şeiri olan kitab, oyuncaq pişik, yun yumağı, şir, pələng, bəbir şəkilləri, nəlbəki.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: bığ, pəncə, mırıldamaq, miyoldamaq. Təhlükəsizlik: tanımadığımız pişiyə əl vurmuruq — cıza bilər. Həftənin teması: \"Heyvanxanada\", \"Sirkdə\"."
+ },
+ "motivation": {
+  "title": "Kim mırıldayır?",
+  "sub": "Səbətdə kimsə var.",
+  "scene": [
+   "cat",
+   "basket",
+   "sparkles"
+  ],
+  "bubble": "Mır-mır, miyav!",
+  "steps": [
+   [
+    "Dinləyirik",
+    "Müəllim \"mır-mır\" səsi çıxarır."
+   ],
+   [
+    "Tapırıq",
+    "\"Bu — pişikdir!\""
+   ],
+   [
+    "Salamlaşırıq",
+    "\"Salam, Mırmır!\""
+   ]
+  ],
+  "teacher": "səbətdən oyuncaq pişiyi çıxarır, mırıldayır.",
+  "child": "səsi təkrar edir, pişiyi sığallayır.",
+  "notes": "Müəllim: \"Mırmır yumşaq və şirin pişikdir. Gəlin, şair Mirmehdi Seyidzadənin \"Pişik\" şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Pişik\"",
+  "sub": "Mirmehdi Seyidzadə. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "cat",
+    "Pişik"
+   ],
+   [
+    "glass_of_milk",
+    "Süd"
+   ],
+   [
+    "yarn",
+    "Yumaq"
+   ]
+  ],
+  "facts": [
+   "Şeir pişik haqqındadır",
+   "Pişik ev heyvanıdır"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, pişik səsini təqlid edir.",
+  "child": "dinləyir, \"miyav\" deyir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə pişiyin nə etdiyini (kitaba görə) uşaqlarla birlikdə hərəkətlə göstərin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir kim haqqındadır?",
+    "cat"
+   ],
+   [
+    "Pişik necə səs çıxarır?",
+    "speech_balloon"
+   ],
+   [
+    "Pişik nə içir?",
+    "glass_of_milk"
+   ],
+   [
+    "Pişik nə ilə oynayır?",
+    "yarn"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Pişik haqqında. 2) \"Miyav\", \"mır-mır\". 3) Süd, su. 4) Yumaqla. Şeirdəki detalları kitaba görə yoxlayın."
+ },
+ "more": {
+  "title": "Pişik necədir?",
+  "sub": "Pişiyin əlamətləri.",
+  "cols": [
+   [
+    "cat",
+    "Yumşaq tük",
+    "Sığallayanda mırıldayır."
+   ],
+   [
+    "paw_prints",
+    "Pəncələr",
+    "Səssiz addımlayır."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "Qaranlıqda yaxşı görür."
+   ]
+  ],
+  "teacher": "pişiyin bığını, pəncəsini, gözünü göstərir.",
+  "child": "göstərir və adlandırır.",
+  "notes": "Söz + jest: bığ — barmaqlar yanaqda; pəncə — ovucları yumşaq qoyuruq; mırıldamaq — \"mır-mır\"."
+ },
+ "life": {
+  "title": "Heyvanxanada pişiyin qohumları",
+  "sub": "Böyük vəhşi pişiklər.",
+  "items": [
+   [
+    "lion",
+    "Şir"
+   ],
+   [
+    "tiger",
+    "Pələng"
+   ],
+   [
+    "leopard",
+    "Bəbir"
+   ],
+   [
+    "circus_tent",
+    "Sirkdə də görürük"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar da pişik ailəsindəndir.\"",
+  "child": "adlandırır, \"böyük\" deyir.",
+  "notes": "Həftənin teması: \"Heyvanxanada\", \"Sirkdə\". Şir və pələng vəhşidir — onlara yalnız heyvanxanada, uzaqdan baxırıq."
+ },
+ "task1": {
+  "title": "Böyük pişik, kiçik pişik",
+  "sub": "Müqayisə edirik.",
+  "corner": "cat",
+  "cards": [
+   [
+    "cat",
+    "Kiçik pişik",
+    "Evdə yaşayır."
+   ],
+   [
+    "lion",
+    "Böyük pişik",
+    "Heyvanxanada."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Göstər!",
+    "Əllərlə: kiçik — böyük."
+   ]
+  ],
+  "teacher": "iki şəkli yan-yana qoyur: \"Hansı böyükdür?\"",
+  "child": "əlləri ilə göstərir, \"kiçik\", \"böyük\" deyir.",
+  "notes": "Uşaqlar səsləri də müqayisə edir: pişik — \"miyav\" (incə), şir — \"rrr\" (qalın)."
+ },
+ "task2": {
+  "title": "Pişik nə sevir?",
+  "sub": "Doğru seç.",
+  "cards": [
+   [
+    "glass_of_milk",
+    "Süd",
+    "Sevir!"
+   ],
+   [
+    "yarn",
+    "Yumaq",
+    "Sevir!"
+   ],
+   [
+    "cloud_with_rain",
+    "Yağış",
+    "Sevmir!"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Pişik bunu sevir?\"",
+  "child": "\"sevir\" və ya \"sevmir\" deyir.",
+  "notes": "Fakt: pişiklər isti yeri və yumağı sevir, suyu sevmir. Uşaqlar evdəki pişik haqqında 1–2 cümlə danışa bilər."
+ },
+ "game": {
+  "title": "Oyun: \"Pişik və siçanlar\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "cat",
+   "mouse",
+   "house",
+   "yarn"
+  ],
+  "caption": "Bir uşaq — pişik, qalanları — siçanlar",
+  "steps": [
+   [
+    "\"Pişik yatır\"",
+    "Siçanlar barmaq ucunda gəzir."
+   ],
+   [
+    "\"Pişik oyandı — miyav!\"",
+    "Siçanlar \"yuvaya\" (stullara) qaçır."
+   ],
+   [
+    "\"Mırmır gəzir\"",
+    "Pişik yumşaq addımlarla dolanır."
+   ]
+  ],
+  "rule": "yavaş qaçırıq, stullara ehtiyatla otururuq.",
+  "teacher": "siqnal verir, pişik rolunu dəyişir.",
+  "child": "siçan kimi gəzir, \"miyav\"da yuvaya qaçır.",
+  "notes": "Pişik heç kimi tutmur — yalnız \"miyav\" deyir. 3 dəfə təkrar edin. Yuvaya qaçarkən itələşmirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Pişik\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Pişik yumşaq və bığlıdır",
+    "cat"
+   ],
+   [
+    "Şir və pələng — böyük pişiklər",
+    "lion",
+    "tiger"
+   ],
+   [
+    "Pişik süd və yumaq sevir",
+    "glass_of_milk",
+    "yarn"
+   ]
+  ],
+  "question": "Pişik necədir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, \"mır-mır\" deyir.",
+  "notes": "Refleksiya: \"Şeir kim haqqında idi? Pişik nə sevir?\" Valideynlərə: şeiri evdə oxusunlar, şəkillərdə pişik ailəsini birlikdə tapsınlar."
+ },
+ "final": {
+  "line1": "Mır-mır,",
+  "line2": "miyav!",
+  "chant": "\"Yumşaq pişik, bığlı pişik — mır-mır, mır-mır!\"",
+  "hero": "cat",
+  "row": [
+   "yarn",
+   "lion",
+   "clapping_hands"
+  ],
+  "notes": "Pişik Mırmır deyir: \"Miyav! Siz mənim bütün qohumlarımı tanıdınız!\""
+ }
+}

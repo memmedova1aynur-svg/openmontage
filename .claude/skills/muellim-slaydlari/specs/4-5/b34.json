@@ -1,0 +1,301 @@
+{
+ "n": 34,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Rəhbərin heykəli\" (R.Yusifoğlu)",
+ "slug": "b34-rehberin-heykeli-4-5-yas",
+ "cover": {
+  "line1": "\"Rəhbərin",
+  "line2": "heykəli\"",
+  "size": 44,
+  "sub": "R.Yusifoğlu · Aslan Cəsur parka gəzməyə gəldi!",
+  "icons": [
+   "lion",
+   "bouquet",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "azerbaijan_flag",
+   "red_heart",
+   "kids_in_line"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "lion",
+   "open_book",
+   "bouquet",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Aslan Cəsur parkda"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Heykəl nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gül aparırıq",
+    "Hörmət sözləri",
+    "Oyun: \"Gül aparırıq\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun hörmət və xatirə haqqında olduğunu deyir; heykəlin (abidənin) nə üçün qoyulduğunu sadə sözlərlə deyir; hörmət sözləri işlədir.",
+  "materials": "R.Yusifoğlunun \"Rəhbərin heykəli\" şeiri olan kitab, oyuncaq aslan, Azərbaycan bayrağı şəkli, gül (kağız və ya real), park şəkli, hörmət sözləri kartları.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Mövzunu hörmətlə, sadə və siyasi şərhsiz izah edin. Sözlük işi: heykəl, xatirə, hörmət, bayraq. Real şəxsin şəklini göstərmirik. Təhlükəsizlik: oyunda sakit addımlayırıq, gül sapını əzmirik."
+ },
+ "motivation": {
+  "title": "Aslan Cəsur parkda",
+  "sub": "O, uca heykələ baxır.",
+  "scene": [
+   "lion",
+   "bouquet",
+   "sparkles"
+  ],
+  "bubble": "Bura çox hörmətli yerdir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Cəsur!\""
+   ],
+   [
+    "Aslan göstərir",
+    "\"Bura park, bura heykəl.\""
+   ],
+   [
+    "Soruşur",
+    "\"Heykələ nə edirik?\""
+   ]
+  ],
+  "teacher": "aslanı göstərir, onun adından sakit danışır.",
+  "child": "aslanı salamlayır, \"gül qoyuruq\" deyir.",
+  "notes": "Müəllim: \"Cəsur parkda gül qoyur. Gəlin, R.Yusifoğlunun \"Rəhbərin heykəli\" şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Rəhbərin heykəli\"",
+  "sub": "R.Yusifoğlu. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "bouquet",
+    "Gül"
+   ],
+   [
+    "azerbaijan_flag",
+    "Bayraq"
+   ],
+   [
+    "kids_in_line",
+    "Uşaqlar"
+   ]
+  ],
+  "facts": [
+   "Heykəl xatirə nişanəsidir",
+   "Ona hörmətlə baxırıq"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, sakit danışır.",
+  "child": "dinləyir, şəkildə gülü və bayrağı göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Müəllim: \"Heykələ necə baxırıq? Sakit, hörmətlə.\" Mövzunu uşaq dilində izah edin, sadə və neytral söhbət aparın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "azerbaijan_flag"
+   ],
+   [
+    "Heykəlin yanında nə edirik?",
+    "bouquet"
+   ],
+   [
+    "Orada necə dayanırıq?",
+    "person_standing"
+   ],
+   [
+    "Nə deyirik?",
+    "folded_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Hörmət haqqında. 2) Gül qoyuruq. 3) Sakit, səliqəli. 4) \"Sağ olun\", \"Hörmətlə\"."
+ },
+ "more": {
+  "title": "Heykəlin yanında",
+  "sub": "Necə davranırıq?",
+  "cols": [
+   [
+    "bouquet",
+    "Gül qoyuruq",
+    "Hörmət əlaməti."
+   ],
+   [
+    "person_standing",
+    "Sakit dururuq",
+    "Səs-küy salmırıq."
+   ],
+   [
+    "azerbaijan_flag",
+    "Bayrağa baxırıq",
+    "Vətənimizin bayrağı."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Burada necə olmaq lazımdır?\"",
+  "child": "hərəkətlə göstərir: sakit durur, gül qoyur.",
+  "notes": "Rollu oyun: bir uşaq \"gül\" qoyur, digərləri sakit durur. Hörmət sözlərini birlikdə təkrar edin."
+ },
+ "life": {
+  "title": "Hörmət əlamətləri",
+  "sub": "Nə ilə hörmət edirik?",
+  "items": [
+   [
+    "bouquet",
+    "Gül"
+   ],
+   [
+    "azerbaijan_flag",
+    "Bayraq"
+   ],
+   [
+    "open_book",
+    "Kitab"
+   ],
+   [
+    "red_heart",
+    "Ürək"
+   ]
+  ],
+  "teacher": "əşyanı göstərir: \"Bu hörmət əlamətidir?\"",
+  "child": "adlandırır, nə üçün olduğunu deyir.",
+  "notes": "Hər uşaq bir hörmət əlaməti seçir. Həftənin teması: Liderimiz, Vətən. Real şəxsin portretindən istifadə etmirik."
+ },
+ "task1": {
+  "title": "Gül aparırıq",
+  "sub": "Sakit addımlayırıq.",
+  "corner": "lion",
+  "cards": [
+   [
+    "tulip",
+    "Lalə",
+    "Sakit apar."
+   ],
+   [
+    "carnation",
+    "Qərənfil",
+    "Yavaş qoy."
+   ],
+   [
+    "rose",
+    "Gül",
+    "Hörmətlə uzat."
+   ]
+  ],
+  "teacher": "çiçəkləri göstərir, sıranı düzür.",
+  "child": "çiçəyi götürür, yavaş aparır, qoyur.",
+  "notes": "Uşaqlar kağız çiçəkləri sıra ilə \"abidəyə\" (stolun üstündə bayraq) aparırlar. Müəllim: \"Yavaş, sakit, hörmətlə.\""
+ },
+ "task2": {
+  "title": "Hörmət sözləri",
+  "sub": "Nə deyirik?",
+  "corner": null,
+  "cards": [
+   [
+    "folded_hands",
+    "Sağ olun",
+    "Təşəkkür edirik."
+   ],
+   [
+    "person_bowing",
+    "Hörmətlə",
+    "Sakit dayanırıq."
+   ],
+   [
+    "red_heart",
+    "Sevgi",
+    "Vətəni sevirik."
+   ]
+  ],
+  "teacher": "sözü göstərir, birlikdə deyir.",
+  "child": "sözü təkrar edir, nümunə verir.",
+  "notes": "Uşaqlar sözləri rolla deyirlər. Siyasi şərh verməyin, yalnız hörmət və xatirə sözləri üzərində dayanın."
+ },
+ "game": {
+  "title": "Oyun: \"Gül aparırıq\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "lion",
+   "bouquet",
+   "azerbaijan_flag_45",
+   "kids_in_line"
+  ],
+  "caption": "Uşaqlar — hörmət karvanı",
+  "steps": [
+   [
+    "\"Sıraya düzülürük\"",
+    "Cüt-cüt dayanırıq."
+   ],
+   [
+    "\"Sakit addımlayırıq\"",
+    "Gülü iki əllə tuturuq."
+   ],
+   [
+    "\"Gülü qoyuruq\"",
+    "Yavaşca əyilib qoyuruq."
+   ]
+  ],
+  "rule": "qaçmırıq, səs salmırıq.",
+  "teacher": "sıranı idarə edir, tempi yavaş saxlayır.",
+  "child": "gülü aparır, qoyur.",
+  "notes": "Marşrut qısa olsun (5–6 addım). Hər cütdən sonra \"Sağ ol!\" deyirik. 2–3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Rəhbərin heykəli\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Heykəlin nə olduğunu bildik",
+    "bouquet",
+    "azerbaijan_flag"
+   ],
+   [
+    "Gül aparmağı öyrəndik",
+    "person_standing"
+   ],
+   [
+    "Hörmət sözləri dedik",
+    "folded_hands"
+   ]
+  ],
+  "question": "Heykəlin yanında necə dayanırıq?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, sakit dayanır.",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Gülü niyə qoyuruq?\" Valideynlərə: bayram günlərində uşaqla parka getsinlər, orada sakit davranmağı göstərsinlər."
+ },
+ "final": {
+  "line1": "Hörmət",
+  "line2": "və xatirə!",
+  "chant": "\"Gül aparıram hörmətlə — sakit, səliqəli!\"",
+  "hero": "lion",
+  "row": [
+   "bouquet",
+   "azerbaijan_flag",
+   "clapping_hands"
+  ],
+  "notes": "Aslan Cəsur deyir: \"Afərin! Siz hörmətlə davrandınız!\""
+ }
+}

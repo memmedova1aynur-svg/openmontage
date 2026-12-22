@@ -1,0 +1,301 @@
+{
+ "n": 45,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Sualtı səltənət",
+ "slug": "e45-sualti-seltene-4-5-yas",
+ "cover": {
+  "line1": "Sualtı",
+  "line2": "səltənət",
+  "size": 50,
+  "sub": "Tısbağa Tısba dənizə dəvət edir!",
+  "icons": [
+   "turtle",
+   "dolphin",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "octopus",
+   "crab",
+   "seahorse",
+   "starfish"
+  ],
+  "deco": "bubbles"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "light_bulb",
+   "whale",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tısba dənizə çağırır"
+   ],
+   [
+    "Dənizdə kim yaşayır?",
+    "Böyük və kiçik",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Suda, quruda, havada",
+    "Dənizin qatları",
+    "Oyun: \"Dənizdə üzürük\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dəniz heyvanlarını (balina, delfin, ahtapot, xərçəng, dəniz ulduzu, dəniz atı) adlandırır, suda yaşadığını bilir; böyük–kiçik müqayisəsi aparır; \"Delfin suda üzür\" kimi 3–4 sözlük cümlə qurur.",
+  "materials": "oyuncaq tısbağa, dəniz heyvanlarının şəkilləri (balina, delfin, ahtapot, xərçəng, dəniz ulduzu, dəniz atı), mavi parça (dəniz), kağız balıqlar.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Həftənin mövzusu: «Su aləmi». Təhlükəsizlik: oyunda mavi parçada sürüşməyək, itələməyək; kağız balıq və dəniz heyvanı hissələrini ağıza almırıq. Xəzər dənizi Azərbaycanın sahilini yuyur."
+ },
+ "motivation": {
+  "title": "Tısba dənizə çağırır",
+  "sub": "Suyun altında nə var?",
+  "scene": [
+   "turtle",
+   "water_wave",
+   "bubbles"
+  ],
+  "bubble": "Gəlin, dənizə gedək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tısba: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Dəvət edir",
+    "\"Mənim evim dənizdədir.\""
+   ],
+   [
+    "Gəzintiyə çıxırıq",
+    "\"Sakinləri görək!\""
+   ]
+  ],
+  "teacher": "tısbağanı və mavi parçanı göstərir.",
+  "child": "dənizə “dalmağa” hazırlaşır, nə görəcəyini təxmin edir.",
+  "notes": "Müəllim: \"Dənizin altında da bir dünya var: orada delfinlər, xərçənglər, ulduzlar yaşayır. Gəlin, tanış olaq.\""
+ },
+ "concept": {
+  "title": "Dənizin sakinləri",
+  "sub": "Hamısı suda yaşayır.",
+  "corner": "whale",
+  "visual": [
+   [
+    "dolphin",
+    "Delfin"
+   ],
+   [
+    "octopus",
+    "Ahtapot"
+   ],
+   [
+    "crab",
+    "Xərçəng"
+   ],
+   [
+    "starfish",
+    "Dəniz ulduzu"
+   ]
+  ],
+  "facts": [
+   "Dəniz heyvanları suda yaşayır",
+   "Balina ən böyük dəniz heyvanıdır"
+  ],
+  "teacher": "şəkli göstərir: \"Bu kimdir?\"",
+  "child": "adlandırır, hərəkətini göstərir.",
+  "notes": "Əsas sözlər: DƏNİZ, BALİNA, DELFİN, AHTAPOT, XƏRÇƏNG. Cümlə: \"Delfin suda üzür.\" Azərbaycanın Xəzər dənizi var."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dənizdə kim yaşayır?",
+    "dolphin"
+   ],
+   [
+    "Ən böyük dəniz heyvanı kimdir?",
+    "whale"
+   ],
+   [
+    "Xərçəng necə gəzir?",
+    "crab"
+   ],
+   [
+    "Dəniz ulduzu nəyə oxşayır?",
+    "starfish"
+   ]
+  ],
+  "teacher": "sual verir, cavabı cümlə ilə təkrarlayır.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Delfin, balıq, xərçəng. 2) Balina. 3) Yan-yan gəzir. 4) Ulduza."
+ },
+ "more": {
+  "title": "Böyük və kiçik",
+  "sub": "Müqayisə edək.",
+  "cols": [
+   [
+    "whale",
+    "Ən böyük",
+    "Balina."
+   ],
+   [
+    "dolphin",
+    "Orta",
+    "Balinadan kiçikdir."
+   ],
+   [
+    "seahorse",
+    "Kiçik",
+    "Dəniz atı."
+   ]
+  ],
+  "teacher": "üç şəkil göstərir: \"Hansı böyükdür?\"",
+  "child": "ölçüləri müqayisə edir.",
+  "notes": "Cümlə: \"Balina delfindən böyükdür.\" Ölçüyə görə düzmək: böyükdən kiçiyə."
+ },
+ "life": {
+  "title": "Dənizdə nə var?",
+  "sub": "Heyvanlar və bitkilər.",
+  "items": [
+   [
+    "seal",
+    "Suiti"
+   ],
+   [
+    "shrimp",
+    "Karides"
+   ],
+   [
+    "seaweed_coral",
+    "Yosun"
+   ],
+   [
+    "anchor",
+    "Lövbər"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Xəzərdə suiti də yaşayır.\"",
+  "child": "şəkli adlandırır, bir cümlə deyir.",
+  "notes": "Xəzər suitisi Xəzər dənizində yaşayır. Yosun dənizdə bitir. Lövbər gəmini saxlayır."
+ },
+ "task1": {
+  "title": "Kim harada yaşayır?",
+  "sub": "Suda, quruda, havada.",
+  "corner": "turtle",
+  "cards": [
+   [
+    "dolphin",
+    "Suda",
+    "Delfin üzür."
+   ],
+   [
+    "rabbit",
+    "Quruda",
+    "Dovşan tullanır."
+   ],
+   [
+    "eagle",
+    "Havada",
+    "Qartal uçur."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu harada yaşayır?\"",
+  "child": "yeri seçir, cümlə qurur.",
+  "notes": "Uşaq deyir: \"Delfin suda yaşayır.\" Üç zona vərəqdə (su, quru, hava) göstərilir."
+ },
+ "task2": {
+  "title": "Dənizi düzək",
+  "sub": "Üstdə, ortada, dibdə.",
+  "cards": [
+   [
+    "sailboat",
+    "Üstdə",
+    "Qayıq üzür."
+   ],
+   [
+    "dolphin",
+    "Ortada",
+    "Delfin üzür."
+   ],
+   [
+    "starfish",
+    "Dibdə",
+    "Ulduz yatır."
+   ]
+  ],
+  "teacher": "mavi vərəqi göstərir: \"Kim harada?\"",
+  "child": "şəkli yerinə yapışdırır, izah edir.",
+  "notes": "Dənizin üç qatı: üst, orta, dib. Uşaq deyir: \"Dəniz ulduzu dibdədir.\""
+ },
+ "game": {
+  "title": "Oyun: \"Dənizdə üzürük\"",
+  "sub": "Delfin, xərçəng, balıq! · 4–5 dəqiqə",
+  "scene": [
+   "dolphin",
+   "crab",
+   "fish",
+   "water_wave"
+  ],
+  "caption": "Mavi parça — dəniz, kağız balıqlar",
+  "steps": [
+   [
+    "Heyvan seç",
+    "Delfin, xərçəng, balıq."
+   ],
+   [
+    "Hərəkət et",
+    "Üzür, yan-yan gəzir."
+   ],
+   [
+    "Dayan",
+    "\"Dəniz sakitdir!\""
+   ]
+  ],
+  "rule": "mavi parçadan çıxmırıq, itələmirik.",
+  "teacher": "heyvan adı deyir, hərəkəti göstərir.",
+  "child": "heyvanı hərəkətlə göstərir.",
+  "notes": "3 dəfə təkrar edin. \"Dalğa!\" deyəndə hamı yerində dayanır. Sonda Tısba: \"Siz mahir üzgüçülərsiniz!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dənizdə çox heyvan yaşayır",
+    "dolphin",
+    "octopus"
+   ],
+   [
+    "Balina ən böyükdür",
+    "whale"
+   ],
+   [
+    "Xərçəng yan-yan gəzir",
+    "crab"
+   ],
+   [
+    "Dəniz ulduzu ulduza oxşayır",
+    "starfish"
+   ]
+  ],
+  "question": "Dənizdə kimi görmək istəyirsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Balina nə qədər böyükdür? Xərçəng necə gəzir? Dəniz ulduzu hardadır?\""
+ },
+ "final": {
+  "line1": "Biz dənizi",
+  "line2": "sevirik!",
+  "chant": "\"Delfin, balina, ahtapot — dənizin sakinlərini tanıyırıq!\"",
+  "hero": "dolphin",
+  "row": [
+   "seahorse",
+   "starfish",
+   "crab"
+  ],
+  "notes": "Tısba sevinir: \"Dənizim sizə çox xoş gəldi! Sağ olun!\""
+ }
+}

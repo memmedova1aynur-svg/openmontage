@@ -1,0 +1,301 @@
+{
+ "n": 12,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Vitaminli qidalar",
+ "slug": "e12-vitaminli-qidalar-3-4-yas",
+ "cover": {
+  "line1": "Vitaminli",
+  "line2": "qidalar",
+  "size": 48,
+  "sub": "Koala Yaşılca sağlam olmaq istəyir!",
+  "icons": [
+   "green_salad",
+   "koala",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "red_apple",
+   "glass_of_milk",
+   "broccoli"
+  ],
+  "deco": "flexed_biceps"
+ },
+ "plan": {
+  "icons": [
+   "koala",
+   "light_bulb",
+   "green_salad",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Koala Yaşılca xəstədir"
+   ],
+   [
+    "Vitamin haradadır?",
+    "Faydalı və az faydalı",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yaşılcaya səbət yığ",
+    "Vitamin salatı",
+    "Oyun: \"Güclü ol!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq meyvə, tərəvəz, süd, yumurtanın faydalı (vitaminli) qida olduğunu bilir; faydalı və az faydalı (şirniyyat) qidaları fərqləndirir; \"Vitaminlər bizi güclü edir\" fikrini öz sözləri ilə deyir; meyvə-tərəvəzi yemədən əvvəl yumaq lazım olduğunu bilir.",
+  "materials": "oyuncaq koala, real və ya oyuncaq meyvə-tərəvəzlər (alma, kök, limon, brokkoli), süd, pendir, yumurta şəkilləri, şirniyyat şəkilləri, iki səbət (yaşıl və qırmızı).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Dadmaq üçün meyvəni kiçik dilimlərlə veririk, allergiyanı əvvəlcədən yoxlayın. Dadmazdan əvvəl əllər və meyvə yuyulur. Bu həftə \"Zərərli mikrob\" nağılı ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Koala Yaşılca xəstədir!",
+  "sub": "O, yalnız şirniyyat yeyib.",
+  "scene": [
+   "koala",
+   "face_with_thermometer",
+   "doughnut"
+  ],
+  "bubble": "Mən zəifəm, gücüm yoxdur...",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yaşılca: \"Salam...\" (zəif səslə)"
+   ],
+   [
+    "Nə yeyib?",
+    "\"Yalnız peçenye, konfet.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Sənə vitamin lazımdır!\""
+   ]
+  ],
+  "teacher": "koalanı yorğun göstərir, şirniyyat şəkillərini çıxarır.",
+  "child": "koalaya yazığı gəlir, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Yaşılca hər gün yalnız şirniyyat yeyib, ona görə zəifdir. Gəlin, ona hansı qidaların faydalı olduğunu göstərək!\""
+ },
+ "concept": {
+  "title": "Vitamin haradadır?",
+  "sub": "Vitaminlər bizi güclü və sağlam edir.",
+  "visual": [
+   [
+    "red_apple",
+    "Meyvələrdə"
+   ],
+   [
+    "carrot",
+    "Tərəvəzlərdə"
+   ],
+   [
+    "glass_of_milk",
+    "Süddə"
+   ],
+   [
+    "egg",
+    "Yumurtada"
+   ]
+  ],
+  "facts": [
+   "Vitaminli qida bizi güclü edir",
+   "Meyvəni yuyub yeyirik"
+  ],
+  "teacher": "qidaları göstərir: \"Kökdə vitamin var — gözlər yaxşı görür.\"",
+  "child": "qidanı adlandırır, \"Vitamin var!\" deyir.",
+  "notes": "Əsas sözlər: VİTAMİN, FAYDALI, SAĞLAM, GÜCLÜ. Söz + jest: güclü — qolları bükürük (\"əzələ\")."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yaşılca niyə zəifdir?",
+    "koala"
+   ],
+   [
+    "Vitamin haradadır?",
+    "carrot"
+   ],
+   [
+    "Konfet çox yemək olar?",
+    "doughnut"
+   ],
+   [
+    "Meyvəni necə yeyirik?",
+    "droplet"
+   ]
+  ],
+  "teacher": "sual verir, uşağı fikrini izah etməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yalnız şirniyyat yeyib. 2) Meyvədə, tərəvəzdə, süddə. 3) Yox, dişlər ağrıyar. 4) Yuyub yeyirik."
+ },
+ "more": {
+  "title": "Faydalı və az faydalı",
+  "sub": "Hansını çox yeyək?",
+  "cols": [
+   [
+    "green_salad",
+    "Faydalı",
+    "Hər gün yeyirik."
+   ],
+   [
+    "doughnut",
+    "Şirniyyat",
+    "Az-az yeyirik."
+   ],
+   [
+    "tooth",
+    "Dişlər",
+    "Çox şirniyyat — diş ağrıyır."
+   ]
+  ],
+  "teacher": "iki qrup şəkil göstərir, fərqi izah edir.",
+  "child": "şəkli göstərib \"faydalı\" və ya \"az ye\" deyir.",
+  "notes": "Şirniyyatı \"pis\" adlandırmırıq — \"az-az yeyirik\" deyirik. Uşaq cümlə qurur: \"Alma faydalıdır.\""
+ },
+ "life": {
+  "title": "Dadına bax!",
+  "sub": "Vitaminlər dadlıdır.",
+  "items": [
+   [
+    "red_apple",
+    "Alma — şirin"
+   ],
+   [
+    "lemon",
+    "Limon — turş"
+   ],
+   [
+    "carrot",
+    "Kök — xırtıldayan"
+   ],
+   [
+    "cheese_wedge",
+    "Pendir — duzlu"
+   ]
+  ],
+  "teacher": "kiçik dilimləri paylayır: \"Dadına bax, necədir?\"",
+  "child": "dadır, dadı bir sözlə deyir: \"Şirin!\"",
+  "notes": "Hər uşağa kiçik dilim. Limonu çox kiçik veririk. Dadmaq istəməyən uşağı məcbur etmirik."
+ },
+ "task1": {
+  "title": "Yaşılcaya səbət yığ",
+  "sub": "Faydalı qida seç!",
+  "corner": "basket",
+  "cards": [
+   [
+    "carrot",
+    "Kök",
+    "Səbətə qoy."
+   ],
+   [
+    "broccoli",
+    "Brokkoli",
+    "Səbətə qoy."
+   ],
+   [
+    "doughnut",
+    "Donat",
+    "Az-az, kənara."
+   ]
+  ],
+  "teacher": "qarışıq qida şəkillərini qoyur, yaşıl səbəti koalanın yanına qoyur.",
+  "child": "faydalı qidanı seçib səbətə qoyur, adını deyir.",
+  "notes": "Hər uşaq bir qida seçir və cümlə ilə izah edir: \"Kök faydalıdır, gözə xeyirdir.\""
+ },
+ "task2": {
+  "title": "Vitamin salatı",
+  "sub": "Birlikdə salat edək.",
+  "cards": [
+   [
+    "cucumber",
+    "Xiyar",
+    "Qaba qoy."
+   ],
+   [
+    "tomato",
+    "Pomidor",
+    "Qaba qoy."
+   ],
+   [
+    "spoon",
+    "Qarışdır",
+    "\"Salat hazırdır!\""
+   ]
+  ],
+  "teacher": "oyuncaq və ya kağız tərəvəzləri, böyük qab, qaşıq verir.",
+  "child": "tərəvəzi qaba qoyur, adını deyir, qarışdırır.",
+  "notes": "Real bıçaq yoxdur — yalnız oyuncaq tərəvəzlər. Sonda Yaşılca salatı \"yeyir\" və güclənir."
+ },
+ "game": {
+  "title": "Oyun: \"Güclü ol!\"",
+  "sub": "Faydalı — tullan, şirniyyat — otur · 3–4 dəqiqə",
+  "scene": [
+   "koala",
+   "flexed_biceps",
+   "carrot",
+   "doughnut"
+  ],
+  "caption": "Uşaqlar — vitaminlər, müəllim — kart göstərir",
+  "steps": [
+   [
+    "Kart göstərilir",
+    "Müəllim qida kartını qaldırır."
+   ],
+   [
+    "Faydalı!",
+    "Yerində tullanıb \"əzələ\" göstəririk."
+   ],
+   [
+    "Şirniyyat!",
+    "Çömbəlib \"az-az\" deyirik."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, bir-birimizə dəymirik.",
+  "teacher": "kartları növbə ilə göstərir, tempi dəyişir.",
+  "child": "karta görə hərəkət edir.",
+  "notes": "Oyunu 2–3 dəfə təkrar edin. Tullanmanı yumşaq döşəmədə, yerində edirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Vitamin meyvədə, tərəvəzdədir",
+    "red_apple",
+    "carrot"
+   ],
+   [
+    "Süd, yumurta faydalıdır",
+    "glass_of_milk",
+    "egg"
+   ],
+   [
+    "Şirniyyatı az yeyirik",
+    "doughnut"
+   ],
+   [
+    "Vitamin bizi güclü edir",
+    "flexed_biceps"
+   ]
+  ],
+  "question": "Bu gün hansı vitaminli qidanı yeyəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "qidanı adlandırır.",
+  "notes": "Refleksiya: \"Vitamin haradadır? Şirniyyat çox yemək olar? Meyvəni yemədən əvvəl nə edirik?\" Nahar vaxtı yeməkdəki vitaminli qidaları adlandırın."
+ },
+ "final": {
+  "line1": "Vitamin ye —",
+  "line2": "güclü ol!",
+  "chant": "\"Alma, kök, süd, pendir — vitamin yeyirəm, güclü oluram!\"",
+  "hero": "koala",
+  "row": [
+   "carrot",
+   "red_apple",
+   "flexed_biceps"
+  ],
+  "notes": "Yaşılca güclənib sevinir: \"Sağ olun! İndi hər gün vitamin yeyəcəyəm!\""
+ }
+}

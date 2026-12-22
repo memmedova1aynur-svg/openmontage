@@ -1,0 +1,302 @@
+{
+ "n": 11,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İpin altından iməkləyərək keçmək",
+ "slug": "f11-ipin-altindan-imekleyerek-kecmek-3-4-yas",
+ "cover": {
+  "line1": "İpin altından",
+  "line2": "iməkləyirik",
+  "size": 40,
+  "sub": "Siçan Boz süfrə qaydalarını öyrənir!",
+  "icons": [
+   "mouse",
+   "jump_rope",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "mouse",
+   "spoon",
+   "fork_and_knife_with_plate",
+   "clapping_hands"
+  ],
+  "deco": "cheese_wedge"
+ },
+ "plan": {
+  "icons": [
+   "mouse",
+   "light_bulb",
+   "person_kneeling",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Boz süfrəyə tələsir"
+   ],
+   [
+    "İsinmə: \"Yeməyə hazırlıq\"",
+    "İpin altından keçmək",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yeməkxanaya iməklə",
+    "İki ipli tunel",
+    "Oyun: \"Siçan tələsi\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 50 sm hündürlükdəki ipin altından əllər və dizlər üstə, ipə toxunmadan iməkləyir; masa arxasında davranış qaydalarını bilir.",
+  "materials": "oyuncaq siçan, 2 dayaq və ya stul, iki ip, döşəkcik, oyuncaq qab-qaşıq, kiçik masa.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. İp gərilmir, yüngül bağlanır ki, toxunanda düşsün; döşəkcik üzərində iməkləyirik."
+ },
+ "motivation": {
+  "title": "Boz süfrəyə tələsir!",
+  "sub": "Amma süfrə qaydalarını bilmir.",
+  "scene": [
+   "mouse",
+   "cheese_wedge",
+   "table"
+  ],
+  "bubble": "Cik! Pendir haradadır? Tez yeyim!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Boz: \"Cik-cik, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Mən masada necə oturum?\""
+   ],
+   [
+    "İsinirik",
+    "\"Yeməyə hazırlıq\": əl yu, otur."
+   ]
+  ],
+  "teacher": "siçanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "siçanla salamlaşır, hərəkətləri təkrar edir.",
+  "notes": "İsinmə \"Yeməyə hazırlıq\": \"əlləri yuyuruq\" — ovuşdururuq, \"silirik\" — silkələyirik, \"masaya gedirik\" — yeriyirik, \"stula otururuq\" — çömbəlirik (3 dəfə)."
+ },
+ "concept": {
+  "title": "İpin altından necə keçirik?",
+  "sub": "Siçan kimi — alçaq, ehtiyatlı.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Dördayaq dur"
+   ],
+   [
+    "jump_rope",
+    "İpə bax"
+   ],
+   [
+    "mouse",
+    "Başı əy, keç"
+   ],
+   [
+    "person_standing",
+    "O tərəfdə qalx"
+   ]
+  ],
+  "facts": [
+   "Kürəyi aşağı salırıq — ipə toxunmuruq",
+   "Sakit nəfəs alırıq, tələsmirik"
+  ],
+  "teacher": "dördayaq durub başını əyərək ipin altından yavaş keçir.",
+  "child": "müəllimin ardınca ipin altından iməkləyir.",
+  "notes": "Müəllim: \"Əllər, dizlər yerdə. İpin yanında başımızı aşağı salırıq. Siçan kimi səssiz, ehtiyatla keçirik.\" İp 50 sm hündürlükdə."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Boz nəyi sevir?",
+    "cheese_wedge"
+   ],
+   [
+    "İpin altından necə keçirik?",
+    "person_kneeling"
+   ],
+   [
+    "Yeməkdən əvvəl nə edirik?",
+    "soap"
+   ],
+   [
+    "Masada necə otururuq?",
+    "chair"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Pendiri. 2) Dördayaq, başı əyərək. 3) Əlləri yuyuruq. 4) Düz, sakit, yeməyi dağıtmadan."
+ },
+ "more": {
+  "title": "Siçanın sirri",
+  "sub": "İpə toxunmamaq üçün.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "İpin harada olduğunu gör."
+   ],
+   [
+    "mouse",
+    "Əyil",
+    "Başı və kürəyi aşağı sal."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit, burundan."
+   ]
+  ],
+  "teacher": "hər sirri göstərir.",
+  "child": "başını əyməyi məşq edir.",
+  "notes": "İp düşsə, uşaq özü qaldırıb yerinə qoyur və yenidən keçir — danlamırıq."
+ },
+ "life": {
+  "title": "Masa arxasında",
+  "sub": "Süfrə qaydaları.",
+  "items": [
+   [
+    "soap",
+    "Əlləri yuyuruq"
+   ],
+   [
+    "chair",
+    "Düz otururuq"
+   ],
+   [
+    "spoon",
+    "Qaşıqla yeyirik"
+   ],
+   [
+    "shushing_face",
+    "Ağzı dolu danışmırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər qaydanı hərəkətlə izah edir.",
+  "child": "qaydanı təkrar edir, göstərir.",
+  "notes": "Tərbiyəvi an: yeməkdən sonra \"Nuş olsun! Təşəkkür edirəm!\" deyirik."
+ },
+ "task1": {
+  "title": "Yeməkxanaya iməklə!",
+  "sub": "İpin altından keç — masaya çat.",
+  "corner": "mouse",
+  "cards": [
+   [
+    "person_kneeling",
+    "Dördayaq",
+    "İpin qarşısında."
+   ],
+   [
+    "jump_rope",
+    "Keç",
+    "İpə toxunmadan."
+   ],
+   [
+    "spoon",
+    "Masaya qoy",
+    "Qaşığı süfrəyə düz."
+   ]
+  ],
+  "teacher": "ipin arxasına masa, yanına qaşıqlar qoyur.",
+  "child": "ipin altından keçir, qaşığı masaya düzür.",
+  "notes": "Hər uşaq 2 dəfə keçir. Sonda süfrə hazırdır: \"Boz, buyur, otur!\""
+ },
+ "task2": {
+  "title": "İki ipli tunel!",
+  "sub": "İki ipin altından ardıcıl.",
+  "cards": [
+   [
+    "jump_rope",
+    "Birinci ip",
+    "Altından keç."
+   ],
+   [
+    "jump_rope",
+    "İkinci ip",
+    "Yenə keç."
+   ],
+   [
+    "cheese_wedge",
+    "Pendirə çat",
+    "Bozu sevindir."
+   ]
+  ],
+  "teacher": "iki ipi 1 m aralı bağlayır, sonda pendir şəkli.",
+  "child": "iki ipin altından ardıcıl iməkləyir.",
+  "notes": "İkinci ip birincidən bir az alçaq (45 sm) ola bilər. Tunelin içində dayanmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Siçan tələsi\"",
+  "sub": "Dairədə · 3–4 dəqiqə",
+  "scene": [
+   "mouse",
+   "cheese_wedge",
+   "people_hugging",
+   "raising_hands"
+  ],
+  "caption": "Uşaqların yarısı — tələ, yarısı — siçan",
+  "steps": [
+   [
+    "Tələ açıqdır",
+    "Uşaqlar əl-ələ, qollar yuxarı."
+   ],
+   [
+    "Siçanlar keçir",
+    "Qolların altından girib-çıxırıq."
+   ],
+   [
+    "\"Şap!\"",
+    "Qollar enir — tələ bağlandı."
+   ]
+  ],
+  "rule": "qolları yavaş endiririk, vurmuruq.",
+  "teacher": "\"Şap!\" siqnalını verir, rolları dəyişir.",
+  "child": "\"siçan\" olur və ya \"tələ\" qurur.",
+  "notes": "Tələdə qalan \"siçanlar\" dairəyə qoşulur. 2 dəfə oynayıb rolları dəyişirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İpin altından iməklədik",
+    "person_kneeling",
+    "jump_rope"
+   ],
+   [
+    "İpə toxunmadıq",
+    "check_mark_button"
+   ],
+   [
+    "Süfrəni hazırladıq",
+    "spoon",
+    "table"
+   ],
+   [
+    "Süfrə qaydalarını öyrəndik",
+    "soap",
+    "chair"
+   ]
+  ],
+  "question": "Masa arxasında necə otururuq?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, qaydanı deyir.",
+  "notes": "Sakitləşdirmə: \"Siçan doydu, yatır\" — uşaqlar xalçada uzanır, qarna əl qoyur, burundan nəfəs alıb qarnı şişirdir, ağızdan verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən nəzakətli",
+  "line2": "siçansan!",
+  "chant": "\"Cik-cik-cik, yavaş-yavaş, süfrədə qayda var!\"",
+  "hero": "mouse",
+  "row": [
+   "spoon",
+   "cheese_wedge",
+   "clapping_hands"
+  ],
+  "notes": "Boz: \"Artıq bilirəm — əvvəl əl yuyuram, sonra düz oturub yeyirəm!\""
+ }
+}

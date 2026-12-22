@@ -1,0 +1,303 @@
+{
+ "n": 49,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Skamyanın üstü ilə irəli-geri sürünmək",
+ "slug": "f49-skamyanin-ustu-ile-ireli-geri-surunmek-3-4-yas",
+ "cover": {
+  "line1": "İrəli və",
+  "line2": "geri sürünmək",
+  "size": 44,
+  "sub": "Kirpi Tikan anasına gül aparır!",
+  "icons": [
+   "hedgehog",
+   "gym_bench",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tulip",
+   "red_heart",
+   "bouquet",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpi Tikan gəldi",
+    "İsinmə: \"Anaya kömək\""
+   ],
+   [
+    "İrəli sürünmək",
+    "Geri sürünmək",
+    "Gəlin, danışaq"
+   ],
+   [
+    "İrəli — gül götür",
+    "Geri — evə qayıt",
+    "Oyun: \"Anaya gül\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq gimnastika skamyası üzərində əllər və dizlər üstə (dörd ayaq üstə) irəli sürünür, sonra 2–3 addım geri sürünür; skamyanın kənarından tutmadan müvazinəti saxlayır.",
+  "materials": "oyuncaq kirpi, 1–2 gimnastika skamyası, skamyanın sonunda döşəkcik, kağız güllər, səbət, ana və bala heyvan şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Geri sürünmə qısa olur (2–3 \"addım\"), müəllim arxada dayanır. Skamyada bir uşaq. Dizlər üçün skamyaya nazik döşəkcik sərmək olar."
+ },
+ "motivation": {
+  "title": "Kirpi anasına gül aparır!",
+  "sub": "Bu həftə analar bayramıdır.",
+  "scene": [
+   "hedgehog",
+   "tulip",
+   "red_heart"
+  ],
+  "bubble": "Anama gül aparmaq istəyirəm, yol isə dardır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tikan: \"Salam, balalar!\""
+   ],
+   [
+    "Analar haqqında",
+    "\"Anamızı sevirik, ona kömək edirik.\""
+   ],
+   [
+    "İsinirik",
+    "Süpürürük, yuyuruq — anaya kömək."
+   ]
+  ],
+  "teacher": "kirpini göstərir, isinmə aparır: \"süpürmə\", \"paltar asma\" hərəkətləri.",
+  "child": "anaya kömək hərəkətlərini təkrar edir.",
+  "notes": "\"8 Mart — analarımızın bayramıdır. Kirpi anasına gül aparmaq istəyir.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "İrəli və geri",
+  "sub": "Dörd ayaq üstə — kirpi kimi.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Əllər, dizlər"
+   ],
+   [
+    "right_arrow",
+    "İrəli sürün"
+   ],
+   [
+    "left_arrow",
+    "Geri sürün"
+   ],
+   [
+    "eyes",
+    "Başı qaldır"
+   ]
+  ],
+  "facts": [
+   "İrəli: əvvəl əl, sonra diz",
+   "Geri: yavaş, ayaqla yolu yoxlayırıq"
+  ],
+  "teacher": "skamyada irəli, sonra 2 addım geri sürünməni yavaş göstərir.",
+  "child": "döşəmədə dörd ayaq üstə irəli-geri sürünür.",
+  "notes": "Başlanğıc: skamyada əllər və dizlər üstə. Hərəkət: sağ əl — sol diz, sol əl — sağ diz. Geri: yavaş, ayaqla yolu yoxlayırıq. Nəfəs: sakit."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kirpi kimə gül aparır?",
+    "hedgehog"
+   ],
+   [
+    "Anamıza nə deyirik?",
+    "red_heart"
+   ],
+   [
+    "İrəli necə sürünürük?",
+    "right_arrow"
+   ],
+   [
+    "Geri necə gedirik?",
+    "left_arrow"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Anasına. 2) Səni sevirəm! 3) Əl, diz — irəli. 4) Yavaş, arxaya."
+ },
+ "more": {
+  "title": "İki istiqamət",
+  "sub": "İrəli getmək asandır, geri — diqqət lazımdır.",
+  "cols": [
+   [
+    "right_arrow",
+    "İrəli",
+    "Qabağa baxırıq, əllə başlayırıq."
+   ],
+   [
+    "left_arrow",
+    "Geri",
+    "Yavaş, ayaqla yoxlayırıq."
+   ],
+   [
+    "person_standing",
+    "Müəllim",
+    "Arxada dayanır, kömək edir."
+   ]
+  ],
+  "teacher": "irəli və geri istiqamətləri əli ilə göstərir.",
+  "child": "\"irəli\", \"geri\" deyib əli ilə göstərir.",
+  "notes": "Yeni sözlər: İRƏLİ, GERİ. Geri sürünəndə tələsmirik — skamyanın sonuna çatmamış dayanırıq."
+ },
+ "life": {
+  "title": "Anamıza kömək edirik",
+  "sub": "Kiçik işlər — böyük sevinc.",
+  "items": [
+   [
+    "tulip",
+    "Gül veririk"
+   ],
+   [
+    "broom",
+    "Süpürürük"
+   ],
+   [
+    "teddy_bear",
+    "Oyuncaq yığırıq"
+   ],
+   [
+    "people_hugging",
+    "Qucaqlayırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sən anana necə kömək edirsən?\"",
+  "child": "bir köməyi adlandırır, hərəkətlə göstərir.",
+  "notes": "Həftənin mövzusu: \"Anamı çox sevirəm\". Uşaqlar evdə anaya bir kömək etməyi vəd edir."
+ },
+ "task1": {
+  "title": "İrəli — gül götür!",
+  "sub": "Skamyanın sonunda gül var.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "gym_bench",
+    "Başla",
+    "Dörd ayaq üstə dur."
+   ],
+   [
+    "right_arrow",
+    "İrəli sürün",
+    "Sona qədər."
+   ],
+   [
+    "tulip",
+    "Gül götür",
+    "Səbətə qoy."
+   ]
+  ],
+  "teacher": "skamyanın sonuna güllər qoyur, yanında yeriyir.",
+  "child": "irəli sürünür, gül götürür, səbətə qoyur.",
+  "notes": "Hər uşaq 2 dəfə. Skamyadan enəndə müəllim əlindən tutur. Gül uşağın anası üçün \"hədiyyə\"dir."
+ },
+ "task2": {
+  "title": "Geri qayıt",
+  "sub": "İrəli sürün, dayan, 2–3 addım geri.",
+  "cards": [
+   [
+    "right_arrow",
+    "İrəli",
+    "Ortaya qədər."
+   ],
+   [
+    "raised_hand",
+    "Dayan",
+    "Siqnal: \"Stop!\""
+   ],
+   [
+    "left_arrow",
+    "Geri",
+    "Yavaş, 2–3 addım."
+   ]
+  ],
+  "teacher": "uşağın arxasında dayanır, \"Geri!\" deyəndə əlini kürəyinə qoyur.",
+  "child": "irəli sürünür, dayanır, yavaş geri sürünür.",
+  "notes": "Geri sürünmə yalnız müəllim yaxında olanda. Qorxan uşaq yerdə, döşəkcikdə geri sürünməni məşq edir."
+ },
+ "game": {
+  "title": "Oyun: \"Anaya gül\"",
+  "sub": "Kirpicik gül aparır · 4 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "tulip",
+   "gym_bench",
+   "red_heart"
+  ],
+  "caption": "Skamyanın o başında \"ana kirpi\" gözləyir",
+  "steps": [
+   [
+    "Gül götür",
+    "Hər uşaq bir kağız gül alır."
+   ],
+   [
+    "Sürün",
+    "Gülü kürəyə qoyub sürünürük."
+   ],
+   [
+    "Anaya ver",
+    "\"Səni sevirəm!\" deyib veririk."
+   ]
+  ],
+  "rule": "gül düşsə, dayanıb götürürük, tələsmirik.",
+  "teacher": "\"ana kirpi\" olur, hər gülü \"sağ ol\" deyib qəbul edir.",
+  "child": "gülü kürəyində aparır, anaya verir.",
+  "notes": "Gülü kürəyə qoymaq bədəni düz saxlamağa kömək edir. 2 dövr. Sonda \"ana\"nın səbəti dolur — hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Skamyada irəli süründük",
+    "gym_bench",
+    "right_arrow"
+   ],
+   [
+    "Yavaşca geri süründük",
+    "left_arrow"
+   ],
+   [
+    "Anaya gül apardıq",
+    "tulip",
+    "hedgehog"
+   ],
+   [
+    "Anamızı sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən anana nə hədiyyə edərdin?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Kirpi yumaq olur\" — oturub dizləri qucaqlayırıq, yavaş nəfəs (3 dəfə). Refleksiya: \"Geri necə süründük? (yavaş)\""
+ },
+ "final": {
+  "line1": "Sən qayğıkeş",
+  "line2": "balasan!",
+  "chant": "\"İrəli, geri — sürünürəm, anama gül aparıram!\"",
+  "hero": "hedgehog",
+  "row": [
+   "tulip",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Tikan deyir: \"Anam çox sevindi! Siz də analarınızı qucaqlayın!\""
+ }
+}

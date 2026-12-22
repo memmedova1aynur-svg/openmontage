@@ -1,0 +1,303 @@
+{
+ "n": 61,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Meyvələr. Nar\" (rəsm)",
+ "slug": "t61-meyveler-nar-resm-3-4-yas",
+ "cover": {
+  "line1": "Meyvələr.",
+  "line2": "Nar",
+  "size": 48,
+  "sub": "Tülkü Xınalı payız bağına nar axtarır!",
+  "icons": [
+   "fox",
+   "pomegranate",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "paintbrush",
+   "red_apple",
+   "basket"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "fox",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tülkünün səbəti"
+   ],
+   [
+    "Nar necədir?",
+    "Narı necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Böyük dairə",
+    "Nar çək",
+    "Oyun: \"Nar ağacı\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq narın formasını (dəyirmi, tacı var), rəngini (qırmızı) və dadını (turş-şirin) deyir; fırça ilə böyük dairə çəkib içini qırmızı rəngləyir; üstə kiçik tac, yanında yaşıl yarpaq çəkir; narın faydalı meyvə olduğunu bilir.",
+  "materials": "albom vərəqləri (açıq fonlu), guaş (qırmızı, tünd qırmızı, yaşıl, qəhvəyi), yoğun və nazik fırça, su qabı, salfet, önlük; oyuncaq tülkü, real nar (bütöv və yarı kəsilmiş).",
+  "notes": "Həftənin mövzusu: «Meyvələr / Meyvələrin xeyiri». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Nar böyük olsun — vərəqin ortasında. Əvvəl dairənin kənarını, sonra içini rəngləyirik. Tac — kiçik \"dişli\" xətt. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Tülkünün səbəti",
+  "sub": "Səbətdə nar yoxdur!",
+  "scene": [
+   "fox",
+   "basket",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Tülkü Xınalıyam. Meyvə yığıram — alma var, armud var, nar yoxdur! Mənə nar çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tülkü kimi yumşaq addımlayırıq."
+   ],
+   [
+    "Səbətə baxırıq",
+    "Hansı meyvələr var?"
+   ],
+   [
+    "Nar lazımdır",
+    "Qırmızı rənglə çəkək!"
+   ]
+  ],
+  "teacher": "tülkünü və səbəti göstərir, real narı çıxarır.",
+  "child": "meyvələrin adını deyir, narı əlinə alır.",
+  "notes": "Yarı kəsilmiş narı göstərin: \"Bax, içində qırmızı dənələr var — parıldayır!\" Nar şirəsi paltarı ləkələyir — önlük geyinirik."
+ },
+ "concept": {
+  "title": "Nar necədir?",
+  "sub": "Dəyirmi, qırmızı, tacı var.",
+  "visual": [
+   [
+    "pomegranate",
+    "Nar"
+   ],
+   [
+    "red_circle",
+    "Dəyirmi, qırmızı"
+   ],
+   [
+    "crown",
+    "Tacı var"
+   ],
+   [
+    "droplet",
+    "Şirəli dənələr"
+   ]
+  ],
+  "facts": [
+   "Narın içində çoxlu dənə var",
+   "Azərbaycanda nar çox bitir"
+  ],
+  "teacher": "narı göstərir, tacına və dənələrinə toxundurur.",
+  "child": "\"dəyirmi\", \"qırmızı\", \"tac\" deyir.",
+  "notes": "Əsas sözlər: NAR, DƏNƏ, TAC, TURŞ-ŞİRİN, DƏYİRMİ. Göyçayda hər il nar bayramı keçirilir.",
+  "corner": "fox"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu hansı meyvədir?",
+    "pomegranate"
+   ],
+   [
+    "Nar hansı rəngdədir?",
+    "red_circle"
+   ],
+   [
+    "Narın başında nə var?",
+    "crown"
+   ],
+   [
+    "Narın içində nə var?",
+    "droplet"
+   ]
+  ],
+  "teacher": "sual verir, narı göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Nar. 2) Qırmızı. 3) Tac. 4) Dənələr. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Narı necə çəkirik?",
+  "sub": "Dairə — rəng — tac.",
+  "cols": [
+   [
+    "red_circle",
+    "1. Dairə",
+    "Böyük, dəyirmi."
+   ],
+   [
+    "paintbrush",
+    "2. İçini rənglə",
+    "Qırmızı, yavaş-yavaş."
+   ],
+   [
+    "crown",
+    "3. Tac və yarpaq",
+    "Kiçik tac, yaşıl yarpaq."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım nar çəkir, hər addımı deyir.",
+  "child": "barmağı ilə havada böyük dairə \"çəkir\".",
+  "notes": "Qırmızı quruyandan sonra tünd qırmızı ilə bir neçə \"parıltı\" nöqtəsi qoymaq olar."
+ },
+ "life": {
+  "title": "Meyvələrin xeyiri",
+  "sub": "Meyvə yeyən güclü olur.",
+  "items": [
+   [
+    "pomegranate",
+    "Nar"
+   ],
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "grapes",
+    "Üzüm"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Meyvələrdə vitamin var — bizi xəstəlikdən qoruyur.\"",
+  "child": "şəklə baxır, adını və rəngini deyir.",
+  "notes": "Meyvəni yeməzdən əvvəl yuyuruq. Dadından tanı oyunu: kiçik nar dənəsi, alma dilimi (allergiyanı əvvəlcədən yoxlayın)."
+ },
+ "task1": {
+  "title": "Böyük dairə",
+  "sub": "Əl hazırlığı.",
+  "corner": "red_circle",
+  "cards": [
+   [
+    "index_pointing_up",
+    "Havada",
+    "Qolla böyük dairə."
+   ],
+   [
+    "writing_hand",
+    "Stolda",
+    "Barmaqla dairə."
+   ],
+   [
+    "red_circle",
+    "Qaralamada",
+    "Fırça ilə dairə."
+   ]
+  ],
+  "teacher": "hərəkəti göstərir: \"Fır-fır — dairə!\"",
+  "child": "qolla, barmaqla, sonra fırça ilə dairə çəkir.",
+  "notes": "Dairəni bir hərəkətlə, ara vermədən çəkməyə çalışırıq. Fırçanı ağıza almırıq."
+ },
+ "task2": {
+  "title": "Nar çək",
+  "sub": "Qırmızı, dəyirmi nar.",
+  "corner": "pomegranate",
+  "cards": [
+   [
+    "page_facing_up",
+    "Vərəq",
+    "Ortada böyük dairə."
+   ],
+   [
+    "paintbrush",
+    "Rənglə",
+    "Qırmızı, tac, yarpaq."
+   ],
+   [
+    "fox",
+    "Nar hazır!",
+    "Tülkünün səbətinə."
+   ]
+  ],
+  "teacher": "vərəqləri və boyaları paylayır.",
+  "child": "nar çəkir, rəngləyir, tac və yarpaq əlavə edir.",
+  "notes": "Bacaran uşaq yanında ikinci, kiçik nar çəksin: \"Böyük nar, kiçik nar.\" Hər işi tərifləyin."
+ },
+ "game": {
+  "title": "Oyun: \"Nar ağacı\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "pomegranate",
+   "deciduous_tree",
+   "basket",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — narlar, tülkü — bağban",
+  "steps": [
+   [
+    "\"Narlar böyüyür\"",
+    "Çömbəlib yavaş qalxırıq."
+   ],
+   [
+    "\"Narlar qızardı!\"",
+    "Əllərlə böyük dairə edirik."
+   ],
+   [
+    "\"Səbətə!\"",
+    "Tülkünün yanına gəlib otururuq."
+   ]
+  ],
+  "rule": "yavaş qalxırıq, səbətə gələndə itələmirik.",
+  "teacher": "bağban olub \"narları yığır\".",
+  "child": "nar kimi böyüyür, dairə edir, səbətə gəlir.",
+  "notes": "Sonda: \"Səbət doldu!\" — hamı əl çalır. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Nar dəyirmi və qırmızıdır",
+    "pomegranate"
+   ],
+   [
+    "Narın tacı və dənələri var",
+    "crown"
+   ],
+   [
+    "Böyük dairə çəkib rənglədik",
+    "paintbrush",
+    "red_circle"
+   ],
+   [
+    "Tülkünün səbəti doldu",
+    "fox"
+   ]
+  ],
+  "question": "Sənin narın böyükdür, yoxsa kiçik?",
+  "teacher": "rəsmləri \"Meyvə bağı\" sərgisinə asır, hər uşağı tərifləyir.",
+  "child": "öz narını göstərir, rəngini deyir.",
+  "notes": "Sərgi: \"Tülkünün meyvə bağı\". Valideynlərə: narı birlikdə soyub dənələri saysınlar."
+ },
+ "final": {
+  "line1": "Qırmızı nar —",
+  "line2": "dənə-dənə!",
+  "chant": "\"Nar, nar, qırmızı nar, içində dənələr var!\"",
+  "hero": "pomegranate",
+  "row": [
+   "fox",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Tülkü Xınalı deyir: \"Sağ olun! Səbətim ən gözəl narlarla doldu!\""
+ }
+}

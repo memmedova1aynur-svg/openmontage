@@ -1,0 +1,301 @@
+{
+ "n": 52,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"İpək qurdu\" (quraşdırma)",
+ "slug": "t52-ipek-qurdu-qurasdirma-4-5-yas",
+ "cover": {
+  "line1": "İpək",
+  "line2": "qurdu",
+  "size": 58,
+  "sub": "Qurdcuq Zərif ipək toxuyur!",
+  "icons": [
+   "worm",
+   "thread",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "leafy_green",
+   "white_circle",
+   "yarn",
+   "thread"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "worm",
+   "light_bulb",
+   "white_circle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurdcuq Zərif"
+   ],
+   [
+    "İpək qurdu necədir?",
+    "Qurdu necə quraşdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə halqaları",
+    "Baş və yarpaq",
+    "Oyun: \"Qurdcuq yarpağa gedir\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ağ salfet və ya pambıq toplarından 5 halqalı qurd bədəni düzür, qəhvəyi baş əlavə edir, yaşıl yarpağın üstünə yerləşdirir; \"qurd\", \"yarpaq\", \"ipək\", \"halqa\" sözlərini işlədir; halqaları 5-ə qədər sayır.",
+  "materials": "ağ salfet və ya pambıq topları (5 ədəd), qəhvəyi kağız dairə (baş), yaşıl kağız yarpaq, yapışqan, albom vərəqi, salfet; oyuncaq qurd, ağ ip və ya yun yumağı.",
+  "notes": "Həftənin mövzusu: «Yaz gəldi / Canlılar». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Fakt: ipək qurdu tut ağacının yarpağı ilə qidalanır, sonra özünə barama hörür; baramadan ipək tel çıxarılır. Şəki ipəyi ilə məşhurdur. Təhlükəsizlik: pambıq və kiçik parçaları ağıza, burna, qulağa salmırıq; yapışqanı ağıza almırıq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Qurdcuq Zərif",
+  "sub": "İpək hardan gəlir?",
+  "scene": [
+   "worm",
+   "leafy_green",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Qurdcuq Zərifəm. Yarpaq yeyirəm və ipək tel toxuyuram! Məni gəlin birlikdə düzəldək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qurd kimi yavaş sürünürük."
+   ],
+   [
+    "Yarpaq dadlıdır",
+    "Zərif yarpaq yeyir."
+   ],
+   [
+    "Qurdu düzəldək!",
+    "Halqa-halqa."
+   ]
+  ],
+  "teacher": "oyuncaq qurdu və yarpağı göstərir.",
+  "child": "qurda baxır, \"düzəldək\" deyir.",
+  "notes": "Müəllim: \"İpək qurdu yarpaq yeyir, sonra ipək tel toxuyur.\" Şəki ipəyini qısa xatırladın."
+ },
+ "concept": {
+  "title": "İpək qurdu necədir?",
+  "sub": "Kiçik, halqa-halqa.",
+  "visual": [
+   [
+    "worm",
+    "İpək qurdu"
+   ],
+   [
+    "leafy_green",
+    "Yarpaq — yeməyi"
+   ],
+   [
+    "thread",
+    "İpək tel"
+   ],
+   [
+    "white_circle",
+    "Halqa — ağ"
+   ]
+  ],
+  "facts": [
+   "Qurdun bədəni halqalardır",
+   "Qurd ipək tel toxuyur"
+  ],
+  "teacher": "qurd oyuncağını və ipi göstərir.",
+  "child": "göstərir: \"qurd\", \"yarpaq\".",
+  "notes": "Əsas sözlər: QURD, YARPAQ, HALQA, İPƏK, TEL, BARAMA.",
+  "corner": "worm"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "worm"
+   ],
+   [
+    "Qurd nə yeyir?",
+    "leafy_green"
+   ],
+   [
+    "Qurd nə toxuyur?",
+    "thread"
+   ],
+   [
+    "Halqalar hansı rəngdədir?",
+    "white_circle"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) İpək qurdu. 2) Yarpaq. 3) İpək tel. 4) Ağ."
+ },
+ "more": {
+  "title": "Qurdu necə quraşdırırıq?",
+  "sub": "Halqa → halqa → baş.",
+  "cols": [
+   [
+    "white_circle",
+    "1. Halqa",
+    "Pambıq topunu düz."
+   ],
+   [
+    "yarn",
+    "2. Sıra",
+    "5 halqa yan-yana."
+   ],
+   [
+    "brown_circle",
+    "3. Baş",
+    "Qəhvəyi dairə əlavə et."
+   ]
+  ],
+  "teacher": "addım-addım göstərir, topları sayır.",
+  "child": "\"düz\", \"yapışdır\", \"say\" hərəkətlərini edir.",
+  "notes": "Halqaları bir-birinə toxundurun. Baş ən qabaqda olsun."
+ },
+ "life": {
+  "title": "İpəkdən nə olur?",
+  "sub": "İpək hər yerdə.",
+  "items": [
+   [
+    "thread",
+    "İpək tel"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ],
+   [
+    "dress",
+    "Don"
+   ],
+   [
+    "carpet_xalca",
+    "Xalça"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"İpəkdən yumşaq parça toxunur.\"",
+  "child": "adını deyir.",
+  "notes": "Əl ilə yumşaq parçaya toxunmaq olar (ipək şərf)."
+ },
+ "task1": {
+  "title": "Gövdə halqaları",
+  "sub": "Ağ toplar.",
+  "corner": "white_circle",
+  "cards": [
+   [
+    "white_circle",
+    "Ağ top",
+    "Salfeti yığıb yumrula."
+   ],
+   [
+    "yarn",
+    "Sıra düz",
+    "5 halqa yan-yana."
+   ],
+   [
+    "thumbs_up",
+    "Say",
+    "Bir, iki, üç, dörd, beş."
+   ]
+  ],
+  "teacher": "halqaları düzməyi göstərir.",
+  "child": "5 halqa düzür, sayır.",
+  "notes": "Halqaları ard-arda yapışdırın. Kiçik parçalar yerə düşməsin!"
+ },
+ "task2": {
+  "title": "Baş və yarpaq",
+  "sub": "Qəhvəyi baş, yaşıl yarpaq.",
+  "cards": [
+   [
+    "leafy_green",
+    "Yaşıl yarpaq",
+    "Vərəqin altına."
+   ],
+   [
+    "brown_circle",
+    "Qəhvəyi baş",
+    "Dairəni ucuna yapışdır."
+   ],
+   [
+    "worm",
+    "Qurd yarpaqda",
+    "Zərif sevinir."
+   ]
+  ],
+  "teacher": "materialları paylayır.",
+  "child": "başı yapışdırır, qurdu yarpağa qoyur.",
+  "notes": "Gözləri kiçik nöqtə ilə çəkmək olar. Qurdlar birlikdə \"tut ağacı\" yaradır."
+ },
+ "game": {
+  "title": "Oyun: \"Qurdcuq yarpağa gedir\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "worm",
+   "leafy_green",
+   "thread",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar sıra ilə, qurd kimi",
+  "steps": [
+   [
+    "\"Qurdlar sürünür\"",
+    "Sıra ilə yavaş yeriyirik."
+   ],
+   [
+    "\"Yarpaq tap!\"",
+    "Yaşıl şəklə çatırıq."
+   ],
+   [
+    "\"Hörün!\"",
+    "Əlləri fırladırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, öndəkini itələmirik.",
+  "teacher": "yaşıl yarpaq şəkilləri düzür.",
+  "child": "qurd kimi sıra ilə gedir, ip kimi əlləri fırladır.",
+  "notes": "Sıranın uzunluğunu birlikdə sayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qurd halqalardan ibarətdir",
+    "worm"
+   ],
+   [
+    "Qurd yarpaq yeyir",
+    "leafy_green"
+   ],
+   [
+    "İpək telindən parça olur",
+    "thread"
+   ],
+   [
+    "Qurdumuz hazırdır",
+    "white_circle"
+   ]
+  ],
+  "question": "Qurdun neçə halqası var?",
+  "teacher": "qurdları sərgiyə qoyur.",
+  "child": "qurdunu göstərir, halqaları sayır.",
+  "notes": "Sərgi: \"Zərif və dostları\". Şəki ipəyini xatırladın."
+ },
+ "final": {
+  "line1": "Halqa-halqa —",
+  "line2": "qurd hazır!",
+  "chant": "\"Qurdcuq, qurdcuq, yarpaq yeyir, ipək tel toxuyur!\"",
+  "hero": "worm",
+  "row": [
+   "leafy_green",
+   "thread",
+   "clapping_hands"
+  ],
+  "notes": "Qurdcuq Zərif: \"İpək tel hazırdır! Sağ olun!\""
+ }
+}

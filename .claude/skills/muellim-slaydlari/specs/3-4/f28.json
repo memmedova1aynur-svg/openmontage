@@ -1,0 +1,301 @@
+{
+ "n": 28,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Əldə əşyalarla qaçış",
+ "slug": "f28-elde-esyalarla-qacis-3-4-yas",
+ "cover": {
+  "line1": "Əldə əşyalarla",
+  "line2": "qaçırıq!",
+  "size": 40,
+  "sub": "Arı Vızvız qoxuları tanıyır!",
+  "icons": [
+   "honeybee",
+   "blossom",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "honeybee",
+   "rose",
+   "honey_pot",
+   "lemon"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "honeybee",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Vızvız çiçək axtarır"
+   ],
+   [
+    "İsinmə: \"Arılar\"",
+    "Əşya ilə qaçış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Çiçəyi apar",
+    "Balı tökmə",
+    "Oyun: \"Arılar pətəyə\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq əlində əşya (çiçək, lent, bal qabı) tutaraq, onu salmadan yüngül qaçır; bəzi əşyaları qoxusundan tanıyır.",
+  "materials": "oyuncaq arı, kağız çiçəklər, lentlər, kiçik plastik qablar (\"bal qabı\") içində kub, qoxulu əşyalar (limon, sabun, çörək) bağlı qablarda, böyük halqa (\"pətək\").",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Əldə əşya ilə qaçanda daha diqqətli oluruq; qoxulu əşyaları yalnız iyləyirik, dadmırıq."
+ },
+ "motivation": {
+  "title": "Vızvız çiçək axtarır!",
+  "sub": "Arı çiçəyi qoxusundan tapır.",
+  "scene": [
+   "honeybee",
+   "blossom",
+   "sparkles"
+  ],
+  "bubble": "Vız-vız! Gülün ətri haradan gəlir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Vızvız: \"Vız-vız, salam!\""
+   ],
+   [
+    "Sirri eşidirik",
+    "\"Mən çiçəyi qoxusundan tanıyıram!\""
+   ],
+   [
+    "İsinirik",
+    "\"Arılar\": qanad çal, çiçəyə qon."
+   ]
+  ],
+  "teacher": "arını göstərir, onun adından danışır, isinməni aparır.",
+  "child": "\"vız-vız\" deyir, arı kimi isinir.",
+  "notes": "İsinmə \"Arılar\": qolları qanad kimi tez-tez çalırıq, \"çiçəyə qonuruq\" — çömbəlirik, \"çiçəyi iyləyirik\" — burundan dərin nəfəs, yerində yüngül qaçırıq."
+ },
+ "concept": {
+  "title": "Əşya ilə necə qaçırıq?",
+  "sub": "Əşyanı bərk tut, qabağa bax.",
+  "visual": [
+   [
+    "blossom",
+    "Əşyanı götür"
+   ],
+   [
+    "open_hands",
+    "Bərk tut"
+   ],
+   [
+    "person_running",
+    "Yüngül qaç"
+   ],
+   [
+    "eyes",
+    "Qabağa bax"
+   ]
+  ],
+  "facts": [
+   "Əşyaya yox, yola baxırıq",
+   "Burundan nəfəs alırıq, ağızdan veririk"
+  ],
+  "teacher": "çiçəyi əlində tutub yüngül qaçaraq göstərir.",
+  "child": "çiçəyi götürür, müəllimin ardınca qaçır.",
+  "notes": "Müəllim: \"Əşyanı bərk, amma əzmədən tuturuq. Qaçanda yola baxırıq ki, toqquşmayaq. Pəncə üstə, yüngül!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Vızvız nəyi sevir?",
+    "blossom"
+   ],
+   [
+    "Arı çiçəyi necə tapır?",
+    "nose"
+   ],
+   [
+    "Əşya ilə necə qaçırıq?",
+    "person_running"
+   ],
+   [
+    "Bu nəyin qoxusudur?",
+    "lemon"
+   ]
+  ],
+  "teacher": "sual verir, qabı iylətdirir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, iyləyir.",
+  "notes": "Cavablar: 1) Çiçəyi, balı. 2) Qoxusundan. 3) Bərk tutub, yola baxaraq. 4) Limon."
+ },
+ "more": {
+  "title": "Əşya ilə qaçış",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "open_hands",
+    "Tut",
+    "Əşyanı salmırıq."
+   ],
+   [
+    "eyes",
+    "Bax",
+    "Yola baxırıq."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sonda yavaşıyırıq."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Əşya düşsə, dayanıb götürürük, sonra davam edirik — tələsmirik."
+ },
+ "life": {
+  "title": "Qoxusundan tanı",
+  "sub": "Burnumuz nələri tanıyır?",
+  "items": [
+   [
+    "rose",
+    "Gül"
+   ],
+   [
+    "lemon",
+    "Limon"
+   ],
+   [
+    "bread",
+    "Çörək"
+   ],
+   [
+    "soap",
+    "Sabun"
+   ]
+  ],
+  "teacher": "bağlı qabları növbə ilə iylətdirir, sonra şəkli göstərir.",
+  "child": "iyləyir, tapır, adını deyir.",
+  "notes": "Tərbiyəvi an: tanımadığımız şeyi iyləmirik, dadmırıq — əvvəl böyükdən soruşuruq."
+ },
+ "task1": {
+  "title": "Çiçəyi apar!",
+  "sub": "Çiçəkləri gül ləkinə.",
+  "corner": "honeybee",
+  "cards": [
+   [
+    "blossom",
+    "Çiçəyi götür",
+    "Bir kağız çiçək."
+   ],
+   [
+    "person_running",
+    "Qaç",
+    "Salmadan, yüngül."
+   ],
+   [
+    "tulip",
+    "Gül ləki",
+    "Çiçəyi ora sanc."
+   ]
+  ],
+  "teacher": "start xəttinə çiçəklər, 4–5 m aralı \"gül ləki\" qoyur.",
+  "child": "çiçəklə qaçır, gül ləkinə sancır, yeriyərək qayıdır.",
+  "notes": "Hər uşaq 2–3 çiçək aparır. Sonda: \"Gül ləki çiçəkləndi — Vızvız sevinir!\""
+ },
+ "task2": {
+  "title": "Balı tökmə!",
+  "sub": "Bal qabı ilə ehtiyatlı qaçış.",
+  "cards": [
+   [
+    "honey_pot",
+    "Qabı götür",
+    "İçində kub — \"bal\"."
+   ],
+   [
+    "person_running",
+    "Yavaş qaç",
+    "Kub düşməsin."
+   ],
+   [
+    "basket",
+    "Pətəyə çat",
+    "Qabı yerə qoy."
+   ]
+  ],
+  "teacher": "hər uşağa içində kub olan kiçik qab verir.",
+  "child": "qabı iki əllə tutub ehtiyatla qaçır.",
+  "notes": "Kub düşsə, götürüb davam edir. Burada sürət yox, diqqət əsasdır."
+ },
+ "game": {
+  "title": "Oyun: \"Arılar pətəyə\"",
+  "sub": "Siqnala diqqət · 3–4 dəqiqə",
+  "scene": [
+   "honeybee",
+   "ribbon",
+   "blossom",
+   "honey_pot"
+  ],
+  "caption": "Uşaqlar — arılar, böyük halqa — pətək",
+  "steps": [
+   [
+    "Arılar uçur",
+    "Əldə lent — yüngül qaç."
+   ],
+   [
+    "\"Pətəyə!\"",
+    "Halqanın ətrafına yığış."
+   ],
+   [
+    "İylə, tap",
+    "Qabı iylə: \"Bu nədir?\""
+   ]
+  ],
+  "rule": "lentlə bir-birimizə toxunmuruq.",
+  "teacher": "siqnal verir, pətəkdə qoxulu qabı iylətdirir.",
+  "child": "lentlə qaçır, pətəyə gəlib qoxunu tanıyır.",
+  "notes": "Hər dövrədə yeni qoxu. 3 dövrə: limon, sabun, çörək."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əldə əşya ilə qaçdıq",
+    "blossom",
+    "person_running"
+   ],
+   [
+    "Əşyanı salmadıq",
+    "open_hands"
+   ],
+   [
+    "Bal qabını apardıq",
+    "honey_pot"
+   ],
+   [
+    "Qoxuları tanıdıq",
+    "nose",
+    "lemon"
+   ]
+  ],
+  "question": "Hansı qoxunu tanıdın?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, qoxunu deyir.",
+  "notes": "Sakitləşdirmə: \"Arı çiçəkdə dincəlir\" — uşaqlar oturur, burundan yavaş nəfəs alır (\"gülü iyləyirik\"), ağızdan \"vızzz\" deyə verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən zəhmətkeş",
+  "line2": "arısan!",
+  "chant": "\"Vız-vız, çiçəyə qon, qoxusundan tanı!\"",
+  "hero": "honeybee",
+  "row": [
+   "blossom",
+   "honey_pot",
+   "clapping_hands"
+  ],
+  "notes": "Vızvız: \"Gül ləkiniz necə ətirlidir! Sağ olun!\""
+ }
+}

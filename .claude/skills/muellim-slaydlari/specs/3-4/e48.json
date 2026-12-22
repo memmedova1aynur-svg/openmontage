@@ -1,0 +1,300 @@
+{
+ "n": 48,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Dovşanın qonaqları\"",
+ "slug": "e48-dovsanin-qonaqlari-3-4-yas",
+ "cover": {
+  "line1": "Dovşanın",
+  "line2": "qonaqları",
+  "size": 46,
+  "sub": "Dovşan Uzunqulaq dostlarını gözləyir!",
+  "icons": [
+   "rabbit",
+   "house",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "hedgehog",
+   "squirrel",
+   "bear",
+   "wrapped_gift"
+  ],
+  "deco": "balloon"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "wrapped_gift",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Uzunqulaq qonaq gözləyir"
+   ],
+   [
+    "Qonaq gələndə",
+    "Nəzakətli sözlər",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kim nə gətirdi?",
+    "Qonağı qarşıla",
+    "Oyun: \"Tıq-tıq, kimdir?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qonaqla salamlaşmağı, qonağı içəri dəvət etməyi, hədiyyəyə təşəkkür etməyi öyrənir; \"Xoş gəldin\", \"Buyurun\", \"Təşəkkür edirəm\" sözlərini yerində işlədir; meşə heyvanlarını və onların sevdiyi yeməyi adlandırır.",
+  "materials": "oyuncaq dovşan, kirpi, dələ, ayı (və ya şəkilləri), oyuncaq ev (və ya arakəsmə — \"qapı\"), hədiyyə qutuları içində alma, göbələk, bal qabı şəkilləri, stullar.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Həyat qaydası: qapını yalnız böyüklə birlikdə açırıq, yad adama açmırıq. Hədiyyə qutularındakı kiçik əşyaları ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Uzunqulaq qonaq gözləyir",
+  "sub": "Bu gün onun bayramıdır.",
+  "scene": [
+   "rabbit",
+   "house",
+   "balloon"
+  ],
+  "bubble": "Dostlarım gəlir! Necə qarşılayım?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Uzunqulaq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Sualı eşidirik",
+    "\"Qonağa nə deyim?\""
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, birlikdə öyrənək!\""
+   ]
+  ],
+  "teacher": "dovşanı göstərir, evi bəzəyir, onun adından danışır.",
+  "child": "salamlaşır, dovşana məsləhət verir.",
+  "notes": "Müəllim: \"Uzunqulaq meşədə dostlarını qonaq çağırıb. Amma o utancaqdır, nə deyəcəyini bilmir. Gəlin, ona nəzakətli sözləri öyrədək.\""
+ },
+ "concept": {
+  "title": "Qonaq gələndə",
+  "sub": "Qonağı sevinclə qarşılayırıq.",
+  "visual": [
+   [
+    "waving_hand",
+    "Salamlaşırıq"
+   ],
+   [
+    "door",
+    "İçəri dəvət edirik"
+   ],
+   [
+    "chair",
+    "Yer göstəririk"
+   ],
+   [
+    "teapot",
+    "Qonaq edirik"
+   ]
+  ],
+  "facts": [
+   "Qonaq gələndə gülərüz oluruq",
+   "Qapını böyüklə birlikdə açırıq"
+  ],
+  "teacher": "hər addımı göstərir və deyir: \"Salam! Xoş gəldin! Buyur, otur!\"",
+  "child": "sözləri və hərəkətləri təkrar edir.",
+  "notes": "Əsas sözlər: QONAQ, XOŞ GƏLDİN, BUYUR, TƏŞƏKKÜR EDİRƏM. Azərbaycanda qonağı çox hörmətlə qarşılayırlar — çay, şirniyyat verirlər."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Uzunqulağın qonağı kimdir?",
+    "hedgehog"
+   ],
+   [
+    "Qonaq gələndə nə deyirik?",
+    "waving_hand"
+   ],
+   [
+    "Hədiyyə alanda nə deyirik?",
+    "wrapped_gift"
+   ],
+   [
+    "Neçə qonaq gəldi?",
+    "door"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Xoş gəldin!\"",
+  "notes": "Cavablar: 1) Kirpi (dələ, ayı). 2) \"Salam! Xoş gəldin!\" 3) \"Təşəkkür edirəm!\" 4) Üç — kirpi, dələ, ayı: 1, 2, 3."
+ },
+ "more": {
+  "title": "Nəzakətli sözlər",
+  "sub": "Sehrli sözlər qəlbi isidir.",
+  "cols": [
+   [
+    "waving_hand",
+    "Xoş gəldin!",
+    "Qapıda deyirik."
+   ],
+   [
+    "open_hands",
+    "Buyur!",
+    "Yer, çay təklif edirik."
+   ],
+   [
+    "folded_hands",
+    "Təşəkkür edirəm!",
+    "Hədiyyəyə görə."
+   ]
+  ],
+  "teacher": "sözü deyir və jestlə göstərir.",
+  "child": "sözü jestlə birlikdə təkrar edir.",
+  "notes": "Söz + jest: xoş gəldin — əl yelləyirik; buyur — ovucları açırıq; təşəkkür — əl ürəyin üstündə. Qonaq gedəndə: \"Yenə gəl!\""
+ },
+ "life": {
+  "title": "Qonaqlar nə sevir?",
+  "sub": "Hər dostun sevimli yeməyi.",
+  "items": [
+   [
+    "hedgehog",
+    "Kirpi — alma"
+   ],
+   [
+    "squirrel",
+    "Dələ — göbələk"
+   ],
+   [
+    "bear",
+    "Ayı — bal"
+   ],
+   [
+    "rabbit",
+    "Dovşan — kök"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ayı nəyi çox sevir?\"",
+  "child": "cavab verir: \"Ayı balı sevir.\"",
+  "notes": "Dələ yay-payızda göbələk qurudub saxlayır. Müəllim soruşur: \"Sənin qonağın gəlsə, onu nə ilə qonaq edərsən?\""
+ },
+ "task1": {
+  "title": "Kim nə gətirdi?",
+  "sub": "Hədiyyəni qonağa uyğunlaşdır.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "red_apple",
+    "Alma",
+    "Kirpi gətirdi."
+   ],
+   [
+    "mushroom",
+    "Göbələk",
+    "Dələ gətirdi."
+   ],
+   [
+    "honey_pot",
+    "Bal",
+    "Ayı gətirdi."
+   ]
+  ],
+  "teacher": "hədiyyə qutusunu açır: \"Bu almanı kim gətirib?\"",
+  "child": "qonağı tapır, Uzunqulağın adından \"Təşəkkür edirəm!\" deyir.",
+  "notes": "Hər uşaq bir qutunu açır. Müəllim cümləni tamamlatdırır: \"Kirpi ... gətirdi (alma).\""
+ },
+ "task2": {
+  "title": "Qonağı qarşıla",
+  "sub": "Rollu oyun.",
+  "cards": [
+   [
+    "door",
+    "Qapını aç",
+    "Böyüklə birlikdə."
+   ],
+   [
+    "waving_hand",
+    "Salamlaş",
+    "\"Xoş gəldin!\""
+   ],
+   [
+    "chair",
+    "Yer göstər",
+    "\"Buyur, otur!\""
+   ]
+  ],
+  "teacher": "bir uşağa dovşan, birinə qonaq rolunu verir, kömək edir.",
+  "child": "cütlüklə səhnəni oynayır, nəzakətli sözləri deyir.",
+  "notes": "3–4 cüt oynayır, qalanlar izləyir və əl çalır. Uşaq sözü unudanda müəllim pıçıltı ilə kömək edir."
+ },
+ "game": {
+  "title": "Oyun: \"Tıq-tıq, kimdir?\"",
+  "sub": "Səsindən tanı · 4 dəqiqə",
+  "scene": [
+   "door",
+   "rabbit",
+   "hedgehog",
+   "bear"
+  ],
+  "caption": "Arakəsmə — qapı, uşaqlar — Uzunqulağın ailəsi",
+  "steps": [
+   [
+    "Qapı döyülür",
+    "\"Tıq-tıq!\""
+   ],
+   [
+    "Soruşuruq",
+    "\"Kimdir?\" — \"Mən ayıyam!\" (qalın səslə)"
+   ],
+   [
+    "Qarşılayırıq",
+    "\"Xoş gəldin, ayı!\""
+   ]
+  ],
+  "rule": "\"kimdir?\" soruşmadan qapını açmırıq.",
+  "teacher": "arakəsmənin arxasından heyvanın səsi ilə danışır.",
+  "child": "səsdən qonağı tanıyır, xorla qarşılayır.",
+  "notes": "Səslər: ayı — qalın, dələ — nazik, kirpi — \"fıs-fıs\". Sonra bir uşaq \"qonaq\" olur. Həyatda da: \"Kimdir?\" soruşub böyüyü çağırırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qonağı sevinclə qarşılayırıq",
+    "waving_hand"
+   ],
+   [
+    "\"Xoş gəldin!\", \"Buyur!\"",
+    "open_hands"
+   ],
+   [
+    "Hədiyyəyə \"Təşəkkür edirəm!\"",
+    "wrapped_gift",
+    "folded_hands"
+   ],
+   [
+    "Qapını böyüklə açırıq",
+    "door"
+   ]
+  ],
+  "question": "Evinizə qonaq gələndə nə edirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "danışır: \"Salam verirəm, oyuncaq göstərirəm.\"",
+  "notes": "Refleksiya: \"Qonaq gələndə nə deyirik? (Xoş gəldin!) Hədiyyə alanda? (Təşəkkür edirəm!)\" Evdə qonağı nəzakətli sözlərlə qarşılamağı tapşırın."
+ },
+ "final": {
+  "line1": "Qonaq —",
+  "line2": "evin bəzəyidir!",
+  "chant": "\"Xoş gəldin, buyur, otur — təşəkkür, yenə gəl!\"",
+  "hero": "rabbit",
+  "row": [
+   "hedgehog",
+   "squirrel",
+   "clapping_hands"
+  ],
+  "notes": "Uzunqulaq deyir: \"İndi qonaqları necə qarşılayacağımı bilirəm!\" Qonaqlar uşaqlara əl yelləyib meşəyə qayıdır."
+ }
+}

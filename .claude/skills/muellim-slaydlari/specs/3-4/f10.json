@@ -1,0 +1,301 @@
+{
+ "n": 10,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Dairədən dairəyə hoppanma",
+ "slug": "f10-daireden-daireye-hoppanma-3-4-yas",
+ "cover": {
+  "line1": "Dairədən",
+  "line2": "dairəyə hoppan!",
+  "size": 40,
+  "sub": "Qoyun Ağyun tövləyə qayıdır!",
+  "icons": [
+   "ewe",
+   "barn",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "ewe",
+   "cow",
+   "rooster",
+   "dog"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "ewe",
+   "light_bulb",
+   "hoop",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağyun yolu itirib"
+   ],
+   [
+    "İsinmə: \"Həyətdə\"",
+    "Dairədən dairəyə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Daşlarla tövləyə",
+    "Rəngli dairələr",
+    "Oyun: \"Dairəni dəyiş\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayaqla bir dairədən digərinə (arası 20–30 sm) ardıcıl hoppanır, yumşaq düşür; ev heyvanlarını və onların səsini tanıyır.",
+  "materials": "oyuncaq qoyun, 5–6 halqa və ya yerə çəkilmiş dairə (diametri 40–50 sm), rəngli dairələr (qırmızı, sarı, mavi), tövlə şəkli.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Halqalar yerə bərkidilir ki, ayaq altında sürüşməsin."
+ },
+ "motivation": {
+  "title": "Ağyun tövləyə gedə bilmir!",
+  "sub": "Arada çay var, daşlarla keçmək lazımdır.",
+  "scene": [
+   "ewe",
+   "barn",
+   "water_wave"
+  ],
+  "bubble": "Mə-ə-ə! Ayaqlarım islanmasın!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağyun: \"Mə-ə, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Çayı daşlarla keçmək lazımdır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Həyətdə\": heyvanları təqlid et."
+   ]
+  ],
+  "teacher": "qoyunu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "\"mə-ə\" deyir, heyvanları təqlid edir.",
+  "notes": "İsinmə \"Həyətdə\": xoruz kimi dizləri qaldırıb yeriyirik, pişik kimi kürəyi əyirik, it kimi \"quyruq bulayırıq\", quzu kimi yerində hoppanırıq."
+ },
+ "concept": {
+  "title": "Daşdan daşa hoppan!",
+  "sub": "Hər dairə — bir daş.",
+  "visual": [
+   [
+    "hoop",
+    "Dairədə dur"
+   ],
+   [
+    "person_kneeling",
+    "Dizləri bük"
+   ],
+   [
+    "up_arrow",
+    "Hoppan"
+   ],
+   [
+    "hoop",
+    "Növbəti dairə"
+   ]
+  ],
+  "facts": [
+   "Ayaqlar birgə, yumşaq düşürük",
+   "Hoppananda nəfəs veririk"
+  ],
+  "teacher": "dairədən dairəyə yavaş, ayaqları birgə hoppanaraq göstərir.",
+  "child": "müəllimin ardınca dairələrlə hoppanır.",
+  "notes": "Müəllim: \"Ayaqlar dairənin içində. Dizləri bükürük, əlləri yelləyirik — hop! Düşəndə də içəridə qalırıq.\" Dairələr arası 20–30 sm."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ağyun kimdir?",
+    "ewe"
+   ],
+   [
+    "Qoyun necə səs çıxarır?",
+    "speech_balloon"
+   ],
+   [
+    "Necə hoppanırıq?",
+    "hoop"
+   ],
+   [
+    "Daha hansı ev heyvanları var?",
+    "cow"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, səsi təqlid edir.",
+  "notes": "Cavablar: 1) Qoyun. 2) \"Mə-ə-ə!\" 3) İki ayaqla, dairədən dairəyə. 4) İnək, keçi, xoruz, it, pişik."
+ },
+ "more": {
+  "title": "Yaxşı hoppanmaq",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "Növbəti dairəyə baxırıq."
+   ],
+   [
+    "footprints",
+    "Birgə",
+    "Ayaqlar ayrılmır."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Hop — ver, dur — al."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir, bir dəfə hoppanır.",
+  "notes": "Dairənin kənarına düşən uşaq geri qayıtmır — davam edir. Məqsəd ritmik, ardıcıl hoppanmadır."
+ },
+ "life": {
+  "title": "Ev heyvanları",
+  "sub": "İnsana kömək edirlər.",
+  "items": [
+   [
+    "cow",
+    "İnək — süd"
+   ],
+   [
+    "goat",
+    "Keçi"
+   ],
+   [
+    "rooster",
+    "Xoruz"
+   ],
+   [
+    "dog",
+    "İt — evi qoruyur"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər heyvanın səsini soruşur.",
+  "child": "heyvanı adlandırır, səsini çıxarır.",
+  "notes": "Tərbiyəvi an: ev heyvanlarına qulluq edirik — yem, su veririk, incitmirik."
+ },
+ "task1": {
+  "title": "Daşlarla tövləyə!",
+  "sub": "5 dairə — 5 hoppanma.",
+  "corner": "ewe",
+  "cards": [
+   [
+    "hoop",
+    "Başla",
+    "Birinci dairədə dur."
+   ],
+   [
+    "up_arrow",
+    "Hoppan",
+    "Dairədən dairəyə."
+   ],
+   [
+    "barn",
+    "Tövləyə çat",
+    "Ağyunu tövləyə qoy."
+   ]
+  ],
+  "teacher": "5 dairəni düz xəttlə düzür, sonda tövlə şəkli.",
+  "child": "dairələrlə hoppanır, sonda qoyunu tövləyə qoyur.",
+  "notes": "Hər uşaq 2–3 dəfə keçir. Sayırıq: \"Bir, iki, üç, dörd, beş!\" — müəllimlə birlikdə."
+ },
+ "task2": {
+  "title": "Rəngli dairələr!",
+  "sub": "Adını eşitdiyin rəngə hoppan.",
+  "cards": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Qırmızıya hoppan."
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "Sarıya hoppan."
+   ],
+   [
+    "blue_circle",
+    "Mavi",
+    "Maviyə hoppan."
+   ]
+  ],
+  "teacher": "rəngli dairələri yanaşı qoyur, rəngi deyir.",
+  "child": "rəngi eşidib həmin dairəyə hoppanır.",
+  "notes": "Dairələr yan-yana, arası 20 sm. Uşaq səhv etsə, rəngi birlikdə təkrar edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Dairəni dəyiş\"",
+  "sub": "Siqnalla · 3–4 dəqiqə",
+  "scene": [
+   "ewe",
+   "hoop",
+   "cow",
+   "rooster"
+  ],
+  "caption": "Hər uşaq — bir heyvan, hər dairə — ev",
+  "steps": [
+   [
+    "Evdə dur",
+    "Hər uşaq öz dairəsində."
+   ],
+   [
+    "\"Mə-ə!\" siqnalı",
+    "Qonşu dairəyə hoppan."
+   ],
+   [
+    "\"Evə!\"",
+    "Səsini çıxarıb dayan."
+   ]
+  ],
+  "rule": "bir dairədə bir uşaq olur.",
+  "teacher": "dairələri dairəvi düzür, siqnal verir.",
+  "child": "siqnalda qonşu dairəyə hoppanır, heyvan səsi çıxarır.",
+  "notes": "Oyunu 3–4 dövrə oynayın. Hamı eyni istiqamətə — saat əqrəbi üzrə hoppanır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dairədən dairəyə hoppandıq",
+    "hoop"
+   ],
+   [
+    "Ayaqlar birgə idi",
+    "footprints"
+   ],
+   [
+    "Rəngləri tapdıq",
+    "red_circle",
+    "blue_circle"
+   ],
+   [
+    "Ev heyvanlarını tanıdıq",
+    "cow",
+    "ewe"
+   ]
+  ],
+  "question": "Sən hansı ev heyvanını sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, heyvanın səsini çıxarır.",
+  "notes": "Sakitləşdirmə: \"Quzular yatır\" — uşaqlar xalçada qıvrılıb uzanır, burundan sakit nəfəs alır, \"mə-ə\" deyə yavaş verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "quzusan!",
+  "chant": "\"Mə-ə-ə, hop-hop, daşdan daşa, evə çatdıq!\"",
+  "hero": "ewe",
+  "row": [
+   "barn",
+   "hoop",
+   "clapping_hands"
+  ],
+  "notes": "Ağyun: \"Tövləmə çatdım, ayaqlarım quru qaldı! Sağ olun!\""
+ }
+}

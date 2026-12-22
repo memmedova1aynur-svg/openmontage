@@ -1,0 +1,301 @@
+{
+ "n": 3,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Vətənim\" şeiri (Ə.Musa)",
+ "slug": "b03-vetenim-e-musa-seir-4-5-yas",
+ "cover": {
+  "line1": "\"Vətənim\"",
+  "line2": "şeiri",
+  "size": 44,
+  "sub": "Ə.Musa · Leylək Ləlik ilə Vətəni sevirik!",
+  "icons": [
+   "stork",
+   "azerbaijan_flag_45",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "maiden_tower_45",
+   "mountain",
+   "house_with_garden",
+   "red_heart"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "stork",
+   "open_book",
+   "azerbaijan_flag_45",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Leylək Ləlik gəlir"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Vətən nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Vətənin gözəllikləri",
+    "Vətən üçün söz",
+    "Oyun: \"Leylək uçur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri diqqətlə dinləyir, Vətənin Azərbaycan olduğunu deyir; Vətəni xarakterizə edən sözləri (dağ, bayraq, ev) adlandırır; Vətənə sevgini sadə cümlə ilə ifadə edir.",
+  "materials": "Ə.Musanın \"Vətənim\" şeiri olan kitab, oyuncaq leylək, Azərbaycan bayrağı, Qız qalası və dağ şəkilləri, ev maketi, qırmızı ürək kartı.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Şeiri 2 dəfə oxuyun. Sözlük işi: Vətən, Azərbaycan, bayraq. Həftənin teması: \"Mənim Vətənim Azərbaycan\", \"Dövlət rəmzləri\". Əzbərləmək tələb olunmur."
+ },
+ "motivation": {
+  "title": "Leylək Ləlik gəlib!",
+  "sub": "O, uzaqdan uçub.",
+  "scene": [
+   "stork",
+   "azerbaijan_flag_45",
+   "sparkles"
+  ],
+  "bubble": "Mən Vətənə qayıtdım!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ləlik!\""
+   ],
+   [
+    "Leylək danışır",
+    "\"Mən çox ölkəyə uçdum.\""
+   ],
+   [
+    "Soruşuruq",
+    "\"Ən çox hara qayıtmaq istəyirsən?\""
+   ]
+  ],
+  "teacher": "oyuncaq leyləyi göstərir, onun adından danışır.",
+  "child": "leyləyi salamlayır, qollarını qanad kimi açır.",
+  "notes": "Müəllim: \"Ləlik uzaq yollar keçib, amma ən çox öz Vətənini sevir. Vətən haqqında gözəl bir şeir var. Gəlin, dinləyək!\""
+ },
+ "concept": {
+  "title": "Şeir: \"Vətənim\"",
+  "sub": "Ə.Musa. Dinləyirik və baxırıq.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "mountain",
+    "Dağlar"
+   ],
+   [
+    "red_heart",
+    "Vətən sevgisi"
+   ]
+  ],
+  "facts": [
+   "Şeir Vətən haqqındadır",
+   "Bizim Vətənimiz — Azərbaycandır"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, sonra şəkilləri göstərir.",
+  "child": "sakit dinləyir, bayraq şəklini göstərir.",
+  "notes": "Əvvəl uşaqlar sadəcə dinləsin, ikinci oxunuşda şəkillərə baxsınlar. Müəllim: \"Şeir nə haqqındadır? Vətənimiz necə adlanır?\" Əzbərləmək tələb olunmur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "open_book"
+   ],
+   [
+    "Vətənimizin adı nədir?",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Vətəndə nə var?",
+    "mountain"
+   ],
+   [
+    "Biz Vətəni necə sevirik?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, şəkli göstərir.",
+  "notes": "Cavablar: 1) Vətən haqqında. 2) Azərbaycan. 3) Dağlar, evlər, bayraq. 4) Qoruyuruq, yaxşı oxuyuruq, təmiz saxlayırıq. Cavabı tam cümlə ilə təkrar edin: \"Vətənimiz Azərbaycandır.\""
+ },
+ "more": {
+  "title": "Vətən nədir?",
+  "sub": "Vətən — doğma yerimizdir.",
+  "cols": [
+   [
+    "house_with_garden",
+    "Doğma ev",
+    "Mən burada böyüyürəm."
+   ],
+   [
+    "maiden_tower_45",
+    "Qız qalası",
+    "Bakıda qədim qaladır."
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq",
+    "Vətənin rəmzidir."
+   ]
+  ],
+  "teacher": "hər şəkli göstərir: \"Bu — bizim Vətənimizdir.\"",
+  "child": "\"ev\", \"qala\", \"bayraq\" deyir, əlini ürəyinə qoyur.",
+  "notes": "Sözlük işi: Vətən — doğulduğumuz və yaşadığımız ölkə. Söz + jest: Vətən — əl ürəyin üstündə. Bayrağın rəngləri: mavi, qırmızı, yaşıl."
+ },
+ "life": {
+  "title": "Vətən gözəldir",
+  "sub": "Azərbaycanda nə var?",
+  "items": [
+   [
+    "mountain",
+    "Uca dağlar"
+   ],
+   [
+    "maiden_tower_45",
+    "Qədim qala"
+   ],
+   [
+    "pomegranate_45",
+    "Şirin nar"
+   ],
+   [
+    "carpet_xalca",
+    "Gözəl xalça"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bizim Vətəndə uca dağlar var.\"",
+  "child": "şəkli adlandırır: \"Bizdə xalça var.\"",
+  "notes": "Həftənin teması: \"Mənim Vətənim Azərbaycan\". Tərbiyəvi an: Vətən üçün nə edə bilərik? Təmiz saxlayırıq, ağacı qoruyuruq, yaxşı oxuyuruq."
+ },
+ "task1": {
+  "title": "Bayrağı tanıyaq",
+  "sub": "Bayrağın rəngləri.",
+  "corner": "azerbaijan_flag_45",
+  "cards": [
+   [
+    "blue_square",
+    "Mavi",
+    "Bayrağın yuxarısı."
+   ],
+   [
+    "red_square",
+    "Qırmızı",
+    "Bayrağın ortası."
+   ],
+   [
+    "green_square",
+    "Yaşıl",
+    "Bayrağın aşağısı."
+   ]
+  ],
+  "teacher": "bayrağı göstərir, rəngləri üstdən aşağı sayır.",
+  "child": "rəngləri sıra ilə göstərib deyir: \"Mavi, qırmızı, yaşıl.\"",
+  "notes": "Üç rəngli kağız zolağı bayraq kimi düzmək: yuxarıdan mavi, sonra qırmızı, sonra yaşıl. Ortada ağ aypara və ulduz var — göstərin."
+ },
+ "task2": {
+  "title": "Vətən üçün söz",
+  "sub": "Vətənə nə deyirik?",
+  "corner": "red_heart",
+  "cards": [
+   [
+    "red_heart",
+    "Sevirəm",
+    "Vətənimi sevirəm."
+   ],
+   [
+    "seedling",
+    "Qoruyuram",
+    "Ağacı sındırmıram."
+   ],
+   [
+    "handshake",
+    "Birlikdə",
+    "Birlikdə güclüyük."
+   ]
+  ],
+  "teacher": "kartı göstərir: \"Vətənə nə deyək?\"",
+  "child": "kartı seçib cümləni təkrar edir: \"Vətənimi sevirəm.\"",
+  "notes": "Hər uşaq bir söz seçir. Utancaq uşağa kömək edin: müəllim cümlənin əvvəlini deyir, uşaq tamamlayır."
+ },
+ "game": {
+  "title": "Oyun: \"Leylək uçur\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "stork",
+   "mountain",
+   "maiden_tower_45",
+   "house_with_garden"
+  ],
+  "caption": "Uşaqlar — leylək balaları",
+  "steps": [
+   [
+    "\"Leylək uçur!\"",
+    "Qanad kimi qollarla yavaş gəzirik."
+   ],
+   [
+    "\"Dağa!\"",
+    "Dağ şəklinin yanında dayanırıq."
+   ],
+   [
+    "\"Evə!\"",
+    "Çömbəlib \"yuvada\" otururuq."
+   ]
+  ],
+  "rule": "qaçmırıq, bir-birimizə dəymirik.",
+  "teacher": "yer şəkillərini döşəyir, ünvan deyir.",
+  "child": "şəklə yaxınlaşır, adını deyir.",
+  "notes": "4 dəfə təkrar edin. Bir ayaq üstə dayanma — yalnız istəyənlər. Sonda Ləlik deyir: \"Ən gözəl yer — Vətəndir!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Vətənim\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Vətənimiz Azərbaycandır",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Dağlar, qala və evimiz var",
+    "mountain",
+    "maiden_tower_45"
+   ],
+   [
+    "Vətəni sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Vətənimizin adı nədir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, bayrağı göstərir.",
+  "notes": "Refleksiya: \"Vətən sənin üçün nədir?\" Valideynlərə: uşaqla Azərbaycan bayrağının rənglərini təkrar etsinlər, doğma yerlərin şəklinə baxsınlar."
+ },
+ "final": {
+  "line1": "Vətənini",
+  "line2": "sev!",
+  "chant": "\"Azərbaycan — Vətənim, ürəyimdə yerin var!\"",
+  "hero": "azerbaijan_flag_45",
+  "row": [
+   "stork",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Ləlik uşaqlara təşəkkür edir: \"Vətən haqqında çox şey öyrəndim! Sağ olun!\""
+ }
+}

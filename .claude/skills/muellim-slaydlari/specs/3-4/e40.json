@@ -1,0 +1,301 @@
+{
+ "n": 40,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Gün rejimi\"",
+ "slug": "e40-gun-rejimi-3-4-yas",
+ "cover": {
+  "line1": "Gün",
+  "line2": "rejimi",
+  "size": 48,
+  "sub": "Ləngər Yuxucil hər yerə gecikir!",
+  "icons": [
+   "sloth",
+   "alarm_clock",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sunrise",
+   "toothbrush",
+   "bowl_with_spoon",
+   "bed"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "sloth",
+   "light_bulb",
+   "alarm_clock",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Yuxucil gecikdi"
+   ],
+   [
+    "Günün hissələri",
+    "Bağçada günümüz",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ardıcıllığı düz",
+    "Səhər hərəkətləri",
+    "Oyun: \"Günü düzək\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq günün hissələrini (səhər, gündüz, axşam, gecə) adlandırır; gün ərzində nə etdiyini ardıcıl deyir; vaxtında yatmağın, yeməyin, oynamağın vacib olduğunu bilir.",
+  "materials": "oyuncaq ləngər, oyuncaq çalar saat, günün hissələrini göstərən şəkillər (günəş çıxır, günorta, axşam, ulduzlu gecə), rejim kartları (yuyunmaq, yemək, oynamaq, yatmaq), kiçik yastıq.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Riyaziyyatda \"səhər, günorta, axşam, gecə\" keçmişik — burada möhkəmləndiririk. Hərəkətlər yerində edilir."
+ },
+ "motivation": {
+  "title": "Yuxucil gecikdi!",
+  "sub": "Səhər yeməyinə də gecikdi.",
+  "scene": [
+   "sloth",
+   "alarm_clock",
+   "zzz"
+  ],
+  "bubble": "Xııı... Hələ yatmaq istəyirəm!",
+  "steps": [
+   [
+    "Saat zəng çalır",
+    "\"Tırrr! Səhər oldu!\""
+   ],
+   [
+    "Yuxucil yatır",
+    "\"Xııı...\""
+   ],
+   [
+    "Oyadırıq",
+    "\"Yuxucil, dur!\""
+   ]
+  ],
+  "teacher": "çalar saatı çaldırır, ləngəri yastıqdan qaldırır.",
+  "child": "birlikdə \"Yuxucil, dur!\" deyir, əl çalır.",
+  "notes": "Müəllim: \"Ləngər çox yavaş heyvandır və çox yatır. Yuxucil gecə gec yatıb — indi səhər yeməyi qurtardı, o isə yatır! Gəlin, ona gün rejimini öyrədək.\""
+ },
+ "concept": {
+  "title": "Günün hissələri",
+  "sub": "Gün dörd hissədən ibarətdir.",
+  "visual": [
+   [
+    "sunrise",
+    "Səhər"
+   ],
+   [
+    "sun",
+    "Gündüz"
+   ],
+   [
+    "sunset",
+    "Axşam"
+   ],
+   [
+    "night_with_stars",
+    "Gecə"
+   ]
+  ],
+  "facts": [
+   "Səhər günəş çıxır — oyanırıq",
+   "Gecə ulduzlar çıxır — yatırıq"
+  ],
+  "teacher": "şəkilləri ardıcıl düzür, hər hissəni adlandırır.",
+  "child": "hissənin adını təkrar edir, şəkli göstərir.",
+  "notes": "Əsas sözlər: SƏHƏR, GÜNDÜZ, AXŞAM, GECƏ, REJİM. Müəllim: \"Rejim — hər işi öz vaxtında etməkdir.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Səhər nə edirik?",
+    "sunrise"
+   ],
+   [
+    "Dişləri nə ilə yuyuruq?",
+    "toothbrush"
+   ],
+   [
+    "Gündüz bağçada nə edirik?",
+    "playground_slide"
+   ],
+   [
+    "Gecə nə edirik?",
+    "bed"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Səhər oyanırıq.\"",
+  "notes": "Cavablar: 1) Oyanırıq, yuyunuruq. 2) Diş fırçası ilə. 3) Oynayırıq, yeyirik, yatırıq. 4) Yatırıq. Müəllim \"sonra\" sözünü işlədir: \"Əvvəl yuyunuruq, sonra yeyirik.\""
+ },
+ "more": {
+  "title": "Bağçada günümüz",
+  "sub": "Hər işin öz vaxtı var.",
+  "cols": [
+   [
+    "bowl_with_spoon",
+    "Səhər yeməyi",
+    "Yeyib güc alırıq."
+   ],
+   [
+    "playground_slide",
+    "Gəzinti",
+    "Həyətdə oynayırıq."
+   ],
+   [
+    "sleeping_face",
+    "Gündüz yuxusu",
+    "Dincəlirik."
+   ]
+  ],
+  "teacher": "hər işi göstərir: \"Səhər yeməyindən sonra nə edirik?\"",
+  "child": "\"sonra\" sözü ilə cavab verir, hərəkətlə göstərir.",
+  "notes": "Gündüz yuxusu bədənin dincəlməsi üçün vacibdir. Söz + jest: yemək — qaşıq; gəzinti — yerində addım; yuxu — əllər yanağın altında."
+ },
+ "life": {
+  "title": "Evdə axşam",
+  "sub": "Yatmağa hazırlaşırıq.",
+  "items": [
+   [
+    "bathtub",
+    "Çimirik"
+   ],
+   [
+    "toothbrush",
+    "Diş yuyuruq"
+   ],
+   [
+    "open_book",
+    "Nağıl dinləyirik"
+   ],
+   [
+    "bed",
+    "Yatırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Axşam yatmazdan əvvəl nə edirsən?\"",
+  "child": "evdəki axşamını danışır: \"Anam nağıl oxuyur.\"",
+  "notes": "Hər uşaq bir cümlə deyir. Müəllim: \"Gec yatan səhər Yuxucil kimi yorğun olur. Erkən yatan — gümrah!\""
+ },
+ "task1": {
+  "title": "Ardıcıllığı düz",
+  "sub": "Əvvəl nə, sonra nə?",
+  "corner": "alarm_clock",
+  "cards": [
+   [
+    "sunrise",
+    "1. Oyanırıq",
+    "Səhər."
+   ],
+   [
+    "soap",
+    "2. Yuyunuruq",
+    "Sabunla."
+   ],
+   [
+    "bowl_with_spoon",
+    "3. Yeyirik",
+    "Səhər yeməyi."
+   ]
+  ],
+  "teacher": "üç kartı qarışıq qoyur: \"Yuxucilə kömək edək — əvvəl nə edir?\"",
+  "child": "kartları sıra ilə düzür, \"əvvəl\", \"sonra\" deyir.",
+  "notes": "Kartlar qarışıq verilir, uşaq düzür. Doğru cavab: oyanırıq — yuyunuruq — yeyirik. Sonra axşam üçün: çimirik — diş yuyuruq — yatırıq."
+ },
+ "task2": {
+  "title": "Səhər hərəkətləri",
+  "sub": "Yuxucillə birlikdə oyanaq.",
+  "cards": [
+   [
+    "raising_hands",
+    "Gərnəşirik",
+    "Əllər yuxarı."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs alırıq",
+    "Burundan dərindən."
+   ],
+   [
+    "clapping_hands",
+    "Əl çalırıq",
+    "\"Gümrahıq!\""
+   ]
+  ],
+  "teacher": "hərəkəti göstərir: \"Dur, əlləri yuxarı qaldır, nəfəs al, burax.\"",
+  "child": "yerində dayanıb hərəkətləri təkrar edir.",
+  "notes": "Hər hərəkət 3 dəfə. Nəfəsi burundan alıb ağızdan yavaş buraxırıq. Uşaqlar bir-birindən bir addım aralı durur."
+ },
+ "game": {
+  "title": "Oyun: \"Günü düzək\"",
+  "sub": "Mən hansı vaxtam? · 4 dəqiqə",
+  "scene": [
+   "sloth",
+   "sunrise",
+   "bowl_with_spoon",
+   "bed"
+  ],
+  "caption": "Hər uşaqda bir rejim kartı",
+  "steps": [
+   [
+    "Kartını al",
+    "Oyanmaq, yuyunmaq, yemək, gəzinti..."
+   ],
+   [
+    "Sıraya dur",
+    "Günün əvvəlindən sonuna."
+   ],
+   [
+    "Özünü de",
+    "\"Mən səhər yeməyiyəm!\""
+   ]
+  ],
+  "rule": "yerimizi sakit tapırıq, dostumuzu itələmirik.",
+  "teacher": "kartları paylayır, sıranı birlikdə yoxlayır.",
+  "child": "kartına baxır, sırada yerini tapır, cümlə deyir.",
+  "notes": "6–8 kart: oyanmaq, yuyunmaq, səhər yeməyi, məşğələ, gəzinti, nahar, gündüz yuxusu, axşam. Kartları dəyişib 2 dəfə oynayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Səhər, gündüz, axşam, gecə",
+    "sunrise",
+    "night_with_stars"
+   ],
+   [
+    "Hər işin öz vaxtı var",
+    "alarm_clock"
+   ],
+   [
+    "Əvvəl yuyunuruq, sonra yeyirik",
+    "soap",
+    "bowl_with_spoon"
+   ],
+   [
+    "Vaxtında yatırıq",
+    "bed"
+   ]
+  ],
+  "question": "Sən səhər nə edirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "səhərini 2–3 cümlə ilə danışır.",
+  "notes": "Refleksiya: \"Gecə nə edirik? (yatırıq) Səhər yeməyindən əvvəl nə edirik? (yuyunuruq)\" Valideynlərə: uşaq axşam eyni vaxtda yatsın."
+ },
+ "final": {
+  "line1": "Vaxtında yat,",
+  "line2": "gümrah oyan!",
+  "chant": "\"Səhər — oyan, gündüz — oyna, axşam — yuyun, gecə — yat!\"",
+  "hero": "sloth",
+  "row": [
+   "sunrise",
+   "alarm_clock",
+   "clapping_hands"
+  ],
+  "notes": "Yuxucil söz verir: \"Bu gecə erkən yatacağam!\" Uşaqlar onu alqışlayır."
+ }
+}

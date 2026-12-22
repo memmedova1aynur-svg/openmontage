@@ -1,0 +1,303 @@
+{
+ "n": 56,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Çiçək açmış ağac\" (kəsib-yapışdırma)",
+ "slug": "t56-cicek-acmis-agac-kesib-3-4-yas",
+ "cover": {
+  "line1": "Çiçək açmış",
+  "line2": "ağac",
+  "size": 42,
+  "sub": "Arı Vızvız çiçəkli ağac axtarır!",
+  "icons": [
+   "honeybee",
+   "cherry_blossom",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "colored_paper",
+   "scissors",
+   "glue_stick",
+   "blossom"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "honeybee",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Arı çiçək axtarır"
+   ],
+   [
+    "Yazda ağac",
+    "Necə kəsib yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Budaq kəs",
+    "Ağac çiçək açdı",
+    "Oyun: \"Arılar və çiçəklər\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qəhvəyi zolağı xətt üzrə 2–3 hissəyə kəsib budaq düzəldir; budaqları gövdəyə yapışdırır; çəhrayı və ağ çiçəkləri budaqlara yapışdırır; yazda ağacların çiçək açdığını deyir; \"çox\", \"az\" sözlərini işlədir.",
+  "materials": "açıq mavi vərəqlər (üstündə qəhvəyi gövdə çəkilmiş və ya yapışdırılmış), qəhvəyi kağız zolaqları (kəsmə xətləri çəkilmiş), hazır kəsilmiş çəhrayı və ağ kiçik dairələr (çiçəklər), uşaq qayçısı (küt uclu), yapışqan qələm, salfet, yağlı parça; oyuncaq arı, çiçəkli budaq və ya şəkli.",
+  "notes": "Həftənin mövzusu: «Yaz fəsli / Davranış qaydaları». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Uşaq qəhvəyi zolağı xətt üzrə kəsir — 2–3 budaq alır. Çiçəkləri budağın üstünə və yanına yapışdırırıq — \"budaq çiçəklə örtüldü\". Təhlükəsizlik: uşaq qayçısı (küt uclu) ilə yalnız oturaraq kəsirik, qayçını qapalı halda, dəstəyi ilə uzadırıq; yapışqanı ağıza və gözə toxundurmuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Arı çiçək axtarır",
+  "sub": "Yaz gəldi, arı oyandı.",
+  "scene": [
+   "honeybee",
+   "deciduous_tree",
+   "sparkles"
+  ],
+  "bubble": "Vızz-vızz! Salam, balalar! Mən Arı Vızvızam. Yaz gəldi, çiçək axtarıram. Bu ağacda hələ çiçək yoxdur! Kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Arı kimi \"vızz\" deyirik."
+   ],
+   [
+    "Çılpaq ağac",
+    "Budaqlar boşdur."
+   ],
+   [
+    "Çiçək lazımdır",
+    "Kəsib yapışdıraq!"
+   ]
+  ],
+  "teacher": "arını çılpaq ağac şəklinin yanında \"uçurur\".",
+  "child": "arı ilə salamlaşır, ağacda nə olmadığını deyir.",
+  "notes": "Müəllim: \"Yazda ağaclar oyanır, əvvəl çiçək açır, sonra yarpaq və meyvə verir.\""
+ },
+ "concept": {
+  "title": "Yazda ağac",
+  "sub": "Gövdə, budaq, çiçək.",
+  "visual": [
+   [
+    "deciduous_tree",
+    "Ağac"
+   ],
+   [
+    "wood",
+    "Gövdə, budaq"
+   ],
+   [
+    "cherry_blossom",
+    "Çiçək"
+   ],
+   [
+    "honeybee",
+    "Arı uçur"
+   ]
+  ],
+  "facts": [
+   "Yazda ağaclar çiçək açır",
+   "Arı çiçəkdən şirə yığır"
+  ],
+  "teacher": "ağac şəklində gövdəni, budaqları, çiçəkləri göstərir.",
+  "child": "hissələri göstərir, \"çiçək\" deyir.",
+  "notes": "Əsas sözlər: YAZ, AĞAC, BUDAQ, ÇİÇƏK, ARI. Çiçəkli budaqları qırmırıq — ağac ağrıyar, meyvə olmaz.",
+  "corner": "honeybee"
+ },
+ "dialog": {
+  "q": [
+   [
+    "İndi hansı fəsildir?",
+    "sun"
+   ],
+   [
+    "Yazda ağac nə edir?",
+    "cherry_blossom"
+   ],
+   [
+    "Arı çiçəkdə nə edir?",
+    "honeybee"
+   ],
+   [
+    "Çiçəkdən sonra nə olur?",
+    "cherries"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yaz. 2) Çiçək açır. 3) Şirə yığır, bal düzəldir. 4) Meyvə. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Necə kəsib yapışdırırıq?",
+  "sub": "Budaq — çiçək — arı.",
+  "cols": [
+   [
+    "scissors",
+    "1. Budaq kəs",
+    "Qəhvəyi zolağı xətt üzrə."
+   ],
+   [
+    "glue_stick",
+    "2. Budağı yapışdır",
+    "Gövdədən yuxarı, yana."
+   ],
+   [
+    "blossom",
+    "3. Çiçəklər",
+    "Budaqlara çox çiçək."
+   ]
+  ],
+  "teacher": "addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, qolunu \"budaq\" kimi yana açır.",
+  "notes": "Budaqlar gövdədən yuxarıya doğru \"böyüyür\". Çiçəkləri yapışdıranda yağlı parça ilə basırıq."
+ },
+ "life": {
+  "title": "Yazda nələr çiçək açır?",
+  "sub": "Çiçəkli bahar.",
+  "items": [
+   [
+    "cherry_blossom",
+    "Albalı ağacı"
+   ],
+   [
+    "tulip",
+    "Lalə"
+   ],
+   [
+    "blossom",
+    "Alma çiçəyi"
+   ],
+   [
+    "white_flower",
+    "Ağ çiçək"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yazda ağaclar da, güllər də çiçək açır.\"",
+  "child": "şəklə baxır, rəngini deyir.",
+  "notes": "Gəzintidə çiçəkli ağaca baxın, iyləyin, amma budaq qırmayın. Arıya toxunmuruq — sancar."
+ },
+ "task1": {
+  "title": "Budaq kəs",
+  "sub": "Uzun zolaqdan qısa budaqlar.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "paper_strips",
+    "Qəhvəyi zolaq",
+    "Xətləri gör."
+   ],
+   [
+    "scissors",
+    "Kəs",
+    "Çıq — budaq!"
+   ],
+   [
+    "wood",
+    "Say",
+    "Bir, iki, üç."
+   ]
+  ],
+  "teacher": "qayçını necə tutmağı göstərir, zolaqları paylayır.",
+  "child": "zolağı xətt üzrə kəsir, budaqları sayır.",
+  "notes": "Qayçını kəsəndən sonra qapalı qoyuruq. Kəsilmiş parçaları kiçik qaba yığırıq."
+ },
+ "task2": {
+  "title": "Ağac çiçək açdı",
+  "sub": "Budaqlar və çiçəklər.",
+  "corner": "cherry_blossom",
+  "cards": [
+   [
+    "deciduous_tree",
+    "Gövdə",
+    "Vərəqdə var."
+   ],
+   [
+    "glue_stick",
+    "Budaqlar",
+    "Yuxarı, yana yapışdır."
+   ],
+   [
+    "cherry_blossom",
+    "Çiçəklər",
+    "Çəhrayı, ağ — çox!"
+   ]
+  ],
+  "teacher": "vərəqləri və çiçəkləri paylayır.",
+  "child": "budaqları yapışdırır, çiçəkləri düzür, \"çox çiçək\" deyir.",
+  "notes": "Bacaran uşaq ağacın yanına sarı dairədən arı yapışdırıb flomasterlə zolaq çəksin."
+ },
+ "game": {
+  "title": "Oyun: \"Arılar və çiçəklər\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "honeybee",
+   "tulip",
+   "cherry_blossom",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — arılar, döşəmədə — çiçək kartları",
+  "steps": [
+   [
+    "\"Arılar uçur!\"",
+    "\"Vızz\" deyib yüngül qaçırıq."
+   ],
+   [
+    "\"Çiçəyə qon!\"",
+    "Bir çiçək kartının yanında çömbəlirik."
+   ],
+   [
+    "\"Pətəyə qayıt!\"",
+    "Müəllimin yanına qaçırıq."
+   ]
+  ],
+  "rule": "bir çiçəyə bir arı; toqquşmuruq.",
+  "teacher": "\"çiçəyə qon\", \"pətəyə qayıt\" deyir.",
+  "child": "arı kimi uçur, çiçəyə qonur, pətəyə qayıdır.",
+  "notes": "Hər dəfə bir kartı götürün — arı başqa çiçək tapsın. Çiçəksiz qalan da qalib — \"pətəyi qoruyur\". Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yazda ağaclar çiçək açır",
+    "cherry_blossom"
+   ],
+   [
+    "Qayçı ilə budaq kəsdik",
+    "scissors"
+   ],
+   [
+    "Çiçəkləri yapışdırdıq",
+    "glue_stick",
+    "blossom"
+   ],
+   [
+    "Arı çiçək tapdı",
+    "honeybee"
+   ]
+  ],
+  "question": "Sənin ağacında çiçək çoxdur, yoxsa az?",
+  "teacher": "işləri \"bahar bağı\" sərgisinə asır, hər uşağı tərifləyir.",
+  "child": "öz ağacını göstərir, çiçəklərin rəngini deyir.",
+  "notes": "Sərgi: \"Bahar bağı\". Valideynlərə: gəzintidə çiçəkli ağaclara birlikdə baxsınlar."
+ },
+ "final": {
+  "line1": "Vızz-vızz —",
+  "line2": "ağac çiçəkləndi!",
+  "chant": "\"Budaq-budaq, çiçək-çiçək — arı gəldi, bal çəkəcək!\"",
+  "hero": "honeybee",
+  "row": [
+   "cherry_blossom",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Arı Vızvız deyir: \"Vızz! Sağ olun, indi çoxlu çiçəyim var!\""
+ }
+}

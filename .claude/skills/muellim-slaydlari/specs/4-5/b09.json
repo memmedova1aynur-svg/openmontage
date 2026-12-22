@@ -1,0 +1,301 @@
+{
+ "n": 9,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Zirvələrdə dalğalanan bayrağım\" şeiri (M.Nağıyeva)",
+ "slug": "b09-zirvelerde-dalgalanan-bayragim-4-5-yas",
+ "cover": {
+  "line1": "\"Zirvələrdə",
+  "line2": "bayrağım\"",
+  "size": 40,
+  "sub": "M.Nağıyeva · Qartal Qaragöz ilə bayrağı sevirik!",
+  "icons": [
+   "eagle",
+   "azerbaijan_flag_45",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snow_capped_mountain",
+   "small_flag",
+   "blue_square",
+   "red_square"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "eagle",
+   "open_book",
+   "azerbaijan_flag_45",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qartal Qaragöz zirvədə"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Bayraq necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bayrağın rəngləri",
+    "Bayrağa hörmət",
+    "Oyun: \"Bayraq zirvədə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, bayrağı tanıyır; bayrağın rənglərini (mavi, qırmızı, yaşıl) sıra ilə deyir; bayrağa hörmətlə yanaşır; Zəfər Günü və Şuşa haqqında sadə fikir bildirir.",
+  "materials": "M.Nağıyevanın \"Zirvələrdə dalğalanan bayrağım\" şeiri olan kitab, oyuncaq qartal, Azərbaycan bayrağı, kiçik bayraqlar, dağ şəkli, rəngli kağız zolaqlar (mavi, qırmızı, yaşıl).",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan oxuyun; burada mətn verilmir. Bayraq: üstdən aşağı mavi, qırmızı, yaşıl; ortada ağ aypara və səkkizguşəli ulduz. Sözlük işi: zirvə, bayraq, dalğalanmaq. Həftənin teması: \"Zəfər tarixi\", \"Biz səni dirçəldəcəyik əziz Şuşa!\" (8 Noyabr — Zəfər Günü)."
+ },
+ "motivation": {
+  "title": "Qartal Qaragöz zirvədə",
+  "sub": "Hər yerə baxır.",
+  "scene": [
+   "eagle",
+   "snow_capped_mountain",
+   "sparkles"
+  ],
+  "bubble": "Zirvədən bayrağı görürəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qaragöz!\""
+   ],
+   [
+    "Qartal göstərir",
+    "\"Dağın başında bayraq var.\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, bayraq haqqında şeir dinləyək!\""
+   ]
+  ],
+  "teacher": "oyuncaq qartalı göstərir, onu \"uçurur\".",
+  "child": "qartalı salamlayır, qollarını açır.",
+  "notes": "Müəllim: \"Qaragöz yüksək dağ zirvəsindədir. Oradan Azərbaycan bayrağını görür. Bayraq haqqında şeiri dinləyək!\""
+ },
+ "concept": {
+  "title": "Şeir: \"Zirvələrdə dalğalanan bayrağım\"",
+  "sub": "M.Nağıyeva. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "snow_capped_mountain",
+    "Zirvə"
+   ],
+   [
+    "wind_face",
+    "Külək əsir"
+   ]
+  ],
+  "facts": [
+   "Şeir Azərbaycan bayrağı haqqındadır",
+   "Bayraq zirvədə dalğalanır"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, sonra bayrağı göstərir.",
+  "child": "sakit dinləyir, bayrağı göstərir.",
+  "notes": "Əvvəl uşaqlar sadəcə dinləsin, sonra bayrağa baxsınlar. Müəllim: \"Şeir nə haqqındadır? Bayraq harada dalğalanır?\" Əzbərləmək tələb olunmur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "open_book"
+   ],
+   [
+    "Bayraq harada dalğalanır?",
+    "snow_capped_mountain"
+   ],
+   [
+    "Bayrağın rəngləri hansılardır?",
+    "blue_square"
+   ],
+   [
+    "Biz bayrağa necə baxırıq?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, şəkli göstərir.",
+  "notes": "Cavablar: 1) Bayraq haqqında. 2) Zirvədə, dağda. 3) Mavi, qırmızı, yaşıl. 4) Hörmətlə, sevgi ilə. Cavabı tam cümlə ilə təkrar edin: \"Bayrağımız üç rənglidir.\""
+ },
+ "more": {
+  "title": "Bayraq necədir?",
+  "sub": "Bayrağın rəngləri.",
+  "cols": [
+   [
+    "blue_square",
+    "Mavi",
+    "Bayrağın yuxarı hissəsi."
+   ],
+   [
+    "red_square",
+    "Qırmızı",
+    "Bayrağın ortası."
+   ],
+   [
+    "green_square",
+    "Yaşıl",
+    "Bayrağın aşağı hissəsi."
+   ]
+  ],
+  "teacher": "bayrağı göstərir, rəngləri üstdən aşağı sayır.",
+  "child": "rəngləri sıra ilə göstərir.",
+  "notes": "Ortada ağ aypara və ulduz var — uşaqlara göstərin. Söz + jest: dalğalanır — əl yellənir. Sıra: mavi, qırmızı, yaşıl."
+ },
+ "life": {
+  "title": "Bayraq və Zəfər",
+  "sub": "Şuşada bayraq.",
+  "items": [
+   [
+    "azerbaijan_flag_45",
+    "Bayrağımız"
+   ],
+   [
+    "snow_capped_mountain",
+    "Dağ zirvəsi"
+   ],
+   [
+    "castle",
+    "Qala"
+   ],
+   [
+    "red_heart",
+    "Vətən sevgisi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayraq Şuşada dalğalanır.\"",
+  "child": "şəkli adlandırır: \"Bu bayrağımızdır.\"",
+  "notes": "Həftənin teması: \"Zəfər tarixi\", \"Şuşa\". 8 Noyabr — Zəfər Günü. Sadə və hörmətli danışın: \"Vətənimizi qoruyanlara təşəkkür edirik.\" Siyasi şərh verməyin."
+ },
+ "task1": {
+  "title": "Bayrağı düzək",
+  "sub": "Rəngləri sıra ilə qoy.",
+  "corner": "azerbaijan_flag_45",
+  "cards": [
+   [
+    "blue_square",
+    "Mavi zolaq",
+    "Yuxarıya qoy."
+   ],
+   [
+    "red_square",
+    "Qırmızı zolaq",
+    "Ortaya qoy."
+   ],
+   [
+    "green_square",
+    "Yaşıl zolaq",
+    "Aşağıya qoy."
+   ]
+  ],
+  "teacher": "zolaqları paylayır, bayraq şablonunu göstərir.",
+  "child": "zolaqları düzür: \"Mavi yuxarıdadır.\"",
+  "notes": "Hazır kağız zolaqlar. Uşaq rəngi deyib yerinə qoyur. Sonda ağ ayparanı müəllim yapışdırır. Yuxarı, ortada, aşağı sözlərindən istifadə edin."
+ },
+ "task2": {
+  "title": "Bayrağa hörmət",
+  "sub": "Biz nə edirik?",
+  "corner": "small_flag",
+  "cards": [
+   [
+    "small_flag",
+    "Düz tuturuq",
+    "Bayrağı yerə salmırıq."
+   ],
+   [
+    "person_standing",
+    "Sakit dururuq",
+    "Himn səslənəndə dururuq."
+   ],
+   [
+    "red_heart",
+    "Sevirik",
+    "Bayrağı sevirik."
+   ]
+  ],
+  "teacher": "kartları göstərir, hörmət qaydalarını deyir.",
+  "child": "\"Bayrağı yerə salmıram\" deyir.",
+  "notes": "Bayraq kiçik plastik və ya kağız olsun. Uşaq bayrağı sakit tutur. Hörmət: bayrağı cırmırıq, üstünə basmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Bayraq zirvədə\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "eagle",
+   "small_flag",
+   "snow_capped_mountain",
+   "wind_face"
+  ],
+  "caption": "Uşaqlar — qartal balaları",
+  "steps": [
+   [
+    "\"Qartal uçur!\"",
+    "Qollar açıq, yavaş gəzirik."
+   ],
+   [
+    "\"Bayraq yuxarı!\"",
+    "Kiçik bayrağı yuxarı qaldırırıq."
+   ],
+   [
+    "\"Bayraq aşağı!\"",
+    "Bayrağı sakit endirib saxlayırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, bayrağı yerə salmırıq.",
+  "teacher": "komanda verir, bayrağı göstərir.",
+  "child": "komandaya görə bayrağı qaldırır və endirir.",
+  "notes": "Hər uşağa kiçik kağız bayraq verin. 3 dəfə təkrar edin. Sonda Qaragöz deyir: \"Bayrağımız zirvədə dalğalansın!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bayraq şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Bayrağımız mavi, qırmızı, yaşıldır",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Bayrağa hörmət edirik",
+    "small_flag"
+   ],
+   [
+    "Zirvədə dalğalanan bayraq",
+    "snow_capped_mountain",
+    "eagle"
+   ]
+  ],
+  "question": "Bayrağımızın rəngləri hansılardır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, bayrağı göstərir.",
+  "notes": "Refleksiya: \"Bayrağı harada görürük?\" Valideynlərə: uşaqla bayrağın rənglərini təkrar etsinlər, bayraq görəndə birlikdə salamlasınlar."
+ },
+ "final": {
+  "line1": "Bayrağım",
+  "line2": "dalğalansın!",
+  "chant": "\"Mavi, qırmızı, yaşıl — bayrağım zirvədə!\"",
+  "hero": "azerbaijan_flag_45",
+  "row": [
+   "eagle",
+   "small_flag",
+   "clapping_hands"
+  ],
+  "notes": "Qaragöz uşaqlara təşəkkür edir: \"Bayrağı çox yaxşı tanıdınız! Sağ olun!\""
+ }
+}

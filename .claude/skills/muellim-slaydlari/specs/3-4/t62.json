@@ -1,0 +1,303 @@
+{
+ "n": 62,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Meyvələr\" (gil işi)",
+ "slug": "t62-meyveler-gil-3-4-yas",
+ "cover": {
+  "line1": "Plastilin",
+  "line2": "meyvələr",
+  "size": 46,
+  "sub": "Tutuquşu Göyçək meyvə süfrəsi açmaq istəyir!",
+  "icons": [
+   "parrot",
+   "basket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "plasticine",
+   "red_apple",
+   "pear",
+   "banana"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "parrot",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tutuquşunun süfrəsi"
+   ],
+   [
+    "Meyvələrin forması",
+    "Meyvələri necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Formanı tap",
+    "Meyvə düzəlt",
+    "Oyun: \"Meyvə səbəti\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq meyvələri (alma, armud, banan) forma və rənginə görə tanıyır; topu yumrulayıb alma, topu bir ucundan dartıb armud, \"kolbasa\"nı əyib banan düzəldir; saplaq və yarpaq əlavə edir; meyvələrin faydalı olduğunu deyir.",
+  "materials": "plastilin (qırmızı, yaşıl, sarı, qəhvəyi), plastilin taxtası, stek, karton boşqab, salfet, önlük; oyuncaq tutuquşu, real və ya oyuncaq meyvələr (alma, armud, banan).",
+  "notes": "Həftənin mövzusu: «Meyvələr / Meyvələrin xeyiri». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Hər uşaq 2 meyvə seçir. Real meyvələri əvvəl əllə yoxlatın: \"Alma dəyirmidir, armudun bir tərəfi enlidir, banan əyridir.\" Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları udmuruq; stek ilə yavaş işləyirik, onu yoldaşa tərəf tutmuruq; işdən sonra əllər salfetlə silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Tutuquşunun süfrəsi",
+  "sub": "Meyvə boşqabı boşdur.",
+  "scene": [
+   "parrot",
+   "fork_and_knife_with_plate",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Tutuquşu Göyçəyəm. Meyvə çox sevirəm! Dostlarıma meyvə süfrəsi açmaq istəyirəm. Meyvə düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tutuquşu kimi \"salam\" təkrarlayırıq."
+   ],
+   [
+    "Meyvələrə baxırıq",
+    "İyləyirik, toxunuruq."
+   ],
+   [
+    "Süfrə açaq",
+    "Plastilindən meyvələr!"
+   ]
+  ],
+  "teacher": "tutuquşunu və boş boşqabı göstərir, real meyvələri çıxarır.",
+  "child": "meyvələrin adını, rəngini deyir.",
+  "notes": "Tutuquşu sözləri təkrar edir — uşaqlar da meyvə adlarını \"tutuquşu kimi\" təkrar etsin."
+ },
+ "concept": {
+  "title": "Meyvələrin forması",
+  "sub": "Dəyirmi, enli, əyri.",
+  "visual": [
+   [
+    "red_apple",
+    "Alma — dəyirmi"
+   ],
+   [
+    "pear",
+    "Armud — aşağısı enli"
+   ],
+   [
+    "banana",
+    "Banan — əyri"
+   ],
+   [
+    "leafy_green",
+    "Yarpaq"
+   ]
+  ],
+  "facts": [
+   "Meyvələr ağacda bitir",
+   "Meyvədə vitamin var"
+  ],
+  "teacher": "meyvələri göstərib formasını əli ilə \"çəkir\".",
+  "child": "meyvəni göstərir, formasını deyir.",
+  "notes": "Əsas sözlər: MEYVƏ, DƏYİRMİ, ƏYRİ, SAPLAQ, VİTAMİN. Bananın içi ağ, qabığı sarıdır.",
+  "corner": "parrot"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu hansı meyvədir?",
+    "red_apple"
+   ],
+   [
+    "Banan necədir?",
+    "banana"
+   ],
+   [
+    "Armud hansı rəngdədir?",
+    "pear"
+   ],
+   [
+    "Meyvəni yeməzdən əvvəl nə edirik?",
+    "droplet"
+   ]
+  ],
+  "teacher": "sual verir, meyvələri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Alma. 2) Sarı, əyri, uzun. 3) Yaşıl, sarı. 4) Yuyuruq. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Meyvələri necə düzəldirik?",
+  "sub": "Top — dart — əy.",
+  "cols": [
+   [
+    "red_apple",
+    "Alma",
+    "Top, qəhvəyi saplaq."
+   ],
+   [
+    "pear",
+    "Armud",
+    "Top, bir ucunu dart."
+   ],
+   [
+    "banana",
+    "Banan",
+    "Kolbasa, yavaşca əy."
+   ]
+  ],
+  "teacher": "hər meyvəni addım-addım düzəldir, hər addımı deyir.",
+  "child": "baxır, hansı meyvəni düzəltmək istədiyini deyir.",
+  "notes": "Yarpaq üçün kiçik yaşıl topu yastılayıb bir ucunu sıxırıq. Stek ilə yarpağa damar çəkirik."
+ },
+ "life": {
+  "title": "Meyvə harada bitir?",
+  "sub": "Ağacda, kolda, tənəkdə.",
+  "items": [
+   [
+    "deciduous_tree",
+    "Alma ağacı"
+   ],
+   [
+    "grapes",
+    "Üzüm tənəyi"
+   ],
+   [
+    "palm_tree",
+    "Banan — isti ölkədə"
+   ],
+   [
+    "strawberry",
+    "Çiyələk — yerdə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Alma ağacda, çiyələk yerdə bitir.\"",
+  "child": "şəklə baxır, meyvənin harada bitdiyini deyir.",
+  "notes": "Sual verin: \"Bananı biz haradan alırıq?\" — \"Mağazadan, o isti ölkələrdən gəlir.\""
+ },
+ "task1": {
+  "title": "Formanı tap",
+  "sub": "Toxunub tanı.",
+  "corner": "basket",
+  "cards": [
+   [
+    "basket",
+    "Sehrli çanta",
+    "Əlini sal."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Toxun",
+    "Dəyirmi? Əyri?"
+   ],
+   [
+    "red_apple",
+    "Tap",
+    "Adını de!"
+   ]
+  ],
+  "teacher": "çantaya real meyvələr qoyur, uşaqları növbə ilə çağırır.",
+  "child": "baxmadan toxunur, meyvənin adını deyir.",
+  "notes": "Bu oyun formanı hiss etməyə kömək edir. Sonra plastilinlə həmin formanı düzəldirik."
+ },
+ "task2": {
+  "title": "Meyvə düzəlt",
+  "sub": "Tutuquşunun boşqabına.",
+  "corner": "parrot",
+  "cards": [
+   [
+    "plasticine",
+    "Seç",
+    "İki meyvə."
+   ],
+   [
+    "pear",
+    "Düzəlt",
+    "Saplaq, yarpaq."
+   ],
+   [
+    "parrot",
+    "Boşqaba qoy",
+    "Süfrə hazır!"
+   ]
+  ],
+  "teacher": "plastilini paylayır, çətinlik çəkənə kömək edir.",
+  "child": "iki meyvə düzəldir, boşqaba qoyur, adını və rəngini deyir.",
+  "notes": "Bütün meyvələri bir böyük boşqaba toplayın və birlikdə sayın: \"Neçə alma? Neçə banan?\""
+ },
+ "game": {
+  "title": "Oyun: \"Meyvə səbəti\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "parrot",
+   "basket",
+   "red_apple",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — meyvələr (şəkil kartı ilə), tutuquşu — aparıcı",
+  "steps": [
+   [
+    "\"Almalar, gəzin!\"",
+    "Alma kartlı uşaqlar gəzir."
+   ],
+   [
+    "\"Bananlar, hoppanın!\"",
+    "Banan kartlılar hoppanır."
+   ],
+   [
+    "\"Meyvə səbəti!\"",
+    "Hamı mərkəzə gəlib əl tutur."
+   ]
+  ],
+  "rule": "adını eşidən hərəkət edir, toqquşmuruq.",
+  "teacher": "meyvələrin adını növbə ilə deyir.",
+  "child": "öz meyvəsinin adını eşidib hərəkət edir.",
+  "notes": "Kartları dəyişib oyunu 2–3 dəfə təkrarlayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Alma dəyirmi, banan əyri",
+    "red_apple",
+    "banana"
+   ],
+   [
+    "Top, dart, əy — düzəltdik",
+    "plasticine"
+   ],
+   [
+    "Meyvələrdə vitamin var",
+    "pear"
+   ],
+   [
+    "Tutuquşu süfrə açdı",
+    "parrot"
+   ]
+  ],
+  "question": "Sən hansı meyvələri düzəltdin?",
+  "teacher": "meyvə boşqabını sərgiyə qoyur, hər uşağı adı ilə tərifləyir.",
+  "child": "öz meyvələrini göstərir, adını deyir.",
+  "notes": "Sərgi: \"Göyçəyin meyvə süfrəsi\". Valideynlərə: bazarda meyvələri birlikdə seçib adlarını desinlər."
+ },
+ "final": {
+  "line1": "Alma, armud, banan —",
+  "line2": "süfrə hazırdır!",
+  "chant": "\"Meyvə yeyən güclü olar, xəstəlikdən uzaq olar!\"",
+  "hero": "parrot",
+  "row": [
+   "red_apple",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Tutuquşu Göyçək deyir: \"Sağ olun! Sağ olun! Meyvələr çox gözəldir!\""
+ }
+}

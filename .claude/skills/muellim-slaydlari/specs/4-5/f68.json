@@ -1,0 +1,299 @@
+{
+ "n": 68,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Kenquru Hop düşərgədə",
+ "slug": "f68-kenquru-hop-dusergede-4-5-yas",
+ "cover": {
+  "line1": "Kenquru Hop",
+  "line2": "maneələrdən aşır!",
+  "size": 36,
+  "sub": "İki ayaqla yumşaq hoppanırıq!",
+  "icons": [
+   "kangaroo",
+   "low_hurdle",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "hoop",
+   "jump_rope",
+   "low_step",
+   "clapping_hands"
+  ],
+  "deco": "star"
+ },
+ "plan": {
+  "icons": [
+   "kangaroo",
+   "light_bulb",
+   "low_hurdle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Hop gəlir"
+   ],
+   [
+    "İsinmə: \"Kenquru yayı\"",
+    "Yerində hopp",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Halqadan halqaya",
+    "İp və maneə",
+    "Oyun: \"Düşərgə yolu\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayaqla halqadan halqaya, yerdə iplə və 10–15 sm maneənin üstündən hoppanır, yumşaq yerə enir; \"hopp, uzun, yumşaq\" sözlərini bilir.",
+  "materials": "oyuncaq kenquru, 5 halqa, 2 ip (yerdə), 2 alçaq maneə (10–15 sm), mat, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Maneə 10–15 sm, halqalar arası 30–40 sm; yerə enəndə dizlər bükülür; sürüşkən döşəmədə yox."
+ },
+ "motivation": {
+  "title": "Hop düşərgəyə gəldi!",
+  "sub": "Kenquru iki ayaqla hoppanır.",
+  "scene": [
+   "kangaroo",
+   "tent",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən düşərgəyə hoppanıram!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Hop: \"Mən düşərgədə qoşunam.\""
+   ],
+   [
+    "Yolu göstərir",
+    "\"Maneələri aşacağıq.\""
+   ],
+   [
+    "İsinirik",
+    "\"Kenquru yayı\": dizləri bükürük."
+   ]
+  ],
+  "teacher": "kenqurunu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "dizlərini yay kimi bükür, yerində hoppanır.",
+  "notes": "İsinmə: dizləri büküb açırıq (yay), yerində yüngül hopp 5 dəfə, əlləri yuxarı uzadıb enirik, ayaq biləyini fırladırıq."
+ },
+ "concept": {
+  "title": "Necə hoppanırıq?",
+  "sub": "Dizlər bükülü, yumşaq düşürük.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Dizlər"
+   ],
+   [
+    "hoop",
+    "Halqa"
+   ],
+   [
+    "jump_rope",
+    "İp"
+   ],
+   [
+    "low_hurdle",
+    "Maneə"
+   ]
+  ],
+  "facts": [
+   "İki ayaq birlikdə",
+   "Yumşaq yerə enirik"
+  ],
+  "teacher": "hoppanmanı göstərir, hər hissəni izah edir.",
+  "child": "müəllimlə birgə hoppanır.",
+  "notes": "Müəllim: \"Dizlər bükülür, qollar geri, hop! — qollar irəli. Yerə enəndə dizlər yenə bükülür.\" Hündürlük 10–15 sm, uzunluq 30–40 sm."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kenquru necə hoppanır?",
+    "kangaroo"
+   ],
+   [
+    "Halqadan hara hoppanırıq?",
+    "hoop"
+   ],
+   [
+    "İpdən necə keçirik?",
+    "jump_rope"
+   ],
+   [
+    "Yerə necə düşürük?",
+    "person_kneeling"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) İki ayaqla. 2) Növbəti halqaya. 3) İki ayaqla üstündən. 4) Yumşaq, dizlər bükülü."
+ },
+ "more": {
+  "title": "Hop qaydaları",
+  "sub": "Hoppanmanın üç sirri.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Yay kimi."
+   ],
+   [
+    "foot",
+    "Ayaqlar",
+    "Birlikdə."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Hopp — ver."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydaları təkrar edir.",
+  "notes": "Yalnız yumşaq döşəmədə; çılpaq ayaqla və ya idman ayaqqabısında. Hər hoppanmadan sonra dincəlirik."
+ },
+ "life": {
+  "title": "Düşərgədə nə var?",
+  "sub": "Düşərgə həyatı.",
+  "items": [
+   [
+    "tent",
+    "Çadır"
+   ],
+   [
+    "backpack",
+    "Çanta"
+   ],
+   [
+    "flashlight",
+    "Fənər"
+   ],
+   [
+    "hiking_boot",
+    "Bot"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Düşərgədə nə lazımdır?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: düşərgədə yer təmizdir, zibili qutuya atırıq, ətrafı qoruyuruq."
+ },
+ "task1": {
+  "title": "Halqadan halqaya!",
+  "sub": "İki ayaqla hoppan.",
+  "corner": "kangaroo",
+  "cards": [
+   [
+    "hoop",
+    "Halqa",
+    "3 halqa düz."
+   ],
+   [
+    "up_arrow",
+    "Hopp",
+    "Növbəti halqaya."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "halqaları düzür, ilk hoppanmanı göstərir.",
+  "child": "halqadan halqaya iki ayaqla hoppanır.",
+  "notes": "Halqalar yerdə sabitdir. Halqanın kənarına basmırıq. 2 dəfə təkrar."
+ },
+ "task2": {
+  "title": "İp və maneə!",
+  "sub": "Üstündən keç.",
+  "cards": [
+   [
+    "jump_rope",
+    "İp",
+    "Yerdəki ipin üstündən."
+   ],
+   [
+    "low_hurdle",
+    "Maneə",
+    "10–15 sm."
+   ],
+   [
+    "gym_mat",
+    "Mat",
+    "Matda yumşaq düş."
+   ]
+  ],
+  "teacher": "ipi yerə qoyur, maneəni göstərir.",
+  "child": "ipin və maneənin üstündən hoppanır.",
+  "notes": "İpi hündürlükdə saxlamırıq, yalnız yerdə. Maneə yıxılsa, birgə düzəldirik."
+ },
+ "game": {
+  "title": "Oyun: \"Düşərgə yolu\"",
+  "sub": "Hoppanma · 4 dəqiqə",
+  "scene": [
+   "kangaroo",
+   "tent",
+   "low_hurdle",
+   "hoop"
+  ],
+  "caption": "Halqa — daş, ip — çay, maneə — çit",
+  "steps": [
+   [
+    "Daşlardan keç",
+    "Halqadan halqaya."
+   ],
+   [
+    "Çayı aş",
+    "İpin üstündən."
+   ],
+   [
+    "Çitdən aş",
+    "Maneənin üstündən."
+   ]
+  ],
+  "rule": "növbə gözləyirik, itələmirik, yumşaq enirik.",
+  "teacher": "Hop olub yolu göstərir, fit çalır.",
+  "child": "yolu hoppanıb keçir, sonda qol qaldırır.",
+  "notes": "Yol 3 dəfə keçilir, hər dəfə yeni heyvan kimi (qurbağa, dovşan, kenquru). Sayırıq: 5-ə qədər."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Halqadan hoppandıq",
+    "hoop"
+   ],
+   [
+    "İpdən keçdik",
+    "jump_rope"
+   ],
+   [
+    "Maneəni aşdıq",
+    "low_hurdle"
+   ],
+   [
+    "Düşərgəni tanıdıq",
+    "tent"
+   ]
+  ],
+  "question": "Hansı yer ən maraqlı idi?",
+  "teacher": "hər fikri göstərir.",
+  "child": "hərəkətlə göstərir.",
+  "notes": "Sakitləşmə: \"Kenquru yuxuya gedir\" — uşaqlar yerə oturub başı dizlərə qoyur, sakit nəfəs (30 san.)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "kenqurusan!",
+  "chant": "\"Hopp, hopp, hopp — maneəni aşdıq!\"",
+  "hero": "kangaroo",
+  "row": [
+   "low_hurdle",
+   "hoop",
+   "clapping_hands"
+  ],
+  "notes": "Hop: \"Düşərgə çox əyləncəli oldu! Sabah yenə hoppanarıq.\""
+ }
+}

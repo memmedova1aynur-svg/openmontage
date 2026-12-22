@@ -1,0 +1,302 @@
+{
+ "n": 13,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Payız ağacı\" (rəsm)",
+ "slug": "t13-payiz-agaci-resm-3-4-yas",
+ "cover": {
+  "line1": "Payız",
+  "line2": "ağacı",
+  "size": 46,
+  "sub": "Porsuq Pırpız payız ağacını rəngli görmək istəyir!",
+  "icons": [
+   "badger",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "maple_leaf",
+   "fallen_leaf",
+   "yellow_circle",
+   "orange_circle"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "badger",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Porsuq yuxuya hazırlaşır"
+   ],
+   [
+    "Payız ağacı necədir?",
+    "Necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və budaqlar",
+    "Rəngli yarpaqlar",
+    "Oyun: \"Külək və yarpaqlar\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ağacın gövdəsini və budaqlarını qəhvəyi xətlərlə çəkir; yarpaqları fırçanı basma üsulu ilə sarı, qırmızı, narıncı rəngdə vurur; payızın rənglərini adlandırır.",
+  "materials": "ağac gövdəsi çəkilmiş və ya boş albom vərəqləri, qəhvəyi karandaş, sarı, qırmızı, narıncı guaş, yoğun fırçalar və ya köpük tampon, su qabı, salfet, önlük; oyuncaq porsuq, real payız yarpaqları.",
+  "notes": "Həftənin mövzusu: «Payız fəsli / Payızda təbiət». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Basma üsulu: fırçanı boyaya batırıb kağıza \"bas-qaldır\". Fırçanı sürtmürük. Hər rəng üçün ayrı fırça daha rahatdır. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Porsuq yuxuya hazırlaşır",
+  "sub": "Yatmazdan əvvəl payızı görmək istəyir.",
+  "scene": [
+   "badger",
+   "fallen_leaf",
+   "deciduous_tree"
+  ],
+  "bubble": "Salam! Mən Porsuq Pırpız. Tezliklə qış yuxusuna gedəcəyəm. Yatmazdan əvvəl rəngli payız ağacı görmək istəyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Porsuqla əl veririk."
+   ],
+   [
+    "Real yarpaqlar",
+    "Rənglərinə baxırıq."
+   ],
+   [
+    "Payız ağacı",
+    "Şəklə baxırıq."
+   ]
+  ],
+  "teacher": "porsuğu və real yarpaqları göstərir.",
+  "child": "yarpaqlara toxunur, rəngləri deyir.",
+  "notes": "Müəllim: \"Payızda ağacların yarpaqları saralır, qızarır və tökülür.\""
+ },
+ "concept": {
+  "title": "Payız ağacı necədir?",
+  "sub": "Gövdə, budaq, rəngli yarpaq.",
+  "visual": [
+   [
+    "deciduous_tree",
+    "Ağac"
+   ],
+   [
+    "wood",
+    "Gövdə — qəhvəyi"
+   ],
+   [
+    "maple_leaf",
+    "Qırmızı yarpaq"
+   ],
+   [
+    "fallen_leaf",
+    "Tökülən yarpaq"
+   ]
+  ],
+  "facts": [
+   "Payızda yarpaqlar saralır",
+   "Yarpaqlar yerə tökülür"
+  ],
+  "teacher": "ağac şəklində gövdə, budaq, yarpağı göstərir.",
+  "child": "göstərir, rəngləri adlandırır.",
+  "notes": "Əsas sözlər: GÖVDƏ, BUDAQ, YARPAQ, SARI, QIRMIZI, NARINCI, PAYIZ.",
+  "corner": "maple_leaf"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Gövdə hansı rəngdədir?",
+    "wood"
+   ],
+   [
+    "Payızda yarpaqlar necə olur?",
+    "maple_leaf"
+   ],
+   [
+    "Yarpaqlar hara düşür?",
+    "fallen_leaf"
+   ],
+   [
+    "Kim qışda yatır?",
+    "badger"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "2–3 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qəhvəyi. 2) Sarı, qırmızı. 3) Yerə. 4) Porsuq, ayı, kirpi."
+ },
+ "more": {
+  "title": "Necə çəkirik?",
+  "sub": "Gövdə → budaq → yarpaq.",
+  "cols": [
+   [
+    "wood",
+    "1. Gövdə",
+    "Aşağıdan yuxarı, qalın."
+   ],
+   [
+    "crayon",
+    "2. Budaqlar",
+    "Gövdədən yanlara."
+   ],
+   [
+    "paintbrush",
+    "3. Yarpaqlar",
+    "Fırça ilə bas-qaldır."
+   ]
+  ],
+  "teacher": "addım-addım çəkir, basma üsulunu göstərir.",
+  "child": "havada \"bas-qaldır\" hərəkətini təkrar edir.",
+  "notes": "Budaqları \"əllər\" kimi izah edin: \"Ağac əllərini yuxarı qaldırıb.\""
+ },
+ "life": {
+  "title": "Payızda nə dəyişir?",
+  "sub": "Payızın əlamətləri.",
+  "items": [
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq tökülür"
+   ],
+   [
+    "cloud_with_rain",
+    "Yağış yağır"
+   ],
+   [
+    "umbrella",
+    "Çətir götürürük"
+   ],
+   [
+    "coat",
+    "Gödəkçə geyinirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər birini deyir.",
+  "child": "şəklə baxıb nə olduğunu deyir.",
+  "notes": "Gəzintidə payız ağacına baxın: \"Hansı rəngləri görürsən?\""
+ },
+ "task1": {
+  "title": "Gövdə və budaqlar",
+  "sub": "Qəhvəyi karandaşla.",
+  "corner": "wood",
+  "cards": [
+   [
+    "wood",
+    "Gövdə",
+    "Düz, qalın xətt."
+   ],
+   [
+    "crayon",
+    "Budaq",
+    "Qısa xətlər yanlara."
+   ],
+   [
+    "deciduous_tree",
+    "Ağac hazır",
+    "Yarpaq gözləyir."
+   ]
+  ],
+  "teacher": "vərəqin ortasında gövdə çəkir.",
+  "child": "gövdə və 2–3 budaq çəkir.",
+  "notes": "Gövdəni aşağıdan yuxarı çəkirik — ağac yerdən böyüyür."
+ },
+ "task2": {
+  "title": "Rəngli yarpaqlar",
+  "sub": "Bas-qaldır!",
+  "cards": [
+   [
+    "yellow_circle",
+    "Sarı",
+    "Bir neçə dəfə bas."
+   ],
+   [
+    "red_circle",
+    "Qırmızı",
+    "Aralarına."
+   ],
+   [
+    "orange_circle",
+    "Narıncı",
+    "Yerə də tök."
+   ]
+  ],
+  "teacher": "rəngləri paylayır, növbə ilə kömək edir.",
+  "child": "fırçanı basaraq yarpaqları vurur, rəngləri deyir.",
+  "notes": "Bir neçə yarpağı ağacın altına — \"yerə\" vursunlar: \"Yarpaqlar töküldü!\""
+ },
+ "game": {
+  "title": "Oyun: \"Külək və yarpaqlar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "badger",
+   "leaf_fluttering_in_wind",
+   "wind_face",
+   "maple_leaf"
+  ],
+  "caption": "Uşaqlar əllərində rəngli yarpaq tutur",
+  "steps": [
+   [
+    "\"Yarpaqlar budaqda\"",
+    "Ayaq üstə yellənirik."
+   ],
+   [
+    "\"Külək əsdi!\"",
+    "Yavaşca fırlanırıq."
+   ],
+   [
+    "\"Sarılar — evə!\"",
+    "Rəngə görə qrup oluruq."
+   ]
+  ],
+  "rule": "rəngimizi eşidib gedirik, itələşmirik.",
+  "teacher": "rəng adını deyib qrupları çağırır.",
+  "child": "yarpağın rənginə görə öz qrupuna gedir.",
+  "notes": "Qrupları sarı, qırmızı, narıncı kartlarla işarələyin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Gövdə və budaq çəkdik",
+    "wood"
+   ],
+   [
+    "Yarpaqları basaraq vurduq",
+    "paintbrush"
+   ],
+   [
+    "Sarı, qırmızı, narıncı",
+    "yellow_circle",
+    "red_circle"
+   ],
+   [
+    "Porsuq payızı gördü",
+    "badger"
+   ]
+  ],
+  "question": "Sənin ağacında hansı rəng çoxdur?",
+  "teacher": "rəsmlərdən \"payız meşəsi\" düzəldir.",
+  "child": "ağacını göstərir, rəngləri deyir.",
+  "notes": "Sərgi: \"Payız meşəsi\". Valideynlərə: birlikdə yarpaq yığıb rənglərini saysınlar."
+ },
+ "final": {
+  "line1": "Sarı, qırmızı —",
+  "line2": "payız gəldi!",
+  "chant": "\"Payız gəldi, yarpaq düşdü, sarı, qırmızı rəngə büründü!\"",
+  "hero": "deciduous_tree",
+  "row": [
+   "badger",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Porsuq Pırpız: \"Sağ olun! İndi şirin yuxu görəcəyəm.\""
+ }
+}

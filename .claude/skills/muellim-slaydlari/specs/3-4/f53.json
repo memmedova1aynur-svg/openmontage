@@ -1,0 +1,303 @@
+{
+ "n": 53,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Düzülmə, dönmələr",
+ "slug": "f53-duzulme-donmeler-3-4-yas",
+ "cover": {
+  "line1": "Düzülmə,",
+  "line2": "dönmələr",
+  "size": 46,
+  "sub": "Kosa bayram paradına dəvət edir!",
+  "icons": [
+   "kosa_hat",
+   "semeni",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "candle",
+   "egg",
+   "drum",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "kosa_hat",
+   "light_bulb",
+   "busts_in_silhouette",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kosa gəldi",
+    "İsinmə: \"Bayram yürüşü\""
+   ],
+   [
+    "Sıra və kolon",
+    "Sağa, sola, geri dön",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Düzül, dön",
+    "Kosanın əmri",
+    "Oyun: \"Kosa-kosa\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq müəllimin göstərişi ilə sıraya (yan-yana) və kolona (bir-birinin arxasınca) düzülür; yerində addımlayaraq sağa, sola və geri dönür.",
+  "materials": "Kosa papağı (oyuncaq Kosa), səməni, döşəmədə düzülmə xətti (lent), təbil və ya dəf, sağ əl üçün qırmızı lent, bayram musiqisi.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Dönmələr atlama ilə yox, yerində kiçik addımlarla edilir. Sıra uzun olsa, uşaqlar iki qrupa bölünür."
+ },
+ "motivation": {
+  "title": "Kosa bayrama çağırır!",
+  "sub": "Novruz gəlir — bayram paradı olacaq.",
+  "scene": [
+   "kosa_hat",
+   "semeni",
+   "drum"
+  ],
+  "bubble": "Bayram paradında hamı düz durur, gözəl dönür!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kosa: \"Bayramınız mübarək!\""
+   ],
+   [
+    "Novruzu xatırlayırıq",
+    "Səməni, şam, boyalı yumurta."
+   ],
+   [
+    "İsinirik",
+    "Təbil səsi ilə bayram yürüşü."
+   ]
+  ],
+  "teacher": "Kosa papağını göstərir, təbil vurur, isinmə aparır.",
+  "child": "\"mübarək\" deyir, təbilin ritmi ilə addımlayır.",
+  "notes": "\"Novruz — bahar bayramıdır. Kosa və Keçəl uşaqları sevindirir.\" İsinmə 1,5 dəq: yürüş, əl çalma, çöməlmə."
+ },
+ "concept": {
+  "title": "Necə düzülürük?",
+  "sub": "Sırada — yan-yana, kolonda — arxa-arxaya.",
+  "visual": [
+   [
+    "busts_in_silhouette",
+    "Sıra"
+   ],
+   [
+    "footprints",
+    "Kolon"
+   ],
+   [
+    "right_arrow",
+    "Sağa dön"
+   ],
+   [
+    "left_arrow",
+    "Sola dön"
+   ]
+  ],
+  "facts": [
+   "Dönəndə yerində addımlayırıq",
+   "Geri dönmək — iki dəfə sağa dönmək"
+  ],
+  "teacher": "bir neçə uşaqla sıra, sonra kolon qurur, dönmələri göstərir.",
+  "child": "yoldaşlarla yan-yana, sonra arxa-arxaya durur.",
+  "notes": "Başlanğıc: düz dururuq, qollar aşağı. Hərəkət: \"Sağa dön!\" — lentli əl tərəfə kiçik addımlarla dönürük. Nəfəs: sakit. Geri dönmədə tələsmirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimin papağıdır?",
+    "kosa_hat"
+   ],
+   [
+    "Novruzda nə göyərdirik?",
+    "semeni"
+   ],
+   [
+    "Sırada necə dururuq?",
+    "busts_in_silhouette"
+   ],
+   [
+    "Sağ əl hansıdır?",
+    "ribbon"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Kosanın. 2) Səməni. 3) Yan-yana. 4) Lentli əl."
+ },
+ "more": {
+  "title": "Sıra və kolon",
+  "sub": "İki cür düzülürük.",
+  "cols": [
+   [
+    "busts_in_silhouette",
+    "Sıra",
+    "Yan-yana, çiyin-çiyinə."
+   ],
+   [
+    "footprints",
+    "Kolon",
+    "Arxa-arxaya, qabaqdakına bax."
+   ],
+   [
+    "left_right_arrow",
+    "Dönmə",
+    "Yerində, kiçik addımla."
+   ]
+  ],
+  "teacher": "sıra və kolonu uşaqlarla qurub fərqini soruşur.",
+  "child": "\"yan-yana\", \"arxa-arxaya\" deyib göstərir.",
+  "notes": "Yeni sözlər: SIRA, KOLON. Kolonda qabaqdakı yoldaşın başının arxasına baxırıq — kolon düz olur."
+ },
+ "life": {
+  "title": "Novruz bayramı",
+  "sub": "Bahar bayramının əlamətləri.",
+  "items": [
+   [
+    "semeni",
+    "Səməni"
+   ],
+   [
+    "candle",
+    "Şam"
+   ],
+   [
+    "egg",
+    "Boyalı yumurta"
+   ],
+   [
+    "fire",
+    "Tonqal"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Novruzda səməni göyərdirik, şam yandırırıq.\"",
+  "child": "əlaməti adlandırır.",
+  "notes": "Həftənin mövzusu: Bahar bayramı. Tonqal və şamı yalnız böyüklər yandırır — uşaqlar yaxınlaşmır."
+ },
+ "task1": {
+  "title": "Düzül, dön!",
+  "sub": "Sırada və kolonda dönmələr.",
+  "corner": "kosa_hat",
+  "cards": [
+   [
+    "busts_in_silhouette",
+    "Sıraya",
+    "Lentin üstündə yan-yana."
+   ],
+   [
+    "right_arrow",
+    "Sağa dön",
+    "Kolon olduq!"
+   ],
+   [
+    "left_arrow",
+    "Sola dön",
+    "Yenə sıra olduq."
+   ]
+  ],
+  "teacher": "\"Sıraya düzül! Sağa dön!\" deyir, hərəkəti uşaqlarla birlikdə edir.",
+  "child": "sıraya düzülür, əmrlə sağa, sola dönür.",
+  "notes": "3–4 dəfə. Sağ-sol çaşdıran uşağa lentli əlini xatırladın. Sırada dönəndə hamı kolona çevrilir — uşaqlar bunu görür."
+ },
+ "task2": {
+  "title": "Kosanın əmri",
+  "sub": "Kosa nə deyirsə, onu edirik.",
+  "cards": [
+   [
+    "kosa_hat",
+    "\"Geri dön!\"",
+    "Kiçik addımlarla."
+   ],
+   [
+    "person_walking",
+    "\"Yeri!\"",
+    "Kolonda, ardınca."
+   ],
+   [
+    "raised_hand",
+    "\"Dur, dön!\"",
+    "Dayan, sağa dön."
+   ]
+  ],
+  "teacher": "Kosa papağını taxıb əmrlər verir.",
+  "child": "əmri eşidir, dönür, yeriyir.",
+  "notes": "Möhkəmləndirmə: indi dönmə yerişlə birləşir. Kosa zarafatla səhv əmr də verə bilər — uşaqlar gülür, düzəldir."
+ },
+ "game": {
+  "title": "Oyun: \"Kosa-kosa\"",
+  "sub": "Kosa yatır — uşaqlar düzülür · 4 dəqiqə",
+  "scene": [
+   "kosa_hat",
+   "semeni",
+   "drum",
+   "busts_in_silhouette"
+  ],
+  "caption": "Müəllim — Kosa, uşaqlar dairədə",
+  "steps": [
+   [
+    "Bayram rəqsi",
+    "Musiqi ilə sərbəst rəqs edirik."
+   ],
+   [
+    "\"Kosa yatdı!\"",
+    "Sakitcə kolona düzülürük."
+   ],
+   [
+    "\"Kosa oyandı!\"",
+    "Hamı birlikdə sağa dönüb əl çalır."
+   ]
+  ],
+  "rule": "səssizcə düzülürük, itələşmirik.",
+  "teacher": "Kosa olur, \"yatır\", sonra \"oyanıb\" kolonu yoxlayır.",
+  "child": "rəqs edir, siqnalla kolona düzülür, dönür.",
+  "notes": "3 dövr. Kosa hər dəfə düz kolonu tərifləyir: \"Bu ilin ən gözəl paradı!\" Hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sıraya və kolona düzüldük",
+    "busts_in_silhouette",
+    "footprints"
+   ],
+   [
+    "Sağa, sola, geri döndük",
+    "left_right_arrow"
+   ],
+   [
+    "Kosanın əmrlərini etdik",
+    "kosa_hat"
+   ],
+   [
+    "Novruzu xatırladıq",
+    "semeni",
+    "candle"
+   ]
+  ],
+  "question": "Novruzda nə etməyi sevirsən?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Şamı üfürürük\" — burunla nəfəs alırıq, yavaşca üfürürük (3 dəfə). Refleksiya: \"Kolonda necə durduq? (arxa-arxaya)\""
+ },
+ "final": {
+  "line1": "Bayramınız",
+  "line2": "mübarək!",
+  "chant": "\"Sağa dön, sola dön — Novruz gəldi, bayram oldu!\"",
+  "hero": "kosa_hat",
+  "row": [
+   "semeni",
+   "candle",
+   "clapping_hands"
+  ],
+  "notes": "Kosa hər uşağa \"bayram payı\" verir: \"Paradınız çox gözəl idi!\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 16,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Ay burda qışlayanlar\" (M.Dilbazi, şeir)",
+ "slug": "b16-ay-burda-qislayanlar-4-5-yas",
+ "cover": {
+  "line1": "Ay burda",
+  "line2": "qışlayanlar",
+  "size": 40,
+  "sub": "M.Dilbazi · qışda kim qalır?",
+  "icons": [
+   "rabbit",
+   "open_book",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowflake",
+   "bird_feeder",
+   "sparrow",
+   "winter_snow_tree"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "open_book",
+   "bird_feeder",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan Ağtük qışdan soruşur"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Qış necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qışda kim qalır?",
+    "Yeni il gəlir",
+    "Oyun: \"Qarda izlər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun qış haqqında olduğunu deyir; qışın əlamətlərini (qar, soyuq) sadalayır; qışda yemə ehtiyacı olan quşlara qayğı göstərməyi anlayır.",
+  "materials": "M.Dilbazinin \"Ay burda qışlayanlar\" şeiri olan kitab, oyuncaq dovşan, qış şəkilləri (qar, ağac, yemlik), quş və heyvan şəkilləri, ağ parça (qar), dən qabı.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 9 dəq, Yekun 4 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Şeirdə adı çəkilənləri kitabdan yoxlayın. Sözlük işi: qışlamaq, soyuq, qar, yem. Həftənin teması: \"Yeni il gəlir\", \"Qışın əlamətləri\"."
+ },
+ "motivation": {
+  "title": "Dovşan Ağtük qışdan soruşur",
+  "sub": "Qar yağır, soyuqdur.",
+  "scene": [
+   "rabbit",
+   "snowflake",
+   "sparkles"
+  ],
+  "bubble": "Qışda kim qalır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağtük!\""
+   ],
+   [
+    "Ağtük soruşur",
+    "\"Qışda kim qalır?\""
+   ],
+   [
+    "Cavabı axtarırıq",
+    "\"Şeirə qulaq asaq!\""
+   ]
+  ],
+  "teacher": "oyuncaq dovşanı göstərir, qar şəkli ilə birlikdə.",
+  "child": "dovşanı salamlayır, qar dənəciyini göstərir.",
+  "notes": "Müəllim: \"Ağtük qışda kimlərin burada qaldığını bilmək istəyir. Gəlin, M.Dilbazinin şeirinə qulaq asaq.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Ay burda qışlayanlar\"",
+  "sub": "M.Dilbazi. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "snowflake",
+    "Qış"
+   ],
+   [
+    "sparrow",
+    "Qışlayan quş"
+   ],
+   [
+    "bird_feeder",
+    "Yemlik"
+   ]
+  ],
+  "facts": [
+   "Şeir qışda qalan canlılar haqqındadır",
+   "Qışda quşlara yem lazımdır"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, şəkilləri göstərir.",
+  "child": "dinləyir, şəkildə quşu və qarı göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun: əvvəl dinləsinlər, sonra şəkillərlə. Uşaqlar adı çəkilənləri şəkildə tapsın. Müəllim: \"Şeirdə kimlər qışda qalır?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "snowflake"
+   ],
+   [
+    "Qışda hava necədir?",
+    "cold_face"
+   ],
+   [
+    "Quşlara nə veririk?",
+    "bird_feeder"
+   ],
+   [
+    "Qışda kim burada qalır?",
+    "sparrow"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qış haqqında. 2) Soyuq, qarlı. 3) Dən, yem. 4) Sərçə, qarğa (şeirdəkilər kitabdan yoxlanılır)."
+ },
+ "more": {
+  "title": "Qış necədir?",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "snowflake",
+    "Qar",
+    "Ağ, yumşaq, soyuq."
+   ],
+   [
+    "winter_snow_tree",
+    "Ağac",
+    "Qarla örtülüdür."
+   ],
+   [
+    "icicles",
+    "Buz",
+    "Damdan asılır."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda nə görürük?\"",
+  "child": "\"Soyuqdur\" deyir, özünü qucaqlayır.",
+  "notes": "Söz + jest: qar — barmaqlar aşağı enir; soyuq — özünü qucaqlayır; buz — əllərlə sivri forma. Buza əl vurmağa ehtiyatlı yanaşırıq."
+ },
+ "life": {
+  "title": "Qışlayanlara kömək",
+  "sub": "Qışda onlara nə veririk?",
+  "items": [
+   [
+    "bird_feeder",
+    "Yemlik"
+   ],
+   [
+    "wheat_ears",
+    "Dən"
+   ],
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "birdhouse",
+    "Quş evi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kimə nə veririk?\"",
+  "child": "adlandırır: \"Quşa dən, dovşana kök veririk.\"",
+  "notes": "Həftənin teması: \"Qışın əlamətləri\". Tərbiyəvi an: qışda heyvan və quşlar yem tapmır, biz kömək edirik."
+ },
+ "task1": {
+  "title": "Qışda kim qalır?",
+  "sub": "Kimin yeməyi hansıdır?",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "sparrow",
+    "Sərçə",
+    "Dən yeyir."
+   ],
+   [
+    "rabbit",
+    "Dovşan",
+    "Kök yeyir."
+   ],
+   [
+    "squirrel",
+    "Dələ",
+    "Ehtiyatını yeyir."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Bu nə yeyir?\"",
+  "child": "heyvanı yeminin yanına qoyur: \"Dovşan kök yeyir.\"",
+  "notes": "Uşaq heyvanı yeminə uyğun qoyur. Səhv edərsə, müəllim yemə baxıb: \"Dovşan dənlə doymur, nə yeyir?\" deyir."
+ },
+ "task2": {
+  "title": "Yeni il gəlir",
+  "sub": "Bayrama hazırlaşırıq.",
+  "cards": [
+   [
+    "christmas_tree",
+    "Yolka",
+    "Bəzəyirik."
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə",
+    "Dostlara veririk."
+   ],
+   [
+    "star",
+    "Ulduz",
+    "Yolkanın başında."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yeni ildə nə edirik?\"",
+  "child": "adlandırır: \"Yolkanı bəzəyirik.\"",
+  "notes": "Həftənin teması: \"Yeni il gəlir\". Uşaqlar bayramda sevdikləri şeyi deyir. Yolka bəzəklərini ağıza almırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Qarda izlər\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "rabbit",
+   "footprints",
+   "snowflake",
+   "winter_snow_tree"
+  ],
+  "caption": "Ağ parça — qar, ayaq izləri — yol",
+  "steps": [
+   [
+    "\"Qar yağır!\"",
+    "Barmaqlarla qar dənəsi çəkirik."
+   ],
+   [
+    "\"İzlər görünür!\"",
+    "İz kağızlarının üstü ilə gəzirik."
+   ],
+   [
+    "\"Yemlik!\"",
+    "Dəni yemliyə qoyuruq."
+   ]
+  ],
+  "rule": "qaçmırıq, iz kağızlarını yavaş basırıq.",
+  "teacher": "ağ parçanı açır, izləri düzür.",
+  "child": "izlərlə gedir, dən kartını yemliyə qoyur.",
+  "notes": "Kağız izləri sürüşkən olmasın deyə döşəməyə yapışdırın. 3 dəfə təkrar edin, hər dəfə izlərin yolunu dəyişin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Şeiri dinlədik",
+    "open_book"
+   ],
+   [
+    "Qış soyuq və qarlıdır",
+    "snowflake"
+   ],
+   [
+    "Qışlayanlara dən veririk",
+    "bird_feeder",
+    "sparrow"
+   ],
+   [
+    "Yeni il gəlir",
+    "christmas_tree"
+   ]
+  ],
+  "question": "Qışda quşlara necə kömək edirik?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, qışın bir əlamətini deyir.",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Qışda kimlər qalır?\" Valideynlərə: evin pəncərəsinə və ya həyətə yemlik asıb quşlara dən versinlər."
+ },
+ "final": {
+  "line1": "Qışlayanlara",
+  "line2": "kömək edirik!",
+  "chant": "\"Qar yağır, hava soyuq — quşa dən, dovşana kök!\"",
+  "hero": "rabbit",
+  "row": [
+   "bird_feeder",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Dovşan Ağtük deyir: \"İndi bilirəm, qışda kimlər qalır! Sağ olun, dostlar!\""
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "aquarium": {
+  "desc": "small rectangular glass fish tank with water, green water plants, pebbles and two small fish",
+  "used": [
+   "t37",
+   "t38"
+  ]
+ },
+ "plasticine": {
+  "desc": "set of colorful modelling clay (plasticine) bars and a few rolled balls",
+  "used": [
+   "t38",
+   "t42",
+   "t46",
+   "t50",
+   "t54",
+   "t58",
+   "t62",
+   "t70"
+  ]
+ },
+ "apartment_building": {
+  "desc": "tall multi-storey apartment building with many windows, simple cartoon style",
+  "used": [
+   "t40",
+   "t68"
+  ]
+ },
+ "colored_paper": {
+  "desc": "small stack of colorful craft paper sheets (red, yellow, blue, green)",
+  "used": [
+   "t40",
+   "t51",
+   "t52",
+   "t55",
+   "t56",
+   "t59",
+   "t60",
+   "t64",
+   "t68"
+  ]
+ },
+ "glue_stick": {
+  "desc": "children's glue stick with cap off",
+  "used": [
+   "t40",
+   "t43",
+   "t48",
+   "t51",
+   "t52",
+   "t55",
+   "t56",
+   "t59",
+   "t60",
+   "t63",
+   "t64",
+   "t68"
+  ]
+ },
+ "paper_strips": {
+  "desc": "bundle of colorful paper strips for crafts",
+  "used": [
+   "t40",
+   "t48",
+   "t52",
+   "t56",
+   "t60",
+   "t63",
+   "t64",
+   "t68"
+  ]
+ },
+ "saucer": {
+  "desc": "small round white ceramic saucer plate, empty, slightly tilted view",
+  "used": [
+   "t42"
+  ]
+ },
+ "paper_napkin": {
+  "desc": "folded white paper napkin",
+  "used": [
+   "t43"
+  ]
+ },
+ "wooden_fence": {
+  "desc": "short section of simple wooden picket fence",
+  "used": [
+   "t47"
+  ]
+ },
+ "birdhouse": {
+  "desc": "small wooden birdhouse with round entrance hole, little perch stick and pitched roof",
+  "used": [
+   "t51"
+  ]
+ },
+ "semeni": {
+  "desc": "Novruz semeni: green wheat sprouts growing in a small round plate tied with a red ribbon",
+  "used": [
+   "t53",
+   "t54",
+   "t55"
+  ]
+ },
+ "xoncha_tray": {
+  "desc": "Novruz holiday tray (xonça): round tray with green semeni in the middle, colored eggs, candles and pastries around",
+  "used": [
+   "t53",
+   "t54"
+  ]
+ },
+ "swallow_bird": {
+  "desc": "barn swallow bird with dark blue back, red throat and forked tail, flying",
+  "used": [
+   "t54",
+   "t69",
+   "t70"
+  ]
+ },
+ "kosa_hat": {
+  "desc": "traditional Novruz Kosa character hat: tall pointed felt hat, light brown/white, folk style",
+  "used": [
+   "t55"
+  ]
+ },
+ "paper_semicircle": {
+  "desc": "flat red paper semicircle (half circle) cut-out for crafts",
+  "used": [
+   "t55"
+  ]
+ },
+ "matchbox": {
+  "desc": "small closed empty matchbox, plain cardboard, no matches visible",
+  "used": [
+   "t59"
+  ]
+ },
+ "toy_pyramid": {
+  "desc": "children's stacking ring pyramid toy: colorful rings from big to small on a stick",
+  "used": [
+   "t60"
+  ]
+ },
+ "pomegranate": {
+  "desc": "ripe red pomegranate fruit, whole, with small crown on top",
+  "used": [
+   "t61"
+  ]
+ },
+ "radish": {
+  "desc": "one big round pink-white radish with green leaves on top",
+  "used": [
+   "t64"
+  ]
+ },
+ "two_story_house": {
+  "desc": "simple two-storey house with door, windows on both floors and triangular roof",
+  "used": [
+   "t67"
+  ]
+ },
+ "triangle_shape": {
+  "desc": "flat solid yellow triangle geometric shape",
+  "used": [
+   "t67"
+  ]
+ },
+ "sparrow": {
+  "desc": "small brown house sparrow, standing, side view",
+  "used": [
+   "t69",
+   "t70"
+  ]
+ }
+}

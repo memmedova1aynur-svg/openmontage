@@ -1,0 +1,301 @@
+{
+ "n": 7,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Payız\" şeiri (M.Seyidzadə)",
+ "slug": "b07-payiz-seyidzade-seir-4-5-yas",
+ "cover": {
+  "line1": "\"Payız\"",
+  "line2": "şeiri",
+  "size": 44,
+  "sub": "M.Seyidzadə · Kirpi Tikan ilə payızı gəzirik!",
+  "icons": [
+   "hedgehog",
+   "fallen_leaf",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "maple_leaf",
+   "mushroom",
+   "pumpkin",
+   "open_book"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "open_book",
+   "maple_leaf",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpi Tikan payız gəzir"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Payız necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yarpağın rəngi",
+    "Payızda nə geyinirik?",
+    "Oyun: \"Yarpaqlar uçur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun payız haqqında olduğunu deyir; payızın əlamətlərini (yarpaq saralır, yağış yağır, hava sərinləyir) adlandırır; yarpağı rənginə görə seçir.",
+  "materials": "M.Seyidzadənin \"Payız\" şeiri olan kitab, oyuncaq kirpi, quru payız yarpaqları (sarı, qırmızı, yaşıl), səbət, çətir, palto və çəkmə şəkilləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Şeiri 2 dəfə oxuyun. Sözlük işi: payız, yarpaq, sərin, çətir. Həftənin teması: \"Payızda təbiət\", \"Payıza səyahət\". Təhlükəsizlik: yarpaqları, kiçik əşyaları ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Kirpi Tikan gəzir",
+  "sub": "Meşədə yarpaq töküldü.",
+  "scene": [
+   "hedgehog",
+   "fallen_leaf",
+   "sparkles"
+  ],
+  "bubble": "Yarpaqlar yerə düşür!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tikan!\""
+   ],
+   [
+    "Kirpi danışır",
+    "\"Ağaclar sarı oldu.\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, payız şeirini dinləyək!\""
+   ]
+  ],
+  "teacher": "oyuncaq kirpini göstərir, yarpaq səbətini gətirir.",
+  "child": "kirpini salamlayır, yarpaq götürür.",
+  "notes": "Müəllim: \"Tikan payız meşəsində gəzir. Yarpaqlar sarı, qırmızı olub. Payız haqqında gözəl şeir var, gəlin, dinləyək!\""
+ },
+ "concept": {
+  "title": "Şeir: \"Payız\"",
+  "sub": "M.Seyidzadə. Dinləyirik və baxırıq.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "autumn_tree",
+    "Payız ağacı"
+   ],
+   [
+    "fallen_leaf",
+    "Sarı yarpaq"
+   ],
+   [
+    "umbrella_with_rain_drops",
+    "Yağış, çətir"
+   ]
+  ],
+  "facts": [
+   "Şeir payız fəsli haqqındadır",
+   "Payızda yarpaqlar saralıb düşür"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, sonra şəkilləri göstərir.",
+  "child": "sakit dinləyir, payız şəklini göstərir.",
+  "notes": "Əvvəl uşaqlar sadəcə dinləsin, ikinci oxunuşda şəkillərə baxsınlar. Müəllim: \"Şeir hansı fəsil haqqındadır? Payızda nə dəyişir?\" Əzbərləmək tələb olunmur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir hansı fəsil haqqındadır?",
+    "autumn_tree"
+   ],
+   [
+    "Yarpaqlar hansı rəngə çevrilir?",
+    "maple_leaf"
+   ],
+   [
+    "Payızda yağış yağanda nə açırıq?",
+    "umbrella"
+   ],
+   [
+    "Payızda nə yetişir?",
+    "pumpkin"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, şəkli göstərir.",
+  "notes": "Cavablar: 1) Payız haqqında. 2) Sarı, qırmızı. 3) Çətir. 4) Meyvə, qabaq, üzüm. Cavabı tam cümlə ilə təkrar edin: \"Payızda yarpaqlar saralır.\""
+ },
+ "more": {
+  "title": "Payız necədir?",
+  "sub": "Payızın əlamətləri.",
+  "cols": [
+   [
+    "fallen_leaf",
+    "Yarpaq düşür",
+    "Ağacdan yerə enir."
+   ],
+   [
+    "cloud_with_rain",
+    "Yağış yağır",
+    "Hava sərin olur."
+   ],
+   [
+    "mushroom",
+    "Göbələk",
+    "Meşədə bitir."
+   ]
+  ],
+  "teacher": "hər əlaməti jestlə göstərir: yarpaq enir — barmaqlar aşağı.",
+  "child": "\"yarpaq\", \"yağış\", \"göbələk\" deyir.",
+  "notes": "Söz + jest: yağış — barmaqlar yağır; sərin — qollar bədənə sarılır. Sözlük: payız, yarpaq, sərin. Meşədə tanımadığımız göbələyi yemirik və toxunmuruq."
+ },
+ "life": {
+  "title": "Payızda nə geyinirik?",
+  "sub": "Hava sərindir.",
+  "items": [
+   [
+    "coat",
+    "Palto"
+   ],
+   [
+    "umbrella",
+    "Çətir"
+   ],
+   [
+    "hiking_boot",
+    "Çəkmə"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sərin olanda palto geyinirik.\"",
+  "child": "şəkli adlandırır: \"Yağışda çətir lazımdır.\"",
+  "notes": "Həftənin teması: \"Payızda təbiət\", \"Payıza səyahət\". Tərbiyəvi an: yağışda gölməçəyə girmirik, isti geyinirik ki, xəstələnməyək."
+ },
+ "task1": {
+  "title": "Yarpağın rəngi",
+  "sub": "Yarpağı rənginə görə seç.",
+  "corner": "maple_leaf",
+  "cards": [
+   [
+    "fallen_leaf",
+    "Sarı yarpaq",
+    "Sarı qutuya qoy."
+   ],
+   [
+    "maple_leaf",
+    "Qırmızı yarpaq",
+    "Qırmızı qutuya qoy."
+   ],
+   [
+    "leafy_green",
+    "Yaşıl yarpaq",
+    "Yaşıl qutuya qoy."
+   ]
+  ],
+  "teacher": "yarpaqları qarışıq qoyur, rəngli qutuları göstərir.",
+  "child": "yarpağı götürüb rənginə uyğun qutuya qoyur.",
+  "notes": "Yarpaqlar quru və təmiz olsun. Uşaq qoyanda rəngi deyir: \"Bu sarıdır.\" Çətin olsa, müəllim iki yarpağı yan-yana qoyur."
+ },
+ "task2": {
+  "title": "Şeirin əhvalı",
+  "sub": "Payız qəmgindir, yoxsa gözəldir?",
+  "corner": "fallen_leaf",
+  "cards": [
+   [
+    "smiling_face",
+    "Gözəl",
+    "Rənglər parlaqdır."
+   ],
+   [
+    "cloud_with_rain",
+    "Yağışlı",
+    "Hava sərindir."
+   ],
+   [
+    "raising_hands",
+    "Göstər!",
+    "Üz və əllərlə."
+   ]
+  ],
+  "teacher": "şeirdən bir hissəni yenidən oxuyur: \"Necə səslənir?\"",
+  "child": "üz ifadəsi ilə göstərir: gülür və ya sakit dayanır.",
+  "notes": "İzah edin: şeirin səsi onun əhvalına uyğun olur. Bacaran uşaq şeirdən bir sözü ifadəli təkrar etsin. Cavab dəqiq olmaya bilər, uşağın fikri qəbul edilir."
+ },
+ "game": {
+  "title": "Oyun: \"Yarpaqlar uçur\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "fallen_leaf",
+   "maple_leaf",
+   "autumn_tree"
+  ],
+  "caption": "Uşaqlar — yarpaqlar",
+  "steps": [
+   [
+    "\"Külək əsdi!\"",
+    "Qollar yarpaq kimi yelləyir."
+   ],
+   [
+    "\"Yarpaq düşür!\"",
+    "Yavaş-yavaş çömbəlirik."
+   ],
+   [
+    "\"Kirpi gəldi!\"",
+    "Hərə öz rəngli kartının yanında dayanır."
+   ]
+  ],
+  "rule": "qaçmırıq, yerdə kartlara basmırıq.",
+  "teacher": "rəngli kartları döşəyir, komanda verir.",
+  "child": "komandaya görə hərəkət edir, kartı tapır.",
+  "notes": "3 dəfə təkrar edin. Çömbələndə yavaş oturun. Sonda Tikan deyir: \"Yarpaqlar yerə yatdı, mən də yatım!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Payız\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Payızda yarpaqlar saralıb düşür",
+    "fallen_leaf",
+    "maple_leaf"
+   ],
+   [
+    "Payızda sərin olur, çətir lazımdır",
+    "umbrella"
+   ],
+   [
+    "Yarpağı rənginə görə seçdik",
+    "autumn_tree"
+   ]
+  ],
+  "question": "Payızda nə dəyişir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, yarpaq şəklini göstərir.",
+  "notes": "Refleksiya: \"Payızı necə tanıyırıq?\" Valideynlərə: gəzintidə uşaqla yarpaq toplasınlar, rənglərini birlikdə desinlər."
+ },
+ "final": {
+  "line1": "Payız kimi",
+  "line2": "rəngarəng ol!",
+  "chant": "\"Yarpaq düşdü, yağış yağdı, payız gəldi!\"",
+  "hero": "hedgehog",
+  "row": [
+   "maple_leaf",
+   "mushroom",
+   "clapping_hands"
+  ],
+  "notes": "Tikan uşaqlara təşəkkür edir: \"Payızı çox sevdim, sağ olun!\""
+ }
+}

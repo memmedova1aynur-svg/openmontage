@@ -1,0 +1,303 @@
+{
+ "n": 45,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Topu hündürə atıb tutmaq",
+ "slug": "f45-topu-hundure-atib-tutmaq-3-4-yas",
+ "cover": {
+  "line1": "Topu atıb",
+  "line2": "tutmaq",
+  "size": 46,
+  "sub": "Tülkü Qızılquyruq meşədə top oynayır!",
+  "icons": [
+   "fox",
+   "beach_ball",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bear",
+   "wolf",
+   "evergreen_tree",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "fox",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tülkü gəldi",
+    "İsinmə: \"Meşə heyvanları\""
+   ],
+   [
+    "Necə atırıq?",
+    "Necə tuturuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "At — tut",
+    "Əl çal — tut",
+    "Oyun: \"Tülkünün topu\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu iki əllə başından bir az hündürə (30–50 sm) atır və düşəndə iki əllə, döşə sıxmadan tutur; topa baxaraq hərəkət edir.",
+  "materials": "oyuncaq tülkü, hər uşağa orta ölçülü yüngül top (diametri 15–20 sm), meşə heyvanları şəkilləri (ayı, tülkü, canavar), səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Uşaqlar bir-birindən 2 m aralı dayanır. Yüngül top seçilir ki, üzə dəysə ağrıtmasın. Topu çox hündürə atmırıq."
+ },
+ "motivation": {
+  "title": "Tülkü topu tuta bilmir!",
+  "sub": "Top hər dəfə yerə düşür.",
+  "scene": [
+   "fox",
+   "beach_ball",
+   "evergreen_tree"
+  ],
+  "bubble": "Topu atıram — o qaçır! Kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qızılquyruq: \"Salam, dostlar!\""
+   ],
+   [
+    "Meşəni xatırlayırıq",
+    "Ayı, tülkü, canavar meşədə yaşayır."
+   ],
+   [
+    "İsinirik",
+    "Ayı kimi, tülkü kimi yeriyirik."
+   ]
+  ],
+  "teacher": "tülkünü göstərir, isinmə aparır: \"ayı\", \"tülkü\" yerişi, qol fırlatma.",
+  "child": "heyvanları təqlid edərək yeriyir.",
+  "notes": "\"Meşədə heyvanlar oynamağı sevir. Tülkü topu tutmağı öyrənmək istəyir.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Necə atıb tuturuq?",
+  "sub": "Bir az yuxarı atırıq — iki əllə tuturuq.",
+  "visual": [
+   [
+    "person_standing",
+    "Top döşdə"
+   ],
+   [
+    "up_arrow",
+    "Yuxarı at"
+   ],
+   [
+    "eyes",
+    "Topa bax"
+   ],
+   [
+    "palms_up_together",
+    "Tut!"
+   ]
+  ],
+  "facts": [
+   "Topu başdan bir az hündürə atırıq",
+   "Tutanda barmaqları açırıq"
+  ],
+  "teacher": "topu az hündürə atıb tutaraq hərəkəti yavaş göstərir.",
+  "child": "əlləri \"səbət\" kimi açır, yerində təkrar edir.",
+  "notes": "Başlanğıc: ayaqlar aralı, top döş qarşısında iki əldə. Hərəkət: topu yuxarı atırıq, gözümüzlə izləyirik, iki əllə tuturuq. Nəfəs: atanda nəfəs veririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Tülkü harada yaşayır?",
+    "evergreen_tree"
+   ],
+   [
+    "Topu necə atırıq?",
+    "up_arrow"
+   ],
+   [
+    "Hara baxırıq?",
+    "eyes"
+   ],
+   [
+    "Meşədə daha kim var?",
+    "wolf"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Meşədə. 2) İki əllə, yuxarı. 3) Topa. 4) Ayı, canavar, dovşan, dələ."
+ },
+ "more": {
+  "title": "Az və çox hündür",
+  "sub": "Top nə qədər hündürə getsin?",
+  "cols": [
+   [
+    "down_arrow",
+    "Alçaq",
+    "Top əldən az qalxır."
+   ],
+   [
+    "up_arrow",
+    "Bir az hündür",
+    "Başdan bir az yuxarı."
+   ],
+   [
+    "prohibited",
+    "Çox hündür",
+    "Tutmaq çətindir!"
+   ]
+  ],
+  "teacher": "üç cür atır, uşaqlarla birlikdə \"ən yaxşısını\" seçir.",
+  "child": "\"bir az hündür\" seçir, əli ilə hündürlüyü göstərir.",
+  "notes": "Çox hündür atılan top üzə, başa düşə bilər. Ən yaxşısı — başdan bir az yuxarı."
+ },
+ "life": {
+  "title": "Meşə heyvanları",
+  "sub": "Kim meşədə yaşayır?",
+  "items": [
+   [
+    "bear",
+    "Ayı"
+   ],
+   [
+    "fox",
+    "Tülkü"
+   ],
+   [
+    "wolf",
+    "Canavar"
+   ],
+   [
+    "squirrel",
+    "Dələ"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ayı böyükdür, tülkünün quyruğu uzundur.\"",
+  "child": "heyvanı adlandırır, bir əlamətini deyir.",
+  "notes": "Həftənin mövzusu: meşə heyvanları. Meşədə vəhşi heyvanlara yaxınlaşmırıq."
+ },
+ "task1": {
+  "title": "At — tut!",
+  "sub": "Hərə öz topu ilə, öz yerində.",
+  "corner": "fox",
+  "cards": [
+   [
+    "beach_ball",
+    "Hazırla",
+    "Top döşdə, iki əldə."
+   ],
+   [
+    "up_arrow",
+    "At",
+    "Bir az yuxarı."
+   ],
+   [
+    "palms_up_together",
+    "Tut",
+    "İki əllə tut."
+   ]
+  ],
+  "teacher": "\"Bir — at, iki — tut!\" deyə ritm verir, tuta bilməyənə yaxınlaşır.",
+  "child": "topu atır, tutmağa çalışır, 5–6 dəfə təkrar edir.",
+  "notes": "Tuta bilməyən uşağa: \"Bir az alçaq at.\" Top düşsə — sakitcə götürürük. Hər uğur tərif olunur."
+ },
+ "task2": {
+  "title": "Əl çal — tut!",
+  "sub": "Atırıq, bir dəfə əl çalırıq, sonra tuturuq.",
+  "cards": [
+   [
+    "up_arrow",
+    "At",
+    "Topu yuxarı."
+   ],
+   [
+    "clapping_hands",
+    "Əl çal",
+    "Bir dəfə — şap!"
+   ],
+   [
+    "palms_up_together",
+    "Tut",
+    "İki əllə."
+   ]
+  ],
+  "teacher": "hərəkəti göstərir, əvvəl əl çalmadan, sonra əl çalaraq.",
+  "child": "topu atır, əl çalır, tutmağa çalışır.",
+  "notes": "Çətinləşdirmə yalnız bacaranlar üçündür. Qalanları birinci tapşırığı davam etdirir. Uğursuzluq olarsa — tərif və təkrar."
+ },
+ "game": {
+  "title": "Oyun: \"Tülkünün topu\"",
+  "sub": "Tülkü topu atır — kim tutar? · 4 dəqiqə",
+  "scene": [
+   "fox",
+   "beach_ball",
+   "evergreen_tree",
+   "bear"
+  ],
+  "caption": "Uşaqlar dairədə, müəllim ortada",
+  "steps": [
+   [
+    "Dairədə dururuq",
+    "Hərə öz yerində, əllər hazır."
+   ],
+   [
+    "Tülkü adını deyir",
+    "Müəllim topu uşağa yuxarıdan atır."
+   ],
+   [
+    "Tut və qaytar",
+    "Uşaq tutur, iki əllə geri atır."
+   ]
+  ],
+  "rule": "adımızı eşidəndə tuturuq, topu qapmırıq.",
+  "teacher": "tülkünün adından uşağın adını deyib topu yumşaq atır.",
+  "child": "adını eşidir, topu tutur, geri qaytarır.",
+  "notes": "Hər uşaq 2 dəfə tutur. Top düşsə: \"Tülkü də səhv edir!\" — gülürük, yenidən. Hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu yuxarı atdıq",
+    "beach_ball",
+    "up_arrow"
+   ],
+   [
+    "Topa baxdıq",
+    "eyes"
+   ],
+   [
+    "İki əllə tutduq",
+    "palms_up_together"
+   ],
+   [
+    "Meşə heyvanlarını xatırladıq",
+    "fox",
+    "bear"
+   ]
+  ],
+  "question": "Neçə dəfə topu tuta bildin?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Tülkü yuvasına gedir\" — pəncə üstə yavaş yeriş, sonra oturub topu qucaqlayırıq, 3 nəfəs. Refleksiya: \"Topu neçə əllə tutduq?\""
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "top tutansan!",
+  "chant": "\"Atıram yuxarı — tuturam iki əllə, tülkü kimi çevikəm!\"",
+  "hero": "fox",
+  "row": [
+   "beach_ball",
+   "evergreen_tree",
+   "clapping_hands"
+  ],
+  "notes": "Qızılquyruq deyir: \"İndi mən də topu tuta bilirəm — sağ olun!\""
+ }
+}

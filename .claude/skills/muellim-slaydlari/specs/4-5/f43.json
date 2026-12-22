@@ -1,0 +1,299 @@
+{
+ "n": 43,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Panda Pandi mətbəxdə müvazinət saxlayır",
+ "slug": "f43-panda-pandinin-metbexi-muvazinet-4-5-yas",
+ "cover": {
+  "line1": "Boşqabla gedirik,",
+  "line2": "müvazinət saxlayırıq!",
+  "size": 38,
+  "sub": "Panda Pandi bağçada aşpaz olub!",
+  "icons": [
+   "panda",
+   "cooking_pot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "saucer",
+   "gym_bench",
+   "hoop",
+   "plastic_bottle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "panda",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pandi mətbəxə çağırır"
+   ],
+   [
+    "İsinmə: \"Aşpaz hərəkətləri\"",
+    "Müvazinət nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Skamyada yeriş",
+    "Bir ayaq üstündə dur",
+    "Oyun: \"Süfrəyə aparırıq\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq alçaq skamyada boşqab (yüngül) tutub 3–4 addım yeriyir, 3–5 saniyə bir ayaq üstündə dayanır; \"müvazinət, düz, yavaş\" sözlərini bilir.",
+  "materials": "oyuncaq panda, 2 alçaq skamya, plastik boşqab və ya nimçə, 2 döşək, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Skamya alçaq (10–15 sm) və sürüşməsin; yanında döşək olsun; müəllim uşağa əl verməyə hazır dayanır. Yalnız plastik boşqab, şüşə-keramika olmasın."
+ },
+ "motivation": {
+  "title": "Pandi mətbəxə çağırır!",
+  "sub": "Aşpaz boşqabı düşürməməlidir.",
+  "scene": [
+   "panda",
+   "cooking_pot",
+   "saucer"
+  ],
+  "bubble": "Boşqabı yavaş aparın, düşməsin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pandi: \"Salam, kömək edərsiniz?\""
+   ],
+   [
+    "Yolu göstəririk",
+    "\"Skamya — dar körpüdür.\""
+   ],
+   [
+    "İsinirik",
+    "\"Aşpaz hərəkətləri\": qarışdırırıq."
+   ]
+  ],
+  "teacher": "pandanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Pandiyə kömək edəcəyini deyir, isinir.",
+  "notes": "İsinmə \"Aşpaz hərəkətləri\": qazanı qarışdırırıq (qollar dairə), xəmir yoğururuq, yerində bir ayaq üstündə dayanırıq, çiyinləri fırladırıq."
+ },
+ "concept": {
+  "title": "Müvazinət nədir?",
+  "sub": "Yıxılmadan dayanmaq.",
+  "visual": [
+   [
+    "balance_beam",
+    "Alçaq körpü"
+   ],
+   [
+    "flamingo",
+    "Bir ayaq"
+   ],
+   [
+    "saucer",
+    "Boşqab"
+   ],
+   [
+    "eyes",
+    "Baxış"
+   ]
+  ],
+  "facts": [
+   "Gözlər irəlidə, qollar yanlara açıq",
+   "Yavaş addımlayırıq"
+  ],
+  "teacher": "skamyada yavaş yeriyib göstərir.",
+  "child": "müəllimi təkrar edir.",
+  "notes": "Müəllim: \"Qollar yanlara — qanad kimi. Gözlər irəlidə, ayağa yox.\" Boşqabı bir əlin ovucunda saxlayırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pandi kimdir?",
+    "panda"
+   ],
+   [
+    "Skamyada qollar necə olur?",
+    "gym_bench"
+   ],
+   [
+    "Bir ayaq üstündə kim dayanır?",
+    "flamingo"
+   ],
+   [
+    "Boşqabı necə tuturuq?",
+    "saucer"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Aşpaz. 2) Yanlara açıq. 3) Flaminqo. 4) Ovucda, düz."
+ },
+ "more": {
+  "title": "Müvazinət qaydaları",
+  "sub": "Üç sirri bil.",
+  "cols": [
+   [
+    "eyes",
+    "Baxış",
+    "İrəliyə."
+   ],
+   [
+    "open_hands",
+    "Qollar",
+    "Yanlara açıq."
+   ],
+   [
+    "footprints",
+    "Addım",
+    "Yavaş və kiçik."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, yanda dayanır.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Skamyadan düşəndə döşəkə yumşaq enirik. Qorxan uşaq müəllimin əlindən tutur. Boşqab düşərsə, sakitcə götürüb yenidən başlayırıq."
+ },
+ "life": {
+  "title": "Mətbəxdə nə var?",
+  "sub": "Qab-qacaq təmiz olmalıdır.",
+  "items": [
+   [
+    "saucer",
+    "Boşqab"
+   ],
+   [
+    "spoon",
+    "Qaşıq"
+   ],
+   [
+    "cooking_pot",
+    "Qazan"
+   ],
+   [
+    "teapot",
+    "Çaydan"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Süfrədə nə lazımdır?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: qabları ehtiyatla tuturuq, süfrədə səliqəli oluruq."
+ },
+ "task1": {
+  "title": "Skamyada yeriş!",
+  "sub": "Boşqabı düşürmə.",
+  "corner": "panda",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamya",
+    "Düz yeri."
+   ],
+   [
+    "saucer",
+    "Boşqab",
+    "Ovucda saxla."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Sona çat."
+   ]
+  ],
+  "teacher": "skamyanın yanında dayanır, lazım olsa əl verir.",
+  "child": "skamyada boşqabla yeriyir.",
+  "notes": "Skamya alçaq, yanında döşək. Hər uşaq 2 dəfə yeriyir. Boşqabı hər dəfə birinci əlində, ikinci dəfə o biri əlində tutur."
+ },
+ "task2": {
+  "title": "Flaminqo kimi!",
+  "sub": "Bir ayaq üstündə dur.",
+  "cards": [
+   [
+    "flamingo",
+    "Flaminqo",
+    "Bir ayağı qaldır."
+   ],
+   [
+    "hourglass_not_done",
+    "Say",
+    "3–5 saniyə."
+   ],
+   [
+    "person_standing",
+    "Dəyiş",
+    "O biri ayaq."
+   ]
+  ],
+  "teacher": "flaminqonu göstərir, birlikdə saniyələri sayır.",
+  "child": "bir ayaq üstündə dayanır, ayağı dəyişir.",
+  "notes": "Dəstək üçün divar və ya stul yanında olsun. Hər ayaq üstündə 3–5 saniyə. Yıxılan uşağı \"yenə cəhd edək\" deyə cəsarətləndiririk."
+ },
+ "game": {
+  "title": "Oyun: \"Süfrəyə aparırıq\"",
+  "sub": "Müvazinət və diqqət · 4 dəqiqə",
+  "scene": [
+   "panda",
+   "gym_bench",
+   "saucer",
+   "dining_table"
+  ],
+  "caption": "Skamya — körpü, masa — süfrədir",
+  "steps": [
+   [
+    "Boşqabı götür",
+    "Skamyanın başında."
+   ],
+   [
+    "Körpüdən keç",
+    "Qollar yanlara açıq."
+   ],
+   [
+    "Süfrəyə qoy",
+    "Təşəkkür al, geri qayıt."
+   ]
+  ],
+  "rule": "skamyada itələşmirik, növbəni gözləyirik.",
+  "teacher": "boşqabları düzür, fit çalır.",
+  "child": "boşqabı skamyadan keçirib süfrəyə qoyur.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Sonda uşaqlar boşqabları yığıb nimçədə saxlayırlar."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Skamyada yeridik",
+    "gym_bench"
+   ],
+   [
+    "Boşqab apardıq",
+    "saucer"
+   ],
+   [
+    "Flaminqo olduq",
+    "flamingo"
+   ],
+   [
+    "Pandiyə kömək etdik",
+    "panda"
+   ]
+  ],
+  "question": "Müvazinət saxlamaq çətin idi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Panda yatır\" — uşaqlar yerdə əyləşib sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən müvazinətli",
+  "line2": "aşpazsan!",
+  "chant": "\"Yavaş, düz, yanlara qol — süfrə hazırdır!\"",
+  "hero": "panda",
+  "row": [
+   "saucer",
+   "gym_bench",
+   "clapping_hands"
+  ],
+  "notes": "Pandi: \"Süfrəmiz hazırdır! Hamınıza afiyət olsun.\""
+ }
+}

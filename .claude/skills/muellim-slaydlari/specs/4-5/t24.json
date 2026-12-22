@@ -1,0 +1,302 @@
+{
+ "n": 24,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Qurbağa\" (quraşdırma)",
+ "slug": "t24-qurbaga-qurasdirma-4-5-yas",
+ "cover": {
+  "line1": "Qurbağa",
+  "line2": "quraşdıraq!",
+  "size": 42,
+  "sub": "Qurbağa Qırt gölməçədə evini axtarır!",
+  "icons": [
+   "frog",
+   "puddle_rain",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "green_square",
+   "lotus",
+   "bug",
+   "water_wave"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "building_blocks",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbağa gölməçədə"
+   ],
+   [
+    "Qurbağa necədir?",
+    "Qurbağa hara hoppanır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və ayaqlar",
+    "Göz və ağız",
+    "Oyun: \"Gölməçədə qurbağalar\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yaşıl konstruktor hissələrindən qurbağanın gövdəsini və 4 ayağını quraşdırır; göz və ağız əlavə edir; \"qurbağa\", \"gölməçə\", \"hoppanır\", \"yaşıl\" sözlərini işlədir.",
+  "materials": "yaşıl və qırmızı konstruktor hissələri (kublar, yastı detallar), ağ kağız gözlər, yapışqan lent, mavi kağız gölməçə; oyuncaq qurbağa, qurbağa şəkli.",
+  "notes": "Həftənin mövzusu: «Peşələr / Böyüyəndə mən». Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Böyüyəndə mən memar, usta və ya mühəndis ola bilərəm — quraşdırma buna yaxın işdir. Qurbağa quruda və suda yaşayır. Təhlükəsizlik: hissələri atmırıq, kiçik detalları ağıza, burna, qulağa salmırıq; tikilini yoldaşın üstünə yıxmırıq; oyun zamanı hoppananda halqalar arasında məsafə saxlayırıq."
+ },
+ "motivation": {
+  "title": "Qurbağa gölməçədə",
+  "sub": "Yaşıl qonaq gəlib.",
+  "scene": [
+   "frog",
+   "puddle_rain",
+   "sparkles"
+  ],
+  "bubble": "Qırt-qırt! Mən Qurbağa Qırtam. Gölməçəm quruyub, evimi axtarıram! Mənə qurbağa düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qurbağa kimi çömbəlirik."
+   ],
+   [
+    "Gölməçəyə baxırıq",
+    "Qurbağa hoppanır."
+   ],
+   [
+    "Quraşdıraq!",
+    "Qurbağa hazır olsun."
+   ]
+  ],
+  "teacher": "qurbağanı və gölməçə şəklini göstərir.",
+  "child": "qurbağaya baxır: \"qırt-qırt\" deyir.",
+  "notes": "Müəllim: \"Qurbağa suda və quruda yaşayır, hoppanır, böcək yeyir.\" Yaşıl rəngi təkrar edin."
+ },
+ "concept": {
+  "title": "Qurbağa necədir?",
+  "sub": "Yaşıl, hoppanan.",
+  "visual": [
+   [
+    "frog",
+    "Qurbağa"
+   ],
+   [
+    "green_square",
+    "Yaşıl gövdə"
+   ],
+   [
+    "eyes",
+    "Böyük gözlər"
+   ],
+   [
+    "bug",
+    "Yemək: böcək"
+   ]
+  ],
+  "facts": [
+   "Dörd ayağı var, hoppanır",
+   "Suda və quruda yaşayır"
+  ],
+  "teacher": "qurbağanın hissələrini göstərir: gövdə, ayaq, göz.",
+  "child": "hissələri göstərir.",
+  "notes": "Əsas sözlər: QURBAĞA, GÖLMƏÇƏ, GÖZ, AYAQ, HOPPANIR, YAŞIL. Müqayisə: arxa ayaqlar uzundur, ön ayaqlar qısadır.",
+  "corner": "frog"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qurbağa hansı rəngdədir?",
+    "green_circle"
+   ],
+   [
+    "Qurbağa necə hərəkət edir?",
+    "frog"
+   ],
+   [
+    "O nə yeyir?",
+    "bug"
+   ],
+   [
+    "O harada yaşayır?",
+    "puddle_rain"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yaşıl. 2) Hoppanır. 3) Böcək, milçək. 4) Gölməçədə, suda və quruda."
+ },
+ "more": {
+  "title": "Qurbağanı necə quraşdırırıq?",
+  "sub": "Gövdə → ayaqlar → üz.",
+  "cols": [
+   [
+    "building_blocks",
+    "1. Gövdə",
+    "3–4 yaşıl kub yan-yana."
+   ],
+   [
+    "foot",
+    "2. Ayaqlar",
+    "4 ayaq: 2 arxa, 2 ön."
+   ],
+   [
+    "eyes",
+    "3. Üz",
+    "Gözlər və ağız."
+   ]
+  ],
+  "teacher": "bir hissəni nümunə göstərir.",
+  "child": "hissələri addım-addım yığır.",
+  "notes": "Gözlər qurbağanın başında yuxarıdadır — uşaqlara göstərin. Ağız qırmızı hissədən olsun."
+ },
+ "life": {
+  "title": "Gölməçədə kimlər yaşayır?",
+  "sub": "Su və yaşıl bitkilər.",
+  "items": [
+   [
+    "lotus",
+    "Nilufər"
+   ],
+   [
+    "fish",
+    "Balıq"
+   ],
+   [
+    "snail",
+    "İlbiz"
+   ],
+   [
+    "duck",
+    "Ördək"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ördək gölməçədə üzür.\"",
+  "child": "adını deyir, qurbağanın dostunu seçir.",
+  "notes": "Soruşun: \"Gölməçədə kim var?\" Real gölməçədə əlimizi yumuruq."
+ },
+ "task1": {
+  "title": "Gövdə və ayaqlar",
+  "sub": "Yaşıl hissələr.",
+  "corner": "building_blocks",
+  "cards": [
+   [
+    "green_square",
+    "Gövdə",
+    "Yaşıl kublar sıra ilə."
+   ],
+   [
+    "foot",
+    "Arxa ayaqlar",
+    "İkisi uzun."
+   ],
+   [
+    "footprints",
+    "Ön ayaqlar",
+    "İkisi qısa."
+   ]
+  ],
+  "teacher": "gövdəni quraşdırır, ayaqları göstərir.",
+  "child": "gövdə və 4 ayaq quraşdırır.",
+  "notes": "Ayaqları qatlanmış kimi düzəldin — qurbağa hoppanır. 4 ayağı sayın."
+ },
+ "task2": {
+  "title": "Göz və ağız",
+  "sub": "Qurbağa üzü.",
+  "corner": "eyes",
+  "cards": [
+   [
+    "eyes",
+    "Göz",
+    "İki ağ dairə."
+   ],
+   [
+    "red_circle",
+    "Ağız",
+    "Qırmızı hissə."
+   ],
+   [
+    "lotus",
+    "Nilufər",
+    "Gölməçədə yeri."
+   ]
+  ],
+  "teacher": "gözləri başa yapışdırır.",
+  "child": "göz və ağız yapışdırır, qurbağanı gölməçəyə qoyur.",
+  "notes": "Qurbağanı mavi kağız gölməçənin üstünə qoyun. Sonda \"qırt-qırt\" deyin."
+ },
+ "game": {
+  "title": "Oyun: \"Gölməçədə qurbağalar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "frog",
+   "hoop",
+   "puddle_rain",
+   "lotus"
+  ],
+  "caption": "Yerdə halqalar — gölməçələr",
+  "steps": [
+   [
+    "\"Qurbağalar çömbəldi\"",
+    "Halqanın yanında çömbəlirik."
+   ],
+   [
+    "\"Hoppan!\"",
+    "Halqaya yüngül hoppanırıq."
+   ],
+   [
+    "\"Sakitləşdik\"",
+    "Dərindən nəfəs alırıq."
+   ]
+  ],
+  "rule": "halqalar arası 1 m, hoppanma 10–15 sm.",
+  "teacher": "qurbağa-ana olur, \"hoppan\" və \"sakit\" sözlərini deyir.",
+  "child": "qurbağa kimi çömbəlir, halqaya hoppanır.",
+  "notes": "Hoppanmadan əvvəl dizləri bükürük, yumşaq düşürük. Halqanın kənarına basmırıq. 2–3 dəfə təkrar edin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qurbağa yaşıldır, hoppanır",
+    "frog"
+   ],
+   [
+    "Qurbağanın 4 ayağı var",
+    "foot"
+   ],
+   [
+    "Qurbağa gölməçədə yaşayır",
+    "puddle_rain"
+   ],
+   [
+    "Qurbağanı konstruktordan quraşdırdıq",
+    "building_blocks"
+   ]
+  ],
+  "question": "Sənin qurbağanın neçə ayağı var?",
+  "teacher": "qurbağaları gölməçəyə düzür.",
+  "child": "qurbağasını göstərir, ayaqları sayır.",
+  "notes": "Sərgi: \"Gölməçə\". Növbəti dərsdə oyuncaqlarımızı çəkəcəyik."
+ },
+ "final": {
+  "line1": "Yaşıl, yaşıl —",
+  "line2": "qurbağa hazır!",
+  "chant": "\"Qırt-qırt, qırt-qırt, qurbağa hoppanır, yaşıl, gözəl!\"",
+  "hero": "frog",
+  "row": [
+   "frog",
+   "building_blocks",
+   "clapping_hands"
+  ],
+  "notes": "Qurbağa Qırt: \"Qırt-qırt! Gölməçəm hazırdır, sağ olun!\""
+ }
+}

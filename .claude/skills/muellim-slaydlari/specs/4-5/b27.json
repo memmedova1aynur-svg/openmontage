@@ -1,0 +1,302 @@
+{
+ "n": 27,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Bahar bayramı\" (M.Dilbazi)",
+ "slug": "b27-bahar-bayrami-4-5-yas",
+ "cover": {
+  "line1": "\"Bahar",
+  "line2": "bayramı\"",
+  "size": 48,
+  "sub": "M.Dilbazi · Kirpi Tikancıq Novruza hazırlaşır!",
+  "icons": [
+   "hedgehog",
+   "semeni_plate",
+   "girl_national_dress",
+   "boy_national_dress"
+  ],
+  "row": [
+   "open_book",
+   "xoncha_tray",
+   "pakhlava",
+   "kosa_hat"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "open_book",
+   "xoncha_tray",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpinin hazırlığı"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Novruz nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bayram süfrəsi",
+    "Bayram geyimi",
+    "Oyun: \"Xonça gəzir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun bahar bayramı haqqında olduğunu deyir; Novruz atributlarını (səməni, xonça, paxlava) adlandırır; bayramda təbrik sözləri deyir.",
+  "materials": "M.Dilbazinin \"Bahar bayramı\" şeiri olan kitab, oyuncaq kirpi, səməni şəkli və ya real səməni, xonça şəkli, şirniyyat şəkilləri, milli geyim şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: Novruz, səməni, xonça, təbrik. Təhlükəsizlik: şirniyyatı yalnız müəllimin icazəsi ilə dadırıq; alova yaxınlaşmırıq (bayram tonqalı yalnız böyüklər üçündür)."
+ },
+ "motivation": {
+  "title": "Kirpi Tikancıq hazırlaşır",
+  "sub": "Novruz bayramı yaxınlaşır.",
+  "scene": [
+   "hedgehog",
+   "semeni_plate",
+   "sparkles"
+  ],
+  "bubble": "Bayram gəlir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tikancıq!\""
+   ],
+   [
+    "Kirpi göstərir",
+    "\"Bu səməni, bu xonça!\""
+   ],
+   [
+    "Soruşur",
+    "\"Bayramı sevirsiniz?\""
+   ]
+  ],
+  "teacher": "kirpini göstərir, onun adından danışır.",
+  "child": "kirpini salamlayır, \"Bayramın mübarək!\" deyir.",
+  "notes": "Müəllim: \"Kirpi Tikancıq süfrəsini bəzəyir. Gəlin, şair M.Dilbazinin \"Bahar bayramı\" şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Bahar bayramı\"",
+  "sub": "M.Dilbazi. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "semeni_plate",
+    "Səməni"
+   ],
+   [
+    "xoncha_tray",
+    "Xonça"
+   ],
+   [
+    "spring_blossom_tree",
+    "Bahar"
+   ]
+  ],
+  "facts": [
+   "Şeir bahar bayramı haqqındadır",
+   "Novruz — yazın gəlişi bayramıdır"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur.",
+  "child": "dinləyir, şəkildə bayram əşyalarını göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə adı çəkilən bayram əşyalarını kitabdakı şəkillərdə uşaqlarla birlikdə tapın. Müəllim: \"Bizim qrupda Novruz nişanəsi nədir?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir hansı bayram haqqındadır?",
+    "semeni_plate"
+   ],
+   [
+    "Süfrəyə nə qoyuruq?",
+    "xoncha_tray"
+   ],
+   [
+    "Bayramda nə geyinirik?",
+    "girl_national_dress"
+   ],
+   [
+    "Necə təbrik edirik?",
+    "people_hugging"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Novruz haqqında. 2) Səməni, xonça, şirniyyat. 3) Milli geyim. 4) \"Bayramınız mübarək!\""
+ },
+ "more": {
+  "title": "Novruz bayramı",
+  "sub": "Bayramda nə edirik?",
+  "cols": [
+   [
+    "people_hugging",
+    "Təbrik edirik",
+    "\"Bayramınız mübarək!\""
+   ],
+   [
+    "kids_in_circle",
+    "Oynayırıq",
+    "Dairəvi oyunlar."
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə veririk",
+    "Xoş sözlə."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayramda nə edirik?\"",
+  "child": "hərəkətlə göstərir: təbrik edir, oynayır.",
+  "notes": "Hərəkətli söz: təbrik — əl sıxırıq; oynayırıq — dairə düzəldirik; hədiyyə — əllər irəli. Uşaqlar evdə necə qeyd etdiklərini danışsınlar."
+ },
+ "life": {
+  "title": "Bayram şirniyyatı",
+  "sub": "Süfrədə nə var?",
+  "items": [
+   [
+    "pakhlava",
+    "Paxlava"
+   ],
+   [
+    "shekerbura",
+    "Şəkərbura"
+   ],
+   [
+    "qogal",
+    "Qoğal"
+   ],
+   [
+    "egg",
+    "Yumurta"
+   ]
+  ],
+  "teacher": "əşyanı göstərir: \"Bu nədir? Bayram süfrəsindədir?\"",
+  "child": "adlandırır: \"Bu — paxlavadır.\"",
+  "notes": "Hər uşaq sevdiyi bayram şirniyyatını deyir. Həftənin teması: Novruz, milli bayramlar. Real şirniyyat yalnız müəllimin icazəsi ilə."
+ },
+ "task1": {
+  "title": "Bayram süfrəsi",
+  "sub": "Süfrəni bəzəyirik.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "semeni_plate",
+    "Səməni",
+    "Süfrənin ortasına."
+   ],
+   [
+    "pakhlava",
+    "Paxlava",
+    "Boşqaba qoy."
+   ],
+   [
+    "egg",
+    "Yumurta",
+    "Səbətə qoy."
+   ]
+  ],
+  "teacher": "süfrəni göstərir, yerlərini deyir.",
+  "child": "əşyanı götürür, adını deyir, yerinə qoyur.",
+  "notes": "Müəllim: \"Kirpi Tikancıq süfrəni qurmağa kömək istəyir.\" Oyuncaq və ya kağız əşyalardan istifadə edin. Boşqabları şüşə yox, plastik seçin."
+ },
+ "task2": {
+  "title": "Bayram geyimi",
+  "sub": "Kim nə geyinib?",
+  "corner": null,
+  "cards": [
+   [
+    "girl_national_dress",
+    "Qız",
+    "Milli geyimdə."
+   ],
+   [
+    "boy_national_dress",
+    "Oğlan",
+    "Milli geyimdə."
+   ],
+   [
+    "kosa_hat",
+    "Kosa papağı",
+    "Bayram tamaşasında."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu kimdir? Nə geyinib?\"",
+  "child": "adlandırır: \"Qız milli geyimdədir.\"",
+  "notes": "Uşaqlar şəkillərdəki geyimin rəngini deyirlər. Qrupda varsa milli geyim əşyalarını (papaq, şal) göstərin."
+ },
+ "game": {
+  "title": "Oyun: \"Xonça gəzir\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "xoncha_tray",
+   "kosa_hat",
+   "semeni_plate",
+   "hedgehog"
+  ],
+  "caption": "Uşaqlar — bayram qonaqları",
+  "steps": [
+   [
+    "\"Xonça əldən-ələ\"",
+    "Dairədə xonçanı ötürürük."
+   ],
+   [
+    "\"Musiqi dayandı!\"",
+    "Xonça kimdədirsə, ayağa qalxır."
+   ],
+   [
+    "\"Bayram sözü!\"",
+    "Novruz sözü deyir, hamı alqışlayır."
+   ]
+  ],
+  "rule": "sakit gəzirik, xonçanı yavaş ötürürük.",
+  "teacher": "musiqini idarə edir.",
+  "child": "xonçanı ötürür, bayram sözü deyir.",
+  "notes": "Xonçada yumşaq oyuncaq və ya kağız şirniyyat olsun. Sözlər: səməni, paxlava, bayram, qoğal. 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Bahar bayramı\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Novruz əşyalarını tanıdıq",
+    "semeni_plate",
+    "xoncha_tray"
+   ],
+   [
+    "Bayram süfrəsini bəzədik",
+    "pakhlava",
+    "egg"
+   ],
+   [
+    "Bayramı təbrik etdik",
+    "party_popper"
+   ]
+  ],
+  "question": "Novruzda sənin ən sevdiyin nədir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, sevdiyini deyir.",
+  "notes": "Refleksiya: \"Şeir hansı bayram haqqında idi? Süfrəyə nə qoyduq?\" Valideynlərə: evdə səməni səpmək və bayram sözlərini təkrar etmək tapşırığı."
+ },
+ "final": {
+  "line1": "Novruz",
+  "line2": "mübarək!",
+  "chant": "\"Novruz gəldi, bahar gəldi — hər evə şənlik gətirdi!\"",
+  "hero": "hedgehog",
+  "row": [
+   "semeni_plate",
+   "xoncha_tray",
+   "clapping_hands"
+  ],
+  "notes": "Kirpi Tikancıq deyir: \"Afərin! Bayramınız mübarək, uşaqlar!\""
+ }
+}

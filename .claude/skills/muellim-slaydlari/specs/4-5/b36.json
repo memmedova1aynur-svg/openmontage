@@ -1,0 +1,301 @@
+{
+ "n": 36,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"28 May\" (R.Yusifoğlu)",
+ "slug": "b36-28-may-4-5-yas",
+ "cover": {
+  "line1": "\"28",
+  "line2": "May\"",
+  "size": 48,
+  "sub": "R.Yusifoğlu · Qartal Qanad bayram günündə uçur!",
+  "icons": [
+   "eagle",
+   "azerbaijan_flag_45",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "small_flag",
+   "party_popper",
+   "azerbaijan_flag_45"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "eagle",
+   "open_book",
+   "azerbaijan_flag_45",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qartal Qanad"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Bu hansı bayramdır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bayrağın rəngləri",
+    "Bayram sözləri",
+    "Oyun: \"Bayraq rəngləri\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun 28 May bayramı haqqında olduğunu deyir; bayrağın rənglərini (mavi, qırmızı, yaşıl) adlandırır; bayramda təbrik sözləri deyir.",
+  "materials": "R.Yusifoğlunun \"28 May\" şeiri olan kitab, oyuncaq qartal, Azərbaycan bayrağı və kiçik bayraqlar, mavi, qırmızı, yaşıl kağız kvadratlar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Fakt: 28 May — Müstəqillik günüdür; 1918-ci ildə Azərbaycan Xalq Cümhuriyyəti yaradılıb. Uşaq dilində: \"Bu, Vətənimizin müstəqil olduğu bayramdır.\" Sözlük işi: bayraq, bayram, Vətən. Təhlükəsizlik: bayraq çubuqlarını yerə vurmuruq, bir-birimizə toxundurmuruq."
+ },
+ "motivation": {
+  "title": "Qartal Qanad göydədir",
+  "sub": "O, bayram havasındadır.",
+  "scene": [
+   "eagle",
+   "azerbaijan_flag_45",
+   "sparkles"
+  ],
+  "bubble": "Bu gün bayramdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qanad!\""
+   ],
+   [
+    "Qartal göstərir",
+    "\"Bayraq ucalıb!\""
+   ],
+   [
+    "Soruşur",
+    "\"Bayramı bilirsiniz?\""
+   ]
+  ],
+  "teacher": "qartalı göstərir, onun adından danışır.",
+  "child": "qartalı salamlayır, bayrağı göstərir.",
+  "notes": "Müəllim: \"Mayın 28-də bayramdır. Gəlin, R.Yusifoğlunun \"28 May\" şeirinə qulaq asaq.\""
+ },
+ "concept": {
+  "title": "Şeir: \"28 May\"",
+  "sub": "R.Yusifoğlu. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "party_popper",
+    "Bayram"
+   ],
+   [
+    "red_heart",
+    "Vətən sevgisi"
+   ]
+  ],
+  "facts": [
+   "28 May — Müstəqillik günüdür",
+   "Bayrağımız bayram günündə ucalır"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, bayrağı göstərir.",
+  "child": "dinləyir, bayrağı şəkildə göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Müəllim: \"Bayramda bayraq necədir? Rəngləri hansılardır?\" Uşaqlar rəngləri bayraqdan tapırlar."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir hansı bayram haqqındadır?",
+    "party_popper"
+   ],
+   [
+    "Bayrağın rəngləri?",
+    "azerbaijan_flag"
+   ],
+   [
+    "Bayramda nə edirik?",
+    "confetti_ball"
+   ],
+   [
+    "Vətəni sevirsən?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) 28 May haqqında. 2) Mavi, qırmızı, yaşıl. 3) Təbrik edirik, bayraq tuturuq. 4) \"Bəli, sevirəm!\""
+ },
+ "more": {
+  "title": "Bayrağımızın rəngləri",
+  "sub": "Hər rəng nə göstərir?",
+  "cols": [
+   [
+    "blue_square",
+    "Mavi",
+    "Səma rəngi."
+   ],
+   [
+    "red_square",
+    "Qırmızı",
+    "Bayram rəngi."
+   ],
+   [
+    "green_square",
+    "Yaşıl",
+    "Təbiət rəngi."
+   ]
+  ],
+  "teacher": "rəngləri göstərir: \"Bu hansı rəngdir?\"",
+  "child": "rəngi adlandırır, əşya tapır.",
+  "notes": "Uşaqlar qrupda həmin rəngdə əşya tapıb göstərirlər. Mavi — səma, qırmızı — bayram, yaşıl — təbiət (uşaq dilində)."
+ },
+ "life": {
+  "title": "Bayram əlamətləri",
+  "sub": "Bayramda nə var?",
+  "items": [
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "party_popper",
+    "Bayram"
+   ],
+   [
+    "balloon",
+    "Şar"
+   ],
+   [
+    "bouquet",
+    "Gül"
+   ]
+  ],
+  "teacher": "əşyanı göstərir: \"Bayramda nə var?\"",
+  "child": "adlandırır: \"Bu — bayraqdır.\"",
+  "notes": "Hər uşaq bayram əlaməti seçir. Həftənin teması: 28 May, Vətən. Real şəxslərin şəklindən istifadə etmirik."
+ },
+ "task1": {
+  "title": "Bayrağın rəngləri",
+  "sub": "Rəngləri düzürük.",
+  "corner": "eagle",
+  "cards": [
+   [
+    "blue_square",
+    "Mavi",
+    "Üstdə."
+   ],
+   [
+    "red_square",
+    "Qırmızı",
+    "Ortada."
+   ],
+   [
+    "green_square",
+    "Yaşıl",
+    "Altda."
+   ]
+  ],
+  "teacher": "bayrağı göstərir: \"Birinci rəng nədir?\"",
+  "child": "kvadratları sıra ilə düzür, adlarını deyir.",
+  "notes": "Uşaqlar 3 rəngli kvadratı bayraq kimi düzürlər: mavi, qırmızı, yaşıl (yuxarıdan aşağı). Rənglərin yerini bayraqda yoxlayırlar."
+ },
+ "task2": {
+  "title": "Bayram sözləri",
+  "sub": "Təbrik edirik.",
+  "corner": null,
+  "cards": [
+   [
+    "party_popper",
+    "Bayram",
+    "\"Bayramınız mübarək!\""
+   ],
+   [
+    "azerbaijan_flag",
+    "Bayraq",
+    "\"Bayrağım gözəldir!\""
+   ],
+   [
+    "red_heart",
+    "Vətən",
+    "\"Vətənimi sevirəm!\""
+   ]
+  ],
+  "teacher": "sözü göstərir, birlikdə deyir.",
+  "child": "sözü təkrar edir, öz təbrikini deyir.",
+  "notes": "Uşaqlar cüt-cüt bir-birini təbrik edirlər. Müəllim hər cümləni aydın tələffüz etsin."
+ },
+ "game": {
+  "title": "Oyun: \"Bayraq rəngləri\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "eagle",
+   "small_flag",
+   "azerbaijan_flag_45",
+   "party_popper"
+  ],
+  "caption": "Uşaqlar — bayraq daşıyıcıları",
+  "steps": [
+   [
+    "\"Mavi!\"",
+    "Mavi kvadratı yuxarı qaldırırıq."
+   ],
+   [
+    "\"Qırmızı!\"",
+    "Qırmızı kvadratı qaldırırıq."
+   ],
+   [
+    "\"Yaşıl!\"",
+    "Yaşıl kvadratı qaldırırıq."
+   ]
+  ],
+  "rule": "rəngi eşidib qaldırırıq, itələmirik.",
+  "teacher": "rəngi deyir, sürəti dəyişir.",
+  "child": "rəngi seçib qaldırır, adını deyir.",
+  "notes": "Hər uşaqda 3 rəngli kvadrat olsun. Əvvəl yavaş, sonra tez deyin. Sonda hamı birlikdə bayraq kimi düzülür və alqışlayır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"28 May\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Bayrağın rənglərini bildik",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Bayram sözləri dedik",
+    "party_popper",
+    "balloon"
+   ],
+   [
+    "Vətəni sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Bayrağımızın rəngləri hansılardır?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, rəngləri deyir.",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Bayraq necədir?\" Valideynlərə: bayram günlərində uşaqla bayrağa baxıb rəngləri xatırlatsınlar."
+ },
+ "final": {
+  "line1": "Vətənim",
+  "line2": "bayramınız mübarək!",
+  "chant": "\"Bayraq, bayram, Vətən — hər gün şən!\"",
+  "hero": "eagle",
+  "row": [
+   "azerbaijan_flag_45",
+   "party_popper",
+   "clapping_hands"
+  ],
+  "notes": "Qartal Qanad deyir: \"Afərin! Bayramınız mübarək, uşaqlar!\""
+ }
+}

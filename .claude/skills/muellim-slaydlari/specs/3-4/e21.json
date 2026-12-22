@@ -1,0 +1,300 @@
+{
+ "n": 21,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Təbiəti necə qoruyaq?",
+ "slug": "e21-tebieti-nece-qoruyaq-3-4-yas",
+ "cover": {
+  "line1": "Təbiəti necə",
+  "line2": "qoruyaq?",
+  "size": 44,
+  "sub": "Kəpənək Zərif çəmənlikdə kömək istəyir!",
+  "icons": [
+   "national_park",
+   "butterfly",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "deciduous_tree",
+   "tulip",
+   "droplet",
+   "seedling"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "butterfly",
+   "light_bulb",
+   "seedling",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kəpənək Zərif kədərlidir"
+   ],
+   [
+    "Təbiəti necə qoruyuruq?",
+    "Su lazımdır",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ağac əkək",
+    "Kranı bağla!",
+    "Oyun: \"Kəpənəklər və güllər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq təbiəti qorumağın sadə qaydalarını bilir (ağac budağını qırmırıq, gülləri qoparmırıq, zibili səbətə atırıq, suya qənaət edirik, ağac əkirik); ağac əkməyin mərhələlərini deyir; \"Biz təbiəti qoruyuruq, çünki ...\" cümləsini qurur.",
+  "materials": "oyuncaq kəpənək (və ya şəkli), çəmənlik şəkli, gül şəkilləri, dibçəkdə kiçik bitki, kiçik bel (oyuncaq), lətək, açıq və bağlı kran şəkilləri, halqalar, kağız güllər.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Bitki ilə işdən sonra əllər yuyulur. Torpağı ağıza, gözə yaxın aparmırıq. Bu həftə \"Ağac\" şeiri (V.Nəsibov) ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Kəpənək Zərif kədərlidir!",
+  "sub": "Çəmənlikdə nə olub?",
+  "scene": [
+   "butterfly",
+   "wilted_flower",
+   "national_park"
+  ],
+  "bubble": "Mənim güllərim solub...",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Zərif: \"Salam, uşaqlar...\""
+   ],
+   [
+    "Nə olub?",
+    "\"Gülləri qoparıblar, su yoxdur.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, təbiəti qoruyaq!\""
+   ]
+  ],
+  "teacher": "kəpənəyi və solmuş gülü göstərir, kədərli səslə danışır.",
+  "child": "kəpənəyə təsəlli verir, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Təbiət — bizim böyük evimizdir: ağaclar, güllər, su, quşlar. Gəlin, öyrənək, onu necə qoruya bilərik.\""
+ },
+ "concept": {
+  "title": "Təbiəti necə qoruyuruq?",
+  "sub": "Kiçik işlər — böyük kömək.",
+  "visual": [
+   [
+    "deciduous_tree",
+    "Budaq qırmırıq"
+   ],
+   [
+    "tulip",
+    "Gül qoparmırıq"
+   ],
+   [
+    "wastebasket",
+    "Zibili səbətə"
+   ],
+   [
+    "droplet",
+    "Suya qənaət"
+   ]
+  ],
+  "facts": [
+   "Təbiət bizə hava, su, meyvə verir",
+   "Biz də təbiətə qayğı göstəririk"
+  ],
+  "teacher": "şəkilləri göstərir, hər qaydanı bir cümlə ilə izah edir.",
+  "child": "qaydanı təkrar edir, jestlə göstərir.",
+  "notes": "Əsas sözlər: TƏBİƏT, QORUMAQ, QƏNAƏT, ƏKMƏK. Cümlə: \"Biz gülü qoparmırıq, çünki o, solur.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Zərif niyə kədərli idi?",
+    "wilted_flower"
+   ],
+   [
+    "Gülü qoparmaq olar?",
+    "tulip"
+   ],
+   [
+    "Zibili hara atırıq?",
+    "wastebasket"
+   ],
+   [
+    "Ağac əkəndə nə edirik?",
+    "seedling"
+   ]
+  ],
+  "teacher": "sual verir, uşağı səbəbi deməyə yönəldir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Güllər solmuşdu. 2) Yox, gül solur. 3) Zibil qutusuna. 4) Çuxur qazırıq, əkirik, sulayırıq."
+ },
+ "more": {
+  "title": "Su lazımdır",
+  "sub": "Suya qənaət edirik.",
+  "cols": [
+   [
+    "droplet",
+    "Su həyatdır",
+    "Bitki, heyvan, insan içir."
+   ],
+   [
+    "water_tap",
+    "Kranı bağla",
+    "Əl yuyandan sonra."
+   ],
+   [
+    "potted_plant",
+    "Gülü sula",
+    "Az-az, vaxtında."
+   ]
+  ],
+  "teacher": "açıq və bağlı kran şəkillərini göstərir: \"Su boşuna axmamalıdır.\"",
+  "child": "\"kranı bağlayıram\" deyib hərəkətlə göstərir.",
+  "notes": "Söz + jest: kranı bağlamaq — əllə \"fırladırıq\". Tərbiyəvi an: əl yuyanda kranı çox açmırıq."
+ },
+ "life": {
+  "title": "Təbiətin dostları",
+  "sub": "Kim təbiəti qoruyur?",
+  "items": [
+   [
+    "man_farmer",
+    "Bağban"
+   ],
+   [
+    "child",
+    "Uşaqlar"
+   ],
+   [
+    "bird",
+    "Quşlar"
+   ],
+   [
+    "honeybee",
+    "Arılar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Arılar gülləri tozlandırır, quşlar böcəkləri yeyir.\"",
+  "child": "şəkli adlandırır, necə kömək etdiyini deyir.",
+  "notes": "Uşaq deyir: \"Mən də təbiətin dostuyam. Mən ...\" (zibili atmıram, gülü sulayıram)."
+ },
+ "task1": {
+  "title": "Ağac əkək",
+  "sub": "Addım-addım.",
+  "corner": "butterfly",
+  "cards": [
+   [
+    "hole",
+    "Çuxur",
+    "Torpağı qaz."
+   ],
+   [
+    "seedling",
+    "Ağac",
+    "Fidanı qoy."
+   ],
+   [
+    "droplet",
+    "Sula",
+    "Böyüsün!"
+   ]
+  ],
+  "teacher": "dibçək, torpaq, kiçik bitki qoyur, addımları göstərir.",
+  "child": "növbə ilə addımı edir, adlandırır: \"Mən suladım.\"",
+  "notes": "Real bitkini dibçəyə əkirik və qrupda saxlayırıq — hər gün növbətçi sulayır. Torpaqdan sonra əllər yuyulur."
+ },
+ "task2": {
+  "title": "Kranı bağla!",
+  "sub": "Hansı düzdür?",
+  "cards": [
+   [
+    "water_tap",
+    "Su axır",
+    "Kranı bağla."
+   ],
+   [
+    "soap",
+    "Əl yuduq",
+    "Kranı bağladıq."
+   ],
+   [
+    "potted_plant",
+    "Artıq su",
+    "Gülə tök."
+   ]
+  ],
+  "teacher": "vəziyyət şəkillərini göstərir: \"Nə etməliyik?\"",
+  "child": "düz hərəkəti seçir, izah edir.",
+  "notes": "Uşaq izah edir: \"Kranı bağlayıram, çünki su boşuna axır.\" Sonda yuyunma otağında kranı birlikdə yoxlayırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Kəpənəklər və güllər\"",
+  "sub": "Uç, gülə qon! · 3–4 dəqiqə",
+  "scene": [
+   "butterfly",
+   "tulip",
+   "sunflower",
+   "seedling"
+  ],
+  "caption": "Halqalarda kağız güllər, uşaqlar — kəpənəklər",
+  "steps": [
+   [
+    "Kəpənəklər uçur",
+    "Qolları yelləyib gəzirik."
+   ],
+   [
+    "\"Gülə qon!\"",
+    "Halqanın yanında dururuq."
+   ],
+   [
+    "Gülü iylə",
+    "\"Mmm!\" — qoparmırıq."
+   ]
+  ],
+  "rule": "gülü qoparmırıq, halqanın içinə basmırıq.",
+  "teacher": "işarə verir, gülləri yoxlayır: \"Hamısı yerindədir!\"",
+  "child": "\"uçur\", gülün yanında durur, iyləyir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Sonda Zərif sevinir: \"Güllər salamatdır!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Gülü qoparmırıq, budağı qırmırıq",
+    "tulip",
+    "deciduous_tree"
+   ],
+   [
+    "Zibili səbətə atırıq",
+    "wastebasket"
+   ],
+   [
+    "Suya qənaət edirik",
+    "droplet"
+   ],
+   [
+    "Ağac əkirik",
+    "seedling"
+   ]
+  ],
+  "question": "Sən təbiəti necə qoruyacaqsan?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Gülü qoparmaq olar? Kranı niyə bağlayırıq? Ağacı necə əkirik?\" Qrupdakı bitkini hər gün sulamağı növbə ilə tapşırın."
+ },
+ "final": {
+  "line1": "Biz təbiətin",
+  "line2": "dostuyuq!",
+  "chant": "\"Ağac əkirik, gül sulayırıq, zibil atmırıq — təbiəti qoruyuruq!\"",
+  "hero": "butterfly",
+  "row": [
+   "seedling",
+   "tulip",
+   "clapping_hands"
+  ],
+  "notes": "Zərif sevinir: \"Güllərim yenə açdı! Sağ olun, təbiətin dostları!\""
+ }
+}

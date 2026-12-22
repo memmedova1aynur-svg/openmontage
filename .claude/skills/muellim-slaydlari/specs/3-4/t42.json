@@ -1,0 +1,303 @@
+{
+ "n": 42,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Nəlbəki, fincan\" (gil işi)",
+ "slug": "t42-nelbeki-fincan-gil-3-4-yas",
+ "cover": {
+  "line1": "Nəlbəki",
+  "line2": "və fincan",
+  "size": 46,
+  "sub": "Fil Balaca qonaq çağırıb, amma fincanı yoxdur!",
+  "icons": [
+   "elephant",
+   "hot_beverage",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "plasticine",
+   "saucer",
+   "teacup_without_handle",
+   "teapot"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "elephant",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Filin çay süfrəsi"
+   ],
+   [
+    "Fincan və nəlbəki",
+    "Necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Barmaqla çuxur",
+    "Fincan və nəlbəki düzəlt",
+    "Oyun: \"Çay süfrəsi\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq mətbəx (qab-qacaq) əşyalarını adlandırır; plastilini yumrulayıb ortasını baş barmaqla basaraq fincan düzəldir; topu yastılayıb nəlbəki düzəldir; \"kolbasa\" yuvarlayıb qulp yapışdırır; \"fincan nəlbəkinin üstündədir\" deyir.",
+  "materials": "plastilin (2–3 rəng), plastilin taxtası, stek, salfet, önlük; real fincan və nəlbəki (və ya oyuncaq çay dəsti), oyuncaq fil, çaydan.",
+  "notes": "Həftənin mövzusu: «Mətbəx əşyaları / Məişət əşyalarını tanıyaq». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Real fincan-nəlbəkini əvvəl əllə yoxlatın: \"Fincan dərindir, nəlbəki yastıdır.\" Fincanın divarı çox nazik olmasın — yoxsa yırtılar. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları udmuruq; stek ilə yavaş işləyirik, onu yoldaşa tərəf tutmuruq; işdən sonra əllər salfetlə silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Filin çay süfrəsi",
+  "sub": "Qonaqlar gəlir, fincan yoxdur.",
+  "scene": [
+   "elephant",
+   "teapot",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Fil Balacayam. Dostlarımı çaya çağırmışam, amma fincanım yoxdur! Mənə kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Fil kimi xortumu yelləyirik."
+   ],
+   [
+    "Çay süfrəsi",
+    "Çaydan var, fincan yoxdur."
+   ],
+   [
+    "Kömək edək",
+    "Plastilindən düzəldək!"
+   ]
+  ],
+  "teacher": "oyuncaq fili boş süfrənin yanında oturdur.",
+  "child": "fillə salamlaşır, süfrədə nə olmadığını deyir.",
+  "notes": "Müəllim: \"Biz çayı nədə içirik? Fincanda! Fincanı nəyin üstünə qoyuruq? Nəlbəkinin!\""
+ },
+ "concept": {
+  "title": "Fincan və nəlbəki",
+  "sub": "Qab-qacaq — mətbəx əşyaları.",
+  "visual": [
+   [
+    "teacup_without_handle",
+    "Fincan — dərin"
+   ],
+   [
+    "saucer",
+    "Nəlbəki — yastı"
+   ],
+   [
+    "teapot",
+    "Çaydan"
+   ],
+   [
+    "spoon",
+    "Qaşıq"
+   ]
+  ],
+  "facts": [
+   "Fincanda çay içirik",
+   "Nəlbəki fincanın altına qoyulur"
+  ],
+  "teacher": "real fincanı və nəlbəkini göstərir, uşaqlara toxundurur.",
+  "child": "fincanın içinə baxır, \"dərin\" deyir, nəlbəkini \"yastı\" adlandırır.",
+  "notes": "Əsas sözlər: FİNCAN, NƏLBƏKİ, QULP, DƏRİN, YASTI. Fincanın qulpu var — onu tuturuq, əlimiz yanmır.",
+  "corner": "elephant"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "teacup_without_handle"
+   ],
+   [
+    "Fincanı nəyin üstünə qoyuruq?",
+    "saucer"
+   ],
+   [
+    "Çayı nədən tökürük?",
+    "teapot"
+   ],
+   [
+    "Bunlar harada olur?",
+    "fork_and_knife_with_plate"
+   ]
+  ],
+  "teacher": "sual verir, əşyaları göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Fincan. 2) Nəlbəkinin üstünə. 3) Çaydandan. 4) Mətbəxdə. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Necə düzəldirik?",
+  "sub": "Top — çuxur — qulp.",
+  "cols": [
+   [
+    "plasticine",
+    "1. Fincan",
+    "Top düzəlt, ortasını barmaqla bas."
+   ],
+   [
+    "saucer",
+    "2. Nəlbəki",
+    "Topu ovucla yastıla."
+   ],
+   [
+    "curly_loop",
+    "3. Qulp",
+    "Kolbasa yuvarla, yan tərəfə yapışdır."
+   ]
+  ],
+  "teacher": "addım-addım düzəldir, hər addımı deyir.",
+  "child": "baxır, ovuclarında \"top\" yumrulayır.",
+  "notes": "Fincan üçün baş barmağı topun ortasına basıb yavaş-yavaş fırladın — divarlar qalxır. Qulp kiçik və qısa olsun."
+ },
+ "life": {
+  "title": "Mətbəxdə nələr var?",
+  "sub": "Qab-qacaq.",
+  "items": [
+   [
+    "teapot",
+    "Çaydan"
+   ],
+   [
+    "spoon",
+    "Qaşıq"
+   ],
+   [
+    "shallow_pan_of_food",
+    "Tava"
+   ],
+   [
+    "bowl_with_spoon",
+    "Kasa"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar mətbəx əşyalarıdır.\"",
+  "child": "şəklə baxır, adını deyir, nə üçün lazım olduğunu deyir.",
+  "notes": "Təhlükəsizlik: isti çaydana və bıçağa uşaq toxunmur — bunu böyüklər edir."
+ },
+ "task1": {
+  "title": "Barmaqla çuxur",
+  "sub": "Topdan fincana.",
+  "corner": "plasticine",
+  "cards": [
+   [
+    "plasticine",
+    "Top",
+    "Ovucda fır-fır."
+   ],
+   [
+    "index_pointing_up",
+    "Bas",
+    "Barmaq ortaya."
+   ],
+   [
+    "teacup_without_handle",
+    "Divar",
+    "Yavaş fırlat."
+   ]
+  ],
+  "teacher": "hər uşağa plastilin verir, hərəkəti göstərir.",
+  "child": "top yumrulayır, ortasını basır, fincanın divarını düzəldir.",
+  "notes": "Fincan yırtılsa, yenidən top edib başlayırıq — plastilin \"sehrli\"dir! Kiçik parçaları ağıza almırıq."
+ },
+ "task2": {
+  "title": "Fincan və nəlbəki düzəlt",
+  "sub": "Fil üçün dəst.",
+  "corner": "hot_beverage",
+  "cards": [
+   [
+    "saucer",
+    "Nəlbəki",
+    "Yastı dairə."
+   ],
+   [
+    "teacup_without_handle",
+    "Fincan + qulp",
+    "Qulpu yapışdır."
+   ],
+   [
+    "elephant",
+    "Çay süfrəsi",
+    "Filə bağışla."
+   ]
+  ],
+  "teacher": "plastilini paylayır, çətinlik çəkənə əli ilə kömək edir.",
+  "child": "nəlbəki, fincan, qulp düzəldir, fincanı nəlbəkiyə qoyur.",
+  "notes": "Stek ilə nəlbəkinin kənarına nöqtələr, fincana xətlər çəkib bəzəmək olar. Bütün dəstləri bir süfrəyə düzün."
+ },
+ "game": {
+  "title": "Oyun: \"Çay süfrəsi\"",
+  "sub": "Rollu oyun · 3 dəqiqə",
+  "scene": [
+   "elephant",
+   "teapot",
+   "teacup_without_handle",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — qonaqlar, fil — ev sahibi",
+  "steps": [
+   [
+    "\"Qonaqlar gəldi!\"",
+    "Salam verib stola otururuq."
+   ],
+   [
+    "\"Buyurun, çay!\"",
+    "Fincanı qulpundan tuturuq."
+   ],
+   [
+    "\"Sağ olun!\"",
+    "Təşəkkür edib baş əyirik."
+   ]
+  ],
+  "rule": "nəzakətli danışırıq, qabları ehtiyatla tuturuq.",
+  "teacher": "fil adından \"çay süzür\", qonaqları qarşılayır.",
+  "child": "\"buyurun\", \"sağ olun\" deyir, fincanı düz tutur.",
+  "notes": "Plastilin fincanlarla \"çay içirik\" — dodağa toxundurmuruq. Nəzakət sözlərini təkrarlayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Fincan dərin, nəlbəki yastı",
+    "teacup_without_handle",
+    "saucer"
+   ],
+   [
+    "Topu basıb fincan etdik",
+    "plasticine"
+   ],
+   [
+    "Qulp yapışdırdıq",
+    "curly_loop"
+   ],
+   [
+    "Fil qonaq qəbul etdi",
+    "elephant"
+   ]
+  ],
+  "question": "Sənin fincanın hansı rəngdədir?",
+  "teacher": "çay dəstlərini sərgiyə düzür, hər uşağı adı ilə tərifləyir.",
+  "child": "öz dəstini göstərir, \"fincan\", \"nəlbəki\" deyir.",
+  "notes": "Sərgi: \"Filin çay süfrəsi\". Valideynlərə: evdə mətbəx əşyalarının adlarını birlikdə desinlər."
+ },
+ "final": {
+  "line1": "Buyurun, çay! —",
+  "line2": "süfrə hazırdır!",
+  "chant": "\"Fincan, nəlbəki, çaydan — çay içək dost-dostdan!\"",
+  "hero": "elephant",
+  "row": [
+   "teacup_without_handle",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Fil Balaca deyir: \"Sağ olun! İndi bütün qonaqlarıma fincan çatır!\""
+ }
+}

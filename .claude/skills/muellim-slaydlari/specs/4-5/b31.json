@@ -1,0 +1,301 @@
+{
+ "n": 31,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Dəniz buruqları\" (M.Quluzadə)",
+ "slug": "b31-deniz-buruqlari-4-5-yas",
+ "cover": {
+  "line1": "\"Dəniz",
+  "line2": "buruqları\"",
+  "size": 46,
+  "sub": "M.Quluzadə · Suiti Dəniz neftçilərə baxır!",
+  "icons": [
+   "seal",
+   "oil_rocks_platform",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "oil_derrick",
+   "oil_tanker",
+   "helicopter"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "seal",
+   "open_book",
+   "oil_derrick",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Suiti Dəniz"
+   ],
+   [
+    "Parçanı dinləyirik",
+    "Dənizdə nə var?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dənizdə kim işləyir?",
+    "Nəqliyyat vasitələri",
+    "Oyun: \"Buruq işçiləri\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq müntəxabatı dinləyir, onun dəniz buruqları haqqında olduğunu deyir; neft, buruq, tanker sözlərini adlandırır; neftçilərin işi barədə 2–4 sözlə danışır.",
+  "materials": "M.Quluzadənin \"Dəniz buruqları\" mətni olan kitab, oyuncaq suiti, Neft Daşları, buruq, tanker, helikopter şəkilləri, mavi parça (dəniz).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Müntəxabat mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Fakt: Neft Daşları Xəzər dənizindədir. Sözlük işi: neft, buruq, tanker, neftçi. Təhlükəsizlik: oyunda yerimizdə hərəkət edirik, bir-birimizə toxunmuruq."
+ },
+ "motivation": {
+  "title": "Suiti Dəniz tanıyır",
+  "sub": "Dənizdə nə görür?",
+  "scene": [
+   "seal",
+   "oil_rocks_platform",
+   "sparkles"
+  ],
+  "bubble": "Dənizdə böyük şəhər!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Dəniz!\""
+   ],
+   [
+    "Suiti göstərir",
+    "\"Bax, dənizdə buruq!\""
+   ],
+   [
+    "Soruşur",
+    "\"Orada kim işləyir?\""
+   ]
+  ],
+  "teacher": "suitini göstərir, onun adından danışır.",
+  "child": "suitini salamlayır, buruğu göstərir.",
+  "notes": "Müəllim: \"Xəzər dənizində suitilər yaşayır, buruqlar da var. Gəlin, M.Quluzadənin \"Dəniz buruqları\" mətninə qulaq asaq.\""
+ },
+ "concept": {
+  "title": "Mətn: \"Dəniz buruqları\"",
+  "sub": "M.Quluzadə. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Mətni dinləyirik"
+   ],
+   [
+    "oil_derrick",
+    "Buruq"
+   ],
+   [
+    "oil_tanker",
+    "Tanker"
+   ],
+   [
+    "construction_worker",
+    "Neftçi"
+   ]
+  ],
+  "facts": [
+   "Buruq dənizdə neft çıxarır",
+   "Neftçilər çox çalışır"
+  ],
+  "teacher": "mətni kitabdan ifadəli oxuyur, şəkilləri göstərir.",
+  "child": "dinləyir, şəkildə buruğu göstərir.",
+  "notes": "Mətni 2 dəfə oxuyun. Mətndə adı çəkilən hər əşyanı şəkillərdən göstərin. Müəllim: \"Neft nə üçündür? Maşın onunla işləyir.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Mətn nə haqqındadır?",
+    "oil_derrick"
+   ],
+   [
+    "Buruq harada durur?",
+    "water_wave"
+   ],
+   [
+    "Neftçi nə edir?",
+    "construction_worker"
+   ],
+   [
+    "Nefti nə daşıyır?",
+    "oil_tanker"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Dəniz buruqları haqqında. 2) Dənizdə. 3) Neft çıxarır. 4) Tanker."
+ },
+ "more": {
+  "title": "Neft və nəqliyyat",
+  "sub": "Neft nə üçün lazımdır?",
+  "cols": [
+   [
+    "oil_derrick",
+    "Buruq",
+    "Neft çıxarır."
+   ],
+   [
+    "oil_tanker",
+    "Tanker",
+    "Nefti daşıyır."
+   ],
+   [
+    "automobile",
+    "Maşın",
+    "Neftdən yanacaq alır."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Neft haradan, hara?\"",
+  "child": "şəkilləri sıra ilə göstərir.",
+  "notes": "Uşaqlar zənciri deyirlər: buruq, tanker, maşın. Ağır məlumat vermirik, sadə ardıcıllığa diqqət edin."
+ },
+ "life": {
+  "title": "Dənizdə nə var?",
+  "sub": "Dəniz səltənəti.",
+  "items": [
+   [
+    "seal",
+    "Suiti"
+   ],
+   [
+    "oil_tanker",
+    "Tanker"
+   ],
+   [
+    "helicopter",
+    "Helikopter"
+   ],
+   [
+    "oil_rocks_platform",
+    "Neft Daşları"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu nədir? Dənizdə var?\"",
+  "child": "adlandırır: \"Bu — suitidir.\"",
+  "notes": "Hər uşaq bir şəkil seçib adını deyir. Həftənin teması: neft, Azərbaycanın sərvətləri."
+ },
+ "task1": {
+  "title": "Dənizdə kim işləyir?",
+  "sub": "Peşəni tanıyırıq.",
+  "corner": "oil_derrick",
+  "cards": [
+   [
+    "construction_worker",
+    "Neftçi",
+    "Buruqda işləyir."
+   ],
+   [
+    "man_mechanic",
+    "Usta",
+    "Maşını təmir edir."
+   ],
+   [
+    "driver",
+    "Sürücü",
+    "Maşını idarə edir."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu kimdir? Nə edir?\"",
+  "child": "peşəni deyir: \"Neftçi buruqda işləyir.\"",
+  "notes": "Uşaqlar neftçinin papağını (kaska) şəkildə göstərirlər. Müəllim: \"Neftçilər kaska taxır ki, başları qorunsun.\""
+ },
+ "task2": {
+  "title": "Hava, su, quru",
+  "sub": "Kim hardan gedir?",
+  "corner": null,
+  "cards": [
+   [
+    "oil_tanker",
+    "Tanker",
+    "Suda üzür."
+   ],
+   [
+    "helicopter",
+    "Helikopter",
+    "Havada uçur."
+   ],
+   [
+    "delivery_truck",
+    "Yük maşını",
+    "Yolla gedir."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu hardan gedir?\"",
+  "child": "adlandırır, yerini deyir.",
+  "notes": "Uşaqlar şəkilləri su, hava, yer qrupuna ayırırlar. Səs təqlidi: \"bu-bu\", \"pırr-pırr\"."
+ },
+ "game": {
+  "title": "Oyun: \"Buruq işçiləri\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "seal",
+   "oil_derrick",
+   "oil_tanker",
+   "helicopter"
+  ],
+  "caption": "Uşaqlar — neftçilər",
+  "steps": [
+   [
+    "\"Buruq qururuq\"",
+    "Əllərlə yuxarı kərpic qoyuruq."
+   ],
+   [
+    "\"Tanker üzür\"",
+    "Qolları dalğa kimi yelləyirik."
+   ],
+   [
+    "\"Helikopter gəlir!\"",
+    "Qolları fırlayıb dayanırıq."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, itələmirik.",
+  "teacher": "siqnal verir, hərəkətləri göstərir.",
+  "child": "hərəkəti təqlid edir, siqnalda donur.",
+  "notes": "Musiqi ilə 3 dəfə təkrar edin. Tanker oyununda uşaqlar yavaş \"üzürlər\". Sonda dənizin sakitliyi: nəfəs alıb-veririk."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Dəniz buruqları\" mətnini dinlədik",
+    "open_book"
+   ],
+   [
+    "Buruq və tankeri tanıdıq",
+    "oil_derrick",
+    "oil_tanker"
+   ],
+   [
+    "Neftçilərin işini öyrəndik",
+    "construction_worker"
+   ],
+   [
+    "Dənizi qoruyuruq",
+    "seal"
+   ]
+  ],
+  "question": "Dənizdə nə xoşuna gəldi?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, sevdiyini deyir.",
+  "notes": "Refleksiya: \"Mətn nə haqqında idi? Buruq nə edir?\" Valideynlərə: xəritədə Xəzəri uşağa göstərsinlər."
+ },
+ "final": {
+  "line1": "Neftçilər",
+  "line2": "çalışqandır!",
+  "chant": "\"Buruq, tanker, dəniz — neftçilər çalışqan!\"",
+  "hero": "seal",
+  "row": [
+   "oil_derrick",
+   "oil_tanker",
+   "clapping_hands"
+  ],
+  "notes": "Suiti Dəniz deyir: \"Afərin! Siz neftçilərin işini yaxşı anladınız!\""
+ }
+}

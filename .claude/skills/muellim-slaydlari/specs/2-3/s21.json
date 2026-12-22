@@ -1,0 +1,301 @@
+{
+ "n": 21,
+ "section": "Sensor tərbiyə",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "neutralLabels": true,
+ "title": "Əşyaları böyük və kiçikliyinə görə ayırmaq",
+ "slug": "s21-boyuk-kicik-ayirmaq-2-3-yas",
+ "cover": {
+  "line1": "Böyüyü, kiçiyi",
+  "line2": "ayıraq",
+  "size": 42,
+  "sub": "Ana Kenquru və balası əşyaları qarışdırıb!",
+  "icons": [
+   "Kangaroo",
+   "Basket",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Watermelon",
+   "Cherries",
+   "Basketball",
+   "Red circle"
+  ],
+  "deco": "Sparkles"
+ },
+ "plan": {
+  "icons": [
+   "Kangaroo",
+   "Light bulb",
+   "Basket",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Kenqurular gəldi"
+   ],
+   [
+    "Böyük — anaya, kiçik — balaya",
+    "Cüt-cüt baxırıq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "İki səbət",
+    "Qutulara yığ",
+    "Oyun: \"Böyük ev — kiçik ev\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq əşyaları ölçüsünə görə iki qrupa ayırır (böyüklər — bir yerə, kiçiklər — başqa yerə); iki əşyanı müqayisə edib böyüyü və kiçiyi göstərir; \"böyük\", \"kiçik\", \"bura\" sözlərini deyir.",
+  "materials": "iki səbət və ya qutu (böyük və kiçik), eyni əşyanın böyük və kiçik variantları: top, kub, qaşıq, fincan, oyuncaq ayı, boşqab (4–5 cüt); oyuncaq kenquru və ya şəkli; böyük və kiçik halqa (oyun üçün).",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Bu məşğələ \"Böyük və kiçik\" mövzusunun davamıdır — indi uşaq çox əşyanı iki qrupa ayırır. Şəkillərdə ölçü fərqi tam görünmür — REAL əşyalarla işləyin. Təhlükəsizlik: kiçik əşyalar ağıza alınmır; əşyaları atmırıq, səbətə qoyuruq."
+ },
+ "motivation": {
+  "title": "Kenqurular gəldi!",
+  "sub": "Ana böyük, balası kiçik.",
+  "scene": [
+   "Kangaroo",
+   "Basket",
+   "Sparkles"
+  ],
+  "bubble": "Salam! Mən Ana Kenquruyam, cibimdə balam var. Əşyalarımız qarışıb — böyüklər mənim, kiçiklər balamın. Ayıraq?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kenqurular kimi tullanırıq — hop-hop!"
+   ],
+   [
+    "Səbətə baxırıq",
+    "İçində qarışıq əşyalar."
+   ],
+   [
+    "Kömək edək",
+    "Böyüyü — anaya, kiçiyi — balaya."
+   ]
+  ],
+  "teacher": "kenquru oyuncağını göstərir, qarışıq əşyalar olan səbəti açır.",
+  "child": "salam verir, tullanır, əşyalara baxır.",
+  "notes": "Kenqurunun cibi uşaqlar üçün maraqlıdır: \"Balası cibdədir — çünki kiçikdir!\""
+ },
+ "concept": {
+  "title": "Böyük — anaya, kiçik — balaya",
+  "sub": "İki əşyanı müqayisə edirik.",
+  "visual": [
+   [
+    "Watermelon",
+    "Qarpız — böyük"
+   ],
+   [
+    "Cherries",
+    "Albalı — kiçik"
+   ],
+   [
+    "House",
+    "Ev — böyük"
+   ],
+   [
+    "Hut",
+    "Daxma — kiçik"
+   ]
+  ],
+  "facts": [
+   "Böyüklər — bir yerə",
+   "Kiçiklər — başqa yerə"
+  ],
+  "teacher": "iki topu yan-yana qoyur: \"Bu böyük — anaya. Bu kiçik — balaya.\"",
+  "child": "jestlə göstərir, \"böyük!\", \"kiçik!\" deyir.",
+  "notes": "Əsas sözlər: BÖYÜK, KİÇİK, AYIR, BURA. Söz + jest: böyük — qollar geniş; kiçik — əllər yaxın. Hər dəfə cütü yan-yana qoyub müqayisə edin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kim böyükdür — ana, yoxsa bala?",
+    "Kangaroo"
+   ],
+   [
+    "Qarpız böyükdür, yoxsa kiçik?",
+    "Watermelon"
+   ],
+   [
+    "Albalı necədir?",
+    "Cherries"
+   ],
+   [
+    "Kiçik top hansı səbətə gedir?",
+    "Basket"
+   ]
+  ],
+  "teacher": "sual verir, real əşyaları göstərir.",
+  "child": "göstərir, bir sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ana. 2) Böyük. 3) Kiçik. 4) Kiçik səbətə (balanın səbətinə). Uşaq çətinlik çəkərsə, əşyaları əlinə verin — ağırlığı hiss etsin."
+ },
+ "more": {
+  "title": "Cüt-cüt baxırıq",
+  "sub": "Eyni əşya — iki ölçü.",
+  "cols": [
+   [
+    "Basketball",
+    "Toplar",
+    "Böyük top, kiçik top."
+   ],
+   [
+    "Spoon",
+    "Qaşıqlar",
+    "Böyük qaşıq, kiçik qaşıq."
+   ],
+   [
+    "Teddy bear",
+    "Ayılar",
+    "Böyük ayı, kiçik ayı."
+   ]
+  ],
+  "teacher": "hər cütü göstərir, uşaqdan böyüyü tapmasını istəyir.",
+  "child": "böyüyü göstərir, sonra kiçiyi göstərir.",
+  "notes": "Sual: \"Böyüyü ver!\" — uşaq verir. \"İndi kiçiyi ver!\" Bu oyunu 3–4 cütlə təkrar edin."
+ },
+ "life": {
+  "title": "Evdə ayırırıq",
+  "sub": "Böyüklər və kiçiklər öz yerində.",
+  "items": [
+   [
+    "Mans shoe",
+    "Böyük ayaqqabılar — bir yerə"
+   ],
+   [
+    "Running shoe",
+    "Kiçik ayaqqabılar — başqa yerə"
+   ],
+   [
+    "Spoon",
+    "Böyük və kiçik qaşıqlar"
+   ],
+   [
+    "Shopping bags",
+    "Böyük və kiçik çantalar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Evdə də böyükləri, kiçikləri ayırırıq.\"",
+  "child": "şəklə baxır, \"böyük\", \"kiçik\" deyir.",
+  "notes": "Valideynlərə ideya: paltar yığanda uşaqdan kömək istəsinlər — \"Atanın böyük corabı bura, sənin kiçik corabın bura.\""
+ },
+ "task1": {
+  "title": "İki səbət",
+  "sub": "Böyüyü böyük səbətə, kiçiyi kiçik səbətə.",
+  "corner": "Basket",
+  "cards": [
+   [
+    "Basket",
+    "Böyük səbət",
+    "Ana Kenqurunun."
+   ],
+   [
+    "Basket",
+    "Kiçik səbət",
+    "Balanın."
+   ],
+   [
+    "Basketball",
+    "Götür, bax, qoy",
+    "\"Bu böyük — bura!\""
+   ]
+  ],
+  "teacher": "qarışıq əşyaları stola tökür, səbətləri göstərir.",
+  "child": "əşyanı götürür, cütü ilə müqayisə edir, səbətə qoyur.",
+  "notes": "Hər uşaq növbə ilə 1–2 əşya qoysun. Səhv olsa, Bala Kenquru deyir: \"Vay, bu mənə çox böyükdür!\" — uşaq gülür, düzəldir."
+ },
+ "task2": {
+  "title": "Qutulara yığ",
+  "sub": "Kublar və toplar — ölçüyə görə.",
+  "cards": [
+   [
+    "Toy cube",
+    "Böyük kublar",
+    "Böyük qutuya."
+   ],
+   [
+    "Red circle",
+    "Kiçik toplar",
+    "Kiçik qutuya."
+   ],
+   [
+    "Clapping hands",
+    "Hazırdır!",
+    "Hamısı yerində!"
+   ]
+  ],
+  "teacher": "hər uşağa 4–6 əşya (2–3 böyük, 2–3 kiçik) və iki qutu verir.",
+  "child": "əşyaları iki qutuya ayırır, \"böyük — bura\", \"kiçik — bura\" deyir.",
+  "notes": "Bacaran uşağa çətinləşdirmə: əşyaların növü də qarışıq olsun (top, kub, ayı). Ölçüsü çox yaxın olan cütlər verməyin."
+ },
+ "game": {
+  "title": "Oyun: \"Böyük ev — kiçik ev\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "Kangaroo",
+   "House",
+   "Hut",
+   "Sparkles"
+  ],
+  "caption": "Yerdə böyük halqa — böyük ev, kiçik halqa — kiçik ev",
+  "steps": [
+   [
+    "Uşaqlar tullanır",
+    "Kenqurular kimi — hop-hop!"
+   ],
+   [
+    "\"Böyük evə!\"",
+    "Hamı böyük halqanın yanına gedir."
+   ],
+   [
+    "\"Kiçik evə!\"",
+    "Hamı kiçik halqanın yanına gedir, çömbəlir."
+   ]
+  ],
+  "rule": "yavaş tullanırıq, bir-birimizi itələmirik.",
+  "teacher": "siqnalları deyir, halqaları göstərir.",
+  "child": "tullanır, halqanın yanına gedir, \"böyük!\" / \"kiçik!\" deyir.",
+  "notes": "Kiçik halqanın içinə hamı sığmır — bu, \"kiçik\" anlayışını əyləncəli göstərir: \"Vay, kiçik ev dar oldu!\" Hamı qalib!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Kenqurulara kömək etdik",
+    "Kangaroo"
+   ],
+   [
+    "Böyük — anaya, kiçik — balaya",
+    "Watermelon",
+    "Cherries"
+   ],
+   [
+    "İki səbətə ayırdıq",
+    "Basket"
+   ],
+   [
+    "Qutulara yığdıq",
+    "Package"
+   ]
+  ],
+  "question": "Böyük topu hara qoyduq?",
+  "teacher": "hər şəkli göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"böyük səbətə!\" deyir və ya göstərir.",
+  "notes": "Refleksiya: \"Kiçik əşyalar kimin idi?\" (Balanın.) Valideynlərə tövsiyə: oyuncaqları yığanda \"böyüklər — bura, kiçiklər — bura\" oyunu oynasınlar."
+ },
+ "final": {
+  "line1": "Böyüyü, kiçiyi —",
+  "line2": "ayırdıq, bildik!",
+  "chant": "\"Böyük — anaya, kiçik — balaya, hop-hop, hamısı yerində!\"",
+  "hero": "Kangaroo",
+  "row": [
+   "Basket",
+   "Watermelon",
+   "Clapping hands"
+  ],
+  "notes": "Ana Kenquru deyir: \"Sağ olun, balalar! Evimiz səliqəli oldu!\""
+ }
+}

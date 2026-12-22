@@ -1,0 +1,300 @@
+{
+ "n": 64,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Dadından tanı\" (didaktik oyun)",
+ "slug": "e64-dadindan-tani-3-4-yas",
+ "cover": {
+  "line1": "Dadından",
+  "line2": "tanı",
+  "size": 48,
+  "sub": "Oranqutan Dadbilən dad mağazası açıb!",
+  "icons": [
+   "orangutan",
+   "tongue",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "honey_pot",
+   "lemon",
+   "cheese_wedge",
+   "onion"
+  ],
+  "deco": "face_savoring_food"
+ },
+ "plan": {
+  "icons": [
+   "orangutan",
+   "light_bulb",
+   "tongue",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dadbilənin mağazası"
+   ],
+   [
+    "Dil dadı tanıyır",
+    "Dörd dad",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dadına görə qruplaşdır",
+    "Gözüyumulu dad",
+    "Oyun: \"Dadbilənin mağazası\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dadı dil ilə hiss etdiyimizi bilir; dörd dadı (şirin, turş, duzlu, acı) adlandırır; məhsulu dadına görə qrupa ayırır; gözüyumulu dadıb məhsulu tanıyır və cümlə ilə deyir: \"Bu, limondur — turşdur.\"",
+  "materials": "oyuncaq oranqutan, dad üçün kiçik doğranmış məhsullar (banan, alma, limon, pendir, xiyar), birdəfəlik qaşıqlar (hər uşağa ayrıca), salfetlər, göz bağı, məhsul şəkilləri, dörd boşqab (dad işarələri ilə).",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Valideyn icazəsi və allergiya yoxlanılır. Parçalar çox kiçik, yumşaq olur. Hər uşağın öz qaşığı var. Acı dadı yalnız şəkillə tanıyırıq — acı bibər, çiy soğan dadılmır."
+ },
+ "motivation": {
+  "title": "Dadbilənin mağazası",
+  "sub": "Burada pul yox — dad var!",
+  "scene": [
+   "orangutan",
+   "shopping_cart",
+   "honey_pot"
+  ],
+  "bubble": "Mağazama xoş gəldiniz!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dadbilən: \"Salam, alıcılar!\""
+   ],
+   [
+    "Mağazaya baxırıq",
+    "Bal, limon, pendir..."
+   ],
+   [
+    "Sual",
+    "\"Hansı şirindir, hansı turş?\""
+   ]
+  ],
+  "teacher": "oranqutanı \"satıcı\" kimi göstərir, məhsulları düzür.",
+  "child": "salamlaşır, məhsulları adlandırır.",
+  "notes": "Müəllim: \"Dadbilən hər şeyi banan kimi şirin bilir. Amma limon da şirindirmi? Gəlin, dadları öyrənək!\""
+ },
+ "concept": {
+  "title": "Dil dadı tanıyır",
+  "sub": "Dad bilmək üçün dilimiz var.",
+  "visual": [
+   [
+    "tongue",
+    "Dil"
+   ],
+   [
+    "mouth",
+    "Ağız"
+   ],
+   [
+    "nose",
+    "Burun da kömək edir"
+   ],
+   [
+    "face_savoring_food",
+    "Dadlıdır!"
+   ]
+  ],
+  "facts": [
+   "Dadı dil ilə hiss edirik",
+   "Burun da qoxunu tutub kömək edir"
+  ],
+  "teacher": "güzgüdə dilini göstərir: \"Bu — dil. O, dadı bilir.\"",
+  "child": "dilini göstərir, \"dil\" sözünü deyir.",
+  "notes": "Əsas sözlər: DAD, DİL, ŞİRİN, TURŞ, DUZLU, ACI. Dekabrda duyğu orqanlarını keçmişik — burada dad orqanına baxırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bal necədir?",
+    "honey_pot"
+   ],
+   [
+    "Limonun dadı necədir?",
+    "lemon"
+   ],
+   [
+    "Pendir necədir?",
+    "cheese_wedge"
+   ],
+   [
+    "Çiy soğan necədir?",
+    "onion"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Limon turşdur.\"",
+  "notes": "Cavablar: 1) Şirindir. 2) Turş. 3) Duzlu. 4) Acı — gözü yaşardır. Turşda gözlər qıyılır — uşaqlar üzlə göstərir."
+ },
+ "more": {
+  "title": "Dörd dad",
+  "sub": "Üzümüzlə də göstərək.",
+  "cols": [
+   [
+    "banana",
+    "Şirin",
+    "Bal, banan — gülümsə."
+   ],
+   [
+    "lemon",
+    "Turş",
+    "Limon — gözləri qıy."
+   ],
+   [
+    "cheese_wedge",
+    "Duzlu",
+    "Pendir, duz — dodaqları büz."
+   ]
+  ],
+  "teacher": "hər dadı deyir və üz ifadəsi ilə göstərir.",
+  "child": "dadı deyir, üz ifadəsini təkrar edir.",
+  "notes": "Dördüncü dad — acı: soğan, acı bibər. Ondan sonra su içirik. Mimika məşqi nitq orqanlarını da hərəkətə gətirir."
+ },
+ "life": {
+  "title": "Süfrəmizdə dadlar",
+  "sub": "Hansı yemək necədir?",
+  "items": [
+   [
+    "birthday_cake",
+    "Tort — şirin"
+   ],
+   [
+    "green_apple",
+    "Yaşıl alma — turş"
+   ],
+   [
+    "bread",
+    "Çörək — duzlu"
+   ],
+   [
+    "onion",
+    "Soğan — acı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Tort necədir?\"",
+  "child": "dadı deyir: \"Tort şirindir.\"",
+  "notes": "Çox şirin dişlərə ziyandır, çox duzlu — ürəyə. Hər şeyi azca yeyirik. Yeni yeməyi dadmaqdan qorxmuruq — böyük icazə verəndə."
+ },
+ "task1": {
+  "title": "Dadına görə qruplaşdır",
+  "sub": "Hər şəkil öz boşqabına.",
+  "corner": "orangutan",
+  "cards": [
+   [
+    "honey_pot",
+    "Bal",
+    "Şirin boşqaba."
+   ],
+   [
+    "lemon",
+    "Limon",
+    "Turş boşqaba."
+   ],
+   [
+    "cheese_wedge",
+    "Pendir",
+    "Duzlu boşqaba."
+   ]
+  ],
+  "teacher": "dörd boşqabı işarələrlə qoyur, şəkilləri paylayır.",
+  "child": "şəkli boşqaba qoyur, cümlə deyir: \"Bal şirindir.\"",
+  "notes": "Əlavə şəkillər: banan, şokolad, yaşıl alma, xiyar turşusu, soğan. Hər uşaq 1–2 şəkil qoyur."
+ },
+ "task2": {
+  "title": "Gözüyumulu dad",
+  "sub": "Dadına bax — tanı!",
+  "cards": [
+   [
+    "see_no_evil_monkey",
+    "Gözünü yum",
+    "Və ya göz bağı."
+   ],
+   [
+    "spoon",
+    "Dad",
+    "Öz qaşığınla."
+   ],
+   [
+    "speech_balloon",
+    "De",
+    "\"Bu, banandır — şirindir!\""
+   ]
+  ],
+  "teacher": "hər uşağa öz qaşığında kiçik parça verir.",
+  "child": "gözünü yumub dadır, məhsulu və dadını deyir.",
+  "notes": "Məhsullar: banan, alma, limon (çox kiçik), pendir. Hər uşaq 2 dad. İstəməyən uşağı məcbur etmirik — o, şəkillə oynayır. Sonra su içirik."
+ },
+ "game": {
+  "title": "Oyun: \"Dadbilənin mağazası\"",
+  "sub": "Dadı de — al! · 4 dəqiqə",
+  "scene": [
+   "orangutan",
+   "shopping_cart",
+   "banana",
+   "lemon"
+  ],
+  "caption": "Bir uşaq — satıcı, qalanlar — alıcılar",
+  "steps": [
+   [
+    "Salam ver",
+    "\"Salam, Dadbilən!\""
+   ],
+   [
+    "Dadı de",
+    "\"Mənə turş bir şey verin, zəhmət olmasa.\""
+   ],
+   [
+    "Al, təşəkkür et",
+    "Satıcı limon şəkli verir: \"Buyurun!\""
+   ]
+  ],
+  "rule": "növbə ilə alırıq, nəzakətli danışırıq.",
+  "teacher": "əvvəl özü satıcı olur, sonra rolu uşaqlara verir.",
+  "child": "dadı deyib \"alır\", satıcı uyğun şəkli tapır.",
+  "notes": "Satıcı səhv versə, alıcı düzəldir: \"Yox, bu şirindir. Mənə turş lazımdır.\" Rolları 3–4 dəfə dəyişin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dadı dil ilə bilirik",
+    "tongue"
+   ],
+   [
+    "Şirin, turş, duzlu, acı",
+    "honey_pot",
+    "lemon"
+   ],
+   [
+    "Gözüyumulu dadıb tanıdıq",
+    "see_no_evil_monkey"
+   ],
+   [
+    "Mağazada nəzakətlə aldıq",
+    "shopping_cart"
+   ]
+  ],
+  "question": "Sən hansı dadı sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "deyir: \"Mən şirini sevirəm — banan.\"",
+  "notes": "Refleksiya: \"Dadı nə ilə bilirik? (dillə) Limon necədir? (turş)\" Evdə naharda yeməyin dadını adlandırmağı tapşırın."
+ },
+ "final": {
+  "line1": "Dadı",
+  "line2": "dilim bilir!",
+  "chant": "\"Bal — şirin, limon — turş, pendir — duzlu, soğan — acı!\"",
+  "hero": "orangutan",
+  "row": [
+   "honey_pot",
+   "lemon",
+   "clapping_hands"
+  ],
+  "notes": "Dadbilən mağazanı bağlayır: \"Bu gün ən yaxşı alıcılar sizdiniz!\""
+ }
+}

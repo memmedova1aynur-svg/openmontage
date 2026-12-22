@@ -1,0 +1,299 @@
+{
+ "n": 60,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Maneə üzərindən və uzağa hoppanma",
+ "slug": "f60-meshede-cheyirtke-hoppanma-4-5-yas",
+ "cover": {
+  "line1": "Çəyirtkə Hoppu",
+  "line2": "çəmənlikdə hoppanır!",
+  "size": 34,
+  "sub": "Təbiət lövhələrində çəyirtkə hoppanır.",
+  "icons": [
+   "grasshopper",
+   "meadow_flowers",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "hoop",
+   "low_hurdle",
+   "wooden_stick",
+   "sun"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "grasshopper",
+   "light_bulb",
+   "low_hurdle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Hoppu çəmənlikdə"
+   ],
+   [
+    "İsinmə: \"Çəyirtkə oyanır\"",
+    "Hoppanmanın növləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Uzağa hoppanma",
+    "Maneədən hoppanma",
+    "Oyun: \"Çəmənlikdə hoppu\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayaqla 30–40 sm uzağa hoppanır, 10–15 sm hündürlükdə maneədən aşır, yumşaq düşür; çəmənlik canlılarını tanıyır.",
+  "materials": "oyuncaq çəyirtkə, 4 halqa, alçaq maneə (10–15 sm), 2 çubuq, rəngli lent (hoppanma xətti), fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Hoppanma yeri yumşaq örtükdə olur. Maneə yüngül və yıxılan olur. Yan-yana 2 uşaq eyni anda hoppanmır."
+ },
+ "motivation": {
+  "title": "Hoppu çəmənliyi gəzir!",
+  "sub": "Hər yerdə çiçək və otlar.",
+  "scene": [
+   "grasshopper",
+   "meadow_flowers",
+   "sun"
+  ],
+  "bubble": "Cik-cik! Mən uzağa hoppanıram!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Hoppu: \"Cik-cik, salam!\""
+   ],
+   [
+    "Çəmənliyi göstərir",
+    "\"Burada çiçək və ot var.\""
+   ],
+   [
+    "İsinirik",
+    "\"Çəyirtkə oyanır\": yerində yüngül hoppan."
+   ]
+  ],
+  "teacher": "çəyirtkəni göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Hoppuya salam verir, çəyirtkə kimi isinir.",
+  "notes": "İsinmə \"Çəyirtkə oyanır\": yerində yüngül hoppanırıq, çömbəlib qalxırıq, qolları qanad kimi yelləyirik, topuqdan ayaq ucuna yuvarlanırıq."
+ },
+ "concept": {
+  "title": "Uzağa və yuxarı",
+  "sub": "Çəyirtkə iki cür hoppanır.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Dizləri bük"
+   ],
+   [
+    "right_arrow",
+    "Uzağa hoppan"
+   ],
+   [
+    "up_arrow",
+    "Yuxarı hoppan"
+   ],
+   [
+    "footprints",
+    "Yumşaq düş"
+   ]
+  ],
+  "facts": [
+   "Qollar geriyə, sonra irəli yellənir",
+   "Düşəndə dizlər bükülür"
+  ],
+  "teacher": "xətdən uzağa və maneədən yuxarı hoppanıb göstərir.",
+  "child": "müəllimlə birlikdə hoppanır.",
+  "notes": "Müəllim: \"Uzağa: dizləri bük, qollar geri, hop — qollar irəli. Yuxarı: dizləri bük, hop — maneədən aş.\" Uzağa hoppanma 30–40 sm."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hoppu kimdir?",
+    "grasshopper"
+   ],
+   [
+    "Çəmənlikdə nə var?",
+    "meadow_flowers"
+   ],
+   [
+    "Maneədən necə aşırıq?",
+    "low_hurdle"
+   ],
+   [
+    "Düşəndə dizlər nə olur?",
+    "person_kneeling"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Çəyirtkə. 2) Çiçək və ot. 3) Hoppanaraq. 4) Bükülür."
+ },
+ "more": {
+  "title": "Hoppanmanın qaydaları",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Bükülü, yay kimi."
+   ],
+   [
+    "raised_hand",
+    "Qollar",
+    "Hoppananda yellən."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Hoppananda ver."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, yay kimi yaylanır.",
+  "child": "dizlərini bükür, qollarını yelləyir.",
+  "notes": "Maneə yerə yerləşdirilir və yıxıla bilər ki, uşaq zədələnməsin. Hoppanmadan sonra ayağın bükülməsinə diqqət edirik."
+ },
+ "life": {
+  "title": "Çəmənlikdə kim yaşayır?",
+  "sub": "Təbiət lövhəsi.",
+  "items": [
+   [
+    "grasshopper",
+    "Çəyirtkə"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "meadow_flowers",
+    "Çiçək"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Çəmənlikdə kimlər var?\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Tərbiyəvi an: həşəratlara zərər vermirik, çiçəkləri qoparmırıq, təbiəti qoruyuruq."
+ },
+ "task1": {
+  "title": "Uzağa hoppan!",
+  "sub": "Xəttin arxasında dur.",
+  "corner": "grasshopper",
+  "cards": [
+   [
+    "person_kneeling",
+    "Hazırlaş",
+    "Dizləri bük."
+   ],
+   [
+    "right_arrow",
+    "Hoppan",
+    "Halqaya çat."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "xətti göstərir, hoppanmanı nümayiş etdirir.",
+  "child": "xəttdən halqaya (30–40 sm) hoppanır.",
+  "notes": "Halqa xəttdən 30–40 sm aralıqda. Uşaq 3 dəfə hoppanır. Çətin olan uşaq üçün məsafə qısaldılır. Hər hoppanışdan sonra dincəlirik."
+ },
+ "task2": {
+  "title": "Maneədən aş!",
+  "sub": "Çubuğun üstündən hoppan.",
+  "cards": [
+   [
+    "wooden_stick",
+    "Çubuq",
+    "Yerdə çubuğu aş."
+   ],
+   [
+    "low_hurdle",
+    "Maneə",
+    "10–15 sm hündürlükdə."
+   ],
+   [
+    "sun",
+    "Sona çat",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "maneəni qoyur, hoppanmanı göstərir.",
+  "child": "əvvəl çubuqdan, sonra maneədən iki ayaqla hoppanır.",
+  "notes": "Əvvəl çubuq yerdədir, sonra 10 sm yuxarı qaldırılır. Uşaq maneəyə toxunsa, yenidən cəhd edir. Hər uşaq 2 dəfə."
+ },
+ "game": {
+  "title": "Oyun: \"Çəmənlikdə hoppu\"",
+  "sub": "Hoppanma · 4–5 dəqiqə",
+  "scene": [
+   "grasshopper",
+   "hoop",
+   "low_hurdle",
+   "meadow_flowers"
+  ],
+  "caption": "Halqalar — çiçəklər, maneə — çəpər",
+  "steps": [
+   [
+    "Çəyirtkələr hoppanır",
+    "Halqalara hoppan."
+   ],
+   [
+    "\"Yel əsir!\"",
+    "Çəpərdən aş!"
+   ],
+   [
+    "Yel kəsildi",
+    "Yenə hoppanırıq."
+   ]
+  ],
+  "rule": "itələmirik, halqa və maneəni yerində saxlayırıq.",
+  "teacher": "yel olur, siqnal verir.",
+  "child": "çəyirtkə kimi hoppanır, siqnala uyğun hərəkət edir.",
+  "notes": "Siqnallar: bir fit — halqaya, iki fit — maneədən aşmaq. Oyunu 3 dəfə təkrar edin. Hər uşaq 4–5 dəfə hoppanır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Uzağa hoppandıq",
+    "right_arrow"
+   ],
+   [
+    "Maneədən aşdıq",
+    "low_hurdle"
+   ],
+   [
+    "Yumşaq düşdük",
+    "footprints"
+   ],
+   [
+    "Çəmənlik canlılarını tanıdıq",
+    "meadow_flowers"
+   ]
+  ],
+  "question": "Hoppu ilə nə etməyi sevdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hoppanmanı göstərir.",
+  "notes": "Sakitləşdirmə: \"Çəyirtkə dincəlir\" — uşaqlar oturur, əllər dizdə, gözlər yumulu, burundan sakit nəfəs alırlar (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "çəyirtkəsən!",
+  "chant": "\"Hop-hop, cik-cik — uzağa və yuxarı!\"",
+  "hero": "grasshopper",
+  "row": [
+   "meadow_flowers",
+   "low_hurdle",
+   "clapping_hands"
+  ],
+  "notes": "Hoppu: \"Çəmənlikdə çox əyləndik! Sabah yenə hoppanarıq.\""
+ }
+}

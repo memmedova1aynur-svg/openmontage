@@ -1,0 +1,303 @@
+{
+ "n": 18,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Üçrəngli bayrağım\" (gil işi)",
+ "slug": "t18-ucrengli-bayragim-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Plastilin",
+  "line2": "bayraq",
+  "size": 46,
+  "sub": "Kəklik Zərif bayraq düzəldir!",
+  "icons": [
+   "partridge",
+   "azerbaijan_flag",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "plasticine",
+   "blue_square",
+   "red_square",
+   "green_square"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "partridge",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kəklik bayraq istəyir"
+   ],
+   [
+    "Plastilindən bayraq",
+    "Zolaqları necə düzürük?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Üç zolaq",
+    "Aypara və ulduz",
+    "Oyun: \"Bayraq yığ\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq göy, qırmızı, yaşıl plastilindən rulon yuvarlayıb basaraq kartona üç zolaq düzür; ağ plastilindən aypara və ulduz yapışdırır; bayrağın rənglərini sıra ilə deyir.",
+  "materials": "plastilin (göy, qırmızı, yaşıl, ağ), 10x15 sm karton, lövhə, stek, nəm salfet, önlük; oyuncaq kəklik, Azərbaycan bayrağı, bayraq şəkli.",
+  "notes": "Həftənin mövzusu: «Zəfər tarixi / Dövlət bayrağı». Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Bu dərsdə bayraq plastilindən kiçik lövhədə düzəlir. Qırmızı zolağın ortasında ağ aypara və ulduz yerləşir. Bayrağı ehtiramla göstərin. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Kəklik bayraq istəyir",
+  "sub": "Dağlardan bayraq görünür.",
+  "scene": [
+   "partridge",
+   "azerbaijan_flag",
+   "sparkles"
+  ],
+  "bubble": "Çak-çak! Mən Kəklik Zərifəm. Dağda hündür bayraq gördüm! Mənə bayraq düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kəklik kimi yüngül gedirik."
+   ],
+   [
+    "Bayraq dalğalanır",
+    "Üç rəng, yuxarıdan aşağı."
+   ],
+   [
+    "Plastilindən düzəldək",
+    "Kəklik göstərir."
+   ]
+  ],
+  "teacher": "kəkliyi və bayrağı göstərir.",
+  "child": "bayrağa baxır, \"göy, qırmızı, yaşıl\" deyir.",
+  "notes": "Müəllim: \"Bayrağımız hündür yerdə dalğalanır, hər kəs ona hörmətlə baxır.\""
+ },
+ "concept": {
+  "title": "Bayraq plastilindən",
+  "sub": "Üç rulon — üç zolaq.",
+  "visual": [
+   [
+    "blue_square",
+    "Göy"
+   ],
+   [
+    "red_square",
+    "Qırmızı"
+   ],
+   [
+    "green_square",
+    "Yaşıl"
+   ],
+   [
+    "white_circle",
+    "Ağ aypara"
+   ]
+  ],
+  "facts": [
+   "Zolaqlar bir-birinin altındadır",
+   "Qırmızıda ağ aypara və ulduz"
+  ],
+  "teacher": "plastilin zolaqlarını göstərir, sıranı deyir.",
+  "child": "rənglərə baxıb sıranı deyir.",
+  "notes": "Əsas sözlər: BAYRAQ, ZOLAQ, GÖY, QIRMIZI, YAŞIL, AYPARA, ULDUZ. Sıra: göy, qırmızı, yaşıl (yuxarıdan aşağı).",
+  "corner": "azerbaijan_flag"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bayraqda neçə rəng var?",
+    "azerbaijan_flag"
+   ],
+   [
+    "Altda hansı rəngdir?",
+    "green_square"
+   ],
+   [
+    "Qırmızıda nə var?",
+    "crescent_moon"
+   ],
+   [
+    "Plastilindən nə düzəldirik?",
+    "plasticine"
+   ]
+  ],
+  "teacher": "bayrağı göstərib soruşur.",
+  "child": "1–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Üç (3). 2) Yaşıl. 3) Aypara və ulduz. 4) Bayraq."
+ },
+ "more": {
+  "title": "Zolaq düzəldək",
+  "sub": "Rulon → bas → yanaşı.",
+  "cols": [
+   [
+    "clay_lump",
+    "1. Rulon",
+    "Ovucda uzun yuvarla."
+   ],
+   [
+    "clay_ball",
+    "2. Bas",
+    "Barmaqla yastılaşdır."
+   ],
+   [
+    "paper_strips",
+    "3. Yanaşı",
+    "Zolaqları sıx qoy."
+   ]
+  ],
+  "teacher": "bir zolağı necə düzəltməyi göstərir.",
+  "child": "ovucda rulon yuvarlayır, basır.",
+  "notes": "Rulonlar bərabər uzunluqda olsun, ölçünü karton göstərir. Ortada boşluq qalmasın."
+ },
+ "life": {
+  "title": "Bayrağı harada görürük?",
+  "sub": "Qəhrəmanlıq və bayram günləri.",
+  "items": [
+   [
+    "small_flag",
+    "Kiçik bayraq"
+   ],
+   [
+    "triangular_flag",
+    "Üçbucaq bayraq"
+   ],
+   [
+    "azerbaijan_flag_45_x2",
+    "İki bayraq"
+   ],
+   [
+    "school",
+    "Məktəb"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayraq məktəbdə də olur.\"",
+  "child": "adını deyir, birini göstərir.",
+  "notes": "Soruşun: \"Bayrağa necə baxırıq?\" — \"Hörmətlə.\" Sakit, düz dururuq."
+ },
+ "task1": {
+  "title": "Üç zolaq",
+  "sub": "Göy, qırmızı, yaşıl.",
+  "corner": "azerbaijan_flag",
+  "cards": [
+   [
+    "blue_square",
+    "Göy zolaq",
+    "Üstdə yastılaşdır."
+   ],
+   [
+    "red_square",
+    "Qırmızı zolaq",
+    "Ortada."
+   ],
+   [
+    "green_square",
+    "Yaşıl zolaq",
+    "Altda."
+   ]
+  ],
+  "teacher": "zolaqları kartona yerləşdirməyi göstərir.",
+  "child": "hər rəngdən rulon yuvarlayıb basır.",
+  "notes": "Zolaqlar yanaşı, bərabər enlidə olsun. Əl ilə qızdırıb yumşaldın."
+ },
+ "task2": {
+  "title": "Aypara və ulduz",
+  "sub": "Ağ plastilindən.",
+  "corner": "crescent_moon",
+  "cards": [
+   [
+    "white_circle",
+    "Ağ rulon",
+    "Kiçik parça."
+   ],
+   [
+    "crescent_moon",
+    "Aypara",
+    "Əy, qırmızıya qoy."
+   ],
+   [
+    "star",
+    "Ulduz",
+    "5 kiçik top."
+   ]
+  ],
+  "teacher": "ağ plastilindən aypara əyir.",
+  "child": "aypara düzəldir, ulduz üçün topcuqlar yapışdırır.",
+  "notes": "Ulduzu sadələşdirmək olar: 5 kiçik ağ topcuq. Bayrağı kartonla birlikdə yavaşca sərgiyə aparın."
+ },
+ "game": {
+  "title": "Oyun: \"Bayraq yığ\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "partridge",
+   "azerbaijan_flag",
+   "blue_circle",
+   "green_circle"
+  ],
+  "caption": "Üç rəngli kartlar — komandalara",
+  "steps": [
+   [
+    "\"Kartları götür\"",
+    "Hər uşaq bir rəngi tutur."
+   ],
+   [
+    "\"Düz ardıcıllıq!\"",
+    "Göy, qırmızı, yaşıl."
+   ],
+   [
+    "\"Bayraq oldu\"",
+    "Birlikdə \"Afərin!\" deyirik."
+   ]
+  ],
+  "rule": "sıra ilə dururuq, itələmirik.",
+  "teacher": "kartları paylayır, ardıcıllığı deyir.",
+  "child": "kartı tutub öz yerində durur.",
+  "notes": "3 uşaq birgə bayraq olur. Sonra rolları dəyişin. Sonda bayrağa hörmətlə baxıb \"Afərin!\" deyin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bayrağın üç rəngi var",
+    "azerbaijan_flag"
+   ],
+   [
+    "Plastilindən zolaqlar düzdük",
+    "plasticine"
+   ],
+   [
+    "Qırmızıda ağ aypara və ulduz",
+    "crescent_moon",
+    "star"
+   ],
+   [
+    "Bayrağa hörmətlə baxırıq",
+    "small_flag"
+   ]
+  ],
+  "question": "Sənin bayrağında hansı rəng yuxarıdadır?",
+  "teacher": "bayraqları rəfdə düzür.",
+  "child": "bayrağını göstərir, rəngləri deyir.",
+  "notes": "Sərgi: \"Bayraq\". Növbəti dərsdə kəsib-yapışdırma ilə kənd evləri düzələcək."
+ },
+ "final": {
+  "line1": "Üç zolaq, aypara —",
+  "line2": "bayraq hazırdır!",
+  "chant": "\"Göy, qırmızı, yaşıl — bayrağım gözəl, möhtəşəm!\"",
+  "hero": "azerbaijan_flag",
+  "row": [
+   "partridge",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Kəklik Zərif: \"Çak-çak! Bayrağım hazırdır, sağ olun!\""
+ }
+}

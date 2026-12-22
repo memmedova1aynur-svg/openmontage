@@ -1,0 +1,302 @@
+{
+ "n": 49,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Anama hədiyyə\" (rəsm)",
+ "slug": "t49-anama-hediyye-resm-4-5-yas",
+ "cover": {
+  "line1": "Anama",
+  "line2": "hədiyyə",
+  "size": 50,
+  "sub": "Dovşan Pamıq ana üçün kart çəkir!",
+  "icons": [
+   "rabbit",
+   "bouquet",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tulip",
+   "red_heart",
+   "crayon",
+   "wrapped_gift"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşanın sevinci"
+   ],
+   [
+    "Hədiyyə kartı necədir?",
+    "Kartı necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gül çəkək",
+    "Ürək və bəzək",
+    "Oyun: \"Gülləri anaya aparaq\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ana üçün hədiyyə kartı çəkir: yaşıl sap və yarpaq, qırmızı ləçəklər, kiçik ürək; \"ana\", \"hədiyyə\", \"gül\", \"ürək\" sözlərini işlədir; 1–5 gül sayır.",
+  "materials": "albom vərəqləri (yarıya bükülmüş kart), yaşıl, qırmızı, sarı karandaşlar və ya guaş, fırça, su qabı, salfet; oyuncaq dovşan, kağız gül şəkilləri, vaza.",
+  "notes": "Həftənin mövzusu: «Anamın bayramı». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Sevgi və hörmət haqqında sadə danışın. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Dovşanın sevinci",
+  "sub": "Sabah anamın bayramıdır!",
+  "scene": [
+   "rabbit",
+   "red_heart",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Dovşan Pamığam. Sabah anamın bayramıdır! Ona kart çəkmək istəyirəm. Mənə kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Əllərlə dovşan qulağı edirik."
+   ],
+   [
+    "Ana kimdir?",
+    "Ana bizi çox sevir."
+   ],
+   [
+    "Kart çəkək!",
+    "Dovşana kömək edək."
+   ]
+  ],
+  "teacher": "dovşan oyuncağını və boş kartı göstərir.",
+  "child": "dovşana baxır, \"kömək edərik\" deyir.",
+  "notes": "Müəllim: \"Mart ayında analar bayramını qeyd edirik. Anamıza hədiyyə veririk.\""
+ },
+ "concept": {
+  "title": "Hədiyyə kartı necədir?",
+  "sub": "Gül, ürək, xoş söz.",
+  "visual": [
+   [
+    "wrapped_gift",
+    "Hədiyyə kartı"
+   ],
+   [
+    "tulip",
+    "Gül — kartın ortasında"
+   ],
+   [
+    "red_heart",
+    "Ürək — küncdə"
+   ],
+   [
+    "woman",
+    "Ana — ən əziz insan"
+   ]
+  ],
+  "facts": [
+   "Gülün sapı və ləçəyi var",
+   "Karta xoş söz deyirik"
+  ],
+  "teacher": "hazır kartı göstərir, hissələri adlandırır.",
+  "child": "göstərir: \"gül\", \"ürək\".",
+  "notes": "Əsas sözlər: ANA, HƏDİYYƏ, GÜL, ÜRƏK, LƏÇƏK, SAP.",
+  "corner": "tulip"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "woman"
+   ],
+   [
+    "Anaya nə hədiyyə edirik?",
+    "bouquet"
+   ],
+   [
+    "Gülün sapı hansı rəngdədir?",
+    "herb"
+   ],
+   [
+    "Dovşan kimə kart çəkir?",
+    "rabbit"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Ana. 2) Gül, kart. 3) Yaşıl. 4) Anasına."
+ },
+ "more": {
+  "title": "Kartı necə çəkirik?",
+  "sub": "Sap → ləçək → ürək.",
+  "cols": [
+   [
+    "herb",
+    "1. Sap",
+    "Yaşıl xətt, aşağıdan yuxarı."
+   ],
+   [
+    "tulip",
+    "2. Ləçəklər",
+    "Qırmızı yarımdairələr."
+   ],
+   [
+    "red_heart",
+    "3. Ürək",
+    "Küncdə kiçik ürək."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım çəkir, hər hissəni adlandırır.",
+  "child": "barmağı ilə havada gül çəkir.",
+  "notes": "Ləçəkləri \"kiçik qapılar\" kimi izah edin. Yarpağı sapın yanına əlavə etmək olar."
+ },
+ "life": {
+  "title": "Anaya nə edirik?",
+  "sub": "Xoş sözlər və kömək.",
+  "items": [
+   [
+    "people_hugging",
+    "Qucaqlayırıq"
+   ],
+   [
+    "bouquet",
+    "Gül veririk"
+   ],
+   [
+    "smiling_face",
+    "Gülümsəyirik"
+   ],
+   [
+    "woman",
+    "Ana sevinir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Anaya necə kömək edirik?\"",
+  "child": "adını deyir, hərəkəti göstərir.",
+  "notes": "Uşaqlar evdə anaya necə kömək etdiklərini danışsınlar."
+ },
+ "task1": {
+  "title": "Gül çəkək",
+  "sub": "Sap və ləçəklər.",
+  "corner": "tulip",
+  "cards": [
+   [
+    "green_crayon",
+    "Yaşıl karandaş",
+    "Üç barmaqla tut."
+   ],
+   [
+    "tulip",
+    "Ləçəklər",
+    "Qırmızı yarımdairələr."
+   ],
+   [
+    "sparkles",
+    "Gül açdı!",
+    "Yarpaq da çək."
+   ]
+  ],
+  "teacher": "vərəqdə sap və ləçək çəkir: \"Gül böyüyür!\"",
+  "child": "yaşıl sap, qırmızı ləçək çəkir.",
+  "notes": "Əlini sıxmadan, yavaş çəksin. Ləçəklər bir-birinə yapışsın."
+ },
+ "task2": {
+  "title": "Ürək və bəzək",
+  "sub": "Kartı bəzəyək.",
+  "cards": [
+   [
+    "red_heart",
+    "Ürək",
+    "Küncdə kiçik ürək."
+   ],
+   [
+    "paintbrush",
+    "Boya",
+    "Fonu açıq rəngə boya."
+   ],
+   [
+    "wrapped_gift",
+    "Anaya ver",
+    "Mən səni sevirəm!"
+   ]
+  ],
+  "teacher": "nümunəni göstərir, rəngləri paylayır.",
+  "child": "kartda 1–3 gül çəkir, sayır.",
+  "notes": "Kim bacarırsa, əlavə ürək çəksin. Kartı evdə anaya təqdim edəcəklər."
+ },
+ "game": {
+  "title": "Oyun: \"Gülləri anaya aparaq\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "rabbit",
+   "tulip",
+   "bouquet",
+   "sparkles"
+  ],
+  "caption": "Yerdə 5 gül şəkli, masada vaza",
+  "steps": [
+   [
+    "\"Dovşan hoppanır\"",
+    "Yüngülcə addımlayırıq."
+   ],
+   [
+    "\"Gül tap!\"",
+    "Bir gül götür."
+   ],
+   [
+    "\"Vazaya qoy\"",
+    "Qoyub 1–5 sayırıq."
+   ]
+  ],
+  "rule": "bir dəfəyə bir gül götürürük, qaçmırıq.",
+  "teacher": "yerə gül şəkilləri qoyur, vazanı tutur.",
+  "child": "dovşan kimi yeriyir, gül aparır.",
+  "notes": "Sonda 5 gülü birlikdə sayırıq: \"Bir, iki, üç, dörd, beş!\" Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Anaya hədiyyə kartı çəkdik",
+    "wrapped_gift"
+   ],
+   [
+    "Gülün sapı və ləçəyi var",
+    "tulip"
+   ],
+   [
+    "Ana bizi çox sevir",
+    "woman",
+    "red_heart"
+   ],
+   [
+    "Dovşan çox sevindi",
+    "rabbit"
+   ]
+  ],
+  "question": "Kartı kimə verəcəksən?",
+  "teacher": "kartları sərgiyə qoyur.",
+  "child": "kartını göstərir, gülləri sayır.",
+  "notes": "Sərgi: \"Anamıza hədiyyələr\". Kartları evə aparmağı xatırladın."
+ },
+ "final": {
+  "line1": "Gül, ürək —",
+  "line2": "kart hazır!",
+  "chant": "\"Anacan, əzizim, gül sənin, ürək sənin!\"",
+  "hero": "bouquet",
+  "row": [
+   "rabbit",
+   "crayon",
+   "clapping_hands"
+  ],
+  "notes": "Dovşan Pamıq: \"Anam çox sevinəcək, sağ olun!\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 28,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Çöl quşları",
+ "slug": "e28-col-quslari-4-5-yas",
+ "cover": {
+  "line1": "Çöl quşları",
+  "line2": "",
+  "size": 52,
+  "sub": "Sərçə Çikçik meşədən xəbər gətirib!",
+  "icons": [
+   "sparrow",
+   "nightingale",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "magpie",
+   "crow",
+   "owl",
+   "dove"
+  ],
+  "deco": "feather"
+ },
+ "plan": {
+  "icons": [
+   "sparrow",
+   "light_bulb",
+   "nest_with_eggs",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sərçə Çikçik gəldi"
+   ],
+   [
+    "Çöl quşları kimdir?",
+    "Quşun bədəni",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Quşu tanı",
+    "Quş və səsi",
+    "Oyun: \"Quşlar uçur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq çöl quşlarını (sərçə, bülbül, sağsağan, qarğa) adlandırır; quşun hissələrini (qanad, tük, dimdik) göstərir; quşların yuvada yaşadığını deyir; çöl quşu ilə ev quşunu fərqləndirir.",
+  "materials": "oyuncaq sərçə (və ya şəkli), çöl quşlarının şəkilləri, tük, yuva şəkli, halqalar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Yuva və quş balalarına toxunmuruq, onları qorxutmuruq. Oyunda yavaş uçuruq. Bu həftə \"Quşlar\" hekayəsi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Sərçə Çikçik gəldi!",
+  "sub": "Meşədə kim var?",
+  "scene": [
+   "sparrow",
+   "deciduous_tree",
+   "feather"
+  ],
+  "bubble": "Çik-çirik! Mən sərbəstəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Çikçik: \"Çik-çirik, salam!\""
+   ],
+   [
+    "Haradan gəlib?",
+    "\"Ağacdan, çöldən.\""
+   ],
+   [
+    "Sual",
+    "\"Çöl quşlarını tanıyırsınız?\""
+   ]
+  ],
+  "teacher": "sərçəni göstərir, ağac şəklinin yanında danışır.",
+  "child": "sərçəyə salam verir.",
+  "notes": "Müəllim: \"Çikçik çöldə yaşayır, onu heç kim bəsləmir. Gəlin, çöl quşlarını tanıyaq!\""
+ },
+ "concept": {
+  "title": "Çöl quşları kimdir?",
+  "sub": "Özləri yem tapırlar.",
+  "visual": [
+   [
+    "sparrow",
+    "Sərçə"
+   ],
+   [
+    "nightingale",
+    "Bülbül"
+   ],
+   [
+    "magpie",
+    "Sağsağan"
+   ],
+   [
+    "crow",
+    "Qarğa"
+   ]
+  ],
+  "facts": [
+   "Çöl quşlarını insan bəsləmir",
+   "Onlar özləri yem tapır"
+  ],
+  "teacher": "şəkli göstərir, adını deyir, səsini təqlid edir.",
+  "child": "adı deyir, rəngini söyləyir.",
+  "notes": "Əsas sözlər: ÇÖL, YUVA, QANAD, DİMDİK. Nümunə: \"Sağsağan qara-ağdır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Çikçik hansı quşdur?",
+    "sparrow"
+   ],
+   [
+    "Quş nə ilə uçur?",
+    "wing"
+   ],
+   [
+    "Bülbül nə edir?",
+    "musical_note"
+   ],
+   [
+    "Quş yuvanı harada qurur?",
+    "nest_with_eggs"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümləyə yönəldir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Sərçə. 2) Qanadla. 3) Oxuyur. 4) Ağacda."
+ },
+ "more": {
+  "title": "Quşun bədəni",
+  "sub": "Qanad, tük, dimdik.",
+  "cols": [
+   [
+    "wing",
+    "Qanad",
+    "Quş qanadla uçur."
+   ],
+   [
+    "feather",
+    "Tük",
+    "Tük quşu isidir."
+   ],
+   [
+    "bird",
+    "Dimdik",
+    "Dənləri dimdiklə dərir."
+   ]
+  ],
+  "teacher": "tükü göstərir, quşun bədənini şəkildə izah edir.",
+  "child": "bədən hissələrini şəkildə göstərir.",
+  "notes": "Sözlər: qanad, tük, dimdik. Tükü əlimizə alıb yüngül olduğunu hiss edirik, ağıza yaxın tutmuruq."
+ },
+ "life": {
+  "title": "Quşların evi",
+  "sub": "Yuva harada olur?",
+  "items": [
+   [
+    "nest_with_eggs",
+    "Yuva"
+   ],
+   [
+    "birdhouse",
+    "Quş evi"
+   ],
+   [
+    "deciduous_tree",
+    "Ağac"
+   ],
+   [
+    "egg",
+    "Yumurta"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yuvada yumurta olur.\"",
+  "child": "şəkli adlandırır.",
+  "notes": "Uşaq deyir: \"Yuvaya toxunmuruq.\" Quş yuvasını dağıtmağın pis olduğunu izah edin."
+ },
+ "task1": {
+  "title": "Quşu tanı",
+  "sub": "Kim hansıdır?",
+  "corner": "sparrow",
+  "cards": [
+   [
+    "sparrow",
+    "Sərçə",
+    "Kiçik, boz."
+   ],
+   [
+    "magpie",
+    "Sağsağan",
+    "Qara-ağ rəngli."
+   ],
+   [
+    "owl",
+    "Bayquş",
+    "Gecə ova çıxır."
+   ]
+  ],
+  "teacher": "quşu göstərir, bir əlaməti deyir: \"Bu kimdir?\"",
+  "child": "əlamətə görə quşu tapır.",
+  "notes": "Uşaq: \"Bu bayquşdur, gecə uçur.\" Mümkündürsə, quş səslərini audioda dinləyin."
+ },
+ "task2": {
+  "title": "Quş və səsi",
+  "sub": "Kim necə səslənir?",
+  "cards": [
+   [
+    "nightingale",
+    "Bülbül",
+    "Gözəl oxuyur."
+   ],
+   [
+    "crow",
+    "Qarğa",
+    "Qar-qar edir."
+   ],
+   [
+    "dove",
+    "Göyərçin",
+    "Gur-gur edir."
+   ]
+  ],
+  "teacher": "quşun səsini təqlid edir: \"Bu kimdir?\"",
+  "child": "səsə görə quşu seçir, təqlid edir.",
+  "notes": "Uşaq: \"Qarğa qar-qar edir.\" Səsləri yüngül tonda təqlid edirik, bağırmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Quşlar uçur\"",
+  "sub": "Yuvaya qayıt! · 4–5 dəqiqə",
+  "scene": [
+   "sparrow",
+   "deciduous_tree",
+   "nest_with_eggs",
+   "feather"
+  ],
+  "caption": "Halqalar — yuvalar, uşaqlar — quşlar",
+  "steps": [
+   [
+    "Quşlar uçur",
+    "Qolları yavaş çalırıq."
+   ],
+   [
+    "\"Yuvaya!\"",
+    "Halqaya qayıdırıq."
+   ],
+   [
+    "Səssiz otururuq",
+    "Quşlar yatır."
+   ]
+  ],
+  "rule": "yavaş uçuruq, toqquşmuruq.",
+  "teacher": "\"uçun\" və \"yuvaya\" işarələrini verir.",
+  "child": "quş kimi uçur, halqaya qayıdır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Sonda Çikçik: \"Yuvalarım salamatdır!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Çöl quşları: sərçə, bülbül, sağsağan, qarğa",
+    "sparrow",
+    "magpie"
+   ],
+   [
+    "Quşun qanadı və tükü var",
+    "wing"
+   ],
+   [
+    "Quşlar yuvada bala çıxarır",
+    "nest_with_eggs"
+   ],
+   [
+    "Yuvalara toxunmuruq",
+    "birdhouse"
+   ]
+  ],
+  "question": "Sən hansı çöl quşunu görmüsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Quş nə ilə uçur? Yuvaya niyə toxunmuruq?\" Küçədə gördüyü quşu valideynə göstərməyi tapşırın."
+ },
+ "final": {
+  "line1": "Quşlar bizim",
+  "line2": "dostumuzdur!",
+  "chant": "\"Sərçə, bülbül, sağsağan — çöldə uçan quşlar!\"",
+  "hero": "sparrow",
+  "row": [
+   "nest_with_eggs",
+   "feather",
+   "clapping_hands"
+  ],
+  "notes": "Çikçik sevinir: \"Çik-çirik! Mən çox dost tapdım!\""
+ }
+}

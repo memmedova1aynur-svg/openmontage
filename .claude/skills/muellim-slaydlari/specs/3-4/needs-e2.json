@@ -1,0 +1,215 @@
+{
+ "anthill": {
+  "desc": "small anthill mound of brown earth with a few tiny ants",
+  "used": [
+   "e72"
+  ]
+ },
+ "aquarium": {
+  "desc": "small rectangular glass fish tank with water, green water plants, pebbles and two small fish",
+  "used": [
+   "e37"
+  ]
+ },
+ "azerbaijan_flag": {
+  "desc": "flag of Azerbaijan on a small pole: blue, red, green horizontal stripes with white crescent and eight-pointed star",
+  "used": [
+   "e67"
+  ]
+ },
+ "beehive": {
+  "desc": "traditional wooden beehive box with a small entrance and two bees",
+  "used": [
+   "e72"
+  ]
+ },
+ "bird_feeder": {
+  "desc": "small wooden bird feeder with seeds hanging on a string",
+  "used": [
+   "e69"
+  ]
+ },
+ "dragonfly": {
+  "desc": "blue dragonfly with four transparent wings",
+  "used": [
+   "e46"
+  ]
+ },
+ "eggplant": {
+  "desc": "one glossy dark purple eggplant with green cap",
+  "used": [
+   "e63"
+  ]
+ },
+ "grasshopper": {
+  "desc": "green grasshopper with long hind legs",
+  "used": [
+   "e46"
+  ]
+ },
+ "kosa_hat": {
+  "desc": "Azerbaijani Novruz Kosa character's tall conical felt hat",
+  "used": [
+   "e53"
+  ]
+ },
+ "magpie": {
+  "desc": "black and white magpie bird with long tail",
+  "used": [
+   "e69"
+  ]
+ },
+ "matchbox": {
+  "desc": "small closed matchbox",
+  "used": [
+   "e60"
+  ]
+ },
+ "measuring_tape": {
+  "desc": "rolled yellow tailor measuring tape",
+  "used": [
+   "e66"
+  ]
+ },
+ "nightingale": {
+  "desc": "small brown nightingale bird singing on a twig",
+  "used": [
+   "e67"
+  ]
+ },
+ "pakhlava": {
+  "desc": "diamond-shaped Azerbaijani pakhlava pastry piece with nut on top",
+  "used": [
+   "e54"
+  ]
+ },
+ "people_holding_hands": {
+  "desc": "adult and small child holding hands",
+  "used": [
+   "e43",
+   "e50",
+   "e52"
+  ]
+ },
+ "plastic_bottle": {
+  "desc": "empty clear plastic water bottle with blue cap",
+  "used": [
+   "e71"
+  ]
+ },
+ "police_car": {
+  "desc": "white police car with blue stripe and blue light on roof",
+  "used": [
+   "e50"
+  ]
+ },
+ "pomegranate": {
+  "desc": "ripe red pomegranate fruit, whole, with small crown on top",
+  "used": [
+   "e61"
+  ]
+ },
+ "qogal": {
+  "desc": "round golden Azerbaijani qogal pastry",
+  "used": [
+   "e54"
+  ]
+ },
+ "radish": {
+  "desc": "one big round pink-white radish with green leaves on top",
+  "used": [
+   "e63"
+  ]
+ },
+ "refrigerator": {
+  "desc": "white two-door kitchen refrigerator",
+  "used": [
+   "e42"
+  ]
+ },
+ "semeni": {
+  "desc": "green wheat sprouts (semeni) in a small dish tied with red ribbon",
+  "used": [
+   "e53",
+   "e54"
+  ]
+ },
+ "sewing_machine": {
+  "desc": "classic sewing machine with spool of thread",
+  "used": [
+   "e66"
+  ]
+ },
+ "sewing_needle": {
+  "desc": "single sewing needle with red thread through the eye",
+  "used": [
+   "e60",
+   "e66"
+  ]
+ },
+ "shekerbura": {
+  "desc": "crescent-shaped Azerbaijani shekerbura pastry with patterned top",
+  "used": [
+   "e53",
+   "e54"
+  ]
+ },
+ "sparrow": {
+  "desc": "small brown house sparrow bird",
+  "used": [
+   "e69",
+   "e70"
+  ]
+ },
+ "stork": {
+  "desc": "white stork with black wing tips and long red beak and legs",
+  "used": [
+   "e68"
+  ]
+ },
+ "swallow_bird": {
+  "desc": "swallow bird with dark blue back and forked tail",
+  "used": [
+   "e55",
+   "e69",
+   "e72"
+  ]
+ },
+ "trowel": {
+  "desc": "bricklayer's trowel with wooden handle",
+  "used": [
+   "e66"
+  ]
+ },
+ "vacuum_cleaner": {
+  "desc": "household vacuum cleaner with hose and brush",
+  "used": [
+   "e42"
+  ]
+ },
+ "washing_machine": {
+  "desc": "white front-loading washing machine with round door",
+  "used": [
+   "e42"
+  ]
+ },
+ "whistle": {
+  "desc": "silver sports whistle on a cord",
+  "used": [
+   "e50"
+  ]
+ },
+ "xoncha_tray": {
+  "desc": "festive Novruz xoncha tray with semeni, colored eggs and sweets",
+  "used": [
+   "e54"
+  ]
+ },
+ "zebra_crossing": {
+  "desc": "pedestrian zebra crossing, white stripes on a gray road",
+  "used": [
+   "e50",
+   "e52"
+  ]
+ }
+}

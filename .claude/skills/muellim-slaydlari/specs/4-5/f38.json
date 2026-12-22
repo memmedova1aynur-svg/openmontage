@@ -1,0 +1,299 @@
+{
+ "n": 38,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Porsuq Bozun qış tuneli: sürünmə",
+ "slug": "f38-porsuq-bozun-qar-tuneli-surunme-4-5-yas",
+ "cover": {
+  "line1": "Tunelin içindən",
+  "line2": "sürünürük!",
+  "size": 38,
+  "sub": "Porsuq Boz qış yuvasını tikir!",
+  "icons": [
+   "badger",
+   "snowman",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "crawl_tunnel",
+   "arch_gate",
+   "gym_mat",
+   "snowflake"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "badger",
+   "light_bulb",
+   "crawl_tunnel",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Porsuq Boz kömək istəyir"
+   ],
+   [
+    "İsinmə: \"Yuvanı qazırıq\"",
+    "Necə sürünürük?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dörd ayaqla sürünmə",
+    "Tunel və qövs",
+    "Oyun: \"Qış yuvası\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dizləri və ovuclarına söykənib 3–4 m sürünür, alçaq qövsün altından keçir; \"dizlər, ovuclar, baş aşağı\" sözlərini bilir.",
+  "materials": "oyuncaq porsuq, 4 gimnastika döşəyi, 1 sürünmə tuneli, 2 qövs, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Döşəklər sürüşməsin; qövsün hündürlüyü 40–50 sm; tuneldə eyni anda bir uşaq sürünsün."
+ },
+ "motivation": {
+  "title": "Porsuq Boz kömək istəyir!",
+  "sub": "Qış yuvasının tuneli hazır olmalıdır.",
+  "scene": [
+   "badger",
+   "crawl_tunnel",
+   "snowflake"
+  ],
+  "bubble": "Soyuq gəlir! Yuvam hazır deyil!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Boz: \"Salam, kömək edərsiniz?\""
+   ],
+   [
+    "Tuneli göstəririk",
+    "\"Yuvaya tunellə girilir.\""
+   ],
+   [
+    "İsinirik",
+    "\"Yuvanı qazırıq\": ovuclarla qazıma."
+   ]
+  ],
+  "teacher": "porsuğu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Boza kömək edəcəyini deyir, isinir.",
+  "notes": "İsinmə \"Yuvanı qazırıq\": çömbəlib ovucla yeri qazırıq, əlləri yanlara açıb qapadırıq, çiyinləri çevirir, dizləri qaldırıb yerində addımlayırıq."
+ },
+ "concept": {
+  "title": "Necə sürünürük?",
+  "sub": "Dizlər, ovuclar, baş aşağı.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Dizlər"
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Ovuclar"
+   ],
+   [
+    "arch_gate",
+    "Qövs"
+   ],
+   [
+    "crawl_tunnel",
+    "Tunel"
+   ]
+  ],
+  "facts": [
+   "Bədən yerə yaxın, arxa düz",
+   "Baş alçaq, nəfəs sakit"
+  ],
+  "teacher": "döşəkdə sürünməni yavaş göstərir.",
+  "child": "dizi və ovucu ilə müəllimi təkrar edir.",
+  "notes": "Müəllim: \"Əvvəl sağ əl və sol diz, sonra sol əl və sağ diz.\" Qövsə dəyməmək üçün başı aşağı saxlayırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Porsuq hara girir?",
+    "crawl_tunnel"
+   ],
+   [
+    "Sürünəndə nə yerdə olur?",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "Başı necə saxlayırıq?",
+    "arch_gate"
+   ],
+   [
+    "Qışda heyvanlar nə edir?",
+    "snowflake"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Yuvaya, tunelə. 2) Ovuclar və dizlər. 3) Aşağı, alçaq. 4) İsti yuvada yatır, dincəlir."
+ },
+ "more": {
+  "title": "Sürünmə qaydaları",
+  "sub": "Üç dəqiq addım.",
+  "cols": [
+   [
+    "hand_with_fingers_splayed",
+    "Ovuclar",
+    "Yerə açıq qoy."
+   ],
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Növbə ilə irəli."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit, qalmadan."
+   ]
+  ],
+  "teacher": "hər qaydanı döşəkdə göstərir.",
+  "child": "ovuclarını açır, növbə ilə irəliləyir.",
+  "notes": "Növbəli hərəkət: sağ əl-sol diz, sonra sol əl-sağ diz. Tələsmirik, ayaqları qarışdırmırıq."
+ },
+ "life": {
+  "title": "Heyvanlar qışı necə keçirir?",
+  "sub": "Hər kəsin öz yuvası var.",
+  "items": [
+   [
+    "badger",
+    "Porsuq yuvası"
+   ],
+   [
+    "hedgehog",
+    "Kirpi yuvası"
+   ],
+   [
+    "birdhouse",
+    "Quş evi"
+   ],
+   [
+    "house",
+    "Bizim evimiz"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kim harada yaşayır?\"",
+  "child": "şəklə baxır, adını deyir, öz evini göstərir.",
+  "notes": "Tərbiyəvi an: qışda quşlara dən qoyuruq, heyvanlara qayğı göstəririk."
+ },
+ "task1": {
+  "title": "Dörd ayaqla!",
+  "sub": "Döşək yuvaya gedən yoldur.",
+  "corner": "badger",
+  "cards": [
+   [
+    "gym_mat",
+    "Döşək",
+    "3 m sürün."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Ovuclar",
+    "Yerə açıq qoy."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Sona çat."
+   ]
+  ],
+  "teacher": "döşəyi düzür, yolu göstərir.",
+  "child": "dörd ayaqla döşək üstündə sürünür.",
+  "notes": "Hər uşaq 2 dəfə sürünür. Dizlərin altında yumşaq döşək olsun. Sürünən uşaqdan 1 m aralı gözləyirik."
+ },
+ "task2": {
+  "title": "Qövsün altından!",
+  "sub": "Başı aşağı sal.",
+  "cards": [
+   [
+    "arch_gate",
+    "Qövs",
+    "Başa toxunma."
+   ],
+   [
+    "crawl_tunnel",
+    "Tunel",
+    "Yavaş sürün."
+   ],
+   [
+    "sparkles",
+    "Yuvaya çatdın!",
+    "Qalx və əl çal."
+   ]
+  ],
+  "teacher": "qövsü və tuneli göstərir, yanda dayanır.",
+  "child": "qövsün altından, tunelin içindən sürünür.",
+  "notes": "Qövsün hündürlüyü 40–50 sm. Tuneldə uşağı tələsdirmirik; qorxan uşaqla birlikdə qısa yoldan başlayırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Qış yuvası\"",
+  "sub": "Sürünmə və sabit diqqət · 4 dəqiqə",
+  "scene": [
+   "badger",
+   "crawl_tunnel",
+   "arch_gate",
+   "gym_mat"
+  ],
+  "caption": "Tunel — yuvanın qapısıdır",
+  "steps": [
+   [
+    "Boz çölə çıxır",
+    "Uşaqlar çöldə addımlayır."
+   ],
+   [
+    "\"Qar gəlir!\"",
+    "Fit çalınır — yuvaya sürün."
+   ],
+   [
+    "Yuva isti",
+    "Döşəkdə dincəl."
+   ]
+  ],
+  "rule": "tunelin qabağında itələşmirik, növbə ilə sürünürük.",
+  "teacher": "fit çalır, \"qar\" deyir, uşaqları tərifləyir.",
+  "child": "yuvaya sürünüb girir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Hər dəfə tuneli fərqli yerdə qoyun, uşaq yolu dəyişsin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dörd ayaqla süründük",
+    "gym_mat"
+   ],
+   [
+    "Qövsün altından keçdik",
+    "arch_gate"
+   ],
+   [
+    "Tunelə girdik",
+    "crawl_tunnel"
+   ],
+   [
+    "Porsuğa kömək etdik",
+    "badger"
+   ]
+  ],
+  "question": "Hansı yol sənə daha maraqlı idi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Porsuq yatır\" — uşaqlar döşəkdə çömbəlir, başı dizlərə qoyur, burundan sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "sürünənsən!",
+  "chant": "\"Dizlər, ovuclar — yuvaya çatdıq!\"",
+  "hero": "badger",
+  "row": [
+   "crawl_tunnel",
+   "gym_mat",
+   "clapping_hands"
+  ],
+  "notes": "Boz: \"Yuvam hazırdır! Sağ olun, dostlar, indi qışda isti olacaq.\""
+ }
+}

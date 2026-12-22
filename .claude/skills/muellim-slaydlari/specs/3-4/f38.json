@@ -1,0 +1,304 @@
+{
+ "n": 38,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Düzünə və ilanvari qaçış",
+ "slug": "f38-duzune-ve-ilanvari-qacis-3-4-yas",
+ "cover": {
+  "line1": "Düzünə və",
+  "line2": "ilanvari qaçış",
+  "size": 40,
+  "sub": "Robot Vint qaçmağı öyrənmək istəyir!",
+  "icons": [
+   "robot",
+   "person_running",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cone",
+   "straight_ruler",
+   "snake",
+   "sparkles"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "robot",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Robot Vint gəldi",
+    "İsinmə: \"Robot və uşaq\""
+   ],
+   [
+    "Düz qaçış",
+    "İlanvari qaçış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Düz yolla qaç",
+    "İlanvari qaç",
+    "Oyun: \"Canlı və cansız\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 10–12 m düz xətt boyu sərbəst qaçır; 4 konus arasından ilanvari qaçır; qaçışda qolları dirsəkdə bükülü saxlayır, qarşısına baxır.",
+  "materials": "oyuncaq robot, 4–5 idman konusu, iki lent (start və finiş xətti), fit və ya dəf.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Konuslar arası 80–100 sm. Qaçışda uşaqlar bir-birinin arxasınca, 3–4 addım aralı. Yıxılmamaq üçün döşəmədə əşya qalmasın."
+ },
+ "motivation": {
+  "title": "Robot Vint qaça bilmir!",
+  "sub": "Robot cansızdır, biz canlıyıq.",
+  "scene": [
+   "robot",
+   "person_running",
+   "sparkles"
+  ],
+  "bubble": "Mən yalnız tıq-tıq yeriyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Vint: \"Bi-bip! Salam!\""
+   ],
+   [
+    "Fərqi görürük",
+    "Robot özü qaçmır, biz qaçırıq."
+   ],
+   [
+    "İsinirik",
+    "Robot kimi, sonra uşaq kimi yeriş."
+   ]
+  ],
+  "teacher": "robotu göstərir, isinməni aparır: yeriş, pəncə üstə yeriş, yüngül qaçış.",
+  "child": "\"bi-bip\" deyib addımlayır, sərbəst yeriyir.",
+  "notes": "Müəllim: \"Robot canlıdır? Yox, cansızdır. Bəs biz? Canlıyıq! Gəlin, Vintə qaçmağı göstərək.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Necə qaçırıq?",
+  "sub": "Düz yolda — irəli, ilanvari yolda — dönə-dönə.",
+  "visual": [
+   [
+    "person_standing",
+    "Start xəttində dur"
+   ],
+   [
+    "flexed_biceps",
+    "Qollar bükülü"
+   ],
+   [
+    "person_running",
+    "Pəncə üstə qaç"
+   ],
+   [
+    "eyes",
+    "Qabağa bax"
+   ]
+  ],
+  "facts": [
+   "Düz qaçış — dönmədən finişə",
+   "İlanvari qaçış — konusların yanından"
+  ],
+  "teacher": "əvvəl düz, sonra ilanvari qaçaraq nümunə göstərir.",
+  "child": "qollarını dirsəkdən büküb yerində \"qaçır\".",
+  "notes": "Başlanğıc vəziyyəti: start xəttində, bir ayaq qabaqda. Hərəkət: pəncə üstə yüngül qaçış, qollar dirsəkdə. Nəfəs: burunla alırıq, ağızla veririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Robot canlıdır?",
+    "robot"
+   ],
+   [
+    "Biz necə qaçırıq?",
+    "person_running"
+   ],
+   [
+    "İlanvari yol necədir?",
+    "snake"
+   ],
+   [
+    "Qaçanda hara baxırıq?",
+    "eyes"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Yox, cansızdır. 2) Sürətlə, qollar bükülü. 3) Əyri, sağa-sola. 4) Qabağa."
+ },
+ "more": {
+  "title": "Düz və ilanvari",
+  "sub": "İki qaçışı müqayisə edirik.",
+  "cols": [
+   [
+    "straight_ruler",
+    "Düzünə",
+    "Birbaşa finişə qaçırıq."
+   ],
+   [
+    "snake",
+    "İlanvari",
+    "Konusların arasından dönürük."
+   ],
+   [
+    "chequered_flag",
+    "Finiş",
+    "Lentə çatanda yavaşıyırıq."
+   ]
+  ],
+  "teacher": "iki yolu göstərir: \"Bu yol düzdür, bu yol əyridir.\"",
+  "child": "\"düz\", \"ilanvari\" deyir, hansı yolu seçdiyini göstərir.",
+  "notes": "Finişdə qəfil dayanmırıq — 2–3 addım yeriyib dayanırıq. Bu yıxılmanın qarşısını alır."
+ },
+ "life": {
+  "title": "Canlı qaçır, cansız qaçmır",
+  "sub": "Kim özü hərəkət edir?",
+  "items": [
+   [
+    "dog",
+    "İt qaçır"
+   ],
+   [
+    "horse",
+    "At qaçır"
+   ],
+   [
+    "robot",
+    "Robot — cansız"
+   ],
+   [
+    "teddy_bear",
+    "Ayıcıq — cansız"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"İt canlıdır — qaçır. Ayıcıq oyuncaqdır.\"",
+  "child": "şəkli adlandırır, \"canlı\" və ya \"cansız\" deyir.",
+  "notes": "Həftənin mövzusu ilə əlaqə: canlı və cansız təbiət. Canlı — nəfəs alır, yeyir, böyüyür, hərəkət edir."
+ },
+ "task1": {
+  "title": "Düz yolla qaç!",
+  "sub": "Startdan finişə — 10 metr.",
+  "corner": "robot",
+  "cards": [
+   [
+    "person_standing",
+    "Hazır ol",
+    "Start xəttində dur."
+   ],
+   [
+    "person_running",
+    "Qaç!",
+    "Fit səsi ilə düz qaç."
+   ],
+   [
+    "chequered_flag",
+    "Finiş",
+    "Yavaşla, Vintə əl yellə."
+   ]
+  ],
+  "teacher": "fit çalır, 3–4 uşağı eyni vaxtda buraxır.",
+  "child": "siqnalla düz qaçır, finişdə yavaşlayır.",
+  "notes": "2 dəfə təkrar. Yarış deyil — hər uşaq öz tempində. Müəllim: \"Qollar necədir? Bükülü!\""
+ },
+ "task2": {
+  "title": "İlanvari qaç!",
+  "sub": "İndi ilanvari — dönə-dönə.",
+  "cards": [
+   [
+    "cone",
+    "4 konus",
+    "Aralarında yol var."
+   ],
+   [
+    "snake",
+    "İlanvari qaç",
+    "Sağdan, soldan keç."
+   ],
+   [
+    "thumbs_up",
+    "Dəymədin!",
+    "Afərin, çevik uşaq!"
+   ]
+  ],
+  "teacher": "konusları 80–100 sm aralı qoyur, ilk dəfə uşaqla yanaşı qaçır.",
+  "child": "konuslar arasından yüngül ilanvari qaçır.",
+  "notes": "Əvvəl yeriyərək, sonra qaçaraq. Bir-birinin ardınca 3–4 addım aralı. Konus yıxılsa, uşaq özü düzəldir."
+ },
+ "game": {
+  "title": "Oyun: \"Canlı və cansız\"",
+  "sub": "Siqnala qulaq as · 4 dəqiqə",
+  "scene": [
+   "robot",
+   "person_running",
+   "teddy_bear",
+   "cone"
+  ],
+  "caption": "\"Canlı!\" — qaçırıq, \"Cansız!\" — donuruq",
+  "steps": [
+   [
+    "\"Canlı!\"",
+    "Zalda düzünə qaçırıq."
+   ],
+   [
+    "\"Cansız!\"",
+    "Robot kimi donub qalırıq."
+   ],
+   [
+    "\"İlan!\"",
+    "Konuslar arasından ilanvari qaçırıq."
+   ]
+  ],
+  "rule": "toqquşmuruq, siqnalda dərhal dayanırıq.",
+  "teacher": "siqnal sözlərini deyir, hər siqnalda dəf vurur.",
+  "child": "siqnala uyğun qaçır, donur, ilanvari qaçır.",
+  "notes": "3 dəfə təkrar. Sonda Vint deyir: \"İndi bildim — canlılar qaçır, mən isə oyuncağam!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Düz yolla qaçdıq",
+    "person_running",
+    "straight_ruler"
+   ],
+   [
+    "Konuslar arasından ilanvari qaçdıq",
+    "snake",
+    "cone"
+   ],
+   [
+    "Siqnalda dayandıq",
+    "raised_hand"
+   ],
+   [
+    "Canlı və cansızı ayırdıq",
+    "dog",
+    "robot"
+   ]
+  ],
+  "question": "Sən canlısan, yoxsa cansız?",
+  "teacher": "sakitləşmə aparır, fikirləri göstərir, uşaqları tərifləyir.",
+  "child": "yavaş yeriyir, nəfəs alır, cavab verir.",
+  "notes": "Sakitləşmə: \"Robotun batareyası bitir\" — yavaşca yeriyirik, çöməlirik, dərindən nəfəs alırıq (3 dəfə). Refleksiya: \"Necə qaçdıq? (düz, ilanvari)\""
+ },
+ "final": {
+  "line1": "Sən cəld",
+  "line2": "qaçışçısan!",
+  "chant": "\"Düz qaçırıq — vıj-vıj! Əyri qaçırıq — ilan kimi!\"",
+  "hero": "robot",
+  "row": [
+   "person_running",
+   "snake",
+   "clapping_hands"
+  ],
+  "notes": "Vint hər uşağa \"bi-bip\" deyib əl verir: \"Mənə qaçmağı göstərdiniz!\""
+ }
+}

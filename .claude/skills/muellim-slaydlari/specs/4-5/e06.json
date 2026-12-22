@@ -1,0 +1,301 @@
+{
+ "n": 6,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Dövlət rəmzləri",
+ "slug": "e06-dovlet-remzleri-4-5-yas",
+ "cover": {
+  "line1": "Dövlət",
+  "line2": "rəmzləri",
+  "size": 50,
+  "sub": "Qartal Şahin bayrağımızı gətirib!",
+  "icons": [
+   "azerbaijan_flag_45",
+   "eagle",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "blue_circle",
+   "red_circle",
+   "green_circle",
+   "musical_notes"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "eagle",
+   "light_bulb",
+   "azerbaijan_flag_45",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qartal Şahin gəldi"
+   ],
+   [
+    "Bayrağımız",
+    "Gerb və himn",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bayrağın rənglərini tap",
+    "Rəmzi tanı",
+    "Oyun: \"Bayraq göyə qalxır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Azərbaycanın dövlət rəmzlərini (bayraq, gerb, himn) tanıyır; bayrağın üç rəngini (göy, qırmızı, yaşıl) deyir; rəmzlərə hörmətlə yanaşmağı bilir (himn ayaq üstə dinlənilir); \"Bu bizim bayrağımızdır\" cümləsini qurur.",
+  "materials": "oyuncaq qartal (və ya şəkli), bayraq (kiçik və böyük), gerb şəkli, üç rəngli kağız zolaqlar, himn səsyazması (qısa), rəngli kartlar.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Bayrağı yerə atmırıq, onunla oynamırıq. Bu həftə \"Vətənim\" (Ə.Musa) şeiri ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Qartal Şahin gəldi!",
+  "sub": "O, bayraq gətirib.",
+  "scene": [
+   "eagle",
+   "azerbaijan_flag_45",
+   "sparkles"
+  ],
+  "bubble": "Bu çox əziz bayraqdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şahin: \"Salam, dostlar!\""
+   ],
+   [
+    "Şahin göstərir",
+    "\"Bu bayraq hamımızındır.\""
+   ],
+   [
+    "Tanıyaq",
+    "\"Gəlin, rəmzlərimizi öyrənək!\""
+   ]
+  ],
+  "teacher": "qartalı göstərir, bayrağı ehtiyatla tutub uşaqlara yaxınlaşdırır.",
+  "child": "bayrağa hörmətlə baxır, \"bayraq\" deyir.",
+  "notes": "Müəllim: \"Şahin ən yüksək uçur, ona görə bayrağı da yüksəyə qaldırır. Hər ölkənin öz rəmzləri olur, bizim də var.\""
+ },
+ "concept": {
+  "title": "Dövlət rəmzlərimiz",
+  "sub": "Üç rəmzimiz var.",
+  "visual": [
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "coat_of_arms_az",
+    "Gerb"
+   ],
+   [
+    "musical_notes",
+    "Himn"
+   ],
+   [
+    "red_heart",
+    "Hörmət edirik"
+   ]
+  ],
+  "facts": [
+   "Bayraqda üç rəng var: göy, qırmızı, yaşıl",
+   "Ağ aypara və ulduz da var"
+  ],
+  "teacher": "bayrağı göstərir, rəngləri sayır.",
+  "child": "rəngi göstərir, adını deyir.",
+  "notes": "Əsas sözlər: BAYRAQ, GERB, HİMN, RƏMZ. Gerbdə alov və buğda sünbülləri var. Himn ayaq üstə dinlənilir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bayrağımız neçə rəngdədir?",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Bayrağın birinci rəngi hansıdır?",
+    "blue_circle"
+   ],
+   [
+    "Himn necə dinlənilir?",
+    "person_standing"
+   ],
+   [
+    "Bayrağı yerə atmaq olar?",
+    "prohibited"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Üç rəngdə. 2) Göy. 3) Ayaq üstə. 4) Yox, bayrağa hörmət edirik."
+ },
+ "more": {
+  "title": "Bayrağın rəngləri",
+  "sub": "Hər rəngin öz adı var.",
+  "cols": [
+   [
+    "blue_circle",
+    "Göy",
+    "Yuxarıda yerləşir."
+   ],
+   [
+    "red_circle",
+    "Qırmızı",
+    "Ortadadır."
+   ],
+   [
+    "green_circle",
+    "Yaşıl",
+    "Aşağıdadır."
+   ]
+  ],
+  "teacher": "rəngli dairələri göstərir: \"Bu hansı rəngdir?\"",
+  "child": "rəngi adlandırır, bayraqda yerini göstərir.",
+  "notes": "Qeyd: bayrağın ortasında qırmızı zolaqda ağ aypara və ulduz var. Uşaq: \"Birinci rəng göydür.\""
+ },
+ "life": {
+  "title": "Bayrağı harada görürük?",
+  "sub": "Bayrağımız hər yerdədir.",
+  "items": [
+   [
+    "school",
+    "Məktəbdə"
+   ],
+   [
+    "classical_building",
+    "Dövlət binasında"
+   ],
+   [
+    "trophy",
+    "Yarışda"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayramda"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayrağı harada görmüşük?\"",
+  "child": "yeri seçir, bayrağı harada gördüyünü deyir.",
+  "notes": "Uşaq cümlə qurur: \"Mən bayrağı məktəbdə gördüm.\" Müəllim bayrağa hörməti vurğulayır."
+ },
+ "task1": {
+  "title": "Bayrağın rənglərini tap",
+  "sub": "Sıra ilə düz.",
+  "corner": "eagle",
+  "cards": [
+   [
+    "blue_square",
+    "Göy",
+    "Birinci."
+   ],
+   [
+    "red_square",
+    "Qırmızı",
+    "İkinci."
+   ],
+   [
+    "green_square",
+    "Yaşıl",
+    "Üçüncü."
+   ]
+  ],
+  "teacher": "kartları qarışıq qoyur: \"Bayrağı düzəldək.\"",
+  "child": "rəngli kartları düz sıra ilə düzür.",
+  "notes": "Uşaq rəngləri sayır: \"Göy, qırmızı, yaşıl.\" Hər uşaq bir rəngi qoyur. Əlavə: ağ kağızdan aypara və ulduz."
+ },
+ "task2": {
+  "title": "Rəmzi tanı",
+  "sub": "Hansı bizimdir?",
+  "cards": [
+   [
+    "azerbaijan_flag_45",
+    "Bayraq",
+    "Dövlət rəmzidir."
+   ],
+   [
+    "coat_of_arms_az",
+    "Gerb",
+    "Dövlət rəmzidir."
+   ],
+   [
+    "musical_notes",
+    "Himn",
+    "Dövlət rəmzidir."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Bu hansı rəmzdir?\"",
+  "child": "rəmzi adlandırır, nə etdiyini deyir.",
+  "notes": "Uşaq cümlə qurur: \"Himni ayaq üstə dinləyirik.\" Himnin qısa hissəsini ayaq üstə dinləyin."
+ },
+ "game": {
+  "title": "Oyun: \"Bayraq göyə qalxır\"",
+  "sub": "Qalx, bayraq! · 4–5 dəqiqə",
+  "scene": [
+   "eagle",
+   "azerbaijan_flag_45",
+   "blue_circle",
+   "green_circle"
+  ],
+  "caption": "Uşaqlar sırada, bir uşaq bayrağı aparır",
+  "steps": [
+   [
+    "Sıra düzülür",
+    "Hamı ayaq üstə dayanır."
+   ],
+   [
+    "Bayraq qalxır",
+    "Qolları yavaş-yavaş qaldırırıq."
+   ],
+   [
+    "Himn səslənir",
+    "Susub dinləyirik."
+   ]
+  ],
+  "rule": "bayrağa toxunmuruq, onunla qaçmırıq.",
+  "teacher": "bayraq daşıyan uşağı seçir, hərəkəti göstərir.",
+  "child": "növbə ilə bayrağı yüksəldir, sakit dayanır.",
+  "notes": "Oyunu hər uşaq bayraq daşıyıcısı olmaqla təkrar edin. Qeyd: bayraq 9 Noyabrda xüsusi qeyd olunur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dövlət rəmzləri: bayraq, gerb, himn",
+    "azerbaijan_flag_45",
+    "coat_of_arms_az"
+   ],
+   [
+    "Bayraq üç rənglidir",
+    "blue_circle",
+    "red_circle"
+   ],
+   [
+    "Himni ayaq üstə dinləyirik",
+    "musical_notes"
+   ],
+   [
+    "Rəmzlərə hörmət edirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Bayrağımızın rəngləri hansılardır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Dövlət rəmzləri hansılardır? Bayrağın neçə rəngi var? Himn necə dinlənilir?\" Evdə ailə ilə bayrağın şəklinə baxmağı tapşırın."
+ },
+ "final": {
+  "line1": "Bayrağımız",
+  "line2": "əzizdir!",
+  "chant": "\"Bayrağım göy, qırmızı, yaşıl — onu çox sevirəm!\"",
+  "hero": "azerbaijan_flag_45",
+  "row": [
+   "eagle",
+   "musical_notes",
+   "clapping_hands"
+  ],
+  "notes": "Şahin sevinir: \"Sağ olun! Siz rəmzlərimizi bilirsiniz!\""
+ }
+}

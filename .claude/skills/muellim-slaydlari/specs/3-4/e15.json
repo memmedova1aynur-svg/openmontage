@@ -1,0 +1,301 @@
+{
+ "n": 15,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Payız meyvələri",
+ "slug": "e15-payiz-meyveleri-3-4-yas",
+ "cover": {
+  "line1": "Payız",
+  "line2": "meyvələri",
+  "size": 48,
+  "sub": "Kirpi Tikancıq bağdan meyvə gətirib!",
+  "icons": [
+   "basket",
+   "hedgehog",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "pear",
+   "grapes",
+   "pomegranate"
+  ],
+  "deco": "quince"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "red_apple",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kirpi Tikancıq gəldi"
+   ],
+   [
+    "Bunlar hansı meyvədir?",
+    "Harada bitir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yarısını tap",
+    "Kirpiyə say",
+    "Oyun: \"Kirpi meyvə yığır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq payız meyvələrini (alma, armud, üzüm, nar, heyva) adlandırır; onların rəngini, formasını, dadını deyir; meyvənin harada bitdiyini (ağacda, tənəkdə) bilir; 1–3 meyvəni sayır.",
+  "materials": "oyuncaq kirpi, real meyvələr (alma, armud, üzüm salxımı, nar, heyva), meyvə şəkilləri, yarıya bölünmüş meyvə şəkilləri, səbət, üç kiçik qab.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Üzüm dənəsini bütöv vermirik — yarıya kəsirik. Narı yalnız müəllim açır. Dadmazdan əvvəl əllər və meyvə yuyulur. Bu həftə \"Kirpi və alma\" nağılı ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Kirpi Tikancıq gəldi!",
+  "sub": "Belində nə var?",
+  "scene": [
+   "hedgehog",
+   "red_apple",
+   "basket"
+  ],
+  "bubble": "Bağda meyvə yığdım, baxın!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tikancıq: \"Fıs-fıs, salam!\""
+   ],
+   [
+    "Belinə baxırıq",
+    "\"Tikanlarımda alma var!\""
+   ],
+   [
+    "Səbəti açırıq",
+    "\"Payız meyvələri!\""
+   ]
+  ],
+  "teacher": "kirpini göstərir, belindən almanı çıxarır, səbəti açır.",
+  "child": "salam verir, meyvələrə baxır, adlandırır.",
+  "notes": "Müəllim: \"Tikancıq bağda gəzib, almanı tikanlarına taxıb gətirib. Gəlin, payız meyvələri ilə tanış olaq!\""
+ },
+ "concept": {
+  "title": "Bunlar hansı meyvədir?",
+  "sub": "Payızda meyvələr yetişir.",
+  "visual": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pear",
+    "Armud"
+   ],
+   [
+    "grapes",
+    "Üzüm"
+   ],
+   [
+    "pomegranate",
+    "Nar"
+   ]
+  ],
+  "facts": [
+   "Meyvələr bağda yetişir",
+   "Nar və heyva payızda yetişir"
+  ],
+  "teacher": "meyvəni əlinə alır, adını, rəngini, formasını deyir.",
+  "child": "meyvəni tutur, adını və rəngini deyir.",
+  "notes": "Əsas sözlər: MEYVƏ, BAĞ, YETİŞİR, SALXIM. Nümunə: \"Nar qırmızıdır, yumrudur, içində dənələr var.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "hedgehog"
+   ],
+   [
+    "Nar hansı rəngdədir?",
+    "pomegranate"
+   ],
+   [
+    "Üzüm harada bitir?",
+    "grapes"
+   ],
+   [
+    "Bu nədir?",
+    "quince"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kirpi Tikancıq. 2) Qırmızıdır. 3) Tənəkdə, salxım-salxım. 4) Heyva — sarıdır."
+ },
+ "more": {
+  "title": "Harada bitir?",
+  "sub": "Meyvələrin evi.",
+  "cols": [
+   [
+    "deciduous_tree",
+    "Ağacda",
+    "Alma, armud, nar."
+   ],
+   [
+    "grapes",
+    "Tənəkdə",
+    "Üzüm salxımı."
+   ],
+   [
+    "basket",
+    "Yığırıq",
+    "Səbətə qoyub aparırıq."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, meyvəni yerinə qoyur.",
+  "child": "\"Alma ağacda bitir\" deyir.",
+  "notes": "Söz + jest: ağac — qolları yuxarı; salxım — barmaqları aşağı sallayırıq; yığırıq — əllərlə \"dəririk\"."
+ },
+ "life": {
+  "title": "Daha hansı meyvələr?",
+  "sub": "Bağımız zəngindir.",
+  "items": [
+   [
+    "quince",
+    "Heyva"
+   ],
+   [
+    "green_apple",
+    "Yaşıl alma"
+   ],
+   [
+    "chestnut",
+    "Şabalıd"
+   ],
+   [
+    "tangerine",
+    "Naringi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Heyva sarıdır, ətirlidir.\"",
+  "child": "meyvəni adlandırır, sevdiyini deyir.",
+  "notes": "Müqayisə: alma qırmızı və yaşıl olur. Uşaq iki meyvəni müqayisə edir: \"Heyva sarı, nar qırmızı.\""
+ },
+ "task1": {
+  "title": "Yarısını tap",
+  "sub": "Meyvə yarıya bölündü.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "red_apple",
+    "Alma",
+    "İki yarı."
+   ],
+   [
+    "pear",
+    "Armud",
+    "İki yarı."
+   ],
+   [
+    "pomegranate",
+    "Nar",
+    "İki yarı."
+   ]
+  ],
+  "teacher": "meyvə şəkillərini yarıya kəsir, qarışdırır.",
+  "child": "iki yarını tapıb birləşdirir, meyvəni adlandırır.",
+  "notes": "Uşaq deyir: \"Armudun yarısını tapdım.\" Sonda müəllim real almanı kəsib içini göstərir: \"Toxumlar!\""
+ },
+ "task2": {
+  "title": "Kirpiyə say",
+  "sub": "Hər qaba bir neçə meyvə.",
+  "cards": [
+   [
+    "keycap_1",
+    "Bir",
+    "1 alma — bir qaba."
+   ],
+   [
+    "keycap_2",
+    "İki",
+    "2 armud — ikinci qaba."
+   ],
+   [
+    "keycap_3",
+    "Üç",
+    "3 nar — üçüncü qaba."
+   ]
+  ],
+  "teacher": "üç qab qoyur, nümunə ilə sayır: \"Bir alma.\"",
+  "child": "meyvəni qaba qoyur, sayır: \"Bir, iki.\"",
+  "notes": "Say 1–3 arası. Müəllim yoxlayır: \"Bu qabda neçə armud var?\" (2). Cavab birlikdə barmaqla göstərilir."
+ },
+ "game": {
+  "title": "Oyun: \"Kirpi meyvə yığır\"",
+  "sub": "Meyvəni səbətə daşı · 3–4 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "basket",
+   "red_apple",
+   "deciduous_tree"
+  ],
+  "caption": "Uşaqlar — kirpilər, müəllim — bağban",
+  "steps": [
+   [
+    "Kirpilər bağa",
+    "İməkləyirik, yavaşca."
+   ],
+   [
+    "Meyvə götür",
+    "Bir top-meyvə götürürük."
+   ],
+   [
+    "Səbətə qoy",
+    "Meyvənin adını deyirik."
+   ]
+  ],
+  "rule": "yoldaşın meyvəsini almırıq, növbə ilə qoyuruq.",
+  "teacher": "yerə yumşaq top-meyvələr səpir, səbəti tutur.",
+  "child": "iməkləyərək meyvəyə çatır, səbətə qoyur, adlandırır.",
+  "notes": "İməkləmə qısa məsafədə (2–3 m), yumşaq xalçada. Oyunu 2 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Alma, armud, üzüm, nar, heyva",
+    "red_apple",
+    "pomegranate"
+   ],
+   [
+    "Ağacda və tənəkdə bitir",
+    "deciduous_tree",
+    "grapes"
+   ],
+   [
+    "Yarısını tapdıq",
+    "pear"
+   ],
+   [
+    "1, 2, 3 saydıq",
+    "basket"
+   ]
+  ],
+  "question": "Sən hansı payız meyvəsini sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "meyvəni adlandırır.",
+  "notes": "Refleksiya: \"Üzüm harada bitir? Nar hansı rəngdədir? Meyvəni yeməzdən əvvəl nə edirik?\" Evdə valideynlə bazardan payız meyvələri almağı tapşırın."
+ },
+ "final": {
+  "line1": "Payız meyvələri",
+  "line2": "dadlıdır!",
+  "chant": "\"Alma, armud, nar, heyva — payız səbəti doludur!\"",
+  "hero": "hedgehog",
+  "row": [
+   "red_apple",
+   "grapes",
+   "clapping_hands"
+  ],
+  "notes": "Tikancıq hər uşağa meyvə şəkli verir: \"Fıs-fıs, nuş olsun!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 42,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Məişət əşyalarını tanıyaq\"",
+ "slug": "e42-meiset-esyalarini-taniyaq-3-4-yas",
+ "cover": {
+  "line1": "Məişət",
+  "line2": "əşyalarını tanıyaq",
+  "size": 40,
+  "sub": "Kosmonavt Ulduzcan evimizə qonaq gəlib!",
+  "icons": [
+   "astronaut",
+   "vacuum_cleaner",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "broom",
+   "washing_machine",
+   "refrigerator",
+   "light_bulb"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "astronaut",
+   "light_bulb",
+   "broom",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ulduzcanın sualları"
+   ],
+   [
+    "Evdəki köməkçilər",
+    "Elektrik — ehtiyat!",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Nə ilə təmizləyək?",
+    "Mən də kömək edirəm",
+    "Oyun: \"Nə gizləndi?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq məişət əşyalarını (süpürgə, tozsoran, paltaryuyan, soyuducu, lampa) tanıyır və nəyə lazım olduğunu deyir; elektrik əşyalarına və rozetkaya toxunmamağı bilir; evdə sadə işlərdə kömək etməyə həvəslənir.",
+  "materials": "oyuncaq kosmonavt, məişət əşyalarının şəkilləri, oyuncaq süpürgə, süngər, vedrə, kiçik dəsmal, salfet, dağınıq oyuncaqlar, örtük (parça).",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Rozetkaya, elektrik naqilinə, işləyən ütüyə toxunmuruq — yalnız böyüklər işlədir. Oyuncaq əşyalarla işləyirik."
+ },
+ "motivation": {
+  "title": "Ulduzcanın sualları",
+  "sub": "Kosmosda belə əşyalar yoxdur!",
+  "scene": [
+   "astronaut",
+   "broom",
+   "bucket"
+  ],
+  "bubble": "Bu əşyalar nədir? Necə işləyir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ulduzcan: \"Salam, Yer uşaqları!\""
+   ],
+   [
+    "Sualı eşidirik",
+    "\"Bu tozsoran nədir?\""
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, ona göstərək!\""
+   ]
+  ],
+  "teacher": "kosmonavtı göstərir, dağınıq oyuncaqları göstərir.",
+  "child": "salamlaşır, kosmonavta kömək etməyə razılaşır.",
+  "notes": "Müəllim: \"Ulduzcan kosmosdan gəlib. O, evdəki əşyaları tanımır. Gəlin, ona evimizin köməkçilərini göstərək və birlikdə təmizlik edək.\""
+ },
+ "concept": {
+  "title": "Evdəki köməkçilər",
+  "sub": "Məişət əşyaları işimizi asanlaşdırır.",
+  "visual": [
+   [
+    "broom",
+    "Süpürgə"
+   ],
+   [
+    "vacuum_cleaner",
+    "Tozsoran"
+   ],
+   [
+    "washing_machine",
+    "Paltaryuyan"
+   ],
+   [
+    "refrigerator",
+    "Soyuducu"
+   ]
+  ],
+  "facts": [
+   "Bəzi əşyalar elektriklə işləyir",
+   "Onları yalnız böyüklər işlədir"
+  ],
+  "teacher": "şəkilləri göstərir, adını və işini deyir: \"Tozsoran tozu çəkir.\"",
+  "child": "adını təkrar edir: \"Toz-so-ran.\"",
+  "notes": "Əsas sözlər: MƏİŞƏT ƏŞYASI, SÜPÜRGƏ, TOZSORAN, PALTARYUYAN, SOYUDUCU. Uzun sözləri hecalarla əl çalaraq deyirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Döşəməni nə ilə süpürürük?",
+    "broom"
+   ],
+   [
+    "Paltarı harada yuyuruq?",
+    "washing_machine"
+   ],
+   [
+    "Südü harada saxlayırıq?",
+    "refrigerator"
+   ],
+   [
+    "Qaranlıqda nə yandırırıq?",
+    "light_bulb"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Süpürgə ilə.\"",
+  "notes": "Cavablar: 1) Süpürgə ilə, tozsoranla. 2) Paltaryuyanda. 3) Soyuducuda — orada soyuqdur. 4) Lampanı (işığı)."
+ },
+ "more": {
+  "title": "Elektrik — ehtiyat!",
+  "sub": "Bunlara toxunmuruq.",
+  "cols": [
+   [
+    "electric_plug",
+    "Rozetka",
+    "Barmaq soxmuruq!"
+   ],
+   [
+    "washing_machine",
+    "İşləyən maşın",
+    "Açmırıq, içinə girmirik."
+   ],
+   [
+    "prohibited",
+    "Naqil",
+    "Dartmırıq, dişləmirik."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, ciddi səslə qaydanı deyir.",
+  "child": "qaydanı təkrar edir, \"yox\" işarəsini əllə göstərir.",
+  "notes": "Elektrik təhlükəlidir — vura bilər. Uşaq elektrik əşyasını yalnız böyüklə birlikdə işlədir. Müəllim: \"Rozetkaya nə soxmuruq? (heç nə)\""
+ },
+ "life": {
+  "title": "Hansı otaqda nə var?",
+  "sub": "Evimizi gəzək.",
+  "items": [
+   [
+    "refrigerator",
+    "Mətbəxdə soyuducu"
+   ],
+   [
+    "washing_machine",
+    "Hamamda paltaryuyan"
+   ],
+   [
+    "bed",
+    "Yataq otağında çarpayı"
+   ],
+   [
+    "couch_and_lamp",
+    "Qonaq otağında divan"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Soyuducu hansı otaqdadır?\"",
+  "child": "otağın adını deyir, öz evindən danışır.",
+  "notes": "Hər uşaq cümləni tamamlayır: \"Bizim mətbəxdə ... var.\" Müəllim yeni sözləri təkrar edir."
+ },
+ "task1": {
+  "title": "Nə ilə təmizləyək?",
+  "sub": "Hər işə öz köməkçisi.",
+  "corner": "astronaut",
+  "cards": [
+   [
+    "broom",
+    "Zibil",
+    "Süpürgə ilə."
+   ],
+   [
+    "sponge",
+    "Ləkə",
+    "Süngərlə silirik."
+   ],
+   [
+    "dress",
+    "Çirkli paltar",
+    "Paltaryuyana."
+   ]
+  ],
+  "teacher": "\"problemi\" göstərir: \"Stolda ləkə var — nə lazımdır?\"",
+  "child": "uyğun əşyanın şəklini tapıb qoyur, adını deyir.",
+  "notes": "Hər uşaq bir cütü tapır. Sonra müəllim soruşur: \"Tozsoran nəyə kömək edir? (xalçadakı tozu çəkir)\""
+ },
+ "task2": {
+  "title": "Mən də kömək edirəm",
+  "sub": "Uşaqların bacardığı işlər.",
+  "cards": [
+   [
+    "teddy_bear",
+    "Oyuncaqları yığ",
+    "Yerinə qoy."
+   ],
+   [
+    "sponge",
+    "Stolu sil",
+    "Nəm salfetlə."
+   ],
+   [
+    "potted_plant",
+    "Gülü sula",
+    "Az-az su."
+   ]
+  ],
+  "teacher": "dağınıq oyuncaqları göstərir: \"Gəlin, Ulduzcanla otağı səliqəyə salaq!\"",
+  "child": "oyuncaqları qutuya yığır, stolu silir.",
+  "notes": "Bu, elektriksiz işlərdir — uşaq özü edə bilər. Hər uşaq bir iş seçir. Sonda: \"Bax, ev necə səliqəli oldu!\""
+ },
+ "game": {
+  "title": "Oyun: \"Nə gizləndi?\"",
+  "sub": "Diqqətli ol! · 4 dəqiqə",
+  "scene": [
+   "astronaut",
+   "broom",
+   "bucket",
+   "light_bulb"
+  ],
+  "caption": "4 əşya — biri gizlənir",
+  "steps": [
+   [
+    "Bax, yadda saxla",
+    "Stolda 4 əşya var."
+   ],
+   [
+    "Gözləri yum",
+    "Ulduzcan birini gizlədir."
+   ],
+   [
+    "Tap!",
+    "\"Süpürgə yoxdur!\""
+   ]
+  ],
+  "rule": "gözləri yumanda baxmırıq, cavabı növbə ilə deyirik.",
+  "teacher": "4 oyuncaq əşya qoyur, sonra birini parça ilə örtür.",
+  "child": "baxır, yadında saxlayır, nə itdiyini deyir.",
+  "notes": "Əvvəl 3 əşya ilə, sonra 4 əşya ilə oynayın. Əşyalar: süpürgə, vedrə, süngər, lampa şəkli. Hamı tapanda alqış."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Süpürgə, tozsoran, soyuducu",
+    "broom",
+    "refrigerator"
+   ],
+   [
+    "Hər əşyanın öz işi var",
+    "vacuum_cleaner"
+   ],
+   [
+    "Rozetkaya toxunmuruq",
+    "electric_plug",
+    "prohibited"
+   ],
+   [
+    "Evdə kömək edirik",
+    "sponge"
+   ]
+  ],
+  "question": "Sən evdə hansı işdə kömək edirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "evdəki köməyini deyir.",
+  "notes": "Refleksiya: \"Paltarı harada yuyuruq? (paltaryuyanda) Elektrik əşyasını kim işlədir? (böyüklər)\" Evdə oyuncaqları özü yığmağı tapşırın."
+ },
+ "final": {
+  "line1": "Evimiz",
+  "line2": "tərtəmizdir!",
+  "chant": "\"Süpür-süpür, sil-sil — evimiz tər-təmiz!\"",
+  "hero": "astronaut",
+  "row": [
+   "broom",
+   "sponge",
+   "clapping_hands"
+  ],
+  "notes": "Ulduzcan deyir: \"Sağ olun! İndi ev parıldayır!\" Uşaqlar ona əl yelləyir."
+ }
+}

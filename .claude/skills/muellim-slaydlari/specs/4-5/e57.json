@@ -1,0 +1,300 @@
+{
+ "n": 57,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Güllər",
+ "slug": "e57-guller-4-5-yas",
+ "cover": {
+  "line1": "Güllər",
+  "line2": "",
+  "size": 56,
+  "sub": "Arı Vızıltı gül bağçasına dəvət edir!",
+  "icons": [
+   "honeybee",
+   "rose",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tulip",
+   "sunflower",
+   "carnation",
+   "snowdrop"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "honeybee",
+   "rose",
+   "watering_can",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Arı gül bağçasına gəlir"
+   ],
+   [
+    "Gül hansılardır?",
+    "Gülün hissələri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gül necə böyüyür?",
+    "Gülü iylə, qoparma",
+    "Oyun: \"Gül bağçası\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 4 gülün adını deyir (qızılgül, lalə, günəbaxan, qərənfil); gülün hissələrini (gövdə, yarpaq, çiçək) göstərir; gülü qoparmadan qorumağı bilir; \"Gül ətirlidir\" kimi cümlə qurur.",
+  "materials": "oyuncaq arı, gül şəkilləri, saxta və ya real dibçək gülü, sulama qabı, rəngli halqalar (qırmızı, sarı, çəhrayı, ağ), kiçik güzgü.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Allergiyası olan uşağa gülü yaxından iylətmirik. Torpaqla işdən sonra əllər yuyulur. Bu həftə \"Təbiət lövhələri\" şeiri ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Arı Vızıltı gül axtarır!",
+  "sub": "Güllər harada?",
+  "scene": [
+   "honeybee",
+   "rose",
+   "sunflower"
+  ],
+  "bubble": "Vız-vız, gül hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Vızıltı: \"Vız-vız, salam!\""
+   ],
+   [
+    "Gül axtarır",
+    "\"Bağçada gül yoxdur.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, gülləri tanıyaq!\""
+   ]
+  ],
+  "teacher": "arını göstərir, vızıltı səsi çıxarır.",
+  "child": "arıya cavab verir, bildiyi gülü deyir.",
+  "notes": "Müəllim: \"Arı gülün şirəsini içir, bal edir. O, bütün gülləri tanımaq istəyir. Gəlin, ona kömək edək.\""
+ },
+ "concept": {
+  "title": "Güllər",
+  "sub": "Rəngarəng və ətirli.",
+  "visual": [
+   [
+    "rose",
+    "Qızılgül"
+   ],
+   [
+    "tulip",
+    "Lalə"
+   ],
+   [
+    "sunflower",
+    "Günəbaxan"
+   ],
+   [
+    "carnation",
+    "Qərənfil"
+   ]
+  ],
+  "facts": [
+   "Güllər müxtəlif rəngdə olur",
+   "Gül gözəl ətir verir"
+  ],
+  "teacher": "gül şəkillərini göstərir, adlarını deyir.",
+  "child": "gülün adını təkrar edir, rəngini deyir.",
+  "notes": "Əsas sözlər: GÜL, QIZILGÜL, LALƏ, QƏRƏNFİL. Qərənfil — 20 Yanvar günündə qoyulan gül, ehtiramla qeyd edin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hansı gül qırmızıdır?",
+    "rose"
+   ],
+   [
+    "Günəbaxan hansı rəngdir?",
+    "sunflower"
+   ],
+   [
+    "Arı gülə nə üçün gəlir?",
+    "honeybee"
+   ],
+   [
+    "Gülü nə ilə sulayırıq?",
+    "watering_can"
+   ]
+  ],
+  "teacher": "sual verir, uşağı rəngi və adı deməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qızılgül. 2) Sarı. 3) Şirə içir. 4) Sulama qabı ilə."
+ },
+ "more": {
+  "title": "Gülün hissələri",
+  "sub": "Gül nədən ibarətdir?",
+  "cols": [
+   [
+    "seedling",
+    "Gövdə",
+    "Gülü saxlayır."
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq",
+    "Yaşıl olur."
+   ],
+   [
+    "rose",
+    "Çiçək",
+    "Rəngarəng, ətirli."
+   ]
+  ],
+  "teacher": "real gülün hissələrini göstərir.",
+  "child": "hissəni göstərir, adını deyir.",
+  "notes": "Uşaq deyir: \"Gülün yarpağı yaşıldır.\" Kökü torpaqdadır, su içir."
+ },
+ "life": {
+  "title": "Gülün dostları",
+  "sub": "Gülə kim qulluq edir?",
+  "items": [
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "watering_can",
+    "Sulama"
+   ],
+   [
+    "man_farmer",
+    "Bağban"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Gülə kim kömək edir?\"",
+  "child": "şəkli adlandırır, nə etdiyini deyir.",
+  "notes": "Uşaq deyir: \"Bağban gülü sulayır.\" Arı və kəpənək gülün şirəsini içir."
+ },
+ "task1": {
+  "title": "Gül necə böyüyür?",
+  "sub": "Addım-addım.",
+  "corner": "honeybee",
+  "cards": [
+   [
+    "seedling",
+    "Cücərti",
+    "Torpaqdan çıxır."
+   ],
+   [
+    "watering_can",
+    "Su",
+    "Gülü sulayırıq."
+   ],
+   [
+    "rose",
+    "Gül",
+    "Açılır!"
+   ]
+  ],
+  "teacher": "üç şəkli ardıcıl göstərir: \"Əvvəl nə olur?\"",
+  "child": "ardıcıllığı deyir, şəkilləri düzür.",
+  "notes": "Uşaq deyir: \"Əvvəl cücərti çıxır, sonra gül açır.\" Torpaqdan sonra əllər yuyulur."
+ },
+ "task2": {
+  "title": "Gülü iylə, qoparma",
+  "sub": "Gülə necə baxırıq?",
+  "cards": [
+   [
+    "nose",
+    "İylə",
+    "Gözəl ətir."
+   ],
+   [
+    "eyes",
+    "Bax",
+    "Rəngini gör."
+   ],
+   [
+    "prohibited",
+    "Qoparma",
+    "Gül solar."
+   ]
+  ],
+  "teacher": "gül şəklinə baxıb iylənməyi göstərir.",
+  "child": "hərəkəti edir, qaydanı deyir.",
+  "notes": "Uşaq deyir: \"Gülü qoparmıram, çünki solar.\" Qaydanı xorla təkrar edin."
+ },
+ "game": {
+  "title": "Oyun: \"Gül bağçası\"",
+  "sub": "Gülünə tərəf qaç! · 3–4 dəqiqə",
+  "scene": [
+   "rose",
+   "tulip",
+   "sunflower",
+   "carnation"
+  ],
+  "caption": "Rəngli halqalar — güllər",
+  "steps": [
+   [
+    "Arılar uçur",
+    "Bağçada gəzirik."
+   ],
+   [
+    "Gül çağırılır",
+    "\"Qırmızı gül!\""
+   ],
+   [
+    "Halqaya keçirik",
+    "Düzgün halqada dayanırıq."
+   ]
+  ],
+  "rule": "yavaş gedirik, halqanın içinə basmırıq.",
+  "teacher": "gül adı çağırır, halqanı göstərir.",
+  "child": "arı kimi \"uçur\", düzgün gülə qonur.",
+  "notes": "Halqalar: qırmızı — qızılgül, sarı — günəbaxan, çəhrayı — qərənfil, ağ — qar çiçəyi. 4–5 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Gül rəngarəngdir",
+    "rose",
+    "tulip"
+   ],
+   [
+    "Gülün gövdəsi, yarpağı var",
+    "herb"
+   ],
+   [
+    "Gülə su veririk",
+    "watering_can"
+   ],
+   [
+    "Gülü qoparmırıq",
+    "prohibited"
+   ]
+  ],
+  "question": "Sən hansı gülü sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Hansı gülləri öyrəndik? Gülü necə qoruyuruq?\" Arı sağollaşır: \"Vız-vız, sağ olun, bağçam gül oldu!\""
+ },
+ "final": {
+  "line1": "Biz gülləri",
+  "line2": "sevirik!",
+  "chant": "\"Gül açır, arı uçur, biz gülü qoruyuruq!\"",
+  "hero": "rose",
+  "row": [
+   "tulip",
+   "sunflower",
+   "honeybee"
+  ],
+  "notes": "Arı Vızıltı sevinir: \"Gül bağçam çiçək açdı!\""
+ }
+}

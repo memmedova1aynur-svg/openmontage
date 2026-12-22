@@ -1,0 +1,300 @@
+{
+ "n": 9,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Heyvanlar kimi yeriş",
+ "slug": "f09-heyvanlar-kimi-yeris-4-5-yas",
+ "cover": {
+  "line1": "Heyvanlar kimi",
+  "line2": "yeriyirik!",
+  "size": 38,
+  "sub": "Xoruz Alagöz heyvanları oyuna çağırır!",
+  "icons": [
+   "rooster",
+   "bear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "duck",
+   "elephant",
+   "frog",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "rooster",
+   "light_bulb",
+   "paw_prints",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Alagöz səhər oyadır"
+   ],
+   [
+    "İsinmə: \"Ferma səhəri\"",
+    "Heyvan yerişləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ayı, ördək, fil",
+    "Dovşan və qurbağa",
+    "Oyun: \"Heyvanlar yarışı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ayı kimi dörd ayaq üstündə, ördək kimi çömbəlib, fil kimi yavaş-yavaş yeriyir; heyvanların adını və yerişini ayırd edir.",
+  "materials": "oyuncaq xoruz, heyvan şəkilləri (ayı, ördək, fil, qurbağa), 6 konus, geniş zolaq.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Çömbəlib yeriş 4–5 addımdan artıq olmasın. Uşaqlar arası 2 m. Heyvan yerişində yıxılmamaq üçün ehtiyatla."
+ },
+ "motivation": {
+  "title": "Alagöz hamını oyatdı!",
+  "sub": "Fermada heyvanlar oyanıb.",
+  "scene": [
+   "rooster",
+   "bear",
+   "duck"
+  ],
+  "bubble": "Qu-qu-lu-qu! Heyvanlar kimi yeriyək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Alagöz: \"Qu-qu-lu-qu!\""
+   ],
+   [
+    "Heyvanları tanıyırıq",
+    "\"Hər heyvanın öz yerişi var.\""
+   ],
+   [
+    "İsinirik",
+    "\"Ferma səhəri\": qollar qanad, barmaqlar yumruq."
+   ]
+  ],
+  "teacher": "xoruzu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Alagözlə birlikdə qu-qu-lu-qu deyir, isinir.",
+  "notes": "İsinmə \"Ferma səhəri\": qolları xoruz qanadı kimi çalırıq, başı sağa-sola çeviririk, yerində 10 addım, nəfəs alıb \"qu-qu\" deyə veririk."
+ },
+ "concept": {
+  "title": "Heyvanlar necə yeriyir?",
+  "sub": "Baxıb təkrar edirik.",
+  "visual": [
+   [
+    "bear",
+    "Ayı: dörd ayaq"
+   ],
+   [
+    "duck",
+    "Ördək: çömbəl"
+   ],
+   [
+    "elephant",
+    "Fil: ağır addım"
+   ],
+   [
+    "frog",
+    "Qurbağa: hop"
+   ]
+  ],
+  "facts": [
+   "Hər heyvanın öz yerişi var",
+   "Ayaqlarla yerdən sürüşmürük"
+  ],
+  "teacher": "hər heyvanı göstərib yerişini nümunə verir.",
+  "child": "heyvanı təqlid edir, səsini çıxarır.",
+  "notes": "Ayı: əllər və ayaqlar yerdə, dizlər düz. Ördək: çömbəlib 4 addım. Fil: qolları xortum kimi yelləyib yavaş addım. Qurbağa: çömbəl, 2 hop."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Alagöz kimdir?",
+    "rooster"
+   ],
+   [
+    "Ayı necə yeriyir?",
+    "bear"
+   ],
+   [
+    "Ördək necə yeriyir?",
+    "duck"
+   ],
+   [
+    "Fil yavaş yeriyirmi?",
+    "elephant"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Xoruz. 2) Dörd ayaq üstündə. 3) Çömbəlib. 4) Bəli, yavaş."
+ },
+ "more": {
+  "title": "Heyvan yeriş qaydaları",
+  "sub": "Rahat və ehtiyatlı.",
+  "cols": [
+   [
+    "footprints",
+    "Ayaqlar",
+    "Yüngül, toqquşmur."
+   ],
+   [
+    "raised_hand",
+    "Qollar",
+    "Heyvana görə."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "Yola baxır."
+   ]
+  ],
+  "teacher": "qaydaları göstərir.",
+  "child": "qaydalara əməl edir.",
+  "notes": "Heyvan yerişində yoldaşa yaxın getmirik. Hər heyvandan sonra qısa dincəlmə."
+ },
+ "life": {
+  "title": "Heyvanlar bizim dostlarımızdır",
+  "sub": "Onları sevir, qoruyuruq.",
+  "items": [
+   [
+    "rooster",
+    "Xoruz"
+   ],
+   [
+    "duck",
+    "Ördək"
+   ],
+   [
+    "cow",
+    "İnək"
+   ],
+   [
+    "dog",
+    "İt"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Fermada kimlər var?\"",
+  "child": "şəklə baxır, səsini çıxarır.",
+  "notes": "Tərbiyəvi an: heyvanlara əziyyət vermirik, onları qidalandırırıq, sevirik."
+ },
+ "task1": {
+  "title": "Ayı, ördək, fil",
+  "sub": "Üç heyvan yerişi.",
+  "corner": "rooster",
+  "cards": [
+   [
+    "bear",
+    "Ayı",
+    "Dörd ayaq üstündə 4 addım."
+   ],
+   [
+    "duck",
+    "Ördək",
+    "Çömbəlib 4 addım."
+   ],
+   [
+    "elephant",
+    "Fil",
+    "Qollar xortum, ağır addım."
+   ]
+  ],
+  "teacher": "hər heyvanın şəklini göstərir, nümunə verir.",
+  "child": "hər heyvanı bir-bir təqlid edir.",
+  "notes": "Hər yeriş 4 addım, aralarında 5 saniyə dincəlmə. Yüngül yorğun uşaq oturub izləyir."
+ },
+ "task2": {
+  "title": "Dovşan və qurbağa",
+  "sub": "Yüngül hoplar.",
+  "cards": [
+   [
+    "rabbit",
+    "Dovşan",
+    "Qulaqlar yuxarı, yüngül addım."
+   ],
+   [
+    "frog",
+    "Qurbağa",
+    "Çömbəl, 2 hop."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "göstərir və sayır: \"Bir, iki!\"",
+  "child": "dovşan və qurbağa yerişini təkrar edir.",
+  "notes": "Qurbağa hopları yalnız 2 dəfə, mat üstündə. Dovşan yerişi barmaq ucunda."
+ },
+ "game": {
+  "title": "Oyun: \"Heyvanlar yarışı\"",
+  "sub": "Siqnala diqqət · 4 dəqiqə",
+  "scene": [
+   "rooster",
+   "bear",
+   "duck",
+   "frog"
+  ],
+  "caption": "Şəkil — yeriş, xoruz — start",
+  "steps": [
+   [
+    "Şəkil göstərilir",
+    "Hansı heyvandır?"
+   ],
+   [
+    "Yeriş",
+    "O heyvan kimi yeriyirik."
+   ],
+   [
+    "Finişə çat",
+    "Konusa çatıb dayan."
+   ]
+  ],
+  "rule": "bir-birini ötmürük, finişdə dayanırıq.",
+  "teacher": "heyvan şəkli göstərir, xoruz səsi çıxarır.",
+  "child": "heyvan şəklinə görə yeriyir.",
+  "notes": "Oyun 3 dövrə. Hər dövrdə fərqli heyvanlar. Uşaqlar növbə ilə lider olur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ayı kimi yeridik",
+    "bear"
+   ],
+   [
+    "Ördək kimi yeridik",
+    "duck"
+   ],
+   [
+    "Fil kimi yeridik",
+    "elephant"
+   ],
+   [
+    "Heyvanları sevdik",
+    "rooster",
+    "frog"
+   ]
+  ],
+  "question": "Hansı heyvanın yerişini sevdin?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, cavab verir.",
+  "notes": "Sakitləşdirmə: \"Heyvanlar yatır\" — uşaqlar mat üstündə uzanıb gözləri yumur, 3 dəfə dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən hər heyvan",
+  "line2": "kimi gedirsən!",
+  "chant": "\"Qu-qu-lu-qu, ayı, ördək, fil — gəzirik!\"",
+  "hero": "rooster",
+  "row": [
+   "bear",
+   "duck",
+   "clapping_hands"
+  ],
+  "notes": "Alagöz: \"Heyvanlar kimi çox gözəl yeridiniz! Sabah yenə gələcəyəm.\""
+ }
+}

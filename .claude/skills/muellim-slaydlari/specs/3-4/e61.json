@@ -1,0 +1,301 @@
+{
+ "n": 61,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Meyvələr\"",
+ "slug": "e61-meyveler-3-4-yas",
+ "cover": {
+  "line1": "Meyvələr",
+  "line2": "",
+  "size": 48,
+  "sub": "Aşpaz Şirin xala bağdan meyvə gətirib!",
+  "icons": [
+   "woman_cook",
+   "pomegranate",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "pear",
+   "grapes",
+   "lemon"
+  ],
+  "deco": "deciduous_tree"
+ },
+ "plan": {
+  "icons": [
+   "woman_cook",
+   "light_bulb",
+   "pomegranate",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şirin xalanın səbəti"
+   ],
+   [
+    "Meyvələri tanıyaq",
+    "Necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Təsvirə görə tap",
+    "Meyvəni təsvir et",
+    "Oyun: \"Meyvələr rəqs edir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq meyvələri (alma, armud, nar, üzüm, limon, banan, gilas) tanıyır və adlandırır; meyvəni rənginə, formasına, dadına görə 2–3 cümlə ilə təsvir edir; meyvənin harada bitdiyini (ağacda, tənəkdə, kolda) deyir.",
+  "materials": "aşpaz kuklası (və ya aşpaz papağı), real meyvələr (alma, armud, nar, limon, banan, üzüm), meyvə şəkilləri, səbət, hər uşağa meyvə kartı, fidan və çiçəkli budaq şəkli.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Payızda meyvələri keçmişik — indi təsvir etməyi öyrənirik. Meyvəni yumadan yemirik. Kəsilmiş meyvəni yalnız müəllim kəsir. Allergiyanı yoxlayın."
+ },
+ "motivation": {
+  "title": "Şirin xalanın səbəti",
+  "sub": "Səbətdə nələr var?",
+  "scene": [
+   "woman_cook",
+   "basket",
+   "sparkles"
+  ],
+  "bubble": "Bu gün meyvələrdən nə hazırlayaq?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şirin xala: \"Salam, balalar!\""
+   ],
+   [
+    "Səbətə baxırıq",
+    "Səbətdə meyvələr var."
+   ],
+   [
+    "Adlandırırıq",
+    "\"Bu nardır! Bu limondur!\""
+   ]
+  ],
+  "teacher": "aşpaz papağını taxır, səbətdən meyvələri bir-bir çıxarır.",
+  "child": "salamlaşır, meyvələri adlandırır.",
+  "notes": "Müəllim: \"Şirin xala dadlı yeməklər bişirir. Bu gün bağdan meyvə gətirib. Gəlin, meyvələri tanıyaq.\" Bu həftə \"Düyməcik\" nağılını oxuyuruq."
+ },
+ "concept": {
+  "title": "Meyvələri tanıyaq",
+  "sub": "Bağın hədiyyələri.",
+  "visual": [
+   [
+    "red_apple",
+    "Alma"
+   ],
+   [
+    "pomegranate",
+    "Nar"
+   ],
+   [
+    "lemon",
+    "Limon"
+   ],
+   [
+    "banana",
+    "Banan"
+   ]
+  ],
+  "facts": [
+   "Meyvələr ağacda, kolda, tənəkdə bitir",
+   "Azərbaycanda çox nar becərilir"
+  ],
+  "teacher": "hər meyvəni əlinə alır, adını aydın deyir.",
+  "child": "meyvəni ötürür, adını təkrar edir.",
+  "notes": "Əsas sözlər: MEYVƏ, NAR, DƏNƏ, QABIQ, ŞİRƏLİ. Narın içində çoxlu qırmızı dənə var — müəllim kəsilmiş narı göstərir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "woman_cook"
+   ],
+   [
+    "Nar hansı rəngdədir?",
+    "pomegranate"
+   ],
+   [
+    "Limonun dadı necədir?",
+    "lemon"
+   ],
+   [
+    "Üzüm harada bitir?",
+    "grapes"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Nar qırmızıdır.\"",
+  "notes": "Cavablar: 1) Aşpaz Şirin xala. 2) Qırmızı. 3) Turş. 4) Tənəkdə. Müəllim \"Üzüm tənəkdə bitir\" cümləsini birlikdə təkrar etdirir."
+ },
+ "more": {
+  "title": "Necədir?",
+  "sub": "Rəng, forma, dad.",
+  "cols": [
+   [
+    "pomegranate",
+    "Nar",
+    "Qırmızı, yumru, içi dənəli."
+   ],
+   [
+    "lemon",
+    "Limon",
+    "Sarı, oval, turş."
+   ],
+   [
+    "grapes",
+    "Üzüm",
+    "Salxım-salxım, şirin."
+   ]
+  ],
+  "teacher": "meyvəni göstərir, üç sualla təsvir edir: \"Rəngi? Forması? Dadı?\"",
+  "child": "suallara cavab verir, əllə formasını göstərir.",
+  "notes": "Söz + jest: yumru — ovuclarla top; uzun — əlləri aralayırıq; turş — gözləri qıyırıq. Rəsmdə nar çəkəcəyik — rənginə diqqət!"
+ },
+ "life": {
+  "title": "Meyvə ağacı necə böyüyür?",
+  "sub": "Fidandan meyvəyə.",
+  "items": [
+   [
+    "seedling",
+    "Fidan əkirik"
+   ],
+   [
+    "droplet",
+    "Sulayırıq"
+   ],
+   [
+    "blossom",
+    "Çiçək açır"
+   ],
+   [
+    "red_apple",
+    "Meyvə verir"
+   ]
+  ],
+  "teacher": "şəkilləri sıra ilə göstərir: \"Əvvəl fidan, sonra...\"",
+  "child": "\"əvvəl\", \"sonra\" deyib sıranı təkrar edir.",
+  "notes": "Bağban ağaclara qulluq edir: sulayır, budayır. Yazda ağaclar çiçək açır, yayda-payızda meyvə verir — gəzintidə çiçəkli ağaca baxacağıq."
+ },
+ "task1": {
+  "title": "Təsvirə görə tap",
+  "sub": "Qulaq as — meyvəni tap.",
+  "corner": "woman_cook",
+  "cards": [
+   [
+    "lemon",
+    "Sarı, turş",
+    "Bu, limondur."
+   ],
+   [
+    "banana",
+    "Uzun, şirin",
+    "Bu, banandır."
+   ],
+   [
+    "grapes",
+    "Salxım-salxım",
+    "Bu, üzümdür."
+   ]
+  ],
+  "teacher": "təsvir deyir: \"Sarıdır, turşdur. Bu nədir?\"",
+  "child": "meyvəni tapıb göstərir, adını deyir.",
+  "notes": "Sonra rollar dəyişir: uşaq təsvir edir, dostları tapır. Müəllim bir almanı kəsib içini göstərir — uşaqlar bıçağa toxunmur."
+ },
+ "task2": {
+  "title": "Meyvəni təsvir et",
+  "sub": "Üç cümlə — bir hekayə.",
+  "cards": [
+   [
+    "eyes",
+    "Rəngi",
+    "\"Armud yaşıldır.\""
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Forması",
+    "\"Altı enli, üstü dar.\""
+   ],
+   [
+    "nose",
+    "Ətri, dadı",
+    "\"Ətirlidir, şirindir.\""
+   ]
+  ],
+  "teacher": "nümunə göstərir: \"Bu, armuddur. O, yaşıldır. Altı enli, üstü dardır. Şirindir.\"",
+  "child": "seçdiyi meyvəni 2–3 cümlə ilə təsvir edir.",
+  "notes": "Model cümlə: \"Bu, ... -dır. O, ... rəngdədir. Forması ... . Dadı ... .\" Çətinlik çəkən uşağa müəllim sual verir. Hər uşaq bir meyvə təsvir edir."
+ },
+ "game": {
+  "title": "Oyun: \"Meyvələr rəqs edir\"",
+  "sub": "Əlamətə qulaq as · 4 dəqiqə",
+  "scene": [
+   "woman_cook",
+   "lemon",
+   "banana",
+   "red_apple"
+  ],
+  "caption": "Hər uşaqda bir meyvə kartı",
+  "steps": [
+   [
+    "\"Sarı meyvələr!\"",
+    "Limon, banan — rəqs edir."
+   ],
+   [
+    "\"Yumru meyvələr!\"",
+    "Alma, nar — fırlanır."
+   ],
+   [
+    "\"Bütün meyvələr!\"",
+    "Hamı əl çalır."
+   ]
+  ],
+  "rule": "yalnız öz əlamətimizdə hərəkət edirik, yerimizdən qaçmırıq.",
+  "teacher": "əlaməti deyir, musiqini açıb-bağlayır.",
+  "child": "kartına baxır, öz meyvəsi çağırılanda rəqs edir.",
+  "notes": "Əlamətlər: rəng (sarı, qırmızı), forma (yumru, uzun), dad (şirin, turş). Kartları dəyişib 2 dəfə oynayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Alma, nar, limon, banan, üzüm",
+    "red_apple",
+    "pomegranate"
+   ],
+   [
+    "Meyvəni rəng, forma, dadla təsvir etdik",
+    "eyes"
+   ],
+   [
+    "Ağac çiçək açır, meyvə verir",
+    "blossom",
+    "red_apple"
+   ],
+   [
+    "Meyvəni yuyub yeyirik",
+    "droplet"
+   ]
+  ],
+  "question": "Sənin sevdiyin meyvə necədir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "sevdiyi meyvəni 2 cümlə ilə təsvir edir.",
+  "notes": "Refleksiya: \"Nar necədir? (qırmızı, yumru, dənəli) Meyvə ağacı əvvəl nə edir? (çiçək açır)\" Növbəti məşğələdə meyvələrin xeyrini öyrənəcəyik."
+ },
+ "final": {
+  "line1": "Meyvələr",
+  "line2": "bağın sərvətidir!",
+  "chant": "\"Nar — qırmızı, limon — turş, banan — şirin, ham-ham!\"",
+  "hero": "woman_cook",
+  "row": [
+   "pomegranate",
+   "red_apple",
+   "clapping_hands"
+  ],
+  "notes": "Şirin xala deyir: \"Afərin! İndi bu meyvələrdən sizə dadlı kompot bişirəcəyəm!\""
+ }
+}

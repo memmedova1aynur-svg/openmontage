@@ -1,0 +1,300 @@
+{
+ "n": 8,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Dizlərini yuxarı qaldırmaqla bir-birinin ardınca yeriş",
+ "slug": "f08-dizleri-yuxari-qaldirmaqla-yeris-3-4-yas",
+ "cover": {
+  "line1": "Dizlər yuxarı —",
+  "line2": "ardıcıl yeriş",
+  "size": 38,
+  "sub": "At Dırnaq bizi şəhər gəzintisinə aparır!",
+  "icons": [
+   "horse",
+   "classical_building",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "horse",
+   "bus",
+   "fountain",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "horse",
+   "light_bulb",
+   "person_walking",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dırnaq şəhərə çağırır"
+   ],
+   [
+    "İsinmə: \"Şəhər yolu\"",
+    "Dizlər yuxarı",
+    "Gəlin, danışaq"
+   ],
+   [
+    "At kimi addımla",
+    "Maneələrdən keç",
+    "Oyun: \"Şəhər paradı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dizlərini yuxarı qaldıraraq bir-birinin ardınca, öndəkinə çatmadan yeriyir; aşağı maneələrin üstündən addımlayır; şəhərin yerlərini adlandırır.",
+  "materials": "oyuncaq at, 4–5 kiçik maneə (kub və ya çubuq, 10 sm hündür), lent \"küçə\", şəhər şəkilləri, təbil.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Kolonada aralıq bir addım; maneələr yüngül olsun ki, toxunanda yıxılmasın."
+ },
+ "motivation": {
+  "title": "Şəhər gəzintisinə gedirik!",
+  "sub": "Parad atı dizlərini qaldırır.",
+  "scene": [
+   "horse",
+   "classical_building",
+   "sparkles"
+  ],
+  "bubble": "Dıq-dıq! Şəhərimi göstərim?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dırnaq: \"Dıq-dıq, salam!\""
+   ],
+   [
+    "Dəvəti eşidirik",
+    "\"Gəlin, şəhəri gəzək!\""
+   ],
+   [
+    "İsinirik",
+    "\"Şəhər yolu\": svetofor, avtobus."
+   ]
+  ],
+  "teacher": "atı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "salam verir, \"dıq-dıq\" deyib isinir.",
+  "notes": "İsinmə \"Şəhər yolu\": qırmızı — dayanırıq, yaşıl — yeriyirik; \"avtobus\" — qolları fırladırıq; \"liftlə\" çömbəlib qalxırıq."
+ },
+ "concept": {
+  "title": "At kimi addımla!",
+  "sub": "Diz yuxarı — ayaq yerə.",
+  "visual": [
+   [
+    "person_standing",
+    "Düz dur"
+   ],
+   [
+    "horse",
+    "Dizi qaldır"
+   ],
+   [
+    "footprints",
+    "Yerə qoy"
+   ],
+   [
+    "person_walking",
+    "Ardınca get"
+   ]
+  ],
+  "facts": [
+   "Əllər beldə, kürək düz",
+   "Hər addımda burundan nəfəs alırıq"
+  ],
+  "teacher": "əllərini belinə qoyub dizlərini yuxarı qaldıraraq yeriyir.",
+  "child": "müəllimin ardınca dizlərini qaldıraraq yeriyir.",
+  "notes": "Müəllim: \"Dizi qarnımıza qədər qaldırırıq, barmaqlar aşağı. Öndəkinin kürəyinə baxırıq, ona çatmırıq.\" Təbil ritmi: \"dıq — dıq\"."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dırnaq kimdir?",
+    "horse"
+   ],
+   [
+    "Dizləri necə qaldırırıq?",
+    "person_walking"
+   ],
+   [
+    "Öndəkinə çatırıq?",
+    "raised_hand"
+   ],
+   [
+    "Şəhərdə nə var?",
+    "classical_building"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Parad atı. 2) Yuxarı, qarına qədər. 3) Yox, bir addım arxada gedirik. 4) Evlər, parklar, avtobus, fəvvarə."
+ },
+ "more": {
+  "title": "Parad qaydası",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "person_walking",
+    "Ardıcıl",
+    "Bir-birinin ardınca."
+   ],
+   [
+    "horse",
+    "Dizlər",
+    "Yuxarı, ritmlə."
+   ],
+   [
+    "drum",
+    "Ritm",
+    "Təbilə uyğun addım."
+   ]
+  ],
+  "teacher": "təbili çalır, hər qaydanı göstərir.",
+  "child": "təbilin ritminə uyğun addımlayır.",
+  "notes": "Ritm əvvəl yavaş — uşaq dizini qaldırmağa vaxt tapır. Sonra bir az tezləşir."
+ },
+ "life": {
+  "title": "Mənim şəhərim",
+  "sub": "Şəhərimizdə nələr var?",
+  "items": [
+   [
+    "houses",
+    "Evlər"
+   ],
+   [
+    "bus",
+    "Avtobus"
+   ],
+   [
+    "fountain",
+    "Fəvvarə"
+   ],
+   [
+    "national_park",
+    "Park"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bizim şəhərdə hündür evlər, parklar var.\"",
+  "child": "şəklə baxır, adını deyir, gördüyü yeri danışır.",
+  "notes": "Tərbiyəvi an: şəhərimizi təmiz saxlayırıq — zibili yerə atmırıq."
+ },
+ "task1": {
+  "title": "At kimi addımla!",
+  "sub": "Küçə ilə ardıcıl gedirik.",
+  "corner": "horse",
+  "cards": [
+   [
+    "person_standing",
+    "Düzül",
+    "Bir-birinin ardınca."
+   ],
+   [
+    "horse",
+    "Dizlər yuxarı",
+    "Təbilin ritmi ilə."
+   ],
+   [
+    "fountain",
+    "Fəvvarəyə çat",
+    "Dayan, əl yellə."
+   ]
+  ],
+  "teacher": "lentlə küçə çəkir, sonunda fəvvarə şəkli qoyur.",
+  "child": "kolonada dizlərini qaldıraraq yeriyir, sonda dayanır.",
+  "notes": "Kolonanı əvvəl müəllim aparır, sonra növbə ilə uşaq \"başçı\" olur. 2–3 dövrə."
+ },
+ "task2": {
+  "title": "Maneələrdən keç!",
+  "sub": "Yoldakı maneələrin üstündən.",
+  "cards": [
+   [
+    "toy_cube",
+    "Maneə",
+    "Kiçik kublar yolda."
+   ],
+   [
+    "horse",
+    "Dizi qaldır",
+    "Üstündən addımla."
+   ],
+   [
+    "check_mark_button",
+    "Toxunma!",
+    "Kub yerində qalsın."
+   ]
+  ],
+  "teacher": "küçəyə 4–5 kub qoyur (arası 40–50 sm).",
+  "child": "dizlərini yuxarı qaldıraraq kubların üstündən addımlayır.",
+  "notes": "Kub yıxılsa, uşaq özü düzəldir və davam edir. Kublar 10 sm-dən hündür olmasın."
+ },
+ "game": {
+  "title": "Oyun: \"Şəhər paradı\"",
+  "sub": "Təbillə · 3–4 dəqiqə",
+  "scene": [
+   "horse",
+   "drum",
+   "classical_building",
+   "triangular_flag"
+  ],
+  "caption": "Təbil səslənir — parad, sus — dayan",
+  "steps": [
+   [
+    "Parad başlayır",
+    "Bayraqcıqla, dizlər yuxarı."
+   ],
+   [
+    "Təbil susur",
+    "Hamı \"heykəl\" olur."
+   ],
+   [
+    "Təbil tez çalır",
+    "Atlar yüngül qaçır."
+   ]
+  ],
+  "rule": "öndəkini itələmirik, sırada qalırıq.",
+  "teacher": "təbili müxtəlif tempdə çalır, susdurur.",
+  "child": "bayraqcıqla parad yerişi edir, siqnalda dayanır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Sonuncu dəfə yavaş tempdə bitiririk."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dizləri yuxarı qaldırdıq",
+    "horse"
+   ],
+   [
+    "Bir-birinin ardınca getdik",
+    "person_walking"
+   ],
+   [
+    "Maneələrdən keçdik",
+    "toy_cube"
+   ],
+   [
+    "Şəhərimizi gəzdik",
+    "classical_building",
+    "fountain"
+   ]
+  ],
+  "question": "Şəhərdə hara getməyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, sevdiyi yeri deyir.",
+  "notes": "Sakitləşdirmə: \"Atlar tövləyə qayıdır\" — yavaş yeriyirik, sonra dayanıb burundan nəfəs alırıq, ağızdan \"prrr\" deyə veririk (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən parad",
+  "line2": "ustasısan!",
+  "chant": "\"Dıq-dıq-dıq, dizlər yuxarı, şəhərimiz gözəldir!\"",
+  "hero": "horse",
+  "row": [
+   "classical_building",
+   "drum",
+   "clapping_hands"
+  ],
+  "notes": "Dırnaq: \"Ən gözəl parad sizin paradınız oldu!\""
+ }
+}

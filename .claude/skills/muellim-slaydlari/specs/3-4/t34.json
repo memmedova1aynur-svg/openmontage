@@ -1,0 +1,302 @@
+{
+ "n": 34,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Qar adamı\" (gil işi)",
+ "slug": "t34-qar-adami-gil-isi-3-4-yas",
+ "cover": {
+  "line1": "Gildən",
+  "line2": "qar adamı",
+  "size": 46,
+  "sub": "Ağ Ayı Qartopu dost axtarır!",
+  "icons": [
+   "polar_bear",
+   "snowman",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "clay_ball",
+   "white_circle",
+   "carrot",
+   "scarf"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "polar_bear",
+   "light_bulb",
+   "clay_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağ ayı darıxır"
+   ],
+   [
+    "Qar adamı necədir?",
+    "Necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Üç kürə",
+    "Ayıya dost",
+    "Oyun: \"Qar adamı əriyir\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ağ plastilindən üç müxtəlif ölçülü kürə yuvarlayır; onları böyükdən kiçiyə üst-üstə qoyur; narıncı kiçik çubuqdan burun, rəngli zolaqdan şərf düzəldir; \"böyük, orta, kiçik\" sözlərini işlədir.",
+  "materials": "ağ, narıncı, qırmızı, qara plastilin, lövhə, stek, mavi karton altlıq, nəm salfet; oyuncaq ağ ayı, qardan adam şəkli.",
+  "notes": "Həftənin mövzusu: «Qışın əlamətləri / Qış mənzərəsi». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Ağ plastilini əvvəlcədən üç fərqli ölçüdə bölüb verin. Gözləri qara kiçik kürəciklər və ya stekla basmaq olar. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Ağ ayı darıxır",
+  "sub": "Şimalda tək qalıb.",
+  "scene": [
+   "polar_bear",
+   "snowflake",
+   "snowman"
+  ],
+  "bubble": "Salam! Mən Ağ Ayı Qartopuyam. Buzlu ölkədə yaşayıram, dostum yoxdur! Mənə qar adamı düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ayı kimi ağır addımlarla."
+   ],
+   [
+    "Soyuq ölkə",
+    "Buz, qar."
+   ],
+   [
+    "Gildən dost",
+    "Plastilini isidirik."
+   ]
+  ],
+  "teacher": "ağ ayını göstərir, qar şəklini açır.",
+  "child": "ayı ilə salamlaşır.",
+  "notes": "Müəllim: \"Ötən dərsdə qardan adam çəkdik. Bu gün onu yoğuracağıq!\""
+ },
+ "concept": {
+  "title": "Qar adamı necədir?",
+  "sub": "Üç kürə üst-üstə.",
+  "visual": [
+   [
+    "snowman",
+    "Qar adamı"
+   ],
+   [
+    "white_circle",
+    "Kürələr"
+   ],
+   [
+    "carrot",
+    "Burnu — kök"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ]
+  ],
+  "facts": [
+   "Ən böyük kürə aşağıda",
+   "Ən kiçik — baş"
+  ],
+  "teacher": "üç kürəni ölçüsünə görə düzür.",
+  "child": "böyüyü və kiçiyi göstərir.",
+  "notes": "Əsas sözlər: KÜRƏ, BÖYÜK, ORTA, KİÇİK, ÜST-ÜSTƏ, BURUN, ŞƏRF.",
+  "corner": "snowman"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "snowman"
+   ],
+   [
+    "Qar adamının burnu nədir?",
+    "carrot"
+   ],
+   [
+    "Qar adamı istidə nə olur?",
+    "droplet"
+   ],
+   [
+    "Kim dost istəyir?",
+    "polar_bear"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qar adamı. 2) Kök. 3) Əriyir. 4) Ağ Ayı Qartopu."
+ },
+ "more": {
+  "title": "Necə düzəldirik?",
+  "sub": "Kürələr → üst-üstə → bəzək.",
+  "cols": [
+   [
+    "white_circle",
+    "1. Üç kürə",
+    "Böyük, orta, kiçik."
+   ],
+   [
+    "snowman",
+    "2. Üst-üstə",
+    "Böyük aşağıda."
+   ],
+   [
+    "carrot",
+    "3. Burun, şərf",
+    "Narıncı, qırmızı."
+   ]
+  ],
+  "teacher": "addım-addım düzəldir.",
+  "child": "ovucla \"yuvarla\" hərəkətini təkrar edir.",
+  "notes": "Kürəni üstünə qoyanda yüngülcə basırıq — yıxılmasın."
+ },
+ "life": {
+  "title": "Qarla nə edirik?",
+  "sub": "Qış əyləncələri.",
+  "items": [
+   [
+    "snowman",
+    "Qar adamı"
+   ],
+   [
+    "sled",
+    "Kirşə"
+   ],
+   [
+    "ice_skate",
+    "Konki"
+   ],
+   [
+    "gloves",
+    "Əlcək geyinirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir.",
+  "child": "sevdiyi oyunu deyir.",
+  "notes": "Qarla oynayanda əlcək geyinirik, qarı ağıza almırıq."
+ },
+ "task1": {
+  "title": "Üç kürə",
+  "sub": "Ölçüyə görə.",
+  "corner": "clay_ball",
+  "cards": [
+   [
+    "white_circle",
+    "Böyük",
+    "Bir."
+   ],
+   [
+    "white_circle",
+    "Orta",
+    "İki."
+   ],
+   [
+    "white_circle",
+    "Kiçik",
+    "Üç."
+   ]
+  ],
+  "teacher": "kürələri sayaraq yuvarlayır.",
+  "child": "üç kürə yuvarlayır, sayır, ölçüsünə görə düzür.",
+  "notes": "Kürələri yan-yana qoyub müqayisə edin."
+ },
+ "task2": {
+  "title": "Ayıya dost",
+  "sub": "Qar adamını qur.",
+  "cards": [
+   [
+    "snowman",
+    "Üst-üstə",
+    "Kürələri qoy."
+   ],
+   [
+    "carrot",
+    "Burun",
+    "Narıncı çubuq."
+   ],
+   [
+    "scarf",
+    "Şərf",
+    "Qırmızı zolaq."
+   ]
+  ],
+  "teacher": "materialları paylayır.",
+  "child": "qar adamını qurur, bəzəyir.",
+  "notes": "Bacaran uşaq vedrə (papaq) da düzəldir."
+ },
+ "game": {
+  "title": "Oyun: \"Qar adamı əriyir\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "polar_bear",
+   "snowman",
+   "sun",
+   "snowflake"
+  ],
+  "caption": "Uşaqlar — qar adamları",
+  "steps": [
+   [
+    "\"Qar adamı durur\"",
+    "Dik dayanırıq, qollar yanda."
+   ],
+   [
+    "\"Günəş çıxdı\"",
+    "Yavaş-yavaş \"əriyirik\"."
+   ],
+   [
+    "\"Şaxta!\"",
+    "Yenidən qalxıb donuruq."
+   ]
+  ],
+  "rule": "yavaş əyilirik, yıxılmırıq.",
+  "teacher": "günəş və şaxta işarəsini verir.",
+  "child": "dik durur, yavaş çömbəlir, qalxır.",
+  "notes": "Hərəkəti yavaş edin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Üç kürə yuvarladıq",
+    "white_circle"
+   ],
+   [
+    "Böyük aşağıda, kiçik yuxarıda",
+    "snowman"
+   ],
+   [
+    "Burun və şərf",
+    "carrot",
+    "scarf"
+   ],
+   [
+    "Ayının dostu var",
+    "polar_bear"
+   ]
+  ],
+  "question": "Sənin qar adamının şərfi hansı rəngdədir?",
+  "teacher": "qar adamlarını \"qarlı meydana\" yığır.",
+  "child": "qar adamını göstərir.",
+  "notes": "Sərgi: \"Qar adamları\"."
+ },
+ "final": {
+  "line1": "Kürə, kürə —",
+  "line2": "qar adamı!",
+  "chant": "\"Bir böyük, bir orta, bir kiçik — qar adamı oldu, sevinək!\"",
+  "hero": "snowman",
+  "row": [
+   "polar_bear",
+   "clay_ball",
+   "clapping_hands"
+  ],
+  "notes": "Ağ Ayı Qartopu: \"İndi çoxlu dostum var! Sağ olun!\""
+ }
+}

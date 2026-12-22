@@ -1,0 +1,305 @@
+{
+ "n": 10,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Ölçü: hündür–alçaq",
+ "slug": "r10-olcu-hundur-alcaq-4-5-yas",
+ "cover": {
+  "line1": "Hündür",
+  "line2": "alçaq",
+  "size": 52,
+  "sub": "Siçan Dən taxıl sahəsindədir!",
+  "icons": [
+   "mouse",
+   "wheat_ears",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "evergreen_tree",
+   "bush",
+   "ladder",
+   "low_step"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "mouse",
+   "light_bulb",
+   "wheat_ears",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dən taxıl sahəsində"
+   ],
+   [
+    "Hündür nədir?",
+    "Alçaq nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Sünbülləri sırala",
+    "Kubdan qüllə",
+    "Oyun: \"Külək əsir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki və üç əşyanı hündürlüyünə görə müqayisə edir; \"hündür\", \"alçaq\", \"daha hündür\" sözlərini işlədir; \"Ağac kolundan hündürdür\" kimi cümlə qurur.",
+  "materials": "oyuncaq siçan, 3 müxtəlif hündürlükdə sünbül (yaxud çubuq), hündür və alçaq ağac, kol şəkilləri, kublar, kiçik nərdivan, alçaq pilləkən.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Müqayisədə əşyaları eyni səthə, yan-yana qoyuruq. Hündür — yuxarı ucu daha yuxarıdadır. Təhlükəsizlik: nərdivana dırmaşmırıq, qüllələri yıxanda yaxına gəlmirik, oyunda bir-birimizə dəymirik."
+ },
+ "motivation": {
+  "title": "Siçan Dən taxıl sahəsində!",
+  "sub": "Sünbülləri axtarır.",
+  "scene": [
+   "mouse",
+   "wheat_ears",
+   "bush"
+  ],
+  "bubble": "Hansı sünbül hündürdür?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Dən!\""
+   ],
+   [
+    "Sahəyə baxırıq",
+    "Sünbüllər müxtəlifdir."
+   ],
+   [
+    "Kömək edirik",
+    "\"Birlikdə müqayisə edək!\""
+   ]
+  ],
+  "teacher": "siçanı sünbüllərin yanında göstərir, hündür və alçaq sünbülü seçir.",
+  "child": "baxır, hansı sünbülün hündür olduğunu deyir.",
+  "notes": "Müəllim: \"Taxıl çörək üçün lazımdır. Siçan Dən sünbülləri yığır. Bəzi sünbüllər hündürdür, bəziləri alçaqdır. Gəlin, ona kömək edək.\""
+ },
+ "concept": {
+  "title": "Hündür və alçaq",
+  "sub": "Yanaşı qoyub baxırıq.",
+  "corner": "mouse",
+  "visual": [
+   [
+    "evergreen_tree",
+    "Hündür ağac"
+   ],
+   [
+    "bush",
+    "Alçaq kol"
+   ],
+   [
+    "ladder",
+    "Hündür nərdivan"
+   ],
+   [
+    "low_step",
+    "Alçaq pillə"
+   ]
+  ],
+  "facts": [
+   "Hündür — yuxarı ucu uca",
+   "Alçaq — yerə yaxındır"
+  ],
+  "teacher": "iki sünbülü yan-yana qoyub fərqi göstərir.",
+  "child": "göstərir: \"Bu hündürdür, bu alçaqdır.\"",
+  "notes": "Əsas sözlər: HÜNDÜR, ALÇAQ, DAHA HÜNDÜR, DAHA ALÇAQ. Jest: hündür — ovuc yuxarıda; alçaq — ovuc aşağıda. Əşyalar eyni səthdə qoyulmalıdır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hansı ağac hündürdür?",
+    "evergreen_tree"
+   ],
+   [
+    "Hansı kol alçaqdır?",
+    "bush"
+   ],
+   [
+    "Hansı sünbül daha hündürdür?",
+    "wheat_ears"
+   ],
+   [
+    "Hansı stul alçaqdır?",
+    "chair"
+   ]
+  ],
+  "teacher": "əşyaları yanaşı qoyub soruşur.",
+  "child": "göstərir, qısa cavab verir.",
+  "notes": "Cavablar müəllimin seçdiyi əşyalara görədir: məsələn, küknar hündürdür, kol alçaqdır, uzun sünbül daha hündürdür, kiçik stul alçaqdır."
+ },
+ "more": {
+  "title": "Sahədə və bağda",
+  "sub": "Hündür və alçaq nələr var?",
+  "cols": [
+   [
+    "wheat_ears",
+    "Sünbül",
+    "Biri hündürdür."
+   ],
+   [
+    "evergreen_tree",
+    "Ağac",
+    "Çox hündürdür."
+   ],
+   [
+    "bush",
+    "Kol",
+    "Alçaqdır."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, müqayisə edir.",
+  "child": "deyir: \"Ağac kolundan hündürdür\".",
+  "notes": "Faktlar: ağac kolundan hündür olur; sünbül hündür və incə bitir; kol alçaq və enli olur. Bitkiləri qoparmırıq, onlara qayğı göstəririk."
+ },
+ "life": {
+  "title": "Qrupda hündür, alçaq",
+  "sub": "Tapıb müqayisə et.",
+  "items": [
+   [
+    "door",
+    "Qapı"
+   ],
+   [
+    "window",
+    "Pəncərə"
+   ],
+   [
+    "chair",
+    "Stul"
+   ],
+   [
+    "table",
+    "Stol"
+   ]
+  ],
+  "teacher": "qrupda iki əşya göstərir: \"Hansı hündürdür?\"",
+  "child": "göstərir, \"hündür\" və \"alçaq\" deyir.",
+  "notes": "Cavablar qrupa görədir: məsələn, qapı stuldan hündürdür, stul stoldan alçaqdır. Uşaq özü iki əşya seçib müqayisə etsin."
+ },
+ "task1": {
+  "title": "Sünbülləri sırala",
+  "sub": "Alçaqdan hündürə.",
+  "corner": "wheat_ears",
+  "cards": [
+   [
+    "wheat_ears",
+    "Üç sünbül",
+    "Alçağı birinci qoy."
+   ],
+   [
+    "wheat_ears",
+    "Ən hündür",
+    "Axırda qoy."
+   ],
+   [
+    "thinking_face",
+    "Hansı ortada?",
+    "Say, söylə."
+   ]
+  ],
+  "teacher": "üç müxtəlif hündürlükdə sünbülü verir.",
+  "child": "alçaqdan hündürə düzür, deyir.",
+  "notes": "Sünbüllər üç ölçüdə olsun. Uşaq onları alçaqdan hündürə sıralayır. Orta sünbül — nə ən alçaq, nə ən hündürdür. Səhv olanda yanaşı qoyub yoxlayın."
+ },
+ "task2": {
+  "title": "Kubdan qüllə",
+  "sub": "Hündür və alçaq qüllə.",
+  "corner": "toy_cube",
+  "cards": [
+   [
+    "toy_cube_x2",
+    "Alçaq qüllə",
+    "İki kubdan."
+   ],
+   [
+    "toy_cube_x4",
+    "Hündür qüllə",
+    "Dörd kubdan."
+   ],
+   [
+    "thinking_face",
+    "Hansı hündürdür?",
+    "Göstər."
+   ]
+  ],
+  "teacher": "kubları verir, qüllə qurmağı göstərir.",
+  "child": "qüllə qurur, hündürlüyünü müqayisə edir.",
+  "notes": "Cavab: dörd kubdan olan qüllə hündürdür. Qüllələri eyni masada, yan-yana qurun. Qüllə yıxılsa sakit qalırıq, kubları yığırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Külək əsir\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "mouse",
+   "wheat_ears",
+   "wind_face",
+   "child"
+  ],
+  "caption": "Uşaqlar — sünbüllər",
+  "steps": [
+   [
+    "Sakit külək",
+    "Hündür sünbül: əllər yuxarıda."
+   ],
+   [
+    "\"Alçaq sünbül!\"",
+    "Çömbəlib əlləri aşağı."
+   ],
+   [
+    "Külək kəsir",
+    "Sakitcə dayanırıq."
+   ]
+  ],
+  "rule": "yavaş yellənirik, bir-birimizə dəymirik.",
+  "teacher": "\"hündür\" və \"alçaq\" siqnalı verir.",
+  "child": "siqnala uyğun boyunu dəyişir.",
+  "notes": "Oyunu 4–5 dəfə təkrar edin. Uşaqlar əllərini sünbül kimi yelləyir. Sonda soruşun: \"Hündür sünbül harada idi?\" Hamı sakitcə yerinə qayıdır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Hündür — yuxarı ucu uca",
+    "evergreen_tree",
+    "ladder"
+   ],
+   [
+    "Alçaq — yerə yaxındır",
+    "bush",
+    "low_step"
+   ],
+   [
+    "Sünbülləri sıraladıq",
+    "wheat_ears",
+    "mouse"
+   ],
+   [
+    "Kub qüllə qurduq",
+    "toy_cube",
+    "thinking_face"
+   ]
+  ],
+  "question": "Ağac hündür idi, yoxsa alçaq?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əli ilə göstərir.",
+  "notes": "Cavab: hündür idi. Refleksiya: \"Siçan Dən hansı sünbülü seçdi?\" Valideynlərə: evdə iki qabı, iki stulu hündürlüyünə görə müqayisə etsinlər."
+ },
+ "final": {
+  "line1": "Hündürü, alçağı",
+  "line2": "tanıyıram!",
+  "chant": "\"Hündür — yuxarı, alçaq — aşağı, müqayisə edirəm özüm!\"",
+  "hero": "mouse",
+  "row": [
+   "wheat_ears",
+   "evergreen_tree",
+   "bush"
+  ],
+  "notes": "Siçan Dən deyir: \"Sağ olun! Sünbüllərimi düz seçdiniz!\""
+ }
+}

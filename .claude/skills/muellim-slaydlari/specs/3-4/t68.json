@@ -1,0 +1,303 @@
+{
+ "n": 68,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Çoxmərtəbəli ev\" (kəsib-yapışdırma)",
+ "slug": "t68-coxmertebeli-ev-kesib-mohkem-3-4-yas",
+ "cover": {
+  "line1": "Hündür ev,",
+  "line2": "mərtəbə-mərtəbə",
+  "size": 42,
+  "sub": "Zürafə Uca hündür evdə yaşamaq istəyir!",
+  "icons": [
+   "giraffe",
+   "apartment_building",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "colored_paper",
+   "scissors",
+   "glue_stick",
+   "paper_strips"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "giraffe",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zürafənin arzusu"
+   ],
+   [
+    "Mərtəbələri sayaq",
+    "Necə kəsib yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Üç parça kəs",
+    "Hündür ev düzəlt",
+    "Oyun: \"Lift\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq enli zolağı xətt üzrə 3 düzbucaqlıya kəsir; düzbucaqlıları aşağıdan yuxarı üst-üstə yapışdırıb 3 mərtəbəli ev düzəldir; flomasterlə pəncərə və qapı çəkir; mərtəbələri sayır (bir, iki, üç); \"ən aşağı\", \"ən yuxarı\" sözlərini işlədir.",
+  "materials": "açıq mavi vərəqlər (fon, altda yol zolağı), müxtəlif rəngli enli kağız zolaqlar (hər birində 2 kəsmə xətti), hazır üçbucaq dam, uşaq qayçısı (küt uclu), yapışqan qələm, flomasterlər, salfet, yağlı parça; oyuncaq zürafə, çoxmərtəbəli ev şəkli.",
+  "notes": "Həftənin mövzusu: «Ulu öndər / Heydər baba və uşaqlar». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Bu məşğələ yanvardakı \"Çoxmərtəbəli ev\" işinin möhkəmləndirilməsidir: o zaman pəncərələri kəsmişdik, indi mərtəbələri kəsirik. Mərtəbələr arasında boşluq qalmır. Təhlükəsizlik: uşaq qayçısı (küt uclu) ilə yalnız oturaraq kəsirik, qayçını qapalı halda, dəstəyi ilə uzadırıq; yapışqanı ağıza və gözə toxundurmuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Zürafənin arzusu",
+  "sub": "Kiçik ev ona dar gəlir.",
+  "scene": [
+   "giraffe",
+   "house",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Zürafə Ucayam. Boyum çox uzundur, kiçik evə sığmıram! Mənə hündür, çoxmərtəbəli ev düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Zürafə kimi boynumuzu uzadırıq."
+   ],
+   [
+    "Kiçik ev",
+    "Zürafə sığmır!"
+   ],
+   [
+    "Hündür ev lazımdır",
+    "Mərtəbə-mərtəbə quraq!"
+   ]
+  ],
+  "teacher": "oyuncaq zürafəni kiçik ev şəklinin yanına qoyur.",
+  "child": "zürafəyə baxır, \"ev kiçikdir\" deyir.",
+  "notes": "Keçən dəfə düzəltdiyimiz \"gecə evlərini\" xatırladın: \"O zaman pəncərə kəsdik, bu gün isə mərtəbə kəsəcəyik.\""
+ },
+ "concept": {
+  "title": "Mərtəbələri sayaq",
+  "sub": "Aşağıdan yuxarı.",
+  "visual": [
+   [
+    "apartment_building",
+    "Çoxmərtəbəli ev"
+   ],
+   [
+    "down_arrow",
+    "Birinci — aşağıda"
+   ],
+   [
+    "up_arrow",
+    "Üçüncü — yuxarıda"
+   ],
+   [
+    "window",
+    "Hər mərtəbədə pəncərə"
+   ]
+  ],
+  "facts": [
+   "Mərtəbələri aşağıdan sayırıq",
+   "Hündür evlərdə lift olur"
+  ],
+  "teacher": "ev şəklində mərtəbələri aşağıdan yuxarı sayır.",
+  "child": "barmağı ilə göstərib \"bir, iki, üç\" deyir.",
+  "notes": "Əsas sözlər: MƏRTƏBƏ, DÜZBUCAQLI, ƏN AŞAĞI, ƏN YUXARI, LİFT. Liftə yalnız böyüklə minirik.",
+  "corner": "giraffe"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu evin neçə mərtəbəsi var?",
+    "apartment_building"
+   ],
+   [
+    "Birinci mərtəbə haradadır?",
+    "down_arrow"
+   ],
+   [
+    "Ev hansı fiqurlardan düzəlir?",
+    "blue_square"
+   ],
+   [
+    "Zürafə necədir?",
+    "giraffe"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Üç (və ya çox). 2) Ən aşağıda. 3) Düzbucaqlılardan, üçbucaqdan. 4) Hündür, boynu uzun. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Necə kəsib yapışdırırıq?",
+  "sub": "Kəs — üst-üstə — çək.",
+  "cols": [
+   [
+    "scissors",
+    "1. Kəs",
+    "Zolağı 2 xətt üzrə — 3 parça."
+   ],
+   [
+    "glue_stick",
+    "2. Üst-üstə",
+    "Aşağıdan yuxarı yapışdır, dam qoy."
+   ],
+   [
+    "writing_hand",
+    "3. Pəncərə, qapı",
+    "Flomasterlə çək."
+   ]
+  ],
+  "teacher": "addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, ovuclarını üst-üstə qoyub \"mərtəbə\" edir.",
+  "notes": "Birinci mərtəbəni yol zolağının üstünə yapışdırırıq. Qapını yalnız birinci mərtəbəyə çəkirik."
+ },
+ "life": {
+  "title": "Hündür, alçaq",
+  "sub": "Müqayisə edirik.",
+  "items": [
+   [
+    "apartment_building",
+    "Hündür ev"
+   ],
+   [
+    "house",
+    "Alçaq ev"
+   ],
+   [
+    "giraffe",
+    "Hündür zürafə"
+   ],
+   [
+    "hedgehog",
+    "Alçaq kirpi"
+   ]
+  ],
+  "teacher": "cüt-cüt şəkilləri göstərir: \"Hansı hündürdür?\"",
+  "child": "hündürü və alçağı göstərir, deyir.",
+  "notes": "Uşaqları boy-boya düzüb müqayisə edin: \"Kim hündürdür, kim alçaq?\" — gülərək, incitmədən."
+ },
+ "task1": {
+  "title": "Üç parça kəs",
+  "sub": "Bir zolaq — üç mərtəbə.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "paper_strips",
+    "Enli zolaq",
+    "İki xətt var."
+   ],
+   [
+    "scissors",
+    "Kəs",
+    "Çıq, çıq!"
+   ],
+   [
+    "index_pointing_up",
+    "Say",
+    "Bir, iki, üç."
+   ]
+  ],
+  "teacher": "qayçını necə tutmağı xatırladır, zolaqları paylayır.",
+  "child": "zolağı iki xətt üzrə kəsir, parçaları sayır.",
+  "notes": "Qayçını yalnız oturaraq işlədirik. Kəsilmiş parçaları itirməyək — boşqaba qoyuruq."
+ },
+ "task2": {
+  "title": "Hündür ev düzəlt",
+  "sub": "Zürafəyə üç mərtəbə.",
+  "corner": "apartment_building",
+  "cards": [
+   [
+    "glue_stick",
+    "Mərtəbələr",
+    "Aşağıdan yuxarı."
+   ],
+   [
+    "window",
+    "Pəncərələr",
+    "Flomasterlə çək."
+   ],
+   [
+    "giraffe",
+    "Ev hazır!",
+    "Zürafəyə göstər."
+   ]
+  ],
+  "teacher": "fonları və damları paylayır, ardıcıllığı yoxlayır.",
+  "child": "mərtəbələri yapışdırır, dam qoyur, pəncərə çəkir, mərtəbələri sayır.",
+  "notes": "İşləri yan-yana asanda \"Bizim şəhər\" küçəsi alınır. Bacaran uşaq 4-cü mərtəbə əlavə etsin."
+ },
+ "game": {
+  "title": "Oyun: \"Lift\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "apartment_building",
+   "giraffe",
+   "up_arrow",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — sərnişinlər, müəllim — lift",
+  "steps": [
+   [
+    "\"Birinci mərtəbə!\"",
+    "Çömbəlirik."
+   ],
+   [
+    "\"İkinci mərtəbə!\"",
+    "Dizləri bükük dururuq."
+   ],
+   [
+    "\"Üçüncü mərtəbə!\"",
+    "Barmaq ucunda qalxıb əlləri yuxarı qaldırırıq."
+   ]
+  ],
+  "rule": "yavaş qalxıb-enirik, yoldaşa toxunmuruq.",
+  "teacher": "\"lift\" olub mərtəbələri elan edir, \"dınq\" deyir.",
+  "child": "mərtəbəyə uyğun hündürlüyü göstərir.",
+  "notes": "Mərtəbələri qarışıq deyin, \"dınq\" səsindən sonra hərəkət edilsin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Hündür evin çox mərtəbəsi var",
+    "apartment_building"
+   ],
+   [
+    "Zolağı 3 parçaya kəsdik",
+    "scissors",
+    "paper_strips"
+   ],
+   [
+    "Aşağıdan yuxarı yapışdırdıq",
+    "glue_stick"
+   ],
+   [
+    "Zürafənin hündür evi oldu",
+    "giraffe"
+   ]
+  ],
+  "question": "Sənin evin neçə mərtəbəlidir?",
+  "teacher": "evləri \"Bizim şəhər\" küçəsinə asır, hər uşağı tərifləyir.",
+  "child": "öz evini göstərir, mərtəbələri sayır.",
+  "notes": "Sərgi: \"Bizim şəhər\". Valideynlərə: liftdə mərtəbə düymələrini birlikdə saysınlar (düyməni böyüklə basırıq)."
+ },
+ "final": {
+  "line1": "Bir, iki, üç —",
+  "line2": "hündür ev hazır!",
+  "chant": "\"Mərtəbə-mərtəbə yuxarı — zürafə görür uzağı!\"",
+  "hero": "giraffe",
+  "row": [
+   "apartment_building",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Zürafə Uca deyir: \"Sağ olun! Ən yuxarı mərtəbədən hər yeri görürəm!\""
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "n": 39,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Topu divara və döşəməyə vurmaq",
+ "slug": "f39-topu-divara-ve-dosemeye-vurmaq-3-4-yas",
+ "cover": {
+  "line1": "Topu",
+  "line2": "divara, yerə vur",
+  "size": 38,
+  "sub": "Ayı Bozbala fəsillərlə top oynayır!",
+  "icons": [
+   "bear",
+   "beach_ball",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sun",
+   "fallen_leaf",
+   "snowflake",
+   "blossom"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "bear",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayı Bozbala oyandı",
+    "İsinmə topla"
+   ],
+   [
+    "Döşəməyə vurmaq",
+    "Divara atmaq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Döşəməyə vur — tut",
+    "Divara at — tut",
+    "Oyun: \"Fəsillər topu\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq orta ölçülü topu iki əllə döşəməyə vurub tutur; 1–1,5 m məsafədən topu iki əllə divara atır və qayıdan topu tutmağa çalışır.",
+  "materials": "oyuncaq ayı, hər uşağa orta ölçülü rezin top (diametri 15–20 sm), divarda lent ilə işarə, fəsil şəkilləri (qış, yaz, yay, payız).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Divarda pəncərə, şkaf olmasın. Uşaqlar bir-birindən 1,5–2 m aralı dayanır. Topu üzə doğru atmırıq."
+ },
+ "motivation": {
+  "title": "Ayı Bozbala oyandı!",
+  "sub": "Bütün qış yatıb — indi oynamaq istəyir.",
+  "scene": [
+   "bear",
+   "beach_ball",
+   "snowflake"
+  ],
+  "bubble": "Uaa! Top oynayaq?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bozbala: \"Salam! Qış bitdi?\""
+   ],
+   [
+    "Fəsilləri xatırlayırıq",
+    "Qış, yaz, yay, payız."
+   ],
+   [
+    "İsinirik",
+    "Topu yuxarı qaldırırıq, sağa-sola ötürürük."
+   ]
+  ],
+  "teacher": "ayını göstərir, hər uşağa top verir, isinməni aparır.",
+  "child": "salam verir, topu qaldırır, döşündə tutur.",
+  "notes": "\"Ayılar qışda yatır. Bozbala oyandı — gəlin, topla isinək!\" İsinmə: top yuxarı — aşağı, çöməlib yerə qoy — götür."
+ },
+ "concept": {
+  "title": "Topu necə vururuq?",
+  "sub": "İki əllə vururuq, iki əllə tuturuq.",
+  "visual": [
+   [
+    "person_standing",
+    "Ayaqlar aralı"
+   ],
+   [
+    "open_hands",
+    "Top iki əldə"
+   ],
+   [
+    "down_arrow",
+    "Döşəməyə vur"
+   ],
+   [
+    "palms_up_together",
+    "Tut!"
+   ]
+  ],
+  "facts": [
+   "Topa baxırıq, gözümüzü ayırmırıq",
+   "Atanda nəfəs veririk: \"Hop!\""
+  ],
+  "teacher": "topu iki əllə döşəməyə vurub tutaraq göstərir, sonra divara atır.",
+  "child": "topu iki əllə tutur, müəllimin hərəkətini təkrar edir.",
+  "notes": "Başlanğıc vəziyyəti: ayaqlar çiyin enində, top döş qarşısında. Hərəkət: topu aşağı vururuq, sıçrayanda iki əllə tuturuq. Nəfəs: atanda \"hop!\" deyib nəfəs veririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ayılar qışda nə edir?",
+    "bear"
+   ],
+   [
+    "Topu neçə əllə vururuq?",
+    "open_hands"
+   ],
+   [
+    "Hara baxırıq?",
+    "eyes"
+   ],
+   [
+    "Bu hansı fəsildir?",
+    "snowflake"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Yatır. 2) İki əllə. 3) Topa. 4) Qış."
+ },
+ "more": {
+  "title": "Döşəmə və divar",
+  "sub": "Top hara dəyir, oradan qayıdır.",
+  "cols": [
+   [
+    "down_arrow",
+    "Döşəməyə",
+    "Aşağı vururuq — yuxarı qalxır."
+   ],
+   [
+    "right_arrow",
+    "Divara",
+    "Qabağa atırıq — geri qayıdır."
+   ],
+   [
+    "palms_up_together",
+    "Tuturuq",
+    "Barmaqları açıb, iki əllə."
+   ]
+  ],
+  "teacher": "hər iki hərəkəti yavaş göstərir, topun yolunu əli ilə göstərir.",
+  "child": "\"aşağı\", \"qabağa\" deyib topun yolunu göstərir.",
+  "notes": "Divara çox güclü atmırıq — top sürətlə qayıdıb üzə dəyə bilər. Tuta bilməsək, topun ardınca qaçıb götürürük."
+ },
+ "life": {
+  "title": "Top hər fəsildə",
+  "sub": "Hansı fəsildə necə oynayırıq?",
+  "items": [
+   [
+    "blossom",
+    "Yaz — həyət"
+   ],
+   [
+    "sun",
+    "Yay — çimərlik"
+   ],
+   [
+    "fallen_leaf",
+    "Payız — park"
+   ],
+   [
+    "snowflake",
+    "Qış — zal"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yazda çiçəklər açır, həyətdə top oynayırıq.\"",
+  "child": "fəslin adını deyir, sevdiyi fəsli göstərir.",
+  "notes": "Həftənin mövzusu: ilin fəsilləri. Uşaq hər fəslə bir əlamət deyir: qış — qar, yaz — çiçək."
+ },
+ "task1": {
+  "title": "Döşəməyə vur — tut!",
+  "sub": "Hərə öz topu ilə, öz yerində.",
+  "corner": "bear",
+  "cards": [
+   [
+    "person_standing",
+    "Dur",
+    "Top döşün qarşısında."
+   ],
+   [
+    "down_arrow",
+    "Vur",
+    "İki əllə aşağı."
+   ],
+   [
+    "palms_up_together",
+    "Tut",
+    "Sıçrayan topu tut."
+   ]
+  ],
+  "teacher": "\"Bir — vur, iki — tut\" deyə ritm verir.",
+  "child": "topu döşəməyə vurub tutur, 4–5 dəfə təkrar edir.",
+  "notes": "Tuta bilməyən uşaq üçün: topu vurur, bir dəfə sıçrasın, sonra tutsun. Hər uğur tərif edilir."
+ },
+ "task2": {
+  "title": "Divara at — tut!",
+  "sub": "Divardakı işarəyə 1–1,5 m-dən.",
+  "cards": [
+   [
+    "bullseye",
+    "Hədəf",
+    "Divardakı lentə bax."
+   ],
+   [
+    "right_arrow",
+    "At",
+    "İki əllə döşdən at."
+   ],
+   [
+    "palms_up_together",
+    "Tut",
+    "Qayıdan topu tut."
+   ]
+  ],
+  "teacher": "divara lent yapışdırır, uşaqları 3–4 nəfərlik qrupla çağırır.",
+  "child": "topu divara atır, qayıdanda tutmağa çalışır.",
+  "notes": "Hər uşaq 4–5 dəfə atır. Növbədə gözləyənlər topu döşəməyə yüngülcə vurur. Uşaqlar arası 1,5 m."
+ },
+ "game": {
+  "title": "Oyun: \"Fəsillər topu\"",
+  "sub": "Fəsli eşit — hərəkəti et · 4 dəqiqə",
+  "scene": [
+   "bear",
+   "beach_ball",
+   "snowflake",
+   "sun"
+  ],
+  "caption": "Müəllim fəsil şəklini göstərir",
+  "steps": [
+   [
+    "\"Qış!\"",
+    "Ayı kimi çöməlib topu qucaqlayırıq."
+   ],
+   [
+    "\"Yaz!\"",
+    "Topu döşəməyə vurub tuturuq."
+   ],
+   [
+    "\"Yay!\"",
+    "Topu divara atıb tuturuq."
+   ]
+  ],
+  "rule": "topu başqasına atmırıq, öz yerimizdə oynayırıq.",
+  "teacher": "fəsil şəkillərini qarışıq qaydada göstərir.",
+  "child": "fəslin adını deyir, uyğun hərəkəti edir.",
+  "notes": "\"Payız!\" siqnalı da əlavə etmək olar: topu yuvarlayırıq — yarpaq kimi. 3–4 dövr."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu döşəməyə vurub tutduq",
+    "beach_ball",
+    "down_arrow"
+   ],
+   [
+    "Topu divara atdıq",
+    "right_arrow"
+   ],
+   [
+    "Topa baxdıq, iki əllə tutduq",
+    "palms_up_together"
+   ],
+   [
+    "Fəsilləri xatırladıq",
+    "snowflake",
+    "sun"
+   ]
+  ],
+  "question": "Top tutmaq çətin idi, yoxsa asan?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, cavab verir, topu səbətə qoyur.",
+  "notes": "Sakitləşmə: \"Ayı yenə yatır\" — topu qucaqlayıb yavaş otururuq, gözləri yumub 3 dəfə nəfəs alırıq. Refleksiya: \"Topu neçə əllə tutduq? (iki)\""
+ },
+ "final": {
+  "line1": "Sən ustalıqla",
+  "line2": "top tutursan!",
+  "chant": "\"Bir — vururam, iki — tuturam, topla dostam!\"",
+  "hero": "bear",
+  "row": [
+   "beach_ball",
+   "sun",
+   "clapping_hands"
+  ],
+  "notes": "Bozbala deyir: \"Daha yatmayacağam — sizinlə oynayacağam!\""
+ }
+}

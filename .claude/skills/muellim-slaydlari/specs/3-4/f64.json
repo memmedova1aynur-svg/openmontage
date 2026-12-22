@@ -1,0 +1,303 @@
+{
+ "n": 64,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Əl-ələ tutaraq müxtəlif istiqamətlərdə sürəti dəyişməklə yeriş",
+ "slug": "f64-el-ele-tutaraq-yeris-3-4-yas",
+ "cover": {
+  "line1": "Əl-ələ",
+  "line2": "tutub yeriyirik",
+  "size": 44,
+  "sub": "Ördək Badi balaları ilə bostana gedir!",
+  "icons": [
+   "duck",
+   "people_hugging",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cucumber",
+   "onion",
+   "bell_pepper",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "duck",
+   "light_bulb",
+   "handshake",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ördək Badi gəldi",
+    "İsinmə: \"Ördək balaları\""
+   ],
+   [
+    "İstiqamət",
+    "Sürət",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Cütlükdə yeriş",
+    "Dairədə yeriş",
+    "Oyun: \"Dadından tanı\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yoldaşı ilə əl-ələ tutaraq irəli, geri, yana yeriyir; siqnalla yerişin sürətini (tez — yavaş) dəyişir, yoldaşının əlini buraxmır, onunla ayaqlaşır.",
+  "materials": "oyuncaq ördək, dəf, istiqamət oxu kartı, göz bağı (könüllü), tərəvəz dilimləri (xiyar, kökü, bolqar bibəri) boşqabda, salfetlər.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Geri yerişdə arxaya baxırıq, yavaş gedirik. Dadma oyunu üçün allergiyanı yoxlayın, tərəvəzləri yuyun, kiçik doğrayın."
+ },
+ "motivation": {
+  "title": "Ördək balaları azmasın!",
+  "sub": "Əl-ələ tutsaq, azmarıq.",
+  "scene": [
+   "duck",
+   "people_hugging",
+   "sun"
+  ],
+  "bubble": "Vak-vak! Bostana gedirik, əl-ələ tutun!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Badi: \"Vak-vak, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Balalarım dağılmasın.\""
+   ],
+   [
+    "İsinirik",
+    "Ördək kimi yeriyirik, qanad çalırıq."
+   ]
+  ],
+  "teacher": "ördəyi göstərir, isinmə aparır: \"ördək yerişi\", qol yelləmə.",
+  "child": "\"vak-vak\" deyib ördək kimi yeriyir.",
+  "notes": "\"Bostana uzun yol var. Əl-ələ tutsaq, heç kim azmaz.\" İsinmə 1,5 dəq: yeriş, çöməlmə, yüngül qaçış."
+ },
+ "concept": {
+  "title": "Hara və necə?",
+  "sub": "İstiqamət və sürət dəyişir — əllər tutulu qalır.",
+  "visual": [
+   [
+    "handshake",
+    "Əl-ələ tut"
+   ],
+   [
+    "up_arrow",
+    "İrəli"
+   ],
+   [
+    "down_arrow",
+    "Geri"
+   ],
+   [
+    "left_right_arrow",
+    "Yana"
+   ]
+  ],
+  "facts": [
+   "Dəf tez vurur — tez yeriyirik",
+   "Dəf yavaş vurur — yavaş yeriyirik"
+  ],
+  "teacher": "bir uşaqla əl-ələ tutub istiqamətləri və sürəti göstərir.",
+  "child": "yoldaşının əlindən tutur, müəllimi təkrar edir.",
+  "notes": "Başlanğıc: yoldaşla yan-yana, əl-ələ. Hərəkət: oxa görə irəli, geri, yana yeriyirik; dəfə görə tez və ya yavaş. Nəfəs: sakit. Yoldaşı dartmırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ördək balalarını hara aparır?",
+    "duck"
+   ],
+   [
+    "Əl-ələ niyə tuturuq?",
+    "handshake"
+   ],
+   [
+    "Geri gedəndə nə edirik?",
+    "down_arrow"
+   ],
+   [
+    "Bu hansı tərəvəzdir?",
+    "bell_pepper"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Bostana. 2) Azmamaq üçün. 3) Yavaş gedirik, arxaya baxırıq. 4) Bolqar bibəri."
+ },
+ "more": {
+  "title": "Tez və yavaş yeriş",
+  "sub": "Qaçmırıq — yalnız yerişi dəyişirik.",
+  "cols": [
+   [
+    "dashing_away",
+    "Tez",
+    "Kiçik, cəld addımlar."
+   ],
+   [
+    "snail",
+    "Yavaş",
+    "İri, sakit addımlar."
+   ],
+   [
+    "handshake",
+    "Birlikdə",
+    "Yoldaşla ayaqlaş."
+   ]
+  ],
+  "teacher": "tez və yavaş yerişi göstərir, \"qaçmırıq!\" deyir.",
+  "child": "\"tez\", \"yavaş\" deyib yerişi dəyişir.",
+  "notes": "Bu tapşırıqda qaçış yoxdur — tez yeriş. Cütlükdə biri tələsəndə o biri yıxıla bilər, ona görə ayaqlaşırıq."
+ },
+ "life": {
+  "title": "Tərəvəzləri dadından tanı",
+  "sub": "Dadına görə tərəvəzlər.",
+  "items": [
+   [
+    "cucumber",
+    "Xiyar — təzə"
+   ],
+   [
+    "carrot",
+    "Kökü — şirin"
+   ],
+   [
+    "bell_pepper",
+    "Bibər — şirəli"
+   ],
+   [
+    "onion",
+    "Soğan — acı"
+   ]
+  ],
+  "teacher": "tərəvəzləri göstərir: \"Kökü şirindir, soğan acıdır.\"",
+  "child": "tərəvəzi adlandırır, dadını deyir.",
+  "notes": "Həftənin mövzusu: \"Dadından tanı\" didaktik oyunu. Soğanı dadmırıq — yalnız iyləyirik."
+ },
+ "task1": {
+  "title": "Cütlükdə yeriş",
+  "sub": "Oxa bax, dəfə qulaq as.",
+  "corner": "duck",
+  "cards": [
+   [
+    "handshake",
+    "Cüt ol",
+    "Əl-ələ tut."
+   ],
+   [
+    "up_arrow",
+    "Oxa bax",
+    "İrəli, geri, yana."
+   ],
+   [
+    "drum",
+    "Dəfə qulaq as",
+    "Tez və ya yavaş."
+   ]
+  ],
+  "teacher": "oxu çevirir, dəfi gah tez, gah yavaş vurur.",
+  "child": "yoldaşı ilə istiqaməti və sürəti dəyişir.",
+  "notes": "Əvvəl yalnız istiqamət, sonra yalnız sürət, sonra ikisi birlikdə. 4–5 dəqiqə, aralarda dayanma."
+ },
+ "task2": {
+  "title": "Dairədə yeriş",
+  "sub": "Hamı əl-ələ — dairə sağa, sola, tez, yavaş.",
+  "cards": [
+   [
+    "people_hugging",
+    "Dairə qur",
+    "Hamı əl-ələ."
+   ],
+   [
+    "left_right_arrow",
+    "Sağa — sola",
+    "Siqnalla dön."
+   ],
+   [
+    "drum",
+    "Tez — yavaş",
+    "Dəfə görə."
+   ]
+  ],
+  "teacher": "dairənin içində dayanır, \"Sağa!\", \"Yavaş!\" deyir.",
+  "child": "dairədə əl-ələ yeriyir, istiqaməti, sürəti dəyişir.",
+  "notes": "Möhkəmləndirmə: indi bütün qrup birlikdə. Dairə qırılsa, dayanıb yenidən əl-ələ tuturuq. \"Mərkəzə — geri\" də etmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Dadından tanı\"",
+  "sub": "Bostana gedib dadını tapırıq · 4 dəqiqə",
+  "scene": [
+   "duck",
+   "cucumber",
+   "carrot",
+   "handshake"
+  ],
+  "caption": "Masa üstündə boşqabda tərəvəz dilimləri",
+  "steps": [
+   [
+    "Bostana gedirik",
+    "Cütlükdə, ördəyin ardınca yeriyirik."
+   ],
+   [
+    "Dad bax",
+    "Gözü yumub dilimi dadırıq."
+   ],
+   [
+    "Tanı!",
+    "\"Kökü!\" deyib cütlə qayıdırıq."
+   ]
+  ],
+  "rule": "dilimi yalnız müəllim verir, əl yuyulub.",
+  "teacher": "cütləri masaya gətirir, dilimləri təmiz çəngəllə verir.",
+  "child": "gözünü yumub dadır, tərəvəzi tanıyır.",
+  "notes": "Hər uşaq 1–2 dilim. Dadmaq istəməyən uşaq iyləyib tanıya bilər. Allergiya varsa — yalnız şəkillə. Hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əl-ələ tutub yeridik",
+    "handshake",
+    "people_hugging"
+   ],
+   [
+    "İstiqaməti dəyişdik",
+    "left_right_arrow"
+   ],
+   [
+    "Tez və yavaş yeridik",
+    "snail"
+   ],
+   [
+    "Tərəvəzləri dadından tanıdıq",
+    "carrot",
+    "cucumber"
+   ]
+  ],
+  "question": "Kökü hansı dadda idi?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: dairədə əl-ələ, əllər yuxarı — nəfəs al, aşağı — ver (3 dəfə). Refleksiya: \"Əl-ələ niyə tutduq? (azmamaq üçün)\""
+ },
+ "final": {
+  "line1": "Siz mehriban",
+  "line2": "balalarsınız!",
+  "chant": "\"Vak-vak, əl-ələ — irəli, geri, tez də, yavaş da!\"",
+  "hero": "duck",
+  "row": [
+   "handshake",
+   "carrot",
+   "clapping_hands"
+  ],
+  "notes": "Badi deyir: \"Heç bir balam azmadı — afərin!\""
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "n": 26,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Fiqurların köməyi ilə toplama–çıxma",
+ "slug": "r26-fiqurlarin-komeyi-ile-toplama-cixma-4-5-yas",
+ "cover": {
+  "line1": "Toplama",
+  "line2": "və çıxma",
+  "size": 48,
+  "sub": "Qaranquş Çıvıl yuva qurur!",
+  "icons": [
+   "swallow_bird",
+   "nest_with_eggs",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "blue_circle",
+   "green_circle",
+   "tulip"
+  ],
+  "deco": "spring_blossom_tree"
+ },
+ "plan": {
+  "icons": [
+   "swallow_bird",
+   "light_bulb",
+   "red_circle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qaranquş gəldi"
+   ],
+   [
+    "Əlavə etdik",
+    "Götürdük",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dairələrlə topla",
+    "Götür, say",
+    "Oyun: \"Yuvada qaranquşlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq fiqurların (dairələrin) köməyi ilə 5 dairəsində əlavə edir və götürür; \"əlavə etdik\", \"götürdük\", \"qaldı\" sözlərini işlədir; nəticəni sayıb söyləyir.",
+  "materials": "oyuncaq qaranquş, qırmızı və mavi dairələr (hər uşağa 5-ə qədər), oyuncaq yuva, 5 kiçik oyuncaq yumurta (və ya kağız), 2 halqa, rəngli lalə şəkilləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Cəmi 5-dən artıq əşya götürmürük. Əvvəl dairələri əllə hərəkət etdiririk, sonra deyirik. Təhlükəsizlik: kiçik dairələri və yumurtaları ağıza almırıq; oyunda qaçmırıq."
+ },
+ "motivation": {
+  "title": "Qaranquş Çıvıl gəldi!",
+  "sub": "Yaz gəlir, yuva qurulur.",
+  "scene": [
+   "swallow_bird",
+   "nest_with_eggs",
+   "tulip"
+  ],
+  "bubble": "Yuvamda neçə yumurta var?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Çıvıl!\""
+   ],
+   [
+    "Yuvaya baxırıq",
+    "Yumurtalar var."
+   ],
+   [
+    "Kömək edirik",
+    "Əlavə edir, götürürük."
+   ]
+  ],
+  "teacher": "qaranquşu göstərir, yuvaya yumurta qoyur.",
+  "child": "yumurtalara baxır, sayır.",
+  "notes": "Müəllim: \"Yaz gəldi, qaranquşlar qayıtdı. Çıvıl yuvasında yumurtaları sayır. Gəlin, ona kömək edək. Dairələrlə yumurtaları göstərəcəyik.\""
+ },
+ "concept": {
+  "title": "Əlavə etdik, götürdük",
+  "sub": "Dairələrlə sayırıq.",
+  "corner": "swallow_bird",
+  "visual": [
+   [
+    "red_circle_x2",
+    "2 qırmızı dairə"
+   ],
+   [
+    "blue_circle",
+    "1 mavi dairə"
+   ],
+   [
+    "nest_with_eggs",
+    "Yuvada yumurtalar"
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş"
+   ]
+  ],
+  "facts": [
+   "Əlavə etdik — çoxaldı",
+   "Götürdük — azaldı"
+  ],
+  "teacher": "2 dairə qoyur, 1 əlavə edir, sonra 1 götürür.",
+  "child": "dairələri sayır, \"çoxaldı\", \"azaldı\" deyir.",
+  "notes": "Nümunə: 2 qırmızı dairəyə 1 mavi əlavə edirik, say: 1, 2, 3 — 3 oldu. Sonra 1 götürürük — 2 qaldı. Uşaq hər addımdan sonra sayır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yuvada 2 yumurta var, 1 də gəldi. Neçə oldu?",
+    "nest_with_eggs"
+   ],
+   [
+    "3 quş var idi, 1-i uçdu. Neçə qaldı?",
+    "swallow_bird"
+   ],
+   [
+    "2 qırmızı, 2 mavi dairə. Cəmi neçə?",
+    "red_circle"
+   ],
+   [
+    "4 dairədən 3-ü götürüldü. Neçə qaldı?",
+    "blue_circle"
+   ]
+  ],
+  "teacher": "məsələləri oyuncaqlarla göstərərək verir.",
+  "child": "sayır, qısa cavab verir.",
+  "notes": "Cavablar: 1) 3. 2) 2. 3) 4. 4) 1. Uşaq çaşanda dairələri masaya qoyub birlikdə sayın."
+ },
+ "more": {
+  "title": "İki əməl",
+  "sub": "Toplama və çıxma.",
+  "cols": [
+   [
+    "red_circle",
+    "Toplama",
+    "2 dairə və 1 dairə."
+   ],
+   [
+    "blue_circle",
+    "Çıxma",
+    "3 dairədən 1-i götürüldü."
+   ],
+   [
+    "thinking_face",
+    "Müqayisə",
+    "Hansı çoxdur?"
+   ]
+  ],
+  "teacher": "hər əməli dairələrlə göstərir.",
+  "child": "əməlin adını deyir, dairələri sayır.",
+  "notes": "Toplamada əşya çoxalır, çıxmada azalır. Müqayisə: 3 dairə ilə 2 dairə — 3 çoxdur. Uşaq dairələri cüt-cüt düzüb yoxlasın."
+ },
+ "life": {
+  "title": "Yazda saymaq",
+  "sub": "Qaranquş və bahar.",
+  "items": [
+   [
+    "swallow_bird_x3",
+    "Budaqda 3 quş, 1-i uçdu"
+   ],
+   [
+    "tulip_x4",
+    "2 lalə və 2 lalə"
+   ],
+   [
+    "egg_x4",
+    "Yuvada 4 yumurta"
+   ],
+   [
+    "butterfly_x2",
+    "2 kəpənək gəldi"
+   ]
+  ],
+  "teacher": "şəkillərdə kiçik məsələ deyir.",
+  "child": "sayır, cavabı deyir.",
+  "notes": "Cavablar: budaqda 2 quş qaldı; 2 + 2 lalə — 4; yuvada 4 yumurta; 2 kəpənək gəldi — sayı soruşun və uşaq sayıb 2 desin."
+ },
+ "task1": {
+  "title": "Dairələrlə topla",
+  "sub": "Əlavə et, say.",
+  "corner": "red_circle",
+  "cards": [
+   [
+    "red_circle_x2",
+    "2 qırmızı",
+    "Masaya 2 dairə qoy."
+   ],
+   [
+    "blue_circle",
+    "1 mavi",
+    "Yanına 1 dairə əlavə et."
+   ],
+   [
+    "thinking_face",
+    "Cəmi neçə?",
+    "Dairələri say, söylə."
+   ]
+  ],
+  "teacher": "tapşırıq verir, dairələri uşaqla birlikdə qoyur.",
+  "child": "dairələri qoyur, sayır, cavab verir.",
+  "notes": "Cavab: 3. Sonra dəyişin: 3 + 1 (4), 2 + 3 (5). Hər uşağa bir nümunə. Cavabı \"2 və 1 — cəmi 3\" cümləsi ilə desin."
+ },
+ "task2": {
+  "title": "Götür, say",
+  "sub": "Neçə dairə qaldı?",
+  "cards": [
+   [
+    "blue_circle_x4",
+    "4 mavi dairə",
+    "Masaya düz."
+   ],
+   [
+    "open_hands",
+    "Götür",
+    "2 dairəni götür."
+   ],
+   [
+    "thinking_face",
+    "Neçə qaldı?",
+    "Qalanları say."
+   ]
+  ],
+  "teacher": "dairələri düzdürür, götürməyi göstərir.",
+  "child": "götürür, qalanları sayır.",
+  "notes": "Cavab: 2 dairə qaldı. Sonra: 5 dairədən 1 götür — 4 qalır; 3 dairədən 2 götür — 1 qalır."
+ },
+ "game": {
+  "title": "Oyun: \"Yuvada qaranquşlar\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "swallow_bird",
+   "nest_with_eggs",
+   "hoop",
+   "child"
+  ],
+  "caption": "Halqa — qaranquş yuvası",
+  "steps": [
+   [
+    "Yuvaya yığışırıq",
+    "Halqaya 3 qaranquş girir."
+   ],
+   [
+    "Uçdular",
+    "1 qaranquş uçub gedir."
+   ],
+   [
+    "Qayıtdılar",
+    "2 qaranquş daha qayıdır."
+   ]
+  ],
+  "rule": "qaçmırıq, qanadları yavaş çırpırıq.",
+  "teacher": "komanda verir, sonra soruşur: \"Yuvada neçə qaranquş var?\"",
+  "child": "hərəkət edir, sayıb cavab verir.",
+  "notes": "Yuvadakı uşaq sayı 5-dən çox olmasın. Hər mərhələdən sonra bütün uşaqlar birlikdə sayır. Cavablar: 3, sonra 2, sonra 4."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əlavə etdik — çoxaldı",
+    "red_circle",
+    "blue_circle"
+   ],
+   [
+    "Götürdük — azaldı",
+    "blue_circle",
+    "open_hands"
+   ],
+   [
+    "Dairələrlə saydıq",
+    "green_circle",
+    "eyes"
+   ],
+   [
+    "Qaranquşa kömək etdik",
+    "swallow_bird",
+    "nest_with_eggs"
+   ]
+  ],
+  "question": "3 dairəyə 1 dairə əlavə etsək, neçə olar?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "dairələri qoyur, cavab verir.",
+  "notes": "Cavab: 4. Refleksiya: \"Əlavə edəndə nə olur? Götürəndə?\" Valideynlərə: evdə qaşıqları, düymələri 5-ə qədər toplamağı və çıxmağı xahiş edin."
+ },
+ "final": {
+  "line1": "Əlavə edirəm,",
+  "line2": "götürürəm!",
+  "chant": "\"Əlavə etdik — çox oldu, götürdük — az oldu!\"",
+  "hero": "swallow_bird",
+  "row": [
+   "nest_with_eggs",
+   "red_circle",
+   "tulip"
+  ],
+  "notes": "Qaranquş Çıvıl deyir: \"Sağ olun, yuvam hazırdır!\""
+ }
+}

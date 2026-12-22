@@ -1,0 +1,301 @@
+{
+ "n": 28,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Küknar qozasından quşun düzəldilməsi\" (quraşdırma)",
+ "slug": "t28-kuknar-qozasindan-qus-qurasdirma-4-5-yas",
+ "cover": {
+  "line1": "Qozadan",
+  "line2": "quş",
+  "size": 50,
+  "sub": "Bayquş Bilgə qozadan quş istəyir!",
+  "icons": [
+   "owl",
+   "pine_cone",
+   "feather",
+   "girl"
+  ],
+  "row": [
+   "pine_cone",
+   "plasticine",
+   "glue_stick",
+   "evergreen_tree"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "light_bulb",
+   "pine_cone",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bayquş Bilgə gəlir"
+   ],
+   [
+    "Qoza və quş",
+    "Quşu necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Gövdə və baş",
+    "Qanad və dimdik",
+    "Oyun: \"Meşədə quşlar\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qozanı gövdə kimi istifadə edib plastilindən baş və dimdik düzəldir; qanadı tük və ya kağızdan yapışdırır; \"qoza\", \"baş\", \"dimdik\", \"qanad\" sözlərini işlədir.",
+  "materials": "yuyulub qurudulmuş küknar qozaları (hər uşağa 1), plastilin (baş, göz, dimdik), kiçik tüklər və ya rəngli kağızdan qanadlar, yapışqan qələm, karton altlıq, nəm salfet; oyuncaq bayquş.",
+  "notes": "Həftənin mövzusu: «Ev quşları və çöl quşları / «Quşlar»». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Qozaları əvvəlcədən yuyub qurudun; sivri uc olmasın. Plastilin başı qozaya basaraq möhkəmləndirin. Təhlükəsizlik: kiçik hissələri (qoza, muncuq, düymə) ağıza, buruna, qulağa salmırıq; yapışqanı ağıza almırıq; oyun zamanı qaçmırıq, yerdə əşya qoymuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Bayquş Bilgə gəlir",
+  "sub": "Meşədən qozalar gətirib.",
+  "scene": [
+   "owl",
+   "pine_cone",
+   "sparkles"
+  ],
+  "bubble": "Uhu-uhu! Mən Bayquş Bilgəyəm. Qozadan quş düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Uhu\" deyirik."
+   ],
+   [
+    "Qozaya baxırıq",
+    "Pulcuqları sayırıq."
+   ],
+   [
+    "Quş düzəldək",
+    "Qozadan quş olacaq."
+   ]
+  ],
+  "teacher": "bayquşu və qozaları göstərir.",
+  "child": "qozaya toxunur, \"qoza\" deyir.",
+  "notes": "Müəllim: \"Qoza küknar ağacından düşür. İçində toxum olur.\""
+ },
+ "concept": {
+  "title": "Qoza və quş",
+  "sub": "Qoza — quşun gövdəsi.",
+  "visual": [
+   [
+    "pine_cone",
+    "Qoza — gövdə"
+   ],
+   [
+    "orange_circle",
+    "Baş — gil kürə"
+   ],
+   [
+    "feather",
+    "Qanad"
+   ],
+   [
+    "owl",
+    "Bayquş"
+   ]
+  ],
+  "facts": [
+   "Qozanın pulcuqları var",
+   "Quşun dimdiyi sivridir"
+  ],
+  "teacher": "qozanı və hissələri göstərir.",
+  "child": "göstərir: \"qoza\", \"qanad\".",
+  "notes": "Əsas sözlər: QOZA, PULCUQ, BAŞ, DİMDİK, QANAD, TÜK. Qozanı əl ilə tutanda barmaqla yoxlayın — kobuddur.",
+  "corner": "sparkles"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "pine_cone"
+   ],
+   [
+    "Quşun başı hansı formadadır?",
+    "orange_circle"
+   ],
+   [
+    "Qanad nədən olur?",
+    "feather"
+   ],
+   [
+    "Bayquş nə vaxt oyaqdır?",
+    "night_with_stars"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qoza. 2) Dəyirmi, kürə. 3) Tükdən. 4) Gecələr. Bayquş gecə aktiv quşdur."
+ },
+ "more": {
+  "title": "Quşu necə düzəldirik?",
+  "sub": "Qoza → baş → qanad.",
+  "cols": [
+   [
+    "pine_cone",
+    "1. Qoza",
+    "Altlığa dikləşdir."
+   ],
+   [
+    "clay_ball",
+    "2. Baş",
+    "Gil kürəni bas."
+   ],
+   [
+    "feather",
+    "3. Qanad",
+    "Hər yana bir tük."
+   ]
+  ],
+  "teacher": "addım-addım quşu yığır.",
+  "child": "barmağı ilə havada kürə yoğurur.",
+  "notes": "\"Başı möhkəm basırıq ki, düşməsin.\" Qozanı yana yatırdıb da quş düzəltmək olar."
+ },
+ "life": {
+  "title": "Meşədə daha nə var?",
+  "sub": "Meşə sakinləri.",
+  "items": [
+   [
+    "evergreen_tree",
+    "Küknar"
+   ],
+   [
+    "squirrel",
+    "Dələ"
+   ],
+   [
+    "hedgehog",
+    "Kirpi"
+   ],
+   [
+    "mushroom",
+    "Göbələk"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dələ də qoza yığır.\"",
+  "child": "adını deyir, sevdiyini göstərir.",
+  "notes": "Soruşun: \"Meşədə hansı heyvan yaşayır?\" Bayquş ağac koğuşunda yaşayır."
+ },
+ "task1": {
+  "title": "Gövdə və baş",
+  "sub": "Qoza + gil kürə.",
+  "corner": "pine_cone",
+  "cards": [
+   [
+    "pine_cone",
+    "Qozanı qoy",
+    "Altlıqda dik."
+   ],
+   [
+    "clay_ball",
+    "Baş düzəlt",
+    "Kiçik kürə."
+   ],
+   [
+    "plasticine",
+    "Başı bas",
+    "Qozanın üstünə."
+   ]
+  ],
+  "teacher": "qozaya başı basıb göstərir.",
+  "child": "kürə yoğurur, qozaya basır.",
+  "notes": "Gil qozanın pulcuqlarına girəndə möhkəm olur. Kürəni yastılamayın."
+ },
+ "task2": {
+  "title": "Qanad və dimdik",
+  "sub": "Tük, göz, dimdik.",
+  "cards": [
+   [
+    "feather",
+    "Qanadlar",
+    "İki tük, iki yan."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "İki kiçik gil."
+   ],
+   [
+    "owl",
+    "Dimdik",
+    "Kiçik üçbucaq."
+   ]
+  ],
+  "teacher": "qanadı yapışdırmağı göstərir.",
+  "child": "qanad, göz və dimdik əlavə edir.",
+  "notes": "Tük olmasa, rəngli kağızdan oval qanad kəsilmiş hazır fiqurdan istifadə edin."
+ },
+ "game": {
+  "title": "Oyun: \"Meşədə quşlar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "owl",
+   "evergreen_tree",
+   "pine_cone",
+   "nest_with_eggs"
+  ],
+  "caption": "Uşaqlar — quşlar, halqalar — yuvalar",
+  "steps": [
+   [
+    "\"Gündüz!\"",
+    "Quşlar meşədə gəzir."
+   ],
+   [
+    "\"Gecə!\"",
+    "Hamı yerində dayanır."
+   ],
+   [
+    "\"Bayquş oyandı\"",
+    "Sakit yuxuya gedirik."
+   ]
+  ],
+  "rule": "yalnız sakit yerimək; itələmirik.",
+  "teacher": "\"gündüz\" və \"gecə\" əmrləri verir.",
+  "child": "hərəkət edir, \"gecə\" əmrində donur.",
+  "notes": "Bayquşun gecə oyaq olduğunu xatırladın. Sonda nəfəs alıb \"uhu\" deyirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qozadan quşun gövdəsini düzəltdik",
+    "pine_cone"
+   ],
+   [
+    "Gildən baş düzəltdik",
+    "plasticine"
+   ],
+   [
+    "Qanadı tükdən etdik",
+    "feather"
+   ],
+   [
+    "Bayquş gecə oyaqdır",
+    "owl"
+   ]
+  ],
+  "question": "Sənin quşunun nəyi var?",
+  "teacher": "quşları rəfə düzür.",
+  "child": "quşunu göstərir, hissələri sayır.",
+  "notes": "Sərgi: \"Qozadan quşlar\". Qozaları məktəbəqədər işlərdə yenidən istifadə etmək olar."
+ },
+ "final": {
+  "line1": "Qoza, qanad —",
+  "line2": "quş hazır!",
+  "chant": "\"Uhu-uhu, Bilgə quş, qozadan oldu yeni quş!\"",
+  "hero": "owl",
+  "row": [
+   "pine_cone",
+   "feather",
+   "clapping_hands"
+  ],
+  "notes": "Bayquş Bilgə: \"Uhu! Quşlarınız çox gözəldir, sağ olun!\""
+ }
+}

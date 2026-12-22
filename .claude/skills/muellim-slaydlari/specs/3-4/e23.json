@@ -1,0 +1,301 @@
+{
+ "n": 23,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Yarpaq niyə saralır?",
+ "slug": "e23-yarpaq-niye-saralir-3-4-yas",
+ "cover": {
+  "line1": "Yarpaq niyə",
+  "line2": "saralır?",
+  "size": 44,
+  "sub": "Salyangoz Yavaşca sirri açmaq istəyir!",
+  "icons": [
+   "fallen_leaf",
+   "snail",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "leaf_fluttering_in_wind",
+   "maple_leaf",
+   "sun_behind_cloud",
+   "thermometer"
+  ],
+  "deco": "magnifying_glass_tilted_left"
+ },
+ "plan": {
+  "icons": [
+   "snail",
+   "light_bulb",
+   "magnifying_glass_tilted_left",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Salyangoz Yavaşca gəldi"
+   ],
+   [
+    "Niyə saralır?",
+    "Yaşıl və sarı yarpaq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yarpağın yolu",
+    "Rənginə görə qutuya",
+    "Oyun: \"Yarpaqlar və fəsillər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq payızda yarpaqların niyə saraldığını sadə dillə izah edir (günəş az isidir, hava soyuyur, yarpaq yaşıl rəngini itirir); yaşıl və sarı yarpağı müqayisə edir (rəngi, yumşaq — quru); yarpağın \"yolunu\" (yaşıl → sarı → tökülür → yazda yenisi) ardıcıl deyir.",
+  "materials": "oyuncaq salyangoz, yaşıl və sarı (quru) yarpaqlar, böyüdücü şüşə, ardıcıllıq şəkilləri (yay, payız, qış, yaz ağacı), yaşıl, sarı, qəhvəyi kartlar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Yarpaqları ağıza almırıq, toxunduqdan sonra əlləri yuyuruq. Böyüdücü şüşə ilə günəşə baxmırıq. Bu həftə \"Nə üçün payızda solur yarpaqlar\" (R.Yusifoğlu) ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Salyangoz Yavaşca gəldi!",
+  "sub": "O, bir sual gətirib.",
+  "scene": [
+   "snail",
+   "fallen_leaf",
+   "thinking_face"
+  ],
+  "bubble": "Yarpaq niyə sarı oldu?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yavaşca: \"Sa-lam, u-şaq-lar!\""
+   ],
+   [
+    "Sual",
+    "\"Yayda yarpaq yaşıl idi!\""
+   ],
+   [
+    "Araşdıraq",
+    "\"Gəlin, sirri açaq!\""
+   ]
+  ],
+  "teacher": "salyangozu yavaş \"sürüşdürür\", yaşıl və sarı yarpağı göstərir.",
+  "child": "salam verir, yarpaqlara baxır, fikrini deyir.",
+  "notes": "Müəllim: \"Yavaşca çox yavaş gəzir, amma çox maraqlıdır. Gəlin, birlikdə öyrənək, yarpaq niyə saralır.\""
+ },
+ "concept": {
+  "title": "Niyə saralır?",
+  "sub": "Payızda təbiətdə dəyişiklik olur.",
+  "visual": [
+   [
+    "sun_behind_cloud",
+    "Günəş az isidir"
+   ],
+   [
+    "thermometer",
+    "Hava soyuyur"
+   ],
+   [
+    "fallen_leaf",
+    "Yarpaq saralır"
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq tökülür"
+   ]
+  ],
+  "facts": [
+   "Ağac qışda dincəlir — \"yatır\"",
+   "Yazda yeni yaşıl yarpaq çıxır"
+  ],
+  "teacher": "şəkilləri sırayla göstərir, səbəbi qısa izah edir.",
+  "child": "səbəbi təkrar edir: \"Hava soyuyur — yarpaq saralır.\"",
+  "notes": "Əsas sözlər: SARALIR, SOLUR, TÖKÜLÜR, DİNCƏLİR. Sadə izah: \"Günəş az olanda yarpaq yaşıl rəngini itirir.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "snail"
+   ],
+   [
+    "Yayda yarpaq hansı rəngdə idi?",
+    "leaf_fluttering_in_wind"
+   ],
+   [
+    "Payızda hava necədir?",
+    "cold_face"
+   ],
+   [
+    "Yazda ağacda nə çıxır?",
+    "seedling"
+   ]
+  ],
+  "teacher": "sual verir, uşağı \"çünki\" ilə cavab verməyə yönəldir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Salyangoz Yavaşca. 2) Yaşıl. 3) Soyuq, günəş az isidir. 4) Yeni yaşıl yarpaqlar."
+ },
+ "more": {
+  "title": "Yaşıl və sarı yarpaq",
+  "sub": "Toxun, bax, müqayisə et.",
+  "cols": [
+   [
+    "leaf_fluttering_in_wind",
+    "Yaşıl yarpaq",
+    "Yumşaq, əyilir."
+   ],
+   [
+    "fallen_leaf",
+    "Sarı yarpaq",
+    "Quru, xışıldayır."
+   ],
+   [
+    "magnifying_glass_tilted_left",
+    "Böyüdücü",
+    "Damarlarına bax."
+   ]
+  ],
+  "teacher": "hər uşağa bir yaşıl və bir quru yarpaq verir, böyüdücü şüşəni göstərir.",
+  "child": "yarpaqlara toxunur, fərqi deyir: \"Bu yumşaqdır, bu qurudur.\"",
+  "notes": "Quru yarpağı ovuşdururuq — ovulur. Yaşıl yarpağı əyirik — sınmır. Uşaq cümlə qurur: \"Sarı yarpaq qurudur.\""
+ },
+ "life": {
+  "title": "Ağac fəsillərdə",
+  "sub": "Ağacın paltarı dəyişir.",
+  "items": [
+   [
+    "deciduous_tree",
+    "Yayda — yaşıl"
+   ],
+   [
+    "maple_leaf",
+    "Payızda — sarı, qırmızı"
+   ],
+   [
+    "snowflake",
+    "Qışda — çılpaq"
+   ],
+   [
+    "cherry_blossom",
+    "Yazda — çiçəkli"
+   ]
+  ],
+  "teacher": "dörd şəkli göstərir, ağacın dəyişməsini danışır.",
+  "child": "fəsli və ağacın rəngini deyir.",
+  "notes": "Müqayisə edirik: yayda yarpaq çoxdur, qışda yoxdur. Küknar isə qışda da yaşıl qalır."
+ },
+ "task1": {
+  "title": "Yarpağın yolu",
+  "sub": "Şəkilləri sıraya düz.",
+  "corner": "snail",
+  "cards": [
+   [
+    "leaf_fluttering_in_wind",
+    "1. Yaşıl",
+    "Yayda budaqda."
+   ],
+   [
+    "fallen_leaf",
+    "2. Sarı",
+    "Payızda saralır."
+   ],
+   [
+    "wood",
+    "3. Tökülür",
+    "Budaq boş qalır."
+   ]
+  ],
+  "teacher": "üç şəkli qarışıq qoyur: \"Əvvəl nə olur?\"",
+  "child": "şəkilləri ardıcıl düzür, \"əvvəl\", \"sonra\" sözləri ilə danışır.",
+  "notes": "Uşaq deyir: \"Əvvəl yarpaq yaşıl idi, sonra saraldı, sonra töküldü.\" Çətin olanda müəllim ilk şəkli qoyur."
+ },
+ "task2": {
+  "title": "Rənginə görə qutuya",
+  "sub": "Yaşıl, sarı, qəhvəyi.",
+  "cards": [
+   [
+    "green_square",
+    "Yaşıl",
+    "Təzə yarpaq."
+   ],
+   [
+    "yellow_square",
+    "Sarı",
+    "Payız yarpağı."
+   ],
+   [
+    "brown_square",
+    "Qəhvəyi",
+    "Ən quru yarpaq."
+   ]
+  ],
+  "teacher": "üç rəngli qutu qoyur, müxtəlif yarpaqlar paylayır.",
+  "child": "yarpağın rəngini deyir, qutuya qoyur.",
+  "notes": "Sonda sayırıq: \"Hansı qutuda çox yarpaq var?\" Bu, payızdır — sarı və qəhvəyi daha çoxdur."
+ },
+ "game": {
+  "title": "Oyun: \"Yarpaqlar və fəsillər\"",
+  "sub": "Karta bax — hərəkət et · 3–4 dəqiqə",
+  "scene": [
+   "snail",
+   "leaf_fluttering_in_wind",
+   "fallen_leaf",
+   "deciduous_tree"
+  ],
+  "caption": "Uşaqlar — yarpaqlar, müəllim kart göstərir",
+  "steps": [
+   [
+    "Yaşıl kart",
+    "Pəncə üstə, qollar yuxarı — budaqdayıq."
+   ],
+   [
+    "Sarı kart",
+    "Yavaş-yavaş yellənirik."
+   ],
+   [
+    "Qəhvəyi kart",
+    "Yavaşca yerə otururuq."
+   ]
+  ],
+  "rule": "yavaş hərəkət edirik, yoldaşa dəymirik.",
+  "teacher": "kartları növbə ilə göstərir, sonda yenə yaşıl kartı qaldırır: \"Yaz gəldi!\"",
+  "child": "karta uyğun hərəkət edir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Yavaşca kimi yavaş hərəkət edirik — tələsmirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Günəş az isidir, hava soyuyur",
+    "sun_behind_cloud",
+    "thermometer"
+   ],
+   [
+    "Yarpaq saralır, tökülür",
+    "fallen_leaf"
+   ],
+   [
+    "Yaşıl — yumşaq, sarı — quru",
+    "leaf_fluttering_in_wind",
+    "fallen_leaf"
+   ],
+   [
+    "Yazda yeni yarpaq çıxır",
+    "seedling"
+   ]
+  ],
+  "question": "Yarpaq niyə saralır? Yavaşcaya izah et.",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "öz sözləri ilə izah edir.",
+  "notes": "Refleksiya: \"Yarpaq niyə saralır? Sarı yarpaq necədir? Yazda nə olacaq?\" Gəzintidə yaşıl və sarı yarpaq tapmağı tapşırın."
+ },
+ "final": {
+  "line1": "Sirri",
+  "line2": "açdıq!",
+  "chant": "\"Günəş azaldı, hava soyudu — yarpaq saraldı, yerə düşdü!\"",
+  "hero": "snail",
+  "row": [
+   "fallen_leaf",
+   "magnifying_glass_tilted_left",
+   "clapping_hands"
+  ],
+  "notes": "Yavaşca sevinir: \"İndi bilirəm! Yazda yenə yaşıl yarpaqlar görəcəyik!\""
+ }
+}

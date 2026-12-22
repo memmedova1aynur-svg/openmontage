@@ -1,0 +1,300 @@
+{
+ "n": 14,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Quşlar\" (hekayə)",
+ "slug": "b14-quslar-4-5-yas",
+ "cover": {
+  "line1": "Quşlar",
+  "line2": "",
+  "size": 56,
+  "sub": "Hekayəni dinləyək, quşları tanıyaq!",
+  "icons": [
+   "sparrow",
+   "open_book",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bird_feeder",
+   "birdhouse",
+   "feather",
+   "nest_with_eggs"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "sparrow",
+   "open_book",
+   "bird_feeder",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sərçə Çivi acdır"
+   ],
+   [
+    "Hekayəni dinləyirik",
+    "Quş necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Quşları tanıyırıq",
+    "Quş nə yeyir?",
+    "Oyun: \"Quşlar uçur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni dinləyir, quşların adını (sərçə, göyərçin, qarğa) deyir; quşun hissələrini (qanad, dimdik, lələk) göstərir; quşlara qayğı göstərməyin vacibliyini anlayır.",
+  "materials": "\"Quşlar\" hekayəsi olan kitab, oyuncaq sərçə, quş şəkilləri (sərçə, göyərçin, qarğa), lələk, yemlik şəkli, dən qabı, yuva üçün halqa.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 9 dəq, Yekun 4 dəq. Hekayənin mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: dimdik, qanad, lələk, yuva. Həftənin teması: \"Ev quşları\", \"Çöl quşları\"."
+ },
+ "motivation": {
+  "title": "Sərçə Çivi acdır",
+  "sub": "O, dən axtarır.",
+  "scene": [
+   "sparrow",
+   "wheat_ears",
+   "sparkles"
+  ],
+  "bubble": "Çiv-çiv, yem axtarıram!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Çivi!\""
+   ],
+   [
+    "Çivi soruşur",
+    "\"Quşlar nə yeyir?\""
+   ],
+   [
+    "Cavabı axtarırıq",
+    "\"Hekayəyə qulaq asaq!\""
+   ]
+  ],
+  "teacher": "oyuncaq sərçəni göstərir, onun adından danışır.",
+  "child": "sərçəni salamlayır, ona dən göstərir.",
+  "notes": "Müəllim: \"Sərçə Çivi quşlar haqqında hekayə eşitmək istəyir. Gəlin, hekayəni dinləyək, sonra ona kömək edək.\""
+ },
+ "concept": {
+  "title": "Hekayə: quşlar",
+  "sub": "Diqqətlə dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Hekayəni dinləyirik"
+   ],
+   [
+    "sparrow",
+    "Quş"
+   ],
+   [
+    "nest_with_eggs",
+    "Yuva"
+   ],
+   [
+    "feather",
+    "Lələk"
+   ]
+  ],
+  "facts": [
+   "Hekayə quşlar haqqındadır",
+   "Quşların qanadı və dimdiyi var"
+  ],
+  "teacher": "hekayəni kitabdan ifadəli oxuyur, şəkilləri göstərir.",
+  "child": "dinləyir, şəkildə quşu və yuvanı göstərir.",
+  "notes": "Hekayəni 2 dəfə oxuyun: əvvəl dinləsinlər, sonra şəkillərlə. Hadisələri kitabdakı ardıcıllıqla xatırladın. Müəllim: \"Hekayədə hansı quşlar var?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hekayə kimlər haqqındadır?",
+    "sparrow"
+   ],
+   [
+    "Quş nə ilə uçur?",
+    "wing"
+   ],
+   [
+    "Quş harada yaşayır?",
+    "nest_with_eggs"
+   ],
+   [
+    "Quşa necə kömək edirik?",
+    "bird_feeder"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Quşlar haqqında. 2) Qanadla. 3) Yuvada. 4) Yem, su veririk. Hekayəyə aid sualları kitabdakı mətnə görə yoxlayın."
+ },
+ "more": {
+  "title": "Quş necədir?",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "wing",
+    "Qanad",
+    "Qanadla uçur."
+   ],
+   [
+    "feather",
+    "Lələk",
+    "Yüngül, yumşaq."
+   ],
+   [
+    "sparrow",
+    "Dimdik",
+    "Dəni dimdiklə dənləyir."
+   ]
+  ],
+  "teacher": "quşun hissələrini göstərir, adlarını deyir.",
+  "child": "qollarını qanad kimi çırpır, \"dimdik\" deyir.",
+  "notes": "Söz + jest: qanad — qollar yanlara; lələk — barmaqlar yüngülcə yellənir; dimdik — iki əl dimdik kimi açılıb-bağlanır."
+ },
+ "life": {
+  "title": "Quşlara kömək",
+  "sub": "Biz quşlara necə kömək edirik?",
+  "items": [
+   [
+    "bird_feeder",
+    "Yemlik"
+   ],
+   [
+    "wheat_ears",
+    "Dən"
+   ],
+   [
+    "droplet",
+    "Su"
+   ],
+   [
+    "birdhouse",
+    "Quş evi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Quşa nə veririk?\"",
+  "child": "adlandırır: \"Quşa dən veririk.\"",
+  "notes": "Tərbiyəvi an: quşların yuvasına toxunmuruq, balalarını qorxutmuruq. Dənləri böyüklərlə birlikdə verin."
+ },
+ "task1": {
+  "title": "Quş tap",
+  "sub": "Quşu adı ilə tanı.",
+  "corner": "sparrow",
+  "cards": [
+   [
+    "sparrow",
+    "Sərçə",
+    "Balaca, boz quş."
+   ],
+   [
+    "dove",
+    "Göyərçin",
+    "Ağ, sakit quş."
+   ],
+   [
+    "crow",
+    "Qarğa",
+    "Qara, iri quş."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu hansı quşdur?\"",
+  "child": "quşu adlandırır: \"Bu — göyərçindir.\"",
+  "notes": "Uşaq quşun rəngini və ölçüsünü deyir. Səhv edərsə, iki quşu yan-yana qoyub müqayisə etdirin."
+ },
+ "task2": {
+  "title": "Quş nə yeyir?",
+  "sub": "Quşa yem seç.",
+  "cards": [
+   [
+    "wheat_ears",
+    "Dən",
+    "Sərçə yeyir."
+   ],
+   [
+    "worm",
+    "Qurd",
+    "Bəzi quşlar yeyir."
+   ],
+   [
+    "droplet",
+    "Su",
+    "Hamı içir."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Quş bunu yeyir?\"",
+  "child": "\"Bəli\" və ya \"Xeyr\" deyir, quşa yem verir.",
+  "notes": "Quşlara çörək qırıntısını çox verməməyi xatırladın: dən daha yaxşıdır. Uşaqlar dən qabını ehtiyatla tutsun."
+ },
+ "game": {
+  "title": "Oyun: \"Quşlar uçur\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "sparrow",
+   "dove",
+   "nest_with_eggs",
+   "deciduous_tree"
+  ],
+  "caption": "Uşaqlar — quşlar, halqa — yuva",
+  "steps": [
+   [
+    "\"Quşlar uçur!\"",
+    "Qollar qanad, yavaş gəzirik."
+   ],
+   [
+    "\"Quşlar dən yeyir\"",
+    "Çömbəlib dən \"yeyirik\"."
+   ],
+   [
+    "\"Yuvaya!\"",
+    "Halqaya yavaşca gedirik."
+   ]
+  ],
+  "rule": "qaçmırıq, bir-birimizə toxunmuruq.",
+  "teacher": "siqnal verir, halqaları yerləşdirir.",
+  "child": "quş kimi hərəkət edir, siqnalda yuvaya gedir.",
+  "notes": "Halqalar uşaq sayından az olmasın. 3 dəfə təkrar edin, hər dəfə halqanın yerini dəyişin. Sonda hamı yuvada sakit oturur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Hekayəni dinlədik",
+    "open_book"
+   ],
+   [
+    "Quşun qanadı, dimdiyi var",
+    "sparrow"
+   ],
+   [
+    "Sərçə, göyərçin, qarğanı tanıdıq",
+    "dove",
+    "crow"
+   ],
+   [
+    "Quşlara dən veririk",
+    "bird_feeder"
+   ]
+  ],
+  "question": "Quşlara necə kömək edirik?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, bildiyi quşu deyir.",
+  "notes": "Refleksiya: \"Hekayədə kimlər var idi? Quş nə ilə uçur?\" Valideynlərə: pəncərə önündə quşları müşahidə etsinlər, uşaq quşun adını desin."
+ },
+ "final": {
+  "line1": "Quşları",
+  "line2": "sevirik!",
+  "chant": "\"Qanad, lələk, balaca yuva — quşu sevək, kömək edək!\"",
+  "hero": "sparrow",
+  "row": [
+   "bird_feeder",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Sərçə Çivi deyir: \"İndi bilirəm, quşlar nə yeyir! Sağ olun, dostlar!\""
+ }
+}

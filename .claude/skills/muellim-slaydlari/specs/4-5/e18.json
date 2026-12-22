@@ -1,0 +1,301 @@
+{
+ "n": 18,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Biz səni dirçəldəcəyik əziz Şuşa!",
+ "slug": "e18-biz-seni-dircelecayik-suse-4-5-yas",
+ "cover": {
+  "line1": "Əziz",
+  "line2": "Şuşa!",
+  "size": 54,
+  "sub": "Bülbül Nəğməkar Şuşaya qayıdır!",
+  "icons": [
+   "mountain",
+   "nightingale",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "xaribulbul_flower",
+   "tar_instrument",
+   "kamancha",
+   "azerbaijan_flag_45"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "nightingale",
+   "light_bulb",
+   "xaribulbul_flower",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bülbül Nəğməkar gəlir"
+   ],
+   [
+    "Şuşa haradır?",
+    "Xarıbülbül gülü",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Şuşa üçün gül",
+    "Musiqi alətləri",
+    "Oyun: \"Şuşaya yol\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Şuşanın Azərbaycanın gözəl şəhəri olduğunu, xarıbülbül gülünün və muğamın onun rəmzləri olduğunu bilir; tar və kamançanı tanıyır; \"Şuşa gözəl şəhərdir\" cümləsini qurur.",
+  "materials": "oyuncaq bülbül (və ya şəkli), xarıbülbül gülü şəkli, tar və kamança şəkli, dağ və qala şəkli, kağız gül, yaşıl yarpaq kağızı.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Mövzu sadə, xoş və sevinc tonunda aparılır. Real şəxs və hərbi şəkil göstərməyin. Gəzintidə yavaş gedirik."
+ },
+ "motivation": {
+  "title": "Bülbül Nəğməkar oxuyur",
+  "sub": "Şuşa dağlardadır.",
+  "scene": [
+   "nightingale",
+   "mountain",
+   "xaribulbul_flower"
+  ],
+  "bubble": "Şuşa mənim evimdir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Nəğməkar: \"Salam, dostlar!\""
+   ],
+   [
+    "Nəğmə",
+    "\"Mən Şuşada oxuyuram.\""
+   ],
+   [
+    "Çağırış",
+    "\"Gəlin, ora gedək!\""
+   ]
+  ],
+  "teacher": "bülbülü və dağ şəklini göstərir, yumşaq səslə danışır.",
+  "child": "\"Şuşa\" sözünü təkrar edir.",
+  "notes": "Müəllim: \"Şuşa Qarabağda yerləşən çox gözəl dağ şəhəridir. Burada musiqi və gül çoxdur.\""
+ },
+ "concept": {
+  "title": "Gözəl Şuşa",
+  "sub": "Dağlar şəhəri.",
+  "visual": [
+   [
+    "mountain",
+    "Dağ"
+   ],
+   [
+    "xaribulbul_flower",
+    "Xarıbülbül"
+   ],
+   [
+    "tar_instrument",
+    "Tar"
+   ],
+   [
+    "kamancha",
+    "Kamança"
+   ]
+  ],
+  "facts": [
+   "Şuşa dağlar qoynunda yerləşir",
+   "Xarıbülbül Şuşanın gülüdür"
+  ],
+  "teacher": "şəkilləri göstərir, hər birini qısa cümlə ilə izah edir.",
+  "child": "şəkli adlandırır, rəngini deyir.",
+  "notes": "Əsas sözlər: ŞUŞA, DAĞ, XARIBÜLBÜL, MUĞAM. Sadə izah: Şuşa musiqi və şeir şəhəri kimi tanınır. 8 Noyabr 2020-ci ildə Şuşa azad edilib."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şuşa harada yerləşir?",
+    "mountain"
+   ],
+   [
+    "Şuşanın gülü hansıdır?",
+    "xaribulbul_flower"
+   ],
+   [
+    "Tar nədir?",
+    "tar_instrument"
+   ],
+   [
+    "Biz Şuşaya nə edəcəyik?",
+    "building_blocks"
+   ]
+  ],
+  "teacher": "sual verir, uşaqları cavabı cümləyə yönəldir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Dağlarda. 2) Xarıbülbül. 3) Musiqi aləti. 4) Quracağıq, gül əkəcəyik. Tar və kamança səsi qısa dinlənilə bilər."
+ },
+ "more": {
+  "title": "Şuşada nə var?",
+  "sub": "Qala, gül, musiqi.",
+  "cols": [
+   [
+    "castle",
+    "Qala",
+    "Daşdan tikilib."
+   ],
+   [
+    "xaribulbul_flower",
+    "Xarıbülbül",
+    "Şuşada bitir."
+   ],
+   [
+    "tar_instrument",
+    "Tar",
+    "Teli var."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər birini sadə izah edir.",
+  "child": "şəkli adlandırır, bir cümlə deyir.",
+  "notes": "Müqayisə: qala daşdır, gül yumşaqdır, tar səs verir. Uşaq: \"Tarın telləri var.\" Cıdır düzünü şəkillə göstərmək olar."
+ },
+ "life": {
+  "title": "Şuşa sevinir",
+  "sub": "Yenidən qurulur.",
+  "items": [
+   [
+    "construction_worker",
+    "Usta"
+   ],
+   [
+    "man_mechanic",
+    "Mühəndis"
+   ],
+   [
+    "seedling",
+    "Gül əkən"
+   ],
+   [
+    "girl",
+    "Uşaq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Şuşa üçün nə edirlər?\"",
+  "child": "adlandırır, işi cümlə ilə deyir.",
+  "notes": "Ustalar ev tikir, mühəndislər yol çəkir, uşaqlar gül əkir. Cümlə: \"Biz Şuşanı sevirik.\" Bu hissə qurma tapşırığına keçid verir."
+ },
+ "task1": {
+  "title": "Şuşa üçün gül",
+  "sub": "Xarıbülbül.",
+  "corner": "nightingale",
+  "cards": [
+   [
+    "xaribulbul_flower",
+    "Xarıbülbül",
+    "Kağızdan düz."
+   ],
+   [
+    "leafy_green",
+    "Yarpaq",
+    "Yaşıl rəng."
+   ],
+   [
+    "sparkles",
+    "Bəzək",
+    "Nöqtələr."
+   ]
+  ],
+  "teacher": "nümunə gülü göstərir: \"Neçə ləçək var?\"",
+  "child": "kağız gülü hazırlayır, rəngini deyir.",
+  "notes": "Kağızdan gül və yarpaq yapışdırılır. Qayçı yoxdur, hazır hissələr verilir. Gül Şuşa üçün \"bağça\"sına yığılır."
+ },
+ "task2": {
+  "title": "Musiqi alətləri",
+  "sub": "Tar və kamança.",
+  "cards": [
+   [
+    "tar_instrument",
+    "Tar",
+    "Teli çoxdur."
+   ],
+   [
+    "kamancha",
+    "Kamança",
+    "Yayla çalınır."
+   ],
+   [
+    "musical_notes",
+    "Musiqi",
+    "Dinləyirik."
+   ]
+  ],
+  "teacher": "alətləri göstərir, musiqi parçası dinlədir.",
+  "child": "şəkli göstərir, \"Bu tardır\" deyir.",
+  "notes": "Müqayisə: hər ikisinin teli var. Qısa muğam parçası dinlədilir (1 dəq). Uşaq əlləri ilə \"tar çalır\"."
+ },
+ "game": {
+  "title": "Oyun: \"Şuşaya yol\"",
+  "sub": "Dağa qalx! · 4 dəqiqə",
+  "scene": [
+   "mountain",
+   "nightingale",
+   "xaribulbul_flower",
+   "azerbaijan_flag_45"
+  ],
+  "caption": "Yol lentlə göstərilir",
+  "steps": [
+   [
+    "Yola çıxırıq",
+    "Yavaş-yavaş gedirik."
+   ],
+   [
+    "Dağa qalxırıq",
+    "Barmaq ucunda qalxırıq."
+   ],
+   [
+    "Gülü gətirək",
+    "Gülü ora qoyuruq."
+   ]
+  ],
+  "rule": "qaçmırıq, yol lentindən çıxmırıq.",
+  "teacher": "yolu göstərir, uşaqlara kömək edir.",
+  "child": "yolla gedir, gülü qoyur.",
+  "notes": "Hər uşaq bir kağız gül qoyur. Nəğməkar: \"Çox gözəl oldu, Şuşa sevinir!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Şuşa dağlar şəhəridir",
+    "mountain",
+    "mountain"
+   ],
+   [
+    "Xarıbülbül Şuşanın gülüdür",
+    "xaribulbul_flower"
+   ],
+   [
+    "Tar və kamança musiqi alətləridir",
+    "tar_instrument",
+    "kamancha"
+   ],
+   [
+    "Biz Şuşanı sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Şuşaya hansı hədiyyəni aparardın?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Şuşa harada yerləşir? Gülü hansıdır?\" Nəğməkar: \"Siz mənə çox kömək etdiniz!\""
+ },
+ "final": {
+  "line1": "Biz səni",
+  "line2": "sevirik, Şuşa!",
+  "chant": "\"Şuşa, gözəl Şuşa, biz səni sevirik!\"",
+  "hero": "nightingale",
+  "row": [
+   "xaribulbul_flower",
+   "tar_instrument",
+   "clapping_hands"
+  ],
+  "notes": "Nəğməkar: \"Mən Şuşada hər gün oxuyacağam!\""
+ }
+}

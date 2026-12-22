@@ -1,0 +1,299 @@
+{
+ "n": 23,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yan yuvarlanma və \"qayıq\" duruşu",
+ "slug": "f23-yan-yuvarlanma-ve-qayiq-durusu-4-5-yas",
+ "cover": {
+  "line1": "Kiçik",
+  "line2": "akrobatlar!",
+  "size": 38,
+  "sub": "Təlxək Şən sirk artistləri axtarır!",
+  "icons": [
+   "clown_face",
+   "circus_tent",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "gym_mat",
+   "person_cartwheeling",
+   "gym_ribbon",
+   "clapping_hands"
+  ],
+  "deco": "party_popper"
+ },
+ "plan": {
+  "icons": [
+   "clown_face",
+   "light_bulb",
+   "gym_mat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Təlxək Şən sirkə dəvət edir"
+   ],
+   [
+    "İsinmə: \"Sirk artistləri\"",
+    "Akrobat necə hərəkət edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yan yuvarlanma",
+    "\"Qayıq\" duruşu",
+    "Oyun: \"Sirk şousu\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq matda yan tərəfə yuvarlanır, arxası üstə \"qayıq\" duruşunda 3–5 saniyə qalır; peşələr haqqında məlumat alır.",
+  "materials": "hər uşağa bir mat, lent, oyuncaq təlxək, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Matlar sərin; boyun və baş yerə dəyməsin; baş sinəyə yaxın; zorlamırıq; hər hərəkətdən sonra qısa dincəlmə; baş gicəllənən uşağı oturdun."
+ },
+ "motivation": {
+  "title": "Şən sirk artistlərini axtarır!",
+  "sub": "Sirkdə hər kəs peşəkardır.",
+  "scene": [
+   "clown_face",
+   "circus_tent",
+   "gym_ribbon"
+  ],
+  "bubble": "Gəlin sirk artisti olaq! Hamı hazırdır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şən: \"Salam, sirk artistləri!\""
+   ],
+   [
+    "Sirki göstəririk",
+    "Çadır, matlar, lentlər."
+   ],
+   [
+    "İsinirik",
+    "\"Sirk artistləri\": əllərlə salam ver."
+   ]
+  ],
+  "teacher": "təlxək adından danışır, isinməni aparır.",
+  "child": "təlxəyə salam verir, əllərini yelləyir.",
+  "notes": "İsinmə \"Sirk artistləri\": əl çalırıq, çiyinləri fırladırıq, yerində hoppanırıq, qolları geniş açıb \"salam\" deyirik."
+ },
+ "concept": {
+  "title": "Akrobat necə hərəkət edir?",
+  "sub": "Bədən yığılır və açılır.",
+  "visual": [
+   [
+    "child_rolling",
+    "Yan yuvarlanma"
+   ],
+   [
+    "gym_mat",
+    "Mat"
+   ],
+   [
+    "person_cartwheeling",
+    "Akrobat"
+   ],
+   [
+    "ribbon",
+    "Lent"
+   ]
+  ],
+  "facts": [
+   "Bədən düz, əllər başın üstündə",
+   "Hərəkətdən sonra nəfəs alırıq"
+  ],
+  "teacher": "matda yan yuvarlanmanı göstərir.",
+  "child": "müəllimlə birlikdə uzanıb yuvarlanır.",
+  "notes": "Müəllim: \"Uzan, əlləri yuxarı, bədəni düz tut. Yan tərəfə yavaş yuvarlan.\" Qayıq: arxası üstə, baş və ayaqlar azca qalxır, əllər irəli."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Sirkdə kimlər çıxış edir?",
+    "clown_face"
+   ],
+   [
+    "Akrobat hansı peşədir?",
+    "person_cartwheeling"
+   ],
+   [
+    "Mat nə üçündür?",
+    "gym_mat"
+   ],
+   [
+    "Qayıq duruşu necədir?",
+    "gym_mat"
+   ]
+  ],
+  "teacher": "sual verir, cavabı göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Təlxək, akrobat. 2) İdman peşəsi. 3) Yumşaq yatmaq üçün. 4) Baş və ayaq azca qalxır."
+ },
+ "more": {
+  "title": "Akrobat qaydaları",
+  "sub": "Üç ehtiyatlı qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Baxış",
+    "Sinəyə."
+   ],
+   [
+    "open_hands",
+    "Əllər",
+    "Bədən yanında."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit."
+   ]
+  ],
+  "teacher": "qaydaları göstərir.",
+  "child": "qaydanı göstərir, təkrar edir.",
+  "notes": "Matdan kənar çıxmırıq. Qayıq duruşunu 3–5 saniyədən çox saxlamırıq. Ağrı olarsa dayanırıq."
+ },
+ "life": {
+  "title": "Hansı peşələr var?",
+  "sub": "Hər peşə lazımdır.",
+  "items": [
+   [
+    "person_cartwheeling",
+    "Akrobat"
+   ],
+   [
+    "cook",
+    "Aşpaz"
+   ],
+   [
+    "teacher",
+    "Müəllim"
+   ],
+   [
+    "health_worker",
+    "Həkim"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar kimdir?\"",
+  "child": "sevdiyi peşəni göstərir.",
+  "notes": "Tərbiyəvi an: hər peşənin sahibini hörmətlə qarşılayırıq, onların zəhmətini qiymətləndiririk."
+ },
+ "task1": {
+  "title": "Yan yuvarlan!",
+  "sub": "Matın başında uzan.",
+  "corner": "clown_face",
+  "cards": [
+   [
+    "child_rolling",
+    "Yuvarlan",
+    "Yan tərəfə, yavaş."
+   ],
+   [
+    "gym_mat",
+    "Mat",
+    "Matın üstündə."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "mat başında göstərir, uşaqları izləyir.",
+  "child": "matda yan tərəfə yuvarlanır.",
+  "notes": "Hər uşaq 2 dəfə sağa, 2 dəfə sola yuvarlanır. Ayaqları birləşik, əlləri başın üstündə tuturuq."
+ },
+ "task2": {
+  "title": "Qayıq duruşu!",
+  "sub": "Arxası üstə uzan.",
+  "cards": [
+   [
+    "gym_mat",
+    "Uzan",
+    "Arxası üstə."
+   ],
+   [
+    "person_kneeling",
+    "Qayıq",
+    "Baş və ayaq qalxır."
+   ],
+   [
+    "ribbon",
+    "Lent",
+    "Əllə lenti göstər."
+   ]
+  ],
+  "teacher": "qayığı addım-addım göstərir.",
+  "child": "qayıq duruşunda 3 saniyə qalır.",
+  "notes": "Qayıq: arxası üstə uzanırıq, baş və ayaqlar azca qalxır, əllər irəliyə. 3 saniyədən çox saxlamırıq. 2 dəfə təkrar."
+ },
+ "game": {
+  "title": "Oyun: \"Sirk şousu\"",
+  "sub": "Akrobatika · 3–4 dəqiqə",
+  "scene": [
+   "clown_face",
+   "circus_tent",
+   "gym_mat",
+   "gym_ribbon"
+  ],
+  "caption": "Matlar — səhnə, lent — şounun bayrağı",
+  "steps": [
+   [
+    "Şou başlayır",
+    "Hamı salam verir."
+   ],
+   [
+    "\"Yuvarlan!\"",
+    "Matda yan yuvarlan."
+   ],
+   [
+    "\"Qayıq!\"",
+    "Qayıq duruşunda dayan."
+   ]
+  ],
+  "rule": "matda başqa uşağa toxunmuruq, öz matımızda qalırıq.",
+  "teacher": "təlxək olur, şounu aparır.",
+  "child": "akrobat olur, hərəkətləri göstərir.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Hər dəfə başqa uşaq təlxək olur. Sonda hamı əl çalır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yan yuvarlandıq",
+    "child_rolling"
+   ],
+   [
+    "Qayıq duruşunda dayandıq",
+    "gym_mat"
+   ],
+   [
+    "Akrobatı tanıdıq",
+    "person_cartwheeling"
+   ],
+   [
+    "Peşələri xatırladıq",
+    "cook"
+   ]
+  ],
+  "question": "Sən böyüyəndə kim olmaq istəyirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Sirk bitdi\" — uşaqlar matda uzanır, əlləri qarna qoyur, 3 dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "akrobatsan!",
+  "chant": "\"Yuvarlan, qayıq ol — sirk artisti sənsən!\"",
+  "hero": "clown_face",
+  "row": [
+   "circus_tent",
+   "gym_mat",
+   "clapping_hands"
+  ],
+  "notes": "Şən: \"Şou əla keçdi! Sağ olun, dostlar!\""
+ }
+}

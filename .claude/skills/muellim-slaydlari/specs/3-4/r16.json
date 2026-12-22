@@ -1,0 +1,303 @@
+{
+ "n": 16,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "2 ədədi və rəqəminin əmələ gəlməsi",
+ "slug": "r16-2-ededi-ve-reqeminin-emele-gelmesi-3-4-yas",
+ "cover": {
+  "line1": "2 ədədi",
+  "line2": "və rəqəmi",
+  "size": 46,
+  "sub": "Zebra Zolaq yolu necə keçir?",
+  "icons": [
+   "zebra",
+   "keycap_2",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "victory_hand",
+   "soap"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "zebra",
+   "light_bulb",
+   "keycap_2",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zolaq qonaq gəldi"
+   ],
+   [
+    "Bir, bir də — iki",
+    "2 rəqəmi",
+    "Gəlin, danışaq"
+   ],
+   [
+    "İki et",
+    "Cütləri tap",
+    "Oyun: \"Yolu keçirik\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bir əşyaya bir əşya əlavə edərək 2 əmələ gəldiyini görür; 2 rəqəmini tanıyır və 1 rəqəmindən fərqləndirir; iki əşya sayıb götürür; cüt əşyaları tapır: iki əl, iki ayaq, iki corab.",
+  "materials": "oyuncaq zebra, 1 və 2 rəqəm kartları, kublar (hər uşağa 2), corablar, əlcəklər, sabun, \"zebra\" keçid (ağ zolaqlı xalça və ya kağız), işıqfor şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər dəfə: \"Bir idi, bir də gəldi — oldu iki.\" Təhlükəsizlik: kubları ağıza almırıq; yolu yalnız böyüklə, \"zebra\"dan keçirik — bunu oyunda öyrənirik; oyunda qaçmırıq."
+ },
+ "motivation": {
+  "title": "Zebra Zolaq gəldi!",
+  "sub": "Zolaq yolu keçmək istəyir.",
+  "scene": [
+   "zebra",
+   "children_crossing",
+   "vertical_traffic_light"
+  ],
+  "bubble": "Mənim adım yolda da var!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Zolaq!\""
+   ],
+   [
+    "Yola baxırıq",
+    "Ağ zolaqlar — \"zebra\" keçid."
+   ],
+   [
+    "Öyrənirik",
+    "İki tərəfə baxıb keçirik."
+   ]
+  ],
+  "teacher": "zebranı göstərir, \"zebra\" keçidi yerə sərir.",
+  "child": "zebranın zolaqlarına baxır, keçidi göstərir.",
+  "notes": "Müəllim: \"Yolu keçəndə əvvəl bir tərəfə, sonra o biri tərəfə baxırıq — iki tərəfə! Bu gün iki ədədi ilə tanış olacağıq.\""
+ },
+ "concept": {
+  "title": "Bir, bir də — iki",
+  "sub": "Bir əşyaya bir əşya əlavə edirik.",
+  "corner": "zebra",
+  "visual": [
+   [
+    "keycap_1",
+    "Bir kub"
+   ],
+   [
+    "toy_cube",
+    "Bir də gəldi"
+   ],
+   [
+    "keycap_2",
+    "Oldu iki"
+   ],
+   [
+    "victory_hand",
+    "İki barmaq"
+   ]
+  ],
+  "facts": [
+   "Bir və bir — iki",
+   "2 rəqəmi — qu quşu kimi"
+  ],
+  "teacher": "bir kub qoyur, yanına bir də qoyur, sayır: \"Bir, iki. Oldu iki!\"",
+  "child": "təkrar edir, iki barmağını göstərir.",
+  "notes": "Əsas sözlər: İKİ, 2 RƏQƏMİ, BİR DƏ, OLDU. 2 rəqəmini su üzündə qu quşuna bənzədin, barmaqla havada çəkin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Neçə əlin var?",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "Bir kuba bir də qoysaq?",
+    "toy_cube"
+   ],
+   [
+    "Bu hansı rəqəmdir?",
+    "keycap_2"
+   ],
+   [
+    "Yolda hansı tərəflərə baxırıq?",
+    "eyes"
+   ]
+  ],
+  "teacher": "sual verir, kartı və kubları göstərir.",
+  "child": "cavab verir, iki barmaqla göstərir.",
+  "notes": "Cavablar: 1) İki. 2) İki olar. 3) İki, 2 rəqəmi. 4) Sola və sağa — iki tərəfə."
+ },
+ "more": {
+  "title": "Mənim sağlamlığım",
+  "sub": "Bizdə nələr cütdür?",
+  "cols": [
+   [
+    "hand_with_fingers_splayed",
+    "İki əl",
+    "Sabunla yuyuruq."
+   ],
+   [
+    "foot",
+    "İki ayaq",
+    "İki corab geyinirik."
+   ],
+   [
+    "eyes",
+    "İki göz",
+    "Gözlərimizi qoruyuruq."
+   ]
+  ],
+  "teacher": "əllərini, ayaqlarını göstərir, sayır: \"Bir, iki!\"",
+  "child": "öz əllərini, ayaqlarını sayır.",
+  "notes": "Sağlamlıq: yeməkdən əvvəl iki əlimizi sabunla yuyuruq, gözlərimizi əllə ovuşdurmuruq."
+ },
+ "life": {
+  "title": "Cüt əşyalar",
+  "sub": "Hər birindən iki.",
+  "items": [
+   [
+    "socks",
+    "Corablar"
+   ],
+   [
+    "gloves",
+    "Əlcəklər"
+   ],
+   [
+    "running_shoe",
+    "Ayaqqabılar"
+   ],
+   [
+    "ear",
+    "Qulaqlar"
+   ]
+  ],
+  "teacher": "real corab, əlcək göstərir: \"Neçədir? Sayaq!\"",
+  "child": "sayır: \"Bir, iki — iki corab.\"",
+  "notes": "Cavablar: hamısı ikidir, cütdür. Bir corabı gizlədin: \"İndi neçədir? Bir! Bir də tapdıq — oldu iki!\""
+ },
+ "task1": {
+  "title": "İki et",
+  "sub": "Bir var — bir də qoy.",
+  "corner": "keycap_2",
+  "cards": [
+   [
+    "toy_cube",
+    "Bir kub qoy",
+    "\"Bir.\""
+   ],
+   [
+    "toy_cube",
+    "Bir də qoy",
+    "\"Bir, iki.\""
+   ],
+   [
+    "keycap_2",
+    "Kartı qoy",
+    "2 rəqəmini yanına qoy."
+   ]
+  ],
+  "teacher": "hər uşağa 2 kub və 1, 2 kartları verir.",
+  "child": "kubları sayır, 2 kartını tapıb yanına qoyur.",
+  "notes": "Sonra soruşun: \"Bir kub götürsək, neçə qalar?\" Cavab: bir. 1 kartını qoysun."
+ },
+ "task2": {
+  "title": "Cütləri tap",
+  "sub": "Zolaq hər şeyi iki-iki sevir.",
+  "cards": [
+   [
+    "gloves",
+    "Əlcək",
+    "Cütünü tap."
+   ],
+   [
+    "socks",
+    "Corab",
+    "Cütünü tap."
+   ],
+   [
+    "zebra",
+    "Zolağa ver",
+    "\"Bu — iki corab.\""
+   ]
+  ],
+  "teacher": "qarışıq corab və əlcəkləri qoyur, cütlərini tapdırır.",
+  "child": "cütü tapır, sayır, zebraya verir.",
+  "notes": "Cütlər rənginə görə tapılır. Uşaq desin: \"İki corab, iki əlcək.\""
+ },
+ "game": {
+  "title": "Oyun: \"Yolu keçirik\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "children_crossing",
+   "vertical_traffic_light",
+   "zebra",
+   "child"
+  ],
+  "caption": "Yerdə \"zebra\" keçid",
+  "steps": [
+   [
+    "Dayan, bax",
+    "Keçidin yanında dayanırıq."
+   ],
+   [
+    "İki tərəfə bax",
+    "Sola, sağa — \"bir, iki!\""
+   ],
+   [
+    "Keç",
+    "Cüt-cüt, əl-ələ tutub keçirik."
+   ]
+  ],
+  "rule": "qaçmırıq, əl-ələ tutub addımlayırıq.",
+  "teacher": "işıqfor kartını göstərir, \"yaşıl\"da keçməyə icazə verir.",
+  "child": "iki tərəfə baxır, cütlə keçir, \"iki\" deyir.",
+  "notes": "Uşaqlar iki-iki keçir: \"Biz ikiyik!\" Qırmızı kartda dayanırıq. 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bir və bir — iki",
+    "keycap_1",
+    "keycap_2"
+   ],
+   [
+    "2 rəqəmi ilə tanış olduq",
+    "keycap_2"
+   ],
+   [
+    "Cüt əşyaları tapdıq",
+    "socks",
+    "gloves"
+   ],
+   [
+    "Yolda iki tərəfə baxırıq",
+    "children_crossing",
+    "eyes"
+   ]
+  ],
+  "question": "Bir kuba bir kub qoysaq, neçə olar?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, iki barmaq göstərir.",
+  "notes": "Refleksiya cavabı: iki. Valideynlərə: evdə cüt əşyaları (corab, ayaqqabı) sayıb \"iki\" desinlər, yolda iki tərəfə baxmağı göstərsinlər."
+ },
+ "final": {
+  "line1": "Bir, bir də —",
+  "line2": "oldu iki!",
+  "chant": "\"Sola bax, sağa bax — bir, iki, yolu keç!\"",
+  "hero": "zebra",
+  "row": [
+   "keycap_2",
+   "victory_hand",
+   "socks"
+  ],
+  "notes": "Zebra Zolaq deyir: \"Afərin! İndi siz 2 rəqəmini də, yolu keçməyi də bilirsiniz.\""
+ }
+}

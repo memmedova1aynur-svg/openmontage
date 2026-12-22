@@ -1,0 +1,299 @@
+{
+ "n": 64,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Tarixi abidələrimiz. Qız qalası",
+ "slug": "e64-tarixi-abidelerimiz-qiz-qalasi-4-5-yas",
+ "cover": {
+  "line1": "Qız qalası",
+  "line2": "abidəmizdir",
+  "size": 44,
+  "sub": "Bayquş Bilgə Bakıdakı qədim qalanı görür!",
+  "icons": [
+   "maiden_tower_45",
+   "owl",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "castle",
+   "classical_building",
+   "brick",
+   "houses"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "light_bulb",
+   "maiden_tower_45",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bayquş Bilgə qalaya baxır"
+   ],
+   [
+    "Abidə nədir?",
+    "Qız qalası necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qalanı quraq",
+    "Hansı abidədir?",
+    "Oyun: \"Qalanın pillələri\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq abidənin qədim tikili olduğunu bilir; Qız qalasını şəkildən tanıyır, onun Bakıda yerləşdiyini və çox hündür olduğunu deyir; abidələri qorumağın qaydalarını bilir; \"Qız qalası ...\" cümləsini qurur.",
+  "materials": "oyuncaq bayquş, Qız qalası şəkli, qala, saray şəkilləri, kublar və ya kərpic formalı bloklar, sıra ilə düzülmüş 5 \"pillə\" (kağız), kiçik Bakı xəritəsi.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Kubları yıxanda ehtiyatlı olun, yerə düşəndə yoldaşa toxunmayın. Pillələrdə tələsmirik. Bu həftə \"Qız qalası\" (Ə.Vəkil) müntəxabatı ilə əlaqələndirin; əfsanələrin mətni yalnız kitabdan oxunur."
+ },
+ "motivation": {
+  "title": "Bayquş Bilgə gəldi!",
+  "sub": "Qədim qalanı görüb.",
+  "scene": [
+   "owl",
+   "maiden_tower_45",
+   "sparkles"
+  ],
+  "bubble": "Bu qala nə qədər hündürdür!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bilgə: \"Salam, balalar!\""
+   ],
+   [
+    "Bilgə soruşur",
+    "\"Bakıda çox hündür qala gördüm.\""
+   ],
+   [
+    "Öyrənək",
+    "\"Gəlin, abidəmizi tanıyaq!\""
+   ]
+  ],
+  "teacher": "bayquşu və Qız qalası şəklini göstərir, heyrətlə danışır.",
+  "child": "salam verir, qalanın hündür və qədim olduğunu deyir.",
+  "notes": "Müəllim: \"Bilgə gecələr çox şey görür. Bu gün Bakıda çox qədim qala gördü. Onun adı Qız qalasıdır.\""
+ },
+ "concept": {
+  "title": "Qız qalası necədir?",
+  "sub": "Qədim və hündür.",
+  "visual": [
+   [
+    "maiden_tower_45",
+    "Qız qalası"
+   ],
+   [
+    "houses",
+    "İçərişəhər"
+   ],
+   [
+    "castle",
+    "Qala"
+   ],
+   [
+    "classical_building",
+    "Qədim saray"
+   ]
+  ],
+  "facts": [
+   "Qız qalası Bakıdadır, çox qədimdir",
+   "Abidələr bizim tariximizdir"
+  ],
+  "teacher": "şəkilləri göstərir, hər abidəni qısa cümlə ilə izah edir.",
+  "child": "abidəni adlandırır, \"Qala hündürdür\" deyir.",
+  "notes": "Əsas sözlər: ABİDƏ, QALA, QƏDİM, TARİX. Qız qalası barədə əfsanələr danışılır, müəllim kitabdan ifadəli oxuya bilər."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu hansı abidədir?",
+    "maiden_tower_45"
+   ],
+   [
+    "Qız qalası harada yerləşir?",
+    "houses"
+   ],
+   [
+    "O, hündürdür, yoxsa alçaq?",
+    "ladder"
+   ],
+   [
+    "Qalanı kim tikib?",
+    "brick"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qız qalası. 2) Bakıda. 3) Hündürdür. 4) Ustalar kərpiclə tikiblər."
+ },
+ "more": {
+  "title": "Abidələrimiz",
+  "sub": "Tarixi yerlərimiz çoxdur.",
+  "cols": [
+   [
+    "maiden_tower_45",
+    "Qız qalası",
+    "Bakıdadır."
+   ],
+   [
+    "castle",
+    "Qala",
+    "Divarla əhatəlidir."
+   ],
+   [
+    "classical_building",
+    "Saray",
+    "Qədim tikilidir."
+   ]
+  ],
+  "teacher": "abidə şəkillərini göstərir: \"Bunlar hansı yerdir?\"",
+  "child": "abidəni tanıyır, bir cümlə deyir.",
+  "notes": "Müqayisə: hansı hündürdür, hansı geniş? Uşaq deyir: \"Qala hündür, saray genişdir.\""
+ },
+ "life": {
+  "title": "Abidəni necə qoruyuruq?",
+  "sub": "Qədim yerə hörmət.",
+  "items": [
+   [
+    "wastebasket",
+    "Zibil atmırıq"
+   ],
+   [
+    "crayon",
+    "Divara çəkmirik"
+   ],
+   [
+    "footprints",
+    "Sakit gəzirik"
+   ],
+   [
+    "red_heart",
+    "Sevirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunu edə bilərikmi?\"",
+  "child": "qaydanı deyir, jestlə göstərir.",
+  "notes": "Uşaq deyir: \"Abidəyə zərər vurmuruq, çünki o, hamımızındır.\" Ekskursiyada qaydanı xatırladın."
+ },
+ "task1": {
+  "title": "Qalanı quraq",
+  "sub": "Altdan yuxarı.",
+  "corner": "owl",
+  "cards": [
+   [
+    "building_blocks",
+    "Taban",
+    "Geniş blokları qoy."
+   ],
+   [
+    "brick",
+    "Divar",
+    "Üstünə yığ."
+   ],
+   [
+    "maiden_tower_45",
+    "Qala",
+    "Yuvarlaq və hündür."
+   ]
+  ],
+  "teacher": "kubları göstərir, addımları izah edir.",
+  "child": "növbə ilə blok qoyur, \"Qala hündürdür\" deyir.",
+  "notes": "Qaydanı deyin: \"Altda geniş, üstdə kiçik.\" Uşaq sayır: \"1, 2, 3, 4, 5 blok.\" Yıxılanda sakit təkrar edin."
+ },
+ "task2": {
+  "title": "Hansı abidədir?",
+  "sub": "Düzünü seç.",
+  "cards": [
+   [
+    "maiden_tower_45",
+    "Qız qalası",
+    "Bakıda, hündür."
+   ],
+   [
+    "castle",
+    "Qala",
+    "Divarlı, qədim."
+   ],
+   [
+    "classical_building",
+    "Saray",
+    "Geniş, bəzəkli."
+   ]
+  ],
+  "teacher": "təsvir cümləsini deyir: \"Hündür və yuvarlaqdır.\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Müəllim 3 təsvir deyir, uşaq şəkli göstərir. Cavab: yuvarlaq və hündür — Qız qalası."
+ },
+ "game": {
+  "title": "Oyun: \"Qalanın pillələri\"",
+  "sub": "Say, qalx! · 3–4 dəqiqə",
+  "scene": [
+   "maiden_tower_45",
+   "low_step",
+   "owl",
+   "footprints"
+  ],
+  "caption": "Yerdə 5 kağız pillə",
+  "steps": [
+   [
+    "Başlayırıq",
+    "Birinci pilləyə çıxırıq."
+   ],
+   [
+    "Sayırıq",
+    "Hər pillədə bir sayı deyirik."
+   ],
+   [
+    "Zirvədə",
+    "Əl yelləyirik: \"Gördüm!\""
+   ]
+  ],
+  "rule": "növbə ilə, tələsmədən, bir-birimizi itələmirik.",
+  "teacher": "növbəni yoxlayır, sayı birlikdə deyir.",
+  "child": "pillələri addım-addım keçir, 5-ə qədər sayır.",
+  "notes": "Oyunu hər uşaq üçün təkrar edin. Bilgə sevinir: \"Qalanın zirvəsindən çox şey görünür!\" Pillələrin yerdə sürüşmədiyinə əmin olun."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qız qalası Bakıdadır",
+    "maiden_tower_45"
+   ],
+   [
+    "O, çox qədim və hündürdür",
+    "ladder"
+   ],
+   [
+    "Abidələr tariximizdir",
+    "castle"
+   ],
+   [
+    "Abidələri qoruyuruq",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən abidəni necə qoruyacaqsan?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Qız qalası harada? Abidəyə zibil atmaq olarmı? Qalanı necə quraq?\" Ailə ilə şəkil çəkdirməyi təklif edin."
+ },
+ "final": {
+  "line1": "Abidələrimizi",
+  "line2": "qoruyaq!",
+  "chant": "\"Hündür qala, qədim tarix — Qız qalası bizimdir!\"",
+  "hero": "maiden_tower_45",
+  "row": [
+   "owl",
+   "castle",
+   "clapping_hands"
+  ],
+  "notes": "Bilgə sevinir: \"Mən qalanı yaxşı tanıdım! Sağ olun, balalar!\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 45,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Akvariumda balıqlar\" (rəsm)",
+ "slug": "t45-akvariumda-baliqlar-resm-4-5-yas",
+ "cover": {
+  "line1": "Akvariumda",
+  "line2": "balıqlar",
+  "size": 46,
+  "sub": "Qızılbalıq Pırpır dostlarını axtarır!",
+  "icons": [
+   "goldfish",
+   "aquarium_tank",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tropical_fish",
+   "clownfish",
+   "seaweed_coral",
+   "droplet"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "goldfish",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pırpır dostlarını axtarır"
+   ],
+   [
+    "Balığın hissələri",
+    "Balığı necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Akvariumun suyu və yosunu",
+    "Balıqları çək",
+    "Oyun: \"Balıq tap\""
+   ],
+   [
+    "Akvarium sərgisi",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq balığı oval gövdə, üçbucaq quyruq və gözdən ibarət çəkir; akvariumda 2–4 balıq çəkib sayır; \"balıq\", \"quyruq\", \"üzgəc\", \"yosun\" sözlərini işlədir.",
+  "materials": "albom vərəqləri (açıq mavi), narıncı, sarı, qırmızı, yaşıl karandaş və ya guaş, fırça, su qabı, salfet; oyuncaq balıq, akvarium şəkli.",
+  "notes": "Həftənin mövzusu: «Sualtı səltənət / Akvariumda balıqlar». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: boya və karandaş ağıza alınmır, fırça ilə gözə toxunmuruq; akvarium şüşədir — yalnız şəkildə göstərilir; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "teacher": "oyuncaq qızılbalığı və boş akvarium şəklini göstərir.",
+  "child": "balığa baxır, \"dost çəkək\" deyir.",
+  "notes": "Müəllim: \"Qızılbalıq Pırpır akvariumda tək üzür. Onun dostları yoxdur. Dost çəkək!\"",
+  "title": "Pırpır dost axtarır",
+  "sub": "Akvarium boşdur.",
+  "scene": [
+   "goldfish",
+   "aquarium_tank",
+   "droplet"
+  ],
+  "bubble": "Mən Qızılbalıq Pırpıram! Akvariumda tək üzürəm. Dost çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Əllə balıq kimi üzürük."
+   ],
+   [
+    "Pırpır təkdir",
+    "Kədərlənirik."
+   ],
+   [
+    "Dost çəkək!",
+    "Balıq çəkirik."
+   ]
+  ]
+ },
+ "concept": {
+  "teacher": "balıq şəklini göstərir, hissələrini adlandırır.",
+  "child": "göstərir: \"quyruq\", \"üzgəc\", \"göz\".",
+  "notes": "Əsas sözlər: BALIQ, QUYRUQ, ÜZGƏC, GÖZ, YOSUN, AKVARİUM. Balıq suda yaşayır, quyruğu ilə üzür.",
+  "title": "Balıq necədir?",
+  "sub": "Oval gövdə, quyruq.",
+  "visual": [
+   [
+    "goldfish",
+    "Balıq"
+   ],
+   [
+    "tropical_fish",
+    "Rəngli balıq"
+   ],
+   [
+    "clownfish",
+    "Narıncı balıq"
+   ],
+   [
+    "seaweed_coral",
+    "Yosun — dibdə"
+   ]
+  ],
+  "facts": [
+   "Gövdə ovaldır",
+   "Quyruq üçbucaqdır"
+  ],
+  "corner": "aquarium_tank"
+ },
+ "dialog": {
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Balıq. 2) Quyruğu ilə. 3) Suda. 4) Qızılbalıq Pırpır.",
+  "q": [
+   [
+    "Bu kimdir?",
+    "goldfish"
+   ],
+   [
+    "Balıq nə ilə üzür?",
+    "tropical_fish"
+   ],
+   [
+    "Balıq harada yaşayır?",
+    "aquarium_tank"
+   ],
+   [
+    "Akvariumda kim tək üzür?",
+    "clownfish"
+   ]
+  ]
+ },
+ "more": {
+  "teacher": "lövhədə addım-addım çəkir, hissələri adlandırır.",
+  "child": "barmağı ilə havada balıq çəkir.",
+  "notes": "Əvvəl oval, sonra quyruq üçbucağı, göz və pulcuqlar. Mavi fon: suyu yuxarıdan aşağı çəkirik.",
+  "title": "Balığı necə çəkirik?",
+  "sub": "Oval → quyruq → göz.",
+  "cols": [
+   [
+    "orange_circle",
+    "1. Oval",
+    "Gövdə üçün."
+   ],
+   [
+    "triangle_shape",
+    "2. Quyruq",
+    "Üçbucaq."
+   ],
+   [
+    "eye",
+    "3. Göz",
+    "Kiçik dairə."
+   ]
+  ]
+ },
+ "life": {
+  "teacher": "şəkilləri göstərir: \"Akvariumda daha nə var?\"",
+  "child": "adını deyir.",
+  "notes": "Söhbət: \"Su altında yosun və qum olur. Balıqlar yosunun arasında gizlənir.\"",
+  "title": "Akvariumda daha nə var?",
+  "sub": "Su altı dünyası.",
+  "items": [
+   [
+    "seaweed_coral",
+    "Yosun"
+   ],
+   [
+    "spiral_shell",
+    "Balıqqulağı"
+   ],
+   [
+    "bubbles",
+    "Su qabarcıqları"
+   ],
+   [
+    "starfish",
+    "Dəniz ulduzu"
+   ]
+  ]
+ },
+ "task1": {
+  "teacher": "mavi fonu və yosunu göstərir.",
+  "child": "su və yosun çəkir.",
+  "notes": "Su üçün mavi fırçanı üfüqi aparırıq. Yosun — yuxarı-aşağı dalğalı xətlər. Vərəqin altında qum üçün sarı zolaq.",
+  "title": "Suyu və yosunu çək",
+  "sub": "Dalğalı xətlər.",
+  "corner": "seaweed_coral",
+  "cards": [
+   [
+    "paintbrush",
+    "Mavi fırça",
+    "Üfüqi apar."
+   ],
+   [
+    "seaweed_coral",
+    "Yosun",
+    "Dalğalı xətlər."
+   ],
+   [
+    "yellow_square",
+    "Qum",
+    "Aşağıda sarı zolaq."
+   ]
+  ]
+ },
+ "task2": {
+  "teacher": "nümunəni göstərir, rəngləri paylayır.",
+  "child": "2–4 balıq çəkir, sayır.",
+  "notes": "Hər balıq fərqli rəngdə olsun. Sayı uşaq seçir (2, 3 və ya 4), birlikdə sayırıq: \"Bir, iki, üç balıq üzür\".",
+  "title": "Balıqları çək",
+  "sub": "Bir, iki, üç balıq.",
+  "cards": [
+   [
+    "goldfish",
+    "Oval gövdə",
+    "Narıncı rəng."
+   ],
+   [
+    "triangle_shape",
+    "Quyruq",
+    "Üçbucaq çək."
+   ],
+   [
+    "tropical_fish",
+    "Dost balıqlar",
+    "2–4 balıq çək."
+   ]
+  ]
+ },
+ "game": {
+  "teacher": "balıq kartlarını otaqda gizlədir.",
+  "child": "adı deyilən rəngli balığı tapır, akvariuma qoyur.",
+  "notes": "Müəllim: \"Narıncı balığı tapın!\" Uşaq tapıb böyük akvarium şəklinin içinə qoyur. Sonda sayırıq. Qaçmırıq, yeriyirik.",
+  "title": "Oyun: \"Balıq tap\"",
+  "sub": "Axtarış oyunu · 3 dəqiqə",
+  "scene": [
+   "goldfish",
+   "aquarium_tank",
+   "clownfish",
+   "tropical_fish"
+  ],
+  "caption": "Balıq kartları otaqda gizlənib",
+  "steps": [
+   [
+    "\"Balıq tap!\"",
+    "Rəngini eşidib axtarırıq."
+   ],
+   [
+    "\"Tapdım!\"",
+    "Kartı götürürük."
+   ],
+   [
+    "\"Akvariuma qoy\"",
+    "Qoyub sayırıq."
+   ]
+  ],
+  "rule": "yeriyirik, bir kart götürürük."
+ },
+ "summary": {
+  "teacher": "rəsmləri \"akvarium\" sərgisinə qoyur.",
+  "child": "balıqlarını göstərir, sayır.",
+  "notes": "Sərgi: \"Pırpırın dostları\". Növbəti dərsdə gildən dəniz heyvanları düzəldəcəyik.",
+  "rows": [
+   [
+    "Balığın quyruğu və üzgəci var",
+    "goldfish"
+   ],
+   [
+    "Balıq suda yaşayır",
+    "droplet"
+   ],
+   [
+    "Akvariumda yosun bitir",
+    "seaweed_coral"
+   ],
+   [
+    "Pırpırın dostları var",
+    "tropical_fish",
+    "clownfish"
+   ]
+  ],
+  "question": "Sən neçə balıq çəkdin?"
+ },
+ "final": {
+  "line1": "Oval, quyruq —",
+  "line2": "balıq hazır!",
+  "chant": "\"Pırpır, pırpır, üzür balıq, dostu çoxdur, deyir: Sağ ol!\"",
+  "hero": "goldfish",
+  "row": [
+   "aquarium_tank",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Qızılbalıq Pırpır: \"Bulq-bulq! Artıq dostlarım var, sağ olun!\""
+ }
+}

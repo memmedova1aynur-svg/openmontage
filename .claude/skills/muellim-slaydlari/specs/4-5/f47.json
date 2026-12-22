@@ -1,0 +1,299 @@
+{
+ "n": 47,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qatar Tıq-tıq: yuvarlanma və duruş",
+ "slug": "f47-qatar-tiq-tiqin-akrobatikasi-4-5-yas",
+ "cover": {
+  "line1": "Qatar kimi",
+  "line2": "hərəkət edirik!",
+  "size": 38,
+  "sub": "Oyuncaq qatar Tıq-tıq döşəkdə gəzir!",
+  "icons": [
+   "toy_train",
+   "airplane",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "gym_mat",
+   "railway_track",
+   "traffic_light_green",
+   "whistle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "toy_train",
+   "light_bulb",
+   "gym_mat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tıq-tıq qatarla gəlir"
+   ],
+   [
+    "İsinmə: \"Təkərlər\"",
+    "Nəqliyyat duruşları",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yan yuvarlanma",
+    "Qayıq və uçaq duruşu",
+    "Oyun: \"Stansiyadan stansiyaya\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq döşəkdə yan yuvarlanır, qarnı üstündə \"qayıq\", bir ayaq üstündə \"uçaq\" duruşunu 3–5 saniyə saxlayır; \"qayıq, uçaq, təkər\" sözlərini bilir.",
+  "materials": "oyuncaq qatar, 4 döşək, nəqliyyat şəkilləri, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Döşəklər birləşdirilsin, sürüşməsin; başın üstündən keçən, boyuna yük salan elementlər yoxdur; hər uşaq arasında 1 m."
+ },
+ "motivation": {
+  "title": "Tıq-tıq stansiyaya gəldi!",
+  "sub": "Qatar uşaqları səyahətə çağırır.",
+  "scene": [
+   "toy_train",
+   "gym_mat",
+   "airplane"
+  ],
+  "bubble": "Tıq-tıq! Mənimlə səyahətə çıxırsınız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tıq-tıq: \"Tıq-tıq, salam!\""
+   ],
+   [
+    "Yolu göstəririk",
+    "\"Döşək — dəmir yoludur.\""
+   ],
+   [
+    "İsinirik",
+    "\"Təkərlər\": qollarla təkər fırladırıq."
+   ]
+  ],
+  "teacher": "qatarı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "səyahətə hazır olduğunu deyir, isinir.",
+  "notes": "İsinmə \"Təkərlər\": qolları irəli-geri təkər kimi fırladırıq, yerində addımlayırıq, çiyinləri çevirir, bədəni yanlara əyirik, \"tıq-tıq\" deyib addımlayırıq."
+ },
+ "concept": {
+  "title": "Hansı duruşlar var?",
+  "sub": "Qayıq, uçaq və yuvarlanan təkər.",
+  "visual": [
+   [
+    "person_cartwheeling",
+    "Təkər"
+   ],
+   [
+    "sailboat",
+    "Qayıq"
+   ],
+   [
+    "airplane",
+    "Uçaq"
+   ],
+   [
+    "gym_mat",
+    "Döşək"
+   ]
+  ],
+  "facts": [
+   "Hər duruşda 3–5 saniyə",
+   "Nəfəsi saxlamırıq"
+  ],
+  "teacher": "duruşları döşəkdə yavaş göstərir.",
+  "child": "müəllimi təkrar edir.",
+  "notes": "Qayıq: qarın üstündə qollar və ayaqlar bir az yuxarı. Uçaq: bir ayaq üstündə qollar yanlara açıq. Təkər — düz bədənlə yan yuvarlanma."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qatar harada gedir?",
+    "railway_track"
+   ],
+   [
+    "Qayıq duruşunda nə qalxır?",
+    "sailboat"
+   ],
+   [
+    "Uçaq duruşunda qollar necə olur?",
+    "airplane"
+   ],
+   [
+    "Dəmir yolunda hansı işıq yanır?",
+    "traffic_light_green"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Relsdə. 2) Qollar və ayaqlar. 3) Yanlara açıq. 4) Yaşıl."
+ },
+ "more": {
+  "title": "Duruş qaydaları",
+  "sub": "Üç sirri.",
+  "cols": [
+   [
+    "gym_mat",
+    "Döşək",
+    "Yalnız döşəkdə."
+   ],
+   [
+    "person_standing",
+    "Bədən",
+    "Düz və möhkəm."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit, dayanma."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, nümunə olur.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Uşaq bir-birinin üstündən keçmir. Duruşda yorulan uşaq dincəlib yenidən cəhd edir. Yıxılandan sonra qısa nəfəs və yenidən."
+ },
+ "life": {
+  "title": "Nəqliyyatın növləri",
+  "sub": "Hər yolun öz nəqliyyatı var.",
+  "items": [
+   [
+    "toy_train",
+    "Qatar"
+   ],
+   [
+    "airplane",
+    "Təyyarə"
+   ],
+   [
+    "sailboat",
+    "Qayıq"
+   ],
+   [
+    "bus",
+    "Avtobus"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Hansı nəqliyyatla gedirik?\"",
+  "child": "şəklə baxır, adını deyir, minəcəyini göstərir.",
+  "notes": "Tərbiyəvi an: nəqliyyatda sakit oturmaq, böyüyə yer vermək."
+ },
+ "task1": {
+  "title": "Təkər kimi yuvarlan!",
+  "sub": "Döşəkdə yan yuvarlanma.",
+  "corner": "toy_train",
+  "cards": [
+   [
+    "gym_mat",
+    "Döşək",
+    "Yan uzan."
+   ],
+   [
+    "person_cartwheeling",
+    "Yuvarlan",
+    "Düz bədənlə."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "2 dəfə çalış."
+   ]
+  ],
+  "teacher": "döşəkdə göstərir, yanda dayanır.",
+  "child": "yan yuvarlanır.",
+  "notes": "Hər uşaq 2 dəfə yuvarlanır, məsafə 2 m. Qollar başın üstündə, ayaqlar birlikdə. Başı döşəkdən qaldırmırıq."
+ },
+ "task2": {
+  "title": "Qayıq və uçaq!",
+  "sub": "Duruşu saxla.",
+  "cards": [
+   [
+    "sailboat",
+    "Qayıq",
+    "Qarın üstündə, qollar yuxarı."
+   ],
+   [
+    "airplane",
+    "Uçaq",
+    "Bir ayaq üstündə dur."
+   ],
+   [
+    "hourglass_not_done",
+    "Say",
+    "3–5 saniyə."
+   ]
+  ],
+  "teacher": "duruşları göstərir, birlikdə saniyələri sayır.",
+  "child": "duruşları saxlayır.",
+  "notes": "Qayıq: 3 saniyə, uçaq: hər ayaq üstündə 3–5 saniyə. Yıxılanda dərhal yenidən cəhd etmək olar. Dəstək üçün divar yaxında."
+ },
+ "game": {
+  "title": "Oyun: \"Stansiyadan stansiyaya\"",
+  "sub": "Duruş və siqnal · 4 dəqiqə",
+  "scene": [
+   "toy_train",
+   "traffic_light_green",
+   "gym_mat",
+   "sailboat"
+  ],
+  "caption": "Döşəklər — stansiyalardır",
+  "steps": [
+   [
+    "Yaşıl işıq",
+    "Qatar kimi yeri."
+   ],
+   [
+    "Stansiya",
+    "Duruş: qayıq və ya uçaq."
+   ],
+   [
+    "Yenə yola",
+    "Yuvarlan, növbəti stansiyaya get."
+   ]
+  ],
+  "rule": "döşəkdə növbəni gözləyirik, itələşmirik.",
+  "teacher": "fit çalır, stansiya adını deyir.",
+  "child": "stansiyada duruşu göstərir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Hər stansiyada başqa duruş: qayıq, uçaq, təkər. Sakit musiqi və ya \"tıq-tıq\" səsi."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yan yuvarlandıq",
+    "person_cartwheeling"
+   ],
+   [
+    "Qayıq olduq",
+    "sailboat"
+   ],
+   [
+    "Uçaq olduq",
+    "airplane"
+   ],
+   [
+    "Tıq-tıqa kömək etdik",
+    "toy_train"
+   ]
+  ],
+  "question": "Hansı nəqliyyat olmaq xoşuna gəldi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Qatar dayanır\" — uşaqlar yavaş addımlayıb dayanır, sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "sərnişinsən!",
+  "chant": "\"Təkər, qayıq, uçaq — səyahət gözəldir!\"",
+  "hero": "toy_train",
+  "row": [
+   "gym_mat",
+   "airplane",
+   "clapping_hands"
+  ],
+  "notes": "Tıq-tıq: \"Səyahət çox gözəl idi! Sabah yenə gəlirəm.\""
+ }
+}

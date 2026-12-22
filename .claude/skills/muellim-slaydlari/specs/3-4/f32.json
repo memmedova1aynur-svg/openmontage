@@ -1,0 +1,300 @@
+{
+ "n": 32,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Əşyalar arası ilə qaçış",
+ "slug": "f32-esyalar-arasi-ile-qacis-3-4-yas",
+ "cover": {
+  "line1": "Əşyalar arası ilə",
+  "line2": "qaçış",
+  "size": 38,
+  "sub": "Zebra Zolaqlı yolu keçməyi öyrədir!",
+  "icons": [
+   "zebra",
+   "cone",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "vertical_traffic_light",
+   "children_crossing",
+   "cone",
+   "automobile"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "zebra",
+   "light_bulb",
+   "cone",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zolaqlının dərsi"
+   ],
+   [
+    "İsinmə: \"Svetofor\"",
+    "İlanvari qaçış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Konusların arası ilə",
+    "Keçiddə dayan",
+    "Oyun: \"Svetofor\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bir xəttdə qoyulmuş 4–5 konusun (arası 1 m) arası ilə ilanvari, toxunmadan qaçır; yolu yalnız yaşıl işıqda, piyada keçidindən keçmək lazım olduğunu bilir.",
+  "materials": "oyuncaq zebra, 5 konus və ya kub, ağ zolaqlı \"piyada keçidi\" (kağız), svetofor kartları (qırmızı, sarı, yaşıl), sükanlar.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Uşaqlar konus cığırına bir-bir buraxılır; finişdən sonra yavaşlamaq üçün boş yer."
+ },
+ "motivation": {
+  "title": "Zolaqlı yolu keçməyi öyrədir!",
+  "sub": "Zebranın adı ilə keçid var!",
+  "scene": [
+   "zebra",
+   "children_crossing",
+   "vertical_traffic_light"
+  ],
+  "bubble": "Mənim zolaqlarım yolda da var — bilirsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Zolaqlı: \"Salam, piyadalar!\""
+   ],
+   [
+    "Sirri eşidirik",
+    "\"Yolu \"zebra\"dan keçirik!\""
+   ],
+   [
+    "İsinirik",
+    "\"Svetofor\": dur, hazırlaş, get."
+   ]
+  ],
+  "teacher": "zebranı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "zebra ilə salamlaşır, svetofor oyununa qoşulur.",
+  "notes": "İsinmə \"Svetofor\": qırmızı — düz dururuq, sarı — yerində addımlayırıq, yaşıl — yerində yüngül qaçırıq; sonra başı sağa-sola çeviririk: \"yola baxırıq\"."
+ },
+ "concept": {
+  "title": "Konusların arası ilə!",
+  "sub": "İlan kimi — sağa, sola.",
+  "visual": [
+   [
+    "cone",
+    "Konusa bax"
+   ],
+   [
+    "person_running",
+    "Yanından qaç"
+   ],
+   [
+    "left_right_arrow",
+    "Sağa, sola"
+   ],
+   [
+    "check_mark_button",
+    "Toxunma"
+   ]
+  ],
+  "facts": [
+   "Konusa yaxınlaşanda yavaşıyırıq",
+   "Burundan nəfəs alırıq, ağızdan veririk"
+  ],
+  "teacher": "konusların arası ilə ilanvari yavaş qaçaraq göstərir.",
+  "child": "müəllimin ardınca əvvəl yeriyərək, sonra qaçaraq keçir.",
+  "notes": "Müəllim: \"Birinci konus — sağdan, ikinci — soldan, üçüncü — sağdan. İlan kimi qıvrılırıq. Konusa toxunmuruq!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Zolaqlı kimdir?",
+    "zebra"
+   ],
+   [
+    "Yolu harada keçirik?",
+    "children_crossing"
+   ],
+   [
+    "Qırmızı işıqda?",
+    "vertical_traffic_light"
+   ],
+   [
+    "Konuslar arası necə qaçırıq?",
+    "cone"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Zebra. 2) Piyada keçidindən (\"zebra\"dan). 3) Dayanırıq. 4) İlan kimi, toxunmadan."
+ },
+ "more": {
+  "title": "Yol qaydası",
+  "sub": "Üç işıq.",
+  "cols": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Dur!"
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "Hazırlaş!"
+   ],
+   [
+    "green_circle",
+    "Yaşıl",
+    "Get!"
+   ]
+  ],
+  "teacher": "kartları növbə ilə göstərir.",
+  "child": "rəngi deyib uyğun hərəkəti edir.",
+  "notes": "Yaşıl işıqda da əvvəl sola, sonra sağa baxırıq. Yolu yalnız böyüklə, əl-ələ tutub keçirik."
+ },
+ "life": {
+  "title": "Yolu necə keçim?",
+  "sub": "Piyada qaydaları.",
+  "items": [
+   [
+    "vertical_traffic_light",
+    "Svetofora bax"
+   ],
+   [
+    "children_crossing",
+    "Piyada keçidi"
+   ],
+   [
+    "eyes",
+    "Sağa-sola bax"
+   ],
+   [
+    "automobile",
+    "Maşın dayansın"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər qaydanı izah edir.",
+  "child": "qaydanı təkrar edir, göstərir.",
+  "notes": "Tərbiyəvi an: yolun kənarında oynamırıq, top yola düşsə, ardınca qaçmırıq — böyüyə deyirik."
+ },
+ "task1": {
+  "title": "Konusların arası ilə!",
+  "sub": "İlanvari qaçış.",
+  "corner": "zebra",
+  "cards": [
+   [
+    "cone",
+    "Başla",
+    "Birinci konusun qarşısında."
+   ],
+   [
+    "person_running",
+    "İlanvari qaç",
+    "Sağdan, soldan."
+   ],
+   [
+    "clapping_hands",
+    "Sona çat",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "5 konusu bir xəttdə 1 m aralı düzür.",
+  "child": "konusların arası ilə ilanvari qaçır.",
+  "notes": "Hər uşaq 2–3 dəfə. Geri konusların yanı ilə yeriyərək qayıdır."
+ },
+ "task2": {
+  "title": "Keçiddə dayan!",
+  "sub": "Konuslar — sonra keçid.",
+  "cards": [
+   [
+    "cone",
+    "İlanvari qaç",
+    "Konusların arası ilə."
+   ],
+   [
+    "red_circle",
+    "Keçiddə dur",
+    "Qırmızı — gözlə."
+   ],
+   [
+    "green_circle",
+    "Yaşıl — keç",
+    "Yeriyərək, baxaraq."
+   ]
+  ],
+  "teacher": "konuslardan sonra \"piyada keçidi\" qoyur, svetofor kartını tutur.",
+  "child": "qaçır, keçiddə dayanır, yaşılda yeriyərək keçir.",
+  "notes": "Keçiddə qaçmırıq — yeriyirik! Müəllim kartı tez-tez dəyişir, uşaq diqqətlə baxır."
+ },
+ "game": {
+  "title": "Oyun: \"Svetofor\"",
+  "sub": "Rənglərə diqqət · 3–4 dəqiqə",
+  "scene": [
+   "zebra",
+   "vertical_traffic_light",
+   "automobile",
+   "children_crossing"
+  ],
+  "caption": "Uşaqlar — maşınlar, müəllim — svetofor",
+  "steps": [
+   [
+    "Yaşıl",
+    "Maşınlar \"sükanla\" qaçır."
+   ],
+   [
+    "Sarı",
+    "Yerində \"mühərrik\" — addımla."
+   ],
+   [
+    "Qırmızı",
+    "Hamı dayanır."
+   ]
+  ],
+  "rule": "maşınlar toqquşmur.",
+  "teacher": "rəngli kartları qarışıq qaldırır.",
+  "child": "rəngə görə qaçır, addımlayır, dayanır.",
+  "notes": "3 dəfə oynayın, sonra rolları dəyişin: bir uşaq svetofor olur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əşyaların arası ilə qaçdıq",
+    "cone",
+    "person_running"
+   ],
+   [
+    "Konuslara toxunmadıq",
+    "check_mark_button"
+   ],
+   [
+    "Keçiddə dayandıq",
+    "children_crossing"
+   ],
+   [
+    "Svetoforu öyrəndik",
+    "vertical_traffic_light"
+   ]
+  ],
+  "question": "Yolu harada keçirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, rəngləri deyir.",
+  "notes": "Sakitləşdirmə: \"Maşınlar qarajda\" — uşaqlar oturur, \"mühərriki söndürür\": burundan nəfəs alıb ağızdan yavaş \"ffff\" verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən diqqətli",
+  "line2": "piyadasan!",
+  "chant": "\"Qırmızı — dur, sarı — hazırlaş, yaşıl — get!\"",
+  "hero": "zebra",
+  "row": [
+   "vertical_traffic_light",
+   "children_crossing",
+   "clapping_hands"
+  ],
+  "notes": "Zolaqlı: \"Artıq yolu düzgün keçməyi bilirsiniz!\""
+ }
+}

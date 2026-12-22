@@ -1,0 +1,301 @@
+{
+ "n": 29,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Göyərçin və qarışqa\" (xalq nağılı)",
+ "slug": "b29-goyercin-ve-qarisqa-4-5-yas",
+ "cover": {
+  "line1": "\"Göyərçin",
+  "line2": "və qarışqa\"",
+  "size": 44,
+  "sub": "Xalq nağılı · Kim kimə kömək etdi?",
+  "icons": [
+   "dove",
+   "ant",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "leaf_fluttering_in_wind",
+   "water_wave",
+   "handshake"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dove",
+   "open_book",
+   "leaf_fluttering_in_wind",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Göyərçin Ağca gəlir"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Kim kimə kömək etdi?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Nağılın ardıcıllığı",
+    "Dostluq və kömək",
+    "Oyun: \"Çay və yarpaq\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir, qəhrəmanları (göyərçin, qarışqa) adlandırır; hadisələrin ardıcıllığını deyir; kömək və dostluğun vacibliyini 2–4 sözlə izah edir.",
+  "materials": "Xalq nağılı kitabı, oyuncaq göyərçin və qarışqa (və ya şəkillər), yaşıl kağız yarpaqlar, mavi parça (çay), hadisə şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Nağılı kitabdakı variantla, ifadəli danışın: qarışqa çaya düşür, göyərçin ona yarpaq atır, qarışqa xilas olur; sonra qarışqa da göyərçinə kömək edir. Detalları kitabdakı mətnlə yoxlayın. Sözlük işi: kömək, xilas, dost. Təhlükəsizlik: oyunda çaya \"düşmürük\", yarpaqlara yavaş addımlayırıq."
+ },
+ "motivation": {
+  "title": "Göyərçin Ağca gəlir",
+  "sub": "O, dostunu axtarır.",
+  "scene": [
+   "dove",
+   "leaf_fluttering_in_wind",
+   "sparkles"
+  ],
+  "bubble": "Gur-gur, mən kömək etdim!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağca!\""
+   ],
+   [
+    "Göyərçin danışır",
+    "\"Bir dostum var.\""
+   ],
+   [
+    "Soruşur",
+    "\"Kim kömək etdi?\""
+   ]
+  ],
+  "teacher": "göyərçini göstərir, onun adından danışır.",
+  "child": "göyərçini salamlayır, dinləməyə hazırdır.",
+  "notes": "Müəllim: \"Göyərçin Ağca bir nağıl yadına salır. Gəlin, \"Göyərçin və qarışqa\" nağılını dinləyək.\""
+ },
+ "concept": {
+  "title": "Nağıl: \"Göyərçin və qarışqa\"",
+  "sub": "Xalq nağılı. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "ant",
+    "Qarışqa"
+   ],
+   [
+    "dove",
+    "Göyərçin"
+   ],
+   [
+    "handshake",
+    "Dostluq"
+   ]
+  ],
+  "facts": [
+   "Nağılda iki qəhrəman var",
+   "Dostlar bir-birinə kömək edir"
+  ],
+  "teacher": "nağılı ifadəli danışır, şəkilləri göstərir.",
+  "child": "dinləyir, qəhrəmanı göstərir.",
+  "notes": "Nağılı 2 dəfə danışın, ikinci dəfə şəkillərlə. Müəllim: \"Əvvəl nə oldu? Sonra nə oldu?\" Uşaqlar şəkli göstərir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağılda kimlər var?",
+    "dove"
+   ],
+   [
+    "Qarışqa hara düşdü?",
+    "water_wave"
+   ],
+   [
+    "Göyərçin nə etdi?",
+    "leaf_fluttering_in_wind"
+   ],
+   [
+    "Sən necə kömək edərdin?",
+    "handshake"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Göyərçin və qarışqa. 2) Suya, çaya. 3) Yarpaq atdı. 4) Uşaq öz fikrini deyir."
+ },
+ "more": {
+  "title": "Nağılın qəhrəmanları",
+  "sub": "Kim kimdir?",
+  "cols": [
+   [
+    "ant",
+    "Qarışqa",
+    "Kiçik və çalışqan."
+   ],
+   [
+    "dove",
+    "Göyərçin",
+    "Mehriban quş."
+   ],
+   [
+    "man",
+    "Ovçu",
+    "Quşa pislik etmək istəyir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu kimdir? Necədir?\"",
+  "child": "adlandırır, xasiyyətini deyir.",
+  "notes": "Ovçunun şəklini göstərərkən sakit danışın, qorxutmayın. Müəllim: \"Kim yaxşıdır? Kim kömək edir?\""
+ },
+ "life": {
+  "title": "Nağılın əşyaları",
+  "sub": "Nağılda nə var?",
+  "items": [
+   [
+    "ant",
+    "Qarışqa"
+   ],
+   [
+    "dove",
+    "Göyərçin"
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq"
+   ],
+   [
+    "water_wave",
+    "Çay"
+   ]
+  ],
+  "teacher": "əşyanı göstərir: \"Bu nağılda var?\"",
+  "child": "adlandırır, nağılda rolunu deyir.",
+  "notes": "Uşaqlar əşyaları sıra ilə düzür: əvvəl çay, sonra yarpaq. Həftənin teması: güllər, bitkilər."
+ },
+ "task1": {
+  "title": "Nağılın ardıcıllığı",
+  "sub": "Əvvəl nə oldu?",
+  "corner": "dove",
+  "cards": [
+   [
+    "water_wave",
+    "Əvvəl",
+    "Qarışqa suya düşdü."
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Sonra",
+    "Göyərçin yarpaq atdı."
+   ],
+   [
+    "ant",
+    "Axırda",
+    "Qarışqa göyərçinə kömək etdi."
+   ]
+  ],
+  "teacher": "şəkilləri qarışdırıb göstərir: \"Birinci hansıdır?\"",
+  "child": "şəkilləri düzür, hadisəni danışır.",
+  "notes": "Uşaqlar 3 şəkli düzür, öz sözləri ilə danışır. Səhv olsa nağılı yenidən xatırladın."
+ },
+ "task2": {
+  "title": "Dostluq və kömək",
+  "sub": "Dostlar necə olmalıdır?",
+  "corner": null,
+  "cards": [
+   [
+    "handshake",
+    "Dostluq",
+    "Birlikdə oynayırıq."
+   ],
+   [
+    "people_holding_hands",
+    "Birlik",
+    "Əl-ələ veririk."
+   ],
+   [
+    "folded_hands",
+    "Sağ ol",
+    "Köməyə təşəkkür."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Bu nəyi göstərir?\"",
+  "child": "adlandırır, öz sözü ilə izah edir.",
+  "notes": "Müəllim: \"Dostuna necə kömək edə bilərsən?\" Uşaqlar kiçik nümunə deyirlər (oyuncaq vermək, qalxmağa kömək)."
+ },
+ "game": {
+  "title": "Oyun: \"Çay və yarpaq\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "ant",
+   "leaf_fluttering_in_wind",
+   "water_wave",
+   "dove"
+  ],
+  "caption": "Uşaqlar — qarışqalar",
+  "steps": [
+   [
+    "\"Çay axır\"",
+    "Mavi parça \"çay\" olur."
+   ],
+   [
+    "\"Yarpaqla keç\"",
+    "Kağız yarpaqların üstünə addımlayırıq."
+   ],
+   [
+    "\"Göyərçin gəldi!\"",
+    "Uçuş kimi qollarla qanad edirik."
+   ]
+  ],
+  "rule": "yavaş addımlayırıq, itələmirik.",
+  "teacher": "yarpaqları düzür, hərəkəti göstərir.",
+  "child": "yarpaqla çayı keçir, dostuna kömək edir.",
+  "notes": "Yarpaqları yerə yapışdırın ki, sürüşməsin. 4–5 yarpaq yetər. Hər uşaq keçəndə dostuna əl uzadır. 2–3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Göyərçin və qarışqa\" nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Qəhrəmanları tanıdıq",
+    "ant",
+    "dove"
+   ],
+   [
+    "Hadisələri ardıcıl danışdıq",
+    "leaf_fluttering_in_wind"
+   ],
+   [
+    "Dostlara kömək edirik",
+    "handshake"
+   ]
+  ],
+  "question": "Dostuna necə kömək edərsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, nümunə deyir.",
+  "notes": "Refleksiya: \"Nağılda kim kimə kömək etdi?\" Valideynlərə: evdə nağılı uşaqdan dinləsinlər, kiçik köməyi tərifləsinlər."
+ },
+ "final": {
+  "line1": "Dost dosta",
+  "line2": "kömək edər!",
+  "chant": "\"Kömək etdim, kömək gördüm — dostluq belə möhkəmdir!\"",
+  "hero": "dove",
+  "row": [
+   "ant",
+   "handshake",
+   "clapping_hands"
+  ],
+  "notes": "Göyərçin Ağca deyir: \"Afərin! Siz də dostlarınıza kömək edirsiniz!\""
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "ice_cream_cone": {
+  "desc": "waffle cone with two colorful ice cream scoops, single object",
+  "used": [
+   "t58"
+  ]
+ },
+ "walnut": {
+  "desc": "walnut in shell with one cracked empty half shell beside it",
+  "used": [
+   "t56"
+  ]
+ }
+}

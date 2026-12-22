@@ -1,0 +1,299 @@
+{
+ "n": 20,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Maneənin üstündən və halqadan hoppanma",
+ "slug": "f20-maneenin-ustunden-ve-halqadan-hoppanma-4-5-yas",
+ "cover": {
+  "line1": "Çörək üçün",
+  "line2": "hoppanırıq!",
+  "size": 38,
+  "sub": "Cücə Pıtıq tandırın yanına gəlir!",
+  "icons": [
+   "baby_chick",
+   "tandoor_bread",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "wheat_ears",
+   "hoop",
+   "low_hurdle",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "baby_chick",
+   "light_bulb",
+   "hoop",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Cücə Pıtıq çörək axtarır"
+   ],
+   [
+    "İsinmə: \"Xəmir\"",
+    "Necə hoppanırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Halqadan və taxıl dəstəsindən",
+    "Aşağıdan yuxarı",
+    "Oyun: \"Pıtıq tandıra çatır\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayaqla yerdən 10–15 sm qalxır, alçaq maneənin üstündən hoppanır, yumşaq yerə düşür; çörəyin necə hazırlandığını xatırlayır.",
+  "materials": "hər uşağa halqa, 4 alçaq maneə (10 sm), oyuncaq cücə, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Maneələrin hündürlüyü 10 sm; yumşaq döşəkli sahə; yerə yumşaq düşürük — dizləri bükürük; yorulanı dincəldirik."
+ },
+ "motivation": {
+  "title": "Pıtıq çörək axtarır!",
+  "sub": "Çörək tandırda bişir.",
+  "scene": [
+   "baby_chick",
+   "tandoor_bread",
+   "wheat_ears"
+  ],
+  "bubble": "Cip-cip! Mənə tandıra çatmaq üçün kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pıtıq: \"Cip-cip, salam!\""
+   ],
+   [
+    "Çörəyi göstəririk",
+    "Tandır çörəyi isti və ətirlidir."
+   ],
+   [
+    "İsinirik",
+    "\"Xəmir\": çömbəl, qalx, əl çal."
+   ]
+  ],
+  "teacher": "cücəni göstərir, onun adından danışır, isinməni aparır.",
+  "child": "cücəyə salam verir, xəmir kimi qabarır.",
+  "notes": "İsinmə \"Xəmir\": çömbəlib xəmir kimi yığılırıq, yavaş-yavaş qalxıb qabarırıq, əlləri yuxarı qaldırırıq."
+ },
+ "concept": {
+  "title": "Necə hoppanırıq?",
+  "sub": "Dizlər yay kimi.",
+  "visual": [
+   [
+    "hoop",
+    "Halqa"
+   ],
+   [
+    "low_hurdle",
+    "Maneə"
+   ],
+   [
+    "girl_jumping",
+    "Hoppan"
+   ],
+   [
+    "footprints",
+    "Yumşaq enmə"
+   ]
+  ],
+  "facts": [
+   "Dizlər bükülür, qollar yelləyir",
+   "Hoppananda nəfəs veririk"
+  ],
+  "teacher": "halqadan və maneədən hoppanmağı göstərir.",
+  "child": "müəllimlə birlikdə hoppanır.",
+  "notes": "Müəllim: \"Dizləri bük, qolları yelləyib hop! Yumşaq düş — dizlər bükülü.\" 10–15 sm yüksəkliyi göstəririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Cücə nə axtarır?",
+    "baby_chick"
+   ],
+   [
+    "Çörək harada bişir?",
+    "tandoor_bread"
+   ],
+   [
+    "Hoppananda dizlər necə olur?",
+    "girl_jumping"
+   ],
+   [
+    "Yerə necə düşürük?",
+    "footprints"
+   ]
+  ],
+  "teacher": "sual verir, cavabı göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Çörək. 2) Tandırda. 3) Bükülü. 4) Yumşaq, ehtiyatla."
+ },
+ "more": {
+  "title": "Hoppanma sirləri",
+  "sub": "Yay kimi yaylanırıq.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dizlər",
+    "Yay kimi bükülü."
+   ],
+   [
+    "open_hands",
+    "Qollar",
+    "Yelləyir."
+   ],
+   [
+    "footprints",
+    "Düşmə",
+    "Yumşaq, ikisi birlikdə."
+   ]
+  ],
+  "teacher": "hər sirri göstərir.",
+  "child": "sirri göstərir, təkrar edir.",
+  "notes": "Hoppananda yalnız qarşıda boş yer olsun. Sürüşkən ayaqqabı və corab olmasın."
+ },
+ "life": {
+  "title": "Çörəyin yolu",
+  "sub": "Buğdadan çörəyə qədər.",
+  "items": [
+   [
+    "wheat_ears",
+    "Buğda"
+   ],
+   [
+    "flour_sack",
+    "Un"
+   ],
+   [
+    "dough_bowl",
+    "Xəmir"
+   ],
+   [
+    "tandoor_bread",
+    "Çörək"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Buğda çörəyə necə çevrilir?\"",
+  "child": "sevdiyini göstərir.",
+  "notes": "Tərbiyəvi an: çörəyi israf etmirik, tikə-tikə yeyirik, çörək verənə təşəkkür edirik."
+ },
+ "task1": {
+  "title": "Halqadan hoppan!",
+  "sub": "Halqanın yanında dur.",
+  "corner": "baby_chick",
+  "cards": [
+   [
+    "hoop",
+    "Halqa",
+    "Halqaya iki ayaqla hoppan."
+   ],
+   [
+    "girl_jumping",
+    "Hoppan",
+    "Yumşaq düş."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "halqaları yerə qoyur, hoppanmağı göstərir.",
+  "child": "halqadan iki ayaqla hoppanır.",
+  "notes": "Halqalar bir-birindən 40 sm uzaq olsun. Hər uşaq 3 halqadan hoppanır. Yumşaq düşməyi xatırladırıq."
+ },
+ "task2": {
+  "title": "Taxıl dəstəsinin üstündən!",
+  "sub": "Maneəyə yaxınlaş.",
+  "cards": [
+   [
+    "low_hurdle",
+    "Maneə",
+    "Üstündən hoppan."
+   ],
+   [
+    "sheaf_of_rice",
+    "Taxıl dəstəsi",
+    "Üstündən hoppan."
+   ],
+   [
+    "girl_jumping",
+    "Hop!",
+    "İki ayaqla."
+   ]
+  ],
+  "teacher": "maneəni 10 sm hündürlükdə düzür.",
+  "child": "maneənin üstündən hoppanır.",
+  "notes": "Maneə alçaq və yumşaq olsun (məsələn, bükülmüş dəsmal). Yaxından hoppanırıq, əvvəl yerdə çalışırıq. Hər uşaq 2–3 dəfə hoppanır."
+ },
+ "game": {
+  "title": "Oyun: \"Pıtıq tandıra çatır\"",
+  "sub": "Hoppanma · 3–4 dəqiqə",
+  "scene": [
+   "baby_chick",
+   "tandoor_bread",
+   "hoop",
+   "low_hurdle"
+  ],
+  "caption": "Halqalar — daşlar, maneə — taxıl dəstəsi",
+  "steps": [
+   [
+    "Yola düşürük",
+    "Halqadan halqaya hoppan."
+   ],
+   [
+    "Maneəni keçirik",
+    "Taxıl dəstəsinin üstündən."
+   ],
+   [
+    "Tandıra çatdıq",
+    "Çörək alıb təşəkkür edirik."
+   ]
+  ],
+  "rule": "növbə ilə hoppanırıq, itələmirik.",
+  "teacher": "cücə olur, çörəyi göstərir.",
+  "child": "cücə kimi hoppanır, tandıra çatır.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Hər uşaq 4–5 hoppanma edir, sonda birlikdə sayırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Halqadan hoppandıq",
+    "hoop"
+   ],
+   [
+    "Maneənin üstündən hoppandıq",
+    "low_hurdle"
+   ],
+   [
+    "Yumşaq düşdük",
+    "footprints"
+   ],
+   [
+    "Çörəyi tanıdıq",
+    "tandoor_bread"
+   ]
+  ],
+  "question": "Çörək necə hazırlanır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Xəmir dincəlir\" — uşaqlar çömbəlir, əlləri dizlərə qoyur, 3 dərin nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "cücəsən!",
+  "chant": "\"Cip-cip, hop-hop — çörək tandırdadır!\"",
+  "hero": "baby_chick",
+  "row": [
+   "tandoor_bread",
+   "hoop",
+   "clapping_hands"
+  ],
+  "notes": "Pıtıq: \"Çörək çox dadlıdır! Sağ olun, dostlar!\""
+ }
+}

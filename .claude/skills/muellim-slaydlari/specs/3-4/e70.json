@@ -1,0 +1,303 @@
+{
+ "n": 70,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Ev quşları\"",
+ "slug": "e70-ev-quslari-3-4-yas",
+ "cover": {
+  "line1": "Ev",
+  "line2": "quşları",
+  "size": 48,
+  "sub": "Hind toyuğu Lələkli həyətdəki dostlarını tanıdır!",
+  "icons": [
+   "turkey",
+   "duck",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "chicken",
+   "rooster",
+   "goose",
+   "baby_chick"
+  ],
+  "deco": "chicken_coop"
+ },
+ "plan": {
+  "icons": [
+   "turkey",
+   "light_bulb",
+   "duck",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Lələklinin həyəti"
+   ],
+   [
+    "Ev quşları",
+    "Kim üzür, kim üzmür?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ev, yoxsa çöl quşu?",
+    "Quşları sayaq",
+    "Oyun: \"Qazlar, qazlar!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ev quşlarını (toyuq, xoruz, ördək, qaz, hind toyuğu) tanıyır və adlandırır; ördəyin və qazın suda üzdüyünü bilir; ev quşlarını çöl quşlarından ayırır; ev quşlarının insana nə verdiyini deyir.",
+  "materials": "oyuncaq hind toyuğu, ev quşlarının şəkilləri, çöl quşlarının (sərçə, qaranquş) şəkilləri, mavi parça (\"gölməçə\"), lələk, yumurta, iki səbət (həyət və çöl), oyuncaq tülkü.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Martda toyuq və cücələri keçmişik — indi bütün ev quşlarını müqayisə edirik. Oyunda qaçarkən bir-birimizi itələmirik, xalçada oynayırıq."
+ },
+ "motivation": {
+  "title": "Lələklinin həyəti",
+  "sub": "Həyətdə kimlər yaşayır?",
+  "scene": [
+   "turkey",
+   "chicken_coop",
+   "sparkles"
+  ],
+  "bubble": "Hurul-hurul! Həyətimə gəlin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Lələkli: \"Hurul-hurul, salam!\""
+   ],
+   [
+    "Həyətə baxırıq",
+    "Toyuq, ördək, qaz..."
+   ],
+   [
+    "Sual",
+    "\"Hamımız quşuq — necə?\""
+   ]
+  ],
+  "teacher": "hind toyuğunu göstərir, həyət şəklini açır.",
+  "child": "\"hurul-hurul\" deyir, quşları göstərir.",
+  "notes": "Müəllim: \"Lələkli həyətdə yaşayır. Ona sahibi qulluq edir. Belə quşlara ev quşları deyirik. Gəlin, onun qonşularını tanıyaq.\""
+ },
+ "concept": {
+  "title": "Ev quşları",
+  "sub": "İnsanın yanında yaşayır.",
+  "visual": [
+   [
+    "chicken",
+    "Toyuq"
+   ],
+   [
+    "duck",
+    "Ördək"
+   ],
+   [
+    "goose",
+    "Qaz"
+   ],
+   [
+    "turkey",
+    "Hind toyuğu"
+   ]
+  ],
+  "facts": [
+   "Ev quşlarına insan qulluq edir",
+   "Onlar hində, həyətdə yaşayır"
+  ],
+  "teacher": "şəkilləri göstərir, adı və səsi deyir.",
+  "child": "adı və səsi təkrar edir.",
+  "notes": "Əsas sözlər: EV QUŞU, ÖRDƏK, QAZ, HİND TOYUĞU, HİN. Səslər: ördək — vak-vak, qaz — qa-qa, hind toyuğu — hurul-hurul."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "turkey"
+   ],
+   [
+    "Kim səhər banlayır?",
+    "rooster"
+   ],
+   [
+    "Ördək harada üzür?",
+    "duck"
+   ],
+   [
+    "Toyuq bizə nə verir?",
+    "egg"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Ördək suda üzür.\"",
+  "notes": "Cavablar: 1) Hind toyuğu Lələkli. 2) Xoruz. 3) Gölməçədə, suda. 4) Yumurta. Müqayisə: qaz böyükdür, ördək kiçikdir."
+ },
+ "more": {
+  "title": "Kim üzür, kim üzmür?",
+  "sub": "Ayaqlara baxaq.",
+  "cols": [
+   [
+    "duck",
+    "Ördək",
+    "Üzür — pəncəsi pərdəli."
+   ],
+   [
+    "goose",
+    "Qaz",
+    "Üzür — avar kimi."
+   ],
+   [
+    "chicken",
+    "Toyuq",
+    "Üzmür — torpağı eşir."
+   ]
+  ],
+  "teacher": "şəkildə ayaqları göstərir: \"Barmaqların arası bağlıdır — pərdədir.\"",
+  "child": "ovucunu açıb barmaqları birləşdirir — \"pərdə\", \"üzür\".",
+  "notes": "Söz + jest: pərdəli pəncə — barmaqları sıxıb ovucla suyu itələyirik. Toyuq suya girmir, qorxur."
+ },
+ "life": {
+  "title": "Ev quşları bizə nə verir?",
+  "sub": "Faydalı quşlar.",
+  "items": [
+   [
+    "egg",
+    "Yumurta"
+   ],
+   [
+    "feather",
+    "Lələk — yastıq üçün"
+   ],
+   [
+    "pillow",
+    "Yumşaq yastıq"
+   ],
+   [
+    "rooster",
+    "Səhər oyadır"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yastığın içində nə var?\"",
+  "child": "cavab verir, evdəki yastığını xatırlayır.",
+  "notes": "Ördək və qaz da yumurta qoyur. Ev quşlarına sahibi dən verir, su qoyur, hini təmizləyir."
+ },
+ "task1": {
+  "title": "Ev, yoxsa çöl quşu?",
+  "sub": "Həyətə, yoxsa çölə?",
+  "corner": "turkey",
+  "cards": [
+   [
+    "turkey",
+    "Hind toyuğu",
+    "Həyətə — ev quşu."
+   ],
+   [
+    "sparrow",
+    "Sərçə",
+    "Çölə — çöl quşu."
+   ],
+   [
+    "duck",
+    "Ördək",
+    "Həyətə — ev quşu."
+   ]
+  ],
+  "teacher": "iki səbət qoyur: \"Həyət\" və \"Çöl\".",
+  "child": "şəkli səbətə qoyur, cümlə deyir: \"Sərçə çöl quşudur.\"",
+  "notes": "Əlavə şəkillər: qaranquş, qaz, toyuq. Fərq: ev quşuna insan qulluq edir, çöl quşu yemini özü tapır."
+ },
+ "task2": {
+  "title": "Quşları sayaq",
+  "sub": "Gölməçədə neçə quş var?",
+  "cards": [
+   [
+    "duck",
+    "Ördəklər",
+    "Neçədir? Say."
+   ],
+   [
+    "goose",
+    "Qazlar",
+    "Neçədir? Say."
+   ],
+   [
+    "water_wave",
+    "Gölməçə",
+    "Kim çoxdur?"
+   ]
+  ],
+  "teacher": "mavi parçaya 3 ördək, 2 qaz qoyur.",
+  "child": "sayır, \"çox\", \"az\" deyir.",
+  "notes": "Cavab: 3 ördək, 2 qaz — ördək çoxdur. Sonra bir qaz gəlir: 3 qaz, 3 ördək — bərabərdir. Cavab slaydda yox, müəllimin sualındadır."
+ },
+ "game": {
+  "title": "Oyun: \"Qazlar, qazlar!\"",
+  "sub": "Danışaraq oynayırıq · 4 dəqiqə",
+  "scene": [
+   "goose",
+   "fox",
+   "chicken_coop",
+   "herb"
+  ],
+  "caption": "Uşaqlar — qazlar, müəllim — sahibə",
+  "steps": [
+   [
+    "\"Qazlar, qazlar!\"",
+    "\"Qa-qa-qa!\""
+   ],
+   [
+    "\"Yem istəyirsiniz?\"",
+    "\"Hə-hə-hə!\""
+   ],
+   [
+    "\"Onda uçun!\"",
+    "Qazlar sahibəyə gəlir; \"Tülkü!\" — evə qayıdırlar."
+   ]
+  ],
+  "rule": "sözləri birlikdə deyirik, tez addımlayırıq, itələşmirik.",
+  "teacher": "sahibə olur, dialoqu başladır, \"Tülkü!\" işarəsini verir.",
+  "child": "xorla cavab verir, qaz kimi qanad çalaraq gəlir.",
+  "notes": "Tülkü oyuncaqdır, heç kimi tutmur. Dialoqu aydın, ritmlə deyirik — nitq üçün faydalıdır. 3 dəfə oynayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Toyuq, ördək, qaz, hind toyuğu",
+    "chicken",
+    "duck"
+   ],
+   [
+    "Ördək və qaz üzür",
+    "goose",
+    "water_wave"
+   ],
+   [
+    "Ev quşu — həyətdə, çöl quşu — çöldə",
+    "goose",
+    "sparrow"
+   ],
+   [
+    "Yumurta, lələk verir",
+    "egg",
+    "feather"
+   ]
+  ],
+  "question": "Kənddə hansı ev quşunu görmüsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "quşu və onun səsini deyir.",
+  "notes": "Refleksiya: \"Kim üzür? (ördək, qaz) Sərçə ev quşudur? (yox, çöl quşudur)\""
+ },
+ "final": {
+  "line1": "Həyətimiz",
+  "line2": "şəndir!",
+  "chant": "\"Ördək — vak-vak, qaz — qa-qa, hind toyuğu — hurul-hurul!\"",
+  "hero": "turkey",
+  "row": [
+   "duck",
+   "turkey",
+   "clapping_hands"
+  ],
+  "notes": "Lələkli deyir: \"Həyətimə yenə gəlin!\" — və gölməçəyə \"üzməyə\" gedir."
+ }
+}

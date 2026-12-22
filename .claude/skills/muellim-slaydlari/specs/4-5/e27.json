@@ -1,0 +1,301 @@
+{
+ "n": 27,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Ev quşları",
+ "slug": "e27-ev-quslari-4-5-yas",
+ "cover": {
+  "line1": "Ev quşları",
+  "line2": "",
+  "size": 52,
+  "sub": "Cücə Sarıtük həyətdə dostlarını axtarır!",
+  "icons": [
+   "chicken",
+   "baby_chick",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "rooster",
+   "duck",
+   "goose",
+   "turkey"
+  ],
+  "deco": "egg"
+ },
+ "plan": {
+  "icons": [
+   "baby_chick",
+   "light_bulb",
+   "chicken",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Cücə Sarıtük gəldi"
+   ],
+   [
+    "Ev quşları kimdir?",
+    "Quşlar bizə nə verir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kim necə səs çıxarır?",
+    "Quşlara yem verək",
+    "Oyun: \"Toyuq və cücələr\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ev quşlarını (toyuq, xoruz, ördək, qaz, hind) adlandırır; səslərini təqlid edir; quşların insana verdiyi faydanı (yumurta, tük) deyir; \"Ördək üzür, toyuq quruda gəzir\" kimi müqayisə cümləsi qurur.",
+  "materials": "oyuncaq cücə (və ya şəkli), ev quşlarının şəkilləri, yumurta maketi, dən, kiçik qablar, halqalar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Quşlarla işdən sonra əllər yuyulur. Quşa toxunmaq lazım gələndə yalnız böyüklə. Bu həftə \"Quşlar\" hekayəsi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Cücə Sarıtük gəldi!",
+  "sub": "Dostları hardadır?",
+  "scene": [
+   "baby_chick",
+   "chicken",
+   "egg"
+  ],
+  "bubble": "Cik-cik! Dostlarım hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sarıtük: \"Cik-cik, salam!\""
+   ],
+   [
+    "Nə olub?",
+    "\"Həyətdə dostlarım itib.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, quşları tapaq!\""
+   ]
+  ],
+  "teacher": "cücəni göstərir, incə səslə danışır.",
+  "child": "cücəyə salam verir, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Sarıtük ev quşlarının adını bilmir. Gəlin, ona öyrədək!\""
+ },
+ "concept": {
+  "title": "Ev quşları kimdir?",
+  "sub": "Onları insan bəsləyir.",
+  "visual": [
+   [
+    "chicken",
+    "Toyuq"
+   ],
+   [
+    "rooster",
+    "Xoruz"
+   ],
+   [
+    "duck",
+    "Ördək"
+   ],
+   [
+    "goose",
+    "Qaz"
+   ]
+  ],
+  "facts": [
+   "Ev quşlarını insan bəsləyir",
+   "Quşlar həyətdə yaşayır"
+  ],
+  "teacher": "şəkli göstərir, adını deyir, səsini təqlid edir.",
+  "child": "adı deyir, səsini təkrar edir.",
+  "notes": "Əsas sözlər: TOYUQ, XOROZ, ÖRDƏK, QAZ, HİND. Nümunə: \"Ördək suda üzür.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Cücənin adı nədir?",
+    "baby_chick"
+   ],
+   [
+    "Xoruz necə banlayır?",
+    "rooster"
+   ],
+   [
+    "Ördək harada üzür?",
+    "duck"
+   ],
+   [
+    "Yumurtanı kim qoyur?",
+    "egg"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümləyə yönəldir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Sarıtük. 2) Ququlu-qu! 3) Gölməçədə, suda. 4) Toyuq."
+ },
+ "more": {
+  "title": "Quşlar bizə nə verir?",
+  "sub": "Faydalı dostlar.",
+  "cols": [
+   [
+    "egg",
+    "Yumurta",
+    "Toyuq qoyur."
+   ],
+   [
+    "feather",
+    "Tük",
+    "Qazın tükü yumşaqdır."
+   ],
+   [
+    "hatching_chick",
+    "Cücə",
+    "Yumurtadan çıxır."
+   ]
+  ],
+  "teacher": "yumurta maketini göstərir, hər fikri şəkillə izah edir.",
+  "child": "faydanı təkrar edir.",
+  "notes": "Sözlər: yumurta, tük, cücə. Qazın tükündən yastıq da doldurulur. Real yumurta gətirsəniz, ehtiyatla tutun."
+ },
+ "life": {
+  "title": "Quşlara kim baxır?",
+  "sub": "Həyətdə qayğı.",
+  "items": [
+   [
+    "man_farmer",
+    "Fermer"
+   ],
+   [
+    "chicken_coop",
+    "Quşxana"
+   ],
+   [
+    "wheat_ears",
+    "Yem"
+   ],
+   [
+    "droplet",
+    "Su"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Quşxana quşların evidir.\"",
+  "child": "şəkli adlandırır.",
+  "notes": "Uşaq deyir: \"Quşlara dən və su veririk.\" Əl yuma qaydasını xatırladın."
+ },
+ "task1": {
+  "title": "Kim necə səs çıxarır?",
+  "sub": "Quşu tap.",
+  "corner": "baby_chick",
+  "cards": [
+   [
+    "rooster",
+    "Xoruz",
+    "Ququlu-qu!"
+   ],
+   [
+    "duck",
+    "Ördək",
+    "Vaq-vaq!"
+   ],
+   [
+    "goose",
+    "Qaz",
+    "Qaq-qaq!"
+   ]
+  ],
+  "teacher": "quşun şəklini göstərir, səsi çıxarır.",
+  "child": "quşun adını və səsini deyir.",
+  "notes": "Uşaq izah edir: \"Bu ördəkdir, vaq-vaq edir.\" Növbə ilə hər kəs bir quşun səsini təqlid edir."
+ },
+ "task2": {
+  "title": "Quşlara yem verək",
+  "sub": "Kimə nə lazımdır?",
+  "cards": [
+   [
+    "wheat_ears",
+    "Dən",
+    "Toyuğa."
+   ],
+   [
+    "droplet",
+    "Su",
+    "Hamıya."
+   ],
+   [
+    "ear_of_corn",
+    "Qarğıdalı",
+    "Hində."
+   ]
+  ],
+  "teacher": "yem şəkillərini göstərir: \"Bunu kim yeyir?\"",
+  "child": "yemi quşun yanına qoyur.",
+  "notes": "Uşaq: \"Toyuq dən yeyir.\" Yem kimi yalnız dən və təmiz su göstərilir, şirniyyat və çörək verilmir."
+ },
+ "game": {
+  "title": "Oyun: \"Toyuq və cücələr\"",
+  "sub": "Quşxanaya qaç! · 4–5 dəqiqə",
+  "scene": [
+   "chicken",
+   "baby_chick",
+   "egg",
+   "chicken_coop"
+  ],
+  "caption": "Halqa — quşxana, uşaqlar — cücələr",
+  "steps": [
+   [
+    "Toyuq çağırır",
+    "\"Qod-qod, bura!\""
+   ],
+   [
+    "Cücələr qaçır",
+    "Yüngül addımla gəlirik."
+   ],
+   [
+    "Quşxanaya",
+    "Halqanın içinə dururuq."
+   ]
+  ],
+  "rule": "itələşmirik, halqaya hamı sığır.",
+  "teacher": "toyuq rolunu oynayır, halqaları qoyur.",
+  "child": "cücə kimi \"cik-cik\" deyib halqaya gəlir.",
+  "notes": "Oyunu 3 dəfə təkrar edin, toyuq rolunu uşağa verin. Sonda Sarıtük: \"Dostlarım tapıldı!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ev quşları: toyuq, xoruz, ördək, qaz",
+    "chicken",
+    "duck"
+   ],
+   [
+    "Toyuq yumurta qoyur",
+    "egg"
+   ],
+   [
+    "Quşlara dən və su veririk",
+    "wheat_ears",
+    "droplet"
+   ],
+   [
+    "Quşlar quşxanada yaşayır",
+    "chicken_coop"
+   ]
+  ],
+  "question": "Sənin ən çox sevdiyin ev quşu hansıdır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Toyuq nə verir? Ördək harada üzür?\" Evdə və ya kənddə gördüyü quşu danışmağı tapşırın."
+ },
+ "final": {
+  "line1": "Biz quşları",
+  "line2": "sevirik!",
+  "chant": "\"Toyuq, xoruz, ördək, qaz — ev quşları bizə fayda verir!\"",
+  "hero": "baby_chick",
+  "row": [
+   "chicken",
+   "egg",
+   "clapping_hands"
+  ],
+  "notes": "Sarıtük sevinir: \"Cik-cik! Dostlarımı tapdım!\""
+ }
+}

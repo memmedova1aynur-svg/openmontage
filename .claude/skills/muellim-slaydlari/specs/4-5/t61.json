@@ -1,0 +1,301 @@
+{
+ "n": 61,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Neft daşları\" (rəsm)",
+ "slug": "t61-neft-dashlari-resm-4-5-yas",
+ "cover": {
+  "line1": "Neft daşları",
+  "line2": "dənizdə",
+  "size": 44,
+  "sub": "Suitisi Sulu dənizi çəkir!",
+  "icons": [
+   "seal",
+   "oil_rocks_platform",
+   "oil_tanker",
+   "girl"
+  ],
+  "row": [
+   "water_wave",
+   "oil_derrick",
+   "ship",
+   "blue_square"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "seal",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Suitisi Sulu dənizdə"
+   ],
+   [
+    "Neft daşları nədir?",
+    "Necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dənizi çək",
+    "Platforma və qüllə",
+    "Oyun: \"Gəmi neft daşlarına\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Xəzər dənizində neft daşlarını çəkir: mavi dəniz, platforma, neft qülləsi və gəmi; \"dəniz\", \"platforma\", \"qüllə\", \"neft\" sözlərini işlədir.",
+  "materials": "albom vərəqləri, mavi, boz, qara, qırmızı karandaşlar və ya guaş, fırça, su qabı, salfet; Neft daşları şəkli, oyuncaq suitisi, mavi parça (dəniz), kiçik oyuncaq gəmi.",
+  "notes": "Həftənin mövzusu: «Neftimiz sərvətlərimiz». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Qeyd: neft dənizin altından çıxarılır, Neft daşları Xəzər dənizindədir. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; oyunda itələmirik, məsafə saxlayırıq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Suitisi Sulu dənizdə",
+  "sub": "Dənizin ortasında nə var?",
+  "scene": [
+   "seal",
+   "oil_rocks_platform",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Sulu. Dənizin ortasında böyük bir şəhər var! Onu çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sulu ilə əl çalırıq."
+   ],
+   [
+    "Dəniz dalğalanır",
+    "Mavi parçanı yelləyirik."
+   ],
+   [
+    "Neft daşlarını çəkək!",
+    "Sulu şəkil görmək istəyir."
+   ]
+  ],
+  "teacher": "suitisini və mavi parçanı göstərir.",
+  "child": "Suluya salam verir, \"çəkək\" deyir.",
+  "notes": "Müəllim: \"Xəzər dənizində neft daşları var. Orada insanlar neft çıxarır.\""
+ },
+ "concept": {
+  "title": "Neft daşları nədir?",
+  "sub": "Dənizdə qurulmuş platforma.",
+  "visual": [
+   [
+    "oil_rocks_platform",
+    "Neft daşları"
+   ],
+   [
+    "oil_derrick",
+    "Neft qülləsi"
+   ],
+   [
+    "water_wave",
+    "Xəzər dənizi"
+   ],
+   [
+    "oil_tanker",
+    "Neft gəmisi"
+   ]
+  ],
+  "facts": [
+   "Platforma dənizdədir",
+   "Qüllə hündürdür"
+  ],
+  "teacher": "şəkli göstərir, hissələri barmağı ilə izləyir.",
+  "child": "göstərir: \"dəniz\", \"qüllə\".",
+  "notes": "Əsas sözlər: NEFT, PLATFORMA, QÜLLƏ, DƏNİZ, GƏMİ. Neft qara, yağlı mayedir; ona \"qara qızıl\" da deyirlər."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "oil_rocks_platform"
+   ],
+   [
+    "Platforma harada durur?",
+    "water_wave"
+   ],
+   [
+    "Neftı hansı gəmi aparır?",
+    "oil_tanker"
+   ],
+   [
+    "Dənizi hansı rənglə çəkirik?",
+    "blue_square"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Neft daşları. 2) Dənizdə. 3) Neft gəmisi. 4) Mavi rənglə."
+ },
+ "more": {
+  "title": "Necə çəkirik?",
+  "sub": "Dəniz → platforma → qüllə.",
+  "cols": [
+   [
+    "water_wave",
+    "1. Dəniz",
+    "Mavi dalğalı xətlər."
+   ],
+   [
+    "oil_rocks_platform",
+    "2. Platforma",
+    "Boz uzun düzbucaq."
+   ],
+   [
+    "oil_derrick",
+    "3. Qüllə",
+    "Üstündə üçbucaq qüllə."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım çəkir, hər hissəni adlandırır.",
+  "child": "barmağı ilə havada dalğa çəkir.",
+  "notes": "Platformanı \"dənizdə dayanan böyük masa\" kimi izah edin. Qüllənin üstünə qırmızı işıq qoymaq olar. Üçbucağı birlikdə göstərin."
+ },
+ "life": {
+  "title": "Dənizdə daha nə var?",
+  "sub": "Xəzərin sakinləri.",
+  "items": [
+   [
+    "seal",
+    "Suitisi"
+   ],
+   [
+    "ship",
+    "Gəmi"
+   ],
+   [
+    "fish",
+    "Balıq"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Suitisi Xəzərdə yaşayır.\"",
+  "child": "adını deyir, rəngini göstərir.",
+  "notes": "Soruşun: \"Dənizdə kim yaşayır? Gəmi nə daşıyır?\""
+ },
+ "task1": {
+  "title": "Dənizi çək",
+  "sub": "Mavi dalğalı xətlər.",
+  "corner": "water_wave",
+  "cards": [
+   [
+    "blue_crayon",
+    "Mavi karandaş",
+    "Üç barmaqla tut."
+   ],
+   [
+    "water_wave",
+    "Dalğa xətti",
+    "Soldan sağa."
+   ],
+   [
+    "sparkles",
+    "Dəniz oldu!",
+    "Vərəqin alt hissəsi."
+   ]
+  ],
+  "teacher": "vərəqin altında dalğalı xətlər çəkir: \"Dəniz dalğalanır!\"",
+  "child": "mavi karandaşla dalğalı xətlər çəkir.",
+  "notes": "Dəniz vərəqin yarısını tutsun. Uşaq yavaş çəksin, ağ yer qalmasın."
+ },
+ "task2": {
+  "title": "Platforma və qüllə",
+  "sub": "Bir platforma, bir qüllə.",
+  "cards": [
+   [
+    "blue_square",
+    "Dəniz fonu",
+    "Platforma suyun üstündə."
+   ],
+   [
+    "oil_rocks_platform",
+    "Platforma",
+    "Boz düzbucaq çək."
+   ],
+   [
+    "oil_derrick",
+    "Qüllə",
+    "Üstündə üçbucaq qüllə."
+   ]
+  ],
+  "teacher": "nümunəni göstərir, rəngləri paylayır.",
+  "child": "1–2 platforma və qüllə çəkir, gəmi əlavə edir.",
+  "notes": "Kim bacarırsa, kiçik gəmi də çəksin. Platformanın ayaqları suyun içinə düşür. Rəngləyəndə kənardan çıxmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Gəmi neft daşlarına\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "oil_tanker",
+   "oil_rocks_platform",
+   "ship",
+   "water_wave"
+  ],
+  "caption": "Mavi parça — dəniz, halqa — neft daşları, uşaqlar — gəmilər",
+  "steps": [
+   [
+    "\"Gəmilər üzür\"",
+    "Qollar açıq, yavaş gedirik."
+   ],
+   [
+    "\"Dalğa!\"",
+    "Əlimizi dalğa kimi yelləyirik."
+   ],
+   [
+    "\"Platformaya çatdıq\"",
+    "Halqanın yanında dayanırıq."
+   ]
+  ],
+  "rule": "itələmirik, bir-birimizə toxunmadan gedirik.",
+  "teacher": "yerə halqa qoyur, \"dalğa\" və \"dayan\" deyir.",
+  "child": "gəmi kimi gedir, işarədə dayanır.",
+  "notes": "Məsafə 4–5 metr. Sonda soruşun: \"Neft daşları harada durur?\" Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Neft daşları dənizdədir",
+    "oil_rocks_platform"
+   ],
+   [
+    "Dənizi mavi rənglə çəkdik",
+    "water_wave"
+   ],
+   [
+    "Neft gəmisi neft aparır",
+    "oil_tanker"
+   ],
+   [
+    "Suitisi Sulu şəkli bəyəndi",
+    "seal",
+    "clapping_hands"
+   ]
+  ],
+  "question": "Sənin neft daşların nə ilə çəkilib?",
+  "teacher": "rəsmləri sərgiyə qoyur.",
+  "child": "rəsmini göstərir: \"dəniz, qüllə\".",
+  "notes": "Sərgi: \"Neft daşları\". Uşaq rəsmində dəniz, platforma və qüllə göstərsin."
+ },
+ "final": {
+  "line1": "Dəniz, qüllə —",
+  "line2": "neft daşları!",
+  "chant": "\"Xəzər dalğalanır, neft daşları dayanır, gəmi üzür, uşaq çəkir!\"",
+  "hero": "oil_rocks_platform",
+  "row": [
+   "seal",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Suitisi Sulu: \"Mənim dənizim çox gözəldir, sağ olun!\""
+ }
+}

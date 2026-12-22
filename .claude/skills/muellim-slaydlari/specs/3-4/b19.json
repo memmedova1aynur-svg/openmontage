@@ -1,0 +1,301 @@
+{
+ "n": 19,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Qızıl balıq\" nağılı (Vüqar Haqverdiyev)",
+ "slug": "b19-qizil-baliq-3-4-yas",
+ "cover": {
+  "line1": "\"Qızıl",
+  "line2": "balıq\"",
+  "size": 48,
+  "sub": "Vüqar Haqverdiyev · Xərçəng Qısqac dənizdən gəldi!",
+  "icons": [
+   "goldfish",
+   "crab",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "water_wave",
+   "fish",
+   "spiral_shell"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "crab",
+   "open_book",
+   "goldfish",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xərçəng Qısqacın sualı"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Balıq necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Akvariuma balıq",
+    "Canlı — cansız",
+    "Oyun: \"Balıqlar və tor\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir, qəhrəmanları adlandırır; balığın suda yaşadığını, onun quyruğu və üzgəcləri olduğunu deyir; canlını cansızdan fərqləndirir; suallara 2–4 sözlə cavab verir.",
+  "materials": "Vüqar Haqverdiyevin \"Qızıl balıq\" nağılı olan kitab, oyuncaq xərçəng, balıq şəkilləri, mavi parça (su), kağız akvarium, canlı və cansız əşya şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılın mətnini kitabdan oxuyun; burada süjet verilmir, cavabları kitabdakı mətnə görə yoxlayın. Sözlük işi: üzgəc, pulcuq, akvarium. Qrupda akvarium varsa, balıqları müşahidə edin; suya əl salmırıq, yemi yalnız müəllim verir."
+ },
+ "motivation": {
+  "title": "Xərçəng Qısqacın sualı",
+  "sub": "Dostunu axtarır.",
+  "scene": [
+   "crab",
+   "water_wave",
+   "sparkles"
+  ],
+  "bubble": "Qızıl balığı gördünüz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qısqac!\""
+   ],
+   [
+    "Xərçəng axtarır",
+    "\"Dostum qızıl balıq hanı?\""
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, nağıldan öyrənək!\""
+   ]
+  ],
+  "teacher": "xərçəngi göstərir, onun adından danışır.",
+  "child": "xərçəngi salamlayır, \"balıq\" sözünü deyir.",
+  "notes": "Müəllim: \"Qısqac qızıl balıq haqqında eşidib. Gəlin, yazıçı Vüqar Haqverdiyevin \"Qızıl balıq\" nağılını dinləyək.\""
+ },
+ "concept": {
+  "title": "Nağıl: \"Qızıl balıq\"",
+  "sub": "Vüqar Haqverdiyev. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "goldfish",
+    "Qızıl balıq"
+   ],
+   [
+    "water_wave",
+    "Su"
+   ],
+   [
+    "thinking_face",
+    "Nə oldu?"
+   ]
+  ],
+  "facts": [
+   "Nağılın qəhrəmanı — qızıl balıq",
+   "Balıq suda yaşayır"
+  ],
+  "teacher": "nağılı kitabdan ifadəli oxuyur, şəkilləri göstərir.",
+  "child": "dinləyir, qızıl balığı göstərir.",
+  "notes": "Nağılı 2 dəfə oxuyun. Sonra kitabdakı şəkillər üzrə soruşun: \"Nağılda kim var? Nə baş verdi? Sonda nə oldu?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağıl kim haqqındadır?",
+    "goldfish"
+   ],
+   [
+    "Balıq harada yaşayır?",
+    "water_wave"
+   ],
+   [
+    "Nağılda daha kim var?",
+    "open_book"
+   ],
+   [
+    "Balıq necə üzür?",
+    "fish"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qızıl balıq haqqında. 2) Suda. 3) Kitabdakı mətnə görə. 4) Quyruğu və üzgəcləri ilə."
+ },
+ "more": {
+  "title": "Balıq necədir?",
+  "sub": "Balığın bədəni.",
+  "cols": [
+   [
+    "fish",
+    "Quyruq",
+    "Balığı irəli itələyir."
+   ],
+   [
+    "tropical_fish",
+    "Üzgəclər",
+    "Üzməyə kömək edir."
+   ],
+   [
+    "goldfish",
+    "Pulcuqlar",
+    "Parıldayır."
+   ]
+  ],
+  "teacher": "balığın şəklində hissələri göstərir.",
+  "child": "hissəni göstərir, adını təkrar edir.",
+  "notes": "Fakt: balıq suda nəfəs alır, sudan çıxsa yaşaya bilməz. Söz + jest: ovucları birləşdirib \"balıq\" kimi üzdürürük."
+ },
+ "life": {
+  "title": "Canlı və cansız",
+  "sub": "Kim böyüyür, yeyir, nəfəs alır?",
+  "items": [
+   [
+    "fish",
+    "Balıq — canlı"
+   ],
+   [
+    "cat",
+    "Pişik — canlı"
+   ],
+   [
+    "rock",
+    "Daş — cansız"
+   ],
+   [
+    "toy_cube",
+    "Kub — cansız"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Balıq yeyir? Böyüyür? — Canlıdır!\"",
+  "child": "şəklə baxıb \"canlı\" və ya \"cansız\" deyir.",
+  "notes": "Həftənin teması: \"Balıqlar suda yaşayır\", \"Canlı və cansız təbiət\". Sadə qayda: canlı yeyir, böyüyür, nəfəs alır."
+ },
+ "task1": {
+  "title": "Akvariuma balıq",
+  "sub": "Kim suda yaşayır?",
+  "corner": "crab",
+  "cards": [
+   [
+    "fish",
+    "Balıq",
+    "Akvariuma!"
+   ],
+   [
+    "spiral_shell",
+    "Balıqqulağı",
+    "Akvariuma!"
+   ],
+   [
+    "dog",
+    "It",
+    "Suya yox!"
+   ]
+  ],
+  "teacher": "kağız akvariumu lövhəyə qoyur, şəkilləri paylayır.",
+  "child": "suda yaşayanı akvariuma qoyur, adını deyir.",
+  "notes": "Akvariuma 3 balıq qoyulanda birlikdə sayın: \"bir, iki, üç\". Uşaq səhv etsə, soruşun: \"İt suda yaşaya bilər?\""
+ },
+ "task2": {
+  "title": "Balığa qayğı",
+  "sub": "Akvarium qaydaları.",
+  "cards": [
+   [
+    "fish",
+    "Bax",
+    "Balıqları izləyirik."
+   ],
+   [
+    "prohibited",
+    "Əl salma",
+    "Suya əl salmırıq."
+   ],
+   [
+    "teacher",
+    "Yem",
+    "Yemi müəllim verir."
+   ]
+  ],
+  "teacher": "qaydaları şəkillərlə izah edir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Qrupda akvarium varsa, uşaqlar balıqları sayır və rəngini deyir. Akvarium şüşəsini döymürük — balıq qorxur."
+ },
+ "game": {
+  "title": "Oyun: \"Balıqlar və tor\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "goldfish",
+   "fish",
+   "water_wave",
+   "crab"
+  ],
+  "caption": "Uşaqlar — balıqlar, iki uşaq — tor",
+  "steps": [
+   [
+    "\"Balıqlar üzür!\"",
+    "Qolları yelləyib yavaş \"üzürük\"."
+   ],
+   [
+    "\"Tor gəlir!\"",
+    "İki uşaq əl-ələ verib qövs olur."
+   ],
+   [
+    "\"Torun altından!\"",
+    "Əyilib altından keçirik."
+   ]
+  ],
+  "rule": "tələsmirik, əyiləndə başımızı qoruyuruq.",
+  "teacher": "siqnal verir, \"tor\" olan uşaqları seçir.",
+  "child": "balıq kimi \"üzür\", torun altından keçir.",
+  "notes": "Tor heç kimi tutmur — balıqlar sadəcə altından keçir. 3 dəfə təkrar edin, \"tor\" rolunu dəyişin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Qızıl balıq\" nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Balıq suda yaşayır",
+    "goldfish",
+    "water_wave"
+   ],
+   [
+    "Balığın quyruğu, üzgəcləri var",
+    "fish"
+   ],
+   [
+    "Canlını cansızdan ayırdıq",
+    "cat",
+    "rock"
+   ]
+  ],
+  "question": "Balıq harada yaşayır?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, əlləri ilə \"balıq\" üzdürür.",
+  "notes": "Refleksiya: \"Nağıl kim haqqında idi? Balıq canlıdır?\" Valideynlərə: nağılı evdə oxusunlar, akvarium və ya gölməçədə balıqlara birlikdə baxsınlar."
+ },
+ "final": {
+  "line1": "Balıq suda,",
+  "line2": "biz qayğıda!",
+  "chant": "\"Qızıl balıq, üz, üz — suda üz, yorulma!\"",
+  "hero": "goldfish",
+  "row": [
+   "crab",
+   "water_wave",
+   "clapping_hands"
+  ],
+  "notes": "Xərçəng Qısqac deyir: \"Sağ olun! İndi qızıl balığı tanıyıram!\""
+ }
+}

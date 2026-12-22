@@ -1,0 +1,304 @@
+{
+ "n": 23,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "3 dairəsində sadə riyazi əməliyyatlar",
+ "slug": "r23-3-dairesinde-sade-riyazi-emeliyyatlar-3-4-yas",
+ "cover": {
+  "line1": "3 dairəsində",
+  "line2": "əməliyyatlar",
+  "size": 42,
+  "sub": "Tülkü Xına meşədə sayır!",
+  "icons": [
+   "fox",
+   "lady_beetle",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3",
+   "leaf_fluttering_in_wind"
+  ],
+  "deco": "evergreen_tree"
+ },
+ "plan": {
+  "icons": [
+   "fox",
+   "light_bulb",
+   "lady_beetle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xına meşədən gəldi"
+   ],
+   [
+    "Bir də gəldi — üç",
+    "Biri getdi — iki",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Parabüzənlər",
+    "Qarışqalar",
+    "Oyun: \"Arılar və gül\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3 dairəsində sadə əməliyyat aparır: ikiyə bir əlavə edəndə üç olur, üçdən biri gedəndə iki qalır; \"neçə oldu?\", \"neçə qaldı?\" suallarına cavab verir; nəticəni rəqəm kartı ilə göstərir; meşə heyvanlarını və həşəratları adlandırır.",
+  "materials": "oyuncaq tülkü, kağızdan parabüzənlər və qarışqalar (hər uşağa 3), yaşıl kağız yarpaqlar, 1, 2, 3 rəqəm kartları, kağız güllər (oyun üçün), meşə heyvanları şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər əməliyyatı əvvəl əşya ilə göstəririk, sonra kartı qoyuruq. Təhlükəsizlik: real həşəratları əllə tutmuruq — arı sanca bilər; kağız fiqurları ağıza almırıq; oyunda \"uçanda\" bir-birimizə dəymirik."
+ },
+ "motivation": {
+  "title": "Tülkü Xına meşədən gəldi!",
+  "sub": "Meşədə kimlər yaşayır?",
+  "scene": [
+   "fox",
+   "evergreen_tree",
+   "lady_beetle"
+  ],
+  "bubble": "Yarpağımda böcəklər var!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Xına!\""
+   ],
+   [
+    "Yarpağa baxırıq",
+    "Üstündə parabüzənlər."
+   ],
+   [
+    "Sayırıq",
+    "\"Neçədir? Bir də gəldi!\""
+   ]
+  ],
+  "teacher": "tülkünü göstərir, yarpağa iki parabüzən qoyur.",
+  "child": "sayır, üçüncü böcəyin gəlişini izləyir.",
+  "notes": "Müəllim: \"Meşədə ayı, tülkü, canavar yaşayır. Yerdə və yarpaqlarda isə balaca həşəratlar. Xına onları saymaq istəyir — kömək edək!\""
+ },
+ "concept": {
+  "title": "Bir də gəldi — üç oldu",
+  "sub": "Əlavə edirik.",
+  "corner": "fox",
+  "visual": [
+   [
+    "keycap_2",
+    "İki böcək"
+   ],
+   [
+    "lady_beetle",
+    "Bir də uçdu"
+   ],
+   [
+    "keycap_3",
+    "Oldu üç"
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaqda"
+   ]
+  ],
+  "facts": [
+   "İkiyə bir əlavə et — üç",
+   "Üçdən biri getsə — iki"
+  ],
+  "teacher": "yarpağa iki böcək qoyur, sonra bir də: \"Neçə oldu?\"",
+  "child": "sayır, 3 kartını göstərir.",
+  "notes": "Əsas sözlər: ƏLAVƏ ETDİK, GETDİ, OLDU, QALDI. \"Gəldi\" — artdı, \"getdi\" — azaldı."
+ },
+ "dialog": {
+  "q": [
+   [
+    "İki böcəyə bir böcək gəldi. Neçə oldu?",
+    "lady_beetle"
+   ],
+   [
+    "Üç qarışqadan biri getdi. Neçə qaldı?",
+    "ant"
+   ],
+   [
+    "Meşədə kim yaşayır?",
+    "evergreen_tree"
+   ],
+   [
+    "Arı nə edir?",
+    "honeybee"
+   ]
+  ],
+  "teacher": "sual verir, fiqurlarla göstərir.",
+  "child": "sayır, cavab verir.",
+  "notes": "Cavablar: 1) Üç. 2) İki. 3) Ayı, tülkü, canavar, dələ. 4) Uçur, bal toplayır."
+ },
+ "more": {
+  "title": "Biri getdi — iki qaldı",
+  "sub": "Azaldırıq.",
+  "cols": [
+   [
+    "keycap_3",
+    "Üç qarışqa",
+    "Yolda üç qarışqa."
+   ],
+   [
+    "ant",
+    "Biri getdi",
+    "Bir qarışqa yuvaya qaçdı."
+   ],
+   [
+    "keycap_2",
+    "İki qaldı",
+    "Yolda iki qarışqa qaldı."
+   ]
+  ],
+  "teacher": "üç qarışqadan birini \"yuvaya\" aparır, soruşur.",
+  "child": "qalanları sayır, 2 kartını göstərir.",
+  "notes": "Bir neçə dəfə təkrar edin. Uşaq özü qarışqanı yuvaya aparsın və desin: \"Üç idi, biri getdi, iki qaldı.\""
+ },
+ "life": {
+  "title": "Meşə heyvanları",
+  "sub": "Xınanın qonşuları.",
+  "items": [
+   [
+    "bear",
+    "Ayı"
+   ],
+   [
+    "wolf",
+    "Canavar"
+   ],
+   [
+    "squirrel",
+    "Dələ"
+   ],
+   [
+    "hedgehog",
+    "Kirpi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, adlarını soruşur.",
+  "child": "adını deyir, səsini təqlid edir.",
+  "notes": "Soruşun: \"Bunlardan üçünü say. Biri qaçdı — neçə qaldı?\" Kartı çevirib yoxlayın."
+ },
+ "task1": {
+  "title": "Parabüzənlər",
+  "sub": "Yarpağa böcək qoy.",
+  "corner": "lady_beetle",
+  "cards": [
+   [
+    "keycap_2",
+    "İki böcək qoy",
+    "\"Bir, iki.\""
+   ],
+   [
+    "lady_beetle",
+    "Bir də qoy",
+    "Böcək uçub gəldi."
+   ],
+   [
+    "keycap_3",
+    "Neçə oldu?",
+    "Kartı qoy."
+   ]
+  ],
+  "teacher": "hər uşağa yarpaq və 3 böcək verir, tapşırıq deyir.",
+  "child": "böcəkləri qoyur, sayır, 3 kartını qoyur.",
+  "notes": "Cavab: üç. Sonra əksinə: \"Bir böcək uçdu — neçə qaldı?\" Cavab: iki."
+ },
+ "task2": {
+  "title": "Qarışqalar",
+  "sub": "Biri yuvaya getdi.",
+  "cards": [
+   [
+    "keycap_3",
+    "Üç qarışqa",
+    "Yolda düz."
+   ],
+   [
+    "hole",
+    "Yuva",
+    "Birini yuvaya apar."
+   ],
+   [
+    "keycap_2",
+    "Neçə qaldı?",
+    "Kartı qoy."
+   ]
+  ],
+  "teacher": "tapşırıq verir: \"Üç qarışqa düz. Biri yuvaya getsin.\"",
+  "child": "birini aparır, qalanları sayır, 2 kartını qoyur.",
+  "notes": "Cavab: iki qaldı. Həşəratları qoruyuruq: qarışqa yuvasını dağıtmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Arılar və gül\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "honeybee",
+   "hibiscus",
+   "fox",
+   "child"
+  ],
+  "caption": "Uşaqlar — arılar, yerdə güllər",
+  "steps": [
+   [
+    "Arılar uçur",
+    "\"Vız-vız\" deyib uçuruq."
+   ],
+   [
+    "\"Gülə qon!\"",
+    "Bir gülə üç arı qonur."
+   ],
+   [
+    "\"Biri uçdu!\"",
+    "Neçə arı qaldı? Sayırıq."
+   ]
+  ],
+  "rule": "yavaş \"uçuruq\", gülün yanında itələmirik.",
+  "teacher": "siqnal verir, gülə qonan arıları saydırır.",
+  "child": "\"uçur\", qonur, sayır, cavab verir.",
+  "notes": "Hər güldə 3 arı olsun. \"Biri uçdu\" deyəndə bir uşaq uçub gedir — qalanlar sayır: iki. 3–4 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İkiyə bir — üç",
+    "keycap_2",
+    "keycap_3"
+   ],
+   [
+    "Üçdən biri getdi — iki",
+    "keycap_3",
+    "keycap_2"
+   ],
+   [
+    "Böcəkləri, qarışqaları saydıq",
+    "lady_beetle",
+    "ant"
+   ],
+   [
+    "Meşədə heyvanlar yaşayır",
+    "fox",
+    "bear"
+   ]
+  ],
+  "question": "Üç arıdan biri uçsa, neçə qalar?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, kartı göstərir.",
+  "notes": "Refleksiya cavabı: iki. Valideynlərə: gəzintidə daşları, yarpaqları 3-ə qədər sayıb \"biri getdi\" oyununu oynasınlar."
+ },
+ "final": {
+  "line1": "Gəldi, getdi —",
+  "line2": "sayıram!",
+  "chant": "\"İki böcək, bir də böcək — üç böcək yarpaqda!\"",
+  "hero": "fox",
+  "row": [
+   "lady_beetle",
+   "ant",
+   "honeybee"
+  ],
+  "notes": "Tülkü Xına deyir: \"Sağ olun! İndi meşədə hamını saya bilirəm!\""
+ }
+}

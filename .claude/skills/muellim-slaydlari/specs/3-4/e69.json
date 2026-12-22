@@ -1,0 +1,300 @@
+{
+ "n": 69,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Çöl quşları (qaranquş, sərçə)\"",
+ "slug": "e69-col-quslari-3-4-yas",
+ "cover": {
+  "line1": "Çöl quşları",
+  "line2": "qaranquş, sərçə",
+  "size": 42,
+  "sub": "Sağsağan Ağyaxa xəbər gətirdi!",
+  "icons": [
+   "magpie",
+   "sparrow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "swallow_bird",
+   "nest_with_eggs",
+   "feather",
+   "bird_feeder"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "magpie",
+   "light_bulb",
+   "swallow_bird",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağyaxanın xəbəri"
+   ],
+   [
+    "Sərçə və qaranquş",
+    "Quşun bədəni",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Sərçə, yoxsa qaranquş?",
+    "Quşlara kömək",
+    "Oyun: \"Qaranquşlar yuva qurur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq sərçəni və qaranquşu tanıyır, xarici görünüşünü (rəng, ölçü, quyruq) müqayisə edir; sərçənin qışda bizimlə qaldığını, qaranquşun yazda isti ölkələrdən qayıtdığını bilir; quşların yuvasını dağıtmamağı, onlara qayğı göstərməyi öyrənir.",
+  "materials": "oyuncaq sağsağan (və ya şəkli), sərçə və qaranquş şəkilləri, lələk, yuva şəkli, quş yemliyi (kartondan), dən (yalnız müəllimin əlində), halqa (\"yuva\"), yumşaq toplar (\"palçıq\").",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Bu həftə \"Quş zəhməti\" hekayəsini oxuyuruq. Yuvaya əl vurmuruq, quş balasını götürmürük. Dəni ağıza almırıq. Oyunda yavaş \"uçuruq\" — bir-birimizə toxunmadan."
+ },
+ "motivation": {
+  "title": "Ağyaxanın xəbəri",
+  "sub": "Qaranquş uzaqdan qayıdır.",
+  "scene": [
+   "magpie",
+   "swallow_bird",
+   "sun"
+  ],
+  "bubble": "Çaq-çaq! Qaranquş qayıdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağyaxa: \"Çaq-çaq, salam!\""
+   ],
+   [
+    "Xəbəri eşidirik",
+    "\"Qaranquş isti ölkədən qayıdır!\""
+   ],
+   [
+    "Göyə baxırıq",
+    "\"Bax, uçur!\""
+   ]
+  ],
+  "teacher": "sağsağanı göstərir, sonra qaranquş şəklini \"uçuraraq\" gətirir.",
+  "child": "\"çaq-çaq\" deyir, qaranquşu salamlayır.",
+  "notes": "Müəllim: \"Sağsağan hər xəbəri bilir. Qışda sərçə bizimlə qaldı, qaranquş isə isti ölkəyə uçmuşdu. İndi yazdır — o qayıdır! Gəlin, iki quşu tanıyaq.\""
+ },
+ "concept": {
+  "title": "Sərçə və qaranquş",
+  "sub": "İki çöl quşu.",
+  "visual": [
+   [
+    "sparrow",
+    "Sərçə"
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş"
+   ],
+   [
+    "nest_with_eggs",
+    "Yuva"
+   ],
+   [
+    "feather",
+    "Lələk"
+   ]
+  ],
+  "facts": [
+   "Sərçə qışda da bizimlə qalır",
+   "Qaranquş payızda uçub gedir, yazda qayıdır"
+  ],
+  "teacher": "şəkilləri göstərir, adlarını deyir.",
+  "child": "adları təkrar edir, quşu göstərir.",
+  "notes": "Əsas sözlər: ÇÖL QUŞU, SƏRÇƏ, QARANQUŞ, YUVA, LƏLƏK, DİMDİK. Çöl quşlarına insan qulluq etmir — onlar özləri yem tapır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "magpie"
+   ],
+   [
+    "Sərçə nə yeyir?",
+    "sheaf_of_rice"
+   ],
+   [
+    "Qaranquşun quyruğu necədir?",
+    "swallow_bird"
+   ],
+   [
+    "Quşun bədəni nə ilə örtülüb?",
+    "feather"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Sərçə dən yeyir.\"",
+  "notes": "Cavablar: 1) Sağsağan Ağyaxa. 2) Dən, qurd, ovuntu. 3) Uzun, iki ucludur — qayçı kimi. 4) Lələklə."
+ },
+ "more": {
+  "title": "Quşun bədəni",
+  "sub": "Hər quşun nəyi var?",
+  "cols": [
+   [
+    "feather",
+    "Lələk",
+    "Bədəni isti saxlayır."
+   ],
+   [
+    "wing",
+    "Qanad",
+    "Uçmaq üçün."
+   ],
+   [
+    "bird",
+    "Dimdik",
+    "Yem dənləyir."
+   ]
+  ],
+  "teacher": "şəkildə hissələri göstərir, lələyi uşaqlara ötürür.",
+  "child": "lələyə toxunur, hissəni adlandırır.",
+  "notes": "Söz + jest: qanad — qolları açıb çırpırıq; dimdik — barmaqları birləşdirib \"dənləyirik\". Lələk yüngüldür — üfürürük, uçur!"
+ },
+ "life": {
+  "title": "Fərqləri tapaq",
+  "sub": "Sərçə və qaranquş necədir?",
+  "items": [
+   [
+    "sparrow",
+    "Sərçə — boz, balaca"
+   ],
+   [
+    "swallow_bird",
+    "Qaranquş — qara-ağ"
+   ],
+   [
+    "house",
+    "Qaranquşun yuvası — damın altında"
+   ],
+   [
+    "deciduous_tree",
+    "Sərçə ağacda, kolda"
+   ]
+  ],
+  "teacher": "iki quşu yan-yana qoyur, soruşur: \"Hansı boz, hansı qara?\"",
+  "child": "fərqi deyir: \"Sərçə boz, qaranquş qara.\"",
+  "notes": "Qaranquş yuvasını palçıqdan qurur. Sərçə yerdə hoppanaraq gəzir, qaranquş havada uçaraq milçək tutur."
+ },
+ "task1": {
+  "title": "Sərçə, yoxsa qaranquş?",
+  "sub": "Əlamətə görə tap.",
+  "corner": "magpie",
+  "cards": [
+   [
+    "sheaf_of_rice",
+    "Dən dənləyir",
+    "Sərçə."
+   ],
+   [
+    "swallow_bird",
+    "Quyruğu iki ucludur",
+    "Qaranquş."
+   ],
+   [
+    "snowflake",
+    "Qışda bizimlə qalır",
+    "Sərçə."
+   ]
+  ],
+  "teacher": "əlaməti deyir: \"Kim qışda bizimlə qalır?\"",
+  "child": "quşun şəklini qaldırır, cümlə ilə cavab verir.",
+  "notes": "Hər uşaq bir əlaməti tapır. Hekayəni xatırlayırıq: quşlar yuva qurmaq üçün çox çalışır — bu, \"quş zəhmətidir\"."
+ },
+ "task2": {
+  "title": "Quşlara kömək",
+  "sub": "Qayğıkeş dost oluruq.",
+  "cards": [
+   [
+    "bird_feeder",
+    "Yemlik",
+    "Böyüklə asırıq."
+   ],
+   [
+    "droplet",
+    "Su qabı",
+    "İsti gündə su."
+   ],
+   [
+    "nest_with_eggs",
+    "Yuvaya toxunmuruq",
+    "Uzaqdan baxırıq."
+   ]
+  ],
+  "teacher": "karton yemliyi göstərir, dəni özü tökür.",
+  "child": "qaydanı təkrar edir, yemliyi asmağa kömək edir.",
+  "notes": "Yemliyi gəzintidə ağaca asırıq. Yuvadan quş balası düşsə, ona toxunmuruq — böyüyə deyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Qaranquşlar yuva qurur\"",
+  "sub": "Palçıqdan yuva! · 4 dəqiqə",
+  "scene": [
+   "swallow_bird",
+   "nest_with_eggs",
+   "house",
+   "sun"
+  ],
+  "caption": "Halqa — yuva, yumşaq toplar — \"palçıq\"",
+  "steps": [
+   [
+    "Qaranquşlar uçur",
+    "Qanad çalıb yavaş \"uçuruq\"."
+   ],
+   [
+    "\"Palçıq\" götür",
+    "Bir yumşaq top götür."
+   ],
+   [
+    "Yuvaya qoy",
+    "Halqaya qoy, sayaq: 1, 2, 3."
+   ]
+  ],
+  "rule": "bir dəfəyə bir top aparırıq, uçanda toxunmuruq.",
+  "teacher": "topları otağa səpir, yuvada sayır.",
+  "child": "qaranquş kimi uçur, \"palçığı\" yuvaya gətirir.",
+  "notes": "Qaranquş yuvasını palçıqdan, evin damının altında qurur. Sonda yuva dolur: \"Qaranquşun evi hazırdır!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Sərçə — boz, balaca, cik-cik",
+    "sparrow"
+   ],
+   [
+    "Qaranquş yazda qayıdır",
+    "swallow_bird"
+   ],
+   [
+    "Quşun lələyi, qanadı, dimdiyi var",
+    "feather",
+    "wing"
+   ],
+   [
+    "Quşlara qayğı göstəririk",
+    "bird_feeder"
+   ]
+  ],
+  "question": "Gəzintidə hansı quşu görmüsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "quşu və nə etdiyini deyir.",
+  "notes": "Refleksiya: \"Kim qışda bizimlə qaldı? (sərçə) Kim yazda qayıtdı? (qaranquş)\" Gəzintidə quşları müşahidə edəcəyik."
+ },
+ "final": {
+  "line1": "Quşlar",
+  "line2": "bizim dostumuz!",
+  "chant": "\"Sərçə — cik-cik, qaranquş — vıjj, hamısı uçur göydə!\"",
+  "hero": "magpie",
+  "row": [
+   "swallow_bird",
+   "nest_with_eggs",
+   "clapping_hands"
+  ],
+  "notes": "Ağyaxa və qaranquş uşaqlara təşəkkür edir: \"Yemlik üçün sağ olun!\""
+ }
+}

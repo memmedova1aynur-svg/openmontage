@@ -1,0 +1,303 @@
+{
+ "n": 51,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Kartondan quş evi\" (quraşdırma)",
+ "slug": "t51-kartondan-qus-evi-quras-3-4-yas",
+ "cover": {
+  "line1": "Kartondan",
+  "line2": "quş evi",
+  "size": 46,
+  "sub": "Quşcuq Cikcik yazda yuva axtarır!",
+  "icons": [
+   "bird",
+   "birdhouse",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "package",
+   "glue_stick",
+   "wooden_stick",
+   "colored_paper"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "bird",
+   "light_bulb",
+   "birdhouse",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Cikcikin evi yoxdur"
+   ],
+   [
+    "Quş evi necədir?",
+    "Quş evini necə qururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Hissələri tanı",
+    "Quş evi qur",
+    "Oyun: \"Quşlar və yuvalar\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq quş evinin hissələrini (ev, dam, deşik, oturacaq) adlandırır; hazır karton qutunun üstünə qatlanmış dam yapışdırır; deşiyin altına çubuq (oturacaq) taxır; evi rəngli kağız parçaları ilə bəzəyir; yazda quşların qayıtdığını deyir.",
+  "materials": "kiçik karton qutular (süd və ya şirə qutusu, ön tərəfində müəllimin açdığı dəyirmi deşik və altında çubuq üçün kiçik deşik), ortadan qatlanmış karton dam, qısa taxta çubuqlar, rəngli kağız parçaları, yapışqan qələm və PVA, salfet; oyuncaq quş, quş evi şəkli.",
+  "notes": "Həftənin mövzusu: «Toyuqlar və cücələr / Mən yolu ehtiyatla keçirəm». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Deşikləri və damı müəllim əvvəlcədən hazırlayır. Damı yapışdıranda 5-ə qədər sayıb basırıq — yaxşı yapışsın. Hazır quş evlərini ağaca böyüklər asır. Təhlükəsizlik: çubuğu ağıza almırıq, yoldaşa tuşlamırıq; yapışqanlı əllə gözə toxunmuruq; masada sakit işləyirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Cikcikin evi yoxdur",
+  "sub": "Quşlar yazda qayıdır.",
+  "scene": [
+   "bird",
+   "deciduous_tree",
+   "sparkles"
+  ],
+  "bubble": "Cik-cik! Salam, balalar! Mən Quşcuq Cikcikəm. İsti ölkələrdən qayıtdım, amma evim yoxdur! Mənə ev qurarsınız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Quş kimi qanad çalırıq."
+   ],
+   [
+    "Yaz gəldi",
+    "Quşlar oxuyur."
+   ],
+   [
+    "Ev lazımdır",
+    "Qutudan quraq!"
+   ]
+  ],
+  "teacher": "oyuncaq quşu ağac şəklinin budağına qoyur.",
+  "child": "quşla salamlaşır, \"cik-cik\" deyir.",
+  "notes": "Müəllim: \"Yazda quşlar balalarını yuvada böyüdür. İnsanlar onlara quş evi qurub ağaca asır.\""
+ },
+ "concept": {
+  "title": "Quş evi necədir?",
+  "sub": "Ev, dam, deşik, oturacaq.",
+  "visual": [
+   [
+    "birdhouse",
+    "Quş evi"
+   ],
+   [
+    "package",
+    "Qutu — ev"
+   ],
+   [
+    "hole",
+    "Deşik — qapı"
+   ],
+   [
+    "wooden_stick",
+    "Oturacaq"
+   ]
+  ],
+  "facts": [
+   "Quş deşikdən içəri girir",
+   "Dam yağışdan qoruyur"
+  ],
+  "teacher": "quş evinin şəklində hissələri göstərir.",
+  "child": "hissələri göstərir, adını təkrar edir.",
+  "notes": "Əsas sözlər: QUŞ EVİ, DAM, DEŞİK, OTURACAQ, YAZ. Quş evini hündürə, ağaca asırlar — pişik çatmasın.",
+  "corner": "bird"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "bird"
+   ],
+   [
+    "Quş evi nədən düzəlir?",
+    "package"
+   ],
+   [
+    "Quş evə haradan girir?",
+    "hole"
+   ],
+   [
+    "Quş evini harada asırlar?",
+    "deciduous_tree"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Quş. 2) Kartondan, taxtadan. 3) Deşikdən. 4) Ağacda. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Quş evini necə qururuq?",
+  "sub": "Dam — oturacaq — bəzək.",
+  "cols": [
+   [
+    "package",
+    "1. Dam",
+    "Qatlanmış damı üstə yapışdır."
+   ],
+   [
+    "wooden_stick",
+    "2. Oturacaq",
+    "Çubuğu kiçik deşiyə tax."
+   ],
+   [
+    "colored_paper",
+    "3. Bəzək",
+    "Rəngli parçalar yapışdır."
+   ]
+  ],
+  "teacher": "nümunədə addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, damı əlləri ilə \"daxma\" kimi göstərir.",
+  "notes": "Damın iki tərəfi qutunun iki yanına düşür. Çubuğu taxanda müəllim qutunu tutur."
+ },
+ "life": {
+  "title": "Kimin evi haradadır?",
+  "sub": "Hər kəsin öz evi var.",
+  "items": [
+   [
+    "nest_with_eggs",
+    "Quş — yuvada"
+   ],
+   [
+    "chicken_coop",
+    "Toyuq — hində"
+   ],
+   [
+    "dog",
+    "İt — itxanada"
+   ],
+   [
+    "house",
+    "Biz — evdə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Toyuq hində, quş yuvada yaşayır.\"",
+  "child": "şəklə baxır, \"kim harada yaşayır\" deyir.",
+  "notes": "Bu həftə toyuq və cücələrdən danışırıq — soruşun: \"Cücələr harada yaşayır?\""
+ },
+ "task1": {
+  "title": "Hissələri tanı",
+  "sub": "Dam, deşik, oturacaq.",
+  "corner": "birdhouse",
+  "cards": [
+   [
+    "package",
+    "Qutu",
+    "Ev olacaq."
+   ],
+   [
+    "hole",
+    "Deşik",
+    "Barmağını göstər."
+   ],
+   [
+    "wooden_stick",
+    "Çubuq",
+    "Oturacaq."
+   ]
+  ],
+  "teacher": "hissələri bir-bir göstərib adını deyir.",
+  "child": "hissəni əlinə alır, adını deyir.",
+  "notes": "Çubuqları yalnız stolda işlədirik, ucu ilə oynamırıq."
+ },
+ "task2": {
+  "title": "Quş evi qur",
+  "sub": "Cikcikə yeni ev.",
+  "corner": "bird",
+  "cards": [
+   [
+    "glue_stick",
+    "Damı yapışdır",
+    "Bir, iki, üç, dörd, beş — bas."
+   ],
+   [
+    "wooden_stick",
+    "Oturacaq",
+    "Çubuğu tax."
+   ],
+   [
+    "bird",
+    "Ev hazır!",
+    "Quşu oturt."
+   ]
+  ],
+  "teacher": "qutuları paylayır, yapışqanı göstərir, çubuğu taxmağa kömək edir.",
+  "child": "dam yapışdırır, çubuq taxır, evi bəzəyir, quşu oturacağa qoyur.",
+  "notes": "Hazır evləri birlikdə həyətdə ağaca asmaq olar (böyüklər asır). Evin içinə bir az dən qoyun."
+ },
+ "game": {
+  "title": "Oyun: \"Quşlar və yuvalar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "bird",
+   "birdhouse",
+   "deciduous_tree",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — quşlar, halqalar — evlər",
+  "steps": [
+   [
+    "\"Quşlar uçur!\"",
+    "Qolları yelləyib yüngül qaçırıq."
+   ],
+   [
+    "\"Yağış yağır!\"",
+    "Hərə öz evinə (halqaya) qaçır."
+   ],
+   [
+    "\"Günəş çıxdı!\"",
+    "Yenə uçuruq."
+   ]
+  ],
+  "rule": "bir halqada bir-iki quş; itələmirik.",
+  "teacher": "yağış və günəş kartlarını qaldırır.",
+  "child": "\"uçur\", işarəyə görə evə girir.",
+  "notes": "Halqaları döşəməyə geniş düzün. 2–3 dəfə təkrarlayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yazda quşlar qayıdır",
+    "bird"
+   ],
+   [
+    "Quş evinin damı, deşiyi var",
+    "birdhouse"
+   ],
+   [
+    "Dam yapışdırdıq, çubuq taxdıq",
+    "glue_stick",
+    "wooden_stick"
+   ],
+   [
+    "Cikcikin evi oldu",
+    "nest_with_eggs"
+   ]
+  ],
+  "question": "Sənin quş evinin damı hansı rəngdədir?",
+  "teacher": "quş evlərini sərgiyə düzür, hər uşağı adı ilə tərifləyir.",
+  "child": "öz evini göstərir, hissələrini deyir.",
+  "notes": "Sərgi: \"Quş şəhərciyi\". Valideynlərə: gəzintidə ağaclarda quş yuvası axtarsınlar."
+ },
+ "final": {
+  "line1": "Cik-cik —",
+  "line2": "ev hazırdır!",
+  "chant": "\"Qutu ev, karton dam — quşcuğa yuva tam!\"",
+  "hero": "bird",
+  "row": [
+   "birdhouse",
+   "glue_stick",
+   "clapping_hands"
+  ],
+  "notes": "Quşcuq Cikcik deyir: \"Cik-cik! Sağ olun, indi balalarım üçün evim var!\""
+ }
+}

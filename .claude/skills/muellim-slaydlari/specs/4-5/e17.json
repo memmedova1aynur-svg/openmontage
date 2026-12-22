@@ -1,0 +1,300 @@
+{
+ "n": 17,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Zəfər tarixi",
+ "slug": "e17-zefer-tarixi-4-5-yas",
+ "cover": {
+  "line1": "Zəfər",
+  "line2": "tarixi",
+  "size": 52,
+  "sub": "8 Noyabr — Zəfər Günü!",
+  "icons": [
+   "azerbaijan_flag",
+   "eagle",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "soldier_azerbaijan",
+   "azerbaijan_flag_45",
+   "two_hearts",
+   "trophy"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "eagle",
+   "light_bulb",
+   "azerbaijan_flag",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qartal Şahin gəlir"
+   ],
+   [
+    "8 Noyabr nədir?",
+    "Əsgərlərimiz",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bayraq düzək",
+    "Təşəkkür kartı",
+    "Oyun: \"Bayrağı yüksəklərə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 8 Noyabrın Zəfər Günü olduğunu, əsgərlərimizin Vətəni qoruduğunu bilir; bayrağın rənglərini deyir; \"Mən Vətənimi sevirəm\" və \"Zəfər Günü mübarək!\" cümlələrini qurur.",
+  "materials": "oyuncaq qartal (və ya şəkli), Azərbaycan bayrağı, əsgər şəkli, xəritə şəkli, 3 rəngli kağız zolaqlar, qırmızı ürək kağızı.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Mövzu sadə və hörmətli tonda, müharibənin detalları olmadan, uşaq səviyyəsində izah edilir. Bu həftə \"Zirvələrdə dalğalanan bayrağım\" şeiri ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Qartal Şahin bayraq gətirib",
+  "sub": "Bu gün xüsusi gündür.",
+  "scene": [
+   "eagle",
+   "azerbaijan_flag",
+   "azerbaijan_flag_45"
+  ],
+  "bubble": "Bayram günü!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şahin: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Bayraq",
+    "\"Bu bizim bayrağımızdır.\""
+   ],
+   [
+    "Sual",
+    "\"Bu gün hansı gündür?\""
+   ]
+  ],
+  "teacher": "qartalı və bayrağı göstərir, hörmətli tonda danışır.",
+  "child": "bayrağa baxır, rənglərini deyir.",
+  "notes": "Müəllim: \"8 Noyabr bizim ölkəmiz üçün çox əziz bir gündür. Bu gün Zəfər Günüdür.\""
+ },
+ "concept": {
+  "title": "Zəfər Günü",
+  "sub": "8 Noyabr.",
+  "visual": [
+   [
+    "azerbaijan_flag",
+    "Bayraq"
+   ],
+   [
+    "soldier_azerbaijan",
+    "Əsgər"
+   ],
+   [
+    "mountain",
+    "Qarabağ"
+   ],
+   [
+    "two_hearts",
+    "Sevinc"
+   ]
+  ],
+  "facts": [
+   "Əsgərlərimiz Vətənimizi qorudu",
+   "8 Noyabr — Zəfər Günüdür"
+  ],
+  "teacher": "şəkilləri göstərir, hər birini sadə cümlə ilə izah edir.",
+  "child": "şəkli adlandırır, \"Zəfər Günü mübarək\" deyir.",
+  "notes": "Əsas sözlər: ZƏFƏR, BAYRAQ, ƏSGƏR, VƏTƏN. Sadə izah: Azərbaycan öz torpaqlarını azad etdi, buna görə xalq sevinir. Siyasi şərhsiz, sadə danışılır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Zəfər Günü nə vaxtdır?",
+    "calendar"
+   ],
+   [
+    "Bayrağın rəngləri hansılardır?",
+    "azerbaijan_flag"
+   ],
+   [
+    "Əsgərlər nə edir?",
+    "soldier_azerbaijan"
+   ],
+   [
+    "Biz Vətəni necə sevirik?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, uşağın cavabını cümləyə tamamlayır.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) 8 Noyabr. 2) Mavi, qırmızı, yaşıl. 3) Vətəni qoruyur. 4) Yaxşı oxuyuruq, bayrağı sevirik, böyüklərə hörmət edirik."
+ },
+ "more": {
+  "title": "Bayrağımız",
+  "sub": "Üç rəng.",
+  "cols": [
+   [
+    "blue_square",
+    "Mavi",
+    "Göy kimi."
+   ],
+   [
+    "red_square",
+    "Qırmızı",
+    "Alma kimi."
+   ],
+   [
+    "green_square",
+    "Yaşıl",
+    "Çəmən kimi."
+   ]
+  ],
+  "teacher": "bayraqdakı rəngləri göstərir, hörmətlə tutur.",
+  "child": "rəngləri sıra ilə deyir.",
+  "notes": "Bayrağın rənglərinin ardıcıllığı: yuxarıdan mavi, qırmızı, yaşıl. Ortada ay-ulduz var. Bayrağı yerə qoymuruq, ona hörmət edirik."
+ },
+ "life": {
+  "title": "Sevinc günü",
+  "sub": "Xalq sevinir.",
+  "items": [
+   [
+    "girl",
+    "Qız"
+   ],
+   [
+    "boy",
+    "Oğlan"
+   ],
+   [
+    "old_man",
+    "Baba"
+   ],
+   [
+    "old_woman",
+    "Nənə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Hamı necə sevinir?\"",
+  "child": "şəkli adlandırır, \"sevinirik\" deyir.",
+  "notes": "Nənə və babalar bayrağı, uşaqlar şeir deyir. Cümlə: \"Biz Zəfər Gününü bayram edirik.\""
+ },
+ "task1": {
+  "title": "Bayraq düzək",
+  "sub": "Üç zolaq.",
+  "corner": "eagle",
+  "cards": [
+   [
+    "blue_square",
+    "Mavi zolaq",
+    "Yuxarıda."
+   ],
+   [
+    "red_square",
+    "Qırmızı zolaq",
+    "Ortada."
+   ],
+   [
+    "green_square",
+    "Yaşıl zolaq",
+    "Aşağıda."
+   ]
+  ],
+  "teacher": "zolaqları göstərir: \"Birinci hansı rəngdir?\"",
+  "child": "zolaqları düzgün sırayla düzür.",
+  "notes": "Hazır kağız zolaqlar verilir. Uşaqlar mavi, qırmızı, yaşıl ardıcıllığı ilə yapışdırır. Sonda bayraqları divara asırıq."
+ },
+ "task2": {
+  "title": "Təşəkkür kartı",
+  "sub": "Əsgərlərimizə.",
+  "cards": [
+   [
+    "red_heart",
+    "Ürək",
+    "Qırmızı kağızdan."
+   ],
+   [
+    "wrapped_gift",
+    "Kart",
+    "Şəkil çək."
+   ],
+   [
+    "tulip",
+    "Gül",
+    "Gül çək."
+   ]
+  ],
+  "teacher": "nümunə kartı göstərir: \"Əsgərə nə yazaq?\"",
+  "child": "kartı bəzəyir, \"Sağ ol, əsgər\" deyir.",
+  "notes": "Uşaq ürək çəkir və ya yapışdırır. Cümlə: \"Sağ olun, əsgərlərimiz!\" Kart sərgi üçün asılır."
+ },
+ "game": {
+  "title": "Oyun: \"Bayrağı yüksəklərə\"",
+  "sub": "Bayraq yuxarı! · 4 dəqiqə",
+  "scene": [
+   "azerbaijan_flag",
+   "eagle",
+   "mountain",
+   "azerbaijan_flag_45"
+  ],
+  "caption": "Uşaqlar sıra ilə bayraq tutur",
+  "steps": [
+   [
+    "Sıraya düz",
+    "Bir-birinin ardınca dayanırıq."
+   ],
+   [
+    "Əl qaldır",
+    "\"Yaşasın Azərbaycan!\""
+   ],
+   [
+    "Bayraq tut",
+    "Növbə ilə qaldırırıq."
+   ]
+  ],
+  "rule": "bayrağı yerə atmırıq, hörmətlə tuturuq.",
+  "teacher": "komandanı verir, sıranı yoxlayır.",
+  "child": "növbə ilə bayraq tutur, sözləri təkrar edir.",
+  "notes": "Bayraq kiçik və təhlükəsizdir. Şahin: \"Bayraq göydə hamıdan yüksəkdir!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "8 Noyabr — Zəfər Günüdür",
+    "calendar",
+    "trophy"
+   ],
+   [
+    "Əsgərlər Vətəni qoruyur",
+    "soldier_azerbaijan"
+   ],
+   [
+    "Bayrağın üç rəngi var",
+    "azerbaijan_flag"
+   ],
+   [
+    "Vətəni sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən Vətənini necə sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Zəfər Günü nə vaxtdır? Bayraq neçə rənglidir?\" Şahin: \"Mən sizinlə fəxr edirəm!\""
+ },
+ "final": {
+  "line1": "Zəfər Günü",
+  "line2": "mübarək!",
+  "chant": "\"Yaşasın Azərbaycan! Zəfər Günü mübarək!\"",
+  "hero": "azerbaijan_flag",
+  "row": [
+   "eagle",
+   "trophy",
+   "clapping_hands"
+  ],
+  "notes": "Şahin: \"Bayrağımız hər zaman yüksəkdə olsun!\""
+ }
+}

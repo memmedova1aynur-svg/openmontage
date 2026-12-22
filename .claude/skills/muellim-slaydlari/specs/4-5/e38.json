@@ -1,0 +1,300 @@
+{
+ "n": 38,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "20 Yanvar şəhidləri",
+ "slug": "e38-20-yanvar-sehidleri-4-5-yas",
+ "cover": {
+  "line1": "20 Yanvar",
+  "line2": "şəhidləri",
+  "size": 46,
+  "sub": "Ayıcıq Boz qəhrəmanlar haqqında soruşur",
+  "icons": [
+   "teddy_bear",
+   "carnation",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "azerbaijan_flag_45",
+   "carnation",
+   "red_heart",
+   "open_book"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "carnation",
+   "red_heart"
+  ],
+  "stages": [
+   [
+    "Ayıcıq Boz sual verir"
+   ],
+   [
+    "Şəhid kimdir?",
+    "Şəhidlər xiyabanı",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bayrağın rəngləri",
+    "Hörmət göstərək",
+    "Oyun: \"Bayrağı yığ\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şəhidlərin Vətən üçün canını verən insanlar olduğunu bilir; onlara hörmətlə yanaşır (sağ ol deyir, qərənfil qoyur, sakit olur); bayrağın rənglərini (göy, qırmızı, yaşıl) sıralayır; \"şəhid\", \"qəhrəman\", \"xiyaban\" sözlərini işlədir.",
+  "materials": "oyuncaq ayıcıq, Şəhidlər xiyabanı şəkli (qərənfillər, bayraqlar), kağız qərənfillər, göy-qırmızı-yaşıl kağız zolaqlar, bayraq şəkli.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Həftənin mövzusu: «20 Yanvar». Real şəxs şəkli və ağır təfərrüat göstərilmir. Sadə izah kifayətdir: \"Şəhid — Vətən üçün canını verən insandır\". Uşaq kədərlənsə, sakitcə dəstəkləyin. Kağız zolaqları ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Ayıcıq Boz soruşur",
+  "sub": "Xiyabanda niyə qərənfillər var?",
+  "scene": [
+   "teddy_bear",
+   "carnation",
+   "azerbaijan_flag_45"
+  ],
+  "bubble": "Bu güllər kimin üçündür?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Boz: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Sual verir",
+    "\"Güllər kimin üçündür?\""
+   ],
+   [
+    "Cavab axtarırıq",
+    "\"Gəlin, öyrənək.\""
+   ]
+  ],
+  "teacher": "ayıcığı və xiyaban şəklini göstərir, maraqla soruşur.",
+  "child": "şəklə baxır, nə gördüyünü deyir.",
+  "notes": "Müəllim: \"Boz yolda çoxlu qərənfil və bayraq görüb. Bu, Şəhidlər xiyabanıdır. Gəlin, orada kimlər yad edilir, öyrənək.\""
+ },
+ "concept": {
+  "title": "Şəhid kimdir?",
+  "sub": "Vətən üçün qəhrəmanlar.",
+  "corner": "carnation",
+  "visual": [
+   [
+    "azerbaijan_flag_45",
+    "Vətən"
+   ],
+   [
+    "red_heart",
+    "Sevgi"
+   ],
+   [
+    "carnation",
+    "Xatirə"
+   ],
+   [
+    "folded_hands",
+    "Hörmət"
+   ]
+  ],
+  "facts": [
+   "Şəhid Vətən üçün canını verən insandır",
+   "Biz onları unutmuruq"
+  ],
+  "teacher": "sözləri göstərir, sadə cümləylə izah edir.",
+  "child": "sözü təkrar edir, \"şəhid\" sözünü deyir.",
+  "notes": "Əsas sözlər: ŞƏHİD, QƏHRƏMAN, XİYABAN, XATİRƏ. Cümlə: \"Şəhidlər Vətəni sevirdilər.\" Şəhidlər xiyabanı Bakıdadır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şəhid kimdir?",
+    "red_heart"
+   ],
+   [
+    "Xiyabanda nə var?",
+    "carnation"
+   ],
+   [
+    "Onlara nə deyirik?",
+    "folded_hands"
+   ],
+   [
+    "Vətəni necə sevirik?",
+    "azerbaijan_flag_45"
+   ]
+  ],
+  "teacher": "sual verir, uşağı cümlə ilə cavab verməyə yönəldir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Vətən üçün canını verən insan. 2) Qərənfillər və bayraqlar. 3) \"Sağ olun!\" 4) Öyrənirik, dostlaşırıq, Vətəni qoruyuruq."
+ },
+ "more": {
+  "title": "Xiyabanda nə edirik?",
+  "sub": "Hörmətlə davranırıq.",
+  "cols": [
+   [
+    "carnation",
+    "Gül qoyuruq",
+    "Yavaşca qoyuruq."
+   ],
+   [
+    "folded_hands",
+    "Sakit dururuq",
+    "Bir az susuruq."
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayrağa baxırıq",
+    "Vətəni xatırlayırıq."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Xiyabanda hörmətlə dayanırıq.\"",
+  "child": "hərəkəti göstərir: gül qoyur, sakit durur.",
+  "notes": "Xiyabanda qaçmırıq, bağırmırıq, güllərə basmırıq, əşya atmırıq. Böyüklərlə gedirik."
+ },
+ "life": {
+  "title": "Minnətdarıq",
+  "sub": "Kimlərlə birlikdəyik?",
+  "items": [
+   [
+    "azerbaijan_flag_45",
+    "Vətən"
+   ],
+   [
+    "people_hugging",
+    "Ailə"
+   ],
+   [
+    "child",
+    "Uşaqlar"
+   ],
+   [
+    "school",
+    "Məktəb"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Biz Vətənimizdə sülh içində yaşayırıq.\"",
+  "child": "şəkli adlandırır, \"Sağ olun!\" deyir.",
+  "notes": "Uşaq deyir: \"Mən Vətəni, ailəmi, bağçamı sevirəm.\" Minnətdarlıq sözləri: sağ olun, təşəkkür edirik."
+ },
+ "task1": {
+  "title": "Bayrağın rəngləri",
+  "sub": "Yuxarıdan aşağı.",
+  "corner": "azerbaijan_flag_45",
+  "cards": [
+   [
+    "blue_square",
+    "Göy",
+    "Yuxarıda göy zolaq."
+   ],
+   [
+    "red_square",
+    "Qırmızı",
+    "Ortada qırmızı zolaq."
+   ],
+   [
+    "green_square",
+    "Yaşıl",
+    "Aşağıda yaşıl zolaq."
+   ]
+  ],
+  "teacher": "bayrağı göstərir, rəngləri sıra ilə deyir.",
+  "child": "rəngləri sıra ilə deyir: \"Göy, qırmızı, yaşıl.\"",
+  "notes": "Bayrağın ortasında ay və səkkizgüşəli ulduz var. Rəngləri uşaqlarla jestlə (yuxarı, orta, aşağı) təkrar edin."
+ },
+ "task2": {
+  "title": "Hörmət necə göstərilir?",
+  "sub": "Hansı düzdür?",
+  "cards": [
+   [
+    "carnation",
+    "Gül qoy",
+    "Yavaşca, iki əllə."
+   ],
+   [
+    "folded_hands",
+    "Sakit dur",
+    "Susuruq."
+   ],
+   [
+    "red_heart",
+    "Sağ ol de",
+    "Hörmətlə de."
+   ]
+  ],
+  "teacher": "vəziyyət deyir: \"Xiyabana gəldik, nə edirik?\"",
+  "child": "düz davranışı seçir.",
+  "notes": "Uşaq deyir: \"Mən sakit dururam, çünki hörmət edirəm.\" Kağız qərənfilləri məcməyiyə qoyuruq."
+ },
+ "game": {
+  "title": "Oyun: \"Bayrağı yığ\"",
+  "sub": "Zolaqlardan bayraq düzəlt! · 4–5 dəqiqə",
+  "scene": [
+   "blue_square",
+   "red_square",
+   "green_square",
+   "azerbaijan_flag_45"
+  ],
+  "caption": "Üç rəngli zolaq, boş bayraq çərçivəsi",
+  "steps": [
+   [
+    "Zolağı götür",
+    "Bir rəng seç."
+   ],
+   [
+    "Yerinə qoy",
+    "Göy, qırmızı, yaşıl."
+   ],
+   [
+    "Bayrağa bax",
+    "\"Bayraq hazırdır!\""
+   ]
+  ],
+  "rule": "zolaqları yuxarıdan aşağı düzürük, yırtmırıq.",
+  "teacher": "zolaqları paylayır, rəngi adlandırmağı xahiş edir.",
+  "child": "zolağı seçir, yerinə qoyur, adını deyir.",
+  "notes": "Hər uşaq bir zolaq qoyur, 2–3 dəfə təkrar. Sonda birlikdə: \"Göy, qırmızı, yaşıl — bayrağımız!\" Ayıcıq Boz sevinir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Şəhid Vətən üçün canını verib",
+    "red_heart"
+   ],
+   [
+    "Xatirəni qərənfillə yad edirik",
+    "carnation"
+   ],
+   [
+    "Bayraq: göy, qırmızı, yaşıl",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Hörmətlə davranırıq",
+    "folded_hands"
+   ]
+  ],
+  "question": "Şəhidlərə nə deyirik?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Şəhid kimdir? Xiyabanda nə edirik? Bayrağın rəngləri hansılardır?\" Uşaqdan \"Sağ olun, qəhrəmanlar!\" demək xahiş olunur."
+ },
+ "final": {
+  "line1": "Biz qəhrəmanları",
+  "line2": "unutmuruq!",
+  "chant": "\"Sağ olun, qəhrəmanlar! Vətən sizi unutmur!\"",
+  "hero": "azerbaijan_flag_45",
+  "row": [
+   "carnation",
+   "red_heart",
+   "folded_hands"
+  ],
+  "notes": "Boz deyir: \"İndi bilirəm, güllər qəhrəmanlar üçündür. Sağ olun, uşaqlar!\""
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "n": 22,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "3 ədədi və rəqəmi",
+ "slug": "r22-3-ededi-ve-reqemi-3-4-yas",
+ "cover": {
+  "line1": "3 ədədi",
+  "line2": "və rəqəmi",
+  "size": 46,
+  "sub": "Kloun Şənbaş sirkə dəvət edir!",
+  "icons": [
+   "clown_face",
+   "circus_tent",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3",
+   "balloon"
+  ],
+  "deco": "confetti_ball"
+ },
+ "plan": {
+  "icons": [
+   "clown_face",
+   "light_bulb",
+   "keycap_3",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şənbaşın sirki"
+   ],
+   [
+    "İki, bir də — üç",
+    "3 rəqəmi",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Üç şar",
+    "Heyvanxanada",
+    "Oyun: \"Kloun nə etdi?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki əşyaya bir əşya əlavə edərək 3 əmələ gəldiyini görür; 3 rəqəmini tanıyır, 1 və 2 rəqəmindən fərqləndirir; 3 əşyanı sayıb götürür; səsləri və hərəkətləri 3 dəfə təkrar edir.",
+  "materials": "oyuncaq kloun və ya kloun papağı, 3 şar, 3 top, 1, 2, 3 rəqəm kartları, heyvan oyuncaqları (fil, şir, ayı), zəng, \"sirk\" arenası (halqa və ya xalça).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər dəfə: \"İki idi, bir də gəldi — oldu üç.\" Təhlükəsizlik: şarları dişləmirik, partlayan şarın parçalarını ağıza almırıq; oyunda hoppanarkən yumşaq düşürük."
+ },
+ "motivation": {
+  "title": "Kloun Şənbaş gəldi!",
+  "sub": "Sirk başlayır!",
+  "scene": [
+   "clown_face",
+   "circus_tent",
+   "balloon"
+  ],
+  "bubble": "Gəlin, sirkə!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Şənbaş!\""
+   ],
+   [
+    "Şarlara baxırıq",
+    "Klounun əlində şarlar var."
+   ],
+   [
+    "Sayırıq",
+    "\"Bir, iki... bir də gəldi!\""
+   ]
+  ],
+  "teacher": "kloun papağını taxır, iki şar göstərir, sonra üçüncünü çıxarır.",
+  "child": "alqışlayır, şarları sayır.",
+  "notes": "Müəllim: \"Sirkdə kloun, akrobatlar, heyvanlar çıxış edir. Şənbaş bizə yeni rəqəm gətirib. Gəlin, tanış olaq!\""
+ },
+ "concept": {
+  "title": "İki, bir də — üç",
+  "sub": "İki əşyaya bir əşya əlavə edirik.",
+  "corner": "clown_face",
+  "visual": [
+   [
+    "keycap_2",
+    "İki şar"
+   ],
+   [
+    "balloon",
+    "Bir də gəldi"
+   ],
+   [
+    "keycap_3",
+    "Oldu üç"
+   ],
+   [
+    "person_juggling",
+    "Üç top"
+   ]
+  ],
+  "facts": [
+   "İki və bir — üç",
+   "Üç ikidən çoxdur"
+  ],
+  "teacher": "iki topa bir top əlavə edir, sayır: \"Bir, iki, üç!\"",
+  "child": "sayır, üç barmağını göstərir.",
+  "notes": "Əsas sözlər: ÜÇ, 3 RƏQƏMİ, BİR DƏ GƏLDİ. 3 rəqəmini iki qövsə — \"iki dalğaya\" bənzədin, havada çəkin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Klounda neçə şar var?",
+    "balloon"
+   ],
+   [
+    "Bu hansı rəqəmdir?",
+    "keycap_3"
+   ],
+   [
+    "Üç çoxdur, yoxsa iki?",
+    "keycap_2"
+   ],
+   [
+    "Sirkdə kim çıxış edir?",
+    "circus_tent"
+   ]
+  ],
+  "teacher": "sual verir, kartları və şarları göstərir.",
+  "child": "sayır, cavab verir.",
+  "notes": "Cavablar: 1) Üç. 2) Üç, 3 rəqəmi. 3) Üç çoxdur. 4) Kloun, akrobat, heyvanlar."
+ },
+ "more": {
+  "title": "Sirkdə nə var?",
+  "sub": "Hər şeydən üç.",
+  "cols": [
+   [
+    "person_juggling",
+    "Kloun",
+    "Üç topu havaya atır."
+   ],
+   [
+    "elephant",
+    "Fil",
+    "Üç dəfə xortumunu qaldırır."
+   ],
+   [
+    "lion",
+    "Şir",
+    "Üç halqadan hoppanır."
+   ]
+  ],
+  "teacher": "oyuncaqlarla çıxışı göstərir, uşaqlarla sayır.",
+  "child": "sayır: \"Bir, iki, üç!\"",
+  "notes": "Heyvanlara qayğı: heyvanxanada heyvanları qıcıqlandırmırıq, yem atmırıq, qəfəsə əl uzatmırıq."
+ },
+ "life": {
+  "title": "Heyvanxanada",
+  "sub": "Kimi görürük?",
+  "items": [
+   [
+    "giraffe",
+    "Zürafə"
+   ],
+   [
+    "monkey",
+    "Meymun"
+   ],
+   [
+    "zebra",
+    "Zebra"
+   ],
+   [
+    "penguin",
+    "Pinqvin"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, adlarını soruşur.",
+  "child": "adını deyir, səsini və ya hərəkətini təqlid edir.",
+  "notes": "Soruşun: \"Bu heyvanlardan üçünü seç və say!\" Uşaq üç şəkli göstərib sayır."
+ },
+ "task1": {
+  "title": "Üç şar",
+  "sub": "Klouna şar ver.",
+  "corner": "balloon",
+  "cards": [
+   [
+    "balloon",
+    "Bir şar",
+    "\"Bir.\""
+   ],
+   [
+    "balloon",
+    "Bir şar da",
+    "\"Bir, iki.\""
+   ],
+   [
+    "keycap_3",
+    "Bir də ver",
+    "Neçə oldu?"
+   ]
+  ],
+  "teacher": "uşaqlar növbə ilə klouna şar verir, hamı sayır.",
+  "child": "şar verir, sayır, 3 kartını tapır.",
+  "notes": "Cavab: üç şar. Sonra 1, 2, 3 kartlarını qarışdırın — uşaq 3-ü tapsın."
+ },
+ "task2": {
+  "title": "Neçə heyvan?",
+  "sub": "Rəqəm kartını qoy.",
+  "cards": [
+   [
+    "elephant",
+    "Fil",
+    "Bir fil."
+   ],
+   [
+    "lion",
+    "Şirlər",
+    "Neçə şir?"
+   ],
+   [
+    "bear",
+    "Ayılar",
+    "Neçə ayı?"
+   ]
+  ],
+  "teacher": "stola 1 fil, 2 şir, 3 ayı oyuncağı qoyur.",
+  "child": "hər qrupu sayır, yanına rəqəm kartı qoyur.",
+  "notes": "Cavablar: fil — 1, şir — 2, ayı — 3. Soruşun: \"Harada ən çoxdur?\" Cavab: ayılarda."
+ },
+ "game": {
+  "title": "Oyun: \"Kloun nə etdi?\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "clown_face",
+   "keycap_3",
+   "child",
+   "drum"
+  ],
+  "caption": "Kloun hərəkət edir — biz təkrar edirik",
+  "steps": [
+   [
+    "Kloun göstərir",
+    "Müəllim 3 dəfə əl çalır."
+   ],
+   [
+    "Sayırıq",
+    "\"Bir, iki, üç!\""
+   ],
+   [
+    "Təkrar edirik",
+    "Biz də 3 dəfə əl çalırıq."
+   ]
+  ],
+  "rule": "klounu diqqətlə izləyirik, artıq etmirik.",
+  "teacher": "hərəkəti 1, 2 və ya 3 dəfə edir: əl çalır, hoppanır, təbili vurur.",
+  "child": "sayır, eyni sayda təkrar edir.",
+  "notes": "Sonra uşaq kloun olur, digərləri təkrar edir. 4–5 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İki və bir — üç",
+    "keycap_2",
+    "keycap_3"
+   ],
+   [
+    "3 rəqəmi ilə tanış olduq",
+    "keycap_3"
+   ],
+   [
+    "Üç əşya saydıq",
+    "balloon",
+    "person_juggling"
+   ],
+   [
+    "Heyvanları qoruyuruq",
+    "elephant",
+    "lion"
+   ]
+  ],
+  "question": "Kloun neçə top atırdı?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, üç barmaq göstərir.",
+  "notes": "Refleksiya cavabı: üç. Valideynlərə: evdə üç qaşıq, üç alma sayıb 3 rəqəmini göstərsinlər."
+ },
+ "final": {
+  "line1": "Bir, iki, üç —",
+  "line2": "sirk başlayır!",
+  "chant": "\"Bir, iki, üç — kloun gülür, biz gülürük!\"",
+  "hero": "clown_face",
+  "row": [
+   "keycap_3",
+   "balloon",
+   "circus_tent"
+  ],
+  "notes": "Kloun Şənbaş deyir: \"Afərin! Siz əsl sirk artistisiniz!\""
+ }
+}

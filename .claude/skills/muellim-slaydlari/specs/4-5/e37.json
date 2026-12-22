@@ -1,0 +1,300 @@
+{
+ "n": 37,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "20 Yanvar günü",
+ "slug": "e37-20-yanvar-gunu-4-5-yas",
+ "cover": {
+  "line1": "20 Yanvar",
+  "line2": "günü",
+  "size": 48,
+  "sub": "Göyərçin Ağca Vətəni xatırlayır",
+  "icons": [
+   "dove",
+   "azerbaijan_flag_45",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carnation",
+   "azerbaijan_flag_45",
+   "candle",
+   "dove"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dove",
+   "light_bulb",
+   "carnation",
+   "red_heart"
+  ],
+  "stages": [
+   [
+    "Göyərçin Ağca kədərlidir"
+   ],
+   [
+    "20 Yanvar nə günüdür?",
+    "Bayrağımız və qərənfil",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qərənfil qoyaq",
+    "Düzgün davranış",
+    "Oyun: \"Sakit addımlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 20 Yanvarın xalqımız üçün kədərli gün (ümumxalq hüzn günü) olduğunu bilir; bayrağı və qərənfili tanıyır; bu gün sakit, hörmətlə davranır; \"Vətən\", \"hüzn\", \"xatirə\" sözlərini 2–4 sözlük cümlədə işlədir.",
+  "materials": "oyuncaq göyərçin, Azərbaycan bayrağı şəkli, kağız qərənfillər, kiçik məcməyi, qara lent parçası, uşaq şəkilləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Həftənin mövzusu: «20 Yanvar» (b19 şeiri ilə əlaqə). Mövzu ağırdır: uşaqlara dəhşətli təfərrüat danışmırıq, hörmət və xatirə hissini sadə sözlərlə veririk. Səs sakit və mehribandır. Təbii qərənfil əvəzinə kağız qərənfil işlətmək olar, gülü ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Göyərçin Ağca sakitdir",
+  "sub": "Bu gün niyə hamı sakitdir?",
+  "scene": [
+   "dove",
+   "carnation",
+   "azerbaijan_flag_45"
+  ],
+  "bubble": "Bu gün xatirə günüdür.",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağca: \"Salam, uşaqlar...\""
+   ],
+   [
+    "Nə olub?",
+    "\"Bu gün kədərli gündür.\""
+   ],
+   [
+    "Dinləyək",
+    "\"Gəlin, danışaq.\""
+   ]
+  ],
+  "teacher": "göyərçini və qərənfili göstərir, yavaş və sakit danışır.",
+  "child": "sakit oturur, dinləyir, qısa cavab verir.",
+  "notes": "Müəllim: \"Uşaqlar, bu gün 20 Yanvardır. Azərbaycan xalqı bu gün kədərlidir. Biz də sakit olub Vətəni sevənləri xatırlayırıq.\""
+ },
+ "concept": {
+  "title": "20 Yanvar — hüzn günü",
+  "sub": "Vətəni sevirik, xatırlayırıq.",
+  "corner": "dove",
+  "visual": [
+   [
+    "azerbaijan_flag_45",
+    "Bayrağımız"
+   ],
+   [
+    "carnation",
+    "Qərənfil"
+   ],
+   [
+    "red_heart",
+    "Sevgi"
+   ],
+   [
+    "folded_hands",
+    "Sükut"
+   ]
+  ],
+  "facts": [
+   "20 Yanvar — ümumxalq hüzn günüdür",
+   "Biz Vətəni sevirik, xatırlayırıq"
+  ],
+  "teacher": "şəkilləri göstərir, hər sözü bir cümlə ilə izah edir.",
+  "child": "sözü təkrar edir, jestlə göstərir.",
+  "notes": "Əsas sözlər: VƏTƏN, BAYRAQ, QƏRƏNFİL, XATİRƏ. Cümlə: \"20 Yanvar kədərli gündür.\" Qərənfil hörmət və xatirə işarəsidir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "20 Yanvar nə günüdür?",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Qərənfili niyə qoyuruq?",
+    "carnation"
+   ],
+   [
+    "Bu gün necə davranırıq?",
+    "folded_hands"
+   ],
+   [
+    "Vətəni necə sevirik?",
+    "red_heart"
+   ]
+  ],
+  "teacher": "sual verir, uşağı qısa cavaba yönəldir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Hüzn günüdür. 2) Xatirə və hörmət üçün. 3) Sakit və nəzakətli. 4) Yaxşı oxuyuruq, bir-birimizə kömək edirik."
+ },
+ "more": {
+  "title": "Bayraq, qərənfil, göyərçin",
+  "sub": "Hörmət işarələri.",
+  "cols": [
+   [
+    "azerbaijan_flag_45",
+    "Bayraq",
+    "Vətənin işarəsidir."
+   ],
+   [
+    "carnation",
+    "Qərənfil",
+    "Xatirə gülüdür."
+   ],
+   [
+    "dove",
+    "Göyərçin",
+    "Sülh quşudur."
+   ]
+  ],
+  "teacher": "hər şəkli göstərir: \"Bayrağımız göy, qırmızı, yaşıldır.\"",
+  "child": "şəkli adlandırır, bir cümlə deyir.",
+  "notes": "Bayrağın rəngləri: göy, qırmızı, yaşıl. Göyərçin sülh quşu sayılır. Jest: əllərimizi sinəmizə qoyub bir an sakit dayanırıq."
+ },
+ "life": {
+  "title": "Hörmət necə göstərilir?",
+  "sub": "Biz nə edirik?",
+  "items": [
+   [
+    "carnation",
+    "Gül qoyuruq"
+   ],
+   [
+    "folded_hands",
+    "Sakit dururuq"
+   ],
+   [
+    "open_book",
+    "Öyrənirik"
+   ],
+   [
+    "people_holding_hands",
+    "Birlikdəyik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Biz sakit olub hörmət göstəririk.\"",
+  "child": "şəkli adlandırır, \"Mən də ...\" deyir.",
+  "notes": "Uşaq deyir: \"Mən sakit dururam. Mən dostuma kömək edirəm.\" Həm də qışqırmırıq, qaçmırıq."
+ },
+ "task1": {
+  "title": "Qərənfil qoyaq",
+  "sub": "Yavaşca və hörmətlə.",
+  "corner": "carnation",
+  "cards": [
+   [
+    "carnation",
+    "Götür",
+    "Qərənfili iki əllə."
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Qoy",
+    "Bayrağın qarşısına."
+   ],
+   [
+    "folded_hands",
+    "Dayan",
+    "Bir az sakit ol."
+   ]
+  ],
+  "teacher": "kağız qərənfilləri paylayır, addımları göstərir.",
+  "child": "növbə ilə qərənfil qoyur, sakit dayanır.",
+  "notes": "Hər uşaq bir qərənfil qoyur. Danışmırıq, tələsmirik. Sonda: \"Sağ olun, uşaqlar, çox hörmətli idiniz.\""
+ },
+ "task2": {
+  "title": "Düzgün davranış",
+  "sub": "Hansı düzdür?",
+  "cards": [
+   [
+    "child",
+    "Sakit dur",
+    "Qışqırmırıq."
+   ],
+   [
+    "people_hugging",
+    "Dostuna yaxın ol",
+    "Kömək et."
+   ],
+   [
+    "carnation",
+    "Hörmət göstər",
+    "Gülü qoy."
+   ]
+  ],
+  "teacher": "vəziyyət deyir: \"Bu gün hüzn günüdür, nə edirik?\"",
+  "child": "düz davranışı seçir, izah edir.",
+  "notes": "Uşaq izah edir: \"Qışqırmıram, çünki bu gün hüzn günüdür.\" Cavab düzgün olduqda təriflənir."
+ },
+ "game": {
+  "title": "Oyun: \"Sakit addımlar\"",
+  "sub": "Yavaş yeri, gülü qoy! · 4–5 dəqiqə",
+  "scene": [
+   "dove",
+   "carnation",
+   "azerbaijan_flag_45",
+   "red_heart"
+  ],
+  "caption": "Döşəmədə yol, sonda bayraq şəkli",
+  "steps": [
+   [
+    "Qərənfil götür",
+    "Kağız gülü iki əllə."
+   ],
+   [
+    "Yavaş yeri",
+    "Səssiz addımlarla."
+   ],
+   [
+    "Bayrağın yanında dayan",
+    "Gülü yavaşca qoy."
+   ]
+  ],
+  "rule": "qaçmırıq, səs salmırıq, itələmirik.",
+  "teacher": "yolu göstərir, növbə verir: \"Sakit addımlarla!\"",
+  "child": "yavaş yeriyir, gülü qoyur, dayanır.",
+  "notes": "Oyunu 2–3 dəfə təkrar edin. Yolda əşya qoymayın (yıxılmamaq üçün). Sonda Ağca: \"Sağ olun, sakit və hörmətli uşaqlar!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "20 Yanvar hüzn günüdür",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Qərənfil xatirə gülüdür",
+    "carnation"
+   ],
+   [
+    "Sakit və hörmətli oluruq",
+    "folded_hands"
+   ],
+   [
+    "Vətəni sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən Vətəni necə sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"20 Yanvar nə günüdür? Qərənfil nə üçündür? Bu gün necə davranırıq?\" Uşağı kədərləndirən təfərrüata girmirik."
+ },
+ "final": {
+  "line1": "Biz Vətəni",
+  "line2": "sevirik!",
+  "chant": "\"Vətən, bayraq, qərənfil — biz yad edirik, sevirik!\"",
+  "hero": "dove",
+  "row": [
+   "carnation",
+   "red_heart",
+   "folded_hands"
+  ],
+  "notes": "Ağca sakitləşir: \"Sağ olun, uşaqlar! Mən artıq kədərli deyiləm.\""
+ }
+}

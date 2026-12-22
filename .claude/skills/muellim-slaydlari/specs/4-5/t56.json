@@ -1,0 +1,301 @@
+{
+ "n": 56,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Qoz qabığından qayıq\" (quraşdırma)",
+ "slug": "t56-qoz-qabigindan-qayiq-qurasdirma-4-5-yas",
+ "cover": {
+  "line1": "Qoz qabığından",
+  "line2": "qayıq",
+  "size": 42,
+  "sub": "Qurbağa Qur-qur qayıqla gəzir!",
+  "icons": [
+   "frog",
+   "walnut_boat",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "chestnut",
+   "clay_lump",
+   "triangle_shape",
+   "water_wave"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "chestnut",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbağanın qayığı"
+   ],
+   [
+    "Qoz qabığı necədir?",
+    "Qayığı necə quraşdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qabığa yük və yelkən",
+    "Suya buraxırıq",
+    "Oyun: \"Qurbağa göl gəzir\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qoz qabığının yarısına plastilin tutacaq qoyur, üçbucaq kağız yelkən yapışdırır, qayığı su qabında yoxlayır; \"qabıq\", \"yelkən\", \"üzür\" sözlərini işlədir; qayıqları 5-ə qədər sayır.",
+  "materials": "təmiz boş qoz qabığı yarıları, plastilin, kağız üçbucaq yelkən (qabaqcadan hazır), plastik içki borusunun kiçik parçası (müəllim kəsir), su qabı, salfet; oyuncaq qurbağa.",
+  "notes": "Həftənin mövzusu: «Su nəqliyyatı». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Qabıqlar qabaqcadan təmizlənir və qurudulur. Təhlükəsizlik: qoz qabığı və kiçik parçalar ağıza salınmır (qoz allergiyası olan uşaqlara yaxın qoymayın); suya yalnız müəllimlə yaxınlaşırıq, yerə su tökülərsə silirik; çubuq və iynə istifadə olunmur."
+ },
+ "motivation": {
+  "title": "Qurbağanın qayığı",
+  "sub": "Göldə kim üzür?",
+  "scene": [
+   "frog",
+   "walnut_boat",
+   "sparkles"
+  ],
+  "bubble": "Qur-qur! Mən Qurbağa Qur-qurum. Göldə qayıqla gəzmək istəyirəm! Amma qayığım yoxdur. Qoz qabığından düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qurbağa kimi yerimizdə tullanırıq."
+   ],
+   [
+    "Qayıq yoxdur",
+    "Qurbağa üzülür."
+   ],
+   [
+    "Quraşdıraq!",
+    "Qoz qabığı — qayıq."
+   ]
+  ],
+  "teacher": "qurbağa oyuncağını və qoz qabığını göstərir.",
+  "child": "qabığa baxır, \"qayıq olacaq\" deyir.",
+  "notes": "Müəllim: \"Qoz qabığı yüngüldür və suda batmır. Ondan kiçik qayıq düzəldirik.\""
+ },
+ "concept": {
+  "title": "Qoz qabığı necədir?",
+  "sub": "Yüngül və çalalı.",
+  "visual": [
+   [
+    "chestnut",
+    "Qoz qabığı"
+   ],
+   [
+    "walnut_boat",
+    "Qabıq qayıq"
+   ],
+   [
+    "triangle_shape",
+    "Yelkən — üçbucaq"
+   ],
+   [
+    "water_wave",
+    "Su"
+   ]
+  ],
+  "facts": [
+   "Qabığın içi çalaldır",
+   "Yüngül şey suda üzür"
+  ],
+  "teacher": "qoz qabığını göstərir, suya salmağı izah edir.",
+  "child": "qabığı göstərir.",
+  "notes": "Əsas sözlər: QABIQ, QAYIQ, YELKƏN, SU, ÜZÜR.",
+  "corner": "walnut_boat"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qayıq nədən düzəldilib?",
+    "chestnut"
+   ],
+   [
+    "Yelkən hansı fiqurdur?",
+    "triangle_shape"
+   ],
+   [
+    "Qayıq harada üzür?",
+    "water_wave"
+   ],
+   [
+    "Kim qayıqla gəzir?",
+    "frog"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qoz qabığından. 2) Üçbucaq. 3) Suda. 4) Qurbağa Qur-qur."
+ },
+ "more": {
+  "title": "Qayığı necə quraşdırırıq?",
+  "sub": "Qabıq → tutacaq → yelkən.",
+  "cols": [
+   [
+    "chestnut",
+    "1. Qabıq",
+    "Çalalı tərəfi yuxarı."
+   ],
+   [
+    "clay_lump",
+    "2. Tutacaq",
+    "Plastilin qoy."
+   ],
+   [
+    "triangle_shape",
+    "3. Yelkən",
+    "Üçbucağı bərkit."
+   ]
+  ],
+  "teacher": "addım-addım göstərir.",
+  "child": "\"qoy\", \"bas\", \"bərkit\" deyir.",
+  "notes": "Plastilini qabığın ortasına basırıq ki, yelkən dayansın."
+ },
+ "life": {
+  "title": "Suda nə üzür?",
+  "sub": "Üzən və batan.",
+  "items": [
+   [
+    "walnut_boat",
+    "Qoz qabığı üzür"
+   ],
+   [
+    "sailboat",
+    "Qayıq üzür"
+   ],
+   [
+    "rock",
+    "Daş batır"
+   ],
+   [
+    "duck",
+    "Ördək üzür"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, yüngül və ağırı fərqləndirir.",
+  "child": "göstərir: \"üzür\", \"batır\".",
+  "notes": "Suya salmadan əvvəl təxmin edin: \"Üzəcək, yoxsa batacaq?\""
+ },
+ "task1": {
+  "title": "Qabığa yük və yelkən",
+  "sub": "Tutacaq və yelkən.",
+  "corner": "chestnut",
+  "cards": [
+   [
+    "chestnut",
+    "Qabıq yarısı",
+    "Çalalı yuxarı."
+   ],
+   [
+    "clay_lump",
+    "Plastilin",
+    "Ortada kiçik top."
+   ],
+   [
+    "triangle_shape",
+    "Yelkən",
+    "Borunun ucuna keçir."
+   ]
+  ],
+  "teacher": "qabığa plastilin qoyub yelkən bərkitməyi göstərir.",
+  "child": "qayığı quraşdırır.",
+  "notes": "Yelkəni yalnız müəllim köməyi ilə bərkitirik. Kiçik parçaları ağıza almırıq!"
+ },
+ "task2": {
+  "title": "Suya buraxırıq",
+  "sub": "Üzür!",
+  "cards": [
+   [
+    "bucket",
+    "Su qabı",
+    "Yarıya qədər su."
+   ],
+   [
+    "walnut_boat",
+    "Qayıq",
+    "Yavaş qoy."
+   ],
+   [
+    "frog",
+    "Qurbağa sevindi",
+    "Qayıq üzür!"
+   ]
+  ],
+  "teacher": "su qabını gətirir, növbə ilə yoxlayır.",
+  "child": "qayığı suya qoyur, nəticəni deyir.",
+  "notes": "Ən çox 5 uşaq qab ətrafında yaxınlaşır. Yelkən düşərsə, müəllim düzəldir."
+ },
+ "game": {
+  "title": "Oyun: \"Qurbağa göl gəzir\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "frog",
+   "walnut_boat",
+   "water_wave",
+   "sparkles"
+  ],
+  "caption": "Yerdə mavi lent — göl",
+  "steps": [
+   [
+    "\"Qurbağa tullanır\"",
+    "Yerimizdə yüngül hoppanırıq."
+   ],
+   [
+    "\"Qayığa min!\"",
+    "Lentin yanında dayanırıq."
+   ],
+   [
+    "\"Üzürük\"",
+    "Əlləri yellədirik."
+   ]
+  ],
+  "rule": "lentin içinə girmirik, itələmirik.",
+  "teacher": "mavi lent qoyur, qayıq şəkli göstərir.",
+  "child": "qurbağa kimi tullanır, qayıq kimi yellənir.",
+  "notes": "Sonda qayıqları birlikdə sayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qoz qabığından qayıq düzəltdik",
+    "walnut_boat"
+   ],
+   [
+    "Yelkən üçbucaqdır",
+    "triangle_shape"
+   ],
+   [
+    "Yüngül şey suda üzür",
+    "water_wave"
+   ],
+   [
+    "Qurbağa sevindi",
+    "frog"
+   ]
+  ],
+  "question": "Sənin qayığın suda üzdü?",
+  "teacher": "qayıqları sərgiyə qoyur.",
+  "child": "qayığını göstərir, danışır.",
+  "notes": "Sərgi: \"Göldə qoz qabığı qayıqları\". Əllərin yuyulması və quru silinməsi."
+ },
+ "final": {
+  "line1": "Qabıq, yelkən —",
+  "line2": "qayıq üzür!",
+  "chant": "\"Qoz qabığı, yüngül qayıq, suda üzür, çox sevimli!\"",
+  "hero": "walnut_boat",
+  "row": [
+   "frog",
+   "chestnut",
+   "clapping_hands"
+  ],
+  "notes": "Qurbağa Qur-qur: \"Qur-qur! Göldə gəzməyə hazırıq! Sağ olun!\""
+ }
+}

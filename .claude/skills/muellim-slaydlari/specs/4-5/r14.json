@@ -1,0 +1,304 @@
+{
+ "n": 14,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Əşyaların forma və rənginə görə müqayisəsi",
+ "slug": "r14-esyalarin-forma-ve-rengine-gore-muqayisesi-4-5-yas",
+ "cover": {
+  "line1": "Forma",
+  "line2": "və rəng",
+  "size": 48,
+  "sub": "Sincab Çevik quş yemliyini bəzəyir!",
+  "icons": [
+   "squirrel",
+   "bird_feeder",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "blue_square",
+   "green_circle",
+   "triangle_shape"
+  ],
+  "deco": "feather"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "bird_feeder",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çevikin yemliyi"
+   ],
+   [
+    "Rəngi müqayisə edək",
+    "Formanı müqayisə edək",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Rəngə görə seç",
+    "Formaya görə seç",
+    "Oyun: \"Rəng və forma\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3–4 əşyanı rənginə (qırmızı, mavi, yaşıl) və formasına (dairə, kvadrat, üçbucaq) görə müqayisə edir; \"eyni\", \"fərqli\" sözlərini işlədir; bir əlamətə görə seçir.",
+  "materials": "oyuncaq sincab, kağızdan qırmızı, mavi, yaşıl dairə, kvadrat və üçbucaq, quş yemliyi şəkli, üç rəngli qutu, rəngli kubiklər.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Bir tapşırıqda yalnız bir əlamət: ya rəng, ya forma. Söz + hərəkət: rəng — barmaq rəngə, forma — barmaqla konturu çəkirik. Təhlükəsizlik: kiçik fiqurları ağıza almırıq; oyunda tələsmirik."
+ },
+ "motivation": {
+  "title": "Sincab Çevik gəldi!",
+  "sub": "Quşlar üçün yemlik bəzəyirik.",
+  "scene": [
+   "squirrel",
+   "bird_feeder",
+   "feather"
+  ],
+  "bubble": "Fiqurları düzgün yapışdıraq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Çevik!\""
+   ],
+   [
+    "Fiqurlara baxırıq",
+    "Rəngi və forması müxtəlifdir."
+   ],
+   [
+    "Kömək edirik",
+    "\"Eynilərini bir yerə yığaq!\""
+   ]
+  ],
+  "teacher": "sincabı göstərir, rəngli fiqurları xalçaya səpir.",
+  "child": "fiqurlara baxır, rəngləri və formaları deyir.",
+  "notes": "Müəllim: \"Çevik quşlar üçün yemliyi bəzəyir. Fiqurlar çoxdur. Rəngi eyni olanları tapaq.\""
+ },
+ "concept": {
+  "title": "Eyni və fərqli",
+  "sub": "Fiqurları yan-yana qoyuruq.",
+  "corner": "squirrel",
+  "visual": [
+   [
+    "red_circle",
+    "Qırmızı dairə"
+   ],
+   [
+    "red_square",
+    "Qırmızı kvadrat"
+   ],
+   [
+    "blue_circle",
+    "Mavi dairə"
+   ],
+   [
+    "green_square",
+    "Yaşıl kvadrat"
+   ]
+  ],
+  "facts": [
+   "Rəngi eyni — oxşar rəng",
+   "Forması eyni — oxşar forma"
+  ],
+  "teacher": "qırmızı dairə ilə qırmızı kvadratı yan-yana qoyur: \"Rəngi eynidir, forması fərqlidir!\"",
+  "child": "cütlərə baxır, \"eyni\", \"fərqli\" deyir.",
+  "notes": "Əsas sözlər: EYNİ, FƏRQLİ, RƏNG, FORMA. Cavablar: qırmızı dairə və qırmızı kvadrat — rəngi eyni; qırmızı və mavi dairə — forması eyni."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu fiqurlar nə ilə oxşardır?",
+    "red_circle"
+   ],
+   [
+    "Hansı fiqur mavidir?",
+    "blue_square"
+   ],
+   [
+    "Hansı fiqur dairədir?",
+    "blue_circle"
+   ],
+   [
+    "Yaşıl fiqurun forması necədir?",
+    "green_square"
+   ]
+  ],
+  "teacher": "fiqurları göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) müəllimin göstərdiyi cütə görə; 2) mavi kvadrat; 3) mavi dairə; 4) kvadratdır."
+ },
+ "more": {
+  "title": "Quş yemliyi",
+  "sub": "Hər yerə öz fiquru.",
+  "cols": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Qırmızı fiqurlar bir yerdə."
+   ],
+   [
+    "blue_square",
+    "Kvadrat",
+    "Kvadratlar bir yerdə."
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq",
+    "Üçbucaqlar bir yerdə."
+   ]
+  ],
+  "teacher": "fiqurları əlamətinə görə qruplaşdırır.",
+  "child": "hansı əlamətə görə yığıldığını deyir.",
+  "notes": "Eyni fiqurları həm rəngə, həm formaya görə qruplaşdırmaq olar. Soruşun: \"Bu qrupda hamısı nəyə görə birlikdədir?\""
+ },
+ "life": {
+  "title": "Qrupda rəng və forma",
+  "sub": "Ətrafa baxırıq.",
+  "items": [
+   [
+    "window",
+    "Pəncərə"
+   ],
+   [
+    "alarm_clock",
+    "Saat"
+   ],
+   [
+    "red_circle",
+    "Qırmızı top"
+   ],
+   [
+    "blue_square",
+    "Mavi kub"
+   ]
+  ],
+  "teacher": "qrupdakı əşyaları göstərir: \"Bu nə formadadır?\"",
+  "child": "əşyanı tapır, rəngini və formasını deyir.",
+  "notes": "Cavablar qrupa görədir: məsələn, saat — dairə, pəncərə — kvadrat. 3–4 əşya seçin."
+ },
+ "task1": {
+  "title": "Rəngə görə seç",
+  "sub": "Eyni rəngi tap.",
+  "corner": "squirrel",
+  "cards": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Qırmızı fiqurları ver."
+   ],
+   [
+    "blue_circle",
+    "Mavi",
+    "Mavi fiqurları ver."
+   ],
+   [
+    "green_circle",
+    "Yaşıl",
+    "Yaşıl fiqurları ver."
+   ]
+  ],
+  "teacher": "tapşırıq verir: \"Mavi fiqurları ver.\"",
+  "child": "fiquru seçir, rəngini deyir.",
+  "notes": "Hər rəngdən 2 fiqur olsun, cəmi 6. Uşaq səhv edəndə fiquru rəngli dairənin yanına qoyub soruşun: \"Rəngi eynidir?\""
+ },
+ "task2": {
+  "title": "Formaya görə seç",
+  "sub": "Eyni forma — eyni yuva.",
+  "cards": [
+   [
+    "red_circle",
+    "Dairə",
+    "Dairələri yığ."
+   ],
+   [
+    "blue_square",
+    "Kvadrat",
+    "Kvadratları yığ."
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq",
+    "Üçbucaqları yığ."
+   ]
+  ],
+  "teacher": "hər qutuya bir forma qoyur.",
+  "child": "fiquru formasına görə qutuya qoyur.",
+  "notes": "Rəngli fiqurları qarışdırın ki, uşaq yalnız formaya baxsın. Cavab: forma — dairə, kvadrat, üçbucaq."
+ },
+ "game": {
+  "title": "Oyun: \"Rəng və forma\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "squirrel",
+   "red_circle",
+   "blue_square",
+   "child"
+  ],
+  "caption": "Uşaqlarda rəngli fiqur",
+  "steps": [
+   [
+    "Fiqur götürürük",
+    "Hər uşaq bir fiqur tutur."
+   ],
+   [
+    "\"Qırmızılar!\"",
+    "Qırmızı fiquru olanlar sincabın yanına gedir."
+   ],
+   [
+    "\"Dairələr!\"",
+    "Dairəsi olanlar yerə oturur."
+   ]
+  ],
+  "rule": "yavaş yeriyirik, bir-birimizə dəymirik.",
+  "teacher": "komanda verir, soruşur: \"Fiqurun nədir?\"",
+  "child": "komandaya görə hərəkət edir.",
+  "notes": "Komandanı dəyişin: rəng, sonra forma. 4 dəfə təkrar edin. Sonda uşaq öz fiqurunu təsvir edir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Rəngə görə müqayisə",
+    "red_circle",
+    "blue_circle"
+   ],
+   [
+    "Formaya görə müqayisə",
+    "red_circle",
+    "blue_square"
+   ],
+   [
+    "Eyni və fərqli",
+    "green_square",
+    "red_square"
+   ],
+   [
+    "Fiqurları qruplaşdırdıq",
+    "triangle_shape",
+    "squirrel"
+   ]
+  ],
+  "question": "Qırmızı dairə ilə qırmızı kvadrat nə ilə oxşardır?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, fiqurları göstərir.",
+  "notes": "Cavab: rəngi eynidir. Valideynlərə: evdə düymə və qapaqları rəngə, formaya görə ayırsınlar."
+ },
+ "final": {
+  "line1": "Rəngi də, formanı da",
+  "line2": "tanıyıram!",
+  "chant": "\"Dairə, kvadrat, üçbucaq — rəngi də gör, tap!\"",
+  "hero": "squirrel",
+  "row": [
+   "red_circle",
+   "blue_square",
+   "triangle_shape"
+  ],
+  "notes": "Sincab Çevik deyir: \"Sağ olun! Yemlik çox gözəl oldu.\""
+ }
+}

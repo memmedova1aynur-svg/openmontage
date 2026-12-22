@@ -1,0 +1,300 @@
+{
+ "n": 24,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Təmizkar pişik\" şeiri (M. Seyidzadə)",
+ "slug": "b24-temizkar-pisik-3-4-yas",
+ "cover": {
+  "line1": "\"Təmizkar",
+  "line2": "pişik\"",
+  "size": 44,
+  "sub": "M. Seyidzadə · Pişik Ağpəncə yuyunur!",
+  "icons": [
+   "cat_face",
+   "soap",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "calf",
+   "baby_chick",
+   "dog"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "cat_face",
+   "open_book",
+   "soap",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağpəncə yuyunur"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Pişik necə yuyunur?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kimin balası?",
+    "Ev heyvanına qulluq",
+    "Oyun: \"Pişik yuyunur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, pişiyin təmizkar olduğunu deyir; pişiyin necə yuyunduğunu hərəkətlə göstərir; ev heyvanlarını və onların balalarını adlandırır; ev heyvanlarına qulluğu anlayır.",
+  "materials": "M. Seyidzadənin \"Təmizkar pişik\" şeiri olan kitab, oyuncaq pişik, ev heyvanları və balalarının şəkilləri (inək — buzov, toyuq — cücə, keçi — çəpiş), heyvan yemi qabı.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: təmizkar, yuyunmaq, qulluq. Təhlükəsizlik: heyvanı sığallayandan sonra əllərimizi yuyuruq. Həftənin teması: \"Ev heyvanları\", \"Dovşanın qonaqları\"."
+ },
+ "motivation": {
+  "title": "Pişik Ağpəncə yuyunur",
+  "sub": "O, nə edir?",
+  "scene": [
+   "cat_face",
+   "droplet",
+   "sparkles"
+  ],
+  "bubble": "Mən təmizkaram!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağpəncə!\""
+   ],
+   [
+    "Baxırıq",
+    "Pişik pəncəsi ilə üzünü silir."
+   ],
+   [
+    "Soruşuruq",
+    "\"Sən nə edirsən?\""
+   ]
+  ],
+  "teacher": "pişiyi göstərir, pəncəsi ilə \"yuyunmasını\" göstərir.",
+  "child": "pişiyi salamlayır, hərəkəti təkrar edir.",
+  "notes": "Müəllim: \"Ağpəncə hər gün yuyunur. O, çox təmizkardır. Gəlin, şair M. Seyidzadənin \"Təmizkar pişik\" şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Təmizkar pişik\"",
+  "sub": "M. Seyidzadə. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "cat_face",
+    "Pişik"
+   ],
+   [
+    "face_with_tongue",
+    "Dili ilə yalayır"
+   ],
+   [
+    "sparkles",
+    "Tərtəmiz"
+   ]
+  ],
+  "facts": [
+   "Şeir təmizkar pişik haqqındadır",
+   "Pişik özü-özünü yuyur"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur.",
+  "child": "dinləyir, pişiyin yuyunmasını göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Fakt: pişik dili və pəncəsi ilə tüklərini təmizləyir. Şeirdə pişiyin nə etdiyini kitaba görə uşaqlarla birlikdə hərəkətlə göstərin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir kim haqqındadır?",
+    "cat_face"
+   ],
+   [
+    "Pişik necə yuyunur?",
+    "face_with_tongue"
+   ],
+   [
+    "Pişik necədir?",
+    "sparkles"
+   ],
+   [
+    "Sən necə yuyunursan?",
+    "soap"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Təmizkar pişik haqqında. 2) Dili, pəncəsi ilə. 3) Təmizkar, səliqəli. 4) Su və sabunla."
+ },
+ "more": {
+  "title": "Pişik və biz",
+  "sub": "Kim necə yuyunur?",
+  "cols": [
+   [
+    "cat_face",
+    "Pişik",
+    "Dili, pəncəsi ilə."
+   ],
+   [
+    "soap",
+    "Biz",
+    "Su və sabunla."
+   ],
+   [
+    "toothbrush",
+    "Dişlər",
+    "Fırça ilə."
+   ]
+  ],
+  "teacher": "müqayisə edir: \"Pişik dili ilə, biz sabunla.\"",
+  "child": "hərəkətlə göstərir: \"Mən sabunla yuyunuram.\"",
+  "notes": "Gülməli müqayisə: \"Biz də pişik kimi dilimizlə yuyunaq? Yox! Biz su və sabunla yuyunuruq.\""
+ },
+ "life": {
+  "title": "Ev heyvanları",
+  "sub": "Evdə, kənddə yaşayır.",
+  "items": [
+   [
+    "cat",
+    "Pişik"
+   ],
+   [
+    "dog",
+    "İt"
+   ],
+   [
+    "cow",
+    "İnək"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar ev heyvanlarıdır.\"",
+  "child": "adlandırır, səsini təqlid edir.",
+  "notes": "Həftənin teması: \"Ev heyvanları\", \"Dovşanın qonaqları\". Ev heyvanlarına insan qulluq edir: yem, su, yuva verir."
+ },
+ "task1": {
+  "title": "Kimin balası?",
+  "sub": "Ana və bala.",
+  "corner": "cat_face",
+  "cards": [
+   [
+    "cow",
+    "İnək",
+    "Balası — buzov."
+   ],
+   [
+    "chicken",
+    "Toyuq",
+    "Balası — cücə."
+   ],
+   [
+    "goat",
+    "Keçi",
+    "Balası — çəpiş."
+   ]
+  ],
+  "teacher": "ana heyvanı qoyur, bala şəkillərini paylayır.",
+  "child": "balanı anasının yanına qoyur, adını deyir.",
+  "notes": "Şəkillər: buzov, cücə, çəpiş. Uşaq cümlə qursun: \"İnəyin balası buzovdur.\""
+ },
+ "task2": {
+  "title": "Ev heyvanına qulluq",
+  "sub": "Nə edirik?",
+  "cards": [
+   [
+    "bowl_with_spoon",
+    "Yem veririk",
+    "Vaxtında."
+   ],
+   [
+    "droplet",
+    "Su veririk",
+    "Təmiz su."
+   ],
+   [
+    "soap",
+    "Əl yuyuruq",
+    "Sığallayandan sonra."
+   ]
+  ],
+  "teacher": "qayda şəkillərini göstərir.",
+  "child": "qaydanı deyir, hərəkətlə göstərir.",
+  "notes": "Uşaqlar evdəki heyvanları haqqında danışa bilər. Tanımadığımız heyvana yaxınlaşmırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Pişik yuyunur\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "cat_face",
+   "cat",
+   "yarn",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — təmizkar pişiklər",
+  "steps": [
+   [
+    "\"Pişiklər oyandı\"",
+    "Gərnəşirik: qollar irəli."
+   ],
+   [
+    "\"Üzü yuyuruq\"",
+    "Ovucla üz, qulaq \"silirik\"."
+   ],
+   [
+    "\"Tərtəmiz olduq!\"",
+    "\"Mır-mır\" deyib otururuq."
+   ]
+  ],
+  "rule": "hərəkəti yerimizdə, sakit edirik.",
+  "teacher": "hərəkətləri göstərir.",
+  "child": "pişik kimi gərnəşir, \"yuyunur\".",
+  "notes": "3 dəfə təkrar edin. Gərnəşmə bel və qolları dartır — yavaş edirik. Sonda real əl yumağa gedirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Təmizkar pişik\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Pişik dili ilə yuyunur",
+    "cat_face"
+   ],
+   [
+    "Heyvan balalarını tanıdıq",
+    "calf",
+    "baby_chick"
+   ],
+   [
+    "Heyvanlara qulluq edirik",
+    "bowl_with_spoon"
+   ]
+  ],
+  "question": "Pişik necə yuyunur?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, \"yuyunmağı\" göstərir.",
+  "notes": "Refleksiya: \"Pişik niyə təmizkardır? Sən necə yuyunursan?\" Valideynlərə: şeiri evdə oxusunlar, uşaqla birlikdə gün ərzində yuyunma vaxtlarını təkrar etsinlər."
+ },
+ "final": {
+  "line1": "Pişik kimi",
+  "line2": "təmizkar ol!",
+  "chant": "\"Ağpəncə yuyunur, biz də yuyunuruq!\"",
+  "hero": "cat_face",
+  "row": [
+   "soap",
+   "sparkles",
+   "clapping_hands"
+  ],
+  "notes": "Pişik Ağpəncə deyir: \"Miyav! Siz də mənim kimi təmizkarsınız!\""
+ }
+}

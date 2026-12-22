@@ -1,0 +1,300 @@
+{
+ "n": 26,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Həftənin günləri ilə qaçış",
+ "slug": "f26-heftenin-gunleri-ile-qacis-4-5-yas",
+ "cover": {
+  "line1": "Şahin atla",
+  "line2": "həftə boyu qaçış!",
+  "size": 34,
+  "sub": "Şahin at hər gün yeni yola çıxır!",
+  "icons": [
+   "rocking_horse",
+   "calendar",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cone",
+   "running_shoe",
+   "whistle",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "rocking_horse",
+   "light_bulb",
+   "cone",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şahin həftəni sayır"
+   ],
+   [
+    "İsinmə: \"Balaca atlar\"",
+    "Qaçışın qaydaları",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Düz yolda qaçış",
+    "Konuslar arasında qaçış",
+    "Oyun: \"Həftənin atları\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq düz xətt boyunca və konuslar arasında yüngül qaçır, fitdə dayanır; həftənin ilk 5 gününü ardıcıl deyir.",
+  "materials": "oyuncaq at, 5 konus, yerə xətt (lent), fit, təqvim şəkli.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Qaçış məsafəsi 10–12 m, hər uşaq 2–3 dəfə qaçır. Konuslar arası 1,5 m, dayanma xətti divardan 2 m aralı."
+ },
+ "motivation": {
+  "title": "Şahin həftəni sayır!",
+  "sub": "Hər gün bir konus.",
+  "scene": [
+   "rocking_horse",
+   "calendar",
+   "sparkles"
+  ],
+  "bubble": "İ-hə-hə! Gəlin qaçaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şahin: \"İ-hə-hə, salam!\""
+   ],
+   [
+    "Həftəni sayırıq",
+    "\"Beş gün, beş konus!\""
+   ],
+   [
+    "İsinirik",
+    "\"Balaca atlar\": yerində addımla, dizləri qaldır."
+   ]
+  ],
+  "teacher": "atı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "\"i-hə-hə\" deyir, at kimi isinir.",
+  "notes": "İsinmə: uşaqlar at kimi ayaqla yerə vurur, boyunu fırladır, yerində yüngül qaçır (10 saniyə), qolları silkələyir."
+ },
+ "concept": {
+  "title": "Düzgün qaçış",
+  "sub": "Şahin necə qaçır?",
+  "visual": [
+   [
+    "person_running",
+    "Dirsək bükülü"
+   ],
+   [
+    "footprints",
+    "Barmaq ucu"
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs"
+   ],
+   [
+    "stop_sign",
+    "Fitdə dayan"
+   ]
+  ],
+  "facts": [
+   "Qolları dirsəkdən büküb yelləyirik",
+   "Burundan alıb ağızdan veririk"
+  ],
+  "teacher": "qaçışı göstərir, fitlə dayanmağı təkrarlayır.",
+  "child": "yerində qaçır, fitdə dayanır.",
+  "notes": "Müəllim: \"Qaçış — yüngül addımlardır, ayağı yerə vurmuruq. Fit çalınanda yavaşlayırıq və dayanırıq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şahin kimdir?",
+    "rocking_horse"
+   ],
+   [
+    "Şahin neçə konus düzdü?",
+    "cone"
+   ],
+   [
+    "Qaçanda qollar necə olur?",
+    "person_running"
+   ],
+   [
+    "Fit çalınanda nə edirik?",
+    "whistle"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Oyuncaq at. 2) Beş konus. 3) Dirsəkdən bükülü. 4) Dayanırıq."
+ },
+ "more": {
+  "title": "Yüngül qaçış",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "running_shoe",
+    "Ayaq",
+    "Yüngül, səssiz."
+   ],
+   [
+    "flexed_biceps",
+    "Qollar",
+    "Dirsək bükülü."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "İrəli, yola."
+   ]
+  ],
+  "teacher": "hər sirri göstərir, yerində qaçır.",
+  "child": "qaydanı təkrar edir, yerində qaçır.",
+  "notes": "Ayaqlar yerə yüngül dəyir, qaçış zamanı danışmırıq. Dinclik üçün 20 saniyə fasilə."
+ },
+ "life": {
+  "title": "Bir gün necə keçir?",
+  "sub": "Həftənin beş bağça günü.",
+  "items": [
+   [
+    "sunrise",
+    "Səhər oyanırıq"
+   ],
+   [
+    "school",
+    "Bağçaya gəlirik"
+   ],
+   [
+    "sunset",
+    "Axşam evə gedirik"
+   ],
+   [
+    "crescent_moon",
+    "Gecə yatırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Gün necə keçir?\"",
+  "child": "şəklin adını deyir, öz gününü danışır.",
+  "notes": "Tərbiyəvi an: hər gün vaxtında yatır, səhər idman edirik."
+ },
+ "task1": {
+  "title": "Düz yolda qaç!",
+  "sub": "Başlanğıcdan bitiş xəttinə.",
+  "corner": "rocking_horse",
+  "cards": [
+   [
+    "person_standing",
+    "Hazır dur",
+    "Bir ayaq irəlidə."
+   ],
+   [
+    "person_running",
+    "Qaç",
+    "10 m, yüngül."
+   ],
+   [
+    "stop_sign",
+    "Dayan",
+    "Xəttin qabağında."
+   ]
+  ],
+  "teacher": "xətlər çəkir, \"Hazır, bir, iki!\" deyir.",
+  "child": "başlanğıc xəttində durur, qaçır, dayanır.",
+  "notes": "Uşaqlar 3–4 nəfərlik qruplarla qaçır, qalanlar sayır: \"Bir, iki, üç...\" Qaçışdan sonra 20 saniyə dincəlirik."
+ },
+ "task2": {
+  "title": "Konuslar arasında!",
+  "sub": "Beş gün — beş konus.",
+  "cards": [
+   [
+    "cone",
+    "Birinci konus",
+    "Sağdan dövrə vur."
+   ],
+   [
+    "cone",
+    "İkinci konus",
+    "Soldan dövrə vur."
+   ],
+   [
+    "calendar",
+    "Beşinci gün",
+    "Cümə! Sona çat."
+   ]
+  ],
+  "teacher": "konusları sıra ilə düzür, günlərin adını deyir.",
+  "child": "konuslar arasında ilanvari qaçır.",
+  "notes": "Gün adları: Bazar ertəsi, Çərşənbə axşamı, Çərşənbə, Cümə axşamı, Cümə. Uşaq hər konusda günün adını deyir."
+ },
+ "game": {
+  "title": "Oyun: \"Həftənin atları\"",
+  "sub": "Siqnal · 4–5 dəqiqə",
+  "scene": [
+   "rocking_horse",
+   "cone",
+   "calendar",
+   "whistle"
+  ],
+  "caption": "Konus — gün, fit — dayan",
+  "steps": [
+   [
+    "Atlar tövlədədir",
+    "Xəttin arxasında dayanırıq."
+   ],
+   [
+    "Müəllim gün deyir",
+    "\"Cümə!\" — Cümə konusuna qaç."
+   ],
+   [
+    "Fit çalınır",
+    "Dayan, əl qaldır."
+   ]
+  ],
+  "rule": "konusa toxunmuruq, ötməyə tələsmirik.",
+  "teacher": "gün adını deyir, fit çalır.",
+  "child": "günə uyğun konusa qaçır, fitdə dayanır.",
+  "notes": "Konuslara gün adları (şəkillə) yapışdırılır. Əvvəl 3 gün, sonra 5 gün ilə oynayın. 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Düz yolda qaçdıq",
+    "person_running"
+   ],
+   [
+    "Konuslar arasında qaçdıq",
+    "cone"
+   ],
+   [
+    "Fitdə dayandıq",
+    "whistle",
+    "stop_sign"
+   ],
+   [
+    "Həftənin günlərini saydıq",
+    "calendar"
+   ]
+  ],
+  "question": "Həftənin ilk günü hansıdır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Cavab: Bazar ertəsi. Sakitləşdirmə: \"Şahin tövləyə qayıdır\" — yavaş addımla gəzirik, qolları aşağı salırıq, 4 dərin nəfəs."
+ },
+ "final": {
+  "line1": "Sən sürətli",
+  "line2": "atsan!",
+  "chant": "\"İ-hə-hə, qaç-qaç — hər gün qaçırıq!\"",
+  "hero": "rocking_horse",
+  "row": [
+   "cone",
+   "calendar",
+   "clapping_hands"
+  ],
+  "notes": "Şahin: \"Beş gün qaçdıq, çox yoruldum! Sabah yenə görüşərik.\""
+ }
+}

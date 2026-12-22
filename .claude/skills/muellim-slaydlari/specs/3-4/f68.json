@@ -1,0 +1,303 @@
+{
+ "n": 68,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Müxtəlif istiqamətlərdə qaçış",
+ "slug": "f68-muxtelif-istiqametlerde-qacis-3-4-yas",
+ "cover": {
+  "line1": "Hər yana",
+  "line2": "qaçış",
+  "size": 48,
+  "sub": "Külək Vıyıltı bizi oynamağa çağırır!",
+  "icons": [
+   "wind_face",
+   "kite",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "leaf_fluttering_in_wind",
+   "balloon",
+   "person_running",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "wind_face",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Külək Vıyıltı gəldi",
+    "İsinmə: \"Yarpaqlar\""
+   ],
+   [
+    "Hara qaçırıq?",
+    "Boş yer tap",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Uçurtma ardınca",
+    "Hər yana, toxunmadan",
+    "Oyun: \"Külək və yarpaqlar\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq zalda müxtəlif istiqamətlərdə sərbəst qaçır, boş yer tapır, başqalarına toxunmur; müəllimin göstərdiyi tərəfə qaçır və siqnalla dayanır.",
+  "materials": "oyuncaq uçurtma və ya rəngli lentli çubuq, yaşıl və sarı kağız yarpaqlar (hər uşağa bir), dəf, şarlar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Zal boş olmalıdır, döşəmədə əşya qalmır. Qaçış 30–40 saniyə, sonra yeriş. Toqquşmanın qarşısını almaq üçün \"boş yer\" anlayışı izah olunur."
+ },
+ "motivation": {
+  "title": "Külək oynamaq istəyir!",
+  "sub": "Vıyıltı əsir — hər şey uçuşur.",
+  "scene": [
+   "wind_face",
+   "leaf_fluttering_in_wind",
+   "kite"
+  ],
+  "bubble": "Vıyy! Mən hər tərəfə əsirəm — gəlin, mənimlə qaçın!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Vıyıltı: \"Vıyy, salam!\""
+   ],
+   [
+    "Külək nə edir?",
+    "Yarpaqları, uçurtmanı uçurur."
+   ],
+   [
+    "İsinirik",
+    "Yarpaq kimi fırlanırıq, yeriyirik."
+   ]
+  ],
+  "teacher": "uçurtmanı göstərir, \"külək\" kimi əsir, isinmə aparır.",
+  "child": "yarpaq kimi fırlanır, yeriyir.",
+  "notes": "\"Bayram günlərində uşaqlar parkda uçurtma uçurur, qaçır, sevinir.\" İsinmə 1,5 dəq: yeriş, fırlanma, yüngül qaçış."
+ },
+ "concept": {
+  "title": "Hara qaçırıq?",
+  "sub": "Hər tərəfə — amma boş yerə.",
+  "visual": [
+   [
+    "up_arrow",
+    "Qabağa"
+   ],
+   [
+    "left_arrow",
+    "Sola"
+   ],
+   [
+    "right_arrow",
+    "Sağa"
+   ],
+   [
+    "eyes",
+    "Boş yerə bax"
+   ]
+  ],
+  "facts": [
+   "Qaçanda boş yer axtarırıq",
+   "Yoldaşa yaxınlaşanda dönürük"
+  ],
+  "teacher": "uçurtmanı müxtəlif tərəfə çevirir, uşaqlarla qaçır.",
+  "child": "uçurtmanın tərəfini göstərib qaçır.",
+  "notes": "Başlanğıc: zalda dağınıq dururuq. Hərəkət: siqnalla müxtəlif tərəflərə qaçırıq, boş yer tapırıq. Nəfəs: burunla al, ağızla ver. Dəf vuranda dayanırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Külək nəyi uçurur?",
+    "kite"
+   ],
+   [
+    "Qaçanda hara baxırıq?",
+    "eyes"
+   ],
+   [
+    "Yoldaşa dəymək olar?",
+    "prohibited"
+   ],
+   [
+    "Dəf vuranda nə edirik?",
+    "drum"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Yarpaq, uçurtma, şar. 2) Boş yerə, qabağa. 3) Yox, dönürük. 4) Dayanırıq."
+ },
+ "more": {
+  "title": "Boş yer",
+  "sub": "Toqquşmamaq üçün sirr.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "Harada adam yoxdur?"
+   ],
+   [
+    "person_running",
+    "Qaç",
+    "Ora qaç."
+   ],
+   [
+    "left_right_arrow",
+    "Dön",
+    "Kimsə qabaqdadırsa — dön."
+   ]
+  ],
+  "teacher": "uşaqlarla zalda \"boş yer\" tapır, göstərir.",
+  "child": "boş yeri göstərir, ora qaçır.",
+  "notes": "Yeni söz: BOŞ YER. Uşaqlar qaçanda bir yerə toplaşmağa meyillidir — müəllim boş yerləri əli ilə göstərir."
+ },
+ "life": {
+  "title": "Bayramda parkda",
+  "sub": "Uşaqlar sevinclə oynayır.",
+  "items": [
+   [
+    "kite",
+    "Uçurtma"
+   ],
+   [
+    "balloon",
+    "Şar"
+   ],
+   [
+    "tulip",
+    "Güllər"
+   ],
+   [
+    "child",
+    "Uşaqlar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayramda parkda uşaqlar şarla, uçurtma ilə oynayır.\"",
+  "child": "şəkli adlandırır.",
+  "notes": "Həftənin mövzusu: \"Heydər baba və uşaqlar\" şəkli. Şəkildəki kimi uşaqlar sevinclə, birlikdə oynayır, böyüklərə hörmət edir."
+ },
+ "task1": {
+  "title": "Uçurtma ardınca",
+  "sub": "Uçurtma hansı tərəfə — biz ora.",
+  "corner": "wind_face",
+  "cards": [
+   [
+    "kite",
+    "Uçurtmaya bax",
+    "Hansı tərəfdədir?"
+   ],
+   [
+    "person_running",
+    "Ora qaç",
+    "Boş yerlə."
+   ],
+   [
+    "drum",
+    "Dəf — dur",
+    "Donub qal."
+   ]
+  ],
+  "teacher": "uçurtmanı zalın müxtəlif küncünə tərəf qaldırır.",
+  "child": "uçurtmanın göstərdiyi tərəfə qaçır, siqnalda dayanır.",
+  "notes": "Hər istiqamət 8–10 saniyə. Dörd istiqamətdən sonra yeriş. Toqquşma olarsa — dayanıb \"boş yer\"i xatırlayırıq."
+ },
+ "task2": {
+  "title": "Hər yana!",
+  "sub": "İndi istiqaməti hər kəs özü seçir.",
+  "cards": [
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq ol",
+    "Əlində yarpaq."
+   ],
+   [
+    "person_running",
+    "Hər yana qaç",
+    "Toxunmadan."
+   ],
+   [
+    "raised_hand",
+    "Dur",
+    "Yarpağı yuxarı qaldır."
+   ]
+  ],
+  "teacher": "\"Külək əsdi!\" deyir, dəf ilə dayandırır.",
+  "child": "öz istiqamətini seçib qaçır, siqnalda dayanır.",
+  "notes": "Möhkəmləndirmə: indi uşaq istiqaməti özü seçir — daha çətindir. Dayananda ətrafa baxırıq: \"Kimsəyə dəydikmi?\""
+ },
+ "game": {
+  "title": "Oyun: \"Külək və yarpaqlar\"",
+  "sub": "Külək əsir — yarpaqlar uçuşur · 4 dəqiqə",
+  "scene": [
+   "wind_face",
+   "leaf_fluttering_in_wind",
+   "kite",
+   "balloon"
+  ],
+  "caption": "Müəllim — külək, uşaqlar — yarpaqlar",
+  "steps": [
+   [
+    "Yarpaqlar yatır",
+    "Çöməlib dururuq."
+   ],
+   [
+    "\"Külək əsdi!\"",
+    "Hər tərəfə qaçırıq."
+   ],
+   [
+    "\"Külək dindi!\"",
+    "Yavaşca çöməlib \"yerə düşürük\"."
+   ]
+  ],
+  "rule": "qaçanda yoldaşa toxunmuruq.",
+  "teacher": "\"külək\" olur, \"vıyy\" deyib qollarını yelləyir.",
+  "child": "\"yarpaq\" olub qaçır, siqnalda çöməlir.",
+  "notes": "3–4 dövr. Son dövrdə külək zəifləyir — yarpaqlar yeriyərək uçur. Hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Müxtəlif tərəflərə qaçdıq",
+    "person_running",
+    "left_right_arrow"
+   ],
+   [
+    "Boş yer tapdıq",
+    "eyes"
+   ],
+   [
+    "Siqnalla dayandıq",
+    "raised_hand"
+   ],
+   [
+    "Bayram sevincini xatırladıq",
+    "kite",
+    "balloon"
+   ]
+  ],
+  "question": "Sən parkda nə ilə oynamağı sevirsən?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Külək yatır\" — yarpağı ovucda tutub yavaşca üfürürük (3 dəfə). Refleksiya: \"Qaçanda hara baxdıq? (boş yerə)\""
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "yarpaqsan!",
+  "chant": "\"Vıyy-vıyy — hər yana qaçıram, heç kimə dəymirəm!\"",
+  "hero": "wind_face",
+  "row": [
+   "kite",
+   "leaf_fluttering_in_wind",
+   "clapping_hands"
+  ],
+  "notes": "Vıyıltı deyir: \"Sizinlə əsmək çox xoş idi!\""
+ }
+}

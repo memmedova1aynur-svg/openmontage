@@ -1,0 +1,300 @@
+{
+ "n": 35,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Qar yağır",
+ "slug": "e35-qar-yagir-3-4-yas",
+ "cover": {
+  "line1": "Qar",
+  "line2": "yağır!",
+  "size": 52,
+  "sub": "Suiti Sürüşkən qarı çox sevir!",
+  "icons": [
+   "cloud_with_snow",
+   "seal",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowflake",
+   "snowman",
+   "gloves",
+   "magnifying_glass_tilted_left"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "seal",
+   "light_bulb",
+   "cloud_with_snow",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Suiti Sürüşkən gəldi"
+   ],
+   [
+    "Qar necədir?",
+    "Qar dənəsi",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qar əriyir",
+    "Qar dənəsi düzəldək",
+    "Oyun: \"Qartopu\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qarın xüsusiyyətlərini deyir (ağ, soyuq, yumşaq, isti yerdə əriyib su olur); qar dənəsinin gözəl formada olduğunu görür; qarı ağıza almamağın səbəbini bilir (əriyəndə suyu çirkli olur); qarla təhlükəsiz oynamaq qaydalarını deyir.",
+  "materials": "oyuncaq suiti, şəffaf qab (qarla və ya qarın əvəzinə əzilmiş buzla), böyüdücü şüşə, tünd parça (qar dənəsinə baxmaq üçün), ağ kağız zolaqlar, pambıq topları (\"qartopu\"), səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Qarı ağıza almırıq, əlcəksiz uzun müddət tutmuruq. Qartopunu üzə atmırıq. Bu həftə \"Qış\" şeiri (X.Əlibəyli) ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Suiti Sürüşkən gəldi!",
+  "sub": "Qar yağanda o, sevinir.",
+  "scene": [
+   "seal",
+   "snowflake",
+   "cloud_with_snow"
+  ],
+  "bubble": "Qar yağır! Gəlin, qarla tanış olaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sürüşkən: \"Salam, dostlar!\""
+   ],
+   [
+    "Qar gətirib",
+    "\"Qabda sizə qar gətirdim.\""
+   ],
+   [
+    "Sual",
+    "\"Qar necədir?\""
+   ]
+  ],
+  "teacher": "suitini göstərir, qar qabını açır.",
+  "child": "salam verir, qara baxır, toxunur.",
+  "notes": "Müəllim: \"Sürüşkən qara görə çox sevinir. Gəlin, qara yaxından baxaq və onun sirlərini öyrənək!\""
+ },
+ "concept": {
+  "title": "Qar necədir?",
+  "sub": "Bax, toxun, de!",
+  "visual": [
+   [
+    "snowflake",
+    "Ağdır"
+   ],
+   [
+    "cold_face",
+    "Soyuqdur"
+   ],
+   [
+    "cloud",
+    "Yumşaqdır"
+   ],
+   [
+    "droplet",
+    "Əriyir"
+   ]
+  ],
+  "facts": [
+   "Qar buluddan yağır",
+   "İsti yerdə qar əriyib su olur"
+  ],
+  "teacher": "qarı qaşıqla götürüb uşağın ovucuna qısa qoyur.",
+  "child": "toxunur, \"soyuq\", \"yumşaq\" deyir.",
+  "notes": "Əsas sözlər: QAR, QAR DƏNƏSİ, ƏRİYİR, YAĞIR. Söz + jest: qar yağır — barmaqları yuxarıdan aşağı \"yağdırırıq\"."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "seal"
+   ],
+   [
+    "Qar hansı rəngdədir?",
+    "snowflake"
+   ],
+   [
+    "Qar isti yerdə nə olur?",
+    "droplet"
+   ],
+   [
+    "Qarı yemək olar?",
+    "prohibited"
+   ]
+  ],
+  "teacher": "sual verir, uşağı səbəb deməyə yönəldir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Suiti Sürüşkən. 2) Ağdır. 3) Əriyir, su olur. 4) Yox, çirklidir, xəstələnərik."
+ },
+ "more": {
+  "title": "Qar dənəsi",
+  "sub": "Kiçik, amma çox gözəl.",
+  "cols": [
+   [
+    "snowflake",
+    "Ulduz kimi",
+    "Şüaları var."
+   ],
+   [
+    "magnifying_glass_tilted_left",
+    "Böyüdücü ilə bax",
+    "Naxışlarını gör."
+   ],
+   [
+    "sparkles",
+    "Hər biri fərqli",
+    "Eyni qar dənəsi yoxdur."
+   ]
+  ],
+  "teacher": "tünd parçaya qar dənəsi tutur, böyüdücü ilə baxmağı təklif edir.",
+  "child": "baxır, gördüyünü deyir: \"Ulduza oxşayır.\"",
+  "notes": "Qar yoxdursa, qar dənəsinin böyük şəklinə baxırıq. Uşaq şüaları göstərir. Müqayisə: qar dənəsi kiçik, qartopu böyükdür."
+ },
+ "life": {
+  "title": "Qarla nə edirik?",
+  "sub": "Qış oyunları.",
+  "items": [
+   [
+    "snowman",
+    "Qardan adam"
+   ],
+   [
+    "sled",
+    "Kirşə"
+   ],
+   [
+    "skier",
+    "Xizək"
+   ],
+   [
+    "gloves",
+    "Əlcəklə oynayırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qarla necə oynayırıq?\"",
+  "child": "oyunu adlandırır, hərəkəti təqlid edir.",
+  "notes": "Tərbiyəvi an: qarla yalnız əlcəklə oynayırıq, qartopunu üzə atmırıq, islananda evə qayıdırıq."
+ },
+ "task1": {
+  "title": "Qar əriyir",
+  "sub": "Kiçik təcrübə.",
+  "corner": "seal",
+  "cards": [
+   [
+    "jar",
+    "Qabda qar",
+    "Ağ, təmiz görünür."
+   ],
+   [
+    "thermometer",
+    "İsti otaqda",
+    "Gözləyirik."
+   ],
+   [
+    "droplet",
+    "Su oldu",
+    "Su bulanıqdır!"
+   ]
+  ],
+  "teacher": "qarı şəffaf qaba qoyur, isti yerə qoyur, məşğələnin sonunda yenidən baxır.",
+  "child": "dəyişikliyi deyir: \"Qar əridi, su çirklidir.\"",
+  "notes": "Nəticə: \"Qar ağ görünür, amma onun suyu təmiz deyil. Qarı yemirik!\" Qabı müəllim tutur, uşaqlar baxır."
+ },
+ "task2": {
+  "title": "Qar dənəsi düzəldək",
+  "sub": "Zolaqlardan ulduz.",
+  "cards": [
+   [
+    "page_facing_up",
+    "3 zolaq",
+    "Ağ kağız zolaqlar."
+   ],
+   [
+    "snowflake",
+    "Çarpaz qoy",
+    "Ortada birləşdir."
+   ],
+   [
+    "sparkles",
+    "Hazırdır!",
+    "Qar dənəsi oldu."
+   ]
+  ],
+  "teacher": "hər uşağa 3 ağ zolaq verir, mavi kağızda nümunə göstərir.",
+  "child": "zolaqları ortada çarpazlayır, sayır: \"Bir, iki, üç.\"",
+  "notes": "Yapışdırmırıq — yalnız düzürük. Sonda bütün qar dənələri böyük mavi \"səma\"da birləşir: \"Qar yağır!\""
+ },
+ "game": {
+  "title": "Oyun: \"Qartopu\"",
+  "sub": "Səbətə at! · 3–4 dəqiqə",
+  "scene": [
+   "seal",
+   "basket",
+   "snowman",
+   "snowflake"
+  ],
+  "caption": "Pambıq topları — qartopları, səbət — hədəf",
+  "steps": [
+   [
+    "Top götür",
+    "Hər uşaq bir pambıq top götürür."
+   ],
+   [
+    "Səbətə at",
+    "Xəttin arxasından atırıq."
+   ],
+   [
+    "Say",
+    "Səbətdə neçə qartopu var?"
+   ]
+  ],
+  "rule": "növbə ilə atırıq, yoldaşa atmırıq.",
+  "teacher": "səbəti 1–1,5 m məsafəyə qoyur, növbəni izləyir.",
+  "child": "atır, düşəndə sevinir, birlikdə sayır.",
+  "notes": "Pambıq topları yüngüldür, heç kimə zərər vermir. Oyunu 2 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qar ağ, soyuq, yumşaqdır",
+    "snowflake",
+    "cold_face"
+   ],
+   [
+    "İsti yerdə əriyir",
+    "droplet"
+   ],
+   [
+    "Qar dənəsi ulduz kimidir",
+    "magnifying_glass_tilted_left"
+   ],
+   [
+    "Qarı yemirik",
+    "prohibited"
+   ]
+  ],
+  "question": "Qar yağanda sən nə edirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Qar necədir? Qar əriyəndə nə olur? Qarı niyə yemirik?\" Gəzintidə qar yağanda əlcəyin üstünə düşən qar dənəsinə baxmağı tapşırın."
+ },
+ "final": {
+  "line1": "Qar",
+  "line2": "yağır!",
+  "chant": "\"Ağ qar, yumşaq qar, ulduz-ulduz qar dənəsi — qar yağır, qar yağır!\"",
+  "hero": "seal",
+  "row": [
+   "snowflake",
+   "cloud_with_snow",
+   "clapping_hands"
+  ],
+  "notes": "Sürüşkən sevinir: \"Siz qarın sirlərini öyrəndiniz! Qarla ehtiyatla oynayın!\""
+ }
+}

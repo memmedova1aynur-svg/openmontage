@@ -1,0 +1,300 @@
+{
+ "n": 62,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Pambıq",
+ "slug": "e62-pambiq-4-5-yas",
+ "cover": {
+  "line1": "Pambıq —",
+  "line2": "ağ qızıl",
+  "size": 48,
+  "sub": "Dovşan Pamba pambıq tarlasına gəlib!",
+  "icons": [
+   "cotton_boll",
+   "rabbit",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "seedling",
+   "yarn",
+   "t_shirt",
+   "tractor"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "cotton_boll",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan Pamba tarlada"
+   ],
+   [
+    "Pambıq necə böyüyür?",
+    "Pambıq nə sevir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Pambıqdan nə olur?",
+    "Pambıqçı kimdir?",
+    "Oyun: \"Pambıq yığırıq\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq pambığın bitki olduğunu və payızda qozasının açıldığını bilir; pambığın günəş, su və qayğı sevdiyini deyir; pambıqdan ip, parça və paltar alındığını izah edir; \"Pambıqdan ... hazırlanır\" cümləsini qurur.",
+  "materials": "oyuncaq dovşan, pambıq qozasının şəkli və ya quru qoza, vata, səbət, ip, parça və köynək şəkilləri, tikiş maşını şəkli, 5 vata topu.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Pambığı ağıza, buruna və qulağa aparmırıq, allergiyası olan uşaqlara diqqət edin. Real qoza yalnız müəllimin nəzarəti ilə göstərilir. Bu həftə \"Neftimiz sərvətlərimiz\" ilə birgə Azərbaycanın sərvətləri kimi yadınıza salın."
+ },
+ "motivation": {
+  "title": "Dovşan Pamba gəldi!",
+  "sub": "Əlində ağ yumşaq top var.",
+  "scene": [
+   "rabbit",
+   "cotton_boll",
+   "sparkles"
+  ],
+  "bubble": "Bu nədir? Qar kimi ağdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pamba: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Pamba soruşur",
+    "\"Tarlada ağ topları tapdım.\""
+   ],
+   [
+    "Tanıyaq",
+    "\"Gəlin, bunun nə olduğunu öyrənək!\""
+   ]
+  ],
+  "teacher": "dovşanı və pambıq qozasını göstərir, təəccüblə danışır.",
+  "child": "salam verir, ağ topu təsvir edir (yumşaq, ağ, yüngül).",
+  "notes": "Müəllim: \"Pamba tarlada yumşaq ağ qozalar tapıb. Bu bitkinin adı pambıqdır. Gəlin, onun sirrini açaq.\""
+ },
+ "concept": {
+  "title": "Pambıq necə böyüyür?",
+  "sub": "Toxumdan qozaya qədər.",
+  "visual": [
+   [
+    "seedling",
+    "Cücərti"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "droplet",
+    "Su"
+   ],
+   [
+    "cotton_boll",
+    "Açılmış qoza"
+   ]
+  ],
+  "facts": [
+   "Pambıq isti yerdə bitir",
+   "Payızda qozası açılır, ağ lif görünür"
+  ],
+  "teacher": "şəkilləri sıra ilə göstərir, hər mərhələni izah edir.",
+  "child": "şəkli adlandırır, ardıcıllığı deyir.",
+  "notes": "Əsas sözlər: PAMBIQ, QOZA, LİF, PAMBIQÇI. Cümlə: \"Pambıq günəşi və suyu sevir.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pambıq nədir?",
+    "cotton_boll"
+   ],
+   [
+    "Pambıq nə sevir?",
+    "sun"
+   ],
+   [
+    "Qoza nə vaxt açılır?",
+    "fallen_leaf"
+   ],
+   [
+    "Pambığı kim yığır?",
+    "woman_farmer"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Bitkidir, ağ lifi var. 2) Günəşi və suyu. 3) Payızda. 4) Pambıqçı."
+ },
+ "more": {
+  "title": "Pambıq nə sevir?",
+  "sub": "Bitkiyə qayğı lazımdır.",
+  "cols": [
+   [
+    "sun",
+    "Günəş",
+    "İsti və işıqlı yer."
+   ],
+   [
+    "droplet",
+    "Su",
+    "Vaxtında sulanır."
+   ],
+   [
+    "man_farmer",
+    "Qayğı",
+    "Pambıqçı baxır."
+   ]
+  ],
+  "teacher": "şəkillərə işarə edir: \"Pambıq nəyi sevir?\"",
+  "child": "hər şəkildə \"sevir\" sözü ilə cümlə qurur.",
+  "notes": "Müqayisə: bizə də günəş, su və qayğı lazımdır. Uşaq deyir: \"Mən də suyu içirəm.\""
+ },
+ "life": {
+  "title": "Pambıqçılar",
+  "sub": "Kim pambıq üçün işləyir?",
+  "items": [
+   [
+    "man_farmer",
+    "Pambıqçı"
+   ],
+   [
+    "tractor",
+    "Traktor"
+   ],
+   [
+    "delivery_truck",
+    "Yük maşını"
+   ],
+   [
+    "sewing_machine",
+    "Tikişçi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Hər kəsin öz işi var.\"",
+  "child": "şəkli adlandırır, işi deyir.",
+  "notes": "Uşaq deyir: \"Pambıqçı pambıq yığır. Tikişçi köynək tikir.\" Əməyə hörmət tərbiyə edin."
+ },
+ "task1": {
+  "title": "Pambıq necə böyüyür?",
+  "sub": "Sıralayırıq.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "seedling",
+    "Cücərti",
+    "Torpaqda."
+   ],
+   [
+    "sun",
+    "Böyüyür",
+    "Günəşdə."
+   ],
+   [
+    "cotton_boll",
+    "Qoza",
+    "Payızda açılır."
+   ]
+  ],
+  "teacher": "3 şəkli qarışdırır, sıralamağı xahiş edir.",
+  "child": "şəkilləri düzür, \"əvvəl ... sonra ...\" deyir.",
+  "notes": "Uşaq deyir: \"Əvvəl cücərti, sonra qoza açılır.\" Sıranı qarışdırıb təkrar edin."
+ },
+ "task2": {
+  "title": "Pambıqdan nə olur?",
+  "sub": "Lifdən paltara qədər.",
+  "cards": [
+   [
+    "yarn",
+    "İp",
+    "Pambıqdan əyirirlər."
+   ],
+   [
+    "t_shirt",
+    "Köynək",
+    "Parçadan tikilir."
+   ],
+   [
+    "sewing_machine",
+    "Tikiş maşını",
+    "Paltar tikir."
+   ]
+  ],
+  "teacher": "yolu göstərir: \"Pambıqdan nə alınır?\"",
+  "child": "cavabı seçir, tam cümlə ilə deyir.",
+  "notes": "Uşaq deyir: \"Pambıqdan ip olur. İpdən parça, parçadan köynək.\" Üstündəki geyimin pambıqdan olub-olmadığına baxın."
+ },
+ "game": {
+  "title": "Oyun: \"Pambıq yığırıq\"",
+  "sub": "Say və yığ! · 3–4 dəqiqə",
+  "scene": [
+   "cotton_boll",
+   "rabbit",
+   "tractor",
+   "seedling"
+  ],
+  "caption": "Döşəməyə 5 vata topu səpilir, uşaqlar yığır",
+  "steps": [
+   [
+    "Tarla",
+    "Topları gəzib tapırıq."
+   ],
+   [
+    "Yığırıq",
+    "Səbətə qoyub sayırıq."
+   ],
+   [
+    "Daşıyırıq",
+    "\"Yük maşını\" kimi aparırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, topları ağıza və buruna aparmırıq.",
+  "teacher": "siqnal verir, topları yoxlayır: \"Neçə dənədir?\"",
+  "child": "topları yığır, 5-ə qədər sayır.",
+  "notes": "Oyunu 2–3 dəfə təkrar edin. Sonda dovşan: \"Pambıq çox oldu, sağ olun!\" Topları səbətdə saxlayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Pambıq günəşi və suyu sevir",
+    "sun",
+    "droplet"
+   ],
+   [
+    "Payızda qoza açılır",
+    "cotton_boll"
+   ],
+   [
+    "Pambıqdan ip və parça olur",
+    "yarn"
+   ],
+   [
+    "Parçadan paltar tikirlər",
+    "t_shirt"
+   ]
+  ],
+  "question": "Pambıqdan nə hazırlanır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Pambıq harada bitir? Pambıqçı nə edir? Pambıqdan nə tikirlər?\" Evdə pambıq paltar tapmağı təklif edin."
+ },
+ "final": {
+  "line1": "Pambıq",
+  "line2": "ağ sərvətdir!",
+  "chant": "\"Cücərti, qoza, ip, parça — pambıq bizə paltar verir!\"",
+  "hero": "cotton_boll",
+  "row": [
+   "rabbit",
+   "t_shirt",
+   "clapping_hands"
+  ],
+  "notes": "Pamba sevinir: \"Mən pambığın yolunu bildim! Sağ olun, dostlar!\""
+ }
+}

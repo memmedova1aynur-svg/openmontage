@@ -1,0 +1,302 @@
+{
+ "n": 43,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Vazada güllər\" (kəsib-yapışdırma)",
+ "slug": "t43-vazada-guller-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Vazada",
+  "line2": "güllər",
+  "size": 50,
+  "sub": "Kəpənək Zərif gül buketi istəyir!",
+  "icons": [
+   "butterfly",
+   "bouquet",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tulip",
+   "rose",
+   "carnation",
+   "blossom"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "butterfly",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kəpənək Zərif gül axtarır"
+   ],
+   [
+    "Vaza və güllər",
+    "Hissələrə bölək",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Vazanı kəs",
+    "Gülləri kəs və yapışdır",
+    "Oyun: \"Kəpənək hansı gülə qonur?\""
+   ],
+   [
+    "Gül buketi sərgisi",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq rəngli kağızdan vaza (düzbucaqlı), gül başı (dairə) və gövdə (zolaq) kəsib kompozisiya yapışdırır; \"vaza\", \"gül\", \"gövdə\", \"ləçək\" sözlərini işlədir.",
+  "materials": "rəngli kağız (vaza üçün düzbucaqlı, gül dairələri, yaşıl zolaqlar), fon vərəqi, uşaq qayçısı, yapışqan, salfet; oyuncaq kəpənək, vaza, süni gül.",
+  "notes": "Həftənin mövzusu: «Qab-qacaq / Elektrik əşyaları». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: uşaq qayçısı yalnız oturarkən işlənir, ucu aşağı; yapışqan ağıza alınmır; qayçı ilə gəzmirik; vaza şüşə deyil, plastikdir."
+ },
+ "motivation": {
+  "teacher": "oyuncaq kəpənəyi və boş vaza şəklini göstərir.",
+  "child": "kəpənəyə baxır, \"gül düzəldək\" deyir.",
+  "notes": "Müəllim: \"Kəpənək Zərif evinə gül gətirmək istəyir. Vaza boşdur. Ona kömək edək!\"",
+  "title": "Kəpənək gül axtarır",
+  "sub": "Vaza boşdur.",
+  "scene": [
+   "butterfly",
+   "bouquet",
+   "sparkles"
+  ],
+  "bubble": "Mən Kəpənək Zərifəm! Vazam boşdur. Mənə gül düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qanad kimi əl çalırıq."
+   ],
+   [
+    "Vaza boşdur",
+    "Kəpənək kədərlidir."
+   ],
+   [
+    "Gül düzəldək",
+    "Kağızdan kəsirik."
+   ]
+  ]
+ },
+ "concept": {
+  "teacher": "vaza və gül şəklini göstərir, hissələri adlandırır.",
+  "child": "göstərir: \"vaza\", \"gül\", \"gövdə\".",
+  "notes": "Əsas sözlər: VAZA, GÜL, GÖVDƏ, LƏÇƏK. Gül başı dairədir, gövdə nazik zolaq, vaza düzbucaqlıdır.",
+  "title": "Vazada gül necədir?",
+  "sub": "Vaza, gül, gövdə.",
+  "visual": [
+   [
+    "bouquet",
+    "Vaza"
+   ],
+   [
+    "rose",
+    "Gül başı — dairə"
+   ],
+   [
+    "paper_strips",
+    "Gövdə — zolaq"
+   ],
+   [
+    "bouquet",
+    "Buket"
+   ]
+  ],
+  "facts": [
+   "Gül başı dairədir",
+   "Gövdə uzun və nazikdir"
+  ],
+  "corner": "bouquet"
+ },
+ "dialog": {
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Vaza. 2) Gül. 3) Zolaq, yaşıl. 4) Kəpənək Zərif.",
+  "q": [
+   [
+    "Bu nədir?",
+    "bouquet"
+   ],
+   [
+    "Bu hansı güldür?",
+    "rose"
+   ],
+   [
+    "Gülün gövdəsi nə rəngdədir?",
+    "herb"
+   ],
+   [
+    "Kim gül istəyir?",
+    "butterfly"
+   ]
+  ]
+ },
+ "more": {
+  "teacher": "hissələri göstərir, qoyma ardıcıllığını izah edir.",
+  "child": "barmağı ilə vazanı, gülü, gövdəni göstərir.",
+  "notes": "Ardıcıllıq: vaza yapışdırılır, gövdələr vazanın içindən yuxarı, sonda gül başı. Gövdələrin ucu vazaya girir.",
+  "title": "Buketi necə düzürük?",
+  "sub": "Vaza → gövdə → gül.",
+  "cols": [
+   [
+    "bouquet",
+    "1. Vaza",
+    "Aşağıda."
+   ],
+   [
+    "paper_strips",
+    "2. Gövdə",
+    "Vazadan yuxarı."
+   ],
+   [
+    "rose",
+    "3. Gül başı",
+    "Gövdənin üstündə."
+   ]
+  ]
+ },
+ "life": {
+  "teacher": "şəkilləri göstərir: \"Başqa güllər də var.\"",
+  "child": "adını deyir, rəngini göstərir.",
+  "notes": "Söhbət: \"Gül nəfəs almaq üçün, baxmaq üçün gözəldir; dərmirik, suyu dəyişirik.\"",
+  "title": "Başqa güllər",
+  "sub": "Gül bağçası.",
+  "items": [
+   [
+    "tulip",
+    "Lalə"
+   ],
+   [
+    "carnation",
+    "Qərənfil"
+   ],
+   [
+    "blossom",
+    "Çiçək"
+   ],
+   [
+    "chamomile",
+    "Ağ gül"
+   ]
+  ]
+ },
+ "task1": {
+  "teacher": "qayçı ilə dairə kəsməyi göstərir.",
+  "child": "vaza, dairə və zolaqları kəsir.",
+  "notes": "Dairəni kəsmək çətindirsə, küncləri yumrulayırıq. Zolaqlar yaşıl: uzun və nazik. Kağız qırıntıları qutuya.",
+  "title": "Vaza və gülləri kəs",
+  "sub": "Qayçı ehtiyatla.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Uşaq qayçısı",
+    "Ucu aşağıda."
+   ],
+   [
+    "colored_paper",
+    "Rəngli kağız",
+    "Vaza, dairələr."
+   ],
+   [
+    "green_square",
+    "Yaşıl zolaq",
+    "Gövdələr üçün."
+   ]
+  ]
+ },
+ "task2": {
+  "teacher": "nümunəni göstərir, yapışqan paylayır.",
+  "child": "vazanı, gövdələri və gülləri yapışdırır, sayır.",
+  "notes": "Uşaq 3–5 gül yapışdırsın və saysın. Gül başı vazanın üstündən yuxarıda olsun. Kim bacarırsa, kəpənək də əlavə edir.",
+  "title": "Buketi yapışdır",
+  "sub": "Aşağıdan yuxarı.",
+  "cards": [
+   [
+    "glue_stick",
+    "Vaza",
+    "Yapışdır, bas."
+   ],
+   [
+    "paper_strips",
+    "Gövdələr",
+    "3–5 zolaq."
+   ],
+   [
+    "tulip",
+    "Gül başları",
+    "Hər birinə bir dənə."
+   ]
+  ]
+ },
+ "game": {
+  "teacher": "müxtəlif rəngli gül kartları göstərir.",
+  "child": "eyni rəngli gül kartını qaldırır.",
+  "notes": "Müəllim: \"Kəpənək qırmızı gülə qonur!\" Uşaqlar qırmızı kartı qaldırır. Rənglər: qırmızı, sarı, mavi, çəhrayı.",
+  "title": "Oyun: \"Kəpənək hansı gülə qonur?\"",
+  "sub": "Rənglər oyunu · 3 dəqiqə",
+  "scene": [
+   "butterfly",
+   "tulip",
+   "rose",
+   "blossom"
+  ],
+  "caption": "Müəllim rəng deyir, uşaqlar gül kartı qaldırır",
+  "steps": [
+   [
+    "\"Kəpənək uçur\"",
+    "Qollarla qanad çalırıq."
+   ],
+   [
+    "\"Qırmızı gülə qonur\"",
+    "Rəngi eşidib tapırıq."
+   ],
+   [
+    "\"Qondu!\"",
+    "Kartı qaldırırıq."
+   ]
+  ],
+  "rule": "yerimizdə otururuq, kartı yuxarı qaldırırıq."
+ },
+ "summary": {
+  "teacher": "buket işlərini sərgiyə düzür.",
+  "child": "buketini göstərir, güllərini sayır.",
+  "notes": "Sərgi: \"Vazada güllər\". Növbəti dərsdə kuklalar üçün skamya düzəldəcəyik.",
+  "rows": [
+   [
+    "Vazada gül, gövdə və buket var",
+    "bouquet"
+   ],
+   [
+    "Gül başı dairədir",
+    "rose"
+   ],
+   [
+    "Qayçını ehtiyatla işlədirik",
+    "scissors"
+   ],
+   [
+    "Kəpənək gül buketini aldı",
+    "butterfly",
+    "bouquet"
+   ]
+  ],
+  "question": "Sənin vazanda neçə gül var?"
+ },
+ "final": {
+  "line1": "Vaza, gül, gövdə —",
+  "line2": "buket hazır!",
+  "chant": "\"Vazada gül, gülün üstündə kəpənək — çiçəklər gözəl!\"",
+  "hero": "bouquet",
+  "row": [
+   "butterfly",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Kəpənək Zərif: \"Ah, nə gözəl! Evim gül iyi verir!\""
+ }
+}

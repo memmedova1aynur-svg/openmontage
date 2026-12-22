@@ -1,0 +1,301 @@
+{
+ "n": 5,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Bağçamız",
+ "slug": "e05-bagcamiz-3-4-yas",
+ "cover": {
+  "line1": "Bizim",
+  "line2": "bağçamız",
+  "size": 48,
+  "sub": "Zürafə Boyca bağçamızı gəzmək istəyir!",
+  "icons": [
+   "school",
+   "giraffe",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "woman_teacher",
+   "nanny",
+   "toy_cube",
+   "playground_slide"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "giraffe",
+   "light_bulb",
+   "school",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zürafə Boyca gəldi"
+   ],
+   [
+    "Bağçamızda nə var?",
+    "Bağçada kim işləyir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Boycaya yol göstər",
+    "Kim nə edir?",
+    "Oyun: \"Bağçanı gəzirik\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bağçanın otaqlarını (qrup otağı, yataq otağı, musiqi zalı, idman zalı, həyət) adlandırır; bağçada işləyən insanların (tərbiyəçi, dayə, aşpaz, həkim) əməyini bilir; bağçada davranış qaydalarını deyir.",
+  "materials": "oyuncaq zürafə, bağçanın otaqlarının şəkilləri (və ya fotoşəkilləri), işçilərin şəkilləri, kiçik oyuncaq səbəti, \"yol xəritəsi\" (sadə sxem).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Bağçanı gəzəndə cüt-cüt gedirik, pilləkənlərdə məhəccərdən tuturuq, qaçmırıq. Bu həftə \"Bağçamız\" (M.Əlibəyli) şeiri ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Zürafə Boyca gəldi!",
+  "sub": "O, bağçamızda yenidir.",
+  "scene": [
+   "giraffe",
+   "school",
+   "sparkles"
+  ],
+  "bubble": "Bura nə gözəl yerdir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Boyca: \"Salam, dostlar!\""
+   ],
+   [
+    "Boyca soruşur",
+    "\"Bura nədir? Kimlər var?\""
+   ],
+   [
+    "Göstərək",
+    "\"Gəlin, bağçamızı tanıdaq!\""
+   ]
+  ],
+  "teacher": "zürafəni göstərir, uzun boynunu \"pəncərədən\" uzadır.",
+  "child": "salam verir, bağça haqqında danışmağa razılaşır.",
+  "notes": "Müəllim: \"Boyca uzun boyu ilə hər yeri görür, amma otaqların adını bilmir. Gəlin, ona bağçamızı tanıdaq!\""
+ },
+ "concept": {
+  "title": "Bağçamızda nə var?",
+  "sub": "Bağçada çox otaq var.",
+  "visual": [
+   [
+    "toy_cube",
+    "Qrup otağı"
+   ],
+   [
+    "bed",
+    "Yataq otağı"
+   ],
+   [
+    "musical_keyboard",
+    "Musiqi zalı"
+   ],
+   [
+    "playground_slide",
+    "Həyət"
+   ]
+  ],
+  "facts": [
+   "Hər otaqda başqa iş görürük",
+   "Bağça — ikinci evimizdir"
+  ],
+  "teacher": "otaq şəkillərini göstərir: \"Burada oynayırıq, burada yatırıq.\"",
+  "child": "otağı adlandırır, orada nə etdiyini deyir.",
+  "notes": "Əsas sözlər: BAĞÇA, QRUP, YATAQ OTAĞI, ZAL, HƏYƏT. Uşaq cümlə qurur: \"Yataq otağında yatırıq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "giraffe"
+   ],
+   [
+    "Biz harada yatırıq?",
+    "bed"
+   ],
+   [
+    "Həyətdə nə edirik?",
+    "playground_slide"
+   ],
+   [
+    "Musiqi zalında nə edirik?",
+    "musical_note"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Zürafə Boyca. 2) Yataq otağında. 3) Oynayırıq, gəzirik. 4) Mahnı oxuyuruq, rəqs edirik."
+ },
+ "more": {
+  "title": "Bağçada kim işləyir?",
+  "sub": "Onlar bizə qayğı göstərir.",
+  "cols": [
+   [
+    "woman_teacher",
+    "Tərbiyəçi",
+    "Bizimlə oynayır, öyrədir."
+   ],
+   [
+    "nanny",
+    "Dayə",
+    "Təmizlik edir, kömək edir."
+   ],
+   [
+    "cook",
+    "Aşpaz",
+    "Dadlı yemək bişirir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, işçilərin adlarını deyir.",
+  "child": "işçini adlandırır, nə etdiyini deyir.",
+  "notes": "Uşaqlar qrupun tərbiyəçi və dayəsinin adını deyir. Tərbiyəvi an: işçilərə \"Sağ olun!\" deyirik."
+ },
+ "life": {
+  "title": "Bağçada qaydalar",
+  "sub": "Hamımız qaydaları bilirik.",
+  "items": [
+   [
+    "waving_hand",
+    "Salam veririk"
+   ],
+   [
+    "soap",
+    "Əl yuyuruq"
+   ],
+   [
+    "toy_cube",
+    "Oyuncaq yığırıq"
+   ],
+   [
+    "person_walking",
+    "Qaçmırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Səhər bağçaya gələndə nə deyirik?\"",
+  "child": "qaydanı deyir, hərəkətlə göstərir.",
+  "notes": "Uşaq hər qaydanı bir cümlə ilə deyir: \"Oynayandan sonra oyuncağı yığırıq.\""
+ },
+ "task1": {
+  "title": "Boycaya yol göstər",
+  "sub": "Otağı tap!",
+  "corner": "giraffe",
+  "cards": [
+   [
+    "bed",
+    "Yataq otağı",
+    "Boyca yatmaq istəyir."
+   ],
+   [
+    "bowl_with_spoon",
+    "Yemək yeri",
+    "Boyca acıb."
+   ],
+   [
+    "musical_note",
+    "Musiqi zalı",
+    "Boyca oxumaq istəyir."
+   ]
+  ],
+  "teacher": "zürafənin istəyini deyir: \"Boyca yatmaq istəyir. Hara getsin?\"",
+  "child": "otaq şəklini tapır, zürafəni oraya aparır.",
+  "notes": "Hər uşaq bir dəfə zürafəni aparır. Uşaq izah edir: \"Yataq otağına, çünki orada yatırıq.\""
+ },
+ "task2": {
+  "title": "Kim nə edir?",
+  "sub": "Əşyanı işçiyə ver.",
+  "cards": [
+   [
+    "broom",
+    "Süpürgə",
+    "Dayəyə."
+   ],
+   [
+    "pot_of_food",
+    "Qazan",
+    "Aşpaza."
+   ],
+   [
+    "open_book",
+    "Kitab",
+    "Tərbiyəçiyə."
+   ]
+  ],
+  "teacher": "əşya şəkillərini paylayır, işçi şəkillərini taxtaya asır.",
+  "child": "əşyanı düz işçinin yanına qoyur, cümlə qurur.",
+  "notes": "Cümlə nümunəsi: \"Süpürgə dayəyə lazımdır.\" Səhv olanda yoldaşlar kömək edir."
+ },
+ "game": {
+  "title": "Oyun: \"Bağçanı gəzirik\"",
+  "sub": "Qatar olub gedirik · 3–4 dəqiqə",
+  "scene": [
+   "giraffe",
+   "school",
+   "playground_slide",
+   "bed"
+  ],
+  "caption": "Uşaqlar — qatar, öndə Boyca",
+  "steps": [
+   [
+    "Qatar düzülür",
+    "Bir-birinin ardınca dururuq."
+   ],
+   [
+    "Stansiya!",
+    "Müəllim otağın adını deyir."
+   ],
+   [
+    "Göstər",
+    "Otağa uyğun hərəkət: yatırıq, oxuyuruq."
+   ]
+  ],
+  "rule": "öndəkini itələmirik, yavaş gedirik.",
+  "teacher": "qatarı otaq şəkilləri arasında gəzdirir, stansiyanı elan edir.",
+  "child": "stansiyada hərəkəti göstərir.",
+  "notes": "Mümkünsə qatarla real olaraq musiqi zalına, həyətə baş çəkin. Pilləkəndə məhəccərdən tuturuq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bağçamızın otaqları",
+    "toy_cube",
+    "bed"
+   ],
+   [
+    "Tərbiyəçi, dayə, aşpaz",
+    "woman_teacher",
+    "nanny"
+   ],
+   [
+    "Bağçada qaydalar var",
+    "soap"
+   ],
+   [
+    "Boycaya bağçanı tanıtdıq",
+    "giraffe"
+   ]
+  ],
+  "question": "Bağçada ən çox nəyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "sevdiyi yeri və ya oyunu deyir.",
+  "notes": "Refleksiya: \"Harada yatırıq? Bizə yeməyi kim bişirir? Oynayandan sonra nə edirik?\" Evdə bağça haqqında danışmağı tapşırın."
+ },
+ "final": {
+  "line1": "Bağçamızı",
+  "line2": "sevirik!",
+  "chant": "\"Bağçamız gözəldir, dostlarımız çoxdur, hər gün bura gəlirik!\"",
+  "hero": "giraffe",
+  "row": [
+   "school",
+   "woman_teacher",
+   "clapping_hands"
+  ],
+  "notes": "Boyca sevinir: \"Mən də bu bağçada qalmaq istəyirəm!\" Zürafəni qrupun oyuncaq guşəsinə qoyuruq."
+ }
+}

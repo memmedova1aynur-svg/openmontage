@@ -1,0 +1,303 @@
+{
+ "n": 48,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"İşıqlar\" (kəsib-yapışdırma)",
+ "slug": "t48-isiqlar-kesib-3-4-yas",
+ "cover": {
+  "line1": "Svetofor",
+  "line2": "işıqları",
+  "size": 46,
+  "sub": "Zebra Zolaqlı yolu necə keçməyi öyrədir!",
+  "icons": [
+   "zebra",
+   "vertical_traffic_light",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "yellow_circle",
+   "green_circle",
+   "scissors"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "zebra",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zebra yolu keçir"
+   ],
+   [
+    "Svetofor necədir?",
+    "Necə kəsib yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Zolaq kəs",
+    "Svetofor düzəlt",
+    "Oyun: \"Svetofor\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq svetoforun üç işığını (qırmızı, sarı, yaşıl) tanıyır və ardıcıllığını (yuxarıdan aşağı) deyir; düz xətt üzrə kəsir; hazır dairələri düzgün yerə yapışdırır; \"qırmızı — dur, yaşıl — keç\" qaydasını deyir.",
+  "materials": "qara (və ya tünd boz) kağız vərəqləri (kəsmə xətti çəkilmiş), ağ kağız zolaqları, hazır kəsilmiş qırmızı, sarı, yaşıl dairələr, uşaq qayçısı (küt uclu), yapışqan qələm, salfet, yağlı parça; oyuncaq zebra, svetofor şəkli.",
+  "notes": "Həftənin mövzusu: «Ev heyvanları / Dovşanın qonaqları». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Uşaq svetoforun gövdəsini xətt üzrə 1–2 kəsimlə kəsir. Dairələri müəllim əvvəlcədən kəsir. Ağ zolaqlar — \"zebra\" piyada keçidi üçün. Təhlükəsizlik: uşaq qayçısı (küt uclu) ilə yalnız oturaraq kəsirik, qayçını qapalı halda, dəstəyi ilə uzadırıq; yapışqanı ağıza və gözə toxundurmuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Zebra yolu keçir",
+  "sub": "Yolda svetofor yoxdur!",
+  "scene": [
+   "zebra",
+   "vertical_traffic_light",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Zebra Zolaqlıyam. Bədənim zolaqlıdır — piyada keçidi kimi! Amma bu yolda svetofor yoxdur. Düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Zebra kimi \"çapırıq\"."
+   ],
+   [
+    "Yola baxırıq",
+    "Maşınlar gedir."
+   ],
+   [
+    "Svetofor lazımdır",
+    "Kəsib yapışdıraq!"
+   ]
+  ],
+  "teacher": "oyuncaq zebranı yol şəklinin yanına qoyur.",
+  "child": "zebra ilə salamlaşır, yolda nə olduğunu deyir.",
+  "notes": "Müəllim: \"Yolu yalnız böyüklə, əl-ələ tutub keçirik.\""
+ },
+ "concept": {
+  "title": "Svetofor necədir?",
+  "sub": "Üç işıq — üç rəng.",
+  "visual": [
+   [
+    "red_circle",
+    "Qırmızı — dur"
+   ],
+   [
+    "yellow_circle",
+    "Sarı — hazırlaş"
+   ],
+   [
+    "green_circle",
+    "Yaşıl — keç"
+   ],
+   [
+    "zebra",
+    "Zebra keçid"
+   ]
+  ],
+  "facts": [
+   "Qırmızı yuxarıda, yaşıl aşağıdadır",
+   "Yolu zebra keçiddən keçirik"
+  ],
+  "teacher": "svetofor şəklində işıqları yuxarıdan aşağı göstərir.",
+  "child": "rəngləri ardıcıl deyir: \"qırmızı, sarı, yaşıl\".",
+  "notes": "Əsas sözlər: SVETOFOR, İŞIQ, DUR, KEÇ, PİYADA KEÇİDİ. Svetofor işıqları gecə də, gündüz də yanır.",
+  "corner": "vertical_traffic_light"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "vertical_traffic_light"
+   ],
+   [
+    "Qırmızı işıqda nə edirik?",
+    "red_circle"
+   ],
+   [
+    "Yaşıl işıqda nə edirik?",
+    "green_circle"
+   ],
+   [
+    "Yolu kimlə keçirik?",
+    "woman"
+   ]
+  ],
+  "teacher": "sual verir, işıqları göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Svetofor. 2) Dururuq. 3) Keçirik. 4) Anamla, böyüklə. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Necə kəsib yapışdırırıq?",
+  "sub": "Kəs — yapışdır — ardıcıl düz.",
+  "cols": [
+   [
+    "scissors",
+    "1. Kəs",
+    "Qara gövdəni xətt üzrə."
+   ],
+   [
+    "red_circle",
+    "2. Qırmızı yuxarı",
+    "Ən üstə yapışdır."
+   ],
+   [
+    "green_circle",
+    "3. Sarı, sonra yaşıl",
+    "Ortaya və aşağı."
+   ]
+  ],
+  "teacher": "addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, rəngləri barmaqla yuxarıdan aşağı göstərir.",
+  "notes": "Yapışqanı dairənin arxasına, salfetin üstündə çəkirik. Dairəni basıb yağlı parça ilə hamarlayırıq."
+ },
+ "life": {
+  "title": "Yolda nələr var?",
+  "sub": "Yol və nəqliyyat.",
+  "items": [
+   [
+    "automobile",
+    "Maşın"
+   ],
+   [
+    "bus",
+    "Avtobus"
+   ],
+   [
+    "vertical_traffic_light",
+    "Svetofor"
+   ],
+   [
+    "police_officer",
+    "Polis"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Svetofor sürücülərə də, piyadalara da kömək edir.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Gəzintidə yaxındakı svetofora birlikdə baxın, işıqların dəyişməsini izləyin."
+ },
+ "task1": {
+  "title": "Zolaq kəs",
+  "sub": "Düz xətt üzrə.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "paper_strips",
+    "Ağ zolaq",
+    "Xətti gör."
+   ],
+   [
+    "scissors",
+    "Kəs",
+    "Çıq — çıq!"
+   ],
+   [
+    "zebra",
+    "Keçid",
+    "Ağ zolaqlar."
+   ]
+  ],
+  "teacher": "qayçını necə tutmağı göstərir, ağ vərəqləri paylayır.",
+  "child": "ağ vərəqdən zolaqlar kəsir, onları yolun üstünə düzür.",
+  "notes": "Bu zolaqlar \"zebra\" keçid olur — sonra svetoforun yanına yapışdırırıq. Qayçı ilə gəzmirik."
+ },
+ "task2": {
+  "title": "Svetofor düzəlt",
+  "sub": "Qırmızı, sarı, yaşıl.",
+  "corner": "vertical_traffic_light",
+  "cards": [
+   [
+    "page_facing_up",
+    "Qara gövdə",
+    "Xətt üzrə kəs."
+   ],
+   [
+    "glue_stick",
+    "İşıqlar",
+    "Yuxarıdan aşağı yapışdır."
+   ],
+   [
+    "zebra",
+    "Yol hazırdır!",
+    "Zebraya göstər."
+   ]
+  ],
+  "teacher": "qara vərəqləri və dairələri paylayır.",
+  "child": "gövdəni kəsir, işıqları ardıcıl yapışdırır, rəngləri deyir.",
+  "notes": "Ardıcıllığı yoxlayın: \"Qırmızı yuxarıdadırmı?\" Səhv olsa, yapışqan qurumamış düzəldin."
+ },
+ "game": {
+  "title": "Oyun: \"Svetofor\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "vertical_traffic_light",
+   "zebra",
+   "automobile",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — piyadalar, müəllim — svetofor",
+  "steps": [
+   [
+    "\"Qırmızı!\"",
+    "Dururuq, əllər yanda."
+   ],
+   [
+    "\"Sarı!\"",
+    "Yerimizdə addımlayırıq — hazırlaşırıq."
+   ],
+   [
+    "\"Yaşıl!\"",
+    "Zolaqların üstü ilə yeriyirik."
+   ]
+  ],
+  "rule": "qırmızıda heç kim yerimir.",
+  "teacher": "qırmızı, sarı, yaşıl dairələri növbə ilə qaldırır.",
+  "child": "işığa görə dayanır, hazırlaşır, keçir.",
+  "notes": "Döşəməyə ağ zolaqlar (lent) yapışdırıb \"zebra\" düzəldin. Rəngləri qarışıq göstərin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Svetoforun üç işığı var",
+    "vertical_traffic_light"
+   ],
+   [
+    "Qırmızı — dur, yaşıl — keç",
+    "red_circle",
+    "green_circle"
+   ],
+   [
+    "Düz xətt üzrə kəsdik",
+    "scissors"
+   ],
+   [
+    "Zebra yolu keçdi",
+    "zebra"
+   ]
+  ],
+  "question": "Qırmızı işıq yanır — nə edirik?",
+  "teacher": "svetoforları sərgiyə asır, hər uşağı adı ilə tərifləyir.",
+  "child": "öz svetoforunu göstərir, işıqları deyir.",
+  "notes": "Sərgi: \"Bizim küçə\". Valideynlərə: yolu keçəndə uşaqdan soruşsunlar: \"İndi hansı işıqdır?\""
+ },
+ "final": {
+  "line1": "Yaşıl yandı —",
+  "line2": "yolu keçirik!",
+  "chant": "\"Qırmızı — dur, sarı — gözlə, yaşıl — keç, ehtiyatla!\"",
+  "hero": "zebra",
+  "row": [
+   "vertical_traffic_light",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Zebra Zolaqlı deyir: \"Sağ olun! İndi yolu düzgün keçirəm!\""
+ }
+}

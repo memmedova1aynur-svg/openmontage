@@ -1,0 +1,301 @@
+{
+ "n": 31,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Yolkamızı bəzəyək\" (kəsib-yapışdırma)",
+ "slug": "t31-yolkamizi-bezeyek-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Yolkamızı",
+  "line2": "bəzəyək",
+  "size": 48,
+  "sub": "Şaxta baba yolkanı bəzəməyə çağırır!",
+  "icons": [
+   "christmas_tree",
+   "santa_claus",
+   "star",
+   "girl"
+  ],
+  "row": [
+   "red_circle",
+   "yellow_circle",
+   "blue_circle",
+   "green_circle"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "santa_claus",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şaxta baba gəlir"
+   ],
+   [
+    "Yolka necədir?",
+    "Yolkanı necə bəzəyirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ulduz kəs",
+    "Yolkanı bəzə",
+    "Oyun: \"Yolkanın ətrafında\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hazır yaşıl üçbucaq yolkanı fonda yerləşdirir; rəngli dairələri (oyuncaq) yapışdırır; bir düz kəsiklə zolaqdan zəncir halqası və ya ulduz ucu kəsir; \"yolka\", \"ulduz\", \"oyuncaq\", \"üçbucaq\" sözlərini işlədir; 5-ə qədər sayır.",
+  "materials": "açıq göy karton fon, yaşıl kağız üçbucaqlar (3 ölçüdə), rəngli kağız dairələr (qırmızı, sarı, göy), sarı ulduz, kağız zolaqlar, yapışqan qələm, küt uclu uşaq qayçısı, salfet; oyuncaq Şaxta baba.",
+  "notes": "Həftənin mövzusu: «Yeni il gəlir / Qışın əlamətləri». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Yolka üçbucaqlarını və dairələri müəllim əvvəlcədən kəsir; uşaq 1 düz kəsik edir (zolaq). Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Şaxta baba gəlir",
+  "sub": "Yeni il yaxınlaşır.",
+  "scene": [
+   "santa_claus",
+   "christmas_tree",
+   "sparkles"
+  ],
+  "bubble": "Ho-ho-ho! Mən Şaxta babayam. Yolkam çılpaqdır — bəzəməyə kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şaxta babaya əl yelləyirik."
+   ],
+   [
+    "Yolka çılpaqdır",
+    "Oyuncaq yoxdur."
+   ],
+   [
+    "Bəzəyək!",
+    "Kağızdan oyuncaq yapışdıraq."
+   ]
+  ],
+  "teacher": "Şaxta babanı və yolka şəklini göstərir.",
+  "child": "babaya baxır, \"bəzəyək\" deyir.",
+  "notes": "Müəllim: \"Yeni ilə az qalıb. Evdə və bağçada yolka bəzəyirik.\""
+ },
+ "concept": {
+  "title": "Yolka necədir?",
+  "sub": "Üçbucaq kimi.",
+  "visual": [
+   [
+    "christmas_tree",
+    "Yolka"
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq"
+   ],
+   [
+    "star",
+    "Ulduz — zirvədə"
+   ],
+   [
+    "red_circle",
+    "Oyuncaq — dairə"
+   ]
+  ],
+  "facts": [
+   "Yolkanın zirvəsində ulduz olur",
+   "Oyuncaqlar dairəvi ola bilər"
+  ],
+  "teacher": "yolkanın hissələrini göstərir.",
+  "child": "göstərir: \"ulduz\", \"oyuncaq\".",
+  "notes": "Əsas sözlər: YOLKA, ULDUZ, OYUNCAQ, ÜÇBUCAQ, ZƏNCİR. Yolka həmişəyaşıl ağacdır — qışda da yaşıl qalır.",
+  "corner": "sparkles"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "christmas_tree"
+   ],
+   [
+    "Yolkanın zirvəsində nə var?",
+    "star"
+   ],
+   [
+    "Oyuncaq hansı formadadır?",
+    "red_circle"
+   ],
+   [
+    "Kim yolkaya gəlir?",
+    "santa_claus"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Yolka. 2) Ulduz. 3) Dairə, dəyirmi. 4) Şaxta baba."
+ },
+ "more": {
+  "title": "Yolkanı necə bəzəyirik?",
+  "sub": "Yolka → oyuncaq → ulduz.",
+  "cols": [
+   [
+    "christmas_tree",
+    "1. Yolka",
+    "Fonun ortasında."
+   ],
+   [
+    "red_circle",
+    "2. Oyuncaqlar",
+    "Üç rəngli dairə."
+   ],
+   [
+    "star",
+    "3. Ulduz",
+    "Ən yuxarıda."
+   ]
+  ],
+  "teacher": "fonda yolkanı bəzəyir.",
+  "child": "barmağı ilə yolkada oyuncağın yerini göstərir.",
+  "notes": "\"Əvvəlcə yoxlayırıq, sonra yapışdırırıq.\" Oyuncaqları bərabər paylayın."
+ },
+ "life": {
+  "title": "Qışda daha nə var?",
+  "sub": "Qış bəzəkləri.",
+  "items": [
+   [
+    "snowflake",
+    "Qar dənəsi"
+   ],
+   [
+    "snowman",
+    "Qardan adam"
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə"
+   ],
+   [
+    "candle",
+    "Şam"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qar ağdır.\"",
+  "child": "adını deyir, sevdiyini göstərir.",
+  "notes": "Soruşun: \"Evdə yolka bəzəyirsiniz?\" Hər uşaq bir cümlə desin."
+ },
+ "task1": {
+  "title": "Ulduz kəs",
+  "sub": "Zolaq → zənciri.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı tut",
+    "Ucu aşağı."
+   ],
+   [
+    "paper_strips",
+    "Zolağı kəs",
+    "Bir düz kəsik."
+   ],
+   [
+    "star",
+    "Ulduz yapışdır",
+    "Yolkanın başında."
+   ]
+  ],
+  "teacher": "kəsmək texnikasını göstərir.",
+  "child": "enli zolaqdan bir kəsik edir.",
+  "notes": "Ulduzu hazır verin; uşaq zolaqdan zəncir halqasını kəsir. Kəsik xəttin üstündə olsun."
+ },
+ "task2": {
+  "title": "Yolkanı bəzə",
+  "sub": "Yeni il oyuncaqları.",
+  "cards": [
+   [
+    "green_circle",
+    "Yolka yapışdır",
+    "Fonun ortasında."
+   ],
+   [
+    "red_circle",
+    "Oyuncaqlar",
+    "Qırmızı, sarı, göy."
+   ],
+   [
+    "christmas_tree",
+    "Şaxta babaya göstər",
+    "Yolka hazırdır!"
+   ]
+  ],
+  "teacher": "nümunəni göstərir, dairələri paylayır.",
+  "child": "3–5 oyuncaq yapışdırır, sayır.",
+  "notes": "Oyuncaqlar bərabər aralıqda. Kim bacarırsa, rəngləri növbələşdirsin."
+ },
+ "game": {
+  "title": "Oyun: \"Yolkanın ətrafında\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "christmas_tree",
+   "santa_claus",
+   "star",
+   "snowflake"
+  ],
+  "caption": "Uşaqlar yolkanın ətrafında dairə qurur",
+  "steps": [
+   [
+    "\"Dövrə vurur\"",
+    "Əl-ələ tutub gedirik."
+   ],
+   [
+    "\"Dayan!\"",
+    "Dayanıb əl çalırıq."
+   ],
+   [
+    "\"Qar yağır\"",
+    "Barmaqlarla qar təsvir edirik."
+   ]
+  ],
+  "rule": "əl-ələ tutanda sıxmırıq, yavaş gedirik.",
+  "teacher": "yolka maketi ətrafında dairə təşkil edir, musiqisiz mahnı deyir.",
+  "child": "dövrə vurur, əmrə uyğun hərəkət edir.",
+  "notes": "\"Bir, iki, üç — qar yağır!\" şüarını söyləyin. Sonda hamı yolkaya əl yelləyir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yolka həmişə yaşıl qalır",
+    "christmas_tree"
+   ],
+   [
+    "Zirvədə ulduz olur",
+    "star"
+   ],
+   [
+    "Oyuncaqları yapışdırdıq",
+    "red_circle"
+   ],
+   [
+    "Şaxta baba sevindi",
+    "santa_claus"
+   ]
+  ],
+  "question": "Sənin yolkanda neçə oyuncaq var?",
+  "teacher": "yolkaları bir divara asır.",
+  "child": "yolkasını göstərir, oyuncaqları sayır.",
+  "notes": "Sərgi: \"Bağçamızın yolkaları\". Növbəti dərsdə yolka oyuncaqları düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Yolka, ulduz —",
+  "line2": "yeni il gəldi!",
+  "chant": "\"Yolka yaşıl, ulduz sarı, oyuncaqlar rəngbərəng — bayram gəlir!\"",
+  "hero": "christmas_tree",
+  "row": [
+   "santa_claus",
+   "star",
+   "clapping_hands"
+  ],
+  "notes": "Şaxta baba: \"Ho-ho! Yolkamız çox gözəl oldu, sağ olun!\""
+ }
+}

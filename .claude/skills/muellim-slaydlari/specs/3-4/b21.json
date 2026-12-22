@@ -1,0 +1,301 @@
+{
+ "n": 21,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Təmizlik\" şeiri (Abdulla Şaiq)",
+ "slug": "b21-temizlik-seiri-3-4-yas",
+ "cover": {
+  "line1": "\"Təmizlik\"",
+  "line2": "",
+  "size": 48,
+  "sub": "Abdulla Şaiq · Qunduz Çalışqan səliqəni sevir!",
+  "icons": [
+   "beaver",
+   "broom",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "soap",
+   "sponge",
+   "teapot"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "beaver",
+   "open_book",
+   "sponge",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qunduzun evi"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Nə ilə təmizləyirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qabları yerinə",
+    "Kim nə ilə?",
+    "Oyun: \"Təmizkarlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun təmizlik haqqında olduğunu deyir; təmizlik əşyalarını (sabun, süngər, süpürgə) və mətbəx əşyalarını adlandırır; təmizliyin sağlamlıq üçün vacibliyini anlayır; böyüklərə kömək etmək istəyi yaranır.",
+  "materials": "Abdulla Şaiqin \"Təmizlik\" şeiri olan kitab, oyuncaq qunduz (və ya şəkil), oyuncaq qab-qacaq (boşqab, fincan, qaşıq, çaydan), süngər, sabun, kiçik süpürgə.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: təmizlik, səliqə, çirk. Təhlükəsizlik: təmizləyici maddələrə toxunmuruq — onları yalnız böyüklər işlədir; şüşə qabları uşaqlar daşımır."
+ },
+ "motivation": {
+  "title": "Qunduzun evi",
+  "sub": "Qunduz nə edir?",
+  "scene": [
+   "beaver",
+   "broom",
+   "sparkles"
+  ],
+  "bubble": "Səliqə olsun!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Çalışqan!\""
+   ],
+   [
+    "Qunduz süpürür",
+    "\"Evim təmiz olsun!\""
+   ],
+   [
+    "Soruşur",
+    "\"Siz də təmizliyi sevirsiniz?\""
+   ]
+  ],
+  "teacher": "qunduzu göstərir, onun adından danışır, süpürgəni \"işlədir\".",
+  "child": "qunduzu salamlayır, \"sevirik!\" deyir.",
+  "notes": "Müəllim: \"Qunduzlar çalışqan heyvanlardır, evlərini özləri qurur. Gəlin, böyük şair Abdulla Şaiqin \"Təmizlik\" şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Təmizlik\"",
+  "sub": "Abdulla Şaiq. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "soap",
+    "Təmiz əllər"
+   ],
+   [
+    "broom",
+    "Təmiz ev"
+   ],
+   [
+    "smiling_face",
+    "Sağlam uşaq"
+   ]
+  ],
+  "facts": [
+   "Şeir təmizlik haqqındadır",
+   "Təmizlik — sağlamlıqdır"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur.",
+  "child": "dinləyir, şəkilləri göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə nəyin təmiz saxlandığını kitaba görə uşaqlarla birlikdə adlandırın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "sparkles"
+   ],
+   [
+    "Əlləri nə ilə yuyuruq?",
+    "soap"
+   ],
+   [
+    "Qabları nə ilə yuyuruq?",
+    "sponge"
+   ],
+   [
+    "Evi nə ilə süpürürük?",
+    "broom"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Təmizlik haqqında. 2) Sabunla. 3) Süngərlə. 4) Süpürgə ilə."
+ },
+ "more": {
+  "title": "Mətbəx əşyaları",
+  "sub": "Mətbəxdə nə var?",
+  "cols": [
+   [
+    "teapot",
+    "Çaydan",
+    "Çay dəmləyirik."
+   ],
+   [
+    "teacup_without_handle",
+    "Fincan",
+    "Çay içirik."
+   ],
+   [
+    "spoon",
+    "Qaşıq",
+    "Şorba yeyirik."
+   ]
+  ],
+  "teacher": "oyuncaq qabları göstərir: \"Bu nədir? Nə üçündür?\"",
+  "child": "adlandırır: \"Qaşıqla yeyirik.\"",
+  "notes": "Həftənin teması: \"Mətbəx əşyaları\", \"Məişət əşyalarını tanıyaq\". Təhlükəsizlik: isti çaydana, sobaya, bıçağa toxunmuruq."
+ },
+ "life": {
+  "title": "Təmizlik köməkçiləri",
+  "sub": "Kim nəyə kömək edir?",
+  "items": [
+   [
+    "soap",
+    "Sabun"
+   ],
+   [
+    "sponge",
+    "Süngər"
+   ],
+   [
+    "broom",
+    "Süpürgə"
+   ],
+   [
+    "bucket",
+    "Vedrə"
+   ]
+  ],
+  "teacher": "əşyanı göstərir: \"Bu nə üçündür?\"",
+  "child": "adlandırır, hərəkətlə göstərir.",
+  "notes": "Söz + jest: süpürürük — qollar sağa-sola; silirik — ovuc dairə çəkir; yuyuruq — əllər ovuşdurulur."
+ },
+ "task1": {
+  "title": "Qabları yerinə",
+  "sub": "Yuyulmuş qablar rəfə.",
+  "corner": "beaver",
+  "cards": [
+   [
+    "spoon",
+    "Qaşıqlar",
+    "Qutuya."
+   ],
+   [
+    "teacup_without_handle",
+    "Fincanlar",
+    "Rəfə."
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Boşqablar",
+    "Üst-üstə."
+   ]
+  ],
+  "teacher": "oyuncaq qabları masaya qoyur, \"süngərlə yumağı\" göstərir.",
+  "child": "qabı \"yuyur\", yerinə qoyur, adını deyir.",
+  "notes": "Hər uşaq bir qabı \"yuyur\" (quru süngərlə) və yerinə qoyur. Sonda: \"Mətbəx səliqəli oldu!\""
+ },
+ "task2": {
+  "title": "Kim nə ilə?",
+  "sub": "Əşyanı işə uyğunlaşdır.",
+  "cards": [
+   [
+    "hand_with_fingers_splayed",
+    "Əllər",
+    "Sabunla."
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Boşqab",
+    "Süngərlə."
+   ],
+   [
+    "house",
+    "Döşəmə",
+    "Süpürgə ilə."
+   ]
+  ],
+  "teacher": "sol tərəfdə işi, sağda əşyanı göstərir.",
+  "child": "cütləri birləşdirir: \"Döşəməni süpürgə ilə.\"",
+  "notes": "Uşaq tam cümlə qurmağa çalışsın. Səhv cütlər gülüş yaradır: \"Əlləri süpürgə ilə yuyarlar? Yox!\""
+ },
+ "game": {
+  "title": "Oyun: \"Təmizkarlar\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "beaver",
+   "broom",
+   "sponge",
+   "soap"
+  ],
+  "caption": "Uşaqlar — təmizkarlar",
+  "steps": [
+   [
+    "\"Süpürürük!\"",
+    "Qollarla süpürmə hərəkəti."
+   ],
+   [
+    "\"Pəncərə silirik!\"",
+    "Ovuclarla dairə çəkirik."
+   ],
+   [
+    "\"Hər yer təmiz!\"",
+    "Əl çalıb \"parıldayırıq\"."
+   ]
+  ],
+  "rule": "hərəkəti yerimizdə edirik, qaçmırıq.",
+  "teacher": "hərəkətləri göstərir, sürəti dəyişir.",
+  "child": "təqlid edir, sonda əl çalır.",
+  "notes": "Musiqi ilə edin: musiqi dayananda hamı donur. 3 dəfə təkrar edin. Sonra qrupda real səliqə: oyuncaqları yığırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Təmizlik\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Təmizlik köməkçiləri",
+    "soap",
+    "broom"
+   ],
+   [
+    "Mətbəx əşyalarını tanıdıq",
+    "teapot",
+    "spoon"
+   ],
+   [
+    "Təmizlik — sağlamlıqdır",
+    "smiling_face"
+   ]
+  ],
+  "question": "Təmizlik niyə lazımdır?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, təmizlik hərəkətini göstərir.",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Qabları nə ilə yuyuruq?\" Valideynlərə: evdə uşağa kiçik tapşırıq versinlər — qaşıqları yerinə qoymaq, masanı silmək."
+ },
+ "final": {
+  "line1": "Təmiz ev —",
+  "line2": "şən ev!",
+  "chant": "\"Süpür, sil, yu — hər yer təmiz olsun!\"",
+  "hero": "beaver",
+  "row": [
+   "broom",
+   "soap",
+   "clapping_hands"
+  ],
+  "notes": "Qunduz Çalışqan deyir: \"Afərin! Siz də mənim kimi çalışqansınız!\""
+ }
+}

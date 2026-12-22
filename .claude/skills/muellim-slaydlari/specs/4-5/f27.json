@@ -1,0 +1,300 @@
+{
+ "n": 27,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Leylək kimi tarazlıq",
+ "slug": "f27-leylek-kimi-tarazliq-4-5-yas",
+ "cover": {
+  "line1": "Leylək kimi",
+  "line2": "tarazlıq saxla!",
+  "size": 36,
+  "sub": "Leylək Lək-lək bağçaya uçub gəlib!",
+  "icons": [
+   "stork_45",
+   "nest_with_eggs",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "gym_bench",
+   "hoop",
+   "sandbag",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "stork_45",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Lək-lək bağçaya gəlir"
+   ],
+   [
+    "İsinmə: \"Leyləklər uçur\"",
+    "Bir ayaq üstündə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Skamyada yeriş",
+    "Kisəcik ilə yeriş",
+    "Oyun: \"Leylək yuvası\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bir ayaq üstündə 5 saniyə durur, alçaq skamyada qolları açıb yeriyir, tarazlığı saxlayır.",
+  "materials": "oyuncaq leylək, alçaq skamya (15–20 sm), 2 döşəkcik, yüngül qum kisəcikləri, halqalar, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Skamya döşəkcikdə durur, müəllim yanda əlindən tutur. Kisəcik yüngüldür (100–150 q) və başın üstündə daşınır."
+ },
+ "motivation": {
+  "title": "Lək-lək bağçaya gəldi!",
+  "sub": "Leylək bir ayaq üstündə durur.",
+  "scene": [
+   "stork_45",
+   "nest_with_eggs",
+   "sparkles"
+  ],
+  "bubble": "Lək-lək! Salam, uşaqlar!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Lək-lək: \"Lək-lək, salam!\""
+   ],
+   [
+    "Yuvasını göstərir",
+    "\"Yuvam damın üstündədir.\""
+   ],
+   [
+    "İsinirik",
+    "\"Leyləklər uçur\": qanad çal, boyun uzat."
+   ]
+  ],
+  "teacher": "leylək oyuncağını göstərir, isinməni aparır.",
+  "child": "leyləyə salam verir, qanad çalır.",
+  "notes": "İsinmə: qolları qanad kimi yanlara açıb yavaş çalırıq, ayaq ucunda dartınırıq, boynu sağa-sola çeviririk, yerində 6 addım atırıq."
+ },
+ "concept": {
+  "title": "Bir ayaq üstündə",
+  "sub": "Leylək necə durur?",
+  "visual": [
+   [
+    "person_standing",
+    "Dik dur"
+   ],
+   [
+    "raised_hand",
+    "Qolları aç"
+   ],
+   [
+    "foot",
+    "Bir ayağı qaldır"
+   ],
+   [
+    "eyes",
+    "Bir nöqtəyə bax"
+   ]
+  ],
+  "facts": [
+   "Qaldırdığımız ayaq dizdən bükülür",
+   "Nəfəsi saxlamırıq, sakit alırıq"
+  ],
+  "teacher": "bir ayaq üstündə durub göstərir.",
+  "child": "leylək kimi durur, 5-ə qədər sayır.",
+  "notes": "Müəllim: \"Qolları yanlara aç, bir ayağı qaldır, bir nöqtəyə bax — leylək kimi! 5-ə qədər say.\" Sonra ayağı dəyişirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Lək-lək kimdir?",
+    "stork_45"
+   ],
+   [
+    "Leylək harada yaşayır?",
+    "nest_with_eggs"
+   ],
+   [
+    "Tarazlıq saxlayanda hara baxırıq?",
+    "eyes"
+   ],
+   [
+    "Qolları niyə açırıq?",
+    "raised_hand"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Leylək, quş. 2) Yuvada, damın üstündə. 3) Bir nöqtəyə. 4) Yıxılmamaq üçün."
+ },
+ "more": {
+  "title": "Tarazlığın sirləri",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "foot",
+    "Ayaq",
+    "Bir ayaq üstündə dur."
+   ],
+   [
+    "raised_hand",
+    "Qollar",
+    "Yanlara açıq."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "Bir nöqtəyə."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, birlikdə durur.",
+  "child": "qaydanı təkrar edir, bir ayaq üstündə durur.",
+  "notes": "Yıxılan uşağa kömək edirik, gülmürük. Ayağı dəyişib təkrar edirik."
+ },
+ "life": {
+  "title": "Quşların evi",
+  "sub": "Quşlar yuvada yaşayır.",
+  "items": [
+   [
+    "nest_with_eggs",
+    "Quş yuvası"
+   ],
+   [
+    "birdhouse",
+    "Quş evi"
+   ],
+   [
+    "bird_feeder",
+    "Yemlik"
+   ],
+   [
+    "deciduous_tree",
+    "Ağac"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Quş harada yaşayır?\"",
+  "child": "şəklin adını deyir.",
+  "notes": "Tərbiyəvi an: quş yuvalarına toxunmuruq, quşlara su və dən qoyuruq."
+ },
+ "task1": {
+  "title": "Skamyada yeriş!",
+  "sub": "Qolları aç, irəli bax.",
+  "corner": "stork_45",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamyaya çıx",
+    "Müəllimin əlindən."
+   ],
+   [
+    "person_walking",
+    "Yeri",
+    "Qolları yanlara aç."
+   ],
+   [
+    "clapping_hands",
+    "Düş",
+    "Yumşaq, dizi bük."
+   ]
+  ],
+  "teacher": "skamyanın yanında durub uşağı sığortalayır.",
+  "child": "skamyada qolları açıb yeriyir.",
+  "notes": "Hər uşaq 2 dəfə yeriyir. Qorxan uşaq əvvəl əldən tutub yeriyir, məcbur etmirik."
+ },
+ "task2": {
+  "title": "Kisəcik yuvaya!",
+  "sub": "Başın üstündə daşı.",
+  "cards": [
+   [
+    "sandbag",
+    "Kisəciyi götür",
+    "Başın üstünə qoy."
+   ],
+   [
+    "person_walking",
+    "Yeri",
+    "5 addım, yavaş."
+   ],
+   [
+    "hoop",
+    "Yuvaya qoy",
+    "Halqanın içinə."
+   ]
+  ],
+  "teacher": "kisəcikləri paylayır, yuvaları (halqaları) düzür.",
+  "child": "kisəciyi başında daşıyıb halqaya qoyur.",
+  "notes": "Kisəcik düşsə qorxmuruq, götürüb yenidən başlayırıq. Başı dik saxlayırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Leylək yuvası\"",
+  "sub": "Siqnal və tarazlıq · 4–5 dəqiqə",
+  "scene": [
+   "stork_45",
+   "hoop",
+   "nest_with_eggs",
+   "whistle"
+  ],
+  "caption": "Halqa — yuva, fit — leylək dayanır",
+  "steps": [
+   [
+    "Leyləklər gəzir",
+    "Qolları açıb halqalar arasında yeriyirik."
+   ],
+   [
+    "Fit çalınır",
+    "Ən yaxın yuvaya (halqaya) gir."
+   ],
+   [
+    "Bir ayaq üstündə",
+    "5-ə qədər sayırıq."
+   ]
+  ],
+  "rule": "bir halqada bir uşaq durur.",
+  "teacher": "fit çalır, 5-ə qədər sayır.",
+  "child": "halqaya girir, bir ayaq üstündə durur.",
+  "notes": "Halqalar uşaq sayı qədərdir. 3 dəfə təkrar edin, ikinci dəfə ayağı dəyişirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bir ayaq üstündə durduq",
+    "foot",
+    "stork_45"
+   ],
+   [
+    "Skamyada yeridik",
+    "gym_bench"
+   ],
+   [
+    "Kisəciyi daşıdıq",
+    "sandbag"
+   ],
+   [
+    "Quş evini tanıdıq",
+    "nest_with_eggs"
+   ]
+  ],
+  "question": "Leylək yuvasını harada qurur?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Cavab: damda, ağacda. Sakitləşdirmə: \"Leylək yuvasında dincəlir\" — uşaqlar halqada oturur, qolları dizdə, dərin nəfəs (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən tarazlıq",
+  "line2": "ustasısan!",
+  "chant": "\"Lək-lək, bir-iki-üç — tarazlıq mənimlə!\"",
+  "hero": "stork_45",
+  "row": [
+   "gym_bench",
+   "hoop",
+   "clapping_hands"
+  ],
+  "notes": "Lək-lək: \"Əladır! Sabah yenə sizə uçub gələcəyəm.\""
+ }
+}

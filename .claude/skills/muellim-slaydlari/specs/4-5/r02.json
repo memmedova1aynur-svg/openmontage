@@ -1,0 +1,305 @@
+{
+ "n": 2,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Miqdar və say anlayışı",
+ "slug": "r02-miqdar-ve-say-anlayisi-4-5-yas",
+ "cover": {
+  "line1": "Miqdar",
+  "line2": "və say",
+  "size": 50,
+  "sub": "Kirpi Tikan süfrə qurur!",
+  "icons": [
+   "hedgehog",
+   "dining_table",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3",
+   "red_apple"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "dining_table",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tikan qonaq gözləyir"
+   ],
+   [
+    "Bir, iki, üç",
+    "Neçə? sualı",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Süfrə quraq",
+    "Meyvələri say",
+    "Oyun: \"Neçə qonaq?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3 dairəsində əşyaları sayır (bir, iki, üç); \"neçə?\" sualına cavab verir; sayı əşyaların sayına uyğunlaşdırır; süfrədə səliqəli davranır.",
+  "materials": "oyuncaq kirpi, oyuncaq süfrə, 3 boşqab, 3 qaşıq, 1 alma, 2 armud, 3 gilas (oyuncaq), 1, 2, 3 rəqəmli kartlar.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Say vaxtı hər əşyaya toxunuruq: bir, iki, üç. Sonuncu sayı təkrar edirik: \"Üç gilas\". Təhlükəsizlik: kiçik oyuncaq meyvələri ağıza almırıq, boşqabları atmırıq."
+ },
+ "motivation": {
+  "title": "Kirpi Tikan qonaq gözləyir",
+  "sub": "Süfrə qurmaq lazımdır.",
+  "scene": [
+   "hedgehog",
+   "dining_table",
+   "red_apple"
+  ],
+  "bubble": "Qonaqlarım gəlir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tikan!\""
+   ],
+   [
+    "Süfrəyə baxırıq",
+    "Boşqablar, qaşıqlar, meyvələr."
+   ],
+   [
+    "Kömək edirik",
+    "\"Birlikdə sayaq!\""
+   ]
+  ],
+  "teacher": "kirpini süfrənin yanında oturdur, boşqabları düzür.",
+  "child": "salamlaşır, süfrədəki əşyaların adını deyir.",
+  "notes": "Müəllim: \"Tikan qonaq çağırıb. Süfrədə səliqəli oturmaq lazımdır: yeməyi tökmürük, qaşıqla yeyirik, sonda sağ olun deyirik. Neçə qonaq gələcək? Gəlin, sayaq.\""
+ },
+ "concept": {
+  "title": "Bir, iki, üç",
+  "sub": "Sayarkən hər əşyaya toxunuruq.",
+  "corner": "hedgehog",
+  "visual": [
+   [
+    "keycap_1",
+    "Bir"
+   ],
+   [
+    "keycap_2",
+    "İki"
+   ],
+   [
+    "keycap_3",
+    "Üç"
+   ],
+   [
+    "hedgehog",
+    "Tikan"
+   ]
+  ],
+  "facts": [
+   "Sonuncu say — cavabdır",
+   "Neçə? — sayırıq"
+  ],
+  "teacher": "alma, armud, gilası bir-bir düzüb sayır.",
+  "child": "əşyalara toxunub sayır: bir, iki, üç.",
+  "notes": "Əsas sözlər: BİR, İKİ, ÜÇ, NEÇƏ? Müəllim 1 alma, 2 armud, 3 gilas qoyur, uşaqlarla sayır. Hər dəfə: \"Neçə oldu?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Neçə qaşıq var?",
+    "spoon"
+   ],
+   [
+    "Neçə armud var?",
+    "pear"
+   ],
+   [
+    "Neçə gilas var?",
+    "cherries"
+   ],
+   [
+    "Kirpi nə ilə yeyir?",
+    "hedgehog"
+   ]
+  ],
+  "teacher": "süfrədəki əşyaları göstərib soruşur.",
+  "child": "sayır və 2–3 sözlə cavab verir.",
+  "notes": "Cavablar real əşyalara görədir: 1) Üç qaşıq. 2) İki armud. 3) Üç gilas. 4) Qaşıqla. Süfrə qaydası: \"Sağ olun\" deyirik."
+ },
+ "more": {
+  "title": "Süfrədə nə var?",
+  "sub": "Hər birini sayaq.",
+  "cols": [
+   [
+    "red_apple",
+    "Alma",
+    "Bir alma var."
+   ],
+   [
+    "pear_x2",
+    "Armud",
+    "İki armud var."
+   ],
+   [
+    "cherries_x3",
+    "Gilas",
+    "Üç gilas var."
+   ]
+  ],
+  "teacher": "hər meyvədən dəqiq sayda süfrəyə qoyur.",
+  "child": "sayır, \"Üç gilas\" deyir.",
+  "notes": "Sayı mütləq real əşyalarla yoxlayın: 1 alma, 2 armud, 3 gilas. Uşaq səhv sayanda yenidən toxunaraq sayın."
+ },
+ "life": {
+  "title": "Qrupda say",
+  "sub": "Qrupdakı əşyaları sayaq.",
+  "items": [
+   [
+    "chair",
+    "Stullar"
+   ],
+   [
+    "books",
+    "Kitablar"
+   ],
+   [
+    "teddy_bear",
+    "Oyuncaq ayı"
+   ],
+   [
+    "spoon",
+    "Qaşıqlar"
+   ]
+  ],
+  "teacher": "qrupda 1–3 əşya göstərir: \"Neçə?\"",
+  "child": "tapır, sayır, cavab verir.",
+  "notes": "Qrupa görə seçin: 2 stul, 3 kitab, 1 ayı, 3 qaşıq. Hər dəfə 3-dən çox əşya qoymayın."
+ },
+ "task1": {
+  "title": "Süfrə quraq",
+  "sub": "Hər qonağa bir boşqab.",
+  "corner": "hedgehog",
+  "cards": [
+   [
+    "keycap_1",
+    "Bir alma",
+    "Tikan üçün."
+   ],
+   [
+    "keycap_2",
+    "İki armud",
+    "Qonaqlar üçün."
+   ],
+   [
+    "keycap_3",
+    "Üç boşqab",
+    "Süfrəyə düzürük."
+   ]
+  ],
+  "teacher": "tapşırıq verir: \"Üç boşqab qoy.\"",
+  "child": "boşqabları sayıb qoyur: \"Üç boşqab.\"",
+  "notes": "Hər uşağa bir tapşırıq verin. Səhv sayanda: \"Gəl, birlikdə toxunaraq sayaq.\" Sonda süfrəyə baxıb deyirik: \"Hamı üçün boşqab var.\""
+ },
+ "task2": {
+  "title": "Meyvələri say",
+  "sub": "Neçə oldu?",
+  "corner": "red_apple",
+  "cards": [
+   [
+    "keycap_1",
+    "Alma say",
+    "Bir alma."
+   ],
+   [
+    "keycap_2",
+    "Armud say",
+    "İki armud."
+   ],
+   [
+    "keycap_3",
+    "Gilas say",
+    "Üç gilas."
+   ]
+  ],
+  "teacher": "meyvələri qaba qoyur, uşağa sayır.",
+  "child": "toxunub sayır, sonuncu sayı deyir.",
+  "notes": "Cavablar: bir alma, iki armud, üç gilas. Meyvələri qarışdırıb təkrar sayın. Uşaq cavab verəndən sonra rəqəmli kartı qoysun."
+ },
+ "game": {
+  "title": "Oyun: \"Neçə qonaq?\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "hedgehog",
+   "dining_table",
+   "chair",
+   "child"
+  ],
+  "caption": "Uşaqlar — Tikanın qonaqları",
+  "steps": [
+   [
+    "Qonaqlar gəzir",
+    "Yavaş-yavaş gəzirik."
+   ],
+   [
+    "\"Süfrəyə!\"",
+    "Müəllim sayı deyir: üç."
+   ],
+   [
+    "Stullara otururuq",
+    "Üç uşaq stula oturur."
+   ]
+  ],
+  "rule": "qaçmırıq, stulları itələmirik, sakit otururuq.",
+  "teacher": "sayı çağırır: \"İki qonaq oturur.\"",
+  "child": "deyilən sayda uşaq oturur, sayır.",
+  "notes": "Sayı 1–3 arasında dəyişin. Hər dəfə uşaqlar oturanları birlikdə sayırlar. Sonda hamı Tikana \"Sağ ol!\" deyir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bir, iki, üç",
+    "keycap_1",
+    "keycap_3"
+   ],
+   [
+    "Neçə? — sayırıq",
+    "hedgehog",
+    "keycap_2"
+   ],
+   [
+    "Meyvələri saydıq",
+    "red_apple",
+    "pear"
+   ],
+   [
+    "Süfrə qurduq",
+    "dining_table",
+    "spoon"
+   ]
+  ],
+  "question": "Süfrədə neçə gilas var idi?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, barmaqla göstərir.",
+  "notes": "Cavab: üç gilas. Refleksiya: \"Tikan üçün nə saydıq?\" Valideynlərə: evdə süfrə qurarkən qaşıqları, boşqabları birlikdə saymaq."
+ },
+ "final": {
+  "line1": "Sayıram,",
+  "line2": "bilirəm!",
+  "chant": "\"Bir, iki, üç — sayıram, neçə olduğunu deyirəm!\"",
+  "hero": "hedgehog",
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3"
+  ],
+  "notes": "Kirpi Tikan deyir: \"Sağ olun! Qonaqlarım üçün süfrə hazırdır!\""
+ }
+}

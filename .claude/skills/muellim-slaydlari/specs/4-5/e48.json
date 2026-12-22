@@ -1,0 +1,301 @@
+{
+ "n": 48,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yol hərəkəti qaydaları",
+ "slug": "e48-yol-herekati-qaydalari-4-5-yas",
+ "cover": {
+  "line1": "Yol hərəkəti",
+  "line2": "qaydaları",
+  "size": 42,
+  "sub": "Zebra Zolaq küçəni keçmək istəyir!",
+  "icons": [
+   "zebra",
+   "traffic_light_green",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "zebra_crossing",
+   "traffic_light_red",
+   "stop_sign",
+   "police_officer"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "zebra",
+   "light_bulb",
+   "traffic_light_green",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zebra Zolaq küçəyə baxır"
+   ],
+   [
+    "Svetofor nə deyir?",
+    "Piyada keçidi",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Küçəni keçək",
+    "Nişanlar",
+    "Oyun: \"Maşın yol verir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq svetoforun rənglərini (qırmızı — dayan, sarı — gözlə, yaşıl — keç) və piyada keçidini bilir; küçəni böyüklə yaşıl işıqda keçməyi, səkidə yeriməyi, yolda oynamamağı deyir.",
+  "materials": "oyuncaq zebra, svetofor modeli (qırmızı, sarı, yaşıl dairələr), piyada keçidi (ağ zolaqlı vərəqlər), oyuncaq maşınlar, yol nişanı şəkilləri.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Həftənin mövzusu: «Svetofor» (X.Əlibəyli şeiri, b24). Təhlükəsizlik: real küçədə yalnız böyüklə; oyunda qaçmırıq, itələmirik; svetofor modelini ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Zebra Zolaq küçəyə baxır",
+  "sub": "Keçmək olarmı?",
+  "scene": [
+   "zebra",
+   "zebra_crossing",
+   "traffic_light_red"
+  ],
+  "bubble": "Keçim, yoxsa dayanım?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Zolaq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Qorxur",
+    "\"Maşınlar çoxdur!\""
+   ],
+   [
+    "Kömək edək",
+    "\"Qaydaları öyrənək!\""
+   ]
+  ],
+  "teacher": "zebranı və küçə şəklini göstərir.",
+  "child": "Zolağa kömək etmək istəyir.",
+  "notes": "Müəllim: \"Zolaq küçəni keçmək istəyir, amma qorxur. Gəlin, yol qaydalarını öyrənək ki, təhlükəsiz keçsin.\""
+ },
+ "concept": {
+  "title": "Svetofor",
+  "sub": "İşıqlar nə deyir?",
+  "corner": "traffic_light_green",
+  "visual": [
+   [
+    "traffic_light_red",
+    "Qırmızı: dayan"
+   ],
+   [
+    "yellow_circle",
+    "Sarı: gözlə"
+   ],
+   [
+    "traffic_light_green",
+    "Yaşıl: keç"
+   ],
+   [
+    "zebra_crossing",
+    "Piyada keçidi"
+   ]
+  ],
+  "facts": [
+   "Qırmızıda dayanırıq, yaşılda keçirik",
+   "Küçəni böyüklə keçirik"
+  ],
+  "teacher": "svetoforu göstərir, rəngi soruşur.",
+  "child": "rəngi və qaydanı deyir.",
+  "notes": "Əsas sözlər: SVETOFOR, SƏKİ, KEÇİD, DAYAN. Keçməzdən əvvəl sağa-sola baxırıq. Əl-ələ tuturuq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qırmızı işıqda nə edirik?",
+    "traffic_light_red"
+   ],
+   [
+    "Yaşıl işıqda nə edirik?",
+    "traffic_light_green"
+   ],
+   [
+    "Küçəni harada keçirik?",
+    "zebra_crossing"
+   ],
+   [
+    "Kiminlə keçirik?",
+    "people_holding_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı cümlə ilə təkrarlayır.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Dayanırıq. 2) Sağa-sola baxıb keçirik. 3) Piyada keçidində. 4) Böyüklə."
+ },
+ "more": {
+  "title": "Yolda təhlükəsizlik",
+  "sub": "Qaydalar.",
+  "cols": [
+   [
+    "children_crossing",
+    "Səkidə yeri",
+    "Yolda yox."
+   ],
+   [
+    "soccer_ball",
+    "Yolda oynama",
+    "Top yuvarlanır."
+   ],
+   [
+    "police_officer",
+    "Yol polisi",
+    "Yolu göstərir."
+   ]
+  ],
+  "teacher": "qaydanı göstərir: \"Bunu necə edirik?\"",
+  "child": "qaydanı təkrar edir, jestlə göstərir.",
+  "notes": "Cümlə: \"Yolda oynamıram.\" Top yola düşsə, özümüz götürmürük, böyüyə deyirik."
+ },
+ "life": {
+  "title": "Kim kömək edir?",
+  "sub": "Yolda biz təkcə deyilik.",
+  "items": [
+   [
+    "police_officer",
+    "Yol polisi"
+   ],
+   [
+    "driver",
+    "Sürücü"
+   ],
+   [
+    "children_crossing",
+    "Məktəbli"
+   ],
+   [
+    "traffic_light_green",
+    "Svetofor"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Hər kəsin öz işi var.\"",
+  "child": "şəkli adlandırır, işini deyir.",
+  "notes": "Yol polisi yolu tənzimləyir. Sürücü piyadaya yol verir. Svetofor işıqla göstərir."
+ },
+ "task1": {
+  "title": "Küçəni keçək",
+  "sub": "Addım-addım.",
+  "corner": "zebra_crossing",
+  "cards": [
+   [
+    "eyes",
+    "Bax",
+    "Sağa, sola."
+   ],
+   [
+    "people_holding_hands",
+    "Əl tut",
+    "Böyüklə keç."
+   ],
+   [
+    "person_walking",
+    "Keç",
+    "Yaşıl işıqda."
+   ]
+  ],
+  "teacher": "addımları göstərir, birlikdə təkrar edir.",
+  "child": "addımları sıra ilə edir: bax, əl tut, keç.",
+  "notes": "Yerdə ağ zolaqlı vərəq: uşaq böyüklə “keçir”. Uşaq deyir: \"Sağa baxıram, sola baxıram.\""
+ },
+ "task2": {
+  "title": "Nişanları tanıyaq",
+  "sub": "Hər nişanın mənası var.",
+  "cards": [
+   [
+    "stop_sign",
+    "Dayan",
+    "Maşın dayanır."
+   ],
+   [
+    "crossing_sign",
+    "Piyada keçidi",
+    "Burada keçirik."
+   ],
+   [
+    "bus_stop",
+    "Dayanacaq",
+    "Avtobus gözləyirik."
+   ]
+  ],
+  "teacher": "nişanı göstərir: \"Bu nə deməkdir?\"",
+  "child": "nişanı adlandırır, mənasını deyir.",
+  "notes": "Uşaq deyir: \"Bu nişan dayanmağı göstərir.\" Nişanları şəkil üzrə birləşdiririk."
+ },
+ "game": {
+  "title": "Oyun: \"Maşın yol verir\"",
+  "sub": "Piyada keçir, maşın dayanır! · 4–5 dəqiqə",
+  "scene": [
+   "zebra_crossing",
+   "automobile",
+   "person_walking",
+   "traffic_light_green"
+  ],
+  "caption": "Yerdə keçid, oyuncaq maşınlar",
+  "steps": [
+   [
+    "Piyada gəlir",
+    "Keçidin kənarında dayanır."
+   ],
+   [
+    "Maşın yavaşlayır",
+    "Sürücü dayanır."
+   ],
+   [
+    "Piyada keçir",
+    "\"Sağ ol!\" deyir."
+   ]
+  ],
+  "rule": "qaçmırıq, keçiddə itələmirik.",
+  "teacher": "rolları paylayır, svetofor işarəsi verir.",
+  "child": "piyada və ya sürücü rolunu oynayır.",
+  "notes": "Rolları dəyişin: piyada, sürücü. Zolaq: \"Çox sağ olun, indi qorxmuram!\" 3 dəfə təkrar."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qırmızıda dayanırıq, yaşılda keçirik",
+    "traffic_light_red",
+    "traffic_light_green"
+   ],
+   [
+    "Küçəni piyada keçidində keçirik",
+    "zebra_crossing"
+   ],
+   [
+    "Böyüklə əl-ələ keçirik",
+    "people_holding_hands"
+   ],
+   [
+    "Yolda oynamırıq",
+    "prohibited"
+   ]
+  ],
+  "question": "Küçəni necə keçirsən?",
+  "teacher": "hər qaydanı göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Qırmızıda nə edirik? Küçəni kiminlə keçirik? Harada keçirik?\""
+ },
+ "final": {
+  "line1": "Yolda ehtiyatlı",
+  "line2": "olaq!",
+  "chant": "\"Qırmızıda dayanıram, yaşılda keçirəm — sağa, sola baxıram!\"",
+  "hero": "traffic_light_green",
+  "row": [
+   "zebra_crossing",
+   "stop_sign",
+   "people_holding_hands"
+  ],
+  "notes": "Zolaq sevinir: \"İndi küçəni təhlükəsiz keçə bilirəm! Sağ olun, uşaqlar!\""
+ }
+}

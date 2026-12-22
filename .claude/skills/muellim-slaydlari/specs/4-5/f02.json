@@ -1,0 +1,300 @@
+{
+ "n": 2,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Yay yağışı: qısa məsafəyə qaçış",
+ "slug": "f02-yay-yagisinda-qacis-4-5-yas",
+ "cover": {
+  "line1": "Yağışdan",
+  "line2": "evə qaç!",
+  "size": 40,
+  "sub": "Dovşan Tüklü yağışdan qaçır!",
+  "icons": [
+   "rabbit",
+   "sun_behind_rain_cloud",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "umbrella",
+   "puddle_rain",
+   "house",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tüklü yağışa düşüb"
+   ],
+   [
+    "İsinmə: \"Yağış damcıları\"",
+    "Yavaş və tez qaçış",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Evə qaç, dayan",
+    "Gölməçələrdən keç",
+    "Oyun: \"Günəş və buludlar\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 10–12 m məsafəyə düz xətlə qaçır, siqnalla dayanır; yavaş və tez qaçışı fərqləndirir; yay yağışı haqqında danışır.",
+  "materials": "oyuncaq dovşan, 2 xətt (başlanğıc, finiş), mavi kağız \"gölməçələr\", çətir, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Qaçış zolağı 10–12 m, sonunda 2 m yumşaq dayanma məsafəsi. Hər zolaqda 3–4 uşaq. Yerə kağız \"gölməçə\" yapışdırılır ki, sürüşməsin."
+ },
+ "motivation": {
+  "title": "Tüklü yağışa düşdü!",
+  "sub": "Yay yağışı tez gəlir, tez də keçir.",
+  "scene": [
+   "rabbit",
+   "cloud_with_rain",
+   "umbrella"
+  ],
+  "bubble": "Bax, yağış başladı! Evə qaçaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tüklü: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Yağış yağır, evə tez çatmaq lazımdır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Yağış damcıları\": barmaqlarla damcı çal."
+   ]
+  ],
+  "teacher": "dovşanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "dovşana kömək edir, isinir.",
+  "notes": "İsinmə \"Yağış damcıları\": barmaqlar damcıdır, çiyinləri çevirik, yerində yüngül qaçırıq, nəfəs alıb \"şırıl-şırıl\" deyə veririk."
+ },
+ "concept": {
+  "title": "Necə qaçırıq?",
+  "sub": "Tez, yavaş, dayan!",
+  "visual": [
+   [
+    "person_running",
+    "Tez qaç"
+   ],
+   [
+    "person_walking",
+    "Yavaş qaç"
+   ],
+   [
+    "stop_sign",
+    "Dayan"
+   ],
+   [
+    "chequered_flag",
+    "Finiş"
+   ]
+  ],
+  "facts": [
+   "Qollar dirsəkdən bükülüb yellənir",
+   "Ayaq ucunda yüngül qaçırıq"
+  ],
+  "teacher": "başlanğıc xəttində durub qaçış göstərir.",
+  "child": "baxır, ağzı ilə \"tez\" və \"yavaş\" deyir.",
+  "notes": "Başlanğıc: biri öndə, biri arxada. Hərəkət: qollar yellənir, baxış qabağa. Nəfəs: burundan al, ağızdan ver. Finişdə yavaşlayırıq, birdən dayanmırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Tüklü kimdir?",
+    "rabbit"
+   ],
+   [
+    "Göydən nə yağır?",
+    "cloud_with_rain"
+   ],
+   [
+    "Yağışdan nə ilə qorunuruq?",
+    "umbrella"
+   ],
+   [
+    "Finişdə nə edirik?",
+    "stop_sign"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Dovşan. 2) Yağış. 3) Çətirlə. 4) Dayanırıq."
+ },
+ "more": {
+  "title": "Qaçış qaydaları",
+  "sub": "Üç qayda — yıxılmırıq.",
+  "cols": [
+   [
+    "footprints",
+    "Ayaqlar",
+    "Yüngül, ucundan."
+   ],
+   [
+    "raised_hand",
+    "Qollar",
+    "Bükülü, yellənir."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "Qabağa baxır."
+   ]
+  ],
+  "teacher": "qaydaları göstərir, nümunə olur.",
+  "child": "qolları bükür, yerindəcə yellənir.",
+  "notes": "Uşaqlar bir-birinin zolağına keçmir. Dayananda ehtiyatla yavaşlayırıq."
+ },
+ "life": {
+  "title": "Yay yağışı",
+  "sub": "Yayda yağış çox sürmür.",
+  "items": [
+   [
+    "cloud_with_rain",
+    "Yağış"
+   ],
+   [
+    "puddle_rain",
+    "Gölməçə"
+   ],
+   [
+    "umbrella",
+    "Çətir"
+   ],
+   [
+    "rainbow",
+    "Göy qurşağı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yağışdan sonra nə olur?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: yağışda gölməçədə oynamırıq, ayaqqabımız islanar."
+ },
+ "task1": {
+  "title": "Evə qaç, dayan!",
+  "sub": "Xətdən başla.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "person_running",
+    "Qaç",
+    "Başlanğıcdan finişə qaç."
+   ],
+   [
+    "stop_sign",
+    "Dayan",
+    "Finişdə yavaşla."
+   ],
+   [
+    "house",
+    "Evə çat",
+    "Dovşana çətir ver."
+   ]
+  ],
+  "teacher": "siqnal verir, uşaqları qruplara bölür.",
+  "child": "10 m qaçır, finişdə dayanıb dovşana çətir verir.",
+  "notes": "Hər uşaq 2 dəfə qaçır. Hər qrupa 3–4 uşaq, xətdən aralı gözləyənlər sayır: \"Bir, iki, üç!\""
+ },
+ "task2": {
+  "title": "Yavaş və tez!",
+  "sub": "Siqnala qulaq as.",
+  "cards": [
+   [
+    "person_running",
+    "Tez",
+    "İki fit — tez qaç."
+   ],
+   [
+    "person_walking",
+    "Yavaş",
+    "Bir fit — yavaş qaç."
+   ],
+   [
+    "puddle_rain",
+    "Gölməçə",
+    "Gölməçədən hoppan."
+   ]
+  ],
+  "teacher": "fitlə siqnal verir, gölməçələri düzür.",
+  "child": "siqnala görə sürəti dəyişir, gölməçədən keçir.",
+  "notes": "Gölməçə kağızdır, hündürlük yoxdur — sadəcə keçilir. 3 dəfə təkrar edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Günəş və buludlar\"",
+  "sub": "Rəngə diqqət · 4 dəqiqə",
+  "scene": [
+   "sun",
+   "cloud",
+   "rabbit",
+   "house"
+  ],
+  "caption": "Günəş çıxanda oynayırıq, bulud gələndə evə qaçırıq",
+  "steps": [
+   [
+    "Günəş çıxdı",
+    "Çəmənlikdə yavaş qaç."
+   ],
+   [
+    "Bulud göründü",
+    "Evə (halqaya) tez qaç."
+   ],
+   [
+    "Günəş yenə çıxdı",
+    "Çölə çıx, yenə qaç."
+   ]
+  ],
+  "rule": "evə çatıb dayanırıq, toqquşmuruq.",
+  "teacher": "sarı və boz kağızla günəş və bulud göstərir.",
+  "child": "rəngə görə qaçır və dayanır.",
+  "notes": "Oyun 3–4 dövrə. Evlər hər tərəfdə, bir halqada 2 uşaq ola bilər."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qısa məsafəyə qaçdıq",
+    "person_running"
+   ],
+   [
+    "Tez və yavaş qaçdıq",
+    "footprints"
+   ],
+   [
+    "Finişdə dayandıq",
+    "stop_sign"
+   ],
+   [
+    "Yağışdan qorunduq",
+    "umbrella",
+    "rainbow"
+   ]
+  ],
+  "question": "Yağışdan sonra nə görürük?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, cavab verir.",
+  "notes": "Sakitləşdirmə: \"Yağış kəsildi\" — uşaqlar yerində yavaş yeriyir, qollar yana açılır, 3 dəfə dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "dovşansan!",
+  "chant": "\"Şırıl-şırıl, qaç-qaç, günəş yenə çıxdı!\"",
+  "hero": "rabbit",
+  "row": [
+   "umbrella",
+   "rainbow",
+   "clapping_hands"
+  ],
+  "notes": "Tüklü: \"Evə yaxşı çatdım, ayaqlarım islanmadı! Sağ olun!\""
+ }
+}

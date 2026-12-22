@@ -1,0 +1,299 @@
+{
+ "n": 70,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Bağban nə edir",
+ "slug": "e70-bagban-ne-edir-4-5-yas",
+ "cover": {
+  "line1": "Bağban",
+  "line2": "nə edir?",
+  "size": 50,
+  "sub": "Sincab Fındıq bağbanın işini izləyir!",
+  "icons": [
+   "man_farmer",
+   "squirrel_45",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "trowel",
+   "watering_can",
+   "seedling",
+   "fruit_basket"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "squirrel_45",
+   "light_bulb",
+   "man_farmer",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sincab Fındıq bağa gəlir"
+   ],
+   [
+    "Bağban kimdir?",
+    "Bağban nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bağbanın alətləri",
+    "Fəsil üzrə işlər",
+    "Oyun: \"Bağbanın işləri\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bağbanın ağac və gül əkən, sulayan, məhsul yığan adam olduğunu bilir; bel, vedrə, suvarma qabını tanıyır; yazda əkib, yayda sulayıb, payızda yığdığını deyir; \"Bağban ... edir\" cümləsini qurur.",
+  "materials": "oyuncaq sincab, bağban şəkli, bel, vedrə və suvarma qabı (oyuncaq və ya şəkil), fidan şəkli, meyvə səbəti, 3 fəsil şəkli, kağız meyvələr.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Əsl bel, kəsici alət və budama qayçısı uşaqlara verilmir, yalnız oyuncaq işlədilir. İşdən sonra əllər yuyulur. Bu həftə \"Yay fəsli\" mövzusu ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Sincab Fındıq gəldi!",
+  "sub": "Bağda kimisə görüb.",
+  "scene": [
+   "squirrel_45",
+   "man_farmer",
+   "summer_apple_tree"
+  ],
+  "bubble": "Bağda kim işləyir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Fındıq: \"Salam, dostlar!\""
+   ],
+   [
+    "Fındıq soruşur",
+    "\"Ağaclara kim baxır?\""
+   ],
+   [
+    "Öyrənək",
+    "\"Gəlin, bağbanı tanıyaq!\""
+   ]
+  ],
+  "teacher": "sincabı və bağban şəklini göstərir, maraqla danışır.",
+  "child": "salam verir, bağbanın əlindəki aləti təsvir edir.",
+  "notes": "Müəllim: \"Fındıq ağacda fındıq axtarır. Bir adam bağda ağaclara su verir. Bu bağbandır.\""
+ },
+ "concept": {
+  "title": "Bağban kimdir?",
+  "sub": "Bağın qayğıkeşi.",
+  "visual": [
+   [
+    "man_farmer",
+    "Bağban"
+   ],
+   [
+    "trowel",
+    "Bel"
+   ],
+   [
+    "watering_can",
+    "Su qabı"
+   ],
+   [
+    "seedling",
+    "Fidan"
+   ]
+  ],
+  "facts": [
+   "Bağban ağac və gül əkir",
+   "Bağban bağa qayğı göstərir"
+  ],
+  "teacher": "şəkilləri göstərir, hər şeyi izah edir.",
+  "child": "adlandırır, \"Bağban fidan əkir\" deyir.",
+  "notes": "Əsas sözlər: BAĞBAN, BAĞ, FİDAN, BEL. Cümlə: \"Bağban ağacı sulayır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bağda kim işləyir?",
+    "man_farmer"
+   ],
+   [
+    "Fidan nə ilə əkilir?",
+    "trowel"
+   ],
+   [
+    "Ağacı nə ilə sulayırlar?",
+    "watering_can"
+   ],
+   [
+    "Payızda nə yığırlar?",
+    "fruit_basket"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Bağban. 2) Bellə. 3) Suvarma qabı ilə. 4) Meyvə."
+ },
+ "more": {
+  "title": "Bağbanın alətləri",
+  "sub": "Hər aləti bir iş üçün.",
+  "cols": [
+   [
+    "trowel",
+    "Bel",
+    "Torpağı qazır."
+   ],
+   [
+    "watering_can",
+    "Suvarma qabı",
+    "Bitkiləri sulayır."
+   ],
+   [
+    "bucket",
+    "Vedrə",
+    "Su daşıyır."
+   ]
+  ],
+  "teacher": "alətləri göstərir: \"Bu nə üçündür?\"",
+  "child": "aləti adlandırır, işini deyir.",
+  "notes": "Müqayisə: bel qazır, qab suvarır. Uşaq deyir: \"Bel torpağı qazır.\" Alətləri yalnız müəllim göstərir."
+ },
+ "life": {
+  "title": "Bağda kimlər var?",
+  "sub": "Ağacın qonaqları.",
+  "items": [
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "bird",
+    "Quş"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "worm",
+    "Qurd"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bağda kimlər yaşayır?\"",
+  "child": "adlandırır, nə etdiyini deyir.",
+  "notes": "Uşaq deyir: \"Arı gülə qonur. Quş ağacda oturur.\" Bağda canlılara toxunmuruq."
+ },
+ "task1": {
+  "title": "Bağban necə geyinir?",
+  "sub": "İş üçün qorunma.",
+  "corner": "squirrel_45",
+  "cards": [
+   [
+    "billed_cap",
+    "Papaq",
+    "Başı günəşdən qoruyur."
+   ],
+   [
+    "gloves",
+    "Əlcək",
+    "Əli qoruyur."
+   ],
+   [
+    "hiking_boot",
+    "Çəkmə",
+    "Ayağı qoruyur."
+   ]
+  ],
+  "teacher": "geyim şəkillərini göstərir: \"Bağban bunu niyə geyinir?\"",
+  "child": "geyimi seçir, nə üçün lazım olduğunu deyir.",
+  "notes": "Uşaq deyir: \"Bağban əlcək taxır, çünki əli qorunur.\" Evdə bağda işləyərkən əlcək taxmağı xatırladın."
+ },
+ "task2": {
+  "title": "Fəsil üzrə işlər",
+  "sub": "Nə vaxt nə edir?",
+  "cards": [
+   [
+    "seedling",
+    "Yaz",
+    "Fidan əkir."
+   ],
+   [
+    "watering_can",
+    "Yay",
+    "Ağacları sulayır."
+   ],
+   [
+    "fruit_basket",
+    "Payız",
+    "Meyvə yığır."
+   ]
+  ],
+  "teacher": "fəsil şəkillərini göstərir: \"Bağban bu vaxt nə edir?\"",
+  "child": "fəsli və işi uyğunlaşdırır, cümlə qurur.",
+  "notes": "Uşaq deyir: \"Yazda bağban fidan əkir. Payızda meyvə yığır.\" Əvvəl-sonra ardıcıllığını göstərin."
+ },
+ "game": {
+  "title": "Oyun: \"Bağbanın işləri\"",
+  "sub": "Gör, təkrarla! · 3–4 dəqiqə",
+  "scene": [
+   "man_farmer",
+   "seedling",
+   "watering_can",
+   "fruit_basket"
+  ],
+  "caption": "Müəllim işi deyir, uşaqlar hərəkətlə göstərir",
+  "steps": [
+   [
+    "\"Əkir\"",
+    "Çömbəlib torpağa fidan qoyuruq."
+   ],
+   [
+    "\"Sulayır\"",
+    "Qolu əyib su tökürük."
+   ],
+   [
+    "\"Yığır\"",
+    "Qolları yuxarı uzadıb yığırıq."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, bir-birimizə toxunmuruq.",
+  "teacher": "sözü deyir, hərəkəti göstərir.",
+  "child": "sözü eşidib hərəkəti edir.",
+  "notes": "Oyunu 3 dəfə təkrar edin, sonda uşaqlar da rolu aparsın. Fındıq: \"Bağban çox zəhmətkeşdir!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bağban ağac və gül əkir",
+    "seedling"
+   ],
+   [
+    "O, suvarma qabı ilə sulayır",
+    "watering_can"
+   ],
+   [
+    "Payızda meyvə yığır",
+    "fruit_basket"
+   ],
+   [
+    "Bağbanın əməyinə hörmət edirik",
+    "man_farmer"
+   ]
+  ],
+  "question": "Sən bağda nə əkərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Bağban nə edir? Hansı alətlərdən istifadə edir? Hansı fəsildə nə edir?\" Evdə bir çiçək əkməyi təklif edin."
+ },
+ "final": {
+  "line1": "Bağban",
+  "line2": "zəhmətkeşdir!",
+  "chant": "\"Əkir, sulayır, yığır — bağban bizə meyvə verir!\"",
+  "hero": "man_farmer",
+  "row": [
+   "squirrel_45",
+   "fruit_basket",
+   "clapping_hands"
+  ],
+  "notes": "Fındıq sevinir: \"Mən bağbanın işini bildim! Sağ olun, dostlar!\""
+ }
+}

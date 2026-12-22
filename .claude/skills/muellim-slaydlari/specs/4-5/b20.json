@@ -1,0 +1,301 @@
+{
+ "n": 20,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Şaxta baba\" (X.Əlibəyli, şeir)",
+ "slug": "b20-saxta-baba-4-5-yas",
+ "cover": {
+  "line1": "Şaxta baba",
+  "line2": "",
+  "size": 54,
+  "sub": "X.Əlibəyli · qış və hədiyyə",
+  "icons": [
+   "santa_claus",
+   "open_book",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "christmas_tree",
+   "wrapped_gift",
+   "snowman",
+   "snowflake"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "snowman",
+   "open_book",
+   "wrapped_gift",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qarcıq Şaxta babanı gözləyir"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Şaxta baba necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qışda geyinirik",
+    "Hədiyyə paylayırıq",
+    "Oyun: \"Şaxta baba gəlir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, Şaxta babanı təsvir edir; qış geyimlərinin adlarını deyir; hədiyyə vermək və paylaşmağın sevincini anlayır.",
+  "materials": "X.Əlibəylinin \"Şaxta baba\" şeiri olan kitab, oyuncaq qar adamı, Şaxta baba şəkli, qış geyimləri (papaq, şərf, əlcək), hədiyyə qutusu, yolka şəkli.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 9 dəq, Yekun 4 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: Şaxta baba, hədiyyə, şərf, əlcək. Həftənin teması: \"Qar adamı\", \"Qış geyimləri\"."
+ },
+ "motivation": {
+  "title": "Qar adamı Qarcıq gözləyir",
+  "sub": "Kim gələcək?",
+  "scene": [
+   "snowman",
+   "santa_claus",
+   "sparkles"
+  ],
+  "bubble": "Şaxta baba nə vaxt gələr?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Qarcıq!\""
+   ],
+   [
+    "Qarcıq soruşur",
+    "\"Şaxta baba kimdir?\""
+   ],
+   [
+    "Cavabı axtarırıq",
+    "\"Şeirə qulaq asaq!\""
+   ]
+  ],
+  "teacher": "oyuncaq qar adamını göstərir, onun adından danışır.",
+  "child": "qar adamını salamlayır, Şaxta baba şəklini göstərir.",
+  "notes": "Müəllim: \"Qarcıq Şaxta babanı gözləyir. Gəlin, X.Əlibəylinin şeirini dinləyək, Şaxta baba haqqında bilək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Şaxta baba\"",
+  "sub": "X.Əlibəyli. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "santa_claus",
+    "Şaxta baba"
+   ],
+   [
+    "christmas_tree",
+    "Yolka"
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə"
+   ]
+  ],
+  "facts": [
+   "Şaxta baba Yeni ildə hədiyyə gətirir",
+   "Qışda yolka bəzəyirik"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, şəkilləri göstərir.",
+  "child": "dinləyir, Şaxta baba şəklini göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şəkillərdən Şaxta babanı və hədiyyəni tapdırın. Müəllim: \"Şeirdə Şaxta baba nə edir?\" Cavabları kitabdan yoxlayın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir kim haqqındadır?",
+    "santa_claus"
+   ],
+   [
+    "Şaxta baba nə gətirir?",
+    "wrapped_gift"
+   ],
+   [
+    "Hava necədir?",
+    "snowflake"
+   ],
+   [
+    "Sən hədiyyə istəyirsən?",
+    "two_hearts"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Şaxta baba haqqında. 2) Hədiyyə. 3) Soyuq, qarlı. 4) Uşaq öz fikrini deyir. Şeirin hadisələrini kitabdakı mətnə görə yoxlayın."
+ },
+ "more": {
+  "title": "Şaxta baba necədir?",
+  "sub": "Gəlin, baxaq.",
+  "cols": [
+   [
+    "santa_claus",
+    "Şaxta baba",
+    "Ağ saqqallı, yaşlıdır."
+   ],
+   [
+    "snowman",
+    "Qar adamı",
+    "Qardan düzəlir."
+   ],
+   [
+    "christmas_tree",
+    "Yolka",
+    "Bəzəkli, yaşıldır."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu kimdir? Necədir?\"",
+  "child": "\"Saqqalı ağdır\" deyir, əli ilə saqqal göstərir.",
+  "notes": "Söz + jest: saqqal — əl çənənin altında; soyuq — özünü qucaqlayır; hədiyyə — əllər qutu kimi. Qar adamının erimədiyi soyuq havada olduğunu qeyd edin."
+ },
+ "life": {
+  "title": "Qışda geyinirik",
+  "sub": "Soyuqda nə geyirik?",
+  "items": [
+   [
+    "winter_hat",
+    "Papaq"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ],
+   [
+    "gloves",
+    "Əlcək"
+   ],
+   [
+    "coat",
+    "Palto"
+   ]
+  ],
+  "teacher": "geyimi göstərir: \"Bunu hara geyirik?\"",
+  "child": "adlandırır: \"Papağı başa qoyuruq.\"",
+  "notes": "Həftənin teması: \"Qış geyimləri\". Uşaq geyimi real göstərə bilər (öz papağını, əlcəyini). Geyim sözlərinin cəm şəklini də işlədin."
+ },
+ "task1": {
+  "title": "Nəyi hara geyirik?",
+  "sub": "Geyimi yerinə qoy.",
+  "corner": "snowman",
+  "cards": [
+   [
+    "winter_hat",
+    "Papaq",
+    "Başa geyirik."
+   ],
+   [
+    "scarf",
+    "Şərf",
+    "Boyuna bağlayırıq."
+   ],
+   [
+    "gloves",
+    "Əlcək",
+    "Ələ geyirik."
+   ]
+  ],
+  "teacher": "geyim şəklini göstərir: \"Bu hara geyilir?\"",
+  "child": "geyimi qar adamının üzərinə qoyur: \"Papaq — başa.\"",
+  "notes": "Qar adamı şəklinin üzərinə geyim şəkillərini yapışdırın. Uşaq hər geyimi öz yerinə qoyur və yerini deyir."
+ },
+ "task2": {
+  "title": "Hədiyyə paylayırıq",
+  "sub": "Hədiyyə verəndə sevinirik.",
+  "cards": [
+   [
+    "wrapped_gift",
+    "Hədiyyə",
+    "Dostuma verirəm."
+   ],
+   [
+    "two_hearts",
+    "Sevinc",
+    "Hamı sevinir."
+   ],
+   [
+    "smiling_face",
+    "Gülüş",
+    "Təşəkkür edirik."
+   ]
+  ],
+  "teacher": "hədiyyə qutusunu göstərir: \"Bunu kimə verək?\"",
+  "child": "hədiyyəni dostuna verir: \"Buyur!\"",
+  "notes": "Qutuda yumşaq oyuncaq və ya şəkil olsun. Uşaq verəndə \"Buyur!\", alanda \"Sağ ol!\" deyir. Kiçik əşyalar ağıza alınmır."
+ },
+ "game": {
+  "title": "Oyun: \"Şaxta baba gəlir\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "santa_claus",
+   "snowman",
+   "wrapped_gift",
+   "christmas_tree"
+  ],
+  "caption": "Uşaqlar — qar dənələri",
+  "steps": [
+   [
+    "\"Qar yağır!\"",
+    "Barmaqlar yuxarıdan aşağı enir."
+   ],
+   [
+    "\"Şaxta baba gəlir!\"",
+    "Yerimizdə yavaş addımlayırıq."
+   ],
+   [
+    "\"Hədiyyə!\"",
+    "Çömbəlib hədiyyəni \"alırıq\"."
+   ]
+  ],
+  "rule": "qaçmırıq, bir-birimizə toxunmuruq.",
+  "teacher": "siqnal verir, hədiyyə qutusunu göstərir.",
+  "child": "qar kimi yüngül hərəkət edir, siqnalda hədiyyə alır.",
+  "notes": "Hər dəfə başqa uşaq Şaxta baba rolunda ola bilər. 3 dəfə təkrar edin. Sonda hamı birlikdə yolkanın ətrafında dayanır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Şeiri dinlədik",
+    "open_book"
+   ],
+   [
+    "Şaxta baba hədiyyə gətirir",
+    "santa_claus",
+    "wrapped_gift"
+   ],
+   [
+    "Qış geyimlərini tanıdıq",
+    "winter_hat",
+    "scarf"
+   ],
+   [
+    "Hədiyyə verəndə sevinirik",
+    "two_hearts"
+   ]
+  ],
+  "question": "Qışda nə geyinirik?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, bir qış geyiminin adını deyir.",
+  "notes": "Refleksiya: \"Şeir kim haqqında idi? Qışda nə geyinirik?\" Valideynlərə: uşaqla hədiyyə seçib kiməsə vermək üçün birgə kiçik bir iş görsünlər."
+ },
+ "final": {
+  "line1": "Qışı",
+  "line2": "sevirik!",
+  "chant": "\"Papaq, şərf, isti əlcək — soyuqda biz çox rahat!\"",
+  "hero": "santa_claus",
+  "row": [
+   "wrapped_gift",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Qar adamı Qarcıq deyir: \"İndi bilirəm, Şaxta baba kimdir! Sağ olun!\""
+ }
+}

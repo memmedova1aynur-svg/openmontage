@@ -1,0 +1,301 @@
+{
+ "n": 23,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Peşələr",
+ "slug": "e23-peseler-4-5-yas",
+ "cover": {
+  "line1": "Peşələr",
+  "line2": "dünyası",
+  "size": 54,
+  "sub": "Dovşan Pamıq peşələri tanımaq istəyir!",
+  "icons": [
+   "rabbit",
+   "health_worker",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cook",
+   "firefighter",
+   "construction_worker",
+   "driver"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "toolbox",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan Pamıq gəlir"
+   ],
+   [
+    "Peşələr kimlərdir?",
+    "Alətlər",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Peşəni tap",
+    "Alət kimindir?",
+    "Oyun: \"Kim nə edir?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 5–6 peşəni (həkim, aşpaz, müəllim, yanğınsöndürən, inşaatçı, sürücü) və onların işini bilir; alətləri peşə ilə uyğunlaşdırır; \"Həkim xəstələri müalicə edir\" tipli cümlə qurur.",
+  "materials": "oyuncaq dovşan, peşə şəkilləri, alət şəkilləri (stetoskop, çömçə, çəkic), qutu, sadə peşə geyimləri (xalat, papaq), kağız kartlar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Əsl alətləri uşağa vermirik, yalnız oyuncaq və ya şəkil. Geyimlərə dəyişərkən köməklik edirik. Bu həftə \"Dulusçuluq\" mövzusu ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Dovşan Pamıq soruşur",
+  "sub": "Böyüklər nə iş görür?",
+  "scene": [
+   "rabbit",
+   "health_worker",
+   "toolbox"
+  ],
+  "bubble": "Bu kimdir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pamıq: \"Salam, dostlar!\""
+   ],
+   [
+    "Şəkillərə baxır",
+    "\"Bunlar kimlərdir?\""
+   ],
+   [
+    "Sual verir",
+    "\"Onlar nə iş görürlər?\""
+   ]
+  ],
+  "teacher": "dovşanı peşə şəkillərinin yanına qoyur.",
+  "child": "şəkildəki adamı göstərir, adını deyir.",
+  "notes": "Müəllim: \"Pamıq peşələri bilmək istəyir. Hər peşə insanlara fayda verir. Gəlin, tanıyaq.\""
+ },
+ "concept": {
+  "title": "Peşələr",
+  "sub": "Kim nə edir?",
+  "visual": [
+   [
+    "health_worker",
+    "Həkim"
+   ],
+   [
+    "cook",
+    "Aşpaz"
+   ],
+   [
+    "firefighter",
+    "Yanğınsöndürən"
+   ],
+   [
+    "construction_worker",
+    "İnşaatçı"
+   ]
+  ],
+  "facts": [
+   "Həkim xəstələri müalicə edir",
+   "Aşpaz yemək hazırlayır"
+  ],
+  "teacher": "şəkilləri göstərir, hər peşənin işini izah edir.",
+  "child": "peşəni adlandırır, işini deyir.",
+  "notes": "Əsas sözlər: PEŞƏ, HƏKİM, AŞPAZ, İNŞAATÇI. Yanğınsöndürən yanğını söndürür, inşaatçı ev tikir. Uşaq: \"Həkim müalicə edir.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Həkim nə edir?",
+    "health_worker"
+   ],
+   [
+    "Aşpaz nə hazırlayır?",
+    "cook"
+   ],
+   [
+    "Yanğını kim söndürür?",
+    "firefighter"
+   ],
+   [
+    "Ev kim tikir?",
+    "construction_worker"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümlə ilə cavaba yönəldir.",
+  "child": "2–4 sözlük cümlə ilə cavab verir.",
+  "notes": "Cavablar: 1) Xəstəni müalicə edir. 2) Yemək. 3) Yanğınsöndürən. 4) İnşaatçı."
+ },
+ "more": {
+  "title": "Peşə və alət",
+  "sub": "Hansı alət kimindir?",
+  "cols": [
+   [
+    "stethoscope",
+    "Stetoskop",
+    "Həkimindir."
+   ],
+   [
+    "ladle",
+    "Çömçə",
+    "Aşpazındır."
+   ],
+   [
+    "hammer",
+    "Çəkic",
+    "Ustanındır."
+   ]
+  ],
+  "teacher": "alətləri göstərir: \"Bu kimindir?\"",
+  "child": "alətin sahibini deyir.",
+  "notes": "Əlavə: kitab – müəllim, sükan – sürücü. Müqayisə: alət peşəyə kömək edir. Uşaq: \"Stetoskop həkimindir.\""
+ },
+ "life": {
+  "title": "Bağçada peşələr",
+  "sub": "Bağçamızda kimlər işləyir?",
+  "items": [
+   [
+    "woman_teacher",
+    "Tərbiyəçi"
+   ],
+   [
+    "nanny",
+    "Dayə"
+   ],
+   [
+    "woman_cook",
+    "Aşpaz"
+   ],
+   [
+    "man_mechanic",
+    "Usta"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bağçada kim işləyir?\"",
+  "child": "adlandırır, nə etdiyini deyir.",
+  "notes": "Tərbiyəçi öyrədir, dayə qulluq edir, aşpaz yemək bişirir, usta təmir edir. Hamıya \"Sağ olun!\" deyirik."
+ },
+ "task1": {
+  "title": "Peşəni tap",
+  "sub": "Kim bu?",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "health_worker",
+    "Həkim",
+    "Ağ xalat."
+   ],
+   [
+    "firefighter",
+    "Yanğınsöndürən",
+    "Papaq və su."
+   ],
+   [
+    "driver",
+    "Sürücü",
+    "Avtobus."
+   ]
+  ],
+  "teacher": "cəmi 3 şəkil göstərir: \"Kim nə edir?\"",
+  "child": "peşəni tapır, işini deyir.",
+  "notes": "Uşaq cümlə qurur: \"Sürücü avtobusu sürür.\" Hər uşaq bir peşə seçir."
+ },
+ "task2": {
+  "title": "Alət kimindir?",
+  "sub": "Uyğunlaşdır.",
+  "cards": [
+   [
+    "stethoscope",
+    "Stetoskop",
+    "Həkim."
+   ],
+   [
+    "fire_extinguisher",
+    "Söndürücü",
+    "Yanğınsöndürən."
+   ],
+   [
+    "hammer",
+    "Çəkic",
+    "Usta."
+   ]
+  ],
+  "teacher": "alətləri qarışıq verir: \"Bu kimindir?\"",
+  "child": "alətin sahibini seçir.",
+  "notes": "Uşaq: \"Çəkic ustanındır.\" 3 cütə qədər uyğunlaşdırılır. Sonda cütləri sayırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Kim nə edir?\"",
+  "sub": "Peşəni göstər! · 4 dəqiqə",
+  "scene": [
+   "rabbit",
+   "cook",
+   "firefighter",
+   "health_worker"
+  ],
+  "caption": "Uşaqlar pantomima ilə peşəni göstərir",
+  "steps": [
+   [
+    "Peşə seç",
+    "Kartdan bir peşə tut."
+   ],
+   [
+    "Hərəkətlə göstər",
+    "Sözsüz, hərəkətlə."
+   ],
+   [
+    "Tapırıq",
+    "Digərləri peşəni deyir."
+   ]
+  ],
+  "rule": "növbə ilə göstəririk, bir-birini kəsmirik.",
+  "teacher": "kartları verir, hərəkəti dəstəkləyir.",
+  "child": "hərəkəti göstərir, peşəni tapır.",
+  "notes": "Əvvəl müəllim nümunə göstərir (həkim, aşpaz). Pamıq: \"Mən hamısını tapdım!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Həkim xəstələri müalicə edir",
+    "health_worker",
+    "stethoscope"
+   ],
+   [
+    "Aşpaz yemək bişirir",
+    "cook",
+    "ladle"
+   ],
+   [
+    "Yanğınsöndürən yanğını söndürür",
+    "firefighter"
+   ],
+   [
+    "Hər peşə lazımdır",
+    "two_hearts"
+   ]
+  ],
+  "question": "Sən hansı peşəni sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Peşələr hansılardır? Alət kimindir?\" Pamıq: \"Hamısı çox maraqlıdır!\""
+ },
+ "final": {
+  "line1": "Peşələri",
+  "line2": "tanıdıq!",
+  "chant": "\"Hər peşə lazımdır, hər usta əzizdir!\"",
+  "hero": "rabbit",
+  "row": [
+   "health_worker",
+   "cook",
+   "clapping_hands"
+  ],
+  "notes": "Pamıq: \"Sağ olun, indi peşələri tanıyıram!\""
+ }
+}

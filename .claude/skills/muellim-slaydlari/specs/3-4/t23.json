@@ -1,0 +1,302 @@
+{
+ "n": 23,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Payız yarpaqlarından fiqurlar\" (quraşdırma)",
+ "slug": "t23-payiz-yarpaqlarindan-fiqurlar-qurasdirma-3-4-yas",
+ "cover": {
+  "line1": "Yarpaqlardan",
+  "line2": "fiqurlar",
+  "size": 42,
+  "sub": "İlbiz Yavaş yarpaqlardan dostlar düzəldir!",
+  "icons": [
+   "snail",
+   "fallen_leaf",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "maple_leaf",
+   "fallen_leaf",
+   "hedgehog",
+   "fish"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "snail",
+   "light_bulb",
+   "maple_leaf",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "İlbizin sehrli yarpaqları"
+   ],
+   [
+    "Yarpaqlar müxtəlifdir",
+    "Fiquru necə qururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yarpaqları çeşidlə",
+    "Öz fiqurunu qur",
+    "Oyun: \"Yarpaq dəstəsi\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq quru yarpaqları formasına və rənginə görə seçir; onları kartonda düzərək sadə fiqur (balıq, kirpi, kəpənək) qurur; yarpağın formasında tanış əşyaları görür; yaradıcılıq göstərir.",
+  "materials": "təmiz, quru, preslənmiş yarpaqlar (müxtəlif forma və rəngdə), karton vərəqlər, yapışqan qələm, karandaş (göz üçün), salfet; oyuncaq ilbiz, nümunə fiqurlar.",
+  "notes": "Həftənin mövzusu: «Yarpaq niyə saralır / 4 qardaş (fəsillər)». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Yarpaqları bir həftə əvvəl kitab arasında quruduruq — düz olurlar. Bu həftə \"forma və rəngə görə müqayisə\" öyrənilir. Təhlükəsizlik: yarpaqları ehtiyatla tuturuq, atmırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
+ },
+ "motivation": {
+  "title": "İlbizin sehrli yarpaqları",
+  "sub": "Yarpaqda kim gizlənib?",
+  "scene": [
+   "snail",
+   "fallen_leaf",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən İlbiz Yavaşam. Yarpaqlara baxanda onlarda balıq, kirpi görürəm! Siz də görürsünüz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "İlbiz kimi yavaş yeriyirik."
+   ],
+   [
+    "Yarpaq səbəti",
+    "Formalara baxırıq."
+   ],
+   [
+    "Kim gizlənib?",
+    "Təxmin edirik."
+   ]
+  ],
+  "teacher": "ilbizi və yarpaq səbətini göstərir.",
+  "child": "yarpaqlara baxır, \"balıq!\" deyir.",
+  "notes": "Müəllim: \"Yarpaqlar müxtəlifdir — enli, uzun, sarı, qırmızı.\""
+ },
+ "concept": {
+  "title": "Yarpaqlar müxtəlifdir",
+  "sub": "Formaya və rəngə görə.",
+  "visual": [
+   [
+    "maple_leaf",
+    "Enli yarpaq"
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Uzun yarpaq"
+   ],
+   [
+    "yellow_circle",
+    "Sarı"
+   ],
+   [
+    "red_circle",
+    "Qırmızı"
+   ]
+  ],
+  "facts": [
+   "Yarpaqların forması müxtəlifdir",
+   "Rəngləri də fərqlidir"
+  ],
+  "teacher": "iki yarpağı müqayisə edir: \"Bu enli, bu uzun.\"",
+  "child": "yarpaqları müqayisə edir.",
+  "notes": "Əsas sözlər: ENLİ, UZUN, FORMA, FİQUR, QURU.",
+  "corner": "fallen_leaf"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu yarpaq necədir?",
+    "maple_leaf"
+   ],
+   [
+    "Bu hansı rəngdədir?",
+    "fallen_leaf"
+   ],
+   [
+    "Yarpaqdan kim düzəldək?",
+    "fish"
+   ],
+   [
+    "Kim yarpaqları sevir?",
+    "snail"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Enli (uzun). 2) Sarı, qırmızı. 3) Balıq, kirpi, kəpənək. 4) İlbiz Yavaş."
+ },
+ "more": {
+  "title": "Fiquru necə qururuq?",
+  "sub": "Seç → düz → yapışdır.",
+  "cols": [
+   [
+    "fallen_leaf",
+    "1. Seç",
+    "Uyğun yarpaq."
+   ],
+   [
+    "fish",
+    "2. Düz",
+    "Kartonda fiqur qur."
+   ],
+   [
+    "glue_stick",
+    "3. Yapışdır",
+    "Göz çək."
+   ]
+  ],
+  "teacher": "nümunə balıq düzəldir: bir enli yarpaq — bədən, kiçik yarpaq — quyruq.",
+  "child": "baxır, ardıcıllığı təkrar edir.",
+  "notes": "Əvvəl yapışdırmadan düzürük, bəyənəndə yapışdırırıq. Yarpağı ehtiyatla tuturuq — quru yarpaq ovulur."
+ },
+ "life": {
+  "title": "Yarpaqdan kim olar?",
+  "sub": "Fiqur fikirləri.",
+  "items": [
+   [
+    "fish",
+    "Balıq"
+   ],
+   [
+    "hedgehog",
+    "Kirpi"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ],
+   [
+    "deciduous_tree",
+    "Ağac"
+   ]
+  ],
+  "teacher": "nümunə fiqurları göstərir.",
+  "child": "bəyəndiyini seçir.",
+  "notes": "Kirpi: bir böyük yarpaq + bir neçə uzun yarpaq (tikan). Kəpənək: iki cüt yarpaq."
+ },
+ "task1": {
+  "title": "Yarpaqları çeşidlə",
+  "sub": "Rəngə görə.",
+  "corner": "fallen_leaf",
+  "cards": [
+   [
+    "yellow_circle",
+    "Sarılar",
+    "Bir yerə."
+   ],
+   [
+    "red_circle",
+    "Qırmızılar",
+    "Bir yerə."
+   ],
+   [
+    "brown_circle",
+    "Qəhvəyilər",
+    "Bir yerə."
+   ]
+  ],
+  "teacher": "rəngli kartları qoyur.",
+  "child": "yarpaqları rənginə görə kartlara qoyur.",
+  "notes": "Sonra formaya görə də çeşidləmək olar: enli və uzun."
+ },
+ "task2": {
+  "title": "Öz fiqurunu qur",
+  "sub": "Balıq, kirpi, kəpənək.",
+  "cards": [
+   [
+    "fish",
+    "Seç",
+    "Kim düzəldirsən?"
+   ],
+   [
+    "fallen_leaf",
+    "Düz",
+    "Yarpaqları qoy."
+   ],
+   [
+    "snail",
+    "İlbizə göstər",
+    "Adını de."
+   ]
+  ],
+  "teacher": "fiquru seçməyə kömək edir.",
+  "child": "yarpaqlardan fiqur qurur, adını deyir.",
+  "notes": "Gözü karandaşla çəkirik. Hər uşaq öz fiqurunu təqdim edir."
+ },
+ "game": {
+  "title": "Oyun: \"Yarpaq dəstəsi\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "snail",
+   "maple_leaf",
+   "leaf_fluttering_in_wind",
+   "wind_face"
+  ],
+  "caption": "Uşaqların əlində rəngli yarpaq",
+  "steps": [
+   [
+    "\"Külək əsir\"",
+    "Yarpaqla yavaş fırlanırıq."
+   ],
+   [
+    "\"Sarılar, yığılın!\"",
+    "Eyni rənglər bir yerə."
+   ],
+   [
+    "\"İlbiz gəlir\"",
+    "İlbiz kimi yavaş yeriyirik."
+   ]
+  ],
+  "rule": "yavaş fırlanırıq.",
+  "teacher": "rəngi çağırır, külək səsi çıxarır.",
+  "child": "rənginə görə qrupa qoşulur.",
+  "notes": "Rəngləri dəyişin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yarpaqları rəngə görə ayırdıq",
+    "fallen_leaf"
+   ],
+   [
+    "Enli və uzun yarpaqlar",
+    "maple_leaf"
+   ],
+   [
+    "Yarpaqdan fiqur qurduq",
+    "fish",
+    "hedgehog"
+   ],
+   [
+    "İlbiz sevindi",
+    "snail"
+   ]
+  ],
+  "question": "Sən yarpaqdan kim düzəltdin?",
+  "teacher": "fiqurları sərgiyə qoyur.",
+  "child": "fiqurunu göstərir, adını deyir.",
+  "notes": "Sərgi: \"Yarpaq dostları\". Valideynlərə: gəzintidə müxtəlif yarpaq yığsınlar."
+ },
+ "final": {
+  "line1": "Yarpaqlardan —",
+  "line2": "dostlar oldu!",
+  "chant": "\"Sarı yarpaq, qırmızı yarpaq — balıq oldu, kirpi oldu!\"",
+  "hero": "fallen_leaf",
+  "row": [
+   "snail",
+   "glue_stick",
+   "clapping_hands"
+  ],
+  "notes": "İlbiz Yavaş: \"Nə gözəl fiqurlar! Hamısı mənim dostum oldu!\""
+ }
+}

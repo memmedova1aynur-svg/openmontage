@@ -1,0 +1,301 @@
+{
+ "n": 33,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Bəzəkli yolka və qardan adam\" (rəsm)",
+ "slug": "t33-bezekli-yolka-ve-qardan-adam-resm-3-4-yas",
+ "cover": {
+  "line1": "Yolka və",
+  "line2": "qardan adam",
+  "size": 46,
+  "sub": "Şaxta baba bayram şəkli gözləyir!",
+  "icons": [
+   "santa_claus",
+   "christmas_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "christmas_tree",
+   "snowman",
+   "snowflake",
+   "crayon"
+  ],
+  "deco": "glowing_star"
+ },
+ "plan": {
+  "icons": [
+   "santa_claus",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şaxta babanın məktubu"
+   ],
+   [
+    "Yolka və qardan adam",
+    "Necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Böyük, orta, kiçik",
+    "Bayram şəkli",
+    "Oyun: \"Şaxta baba dondurur\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yolkanı üç üçbucağın üst-üstə düzülməsi ilə, qardan adamı üç dairə (böyükdən kiçiyə) ilə çəkir; yolkanı rəngli nöqtələrlə (oyuncaqlar) bəzəyir; \"böyük, orta, kiçik\" sözlərini işlədir.",
+  "materials": "mavi və ya tünd göy vərəqlər, yaşıl, qırmızı, sarı mum karandaşları, ağ guaş, fırça, pambıq çubuqlar (qar dənəsi üçün), su qabı, salfet; oyuncaq Şaxta baba, yolka şəkli.",
+  "notes": "Həftənin mövzusu: «Qışın əlamətləri / Qış mənzərəsi». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Qardan adamı ağ guaşla tünd fonda çəkmək effektlidir. Qar dənələrini pambıq çubuqla nöqtə-nöqtə vururuq. Həftə: \"Qışın əlamətləri\". Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Şaxta babanın məktubu",
+  "sub": "Bayram yaxınlaşır!",
+  "scene": [
+   "santa_claus",
+   "envelope",
+   "christmas_tree"
+  ],
+  "bubble": "Salam, balalar! Mən Şaxta babayam. Yeni il gəlir! Mənə bəzəkli yolka və qardan adam çəkib göndərərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şaxta baba ilə əl veririk."
+   ],
+   [
+    "Məktub",
+    "Zərfi açırıq."
+   ],
+   [
+    "Qış şəkli",
+    "Yolkaya baxırıq."
+   ]
+  ],
+  "teacher": "Şaxta babanı və zərfi göstərir, məktubu oxuyur.",
+  "child": "məktubu dinləyir, \"çəkək\" deyir.",
+  "notes": "Müəllim: \"Qışda qar yağır, Yeni il bayramında yolka bəzəyirik.\""
+ },
+ "concept": {
+  "title": "Yolka və qardan adam",
+  "sub": "Formalara baxaq.",
+  "visual": [
+   [
+    "christmas_tree",
+    "Yolka — üçbucaqlar"
+   ],
+   [
+    "snowman",
+    "Qardan adam — dairələr"
+   ],
+   [
+    "snowflake",
+    "Qar dənəsi"
+   ],
+   [
+    "glowing_star",
+    "Ulduz — təpədə"
+   ]
+  ],
+  "facts": [
+   "Yolka iynəlidir, yaşıldır",
+   "Qardan adam qardan olur"
+  ],
+  "teacher": "formaları lövhədə göstərir.",
+  "child": "üçbucaq və dairəni göstərir.",
+  "notes": "Əsas sözlər: YOLKA, QARDAN ADAM, BÖYÜK, ORTA, KİÇİK, QAR.",
+  "corner": "snowflake"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "christmas_tree"
+   ],
+   [
+    "Qardan adam nədən olur?",
+    "snowflake"
+   ],
+   [
+    "Yolkanın təpəsində nə var?",
+    "glowing_star"
+   ],
+   [
+    "Kim şəkil gözləyir?",
+    "santa_claus"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Yolka. 2) Qardan. 3) Ulduz. 4) Şaxta baba."
+ },
+ "more": {
+  "title": "Necə çəkirik?",
+  "sub": "Yolka → qardan adam → qar.",
+  "cols": [
+   [
+    "christmas_tree",
+    "1. Yolka",
+    "3 üçbucaq, üst-üstə."
+   ],
+   [
+    "snowman",
+    "2. Qardan adam",
+    "Böyük, orta, kiçik dairə."
+   ],
+   [
+    "snowflake",
+    "3. Qar",
+    "Ağ nöqtələr."
+   ]
+  ],
+  "teacher": "addım-addım çəkir.",
+  "child": "havada üçbucaq və dairə çəkir.",
+  "notes": "Qardan adamın dairələrini aşağıdan yuxarı çəkirik: ən böyük aşağıda."
+ },
+ "life": {
+  "title": "Qışın əlamətləri",
+  "sub": "Qışda nə olur?",
+  "items": [
+   [
+    "snowflake",
+    "Qar yağır"
+   ],
+   [
+    "cold_face",
+    "Soyuq olur"
+   ],
+   [
+    "sled",
+    "Kirşə sürürük"
+   ],
+   [
+    "scarf",
+    "Şərf taxırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir.",
+  "child": "əlaməti deyir.",
+  "notes": "Pəncərədən qışa baxın: \"Nə görürsən?\""
+ },
+ "task1": {
+  "title": "Böyük, orta, kiçik",
+  "sub": "Dairələri düz.",
+  "corner": "snowman",
+  "cards": [
+   [
+    "white_circle",
+    "Böyük",
+    "Aşağıda."
+   ],
+   [
+    "white_circle",
+    "Orta",
+    "Ortada."
+   ],
+   [
+    "white_circle",
+    "Kiçik",
+    "Yuxarıda."
+   ]
+  ],
+  "teacher": "üç kağız dairəni ölçüsünə görə düzür.",
+  "child": "dairələri böyükdən kiçiyə düzür.",
+  "notes": "Rəsmdən əvvəl ölçü ardıcıllığını əllə yoxlayırıq."
+ },
+ "task2": {
+  "title": "Bayram şəkli",
+  "sub": "Yolka + qardan adam.",
+  "cards": [
+   [
+    "christmas_tree",
+    "Yolka",
+    "Yaşıl, bəzəkli."
+   ],
+   [
+    "snowman",
+    "Qardan adam",
+    "Ağ dairələr."
+   ],
+   [
+    "snowflake",
+    "Qar",
+    "Nöqtə-nöqtə."
+   ]
+  ],
+  "teacher": "vərəqləri paylayır, kömək edir.",
+  "child": "yolka və qardan adam çəkir, bəzəyir.",
+  "notes": "Yolkanın oyuncaqlarını rəngli nöqtələrlə, qardan adamın burnunu narıncı xəttlə çəkirik."
+ },
+ "game": {
+  "title": "Oyun: \"Şaxta baba dondurur\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "santa_claus",
+   "snowflake",
+   "snowman",
+   "christmas_tree"
+  ],
+  "caption": "Uşaqlar — qar dənələri",
+  "steps": [
+   [
+    "\"Qar yağır\"",
+    "Fırlanaraq yavaş gəzirik."
+   ],
+   [
+    "\"Şaxta!\"",
+    "Donub qalırıq."
+   ],
+   [
+    "\"Günəş çıxdı\"",
+    "Əriyib otururuq."
+   ]
+  ],
+  "rule": "yavaş fırlanırıq, toxunmuruq.",
+  "teacher": "Şaxta baba olur, işarə verir.",
+  "child": "fırlanır, donur, \"əriyir\".",
+  "notes": "2–3 dəfə təkrar edin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yolka — üçbucaqlar",
+    "christmas_tree"
+   ],
+   [
+    "Qardan adam — üç dairə",
+    "snowman"
+   ],
+   [
+    "Böyük, orta, kiçik",
+    "white_circle"
+   ],
+   [
+    "Şaxta baba sevindi",
+    "santa_claus"
+   ]
+  ],
+  "question": "Sənin qardan adamının ən böyük dairəsi harada?",
+  "teacher": "rəsmləri \"Qış nağılı\" sərgisinə asır.",
+  "child": "rəsmini göstərir, ölçüləri deyir.",
+  "notes": "Valideynlərə: qarlı gündə həyətdə birlikdə qardan adam düzəltsinlər."
+ },
+ "final": {
+  "line1": "Yolka, qar —",
+  "line2": "bayram gəlir!",
+  "chant": "\"Ağ qar yağır, yolka yanır, Yeni il bizə qonaq gəlir!\"",
+  "hero": "christmas_tree",
+  "row": [
+   "santa_claus",
+   "snowman",
+   "clapping_hands"
+  ],
+  "notes": "Şaxta baba: \"Ho-ho! Gözəl şəkillər! Hamınıza hədiyyə gətirəcəyəm!\""
+ }
+}

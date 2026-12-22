@@ -1,0 +1,303 @@
+{
+ "n": 30,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Böyüdücü şüşədən istifadə edərək tədqiqatlar aparır",
+ "slug": "r30-boyuducu-suse-ile-tedqiqat-3-4-yas",
+ "cover": {
+  "line1": "Böyüdücü şüşə ilə",
+  "line2": "tədqiqat",
+  "size": 38,
+  "sub": "Robot Dəmir hər şeyə baxır!",
+  "icons": [
+   "robot",
+   "magnifying_glass_tilted_left",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "leaf_fluttering_in_wind",
+   "feather",
+   "rock",
+   "hand_with_fingers_splayed"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "robot",
+   "light_bulb",
+   "magnifying_glass_tilted_left",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Robot Dəmir gəldi"
+   ],
+   [
+    "Böyüdücü necə işləyir?",
+    "Təhlükəsizlik",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Barmaq izi",
+    "Böyüdücü ilə tap",
+    "Oyun: \"Kəşfiyyatçılar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq böyüdücü şüşədən düzgün istifadə edir: şüşəni əşyanın üstündə tutur, yavaş qaldırıb-endirir; adi gözlə və böyüdücü ilə gördüyünü müqayisə edir; \"kiçik\", \"böyük göründü\" deyir; böyüdücü ilə təhlükəsiz davranma qaydalarını bilir.",
+  "materials": "oyuncaq robot, uşaq böyüdücüləri (hər 2 uşağa bir), yarpaq, lələk, daş, parça, duz və ya qum (qapalı şəffaf qabda), ağ kağız, mürəkkəb yastığı (barmaq izi üçün), nəm salfet.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Qum və duz qapalı qabda olur. Təhlükəsizlik: böyüdücü ilə günəşə baxmırıq, onu günəşdə saxlamırıq — kağızı yandıra bilər; şüşəni yerə atmırıq; qumu gözə, ağıza aparmırıq."
+ },
+ "motivation": {
+  "title": "Robot Dəmir gəldi!",
+  "sub": "Dəmirin gözləri kiçik şeyləri görmür.",
+  "scene": [
+   "robot",
+   "magnifying_glass_tilted_left",
+   "eyes"
+  ],
+  "bubble": "Bip-bip! Mənə kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Dəmir!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "Kiçik şeyləri görə bilmir."
+   ],
+   [
+    "Həll tapırıq",
+    "Böyüdücü şüşə!"
+   ]
+  ],
+  "teacher": "robotu göstərir, böyüdücünü onun \"gözünə\" tutur.",
+  "child": "baxır, kömək etmək istəyir.",
+  "notes": "Müəllim: \"Dəmir bizim kimi kiçik şeyləri görmək istəyir. Bunun üçün xüsusi alət var — böyüdücü şüşə! Amma onunla ehtiyatlı olmaq lazımdır.\""
+ },
+ "concept": {
+  "title": "Böyüdücü necə işləyir?",
+  "sub": "Kiçik şeyi böyük göstərir.",
+  "corner": "robot",
+  "visual": [
+   [
+    "magnifying_glass_tilted_left",
+    "Böyüdücü"
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpağın damarları"
+   ],
+   [
+    "feather",
+    "Lələyin tükləri"
+   ],
+   [
+    "rock",
+    "Daşın naxışı"
+   ]
+  ],
+  "facts": [
+   "Şüşəni əşyanın üstündə tut",
+   "Yavaş qaldır — böyüdü!"
+  ],
+  "teacher": "böyüdücünü yarpağın üstündə tutub yavaş qaldırır, göstərir.",
+  "child": "növbə ilə baxır, gördüyünü deyir.",
+  "notes": "Əsas sözlər: BÖYÜDÜCÜ, TƏDQİQAT, BAXMAQ, BÖYÜK GÖRÜNÜR. Əvvəl adi gözlə, sonra böyüdücü ilə baxıb müqayisə edirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yarpaqda nə gördün?",
+    "leaf_fluttering_in_wind"
+   ],
+   [
+    "Lələk necə görünür?",
+    "feather"
+   ],
+   [
+    "Böyüdücü ilə günəşə baxmaq olar?",
+    "sun"
+   ],
+   [
+    "Böyüdücünü atmaq olar?",
+    "prohibited"
+   ]
+  ],
+  "teacher": "sual verir, uşağın gördüklərini dinləyir.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Damarlar, xətlər. 2) Tükləri görünür. 3) Yox! Gözə zərərdir. 4) Yox, şüşə sına bilər."
+ },
+ "more": {
+  "title": "Təhlükəsizlik",
+  "sub": "Böyüdücü ilə qaydalar.",
+  "cols": [
+   [
+    "sun",
+    "Günəşə baxmırıq",
+    "Gözə zərərdir."
+   ],
+   [
+    "fire",
+    "Günəşdə saxlamırıq",
+    "Kağız yana bilər."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "İki əllə tuturuq",
+    "Atmırıq, sındırmırıq."
+   ]
+  ],
+  "teacher": "qaydaları şəkillərlə izah edir, uşaqlarla təkrar edir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Bu həftə təhlükəli əşyalar haqqında danışırıq: şüşə, kibrit, bıçaq, dərman — böyüklərsiz götürmürük."
+ },
+ "life": {
+  "title": "Təhlükəli əşyalar",
+  "sub": "Böyüklərsiz toxunmuruq.",
+  "items": [
+   [
+    "matchbox",
+    "Kibrit"
+   ],
+   [
+    "kitchen_knife",
+    "Bıçaq"
+   ],
+   [
+    "pill",
+    "Dərman"
+   ],
+   [
+    "electric_plug",
+    "Rozetka"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar təhlükəlidir!\"",
+  "child": "\"toxunmuruq\" deyir, əllərini arxada gizlədir.",
+  "notes": "Uşaqlar təkrar edir: \"Kibrit oyuncaq deyil! Dərmanı yalnız böyüklər verir.\""
+ },
+ "task1": {
+  "title": "Barmaq izi",
+  "sub": "Hər kəsin izi başqadır.",
+  "corner": "hand_with_fingers_splayed",
+  "cards": [
+   [
+    "hand_with_fingers_splayed",
+    "Barmağı bas",
+    "Yastığa, sonra kağıza."
+   ],
+   [
+    "magnifying_glass_tilted_left",
+    "Bax",
+    "Böyüdücü ilə izə bax."
+   ],
+   [
+    "busts_in_silhouette",
+    "Müqayisə et",
+    "Dostunun izi necədir?"
+   ]
+  ],
+  "teacher": "barmaq izini kağıza basmağa kömək edir.",
+  "child": "izinə böyüdücü ilə baxır, \"xətlər var\" deyir.",
+  "notes": "İşdən sonra barmaqları nəm salfetlə silirik. Hər uşağın izi fərqlidir — bu çox maraqlıdır!"
+ },
+ "task2": {
+  "title": "Böyüdücü ilə tap",
+  "sub": "Kiçik sirri tap.",
+  "cards": [
+   [
+    "page_facing_up",
+    "Kağız",
+    "Üstündə kiçik şəkil var."
+   ],
+   [
+    "magnifying_glass_tilted_left",
+    "Bax",
+    "Böyüdücü ilə axtar."
+   ],
+   [
+    "check_mark_button",
+    "Tapdın!",
+    "Nə gördüyünü de."
+   ]
+  ],
+  "teacher": "kağıza çox kiçik ulduz, ürək, ev şəkilləri çəkir.",
+  "child": "böyüdücü ilə tapır, adlandırır, sayır.",
+  "notes": "Kağızda 1–3 kiçik şəkil olsun. Soruşun: \"Neçə ulduz tapdın?\""
+ },
+ "game": {
+  "title": "Oyun: \"Kəşfiyyatçılar\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "robot",
+   "magnifying_glass_tilted_left",
+   "footprints",
+   "child"
+  ],
+  "caption": "Qrupda kiçik izlər gizlədilib",
+  "steps": [
+   [
+    "Kəşfiyyata çıxırıq",
+    "Böyüdücü ilə yavaş gəzirik."
+   ],
+   [
+    "İz tapırıq",
+    "Yerdəki kağız ayaq izlərinə baxırıq."
+   ],
+   [
+    "Robotu tapırıq",
+    "İzlər robota aparır!"
+   ]
+  ],
+  "rule": "böyüdücünü iki əllə tuturuq, qaçmırıq.",
+  "teacher": "yerə kiçik kağız izlər qoyur, robotu gizlədir.",
+  "child": "izlərlə gedir, robotu tapır.",
+  "notes": "Böyüdücülər cüt-cüt paylanır — biri baxır, biri yolu göstərir, sonra yer dəyişirlər. 2 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Böyüdücü böyük göstərir",
+    "magnifying_glass_tilted_left",
+    "leaf_fluttering_in_wind"
+   ],
+   [
+    "Barmaq izimizə baxdıq",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "Günəşə baxmırıq",
+    "sun",
+    "prohibited"
+   ],
+   [
+    "Təhlükəli əşyalara toxunmuruq",
+    "matchbox",
+    "pill"
+   ]
+  ],
+  "question": "Böyüdücü ilə nə etmək olmaz?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, qaydanı deyir.",
+  "notes": "Refleksiya cavabı: günəşə baxmaq, atmaq. Valideynlərə: gəzintidə böyüdücü ilə yarpaqlara, böcəklərə birlikdə baxsınlar."
+ },
+ "final": {
+  "line1": "Kiçik şeyləri",
+  "line2": "böyük görürəm!",
+  "chant": "\"Bip-bip, böyüdücü — kiçik sirr böyüdü!\"",
+  "hero": "robot",
+  "row": [
+   "magnifying_glass_tilted_left",
+   "feather",
+   "leaf_fluttering_in_wind"
+  ],
+  "notes": "Robot Dəmir deyir: \"Bip-bip! Sağ olun! İndi mən də hər şeyi görürəm!\""
+ }
+}

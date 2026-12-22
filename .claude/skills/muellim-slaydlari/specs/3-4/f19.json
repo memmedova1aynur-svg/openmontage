@@ -1,0 +1,300 @@
+{
+ "n": 19,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Yerindən uzununa hoppanma",
+ "slug": "f19-yerinden-uzununa-hoppanma-3-4-yas",
+ "cover": {
+  "line1": "Yerindən uzununa",
+  "line2": "hoppanma",
+  "size": 38,
+  "sub": "Dovşan Ağquyruq arxdan tullanır!",
+  "icons": [
+   "rabbit",
+   "carrot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "rabbit",
+   "carrot",
+   "leafy_green",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "jump_rope",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağquyruq bostana gedir"
+   ],
+   [
+    "İsinmə: \"Dovşan məşqi\"",
+    "Uzununa hoppanma",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Arxdan tullan",
+    "Kim uzağa?",
+    "Oyun: \"Dovşanlar və canavar\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yerindən iki ayaqla itələnib irəli, 20–40 sm uzunluğa hoppanır, yumşaq düşür; dovşanın nə yediyini deyir.",
+  "materials": "oyuncaq dovşan, iki ip (\"arx\", arası 20–30 sm), kağız kök və kələm yarpaqları, canavar papağı və ya şəkli.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Düşmə yeri yumşaq olsun (xalça, döşəkcik); hoppanma xəttinin önündə boş yer."
+ },
+ "motivation": {
+  "title": "Ağquyruq acdır!",
+  "sub": "Bostana getmək üçün arxdan tullanmalıdır.",
+  "scene": [
+   "rabbit",
+   "carrot",
+   "water_wave"
+  ],
+  "bubble": "Kök yemək istəyirəm, amma arx var!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağquyruq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Arxın o tayında kök var.\""
+   ],
+   [
+    "İsinirik",
+    "\"Dovşan məşqi\": qulaqlar, pəncələr."
+   ]
+  ],
+  "teacher": "dovşanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "dovşanla salamlaşır, onu təqlid edir.",
+  "notes": "İsinmə \"Dovşan məşqi\": əllərlə \"qulaqları\" tərpədirik, \"pəncələri\" silkələyirik, çömbəlib qalxırıq, yerində yüngül hoppanırıq."
+ },
+ "concept": {
+  "title": "Uzağa necə hoppanırıq?",
+  "sub": "Dovşan kimi — iki ayaqla, irəli.",
+  "visual": [
+   [
+    "person_standing",
+    "Xəttdə dur"
+   ],
+   [
+    "person_kneeling",
+    "Dizləri bük"
+   ],
+   [
+    "rabbit",
+    "İrəli tullan"
+   ],
+   [
+    "footprints",
+    "Yumşaq düş"
+   ]
+  ],
+  "facts": [
+   "Əllər arxadan qabağa yellənir",
+   "Tullananda nəfəsi veririk"
+  ],
+  "teacher": "xəttdə durub dizlərini bükür, əllərini yelləyib irəli hoppanır.",
+  "child": "xəttdə durur, müəllimlə birlikdə hoppanır.",
+  "notes": "Müəllim: \"Ayaqların ucu xəttdə. Dizləri bükürük, əllər arxaya — sonra qabağa, uzağa tullanırıq! Düşəndə dizlər bükülü.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dovşan nə yeyir?",
+    "carrot"
+   ],
+   [
+    "Arxdan necə keçirik?",
+    "rabbit"
+   ],
+   [
+    "Əllər nə edir?",
+    "raising_hands"
+   ],
+   [
+    "Necə düşürük?",
+    "person_kneeling"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Kök, kələm, ot. 2) İki ayaqla tullanırıq. 3) Yellənir, kömək edir. 4) Yumşaq, dizləri bükərək."
+ },
+ "more": {
+  "title": "Uzun tullanma",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Yay",
+    "Dizlər bükülür."
+   ],
+   [
+    "raising_hands",
+    "Qollar",
+    "Arxadan qabağa yellə."
+   ],
+   [
+    "footprints",
+    "Birgə",
+    "İki ayaq birlikdə düşür."
+   ]
+  ],
+  "teacher": "hər sirri göstərir.",
+  "child": "yerində \"yay\" olub əllərini yelləyir.",
+  "notes": "Uzunluq yox, düzgün tullanma əsasdır. Bir ayaqla düşən uşağa: \"Hər iki ayaq birlikdə!\""
+ },
+ "life": {
+  "title": "Dovşan nə yeyir?",
+  "sub": "Dovşanın sevimli yeməkləri.",
+  "items": [
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "leafy_green",
+    "Yaşıl yarpaq"
+   ],
+   [
+    "herb",
+    "Ot"
+   ],
+   [
+    "red_apple",
+    "Alma"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dovşan kökü, otu, yarpağı sevir.\"",
+  "child": "şəklə baxır, adını deyir, dovşan kimi \"xırt-xırt\" yeyir.",
+  "notes": "Tərbiyəvi an: dovşana konfet, çörək vermirik — onun yeməyi tərəvəz və otdur."
+ },
+ "task1": {
+  "title": "Arxdan tullan!",
+  "sub": "Arx tədricən genişlənir.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "jump_rope",
+    "Dar arx",
+    "İplər arası 20 sm."
+   ],
+   [
+    "jump_rope",
+    "Enli arx",
+    "İplər arası 30 sm."
+   ],
+   [
+    "carrot",
+    "Kökü götür",
+    "Ağquyruğa ver."
+   ]
+  ],
+  "teacher": "iki ipi yerə qoyur, sonra aralığı artırır.",
+  "child": "arxın üstündən tullanır, kökü dovşana verir.",
+  "notes": "Hər uşaq 3 dəfə tullanır. Arxa düşən uşaq gülümsəyib yenidən cəhd edir: \"Ayaq bir az islandı!\""
+ },
+ "task2": {
+  "title": "Kim uzağa?",
+  "sub": "Düşdüyün yerə kök qoy.",
+  "cards": [
+   [
+    "person_standing",
+    "Xəttdə dur",
+    "Ayaqlar birgə."
+   ],
+   [
+    "rabbit",
+    "Tullan",
+    "Bacardığın qədər uzağa."
+   ],
+   [
+    "carrot",
+    "Kökü qoy",
+    "Düşdüyün yerə."
+   ]
+  ],
+  "teacher": "hər uşağa kağız kök verir.",
+  "child": "tullanır, düşdüyü yerə kök qoyur.",
+  "notes": "Yarış deyil — hər uşaq öz kökünü bir az da uzağa qoymağa çalışır. Hamını tərifləyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Dovşanlar və canavar\"",
+  "sub": "Siqnala diqqət · 3–4 dəqiqə",
+  "scene": [
+   "rabbit",
+   "wolf",
+   "deciduous_tree",
+   "carrot"
+  ],
+  "caption": "Uşaqlar — dovşanlar, müəllim — canavar",
+  "steps": [
+   [
+    "Dovşanlar çəməndə",
+    "Hoppanır, \"ot yeyir\"."
+   ],
+   [
+    "\"Canavar gəlir!\"",
+    "Evə — kolların arxasına qaç."
+   ],
+   [
+    "Canavar getdi",
+    "Yenə çəmənə çıx."
+   ]
+  ],
+  "rule": "evdə canavar tutmur; itələşmirik.",
+  "teacher": "canavar olur, yavaş-yavaş gəzir, siqnal verir.",
+  "child": "hoppanır, siqnalda evinə qaçır.",
+  "notes": "Canavar uşaqları qorxutmur, oyun şən keçir. 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yerindən uzağa tullandıq",
+    "rabbit"
+   ],
+   [
+    "Arxı keçdik",
+    "jump_rope"
+   ],
+   [
+    "Yumşaq düşdük",
+    "person_kneeling"
+   ],
+   [
+    "Dovşanın yeməyini tanıdıq",
+    "carrot",
+    "leafy_green"
+   ]
+  ],
+  "question": "Dovşan nə yeyir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Dovşan yuvada\" — uşaqlar çömbəlib qulaqlarını (əllərini) aşağı salır, burundan sakit nəfəs alır, yavaş verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən cəld",
+  "line2": "dovşansan!",
+  "chant": "\"Hop-hop, Ağquyruq, arxdan tullan, kökə çat!\"",
+  "hero": "rabbit",
+  "row": [
+   "carrot",
+   "jump_rope",
+   "clapping_hands"
+  ],
+  "notes": "Ağquyruq: \"Doydum! Arxdan tullanmağı da öyrəndim!\""
+ }
+}

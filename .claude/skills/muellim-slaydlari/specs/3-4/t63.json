@@ -1,0 +1,303 @@
+{
+ "n": 63,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Kağız zolaqlarından mebel\" (quraşdırma)",
+ "slug": "t63-kagiz-zolaqlarindan-mebel-quras-3-4-yas",
+ "cover": {
+  "line1": "Kağız zolaqlarından",
+  "line2": "mebel",
+  "size": 38,
+  "sub": "Hamster Yanaq yeni evinə masa və kətil istəyir!",
+  "icons": [
+   "hamster",
+   "table",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "paper_strips",
+   "glue_stick",
+   "chair",
+   "house"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hamster",
+   "light_bulb",
+   "paper_strips",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Hamsterın yeni evi"
+   ],
+   [
+    "Mebel nədir?",
+    "Masanı necə qururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qatla və ütülə",
+    "Masa və kətil qur",
+    "Oyun: \"Mebel mağazası\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq mebelin adlarını (masa, stul, kətil, çarpayı) deyir; qalın kağız zolağın iki ucunu xətt üzrə aşağı qatlayıb masa, qısa zolaqdan kətil düzəldir; onları kartona yapışdırır; \"uzun — qısa\", \"böyük — kiçik\" sözlərini işlədir.",
+  "materials": "qalın rəngli kağız (və ya nazik karton) zolaqlar: uzun (masa üçün) və qısa (kətil üçün), üstündə qatlama xətləri çəkilmiş; karton altlıq (\"otaq\"), yapışqan qələm, salfet; oyuncaq xomyak, oyuncaq mebel və ya şəkilləri.",
+  "notes": "Həftənin mövzusu: «Tərəvəzlər / \"Dadından tanı\"». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Qatlama xəttini müəllim əvvəlcədən çəkir və bir dəfə qatlayıb açır — uşaq asan qatlasın. Qatı barmaqla \"ütüləyirik\". Təhlükəsizlik: kağızı ağıza almırıq; yapışqanla gözə toxunmuruq; masada sakit işləyirik; işdən sonra hər şeyi yerinə yığırıq."
+ },
+ "motivation": {
+  "title": "Hamsterın yeni evi",
+  "sub": "Evdə mebel yoxdur!",
+  "scene": [
+   "hamster",
+   "house",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Hamster Yanağam. Yeni evə köçmüşəm, amma masam da, kətilim də yoxdur! Tərəvəzləri harada yeyim?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Hamster kimi yanaqları şişiririk."
+   ],
+   [
+    "Boş otaq",
+    "Mebel yoxdur."
+   ],
+   [
+    "Mebel quraq",
+    "Kağız zolaqlardan!"
+   ]
+  ],
+  "teacher": "oyuncaq xomyakı boş karton \"otağa\" qoyur, yanına tərəvəz şəkli qoyur.",
+  "child": "xomyakla salamlaşır, otaqda nə olmadığını deyir.",
+  "notes": "Müəllim: \"Hamster kök, kələm sevir. Masa olsa, tərəvəzləri masanın üstünə qoyar.\""
+ },
+ "concept": {
+  "title": "Mebel nədir?",
+  "sub": "Evdə masa, stul, çarpayı.",
+  "visual": [
+   [
+    "table",
+    "Masa"
+   ],
+   [
+    "chair",
+    "Stul"
+   ],
+   [
+    "bed",
+    "Çarpayı"
+   ],
+   [
+    "couch_and_lamp",
+    "Divan"
+   ]
+  ],
+  "facts": [
+   "Masanın üstündə yemək yeyirik",
+   "Kətil kiçik, masa böyükdür"
+  ],
+  "teacher": "mebel şəkillərini göstərir, hər birinin nə üçün lazım olduğunu deyir.",
+  "child": "adını təkrar edir, \"masada yeyirik\", \"çarpayıda yatırıq\" deyir.",
+  "notes": "Əsas sözlər: MEBEL, MASA, KƏTİL, QATLA, ÜTÜLƏ. Masanın ayaqları var.",
+  "corner": "hamster"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "table"
+   ],
+   [
+    "Çarpayıda nə edirik?",
+    "bed"
+   ],
+   [
+    "Stulda nə edirik?",
+    "chair"
+   ],
+   [
+    "Hamster nə yeyir?",
+    "carrot"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Masa. 2) Yatırıq. 3) Otururuq. 4) Kök, kələm, toxum. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Masanı necə qururuq?",
+  "sub": "Qatla — ütülə — qoy.",
+  "cols": [
+   [
+    "paper_strips",
+    "1. Zolaq",
+    "Uzun zolaq, iki xətt var."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "2. Qatla",
+    "İki ucunu aşağı, ütülə."
+   ],
+   [
+    "table",
+    "3. Qoy",
+    "Masa ayaq üstə durdu!"
+   ]
+  ],
+  "teacher": "addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, ovucunu \"masa\" kimi qatlayır.",
+  "notes": "Kətili eyni üsulla qısa zolaqdan edirik. Masanın və kətilin ayaqlarını kartona yapışdırırıq."
+ },
+ "life": {
+  "title": "Tərəvəzlər masada",
+  "sub": "Hamsterın süfrəsi.",
+  "items": [
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "cucumber",
+    "Xiyar"
+   ],
+   [
+    "tomato",
+    "Pomidor"
+   ],
+   [
+    "potato",
+    "Kartof"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar tərəvəzlərdir, bostanda bitir.\"",
+  "child": "şəklə baxır, adını və rəngini deyir.",
+  "notes": "\"Dadından tanı\" oyunu ilə əlaqələndirin: xiyar və kök dilimini dadıb tanısınlar (allergiyanı yoxlayın)."
+ },
+ "task1": {
+  "title": "Qatla və ütülə",
+  "sub": "Barmaqla qat.",
+  "corner": "paper_strips",
+  "cards": [
+   [
+    "paper_strips",
+    "Zolaq",
+    "Xətti gör."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Qatla",
+    "Xətt üzrə."
+   ],
+   [
+    "index_pointing_up",
+    "Ütülə",
+    "Barmaqla bas."
+   ]
+  ],
+  "teacher": "qaralama zolaqda qatlamağı göstərir.",
+  "child": "zolağı xətt üzrə qatlayır, barmaqla ütüləyir.",
+  "notes": "Qatı səliqəli etsək, mebel düz durur. Kağızı ağıza almırıq."
+ },
+ "task2": {
+  "title": "Masa və kətil qur",
+  "sub": "Hamsterın otağı.",
+  "corner": "table",
+  "cards": [
+   [
+    "table",
+    "Masa",
+    "Uzun zolaqdan."
+   ],
+   [
+    "chair",
+    "Kətil",
+    "Qısa zolaqdan."
+   ],
+   [
+    "hamster",
+    "Otaq hazır!",
+    "Kartona yapışdır."
+   ]
+  ],
+  "teacher": "zolaqları və altlıqları paylayır, qatlamağa kömək edir.",
+  "child": "masa və kətil qurur, kartona yapışdırır, \"böyük masa, kiçik kətil\" deyir.",
+  "notes": "Bacaran uşaq ikinci kətil qursun. Masanın üstünə kiçik tərəvəz şəkli qoymaq olar."
+ },
+ "game": {
+  "title": "Oyun: \"Mebel mağazası\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "hamster",
+   "chair",
+   "bed",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar mebeli hərəkətlə göstərir",
+  "steps": [
+   [
+    "\"Masa!\"",
+    "Əyilib əlləri yerə qoyuruq — dördayaq masa."
+   ],
+   [
+    "\"Stul!\"",
+    "Çömbəlib \"otururuq\"."
+   ],
+   [
+    "\"Çarpayı!\"",
+    "Uzanırıq, gözləri yumuruq."
+   ]
+  ],
+  "rule": "bir-birimizə toxunmadan yer seçirik.",
+  "teacher": "mebelin adını deyir, şəkli göstərir.",
+  "child": "sözə uyğun mebeli bədəni ilə göstərir.",
+  "notes": "Xalçada oynayın. Sözləri qarışıq deyin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Masa, stul, çarpayı — mebeldir",
+    "table",
+    "bed"
+   ],
+   [
+    "Zolağı qatladıq, ütülədik",
+    "paper_strips"
+   ],
+   [
+    "Masa böyük, kətil kiçik",
+    "chair"
+   ],
+   [
+    "Hamsterın otağı oldu",
+    "hamster"
+   ]
+  ],
+  "question": "Sənin masan uzundur, yoxsa qısa?",
+  "teacher": "otaqları sərgiyə düzür, hər uşağı adı ilə tərifləyir.",
+  "child": "öz otağını göstərir, mebelin adını deyir.",
+  "notes": "Sərgi: \"Hamsterın evi\". Valideynlərə: evdə mebellərin adlarını birlikdə desinlər."
+ },
+ "final": {
+  "line1": "Masa, kətil —",
+  "line2": "otaq hazır!",
+  "chant": "\"Qatla, ütülə, yapışdır — xomyakın evi hazırdır!\"",
+  "hero": "hamster",
+  "row": [
+   "table",
+   "paper_strips",
+   "clapping_hands"
+  ],
+  "notes": "Hamster Yanaq deyir: \"Sağ olun! İndi masamda kök yeyəcəyəm!\""
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "n": 20,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İlin fəsilləri",
+ "slug": "r20-ilin-fesilleri-3-4-yas",
+ "cover": {
+  "line1": "İlin",
+  "line2": "fəsilləri",
+  "size": 50,
+  "sub": "Qurbağa Vaqvaq fəsilləri izləyir!",
+  "icons": [
+   "frog",
+   "sun",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowflake",
+   "tulip",
+   "sun",
+   "fallen_leaf"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "tulip",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Vaqvaq oyandı"
+   ],
+   [
+    "Qış və yaz",
+    "Yay və payız",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Fəslə görə geyin",
+    "Fəsillər dairəsi",
+    "Oyun: \"Fəsil gəldi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ilin fəsillərini — qış, yaz, yay, payız — adlandırır; hər fəslin bir-iki əlamətini deyir; fəsillərin bir-birinin ardınca gəldiyini anlayır; fəslə uyğun geyimi seçir.",
+  "materials": "oyuncaq qurbağa, fəsil şəkilləri (qış, yaz, yay, payız), geyim şəkilləri (palto, papaq, şort, kepka), böyük dairə kartonu (4 hissəli), yarpaq, qar dənəsi, çiçək şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Fəsilləri sıra ilə saymırıq — dairə kimi dolanırıq. Gün rejimi: hər fəsildə də səhər oyanır, gecə yatırıq. Təhlükəsizlik: oyunda fırlananda yavaş fırlanırıq; \"üzəndə\" yerimizdə qalırıq."
+ },
+ "motivation": {
+  "title": "Qurbağa Vaqvaq oyandı!",
+  "sub": "Bütün qışı yatmışdı.",
+  "scene": [
+   "frog",
+   "zzz",
+   "tulip"
+  ],
+  "bubble": "Vaq-vaq! İndi hansı fəsildir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Vaqvaq!\""
+   ],
+   [
+    "Oyandırırıq",
+    "Qurbağa qışda yatır."
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, fəsilləri öyrədək!\""
+   ]
+  ],
+  "teacher": "qurbağanı \"yuxudan\" oyadır, fəsil şəkillərini göstərir.",
+  "child": "\"vaq-vaq\" deyir, şəkillərə baxır.",
+  "notes": "Müəllim: \"Qurbağa qışda yuxuya gedir, yazda oyanır. Vaqvaq çaşıb — indi hansı fəsildir? Gəlin, ona fəsilləri danışaq!\""
+ },
+ "concept": {
+  "title": "Qış və yaz",
+  "sub": "Soyuq qış, oyanan yaz.",
+  "corner": "frog",
+  "visual": [
+   [
+    "snowflake",
+    "Qış"
+   ],
+   [
+    "snowman",
+    "Qar yağır"
+   ],
+   [
+    "tulip",
+    "Yaz"
+   ],
+   [
+    "seedling",
+    "Hər şey oyanır"
+   ]
+  ],
+  "facts": [
+   "Qışda qar yağır, soyuqdur",
+   "Yazda çiçəklər açır"
+  ],
+  "teacher": "qış və yaz şəkillərini göstərir, əlamətləri deyir.",
+  "child": "fəslin adını təkrar edir, əlaməti deyir.",
+  "notes": "Əsas sözlər: QIŞ, YAZ, YAY, PAYIZ, FƏSİL. İldə dörd fəsil var — müəllim deyir, uşaqlar fəsilləri adlandırır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qar hansı fəsildə yağır?",
+    "snowflake"
+   ],
+   [
+    "Çiçəklər nə vaxt açır?",
+    "tulip"
+   ],
+   [
+    "Yayda hava necədir?",
+    "sun"
+   ],
+   [
+    "Yarpaqlar nə vaxt saralır?",
+    "fallen_leaf"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "fəslin adını deyir.",
+  "notes": "Cavablar: 1) Qışda. 2) Yazda. 3) İsti, günəşli. 4) Payızda."
+ },
+ "more": {
+  "title": "Yay və payız",
+  "sub": "İsti yay, rəngli payız.",
+  "cols": [
+   [
+    "sun",
+    "Yay",
+    "İsti olur, çimirik."
+   ],
+   [
+    "fallen_leaf",
+    "Payız",
+    "Yarpaqlar tökülür."
+   ],
+   [
+    "cloud_with_rain",
+    "Payız yağışı",
+    "Çətir götürürük."
+   ]
+  ],
+  "teacher": "yay və payız şəkillərini göstərir, danışır.",
+  "child": "\"yay\", \"payız\" deyir, əlaməti göstərir.",
+  "notes": "Soruşun: \"Sən hansı fəsli sevirsən? Niyə?\" Qısa cavablar: \"Yayı, çünki çimirəm.\""
+ },
+ "life": {
+  "title": "Fəsillər dəyişir",
+  "sub": "Vaqvaq nə edir?",
+  "items": [
+   [
+    "zzz",
+    "Qışda yatır"
+   ],
+   [
+    "frog",
+    "Yazda oyanır"
+   ],
+   [
+    "water_wave",
+    "Yayda üzür"
+   ],
+   [
+    "fallen_leaf",
+    "Payızda yuva axtarır"
+   ]
+  ],
+  "teacher": "qurbağanın ilini danışır, şəkilləri növbə ilə göstərir.",
+  "child": "təkrar edir, fəsli adlandırır.",
+  "notes": "Fəsillər dairə kimi gəlir: qışdan sonra yaz, yazdan sonra yay, yaydan sonra payız, sonra yenə qış."
+ },
+ "task1": {
+  "title": "Fəslə görə geyin",
+  "sub": "Vaqvaq soruşur: nə geyinim?",
+  "corner": "coat",
+  "cards": [
+   [
+    "coat",
+    "Palto",
+    "Hansı fəsildə?"
+   ],
+   [
+    "shorts",
+    "Şort",
+    "Hansı fəsildə?"
+   ],
+   [
+    "closed_umbrella",
+    "Çətir",
+    "Hansı fəsildə?"
+   ]
+  ],
+  "teacher": "geyim şəklini göstərir: \"Bunu nə vaxt geyinirik?\"",
+  "child": "geyimi uyğun fəsil şəklinin yanına qoyur.",
+  "notes": "Cavablar: palto — qışda; şort — yayda; çətir — payızda, yazda yağış yağanda."
+ },
+ "task2": {
+  "title": "Fəsillər dairəsi",
+  "sub": "Hər şəkli öz yerinə qoy.",
+  "cards": [
+   [
+    "snowflake",
+    "Qar dənəsi",
+    "Qış hissəsinə."
+   ],
+   [
+    "tulip",
+    "Çiçək",
+    "Yaz hissəsinə."
+   ],
+   [
+    "maple_leaf",
+    "Payız yarpağı",
+    "Payız hissəsinə."
+   ]
+  ],
+  "teacher": "4 hissəli dairəni göstərir, şəkilləri paylayır.",
+  "child": "şəkli uyğun hissəyə qoyur, fəsli adlandırır.",
+  "notes": "Sonda günəş şəklini yay hissəsinə birlikdə qoyuruq. Dairəni barmaqla dolanırıq: \"Qış, yaz, yay, payız — yenə qış!\""
+ },
+ "game": {
+  "title": "Oyun: \"Fəsil gəldi\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "frog",
+   "snowflake",
+   "tulip",
+   "child"
+  ],
+  "caption": "Müəllim fəslin şəklini qaldırır",
+  "steps": [
+   [
+    "\"Qış!\"",
+    "Üşüyürük, özümüzü qucaqlayırıq."
+   ],
+   [
+    "\"Yaz!\"",
+    "Çiçək kimi qolları açırıq."
+   ],
+   [
+    "\"Payız!\"",
+    "Yarpaq kimi yavaş fırlanırıq."
+   ]
+  ],
+  "rule": "yavaş fırlanırıq, bir-birimizə dəymirik.",
+  "teacher": "fəsil şəkillərini növbə ilə qaldırır, \"Yay!\" deyəndə uşaqlar \"üzür\".",
+  "child": "fəslə uyğun hərəkət edir, adını deyir.",
+  "notes": "Yayda — yerimizdə qollarla \"üzürük\". 4–5 dəfə qarışıq sıra ilə. Sonda \"qış gəldi\" — Vaqvaq kimi xalçada \"yatırıq\"."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qış — qar, soyuq",
+    "snowflake",
+    "snowman"
+   ],
+   [
+    "Yaz — çiçəklər açır",
+    "tulip",
+    "seedling"
+   ],
+   [
+    "Yay — isti, günəş",
+    "sun"
+   ],
+   [
+    "Payız — yarpaqlar tökülür",
+    "fallen_leaf",
+    "cloud_with_rain"
+   ]
+  ],
+  "question": "İndi ilin hansı fəslidir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əlaməti deyir.",
+  "notes": "Refleksiya cavabı: qış (yanvar). Valideynlərə: gəzintidə fəslin əlamətlərini birlikdə axtarsınlar."
+ },
+ "final": {
+  "line1": "Qış, yaz,",
+  "line2": "yay, payız!",
+  "chant": "\"Qış — qar, yaz — gül, yay — günəş, payız — yarpaq!\"",
+  "hero": "frog",
+  "row": [
+   "snowflake",
+   "tulip",
+   "fallen_leaf"
+  ],
+  "notes": "Qurbağa Vaqvaq deyir: \"Vaq-vaq! İndi bilirəm: qış qurtaranda yaz gələcək, mən oyanacağam!\""
+ }
+}

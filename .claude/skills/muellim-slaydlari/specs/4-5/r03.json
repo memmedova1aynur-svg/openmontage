@@ -1,0 +1,305 @@
+{
+ "n": 3,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Çox, tək anlayışları. Qruplaşdırma",
+ "slug": "r03-cox-tek-qruplasdirma-4-5-yas",
+ "cover": {
+  "line1": "Çox, tək",
+  "line2": "qruplar",
+  "size": 46,
+  "sub": "Leylək Ağqanad Vətənimizə baxır!",
+  "icons": [
+   "stork",
+   "azerbaijan_flag",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "pomegranate",
+   "pear",
+   "tomato",
+   "cucumber"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "stork",
+   "light_bulb",
+   "azerbaijan_flag",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Leylək Ağqanad gəlir"
+   ],
+   [
+    "Tək nədir?",
+    "Çox nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Tək, yoxsa çox?",
+    "Qruplara ayır",
+    "Oyun: \"Tək və çox\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq \"tək\" (bir) və \"çox\" anlayışlarını fərqləndirir; əşyaları ümumi əlamətinə görə (meyvə, tərəvəz) iki qrupa ayırır; \"Bayraq təkdir, güllər çoxdur\" kimi cümlə qurur.",
+  "materials": "oyuncaq leylək, kiçik Azərbaycan bayrağı (1 ədəd), oyuncaq güllər (5 ədəd), oyuncaq nar və armud (meyvə), pomidor və xıyar (tərəvəz), iki qab.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Tək — bir əşya, çox — bir neçə əşya. Müəllim qruplaşdıranda soruşur: \"Bunlar nədir? Hansı bir yerə aiddir?\" Təhlükəsizlik: oyuncaq meyvələri ağıza almırıq, oyunda itələmirik."
+ },
+ "motivation": {
+  "title": "Leylək Ağqanad gəldi!",
+  "sub": "Vətənimizə baxır.",
+  "scene": [
+   "stork",
+   "azerbaijan_flag",
+   "carnation"
+  ],
+  "bubble": "Nə çoxdur, nə təkdir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağqanad!\""
+   ],
+   [
+    "Baxırıq",
+    "Bayraq — bir, güllər — çox."
+   ],
+   [
+    "Axtarırıq",
+    "Qrupda tək nə var?"
+   ]
+  ],
+  "teacher": "leyləyi bayrağın yanında göstərir, güllərə işarə edir.",
+  "child": "baxır, \"tək\" və \"çox\" sözlərini deyir.",
+  "notes": "Müəllim: \"Ağqanad Vətəni seyr edir. Burada bir bayraq var, çox gül var. Bayraq təkdir, güllər çoxdur. Gəlin, başqa əşyalara baxaq.\""
+ },
+ "concept": {
+  "title": "Tək və çox",
+  "sub": "Bir və bir neçə.",
+  "corner": "stork",
+  "visual": [
+   [
+    "azerbaijan_flag",
+    "Bayraq — tək"
+   ],
+   [
+    "carnation",
+    "Güllər — çox"
+   ],
+   [
+    "pomegranate",
+    "Nar — tək"
+   ],
+   [
+    "pear",
+    "Armudlar — çox"
+   ]
+  ],
+  "facts": [
+   "Tək — bir dənə",
+   "Çox — bir neçə dənə"
+  ],
+  "teacher": "bir bayraq və çoxlu gül qoyub fərqi göstərir.",
+  "child": "\"tək\" deyəndə bir barmaq, \"çox\" deyəndə açıq ovuc göstərir.",
+  "notes": "Əsas sözlər: TƏK, ÇOX, HANSI? Jest: tək — bir barmaq; çox — iki ovuc açıq. Real əşyalar: 1 bayraq, 5 gül, 1 nar, 4 armud."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bayraq tək, yoxsa çoxdur?",
+    "azerbaijan_flag"
+   ],
+   [
+    "Güllər tək, yoxsa çoxdur?",
+    "carnation"
+   ],
+   [
+    "Nar hansı qrupa aiddir?",
+    "pomegranate"
+   ],
+   [
+    "Pomidor hansı qrupa aiddir?",
+    "tomato"
+   ]
+  ],
+  "teacher": "əşyaları göstərib soruşur.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Tək. 2) Çoxdur. 3) Meyvələrə. 4) Tərəvəzlərə. Uşaq tərəddüd edirsə, əşyaları yanaşı qoyub sayın."
+ },
+ "more": {
+  "title": "Meyvə və tərəvəz",
+  "sub": "Qrupa ayırırıq.",
+  "cols": [
+   [
+    "pomegranate",
+    "Nar",
+    "Meyvədir."
+   ],
+   [
+    "pear",
+    "Armud",
+    "Meyvədir."
+   ],
+   [
+    "tomato",
+    "Pomidor",
+    "Tərəvəzdir."
+   ]
+  ],
+  "teacher": "əşyaları göstərir, qrupu soruşur.",
+  "child": "qrupunu deyir: \"meyvə\" və ya \"tərəvəz\".",
+  "notes": "Meyvələri bir qaba, tərəvəzləri o birinə qoyuruq. Uşaqlara deyin: ağacda bitən şirin yemişlər — meyvədir; bağda bitənlər — tərəvəzdir."
+ },
+ "life": {
+  "title": "Qrupda tək, çox",
+  "sub": "Tapıb deyək.",
+  "items": [
+   [
+    "chair",
+    "Stullar"
+   ],
+   [
+    "books",
+    "Kitablar"
+   ],
+   [
+    "teddy_bear",
+    "Oyuncaq ayı"
+   ],
+   [
+    "window",
+    "Pəncərə"
+   ]
+  ],
+  "teacher": "qrupda əşya göstərir: \"Bu tək, yoxsa çoxdur?\"",
+  "child": "tapır, \"tək\" və ya \"çox\" deyir.",
+  "notes": "Cavablar qrupa görədir: məsələn, pəncərə tək, stullar çox, kitablar çox, ayı tək. Uşaq nümunələri özü tapsın."
+ },
+ "task1": {
+  "title": "Tək, yoxsa çox?",
+  "sub": "Əşyaya bax, de.",
+  "corner": "stork",
+  "cards": [
+   [
+    "azerbaijan_flag",
+    "Bayraq",
+    "Tək, yoxsa çox?"
+   ],
+   [
+    "carnation",
+    "Güllər",
+    "Tək, yoxsa çox?"
+   ],
+   [
+    "cherries",
+    "Gilaslar",
+    "Tək, yoxsa çox?"
+   ]
+  ],
+  "teacher": "hər kartın qarşısında 1 və ya 4–5 əşya qoyur.",
+  "child": "baxır, deyir: \"Tək\" və ya \"Çox\".",
+  "notes": "Real əşyalar: bayraq 1, güllər 5, gilaslar 4. Cavablar: tək, çox, çox. Uşaq cavab verəndən sonra \"Gəlin yoxlayaq, sayaq\" deyin."
+ },
+ "task2": {
+  "title": "Qruplara ayır",
+  "sub": "Meyvəni bir qaba, tərəvəzi o birinə.",
+  "corner": "basket",
+  "cards": [
+   [
+    "pomegranate",
+    "Nar",
+    "Hansı qaba?"
+   ],
+   [
+    "cucumber",
+    "Xıyar",
+    "Hansı qaba?"
+   ],
+   [
+    "pear",
+    "Armud",
+    "Özün seç, söylə."
+   ]
+  ],
+  "teacher": "iki qab göstərir, əşya verir.",
+  "child": "əşyanı düzgün qaba qoyur, deyir.",
+  "notes": "Cavablar: nar — meyvə qabına, xıyar — tərəvəz qabına, armud — meyvə qabına. Hər uşaq 2 əşyanı qruplaşdırır. Səhv olanda: \"Bu ağacda bitir, yoxsa bağda?\""
+ },
+ "game": {
+  "title": "Oyun: \"Tək və çox\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "stork",
+   "azerbaijan_flag",
+   "kids_in_circle",
+   "child"
+  ],
+  "caption": "Uşaqlar — leylək balaları",
+  "steps": [
+   [
+    "Hər kəs gəzir",
+    "Yavaş-yavaş gəzirik."
+   ],
+   [
+    "\"Tək!\"",
+    "Hər kəs ayrıca dayanır."
+   ],
+   [
+    "\"Çox!\"",
+    "Hamı bir yerə yığışır."
+   ]
+  ],
+  "rule": "yığışanda itələmirik, yavaş yaxınlaşırıq.",
+  "teacher": "\"tək\" və ya \"çox\" siqnalı verir.",
+  "child": "siqnala uyğun tək dayanır və ya qrupa yığışır.",
+  "notes": "4–5 dəfə dəyişin. Sonuncu dəfə leylək deyir: \"Çox uşaq — çox sevinc!\" Uşaqlar yerlərinə sakit qayıdır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Tək — bir dənə",
+    "azerbaijan_flag",
+    "pomegranate"
+   ],
+   [
+    "Çox — bir neçə dənə",
+    "carnation",
+    "pear"
+   ],
+   [
+    "Meyvələr bir yerdə",
+    "pomegranate",
+    "pear"
+   ],
+   [
+    "Tərəvəzlər bir yerdə",
+    "tomato",
+    "cucumber"
+   ]
+  ],
+  "question": "Bayraq tək idi, yoxsa çox?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əli ilə göstərir.",
+  "notes": "Cavab: tək idi, güllər isə çox idi. Refleksiya: \"Leylək Ağqanadın gördüyü bayraq neçə idi?\" Valideynlərə: evdə corabları, qaşıqları qruplaşdırsınlar."
+ },
+ "final": {
+  "line1": "Tək, çox —",
+  "line2": "qruplaşdırıram!",
+  "chant": "\"Tək bir dənə, çox bir neçə — qruplara ayırıram!\"",
+  "hero": "stork",
+  "row": [
+   "azerbaijan_flag",
+   "carnation",
+   "pear"
+  ],
+  "notes": "Leylək Ağqanad deyir: \"Afərin! Mən çox uşaq, tək bayraq gördüm — hamısı gözəldir!\""
+ }
+}

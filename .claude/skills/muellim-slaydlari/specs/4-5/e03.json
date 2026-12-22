@@ -1,0 +1,300 @@
+{
+ "n": 3,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Davranış qaydaları",
+ "slug": "e03-davranis-qaydalari-4-5-yas",
+ "cover": {
+  "line1": "Davranış",
+  "line2": "qaydaları",
+  "size": 48,
+  "sub": "Pişik Muncuq nəzakətli olmağı öyrənir!",
+  "icons": [
+   "cat_face",
+   "waving_hand",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "handshake",
+   "folded_hands",
+   "speech_balloon",
+   "hugging_face"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "cat_face",
+   "light_bulb",
+   "handshake",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pişik Muncuq gəldi"
+   ],
+   [
+    "Nəzakətli sözlər",
+    "Qaydalar nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Nə deyək?",
+    "Düzdür, ya yox?",
+    "Oyun: \"Sehrli sözlər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nəzakətli sözləri (salam, sağ ol, zəhmət olmasa, bağışlayın) bilir; qrupda sadə davranış qaydalarını (növbə gözləmək, sakit danışmaq, yoldaşa kömək etmək) deyir; \"Mən ... deyirəm\" cümləsini qurur.",
+  "materials": "oyuncaq pişik (və ya şəkli), davranış şəkilləri, \"sehrli söz\" kartları, kiçik oyuncaqlar, əl jestləri üçün şəkillər.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Oyunda yoldaşı itələmirik, yüngül danışırıq. Bu həftə \"Nə tökərsən aşına, o çıxar qaşığına\" hekayəsi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Pişik Muncuq gəldi!",
+  "sub": "O, qaydaları bilmir.",
+  "scene": [
+   "cat_face",
+   "speech_balloon",
+   "waving_hand"
+  ],
+  "bubble": "Mənə oyuncaq ver!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Muncuq: \"Miyav!\""
+   ],
+   [
+    "Muncuq tələsir",
+    "Salam demir, tələb edir."
+   ],
+   [
+    "Öyrədək",
+    "\"Gəlin, nəzakətli olaq!\""
+   ]
+  ],
+  "teacher": "pişiyi göstərir, onun tələsik danışığını təqlid edir.",
+  "child": "Muncuğa necə demək lazım olduğunu deyir.",
+  "notes": "Müəllim: \"Muncuq oyuncaq istəyir, amma salam vermir, 'zəhmət olmasa' demir. Gəlin, ona sehrli sözləri öyrədək.\""
+ },
+ "concept": {
+  "title": "Nəzakətli sözlər",
+  "sub": "Sözlər qapıları açır.",
+  "visual": [
+   [
+    "waving_hand",
+    "Salam"
+   ],
+   [
+    "folded_hands",
+    "Zəhmət olmasa"
+   ],
+   [
+    "thumbs_up",
+    "Sağ ol"
+   ],
+   [
+    "face_with_hand_over_mouth",
+    "Bağışlayın"
+   ]
+  ],
+  "facts": [
+   "Yaxşı söz insanı sevindirir",
+   "Nəzakətli uşağı hamı sevir"
+  ],
+  "teacher": "şəkilləri göstərir, hər sözü hansı vaxtda deyildiyini izah edir.",
+  "child": "sözü təkrar edir, jestlə göstərir.",
+  "notes": "Əsas sözlər: SALAM, SAĞ OL, ZƏHMƏT OLMASA, BAĞIŞLAYIN. Cümlə: \"Mən sağ ol deyirəm.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Səhər nə deyirik?",
+    "waving_hand"
+   ],
+   [
+    "Kömək edəndə nə deyirik?",
+    "handshake"
+   ],
+   [
+    "Birini itələyəndə nə deyirik?",
+    "face_with_hand_over_mouth"
+   ],
+   [
+    "Nə istəyəndə nə deyirik?",
+    "folded_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Sabahın xeyir. 2) Sağ ol. 3) Bağışlayın. 4) Zəhmət olmasa."
+ },
+ "more": {
+  "title": "Qrupda necə davranırıq?",
+  "sub": "Hamımız qaydaları bilirik.",
+  "cols": [
+   [
+    "person_raising_hand",
+    "Əl qaldırırıq",
+    "Danışmaq istəyəndə."
+   ],
+   [
+    "kids_in_line",
+    "Növbə gözləyirik",
+    "Hamı sırada dayanır."
+   ],
+   [
+    "shushing_face",
+    "Sakit danışırıq",
+    "Yoldaşa mane olmuruq."
+   ]
+  ],
+  "teacher": "qayda şəkillərini göstərir: \"Danışmaq istəyəndə nə edirik?\"",
+  "child": "qaydanı deyir, hərəkətlə göstərir.",
+  "notes": "Uşaq cümlə qurur: \"Mən növbə gözləyirəm.\" Tərbiyəvi an: yoldaşın sözünü kəsmirik."
+ },
+ "life": {
+  "title": "Yaxşı hərəkətlər",
+  "sub": "Biz necə kömək edirik?",
+  "items": [
+   [
+    "people_holding_hands",
+    "Əl tuturuq"
+   ],
+   [
+    "people_hugging",
+    "Yoldaşı sevindiririk"
+   ],
+   [
+    "toy_cube",
+    "Oyuncağı paylaşırıq"
+   ],
+   [
+    "handshake",
+    "Barışırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yoldaşın oyuncağı yoxdursa nə edək?\"",
+  "child": "hərəkəti seçir, necə edəcəyini deyir.",
+  "notes": "Uşaq deyir: \"Mən oyuncağımı paylaşıram.\" Mübahisə olsa, \"bağışla\" deyib barışırıq."
+ },
+ "task1": {
+  "title": "Nə deyək?",
+  "sub": "Muncuq üçün düzgün sözü seç.",
+  "corner": "cat_face",
+  "cards": [
+   [
+    "waving_hand",
+    "Səhər",
+    "\"Salam!\""
+   ],
+   [
+    "thumbs_up",
+    "Hədiyyə aldıq",
+    "\"Sağ ol!\""
+   ],
+   [
+    "folded_hands",
+    "Kömək istəyirik",
+    "\"Zəhmət olmasa.\""
+   ]
+  ],
+  "teacher": "vəziyyəti deyir: \"Dostun sənə oyuncaq verdi. Nə deyirsən?\"",
+  "child": "vəziyyətə uyğun sözü deyir.",
+  "notes": "Hər uşaq bir vəziyyətə cavab verir. Cümlə nümunəsi: \"Mən sağ ol deyirəm, çünki mənə kömək etdi.\""
+ },
+ "task2": {
+  "title": "Düzdür, ya yox?",
+  "sub": "Davranışı qiymətləndir.",
+  "cards": [
+   [
+    "check_mark_button",
+    "Salam verir",
+    "Düz davranışdır."
+   ],
+   [
+    "prohibited",
+    "Qışqırır",
+    "Düz deyil."
+   ],
+   [
+    "check_mark_button",
+    "Növbə gözləyir",
+    "Düz davranışdır."
+   ]
+  ],
+  "teacher": "davranış nümunələrini səhnələşdirir: \"Bu düzdürmü?\"",
+  "child": "\"düzdür\" və ya \"düz deyil\" deyir, səbəbi izah edir.",
+  "notes": "Uşaq izah edir: \"Qışqırmaq düz deyil, çünki yoldaşlar eşidə bilmir.\" Düz hərəkəti birlikdə təkrar edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Sehrli sözlər\"",
+  "sub": "Sözü de, oyuncağı al! · 4–5 dəqiqə",
+  "scene": [
+   "cat_face",
+   "speech_balloon",
+   "toy_cube",
+   "teddy_bear"
+  ],
+  "caption": "Masada oyuncaqlar, müəllim — sehrli qutu",
+  "steps": [
+   [
+    "Oyuncaq seçirik",
+    "Bir oyuncaq göstəririk."
+   ],
+   [
+    "Sehrli söz deyirik",
+    "\"Zəhmət olmasa!\""
+   ],
+   [
+    "Alırıq",
+    "\"Sağ ol!\" deyib geri veririk."
+   ]
+  ],
+  "rule": "sehrli söz demədən oyuncağı götürmürük.",
+  "teacher": "oyuncağı verir, sözü eşidəndə tərifləyir.",
+  "child": "sözü deyir, oyuncağı götürüb qaytarır.",
+  "notes": "Oyunu hər uşaqla keçirin. Muncuq hər düzgün sözə \"Miyav, afərin!\" deyir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Salam və sağ ol deyirik",
+    "waving_hand",
+    "thumbs_up"
+   ],
+   [
+    "Zəhmət olmasa deyirik",
+    "folded_hands"
+   ],
+   [
+    "Növbə gözləyirik",
+    "kids_in_line"
+   ],
+   [
+    "Yoldaşa kömək edirik",
+    "handshake"
+   ]
+  ],
+  "question": "Sən bu gün hansı sehrli sözü dedin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Səhər nə deyirik? Kömək edəndə nə deyirik? Növbəni necə gözləyirik?\" Evdə sehrli sözlərdən istifadəni tapşırın."
+ },
+ "final": {
+  "line1": "Biz nəzakətli",
+  "line2": "uşaqlarıq!",
+  "chant": "\"Salam, sağ ol, zəhmət olmasa — sehrli sözlər çox gözəl!\"",
+  "hero": "cat_face",
+  "row": [
+   "waving_hand",
+   "folded_hands",
+   "clapping_hands"
+  ],
+  "notes": "Muncuq sevinir: \"Sağ olun! İndi mən də nəzakətli pişiyəm!\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 57,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Qırmızı güllər\" (rəsm)",
+ "slug": "t57-qirmizi-geller-resm-4-5-yas",
+ "cover": {
+  "line1": "Qırmızı",
+  "line2": "güllər",
+  "size": 54,
+  "sub": "Xallı Parıltı qırmızı gül axtarır!",
+  "icons": [
+   "ladybug",
+   "rose",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "herb",
+   "paintbrush",
+   "artist_palette"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "ladybug",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Parıltının bağı"
+   ],
+   [
+    "Qırmızı gül necədir?",
+    "Gülü necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Sap və yarpaq",
+    "Qırmızı gül",
+    "Oyun: \"Böcək gül tapır\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qırmızı gülü çəkir: dairə, içində qıvrım xətt, yaşıl sap və yarpaq; qırmızı və yaşıl rəngləri fərqləndirir; \"gül\", \"sap\", \"yarpaq\", \"qırmızı\" sözlərini işlədir; gülləri 5-ə qədər sayır.",
+  "materials": "albom vərəqləri, qırmızı və yaşıl guaş və ya karandaş, fırça, su qabı, salfet; oyuncaq xallı böcək, qırmızı gül şəkli.",
+  "notes": "Həftənin mövzusu: «Yazda güllər». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Qırmızı gül dairə və qıvrım xəttdən çəkilir. Təhlükəsizlik: karandaşı və fırçanı ağıza almırıq, fırça ilə gözə toxunmuruq; önlük geyinirik; gülün saplarında tikan ola bilər, real gülü yalnız müəllim göstərir; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Parıltının bağı",
+  "sub": "Qırmızı gül hardadır?",
+  "scene": [
+   "ladybug",
+   "rose",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Xallı Parıltıyam, qırmızı böcəyəm. Bağımda hamı qırmızı gül istəyir, amma yoxdur! Çəkərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Böcək kimi xal-xal göstəririk."
+   ],
+   [
+    "Bağ boşdur",
+    "Gül yoxdur."
+   ],
+   [
+    "Güllər çəkək!",
+    "Qırmızı güllər."
+   ]
+  ],
+  "teacher": "böcək oyuncağını və boş bağ vərəqini göstərir.",
+  "child": "böcəyə baxır, \"çəkək\" deyir.",
+  "notes": "Müəllim: \"Qırmızı rəng odun, almanın rəngidir. Bu gün qırmızı gül çəkirik.\""
+ },
+ "concept": {
+  "title": "Qırmızı gül necədir?",
+  "sub": "Ləçəkləri qıvrımdır.",
+  "visual": [
+   [
+    "rose",
+    "Qırmızı gül"
+   ],
+   [
+    "red_circle",
+    "Gül — dairə"
+   ],
+   [
+    "herb",
+    "Sap — yaşıl"
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq — yaşıl"
+   ]
+  ],
+  "facts": [
+   "Gül dairəyə bənzəyir",
+   "Sap və yarpaq yaşıldır"
+  ],
+  "teacher": "gül şəklini göstərir, rəngləri deyir.",
+  "child": "göstərir: \"sap\", \"yarpaq\".",
+  "notes": "Əsas sözlər: GÜL, QIRMIZI, SAP, YARPAQ, LƏÇƏK, QIVRIM.",
+  "corner": "rose"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "rose"
+   ],
+   [
+    "Gül hansı rəngdədir?",
+    "red_circle"
+   ],
+   [
+    "Sap hansı rəngdədir?",
+    "herb"
+   ],
+   [
+    "Kim gül axtarır?",
+    "ladybug"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Gül. 2) Qırmızı. 3) Yaşıl. 4) Xallı Parıltı."
+ },
+ "more": {
+  "title": "Gülü necə çəkirik?",
+  "sub": "Dairə → qıvrım → sap.",
+  "cols": [
+   [
+    "red_circle",
+    "1. Dairə",
+    "Qırmızı kiçik dairə."
+   ],
+   [
+    "curly_loop",
+    "2. Qıvrım",
+    "İçində ilbiz xətti."
+   ],
+   [
+    "herb",
+    "3. Sap",
+    "Yaşıl, yarpaqla."
+   ]
+  ],
+  "teacher": "lövhədə addım-addım çəkir.",
+  "child": "barmağı ilə havada qıvrım çəkir.",
+  "notes": "Qıvrım xətti \"ilbiz evi\" kimi izah edin. Guaşı çox su ilə durulaşdırmayın."
+ },
+ "life": {
+  "title": "Güllərin rəngi",
+  "sub": "Bağda hansı güllər var?",
+  "items": [
+   [
+    "rose",
+    "Qırmızı gül"
+   ],
+   [
+    "tulip",
+    "Lalə"
+   ],
+   [
+    "sunflower",
+    "Günəbaxan"
+   ],
+   [
+    "chamomile",
+    "Ağ gül"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Güllər müxtəlif rəngdə olur.\"",
+  "child": "rəngini deyir.",
+  "notes": "Bağda hansı rəngli gül gördüklərini soruşun."
+ },
+ "task1": {
+  "title": "Sap və yarpaq",
+  "sub": "Yaşıl xətt.",
+  "corner": "herb",
+  "cards": [
+   [
+    "paintbrush",
+    "Yaşıl fırça",
+    "Üç barmaqla tut."
+   ],
+   [
+    "herb",
+    "Uzun sap",
+    "Aşağıdan yuxarı."
+   ],
+   [
+    "leaf_fluttering_in_wind",
+    "Yarpaq",
+    "Sapın yanında."
+   ]
+  ],
+  "teacher": "sap və yarpaq çəkməyi göstərir.",
+  "child": "sap və yarpaq çəkir.",
+  "notes": "Əvvəlcə sapı çəkirik ki, gül üstdə dayansın."
+ },
+ "task2": {
+  "title": "Qırmızı gül",
+  "sub": "Dairə və qıvrım.",
+  "cards": [
+   [
+    "red_circle",
+    "Dairə",
+    "Sapın ucunda."
+   ],
+   [
+    "curly_loop",
+    "Qıvrım",
+    "İçində xətt."
+   ],
+   [
+    "ladybug",
+    "Böcəyə göstər",
+    "1–3 gül!"
+   ]
+  ],
+  "teacher": "nümunəni göstərir, rəngləri paylayır.",
+  "child": "1–3 qırmızı gül çəkir, sayır.",
+  "notes": "Kim bacarırsa, bağda daha çox gül çəksin. Fırçanı yumaq üçün növbə."
+ },
+ "game": {
+  "title": "Oyun: \"Böcək gül tapır\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "ladybug",
+   "rose",
+   "meadow_flowers",
+   "sparkles"
+  ],
+  "caption": "Yerdə rəngli gül şəkilləri",
+  "steps": [
+   [
+    "\"Böcəklər uçur\"",
+    "Qolları yelləyib yeriyirik."
+   ],
+   [
+    "\"Qırmızı!\"",
+    "Qırmızı gülün yanında dayan."
+   ],
+   [
+    "\"Say!\"",
+    "Gülləri sayırıq."
+   ]
+  ],
+  "rule": "yalnız qırmızı gülün yanında dayanırıq.",
+  "teacher": "rəngli gül şəkillərini düzür, rəngi deyir.",
+  "child": "qırmızı gülü tapır, dayanır.",
+  "notes": "Rəngləri dəyişin: yaşıl, sarı, qırmızı. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Gül dairə və qıvrımdan çəkilir",
+    "rose"
+   ],
+   [
+    "Qırmızı gül — yaşıl sap",
+    "red_circle",
+    "herb"
+   ],
+   [
+    "Yarpaq sapın yanındadır",
+    "leaf_fluttering_in_wind"
+   ],
+   [
+    "Parıltı gülləri tapdı",
+    "ladybug"
+   ]
+  ],
+  "question": "Neçə qırmızı gül çəkdin?",
+  "teacher": "rəsmləri sərgiyə qoyur.",
+  "child": "rəsmini göstərir, gülləri sayır.",
+  "notes": "Sərgi: \"Qırmızı bağ\". Növbəti dərsdə başqa rəngli güllər çəkə bilərik."
+ },
+ "final": {
+  "line1": "Dairə, qıvrım —",
+  "line2": "qırmızı gül!",
+  "chant": "\"Qırmızı gül, qırmızı, bağın şahı qırmızı!\"",
+  "hero": "rose",
+  "row": [
+   "ladybug",
+   "paintbrush",
+   "clapping_hands"
+  ],
+  "notes": "Xallı Parıltı: \"Nə gözəl bağ! Sağ olun!\""
+ }
+}

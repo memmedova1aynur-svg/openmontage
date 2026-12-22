@@ -1,0 +1,302 @@
+{
+ "n": 20,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Dovşan nə yeyir?\" (kəsib-yapışdırma)",
+ "slug": "t20-dovsan-ne-yeyir-kesib-yapisdirma-3-4-yas",
+ "cover": {
+  "line1": "Dovşan",
+  "line2": "nə yeyir?",
+  "size": 46,
+  "sub": "Dovşan Ağcan bostandan tərəvəz gözləyir!",
+  "icons": [
+   "rabbit",
+   "carrot",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "leafy_green",
+   "colored_paper",
+   "glue_stick"
+  ],
+  "deco": "basket"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan acdır"
+   ],
+   [
+    "Dovşan nə yeyir?",
+    "Necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kökə yarpaq",
+    "Səbəti doldur",
+    "Oyun: \"Dovşanlar bostanda\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dovşanın yediyi tərəvəzləri (kök, kələm) tanıyır; narıncı üçbucaq kökə yaşıl zolaqdan kəsilmiş yarpaqları yapışdırır; tərəvəzləri dovşanın qarşısındakı səbətə yapışdırır.",
+  "materials": "karton fon (dovşan və boş səbət çəkilmiş), narıncı üçbucaqlar (kök), yaşıl dairələr (kələm), yaşıl zolaqlar, yapışqan qələm, küt uclu qayçı, salfet; oyuncaq dovşan, real kök və kələm.",
+  "notes": "Həftənin mövzusu: «Dovşan nə yeyir? / Bostan və tərəvəzlər». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Kök = narıncı üçbucaq + yaşıl \"saç\". Zolağı uşaq 2–3 hissəyə kəsir. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Dovşan acdır",
+  "sub": "Bostanda nə var?",
+  "scene": [
+   "rabbit",
+   "basket",
+   "carrot"
+  ],
+  "bubble": "Salam! Mən Dovşan Ağcanam. Qarnım ac, səbətim boş! Bostandan mənə tərəvəz gətirərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dovşan kimi hoppanırıq."
+   ],
+   [
+    "Boş səbət",
+    "Dovşan kədərlidir."
+   ],
+   [
+    "Bostana gedək",
+    "Real kökə baxırıq."
+   ]
+  ],
+  "teacher": "dovşanı göstərir, səbəti açır.",
+  "child": "dovşanla salamlaşır, kökə toxunur.",
+  "notes": "Müəllim: \"Bu həftə dovşanın nə yediyini öyrənirik.\""
+ },
+ "concept": {
+  "title": "Dovşan nə yeyir?",
+  "sub": "Tərəvəz və ot.",
+  "visual": [
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "leafy_green",
+    "Kələm"
+   ],
+   [
+    "herb",
+    "Ot"
+   ],
+   [
+    "red_apple",
+    "Alma"
+   ]
+  ],
+  "facts": [
+   "Dovşan kök və kələm sevir",
+   "Kök torpaqda bitir"
+  ],
+  "teacher": "real tərəvəzləri göstərib adlandırır.",
+  "child": "tərəvəzə toxunur, adını deyir.",
+  "notes": "Əsas sözlər: KÖK, KƏLƏM, BOSTAN, TƏRƏVƏZ, NARINCI.",
+  "corner": "rabbit"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "carrot"
+   ],
+   [
+    "Kök hansı rəngdədir?",
+    "orange_circle"
+   ],
+   [
+    "Kələm necədir?",
+    "leafy_green"
+   ],
+   [
+    "Kim ac qalıb?",
+    "rabbit"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Kök. 2) Narıncı. 3) Yaşıl, yumru. 4) Dovşan Ağcan."
+ },
+ "more": {
+  "title": "Necə düzəldirik?",
+  "sub": "Kök → yarpaq → səbət.",
+  "cols": [
+   [
+    "carrot",
+    "1. Kök",
+    "Narıncı üçbucaq."
+   ],
+   [
+    "scissors",
+    "2. Yarpaq kəs",
+    "Yaşıl zolaqdan."
+   ],
+   [
+    "basket",
+    "3. Səbətə",
+    "Yapışdır."
+   ]
+  ],
+  "teacher": "nümunə kökü düzəldir.",
+  "child": "\"kök\", \"yarpaq\", \"səbət\" sözlərini təkrar edir.",
+  "notes": "Kökün iti ucu aşağı, yarpaqları yuxarıda olur — real kökə baxaraq yoxlayın."
+ },
+ "life": {
+  "title": "Kim nə yeyir?",
+  "sub": "Heyvanların yeməyi.",
+  "items": [
+   [
+    "squirrel",
+    "Dələ — qoz"
+   ],
+   [
+    "mouse",
+    "Siçan — dən, toxum"
+   ],
+   [
+    "cow",
+    "İnək — ot"
+   ],
+   [
+    "bear",
+    "Ayı — bal"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir.",
+  "child": "heyvanın yeməyini deyir.",
+  "notes": "Didaktik oyun: şəkli göstərib soruşun — \"Bu kim? Nə yeyir?\""
+ },
+ "task1": {
+  "title": "Kökə yarpaq",
+  "sub": "Kəs və yapışdır.",
+  "corner": "carrot",
+  "cards": [
+   [
+    "scissors",
+    "Kəs",
+    "Yaşıl zolaq."
+   ],
+   [
+    "leafy_green",
+    "Yarpaqlar",
+    "1, 2, 3."
+   ],
+   [
+    "carrot",
+    "Kök hazır",
+    "Yarpaqlı!"
+   ]
+  ],
+  "teacher": "zolağı kəsməyi göstərir.",
+  "child": "zolağı kəsir, kökün başına yapışdırır.",
+  "notes": "Qayçını ucu aşağı tuturuq, kəsdikdən sonra qutuya qoyuruq."
+ },
+ "task2": {
+  "title": "Səbəti doldur",
+  "sub": "Dovşana tərəvəz.",
+  "cards": [
+   [
+    "carrot",
+    "Köklər",
+    "Səbətə."
+   ],
+   [
+    "leafy_green",
+    "Kələm",
+    "Yanına."
+   ],
+   [
+    "rabbit",
+    "Dovşan doydu",
+    "Ham-ham!"
+   ]
+  ],
+  "teacher": "fonları paylayır.",
+  "child": "tərəvəzləri səbətə yapışdırır, sayır.",
+  "notes": "Sonda soruşun: \"Səbətdə neçə kök var?\" (1–3)."
+ },
+ "game": {
+  "title": "Oyun: \"Dovşanlar bostanda\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "rabbit",
+   "carrot",
+   "man_farmer",
+   "leafy_green"
+  ],
+  "caption": "Yerdə kök şəkilləri, uşaqlar — dovşanlar",
+  "steps": [
+   [
+    "\"Dovşanlar hoppanır\"",
+    "İki ayaqla hoppanırıq."
+   ],
+   [
+    "\"Kök tap!\"",
+    "Bir kök götürürük."
+   ],
+   [
+    "\"Bostançı gəlir!\"",
+    "Evə — skamyaya qaçırıq."
+   ]
+  ],
+  "rule": "bir kök götürürük, itələşmirik.",
+  "teacher": "bostançı olur, işarə verir.",
+  "child": "hoppanır, kök götürür, evə qaçır.",
+  "notes": "Bostançı heç kimi tutmur. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dovşan kök və kələm yeyir",
+    "rabbit",
+    "carrot"
+   ],
+   [
+    "Yarpaq kəsdik",
+    "scissors"
+   ],
+   [
+    "Səbəti doldurduq",
+    "basket"
+   ],
+   [
+    "Tərəvəz faydalıdır",
+    "flexed_biceps"
+   ]
+  ],
+  "question": "Sənin səbətində neçə kök var?",
+  "teacher": "işləri sərgiyə qoyur.",
+  "child": "köklərini sayır, tərəvəzləri adlandırır.",
+  "notes": "Sərgi: \"Dovşanın bostanı\"."
+ },
+ "final": {
+  "line1": "Kök, kələm —",
+  "line2": "dovşan tox!",
+  "chant": "\"Hop-hop dovşan, kök yeyir, kələm yeyir, şən gəzir!\"",
+  "hero": "rabbit",
+  "row": [
+   "carrot",
+   "glue_stick",
+   "clapping_hands"
+  ],
+  "notes": "Dovşan Ağcan: \"Ham-ham! Nə dadlı tərəvəzlər!\""
+ }
+}

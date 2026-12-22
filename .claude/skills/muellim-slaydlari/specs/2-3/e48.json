@@ -1,0 +1,299 @@
+{
+ "n": 48,
+ "section": "Ətraf mühitlə tanışlıq və nitq inkişafı",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "title": "Keçi və balalar",
+ "slug": "e48-keci-ve-balalar-2-3-yas",
+ "cover": {
+  "line1": "Keçi və",
+  "line2": "balalar",
+  "size": 48,
+  "sub": "Şəngülüm, Şüngülüm, Məngülüm — qapını açmayın!",
+  "icons": [
+   "Goat",
+   "House",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Goat",
+   "Door",
+   "Wolf",
+   "Red heart"
+  ],
+  "deco": "Blossom"
+ },
+ "plan": {
+  "icons": [
+   "Goat",
+   "Light bulb",
+   "Open book",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Keçi ana gəldi"
+   ],
+   [
+    "Kimlər var?",
+    "Nağılı dinləyirik",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Nağılı səhnələşdirək",
+    "Səsindən tanı",
+    "Oyun: \"Qapını kim döyür?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılın qəhrəmanlarını (keçi ana, üç bala, canavar) şəkildə tanıyır və adlandırır; keçinin mahnısını müəllimlə təkrar edir; \"tanımadığımız adama qapını açmırıq\" fikrini deyir.",
+  "materials": "keçi və canavar oyuncaqları və ya maskaları, üç kiçik keçi şəkli, oyuncaq ev və ya kartondan qapı, nağıl kitabı, zınqırov.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. 2–3 yaş üçün nağılın yumşaq variantı verilib: balalar qapını açmır, canavar gedir. Orijinal nağılı kitabdan oxuya bilərsiniz, amma qorxulu hissələri danışmayın. Canavar rolunu uşağa məcbur vermirik; canavarı qorxulu deyil, \"ac və hiyləgər\" kimi göstəririk."
+ },
+ "motivation": {
+  "title": "Keçi ana gəldi!",
+  "sub": "Onun balaları harada?",
+  "scene": [
+   "Goat",
+   "House",
+   "Blossom"
+  ],
+  "bubble": "Me-e! Mənim üç balam var: Şəngülüm, Şüngülüm, Məngülüm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, keçi ana!\""
+   ],
+   [
+    "Balaları sayırıq",
+    "\"Bir, iki, üç!\""
+   ],
+   [
+    "Mələyirik",
+    "\"Me-e, me-e!\""
+   ]
+  ],
+  "teacher": "keçi rolunda evi göstərir, üç balanı bir-bir çıxarır.",
+  "child": "salam verir, barmaqla sayır, \"me-e\" deyir.",
+  "notes": "Müəllim: \"Keçi ana balalarını çox sevir. Bir gün o, ot yığmağa getdi. Görək, evdə nə oldu?\""
+ },
+ "concept": {
+  "title": "Kimlər var?",
+  "sub": "Nağılın qəhrəmanları.",
+  "visual": [
+   [
+    "Goat",
+    "Keçi ana"
+   ],
+   [
+    "Goat",
+    "Üç bala"
+   ],
+   [
+    "Wolf",
+    "Canavar"
+   ],
+   [
+    "Door",
+    "Qapı"
+   ]
+  ],
+  "facts": [
+   "Keçi ana balalarını sevir",
+   "Balalar qapını açmadı"
+  ],
+  "teacher": "hər şəkli göstərir, adını iki dəfə deyir: \"Keçi, keçi.\"",
+  "child": "şəkli göstərir, adını təkrar edir.",
+  "notes": "Əsas sözlər: KEÇİ, BALA, CANAVAR, QAPI, AÇMA. Balaların adları: Şəngülüm, Şüngülüm, Məngülüm — ritmlə, əl çalaraq deyirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "Goat"
+   ],
+   [
+    "Keçinin neçə balası var?",
+    "Goat kids"
+   ],
+   [
+    "Bu kimdir?",
+    "Wolf"
+   ],
+   [
+    "Balalar qapını açdı?",
+    "Door"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "bir sözlə cavab verir, barmaqla göstərir.",
+  "notes": "Cavablar: 1) Keçi ana. 2) Üç. 3) Canavar. 4) Yox, açmadı! Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Nağılı dinləyirik",
+  "sub": "Yumşaq, qısa variant.",
+  "cols": [
+   [
+    "Goat",
+    "Ana gedir",
+    "\"Qapını heç kimə açmayın!\""
+   ],
+   [
+    "Wolf",
+    "Canavar gəlir",
+    "Qapını döyür: \"Tıq-tıq!\""
+   ],
+   [
+    "Door",
+    "Balalar açmır",
+    "\"Sən anamız deyilsən!\" Canavar gedir."
+   ]
+  ],
+  "teacher": "nağılı yavaş danışır, keçinin səsini incə, canavarın səsini qalın çıxarır.",
+  "child": "dinləyir, \"tıq-tıq\", \"açmırıq!\" deyir.",
+  "notes": "Keçinin mahnısı (sadələşdirilmiş): \"Şəngülüm, Şüngülüm, Məngülüm, qapını açın — anan gəlib!\" Sonda ana qayıdır, balaları qucaqlayır. Orijinalı kitabdan oxuya bilərsiniz."
+ },
+ "life": {
+  "title": "Biz də ehtiyatlıyıq",
+  "sub": "Evdə qapı döyülsə...",
+  "items": [
+   [
+    "Door",
+    "Qapını özüm açmıram"
+   ],
+   [
+    "Woman",
+    "Anama deyirəm"
+   ],
+   [
+    "House",
+    "Evdə qalıram"
+   ],
+   [
+    "Red heart",
+    "Mən ehtiyatlıyam"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qapı döyülsə, anaya deyirik.\"",
+  "child": "şəklə baxır, \"anama deyirəm\" təkrar edir.",
+  "notes": "Bu fikri qorxutmadan, sakit deyin: \"Qapını böyüklər açır.\" Valideynlərə tövsiyə: evdə bu qaydanı birlikdə təkrarlasınlar."
+ },
+ "task1": {
+  "title": "Nağılı səhnələşdirək",
+  "sub": "Biz də keçi balalarıyıq.",
+  "corner": "Open book",
+  "cards": [
+   [
+    "Goat",
+    "Ana gedir",
+    "Əl yelləyirik: \"Sağ ol!\""
+   ],
+   [
+    "Door",
+    "Tıq-tıq!",
+    "\"Açmırıq!\" — başı yelləyirik."
+   ],
+   [
+    "Red heart",
+    "Ana gəldi",
+    "Qucaqlaşırıq."
+   ]
+  ],
+  "teacher": "keçi ana və canavar rolunu növbə ilə oynayır.",
+  "child": "\"bala\" olur, \"açmırıq\" deyir, sonda müəllimi qucaqlayır.",
+  "notes": "Canavar rolunu müəllim oynayır. Səsi çox qorxulu etmirik. Sonda hamı keçi ananı qucaqlayır — sevinclə bitiririk."
+ },
+ "task2": {
+  "title": "Səsindən tanı",
+  "sub": "Kim danışır?",
+  "cards": [
+   [
+    "Goat",
+    "İncə səs",
+    "\"Me-e — anan gəlib!\""
+   ],
+   [
+    "Wolf",
+    "Qalın səs",
+    "\"Uuu — mən gəlmişəm!\""
+   ],
+   [
+    "Ear",
+    "Diqqətlə dinlə",
+    "Kimdir — göstər!"
+   ]
+  ],
+  "teacher": "gözü örtülü uşaqlar üçün gah incə, gah qalın səslə danışır.",
+  "child": "dinləyir, \"keçi!\" və ya \"canavar!\" deyir.",
+  "notes": "Söz + jest: incə səs — barmaqlar yuxarı; qalın səs — əllər aşağı. Bu tapşırıq eşitmə diqqətini inkişaf etdirir."
+ },
+ "game": {
+  "title": "Oyun: \"Qapını kim döyür?\"",
+  "sub": "Tıq-tıq — kimdir? · 3–4 dəqiqə",
+  "scene": [
+   "Door",
+   "Goat",
+   "Wolf",
+   "House"
+  ],
+  "caption": "Uşaqlar — keçi balaları",
+  "steps": [
+   [
+    "\"Tıq-tıq!\"",
+    "Müəllim qapını döyür."
+   ],
+   [
+    "\"Kimdir?\"",
+    "Uşaqlar səsə qulaq asır."
+   ],
+   [
+    "\"Anamızdır — açırıq!\"",
+    "Keçi səsi olanda qucaqlaşırıq."
+   ]
+  ],
+  "rule": "canavar səsində evdə qalırıq, qaçmırıq.",
+  "teacher": "qapının arxasından gah keçi, gah canavar səsi çıxarır.",
+  "child": "dinləyir, keçi səsinə \"açırıq\", canavara \"açmırıq\" deyir.",
+  "notes": "Canavar səsində uşaqlar \"evdə\" — xalçanın üstündə oturur. Keçi səsində hamı qalxır, qucaqlaşır. Hamı qalib! 3–4 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Keçi ana və üç bala",
+    "Goat"
+   ],
+   [
+    "Canavar qapını döydü",
+    "Wolf"
+   ],
+   [
+    "Balalar qapını açmadı",
+    "Door"
+   ],
+   [
+    "Ana gəldi, sevindik!",
+    "Red heart"
+   ]
+  ],
+  "question": "Balalar niyə qapını açmadı?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"canavar idi!\", \"açmırıq\" deyir.",
+  "notes": "Refleksiya: \"Keçi ananın neçə balası var? (üç) Qapını kimə açırıq? (anaya, tanıdığımıza)\" Valideynlərə tövsiyə: evdə nağılı yenidən danışsınlar."
+ },
+ "final": {
+  "line1": "Qapını",
+  "line2": "açmırıq!",
+  "chant": "\"Şəngülüm, Şüngülüm, Məngülüm — anamızdan başqasına qapını açmırıq!\"",
+  "hero": "Goat",
+  "row": [
+   "House",
+   "Door",
+   "Clapping hands"
+  ],
+  "notes": "Keçi ana deyir: \"Me-e! Afərin, ağıllı balalarım! Sizi çox sevirəm!\""
+ }
+}

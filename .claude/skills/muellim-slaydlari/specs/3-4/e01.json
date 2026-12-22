@@ -1,0 +1,301 @@
+{
+ "n": 1,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Günəş bizi isidir",
+ "slug": "e01-gunes-bizi-isidir-3-4-yas",
+ "cover": {
+  "line1": "Günəş",
+  "line2": "bizi isidir",
+  "size": 44,
+  "sub": "Uğurböcəyi Xallı günəşi axtarır!",
+  "icons": [
+   "sun_with_face",
+   "lady_beetle",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sun",
+   "sunflower",
+   "seedling",
+   "billed_cap"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "lady_beetle",
+   "light_bulb",
+   "sun",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xallı üşüyür"
+   ],
+   [
+    "Günəş nə verir?",
+    "Günəşli və buludlu",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Günəşdən qorunaq",
+    "Günəşə şüa taxaq",
+    "Oyun: \"Günəş və bulud\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq günəşin işıq və istilik verdiyini bilir; günəşli, buludlu və yağışlı havanı fərqləndirir; \"isti\", \"işıqlı\", \"parlaq\" sözlərini nitqində işlədir; günəşdən qorunma qaydalarını (papaq, su) deyir.",
+  "materials": "oyuncaq uğurböcəyi, günəş və bulud şəkilləri, iki daş (biri günəşdə, biri kölgədə qalmış), panama, su şüşəsi, eynək, xəz papaq, sarı lentlər, böyük sarı kağız dairə, çətir.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Günəşə birbaşa baxmırıq — gözə zərərlidir. Günəşdə qalan daşa uşaq yalnız yüngülcə toxunur. Bu həftə \"Balaca günəş\" şeiri və günəş rəsmi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Xallı üşüyür!",
+  "sub": "Günəş haradadır?",
+  "scene": [
+   "lady_beetle",
+   "cloud",
+   "sun"
+  ],
+  "bubble": "Üşüyürəm! Günəş hanı?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Xallı: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Xallı üşüyür",
+    "\"Bulud günəşi gizlədib.\""
+   ],
+   [
+    "Günəşi çağırırıq",
+    "\"Günəş, günəş, çıx!\""
+   ]
+  ],
+  "teacher": "uğurböcəyini göstərir, buludu çəkib arxasından günəşi çıxarır.",
+  "child": "salam verir, günəşi birlikdə çağırır.",
+  "notes": "Müəllim: \"Xallı buludlu gündə üşüyür. Gəlin, günəşi səsləyək! Bax, günəş çıxdı — Xallı isindi. Bu gün günəşlə tanış olacağıq.\""
+ },
+ "concept": {
+  "title": "Günəş nə verir?",
+  "sub": "Günəş işıq və istilik verir.",
+  "visual": [
+   [
+    "sun",
+    "İşıq verir"
+   ],
+   [
+    "thermometer",
+    "İsidir"
+   ],
+   [
+    "seedling",
+    "Bitki böyüyür"
+   ],
+   [
+    "sunflower",
+    "Gül açır"
+   ]
+  ],
+  "facts": [
+   "Günəş göydə parlayır, çox uzaqdadır",
+   "Günəş çıxanda gündüz olur"
+  ],
+  "teacher": "günəş şəklini göstərir, günəşdə və kölgədə qalmış daşlara toxunmağı təklif edir.",
+  "child": "daşlara toxunur: \"Bu isti, bu soyuq.\"",
+  "notes": "Əsas sözlər: GÜNƏŞ, İŞIQ, İSTİ, PARLAQ. Müəllim: \"Günəşdə qalan daş istidir, kölgədəki daş soyuqdur. Deməli, günəş isidir!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Xallı niyə üşüyürdü?",
+    "cloud"
+   ],
+   [
+    "Günəş nə verir?",
+    "sun"
+   ],
+   [
+    "Bu daş niyə istidir?",
+    "rock"
+   ],
+   [
+    "Günəşə baxmaq olar?",
+    "sunglasses"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cavaba yönəldir.",
+  "child": "2–4 sözlə cavab verir: \"Günəş isidir.\"",
+  "notes": "Cavablar: 1) Bulud günəşi gizlətmişdi. 2) İşıq və istilik. 3) Günəşdə qalıb. 4) Yox, gözə ziyandır. Uşaq çətinlik çəksə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Günəşli və buludlu",
+  "sub": "Hava hər gün eyni deyil.",
+  "cols": [
+   [
+    "sun",
+    "Günəşli",
+    "İşıqlı və isti olur."
+   ],
+   [
+    "sun_behind_cloud",
+    "Buludlu",
+    "Günəş gizlənir."
+   ],
+   [
+    "cloud_with_rain",
+    "Yağışlı",
+    "Buluddan yağış yağır."
+   ]
+  ],
+  "teacher": "üç şəkli göstərir, hər havanı jestlə göstərir.",
+  "child": "havanı adlandırır, jesti təkrarlayır.",
+  "notes": "Söz + jest: günəşli — qolları dairə edib yuxarı qaldırırıq; buludlu — əllərlə üzü örtürük; yağışlı — barmaqlarla \"damcı\" edirik. Pəncərədən bugünkü havaya baxırıq."
+ },
+ "life": {
+  "title": "Günəşi kim sevir?",
+  "sub": "Hamıya günəş lazımdır.",
+  "items": [
+   [
+    "sunflower",
+    "Günəbaxan"
+   ],
+   [
+    "cat",
+    "Pişik isinir"
+   ],
+   [
+    "deciduous_tree",
+    "Ağac böyüyür"
+   ],
+   [
+    "child",
+    "Uşaqlar gəzir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Günəbaxan başını günəşə tərəf çevirir.\"",
+  "child": "şəklə baxır, adını deyir, günəbaxan kimi başını çevirir.",
+  "notes": "Tərbiyəvi an: günəşli gündə papaq geyinirik, su içirik, çox isti olanda kölgədə dincəlirik."
+ },
+ "task1": {
+  "title": "Günəşdən qorunaq",
+  "sub": "Gəzintiyə nə götürək?",
+  "corner": "sun",
+  "cards": [
+   [
+    "billed_cap",
+    "Papaq",
+    "Başımızı qoruyur."
+   ],
+   [
+    "droplet",
+    "Su",
+    "Susuz qalmırıq."
+   ],
+   [
+    "sunglasses",
+    "Eynək",
+    "Gözü qoruyur."
+   ]
+  ],
+  "teacher": "stola əşyalar qoyur (panama, su, eynək, xəz papaq): \"Günəşli gündə nə lazımdır?\"",
+  "child": "lazım olanı seçib Xallının səbətinə qoyur, adını deyir.",
+  "notes": "Xəz papağı qəsdən qoyuruq — o, qış üçündür, uşaqlar onu seçməməlidir. Hər uşaq bir əşya seçib deyir: \"Papaq — başa.\""
+ },
+ "task2": {
+  "title": "Günəşə şüa taxaq",
+  "sub": "Günəş parlasın!",
+  "cards": [
+   [
+    "yellow_circle",
+    "Günəş",
+    "Böyük sarı dairə."
+   ],
+   [
+    "sparkles",
+    "Şüalar",
+    "Sarı lent qoy."
+   ],
+   [
+    "sun_with_face",
+    "Gülür!",
+    "\"Günəş, isit!\" de."
+   ]
+  ],
+  "teacher": "yerə böyük sarı dairə qoyur, hər uşağa sarı lent verir.",
+  "child": "lenti dairənin yanına qoyur: \"Bu — şüa!\"",
+  "notes": "Uşaqlar növbə ilə şüa qoyur, birlikdə sayırıq: \"Bir, iki, üç...\" Sonda günəşə gülən üz taxırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Günəş və bulud\"",
+  "sub": "Günəş çıxır — gəzirik · 3–4 dəqiqə",
+  "scene": [
+   "sun_with_face",
+   "cloud",
+   "lady_beetle",
+   "umbrella"
+  ],
+  "caption": "Uşaqlar — uğurböcəkləri, müəllim — günəş",
+  "steps": [
+   [
+    "\"Günəş çıxdı!\"",
+    "Sərbəst gəzirik, isinirik."
+   ],
+   [
+    "\"Bulud gəldi!\"",
+    "Çətirin altına gəlirik."
+   ],
+   [
+    "\"Yenə günəş!\"",
+    "Əlləri yuxarı qaldırırıq."
+   ]
+  ],
+  "rule": "itələşmirik, çətirin altına sakit gəlirik.",
+  "teacher": "günəş və bulud şəklini növbə ilə göstərir, çətiri açır.",
+  "child": "işarəyə görə hərəkət edir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Qaçanda bir-birimizə dəymirik, sürüşkən yerdə oynamırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Günəş işıq verir",
+    "sun"
+   ],
+   [
+    "Günəş isidir",
+    "thermometer"
+   ],
+   [
+    "Günəşli, buludlu, yağışlı",
+    "sun_behind_cloud",
+    "cloud_with_rain"
+   ],
+   [
+    "Papaq geyinirik, su içirik",
+    "billed_cap",
+    "droplet"
+   ]
+  ],
+  "question": "Günəşli gündə nə etməyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Refleksiya: \"Günəş nə verir? (işıq, istilik) Günəşə baxmaq olar? (yox) Günəşli gündə nə geyinirik? (papaq)\" Gəzintidə günəşli və kölgəli yeri tapmağı tapşırın."
+ },
+ "final": {
+  "line1": "Günəş bizi",
+  "line2": "isidir!",
+  "chant": "\"Günəş, günəş, parla, bizi isit, Xallını da isit!\"",
+  "hero": "sun_with_face",
+  "row": [
+   "lady_beetle",
+   "sunflower",
+   "clapping_hands"
+  ],
+  "notes": "Xallı sevinir: \"Sağ olun, uşaqlar! İndi isti və işıqlıdır!\""
+ }
+}

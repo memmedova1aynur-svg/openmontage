@@ -1,0 +1,303 @@
+{
+ "n": 51,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Topu iki əllə tutaraq sağa və sola əyilmək",
+ "slug": "f51-topla-saga-ve-sola-eyilmek-3-4-yas",
+ "cover": {
+  "line1": "Topla",
+  "line2": "sağa-sola əyil",
+  "size": 44,
+  "sub": "Çil toyuq cücələrlə idman edir!",
+  "icons": [
+   "chicken",
+   "beach_ball",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "baby_chick",
+   "egg",
+   "chicken_coop",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "chicken",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Çil toyuq gəldi",
+    "İsinmə: \"Cücələr\""
+   ],
+   [
+    "Sağ və sol",
+    "Necə əyilirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ayaq üstə əyil",
+    "Oturaraq əyil",
+    "Oyun: \"Toyuq və cücələr\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ayaqları aralı durub topu iki əllə başı üzərində tutur, gövdəsini yavaşca sağa və sola əyir, başlanğıc vəziyyətinə qayıdır; hərəkəti 4–5 dəfə ritmlə təkrar edir.",
+  "materials": "oyuncaq toyuq və cücələr, hər uşağa orta ölçülü yüngül top, sağ əl üçün qırmızı lent (bilərzik), toyuq hini şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Əyilmə yavaş, sıçrayışsız olur. Uşaqlar bir-birindən qol uzunluğundan çox aralı dayanır. Sağ əldəki lent sağ-solu ayırmağa kömək edir."
+ },
+ "motivation": {
+  "title": "Çil toyuğun cücələri",
+  "sub": "Cücələr səhər idmanına gəldi.",
+  "scene": [
+   "chicken",
+   "baby_chick",
+   "sun"
+  ],
+  "bubble": "Qıt-qıt-qıdıq! Cücələrim, idmana!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Çil: \"Qıt-qıt, salam!\""
+   ],
+   [
+    "Cücələri sayırıq",
+    "Bir, iki, üç cücə."
+   ],
+   [
+    "İsinirik",
+    "Cücə kimi yeriyirik, qanad çalırıq."
+   ]
+  ],
+  "teacher": "toyuğu və 3 cücəni göstərir, isinmə aparır.",
+  "child": "\"cik-cik\" deyib cücə kimi yeriyir.",
+  "notes": "\"Toyuq cücələrinə qayğı göstərir.\" İsinmə 1,5 dəq: yeriş, \"qanad\" çalma, çöməlib \"dən dimdikləmə\"."
+ },
+ "concept": {
+  "title": "Sağa və sola əyilirik",
+  "sub": "Top yuxarıda — gövdə əyilir.",
+  "visual": [
+   [
+    "person_standing",
+    "Ayaqlar aralı"
+   ],
+   [
+    "up_arrow",
+    "Top başın üstündə"
+   ],
+   [
+    "right_arrow",
+    "Sağa əyil"
+   ],
+   [
+    "left_arrow",
+    "Sola əyil"
+   ]
+  ],
+  "facts": [
+   "Ayaqlar yerində qalır",
+   "Əyiləndə nəfəs veririk, qalxanda alırıq"
+  ],
+  "teacher": "topla sağa, düz, sola əyilməni yavaş, sayla göstərir.",
+  "child": "qırmızı lentli əli göstərir: \"bu — sağ\".",
+  "notes": "Başlanğıc: ayaqlar çiyin enində, top başın üstündə. Hərəkət: \"bir\" — sağa əyil, \"iki\" — düzəl, \"üç\" — sola, \"dörd\" — düzəl. Nəfəs: əyiləndə ver, qalxanda al."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Toyuğun balası kimdir?",
+    "baby_chick"
+   ],
+   [
+    "Lent hansı əlimizdədir?",
+    "ribbon"
+   ],
+   [
+    "Topu harada tuturuq?",
+    "beach_ball"
+   ],
+   [
+    "Toyuq nə verir?",
+    "egg"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Cücə. 2) Sağ əlimizdə. 3) Başımızın üstündə. 4) Yumurta."
+ },
+ "more": {
+  "title": "Düzgün əyilmə",
+  "sub": "Yavaş və düzgün — belimiz sağlam.",
+  "cols": [
+   [
+    "thumbs_up",
+    "Yavaş",
+    "Sakit, tələsmədən."
+   ],
+   [
+    "prohibited",
+    "Sıçrayışla",
+    "Olmaz — bel ağrıyar."
+   ],
+   [
+    "person_standing",
+    "Düzəl",
+    "Hər dəfə ortaya qayıt."
+   ]
+  ],
+  "teacher": "yavaş və \"səhv\" (cəld) hərəkəti göstərir, fərqi soruşur.",
+  "child": "\"yavaş\" deyir, düzgün hərəkəti təkrar edir.",
+  "notes": "Əyiləndə ayaqlar yerindən tərpənmir, dizlər düz qalır. Top əldən düşməsin deyə iki əllə bərk tuturuq."
+ },
+ "life": {
+  "title": "Ev quşları",
+  "sub": "Kəndimizin sakinləri.",
+  "items": [
+   [
+    "chicken",
+    "Toyuq"
+   ],
+   [
+    "baby_chick",
+    "Cücə"
+   ],
+   [
+    "rooster",
+    "Xoruz"
+   ],
+   [
+    "chicken_coop",
+    "Hin"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Toyuq hində yaşayır, yumurta verir.\"",
+  "child": "quşu adlandırır, səsini çıxarır.",
+  "notes": "Həftənin mövzusu: toyuqlar və cücələr. Cücələri əlimizlə sıxmırıq — onlar çox kövrəkdir."
+ },
+ "task1": {
+  "title": "Ayaq üstə əyil!",
+  "sub": "Top yuxarıda — sağa, sola.",
+  "corner": "chicken",
+  "cards": [
+   [
+    "person_standing",
+    "Dur",
+    "Top başın üstündə."
+   ],
+   [
+    "right_arrow",
+    "Sağa",
+    "Yavaşca əyil, düzəl."
+   ],
+   [
+    "left_arrow",
+    "Sola",
+    "Yavaşca əyil, düzəl."
+   ]
+  ],
+  "teacher": "saylı ritm verir: \"bir — sağa, iki — düz, üç — sola, dörd — düz.\"",
+  "child": "topla 4–5 dəfə sağa-sola əyilir.",
+  "notes": "Uşaqların qarşısında dayanan müəllim \"güzgü\" kimi hərəkət edir (öz soluna əyilir). Yorulan uşaq topu döşə endirib dincəlir."
+ },
+ "task2": {
+  "title": "Oturaraq əyil",
+  "sub": "Ayaqlar aralı oturub topu sağa-sola qoyuruq.",
+  "cards": [
+   [
+    "person_in_lotus_position",
+    "Otur",
+    "Ayaqlar aralı."
+   ],
+   [
+    "right_arrow",
+    "Sağa qoy",
+    "Topu yanına qoy, götür."
+   ],
+   [
+    "left_arrow",
+    "Sola qoy",
+    "Bu dəfə sol tərəfə."
+   ]
+  ],
+  "teacher": "oturub topu yanlara qoymağı göstərir.",
+  "child": "topu sağa, sola qoyub götürür.",
+  "notes": "Oturaraq əyilmə beli yükləmir. 4–5 dəfə hər tərəfə. Top yuvarlansa, sakitcə götürürük."
+ },
+ "game": {
+  "title": "Oyun: \"Toyuq və cücələr\"",
+  "sub": "Cücələr ananın ardınca · 4 dəqiqə",
+  "scene": [
+   "chicken",
+   "baby_chick",
+   "baby_chick",
+   "chicken_coop"
+  ],
+  "caption": "Müəllim — toyuq, uşaqlar — cücələr",
+  "steps": [
+   [
+    "Cücələr gəzir",
+    "Toyuğun ardınca yeriyirik."
+   ],
+   [
+    "\"Dən var!\"",
+    "Topla sağa-sola əyilib \"dən yığırıq\"."
+   ],
+   [
+    "\"Külək!\"",
+    "Hinə qaçıb çöməlirik."
+   ]
+  ],
+  "rule": "hinə qaçanda yoldaşı itələmirik.",
+  "teacher": "\"toyuq\" olur, siqnalları deyir, cücələri hinə toplayır.",
+  "child": "toyuğun ardınca gedir, əyilir, hinə qaçır.",
+  "notes": "3 dövr. Hin — zalın küncündə döşəkcik. Bütün cücələr hinə çatır — hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topla sağa-sola əyildik",
+    "beach_ball",
+    "left_right_arrow"
+   ],
+   [
+    "Sağı və solu tanıdıq",
+    "ribbon"
+   ],
+   [
+    "Yavaş, düzgün hərəkət etdik",
+    "thumbs_up"
+   ],
+   [
+    "Ev quşlarını xatırladıq",
+    "chicken",
+    "baby_chick"
+   ]
+  ],
+  "question": "Sağ əlin hansıdır? Göstər!",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, sağ əlini qaldırır.",
+  "notes": "Sakitləşmə: \"Cücələr yatır\" — oturub topu qucaqlayırıq, gözləri yumuruq, 3 yavaş nəfəs. Refleksiya: \"Topu harada tutduq? (başın üstündə)\""
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "cücəsən!",
+  "chant": "\"Cik-cik, sağa, cik-cik, sola — cücə kimi əyilirəm!\"",
+  "hero": "chicken",
+  "row": [
+   "baby_chick",
+   "beach_ball",
+   "clapping_hands"
+  ],
+  "notes": "Çil toyuq deyir: \"Cücələrim, sabah yenə idmana!\""
+ }
+}

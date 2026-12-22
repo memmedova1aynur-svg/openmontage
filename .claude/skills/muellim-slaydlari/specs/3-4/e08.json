@@ -1,0 +1,301 @@
+{
+ "n": 8,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Mənim şəhərim",
+ "slug": "e08-menim-seherim-3-4-yas",
+ "cover": {
+  "line1": "Mənim",
+  "line2": "şəhərim",
+  "size": 48,
+  "sub": "Göyərçin Bəyaz şəhərin üstündən uçur!",
+  "icons": [
+   "houses",
+   "dove",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "maiden_tower",
+   "bus",
+   "fountain",
+   "deciduous_tree"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dove",
+   "light_bulb",
+   "houses",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Göyərçin Bəyaz gəldi"
+   ],
+   [
+    "Şəhərdə nə var?",
+    "Paytaxtımız — Bakı",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Küçəni quraq",
+    "Şəhəri təmiz saxla",
+    "Oyun: \"Göyərçinlər və maşınlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yaşadığı şəhərin (kəndin) adını deyir; şəhərdə nələrin olduğunu (evlər, küçələr, park, mağaza, məktəb, xəstəxana, nəqliyyat) adlandırır; paytaxtımız Bakını və Qız qalasını tanıyır; şəhəri təmiz saxlamağın vacibliyini bilir.",
+  "materials": "oyuncaq göyərçin, şəhər şəkilləri (ev, park, mağaza, xəstəxana, avtobus), Bakının şəkilləri (Qız qalası, bulvar), kublar, oyuncaq maşınlar, zibil səbəti.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Kəndlərdə yaşayan uşaqlar da öz yaşayış yerini deyir — hamısını dəyərləndiririk. Ünvanı (küçə adı) valideyndən əvvəlcədən öyrənin."
+ },
+ "motivation": {
+  "title": "Göyərçin Bəyaz gəldi!",
+  "sub": "O, şəhərin üstündən uçub.",
+  "scene": [
+   "dove",
+   "houses",
+   "sparkles"
+  ],
+  "bubble": "Yuxarıdan hər şey görünür!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bəyaz: \"Qur-qur, salam!\""
+   ],
+   [
+    "Nə gördü?",
+    "\"Evlər, küçələr, maşınlar!\""
+   ],
+   [
+    "Soruşur",
+    "\"Bu şəhərin adı nədir?\""
+   ]
+  ],
+  "teacher": "göyərçini \"uçurur\", şəhər şəklini göstərir.",
+  "child": "\"Qur-qur\" deyir, şəkilə baxır.",
+  "notes": "Müəllim: \"Bəyaz bizim şəhərin üstündən uçub, çox şey görüb. Gəlin, ona şəhərimizi tanıdaq!\""
+ },
+ "concept": {
+  "title": "Şəhərdə nə var?",
+  "sub": "Şəhərdə çox ev və küçə var.",
+  "visual": [
+   [
+    "houses",
+    "Evlər"
+   ],
+   [
+    "motorway",
+    "Küçələr"
+   ],
+   [
+    "deciduous_tree",
+    "Park"
+   ],
+   [
+    "shopping_cart",
+    "Mağaza"
+   ]
+  ],
+  "facts": [
+   "Şəhərdə çoxlu insan yaşayır",
+   "Hər şəhərin adı var"
+  ],
+  "teacher": "şəkilləri bir-bir göstərir: \"Bu — ev. Bu — küçə.\"",
+  "child": "adlandırır: \"Mən də evdə yaşayıram.\"",
+  "notes": "Əsas sözlər: ŞƏHƏR, KÜÇƏ, EV, PARK. Hər uşaq deyir: \"Mən ... şəhərində (kəndində) yaşayıram.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "dove"
+   ],
+   [
+    "Sən harada yaşayırsan?",
+    "houses"
+   ],
+   [
+    "Parkda nə edirik?",
+    "deciduous_tree"
+   ],
+   [
+    "Mağazada nə alırıq?",
+    "shopping_cart"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Göyərçin Bəyaz. 2) \"... şəhərində.\" 3) Gəzirik, oynayırıq. 4) Çörək, süd, meyvə."
+ },
+ "more": {
+  "title": "Paytaxtımız — Bakı",
+  "sub": "Bakı böyük və gözəl şəhərdir.",
+  "cols": [
+   [
+    "maiden_tower",
+    "Qız qalası",
+    "Qədim, hündür qala."
+   ],
+   [
+    "water_wave",
+    "Bulvar",
+    "Dənizin sahilində."
+   ],
+   [
+    "ferris_wheel",
+    "Çərxi-fələk",
+    "Böyük fırlanan təkər."
+   ]
+  ],
+  "teacher": "Bakının şəkillərini göstərir, qısa danışır.",
+  "child": "şəkli adlandırır, gördüyünü deyir.",
+  "notes": "Müəllim: \"Bakı Xəzər dənizinin sahilindədir. Qız qalası çox qədimdir.\" Bakıda olan uşaqlar gördüklərini danışır."
+ },
+ "life": {
+  "title": "Şəhərdə kim kömək edir?",
+  "sub": "Şəhər binaları və işçiləri.",
+  "items": [
+   [
+    "school",
+    "Məktəb"
+   ],
+   [
+    "hospital",
+    "Xəstəxana"
+   ],
+   [
+    "bus",
+    "Avtobus"
+   ],
+   [
+    "police_officer",
+    "Polis"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Xəstəxanada həkim işləyir.\"",
+  "child": "binanı adlandırır, orada nə edildiyini deyir.",
+  "notes": "Uşaq cümlə qurur: \"Məktəbdə uşaqlar oxuyur.\" Tərbiyəvi an: küçəni zibilləmirik, zibili səbətə atırıq."
+ },
+ "task1": {
+  "title": "Küçəni quraq",
+  "sub": "Şəhərimiz böyüyür!",
+  "corner": "toy_cube",
+  "cards": [
+   [
+    "toy_cube",
+    "Ev",
+    "Kubdan ev qur."
+   ],
+   [
+    "deciduous_tree",
+    "Ağac",
+    "Evin yanına qoy."
+   ],
+   [
+    "automobile",
+    "Maşın",
+    "Küçədə sür."
+   ]
+  ],
+  "teacher": "yerə kağız \"küçə\" qoyur, kubları, ağacları, maşınları paylayır.",
+  "child": "evini qurur, nə qurduğunu deyir: \"Mən ev qurdum.\"",
+  "notes": "Hər uşaq bir obyekt qoyur. Birlikdə sayırıq: \"Küçədə neçə ev var?\" (1–3). Kubları atmırıq."
+ },
+ "task2": {
+  "title": "Şəhəri təmiz saxla",
+  "sub": "Zibil səbətə!",
+  "cards": [
+   [
+    "wastebasket",
+    "Zibil səbəti",
+    "Hər küçədə var."
+   ],
+   [
+    "page_facing_up",
+    "Kağızı götür",
+    "Yerdən qaldır."
+   ],
+   [
+    "sparkles",
+    "Təmiz oldu!",
+    "Şəhər sevinir."
+   ]
+  ],
+  "teacher": "kağız \"şəhər\"ə yumşaq kağız topları səpir.",
+  "child": "kağız topları yığıb səbətə atır, \"təmiz\" deyir.",
+  "notes": "Kağız toplar təmizdir, yalnız oyun üçündür. Müəllim: \"Biz şəhərimizi sevirik — onu təmiz saxlayırıq.\""
+ },
+ "game": {
+  "title": "Oyun: \"Göyərçinlər və maşınlar\"",
+  "sub": "Uç — dayan! · 3–4 dəqiqə",
+  "scene": [
+   "dove",
+   "automobile",
+   "houses",
+   "deciduous_tree"
+  ],
+  "caption": "Uşaqlar — göyərçinlər, müəllim — maşın",
+  "steps": [
+   [
+    "\"Göyərçinlər uçur!\"",
+    "Qolları yelləyib qaçırıq."
+   ],
+   [
+    "\"Maşın gəlir!\"",
+    "Səkiyə — yuvaya qaçırıq."
+   ],
+   [
+    "\"Yol boşdur!\"",
+    "Yenə uçuruq."
+   ]
+  ],
+  "rule": "maşın gələndə yuvaya qaçırıq, bir-birimizi itələmirik.",
+  "teacher": "maşın olub \"bip-bip\" deyir, yavaş gəlir.",
+  "child": "işarəyə görə \"uçur\" və yuvada durur.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Tərbiyəvi an: küçədə həmişə böyüklə gedirik, səkidən çıxmırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Şəhərdə evlər, küçələr var",
+    "houses",
+    "motorway"
+   ],
+   [
+    "Paytaxtımız — Bakı",
+    "maiden_tower"
+   ],
+   [
+    "Məktəb, xəstəxana, park",
+    "school",
+    "hospital"
+   ],
+   [
+    "Şəhəri təmiz saxlayırıq",
+    "wastebasket"
+   ]
+  ],
+  "question": "Şəhərimizdə hansı yeri sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "sevdiyi yeri deyir.",
+  "notes": "Refleksiya: \"Sən harada yaşayırsan? Paytaxtımız hansı şəhərdir? Zibili hara atırıq?\" Gəzintidə valideynlə küçədəki binalara baxmağı tapşırın."
+ },
+ "final": {
+  "line1": "Mənim şəhərim",
+  "line2": "gözəldir!",
+  "chant": "\"Qur-qur-qur — evlər, küçələr, parklar — şəhərimi sevirəm!\"",
+  "hero": "dove",
+  "row": [
+   "houses",
+   "maiden_tower",
+   "clapping_hands"
+  ],
+  "notes": "Bəyaz uşaqlara təşəkkür edir: \"Sizin şəhəriniz çox təmiz və gözəldir!\""
+ }
+}

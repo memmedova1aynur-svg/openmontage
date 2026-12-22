@@ -1,0 +1,300 @@
+{
+ "n": 34,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Əşyalar arası ilə ensiz əşya üzərindən hoppanma",
+ "slug": "f34-ensiz-esya-uzerinden-hoppanma-3-4-yas",
+ "cover": {
+  "line1": "Ensiz əşyaların",
+  "line2": "üstündən hoppan!",
+  "size": 38,
+  "sub": "Maral Buynuz qarlı meşədə yol açır!",
+  "icons": [
+   "deer",
+   "wooden_stick",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snow_capped_mountain",
+   "evergreen_tree",
+   "snowman",
+   "sled"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "deer",
+   "light_bulb",
+   "wooden_stick",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Buynuzun yolu bağlanıb"
+   ],
+   [
+    "İsinmə: \"Qarlı meşə\"",
+    "Çubuqların üstündən",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Budaqlardan hoppan",
+    "Ağaclar arası ilə",
+    "Oyun: \"Maral və çovğun\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yerə qoyulmuş ensiz əşyaların (çubuq, 3–5 sm) üstündən, ardıcıl, iki ayaqla hoppanır, aralarında dayanmadan irəliləyir; qış mənzərəsini təsvir edir.",
+  "materials": "oyuncaq və ya şəkil maral, 4–5 taxta çubuq (yerə uzadılmış), 4 konus (\"qarlı ağaclar\"), qış şəkilləri, ağ parça.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Çubuqlar yerə bərkidilir ki, ayaq altında fırlanmasın; aralarında 40–50 sm."
+ },
+ "motivation": {
+  "title": "Meşədə yol bağlanıb!",
+  "sub": "Külək budaqları yola salıb.",
+  "scene": [
+   "deer",
+   "evergreen_tree",
+   "snowflake"
+  ],
+  "bubble": "Budaqların üstündən necə keçim?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Buynuz: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Yolda budaqlar var, keçə bilmirəm.\""
+   ],
+   [
+    "İsinirik",
+    "\"Qarlı meşə\": qarda addımla."
+   ]
+  ],
+  "teacher": "maralı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "maralla salamlaşır, qarda gedirmiş kimi isinir.",
+  "notes": "İsinmə \"Qarlı meşə\": \"dərin qarda\" — dizləri yuxarı qaldırıb yeriyirik, \"şam budaqları\" — qollar yana, yellənir, \"qar yağır\" — barmaqlar oynayır, yerində hoppanırıq."
+ },
+ "concept": {
+  "title": "Çubuqdan necə hoppanırıq?",
+  "sub": "Ayaqlar birgə — ardıcıl.",
+  "visual": [
+   [
+    "wooden_stick",
+    "Çubuğa bax"
+   ],
+   [
+    "person_kneeling",
+    "Dizləri bük"
+   ],
+   [
+    "deer",
+    "Üstündən hoppan"
+   ],
+   [
+    "wooden_stick",
+    "Növbəti çubuq"
+   ]
+  ],
+  "facts": [
+   "Hər çubuqdan sonra yumşaq düşürük",
+   "Hoppananda nəfəsi veririk"
+  ],
+  "teacher": "çubuqların üstündən ritmlə, iki ayaqla hoppanaraq göstərir.",
+  "child": "müəllimin ardınca çubuqlardan hoppanır.",
+  "notes": "Müəllim: \"Çubuq ensizdir — üstünə basmırıq, üstündən hoppanırıq. Hop — düş, hop — düş, ritmlə!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Buynuz kimdir?",
+    "deer"
+   ],
+   [
+    "Yolda nə var?",
+    "wooden_stick"
+   ],
+   [
+    "Çubuğun üstünə basırıq?",
+    "raised_hand"
+   ],
+   [
+    "Qışda meşə necədir?",
+    "evergreen_tree"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Maral. 2) Budaqlar. 3) Yox, üstündən hoppanırıq. 4) Ağ, qarlı, sakit."
+ },
+ "more": {
+  "title": "Ritmlə hoppanmaq",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "footprints",
+    "Birgə",
+    "İki ayaq bir yerdə."
+   ],
+   [
+    "drum",
+    "Ritm",
+    "Hop — düş, hop — düş."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Hop — ver."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, əl çalaraq ritm verir.",
+  "child": "ritmə uyğun yerində hoppanır.",
+  "notes": "Uşaq çubuğa bassa, dayandırmırıq — növbəti dəfə \"bir az yuxarı\" deyirik."
+ },
+ "life": {
+  "title": "Qış mənzərəsi",
+  "sub": "Hər yer ağappaq.",
+  "items": [
+   [
+    "snow_capped_mountain",
+    "Qarlı dağlar"
+   ],
+   [
+    "evergreen_tree",
+    "Qarlı şam"
+   ],
+   [
+    "snowman",
+    "Qardan adam"
+   ],
+   [
+    "sled",
+    "Kirşə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dağlar, ağaclar qarla örtülüb.\"",
+  "child": "şəklə baxır, qış mənzərəsini təsvir edir.",
+  "notes": "Tərbiyəvi an: qışda isti geyinirik; meşədə heyvanlara yem qoyuruq."
+ },
+ "task1": {
+  "title": "Budaqlardan hoppan!",
+  "sub": "4 çubuq — 4 hoppanma.",
+  "corner": "deer",
+  "cards": [
+   [
+    "wooden_stick",
+    "Başla",
+    "Birinci çubuğun qarşısında."
+   ],
+   [
+    "deer",
+    "Hop, hop",
+    "Ardıcıl, iki ayaqla."
+   ],
+   [
+    "clapping_hands",
+    "Sona çat",
+    "Əl çal!"
+   ]
+  ],
+  "teacher": "4 çubuğu 40–50 sm aralı düzür.",
+  "child": "çubuqların üstündən ardıcıl hoppanır.",
+  "notes": "Hər uşaq 3 dəfə keçir. Sayırıq: \"Bir, iki, üç, dörd!\" — birlikdə."
+ },
+ "task2": {
+  "title": "Ağaclar arası ilə!",
+  "sub": "Hoppan, sonra ağacların arası ilə get.",
+  "cards": [
+   [
+    "wooden_stick",
+    "Hoppan",
+    "Çubuqlardan."
+   ],
+   [
+    "evergreen_tree",
+    "Ağaclar arası",
+    "Konusların arası ilə yeri."
+   ],
+   [
+    "deer",
+    "Maralın evinə",
+    "Sona çat."
+   ]
+  ],
+  "teacher": "çubuqlardan sonra 4 konus (\"ağac\") qoyur.",
+  "child": "çubuqlardan hoppanır, konusların arası ilə yeriyir.",
+  "notes": "İki hərəkəti birləşdiririk: hoppanma + ilanvari yeriş. Tələsmirik, ağaclara toxunmuruq."
+ },
+ "game": {
+  "title": "Oyun: \"Maral və çovğun\"",
+  "sub": "Siqnala diqqət · 3–4 dəqiqə",
+  "scene": [
+   "deer",
+   "wind_face",
+   "evergreen_tree",
+   "snowflake"
+  ],
+  "caption": "Uşaqlar — marallar, müəllim — çovğun",
+  "steps": [
+   [
+    "Marallar gəzir",
+    "Əllər başda — \"buynuz\", yeri."
+   ],
+   [
+    "\"Çovğun!\"",
+    "Ağacın — konusun yanına qaç, çömbəl."
+   ],
+   [
+    "\"Sakitlik\"",
+    "Yenə çıxıb gəzirik."
+   ]
+  ],
+  "rule": "bir konusun yanında 2–3 maral olur.",
+  "teacher": "\"Çovğun!\" deyir, \"vıyy\" səsi çıxarır.",
+  "child": "\"buynuzla\" yeriyir, siqnalda ağacın yanında çömbəlir.",
+  "notes": "3 dəfə oynayın. Sonuncu dəfə marallar yavaş yeriyərək \"evə\" qayıdır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ensiz çubuqlardan hoppandıq",
+    "wooden_stick"
+   ],
+   [
+    "Ritmlə, ardıcıl hoppandıq",
+    "deer"
+   ],
+   [
+    "Ağaclar arası ilə getdik",
+    "evergreen_tree"
+   ],
+   [
+    "Qış mənzərəsini gördük",
+    "snow_capped_mountain",
+    "snowman"
+   ]
+  ],
+  "question": "Qışda meşə necə olur?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Meşə yatır\" — uşaqlar xalçada uzanır, gözləri yumur, burundan sakit nəfəs alır, qarı \"eşidir\" (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən cəld",
+  "line2": "maralsan!",
+  "chant": "\"Hop-hop, budaqdan-budağa, qarlı meşədən keçdik!\"",
+  "hero": "deer",
+  "row": [
+   "wooden_stick",
+   "evergreen_tree",
+   "clapping_hands"
+  ],
+  "notes": "Buynuz: \"Yol açıldı! Qarlı meşəmizə yenə gəlin!\""
+ }
+}

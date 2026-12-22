@@ -1,0 +1,304 @@
+{
+ "n": 5,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Məkan anlayışı: üstündə, altında",
+ "slug": "r05-mekan-anlayisi-ustunde-altinda-3-4-yas",
+ "cover": {
+  "line1": "Üstündə",
+  "line2": "altında",
+  "size": 48,
+  "sub": "Pişik Mırmır gizlənpaç oynayır!",
+  "icons": [
+   "cat",
+   "table",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "chair",
+   "dog",
+   "up_arrow",
+   "down_arrow"
+  ],
+  "deco": "paw_prints"
+ },
+ "plan": {
+  "icons": [
+   "cat",
+   "light_bulb",
+   "table",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Mırmır harada?"
+   ],
+   [
+    "Üstündə nədir?",
+    "Altında nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Heyvanları yerləşdir",
+    "Mırmırı tap",
+    "Oyun: \"Pişik və siçanlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq \"üstündə\" və \"altında\" sözlərini başa düşür və işlədir; oyuncağı stolun, stulun üstünə və altına qoyur; əşyanın yerini qısa cümlə ilə deyir: \"Pişik stulun altındadır.\"",
+  "materials": "oyuncaq pişik, it və dovşan, oyuncaq stol və stul (və ya qrupun stulu), qutu, yastıq, ev heyvanları şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Hər dəfə söz + hərəkət: üstündə — ovuc yuxarıda, altında — ovuc aşağıda. Təhlükəsizlik: stulun üstünə çıxmırıq, altına tələsik girmirik; oyunda bir-birimizə dəymirik."
+ },
+ "motivation": {
+  "title": "Pişik Mırmır gizləndi!",
+  "sub": "Mırmır harada?",
+  "scene": [
+   "cat",
+   "chair",
+   "paw_prints"
+  ],
+  "bubble": "Miyav! Məni tapın!",
+  "steps": [
+   [
+    "Səsə qulaq asırıq",
+    "\"Miyav!\" — kim gizlənib?"
+   ],
+   [
+    "Axtarırıq",
+    "Stolun altına, stulun üstünə baxırıq."
+   ],
+   [
+    "Tapırıq",
+    "\"Mırmır stulun altındadır!\""
+   ]
+  ],
+  "teacher": "pişiyi qabaqcadan stulun altına gizlədir, \"miyav\" deyir.",
+  "child": "axtarır, tapır, yerini göstərir.",
+  "notes": "Müəllim: \"Ev heyvanları gizlənpaç oynamağı sevir. Mırmır harada gizlənib? Stulun üstündə? Yox! Stulun altında!\""
+ },
+ "concept": {
+  "title": "Üstündə və altında",
+  "sub": "Stol — ortada. Bəs pişik harada?",
+  "corner": "cat",
+  "visual": [
+   [
+    "table",
+    "Stol"
+   ],
+   [
+    "up_arrow",
+    "Üstündə"
+   ],
+   [
+    "down_arrow",
+    "Altında"
+   ],
+   [
+    "cat",
+    "Pişik"
+   ]
+  ],
+  "facts": [
+   "Üstündə — yuxarı tərəfdə",
+   "Altında — aşağı tərəfdə"
+  ],
+  "teacher": "pişiyi stolun üstünə, sonra altına qoyur, hər dəfə deyir.",
+  "child": "\"üstündə\", \"altında\" deyir, ovucu ilə göstərir.",
+  "notes": "Əsas sözlər: ÜSTÜNDƏ, ALTINDA, HARADA? Ovuc jesti: bir əl stol, o biri əl yuxarıda — üstündə; aşağıda — altında."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pişik harada yatır?",
+    "bed"
+   ],
+   [
+    "İt harada oturub?",
+    "dog"
+   ],
+   [
+    "Topu hara qoyaq?",
+    "table"
+   ],
+   [
+    "Ayaqqabı harada?",
+    "running_shoe"
+   ]
+  ],
+  "teacher": "oyuncaqları real əşyaların üstünə və altına qoyub soruşur.",
+  "child": "qısa cümlə ilə cavab verir.",
+  "notes": "Cavablar müəllimin qoyduğu yerə görədir: məsələn, pişik çarpayının üstündə; it stulun altında; topu stolun üstünə; ayaqqabı stulun altında."
+ },
+ "more": {
+  "title": "Ev heyvanları evdə",
+  "sub": "Kim harada dincəlir?",
+  "cols": [
+   [
+    "cat",
+    "Pişik",
+    "Yumşaq yastığın üstündə."
+   ],
+   [
+    "dog",
+    "İt",
+    "Stolun altında yatır."
+   ],
+   [
+    "rabbit",
+    "Dovşan",
+    "Qutunun üstündə oturur."
+   ]
+  ],
+  "teacher": "oyuncaqları əşyaların üstünə və altına yerləşdirir, danışır.",
+  "child": "heyvanın adını və yerini deyir.",
+  "notes": "Ev heyvanlarına qayğı: onlara yemək veririk, yerlərini təmiz saxlayırıq, quyruğunu dartmırıq."
+ },
+ "life": {
+  "title": "Qrupda harada?",
+  "sub": "Əşyaların yerini deyək.",
+  "items": [
+   [
+    "books",
+    "Kitablar"
+   ],
+   [
+    "rug",
+    "Xalça"
+   ],
+   [
+    "potted_plant",
+    "Gül dibçəyi"
+   ],
+   [
+    "running_shoe",
+    "Ayaqqabılar"
+   ]
+  ],
+  "teacher": "qrupda əşyanı göstərir: \"Kitablar rəfin üstündədir.\"",
+  "child": "tapır, deyir: \"... üstündədir\", \"... altındadır\".",
+  "notes": "Cavablar qrupa görədir: məsələn, gül pəncərənin üstündə, ayaqqabılar şkafın altında, xalça stolun altında."
+ },
+ "task1": {
+  "title": "Heyvanları yerləşdir",
+  "sub": "Tapşırığa qulaq as, qoy.",
+  "corner": "dog",
+  "cards": [
+   [
+    "cat",
+    "Pişiyi qoy",
+    "Stulun üstünə."
+   ],
+   [
+    "dog",
+    "İti qoy",
+    "Stolun altına."
+   ],
+   [
+    "rabbit",
+    "Dovşanı qoy",
+    "Özün seç və söylə."
+   ]
+  ],
+  "teacher": "tapşırıq verir: \"Pişiyi stulun üstünə qoy.\"",
+  "child": "oyuncağı qoyur, deyir: \"Pişik stulun üstündədir.\"",
+  "notes": "Uşaq səhv edəndə soruşun: \"Bu altındadır, yoxsa üstündə? Gəl, birlikdə baxaq.\" Hər uşağa bir tapşırıq."
+ },
+ "task2": {
+  "title": "Mırmırı tap",
+  "sub": "Gözləri yumuruq — pişik gizlənir.",
+  "cards": [
+   [
+    "see_no_evil_monkey",
+    "Gözlər yumulu",
+    "Müəllim pişiyi gizlədir."
+   ],
+   [
+    "eyes",
+    "Gözləri aç",
+    "Axtar, tap."
+   ],
+   [
+    "speech_balloon",
+    "Söylə",
+    "\"Pişik ... altındadır.\""
+   ]
+  ],
+  "teacher": "pişiyi yastığın altına, qutunun üstünə gizlədir.",
+  "child": "axtarır, tapır, yerini cümlə ilə deyir.",
+  "notes": "3–4 dəfə yerini dəyişin. Hər dəfə bir uşaq axtarır, digərləri \"isti-soyuq\" deyərək kömək edir."
+ },
+ "game": {
+  "title": "Oyun: \"Pişik və siçanlar\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "cat",
+   "mouse",
+   "chair",
+   "child"
+  ],
+  "caption": "Uşaqlar — siçanlar",
+  "steps": [
+   [
+    "Siçanlar gəzir",
+    "Barmaqlar üstə səssiz gəzirik."
+   ],
+   [
+    "\"Pişik gəlir!\"",
+    "Stulun yanında çömbəlib gizlənirik."
+   ],
+   [
+    "\"Pişik getdi!\"",
+    "Qalxıb yenə gəzirik."
+   ]
+  ],
+  "rule": "stulun altına girmirik, yanında çömbəlirik.",
+  "teacher": "\"pişik\" olur, siqnal verir, sonra soruşur: \"Siçan harada gizləndi?\"",
+  "child": "gizlənir, cavab verir: \"Stulun yanında.\"",
+  "notes": "3 dəfə təkrar edin. Sonuncu dəfə pişik yorulur, yastığın üstündə yatır — siçanlar yavaş-yavaş yerinə qayıdır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Üstündə — yuxarı tərəfdə",
+    "up_arrow",
+    "table"
+   ],
+   [
+    "Altında — aşağı tərəfdə",
+    "down_arrow",
+    "table"
+   ],
+   [
+    "Heyvanları yerləşdirdik",
+    "cat",
+    "dog"
+   ],
+   [
+    "Mırmırı tapdıq",
+    "cat",
+    "eyes"
+   ]
+  ],
+  "question": "Pişik stulun altında idi, yoxsa üstündə?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, ovucu ilə göstərir.",
+  "notes": "Refleksiya: \"Mırmır harada gizlənmişdi?\" Valideynlərə: evdə \"Qaşığı stolun üstünə qoy\", \"Ayaqqabını çarpayının altından götür\" desinlər."
+ },
+ "final": {
+  "line1": "Üstündə, altında —",
+  "line2": "hamısını bilirəm!",
+  "chant": "\"Stulun üstü, stolun altı — pişik harada, tapırıq hamı!\"",
+  "hero": "cat",
+  "row": [
+   "dog",
+   "rabbit",
+   "paw_prints"
+  ],
+  "notes": "Pişik Mırmır deyir: \"Miyav! Siz çox yaxşı axtarırsınız!\""
+ }
+}

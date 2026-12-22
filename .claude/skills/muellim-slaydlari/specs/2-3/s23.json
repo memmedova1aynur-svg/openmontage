@@ -1,0 +1,301 @@
+{
+ "n": 23,
+ "section": "Sensor tərbiyə",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "neutralLabels": true,
+ "title": "Halqalar",
+ "slug": "s23-halqalar-2-3-yas",
+ "cover": {
+  "line1": "Rəngli",
+  "line2": "halqalar",
+  "size": 46,
+  "sub": "Tısbağa Tıqtıq piramida qurmaq istəyir!",
+  "icons": [
+   "Turtle",
+   "Ring buoy",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Hollow red circle",
+   "Doughnut",
+   "Ring buoy",
+   "Rainbow"
+  ],
+  "deco": "Sparkles"
+ },
+ "plan": {
+  "icons": [
+   "Turtle",
+   "Light bulb",
+   "Ring buoy",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Tısbağa halqa gətirdi"
+   ],
+   [
+    "Halqa necədir?",
+    "Böyük halqa, kiçik halqa",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Piramida qur",
+    "Halqalarla oyun",
+    "Oyun: \"Halqaya gir\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq halqanı tanıyır (dəyirmi, ortası deşik); halqaları çubuğa keçirir; böyükdən kiçiyə doğru piramida qurmağa çalışır; \"halqa\", \"böyük\", \"kiçik\", \"keçir\" sözlərini deyir; əl-göz koordinasiyası inkişaf edir.",
+  "materials": "piramida oyuncağı (çubuq və 3–5 rəngli halqa) — hər uşağa və ya hər cütə bir; böyük gimnastika halqası (oyun üçün); bilərzik və ya simit (həyatdan nümunə üçün).",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. 2–3 yaşda halqaları ardıcıllıqla düzmək hələ çətin ola bilər — əvvəlcə sadəcə çubuğa keçirmək kifayətdir, sonra 3 halqa ilə ölçü sırasını göstərin. Təhlükəsizlik: halqaları atmırıq; çubuqla oynayanda üzə yaxın tutmuruq; gimnastika halqasında itələmirik."
+ },
+ "motivation": {
+  "title": "Tısbağa halqa gətirdi!",
+  "sub": "Tıqtıq yavaş-yavaş gəlir.",
+  "scene": [
+   "Turtle",
+   "Ring buoy",
+   "Sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Tıqtığam. Rəngli halqalarım var! Piramida qurmağa kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tısbağa kimi yavaş-yavaş yeriyirik."
+   ],
+   [
+    "Halqalara baxırıq",
+    "Qırmızı, sarı, mavi, yaşıl."
+   ],
+   [
+    "Halqadan baxırıq",
+    "Ortası deşik — \"ku-ku!\""
+   ]
+  ],
+  "teacher": "piramidanı göstərir, bir halqanı çıxarıb ortasından baxır.",
+  "child": "salam verir, halqanın deşiyindən baxır, gülür.",
+  "notes": "Halqanın deşiyindən baxıb \"ku-ku\" demək uşaqları çox əyləndirir — halqanın formasını da yadda saxlayırlar."
+ },
+ "concept": {
+  "title": "Halqa necədir?",
+  "sub": "Dəyirmidir, ortası deşikdir.",
+  "visual": [
+   [
+    "Ring buoy",
+    "Halqa — dəyirmi"
+   ],
+   [
+    "Hollow red circle",
+    "Ortası deşik"
+   ],
+   [
+    "Doughnut",
+    "Donat da halqadır"
+   ],
+   [
+    "Ring",
+    "Üzük də halqadır"
+   ]
+  ],
+  "facts": [
+   "Halqa dəyirmidir — diyirlənir",
+   "Ortası deşikdir — çubuğa keçir"
+  ],
+  "teacher": "halqanı barmağı ilə dairəvi çevirir, deşiyi göstərir.",
+  "child": "halqaya toxunur, barmağını deşikdən keçirir.",
+  "notes": "Əsas sözlər: HALQA, DƏYİRMİ, DEŞİK, KEÇİR. Halqanı yerdə diyirlədin — \"bax, diyirlənir, çünki dəyirmidir!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "Ring buoy"
+   ],
+   [
+    "Halqa necədir?",
+    "Hollow red circle"
+   ],
+   [
+    "Halqanın ortasında nə var?",
+    "Magnifying glass tilted left"
+   ],
+   [
+    "Donat da halqadır?",
+    "Doughnut"
+   ]
+  ],
+  "teacher": "sual verir, halqanı göstərir.",
+  "child": "bir sözlə cavab verir və ya göstərir.",
+  "notes": "Cavablar: 1) Halqa. 2) Dəyirmi. 3) Deşik. 4) Bəli! Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Böyük halqa, kiçik halqa",
+  "sub": "Piramidanın sirri.",
+  "cols": [
+   [
+    "Ring buoy",
+    "Böyük halqa",
+    "Aşağıya — birinci."
+   ],
+   [
+    "Hollow red circle",
+    "Orta halqa",
+    "Ortaya."
+   ],
+   [
+    "Ring",
+    "Kiçik halqa",
+    "Yuxarıya — sonuncu."
+   ]
+  ],
+  "teacher": "iki halqanı yan-yana qoyub müqayisə edir: \"Bu böyük — aşağı. Bu kiçik — yuxarı.\"",
+  "child": "böyük halqanı göstərir, \"böyük!\" deyir.",
+  "notes": "Şəkillərdə ölçü fərqi tam görünmür — real piramidanın halqalarını üst-üstə qoyub müqayisə edin."
+ },
+ "life": {
+  "title": "Halqalar harada var?",
+  "sub": "Ətrafda dəyirmi, deşikli şeylər.",
+  "items": [
+   [
+    "Doughnut",
+    "Donat"
+   ],
+   [
+    "Hollow red circle",
+    "Gimnastika halqası"
+   ],
+   [
+    "Ring buoy",
+    "Xilasedici halqa"
+   ],
+   [
+    "Ring",
+    "Üzük"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Donat da halqadır — ortası deşik!\"",
+  "child": "şəklə baxır, \"halqa!\" deyir.",
+  "notes": "Real simit və ya kiçik quru simit gətirmək olar — uşaqlar deşikdən baxsın. Üzük kiçik halqadır, amma ağıza almırıq."
+ },
+ "task1": {
+  "title": "Piramida qur",
+  "sub": "Halqaları çubuğa keçir.",
+  "corner": "Ring buoy",
+  "cards": [
+   [
+    "Ring buoy",
+    "Böyük halqa",
+    "Birinci — aşağıya."
+   ],
+   [
+    "Hollow red circle",
+    "Sonra kiçik",
+    "Bir-bir keçiririk."
+   ],
+   [
+    "Clapping hands",
+    "Hazırdır!",
+    "Piramida oldu!"
+   ]
+  ],
+  "teacher": "piramidanı sökür, halqaları qarışıq qoyur, birinci halqanı birlikdə keçirir.",
+  "child": "halqaları çubuğa keçirir, \"keçir!\" deyir.",
+  "notes": "Əvvəlcə ardıcıllıq vacib deyil — uşaq sadəcə keçirsin. Sonra 3 halqa verin (böyük, orta, kiçik): \"Əvvəl böyük!\" Hər addımı tərifləyin."
+ },
+ "task2": {
+  "title": "Halqalarla oyun",
+  "sub": "Diyirlət, rəngə bax.",
+  "cards": [
+   [
+    "Ring buoy",
+    "Diyirlət",
+    "Halqa yerdə diyirlənir."
+   ],
+   [
+    "Rainbow",
+    "Rəngi de",
+    "Qırmızı halqa, sarı halqa."
+   ],
+   [
+    "Hollow red circle",
+    "Deşikdən bax",
+    "\"Ku-ku!\""
+   ]
+  ],
+  "teacher": "halqanı yerdə diyirlədir, uşağa ötürür.",
+  "child": "halqanı tutur, geri diyirlədir, rəngi deyir və ya göstərir.",
+  "notes": "Halqanı uşaqla müəllim arasında diyirlədin — bu, növbə gözləməyi öyrədir. Rəng adlarını müəllim deyir, uşaq təkrar edir."
+ },
+ "game": {
+  "title": "Oyun: \"Halqaya gir\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "Turtle",
+   "Ring buoy",
+   "Hollow red circle",
+   "Sparkles"
+  ],
+  "caption": "Yerdə böyük gimnastika halqaları — \"evlər\"",
+  "steps": [
+   [
+    "Tısbağa kimi yeriyirik",
+    "Yavaş-yavaş, halqaların ətrafında."
+   ],
+   [
+    "\"Halqaya gir!\"",
+    "Hər kəs bir halqanın içinə girir."
+   ],
+   [
+    "\"Halqadan çıx!\"",
+    "Yenə yavaş-yavaş gəzirik."
+   ]
+  ],
+  "rule": "yavaş gedirik, halqaya basmırıq, itələmirik.",
+  "teacher": "siqnalları deyir, halqaları yerə qoyur.",
+  "child": "gəzir, halqanın içinə girir, çıxır.",
+  "notes": "Bir halqaya 2–3 uşaq girə bilər — \"halqa evimizdə dostlar!\" Halqaların sayını azaltmayın (yarış yoxdur). Hamı qalib!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Halqa dəyirmidir",
+    "Ring buoy"
+   ],
+   [
+    "Ortası deşikdir",
+    "Hollow red circle"
+   ],
+   [
+    "Piramida qurduq",
+    "Ring buoy",
+    "Hollow red circle"
+   ],
+   [
+    "Halqaya girdik",
+    "Turtle"
+   ]
+  ],
+  "question": "Halqa necədir?",
+  "teacher": "hər şəkli göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"dəyirmi!\" deyir, əli ilə dairə çəkir.",
+  "notes": "Refleksiya: \"Piramidanın ən aşağısında hansı halqa var?\" (Böyük.) Valideynlərə tövsiyə: evdə piramida oyuncağı ilə oynasınlar, simitdən baxsınlar."
+ },
+ "final": {
+  "line1": "Halqa-halqa —",
+  "line2": "piramida hazır!",
+  "chant": "\"Böyük halqa, kiçik halqa — üst-üstə, piramida!\"",
+  "hero": "Turtle",
+  "row": [
+   "Ring buoy",
+   "Rainbow",
+   "Clapping hands"
+  ],
+  "notes": "Tıqtıq deyir: \"Sağ olun, balalar! Mənim piramidam çox gözəldir!\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 29,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Topu bir-birinə atmaq",
+ "slug": "f29-topu-bir-birine-atmaq-3-4-yas",
+ "cover": {
+  "line1": "Topu bir-birinə",
+  "line2": "atırıq!",
+  "size": 40,
+  "sub": "Yenot Sükan nəqliyyat stansiyasında!",
+  "icons": [
+   "raccoon",
+   "beach_ball",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bus",
+   "locomotive",
+   "airplane",
+   "ship"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "raccoon",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sükan yük daşıyır"
+   ],
+   [
+    "İsinmə: \"Nəqliyyat\"",
+    "Atıb-tutmaq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Cüt-cüt ötür",
+    "Stansiyalar",
+    "Oyun: \"Kim necə gedir?\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu iki əllə döşdən 1–1,5 m məsafədəki yoldaşına atır və iki əllə tutur, topu sinəyə sıxmadan ovuclarla qarşılayır; nəqliyyat vasitələrini adlandırır.",
+  "materials": "oyuncaq yenot, orta ölçülü yüngül toplar (cütə bir), nəqliyyat şəkilləri (avtobus, qatar, təyyarə, gəmi), sükan.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Cütlər arası 2 m; top yüngül olsun ki, üzə dəysə ağrıtmasın."
+ },
+ "motivation": {
+  "title": "Sükan yük daşıyır!",
+  "sub": "Yükü (topu) bir-birimizə ötürək.",
+  "scene": [
+   "raccoon",
+   "delivery_truck",
+   "beach_ball"
+  ],
+  "bubble": "Bu yükü stansiyadan-stansiyaya ötürün!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Sükan: \"Bi-bip, salam!\""
+   ],
+   [
+    "Tapşırığı eşidirik",
+    "\"Yük düşməsin — ehtiyatla ötürün!\""
+   ],
+   [
+    "İsinirik",
+    "\"Nəqliyyat\": sükan, təkər, qanad."
+   ]
+  ],
+  "teacher": "yenotu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "\"bi-bip\" deyir, nəqliyyatı təqlid edir.",
+  "notes": "İsinmə \"Nəqliyyat\": \"sükanı fırladırıq\" — qollar, \"təkər\" — qolları fırladırıq, \"təyyarə\" — qollar yana, sağa-sola əyilirik, \"velosiped\" — oturub ayaqları fırladırıq."
+ },
+ "concept": {
+  "title": "Atıb-tutmaq",
+  "sub": "Döşdən at — ovucla tut.",
+  "visual": [
+   [
+    "open_hands",
+    "Topu döşə gətir"
+   ],
+   [
+    "beach_ball",
+    "Yoldaşa at"
+   ],
+   [
+    "eyes",
+    "Topa bax"
+   ],
+   [
+    "palms_up_together",
+    "Ovucla tut"
+   ]
+  ],
+  "facts": [
+   "Tutanda barmaqlar açıq, sinəyə sıxmırıq",
+   "Atanda nəfəsi veririk"
+  ],
+  "teacher": "topu döşündən yoldaşa atır, gələni ovuclarla tutur.",
+  "child": "yoldaşı ilə üz-üzə durub hərəkəti edir.",
+  "notes": "Müəllim: \"Topu döşə gətiririk, qolları düzəldib yoldaşa atırıq. Tutanda əllər qabağa, barmaqlar açıq — top ovuca gəlir.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Sükan nə daşıyır?",
+    "delivery_truck"
+   ],
+   [
+    "Topu necə atırıq?",
+    "open_hands"
+   ],
+   [
+    "Necə tuturuq?",
+    "palms_up_together"
+   ],
+   [
+    "Göydə nə uçur?",
+    "airplane"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Yük. 2) İki əllə, döşdən. 3) Ovuclarla, topa baxaraq. 4) Təyyarə, helikopter."
+ },
+ "more": {
+  "title": "Yaxşı ötürmə",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "Yoldaşa, sonra topa."
+   ],
+   [
+    "open_hands",
+    "Yumşaq",
+    "Çox güclü atmırıq."
+   ],
+   [
+    "palms_up_together",
+    "Tut",
+    "Ovuclar qabağa."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Tuta bilməyən uşaqla müəllim yaxın məsafədən (1 m) məşq edir."
+ },
+ "life": {
+  "title": "Nəqliyyat vasitələri",
+  "sub": "Bizi hara aparır?",
+  "items": [
+   [
+    "bus",
+    "Avtobus — yolda"
+   ],
+   [
+    "locomotive",
+    "Qatar — relsdə"
+   ],
+   [
+    "airplane",
+    "Təyyarə — göydə"
+   ],
+   [
+    "ship",
+    "Gəmi — dənizdə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Gəmi harada üzür?\"",
+  "child": "nəqliyyatı adlandırır, harada getdiyini deyir.",
+  "notes": "Tərbiyəvi an: nəqliyyatda oturacaqda düz otururuq, ayağa qalxmırıq."
+ },
+ "task1": {
+  "title": "Cüt-cüt ötür!",
+  "sub": "Yük düşməsin.",
+  "corner": "raccoon",
+  "cards": [
+   [
+    "person_standing",
+    "Üz-üzə dur",
+    "Aranız 1,5 m."
+   ],
+   [
+    "beach_ball",
+    "At",
+    "Döşdən."
+   ],
+   [
+    "palms_up_together",
+    "Tut",
+    "Ovuclarla."
+   ]
+  ],
+  "teacher": "uşaqları cütləşdirir, hər cütə top verir.",
+  "child": "topu yoldaşına atır, gələni tutur.",
+  "notes": "Hər cüt 8–10 dəfə ötürür. Sayırıq: \"Bir, iki, üç...\" — top düşmədən neçə ötürmə?"
+ },
+ "task2": {
+  "title": "Stansiyalar!",
+  "sub": "Topu adını eşitdiyinə at.",
+  "cards": [
+   [
+    "bus_stop",
+    "Dairədə dur",
+    "Hər uşaq — stansiya."
+   ],
+   [
+    "beach_ball",
+    "Ad de, at",
+    "\"Aynur stansiyası!\""
+   ],
+   [
+    "palms_up_together",
+    "Tut, ötür",
+    "Yeni ad de."
+   ]
+  ],
+  "teacher": "uşaqları dairəyə düzür, topu birinciyə verir.",
+  "child": "adı deyib topu ona atır, tutub növbətiyə ötürür.",
+  "notes": "Dairənin diametri 2,5–3 m. Hər uşaq ən azı bir dəfə top alsın."
+ },
+ "game": {
+  "title": "Oyun: \"Kim necə gedir?\"",
+  "sub": "Hərəkət oyunu · 3–4 dəqiqə",
+  "scene": [
+   "raccoon",
+   "airplane",
+   "locomotive",
+   "ship"
+  ],
+  "caption": "Nəqliyyatın adı — onun hərəkəti",
+  "steps": [
+   [
+    "\"Təyyarə!\"",
+    "Qollar yana — qaç."
+   ],
+   [
+    "\"Qatar!\"",
+    "Bir-birinin ardınca, \"çuf-çuf\"."
+   ],
+   [
+    "\"Gəmi!\"",
+    "Yerində yırğalan, \"üz\"."
+   ]
+  ],
+  "rule": "bir-birimizə toxunmuruq.",
+  "teacher": "nəqliyyat şəkillərini qaldırır, adını deyir.",
+  "child": "şəklə uyğun hərəkət edir, səsini çıxarır.",
+  "notes": "Hər nəqliyyatı 2 dəfə. Sonda \"Avtobus dayanacaqda\" — hamı dayanır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu döşdən atdıq",
+    "beach_ball"
+   ],
+   [
+    "Ovuclarla tutduq",
+    "palms_up_together"
+   ],
+   [
+    "Dairədə ötürdük",
+    "bus_stop"
+   ],
+   [
+    "Nəqliyyatı tanıdıq",
+    "bus",
+    "airplane"
+   ]
+  ],
+  "question": "Sən nə ilə səyahət etmisən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, nəqliyyatı deyir.",
+  "notes": "Sakitləşdirmə: \"Gəmi limanda\" — uşaqlar oturub yavaş yırğalanır, burundan nəfəs alır, ağızdan \"fuu\" deyə verir (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən əla",
+  "line2": "ötürücüsən!",
+  "chant": "\"At-tut, at-tut — yük stansiyaya çatdı!\"",
+  "hero": "raccoon",
+  "row": [
+   "beach_ball",
+   "bus",
+   "clapping_hands"
+  ],
+  "notes": "Sükan: \"Bütün yüklər çatdı! Siz əla sürücülərsiniz!\""
+ }
+}

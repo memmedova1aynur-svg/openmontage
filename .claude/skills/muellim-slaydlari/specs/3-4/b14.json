@@ -1,0 +1,301 @@
+{
+ "n": 14,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Əlcək\" (Ukrayna xalq nağılı)",
+ "slug": "b14-elcek-nagili-3-4-yas",
+ "cover": {
+  "line1": "\"Əlcək\"",
+  "line2": "",
+  "size": 52,
+  "sub": "Ukrayna xalq nağılı · Meşədə itən əlcək!",
+  "icons": [
+   "gloves",
+   "mouse",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "frog",
+   "rabbit",
+   "fox",
+   "bear"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "gloves",
+   "open_book",
+   "ear",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Meşədə əlcək tapıldı"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Kim gəldi?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Sıra ilə düz",
+    "Səs və qoxu",
+    "Oyun: \"Əlcəyə kim sığar?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir; qəhrəmanları gəlmə ardıcıllığı ilə adlandırır; heyvanların səsini və hərəkətini təqlid edir; duyğu orqanlarını (göz, qulaq, burun) adlandırır, nə üçün lazım olduğunu deyir.",
+  "materials": "\"Əlcək\" nağılı olan kitab, böyük əlcək və ya parçadan \"əlcək\", heyvan fiqurları (siçan, qurbağa, dovşan, tülkü, canavar, qaban, ayı, it), halqa, ətirli əşyalar (alma, limon).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Nağılı kitabdan oxuyun. Heyvanların ləqəblərini kitabdakı kimi deyin. Həftənin teması: \"Duyğu orqanlarımız\", \"Qoxusundan tanı\". Allergiyası olan uşaqları nəzərə alın."
+ },
+ "motivation": {
+  "title": "Meşədə əlcək tapıldı!",
+  "sub": "Bu kimin əlcəyidir?",
+  "scene": [
+   "gloves",
+   "snowflake",
+   "sparkles"
+  ],
+  "bubble": "Bu nədir? İçi istidir!",
+  "steps": [
+   [
+    "Əlcəyi görürük",
+    "\"Qarın üstündə əlcək!\""
+   ],
+   [
+    "Soruşuruq",
+    "\"Kim itirib?\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, nağılı dinləyək!\""
+   ]
+  ],
+  "teacher": "əlcəyi xalçaya qoyur, \"qar\" (ağ parça) səpir.",
+  "child": "əlcəyə baxır, ehtimalını deyir.",
+  "notes": "Müəllim: \"Qış idi. Bir baba meşədən keçəndə əlcəyini itirdi. Sonra nə oldu? Gəlin, Ukrayna xalq nağılını dinləyək.\""
+ },
+ "concept": {
+  "title": "Nağıl: \"Əlcək\"",
+  "sub": "Ukrayna xalq nağılı. Dinləyirik.",
+  "visual": [
+   [
+    "mouse",
+    "Siçan"
+   ],
+   [
+    "frog",
+    "Qurbağa"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "fox",
+    "Tülkü"
+   ]
+  ],
+  "facts": [
+   "Heyvanlar bir-bir əlcəyə girdilər",
+   "İt hürdü — heyvanlar qaçdı"
+  ],
+  "teacher": "nağılı ifadəli danışır, fiqurları əlcəyin yanına qoyur.",
+  "child": "dinləyir, gələn heyvanı göstərir.",
+  "notes": "Qısa məzmun: Baba meşədə əlcəyini itirir. Əvvəl siçan əlcəkdə yaşamağa başlayır, sonra qurbağa, dovşan, tülkü, canavar, qaban və ayı gəlir. Baba əlcəyi axtarır, iti hürür, heyvanlar qorxub qaçır, baba əlcəyini götürür."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Əlcəyi kim itirdi?",
+    "old_man"
+   ],
+   [
+    "Əlcəyə birinci kim gəldi?",
+    "mouse"
+   ],
+   [
+    "Ən böyük heyvan kim idi?",
+    "bear"
+   ],
+   [
+    "Heyvanlar niyə qaçdı?",
+    "dog"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Baba. 2) Siçan. 3) Ayı. 4) İt hürdü. Sonra: \"Əlcəyə ayı sığar? Niyə?\" — uşaq \"böyükdür\" desin."
+ },
+ "more": {
+  "title": "Böyük heyvanlar",
+  "sub": "Kiçikdən böyüyə.",
+  "cols": [
+   [
+    "wolf",
+    "Canavar",
+    "Boz, dişli."
+   ],
+   [
+    "boar",
+    "Qaban",
+    "Güclü, burnu iri."
+   ],
+   [
+    "bear",
+    "Ayı",
+    "Ən böyük!"
+   ]
+  ],
+  "teacher": "heyvanları kiçikdən böyüyə düzür.",
+  "child": "adlandırır, \"böyük\", \"ən böyük\" deyir.",
+  "notes": "Müqayisə: siçan — kiçik, ayı — böyük. Hər heyvanın səsini, yerişini təqlid edin. Nağılın ifadəli danışılması üçün səsi dəyişin: siçan — incə, ayı — qalın."
+ },
+ "life": {
+  "title": "Duyğu orqanlarımız",
+  "sub": "Biz necə bilirik?",
+  "items": [
+   [
+    "eyes",
+    "Gözlə görürük"
+   ],
+   [
+    "ear",
+    "Qulaqla eşidirik"
+   ],
+   [
+    "nose",
+    "Burunla iyləyirik"
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Əllə toxunuruq"
+   ]
+  ],
+  "teacher": "orqanı göstərir: \"Gözlə nə edirik?\"",
+  "child": "göstərir və deyir: \"Gözlə görürük.\"",
+  "notes": "Nağılla bağlayın: \"Heyvanlar əlcəyi gördülər (göz). İtin səsini eşitdilər (qulaq).\" Həftənin teması: \"Duyğu orqanlarımız\"."
+ },
+ "task1": {
+  "title": "Sıra ilə düz",
+  "sub": "Kim əvvəl, kim sonra?",
+  "corner": "gloves",
+  "cards": [
+   [
+    "mouse",
+    "Birinci",
+    "Siçan gəldi."
+   ],
+   [
+    "frog",
+    "İkinci",
+    "Qurbağa gəldi."
+   ],
+   [
+    "rabbit",
+    "Üçüncü",
+    "Dovşan gəldi."
+   ]
+  ],
+  "teacher": "fiqurları qarışıq qoyur: \"Birinci kim gəldi?\"",
+  "child": "fiqurları sıra ilə əlcəyin yanına qoyur.",
+  "notes": "3–4 yaşda ilk üç heyvanı sıralamaq kifayətdir. Bacaranlar tülkü, canavar, qaban, ayını da əlavə edir."
+ },
+ "task2": {
+  "title": "Səs və qoxu",
+  "sub": "Göz yumuruq.",
+  "cards": [
+   [
+    "ear",
+    "Səs",
+    "\"Hav-hav!\" — kimdir?"
+   ],
+   [
+    "nose",
+    "Qoxu",
+    "Bu, almadır?"
+   ],
+   [
+    "red_apple",
+    "Tapdım!",
+    "Gözü aç, yoxla."
+   ]
+  ],
+  "teacher": "heyvan səsini təqlid edir, sonra ətirli meyvəni iylətdirir.",
+  "child": "göz yumub dinləyir, iyləyir, adını deyir.",
+  "notes": "Həftənin \"Qoxusundan tanı\" teması. Yalnız təhlükəsiz qoxular: alma, limon, portağal qabığı. Uşaq istəmirsə, gözünü yummaya bilər."
+ },
+ "game": {
+  "title": "Oyun: \"Əlcəyə kim sığar?\"",
+  "sub": "Rollu oyun · 3–4 dəqiqə",
+  "scene": [
+   "gloves",
+   "mouse",
+   "bear",
+   "dog"
+  ],
+  "caption": "Yerdə halqa — əlcək",
+  "steps": [
+   [
+    "\"Kim-kim, əlcəkdə kim?\"",
+    "Uşaq-\"heyvan\" döyür, adını deyir."
+   ],
+   [
+    "\"Gəl, sən də gir!\"",
+    "Halqanın içinə yavaş girir."
+   ],
+   [
+    "\"Hav-hav!\"",
+    "Hamı yavaş çıxıb yerinə qayıdır."
+   ]
+  ],
+  "rule": "halqada itələşmirik, yavaş çıxırıq.",
+  "teacher": "heyvan rollarını paylayır, sonda \"it\" olur.",
+  "child": "heyvan kimi gəlir, halqaya girir, \"hav-hav\"da çıxır.",
+  "notes": "Halqa böyük olsun (və ya iki halqa). 7 uşaqdan çox girməsin. Qaçışda yıxılmamaq üçün yavaş gedirik. 2–3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Əlcək\" nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Heyvanlar əlcəyə girdi",
+    "mouse",
+    "bear"
+   ],
+   [
+    "İt hürdü, hamı qaçdı",
+    "dog"
+   ],
+   [
+    "Duyğu orqanlarını tanıdıq",
+    "eyes",
+    "ear"
+   ]
+  ],
+  "question": "Əlcəyə kimlər girdi?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "heyvanları sayır, səslərini təqlid edir.",
+  "notes": "Refleksiya: \"Əlcəyi kim itirdi? Birinci kim gəldi?\" Valideynlərə: nağılı evdə oyuncaqlarla oynasınlar, uşaq heyvanları sıra ilə desin."
+ },
+ "final": {
+  "line1": "Hamıya",
+  "line2": "yer var!",
+  "chant": "\"Siçan, qurbağa, dovşan, tülkü — əlcəkdə hamı dostdur!\"",
+  "hero": "mouse",
+  "row": [
+   "gloves",
+   "bear",
+   "clapping_hands"
+  ],
+  "notes": "Siçan deyir: \"Cik-cik! Əlcək babaya qayıtdı, biz də yeni ev tapacağıq!\""
+ }
+}

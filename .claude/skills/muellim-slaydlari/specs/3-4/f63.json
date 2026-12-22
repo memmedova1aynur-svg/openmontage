@@ -1,0 +1,304 @@
+{
+ "n": 63,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Ensiz lent üzəri ilə yeriş",
+ "slug": "f63-ensiz-lent-uzeri-ile-yeris-3-4-yas",
+ "cover": {
+  "line1": "Ensiz",
+  "line2": "lentlə yeriş",
+  "size": 42,
+  "sub": "Siçan Boz bostana gedir!",
+  "icons": [
+   "mouse",
+   "ribbon",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "potato",
+   "tomato",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "mouse",
+   "light_bulb",
+   "ribbon",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Siçan Boz gəldi",
+    "İsinmə: \"Bostanda\""
+   ],
+   [
+    "Ensiz yol",
+    "Müvazinət",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Lentlə get",
+    "Tərəvəz apar",
+    "Oyun: \"Bostan cığırı\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq döşəmədəki ensiz lentin (eni 10–15 sm, uzunluğu 2–3 m) üzəri ilə ayağını lentdən çıxarmadan, qollarını yana açaraq, qabağa baxıb yeriyir.",
+  "materials": "oyuncaq siçan, 2 ensiz parça lent (döşəməyə yapışdırılır), oyuncaq tərəvəzlər (kökü, kartof, pomidor, xiyar), səbət, tərəvəz şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Lent döşəməyə möhkəm yapışdırılır, kənarları qalxmır. Uşaqlar idman ayaqqabısında. Lentdə eyni vaxtda bir uşaq."
+ },
+ "motivation": {
+  "title": "Siçan bostana gedir!",
+  "sub": "Cığır ensizdir — ləklərə basmırıq.",
+  "scene": [
+   "mouse",
+   "carrot",
+   "sun"
+  ],
+  "bubble": "Cik-cik! Tərəvəzləri tapdalamadan bostana çatmalıyam!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Boz: \"Cik-cik, salam!\""
+   ],
+   [
+    "Bostan",
+    "Kökü, kartof, pomidor bitir."
+   ],
+   [
+    "İsinirik",
+    "\"Bostanda iş\": qazırıq, sulayırıq."
+   ]
+  ],
+  "teacher": "siçanı göstərir, isinmə aparır: \"bel vurma\", \"sulama\" hərəkətləri.",
+  "child": "bostan işlərini hərəkətlə göstərir.",
+  "notes": "\"Bostanda tərəvəz bitir. Ləklərin arasında ensiz cığır olur.\" İsinmə 1,5 dəq: yeriş, əyilmə, çöməlmə."
+ },
+ "concept": {
+  "title": "Ensiz yolla gedirik",
+  "sub": "Ayaq lentin üstündə, qollar yanda.",
+  "visual": [
+   [
+    "person_standing",
+    "Lentin başında"
+   ],
+   [
+    "open_hands",
+    "Qollar yanda"
+   ],
+   [
+    "footprints",
+    "Ayaq lentdə"
+   ],
+   [
+    "eyes",
+    "Qabağa bax"
+   ]
+  ],
+  "facts": [
+   "Addımlar kiçik, ayaq-ayaq ardınca",
+   "Tələsmirik — müvazinəti saxlayırıq"
+  ],
+  "teacher": "lentin üzəri ilə yavaş yeriyib göstərir.",
+  "child": "lenti göstərir, ayağını lentə qoyur.",
+  "notes": "Başlanğıc: lentin başında düz dururuq. Hərəkət: kiçik addımlarla, ayağı lentin üstünə qoyub yeriyirik. Nəfəs: sakit. Ayaq çıxsa, dayanıb yenə lentə qoyuruq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Siçan hara gedir?",
+    "mouse"
+   ],
+   [
+    "Bostanda nə bitir?",
+    "carrot"
+   ],
+   [
+    "Lentdən çıxmaq olar?",
+    "ribbon"
+   ],
+   [
+    "Bu hansı tərəvəzdir?",
+    "tomato"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Bostana. 2) Kökü, kartof, pomidor. 3) Yox, ləkləri tapdalarıq. 4) Pomidor."
+ },
+ "more": {
+  "title": "Enli və ensiz",
+  "sub": "Hansı yol çətindir?",
+  "cols": [
+   [
+    "straight_ruler",
+    "Enli yol",
+    "Rahat gedirik."
+   ],
+   [
+    "ribbon",
+    "Ensiz lent",
+    "Diqqətlə, kiçik addımla."
+   ],
+   [
+    "open_hands",
+    "Kömək",
+    "Qollar yanda — yıxılmırıq."
+   ]
+  ],
+  "teacher": "enli yolu (iki lent arası) və ensiz lenti müqayisə edir.",
+  "child": "\"enli\", \"ensiz\" deyib göstərir.",
+  "notes": "Yeni söz: ENSİZ. Ensiz lentdə addımı kiçik atırıq, ayaqları bir xətt üzrə qoyuruq."
+ },
+ "life": {
+  "title": "Tərəvəzlər",
+  "sub": "Bostanın sakinləri.",
+  "items": [
+   [
+    "carrot",
+    "Kökü"
+   ],
+   [
+    "potato",
+    "Kartof"
+   ],
+   [
+    "tomato",
+    "Pomidor"
+   ],
+   [
+    "cucumber",
+    "Xiyar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kökü torpağın altında bitir.\"",
+  "child": "tərəvəzi adlandırır, rəngini deyir.",
+  "notes": "Həftənin mövzusu: tərəvəzlər. \"Turp\" nağılında da siçan kömək etmişdi — balaca da olsa, köməyi vacibdir."
+ },
+ "task1": {
+  "title": "Lentlə get!",
+  "sub": "Başdan sona, ayaq lentdən çıxmasın.",
+  "corner": "mouse",
+  "cards": [
+   [
+    "person_standing",
+    "Başla",
+    "Lentin başında dur."
+   ],
+   [
+    "footprints",
+    "Get",
+    "Kiçik addımlarla."
+   ],
+   [
+    "clapping_hands",
+    "Çat",
+    "Siçana əl yellə."
+   ]
+  ],
+  "teacher": "lentin yanında yeriyir, ayaq çıxanda lentə işarə edir.",
+  "child": "lentin üzəri ilə sona qədər yeriyir.",
+  "notes": "Hər uşaq 2–3 dəfə. İki lent — iki axın. Çətinlik çəkən uşaq müəllimin barmağından tutur."
+ },
+ "task2": {
+  "title": "Tərəvəz apar",
+  "sub": "Əldə tərəvəz — lentlə səbətə çatdır.",
+  "cards": [
+   [
+    "carrot",
+    "Götür",
+    "Bir tərəvəz."
+   ],
+   [
+    "ribbon",
+    "Lentlə get",
+    "Bir qol yanda."
+   ],
+   [
+    "basket",
+    "Qoy",
+    "Səbətə, adını de."
+   ]
+  ],
+  "teacher": "lentin başına tərəvəzləri, sonuna səbəti qoyur.",
+  "child": "tərəvəzlə lentdən keçir, səbətə qoyur.",
+  "notes": "Bir əl məşğuldur — müvazinət çətinləşir. Uşaq tərəvəzi səbətə qoyanda adını deyir: \"Kartof!\""
+ },
+ "game": {
+  "title": "Oyun: \"Bostan cığırı\"",
+  "sub": "Siçanlar bostanda · 4 dəqiqə",
+  "scene": [
+   "mouse",
+   "ribbon",
+   "carrot",
+   "cat"
+  ],
+  "caption": "Lent — cığır, ətrafı — ləklər",
+  "steps": [
+   [
+    "Siçanlar cığırda",
+    "Lentlə bir-bir yeriyirik."
+   ],
+   [
+    "\"Pişik!\"",
+    "Lentdən düşmədən çöməlirik."
+   ],
+   [
+    "Pişik getdi",
+    "Yenə yeriyirik."
+   ]
+  ],
+  "rule": "ləkləri tapdalamırıq — lentdən çıxmırıq.",
+  "teacher": "\"pişik\" olur, \"miyav\" deyib siqnal verir.",
+  "child": "lentlə yeriyir, siqnalda lentin üstündə çöməlir.",
+  "notes": "Lentin üstündə çöməlmək müvazinəti möhkəmləndirir. 3 dövr. Pişik heç kimi tutmur — hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ensiz lentlə yeridik",
+    "ribbon",
+    "footprints"
+   ],
+   [
+    "Qollar yanda, qabağa baxdıq",
+    "open_hands"
+   ],
+   [
+    "Tərəvəz apardıq",
+    "carrot",
+    "basket"
+   ],
+   [
+    "Tərəvəzləri tanıdıq",
+    "potato",
+    "tomato"
+   ]
+  ],
+  "question": "Ən çox hansı tərəvəzi sevirsən?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Siçan yuvasında\" — oturub dizləri qucaqlayırıq, 3 yavaş nəfəs. Refleksiya: \"Ensiz lentdə necə getdik? (kiçik addımla)\""
+ },
+ "final": {
+  "line1": "Sən diqqətli",
+  "line2": "siçancıqsan!",
+  "chant": "\"Cik-cik, ensiz yol, ləkləri tapdalama, düz get!\"",
+  "hero": "mouse",
+  "row": [
+   "ribbon",
+   "carrot",
+   "clapping_hands"
+  ],
+  "notes": "Boz deyir: \"Bostana çatdım, tərəvəzlər salamatdır!\""
+ }
+}

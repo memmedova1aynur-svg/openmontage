@@ -1,0 +1,304 @@
+{
+ "n": 31,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Məsələ, misal həlli: say və rəqəm",
+ "slug": "r31-mesele-misal-helli-say-ve-reqem-4-5-yas",
+ "cover": {
+  "line1": "Say və",
+  "line2": "rəqəm",
+  "size": 48,
+  "sub": "Delfin Mavi dəniz buruqlarına baxır!",
+  "icons": [
+   "dolphin",
+   "oil_rocks_platform",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "motor_boat",
+   "oil_tanker",
+   "fish",
+   "oil_derrick"
+  ],
+  "deco": "water_wave"
+ },
+ "plan": {
+  "icons": [
+   "dolphin",
+   "light_bulb",
+   "oil_rocks_platform",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Mavi nə görür?"
+   ],
+   [
+    "Say, rəqəm seç",
+    "Kiçik məsələ",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Say və rəqəm",
+    "Misal düzəlt",
+    "Oyun: \"Delfinlər və qayıqlar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 1–5 dairəsində əşyaları sayır və sayına uyğun rəqəm kartını seçir; kiçik məsələni (əlavə et, götür) dinləyib həll edir və cavabı cümlə ilə deyir.",
+  "materials": "oyuncaq delfin, qayıq, tanker və neft qülləsi şəkilləri, kağız balıqlar, 1–5 rəqəm kartları, rəngli dairələr, vedrə.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Say 5-ə qədərdir. Əvvəl əşyalar sayılır, sonra rəqəm seçilir. Neft Daşları Xəzər dənizində yerləşir, uşaqlara sadə danışın. Təhlükəsizlik: kiçik oyuncaqları ağıza almırıq; oyunda itələşmirik."
+ },
+ "motivation": {
+  "title": "Delfin Mavi gəldi!",
+  "sub": "Dənizdə qayıqlar üzür.",
+  "scene": [
+   "dolphin",
+   "motor_boat",
+   "oil_rocks_platform"
+  ],
+  "bubble": "Dənizdə neçə qayıq var?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Mavi!\""
+   ],
+   [
+    "Dənizə baxırıq",
+    "Qayıqlar, tanker, qüllə."
+   ],
+   [
+    "Sayırıq",
+    "\"Gəlin, sayaq!\""
+   ]
+  ],
+  "teacher": "delfini göstərir, dəniz şəklini açır.",
+  "child": "şəkildə əşyaları tapır, sayır.",
+  "notes": "Müəllim: \"Mavi Xəzər dənizində üzür. Orada Neft Daşları var, qayıqlar gəzir. Mavi hər əşyanı saymaq istəyir. Kömək edək.\""
+ },
+ "concept": {
+  "title": "Say, sonra rəqəm",
+  "sub": "Axırıncı say cəmini deyir.",
+  "corner": "dolphin",
+  "visual": [
+   [
+    "oil_derrick",
+    "1 qüllə"
+   ],
+   [
+    "motor_boat_x2",
+    "2 qayıq"
+   ],
+   [
+    "oil_tanker_x3",
+    "3 tanker"
+   ],
+   [
+    "keycap_5",
+    "Rəqəm 5"
+   ]
+  ],
+  "facts": [
+   "Say: 1, 2, 3 — axırıncı say cəmidir",
+   "Rəqəm sayı göstərir"
+  ],
+  "teacher": "əşyaları barmaqla göstərib sayır, rəqəmi seçir.",
+  "child": "sayır, rəqəm kartını göstərir.",
+  "notes": "Əsas sözlər: SAY, RƏQƏM, NEÇƏ. Hər əşyaya bir barmaq toxunuruq, bir say deyirik. Sayı təkrar etmirik. Rəqəm kartı sayı yazılı şəkildə göstərir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Rəsmdə neçə qayıq var?",
+    "motor_boat"
+   ],
+   [
+    "2 qüllə və 1 qüllə. Cəmi neçə?",
+    "oil_derrick"
+   ],
+   [
+    "5 balıq var idi, 2-si üzdü getdi. Neçə qaldı?",
+    "fish"
+   ],
+   [
+    "4 tanker üçün hansı rəqəm lazımdır?",
+    "oil_tanker"
+   ]
+  ],
+  "teacher": "rəsmi göstərib məsələni deyir.",
+  "child": "sayır, cavab verir.",
+  "notes": "Cavablar: 1) 3 (müəllim şəkildə 3 qayıq göstərir). 2) 3. 3) 3. 4) 4. Cavabı uşaq barmaqla və ya rəqəm kartı ilə göstərə bilər."
+ },
+ "more": {
+  "title": "Say və rəqəm",
+  "sub": "Əşya sayı — rəqəm.",
+  "cols": [
+   [
+    "oil_derrick",
+    "1 qüllə",
+    "Rəqəm 1."
+   ],
+   [
+    "motor_boat_x2",
+    "2 qayıq",
+    "Rəqəm 2."
+   ],
+   [
+    "oil_tanker_x5",
+    "5 tanker",
+    "Rəqəm 5."
+   ]
+  ],
+  "teacher": "sayıb rəqəm kartını qaldırır.",
+  "child": "sayır, rəqəmi təkrar edir.",
+  "notes": "Əlavə nümunələr: 3 balıq — rəqəm 3; 4 daş — rəqəm 4. Uşaqlar rəqəm kartı ilə əşyanın sayını uyğunlaşdırır."
+ },
+ "life": {
+  "title": "Dənizdə sayaq",
+  "sub": "Dəniz canlıları.",
+  "items": [
+   [
+    "fish",
+    "Balıqlar"
+   ],
+   [
+    "spiral_shell",
+    "Balıqqulağı"
+   ],
+   [
+    "starfish",
+    "Dəniz ulduzu"
+   ],
+   [
+    "crab",
+    "Xərçəng"
+   ]
+  ],
+  "teacher": "şəkli göstərib: \"Neçə dənədir?\" soruşur.",
+  "child": "sayır, sayı deyir.",
+  "notes": "Şəkildə müəllim hər canlıdan 1–5 arasında göstərir, məsələn: 2 balıq, 3 balıqqulağı, 1 ulduz, 4 xərçəng. Cavablar şəklə görədir."
+ },
+ "task1": {
+  "title": "Say və rəqəm seç",
+  "sub": "Əşyaları say, kartı göstər.",
+  "corner": "keycap_3",
+  "cards": [
+   [
+    "motor_boat",
+    "Qayıqlar",
+    "Say, rəqəm kartını seç."
+   ],
+   [
+    "oil_tanker",
+    "Tankerlər",
+    "Say, rəqəm kartını seç."
+   ],
+   [
+    "fish",
+    "Balıqlar",
+    "Say, rəqəm kartını seç."
+   ]
+  ],
+  "teacher": "hər şəkildə əşyaların sayını göstərir.",
+  "child": "sayır, rəqəm kartını qaldırır.",
+  "notes": "Müəllim şəkildə 4 qayıq, 2 tanker, 5 balıq göstərir. Cavablar: 4, 2, 5. Səhv olsa, əşyaları yenidən birlikdə sayın."
+ },
+ "task2": {
+  "title": "Misal düzəlt",
+  "sub": "Delfin balıq tutur.",
+  "cards": [
+   [
+    "fish_x3",
+    "3 balıq",
+    "Delfin 3 balıq tutdu."
+   ],
+   [
+    "goldfish_x2",
+    "Daha 2 balıq",
+    "Daha 2 balıq gəldi."
+   ],
+   [
+    "thinking_face",
+    "Cəmi?",
+    "Rəqəm kartını qaldır."
+   ]
+  ],
+  "teacher": "balıqları qoyur, məsələni deyir.",
+  "child": "balıqları sayır, rəqəm göstərir.",
+  "notes": "Cavab: 5. Sonra: 4 balıq, 1-i qaçdı — 3 qaldı. Hər addımdan sonra uşaq cavabı cümlə ilə desin."
+ },
+ "game": {
+  "title": "Oyun: \"Delfinlər və qayıqlar\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "dolphin",
+   "motor_boat",
+   "oil_rocks_platform",
+   "child"
+  ],
+  "caption": "Rəqəmə görə qruplar qururuq",
+  "steps": [
+   [
+    "Delfinlər üzür",
+    "Uşaqlar sərbəst gəzir."
+   ],
+   [
+    "Rəqəm göstərilir",
+    "Müəllim 1–5 rəqəm kartı qaldırır."
+   ],
+   [
+    "Qayıq düzəlir",
+    "Həmin sayda uşaq əl-ələ tutub dayanır."
+   ]
+  ],
+  "rule": "itələşmirik, qrup tam olanda dayanırıq.",
+  "teacher": "rəqəm kartını qaldırır, qrupları sayır.",
+  "child": "rəqəmi görür, qrup qurur.",
+  "notes": "4–6 dəfə təkrar edin. Qrupların sayı rəqəmə uyğundursa, birlikdə sayıb yoxlayın. Artıq qalan uşaq \"delfin\" olur və qrupa kömək edir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əşyaları saydıq",
+    "motor_boat",
+    "eyes"
+   ],
+   [
+    "Rəqəm seçdik",
+    "keycap_2",
+    "keycap_3"
+   ],
+   [
+    "Misal düzəltdik",
+    "fish",
+    "goldfish"
+   ],
+   [
+    "Mavi ilə dəniz gəzdik",
+    "dolphin",
+    "oil_rocks_platform"
+   ]
+  ],
+  "question": "3 balıq və 2 balıq — cəmi neçədir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, rəqəm göstərir.",
+  "notes": "Cavab: 5. Refleksiya: \"Say sonra nə seçdik?\" — rəqəm. Valideynlərə: evdə qab-qacağı, oyuncağı 5-ə qədər saymağı xahiş edin."
+ },
+ "final": {
+  "line1": "Sayıram və",
+  "line2": "rəqəm seçirəm!",
+  "chant": "\"Say, say, say — rəqəmi tap, afərin, de hurray!\"",
+  "hero": "dolphin",
+  "row": [
+   "motor_boat",
+   "oil_tanker",
+   "fish"
+  ],
+  "notes": "Delfin Mavi deyir: \"Sağ olun, hamısını düzgün saydıq!\""
+ }
+}

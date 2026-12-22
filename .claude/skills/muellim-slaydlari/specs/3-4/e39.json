@@ -1,0 +1,301 @@
+{
+ "n": 39,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"İlin fəsilləri\"",
+ "slug": "e39-ilin-fesilleri-3-4-yas",
+ "cover": {
+  "line1": "İlin",
+  "line2": "fəsilləri",
+  "size": 48,
+  "sub": "Təkbuynuz Göyqurşaq tapmacalarla gəldi!",
+  "icons": [
+   "unicorn",
+   "snowman",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowflake",
+   "tulip",
+   "sun",
+   "fallen_leaf"
+  ],
+  "deco": "rainbow"
+ },
+ "plan": {
+  "icons": [
+   "unicorn",
+   "light_bulb",
+   "snowflake",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Göyqurşağın tapmacaları"
+   ],
+   [
+    "Dörd fəsil",
+    "Fəslin paltarı",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Tapmacanı tap",
+    "Fəsilləri sırala",
+    "Oyun: \"Geyin, göstər!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dörd fəsli (qış, yaz, yay, payız) adlandırır; hər fəslin bir-iki əlamətini deyir; sadə tapmacanı dinləyib cavabını tapır.",
+  "materials": "oyuncaq təkbuynuz, dörd fəslin böyük şəkilləri, fəsil kartları (qar dənəciyi, lalə, günəş, sarı yarpaq), paltar səbəti (papaq, şərf, çətir, panama, gün eynəyi).",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Bu həftə tapmacalar həftəsidir — tapmacanı yavaş, iki dəfə deyirik. Oyunda paltar masasına növbə ilə gəlirik."
+ },
+ "motivation": {
+  "title": "Göyqurşağın tapmacaları",
+  "sub": "Onun çantasında tapmacalar var.",
+  "scene": [
+   "unicorn",
+   "snowman",
+   "sparkles"
+  ],
+  "bubble": "Tapmacalarım var!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Göyqurşaq: \"Salam, dostlar!\""
+   ],
+   [
+    "Tapmaca eşidirik",
+    "\"Ağ yorğan yerə düşdü...\""
+   ],
+   [
+    "Tapırıq",
+    "\"Qış! Qar!\""
+   ]
+  ],
+  "teacher": "təkbuynuzu göstərir, ilk tapmacanı deyir.",
+  "child": "salamlaşır, tapmacanı dinləyir, cavab verir.",
+  "notes": "Tapmaca: \"Ağ yorğan yerə düşdü, hər yer ağappaq oldu.\" (qar, qış) Müəllim: \"Göyqurşağın dörd tapmacası var — dörd fəsil haqqında!\""
+ },
+ "concept": {
+  "title": "Dörd fəsil",
+  "sub": "Fəsillər bir-birinin ardınca gəlir.",
+  "visual": [
+   [
+    "snowman",
+    "Qış"
+   ],
+   [
+    "tulip",
+    "Yaz"
+   ],
+   [
+    "sun",
+    "Yay"
+   ],
+   [
+    "fallen_leaf",
+    "Payız"
+   ]
+  ],
+  "facts": [
+   "İldə dörd fəsil var",
+   "Qışdan sonra yaz gəlir"
+  ],
+  "teacher": "fəsilləri dairə şəklində düzür, hər birini adlandırır.",
+  "child": "fəslin adını təkrar edir, şəkli göstərir.",
+  "notes": "Əsas sözlər: FƏSİL, QIŞ, YAZ, YAY, PAYIZ. Müəllim: \"İndi qışdır. Qışdan sonra yaz gələcək.\" Uşaqlar barmaqla dörd fəsli sayır: 1, 2, 3, 4 — müəllim kömək edir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "İndi hansı fəsildir?",
+    "snowflake"
+   ],
+   [
+    "Qarda nə düzəldirik?",
+    "snowman"
+   ],
+   [
+    "Yazda nə açır?",
+    "tulip"
+   ],
+   [
+    "Payızda yarpaq necə olur?",
+    "fallen_leaf"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə deyir.",
+  "child": "2–4 sözlə cavab verir: \"Qış. Qar yağır.\"",
+  "notes": "Cavablar: 1) Qış. 2) Qardan adam. 3) Çiçəklər, lalə. 4) Sarı, qırmızı — yerə tökülür. Uşaq bilmədikdə müəllim pəncərəyə baxmağı təklif edir."
+ },
+ "more": {
+  "title": "Fəslin paltarı",
+  "sub": "Nə geyinirik?",
+  "cols": [
+   [
+    "winter_hat",
+    "Qışda",
+    "Papaq, şərf, əlcək."
+   ],
+   [
+    "closed_umbrella",
+    "Yazda, payızda",
+    "Çətir, gödəkçə."
+   ],
+   [
+    "shorts",
+    "Yayda",
+    "Şort, panama."
+   ]
+  ],
+  "teacher": "paltarları göstərir: \"Bu papağı nə vaxt geyinirik?\"",
+  "child": "paltarı fəslin şəklinin yanına qoyur, adını deyir.",
+  "notes": "Paltar fəsli tapmağa kömək edir. Müəllim papağı uşağın başına qoyur: \"Bu gün soyuqdur — qışdır!\""
+ },
+ "life": {
+  "title": "Fəsillərdə nə edirik?",
+  "sub": "Hər fəslin öz oyunu var.",
+  "items": [
+   [
+    "sled",
+    "Qışda kirşə"
+   ],
+   [
+    "kite",
+    "Yazda çərpələng"
+   ],
+   [
+    "beach_with_umbrella",
+    "Yayda dəniz"
+   ],
+   [
+    "basket",
+    "Payızda məhsul"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda kirşə sürürük. Yayda nə edirik?\"",
+  "child": "şəklə baxır, sevdiyi oyunu deyir.",
+  "notes": "Uşaq cümləni tamamlayır: \"Yayda mən dənizdə ...\" (çimirəm). Hər uşaq bir cümlə deyir."
+ },
+ "task1": {
+  "title": "Tapmacanı tap!",
+  "sub": "Göyqurşağın üç tapmacası.",
+  "corner": "unicorn",
+  "cards": [
+   [
+    "tulip",
+    "Yaz",
+    "\"Çiçəklər açır, quşlar qayıdır.\""
+   ],
+   [
+    "sun",
+    "Yay",
+    "\"Günəş yandırır, uşaqlar çimir.\""
+   ],
+   [
+    "fallen_leaf",
+    "Payız",
+    "\"Yarpaqlar saralır, tökülür.\""
+   ]
+  ],
+  "teacher": "tapmacanı yavaş, iki dəfə deyir, kartları üzü aşağı qoyur.",
+  "child": "dinləyir, cavabı deyir, kartı çevirib yoxlayır.",
+  "notes": "Kartın şəkli cavabdır — cavabı deyəndən sonra çeviririk. Uşaq tapmayanda müəllim ipucu verir: \"İsti olur, dənizə gedirik...\""
+ },
+ "task2": {
+  "title": "Fəsilləri sırala",
+  "sub": "Hansı fəsildən sonra hansı?",
+  "cards": [
+   [
+    "snowman",
+    "Qış",
+    "Birinci — indi."
+   ],
+   [
+    "tulip",
+    "Yaz",
+    "Qışdan sonra."
+   ],
+   [
+    "sun",
+    "Yay",
+    "Yazdan sonra."
+   ]
+  ],
+  "teacher": "kartları dairə şəklində düzməyi göstərir: \"Qışdan sonra nə gəlir?\"",
+  "child": "kartı sıradakı yerinə qoyur, \"sonra\" sözünü deyir.",
+  "notes": "Yaydan sonra payız gəlir, payızdan sonra yenə qış — fəsillər dairə kimi fırlanır. Uşaqlar kartların üstündə barmaqla dairə çəkir."
+ },
+ "game": {
+  "title": "Oyun: \"Geyin, göstər!\"",
+  "sub": "Fəslə uyğun geyin · 4 dəqiqə",
+  "scene": [
+   "unicorn",
+   "winter_hat",
+   "closed_umbrella",
+   "sunglasses"
+  ],
+  "caption": "Masada paltar səbəti",
+  "steps": [
+   [
+    "Fəsli eşit",
+    "\"Qış gəldi!\""
+   ],
+   [
+    "Paltarı seç",
+    "Səbətdən papaq, şərf götür."
+   ],
+   [
+    "Göstər, de",
+    "\"Qışdır — papaq geyinirəm!\""
+   ]
+  ],
+  "rule": "səbətə növbə ilə gəlirik, paltarı yerinə qaytarırıq.",
+  "teacher": "fəsli deyir, uşağı adı ilə çağırır.",
+  "child": "uyğun paltarı seçir, geyinir, cümlə deyir.",
+  "notes": "Yay üçün: panama, gün eynəyi; yaz və payız üçün: çətir. Səhv seçəndə qrup kömək edir: \"Yayda papaq isti olar!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "İldə dörd fəsil var",
+    "snowflake",
+    "tulip"
+   ],
+   [
+    "Qış, yaz, yay, payız",
+    "sun",
+    "fallen_leaf"
+   ],
+   [
+    "Hər fəslin paltarı var",
+    "winter_hat"
+   ],
+   [
+    "Tapmacaları tapdıq",
+    "unicorn"
+   ]
+  ],
+  "question": "Sən hansı fəsli sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "sevdiyi fəsli deyir: \"Mən yayı sevirəm.\"",
+  "notes": "Refleksiya: \"İndi hansı fəsildir? (qış) Qışdan sonra nə gəlir? (yaz)\" Evdə valideynə bir tapmaca deməyi tapşırın."
+ },
+ "final": {
+  "line1": "Dörd fəsil —",
+  "line2": "dörd dost!",
+  "chant": "\"Qış, yaz, yay, payız — dörd fəsil, bir il!\"",
+  "hero": "unicorn",
+  "row": [
+   "snowflake",
+   "sun",
+   "clapping_hands"
+  ],
+  "notes": "Göyqurşaq deyir: \"Siz tapmaca ustasısınız!\" — hər uşağa fəsil şəkli verir."
+ }
+}

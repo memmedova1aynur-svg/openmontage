@@ -1,0 +1,303 @@
+{
+ "n": 47,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Skamya üzəri ilə yeriş",
+ "slug": "f47-skamya-uzeri-ile-yeris-3-4-yas",
+ "cover": {
+  "line1": "Skamya",
+  "line2": "üzəri ilə yeriş",
+  "size": 44,
+  "sub": "Keçi Ağsaqqal körpüdən keçmək istəyir!",
+  "icons": [
+   "goat",
+   "gym_bench",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cow",
+   "dog",
+   "cat",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "goat",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Keçi Ağsaqqal gəldi",
+    "İsinmə: \"Ev heyvanları\""
+   ],
+   [
+    "Körpü nədir?",
+    "Müvazinət",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Körpüdən keç",
+    "Yol ver",
+    "Oyun: \"Heyvanlar evə qayıdır\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq gimnastika skamyası (hündürlüyü 20–25 sm) üzərində qollarını yana açaraq, qabağa baxaraq yeriyir; skamyanın sonunda iki ayaqla yumşaq enir.",
+  "materials": "oyuncaq keçi, 1–2 gimnastika skamyası, skamyanın sonunda döşəkcik, ev heyvanları şəkilləri (keçi, inək, it, pişik), mavi parça (\"çay\"), yaşıl parça (\"otlaq\").",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Müəllim skamyanın yanında yeriyir, ehtiyac olarsa uşağın əlindən tutur. Skamyada eyni vaxtda bir uşaq. Döşəkcik enişdə yıxılmanın qarşısını alır."
+ },
+ "motivation": {
+  "title": "Keçi körpüdən qorxur!",
+  "sub": "Çayın üstündə dar körpü var.",
+  "scene": [
+   "goat",
+   "gym_bench",
+   "water_wave"
+  ],
+  "bubble": "Mə-ə-ə! Körpü dardır, düşərəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağsaqqal: \"Mə-ə, salam!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Otlağa getməliyəm, körpü dardır.\""
+   ],
+   [
+    "İsinirik",
+    "İnək, it, pişik kimi yeriyirik."
+   ]
+  ],
+  "teacher": "keçini göstərir, isinmə aparır: heyvan yerişləri, qolları yana açma.",
+  "child": "heyvanların səsini çıxarır, təqlid edərək yeriyir.",
+  "notes": "\"Ev heyvanları insanın yanında yaşayır. Keçi süd verir.\" İsinmə 1,5 dəq: yeriş, pəncə üstə, çöməlmə."
+ },
+ "concept": {
+  "title": "Körpüdən necə keçirik?",
+  "sub": "Skamya — körpü. Yavaş, diqqətli.",
+  "visual": [
+   [
+    "person_standing",
+    "Skamyaya çıx"
+   ],
+   [
+    "open_hands",
+    "Qollar yanda"
+   ],
+   [
+    "person_walking",
+    "Addım-addım"
+   ],
+   [
+    "footprints",
+    "Yumşaq en"
+   ]
+  ],
+  "facts": [
+   "Ayağa yox, qabağa baxırıq",
+   "Tələsmirik, bir-bir keçirik"
+  ],
+  "teacher": "skamyada yavaş yeriyərək göstərir, sonda yumşaq enir.",
+  "child": "yerdə qollarını yana açıb addımlayır.",
+  "notes": "Başlanğıc: skamyanın başında düz dururuq. Hərəkət: addım-addım, qollar yanda. Nəfəs: sakit, burunla. Sonda dizləri büküb iki ayaqla döşəkciyə enirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Keçi nə deyir?",
+    "goat"
+   ],
+   [
+    "Körpüdə necə gedirik?",
+    "gym_bench"
+   ],
+   [
+    "Qollar harada olur?",
+    "open_hands"
+   ],
+   [
+    "Daha hansı ev heyvanı var?",
+    "cow"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, səs çıxarır.",
+  "notes": "Cavablar: 1) Mə-ə-ə. 2) Yavaş, diqqətli. 3) Yanda. 4) İnək, it, pişik, at, qoyun."
+ },
+ "more": {
+  "title": "İki keçi körpüdə",
+  "sub": "Məşhur nağıldan ibrət.",
+  "cols": [
+   [
+    "goat",
+    "İnadkar keçilər",
+    "Yol vermədilər — suya düşdülər."
+   ],
+   [
+    "handshake",
+    "Ağıllı keçilər",
+    "Biri yol verdi — ikisi də keçdi."
+   ],
+   [
+    "thumbs_up",
+    "Biz də",
+    "Növbə ilə keçirik."
+   ]
+  ],
+  "teacher": "qısa danışır: iki keçi dar körpüdə qarşılaşdı, inad etdilər, suya düşdülər.",
+  "child": "\"yol veririk\", \"növbə ilə\" deyir.",
+  "notes": "Nəticə: körpüdə, skamyada itələşmirik, növbə ilə keçirik. Bir uşaq skamyadan enməmiş, o biri çıxmır."
+ },
+ "life": {
+  "title": "Ev heyvanları",
+  "sub": "Bizim yanımızda yaşayırlar.",
+  "items": [
+   [
+    "goat",
+    "Keçi"
+   ],
+   [
+    "cow",
+    "İnək"
+   ],
+   [
+    "dog",
+    "İt"
+   ],
+   [
+    "cat",
+    "Pişik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Keçi süd verir, it evi qoruyur.\"",
+  "child": "heyvanı adlandırır, səsini çıxarır.",
+  "notes": "Həftənin mövzusu: ev heyvanları. Onlara qulluq edirik: yem, su veririk."
+ },
+ "task1": {
+  "title": "Körpüdən keç!",
+  "sub": "Skamyanın başından sonuna, qollar yanda.",
+  "corner": "goat",
+  "cards": [
+   [
+    "gym_bench",
+    "Çıx",
+    "Skamyanın başına."
+   ],
+   [
+    "open_hands",
+    "Get",
+    "Qollar yanda, yavaş."
+   ],
+   [
+    "footprints",
+    "En",
+    "Döşəkciyə, yumşaq."
+   ]
+  ],
+  "teacher": "skamyanın yanında yeriyir, çətinlik çəkənin əlindən tutur.",
+  "child": "skamya ilə yeriyir, sonda yumşaq enir.",
+  "notes": "Hər uşaq 2–3 dəfə. Qorxan uşaq əvvəl müəllimin əlindən tutaraq keçir, sonra təkbaşına."
+ },
+ "task2": {
+  "title": "Keçini apar",
+  "sub": "Oyuncaq keçini qucaqlayıb körpüdən keçir.",
+  "cards": [
+   [
+    "goat",
+    "Keçini al",
+    "Bir əllə qucaqla."
+   ],
+   [
+    "gym_bench",
+    "Keç",
+    "Bir qol yanda."
+   ],
+   [
+    "clapping_hands",
+    "Çatdır",
+    "Otlağa qoy."
+   ]
+  ],
+  "teacher": "skamyanın sonunda \"otlaq\" (yaşıl parça) qoyur.",
+  "child": "keçini aparır, otlağa qoyur.",
+  "notes": "Çətinləşdirmə: bir əl məşğuldur — müvazinət çətindir. Müəllim yanında olur. Bacarmayan uşaq keçisiz keçir."
+ },
+ "game": {
+  "title": "Oyun: \"Heyvanlar evə qayıdır\"",
+  "sub": "Axşam oldu — heyvanlar evə gedir · 4 dəqiqə",
+  "scene": [
+   "goat",
+   "cow",
+   "gym_bench",
+   "house"
+  ],
+  "caption": "Skamya — körpü, zalın küncü — tövlə",
+  "steps": [
+   [
+    "Heyvanlar otlayır",
+    "Zalda sərbəst \"otlayırıq\"."
+   ],
+   [
+    "\"Axşam oldu!\"",
+    "Növbə ilə körpüdən keçirik."
+   ],
+   [
+    "Tövlədə",
+    "Heyvanın səsini çıxarırıq."
+   ]
+  ],
+  "rule": "körpüdə yol veririk, itələmirik.",
+  "teacher": "hər uşağa heyvan şəkli verir, \"axşam\" siqnalını deyir.",
+  "child": "heyvan olur, körpüdən keçib \"tövləyə\" gəlir.",
+  "notes": "2–3 dövr, heyvanları dəyişərək. Hamı evə çatır — hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Skamya üzəri ilə yeridik",
+    "gym_bench",
+    "person_walking"
+   ],
+   [
+    "Qollar yanda, qabağa baxdıq",
+    "open_hands"
+   ],
+   [
+    "Növbə ilə keçdik",
+    "handshake"
+   ],
+   [
+    "Ev heyvanlarını tanıdıq",
+    "goat",
+    "cow"
+   ]
+  ],
+  "question": "Körpüdə yol vermək niyə vacibdir?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Heyvanlar yatır\" — oturub gözləri yumuruq, yavaş nəfəs (3 dəfə). Refleksiya: \"Keçilər niyə suya düşdü? (yol vermədilər)\""
+ },
+ "final": {
+  "line1": "Sən körpüdən",
+  "line2": "cəsur keçdin!",
+  "chant": "\"Mə-ə-ə! Körpüdən keçirəm, düşmürəm, yol verirəm!\"",
+  "hero": "goat",
+  "row": [
+   "gym_bench",
+   "handshake",
+   "clapping_hands"
+  ],
+  "notes": "Ağsaqqal deyir: \"Sizin sayənizdə otlağa çatdım!\""
+ }
+}

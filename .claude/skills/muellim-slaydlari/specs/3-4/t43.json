@@ -1,0 +1,303 @@
+{
+ "n": 43,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Salfetdən hazırlanmış qış mənzərəsi\" (quraşdırma)",
+ "slug": "t43-salfetden-qis-menzeresi-quras-3-4-yas",
+ "cover": {
+  "line1": "Salfetdən",
+  "line2": "qış mənzərəsi",
+  "size": 42,
+  "sub": "Qütb ayısı Ağappaq heyvanxanada qar üçün darıxır!",
+  "icons": [
+   "polar_bear",
+   "snowflake",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "paper_napkin",
+   "glue_stick",
+   "evergreen_tree",
+   "snowman"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "polar_bear",
+   "light_bulb",
+   "paper_napkin",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağappaq darıxır"
+   ],
+   [
+    "Qış necə olur?",
+    "Necə quraşdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qartopu düzəlt",
+    "Qış mənzərəsi qur",
+    "Oyun: \"Qar dənələri\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ağ salfeti xırda parçalara cırır, barmaqları arasında yumrulayıb \"qartopu\" düzəldir; topları yapışqan çəkilmiş yerə (ağac, ev, yer) yapışdırır; qışın əlamətlərini (qar, soyuq, ağ) deyir; \"çox\" və \"az\" sözlərini işlədir.",
+  "materials": "ağ və mavi salfetlər, tünd göy karton (üstündə ağac və ev konturu çəkilmiş), PVA yapışqanı və yoğun fırça (və ya yapışqan qələm), salfet, önlük; oyuncaq qütb ayısı, qış şəkli.",
+  "notes": "Həftənin mövzusu: «Heyvanxanada / Sirkdə». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Salfeti cırmaq və yumrulamaq barmaqları gücləndirir. Yapışqanı müəllim kiçik sahələrə çəkir, uşaq topları üstünə qoyub basır. Təhlükəsizlik: salfeti və yapışqanı ağıza almırıq, yapışqanlı əllə gözə toxunmuruq; masada sakit işləyirik; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Ağappaq darıxır",
+  "sub": "Heyvanxanada qar yoxdur.",
+  "scene": [
+   "polar_bear",
+   "snowflake",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Qütb ayısı Ağappağam. Heyvanxanada yaşayıram, amma qarı çox sevirəm! Mənə qış şəkli düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ayı kimi ağır-ağır yeriyirik."
+   ],
+   [
+    "Qış harada?",
+    "Pəncərədən baxırıq."
+   ],
+   [
+    "Qar düzəldək",
+    "Salfetdən!"
+   ]
+  ],
+  "teacher": "oyuncaq qütb ayısını göstərir, \"üşümür, isti olur\" deyir.",
+  "child": "ayı ilə salamlaşır, qış haqqında bildiyini deyir.",
+  "notes": "Müəllim: \"Qütb ayısı soyuq yerlərdə yaşayır. Onun kürkü ağ və qalındır, soyuqdan qorxmur.\""
+ },
+ "concept": {
+  "title": "Qış necə olur?",
+  "sub": "Ağ qar, soyuq hava.",
+  "visual": [
+   [
+    "snowflake",
+    "Qar dənəsi"
+   ],
+   [
+    "cloud_with_snow",
+    "Qar yağır"
+   ],
+   [
+    "evergreen_tree",
+    "Ağaclar ağ"
+   ],
+   [
+    "snowman",
+    "Qar adamı"
+   ]
+  ],
+  "facts": [
+   "Qışda hava soyuq olur",
+   "Qar ağdır, yumşaqdır"
+  ],
+  "teacher": "qış şəklini göstərir, hər əşyanı adlandırır.",
+  "child": "şəkildə qarı göstərir, \"ağ\", \"soyuq\" deyir.",
+  "notes": "Əsas sözlər: QIŞ, QAR, AĞ, SOYUQ, SALFET, YUMRULA. Salfet də qar kimi ağ və yumşaqdır.",
+  "corner": "polar_bear"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu hansı fəsildir?",
+    "cloud_with_snow"
+   ],
+   [
+    "Qar hansı rəngdədir?",
+    "snowflake"
+   ],
+   [
+    "Qütb ayısı necədir?",
+    "polar_bear"
+   ],
+   [
+    "Qardan nə düzəldirik?",
+    "snowman"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qış. 2) Ağ. 3) Ağ, böyük, tüklü. 4) Qar adamı, qartopu. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Necə quraşdırırıq?",
+  "sub": "Cır — yumrula — yapışdır.",
+  "cols": [
+   [
+    "paper_napkin",
+    "1. Cır",
+    "Salfeti xırda parçalara."
+   ],
+   [
+    "white_circle",
+    "2. Yumrula",
+    "Barmaqlarla qartopu."
+   ],
+   [
+    "glue_stick",
+    "3. Yapışdır",
+    "Yapışqanın üstünə bas."
+   ]
+  ],
+  "teacher": "addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, barmaqları ilə havada \"yumrulayır\".",
+  "notes": "Topları ağacın budaqlarına, evin damına və yerə qoyuruq. Mavi salfetdən bir neçə top — kölgə kimi."
+ },
+ "life": {
+  "title": "Heyvanxanada kimlər var?",
+  "sub": "Soyuğu və istini sevənlər.",
+  "items": [
+   [
+    "polar_bear",
+    "Qütb ayısı"
+   ],
+   [
+    "penguin",
+    "Pinqvin"
+   ],
+   [
+    "seal",
+    "Suiti"
+   ],
+   [
+    "lion",
+    "Şir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Pinqvin də soyuğu sevir, şir isə istini.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Sual verin: \"Kim soyuğu sevir?\" Uşaqlar soyuğu sevən heyvanları göstərsin."
+ },
+ "task1": {
+  "title": "Qartopu düzəlt",
+  "sub": "Salfetdən top.",
+  "corner": "paper_napkin",
+  "cards": [
+   [
+    "paper_napkin",
+    "Cır",
+    "Kiçik parça."
+   ],
+   [
+    "pinching_hand",
+    "Yumrula",
+    "Barmaqlarla fır-fır."
+   ],
+   [
+    "white_circle",
+    "Say",
+    "Bir, iki, üç top."
+   ]
+  ],
+  "teacher": "salfetləri paylayır, cırmağı və yumrulamağı göstərir.",
+  "child": "salfeti cırır, top düzəldir, topları sayır.",
+  "notes": "Topları kiçik qaba yığın. Salfeti ağıza almırıq. Hər uşaq 10–15 top düzəltsin."
+ },
+ "task2": {
+  "title": "Qış mənzərəsi qur",
+  "sub": "Kartona qar yağdır.",
+  "corner": "snowflake",
+  "cards": [
+   [
+    "evergreen_tree",
+    "Ağaca qar",
+    "Budaqlara top."
+   ],
+   [
+    "house",
+    "Evin damına",
+    "Dam ağ oldu."
+   ],
+   [
+    "polar_bear",
+    "Yerə qar",
+    "Ayıya bağışla."
+   ]
+  ],
+  "teacher": "kartonu paylayır, kiçik sahələrə yapışqan çəkir.",
+  "child": "topları ağaca, dama, yerə yapışdırır, \"çox qar\" deyir.",
+  "notes": "Bacaran uşaq 3 topu üst-üstə yapışdırıb qar adamı düzəltsin. Hazır işləri bir divara asın — böyük \"qış\" alınır."
+ },
+ "game": {
+  "title": "Oyun: \"Qar dənələri\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "snowflake",
+   "polar_bear",
+   "cloud_with_snow",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — qar dənələri, ayı — külək",
+  "steps": [
+   [
+    "\"Qar yağır\"",
+    "Barmaqlarla \"qar\" yağdırıb fırlanırıq."
+   ],
+   [
+    "\"Külək əsdi!\"",
+    "Yüngül qaçırıq."
+   ],
+   [
+    "\"Qar yerə düşdü\"",
+    "Yavaşca çömbəlirik."
+   ]
+  ],
+  "rule": "yavaş fırlanırıq, başımız gicəllənməsin.",
+  "teacher": "\"vıyy\" deyib külək olur, salfet topları havaya atır.",
+  "child": "qar dənəsi kimi fırlanır, qaçır, çömbəlir.",
+  "notes": "Fırlanmanı 2–3 dövrə ilə məhdudlaşdırın. Sonda salfet toplarını birlikdə yığırıq. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qışda qar yağır",
+    "cloud_with_snow"
+   ],
+   [
+    "Salfeti cırıb yumruladıq",
+    "paper_napkin",
+    "white_circle"
+   ],
+   [
+    "Qış mənzərəsi qurduq",
+    "evergreen_tree"
+   ],
+   [
+    "Ağappaq sevindi",
+    "polar_bear"
+   ]
+  ],
+  "question": "Sənin şəklində qar çoxdur, yoxsa az?",
+  "teacher": "işləri sərgiyə asır, hər uşağı adı ilə tərifləyir.",
+  "child": "öz işini göstərir, \"çox qar\" və ya \"az qar\" deyir.",
+  "notes": "Sərgi: \"Ağappağın qışı\". Valideynlərə: gəzintidə qar dənələrinə birlikdə baxsınlar."
+ },
+ "final": {
+  "line1": "Qar yağdı —",
+  "line2": "hər yer ağappaq!",
+  "chant": "\"Ağ salfet, ağ qar, Ağappaq çox şad olar!\"",
+  "hero": "polar_bear",
+  "row": [
+   "snowflake",
+   "paper_napkin",
+   "clapping_hands"
+  ],
+  "notes": "Qütb ayısı Ağappaq deyir: \"Sağ olun! İndi heyvanxanada da qışım var!\""
+ }
+}

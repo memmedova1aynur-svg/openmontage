@@ -1,0 +1,301 @@
+{
+ "n": 54,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "“Yurdumuza bahar gəlir!” (şəkil üzrə müsahibə)",
+ "slug": "e54-yurdumuza-bahar-gelir-sekil-uzre-musahibe-4-5-yas",
+ "cover": {
+  "line1": "Yurdumuza",
+  "line2": "bahar gəlir!",
+  "size": 42,
+  "sub": "Qaranquş Şən Novruz şəkli gətirib!",
+  "icons": [
+   "swallow_bird_45",
+   "semeni_plate",
+   "girl_national_dress",
+   "boy_national_dress"
+  ],
+  "row": [
+   "kosa_hat",
+   "xoncha_tray_45",
+   "pakhlava_45",
+   "spring_blossom_tree"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "swallow_bird_45",
+   "framed_picture",
+   "kosa_hat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şən şəkil gətirir"
+   ],
+   [
+    "Şəkilə baxırıq",
+    "Süfrədə nə var?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Şəkli tamamla",
+    "Novruz xonçası",
+    "Oyun: \"Qapı-qapı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Novruz mövzulu şəkilə baxıb səməni, xonça, paxlava və milli geyimli uşaqları adlandırır; \"Şəkildə ... var\" cümləsini qurur; Novruzun yaz bayramı olduğunu deyir.",
+  "materials": "Novruz şəkli (səməni, xonça, uşaqlar milli geyimdə), oyuncaq qaranquş, kiçik səbət, xonça və şirniyyat şəkilləri, 3 halqa (ev).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Tonqal şəklinə baxanda təhlükəsizlik: od ancaq böyüklərin nəzarəti ilə yandırılır. Şəkillər yüksək keyfiyyətli seçilir."
+ },
+ "motivation": {
+  "title": "Qaranquş Şən şəkil gətirib!",
+  "sub": "Yurdumuza bahar gəlir.",
+  "scene": [
+   "swallow_bird_45",
+   "framed_picture",
+   "semeni_plate"
+  ],
+  "bubble": "Bax, nə gözəl!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şən: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Şəkil",
+    "\"Bu şəkildə bahar var.\""
+   ],
+   [
+    "Baxırıq",
+    "\"Gəlin, birlikdə baxaq!\""
+   ]
+  ],
+  "teacher": "qaranquşu və şəkli göstərir, maraqla danışır.",
+  "child": "şəkilə baxır, gördüyü rəngləri deyir.",
+  "notes": "Müəllim: \"Qaranquşlar yaz gələndə qayıdırlar. Şən deyir: yurdumuza bahar gəlib! Şəkildə nə görürük?\""
+ },
+ "concept": {
+  "title": "Şəkildə nə var?",
+  "sub": "Novruz şəkli.",
+  "visual": [
+   [
+    "semeni_plate",
+    "Səməni"
+   ],
+   [
+    "xoncha_tray_45",
+    "Xonça"
+   ],
+   [
+    "pakhlava_45",
+    "Paxlava"
+   ],
+   [
+    "girl_national_dress",
+    "Milli geyim"
+   ]
+  ],
+  "facts": [
+   "Novruz yaz bayramıdır",
+   "Süfrə şirniyyatla bəzənib"
+  ],
+  "teacher": "şəkli göstərir, hər obyektə işarə edir.",
+  "child": "göstərir, \"Şəkildə ... var\" deyir.",
+  "notes": "Əsas sözlər: SƏMƏNİ, XONÇA, PAXLAVA, NOVRUZ. Soldan sağa baxmağı öyrədin: əvvəl süfrə, sonra uşaqlar."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şəkildə hansı bayramdır?",
+    "semeni_plate"
+   ],
+   [
+    "Süfrədə nə var?",
+    "pakhlava_45"
+   ],
+   [
+    "Uşaqlar nə geyinib?",
+    "girl_national_dress"
+   ],
+   [
+    "Qaranquş nə xəbər verir?",
+    "swallow_bird_45"
+   ]
+  ],
+  "teacher": "sual verir, uşağı şəkil üzrə cavab verməyə yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Novruz. 2) Paxlava, şəkərbura, səməni. 3) Milli geyim. 4) Bahar gəlir."
+ },
+ "more": {
+  "title": "Novruz süfrəsi",
+  "sub": "Süfrədə nələr var?",
+  "cols": [
+   [
+    "semeni_plate",
+    "Səməni",
+    "Yaşıl cücərti."
+   ],
+   [
+    "shakarbura",
+    "Şəkərbura",
+    "Şirin xörək."
+   ],
+   [
+    "pakhlava_45",
+    "Paxlava",
+    "Bayram şirniyyatı."
+   ]
+  ],
+  "teacher": "hər süfrə əşyasını göstərir: \"Bu nədir? Necə dadır?\"",
+  "child": "adlandırır, rəngini və dadını deyir.",
+  "notes": "Uşaq deyir: \"Səməni yaşıldır.\" Şirniyyatın adlarını xorla təkrar edin. Qida əşyalarını şəkildə göstəririk."
+ },
+ "life": {
+  "title": "Novruz əyləncəsi",
+  "sub": "Bayramda kim var?",
+  "items": [
+   [
+    "kosa_hat",
+    "Kosa"
+   ],
+   [
+    "nagara_drum",
+    "Nağara"
+   ],
+   [
+    "girl_national_dress",
+    "Qız"
+   ],
+   [
+    "boy_national_dress",
+    "Oğlan"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayramda nə çalınır, kim gəlir?\"",
+  "child": "adlandırır, nə etdiyini deyir.",
+  "notes": "Uşaq deyir: \"Kosa papaq geyinib.\" Nağara səsini təqlid edirik: dum-dum! Tonqal şəklinə böyüyün nəzarəti ilə baxırıq."
+ },
+ "task1": {
+  "title": "Şəkli tamamla",
+  "sub": "Nə çatmır?",
+  "corner": "swallow_bird_45",
+  "cards": [
+   [
+    "semeni_plate",
+    "Səməni",
+    "Süfrədə yoxdur."
+   ],
+   [
+    "xoncha_tray_45",
+    "Xonça",
+    "Qapıda yoxdur."
+   ],
+   [
+    "spring_blossom_tree",
+    "Ağac",
+    "Çiçəyi yoxdur."
+   ]
+  ],
+  "teacher": "yarımçıq şəkli göstərir: \"Nə çatmır?\"",
+  "child": "çatmayan əşyanı tapıb yerinə qoyur.",
+  "notes": "Uşaq deyir: \"Süfrədə səməni yoxdur.\" Kəsik şəkillər önçədən hazırlanır."
+ },
+ "task2": {
+  "title": "Novruz xonçası",
+  "sub": "Xonçaya nə qoyaq?",
+  "cards": [
+   [
+    "pakhlava_45",
+    "Paxlava",
+    "Xonçaya qoyuruq."
+   ],
+   [
+    "shakarbura",
+    "Şəkərbura",
+    "Xonçaya qoyuruq."
+   ],
+   [
+    "egg",
+    "Yumurta",
+    "Boyayıb qoyuruq."
+   ]
+  ],
+  "teacher": "səbəti göstərir: \"Xonçaya nə qoyaq?\"",
+  "child": "şəkli seçib xonçaya qoyur, adını deyir.",
+  "notes": "Uşaq deyir: \"Xonçaya paxlava qoyuram.\" Şəkillər kiçik səbətə yığılır, əşyalar ağıza alınmır."
+ },
+ "game": {
+  "title": "Oyun: \"Qapı-qapı\"",
+  "sub": "Xonça aparırıq! · 3–4 dəqiqə",
+  "scene": [
+   "xoncha_tray_45",
+   "kosa_hat",
+   "house",
+   "swallow_bird_45"
+  ],
+  "caption": "3 halqa — 3 ev, uşaqlar xonça aparır",
+  "steps": [
+   [
+    "Evə gedirik",
+    "Halqanın yanına gəlirik."
+   ],
+   [
+    "Təbrik edirik",
+    "\"Bayramınız mübarək!\""
+   ],
+   [
+    "Xonça qoyuruq",
+    "Səbətdən şəkil verirk."
+   ]
+  ],
+  "rule": "qaçmırıq, halqanın içinə basmırıq.",
+  "teacher": "qapını \"döyür\", uşaqları qarşılayır.",
+  "child": "xonçanı aparır, təbrik edir.",
+  "notes": "Rollar: ev sahibi və qonaq. Sonda ev sahibi \"Sağ olun, buyurun!\" deyir. Rolları dəyişərək 2–3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yurdumuza bahar gəlir",
+    "spring_blossom_tree",
+    "swallow_bird_45"
+   ],
+   [
+    "Novruz yaz bayramıdır",
+    "semeni_plate"
+   ],
+   [
+    "Süfrədə şirniyyat var",
+    "pakhlava_45",
+    "shakarbura"
+   ],
+   [
+    "Bayramda təbrik edirik",
+    "xoncha_tray_45"
+   ]
+  ],
+  "question": "Sən şəkildə nə gördün?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Şəkildə nələr var? Novruzda nə edirik?\" Şən sağollaşır: \"Sizi baharda yenə görəcəyəm!\""
+ },
+ "final": {
+  "line1": "Bahar",
+  "line2": "yurdumuzdadır!",
+  "chant": "\"Bahar gəldi, səməni göyərdi, Novruz mübarək!\"",
+  "hero": "swallow_bird_45",
+  "row": [
+   "semeni_plate",
+   "xoncha_tray_45",
+   "pakhlava_45"
+  ],
+  "notes": "Şən oxuyur: \"Bahar gəldi, uşaqlar! Novruzunuz mübarək!\""
+ }
+}

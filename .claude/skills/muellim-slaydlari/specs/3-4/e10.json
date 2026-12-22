@@ -1,0 +1,302 @@
+{
+ "n": 10,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Ev heyvanları",
+ "slug": "e10-ev-heyvanlari-3-4-yas",
+ "cover": {
+  "line1": "Ev",
+  "line2": "heyvanları",
+  "size": 48,
+  "sub": "Kuçu Alabaş həyətdəki dostlarını tanıdır!",
+  "icons": [
+   "barn",
+   "dog",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cow",
+   "ewe",
+   "chicken",
+   "cat"
+  ],
+  "deco": "house_with_garden"
+ },
+ "plan": {
+  "icons": [
+   "dog",
+   "light_bulb",
+   "barn",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kuçu Alabaş gəldi"
+   ],
+   [
+    "Ev heyvanları kimlərdir?",
+    "Kim nə verir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Balanı anasına apar",
+    "Tövləni doldur",
+    "Oyun: \"Fermer çağırır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ev heyvanlarını (inək, qoyun, keçi, at, toyuq, it, pişik) və onların balalarını adlandırır; ev heyvanlarının insanın yanında yaşadığını, insanın onlara qulluq etdiyini bilir; heyvanların verdiyi faydanı (süd, yumurta, yun) deyir.",
+  "materials": "oyuncaq it (və ya şəkli), ev heyvanlarının və balalarının şəkilləri, süd, yumurta, yun yumağı (və ya şəkilləri), kağız tövlə (hasar), heyvan maskaları.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Real heyvana toxunduqdan sonra əlləri sabunla yuyuruq. Heyvanın qulağını, quyruğunu çəkmirik. Bu həftə \"Nə üçün dovşanın quyruğu qısadır\" nağılı ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Kuçu Alabaş gəldi!",
+  "sub": "O, həyəti qoruyur.",
+  "scene": [
+   "dog",
+   "barn",
+   "bone"
+  ],
+  "bubble": "Hav-hav! Həyətdə dostlarım çoxdur!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Alabaş: \"Hav-hav, salam!\""
+   ],
+   [
+    "Həyətə baxırıq",
+    "\"Burada kimlər yaşayır?\""
+   ],
+   [
+    "Tanış oluruq",
+    "\"Gəlin, dostlarımla tanış olun!\""
+   ]
+  ],
+  "teacher": "iti göstərir, \"hav-hav\" deyir, tövlənin qapısını açır.",
+  "child": "\"hav-hav\" deyir, tövləyə baxır.",
+  "notes": "Müəllim: \"Alabaş həyəti qoruyur. Onun həyətində başqa heyvanlar da yaşayır. Onlara ev heyvanları deyirik.\""
+ },
+ "concept": {
+  "title": "Ev heyvanları kimlərdir?",
+  "sub": "Onlar insanın yanında yaşayır.",
+  "visual": [
+   [
+    "cow",
+    "İnək"
+   ],
+   [
+    "ewe",
+    "Qoyun"
+   ],
+   [
+    "horse",
+    "At"
+   ],
+   [
+    "chicken",
+    "Toyuq"
+   ]
+  ],
+  "facts": [
+   "İnsan onlara yem verir, qulluq edir",
+   "Onların evi — tövlə, hin, dam"
+  ],
+  "teacher": "şəkli göstərir, heyvanın adını və səsini deyir.",
+  "child": "adını deyir, səsini təqlid edir: \"Mö-ö!\"",
+  "notes": "Əsas sözlər: EV HEYVANI, TÖVLƏ, HİN, QULLUQ. İnək — \"mö\", qoyun — \"mə\", toyuq — \"qıt-qıt\", at — \"i-hi-hi\"."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "dog"
+   ],
+   [
+    "İnək bizə nə verir?",
+    "glass_of_milk"
+   ],
+   [
+    "Toyuq bizə nə verir?",
+    "egg"
+   ],
+   [
+    "Ev heyvanlarına kim qulluq edir?",
+    "man_farmer"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Kuçu Alabaş, it. 2) Süd verir. 3) Yumurta verir. 4) İnsan: ana, baba, fermer."
+ },
+ "more": {
+  "title": "Kim nə verir?",
+  "sub": "Ev heyvanları faydalıdır.",
+  "cols": [
+   [
+    "cow",
+    "İnək",
+    "Süd verir."
+   ],
+   [
+    "chicken",
+    "Toyuq",
+    "Yumurta verir."
+   ],
+   [
+    "ewe",
+    "Qoyun",
+    "Yun verir."
+   ]
+  ],
+  "teacher": "heyvanın yanına məhsulu qoyur: \"İnək — süd.\"",
+  "child": "məhsulu adlandırır, cümlə qurur.",
+  "notes": "Uşaq yun yumağına toxunur: \"Yumşaqdır.\" Müəllim: \"Yundan isti corab, şərf toxuyurlar.\""
+ },
+ "life": {
+  "title": "Analar və balalar",
+  "sub": "Hər ananın balası var.",
+  "items": [
+   [
+    "calf",
+    "Buzov"
+   ],
+   [
+    "baby_chick",
+    "Cücə"
+   ],
+   [
+    "goat_kids",
+    "Çəpiş"
+   ],
+   [
+    "hatching_chick",
+    "Cücə yumurtadan çıxır"
+   ]
+  ],
+  "teacher": "bala şəkillərini göstərir: \"İnəyin balası — buzov.\"",
+  "child": "balanı adlandırır, kimin balası olduğunu deyir.",
+  "notes": "Müqayisə: ana böyükdür, bala kiçikdir. Uşaq cümlə qurur: \"Toyuğun balası cücədir.\""
+ },
+ "task1": {
+  "title": "Balanı anasına apar",
+  "sub": "Bala anasını axtarır.",
+  "corner": "barn",
+  "cards": [
+   [
+    "calf",
+    "Buzov",
+    "İnəyin yanına."
+   ],
+   [
+    "baby_chick",
+    "Cücə",
+    "Toyuğun yanına."
+   ],
+   [
+    "goat_kids",
+    "Çəpiş",
+    "Keçinin yanına."
+   ]
+  ],
+  "teacher": "ana heyvan şəkillərini taxtaya asır, balaları paylayır.",
+  "child": "balanı anasının yanına qoyur, səsini təqlid edir.",
+  "notes": "Uşaq deyir: \"Buzov, anan burdadır!\" Hər uşaq bir balanı aparır. Səhv olanda müəllim səslə ipucu verir."
+ },
+ "task2": {
+  "title": "Tövləni doldur",
+  "sub": "Hər heyvan öz yerində.",
+  "cards": [
+   [
+    "barn",
+    "Tövlə",
+    "İnək, at."
+   ],
+   [
+    "chicken_coop",
+    "Hin",
+    "Toyuq, cücə."
+   ],
+   [
+    "house",
+    "Dam",
+    "İt."
+   ]
+  ],
+  "teacher": "üç \"ev\" şəkli qoyur, heyvan şəkillərini paylayır.",
+  "child": "heyvanı evinə qoyur: \"Toyuq hində yaşayır.\"",
+  "notes": "Birlikdə sayırıq: \"Hində neçə toyuq var?\" (1–3). Tərbiyəvi an: heyvanlara su, yem veririk."
+ },
+ "game": {
+  "title": "Oyun: \"Fermer çağırır\"",
+  "sub": "Səsini eşit, gəl! · 3–4 dəqiqə",
+  "scene": [
+   "dog",
+   "chicken",
+   "baby_chick",
+   "barn"
+  ],
+  "caption": "Uşaqlar — ev heyvanları, müəllim — fermer",
+  "steps": [
+   [
+    "Maska seç",
+    "İnək, qoyun, toyuq."
+   ],
+   [
+    "Fermer çağırır",
+    "\"İnəklər, gəlin!\""
+   ],
+   [
+    "Səs ver, gəl",
+    "\"Mö-ö!\" deyib gəlirik."
+   ]
+  ],
+  "rule": "adımızı eşidəndə gəlirik, itələşmirik.",
+  "teacher": "heyvanları bir-bir çağırır, tövləyə \"aparır\".",
+  "child": "öz heyvanının səsini çıxarır, tövləyə gəlir.",
+  "notes": "Oyunu 2–3 dəfə, maskaları dəyişərək oynayın. Maskalar gözü örtmür, uşaq yolu görür."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İnək, qoyun, at, toyuq",
+    "cow",
+    "chicken"
+   ],
+   [
+    "Süd, yumurta, yun",
+    "glass_of_milk",
+    "egg"
+   ],
+   [
+    "Analar və balalar",
+    "calf",
+    "baby_chick"
+   ],
+   [
+    "Heyvanlara qulluq edirik",
+    "man_farmer"
+   ]
+  ],
+  "question": "Hansı ev heyvanını sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "heyvanı adlandırır, səsini çıxarır.",
+  "notes": "Refleksiya: \"İnəyin balası kimdir? Toyuq nə verir? Ev heyvanları harada yaşayır?\" Kənddə nənə-babası olan uşaqlar heyvanlar haqqında danışsın."
+ },
+ "final": {
+  "line1": "Ev heyvanları —",
+  "line2": "dostlarımız!",
+  "chant": "\"Mö-ö inək, mə-ə qoyun, qıt-qıt toyuq, hav-hav Alabaş!\"",
+  "hero": "dog",
+  "row": [
+   "cow",
+   "baby_chick",
+   "clapping_hands"
+  ],
+  "notes": "Alabaş hər uşağa heyvan şəkilli kart verir: \"Dostlarımı unutmayın!\""
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "azerbaijan_flag": {
+  "desc": "flag of Azerbaijan on a small pole: blue, red, green horizontal stripes with white crescent and eight-pointed star",
+  "used": [
+   "e07",
+   "e17"
+  ]
+ },
+ "bush": {
+  "desc": "round green leafy bush (shrub) with several thin stems",
+  "used": [
+   "e22"
+  ]
+ },
+ "maiden_tower": {
+  "desc": "Maiden Tower of Baku, ancient round stone tower, simple illustration",
+  "used": [
+   "e08"
+  ]
+ },
+ "paper_napkin": {
+  "desc": "folded white paper napkin",
+  "used": [
+   "e11"
+  ]
+ },
+ "people_holding_hands": {
+  "desc": "adult and small child holding hands",
+  "used": [
+   "e32"
+  ]
+ },
+ "pomegranate": {
+  "desc": "ripe red pomegranate fruit, whole, with small crown on top",
+  "used": [
+   "e07",
+   "e15"
+  ]
+ },
+ "quince": {
+  "desc": "ripe yellow quince fruit with a leaf",
+  "used": [
+   "e15"
+  ]
+ },
+ "sparrow": {
+  "desc": "small brown house sparrow bird",
+  "used": [
+   "e33",
+   "e34"
+  ]
+ },
+ "zebra_crossing": {
+  "desc": "pedestrian zebra crossing, white stripes on a gray road",
+  "used": [
+   "e32"
+  ]
+ }
+}

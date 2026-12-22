@@ -1,0 +1,302 @@
+{
+ "n": 8,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Xəzərdə üzən qayıq\" (kəsib-yapışdırma)",
+ "slug": "t08-xezerde-uzen-qayiq-kesib-yapisdirma-3-4-yas",
+ "cover": {
+  "line1": "Xəzərdə",
+  "line2": "üzən qayıq",
+  "size": 44,
+  "sub": "Delfin Mavi dostlarını qayıqda gəzdirmək istəyir!",
+  "icons": [
+   "dolphin",
+   "sailboat",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "triangle_shape",
+   "water_wave",
+   "colored_paper",
+   "glue_stick"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dolphin",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Delfin qayıq axtarır"
+   ],
+   [
+    "Qayıq necədir?",
+    "Necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dalğaları kəs",
+    "Qayıq yapışdır",
+    "Oyun: \"Külək və qayıqlar\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hazır formalardan (gövdə, yelkən) qayıq düzəldir; mavi zolaqları (dalğa) qayçı ilə kəsir; formaları düzgün yerləşdirir (yelkən yuxarıda); \"qayıq\", \"yelkən\", \"dalğa\" sözlərini işlədir.",
+  "materials": "qəhvəyi kağızdan qayıq gövdəsi (trapes), ağ və rəngli üçbucaqlar (yelkən), mavi kağız zolaqları, açıq mavi karton fon, yapışqan qələm, küt uclu qayçı, salfet; oyuncaq delfin.",
+  "notes": "Həftənin mövzusu: «Mənim Vətənim Azərbaycandır / Mənim şəhərim». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Gövdə və yelkəni müəllim əvvəlcədən kəsir. Uşaq mavi enli zolağı 2–3 qısa hissəyə kəsir (dalğalar). Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Delfin qayıq axtarır",
+  "sub": "Dənizdə dalğalar oynayır.",
+  "scene": [
+   "dolphin",
+   "water_wave",
+   "sailboat"
+  ],
+  "bubble": "Salam, balalar! Mən Delfin Maviyəm. Xəzərdə yaşayıram. Dostlarımı gəzdirmək üçün qayıq lazımdır! Düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Əllə \"dalğa\" edirik."
+   ],
+   [
+    "Dəniz səsi",
+    "Şşş-şşş deyirik."
+   ],
+   [
+    "Qayıq düzəldək",
+    "Formalara baxırıq."
+   ]
+  ],
+  "teacher": "delfini göstərir, dəniz səsini təqlid edir.",
+  "child": "\"şşş\" deyir, əllə dalğa edir.",
+  "notes": "Müəllim: \"Ötən dərsdə kublardan gəmi tikdik. Bu gün kağızdan yelkənli qayıq!\""
+ },
+ "concept": {
+  "title": "Qayıq necədir?",
+  "sub": "Gövdə, yelkən, dalğa.",
+  "visual": [
+   [
+    "sailboat",
+    "Qayıq"
+   ],
+   [
+    "brown_square",
+    "Gövdə"
+   ],
+   [
+    "triangle_shape",
+    "Yelkən — üçbucaq"
+   ],
+   [
+    "water_wave",
+    "Dalğa"
+   ]
+  ],
+  "facts": [
+   "Külək yelkəni itələyir",
+   "Qayıq dalğada üzür"
+  ],
+  "teacher": "qayıq şəklində hissələri göstərir.",
+  "child": "yelkəni göstərir, \"üçbucaq\" deyir.",
+  "notes": "Əsas sözlər: QAYIQ, YELKƏN, DALĞA, ÜZÜR, ÜÇBUCAQ. Yelkəni üfürüb külək hərəkətini göstərin.",
+  "corner": "sailboat"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "sailboat"
+   ],
+   [
+    "Yelkən hansı formadır?",
+    "triangle_shape"
+   ],
+   [
+    "Qayığı nə itələyir?",
+    "wind_face"
+   ],
+   [
+    "Kim qayıq istəyir?",
+    "dolphin"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Qayıq. 2) Üçbucaq. 3) Külək. 4) Delfin Mavi."
+ },
+ "more": {
+  "title": "Necə düzəldirik?",
+  "sub": "Dalğa → gövdə → yelkən.",
+  "cols": [
+   [
+    "scissors",
+    "1. Dalğa kəs",
+    "Mavi zolaq — çıq-çıq."
+   ],
+   [
+    "brown_square",
+    "2. Gövdə",
+    "Dalğanın üstünə."
+   ],
+   [
+    "triangle_shape",
+    "3. Yelkən",
+    "Gövdənin üstünə."
+   ]
+  ],
+  "teacher": "addım-addım nümunə düzəldir.",
+  "child": "ardıcıllığı təkrar edir: \"dalğa, gövdə, yelkən\".",
+  "notes": "Əvvəl formaları yapışdırmadan düzürük, düz olanda yapışdırırıq."
+ },
+ "life": {
+  "title": "Xəzər dənizində nə var?",
+  "sub": "Dəniz dünyası.",
+  "items": [
+   [
+    "dolphin",
+    "Delfin"
+   ],
+   [
+    "fish",
+    "Balıq"
+   ],
+   [
+    "seal",
+    "Suiti"
+   ],
+   [
+    "passenger_ship",
+    "Gəmi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Xəzərdə suiti yaşayır.\"",
+  "child": "adlarını təkrar edir.",
+  "notes": "Xəzər suitisi yalnız Xəzər dənizində yaşayır — uşaqlara maraqlı faktdır."
+ },
+ "task1": {
+  "title": "Dalğaları kəs",
+  "sub": "Mavi zolaq — qısa hissələr.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı",
+    "Ucu aşağı."
+   ],
+   [
+    "colored_paper",
+    "Kəs",
+    "Çıq — bir dalğa."
+   ],
+   [
+    "water_wave",
+    "Dalğalar",
+    "Bir, iki, üç."
+   ]
+  ],
+  "teacher": "zolağı kəsməyi göstərir, uşağın əlini yönəldir.",
+  "child": "zolağı 2–3 hissəyə kəsir, sayır.",
+  "notes": "Kəsiyin yerini qələmlə xətt çəkib göstərin. Qayçını işdən sonra qutuya qoyuruq."
+ },
+ "task2": {
+  "title": "Qayıq yapışdır",
+  "sub": "Delfin üçün qayıq.",
+  "cards": [
+   [
+    "water_wave",
+    "Dalğalar",
+    "Aşağıya."
+   ],
+   [
+    "sailboat",
+    "Qayıq",
+    "Gövdə + yelkən."
+   ],
+   [
+    "dolphin",
+    "Delfinə ver",
+    "Qayıq hazırdır!"
+   ]
+  ],
+  "teacher": "formaları paylayır, köməyə ehtiyacı olanlara yaxınlaşır.",
+  "child": "dalğaları, gövdəni, yelkəni ardıcıl yapışdırır.",
+  "notes": "Kim istəsə, sarı dairədən günəş yapışdırır. Yelkənin rəngini uşaq özü seçir."
+ },
+ "game": {
+  "title": "Oyun: \"Külək və qayıqlar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "dolphin",
+   "sailboat",
+   "wind_face",
+   "water_wave"
+  ],
+  "caption": "Uşaqlar — qayıqlar, müəllim — külək",
+  "steps": [
+   [
+    "\"Külək yavaş əsir\"",
+    "Yavaş-yavaş gəzirik."
+   ],
+   [
+    "\"Külək bərk əsir!\"",
+    "Bir az tez gəzirik."
+   ],
+   [
+    "\"Külək dayandı\"",
+    "Dayanıb \"lövbər\" salırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, toxunmuruq.",
+  "teacher": "\"fuu\" deyib külək olur, sürəti dəyişir.",
+  "child": "sürəti dəyişərək \"üzür\", dayanır.",
+  "notes": "Yavaş və bərk küləyi səslə göstərin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qayığın yelkəni üçbucaqdır",
+    "triangle_shape"
+   ],
+   [
+    "Dalğaları qayçı ilə kəsdik",
+    "scissors"
+   ],
+   [
+    "Qayıq dalğada üzür",
+    "sailboat",
+    "water_wave"
+   ],
+   [
+    "Delfin dostlarını gəzdirdi",
+    "dolphin"
+   ]
+  ],
+  "question": "Sənin yelkənin hansı rəngdədir?",
+  "teacher": "işləri \"Xəzər\" adlı sərgiyə yığır.",
+  "child": "qayığını göstərir, hissələri adlandırır.",
+  "notes": "Valideynlərə: dəniz kənarında qayıqlara birlikdə baxsınlar."
+ },
+ "final": {
+  "line1": "Yelkən açdı —",
+  "line2": "qayıq üzür!",
+  "chant": "\"Dalğa, dalğa, şşş-şşş, qayıq üzür — xoş-xoş!\"",
+  "hero": "sailboat",
+  "row": [
+   "dolphin",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Delfin Mavi: \"Sağ olun! Dostlarımı qayıqda gəzdirəcəyəm!\""
+ }
+}

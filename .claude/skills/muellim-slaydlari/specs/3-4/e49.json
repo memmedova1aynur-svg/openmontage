@@ -1,0 +1,300 @@
+{
+ "n": 49,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Anamı çox sevirəm\"",
+ "slug": "e49-anami-cox-sevirem-3-4-yas",
+ "cover": {
+  "line1": "Anamı",
+  "line2": "çox sevirəm",
+  "size": 46,
+  "sub": "Balina balası Fışqırıq anasına sürpriz hazırlayır!",
+  "icons": [
+   "spouting_whale",
+   "woman",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "bouquet",
+   "red_heart",
+   "tulip",
+   "wrapped_gift"
+  ],
+  "deco": "two_hearts"
+ },
+ "plan": {
+  "icons": [
+   "spouting_whale",
+   "light_bulb",
+   "bouquet",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Fışqırığın sirri"
+   ],
+   [
+    "Anam necədir?",
+    "Anam nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Anama xoş sözlər",
+    "Anama gül dəstəsi",
+    "Oyun: \"Anam deyir...\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq anasının adını deyir, onu 2–3 sözlə təsvir edir (mehriban, gözəl, qayğıkeş); ananın evdə gördüyü işləri adlandırır; anaya xoş söz deməyi və kömək etməyi öyrənir; 8 Mart bayramını bilir.",
+  "materials": "oyuncaq balina (balası ilə), ana və uşaq şəkilləri, kağız güllər (lalə, qızılgül, çəhrayı çiçək), lent, ürək kartları, ana ilə uşağın şəkilləri olan albom.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Anası ilə yaşamayan uşaq olarsa, \"anam və ya nənəm\" deyin — heç kəs özünü kənar hiss etməsin. Bu həftə \"Anamı incitmirəm\" şeirini oxuyuruq."
+ },
+ "motivation": {
+  "title": "Fışqırığın sirri",
+  "sub": "Anası üçün nə hazırlasın?",
+  "scene": [
+   "spouting_whale",
+   "wrapped_gift",
+   "sparkles"
+  ],
+  "bubble": "Anam üçün sürpriz istəyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Fışqırıq: \"Salam, dostlar!\""
+   ],
+   [
+    "Sirri eşidirik",
+    "\"Tezliklə 8 Martdır!\""
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, birlikdə fikirləşək!\""
+   ]
+  ],
+  "teacher": "balinanı göstərir, balanın anasının yanında üzdüyünü göstərir.",
+  "child": "salamlaşır, sürpriz üçün fikir deyir.",
+  "notes": "Müəllim: \"Balina ana balasını heç tək qoymur, onunla yan-yana üzür. Fışqırıq anasını çox sevir. 8 Mart — analar bayramıdır. Fışqırığa kömək edək?\""
+ },
+ "concept": {
+  "title": "Anam necədir?",
+  "sub": "Anam haqqında gözəl sözlər.",
+  "visual": [
+   [
+    "woman",
+    "Anam"
+   ],
+   [
+    "smiling_face_with_smiling_eyes",
+    "Mehriban"
+   ],
+   [
+    "people_hugging",
+    "Qayğıkeş"
+   ],
+   [
+    "red_heart",
+    "Sevimli"
+   ]
+  ],
+  "facts": [
+   "Hər uşağın anası var",
+   "Ana balasını çox sevir"
+  ],
+  "teacher": "sözü deyir, şəkli göstərir: \"Mənim anam mehribandır.\"",
+  "child": "cümləni təkrar edir: \"Mənim anam gözəldir.\"",
+  "notes": "Əsas sözlər: ANA, MEHRİBAN, GÖZƏL, QAYĞIKEŞ. Hər uşaq anasının adını deyir: \"Mənim anamın adı ... -dır.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Fışqırıq kimdir?",
+    "spouting_whale"
+   ],
+   [
+    "Anan necədir?",
+    "woman"
+   ],
+   [
+    "8 Martda anaya nə veririk?",
+    "bouquet"
+   ],
+   [
+    "Anan səni necə əzizləyir?",
+    "people_hugging"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir: \"Anam mehribandır.\"",
+  "notes": "Cavablar: 1) Balina balası. 2) Mehriban, gözəl. 3) Gül, hədiyyə, xoş söz. 4) Qucaqlayır, öpür. Uşaqları cavabda \"mənim anam\" deməyə həvəsləndirin."
+ },
+ "more": {
+  "title": "Anam nə edir?",
+  "sub": "Anam çox çalışır.",
+  "cols": [
+   [
+    "cooking",
+    "Yemək bişirir",
+    "Dadlı, isti."
+   ],
+   [
+    "open_book",
+    "Nağıl oxuyur",
+    "Yatmazdan əvvəl."
+   ],
+   [
+    "broom",
+    "Evi təmizləyir",
+    "Səliqəli olsun."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Anan evdə nə edir?\"",
+  "child": "anasının işini deyir, hərəkətlə göstərir.",
+  "notes": "Söz + jest: bişirir — qaşıqla qarışdırırıq; oxuyur — əlləri kitab kimi açırıq; təmizləyir — süpürürük. Müəllim: \"Ana yorulur — biz kömək edirik.\""
+ },
+ "life": {
+  "title": "Anamın köməkçisiyəm",
+  "sub": "Mən də bacarıram.",
+  "items": [
+   [
+    "teddy_bear",
+    "Oyuncaqları yığıram"
+   ],
+   [
+    "spoon",
+    "Süfrəyə qaşıq qoyuram"
+   ],
+   [
+    "potted_plant",
+    "Gülü sulayıram"
+   ],
+   [
+    "shushing_face",
+    "Anam yatanda sakit oluram"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Sən anana necə kömək edirsən?\"",
+  "child": "köməyini deyir: \"Mən oyuncaqları yığıram.\"",
+  "notes": "Şeirlə əlaqə: anamı incitmirəm — sözünə qulaq asıram, şıltaqlıq etmirəm. Hər uşaq bir cümlə deyir."
+ },
+ "task1": {
+  "title": "Anama xoş sözlər",
+  "sub": "Ürəkdən deyək.",
+  "corner": "spouting_whale",
+  "cards": [
+   [
+    "red_heart",
+    "\"Səni sevirəm!\"",
+    "Qucaqlayıb deyirik."
+   ],
+   [
+    "folded_hands",
+    "\"Sağ ol, anacan!\"",
+    "Yemək üçün, nağıl üçün."
+   ],
+   [
+    "sun_with_face",
+    "\"Sən mənim günəşimsən!\"",
+    "Gülümsəyərək."
+   ]
+  ],
+  "teacher": "ürək kartını uşağa verir, xoş sözü birlikdə deyirlər.",
+  "child": "ürəyi tutub anasına deyəcəyi sözü deyir.",
+  "notes": "Hər uşaq bir xoş söz seçir və ya özü fikirləşir. Ürək kartlarını evə aparıb anasına verəcək."
+ },
+ "task2": {
+  "title": "Anama gül dəstəsi",
+  "sub": "Fışqırıqla birlikdə yığaq.",
+  "cards": [
+   [
+    "tulip",
+    "Lalə",
+    "Birinci gül."
+   ],
+   [
+    "rose",
+    "Qızılgül",
+    "İkinci gül."
+   ],
+   [
+    "blossom",
+    "Çəhrayı çiçək",
+    "Üçüncü gül."
+   ]
+  ],
+  "teacher": "kağız gülləri göstərir: \"Dəstəyə üç gül qoyaq. Say!\"",
+  "child": "gülü seçir, adını deyir, sayır: 1, 2, 3.",
+  "notes": "Sonda dəstəni lentlə bağlayırıq — Fışqırıq anasına verir. Rəsm məşğələsində hər uşaq öz anası üçün gül dəstəsi çəkəcək."
+ },
+ "game": {
+  "title": "Oyun: \"Anam deyir...\"",
+  "sub": "Diqqətlə qulaq as! · 4 dəqiqə",
+  "scene": [
+   "spouting_whale",
+   "woman",
+   "ear",
+   "clapping_hands"
+  ],
+  "caption": "\"Anam deyir\" eşitsən — et, eşitməsən — dur",
+  "steps": [
+   [
+    "Qulaq as",
+    "\"Anam deyir: əl çal!\""
+   ],
+   [
+    "Et",
+    "Hamı əl çalır."
+   ],
+   [
+    "Diqqət!",
+    "\"Hoppan!\" — \"anam deyir\" yoxdur — hoppanmırıq."
+   ]
+  ],
+  "rule": "yalnız \"anam deyir\" sözündən sonra edirik.",
+  "teacher": "əmrləri deyir, bəzən \"anam deyir\" sözünü buraxır.",
+  "child": "diqqətlə dinləyir, əmri yerinə yetirir və ya dayanır.",
+  "notes": "Əmrlər: əl çal, anana öpüş göndər, qucaqla özünü, ayaqla döy, gülümsə. Yerində edilir. Səhv edən gülür, oyun davam edir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Anam mehriban və gözəldir",
+    "woman",
+    "red_heart"
+   ],
+   [
+    "Anam çox çalışır",
+    "cooking"
+   ],
+   [
+    "Anama kömək edirəm",
+    "teddy_bear"
+   ],
+   [
+    "8 Martda gül veririk",
+    "bouquet"
+   ]
+  ],
+  "question": "Bu gün evdə anana nə deyəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "anasına deyəcəyi xoş sözü deyir.",
+  "notes": "Refleksiya: \"Anan necədir? Ona necə kömək edirsən?\" Valideynlərə: uşaq evdə ürək kartını verib xoş söz deyəcək."
+ },
+ "final": {
+  "line1": "Anacan,",
+  "line2": "səni sevirəm!",
+  "chant": "\"Anam gözəl, anam mehriban, anam — mənim günəşim!\"",
+  "hero": "spouting_whale",
+  "row": [
+   "bouquet",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Fışqırıq gül dəstəsini anasına verir, ana onu qucaqlayır. Uşaqlar da öz analarını qucaqlamağa söz verir."
+ }
+}

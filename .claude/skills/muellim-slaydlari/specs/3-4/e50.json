@@ -1,0 +1,300 @@
+{
+ "n": 50,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Polis bizim dostumuzdur\" (yol polisi oyunu)",
+ "slug": "e50-polis-bizim-dostumuzdur-3-4-yas",
+ "cover": {
+  "line1": "Polis bizim",
+  "line2": "dostumuzdur",
+  "size": 44,
+  "sub": "Qorilla Nizamlı polisə köməkçi olmaq istəyir!",
+  "icons": [
+   "police_officer",
+   "gorilla",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "police_car",
+   "whistle",
+   "zebra_crossing",
+   "automobile"
+  ],
+  "deco": "glowing_star"
+ },
+ "plan": {
+  "icons": [
+   "gorilla",
+   "light_bulb",
+   "police_officer",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Nizamlının arzusu"
+   ],
+   [
+    "Polis kimdir?",
+    "Polisin işarələri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "İtəndə nə edirik?",
+    "Polisə kömək",
+    "Oyun: \"Polisin işarəsi\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq polisin, yol polisinin işini bilir: yolda nizam yaradır, insanlara kömək edir; polisin fitinə və işarəsinə əməl etməyi öyrənir; itəndə polisə müraciət edib adını deməyi bilir.",
+  "materials": "oyuncaq qorilla, svetofor şəkli, polis papağı, oyuncaq fit, ağ-qara zolaqlı çubuq, polis maşını oyuncağı, \"sükan\" kartları, ağ zolaqlar (\"zebra\" keçid).",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Oyunda \"maşınlar\" qaçmır, yeriyir — toqquşmamaq üçün. Fiti yalnız rol alan uşaq çalır, qulağa yaxın çalmırıq."
+ },
+ "motivation": {
+  "title": "Nizamlının arzusu",
+  "sub": "Polisin köməkçisi olmaq istəyir.",
+  "scene": [
+   "gorilla",
+   "police_officer",
+   "sparkles"
+  ],
+  "bubble": "Mən də polisə kömək edə bilərəm?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Nizamlı: \"Salam, piyadalar!\""
+   ],
+   [
+    "Qonaq gəlir",
+    "Polis papağı, fit."
+   ],
+   [
+    "Tanış oluruq",
+    "\"Bu, yol polisidir!\""
+   ]
+  ],
+  "teacher": "qorillanı göstərir, polis papağını taxır, fiti göstərir.",
+  "child": "salamlaşır, papağa, fitə baxır, \"polis\" deyir.",
+  "notes": "Müəllim: \"Nizamlı çox güclüdür, amma yolda nə edəcəyini bilmir. Yolda kim kömək edir? Yol polisi! O, bizim dostumuzdur. Gəlin, Nizamlı ilə birlikdə öyrənək.\""
+ },
+ "concept": {
+  "title": "Polis kimdir?",
+  "sub": "Polis insanları qoruyur.",
+  "visual": [
+   [
+    "police_officer",
+    "Polis"
+   ],
+   [
+    "police_car",
+    "Polis maşını"
+   ],
+   [
+    "whistle",
+    "Fit"
+   ],
+   [
+    "zebra_crossing",
+    "Piyada keçidi"
+   ]
+  ],
+  "facts": [
+   "Polis nizam yaradır, köməyə gəlir",
+   "Yol polisi maşınları və piyadaları idarə edir"
+  ],
+  "teacher": "şəkilləri göstərir, adı aydın deyir.",
+  "child": "adı təkrar edir, polis maşınının səsini çıxarır: \"Viu-viu!\"",
+  "notes": "Əsas sözlər: POLİS, YOL POLİSİ, FİT, ÇUBUQ, PİYADA. Polis forma geyinir — onu formasından tanıyırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "police_officer"
+   ],
+   [
+    "Polis nə ilə səs verir?",
+    "whistle"
+   ],
+   [
+    "Polis maşını necə səslənir?",
+    "police_car"
+   ],
+   [
+    "Biz yolu harada keçirik?",
+    "zebra_crossing"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–4 sözlə cavab verir: \"Polis fit çalır.\"",
+  "notes": "Cavablar: 1) Polis (yol polisi). 2) Fitlə. 3) \"Viu-viu!\" 4) Piyada keçidində, \"zebra\"da."
+ },
+ "more": {
+  "title": "Polisin işarələri",
+  "sub": "Polisə baxırıq, qulaq asırıq.",
+  "cols": [
+   [
+    "whistle",
+    "Fit",
+    "Fit çaldı — dayanırıq."
+   ],
+   [
+    "raised_hand",
+    "Əl qalxdı",
+    "Dur, gözlə!"
+   ],
+   [
+    "right_arrow",
+    "Çubuq yana",
+    "Keçmək olar."
+   ]
+  ],
+  "teacher": "çubuqla, əllə işarəni göstərir, mənasını deyir.",
+  "child": "işarəyə görə dayanır və ya yerində addımlayır.",
+  "notes": "Polisin işarəsi svetofordan da vacibdir. Uşaqlar işarəni böyüklə birlikdə izləyir. Hər işarəni 2–3 dəfə məşq edirik."
+ },
+ "life": {
+  "title": "Polis daha harada kömək edir?",
+  "sub": "Polis həmişə yanımızdadır.",
+  "items": [
+   [
+    "children_crossing",
+    "Uşaqları keçirir"
+   ],
+   [
+    "child",
+    "İtən uşağa kömək edir"
+   ],
+   [
+    "automobile",
+    "Maşınları dayandırır"
+   ],
+   [
+    "backhand_index_pointing_right",
+    "Yol göstərir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Polis uşağı yoldan keçirir.\"",
+  "child": "şəkil haqqında bir cümlə deyir.",
+  "notes": "Polisdən qorxmuruq — o, dostdur. Polisə \"Salam!\", \"Sağ olun!\" deyirik."
+ },
+ "task1": {
+  "title": "İtəndə nə edirik?",
+  "sub": "Üç addım.",
+  "corner": "police_officer",
+  "cards": [
+   [
+    "person_standing",
+    "Dur",
+    "Qaçma, yerində qal."
+   ],
+   [
+    "police_officer",
+    "Polisi tap",
+    "Formalı adamı."
+   ],
+   [
+    "speech_balloon",
+    "Adını de",
+    "\"Mən Aytənəm. Anamın adı ...\""
+   ]
+  ],
+  "teacher": "vəziyyəti danışır: \"Nizamlı parkda anasını itirdi. Nə etməlidir?\"",
+  "child": "addımları deyir, öz adını və anasının adını deyir.",
+  "notes": "Hər uşaq tam adını deyir. Valideynin adını bilməyənlərə ev tapşırığı: valideynin adını öyrənmək. Yad adamla heç yerə getmirik."
+ },
+ "task2": {
+  "title": "Polisə kömək",
+  "sub": "Biz nizamlı piyadayıq.",
+  "cards": [
+   [
+    "people_holding_hands",
+    "Əl-ələ",
+    "Böyüklə gedirik."
+   ],
+   [
+    "zebra_crossing",
+    "Zebradan keçirik",
+    "Başqa yerdən yox."
+   ],
+   [
+    "ear",
+    "Qulaq asırıq",
+    "Fiti eşidirik."
+   ]
+  ],
+  "teacher": "yerə ağ zolaqlar düzür, uşaqları cüt-cüt keçirir.",
+  "child": "əl-ələ tutub zolaqlardan keçir, fitə qulaq asır.",
+  "notes": "Hər cüt bir dəfə keçir. Müəllim fit çalanda dayanırlar. Bu, növbəti həftə \"Mən yolu ehtiyatla keçirəm\" mövzusuna hazırlıqdır."
+ },
+ "game": {
+  "title": "Oyun: \"Polisin işarəsi\"",
+  "sub": "Polis idarə edir · 4 dəqiqə",
+  "scene": [
+   "police_officer",
+   "whistle",
+   "automobile",
+   "zebra_crossing"
+  ],
+  "caption": "Bir uşaq — polis, qalanlar — maşınlar və piyadalar",
+  "steps": [
+   [
+    "Rolları alırıq",
+    "Polis papaq taxır, maşınlar sükan."
+   ],
+   [
+    "Polis işarə verir",
+    "Çubuq yuxarı — maşınlar dayanır."
+   ],
+   [
+    "Piyadalar keçir",
+    "Zebradan, əl-ələ."
+   ]
+  ],
+  "rule": "maşınlar yeriyir, qaçmır; polisin işarəsinə əməl edirik.",
+  "teacher": "əvvəl özü polis olur, sonra rolu uşaqlara verir.",
+  "child": "maşın kimi \"sürür\", işarədə dayanır, piyada kimi keçir.",
+  "notes": "Rolları 3 dəfə dəyişin. Sonda polis \"maşınlara\" və \"piyadalara\" təşəkkür edir. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Polis bizim dostumuzdur",
+    "police_officer",
+    "red_heart"
+   ],
+   [
+    "Fit çalanda dayanırıq",
+    "whistle"
+   ],
+   [
+    "İtəndə polisə adımızı deyirik",
+    "speech_balloon"
+   ],
+   [
+    "Yolu zebradan keçirik",
+    "zebra_crossing"
+   ]
+  ],
+  "question": "Polisə nə demək istərdin?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "deyir: \"Sağ olun, polis əmi!\"",
+  "notes": "Refleksiya: \"Polis nə edir? (kömək edir, yolu idarə edir) İtəndə nə edirik? (dururuq, polisə adımızı deyirik)\""
+ },
+ "final": {
+  "line1": "Polis —",
+  "line2": "bizim dostumuz!",
+  "chant": "\"Fit çaldı — dayan, çubuq yana — keç, polisə — sağ ol!\"",
+  "hero": "police_officer",
+  "row": [
+   "gorilla",
+   "police_car",
+   "clapping_hands"
+  ],
+  "notes": "Nizamlı və polis uşaqlara \"Ən nizamlı piyada\" ulduzu verir."
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "n": 64,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Turp nağılı. Turp\" (kəsib-yapışdırma)",
+ "slug": "t64-turp-nagili-turp-kesib-3-4-yas",
+ "cover": {
+  "line1": "Turp",
+  "line2": "nağılı",
+  "size": 46,
+  "sub": "Nənə turpu çıxarmağa kömək çağırır!",
+  "icons": [
+   "old_woman",
+   "radish",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "colored_paper",
+   "scissors",
+   "glue_stick",
+   "old_man"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "old_woman",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Nənənin xahişi"
+   ],
+   [
+    "Kim kömək etdi?",
+    "Turpu necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Künc kəs",
+    "Turp yapışdır",
+    "Oyun: \"Turpu dartaq\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq \"Turp\" nağılının qəhrəmanlarını ardıcıl sadalayır; kvadratın 4 küncünü kəsib dəyirmi (turp) alır; yaşıl zolağı 3 hissəyə kəsib yarpaq düzəldir; turpu və yarpaqları yapışdırır; \"birlikdə güclüyük\" fikrini deyir.",
+  "materials": "mavi və ya açıq yaşıl vərəqlər (altda qəhvəyi torpaq zolağı), çəhrayı və ağ kvadratlar (künc kəsmə xətləri çəkilmiş), yaşıl kağız zolaqlar, uşaq qayçısı (küt uclu), yapışqan qələm, salfet, yağlı parça; nağıl qəhrəmanlarının şəkilləri (baba, nənə, nəvə, it, pişik, siçan).",
+  "notes": "Həftənin mövzusu: «Tərəvəzlər / \"Dadından tanı\"». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Künc kəsmək: kvadratın küncünü bir kiçik kəsimlə \"yumrulayırıq\" — 4 künc, 4 kəsim. Turp yarısı torpağa batmış kimi yapışdırılır. Təhlükəsizlik: uşaq qayçısı (küt uclu) ilə yalnız oturaraq kəsirik, qayçını qapalı halda, dəstəyi ilə uzadırıq; yapışqanı ağıza və gözə toxundurmuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Nənənin xahişi",
+  "sub": "Turp çox böyüyüb!",
+  "scene": [
+   "old_woman",
+   "radish",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən nənəyəm. Babamız turp əkdi, turp elə böyüdü ki, çıxara bilmirik! Nağılı dinləyib turp düzəldək?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Nənəyə \"salam\" deyirik."
+   ],
+   [
+    "Nağıl",
+    "Müəllim qısa danışır."
+   ],
+   [
+    "Turp düzəldək",
+    "Kəsib yapışdıraq!"
+   ]
+  ],
+  "teacher": "nənə şəklini göstərir, nağılı qəhrəmanların şəkilləri ilə qısa danışır.",
+  "child": "dinləyir, qəhrəmanları adlandırır.",
+  "notes": "Nağıl: Baba turp əkdi. Turp böyüdü. Baba dartdı — çıxmadı. Nənəni çağırdı, nənə nəvəni, nəvə iti, it pişiyi, pişik siçanı. Hamı birlikdə dartdı — turp çıxdı!"
+ },
+ "concept": {
+  "title": "Kim kömək etdi?",
+  "sub": "Birlikdə — güclüyük!",
+  "visual": [
+   [
+    "old_man",
+    "Baba"
+   ],
+   [
+    "old_woman",
+    "Nənə"
+   ],
+   [
+    "girl",
+    "Nəvə"
+   ],
+   [
+    "mouse",
+    "Siçan"
+   ]
+  ],
+  "facts": [
+   "Turpu hamı birlikdə çıxardı",
+   "Siçan balaca idi, amma kömək etdi"
+  ],
+  "teacher": "qəhrəmanların şəkillərini ardıcıl düzür.",
+  "child": "qəhrəmanları ardıcıl sadalayır, it və pişiyi də deyir.",
+  "notes": "Əsas sözlər: TURP, DART, BİRLİKDƏ, KÖMƏK, KÜNC. İt və pişik də kömək edir — sıranı birlikdə təkrar edin.",
+  "corner": "radish"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Turpu kim əkdi?",
+    "old_man"
+   ],
+   [
+    "Babaya kim kömək etdi?",
+    "old_woman"
+   ],
+   [
+    "Ən balaca köməkçi kim idi?",
+    "mouse"
+   ],
+   [
+    "Turp necə çıxdı?",
+    "people_hugging"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Baba. 2) Nənə, nəvə, it, pişik, siçan. 3) Siçan. 4) Hamı birlikdə dartdı. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Turpu necə düzəldirik?",
+  "sub": "Künc kəs — yarpaq kəs — yapışdır.",
+  "cols": [
+   [
+    "scissors",
+    "1. Künclər",
+    "Kvadratın 4 küncünü kəs."
+   ],
+   [
+    "paper_strips",
+    "2. Yarpaqlar",
+    "Yaşıl zolağı 3 yerə kəs."
+   ],
+   [
+    "glue_stick",
+    "3. Yapışdır",
+    "Turp torpaqda, yarpaqlar yuxarı."
+   ]
+  ],
+  "teacher": "addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, küncləri barmaqla sayır: \"bir, iki, üç, dörd\".",
+  "notes": "Yarpaqları turpun üstünə \"yelpik\" kimi açırıq. Flomasterlə turpun aşağısına nazik quyruq çəkirik."
+ },
+ "life": {
+  "title": "Bostanda nə bitir?",
+  "sub": "Tərəvəzlər torpaqda.",
+  "items": [
+   [
+    "radish",
+    "Turp"
+   ],
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "beet",
+    "Çuğundur"
+   ],
+   [
+    "onion",
+    "Soğan"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunların hamısı torpağın içində bitir.\"",
+  "child": "şəklə baxır, adını və rəngini deyir.",
+  "notes": "\"Dadından tanı\": turp və kök dilimini dadıb müqayisə edin — turp acıdır, kök şirindir (allergiyanı yoxlayın)."
+ },
+ "task1": {
+  "title": "Künc kəs",
+  "sub": "Kvadratdan dəyirmi.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "colored_paper",
+    "Kvadrat",
+    "4 künc var."
+   ],
+   [
+    "scissors",
+    "Künc kəs",
+    "Çıq — dörd dəfə."
+   ],
+   [
+    "white_circle",
+    "Dəyirmi oldu!",
+    "Turp hazırdır."
+   ]
+  ],
+  "teacher": "künc kəsməyi göstərir, kvadratları paylayır.",
+  "child": "kvadratın küncünü kəsir, küncləri sayır.",
+  "notes": "Qayçını yavaş açıb-bağlayırıq, barmağımızı qayçının ağzına salmırıq. Kəsikləri səbətə yığırıq."
+ },
+ "task2": {
+  "title": "Turp yapışdır",
+  "sub": "Torpaqda böyük turp.",
+  "corner": "radish",
+  "cards": [
+   [
+    "radish",
+    "Turp",
+    "Torpağa yapışdır."
+   ],
+   [
+    "seedling",
+    "Yarpaqlar",
+    "Yuxarıya açıq."
+   ],
+   [
+    "old_woman",
+    "Turp çıxdı!",
+    "Nənəyə göstər."
+   ]
+  ],
+  "teacher": "vərəqləri paylayır, yapışdırmağı göstərir.",
+  "child": "turpu və yarpaqları yapışdırır, \"böyük turp\" deyir.",
+  "notes": "Bacaran uşaq turpun yanına kiçik turp da yapışdırsın: \"Böyük turp, kiçik turp.\""
+ },
+ "game": {
+  "title": "Oyun: \"Turpu dartaq\"",
+  "sub": "Rollu oyun · 3 dəqiqə",
+  "scene": [
+   "old_man",
+   "radish",
+   "mouse",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — nağıl qəhrəmanları",
+  "steps": [
+   [
+    "\"Baba dartır\"",
+    "Baba turpu (uşağı) yavaşca tutur."
+   ],
+   [
+    "\"Kömək çağırır\"",
+    "Nənə, nəvə, it, pişik, siçan arxadan tutur."
+   ],
+   [
+    "\"Turp çıxdı!\"",
+    "Hamı yavaşca geri addımlayıb oturur."
+   ]
+  ],
+  "rule": "bir-birimizi belindən yavaş tuturuq, dartışdırmırıq.",
+  "teacher": "qəhrəmanları çağırır, sözləri deyir: \"Dartdılar, dartdılar...\"",
+  "child": "rol oynayır, sırada durur, birlikdə \"dartır\".",
+  "notes": "\"Turp\" olan uşaq çömbəlib oturur, \"çıxanda\" yavaş qalxır. Rolları dəyişin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Turpu hamı birlikdə çıxardı",
+    "radish",
+    "people_hugging"
+   ],
+   [
+    "Kvadratın küncünü kəsdik",
+    "scissors"
+   ],
+   [
+    "Turp və yarpaq yapışdırdıq",
+    "glue_stick",
+    "seedling"
+   ],
+   [
+    "Siçan da kömək etdi",
+    "mouse"
+   ]
+  ],
+  "question": "Turpu çıxarmağa kim kömək etdi?",
+  "teacher": "işləri sərgiyə asır, hər uşağı adı ilə tərifləyir.",
+  "child": "öz turpunu göstərir, qəhrəmanları sadalayır.",
+  "notes": "Sərgi: \"Babanın bostanı\". Valideynlərə: \"Turp\" nağılını evdə rollu danışsınlar."
+ },
+ "final": {
+  "line1": "Dartdılar —",
+  "line2": "turp çıxdı!",
+  "chant": "\"Biz birlikdə güclüyük, turpu çıxardıq hamılıqla!\"",
+  "hero": "radish",
+  "row": [
+   "old_woman",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Nənə deyir: \"Sağ olun, balalar! Birlikdə hər işi bacarırıq!\""
+ }
+}

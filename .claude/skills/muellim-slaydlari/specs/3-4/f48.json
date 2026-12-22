@@ -1,0 +1,303 @@
+{
+ "n": 48,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Topu yuxarı və bir-birinə atmaq",
+ "slug": "f48-topu-yuxari-ve-bir-birine-atmaq-3-4-yas",
+ "cover": {
+  "line1": "Topu",
+  "line2": "yuxarı, dosta at",
+  "size": 42,
+  "sub": "Dovşan Ağqulağın qonaqları gəlib!",
+  "icons": [
+   "rabbit",
+   "beach_ball",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "hedgehog",
+   "squirrel",
+   "carrot",
+   "clapping_hands"
+  ],
+  "deco": "wrapped_gift"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ağqulağın qonaqları",
+    "İsinmə: \"Dovşan hoppanır\""
+   ],
+   [
+    "Yuxarı atmaq",
+    "Dosta atmaq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yuxarı at",
+    "Cütlükdə at",
+    "Oyun: \"Qonaq topu\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu iki əllə yuxarı atır; cütlükdə 1–1,5 m məsafədən topu iki əllə döşdən yoldaşına atır və yoldaşının atdığı topu tutmağa çalışır.",
+  "materials": "oyuncaq dovşan, kirpi, dələ, hər cütə bir orta ölçülü yüngül top, döşəmədə cütlər üçün işarələr (iki xətt, 1–1,5 m aralı), kökü şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Cütlər bir-birindən 2 m aralı yerləşir. Topu üzə yox, yoldaşın döşünə atırıq. Yüngül top seçilir."
+ },
+ "motivation": {
+  "title": "Dovşanın qonaqları",
+  "sub": "Kirpi və dələ top gətiriblər.",
+  "scene": [
+   "rabbit",
+   "hedgehog",
+   "wrapped_gift"
+  ],
+  "bubble": "Qonaqlarımla top oynamaq istəyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağqulaq: \"Xoş gəldiniz, qonaqlar!\""
+   ],
+   [
+    "Hədiyyə",
+    "Qonaqlar top gətirib."
+   ],
+   [
+    "İsinirik",
+    "Dovşan kimi hoppanırıq, qolları yelləyirik."
+   ]
+  ],
+  "teacher": "dovşanı, qonaqları göstərir, isinmə aparır.",
+  "child": "\"xoş gəldin\" deyir, dovşan kimi hoppanır.",
+  "notes": "\"Qonaq gələndə salam veririk, oyuncağımızı paylaşırıq.\" İsinmə 1,5 dəq: yeriş, hoppanma, qol hərəkətləri."
+ },
+ "concept": {
+  "title": "İki cür atırıq",
+  "sub": "Yuxarı — özümüzə, qabağa — dosta.",
+  "visual": [
+   [
+    "up_arrow",
+    "Yuxarı at"
+   ],
+   [
+    "palms_up_together",
+    "Özün tut"
+   ],
+   [
+    "right_arrow",
+    "Dosta at"
+   ],
+   [
+    "handshake",
+    "Dost tutur"
+   ]
+  ],
+  "facts": [
+   "Dosta döşdən, iki əllə atırıq",
+   "Atmazdan əvvəl adını deyirik"
+  ],
+  "teacher": "bir uşaqla cüt olub topu atıb-tutmağı göstərir.",
+  "child": "yoldaşının adını deyir, əllərini hazır saxlayır.",
+  "notes": "Başlanğıc: ayaqlar aralı, top döşdə. Hərəkət: dirsəkləri büküb topu irəli itələyirik, qollar düzəlir. Nəfəs: atanda nəfəs veririk. Tutan uşaq əllərini qabağa uzadır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dovşana kim gəldi?",
+    "hedgehog"
+   ],
+   [
+    "Qonağa nə deyirik?",
+    "waving_hand"
+   ],
+   [
+    "Topu dosta necə atırıq?",
+    "beach_ball"
+   ],
+   [
+    "Dovşan nə sevir?",
+    "carrot"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Kirpi və dələ. 2) Xoş gəldin! 3) İki əllə, döşdən. 4) Kökü, kələm."
+ },
+ "more": {
+  "title": "Necə atmaq olar?",
+  "sub": "Düzgün və təhlükəli atışı müqayisə edirik.",
+  "cols": [
+   [
+    "thumbs_up",
+    "Döşə",
+    "Yumşaq, dostun döşünə."
+   ],
+   [
+    "prohibited",
+    "Üzə",
+    "Olmaz — ağrıdar."
+   ],
+   [
+    "speech_balloon",
+    "Adla",
+    "\"Kamran, tut!\" deyirik."
+   ]
+  ],
+  "teacher": "düzgün atışı göstərir, \"üzə\" atmağın təhlükəli olduğunu izah edir.",
+  "child": "\"döşə\", \"yumşaq\" deyir.",
+  "notes": "Dost hazır deyilsə, topu atmırıq. Adı demək dostu hazırlayır."
+ },
+ "life": {
+  "title": "Qonaq qaydaları",
+  "sub": "Qonaq gələndə nə edirik?",
+  "items": [
+   [
+    "waving_hand",
+    "Salam veririk"
+   ],
+   [
+    "wrapped_gift",
+    "Paylaşırıq"
+   ],
+   [
+    "teacup_without_handle",
+    "Çay veririk"
+   ],
+   [
+    "hugging_face",
+    "Yola salırıq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qonağa oyuncağımızı veririk.\"",
+  "child": "qaydanı bir sözlə deyir.",
+  "notes": "Həftənin mövzusu: dovşanın qonaqları. Top oyununda da paylaşırıq: topu yalnız özümüzdə saxlamırıq."
+ },
+ "task1": {
+  "title": "Yuxarı at!",
+  "sub": "Hərə öz topu ilə, yerindən.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "beach_ball",
+    "Hazırla",
+    "Top iki əldə."
+   ],
+   [
+    "up_arrow",
+    "At",
+    "Bir az yuxarı."
+   ],
+   [
+    "palms_up_together",
+    "Tut",
+    "İki əllə."
+   ]
+  ],
+  "teacher": "\"Hop — at!\" deyir, uşaqları izləyir.",
+  "child": "topu yuxarı atıb tutmağa çalışır, 5 dəfə təkrar edir.",
+  "notes": "İsinmə kimi qısa tapşırıqdır (2 dəq). Sonra uşaqlar cütlərə bölünür."
+ },
+ "task2": {
+  "title": "Dosta at!",
+  "sub": "Cütlükdə, 1–1,5 m məsafədən.",
+  "cards": [
+   [
+    "speech_balloon",
+    "Adını de",
+    "\"Səbinə, tut!\""
+   ],
+   [
+    "right_arrow",
+    "At",
+    "Döşdən, iki əllə."
+   ],
+   [
+    "palms_up_together",
+    "Dost tutur",
+    "Sonra geri atır."
+   ]
+  ],
+  "teacher": "cütləri xətlərə düzür, uzaqda olanları yaxınlaşdırır.",
+  "child": "yoldaşına topu atır, qayıdan topu tutur.",
+  "notes": "Hər cüt 6–8 atış. Top düşsə, kim yaxındırsa götürür. Bacaranlar üçün məsafə 1,5 m-ə qədər artırılır."
+ },
+ "game": {
+  "title": "Oyun: \"Qonaq topu\"",
+  "sub": "Ev sahibi topu qonaqlara atır · 4 dəqiqə",
+  "scene": [
+   "rabbit",
+   "beach_ball",
+   "hedgehog",
+   "squirrel"
+  ],
+  "caption": "Ev sahibi ortada, qonaqlar dairədə",
+  "steps": [
+   [
+    "Qonaqlar dairədə",
+    "Uşaqlar dairə qurur."
+   ],
+   [
+    "Ev sahibi atır",
+    "Adını deyib topu atır."
+   ],
+   [
+    "Qonaq qaytarır",
+    "Tutur, geri atır, \"sağ ol\" deyir."
+   ]
+  ],
+  "rule": "adımızı eşidəndə tuturuq, topu qapmırıq.",
+  "teacher": "əvvəl özü \"ev sahibi\" olur, sonra bu rolu uşaqlara verir.",
+  "child": "topu tutur, qaytarır, növbə ilə ev sahibi olur.",
+  "notes": "Hər 4–5 atışdan sonra yeni \"ev sahibi\". Dövrün sonunda Ağqulaq hamıya \"kökü\" paylayır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu yuxarı atdıq",
+    "beach_ball",
+    "up_arrow"
+   ],
+   [
+    "Dosta döşdən atdıq",
+    "right_arrow"
+   ],
+   [
+    "Adını deyib atdıq",
+    "speech_balloon"
+   ],
+   [
+    "Qonaq qaydalarını xatırladıq",
+    "rabbit",
+    "wrapped_gift"
+   ]
+  ],
+  "question": "Bu gün topu kimə atdın?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, yoldaşının adını deyir.",
+  "notes": "Sakitləşmə: \"Qonaqlar yola düşür\" — yavaş yeriş, əl yelləyirik, oturub 3 dəfə dərin nəfəs. Refleksiya: \"Topu dosta necə atdıq? (döşdən, iki əllə)\""
+ },
+ "final": {
+  "line1": "Sən mehriban",
+  "line2": "ev sahibisən!",
+  "chant": "\"Topu atıram dosta, adını deyirəm — tut!\"",
+  "hero": "rabbit",
+  "row": [
+   "beach_ball",
+   "hedgehog",
+   "clapping_hands"
+  ],
+  "notes": "Ağqulaq deyir: \"Ən gözəl qonaqlıq oldu — sağ olun, dostlar!\""
+ }
+}

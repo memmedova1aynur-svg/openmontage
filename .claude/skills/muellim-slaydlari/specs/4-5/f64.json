@@ -1,0 +1,299 @@
+{
+ "n": 64,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qız qalasının keşikçiləri",
+ "slug": "f64-qiz-qalasinin-kesikcileri-4-5-yas",
+ "cover": {
+  "line1": "Qala keşikçiləri",
+  "line2": "düzülür!",
+  "size": 38,
+  "sub": "Qartal Şahin qalanı qoruyur!",
+  "icons": [
+   "eagle",
+   "maiden_tower_45",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "kids_in_line",
+   "kids_in_circle",
+   "cone",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "eagle",
+   "light_bulb",
+   "kids_in_line",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şahin gəlir"
+   ],
+   [
+    "İsinmə: \"Qala qapısı\"",
+    "Cərgə, sütun, dairə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Cərgədə düzülürük",
+    "Dairədə düzülürük",
+    "Oyun: \"Qala keşikçisi\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq siqnalla cərgəyə, sütuna və dairəyə düzülür, yerini tapır; \"cərgə, sütun, dairə\" sözlərini bilir.",
+  "materials": "oyuncaq qartal, 6 konus, yerdə dairə (iplə), fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Cərgədə uşaqlar bir qolun məsafəsində dayanır; dönmələr yavaş və sakit olsun, qaçmırıq."
+ },
+ "motivation": {
+  "title": "Şahin Qız qalasına gəlib!",
+  "sub": "Qartal qalanı qoruyur.",
+  "scene": [
+   "eagle",
+   "maiden_tower_45",
+   "sparkles"
+  ],
+  "bubble": "Salam! Qalamız çox qədimdir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şahin: \"Qız qalası Bakıdadır.\""
+   ],
+   [
+    "Qalanı göstərir",
+    "\"Biz də qalanın keşikçisiyik.\""
+   ],
+   [
+    "İsinirik",
+    "\"Qala qapısı\": qollarla qapı aç."
+   ]
+  ],
+  "teacher": "qartalı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "qartala qalanı göstərir, qapı kimi əllərini açır.",
+  "notes": "İsinmə: qolları yana açıb bağlayırıq (qapı), ayaqları yerində sıxırıq, çiyinləri yuxarı-aşağı, yerində yüngül addımlar."
+ },
+ "concept": {
+  "title": "Necə düzülürük?",
+  "sub": "Cərgə, sütun, dairə.",
+  "visual": [
+   [
+    "kids_in_line",
+    "Cərgə"
+   ],
+   [
+    "up_arrow",
+    "Sütun"
+   ],
+   [
+    "kids_in_circle",
+    "Dairə"
+   ],
+   [
+    "cone",
+    "Nişan"
+   ]
+  ],
+  "facts": [
+   "Bir qolun məsafəsi",
+   "Qonşunu itələmirik"
+  ],
+  "teacher": "hər düzülüşü uşaqlarla göstərir.",
+  "child": "yerini tapır, hərəkəti göstərir.",
+  "notes": "Müəllim: \"Cərgə yan-yana, sütun arxa-arxaya, dairə əl-ələ.\" Hər düzülüşü 2–3 dəfə məşq edirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Cərgə necədir?",
+    "kids_in_line"
+   ],
+   [
+    "Sütun necədir?",
+    "up_arrow"
+   ],
+   [
+    "Dairədə nə edirik?",
+    "kids_in_circle"
+   ],
+   [
+    "Qala harada?",
+    "maiden_tower_45"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yan-yana. 2) Arxa-arxaya. 3) Əl-ələ tuturuq. 4) Bakıda, İçərişəhərdə."
+ },
+ "more": {
+  "title": "Şahin qaydaları",
+  "sub": "Düzülməyin üç sirri.",
+  "cols": [
+   [
+    "eyes",
+    "Gözlər",
+    "Qabağa baxır."
+   ],
+   [
+    "person_standing",
+    "Bədən",
+    "Düz durur."
+   ],
+   [
+    "whistle",
+    "Siqnal",
+    "Fit — dayan."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydaları təkrar edir.",
+  "notes": "Düzülmədə heç kim itələmir. Siqnalı ilk dəfə eşidən kimi dayanırıq."
+ },
+ "life": {
+  "title": "Qala və tariximiz",
+  "sub": "Qədim yadigar.",
+  "items": [
+   [
+    "maiden_tower_45",
+    "Qız qalası"
+   ],
+   [
+    "classical_building",
+    "Qədim bina"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "houses",
+    "Şəhər"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qalanı kim qoruyur?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: tarixi abidələrə hörmət edirik, onlara toxunub zərər vermirik."
+ },
+ "task1": {
+  "title": "Cərgə və sütun!",
+  "sub": "Konus yanında dayan.",
+  "corner": "eagle",
+  "cards": [
+   [
+    "kids_in_line",
+    "Cərgə",
+    "Yan-yana düz."
+   ],
+   [
+    "up_arrow",
+    "Sütun",
+    "Arxa-arxaya."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "konusları qoyur, uşaqları yerləşdirir.",
+  "child": "cərgəyə, sonra sütuna düzülür.",
+  "notes": "6 uşaq bir qrupda, hər qrup növbə ilə. 3 dəfə təkrar."
+ },
+ "task2": {
+  "title": "Dairə və dönmə!",
+  "sub": "Əl-ələ.",
+  "cards": [
+   [
+    "kids_in_circle",
+    "Dairə",
+    "Əl-ələ."
+   ],
+   [
+    "left_right_arrow",
+    "Sağa-sola",
+    "Yavaş dön."
+   ],
+   [
+    "whistle",
+    "Dayan",
+    "Fitdə dayan."
+   ]
+  ],
+  "teacher": "dairə qurur, istiqaməti göstərir.",
+  "child": "dairədə düzülür, yavaş sağa-sola dönür.",
+  "notes": "Dairədə 6–8 uşaq. Dönərkən əlləri yaxşı tuturuq, yavaş. Dayananda ayaq yerə düz oturur."
+ },
+ "game": {
+  "title": "Oyun: \"Qala keşikçisi\"",
+  "sub": "Düzülmə · 4 dəqiqə",
+  "scene": [
+   "eagle",
+   "maiden_tower_45",
+   "cone",
+   "kids_in_line"
+  ],
+  "caption": "Konuslar — qala qapıları",
+  "steps": [
+   [
+    "Gəzirik",
+    "Meydançada sərbəst gəzirik."
+   ],
+   [
+    "\"Cərgə!\"",
+    "Siqnalla cərgəyə düzül."
+   ],
+   [
+    "\"Dairə!\"",
+    "Tez dairə qurun."
+   ]
+  ],
+  "rule": "qaçmırıq, yerimizi tez və sakit tuturuq.",
+  "teacher": "Şahin olub siqnal verir.",
+  "child": "siqnalı eşidib düzülür.",
+  "notes": "Siqnallar növbə ilə: cərgə, sütun, dairə. 3 dəfə təkrar, sonra 5 saniyəyə düzülməyə çalışırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Cərgəyə düzüldük",
+    "kids_in_line"
+   ],
+   [
+    "Sütun olduq",
+    "up_arrow"
+   ],
+   [
+    "Dairə qurduq",
+    "kids_in_circle"
+   ],
+   [
+    "Qalamızı tanıdıq",
+    "maiden_tower_45"
+   ]
+  ],
+  "question": "Hansı düzülüş daha asan idi?",
+  "teacher": "hər fikri göstərir.",
+  "child": "hərəkətlə göstərir.",
+  "notes": "Sakitləşmə: \"Qartal qalada yatır\" — uşaqlar dairədə əyləşir, əllər dizdə, burundan dərin nəfəs (30 san.)."
+ },
+ "final": {
+  "line1": "Sən qoçaq",
+  "line2": "keşikçisən!",
+  "chant": "\"Cərgə, sütun, dairə — qala hazır!\"",
+  "hero": "eagle",
+  "row": [
+   "maiden_tower_45",
+   "kids_in_line",
+   "clapping_hands"
+  ],
+  "notes": "Şahin: \"Qala sizə etibar edir! Sabah yenə gələcəyəm.\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 11,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Üşümürmü görəsən\" şeiri (B.Vahabzadə)",
+ "slug": "b11-usumurmu-goresen-vahabzade-seir-4-5-yas",
+ "cover": {
+  "line1": "\"Üşümürmü",
+  "line2": "görəsən\"",
+  "size": 40,
+  "sub": "B.Vahabzadə · Sincab Pırtlaqla düşünürük!",
+  "icons": [
+   "squirrel",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cold_face",
+   "scarf",
+   "winter_hat",
+   "open_book"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "open_book",
+   "deciduous_tree",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sincab Pırtlaq soruşur"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Kim üşüyə bilər?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kimə isti lazımdır?",
+    "Təbiəti qoruyaq",
+    "Oyun: \"Kim üşüyür?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun başlığındakı sualı (üşümürmü görəsən) anlayır; soyuqda kimin üşüyə biləcəyini düşünür; ağacı və quşu qorumağın yollarını deyir; isti geyimləri adlandırır.",
+  "materials": "B.Vahabzadənin \"Üşümürmü görəsən\" şeiri olan kitab, oyuncaq sincab, şərf, papaq, əlcək, ağac və quş şəkilləri, quş yemi qabı şəkli.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Şeirdən sonra uşaqlarla \"kim üşüyə bilər?\" sualını düşünün. Sözlük işi: üşümək, isti, qorumaq, şərf. Həftənin teması: \"Ağaclar və kollar\", \"Təbiəti qoruyaq\". Təhlükəsizlik: soyuqda isti geyinirik."
+ },
+ "motivation": {
+  "title": "Sincab Pırtlaq soruşur",
+  "sub": "Hava soyuqlaşıb.",
+  "scene": [
+   "squirrel",
+   "cold_face",
+   "sparkles"
+  ],
+  "bubble": "Görəsən, kim üşüyür?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Pırtlaq!\""
+   ],
+   [
+    "Sincab düşünür",
+    "\"Ağaclar çılpaqdır.\""
+   ],
+   [
+    "Dinləyirik",
+    "\"Gəlin, şeiri dinləyək!\""
+   ]
+  ],
+  "teacher": "oyuncaq sincabı göstərir, onun adından danışır.",
+  "child": "sincabı salamlayır, \"Mən də üşüyürəm\" deyib qollarını sarıyır.",
+  "notes": "Müəllim: \"Pırtlaq pəncərədən baxır: yarpaq yoxdur, hava soyuqdur. O, düşünür: görəsən, kim üşüyür? Bu barədə şeir var. Gəlin, dinləyək!\""
+ },
+ "concept": {
+  "title": "Şeir: \"Üşümürmü görəsən\"",
+  "sub": "B.Vahabzadə. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "winter_snow_tree",
+    "Qarlı ağac"
+   ],
+   [
+    "snowflake",
+    "Qar dənəsi"
+   ],
+   [
+    "thinking_face",
+    "Düşünürük"
+   ]
+  ],
+  "facts": [
+   "Şeirin adı sualdır",
+   "Soyuqda hamıya qayğı lazımdır"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, sonra suala qayıdır.",
+  "child": "sakit dinləyir, düşünür.",
+  "notes": "Əvvəl uşaqlar dinləsin. Müəllim: \"Şeirin adı necə səslənir? Kim üşüyə bilər?\" Uşaq öz fikrini desin; şeirdəki cavabı kitabla yoxlayın. Əzbərləmək tələb olunmur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeirin adı necədir?",
+    "open_book"
+   ],
+   [
+    "Qışda kim üşüyə bilər?",
+    "cold_face"
+   ],
+   [
+    "Biz üşüməmək üçün nə geyinirik?",
+    "scarf"
+   ],
+   [
+    "Quşlara necə kömək edirik?",
+    "bird_feeder"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, şəkli göstərir.",
+  "notes": "Cavablar: 1) \"Üşümürmü görəsən\". 2) Quş, heyvan, uşaq. 3) Papaq, şərf, əlcək. 4) Yem və yuva veririk. Cavabı tam cümlə ilə təkrar edin: \"Soyuqda isti geyinirik.\""
+ },
+ "more": {
+  "title": "Kim üşüyür?",
+  "sub": "Soyuqda kimlər var?",
+  "cols": [
+   [
+    "sparrow",
+    "Sərçə",
+    "Qışda yem axtarır."
+   ],
+   [
+    "deciduous_tree",
+    "Ağac",
+    "Yarpağı tökülüb."
+   ],
+   [
+    "child",
+    "Uşaq",
+    "Papaq geyinir."
+   ]
+  ],
+  "teacher": "hər şəkli göstərir: \"Sərçə üşüyür.\"",
+  "child": "\"sərçə\", \"ağac\", \"uşaq\" deyir, qollarını sarıyır.",
+  "notes": "Söz + jest: üşüyürəm — qollar bədənə sarılır. Sözlük: üşümək, isti, soyuq. Heyvanlara yem verərkən böyüklərlə gedirik, tanımadığı heyvana toxunmuruq."
+ },
+ "life": {
+  "title": "Ağac bizə nə verir?",
+  "sub": "Ağacı qorumaq lazımdır.",
+  "items": [
+   [
+    "summer_apple_tree",
+    "Meyvə"
+   ],
+   [
+    "birdhouse",
+    "Quşa yuva"
+   ],
+   [
+    "deciduous_tree",
+    "Kölgə"
+   ],
+   [
+    "page_facing_up",
+    "Kağız"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ağac quşa yuva verir.\"",
+  "child": "şəkli adlandırır: \"Ağac bizə meyvə verir.\"",
+  "notes": "Həftənin teması: \"Ağaclar və kollar\", \"Təbiəti qoruyaq\". Tərbiyəvi an: ağacın budağını sındırmırıq, yarpağı qoparmırıq, ağac əkməyə kömək edirik."
+ },
+ "task1": {
+  "title": "Kimə nə lazımdır?",
+  "sub": "İsti geyimi seç.",
+  "corner": "scarf",
+  "cards": [
+   [
+    "winter_hat",
+    "Papaq",
+    "Başa geyilir."
+   ],
+   [
+    "scarf",
+    "Şərf",
+    "Boyuna bağlanır."
+   ],
+   [
+    "gloves",
+    "Əlcək",
+    "Əlləri isidir."
+   ]
+  ],
+  "teacher": "geyimləri göstərir: \"Bu, hara geyilir?\"",
+  "child": "geyimi bədən hissəsi ilə uyğunlaşdırır: \"Əlcək əlimə.\"",
+  "notes": "Uşaq hər geyimi göstərib hansı bədən hissəsinə aid olduğunu deyir: baş, boyun, əl. Əlcək və papağı özləri geyinə bilər."
+ },
+ "task2": {
+  "title": "Təbiəti qoruyaq",
+  "sub": "Nə edə bilərik?",
+  "corner": "seedling",
+  "cards": [
+   [
+    "watering_can",
+    "Sulayırıq",
+    "Bitkini suvarırıq."
+   ],
+   [
+    "seedling",
+    "Əkirik",
+    "Tinglər əkirik."
+   ],
+   [
+    "prohibited",
+    "Qırmırıq",
+    "Budağı sındırmırıq."
+   ]
+  ],
+  "teacher": "kartları göstərir: \"Bu doğrudur, yoxsa yox?\"",
+  "child": "\"Doğrudur\" və ya \"olmaz\" deyir.",
+  "notes": "Yaşıl kart — olar, qırmızı kart — olmaz. Uşaq kartı qaldırır və səbəbi deyir. Su qabı ilə kiçik bitki suvarmaq olar (müəllim nəzarəti ilə)."
+ },
+ "game": {
+  "title": "Oyun: \"Kim üşüyür?\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "squirrel",
+   "winter_snow_tree",
+   "scarf",
+   "sparrow"
+  ],
+  "caption": "Uşaqlar — sincablar",
+  "steps": [
+   [
+    "\"Soyuq oldu!\"",
+    "Qollar bədənə sarılır, titrəyirik."
+   ],
+   [
+    "\"Papaq geyin!\"",
+    "Əlimizlə papağı geyinirik."
+   ],
+   [
+    "\"İsindik!\"",
+    "Əlləri ovuşdurub gülümsəyirik."
+   ]
+  ],
+  "rule": "qaçmırıq, mimik hərəkət edirik.",
+  "teacher": "komanda verir, geyim kartlarını göstərir.",
+  "child": "hərəkəti təkrar edir.",
+  "notes": "3 dəfə təkrar edin. Kart göstərəndə uşaq həmin geyimi hərəkətlə göstərir. Sonda Pırtlaq deyir: \"İndi hamı isindi, sağ olun!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Üşümürmü görəsən\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Soyuqda kim üşüyə bilər?",
+    "cold_face",
+    "sparrow"
+   ],
+   [
+    "İsti geyinirik",
+    "scarf",
+    "winter_hat"
+   ],
+   [
+    "Ağacı və quşu qoruyuruq",
+    "deciduous_tree"
+   ]
+  ],
+  "question": "Soyuqda nə geyinirik?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, geyimi göstərir.",
+  "notes": "Refleksiya: \"Kimə kömək edə bilərik?\" Valideynlərə: gəzintidə uşaqla ağaclara baxsınlar, quşlara yem qoymağı təşviq etsinlər."
+ },
+ "final": {
+  "line1": "Hamıya qayğı",
+  "line2": "göstər!",
+  "chant": "\"Üşüyənə kömək et, ağacı və quşu qoru!\"",
+  "hero": "squirrel",
+  "row": [
+   "scarf",
+   "deciduous_tree",
+   "clapping_hands"
+  ],
+  "notes": "Pırtlaq uşaqlara təşəkkür edir: \"Artıq üşümürəm! Sağ olun!\""
+ }
+}

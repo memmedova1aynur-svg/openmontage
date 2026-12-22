@@ -1,0 +1,302 @@
+{
+ "n": 35,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Qoca və dovşan\" (xalq nağılı)",
+ "slug": "b35-qoca-ve-dovsan-4-5-yas",
+ "cover": {
+  "line1": "\"Qoca",
+  "line2": "və dovşan\"",
+  "size": 46,
+  "sub": "Azərbaycan xalq nağılı · Tısbağa Yavaş nağıl danışır!",
+  "icons": [
+   "turtle",
+   "rabbit",
+   "old_man",
+   "girl"
+  ],
+  "row": [
+   "open_book",
+   "carrot",
+   "cabbage",
+   "sun"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "open_book",
+   "rabbit",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tısbağa Yavaş"
+   ],
+   [
+    "Nağılı dinləyirik",
+    "Kim var nağılda?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bağda nə var?",
+    "Nağılın qəhrəmanları",
+    "Oyun: \"Dovşan hoppanır\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq nağılı dinləyir, qəhrəmanları (qoca, dovşan) adlandırır; nağılın əsas hadisələrini 2–4 sözlə danışır; nağılın xeyir və şər qəhrəmanlarını fərqləndirir.",
+  "materials": "Azərbaycan xalq nağılı kitabı, oyuncaq tısbağa, dovşan və qoca şəkilləri, kök və kələm şəkilləri, bağ şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Nağılı kitabdakı variantla ifadəli danışın; süjeti burada uydurmuruq, hadisələri kitabdakı mətnə görə izah edin. Sözlük işi: qoca, dovşan, bağ, tərəvəz. Təhlükəsizlik: oyunda hoppanma qısa və aşağı olsun (10–15 sm), yumşaq döşəmədə edin."
+ },
+ "motivation": {
+  "title": "Tısbağa Yavaş gəlir",
+  "sub": "O, nağıl bilir.",
+  "scene": [
+   "turtle",
+   "rabbit",
+   "sparkles"
+  ],
+  "bubble": "Gəlin, nağıl dinləyək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Yavaş!\""
+   ],
+   [
+    "Tısbağa danışır",
+    "\"Nağılım var.\""
+   ],
+   [
+    "Soruşur",
+    "\"Dinləyək?\""
+   ]
+  ],
+  "teacher": "tısbağanı göstərir, onun adından danışır.",
+  "child": "tısbağanı salamlayır, \"dinləyək!\" deyir.",
+  "notes": "Müəllim: \"Tısbağa Yavaş nağıl danışmaq istəyir. Bu — \"Qoca və dovşan\" nağılıdır.\""
+ },
+ "concept": {
+  "title": "Nağıl: \"Qoca və dovşan\"",
+  "sub": "Xalq nağılı. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Nağılı dinləyirik"
+   ],
+   [
+    "old_man",
+    "Qoca"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "carrot",
+    "Kök"
+   ]
+  ],
+  "facts": [
+   "Nağılda qoca və dovşan var",
+   "Nağıl bizə yaxşı şey öyrədir"
+  ],
+  "teacher": "nağılı kitabdan ifadəli danışır, şəkilləri göstərir.",
+  "child": "dinləyir, qəhrəmanı göstərir.",
+  "notes": "Nağılı 2 dəfə danışın. Müəllim: \"Nağılda kimlər var? Nə baş verdi?\" Hadisələri yalnız kitaba uyğun deyin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Nağılda kimlər var?",
+    "old_man"
+   ],
+   [
+    "Dovşan necədir?",
+    "rabbit"
+   ],
+   [
+    "Dovşan nə sevir?",
+    "carrot"
+   ],
+   [
+    "Nağıl xoşuna gəldi?",
+    "smiling_face"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qoca və dovşan. 2) Kiçik, sürətli. 3) Kök, tərəvəz. 4) Uşaq öz fikrini deyir."
+ },
+ "more": {
+  "title": "Nağılın qəhrəmanları",
+  "sub": "Kim kimdir?",
+  "cols": [
+   [
+    "old_man",
+    "Qoca",
+    "Yaşlı insandır."
+   ],
+   [
+    "rabbit",
+    "Dovşan",
+    "Kiçik heyvandır."
+   ],
+   [
+    "turtle",
+    "Tısbağa",
+    "Nağılı danışır."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu kimdir? Necədir?\"",
+  "child": "adlandırır, əlamətini deyir.",
+  "notes": "Hərəkətli söz: qoca — əyilib əsa tuturuq; dovşan — qulaqları qaldırırıq; tısbağa — yavaş yeriyirik."
+ },
+ "life": {
+  "title": "Bağda nə var?",
+  "sub": "Yay bağı.",
+  "items": [
+   [
+    "carrot",
+    "Kök"
+   ],
+   [
+    "cabbage",
+    "Kələm"
+   ],
+   [
+    "tomato",
+    "Pomidor"
+   ],
+   [
+    "cucumber",
+    "Xiyar"
+   ]
+  ],
+  "teacher": "tərəvəzi göstərir: \"Bu nədir? Bağda var?\"",
+  "child": "adlandırır, rəngini deyir.",
+  "notes": "Hər uşaq bir tərəvəz adı deyir. Həftənin teması: yay, bağban. Tərəvəzləri yuyub dadmaq üçün müəllimin icazəsi lazımdır."
+ },
+ "task1": {
+  "title": "Bağda nə var?",
+  "sub": "Tərəvəzi səbətə yığırıq.",
+  "corner": "rabbit",
+  "cards": [
+   [
+    "carrot",
+    "Kök",
+    "Dovşan sevir."
+   ],
+   [
+    "cabbage",
+    "Kələm",
+    "Böyükdür."
+   ],
+   [
+    "potato",
+    "Kartof",
+    "Torpaqda böyüyür."
+   ]
+  ],
+  "teacher": "tərəvəzləri göstərir, səbəti verir.",
+  "child": "tərəvəzi götürür, adını deyir, səbətə qoyur.",
+  "notes": "Oyuncaq və ya kağız tərəvəz işlədin. Müəllim: \"Tərəvəz bağda böyüyür, bağban qulluq edir.\""
+ },
+ "task2": {
+  "title": "Nağılın qəhrəmanları",
+  "sub": "Kim hara aiddir?",
+  "corner": null,
+  "cards": [
+   [
+    "old_man",
+    "Qoca",
+    "Qoca ilə."
+   ],
+   [
+    "rabbit",
+    "Dovşan",
+    "Dovşanla."
+   ],
+   [
+    "carrot",
+    "Kök",
+    "Dovşan sevir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kim kiminlə?\"",
+  "child": "cütləri birləşdirir, izah edir.",
+  "notes": "Uşaqlar şəkilləri cütləyirlər (dovşan — kök). Nağılı bilirlərsə, sevdiyi hissəni danışır."
+ },
+ "game": {
+  "title": "Oyun: \"Dovşan hoppanır\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "rabbit",
+   "carrot",
+   "cabbage",
+   "turtle"
+  ],
+  "caption": "Uşaqlar — dovşanlar",
+  "steps": [
+   [
+    "\"Dovşan oyandı\"",
+    "Çömbəlib qulaq qoyuruq."
+   ],
+   [
+    "\"Hoppanır!\"",
+    "Yumşaq, qısa hoppanırıq."
+   ],
+   [
+    "\"Bağban gəldi!\"",
+    "Yerimizdə donuruq."
+   ]
+  ],
+  "rule": "yerə yumşaq enirik, itələmirik.",
+  "teacher": "siqnal verir, hərəkəti göstərir.",
+  "child": "dovşan kimi hoppanır, siqnalda donur.",
+  "notes": "Hoppanma 10–15 sm hündürlükdə, yerimizdə. Ayaq barmaqlarının üstündə enir, dizləri bükürük. 3 dəfə təkrar edin, sonra sakit nəfəs."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Qoca və dovşan\" nağılını dinlədik",
+    "open_book"
+   ],
+   [
+    "Qəhrəmanları tanıdıq",
+    "old_man",
+    "rabbit"
+   ],
+   [
+    "Bağda tərəvəz yığdıq",
+    "carrot",
+    "cabbage"
+   ],
+   [
+    "Nağılı sevirik",
+    "smiling_face"
+   ]
+  ],
+  "question": "Nağılda ən çox kimi sevdin?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, sevdiyini deyir.",
+  "notes": "Refleksiya: \"Nağılda kimlər var? Nə öyrəndik?\" Valideynlərə: nağılı evdə uşaqdan dinləsinlər, yaşlılara hörmətdən danışsınlar."
+ },
+ "final": {
+  "line1": "Nağıl —",
+  "line2": "xoş nağıl!",
+  "chant": "\"Qoca, dovşan, bağ, nağıl — hamısı şən!\"",
+  "hero": "turtle",
+  "row": [
+   "rabbit",
+   "carrot",
+   "clapping_hands"
+  ],
+  "notes": "Tısbağa Yavaş deyir: \"Afərin! Nağılı çox yaxşı dinlədiniz!\""
+ }
+}

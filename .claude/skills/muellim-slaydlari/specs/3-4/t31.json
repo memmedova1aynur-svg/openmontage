@@ -1,0 +1,302 @@
+{
+ "n": 31,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Arı düzəltmək\" (quraşdırma)",
+ "slug": "t31-ari-duzeltmek-qurasdirma-3-4-yas",
+ "cover": {
+  "line1": "Rulondan",
+  "line2": "arı",
+  "size": 46,
+  "sub": "Ayı Balbal bal üçün arılar axtarır!",
+  "icons": [
+   "bear",
+   "honeybee",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "roll_of_paper",
+   "yellow_circle",
+   "honey_pot",
+   "colored_paper"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "bear",
+   "light_bulb",
+   "roll_of_paper",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayının balı bitdi"
+   ],
+   [
+    "Arı necədir?",
+    "Arını necə qururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Zolaqları say",
+    "Ayıya arılar",
+    "Oyun: \"Arılar və çiçəklər\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kağız rulonu sarı kağızla bürüyür; üzərinə qara zolaqlar yapışdırır; ağ kağızdan hazır qanadları yapışdırır; arının bal verdiyini və sancdığını bilir (yaxınlaşmırıq).",
+  "materials": "təmiz kağız rulonlar, sarı kağız (rulon ölçüsündə), qara kağız zolaqları, ağ kağızdan hazır qanadlar, gözlər (çəkilmiş və ya yapışan), yapışqan qələm, salfet; oyuncaq ayı, bal qabı.",
+  "notes": "Həftənin mövzusu: «Mənim sağlamlığım / Yolu necə keçim?». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Sarı kağızı müəllim rulona əvvəlcədən yüngülcə bərkidə bilər. Bu həftə \"Mənim sağlamlığım\" — balın faydasından danışın. Təhlükəsizlik: rulonları atmırıq, yoldaşa tuşlamırıq; kiçik detalları ağıza almırıq; yapışqanla gözə toxunmuruq."
+ },
+ "motivation": {
+  "title": "Ayının balı bitdi",
+  "sub": "Arılar haradadır?",
+  "scene": [
+   "bear",
+   "honey_pot",
+   "honeybee"
+  ],
+  "bubble": "Salam! Mən Ayı Balbalam. Balı çox sevirəm, amma qabım boşdur! Arılar bal gətirir. Mənə arılar düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ayı kimi yırğalanırıq."
+   ],
+   [
+    "Boş bal qabı",
+    "İçinə baxırıq."
+   ],
+   [
+    "Arı düzəldək",
+    "Rulonlara baxırıq."
+   ]
+  ],
+  "teacher": "ayını və boş bal qabını göstərir.",
+  "child": "qaba baxır, \"bal yoxdur\" deyir.",
+  "notes": "Müəllim: \"Arılar çiçəklərdən şirə toplayıb bal düzəldir.\""
+ },
+ "concept": {
+  "title": "Arı necədir?",
+  "sub": "Sarı-qara zolaqlı, qanadlı.",
+  "visual": [
+   [
+    "honeybee",
+    "Arı"
+   ],
+   [
+    "yellow_circle",
+    "Sarı"
+   ],
+   [
+    "paper_strips",
+    "Qara zolaqlar"
+   ],
+   [
+    "wing",
+    "Qanadlar"
+   ]
+  ],
+  "facts": [
+   "Arı bal verir",
+   "Arı sancır — toxunmuruq"
+  ],
+  "teacher": "arı şəklində zolaqları və qanadları göstərir.",
+  "child": "zolaqları sayır, qanadları göstərir.",
+  "notes": "Əsas sözlər: ARI, ZOLAQ, QANAD, BAL, VIZILDAYIR.",
+  "corner": "honeybee"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "honeybee"
+   ],
+   [
+    "Arı nə verir?",
+    "honey_pot"
+   ],
+   [
+    "Arı necə səs çıxarır?",
+    "speech_balloon"
+   ],
+   [
+    "Kim bal sevir?",
+    "bear"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Arı. 2) Bal. 3) Vız-vız. 4) Ayı Balbal."
+ },
+ "more": {
+  "title": "Arını necə qururuq?",
+  "sub": "Sarı → zolaq → qanad.",
+  "cols": [
+   [
+    "roll_of_paper",
+    "1. Sarı rulon",
+    "Sarı kağızla bürü."
+   ],
+   [
+    "paper_strips",
+    "2. Zolaqlar",
+    "Qara zolaqları yapışdır."
+   ],
+   [
+    "wing",
+    "3. Qanadlar",
+    "Arxaya, yuxarı."
+   ]
+  ],
+  "teacher": "addım-addım düzəldir.",
+  "child": "ardıcıllığı təkrar edir.",
+  "notes": "Zolaqları rulonun ətrafına \"kəmər\" kimi dolayırıq."
+ },
+ "life": {
+  "title": "Arı harada yaşayır?",
+  "sub": "Arının dünyası.",
+  "items": [
+   [
+    "blossom",
+    "Çiçəkdən şirə"
+   ],
+   [
+    "honey_pot",
+    "Bal"
+   ],
+   [
+    "beehive",
+    "Pətəkdə yaşayır"
+   ],
+   [
+    "bear",
+    "Ayı balı sevir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir.",
+  "child": "təkrar edir.",
+  "notes": "Bal faydalıdır, amma çox yemirik. Arını görəndə əl atmırıq, sakit gedirik."
+ },
+ "task1": {
+  "title": "Zolaqları say",
+  "sub": "Bir, iki, üç.",
+  "corner": "honeybee",
+  "cards": [
+   [
+    "paper_strips",
+    "1 zolaq",
+    "Yapışdır."
+   ],
+   [
+    "paper_strips",
+    "2 zolaq",
+    "Yapışdır."
+   ],
+   [
+    "paper_strips",
+    "3 zolaq",
+    "Hazırdır!"
+   ]
+  ],
+  "teacher": "zolaqları sayaraq yapışdırmağı göstərir.",
+  "child": "3 zolaq yapışdırır, sayır.",
+  "notes": "Zolaqlar arasında sarı yer qalsın — arı zolaqlıdır."
+ },
+ "task2": {
+  "title": "Ayıya arılar",
+  "sub": "Qanad + göz.",
+  "cards": [
+   [
+    "wing",
+    "Qanadlar",
+    "Yapışdır."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "Ön tərəfə."
+   ],
+   [
+    "bear",
+    "Ayıya ver",
+    "Vız-vız!"
+   ]
+  ],
+  "teacher": "qanadları paylayır, kömək edir.",
+  "child": "arını tamamlayır, \"vız-vız\" deyir.",
+  "notes": "Arıları sapdan asıb qrupda \"uçurun\"."
+ },
+ "game": {
+  "title": "Oyun: \"Arılar və çiçəklər\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "bear",
+   "honeybee",
+   "blossom",
+   "honey_pot"
+  ],
+  "caption": "Yerdə kağız çiçəklər, uşaqlar — arılar",
+  "steps": [
+   [
+    "\"Arılar uçur\"",
+    "Vızıldayıb gəzirik."
+   ],
+   [
+    "\"Çiçəyə qon!\"",
+    "Bir çiçəyin yanına çömbəlirik."
+   ],
+   [
+    "\"Pətəyə!\"",
+    "Hamı müəllimin yanına."
+   ]
+  ],
+  "rule": "bir çiçəyə bir arı qonur.",
+  "teacher": "işarə verir, ayı olur.",
+  "child": "vızıldayıb uçur, çiçəyə qonur.",
+  "notes": "Sonda ayı hamıya \"bal\" üçün təşəkkür edir. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Arı sarı-qara zolaqlıdır",
+    "honeybee"
+   ],
+   [
+    "Üç zolaq saydıq",
+    "paper_strips"
+   ],
+   [
+    "Qanad yapışdırdıq",
+    "wing"
+   ],
+   [
+    "Ayının balı olacaq",
+    "bear",
+    "honey_pot"
+   ]
+  ],
+  "question": "Sənin arının neçə zolağı var?",
+  "teacher": "arıları asır.",
+  "child": "arısını göstərir, zolaqları sayır.",
+  "notes": "Valideynlərə: arını görəndə sakit olmağı uşaqla təkrar etsinlər."
+ },
+ "final": {
+  "line1": "Vız-vız —",
+  "line2": "arı uçur!",
+  "chant": "\"Arı, arı, vız-vız-vız, bal gətir bizə, şirin-şirin!\"",
+  "hero": "honeybee",
+  "row": [
+   "bear",
+   "roll_of_paper",
+   "clapping_hands"
+  ],
+  "notes": "Ayı Balbal: \"Arılar gəldi — bal da olacaq! Sağ olun!\""
+ }
+}

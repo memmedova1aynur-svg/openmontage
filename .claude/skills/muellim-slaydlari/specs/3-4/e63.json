@@ -1,0 +1,301 @@
+{
+ "n": 63,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Tərəvəzlər\"",
+ "slug": "e63-terevezler-3-4-yas",
+ "cover": {
+  "line1": "Tərəvəzlər",
+  "line2": "",
+  "size": 48,
+  "sub": "Bağban Səfər baba bostandan nə gətirdi?",
+  "icons": [
+   "man_farmer",
+   "basket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carrot",
+   "tomato",
+   "cucumber",
+   "radish"
+  ],
+  "deco": "seedling"
+ },
+ "plan": {
+  "icons": [
+   "man_farmer",
+   "light_bulb",
+   "carrot",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Səfər babanın səbəti"
+   ],
+   [
+    "Tərəvəzləri tanıyaq",
+    "Tərəvəzin rəngi",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Toxun və tanı",
+    "Nə bişirək?",
+    "Oyun: \"Turpu çəkək\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq tərəvəzləri (kök, kartof, soğan, turp, pomidor, xiyar, bibər, kələm, badımcan, çuğundur) tanıyır və adlandırır; tərəvəzi rənginə, formasına, dadına görə təsvir edir; tərəvəzdən nə bişirildiyini bilir; \"Turp\" nağılını rolla oynayır.",
+  "materials": "bağban kuklası (və ya şəkli), real və ya oyuncaq tərəvəzlər, içi görünməyən torba, rəngli kartlar (qırmızı, yaşıl, bənövşəyi), böyük kağız turp, nağıl şəkilləri.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Noyabrda \"Bostan və tərəvəzlər\" keçmişik — indi yeni tərəvəzlər və təsvir üzərində dururuq. \"Turpu çəkək\" oyununda dartmırıq — yavaşca \"çəkirik\", xalçada oynayırıq."
+ },
+ "motivation": {
+  "title": "Səfər babanın səbəti",
+  "sub": "Bağban bostandan gəlib.",
+  "scene": [
+   "man_farmer",
+   "basket",
+   "carrot"
+  ],
+  "bubble": "Bostanımda nələr bitib, bilirsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Səfər baba: \"Salam, nəvələrim!\""
+   ],
+   [
+    "Səbəti açırıq",
+    "Tərəvəzlər çıxır."
+   ],
+   [
+    "Sual",
+    "\"Bu bənövşəyi nədir?\""
+   ]
+  ],
+  "teacher": "bağbanı göstərir, səbətdən tərəvəzləri bir-bir çıxarır.",
+  "child": "salamlaşır, tanıdığı tərəvəzləri adlandırır.",
+  "notes": "Müəllim: \"Səfər baba bostana qulluq edir: əkir, sulayır, yığır. Səbətdə tanış tərəvəzlər də var, yeniləri də. Gəlin, baxaq!\""
+ },
+ "concept": {
+  "title": "Tərəvəzləri tanıyaq",
+  "sub": "Yeni tərəvəzlərlə tanış olaq.",
+  "visual": [
+   [
+    "eggplant",
+    "Badımcan"
+   ],
+   [
+    "bell_pepper",
+    "Bibər"
+   ],
+   [
+    "beet",
+    "Çuğundur"
+   ],
+   [
+    "radish",
+    "Turp"
+   ]
+  ],
+  "facts": [
+   "Tərəvəzlər bostanda, tarlada bitir",
+   "Onları bişirir, çiy də yeyirik"
+  ],
+  "teacher": "tərəvəzi əlinə alır, adını və rəngini deyir.",
+  "child": "tərəvəzi ötürür, adını təkrar edir.",
+  "notes": "Əsas sözlər: TƏRƏVƏZ, BADIMCAN, BİBƏR, ÇUĞUNDUR, TURP. Tanış tərəvəzləri (kök, kartof, pomidor, xiyar) uşaqlar özləri adlandırır. Tərəvəzdən çox vaxt yemək bişiririk."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "man_farmer"
+   ],
+   [
+    "Badımcan hansı rəngdədir?",
+    "eggplant"
+   ],
+   [
+    "Çuğundur hansı rəngdədir?",
+    "beet"
+   ],
+   [
+    "Nağılda babaya kim kömək etdi?",
+    "radish"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir: \"Badımcan bənövşəyidir.\"",
+  "notes": "Cavablar: 1) Bağban Səfər baba. 2) Bənövşəyi. 3) Tünd qırmızı. 4) Nənə, nəvə, it, pişik, siçan — hamı birlikdə."
+ },
+ "more": {
+  "title": "Tərəvəzin rəngi",
+  "sub": "Bostan rəngbərəngdir.",
+  "cols": [
+   [
+    "tomato",
+    "Qırmızı",
+    "Pomidor, bibər."
+   ],
+   [
+    "cucumber",
+    "Yaşıl",
+    "Xiyar, kələm."
+   ],
+   [
+    "eggplant",
+    "Bənövşəyi",
+    "Badımcan."
+   ]
+  ],
+  "teacher": "rəngli kartı qoyur: \"Hansı tərəvəz qırmızıdır?\"",
+  "child": "tərəvəzi rəngli kartın yanına qoyur, adını deyir.",
+  "notes": "Bibər həm qırmızı, həm yaşıl, həm sarı olur. Hər uşaq bir tərəvəz qoyur: \"Xiyar yaşıldır.\""
+ },
+ "life": {
+  "title": "Tərəvəzin dadı",
+  "sub": "Hər birinin öz dadı var.",
+  "items": [
+   [
+    "carrot",
+    "Kök — şirin"
+   ],
+   [
+    "cucumber",
+    "Xiyar — sulu"
+   ],
+   [
+    "radish",
+    "Turp — acıtəhər"
+   ],
+   [
+    "tomato",
+    "Pomidor — şirəli"
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Kökün dadı necədir?\"",
+  "child": "dadı deyir: \"Kök şirindir.\"",
+  "notes": "Bu həftə \"Günəbaxan\" hekayəsini oxuyuruq — günəbaxan da bostanda böyüyür. Tərəvəzə də günəş və su lazımdır."
+ },
+ "task1": {
+  "title": "Toxun və tanı",
+  "sub": "Torbada nə var?",
+  "corner": "man_farmer",
+  "cards": [
+   [
+    "hand_with_fingers_splayed",
+    "Toxun",
+    "Torbaya əlini sal."
+   ],
+   [
+    "thinking_face",
+    "Fikirləş",
+    "Uzun? Yumru? Hamar?"
+   ],
+   [
+    "speech_balloon",
+    "De",
+    "\"Bu, kartofdur!\""
+   ]
+  ],
+  "teacher": "torbaya bir tərəvəz qoyur, uşağı adı ilə çağırır.",
+  "child": "baxmadan toxunur, formasını deyir, tərəvəzi tapır.",
+  "notes": "Torbaya kök, kartof, xiyar, soğan qoyun. Uşaq tapandan sonra tərəvəzi çıxarıb hamıya göstərir. Sonra əllər yuyulur."
+ },
+ "task2": {
+  "title": "Nə bişirək?",
+  "sub": "Tərəvəzdən dadlı yemək.",
+  "cards": [
+   [
+    "green_salad",
+    "Salat",
+    "Pomidor, xiyar."
+   ],
+   [
+    "pot_of_food",
+    "Şorba",
+    "Kartof, kök, soğan."
+   ],
+   [
+    "bell_pepper",
+    "Dolma",
+    "Bibər, badımcan."
+   ]
+  ],
+  "teacher": "yeməyi deyir: \"Salata nə lazımdır?\"",
+  "child": "lazım olan tərəvəzləri seçib \"qazana\" qoyur.",
+  "notes": "Dolma Azərbaycan mətbəxinin sevimli yeməyidir. Tərəvəzi də yuyub yeyirik. Doğramağı yalnız böyüklər edir."
+ },
+ "game": {
+  "title": "Oyun: \"Turpu çəkək\"",
+  "sub": "Birlikdə güclüyük! · 4 dəqiqə",
+  "scene": [
+   "radish",
+   "old_man",
+   "old_woman",
+   "mouse"
+  ],
+  "caption": "Rollar: turp, baba, nənə, nəvə, it, pişik, siçan",
+  "steps": [
+   [
+    "Baba turpu çəkir",
+    "\"Çəkir, çəkir — çıxmır!\""
+   ],
+   [
+    "Köməyə çağırır",
+    "Nənə, nəvə, it, pişik gəlir."
+   ],
+   [
+    "Siçan da gəlir",
+    "Hamı birlikdə — turp çıxdı!"
+   ]
+  ],
+  "rule": "bir-birimizin belindən yavaş tuturuq, dartmırıq, itələmirik.",
+  "teacher": "nağılı danışır, rolları paylayır, \"turp\" uşağın yanında dayanır.",
+  "child": "rolunu oynayır, \"Gəl, kömək et!\" deyib növbəti dostu çağırır.",
+  "notes": "\"Turp\" uşaq oturur, \"çıxanda\" özü yavaşca qalxır. Nağılın mənası: birlikdə hər işi bacarırıq. Rolları dəyişib 2 dəfə oynayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Badımcan, bibər, çuğundur, turp",
+    "eggplant",
+    "beet"
+   ],
+   [
+    "Qırmızı, yaşıl, bənövşəyi tərəvəzlər",
+    "tomato",
+    "cucumber"
+   ],
+   [
+    "Tərəvəzdən salat, şorba, dolma",
+    "green_salad"
+   ],
+   [
+    "Birlikdə turpu çəkdik",
+    "radish"
+   ]
+  ],
+  "question": "Sən hansı tərəvəzi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "tərəvəzi və onun rəngini deyir.",
+  "notes": "Refleksiya: \"Badımcan hansı rəngdədir? (bənövşəyi) Turpu kim çıxardı? (hamı birlikdə)\" Təsviri fəaliyyətdə turpu kəsib-yapışdıracağıq."
+ },
+ "final": {
+  "line1": "Bostan",
+  "line2": "bərəkətlidir!",
+  "chant": "\"Pomidor — qırmızı, xiyar — yaşıl, badımcan — bənövşəyi!\"",
+  "hero": "man_farmer",
+  "row": [
+   "radish",
+   "carrot",
+   "clapping_hands"
+  ],
+  "notes": "Səfər baba deyir: \"Afərin, nəvələrim! Gələn dəfə sizi bostanıma aparacağam!\""
+ }
+}

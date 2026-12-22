@@ -1,0 +1,299 @@
+{
+ "n": 21,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Topu yerə vurmaq və hədəfə atmaq",
+ "slug": "f21-topu-yere-vurmaq-ve-hedefe-atmaq-4-5-yas",
+ "cover": {
+  "line1": "Ağacların",
+  "line2": "arasında top!",
+  "size": 38,
+  "sub": "Bayquş Bilmiş ağacları öyrədir!",
+  "icons": [
+   "owl",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "basketball",
+   "evergreen_tree",
+   "kids_basket_hoop",
+   "clapping_hands"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "light_bulb",
+   "kids_basket_hoop",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bayquş Bilmiş ağaclardan danışır"
+   ],
+   [
+    "İsinmə: \"Ağac kimi\"",
+    "Topu necə vururuq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Topu yerə vurmaq",
+    "Hədəfə atmaq",
+    "Oyun: \"Bilmişin ağac hədəfi\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu yerə vurub tutur, iki əllə hədəfə atır; ağac, kol və meşənin qorunmasını xatırlayır.",
+  "materials": "hər uşağa orta ölçülü yumşaq top, 4 səbət, 4 konus, oyuncaq bayquş, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Toplar yumşaq olsun; hədəf məsafəsi 1,5–2 m; top qaçarsa, siqnal gözləyib gedirik; uşaqlar arasında 2 m."
+ },
+ "motivation": {
+  "title": "Bilmiş ağaclardan danışır!",
+  "sub": "Ağaclar meşənin evidir.",
+  "scene": [
+   "owl",
+   "deciduous_tree",
+   "evergreen_tree"
+  ],
+  "bubble": "Uhu! Ağacları sevirsiniz? Gəlin topla oynayaq!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bilmiş: \"Uhu, salam!\""
+   ],
+   [
+    "Ağacları göstəririk",
+    "Yarpaqlı və iynəyarpaqlı."
+   ],
+   [
+    "İsinirik",
+    "\"Ağac kimi\": qollar budaq, bədən gövdə."
+   ]
+  ],
+  "teacher": "bayquşu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "bayquşa salam verir, ağac kimi dayanır.",
+  "notes": "İsinmə \"Ağac kimi\": ayaqlar kök kimi yerdə, qollar budaq kimi yuxarı, külək əsir — bədən yellənir."
+ },
+ "concept": {
+  "title": "Topu necə vururuq?",
+  "sub": "Əl topu yerə itələyir.",
+  "visual": [
+   [
+    "basketball",
+    "Vur"
+   ],
+   [
+    "raised_hand",
+    "Tut"
+   ],
+   [
+    "kids_basket_hoop",
+    "Hədəf"
+   ],
+   [
+    "eyes",
+    "Gözlər"
+   ]
+  ],
+  "facts": [
+   "Topu iki əllə döşdən yerə vururuq",
+   "Yerdən qalxanda tuturuq"
+  ],
+  "teacher": "topu yerə vurub tutmağı göstərir.",
+  "child": "müəllimlə birlikdə topu yerə vurur.",
+  "notes": "Müəllim: \"Topu yerə vur — qalxanda iki əllə tut. Hədəf — gözün baxdığı yerə at.\" Əvvəl yerdə, sonra hədəfə."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bayquş nədən danışır?",
+    "owl"
+   ],
+   [
+    "Topu necə vururuq?",
+    "basketball"
+   ],
+   [
+    "Ağacın hissələri hansılardır?",
+    "deciduous_tree"
+   ],
+   [
+    "Hədəfə baxırıqmı?",
+    "eyes"
+   ]
+  ],
+  "teacher": "sual verir, cavabı göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Ağaclardan. 2) Yerə, iki əllə. 3) Gövdə, budaq, yarpaq. 4) Hə, baxırıq."
+ },
+ "more": {
+  "title": "Top sirləri",
+  "sub": "Üç sakit qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Gözlər",
+    "Topa və hədəfə."
+   ],
+   [
+    "open_hands",
+    "Əllər",
+    "İki əllə."
+   ],
+   [
+    "footprints",
+    "Ayaqlar",
+    "Dayanıqlı."
+   ]
+  ],
+  "teacher": "hər sirri göstərir.",
+  "child": "sirri göstərir, təkrar edir.",
+  "notes": "Hər uşaq öz yerində dayanır, topu yalnız hədəfə atır. Toplar bir-birinə dəyməsin."
+ },
+ "life": {
+  "title": "Ağaclar bizə nə verir?",
+  "sub": "Ağac həyat verir.",
+  "items": [
+   [
+    "deciduous_tree",
+    "Kölgə"
+   ],
+   [
+    "red_apple",
+    "Meyvə"
+   ],
+   [
+    "wood",
+    "Taxta"
+   ],
+   [
+    "bird",
+    "Quşlara ev"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ağac nə verir?\"",
+  "child": "sevdiyini göstərir.",
+  "notes": "Tərbiyəvi an: ağacın budağını qırmırıq, yarpağını yolmuruq, yeni ağac əkmək üçün dənəni qoruyuruq."
+ },
+ "task1": {
+  "title": "Topu yerə vur!",
+  "sub": "Topu iki əllə tut.",
+  "corner": "owl",
+  "cards": [
+   [
+    "basketball",
+    "Vur",
+    "Topu yerə vur."
+   ],
+   [
+    "raised_hand",
+    "Tut",
+    "İki əllə tut."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "topu yerə vurmağı göstərir, hər uşağı yanından yoxlayır.",
+  "child": "topu yerə vurur, tutur.",
+  "notes": "Hər uşaq 5 dəfə vurmağa çalışır. Tuta bilməyəndə topu yenidən götürür, tələsmir."
+ },
+ "task2": {
+  "title": "Hədəfə at!",
+  "sub": "Səbətə baxıb at.",
+  "cards": [
+   [
+    "kids_basket_hoop",
+    "Hədəf",
+    "Səbəti seç."
+   ],
+   [
+    "basketball",
+    "At",
+    "İki əllə at."
+   ],
+   [
+    "cone",
+    "Xətt",
+    "Xəttin arxasında dur."
+   ]
+  ],
+  "teacher": "xətt çəkir, səbəti qoyur, atmağı göstərir.",
+  "child": "xəttin arxasından səbətə atır.",
+  "notes": "Xətt ilə səbət arası 1,5–2 m. Hər uşaq 3 dəfə atır. Düşən topu müəllimin siqnalı ilə yığırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Bilmişin ağac hədəfi\"",
+  "sub": "Dəqiqlik · 3–4 dəqiqə",
+  "scene": [
+   "owl",
+   "deciduous_tree",
+   "kids_basket_hoop",
+   "basketball"
+  ],
+  "caption": "Səbətlər — yuvalar, toplar — qozlar",
+  "steps": [
+   [
+    "Yuvalar hazırdır",
+    "Səbətlər ağacların yanında."
+   ],
+   [
+    "\"Topu at!\"",
+    "Hədəfə at, tut."
+   ],
+   [
+    "Yuva dolur",
+    "Qozları sayırıq."
+   ]
+  ],
+  "rule": "topu yalnız səbətə atırıq, kimsəyə atmırıq.",
+  "teacher": "bayquş olur, yuvaları göstərir.",
+  "child": "topu hədəfə atır.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Hər dəfə uşaq yerini dəyişir. Sayırıq: 1, 2, 3, 4, 5."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu yerə vurduq",
+    "basketball"
+   ],
+   [
+    "Topu tutduq",
+    "raised_hand"
+   ],
+   [
+    "Hədəfə atdıq",
+    "kids_basket_hoop"
+   ],
+   [
+    "Ağacları tanıdıq",
+    "deciduous_tree"
+   ]
+  ],
+  "question": "Ağac bizə nə verir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Ağac yellənir\" — uşaqlar qollarını yuxarı qaldırıb yavaş-yavaş yellədir, 3 dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən dəqiq",
+  "line2": "atıcısan!",
+  "chant": "\"Vur, tut, at — ağac bizə dostdur!\"",
+  "hero": "owl",
+  "row": [
+   "deciduous_tree",
+   "basketball",
+   "clapping_hands"
+  ],
+  "notes": "Bilmiş: \"Uhu! Ağacları qoruyun, dostlar!\""
+ }
+}

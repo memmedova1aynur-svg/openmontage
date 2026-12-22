@@ -1,0 +1,302 @@
+{
+ "n": 6,
+ "section": "Sensor tərbiyə",
+ "age": "2–3 yaş",
+ "minutes": 15,
+ "neutralLabels": true,
+ "title": "Qabların ağzını ört",
+ "slug": "s06-qablarin-agzini-ort-2-3-yas",
+ "cover": {
+  "line1": "Qabların",
+  "line2": "ağzını ört",
+  "size": 44,
+  "sub": "Koala Mışmışın qabları açıq qalıb — gəlin, örtək!",
+  "icons": [
+   "Koala",
+   "Jar",
+   "Girl",
+   "Boy"
+  ],
+  "row": [
+   "Jar",
+   "Honey pot",
+   "Pot of food",
+   "Teapot"
+  ],
+  "deco": "Sparkles"
+ },
+ "plan": {
+  "icons": [
+   "Koala",
+   "Light bulb",
+   "Jar",
+   "Trophy"
+  ],
+  "stages": [
+   [
+    "Koala Mışmış gəldi"
+   ],
+   [
+    "Qab və qapaq",
+    "Böyük — kiçik",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ölçüsünə görə ört",
+    "Rənginə görə ört",
+    "Oyun: \"Qapaq hanı?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qabın ağzına uyğun qapağı seçir: böyük qaba — böyük qapaq, kiçik qaba — kiçik qapaq; qapağı rənginə görə (qırmızı, sarı) uyğunlaşdırır; qapağı açır və örtür, burub bağlayır; \"aç\", \"ört\", \"böyük\", \"kiçik\" sözlərini deyir.",
+  "materials": "müxtəlif ölçülü plastik qablar və qapaqları (2–3 ölçü), qırmızı və sarı qapaqlı bankalar, burma qapaqlı plastik şüşələr, oyuncaq koala, sürpriz oyuncaqlar (qabın içində, ağıza girməyən ölçüdə), səbət.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 4 dəq, Tətbiqetmə 7 dəq, Yekun 2 dəq. Şüşə qab istifadə etmirik — yalnız plastik, iti kənarı olmayan qablar. Təhlükəsizlik: kiçik qapaqları ağıza aparmırıq; qabı yerə atmırıq; barmaqları qapağın altına sıxmırıq — yavaş örtürük."
+ },
+ "motivation": {
+  "title": "Koala Mışmış gəldi!",
+  "sub": "Qablar açıq qalıb!",
+  "scene": [
+   "Koala",
+   "Jar",
+   "Honey pot"
+  ],
+  "bubble": "Salam, balalar! Qablarımın ağzı açıq qalıb. Qapaqlar qarışıb! Kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Mışmış!\""
+   ],
+   [
+    "Qablara baxırıq",
+    "Ağzı açıqdır."
+   ],
+   [
+    "Qapaqları görürük",
+    "\"Hansı qapaq hansı qabındır?\""
+   ]
+  ],
+  "teacher": "koalanı, açıq qabları və qarışıq qapaqları göstərir.",
+  "child": "salam verir, qablara və qapaqlara baxır.",
+  "notes": "Bir qabın içində sürpriz oyuncaq olsun: \"Görəsən, içində nə var?\" Maraq yaradın, sonra qapağı açıb göstərin."
+ },
+ "concept": {
+  "title": "Qab və qapaq",
+  "sub": "Hər qabın öz qapağı var.",
+  "visual": [
+   [
+    "Jar",
+    "Qab"
+   ],
+   [
+    "Jar lid",
+    "Qapaq"
+   ],
+   [
+    "Open hands",
+    "Aç"
+   ],
+   [
+    "Raised hand",
+    "Ört"
+   ]
+  ],
+  "facts": [
+   "Qapaq qabın ağzını örtür",
+   "Hər qabın öz qapağı var"
+  ],
+  "teacher": "qabı göstərir, qapağı açır və örtür, sözləri iki dəfə deyir.",
+  "child": "sözləri təkrar edir: \"Aç! Ört!\"",
+  "notes": "Əsas sözlər: QAB, QAPAQ, AÇ, ÖRT, BÖYÜK, KİÇİK, UYĞUN. Söz + jest: aç — ovucları açırıq; ört — bir ovucu digərinin üstünə qoyuruq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "Jar"
+   ],
+   [
+    "Qabın ağzı açıqdır?",
+    "Open hands"
+   ],
+   [
+    "Qabı nə ilə örtürük?",
+    "Jar lid"
+   ],
+   [
+    "İçində nə var?",
+    "Wrapped gift"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "bir sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qab. 2) Bəli, açıqdır. 3) Qapaqla. 4) Sürpriz! (oyuncaq). Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Böyük — kiçik",
+  "sub": "Ölçüyə baxırıq.",
+  "cols": [
+   [
+    "Pot of food",
+    "Böyük qab",
+    "Böyük qapaq örtür."
+   ],
+   [
+    "Jar",
+    "Kiçik qab",
+    "Kiçik qapaq örtür."
+   ],
+   [
+    "Eyes",
+    "Uyğun deyil?",
+    "Kiçik qapaq böyük qaba olmur!"
+   ]
+  ],
+  "teacher": "böyük və kiçik qabı, qapağı göstərir; səhv qapağı sınayıb göstərir.",
+  "child": "baxır, \"böyük!\", \"kiçik!\" deyir.",
+  "notes": "Söz + jest: böyük — qollar geniş; kiçik — ovuclar yaxın. Səhv qapağı qəsdən sınayın: \"Olmur! Kiçikdir!\" Uşaqlar gülür və fərqi yadda saxlayır."
+ },
+ "life": {
+  "title": "Evdə hansı qablar var?",
+  "sub": "Qapaqlı qablar.",
+  "items": [
+   [
+    "Teapot",
+    "Çaydan"
+   ],
+   [
+    "Pot of food",
+    "Qazan"
+   ],
+   [
+    "Honey pot",
+    "Bal qabı"
+   ],
+   [
+    "Baby bottle",
+    "Süd şüşəsi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qazanın da qapağı var.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Soruşun: \"Evdə ana qazanın ağzını nə ilə örtür?\" Xatırladın: isti qazanın qapağına toxunmuruq — böyüklər açır!"
+ },
+ "task1": {
+  "title": "Ölçüsünə görə ört",
+  "sub": "Böyük qaba — böyük qapaq.",
+  "corner": "Jar",
+  "cards": [
+   [
+    "Pot of food",
+    "Böyük qab",
+    "Böyük qapağı tap."
+   ],
+   [
+    "Jar",
+    "Kiçik qab",
+    "Kiçik qapağı tap."
+   ],
+   [
+    "Raised hand",
+    "Ört",
+    "Bas — oldu!"
+   ]
+  ],
+  "teacher": "2 ölçüdə qab və qapaq verir, birini özü örtüb göstərir.",
+  "child": "qapağı qaba qoyub sınayır, uyğununu tapıb örtür.",
+  "notes": "Uşaq özü sınasın — qapaq olmasa, başqasını götürsün. Bu \"sınaq-səhv\" yolu ilə öyrənmədir. Tələsdirməyin."
+ },
+ "task2": {
+  "title": "Rənginə görə ört",
+  "sub": "Qırmızı qaba — qırmızı qapaq.",
+  "cards": [
+   [
+    "Red circle",
+    "Qırmızı qab",
+    "Qırmızı qapaq."
+   ],
+   [
+    "Yellow circle",
+    "Sarı qab",
+    "Sarı qapaq."
+   ],
+   [
+    "Clapping hands",
+    "Hamısı örtüldü!",
+    "Əl çalırıq!"
+   ]
+  ],
+  "teacher": "rəngli qabları düzür, qapaqları qarışıq qoyur: \"Belə rəngli qapağı tap.\"",
+  "child": "rəngə görə qapağı seçir, qabın ağzını örtür.",
+  "notes": "Burma qapaqlı plastik şüşələrlə oynayın: \"Bur, bur — bağlandı!\" Bu, barmaq və bilək əzələlərini inkişaf etdirir."
+ },
+ "game": {
+  "title": "Oyun: \"Qapaq hanı?\"",
+  "sub": "Sürpriz oyunu · 3–4 dəqiqə",
+  "scene": [
+   "Koala",
+   "Jar",
+   "Wrapped gift",
+   "Teapot"
+  ],
+  "caption": "Hər qabın içində sürpriz",
+  "steps": [
+   [
+    "\"Qab bağlıdır!\"",
+    "Müəllim bağlı qabı silkələyir — şıq-şıq."
+   ],
+   [
+    "\"Aç, bax!\"",
+    "Uşaq qapağı açır: \"Ooo, ördək!\""
+   ],
+   [
+    "\"Ört, Mışmışa ver!\"",
+    "Qapağı örtür, koalaya verir: \"Al!\""
+   ]
+  ],
+  "rule": "növbə ilə açırıq, qabı atmırıq.",
+  "teacher": "qabların içinə kiçik oyuncaqlar qoyur, növbəni idarə edir.",
+  "child": "qabı açır, oyuncağın adını deyir, qapağı örtür.",
+  "notes": "Hər qabda fərqli sürpriz olsun. Uşaq çətin açırsa, birlikdə açın. Hamı açdı, hamı örtdü — hamı qalib!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qabın qapağı var",
+    "Jar",
+    "Jar lid"
+   ],
+   [
+    "Böyük qaba — böyük qapaq",
+    "Pot of food"
+   ],
+   [
+    "Kiçik qaba — kiçik qapaq",
+    "Jar"
+   ],
+   [
+    "Rəngə görə örtdük",
+    "Red circle",
+    "Yellow circle"
+   ]
+  ],
+  "question": "Böyük qaba hansı qapaq?",
+  "teacher": "hər şəkli göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "\"böyük!\" deyir, qollarını açır.",
+  "notes": "Refleksiya: \"Kiçik qapaq böyük qaba oldu? (yox)\" Valideynlərə tövsiyə: evdə təhlükəsiz plastik qablarla \"qapağını tap\" oynasınlar."
+ },
+ "final": {
+  "line1": "Qabları",
+  "line2": "örtdük!",
+  "chant": "\"Aç, ört, bur, bağla — hər qaba öz qapağı, afərin balaca!\"",
+  "hero": "Koala",
+  "row": [
+   "Jar",
+   "Honey pot",
+   "Clapping hands"
+  ],
+  "notes": "Koala Mışmış deyir: \"Afərin, balalar! Qablarımın hamısı örtüldü — sağ olun!\""
+ }
+}

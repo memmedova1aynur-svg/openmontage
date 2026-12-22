@@ -1,0 +1,299 @@
+{
+ "n": 67,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Kiçik əsgərlərin müvazinəti",
+ "slug": "f67-kicik-esgerlerin-muvazineti-4-5-yas",
+ "cover": {
+  "line1": "Kiçik əsgərlər",
+  "line2": "müvazinət saxlayır!",
+  "size": 34,
+  "sub": "Ayıcıq Qoçaq balans taxtasında!",
+  "icons": [
+   "teddy_bear",
+   "balance_beam",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "gym_bench",
+   "sandbag",
+   "azerbaijan_flag_45",
+   "clapping_hands"
+  ],
+  "deco": "star"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "balance_beam",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qoçaq gəlir"
+   ],
+   [
+    "İsinmə: \"Əsgər addımı\"",
+    "Bir ayaq üstə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Skamya üstündə yeriş",
+    "Başda kisə",
+    "Oyun: \"Sərhəd keşiyi\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bir ayaq üstə 3–5 saniyə durur, skamya (hündürlük 10–15 sm) üzərində yeriyir, başında yüngül kisə gəzdirir; \"müvazinət, düz, yavaş\" sözlərini bilir.",
+  "materials": "oyuncaq ayıcıq, 2 alçaq skamya, 1 taxta, 5 qum kisəciyi, yumşaq mat, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Skamya 10–15 sm hündür, altında mat; müəllim hər uşağın yanındadır, əl uzadır. Kisə 100–150 qram, yumşaq."
+ },
+ "motivation": {
+  "title": "Qoçaq ordumuzu təbrik edir!",
+  "sub": "Əsgər kimi dik dururuq.",
+  "scene": [
+   "teddy_bear",
+   "azerbaijan_flag_45",
+   "sparkles"
+  ],
+  "bubble": "Salam! Əsgər kimi dik durun!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qoçaq: \"Mən kiçik əsgərəm.\""
+   ],
+   [
+    "Bayrağı göstərir",
+    "\"Ordumuz Vətəni qoruyur.\""
+   ],
+   [
+    "İsinirik",
+    "\"Əsgər addımı\": dizləri qaldırırıq."
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "əsgər addımı atır, dik durur.",
+  "notes": "İsinmə: yerində dizləri yüksək qaldıraraq yerimək, qolları yellətmək, \"hazır ol\" duruşu, bədəni düz saxlamaq."
+ },
+ "concept": {
+  "title": "Müvazinət nədir?",
+  "sub": "Yıxılmamaq üçün bədən düz.",
+  "visual": [
+   [
+    "person_standing",
+    "Dik dur"
+   ],
+   [
+    "foot",
+    "Bir ayaq"
+   ],
+   [
+    "balance_beam",
+    "Taxta"
+   ],
+   [
+    "sandbag",
+    "Kisə"
+   ]
+  ],
+  "facts": [
+   "Gözlər irəlidəki nöqtəyə baxır",
+   "Qollar yana açıq"
+  ],
+  "teacher": "bir ayaq üstə durmağı göstərir, hər hissəni izah edir.",
+  "child": "müəllimlə birlikdə bir ayaq üstə durur.",
+  "notes": "Müəllim: \"Qolları yana açırıq, gözlər qabaqda, bir ayaq yerdən qalxır.\" Hər ayaq üstə 3–5 saniyə. Yıxılan uşaq üçün yanında mat."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Müvazinət nədir?",
+    "person_standing"
+   ],
+   [
+    "Qollar necə olur?",
+    "hand_with_fingers_splayed"
+   ],
+   [
+    "Gözlər hara baxır?",
+    "eyes"
+   ],
+   [
+    "Başda nə gəzdiririk?",
+    "sandbag"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yıxılmamaq. 2) Yana açıq. 3) İrəliyə, bir nöqtəyə. 4) Kisəni."
+ },
+ "more": {
+  "title": "Qoçaq qaydaları",
+  "sub": "Müvazinətin üç sirri.",
+  "cols": [
+   [
+    "eyes",
+    "Gözlər",
+    "Bir nöqtəyə."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Qollar",
+    "Yana açıq."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit al-ver."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydaları təkrar edir.",
+  "notes": "Skamyada tələsmirik, ayaq biləyindən yıxılmaq olar. Düşsək, yumşaq düşürük və mata çıxırıq."
+ },
+ "life": {
+  "title": "Ordumuz kimləri qoruyur?",
+  "sub": "Biz təhlükəsiz yaşayırıq.",
+  "items": [
+   [
+    "soldier_azerbaijan",
+    "Əsgər"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "house",
+    "Ev"
+   ],
+   [
+    "people_holding_hands",
+    "Ailə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Əsgər kimi qoruyur?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: ordumuza hörmət edirik, bayrağa hörmətlə baxırıq. Mətn sadə və siyasi şərhsizdir."
+ },
+ "task1": {
+  "title": "Bir ayaq üstə!",
+  "sub": "Əsgər kimi dayan.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "foot",
+    "Sağ ayaq",
+    "3–5 saniyə dur."
+   ],
+   [
+    "foot",
+    "Sol ayaq",
+    "3–5 saniyə dur."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "yanında dayanıb sayır.",
+  "child": "bir ayaq üstə durub sayır.",
+  "notes": "Uşaq titrəsə, əlini müəllimin əlinə qoyur. Hər ayaq 2 dəfə."
+ },
+ "task2": {
+  "title": "Skamyada yeriş!",
+  "sub": "Taxtada irəli.",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamya",
+    "Düz yeri."
+   ],
+   [
+    "sandbag",
+    "Başda kisə",
+    "Kisə düşməsin."
+   ],
+   [
+    "gym_mat",
+    "Mat",
+    "Altında mat."
+   ]
+  ],
+  "teacher": "kisəni başına qoyur, ilk addımda əl tutur.",
+  "child": "skamyada yeriyir, sonda kisəni qoyur.",
+  "notes": "Kisəni başa qoymazdan əvvəl skamyada boş yerimək məşq edirik. Düşən kisəni götürüb davam edirik."
+ },
+ "game": {
+  "title": "Oyun: \"Sərhəd keşiyi\"",
+  "sub": "Müvazinət · 4 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "balance_beam",
+   "sandbag",
+   "azerbaijan_flag_45"
+  ],
+  "caption": "Skamya — sərhəd yolu",
+  "steps": [
+   [
+    "Yola çıxırıq",
+    "Skamyada yeriyirik."
+   ],
+   [
+    "Bir ayaq üstə",
+    "Sərhəddə dayanırıq."
+   ],
+   [
+    "Kisəni gətir",
+    "Kisəni mənzilə çatdır."
+   ]
+  ],
+  "rule": "qaçmırıq, düşsək yenidən başlayırıq.",
+  "teacher": "Qoçaq olub \"keşikçi\" rolunu oynayır.",
+  "child": "yolu keçir, bir ayaq üstə dayanır.",
+  "notes": "Hər uşaq növbə ilə keçir. Düşən yenə cəhd edir, tərifləyirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bir ayaq üstə durduq",
+    "foot"
+   ],
+   [
+    "Skamyada getdik",
+    "gym_bench"
+   ],
+   [
+    "Kisə daşıdıq",
+    "sandbag"
+   ],
+   [
+    "Bayrağa baxdıq",
+    "azerbaijan_flag_45"
+   ]
+  ],
+  "question": "Ən çətin nə idi?",
+  "teacher": "hər fikri göstərir.",
+  "child": "hərəkətlə göstərir.",
+  "notes": "Sakitləşmə: \"Əsgər istirahətdə\" — uşaqlar dik durub gözləri yumur, əllər yanda, 3 dərin nəfəs (30 san.)."
+ },
+ "final": {
+  "line1": "Sən möhkəm",
+  "line2": "əsgərsən!",
+  "chant": "\"Dik dur, düz get — müvazinət bizimdir!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "balance_beam",
+   "azerbaijan_flag_45",
+   "clapping_hands"
+  ],
+  "notes": "Qoçaq: \"Sən yıxılmadın! Sabah yenə birgə məşq edərik.\""
+ }
+}

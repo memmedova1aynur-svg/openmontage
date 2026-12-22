@@ -1,0 +1,301 @@
+{
+ "n": 29,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Qışlayan quşlar",
+ "slug": "e29-qislayan-quslar-4-5-yas",
+ "cover": {
+  "line1": "Qışlayan",
+  "line2": "quşlar",
+  "size": 50,
+  "sub": "Göyərçin Pamuq qarda yem axtarır!",
+  "icons": [
+   "dove",
+   "bird_feeder",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sparrow",
+   "magpie",
+   "owl",
+   "crow"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "dove",
+   "light_bulb",
+   "bird_feeder",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Göyərçin Pamuq gəldi"
+   ],
+   [
+    "Qışlayan quşlar kimdir?",
+    "Yemlik düzəldək",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Quşlara nə verək?",
+    "Nə verməyək?",
+    "Oyun: \"Yemliyə uç!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qışlayan quşların (göyərçin, sərçə, sağsağan, qarğa) isti ölkəyə uçmadığını bilir; qışda onlara yem və su lazım olduğunu izah edir; quşlara verilə bilən (dən) və verilməməli (şirniyyat) qidanı ayırır.",
+  "materials": "oyuncaq göyərçin (və ya şəkli), qışlayan quşların şəkilləri, kiçik yemlik, dən, qar şəkli, halqalar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Quşlara toxunmuruq, çirkli yemi yemliyə qoymuruq. Dən və yemliklə işdən sonra əllər yuyulur. Bu həftə \"Ana quşun yuxusu\" hekayəsi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Göyərçin Pamuq gəldi!",
+  "sub": "Qarda yem yoxdur.",
+  "scene": [
+   "dove",
+   "snowflake",
+   "bird_feeder"
+  ],
+  "bubble": "Gur-gur! Mənə yem lazımdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pamuq: \"Gur-gur, salam!\""
+   ],
+   [
+    "Nə olub?",
+    "\"Qar örtüb, yem tapmıram.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, yem verək!\""
+   ]
+  ],
+  "teacher": "göyərçini qar şəklinin yanında göstərir, titrək səslə danışır.",
+  "child": "Pamuqa kömək etmək istəyir.",
+  "notes": "Müəllim: \"Pamuq qışda da buradadır. Gəlin, qışlayan quşlara kömək edək!\""
+ },
+ "concept": {
+  "title": "Qışlayan quşlar kimdir?",
+  "sub": "Qışda bizimlə qalırlar.",
+  "visual": [
+   [
+    "dove",
+    "Göyərçin"
+   ],
+   [
+    "sparrow",
+    "Sərçə"
+   ],
+   [
+    "magpie",
+    "Sağsağan"
+   ],
+   [
+    "crow",
+    "Qarğa"
+   ]
+  ],
+  "facts": [
+   "Qışlayan quşlar isti ölkəyə uçmur",
+   "Qışda onlara yem tapmaq çətindir"
+  ],
+  "teacher": "şəkli göstərir, adını deyir: \"Bu quş qışda qalır.\"",
+  "child": "adı deyir, quşu təkrar edir.",
+  "notes": "Əsas sözlər: QIŞLAMAQ, YEMLİK, DƏN. Nümunə: \"Sərçə qışda bizimlədir.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Pamuq kimdir?",
+    "dove"
+   ],
+   [
+    "Qışlayan quş isti ölkəyə uçur?",
+    "wild_geese_flying"
+   ],
+   [
+    "Quşlar qışda nə yeyir?",
+    "wheat_ears"
+   ],
+   [
+    "Yemliyi harada asırıq?",
+    "bird_feeder"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümləyə yönəldir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Göyərçin. 2) Yox, qalır. 3) Dən, toxum. 4) Ağacdan, hündür yerdən."
+ },
+ "more": {
+  "title": "Yemlik düzəldək",
+  "sub": "Quşun qışlıq evi.",
+  "cols": [
+   [
+    "bird_feeder",
+    "Yemlik",
+    "Ağaca asırıq."
+   ],
+   [
+    "wheat_ears",
+    "Dən",
+    "Darı, buğda."
+   ],
+   [
+    "droplet",
+    "Su",
+    "Təmiz su qoyuruq."
+   ]
+  ],
+  "teacher": "kiçik yemliyi göstərir, ağaca necə asıldığını izah edir.",
+  "child": "yemliyi, dəni və suyu adlandırır.",
+  "notes": "Yemliyi pişikdən uzaq, hündür yerdə asırıq. Suyun donmaması üçün gün ərzində dəyişirik."
+ },
+ "life": {
+  "title": "Quşlara kim kömək edir?",
+  "sub": "Qayğıkeş insanlar.",
+  "items": [
+   [
+    "child",
+    "Uşaq"
+   ],
+   [
+    "old_woman",
+    "Nənə"
+   ],
+   [
+    "man_farmer",
+    "Bağban"
+   ],
+   [
+    "teacher",
+    "Müəllim"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Nənə pəncərəyə dən qoyur.\"",
+  "child": "kimin necə kömək etdiyini deyir.",
+  "notes": "Uşaq: \"Mən də quşlara dən verəcəyəm.\" Verməzdən əvvəl böyüklərə deməyi xatırladın."
+ },
+ "task1": {
+  "title": "Quşlara nə verək?",
+  "sub": "Dən seçək.",
+  "corner": "dove",
+  "cards": [
+   [
+    "wheat_ears",
+    "Buğda",
+    "Quşlara dən."
+   ],
+   [
+    "sunflower",
+    "Günəbaxan",
+    "Toxumu verin."
+   ],
+   [
+    "droplet",
+    "Su",
+    "Təmiz olsun."
+   ]
+  ],
+  "teacher": "yem şəkillərini göstərir: \"Bunu quşa verə bilərik?\"",
+  "child": "düzgün yemi seçir.",
+  "notes": "Uşaq izah edir: \"Quşlara dən veririk.\" Real dənləri kiçik qabda göstərin, uşaqlar ağıza almır."
+ },
+ "task2": {
+  "title": "Nə verməyək?",
+  "sub": "Düz seçim.",
+  "cards": [
+   [
+    "wheat_ears",
+    "Dən",
+    "Verə bilərik."
+   ],
+   [
+    "pakhlava",
+    "Şirniyyat",
+    "Quşa olmaz."
+   ],
+   [
+    "bird_feeder",
+    "Yemlik",
+    "Yem yeri."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Quş şirniyyat yeyə bilər?\"",
+  "child": "\"bəli/xeyr\" deyir, səbəbini izah edir.",
+  "notes": "Uşaq: \"Şirniyyat quşa zərərlidir.\" Duzlu, xarab yemi də verməyin, bunu bir cümlə ilə xatırladın."
+ },
+ "game": {
+  "title": "Oyun: \"Yemliyə uç!\"",
+  "sub": "Dən gətir! · 4–5 dəqiqə",
+  "scene": [
+   "dove",
+   "bird_feeder",
+   "snowflake",
+   "sparrow"
+  ],
+  "caption": "Halqa — yemlik, uşaqlar — quşlar",
+  "steps": [
+   [
+    "Quşlar uçur",
+    "Yavaş qanad çalırıq."
+   ],
+   [
+    "\"Yemliyə!\"",
+    "Halqanın yanına gəlirik."
+   ],
+   [
+    "Dən toplayırıq",
+    "Pambıq dənələri səbətə."
+   ]
+  ],
+  "rule": "itələşmirik, pomponları yerə tökmürük.",
+  "teacher": "işarə verir, səbətləri qoyur.",
+  "child": "quş kimi uçur, yemliyə dən qoyur.",
+  "notes": "Dən kimi yumşaq pomponlardan istifadə edin. 3 dəfə təkrar edin. Sonda Pamuq: \"Mən doydum!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qışlayan quşlar: göyərçin, sərçə, sağsağan",
+    "dove",
+    "sparrow"
+   ],
+   [
+    "Qışda quşlara yem veririk",
+    "bird_feeder"
+   ],
+   [
+    "Dən verə bilərik, şirniyyat olmaz",
+    "wheat_ears",
+    "pakhlava"
+   ],
+   [
+    "Quşlara qayğı göstəririk",
+    "red_heart"
+   ]
+  ],
+  "question": "Sən qışda quşlara necə kömək edəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Qışlayan quş kimdir? Ona nə veririk?\" Evdə balkona dən qoymağı böyüklə birlikdə tapşırın."
+ },
+ "final": {
+  "line1": "Quşlara",
+  "line2": "kömək edək!",
+  "chant": "\"Qışda quşlara dən və su veririk — onlar da bizim dostumuzdur!\"",
+  "hero": "dove",
+  "row": [
+   "bird_feeder",
+   "snowflake",
+   "clapping_hands"
+  ],
+  "notes": "Pamuq sevinir: \"Gur-gur! Sağ olun, mən doydum!\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 54,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Asta tempdə qaçış",
+ "slug": "f54-asta-tempde-qacis-3-4-yas",
+ "cover": {
+  "line1": "Asta",
+  "line2": "tempdə qaçış",
+  "size": 46,
+  "sub": "Qoyun Ağca bayram xonçası aparır!",
+  "icons": [
+   "ewe",
+   "xoncha_tray",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "semeni",
+   "egg",
+   "candle",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "ewe",
+   "light_bulb",
+   "person_running",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qoyun Ağca gəldi",
+    "İsinmə: \"Bayram hazırlığı\""
+   ],
+   [
+    "Asta qaçış nədir?",
+    "Nəfəs",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Kolonda asta qaç",
+    "Xonçanı apar",
+    "Oyun: \"Qonşuya pay\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kolonda yoldaşının ardınca 1–1,5 dəqiqə ərzində asta tempdə, bərabər qaçır; qaçışdan yerişə keçir; nəfəsini burnu ilə alır.",
+  "materials": "oyuncaq qoyun, xonça (kiçik sini: səməni, boyalı yumurta, şirniyyat — oyuncaq və ya şəkil), dəf, zalın küncündə \"qonşu evi\".",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Asta qaçış 1–1,5 dəqiqədən çox olmur, sonra yeriş. Qızarıb tənginəfəs olan uşaq yerişə keçir. Qaçış dairə boyunca, bir istiqamətdə."
+ },
+ "motivation": {
+  "title": "Qoyun xonça aparır!",
+  "sub": "Bayramda qonşulara pay aparırıq.",
+  "scene": [
+   "ewe",
+   "xoncha_tray",
+   "semeni"
+  ],
+  "bubble": "Mə-ə! Xonça ağırdır, tələssəm düşər!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ağca: \"Mə-ə, bayramınız mübarək!\""
+   ],
+   [
+    "Xonçaya baxırıq",
+    "Səməni, yumurta, şirniyyat."
+   ],
+   [
+    "İsinirik",
+    "\"Xalı çırpırıq\", \"evi süpürürük\"."
+   ]
+  ],
+  "teacher": "qoyunu, xonçanı göstərir, isinmə aparır: \"ev təmizliyi\" hərəkətləri.",
+  "child": "xonçadakıları adlandırır, hərəkətləri təkrar edir.",
+  "notes": "\"Novruzda evi təmizləyirik, xonça bəzəyirik, qonşulara pay aparırıq.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Asta qaçış",
+  "sub": "Yavaş, bərabər, yorulmadan.",
+  "visual": [
+   [
+    "person_standing",
+    "Kolonda dur"
+   ],
+   [
+    "person_running",
+    "Yavaş qaç"
+   ],
+   [
+    "nose",
+    "Burunla nəfəs al"
+   ],
+   [
+    "person_walking",
+    "Yerişə keç"
+   ]
+  ],
+  "facts": [
+   "Qabaqdakını ötmürük",
+   "Danışmırıq — nəfəsimizi saxlayırıq"
+  ],
+  "teacher": "asta qaçışı yanında yeriyən uşaqla göstərir.",
+  "child": "yerində yavaş \"qaçır\", burnu ilə nəfəs alır.",
+  "notes": "Başlanğıc: kolonda, qollar dirsəkdə. Hərəkət: kiçik, yumşaq addımlarla yavaş qaçırıq. Nəfəs: burunla alırıq, ağızla veririk. Siqnalla yerişə keçirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qoyun nə aparır?",
+    "xoncha_tray"
+   ],
+   [
+    "Xonçada nə var?",
+    "semeni"
+   ],
+   [
+    "Asta qaçanda necə nəfəs alırıq?",
+    "nose"
+   ],
+   [
+    "Xonçanı kimə aparırıq?",
+    "house"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Xonça. 2) Səməni, yumurta, şirniyyat. 3) Burunla. 4) Qonşuya, nənəyə."
+ },
+ "more": {
+  "title": "Sürətli və asta",
+  "sub": "Fərqi hiss edirik.",
+  "cols": [
+   [
+    "dashing_away",
+    "Sürətli",
+    "Tez yorulursan."
+   ],
+   [
+    "person_running",
+    "Asta",
+    "Uzun qaça bilirsən."
+   ],
+   [
+    "person_walking",
+    "Yeriş",
+    "Qaçışdan sonra dincəlirik."
+   ]
+  ],
+  "teacher": "qısa sürətli, sonra asta qaçışı göstərir, \"hansı yorur?\" soruşur.",
+  "child": "\"sürətli yorur\" deyir.",
+  "notes": "Asta qaçış ürəyi və nəfəsi məşq etdirir. Ürəyimizə əl qoyub döyüntüsünü hiss edirik."
+ },
+ "life": {
+  "title": "Bayram xonçası",
+  "sub": "Xonçada nələr olur?",
+  "items": [
+   [
+    "semeni",
+    "Səməni"
+   ],
+   [
+    "egg",
+    "Boyalı yumurta"
+   ],
+   [
+    "candle",
+    "Şam"
+   ],
+   [
+    "shekerbura",
+    "Şəkərbura"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Xonçanın ortasına səməni qoyuruq.\"",
+  "child": "əşyanı adlandırır.",
+  "notes": "Həftənin mövzusu: bayram xonçası. Qoz-fındığı ağıza böyük tikə ilə götürmürük — boğula bilərik."
+ },
+ "task1": {
+  "title": "Kolonda asta qaç!",
+  "sub": "Dairə boyunca, Ağcanın ardınca.",
+  "corner": "ewe",
+  "cards": [
+   [
+    "person_standing",
+    "Düzül",
+    "Kolonda, arxa-arxaya."
+   ],
+   [
+    "person_running",
+    "Asta qaç",
+    "Dəfin yavaş ritmi ilə."
+   ],
+   [
+    "person_walking",
+    "Yeri",
+    "Dəf susdu — yeriş."
+   ]
+  ],
+  "teacher": "dəfi yavaş ritmdə vurur, kolonun önündə qaçır.",
+  "child": "kolonda bərabər, asta qaçır, siqnalla yeriyir.",
+  "notes": "1 dəq qaçış — 30 san yeriş — yenə 1 dəq qaçış. Qabaqdakını ötən uşağa: \"Xonça düşər!\""
+ },
+ "task2": {
+  "title": "Xonçanı apar",
+  "sub": "Xonçanı düşürmədən qonşuya çatdır.",
+  "cards": [
+   [
+    "xoncha_tray",
+    "Xonça",
+    "Əllərdə, döşün qarşısında."
+   ],
+   [
+    "person_running",
+    "Asta qaç",
+    "Tələsmə!"
+   ],
+   [
+    "house",
+    "Qonşuya ver",
+    "\"Bayramın mübarək!\""
+   ]
+  ],
+  "teacher": "uşaqlara kiçik boş sini (və ya kağız boşqab) verir.",
+  "child": "sinini düşürmədən asta qaçır, qonşuya verir.",
+  "notes": "Sini əldə — bədən düz, qaçış avtomatik olaraq asta olur. 2 dəfə. Uşaqlar arası 2 addım."
+ },
+ "game": {
+  "title": "Oyun: \"Qonşuya pay\"",
+  "sub": "Xonça əldən-ələ · 4 dəqiqə",
+  "scene": [
+   "xoncha_tray",
+   "ewe",
+   "house",
+   "semeni"
+  ],
+  "caption": "İki dəstə — iki qonşu evi",
+  "steps": [
+   [
+    "Pay hazırdır",
+    "Birinci uşaq xonçanı götürür."
+   ],
+   [
+    "Asta qaç",
+    "Qonşu evinə qədər asta qaçır."
+   ],
+   [
+    "Ötür",
+    "Xonçanı növbəti uşağa verir."
+   ]
+  ],
+  "rule": "tələsmirik — asta qaçırıq, xonçanı düşürmürük.",
+  "teacher": "\"Bayramınız mübarək!\" deyib oyunu başladır.",
+  "child": "xonçanı aparır, ötürür, \"mübarək\" deyir.",
+  "notes": "Yarış yoxdur — kim xonçanı düşürmədi, o qalibdir. Hamı qalibdir!"
+ },
+ "summary": {
+  "rows": [
+   [
+    "Asta tempdə qaçdıq",
+    "person_running"
+   ],
+   [
+    "Burnumuzla nəfəs aldıq",
+    "nose"
+   ],
+   [
+    "Xonçanı düşürmədik",
+    "xoncha_tray"
+   ],
+   [
+    "Bayram adətlərini xatırladıq",
+    "semeni",
+    "egg"
+   ]
+  ],
+  "question": "Sən xonçanı kimə aparardın?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: əli ürəyə qoyub döyüntünü dinləyirik, yavaş nəfəs — ürək sakitləşir (3 dəfə). Refleksiya: \"Asta qaçanda yorulduq? (az)\""
+ },
+ "final": {
+  "line1": "Sən səbirli",
+  "line2": "qaçışçısan!",
+  "chant": "\"Asta-asta qaçıram, xonçanı aparıram — bayramın mübarək!\"",
+  "hero": "ewe",
+  "row": [
+   "xoncha_tray",
+   "semeni",
+   "clapping_hands"
+  ],
+  "notes": "Ağca deyir: \"Paylar çatdı — qonşular sevindi!\""
+ }
+}

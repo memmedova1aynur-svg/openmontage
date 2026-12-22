@@ -1,0 +1,299 @@
+{
+ "n": 61,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Neft daşlarında top oyunu",
+ "slug": "f61-neft-daslarinda-top-oyunu-4-5-yas",
+ "cover": {
+  "line1": "Toplarla neft",
+  "line2": "daşlarında!",
+  "size": 38,
+  "sub": "Samur Dəniz toplarla işə çağırır!",
+  "icons": [
+   "otter",
+   "oil_rocks_platform",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "basketball",
+   "bucket",
+   "oil_tanker",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "otter",
+   "light_bulb",
+   "basketball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Samur Dəniz gəlir"
+   ],
+   [
+    "İsinmə: \"Dalğalar\"",
+    "Topu tanıyırıq",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yuxarı at, tut",
+    "Yerə vur, tut",
+    "Oyun: \"Neft damcıları\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu iki əlində tutur, yuxarı atıb tutur, yerə vurub tutur və hədəfə (vedrəyə) atır; \"yuxarı, aşağı, hədəf\" sözlərini bilir.",
+  "materials": "oyuncaq samur, hər uşağa bir yumşaq top (12–15 sm), 3 vedrə, yerdə 2 xətt, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Hədəfə məsafə 1–1,5 m olsun; toplar yumşaq olsun; topun üstünə basmırıq, sürüşə bilər."
+ },
+ "motivation": {
+  "title": "Dəniz neft daşlarından gəldi!",
+  "sub": "Samur Dəniz toplarla oynayır.",
+  "scene": [
+   "otter",
+   "oil_rocks_platform",
+   "sparkles"
+  ],
+  "bubble": "Salam, uşaqlar! Toplarım hazırdır!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dəniz: \"Mən Neft daşlarından gəlmişəm.\""
+   ],
+   [
+    "Topları göstərir",
+    "\"Bu toplar neft damcılarıdır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Dalğalar\": qollar yana-yuxarı."
+   ]
+  ],
+  "teacher": "samuru göstərir, onun adından danışır, isinməni aparır.",
+  "child": "samurla salamlaşır, dalğa kimi qollarını yelləyir.",
+  "notes": "İsinmə \"Dalğalar\": qollarla dalğa edirik, çiyinləri çevirir, çömbəlib qalxırıq, topu iki əldə sinəyə yaxın tuturuq."
+ },
+ "concept": {
+  "title": "Topu necə tuturuq?",
+  "sub": "Əllər, gözlər, nəfəs.",
+  "visual": [
+   [
+    "basketball",
+    "İki əl"
+   ],
+   [
+    "up_arrow",
+    "Yuxarı at"
+   ],
+   [
+    "down_arrow",
+    "Yerə vur"
+   ],
+   [
+    "bullseye",
+    "Hədəf"
+   ]
+  ],
+  "facts": [
+   "Gözlər topa baxır",
+   "Atanda nəfəs verir, tutanda alırıq"
+  ],
+  "teacher": "topu iki əllə tutub hər hərəkəti göstərir.",
+  "child": "hərəkəti təkrar edir, topu birgə tutur.",
+  "notes": "Müəllim: \"Barmaqlar geniş açılır, əllər fincan kimi olur.\" Top çox hündürə atılmır, boy hündürlüyündə qalır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Topu necə tuturuq?",
+    "basketball"
+   ],
+   [
+    "Top yuxarı gedəndə nə edirik?",
+    "eyes"
+   ],
+   [
+    "Hədəf nədir?",
+    "bullseye"
+   ],
+   [
+    "Samur harada işləyir?",
+    "oil_rocks_platform"
+   ]
+  ],
+  "teacher": "sual verir, topu və şəkli göstərir.",
+  "child": "3–5 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) İki əllə. 2) Topa baxırıq. 3) Vedrə, nişan. 4) Neft daşlarında, dənizdə."
+ },
+ "more": {
+  "title": "Dəniz qaydaları",
+  "sub": "Topla oynamağın üç sirri.",
+  "cols": [
+   [
+    "open_hands",
+    "Əllər",
+    "Fincan kimi."
+   ],
+   [
+    "eyes",
+    "Gözlər",
+    "Topa baxır."
+   ],
+   [
+    "footprints",
+    "Ayaqlar",
+    "Azca aralı."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "əllərini fincan kimi tutur.",
+  "notes": "Uşaqlar bir-birindən 1,5 m aralı dayanır, toplar yalnız yerə vurulur, başa atılmır."
+ },
+ "life": {
+  "title": "Dəniz nə qoruyur?",
+  "sub": "Dənizi təmiz saxlayırıq.",
+  "items": [
+   [
+    "oil_tanker",
+    "Tanker"
+   ],
+   [
+    "droplet",
+    "Damcı"
+   ],
+   [
+    "fish",
+    "Balıq"
+   ],
+   [
+    "wastebasket",
+    "Zibil qabı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dənizi necə qoruyuruq?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: dənizə zibil atmırıq, su balıqların evidir."
+ },
+ "task1": {
+  "title": "Yuxarı at, tut!",
+  "sub": "Topla işə başla.",
+  "corner": "otter",
+  "cards": [
+   [
+    "basketball",
+    "Yuxarı at",
+    "3 dəfə at, tut."
+   ],
+   [
+    "open_hands",
+    "Əllər",
+    "Fincan kimi."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "topları paylayır, 3–5 sayır.",
+  "child": "topu 3 dəfə yuxarı atıb tutur.",
+  "notes": "Top düşsə, yumşaq götürüb davam edirik. İsinmədən sonra 2 dəfə təkrar."
+ },
+ "task2": {
+  "title": "Yerə vur, tut!",
+  "sub": "Sonra hədəfə at.",
+  "cards": [
+   [
+    "down_arrow",
+    "Yerə vur",
+    "Topu vur, tut."
+   ],
+   [
+    "bullseye",
+    "Hədəf",
+    "Vedrəyə at."
+   ],
+   [
+    "bucket",
+    "Neft çəlləyi",
+    "Topu vedrədən götür."
+   ]
+  ],
+  "teacher": "yerə vurmağı göstərir, hədəfi qoyur.",
+  "child": "topu yerə vurub tutur, vedrəyə atır.",
+  "notes": "Hədəfə 1–1,5 m məsafə. Hər uşaq 3 dəfə atır; 1 dəfə tutsa da, tərifləyirik."
+ },
+ "game": {
+  "title": "Oyun: \"Neft damcıları\"",
+  "sub": "Diqqət, dəqiqlik · 4 dəqiqə",
+  "scene": [
+   "otter",
+   "oil_derrick",
+   "bucket",
+   "basketball"
+  ],
+  "caption": "Toplar — neft damcıları",
+  "steps": [
+   [
+    "Damcılar çıxır",
+    "Toplar yerə düzülür."
+   ],
+   [
+    "\"Damcıları yığ!\"",
+    "Topu götür, vedrəyə at."
+   ],
+   [
+    "Çəllək doldu",
+    "Birlikdə sayırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, topu atırıq, vedrəni yerindən oynatmırıq.",
+  "teacher": "samur kimi \"çəlləyi\" doldurur, fit verir.",
+  "child": "damcıları yığır, vedrəyə atır, sayır.",
+  "notes": "Oyun 2 dəfə təkrarlanır. Hər komanda 5-ə qədər sayır, uduzan yoxdur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu tutduq",
+    "basketball"
+   ],
+   [
+    "Topu yerə vurduq",
+    "down_arrow"
+   ],
+   [
+    "Hədəfə atdıq",
+    "bullseye"
+   ],
+   [
+    "Dənizi sevirik",
+    "oil_tanker"
+   ]
+  ],
+  "question": "Ən çox nə xoşuna gəldi?",
+  "teacher": "hər fikri göstərir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşmə: \"Dəniz sakitləşir\" — uşaqlar topu yerə qoyur, əllər yanda, burundan dərin nəfəs alıb ağızdan verir (30 san.)."
+ },
+ "final": {
+  "line1": "Sən dəqiq",
+  "line2": "atıcısan!",
+  "chant": "\"Hop, tut, vur — vedrəyə!\"",
+  "hero": "otter",
+  "row": [
+   "basketball",
+   "bucket",
+   "clapping_hands"
+  ],
+  "notes": "Dəniz: \"Çəlləklər dolub! Sabah yenə toplarla gələcəyəm.\""
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "n": 42,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Dələ Fındıq meyvə daşıyır",
+ "slug": "f42-dele-findiqin-meyve-qacisi-4-5-yas",
+ "cover": {
+  "line1": "Qaçırıq, meyvə",
+  "line2": "daşıyırıq!",
+  "size": 38,
+  "sub": "Dələ Fındıq tez-tez ağaca qaçır!",
+  "icons": [
+   "squirrel",
+   "pear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "fruit_basket",
+   "hoop",
+   "cone",
+   "whistle"
+  ],
+  "deco": "red_apple"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "hoop",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Fındıq kömək istəyir"
+   ],
+   [
+    "İsinmə: \"Dələ hoppanışı\"",
+    "Necə qaçırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Düz xətt boyu qaçış",
+    "Dayanıb dönmək",
+    "Oyun: \"Meyvə estafeti\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 8–10 m məsafəni düz xətt üzrə qaçır, siqnalla dayanır, konusu dolanıb qayıdır; \"qaç, dayan, dön\" sözlərini bilir.",
+  "materials": "oyuncaq dələ, 4 konus, 4 halqa, meyvə şəkilləri, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Qaçış yolu quru və təmiz olsun; hər uşaq öz cığırında qaçsın, qabaqda 2 m boş yer qalsın."
+ },
+ "motivation": {
+  "title": "Fındıq kömək istəyir!",
+  "sub": "Meyvələri ağaca daşımaq lazımdır.",
+  "scene": [
+   "squirrel",
+   "pear",
+   "hoop"
+  ],
+  "bubble": "Tez olun! Meyvələr yerdədir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Fındıq: \"Salam, dostlar!\""
+   ],
+   [
+    "Yolu göstəririk",
+    "\"Meyvələr konusun yanındadır.\""
+   ],
+   [
+    "İsinirik",
+    "\"Dələ hoppanışı\": yüngül hoppanırıq."
+   ]
+  ],
+  "teacher": "dələni göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Fındığa kömək edəcəyini deyir, isinir.",
+  "notes": "İsinmə \"Dələ hoppanışı\": yerində yüngül hoppanırıq, dizləri qaldırıb addımlayırıq, qolları yellədirik, ayaq biləklərini fırladırıq."
+ },
+ "concept": {
+  "title": "Necə qaçırıq?",
+  "sub": "Yüngül, düz və nəfəslə.",
+  "visual": [
+   [
+    "person_running",
+    "Qaç"
+   ],
+   [
+    "whistle",
+    "Dayan"
+   ],
+   [
+    "left_right_arrow",
+    "Dön"
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs"
+   ]
+  ],
+  "facts": [
+   "Qollar bükülü, irəli-geri yellənir",
+   "Burundan nəfəs alıb ağızdan veririk"
+  ],
+  "teacher": "qaçışı yavaş göstərir, fitdə dayanır.",
+  "child": "müəllimi təkrar edir.",
+  "notes": "Müəllim: \"Barmaq üstündə yüngül qaçırıq, yerə yumşaq düşürük. Fit — dayan.\" Qaçışda ağzı açıb nəfəs vermək rahatdır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Dələ nə daşıyır?",
+    "pear"
+   ],
+   [
+    "Fit çalınanda nə edirik?",
+    "whistle"
+   ],
+   [
+    "Qaçanda qollar necə olur?",
+    "person_running"
+   ],
+   [
+    "Meyvəni hara qoyuruq?",
+    "fruit_basket"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Meyvə. 2) Dayanırıq. 3) Bükülü, yellənir. 4) Səbətə."
+ },
+ "more": {
+  "title": "Sağlam qaçış",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "person_running",
+    "Qollar",
+    "Bükülü, yellənir."
+   ],
+   [
+    "footprints",
+    "Ayaqlar",
+    "Yumşaq düşür."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit və bərabər."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, yavaş qaçır.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Qaçışdan sonra dərhal əyləşmirik, yavaş addımla yeriyib nəfəsi bərpa edirik. Bir-birinin cığırına keçmirik."
+ },
+ "life": {
+  "title": "Dələ meyvələri necə yığır?",
+  "sub": "Hər kəsin öz işi var.",
+  "items": [
+   [
+    "squirrel",
+    "Dələ"
+   ],
+   [
+    "summer_apple_tree",
+    "Alma ağacı"
+   ],
+   [
+    "basket",
+    "Səbət"
+   ],
+   [
+    "fruit_basket",
+    "Meyvə səbəti"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dələ nə edir?\"",
+  "child": "şəklə baxır, adını deyir, kömək etmək istədiyini bildirir.",
+  "notes": "Tərbiyəvi an: dostumuza kömək edirik, yeməyi israf etmirik."
+ },
+ "task1": {
+  "title": "Düz xətt boyu!",
+  "sub": "Konusa qədər qaç.",
+  "corner": "squirrel",
+  "cards": [
+   [
+    "person_running",
+    "Qaç",
+    "8 m məsafə."
+   ],
+   [
+    "cone",
+    "Konus",
+    "Dolan və qayıt."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "xətti göstərir, startı verir.",
+  "child": "konusa qədər qaçıb qayıdır.",
+  "notes": "Hər uşaq 2 dəfə qaçır. Eyni anda 3–4 uşaq, aralarında 2 m. Fit — dayan: dəqiq dayanana tərif edirik."
+ },
+ "task2": {
+  "title": "Dayan və dön!",
+  "sub": "Fiti dinlə.",
+  "cards": [
+   [
+    "whistle",
+    "Fit",
+    "Dayan."
+   ],
+   [
+    "left_right_arrow",
+    "Dön",
+    "Sağa və ya sola."
+   ],
+   [
+    "fruit_basket",
+    "Meyvə",
+    "Şəkli götür."
+   ]
+  ],
+  "teacher": "fit çalır, dönmə istiqamətini göstərir.",
+  "child": "fitdə dayanır, dönüb qaçır.",
+  "notes": "Bir fit — dayan, iki fit — dön. Hər dəfə sakit, dəqiq. Yaxın yerə dönürük, kəskin dönmə yoxdur."
+ },
+ "game": {
+  "title": "Oyun: \"Meyvə estafeti\"",
+  "sub": "Qaçış və növbə · 4 dəqiqə",
+  "scene": [
+   "squirrel",
+   "hoop",
+   "cone",
+   "fruit_basket"
+  ],
+  "caption": "Halqa — ağacdır, konus — start xəttidir",
+  "steps": [
+   [
+    "Startda dayan",
+    "Növbə ilə çıx."
+   ],
+   [
+    "Meyvəni götür",
+    "Konusa qədər qaç."
+   ],
+   [
+    "Ağaca qoy",
+    "Halqaya qoy, geri qayıt."
+   ]
+  ],
+  "rule": "növbəni gözləyirik, qaçarkən itələmirik.",
+  "teacher": "fit çalır, meyvələri düzür.",
+  "child": "meyvəni aparıb halqaya qoyur.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Komandalar 4–5 uşaqdan ibarət olsun; qalib yoxdur, hamı birlikdə yığır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Düz qaçdıq",
+    "person_running"
+   ],
+   [
+    "Fitdə dayandıq",
+    "whistle"
+   ],
+   [
+    "Konusu dolandıq",
+    "cone"
+   ],
+   [
+    "Meyvə daşıdıq",
+    "fruit_basket"
+   ]
+  ],
+  "question": "Qaçmağı sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Dələ dincəlir\" — uşaqlar yavaş addımla gəzir, sonra əyləşib dərin nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən sürətli",
+  "line2": "dələsən!",
+  "chant": "\"Qaç, dayan, dön — meyvəni apar!\"",
+  "hero": "squirrel",
+  "row": [
+   "fruit_basket",
+   "cone",
+   "clapping_hands"
+  ],
+  "notes": "Fındıq: \"Çox sağ olun! Meyvələrimi sizin köməyinizlə yığdım.\""
+ }
+}

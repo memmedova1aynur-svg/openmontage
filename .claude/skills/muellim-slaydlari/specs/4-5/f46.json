@@ -1,0 +1,299 @@
+{
+ "n": 46,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Tısbağa Tosqa dəniz dibində",
+ "slug": "f46-tisbaga-tosqanin-deniz-dibi-surunme-4-5-yas",
+ "cover": {
+  "line1": "Dəniz dibində",
+  "line2": "sürünürük!",
+  "size": 38,
+  "sub": "Tısbağa Tosqa mağaranı axtarır!",
+  "icons": [
+   "turtle",
+   "starfish",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "crawl_tunnel",
+   "gym_mat",
+   "arch_gate",
+   "seaweed_coral"
+  ],
+  "deco": "water_wave"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "light_bulb",
+   "crawl_tunnel",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tosqa kömək istəyir"
+   ],
+   [
+    "İsinmə: \"Dəniz tısbağası\"",
+    "Necə sürünürük?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qarın üstündə sürünmə",
+    "Mağara və qövs",
+    "Oyun: \"Dəniz dibi\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq qarnı üstündə və dörd ayaqla 3–4 m sürünür, qövs və tuneldən keçir; \"qarın, dirsək, ovuc\" sözlərini bilir.",
+  "materials": "oyuncaq tısbağa, 4 döşək, 1 tunel, 2 qövs, ip, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Döşəklər sürüşməsin; qövs 40–50 sm; tuneldə eyni anda bir uşaq; yerdə kiçik əşya qalmasın."
+ },
+ "motivation": {
+  "title": "Tosqa kömək istəyir!",
+  "sub": "Mağara dəniz dibindədir.",
+  "scene": [
+   "turtle",
+   "seaweed_coral",
+   "starfish"
+  ],
+  "bubble": "Mağaramı tapa bilmirəm...",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tosqa: \"Salam, kömək edərsiniz?\""
+   ],
+   [
+    "Yolu göstəririk",
+    "\"Mağaraya sürünərək girilir.\""
+   ],
+   [
+    "İsinirik",
+    "\"Dəniz tısbağası\": qolları avar çəkirik."
+   ]
+  ],
+  "teacher": "tısbağanı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Tosqaya kömək edəcəyini deyir, isinir.",
+  "notes": "İsinmə \"Dəniz tısbağası\": qolları avar kimi çəkirik, çiyinləri yuxarı-aşağı qaldırırıq, çömbəlib başı \"qabığa\" çəkirik, yerində yavaş addımlayırıq."
+ },
+ "concept": {
+  "title": "Necə sürünürük?",
+  "sub": "Qarın, dirsək və dizlər.",
+  "visual": [
+   [
+    "gym_mat",
+    "Qarın üstündə"
+   ],
+   [
+    "person_kneeling",
+    "Dörd ayaqla"
+   ],
+   [
+    "arch_gate",
+    "Qövs"
+   ],
+   [
+    "crawl_tunnel",
+    "Mağara"
+   ]
+  ],
+  "facts": [
+   "Baş alçaq, dirsəklər yerə yaxın",
+   "Növbə ilə irəliləyirik"
+  ],
+  "teacher": "döşəkdə qarın üstündə sürünməni göstərir.",
+  "child": "müəllimi təkrar edir.",
+  "notes": "Müəllim: \"Dirsəklə çək, dizlə it. Başı qaldırma, qövsə toxunar.\" Qarın üstündə sürünmə 2 m-dən başlayır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Tosqa nəyi axtarır?",
+    "crawl_tunnel"
+   ],
+   [
+    "Qövsün altından necə keçirik?",
+    "arch_gate"
+   ],
+   [
+    "Dəniz dibində nə var?",
+    "starfish"
+   ],
+   [
+    "Tısbağa necə hərəkət edir?",
+    "turtle"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Mağaranı. 2) Başı aşağı sürünürük. 3) Ulduz, yosun. 4) Yavaş, sürünərək."
+ },
+ "more": {
+  "title": "Sürünmə sirləri",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Dirsəklər",
+    "Növbə ilə çək."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Ovuclar",
+    "Yerə açıq."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Sakit, qalmadan."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, sürünür.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Döşəkdən kənara çıxmırıq. Üz-gözə toz düşməsin deyə başı çox endirmirik. Tuneldə qorxan uşağı tələsdirmirik."
+ },
+ "life": {
+  "title": "Dəniz nə üçün lazımdır?",
+  "sub": "Dəniz canlıların evidir.",
+  "items": [
+   [
+    "turtle",
+    "Tısbağa"
+   ],
+   [
+    "starfish",
+    "Dəniz ulduzu"
+   ],
+   [
+    "octopus",
+    "Ahtapot"
+   ],
+   [
+    "seaweed_coral",
+    "Yosun"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dənizdə kim yaşayır?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: dənizi və çayı çirkləndirmirik, canlıları qoruyuruq."
+ },
+ "task1": {
+  "title": "Qarın üstündə!",
+  "sub": "Dəniz dibində sürün.",
+  "corner": "turtle",
+  "cards": [
+   [
+    "gym_mat",
+    "Döşək",
+    "3 m sürün."
+   ],
+   [
+    "person_kneeling",
+    "Dirsəklər",
+    "Növbə ilə çək."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Sona çat."
+   ]
+  ],
+  "teacher": "döşəyi düzür, sürünməni göstərir.",
+  "child": "qarın üstündə döşəkdə sürünür.",
+  "notes": "Hər uşaq 2 dəfə sürünür. Gözləyənlər yan tərəfdə dayanır. Qarın üstündə sürünməsi çətin olanlar dörd ayaqla davam edir."
+ },
+ "task2": {
+  "title": "Mağaraya!",
+  "sub": "Qövsdən və tuneldən keç.",
+  "cards": [
+   [
+    "arch_gate",
+    "Qövs",
+    "Başı aşağı sal."
+   ],
+   [
+    "crawl_tunnel",
+    "Mağara",
+    "Yavaş sürün."
+   ],
+   [
+    "starfish",
+    "Ulduz",
+    "Tapdın, çıx."
+   ]
+  ],
+  "teacher": "yolu göstərir, tunelin çıxışında gözləyir.",
+  "child": "qövsün və tunelin içindən sürünür.",
+  "notes": "Qövs 40–50 sm hündürlükdə. Tuneldə uşağın yanında səsləri açıq saxlayırıq: \"Mən buradayam.\" Çıxışda ulduz şəkli qoyun."
+ },
+ "game": {
+  "title": "Oyun: \"Dəniz dibi\"",
+  "sub": "Sürünmə və axtarış · 4 dəqiqə",
+  "scene": [
+   "turtle",
+   "starfish",
+   "crawl_tunnel",
+   "seaweed_coral"
+  ],
+  "caption": "Döşək — dəniz dibi, tunel — mağaradır",
+  "steps": [
+   [
+    "Tosqa yola çıxır",
+    "Döşəkdə sürünür."
+   ],
+   [
+    "Ulduzu axtar",
+    "Mağarada ulduz var."
+   ],
+   [
+    "Ulduzu gətir",
+    "Tosqaya göstər."
+   ]
+  ],
+  "rule": "növbəni gözləyirik, mağarada dayanmırıq.",
+  "teacher": "ulduz şəkillərini gizlədir, fit çalır.",
+  "child": "mağaradan ulduzu tapıb gətirir.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Hər dəfə ulduzu fərqli yerə qoyun. Tapan hər uşaq ulduzu əl-ələ göstərir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qarın üstündə süründük",
+    "gym_mat"
+   ],
+   [
+    "Qövsün altından keçdik",
+    "arch_gate"
+   ],
+   [
+    "Mağaraya girdik",
+    "crawl_tunnel"
+   ],
+   [
+    "Tosqaya kömək etdik",
+    "turtle"
+   ]
+  ],
+  "question": "Mağarada nə tapdın?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Tısbağa dincəlir\" — uşaqlar döşəkdə çömbəlir, başı dizlərə qoyur, sakit nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən səbrli",
+  "line2": "tısbağasan!",
+  "chant": "\"Dirsək, diz, ovuc — mağaraya çatdıq!\"",
+  "hero": "turtle",
+  "row": [
+   "crawl_tunnel",
+   "starfish",
+   "clapping_hands"
+  ],
+  "notes": "Tosqa: \"Mağaramı tapdım! Çox sağ olun, dostlar.\""
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "n": 53,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Topu yuvarlatmaq, atmaq və tutmaq",
+ "slug": "f53-novruz-xonchasi-topla-hereket-4-5-yas",
+ "cover": {
+  "line1": "Kosa Novruz",
+  "line2": "xonçasını yığır!",
+  "size": 36,
+  "sub": "Bahar bayramı gəlir, toplar yumurta olub!",
+  "icons": [
+   "kosa_hat",
+   "xoncha_tray",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "egg",
+   "semeni",
+   "soccer_ball",
+   "basket_of_balls"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "kosa_hat",
+   "light_bulb",
+   "soccer_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kosa xonça hazırlayır"
+   ],
+   [
+    "İsinmə: \"Novruz yürüşü\"",
+    "Topla üç hərəkət",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yuvarlat və tut",
+    "Xonçaya at",
+    "Oyun: \"Xonçaya yumurta\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq topu 2 m-dən yuvarlayır, yuxarı atıb tutur (2–3 dəfə), 1,5 m məsafədən xonçaya (səbətə) atır; Novruz bayramı və onun rəmzlərini tanıyır.",
+  "materials": "Kosa papağı, xonça (səbət), rəngli toplar (yumurta), 4 halqa, səməni şəkli, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Toplar yumşaq olur, başa yönəltmirik. Cütlər arası 2 m, yan-yana qruplar arası 3 m məsafə saxlanılır."
+ },
+ "motivation": {
+  "title": "Kosa bayrama hazırlaşır!",
+  "sub": "Xonçaya rəngli yumurtalar lazımdır.",
+  "scene": [
+   "kosa_hat",
+   "xoncha_tray",
+   "egg"
+  ],
+  "bubble": "Bayramınız mübarək! Kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Kosa: \"Salam, uşaqlar! Bayram gəlir!\""
+   ],
+   [
+    "Xonçanı göstərir",
+    "\"Xonçaya yumurta, səməni qoyuruq.\""
+   ],
+   [
+    "İsinirik",
+    "\"Novruz yürüşü\": topu qucaqla, addımla."
+   ]
+  ],
+  "teacher": "Kosa papağını göstərir, onun adından danışır, isinməni aparır.",
+  "child": "Kosaya salam verir, isinir.",
+  "notes": "İsinmə \"Novruz yürüşü\": yerində addımlayırıq, qolları yuxarı qaldırıb endiririk, topu əllərdə yuxarı-aşağı aparırıq, çömbəlib qalxırıq."
+ },
+ "concept": {
+  "title": "Topla üç hərəkət",
+  "sub": "Yuvarlat, at, tut.",
+  "visual": [
+   [
+    "soccer_ball",
+    "Yuvarlat"
+   ],
+   [
+    "up_arrow",
+    "Yuxarı at"
+   ],
+   [
+    "open_hands",
+    "İki əllə tut"
+   ],
+   [
+    "xoncha_tray",
+    "Xonçaya at"
+   ]
+  ],
+  "facts": [
+   "Topa baxırıq, iki əlimizi uzadırıq",
+   "Tutanda dirsəkləri bükürük"
+  ],
+  "teacher": "partnyorla topu yuvarladır, atır, tutur.",
+  "child": "müəllimin hərəkətini təkrar edir.",
+  "notes": "Müəllim: \"Yuvarlat: topu yerə qoy və it. At: topu qabağa qaldır. Tut: iki əli aç, topu qucaqla.\" Əvvəl böyük top, sonra kiçik top."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kosa nə hazırlayır?",
+    "xoncha_tray"
+   ],
+   [
+    "Xonçada nə var?",
+    "egg"
+   ],
+   [
+    "Topu necə tuturuq?",
+    "open_hands"
+   ],
+   [
+    "Hansı bayram gəlir?",
+    "semeni"
+   ]
+  ],
+  "teacher": "sual verir, şəkli göstərir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Xonça. 2) Yumurta, səməni. 3) İki əllə. 4) Novruz bayramı."
+ },
+ "more": {
+  "title": "Top qaydaları",
+  "sub": "Üç sirr.",
+  "cols": [
+   [
+    "eyes",
+    "Baxış",
+    "Topa bax."
+   ],
+   [
+    "open_hands",
+    "Əllər",
+    "İki əl, açıq."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "At və nəfəs ver."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir, topu tutur.",
+  "child": "topa baxır, iki əllə tutur.",
+  "notes": "Topu yalnız yerə, partnyora və hədəfə atırıq, başa yox. Topu yuvarladanda dizi bükürük, belimizi düz saxlayırıq."
+ },
+ "life": {
+  "title": "Novruz xonçasında nə var?",
+  "sub": "Bayramın rəmzləri.",
+  "items": [
+   [
+    "semeni",
+    "Səməni"
+   ],
+   [
+    "egg",
+    "Yumurta"
+   ],
+   [
+    "pakhlava",
+    "Paxlava"
+   ],
+   [
+    "shekerbura",
+    "Şəkərbura"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Xonçada nə var?\"",
+  "child": "şəkli seçir, adını deyir.",
+  "notes": "Tərbiyəvi an: Novruzda qonşulara, ahıllara baş çəkirik, onlara hörmət göstəririk."
+ },
+ "task1": {
+  "title": "Yuvarlat və tut!",
+  "sub": "Partnyoruna 2 m-dən at.",
+  "corner": "kosa_hat",
+  "cards": [
+   [
+    "soccer_ball",
+    "Yuvarlat",
+    "Topu partnyora yuvarlat."
+   ],
+   [
+    "open_hands",
+    "Tut",
+    "İki əllə tut."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "cütlər düzür, nümunə göstərir, siqnal verir.",
+  "child": "topu partnyoruna yuvarladır, qayıdan topu tutur.",
+  "notes": "Cütlər arası 2 m. Hər cüt topu 4–5 dəfə yuvarladır. Sonra tutma hərəkətini yuxarı atmaqla çətinləşdiririk. Top yuvarlandıqda ayağı üstündən keçirməyin."
+ },
+ "task2": {
+  "title": "Xonçaya yumurta!",
+  "sub": "1,5 m-dən səbətə at.",
+  "cards": [
+   [
+    "egg",
+    "Yumurta",
+    "Topu götür."
+   ],
+   [
+    "xoncha_tray",
+    "Xonça",
+    "Səbətə at."
+   ],
+   [
+    "hoop",
+    "Halqa",
+    "Atış xəttində dur."
+   ]
+  ],
+  "teacher": "atış xəttini göstərir, hər uşağa sıra ilə top verir.",
+  "child": "atış xəttindən xonçaya (səbətə) iki əllə atır.",
+  "notes": "Xətt xonçadan 1,5 m aralıqdadır. Hər uşaq 3 dəfə atır. Düşməyən topu uşaq özü götürür. Heç kimi çətinləşdirmirik, uşaqlar sevinc ilə oynayır."
+ },
+ "game": {
+  "title": "Oyun: \"Xonçaya yumurta\"",
+  "sub": "Dəqiq atış · 4–5 dəqiqə",
+  "scene": [
+   "kosa_hat",
+   "xoncha_tray",
+   "egg",
+   "semeni"
+  ],
+  "caption": "Halqa — bayram süfrəsi",
+  "steps": [
+   [
+    "Yumurta götür",
+    "Rəngli topu götür."
+   ],
+   [
+    "Xonçaya at",
+    "Atış xəttindən at."
+   ],
+   [
+    "Say",
+    "Neçə yumurta düşdü?"
+   ]
+  ],
+  "rule": "topu yalnız xonçaya və yerə atırıq, başa yox.",
+  "teacher": "Kosa kimi xonçanı tutur, sayı birlikdə deyir.",
+  "child": "rəngli topu xonçaya atır, düşənləri sayır.",
+  "notes": "Hər komanda 5 top atır. Düşən yumurtaları birlikdə sayırıq (5-ə qədər). Komandalar yarışmır, birlikdə \"xonça dolur\"."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu yuvarladıq",
+    "soccer_ball"
+   ],
+   [
+    "Topu tutduq",
+    "open_hands"
+   ],
+   [
+    "Xonçaya atdıq",
+    "xoncha_tray"
+   ],
+   [
+    "Novruzu tanıdıq",
+    "semeni"
+   ]
+  ],
+  "question": "Xonçada ən çox nəyi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkəti göstərir.",
+  "notes": "Sakitləşdirmə: \"Səməni boy atır\" — uşaqlar çömbəlir, yavaş-yavaş qalxır, qolları yuxarı uzadır, burundan nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən bacarıqlı",
+  "line2": "topçusan!",
+  "chant": "\"Yuvarlat, at, tut — xonça dolub!\"",
+  "hero": "kosa_hat",
+  "row": [
+   "xoncha_tray",
+   "egg",
+   "clapping_hands"
+  ],
+  "notes": "Kosa: \"Xonçamız dolu! Bayramınız mübarək olsun, uşaqlar!\""
+ }
+}

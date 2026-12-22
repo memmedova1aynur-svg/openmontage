@@ -1,0 +1,302 @@
+{
+ "n": 9,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Həndəsi fiqurlar. Dairə",
+ "slug": "r09-hendesi-fiqurlar-daire-3-4-yas",
+ "cover": {
+  "line1": "Həndəsi",
+  "line2": "fiqur: dairə",
+  "size": 44,
+  "sub": "Pinqvin Pipi dairə axtarır!",
+  "icons": [
+   "penguin",
+   "blue_circle",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "blue_circle",
+   "red_circle",
+   "green_circle",
+   "coin"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "red_circle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pipinin dairəsi"
+   ],
+   [
+    "Dairə necədir?",
+    "Üç rəngli dairə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dairəni tap",
+    "Dairəni yuvarlat",
+    "Oyun: \"Dairədə dur!\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq dairəni tanıyır və adını deyir; barmağı ilə dairənin kənarından dolanır; dairəni başqa fiqurlar arasından seçir; ətrafda dairəyə bənzəyən əşyaları tapır; dairələri rənginə görə — mavi, qırmızı, yaşıl — ayırır.",
+  "materials": "oyuncaq pinqvin, mavi, qırmızı, yaşıl karton dairələr (hər uşağa 3), bir neçə kvadrat (müqayisə üçün), sikkə, boşqab, düymə, yerə çəkilmiş böyük dairə və ya halqa.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Fiqurun adı: DAİRƏ. Kvadratın adını hələ öyrətmirik — \"bu dairə deyil\" deyirik. Təhlükəsizlik: sikkə və düyməni ağıza almırıq, müəllim nəzarət edir; dairədə dayananda itələmirik."
+ },
+ "motivation": {
+  "title": "Pinqvin Pipi gəldi!",
+  "sub": "Pipinin çantasında rəngli fiqurlar var.",
+  "scene": [
+   "penguin",
+   "blue_circle",
+   "red_circle"
+  ],
+  "bubble": "Bu fiqurun adı nədir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Pipi!\""
+   ],
+   [
+    "Çantaya baxırıq",
+    "Mavi, qırmızı, yaşıl fiqurlar."
+   ],
+   [
+    "Tanış oluruq",
+    "\"Bu — dairədir!\""
+   ]
+  ],
+  "teacher": "pinqvinin çantasından üç rəngli dairə çıxarır.",
+  "child": "baxır, rəngləri deyir.",
+  "notes": "Müəllim: \"Bu həftə biz üç rəng haqqında danışırıq: mavi, qırmızı, yaşıl. Pipi bu rənglərdə fiqurlar gətirib. Gəlin, tanış olaq!\""
+ },
+ "concept": {
+  "title": "Dairə necədir?",
+  "sub": "Dairənin küncü yoxdur — yumrudur.",
+  "corner": "penguin",
+  "visual": [
+   [
+    "blue_circle",
+    "Mavi dairə"
+   ],
+   [
+    "red_circle",
+    "Qırmızı dairə"
+   ],
+   [
+    "green_circle",
+    "Yaşıl dairə"
+   ],
+   [
+    "index_pointing_up",
+    "Barmaqla dolan"
+   ]
+  ],
+  "facts": [
+   "Dairənin küncü yoxdur",
+   "Dairə yuvarlanır"
+  ],
+  "teacher": "dairənin kənarından barmağını dolandırır: \"Dairə — yumru, küncü yoxdur.\"",
+  "child": "barmağı ilə dairəni dolanır, \"dairə\" deyir.",
+  "notes": "Əsas sözlər: DAİRƏ, YUMRU, KÜNC YOXDUR. Havada barmaqla böyük dairə çəkin. Kvadratla yan-yana qoyub fərqi hiss etdirin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu fiqurun adı nədir?",
+    "blue_circle"
+   ],
+   [
+    "Dairənin küncü varmı?",
+    "red_circle"
+   ],
+   [
+    "Günəş nəyə bənzəyir?",
+    "sun"
+   ],
+   [
+    "Bu dairə hansı rəngdədir?",
+    "green_circle"
+   ]
+  ],
+  "teacher": "sual verir, fiqurları göstərir.",
+  "child": "cavab verir, barmağı ilə dairəni dolanır.",
+  "notes": "Cavablar: 1) Dairə. 2) Yox, küncü yoxdur. 3) Dairəyə. 4) Yaşıl."
+ },
+ "more": {
+  "title": "Üç rəngin sehri",
+  "sub": "Mavi, qırmızı, yaşıl.",
+  "cols": [
+   [
+    "blue_circle",
+    "Mavi",
+    "Göy kimi, dəniz kimi."
+   ],
+   [
+    "red_circle",
+    "Qırmızı",
+    "Alma kimi, ürək kimi."
+   ],
+   [
+    "green_circle",
+    "Yaşıl",
+    "Ot kimi, yarpaq kimi."
+   ]
+  ],
+  "teacher": "hər dairəni göstərir, rəngi ətrafdakı əşya ilə əlaqələndirir.",
+  "child": "rəngi deyir, həmin rəngdə əşya tapır.",
+  "notes": "Bayrağımızda da bu üç rəng var: mavi, qırmızı, yaşıl. Uşaqlarla bayrağın rənglərini birlikdə deyin."
+ },
+ "life": {
+  "title": "Dairəyə bənzəyir",
+  "sub": "Ətrafda dairə axtarırıq.",
+  "items": [
+   [
+    "coin",
+    "Sikkə"
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Boşqab"
+   ],
+   [
+    "wheel",
+    "Təkər"
+   ],
+   [
+    "full_moon",
+    "Ay"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, real əşyaların kənarından barmağı dolandırır.",
+  "child": "əşyanı dolanır, \"dairəyə bənzəyir\" deyir.",
+  "notes": "Qrupda dairəyə bənzəyən əşya tapın: saat, düymə, boşqab. Uşaq tapdıqca alqışlayırıq."
+ },
+ "task1": {
+  "title": "Dairəni tap",
+  "sub": "Fiqurların arasında axtar.",
+  "corner": "red_circle",
+  "cards": [
+   [
+    "red_circle",
+    "Dairə",
+    "Bunu götür."
+   ],
+   [
+    "blue_square",
+    "Bu fiqur",
+    "Dairə deyil."
+   ],
+   [
+    "green_circle",
+    "Yenə dairə",
+    "Bunu da götür."
+   ]
+  ],
+  "teacher": "stola dairə və kvadratları qarışıq tökür: \"Yalnız dairələri tap.\"",
+  "child": "dairələri seçir, barmağı ilə yoxlayır: \"Küncü yoxdur.\"",
+  "notes": "Uşaq çaşanda: \"Barmağınla dolan. Küncə ilişdi? Deməli, dairə deyil.\" Sonra dairələri rənginə görə üç qrupa ayırın."
+ },
+ "task2": {
+  "title": "Dairəni yuvarlat",
+  "sub": "Dairə yuvarlanır, bəs digəri?",
+  "cards": [
+   [
+    "red_circle",
+    "Dairə",
+    "Stolda yuvarlat."
+   ],
+   [
+    "yellow_square",
+    "Bu fiqur",
+    "Yuvarlanırmı?"
+   ],
+   [
+    "wheel",
+    "Təkər",
+    "Maşın təkəri də dairədir."
+   ]
+  ],
+  "teacher": "karton dairəni və kvadratı kənarı üstə stolda yuvarlatmağa çalışır.",
+  "child": "sınayır, deyir: \"Dairə yuvarlanır.\"",
+  "notes": "Cavab: dairə yuvarlanır, kvadrat yuvarlanmır — küncləri mane olur. Buna görə təkərlər dairə şəklindədir."
+ },
+ "game": {
+  "title": "Oyun: \"Dairədə dur!\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "penguin",
+   "blue_circle",
+   "red_circle",
+   "green_circle"
+  ],
+  "caption": "Yerdə üç rəngli dairə",
+  "steps": [
+   [
+    "Pinqvinlər gəzir",
+    "Ayaqları yan-yana, yırğalanaraq gəzirik."
+   ],
+   [
+    "\"Mavi dairə!\"",
+    "Hamı mavi dairəyə gəlir."
+   ],
+   [
+    "Dairədə dururuq",
+    "Əl-ələ tutub dairə oluruq."
+   ]
+  ],
+  "rule": "dairəyə yavaş gəlirik, itələmirik.",
+  "teacher": "rəngi deyir, sonra hamını əl-ələ tutub dairə qurmağa çağırır.",
+  "child": "uyğun rəngli dairəyə gəlir, \"dairə\" deyir.",
+  "notes": "3 rəng — 3 dəfə. Sonda uşaqlar əl-ələ tutub böyük dairə olur: \"Biz də dairəyik!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dairə — yumru fiqur",
+    "blue_circle"
+   ],
+   [
+    "Dairənin küncü yoxdur",
+    "red_circle",
+    "index_pointing_up"
+   ],
+   [
+    "Dairə yuvarlanır",
+    "wheel"
+   ],
+   [
+    "Mavi, qırmızı, yaşıl",
+    "azerbaijan_flag",
+    "red_circle"
+   ]
+  ],
+  "question": "Ətrafımızda nə dairəyə bənzəyir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, dairə çəkir.",
+  "notes": "Refleksiya: \"Pipi bizə hansı fiquru gətirdi?\" Valideynlərə: evdə boşqab, düymə, saat kimi dairəvi əşyalar axtarsınlar."
+ },
+ "final": {
+  "line1": "Dairə yumrudur,",
+  "line2": "küncü yoxdur!",
+  "chant": "\"Mavi, qırmızı, yaşıl — dairə dolanır, gülür!\"",
+  "hero": "penguin",
+  "row": [
+   "blue_circle",
+   "red_circle",
+   "green_circle"
+  ],
+  "notes": "Pinqvin Pipi deyir: \"Afərin! İndi siz dairəni hər yerdə tapırsınız!\""
+ }
+}

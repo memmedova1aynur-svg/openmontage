@@ -1,0 +1,303 @@
+{
+ "n": 67,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İşarə ilə sürünmə",
+ "slug": "f67-isare-ile-surunme-3-4-yas",
+ "cover": {
+  "line1": "İşarə ilə",
+  "line2": "sürünmə",
+  "size": 46,
+  "sub": "Tısbağa Yavaş gül bağına gedir!",
+  "icons": [
+   "turtle",
+   "bouquet",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tulip",
+   "rose",
+   "bell",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "turtle",
+   "light_bulb",
+   "bell",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tısbağa Yavaş gəldi",
+    "İsinmə: \"Gül açır\""
+   ],
+   [
+    "Səsə görə sürün",
+    "Səs yox — dur",
+    "Gəlin, danışaq"
+   ],
+   [
+    "İşarə ilə sürün",
+    "Qövsün altından",
+    "Oyun: \"Gül bağına\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq əllər və dizlər üstə sürünür: zınqırov çalanda irəli sürünür, səs kəsiləndə dayanır; işarə ilə qövsün altından sürünüb keçir.",
+  "materials": "oyuncaq tısbağa, zınqırov, 2 qövs (hündürlüyü 50 sm), döşəkcik və ya xalça, kağız güllər, vaza.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Sürünmə yumşaq örtükdə (dizlər üçün). Uşaqlar bir-birinin arxasınca 1 m aralı. Qövs möhkəm dayanır."
+ },
+ "motivation": {
+  "title": "Tısbağa gül aparır!",
+  "sub": "Mayda ölkəmizdə Gül bayramıdır.",
+  "scene": [
+   "turtle",
+   "bouquet",
+   "tulip"
+  ],
+  "bubble": "Mən yavaş gedirəm, amma heç vaxt yolu azmıram!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yavaş: \"Salam, balalar!\""
+   ],
+   [
+    "Bayram",
+    "Bu həftə Ulu öndəri xatırlayırıq."
+   ],
+   [
+    "İsinirik",
+    "\"Gül açır\": çöməlib yavaş qalxırıq."
+   ]
+  ],
+  "teacher": "tısbağanı, gülləri göstərir, isinmə aparır.",
+  "child": "çiçək kimi \"açılır\", yeriyir.",
+  "notes": "\"Bu həftə ölkəmizdə Ulu öndər Heydər Əliyevi hörmətlə xatırlayırıq. Bayramda gül veririk.\" İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Səsə görə sürünürük",
+  "sub": "Zınqırov — sürün. Səs yox — dur.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Əllər, dizlər"
+   ],
+   [
+    "bell",
+    "Zınq — sürün"
+   ],
+   [
+    "raised_hand",
+    "Səs yox — dur"
+   ],
+   [
+    "arch_gate",
+    "Qövsdən keç"
+   ]
+  ],
+  "facts": [
+   "Qulaqlar diqqətli, gözlər qabaqda",
+   "Qabaqdakına toxunmuruq"
+  ],
+  "teacher": "zınqırov çalır, sürünür; səsi kəsir, dayanır.",
+  "child": "zınqırovu dinləyir, \"sürün\", \"dur\" deyir.",
+  "notes": "Başlanğıc: əllər və dizlər üstə. Hərəkət: səs gələndə irəli sürünürük, kəsiləndə donuruq. Qövsün altında başı əyirik. Nəfəs: sakit."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Tısbağa necə gedir?",
+    "turtle"
+   ],
+   [
+    "Zınqırov çalanda nə edirik?",
+    "bell"
+   ],
+   [
+    "Səs kəsiləndə nə edirik?",
+    "raised_hand"
+   ],
+   [
+    "Bayramda nə hədiyyə edirik?",
+    "bouquet"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Yavaş, sürünərək. 2) Sürünürük. 3) Dayanırıq. 4) Gül."
+ },
+ "more": {
+  "title": "Sürün və dur",
+  "sub": "Səsi diqqətlə dinləyirik.",
+  "cols": [
+   [
+    "bell",
+    "Zınq-zınq",
+    "İrəli sürünürük."
+   ],
+   [
+    "shushing_face",
+    "Sakitlik",
+    "Donub qalırıq."
+   ],
+   [
+    "arch_gate",
+    "Qövs",
+    "Başı əyib keçirik."
+   ]
+  ],
+  "teacher": "zınqırovu gah uzun, gah qısa çalır.",
+  "child": "səsə uyğun sürünür və dayanır.",
+  "notes": "Bəzən müəllim səsi çox qısa çalır — uşaq yalnız bir \"addım\" sürünür. Bu diqqəti məşq etdirir."
+ },
+ "life": {
+  "title": "Gül bayramı",
+  "sub": "Bayramda nə edirik?",
+  "items": [
+   [
+    "bouquet",
+    "Gül dəstəsi"
+   ],
+   [
+    "tulip",
+    "Lalə"
+   ],
+   [
+    "rose",
+    "Qızılgül"
+   ],
+   [
+    "people_hugging",
+    "Birlikdə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bayramda şəhər güllərlə bəzənir.\"",
+  "child": "gülü adlandırır, rəngini deyir.",
+  "notes": "Həftənin mövzusu: Ulu öndər. Sadə və hörmətlə: \"Böyüklərimizi xatırlayırıq, Vətənimizi sevirik.\" Gülləri qoparmırıq."
+ },
+ "task1": {
+  "title": "İşarə ilə sürün!",
+  "sub": "Səs var — irəli, səs yox — dur.",
+  "corner": "turtle",
+  "cards": [
+   [
+    "person_kneeling",
+    "Hazır ol",
+    "Əllər, dizlər üstə."
+   ],
+   [
+    "bell",
+    "Zınq!",
+    "İrəli sürün."
+   ],
+   [
+    "raised_hand",
+    "Sakitlik",
+    "Dur, gözlə."
+   ]
+  ],
+  "teacher": "xalçanın kənarında zınqırov çalır, uşaqları izləyir.",
+  "child": "səsə görə sürünür, dayanır.",
+  "notes": "Bir dəfədə 3–4 uşaq, 3–4 m məsafə. Səs kəsiləndə hərəkət edən uşaq geri qayıtmır — sadəcə xatırladırıq."
+ },
+ "task2": {
+  "title": "Qövsün altından",
+  "sub": "İşarə ilə sürün — qövsdən keç — gül götür.",
+  "cards": [
+   [
+    "bell",
+    "İşarə",
+    "Zınqırov çaldı."
+   ],
+   [
+    "arch_gate",
+    "Qövs",
+    "Başı əy, keç."
+   ],
+   [
+    "tulip",
+    "Gül",
+    "Götür, vazaya qoy."
+   ]
+  ],
+  "teacher": "yolun ortasına iki qövs, sonuna güllər qoyur.",
+  "child": "qövslərin altından sürünür, gül götürür.",
+  "notes": "Qövsə dəysək dayanırıq, başı aşağı salıb davam edirik. Hər uşaq 2 dəfə. Vaza dolur — bayram dəstəsi hazırdır."
+ },
+ "game": {
+  "title": "Oyun: \"Gül bağına\"",
+  "sub": "Tısbağalar bağa gedir · 4 dəqiqə",
+  "scene": [
+   "turtle",
+   "bouquet",
+   "arch_gate",
+   "bell"
+  ],
+  "caption": "Zalın o başında gül bağı",
+  "steps": [
+   [
+    "Tısbağalar yuvada",
+    "Dizlər üstə, \"evimiz\" kürəyimizdə."
+   ],
+   [
+    "Zınq!",
+    "Bağa doğru sürünürük."
+   ],
+   [
+    "Sakitlik",
+    "\"Evimizə\" girib gizlənirik."
+   ]
+  ],
+  "rule": "yoldaşı ötmürük, səs kəsiləndə dururuq.",
+  "teacher": "zınqırov çalır, \"gizlənən\" tısbağaları sayır.",
+  "child": "sürünür, siqnalda \"yumaq\" olub gizlənir.",
+  "notes": "Gizlənmək: başı aşağı, dizlərə qısılmaq. 3 dövr — tısbağalar bağa çatır, hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İşarə ilə süründük",
+    "bell",
+    "person_kneeling"
+   ],
+   [
+    "Səs kəsiləndə dayandıq",
+    "raised_hand"
+   ],
+   [
+    "Qövsün altından keçdik",
+    "arch_gate"
+   ],
+   [
+    "Gül bayramını xatırladıq",
+    "bouquet",
+    "tulip"
+   ]
+  ],
+  "question": "Bayramda kimə gül verərdin?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Gülü iylə\" — oturub burunla iyləyirik, ağızla üfürürük (3 dəfə). Refleksiya: \"Zınqırov çalanda nə etdik? (süründük)\""
+ },
+ "final": {
+  "line1": "Sən diqqətli",
+  "line2": "tısbağasan!",
+  "chant": "\"Zınq — sürünürəm, sus — dururam, gül bağına çatıram!\"",
+  "hero": "turtle",
+  "row": [
+   "bouquet",
+   "bell",
+   "clapping_hands"
+  ],
+  "notes": "Yavaş deyir: \"Yavaş getdik, amma çatdıq — afərin!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 26,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Necə geyinim?",
+ "slug": "e26-nece-geyinim-3-4-yas",
+ "cover": {
+  "line1": "Necə",
+  "line2": "geyinim?",
+  "size": 48,
+  "sub": "Pişik Mırnav gəzintiyə geyinə bilmir!",
+  "icons": [
+   "scarf",
+   "cat",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "socks",
+   "coat",
+   "winter_hat",
+   "gloves"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "cat",
+   "light_bulb",
+   "coat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pişik Mırnav tələsir"
+   ],
+   [
+    "Əvvəl nə, sonra nə?",
+    "Havaya görə geyin",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Mırnavı geyindir",
+    "Düymə və fermuar",
+    "Oyun: \"Gəzintiyə hazırlaşırıq\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq gəzintiyə çıxarkən geyinmə ardıcıllığını deyir (corab, şalvar, sviter, çəkmə, gödəkçə, papaq, şərf, əlcək); havaya görə geyinməyi bilir; düymə və fermuar bağlamağa çalışır; ayaqqabını düz ayağa geyinməyi, paltarı səliqə ilə qatlamağı öyrənir.",
+  "materials": "oyuncaq pişik, kukla geyimləri, geyinmə ardıcıllığı şəkilləri, böyük düyməli və fermuarlı məşq lövhəsi (və ya gödəkçə), uşaq çəkmələri, termometr şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Şərfi boğaza bərk bağlamırıq. Fermuarı çəkəndə barmağı qısmamağa diqqət edirik. Kiçik düymələri ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Pişik Mırnav tələsir!",
+  "sub": "O, səhv geyinib.",
+  "scene": [
+   "cat",
+   "winter_hat",
+   "socks"
+  ],
+  "bubble": "Miyav! Papağı ayağıma geyindim!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Mırnav: \"Miyav, salam!\""
+   ],
+   [
+    "Səhv geyim",
+    "Papaq ayaqda, corab başda!"
+   ],
+   [
+    "Kömək",
+    "\"Gəlin, düz geyindirək!\""
+   ]
+  ],
+  "teacher": "pişiyi səhv geyindirib göstərir.",
+  "child": "gülür, \"Belə olmaz!\" deyir, səhvi göstərir.",
+  "notes": "Müəllim: \"Mırnav gəzintiyə tələsir, amma necə geyinməyi bilmir. Gəlin, ona addım-addım öyrədək!\""
+ },
+ "concept": {
+  "title": "Əvvəl nə, sonra nə?",
+  "sub": "Geyinməyin qaydası var.",
+  "visual": [
+   [
+    "socks",
+    "1. Corab"
+   ],
+   [
+    "jeans",
+    "2. Şalvar"
+   ],
+   [
+    "coat",
+    "3. Gödəkçə"
+   ],
+   [
+    "winter_hat",
+    "4. Papaq"
+   ]
+  ],
+  "facts": [
+   "Altdan başlayırıq, sonra üstə geyinirik",
+   "Sonda şərf və əlcək"
+  ],
+  "teacher": "şəkilləri sıra ilə düzür, \"əvvəl\", \"sonra\" sözlərini vurğulayır.",
+  "child": "ardıcıllığı təkrar edir: \"Əvvəl corab, sonra şalvar.\"",
+  "notes": "Əsas sözlər: ƏVVƏL, SONRA, DÜYMƏ, FERMUAR, SƏLİQƏ. Uşaq ardıcıllığı barmaqla sayır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Mırnav nəyi səhv etdi?",
+    "cat"
+   ],
+   [
+    "Əvvəl nə geyinirik?",
+    "socks"
+   ],
+   [
+    "Soyuqda nə taxırıq?",
+    "gloves"
+   ],
+   [
+    "Paltarı çıxaranda nə edirik?",
+    "chair"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Papağı ayağına geyindi. 2) Corab. 3) Əlcək. 4) Qatlayırıq, stulun üstünə qoyuruq."
+ },
+ "more": {
+  "title": "Havaya görə geyin",
+  "sub": "Pəncərədən bax — sonra geyin.",
+  "cols": [
+   [
+    "sun",
+    "İsti",
+    "Nazik köynək, kepka."
+   ],
+   [
+    "cloud_with_rain",
+    "Yağışlı",
+    "Çəkmə, çətir."
+   ],
+   [
+    "snowflake",
+    "Soyuq",
+    "Gödəkçə, şərf, əlcək."
+   ]
+  ],
+  "teacher": "pəncərədən baxmağı təklif edir: \"Bu gün hava necədir?\"",
+  "child": "havanı deyir, uyğun geyimi seçir.",
+  "notes": "Uşaq cümlə qurur: \"Hava soyuqdur — gödəkçə geyinirəm.\" Müqayisə: isti — nazik, soyuq — qalın."
+ },
+ "life": {
+  "title": "Özüm bacarıram!",
+  "sub": "Kiçik vərdişlər.",
+  "items": [
+   [
+    "coat",
+    "Düymə bağlayıram"
+   ],
+   [
+    "jeans",
+    "Fermuar çəkirəm"
+   ],
+   [
+    "womans_boot",
+    "Çəkməni düz geyinirəm"
+   ],
+   [
+    "chair",
+    "Paltarı qatlayıram"
+   ]
+  ],
+  "teacher": "hər vərdişi göstərir: \"Düyməni deşikdən keçiririk.\"",
+  "child": "vərdişi göstərir, \"Mən özüm bacarıram!\" deyir.",
+  "notes": "Çəkmələri yan-yana qoyuruq: burunları bir-birinə \"baxmalıdır\" — onda düz geyinirik. Kömək lazım olanda xahiş edirik."
+ },
+ "task1": {
+  "title": "Mırnavı geyindir",
+  "sub": "Sıra ilə geyindiririk.",
+  "corner": "cat",
+  "cards": [
+   [
+    "socks",
+    "Corab",
+    "Birinci."
+   ],
+   [
+    "coat",
+    "Gödəkçə",
+    "Sonra."
+   ],
+   [
+    "scarf",
+    "Şərf",
+    "Ən sonda."
+   ]
+  ],
+  "teacher": "pişik şəklini və geyim şəkillərini verir.",
+  "child": "geyimləri sıra ilə pişiyin üstünə qoyur, \"əvvəl\", \"sonra\" deyir.",
+  "notes": "Səhv ardıcıllıqda Mırnav \"Miyav, üşüdüm!\" deyir və uşaq düzəldir. 2 uşaq birlikdə işləyir."
+ },
+ "task2": {
+  "title": "Düymə və fermuar",
+  "sub": "Barmaqlar işləyir.",
+  "cards": [
+   [
+    "coat",
+    "Düyməni tap",
+    "Böyük düymə."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Deşikdən keçir",
+    "Yavaşca."
+   ],
+   [
+    "clapping_hands",
+    "Bağlandı!",
+    "Afərin!"
+   ]
+  ],
+  "teacher": "məşq lövhəsini (gödəkçəni) göstərir, yavaş nümunə verir.",
+  "child": "düyməni bağlayır, fermuarı çəkir, nə etdiyini deyir.",
+  "notes": "Hər uşaq 1–2 düymə bağlayır. Fermuarda müəllim aşağı ucu tutur. Bacarmayan uşağı tələsdirmirik."
+ },
+ "game": {
+  "title": "Oyun: \"Gəzintiyə hazırlaşırıq\"",
+  "sub": "Təqlid edirik · 3–4 dəqiqə",
+  "scene": [
+   "cat",
+   "coat",
+   "winter_hat",
+   "gloves"
+  ],
+  "caption": "Uşaqlar müəllimin ardınca təqlid edir",
+  "steps": [
+   [
+    "\"Corab geyin!\"",
+    "Oturub \"corab geyinirik\"."
+   ],
+   [
+    "\"Gödəkçə, düymə!\"",
+    "Qolları keçirib düymə bağlayırıq."
+   ],
+   [
+    "\"Papaq, əlcək — gedək!\"",
+    "Yerində addımlayırıq."
+   ]
+  ],
+  "rule": "müəllimi dinləyirik, ardıcıllığı qarışdırmırıq.",
+  "teacher": "əmrləri ardıcıl deyir, sonra bir dəfə qəsdən səhv deyir.",
+  "child": "hərəkəti təqlid edir, səhvi tapır: \"Yox, əvvəl corab!\"",
+  "notes": "Oyunu 2 dəfə təkrar edin. Sonra real olaraq gəzintiyə geyinmək olar."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Əvvəl corab, sonra şalvar",
+    "socks",
+    "jeans"
+   ],
+   [
+    "Havaya görə geyinirik",
+    "snowflake",
+    "sun"
+   ],
+   [
+    "Düymə, fermuar bağlayırıq",
+    "coat"
+   ],
+   [
+    "Paltarı qatlayırıq",
+    "chair"
+   ]
+  ],
+  "question": "Gəzintiyə çıxanda əvvəl nə geyinirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "ardıcıllığı deyir.",
+  "notes": "Refleksiya: \"Əvvəl nə geyinirik? Soyuqda nə taxırıq? Çəkməni düz necə geyinirik?\" Evdə səhər özü geyinməyə çalışmağı tapşırın."
+ },
+ "final": {
+  "line1": "Özüm",
+  "line2": "geyinirəm!",
+  "chant": "\"Corab, şalvar, gödəkçə, papaq — geyindim, hazıram, gedək!\"",
+  "hero": "cat",
+  "row": [
+   "coat",
+   "gloves",
+   "clapping_hands"
+  ],
+  "notes": "Mırnav düz geyinib sevinir: \"Miyav! İndi üşümürəm. Sağ olun!\""
+ }
+}

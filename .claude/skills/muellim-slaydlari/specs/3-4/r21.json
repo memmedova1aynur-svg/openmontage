@@ -1,0 +1,302 @@
+{
+ "n": 21,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Nə qədər, neçə? Bərabər, az, çox",
+ "slug": "r21-ne-qeder-nece-beraber-az-cox-3-4-yas",
+ "cover": {
+  "line1": "Bərabər,",
+  "line2": "az, çox",
+  "size": 48,
+  "sub": "Siçan Cikcik süfrə açır!",
+  "icons": [
+   "mouse",
+   "teacup_without_handle",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "spoon",
+   "teapot",
+   "keycap_3",
+   "fork_and_knife"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "mouse",
+   "light_bulb",
+   "teacup_without_handle",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Cikcik qonaq gözləyir"
+   ],
+   [
+    "Neçə? Nə qədər?",
+    "Bərabər, az, çox",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Hər fincana qaşıq",
+    "Bərabər et",
+    "Oyun: \"Stullar\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq \"neçə?\" sualına 3-ə qədər sayaraq cavab verir; iki qrupu cüt-cüt düzüb müqayisə edir; \"bərabər\", \"az\", \"çox\" sözlərini işlədir; bir əşya əlavə edib və ya götürüb qrupları bərabərləşdirir.",
+  "materials": "oyuncaq siçan, 3 oyuncaq fincan, 3 nəlbəki, 3 qaşıq, çaydan, oyuncaq qonaqlar (3 ədəd), 1, 2, 3 rəqəm kartları, stullar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Müqayisə üçün əşyalar cüt-cüt düzülür: fincan — qaşıq. Təhlükəsizlik: şüşə və iti mətbəx əşyaları yox, yalnız oyuncaq qablar; qaşığı ağıza almırıq; oyunda stula yavaş otururuq."
+ },
+ "motivation": {
+  "title": "Siçan Cikcik qonaq gözləyir!",
+  "sub": "Süfrə açmaq lazımdır.",
+  "scene": [
+   "mouse",
+   "teapot",
+   "teacup_without_handle"
+  ],
+  "bubble": "Qonaqlara çay verək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Cikcik!\""
+   ],
+   [
+    "Süfrəyə baxırıq",
+    "Fincanlar, qaşıqlar, çaydan."
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, süfrə açaq!\""
+   ]
+  ],
+  "teacher": "siçanı göstərir, mətbəx əşyalarını stola qoyur.",
+  "child": "əşyaların adını deyir.",
+  "notes": "Müəllim: \"Cikcikin qonaqları gəlir. Hər qonağa bir fincan, bir qaşıq lazımdır. Fincan çatırmı? Qaşıq çatırmı? Yoxlayaq!\""
+ },
+ "concept": {
+  "title": "Neçə? Nə qədər?",
+  "sub": "Sayırıq və müqayisə edirik.",
+  "corner": "mouse",
+  "visual": [
+   [
+    "teacup_without_handle",
+    "Fincanlar"
+   ],
+   [
+    "spoon",
+    "Qaşıqlar"
+   ],
+   [
+    "keycap_3",
+    "Neçə?"
+   ],
+   [
+    "index_pointing_up",
+    "Cüt-cüt düz"
+   ]
+  ],
+  "facts": [
+   "Hər birinin cütü var — bərabər",
+   "Cütü çatmır — az"
+  ],
+  "teacher": "fincanların yanına qaşıq qoyur: \"Hərəyə bir.\"",
+  "child": "sayır, \"bərabər\", \"az\", \"çox\" deyir.",
+  "notes": "Əsas sözlər: NEÇƏ?, NƏ QƏDƏR?, BƏRABƏR, AZ, ÇOX. \"Neçə?\" — sayılan əşyalara; \"nə qədər?\" — çay, su kimi sayılmayanlara deyilir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Neçə fincan var?",
+    "teacup_without_handle"
+   ],
+   [
+    "Neçə qaşıq var?",
+    "spoon"
+   ],
+   [
+    "Qaşıqlar fincanlardan azdır?",
+    "spoon"
+   ],
+   [
+    "Çaydanda nə qədər çay var?",
+    "teapot"
+   ]
+  ],
+  "teacher": "əşyaları göstərib sual verir.",
+  "child": "sayır, cavab verir.",
+  "notes": "Cavablar: 1) Üç. 2) Müəllimin qoyduğuna görə: iki. 3) Bəli, az. 4) Çox, dolu (sayılmır)."
+ },
+ "more": {
+  "title": "Bərabər, az, çox",
+  "sub": "Fincanlar və qaşıqlar.",
+  "cols": [
+   [
+    "teacup_without_handle",
+    "Bərabər",
+    "3 fincan, 3 qaşıq — çatır."
+   ],
+   [
+    "spoon",
+    "Az",
+    "Bir fincanın qaşığı yoxdur."
+   ],
+   [
+    "fork_and_knife",
+    "Çox",
+    "Qaşıq artıq qaldı."
+   ]
+  ],
+  "teacher": "üç vəziyyəti növbə ilə qurur, uşaqlar adlandırır.",
+  "child": "\"bərabər\", \"az\", \"çox\" deyir.",
+  "notes": "Hər dəfə soruşun: \"Necə etmək olar ki, bərabər olsun?\" — əlavə edirik və ya götürürük."
+ },
+ "life": {
+  "title": "Mətbəx əşyaları",
+  "sub": "Cikcikin mətbəxi.",
+  "items": [
+   [
+    "teapot",
+    "Çaydan"
+   ],
+   [
+    "cooking",
+    "Tava"
+   ],
+   [
+    "kitchen_knife",
+    "Bıçaq"
+   ],
+   [
+    "bowl_with_spoon",
+    "Kasa"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, hər əşyanın nə üçün olduğunu deyir.",
+  "child": "adını deyir, işini söyləyir.",
+  "notes": "Təhlükəsizlik: bıçaq, isti tava, çaydan — böyüklərin əşyasıdır. Uşaqlar onlara toxunmur!"
+ },
+ "task1": {
+  "title": "Hər fincana qaşıq",
+  "sub": "Cüt-cüt düz.",
+  "corner": "spoon",
+  "cards": [
+   [
+    "teacup_without_handle",
+    "Fincanları düz",
+    "Sıra ilə."
+   ],
+   [
+    "spoon",
+    "Qaşıq qoy",
+    "Hər fincanın yanına."
+   ],
+   [
+    "keycap_3",
+    "Say",
+    "Neçə fincan, neçə qaşıq?"
+   ]
+  ],
+  "teacher": "3 fincan və 3 qaşıq verir.",
+  "child": "qaşıqları fincanların yanına qoyur, sayır, \"bərabər\" deyir.",
+  "notes": "Cavab: üç fincan, üç qaşıq — bərabər. 3 rəqəm kartını qoysun."
+ },
+ "task2": {
+  "title": "Bərabər et",
+  "sub": "Bir qonaq da gəldi!",
+  "cards": [
+   [
+    "mouse",
+    "Qonaqlar",
+    "Üç qonaq oturub."
+   ],
+   [
+    "teacup_without_handle",
+    "Fincanlar",
+    "Yalnız iki fincan."
+   ],
+   [
+    "check_mark_button",
+    "Düzəlt",
+    "Nə etmək lazımdır?"
+   ]
+  ],
+  "teacher": "qonaqların qarşısına iki fincan qoyur, soruşur.",
+  "child": "sayır, \"fincan azdır\" deyir, bir fincan əlavə edir.",
+  "notes": "Cavab: bir fincan əlavə etmək lazımdır — onda bərabər olur. Uşaq desin: \"İndi bərabərdir.\""
+ },
+ "game": {
+  "title": "Oyun: \"Stullar\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "chair",
+   "mouse",
+   "child",
+   "musical_note"
+  ],
+  "caption": "3 stul — 3 uşaq",
+  "steps": [
+   [
+    "Musiqi səslənir",
+    "Üç uşaq stulların ətrafında gəzir."
+   ],
+   [
+    "Musiqi dayandı",
+    "Hər kəs bir stula oturur."
+   ],
+   [
+    "Müqayisə",
+    "Stul bərabərdir? Az? Çox?"
+   ]
+  ],
+  "rule": "stula yavaş otururuq, itələmirik.",
+  "teacher": "stulların sayını dəyişir: 2, 3 və ya 1 stul qoyur.",
+  "child": "oturur, deyir: \"Stul azdır\", \"bərabərdir\".",
+  "notes": "Heç kim oyundan çıxmır: stul az olanda ayaqda qalan uşaq stulu özü gətirir — bərabər edir. Hər dəfə 3 uşaq oynayır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Neçə? — sayırıq",
+    "keycap_3"
+   ],
+   [
+    "Bərabər — hərəyə bir",
+    "teacup_without_handle",
+    "spoon"
+   ],
+   [
+    "Az və çox",
+    "spoon",
+    "fork_and_knife"
+   ],
+   [
+    "Əlavə edib bərabər etdik",
+    "check_mark_button"
+   ]
+  ],
+  "question": "Fincan az olanda nə etdik?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, göstərir.",
+  "notes": "Refleksiya cavabı: bir fincan əlavə etdik. Valideynlərə: süfrə açanda uşaq hər boşqaba bir qaşıq qoysun, \"bərabər\" desin."
+ },
+ "final": {
+  "line1": "Bərabər, az, çox —",
+  "line2": "hamısını bilirəm!",
+  "chant": "\"Hərəyə bir fincan, hərəyə bir qaşıq — süfrəmiz bərabər!\"",
+  "hero": "mouse",
+  "row": [
+   "teapot",
+   "teacup_without_handle",
+   "spoon"
+  ],
+  "notes": "Siçan Cikcik deyir: \"Cik-cik! Sağ olun! Bütün qonaqlara fincan çatdı!\""
+ }
+}

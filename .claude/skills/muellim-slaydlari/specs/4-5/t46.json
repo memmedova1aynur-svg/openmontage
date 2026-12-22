@@ -1,0 +1,301 @@
+{
+ "n": 46,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Dəniz heyvanları\" (gil işi)",
+ "slug": "t46-deniz-heyvanlari-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Dəniz",
+  "line2": "heyvanları",
+  "size": 50,
+  "sub": "Delfin Dalğa dənizə dəvət edir!",
+  "icons": [
+   "dolphin",
+   "starfish",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "crab",
+   "octopus",
+   "seahorse",
+   "whale"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dolphin",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Delfin Dalğa dənizə çağırır"
+   ],
+   [
+    "Dəniz heyvanları",
+    "Qol və ayaqları necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Dəniz ulduzu düzəlt",
+    "Seçdiyin heyvanı düzəlt",
+    "Oyun: \"Torbada kimdir?\""
+   ],
+   [
+    "Dəniz səltənəti sərgisi",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən dəniz ulduzu (5 qol) və seçdiyi dəniz heyvanını düzəldir; gil hissələri birləşdirir; \"dəniz\", \"ulduz\", \"qol\", \"xərçəng\" sözlərini işlədir.",
+  "materials": "plastilin (narıncı, mavi, qırmızı, boz), lövhəcik, yoğurma çubuğu, salfet; oyuncaq delfin, dəniz heyvanları şəkilləri, parça torba, qabıq (balıqqulağı).",
+  "notes": "Həftənin mövzusu: «Sualtı səltənət / Akvariumda balıqlar». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: plastilin və qabıq ağıza alınmır; torbada yalnız yumşaq və iti olmayan oyuncaqlar; gözə-buruna toxunmuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "teacher": "oyuncaq delfini göstərir, mavi parça ilə dənizi göstərir.",
+  "child": "delfinə baxır, \"dənizə gedək\" deyir.",
+  "notes": "Müəllim: \"Delfin Dalğa bizi dənizə çağırır. Orada çox dostu var. Onları gildən düzəldək!\"",
+  "title": "Delfin dənizə çağırır",
+  "sub": "Mavi dəniz.",
+  "scene": [
+   "dolphin",
+   "water_wave",
+   "sparkles"
+  ],
+  "bubble": "Mən Delfin Dalğayam! Dənizdə çox dostum var. Onları düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Delfinə əl yelləyirik."
+   ],
+   [
+    "Dəniz dalğalanır",
+    "Əllərimizi dalğa edirik."
+   ],
+   [
+    "Dostları düzəldək",
+    "Plastilinlə işləyirik."
+   ]
+  ]
+ },
+ "concept": {
+  "teacher": "şəkilləri göstərir, adlarını deyir.",
+  "child": "göstərir və təkrar edir.",
+  "notes": "Əsas sözlər: DƏNİZ, DELFİN, ULDUZ, XƏRÇƏNG, QOL. Dəniz heyvanları suda yaşayır. Dəniz ulduzunun 5 qolu var.",
+  "title": "Dənizdə kimlər yaşayır?",
+  "sub": "Dəniz dostları.",
+  "visual": [
+   [
+    "starfish",
+    "Dəniz ulduzu"
+   ],
+   [
+    "crab",
+    "Xərçəng"
+   ],
+   [
+    "octopus",
+    "Ahtapot"
+   ],
+   [
+    "seahorse",
+    "Dəniz atı"
+   ]
+  ],
+  "facts": [
+   "Ulduzun 5 qolu var",
+   "Hamısı suda yaşayır"
+  ],
+  "corner": "dolphin"
+ },
+ "dialog": {
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Dəniz ulduzu. 2) Xərçəng. 3) Suda. 4) Delfin Dalğa.",
+  "q": [
+   [
+    "Bu kimdir?",
+    "starfish"
+   ],
+   [
+    "Hansı heyvanın qısqacı var?",
+    "crab"
+   ],
+   [
+    "Dəniz heyvanları harada yaşayır?",
+    "water_wave"
+   ],
+   [
+    "Dənizə kim çağırır?",
+    "dolphin"
+   ]
+  ]
+ },
+ "more": {
+  "teacher": "qolun necə düzəldilməsini göstərir.",
+  "child": "əllə qol yuvarlayır, ulduza yapışdırır.",
+  "notes": "Mərkəzdə yuvarlaq, ətrafında 5 qol. Qolları ovucda uzadırıq, tək-tək yapışdırırıq. Barmaqla basıb hissələri bərkidirik.",
+  "title": "Ulduzu necə düzəldirik?",
+  "sub": "Mərkəz + 5 qol.",
+  "cols": [
+   [
+    "clay_ball",
+    "1. Mərkəz",
+    "Yuvarlaq top."
+   ],
+   [
+    "plasticine",
+    "2. Qollar",
+    "Beş uzun hissə."
+   ],
+   [
+    "starfish",
+    "3. Birləşdir",
+    "Basıb bərkit."
+   ]
+  ]
+ },
+ "life": {
+  "teacher": "şəkilləri göstərir: \"Sahildə nə tapırıq?\"",
+  "child": "adını deyir.",
+  "notes": "Söhbət: \"Sahildə qum, qabıq, daş olur. Dəniz heyvanlarının evləri də.\"",
+  "title": "Sahildə nə var?",
+  "sub": "Dəniz sahili.",
+  "items": [
+   [
+    "spiral_shell",
+    "Qabıq"
+   ],
+   [
+    "sand_pile_spade",
+    "Qum"
+   ],
+   [
+    "rock",
+    "Daş"
+   ],
+   [
+    "beach_ball",
+    "Top"
+   ]
+  ]
+ },
+ "task1": {
+  "teacher": "narıncı plastilini göstərir, mərkəzi yuvarlayır.",
+  "child": "ulduzun mərkəzini və 5 qolunu düzəldir.",
+  "notes": "Qolların sayını birlikdə sayırıq: 1, 2, 3, 4, 5. Üzə nöqtə gözlər qoyun. Plastilini isti əllərdə yumşaldın.",
+  "title": "Dəniz ulduzu düzəlt",
+  "sub": "Beş qol.",
+  "corner": "starfish",
+  "cards": [
+   [
+    "plasticine",
+    "Narıncı gil",
+    "Yuvarlaq mərkəz."
+   ],
+   [
+    "starfish",
+    "5 qol",
+    "Bir-bir yapışdır."
+   ],
+   [
+    "eye",
+    "Göz nöqtələri",
+    "İki kiçik topcuq."
+   ]
+  ]
+ },
+ "task2": {
+  "teacher": "seçimləri göstərir: xərçəng, balıq, dəniz atı.",
+  "child": "seçdiyi heyvanı düzəldir, adını deyir.",
+  "notes": "Xərçəng: bədən oval + 2 qısqac + qısa ayaqlar. Dəniz atı: əyri bədən. Uşaq özü seçir və hissələri sayır.",
+  "title": "Seçdiyin heyvanı düzəlt",
+  "sub": "Xərçəng, balıq, at.",
+  "cards": [
+   [
+    "crab",
+    "Xərçəng",
+    "Oval + qısqac."
+   ],
+   [
+    "seahorse",
+    "Dəniz atı",
+    "Əyri bədən."
+   ],
+   [
+    "whale",
+    "Balina",
+    "Böyük bədən, quyruq."
+   ]
+  ]
+ },
+ "game": {
+  "teacher": "parça torbaya dəniz oyuncaqlarını qoyur.",
+  "child": "torbaya əlini salıb əşyanı tapır, adını deyir.",
+  "notes": "Hər uşaq əlini torbaya salıb \"Bu yumşaqdır, qolları var\" kimi təsvir edir, sonra çıxarıb göstərir. Yalnız yumşaq oyuncaqlar.",
+  "title": "Oyun: \"Torbada kimdir?\"",
+  "sub": "Tapmaca oyunu · 3 dəqiqə",
+  "scene": [
+   "dolphin",
+   "starfish",
+   "crab",
+   "octopus"
+  ],
+  "caption": "Torbada dəniz heyvanları oyuncaqları",
+  "steps": [
+   [
+    "\"Əlini sal\"",
+    "Torbaya toxunuruq."
+   ],
+   [
+    "\"Təsvir et\"",
+    "Nə hiss etdiyini deyirik."
+   ],
+   [
+    "\"Çıxar, göstər\"",
+    "Adını deyirik."
+   ]
+  ],
+  "rule": "torbaya göz ilə baxmırıq, sıra ilə gəlirik."
+ },
+ "summary": {
+  "teacher": "işləri \"dəniz səltənəti\" masasına düzür.",
+  "child": "heyvanını göstərir, adını deyir.",
+  "notes": "Sərgi: \"Dəniz səltənəti\". Hər uşaq bir cümlə deyir: \"Bu xərçəngdir\". Növbəti dərsdə nəqliyyatdan danışacağıq.",
+  "rows": [
+   [
+    "Dəniz ulduzunun 5 qolu var",
+    "starfish"
+   ],
+   [
+    "Xərçəng dənizdə yaşayır",
+    "crab"
+   ],
+   [
+    "Plastilini ağıza almırıq",
+    "prohibited"
+   ],
+   [
+    "Delfin Dalğa sevindi",
+    "dolphin"
+   ]
+  ],
+  "question": "Sən hansı heyvanı düzəltdin?"
+ },
+ "final": {
+  "line1": "Mərkəz, qol —",
+  "line2": "dəniz hazır!",
+  "chant": "\"Dalğa, dalğa, ulduz qol, dənizimiz dolu qol-qol!\"",
+  "hero": "dolphin",
+  "row": [
+   "starfish",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Delfin Dalğa: \"Cik-cik! Dostlarım çox gözəldir, sağ olun!\""
+ }
+}

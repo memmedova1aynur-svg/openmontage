@@ -1,0 +1,305 @@
+{
+ "n": 6,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "3 dairəsində düzünə, tərsinə say",
+ "slug": "r06-3-dairesinde-duzune-tersine-say-4-5-yas",
+ "cover": {
+  "line1": "Düzünə,",
+  "line2": "tərsinə say",
+  "size": 46,
+  "sub": "Quzu Pambıq ailəsini sayır!",
+  "icons": [
+   "ewe",
+   "woman",
+   "man",
+   "child"
+  ],
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3",
+   "low_step"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "ewe",
+   "light_bulb",
+   "low_step",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pambıq ailəsini tanıdır"
+   ],
+   [
+    "Düzünə say",
+    "Tərsinə say",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ailəni düz say",
+    "Tərsinə say",
+    "Oyun: \"Üç pilləkən\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3 dairəsində düzünə (bir, iki, üç) və tərsinə (üç, iki, bir) sayır; ailə üzvlərini sayır; əşyaların yerini deyir.",
+  "materials": "oyuncaq quzu, ana, ata və uşaq kuklaları, 1, 2, 3 rəqəmli kartlar, 3 pilləli alçaq pilləkən və ya yerə çəkilmiş üç xətt.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Düzünə — sol tərəfdən sağa, birdən üçə. Tərsinə — üçdən birə. Hər dəfə barmaqla göstəririk. Təhlükəsizlik: alçaq pilləkəndə tələsmirik, bir-birimizi itələmirik."
+ },
+ "motivation": {
+  "title": "Quzu Pambıq ailəsi ilə",
+  "sub": "Ailədə kim var?",
+  "scene": [
+   "ewe",
+   "woman",
+   "man"
+  ],
+  "bubble": "Mənim ailəm üç nəfərdir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Pambıq!\""
+   ],
+   [
+    "Ailəyə baxırıq",
+    "Ana, ata və uşaq."
+   ],
+   [
+    "Sayırıq",
+    "Bir, iki, üç!"
+   ]
+  ],
+  "teacher": "quzunu ana, ata və uşaq kuklasının yanında göstərir.",
+  "child": "ailə üzvlərinin adını deyir, sayır.",
+  "notes": "Müəllim: \"Pambığın dostunun ailəsi var: ana, ata və bir uşaq. Birinci kimdir? İkinci kimdir? Gəlin, birdən üçə qədər sayaq. İndi də üçdən birə qədər!\""
+ },
+ "concept": {
+  "title": "Düzünə və tərsinə",
+  "sub": "Say hansı tərəfə gedir?",
+  "corner": "ewe",
+  "visual": [
+   [
+    "woman",
+    "Ana — birinci"
+   ],
+   [
+    "man",
+    "Ata — ikinci"
+   ],
+   [
+    "child",
+    "Uşaq — üçüncü"
+   ],
+   [
+    "low_step",
+    "Pilləkən"
+   ]
+  ],
+  "facts": [
+   "Düzünə: bir, iki, üç",
+   "Tərsinə: üç, iki, bir"
+  ],
+  "teacher": "kuklaları bir sıra düzür, barmaqla göstərib sayır.",
+  "child": "düzünə və tərsinə sayır.",
+  "notes": "Əsas sözlər: DÜZÜNƏ, TƏRSİNƏ, BİRİNCİ, İKİNCİ, ÜÇÜNCÜ. Eyni sırada barmağı soldan sağa, sonra sağdan sola aparın."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Birinci kimdir?",
+    "woman"
+   ],
+   [
+    "İkinci kimdir?",
+    "man"
+   ],
+   [
+    "Üçüncü kimdir?",
+    "child"
+   ],
+   [
+    "Tərsinə saydıqda üç, sonra nə?",
+    "keycap_2"
+   ]
+  ],
+  "teacher": "kuklaları sırada göstərib soruşur.",
+  "child": "cavab verir, barmaqla göstərir.",
+  "notes": "Sıra: ana, ata, uşaq. Cavablar: 1) Ana. 2) Ata. 3) Uşaq. 4) İki. Uşaq cavabını barmağını sıra boyu apararaq yoxlasın."
+ },
+ "more": {
+  "title": "Pilləkənlə say",
+  "sub": "Qalxanda və enəndə say.",
+  "cols": [
+   [
+    "keycap_1",
+    "Bir",
+    "Birinci pillə."
+   ],
+   [
+    "keycap_2",
+    "İki",
+    "İkinci pillə."
+   ],
+   [
+    "keycap_3",
+    "Üç",
+    "Üçüncü pillə."
+   ]
+  ],
+  "teacher": "pillələri göstərir, düzünə və tərsinə sayır.",
+  "child": "barmağı ilə pillələri sayır.",
+  "notes": "Pillələr alçaq olsun (10–15 sm). Qalxanda düzünə: bir, iki, üç. Enəndə tərsinə: üç, iki, bir. Əl-ələ tutub yavaş gedirik."
+ },
+ "life": {
+  "title": "Qrupda sıra",
+  "sub": "Sıralayıb sayaq.",
+  "items": [
+   [
+    "chair",
+    "Stullar"
+   ],
+   [
+    "books",
+    "Kitablar"
+   ],
+   [
+    "teddy_bear",
+    "Oyuncaq ayı"
+   ],
+   [
+    "door",
+    "Qapı"
+   ]
+  ],
+  "teacher": "qrupda 3 əşyanı sıra ilə göstərir.",
+  "child": "düzünə və tərsinə sayır.",
+  "notes": "Məsələn, 3 stulu sıra ilə düzün: düzünə sayın, sonra tərsinə sayın. Uşaq sıranın hansı tərəfdən başladığını göstərsin."
+ },
+ "task1": {
+  "title": "Ailəni düz say",
+  "sub": "Birdən üçə qədər.",
+  "corner": "ewe",
+  "cards": [
+   [
+    "woman",
+    "Ana",
+    "Say: bir."
+   ],
+   [
+    "man",
+    "Ata",
+    "Say: iki."
+   ],
+   [
+    "child",
+    "Uşaq",
+    "Say: üç."
+   ]
+  ],
+  "teacher": "kuklaları düzür, barmaqla göstərir.",
+  "child": "düzünə sayır: bir, iki, üç.",
+  "notes": "Cavab: bir, iki, üç. Uşaq səhv sayarsa kuklaya toxunaraq birlikdə yenidən sayın. Sonda: \"Ailədə neçə nəfər var?\" — Üç."
+ },
+ "task2": {
+  "title": "Tərsinə say",
+  "sub": "Üçdən birə qədər.",
+  "corner": "low_step",
+  "cards": [
+   [
+    "keycap_3",
+    "Üç",
+    "Üçdən başla."
+   ],
+   [
+    "keycap_2",
+    "İki",
+    "Sonra iki."
+   ],
+   [
+    "keycap_1",
+    "Bir",
+    "Sonda bir."
+   ]
+  ],
+  "teacher": "kartları tərsinə düzür, göstərir.",
+  "child": "tərsinə sayır: üç, iki, bir.",
+  "notes": "Cavab: üç, iki, bir. Sonra alçaq pilləkəndən yavaşca enəndə tərsinə sayın. Hər uşaq bir dəfə tərsinə saysın."
+ },
+ "game": {
+  "title": "Oyun: \"Üç pilləkən\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "ewe",
+   "low_step",
+   "keycap_3",
+   "child"
+  ],
+  "caption": "Uşaqlar — quzular",
+  "steps": [
+   [
+    "Qalxırıq",
+    "Üç addım atıb düzünə sayırıq."
+   ],
+   [
+    "Dayanırıq",
+    "Bir an dayanırıq."
+   ],
+   [
+    "Enirik",
+    "Üç addım atıb tərsinə sayırıq."
+   ]
+  ],
+  "rule": "yavaş addım atırıq, əlimizdən tuturuq.",
+  "teacher": "\"qalx\" və \"en\" siqnalı verir, sayır.",
+  "child": "addım atır, düzünə və tərsinə sayır.",
+  "notes": "Hər uşaq yerə çəkilmiş üç xətti addımla keçir: düzünə, sonra tərsinə. Gözləyənlər kənardan birlikdə sayır. Yıxılmamaq üçün tələsməyin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Düzünə: bir, iki, üç",
+    "keycap_1",
+    "keycap_3"
+   ],
+   [
+    "Tərsinə: üç, iki, bir",
+    "keycap_3",
+    "keycap_1"
+   ],
+   [
+    "Ailəni saydıq",
+    "woman",
+    "man"
+   ],
+   [
+    "Pilləkəndə saydıq",
+    "low_step",
+    "child"
+   ]
+  ],
+  "question": "Tərsinə saymağa üçdən başlayaq!",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "sayır, barmaqla göstərir.",
+  "notes": "Cavab: üç, iki, bir. Refleksiya: \"Pambıq ailəsində neçə nəfər var idi?\" — Üç. Valideynlərə: evdə pillələri və qaşıqları düzünə və tərsinə saysınlar."
+ },
+ "final": {
+  "line1": "Düzünə, tərsinə —",
+  "line2": "sayıram!",
+  "chant": "\"Bir, iki, üç — düzünə; üç, iki, bir — tərsinə!\"",
+  "hero": "ewe",
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3"
+  ],
+  "notes": "Quzu Pambıq deyir: \"Mee-mee! Sağ olun, ailəmi düz saydınız!\""
+ }
+}

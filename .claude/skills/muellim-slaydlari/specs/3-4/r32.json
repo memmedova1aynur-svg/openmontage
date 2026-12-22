@@ -1,0 +1,303 @@
+{
+ "n": 32,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "3 dairəsində məsələ və misal həlli",
+ "slug": "r32-3-dairesinde-mesele-ve-misal-helli-3-4-yas",
+ "cover": {
+  "line1": "Məsələ və",
+  "line2": "misal həlli",
+  "size": 44,
+  "sub": "Sincab Tıqtıq bostanda sayır!",
+  "icons": [
+   "chipmunk",
+   "tomato",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "keycap_1",
+   "keycap_2",
+   "keycap_3",
+   "carrot"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "chipmunk",
+   "light_bulb",
+   "tomato",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tıqtıqın bostanı"
+   ],
+   [
+    "Məsələ nədir?",
+    "Misal — kartlarla",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bostan məsələləri",
+    "Misalı tamamla",
+    "Oyun: \"Tərəvəz qatarı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 3 dairəsində qısa məsələni dinləyir, əşyalarla göstərir və cavab verir; \"var idi\", \"gəldi\", \"getdi\", \"oldu\", \"qaldı\" sözlərini işlədir; misalı rəqəm kartları ilə düzür: 2 və 1 — 3; tərəvəzlərin adını deyir.",
+  "materials": "oyuncaq sincab, oyuncaq tərəvəzlər (pomidor, yerkökü, xiyar — hər birindən 3), 1, 2, 3 rəqəm kartları, \"+\", \"−\", \"=\" işarə kartları (müəllim üçün), səbət, stullar (qatar üçün).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Məsələ iki hissədən olur: şərt (nə var idi, nə oldu) və sual (neçə?). İşarə kartlarını yalnız müəllim göstərir, uşaqlardan tələb olunmur. Təhlükəsizlik: oyuncaq tərəvəzləri ağıza almırıq; qatarda itələmirik."
+ },
+ "motivation": {
+  "title": "Sincab Tıqtıq bostanda!",
+  "sub": "Tıqtıq tərəvəz yığır.",
+  "scene": [
+   "chipmunk",
+   "tomato",
+   "basket"
+  ],
+  "bubble": "Səbətimdə neçə oldu?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tıqtıq!\""
+   ],
+   [
+    "Səbətə baxırıq",
+    "İki pomidor var idi."
+   ],
+   [
+    "Dinləyirik",
+    "Bir də yığdı — neçə oldu?"
+   ]
+  ],
+  "teacher": "sincabı göstərir, səbətə iki pomidor, sonra bir də qoyur.",
+  "child": "sayır, cavab verir.",
+  "notes": "Müəllim: \"Bostanda tərəvəzlər yetişib. Tıqtıq yığır, sayır, amma çaşır. Gəlin, ona məsələləri həll etməyi öyrədək!\""
+ },
+ "concept": {
+  "title": "Məsələ nədir?",
+  "sub": "Qısa hekayə və sual.",
+  "corner": "chipmunk",
+  "visual": [
+   [
+    "keycap_2",
+    "İki pomidor var idi"
+   ],
+   [
+    "tomato",
+    "Bir də yığdı"
+   ],
+   [
+    "thinking_face",
+    "Neçə oldu?"
+   ],
+   [
+    "keycap_3",
+    "Cavab"
+   ]
+  ],
+  "facts": [
+   "Məsələdə hekayə və sual var",
+   "Əşyalarla göstərib sayırıq"
+  ],
+  "teacher": "məsələni danışır, əşyalarla göstərir, sualı təkrar edir.",
+  "child": "əşyalarla göstərir, sayır, cavab verir.",
+  "notes": "Cavab: üç. Əsas sözlər: MƏSƏLƏ, SUAL, CAVAB, VAR İDİ, OLDU, QALDI. Cavabı tam cümlə ilə deyirik: \"Üç pomidor oldu.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Üç yerkökü var idi, biri yeyildi. Neçə qaldı?",
+    "carrot"
+   ],
+   [
+    "Bir xiyara iki xiyar gəldi. Neçə oldu?",
+    "cucumber"
+   ],
+   [
+    "İki kartofdan biri yuvarlandı. Neçə qaldı?",
+    "potato"
+   ],
+   [
+    "Bu tərəvəzin adı nədir?",
+    "tomato"
+   ]
+  ],
+  "teacher": "məsələni yavaş danışır, əşyaları göstərir.",
+  "child": "əşyalarla sınayır, cavab verir.",
+  "notes": "Cavablar: 1) İki. 2) Üç. 3) Bir. 4) Pomidor."
+ },
+ "more": {
+  "title": "Misal — kartlarla",
+  "sub": "Rəqəmlərlə yazırıq.",
+  "cols": [
+   [
+    "keycap_2",
+    "İki",
+    "İki pomidor var."
+   ],
+   [
+    "keycap_1",
+    "Bir də",
+    "Bir pomidor gəldi."
+   ],
+   [
+    "keycap_3",
+    "Oldu üç",
+    "Kartı tapırıq."
+   ]
+  ],
+  "teacher": "kartları yan-yana düzür: 2, \"+\", 1, \"=\", 3 — əşyalarla birlikdə.",
+  "child": "əşyaları sayır, cavab kartını tapır.",
+  "notes": "Müəllim oxuyur: \"İki üstəgəl bir — üç.\" Uşaqlar \"iki, bir də — üç\" desə, kifayətdir."
+ },
+ "life": {
+  "title": "Tərəvəzlər",
+  "sub": "Bostanda nə bitir?",
+  "items": [
+   [
+    "tomato",
+    "Pomidor"
+   ],
+   [
+    "cucumber",
+    "Xiyar"
+   ],
+   [
+    "carrot",
+    "Yerkökü"
+   ],
+   [
+    "onion",
+    "Soğan"
+   ]
+  ],
+  "teacher": "tərəvəzləri göstərir, adlarını, rənglərini soruşur.",
+  "child": "adını, rəngini deyir.",
+  "notes": "Tərəvəzi yeməzdən əvvəl yuyuruq. Dadından tanımaq oyununu yalnız valideyn icazəsi ilə, allergiya nəzərə alınaraq oynayırıq."
+ },
+ "task1": {
+  "title": "Bostan məsələləri",
+  "sub": "Dinlə, göstər, say.",
+  "corner": "basket",
+  "cards": [
+   [
+    "tomato",
+    "Pomidor məsələsi",
+    "\"2 var idi, 1 gəldi.\""
+   ],
+   [
+    "carrot",
+    "Yerkökü məsələsi",
+    "\"3 var idi, 1 getdi.\""
+   ],
+   [
+    "cucumber",
+    "Xiyar məsələsi",
+    "\"1 var idi, 1 gəldi.\""
+   ]
+  ],
+  "teacher": "hər uşağa tərəvəzlər verir, məsələni danışır.",
+  "child": "tərəvəzlərlə göstərir, cavab kartını qaldırır.",
+  "notes": "Cavablar: pomidor — 3; yerkökü — 2; xiyar — 2. Uşaq tam cümlə ilə desin."
+ },
+ "task2": {
+  "title": "Misalı tamamla",
+  "sub": "Cavab kartını tap.",
+  "cards": [
+   [
+    "keycap_1",
+    "Bir və bir",
+    "Neçə?"
+   ],
+   [
+    "keycap_2",
+    "İki və bir",
+    "Neçə?"
+   ],
+   [
+    "keycap_3",
+    "Üçdən bir getdi",
+    "Neçə qaldı?"
+   ]
+  ],
+  "teacher": "misalı kartlarla düzür, cavab yerini boş saxlayır.",
+  "child": "əşyalarla yoxlayır, cavab kartını qoyur.",
+  "notes": "Cavablar: 1) 2. 2) 3. 3) 2. Sonra uşaq özü məsələ uydursun: \"Mənim iki almam var idi...\""
+ },
+ "game": {
+  "title": "Oyun: \"Tərəvəz qatarı\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "train",
+   "tomato",
+   "chipmunk",
+   "child"
+  ],
+  "caption": "Vaqonlar — uşaqlar, əllərində tərəvəz",
+  "steps": [
+   [
+    "Qatar gedir",
+    "2 vaqon \"çuxu-çuxu\" gedir."
+   ],
+   [
+    "Stansiya",
+    "Bir vaqon də qoşulur — neçə oldu?"
+   ],
+   [
+    "Növbəti stansiya",
+    "Bir vaqon ayrılır — neçə qaldı?"
+   ]
+  ],
+  "rule": "vaqonlar bir-birini dartmır, yavaş gedir.",
+  "teacher": "stansiyalarda vaqon qoşur və ayırır, soruşur.",
+  "child": "qatarda gedir, sayır, cavab verir.",
+  "notes": "Hər qatarda 3-dən çox vaqon olmasın. Qatarlar növbə ilə gedir, qalanlar sayır. 3 dəfə."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Məsələdə hekayə və sual var",
+    "thinking_face"
+   ],
+   [
+    "Əşyalarla göstərdik",
+    "tomato",
+    "carrot"
+   ],
+   [
+    "Kartlarla misal düzdük",
+    "keycap_2",
+    "keycap_3"
+   ],
+   [
+    "Tərəvəzləri adlandırdıq",
+    "cucumber",
+    "onion"
+   ]
+  ],
+  "question": "İki pomidora bir pomidor gəlsə, neçə olar?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, kartı göstərir.",
+  "notes": "Refleksiya cavabı: üç. Valideynlərə: mətbəxdə tərəvəzlərlə kiçik məsələlər qursunlar: \"Bir kartof var idi, bir də verdim...\""
+ },
+ "final": {
+  "line1": "Məsələ həll",
+  "line2": "edirəm!",
+  "chant": "\"Var idi, gəldi, getdi — sayıram, tapıram!\"",
+  "hero": "chipmunk",
+  "row": [
+   "tomato",
+   "carrot",
+   "cucumber"
+  ],
+  "notes": "Sincab Tıqtıq deyir: \"Sağ olun! İndi tərəvəzlərimi düz sayıram!\""
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "n": 23,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İşarə ilə müxtəlif istiqamətlərdə yeriş",
+ "slug": "f23-isare-ile-muxtelif-istiqametlerde-yeris-3-4-yas",
+ "cover": {
+  "line1": "İşarə ilə",
+  "line2": "hər tərəfə yeriş",
+  "size": 38,
+  "sub": "Külək Vıyıltı yarpaqları hər yerə aparır!",
+  "icons": [
+   "wind_face",
+   "maple_leaf",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "maple_leaf",
+   "fallen_leaf",
+   "leaf_fluttering_in_wind",
+   "clapping_hands"
+  ],
+  "deco": "cloud"
+ },
+ "plan": {
+  "icons": [
+   "wind_face",
+   "light_bulb",
+   "right_arrow",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Vıyıltı yarpaqla oynayır"
+   ],
+   [
+    "İsinmə: \"Yarpaqlar\"",
+    "İşarəyə görə yeriş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Oxa bax, yeri",
+    "İzlərlə get",
+    "Oyun: \"Külək və yarpaqlar\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq işarəyə (ox, söz) görə irəli, geri, sağa, sola yeriyir, dönür, bir-birinə toxunmur; payızda yarpaqların niyə saraldığını sadə sözlə deyir.",
+  "materials": "külək şəkli, ox kartları (irəli, geri, sağa, sola), kağız ayaq izləri, sarı yarpaqlar, lent.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Geri yeriyəndə yavaş, çiyin üstündən baxırıq; otaqda maneə olmasın."
+ },
+ "motivation": {
+  "title": "Vıyıltı əsir!",
+  "sub": "Yarpaqlar küləklə hər tərəfə gedir.",
+  "scene": [
+   "wind_face",
+   "maple_leaf",
+   "leaf_fluttering_in_wind"
+  ],
+  "bubble": "Vıyy! Yarpaqlar, mənimlə gəlin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Vıyıltı: \"Vıyy, salam!\""
+   ],
+   [
+    "Sualı eşidirik",
+    "\"Yarpaqlar niyə saralıb?\""
+   ],
+   [
+    "İsinirik",
+    "\"Yarpaqlar\": fırlan, uç, düş."
+   ]
+  ],
+  "teacher": "külək şəklini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "külək kimi \"vıyy\" deyir, yarpaq kimi isinir.",
+  "notes": "Müəllim: \"Payızda hava soyuyur, günəş az isidir. Ağac qışa hazırlaşır — yarpaqlar saralır, tökülür.\" İsinmə: fırlanırıq, qollar yellənir, yavaş çömbəlirik."
+ },
+ "concept": {
+  "title": "İşarəyə bax, yeri!",
+  "sub": "Ox hara — biz ora.",
+  "visual": [
+   [
+    "up_arrow",
+    "İrəli"
+   ],
+   [
+    "down_arrow",
+    "Geri"
+   ],
+   [
+    "right_arrow",
+    "Sağa"
+   ],
+   [
+    "left_arrow",
+    "Sola"
+   ]
+  ],
+  "facts": [
+   "Addımlar sakit, toqquşmuruq",
+   "Burundan nəfəs alırıq, sakit yeriyirik"
+  ],
+  "teacher": "oxu qaldırır, o tərəfə bir neçə addım yeriyir.",
+  "child": "oxa baxıb həmin tərəfə yeriyir.",
+  "notes": "Müəllim: \"Ox yuxarı — irəli gedirik. Aşağı — geri, çiyin üstündən baxaraq. Sağa, sola — dönüb gedirik.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Vıyıltı kimdir?",
+    "wind_face"
+   ],
+   [
+    "Yarpaqlar niyə saralır?",
+    "maple_leaf"
+   ],
+   [
+    "Bu ox hara göstərir?",
+    "right_arrow"
+   ],
+   [
+    "Geri necə yeriyirik?",
+    "down_arrow"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Külək. 2) Hava soyudu, payız gəldi. 3) Sağa. 4) Yavaş, arxaya baxaraq."
+ },
+ "more": {
+  "title": "Diqqətli yeriş",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Bax",
+    "İşarəni diqqətlə gör."
+   ],
+   [
+    "footprints",
+    "Sakit",
+    "Kiçik, sakit addımlar."
+   ],
+   [
+    "left_right_arrow",
+    "Yer saxla",
+    "Dostlara toxunma."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Uşaq sağ-solu qarışdırsa, düzəltmirik, sadəcə \"oxa bax\" deyirik. 3–4 yaşda əsas — işarəni görüb reaksiya verməkdir."
+ },
+ "life": {
+  "title": "Yarpaq niyə saralır?",
+  "sub": "Payız gəlir.",
+  "items": [
+   [
+    "sun_behind_cloud",
+    "Günəş az isidir"
+   ],
+   [
+    "cloud_with_rain",
+    "Hava soyuyur"
+   ],
+   [
+    "maple_leaf",
+    "Yarpaq saralır"
+   ],
+   [
+    "fallen_leaf",
+    "Yarpaq tökülür"
+   ]
+  ],
+  "teacher": "şəkilləri ardıcıl göstərir, sadə izah edir.",
+  "child": "şəklə baxır, ardıcıllığı təkrar edir.",
+  "notes": "Tərbiyəvi an: tökülən yarpaqlar torpağı isidir — yaz gələndə ağac yenidən yarpaqlayır."
+ },
+ "task1": {
+  "title": "Oxa bax, yeri!",
+  "sub": "Ox dəyişir — istiqamət dəyişir.",
+  "corner": "wind_face",
+  "cards": [
+   [
+    "up_arrow",
+    "İrəli",
+    "4 addım."
+   ],
+   [
+    "right_arrow",
+    "Sağa dön",
+    "Yeri."
+   ],
+   [
+    "raised_hand",
+    "Əl",
+    "Dayan!"
+   ]
+  ],
+  "teacher": "ox kartlarını növbə ilə qaldırır, əl — dayanma işarəsi.",
+  "child": "oxa baxıb yeriyir, əl qalxanda dayanır.",
+  "notes": "Uşaqlar otaqda dağınıq durur. 6–8 işarə verin, tempi tədricən artırın."
+ },
+ "task2": {
+  "title": "İzlərlə get!",
+  "sub": "İzlər dönür — sən də dön.",
+  "cards": [
+   [
+    "footprints",
+    "İzlərə bax",
+    "Cığır əyri-üyrüdür."
+   ],
+   [
+    "person_walking",
+    "İzlə get",
+    "Hər izə bir addım."
+   ],
+   [
+    "maple_leaf",
+    "Sona çat",
+    "Yarpağı götür."
+   ]
+  ],
+  "teacher": "döşəməyə müxtəlif tərəfə dönən izlər düzür.",
+  "child": "izlərlə yeriyir, dönür, sonda yarpaq götürür.",
+  "notes": "İzlər arası 25–30 sm. Bir uşaq cığırın yarısına çatanda növbəti başlayır."
+ },
+ "game": {
+  "title": "Oyun: \"Külək və yarpaqlar\"",
+  "sub": "Siqnala diqqət · 3–4 dəqiqə",
+  "scene": [
+   "wind_face",
+   "maple_leaf",
+   "fallen_leaf",
+   "deciduous_tree"
+  ],
+  "caption": "Müəllim — külək, uşaqlar — yarpaqlar",
+  "steps": [
+   [
+    "Külək əsir",
+    "Lent hara — yarpaqlar ora."
+   ],
+   [
+    "\"Fırlan!\"",
+    "Yerində yavaş fırlan."
+   ],
+   [
+    "\"Külək yatdı\"",
+    "Yarpaqlar yerə \"düşür\"."
+   ]
+  ],
+  "rule": "yarpaqlar bir-birinə toxunmur.",
+  "teacher": "lenti müxtəlif tərəfə yelləyir, siqnal verir.",
+  "child": "lentin tərəfinə yeriyir, fırlanır, çömbəlir.",
+  "notes": "3 dəfə oynayın. Fırlanma 2–3 dəfədən çox olmur ki, başı gicəllənməsin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "İşarəyə görə yeridik",
+    "right_arrow",
+    "left_arrow"
+   ],
+   [
+    "İrəli və geri getdik",
+    "up_arrow",
+    "down_arrow"
+   ],
+   [
+    "İzlərlə döndük",
+    "footprints"
+   ],
+   [
+    "Yarpağın niyə saraldığını bildik",
+    "maple_leaf"
+   ]
+  ],
+  "question": "Payızda yarpaqlar niyə saralır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Yarpaq yerdə yatır\" — uşaqlar uzanır, ovucundakı yarpağa yavaş üfürür, burundan nəfəs alır (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən diqqətli",
+  "line2": "yarpaqsan!",
+  "chant": "\"Vıyy-vıyy, külək əsir — hara desə, ora gedirik!\"",
+  "hero": "wind_face",
+  "row": [
+   "maple_leaf",
+   "right_arrow",
+   "clapping_hands"
+  ],
+  "notes": "Vıyıltı: \"Siz mənim ən diqqətli yarpaqlarımsınız!\""
+ }
+}

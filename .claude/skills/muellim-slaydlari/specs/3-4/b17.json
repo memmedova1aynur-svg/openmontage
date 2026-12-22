@@ -1,0 +1,300 @@
+{
+ "n": 17,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Yolkamız\" şeiri (M. Seyidzadə)",
+ "slug": "b17-yolkamiz-3-4-yas",
+ "cover": {
+  "line1": "\"Yolkamız\"",
+  "line2": "",
+  "size": 48,
+  "sub": "M. Seyidzadə · Qar adamı Ağca yolka gətirdi!",
+  "icons": [
+   "christmas_tree",
+   "snowman",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "glowing_star",
+   "wrapped_gift",
+   "bell"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "snowman",
+   "open_book",
+   "christmas_tree",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qar adamı gəldi"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Yolka necədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yolkanı bəzəyək",
+    "Qışın əlamətləri",
+    "Oyun: \"Yolka ətrafında\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun yolka haqqında olduğunu deyir; yolkanı təsvir edir (yaşıl, iynəli, bəzəkli); yolka bəzəklərini adlandırır, 3-ə qədər sayır; qışın əlamətlərini deyir.",
+  "materials": "M. Seyidzadənin \"Yolkamız\" şeiri olan kitab, oyuncaq qar adamı, kiçik süni yolka (və ya şəkil), qırılmayan bəzəklər (kağız ulduz, plastik şar, zınqırov), ağ parça (qar).",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: yolka, iynə yarpaq, bəzək, Yeni il. Təhlükəsizlik: şüşə oyuncaq istifadə etmirik; elektrik işıqlarını uşaqlar özü qoşmur."
+ },
+ "motivation": {
+  "title": "Qar adamı Ağca gəldi!",
+  "sub": "Əlində nə var?",
+  "scene": [
+   "snowman",
+   "christmas_tree",
+   "snowflake"
+  ],
+  "bubble": "Yeni iliniz mübarək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağca!\""
+   ],
+   [
+    "Yolkanı görürük",
+    "\"Bu — yolkadır!\""
+   ],
+   [
+    "Qar adamı soruşur",
+    "\"Yolka niyə bəzəksizdir?\""
+   ]
+  ],
+  "teacher": "qar adamını və bəzəksiz yolkanı göstərir.",
+  "child": "salam verir, yolkanı adlandırır.",
+  "notes": "Müəllim: \"Ağca bizə yolka gətirib, amma o, hələ bəzənməyib. Gəlin, əvvəl şair M. Seyidzadənin \"Yolkamız\" şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Yolkamız\"",
+  "sub": "M. Seyidzadə. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "christmas_tree",
+    "Yolka"
+   ],
+   [
+    "glowing_star",
+    "Ulduz"
+   ],
+   [
+    "wrapped_gift",
+    "Hədiyyə"
+   ]
+  ],
+  "facts": [
+   "Şeir bayram yolkası haqqındadır",
+   "Yeni ildə yolkanı bəzəyirik"
+  ],
+  "teacher": "şeiri kitabdan ifadəli, şən oxuyur.",
+  "child": "dinləyir, yolkanı göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə adı çəkilən bəzəkləri kitaba görə adlandırın və şəkillərdə göstərin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "christmas_tree"
+   ],
+   [
+    "Yolka hansı rəngdədir?",
+    "green_circle"
+   ],
+   [
+    "Yolkanın başında nə var?",
+    "glowing_star"
+   ],
+   [
+    "Yeni ildə nə olur?",
+    "wrapped_gift"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yolka haqqında. 2) Yaşıl. 3) Ulduz. 4) Bayram, hədiyyə, şənlik."
+ },
+ "more": {
+  "title": "Yolka necədir?",
+  "sub": "Baxırıq, toxunuruq.",
+  "cols": [
+   [
+    "christmas_tree",
+    "Yaşıl",
+    "Qışda da yaşıl qalır."
+   ],
+   [
+    "evergreen_tree",
+    "İynəli",
+    "Yarpaqları iynə kimidir."
+   ],
+   [
+    "sparkles",
+    "Bəzəkli",
+    "Bayramda parıldayır."
+   ]
+  ],
+  "teacher": "yolkanı göstərir, budağa toxunmağı təklif edir.",
+  "child": "toxunur: \"İynəlidir!\", rəngini deyir.",
+  "notes": "Fakt: küknar və şam qışda yarpaqlarını tökmür — həmişəyaşıldır. Real budaq varsa, iyləyin: \"Yolkanın ətri var.\""
+ },
+ "life": {
+  "title": "Qışın əlamətləri",
+  "sub": "Qış gəldi!",
+  "items": [
+   [
+    "snowflake",
+    "Qar yağır"
+   ],
+   [
+    "cold_face",
+    "Şaxta olur"
+   ],
+   [
+    "coat",
+    "İsti geyinirik"
+   ],
+   [
+    "snowman",
+    "Qar adamı düzəldirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Qışda nə olur?\"",
+  "child": "şəkli adlandırır: \"Qışda qar yağır.\"",
+  "notes": "Həftənin teması: \"Qışın əlamətləri\", \"Qış mənzərəsi\". Pəncərədən baxıb havanı müşahidə edin."
+ },
+ "task1": {
+  "title": "Yolkanı bəzəyək",
+  "sub": "Hər uşaq bir bəzək.",
+  "corner": "snowman",
+  "cards": [
+   [
+    "glowing_star",
+    "Ulduz",
+    "Başına."
+   ],
+   [
+    "red_circle",
+    "Şarlar",
+    "Bir, iki, üç!"
+   ],
+   [
+    "bell",
+    "Zınqırov",
+    "Budağa as."
+   ]
+  ],
+  "teacher": "bəzəkləri səbətdə gətirir, yolkanı ortaya qoyur.",
+  "child": "bəzəyi seçir, adını deyir, budağa asır.",
+  "notes": "Şarları birlikdə sayın: \"bir, iki, üç\". Ulduzu sonda ən çalışqan uşaq taxır. Bəzəklər yüngül və qırılmayan olsun."
+ },
+ "task2": {
+  "title": "Nə yolkaya aid deyil?",
+  "sub": "Artıq olanı tap.",
+  "cards": [
+   [
+    "glowing_star",
+    "Ulduz",
+    "Yolkaya!"
+   ],
+   [
+    "bell",
+    "Zınqırov",
+    "Yolkaya!"
+   ],
+   [
+    "mans_shoe",
+    "Ayaqqabı",
+    "Yolkaya yox!"
+   ]
+  ],
+  "teacher": "şəkilləri qoyur: \"Hansı yolkaya yaraşmır?\"",
+  "child": "artıq şəkli göstərir, səbəbini deyir.",
+  "notes": "Gülməli səhv nitqi canlandırır: \"Ayaqqabını yolkaya asarlar? Yox!\" Bacaranlar səbəbi cümlə ilə desin."
+ },
+ "game": {
+  "title": "Oyun: \"Yolka ətrafında\"",
+  "sub": "Musiqili oyun · 3–4 dəqiqə",
+  "scene": [
+   "christmas_tree",
+   "snowman",
+   "bell",
+   "snowflake"
+  ],
+  "caption": "Uşaqlar dairədə",
+  "steps": [
+   [
+    "\"Yolka ətrafında\"",
+    "Əl-ələ tutub dairə ilə gedirik."
+   ],
+   [
+    "\"Zınqırov səslənir!\"",
+    "Dayanıb əl çalırıq."
+   ],
+   [
+    "\"Qar yağır!\"",
+    "Barmaqlarla \"qar\" yağdırırıq."
+   ]
+  ],
+  "rule": "əl-ələ yavaş gedirik, dartmırıq.",
+  "teacher": "zınqırovu çalır, siqnalları deyir.",
+  "child": "dairədə gedir, siqnala uyğun hərəkət edir.",
+  "notes": "Şən musiqi qoşun. 3 dəfə təkrar edin. Dairədə bir-birini dartmırıq, sürüşkən döşəmədə yavaş gedirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Yolkamız\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Yolka yaşıl və iynəlidir",
+    "christmas_tree"
+   ],
+   [
+    "Yolkanı bəzədik",
+    "glowing_star",
+    "bell"
+   ],
+   [
+    "Qışda qar yağır",
+    "snowflake"
+   ]
+  ],
+  "question": "Yolkanı necə bəzədik?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, bəzəkləri sayır.",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Yolkada nə var?\" Valideynlərə: evdə yolkanı uşaqla birlikdə bəzəsinlər, bəzəkləri saysınlar."
+ },
+ "final": {
+  "line1": "Yolkamız",
+  "line2": "gözəldir!",
+  "chant": "\"Yaşıl yolka, parlaq ulduz — Yeni il gəlir, şən olaq!\"",
+  "hero": "snowman",
+  "row": [
+   "christmas_tree",
+   "wrapped_gift",
+   "clapping_hands"
+  ],
+  "notes": "Qar adamı Ağca deyir: \"Yolka çox gözəl oldu! Yeni iliniz mübarək!\""
+ }
+}

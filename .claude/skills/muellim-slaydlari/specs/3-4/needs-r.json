@@ -1,0 +1,131 @@
+{
+ "keycap_1": {
+  "desc": "blue keycap button with the digit 1",
+  "used": [
+   "r01",
+   "r04",
+   "r16",
+   "r18",
+   "r19",
+   "r22",
+   "r23",
+   "r26",
+   "r32"
+  ]
+ },
+ "keycap_2": {
+  "desc": "blue keycap button with the digit 2",
+  "used": [
+   "r01",
+   "r04",
+   "r16",
+   "r18",
+   "r19",
+   "r22",
+   "r23",
+   "r26",
+   "r32"
+  ]
+ },
+ "keycap_3": {
+  "desc": "blue keycap button with the digit 3",
+  "used": [
+   "r01",
+   "r04",
+   "r14",
+   "r21",
+   "r22",
+   "r23",
+   "r24",
+   "r26",
+   "r31",
+   "r32",
+   "r36"
+  ]
+ },
+ "paper_strips": {
+  "desc": "a few long strips of colored paper",
+  "used": [
+   "r01"
+  ]
+ },
+ "bush": {
+  "desc": "low round green leafy shrub bush",
+  "used": [
+   "r08",
+   "r11",
+   "r35"
+  ]
+ },
+ "glue_stick": {
+  "desc": "children's glue stick with cap",
+  "used": [
+   "r13",
+   "r24"
+  ]
+ },
+ "calendar": {
+  "desc": "tear-off wall calendar with a page",
+  "used": [
+   "r17",
+   "r33"
+  ]
+ },
+ "triangle_shape": {
+  "desc": "flat solid yellow triangle geometric shape",
+  "used": [
+   "r24",
+   "r28",
+   "r31",
+   "r36"
+  ]
+ },
+ "kosa_hat": {
+  "desc": "Azerbaijani Novruz Kosa character's tall conical felt hat",
+  "used": [
+   "r27"
+  ]
+ },
+ "xoncha_tray": {
+  "desc": "festive Novruz xoncha tray with semeni, colored eggs and sweets",
+  "used": [
+   "r27"
+  ]
+ },
+ "semeni": {
+  "desc": "green wheat sprouts (semeni) in a small dish tied with red ribbon",
+  "used": [
+   "r27"
+  ]
+ },
+ "magnet": {
+  "desc": "red and silver horseshoe magnet",
+  "used": [
+   "r29"
+  ]
+ },
+ "paper_clip": {
+  "desc": "single metal paper clip",
+  "used": [
+   "r29"
+  ]
+ },
+ "matchbox": {
+  "desc": "small closed matchbox",
+  "used": [
+   "r30"
+  ]
+ },
+ "sparrow": {
+  "desc": "small brown house sparrow bird",
+  "used": [
+   "r35"
+  ]
+ },
+ "swallow_bird": {
+  "desc": "swallow bird with dark blue back and forked tail",
+  "used": [
+   "r35"
+  ]
+ }
+}

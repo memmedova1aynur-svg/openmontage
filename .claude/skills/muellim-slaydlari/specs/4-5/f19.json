@@ -1,0 +1,299 @@
+{
+ "n": 19,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Skamyada yeriş və yük daşıma",
+ "slug": "f19-skamyada-yeris-ve-yuk-dasima-4-5-yas",
+ "cover": {
+  "line1": "Dəyirmana",
+  "line2": "gedən yol!",
+  "size": 38,
+  "sub": "Qoç Qoçaq buğdanı dəyirmana aparır!",
+  "icons": [
+   "ram",
+   "wheat_ears",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "gym_bench",
+   "sandbag",
+   "flour_sack",
+   "bread"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "ram",
+   "light_bulb",
+   "gym_bench",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qoç Qoçaq buğda daşıyır"
+   ],
+   [
+    "İsinmə: \"Buğda sahəsi\"",
+    "Necə müvazinət saxlayırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Skamyada yeriş",
+    "Qum kisəciyi ilə yeriş",
+    "Oyun: \"Dəyirmana yol\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq alçaq skamyada tarazlıq saxlayaraq yeriyir, başının üstündə yüngül kisəcik daşıyır; qolları yana açır; çörəyin buğdadan alındığını bilir.",
+  "materials": "alçaq gimnastika skamyası (hündürlüyü 15–20 sm), hər uşağa qum kisəciyi, mat, oyuncaq qoç, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Skamyanın altına mat sərin; skamya sürüşməsin; uşağı yanından sığortalayın; kisəcik 100–150 q olsun, sərt olmasın."
+ },
+ "motivation": {
+  "title": "Qoçaq dəyirmana gedir!",
+  "sub": "Buğdadan un, undan çörək olur.",
+  "scene": [
+   "ram",
+   "wheat_ears",
+   "flour_sack"
+  ],
+  "bubble": "Mə-ə! Buğdanı dəyirmana aparmağa kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qoçaq: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Buğdanı göstəririk",
+    "Sünbüllər sarı və ətirlidir."
+   ],
+   [
+    "İsinirik",
+    "\"Buğda sahəsi\": qollarla sünbül kimi yellənirik."
+   ]
+  ],
+  "teacher": "qoçu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "qoça salam verir, sünbül kimi yellənir.",
+  "notes": "İsinmə \"Buğda sahəsi\": barmaq ucunda ucalırıq, qolları sünbül kimi yan-yana yellədirik, əyilib biçin edirik, dizləri bükürük."
+ },
+ "concept": {
+  "title": "Tarazlığı necə saxlayırıq?",
+  "sub": "Qollar yana, baxış irəli.",
+  "visual": [
+   [
+    "gym_bench",
+    "Skamya"
+   ],
+   [
+    "person_walking",
+    "Addım"
+   ],
+   [
+    "sandbag",
+    "Kisəcik"
+   ],
+   [
+    "open_hands",
+    "Qol yanda"
+   ]
+  ],
+  "facts": [
+   "Qollar yana açılır, baxış irəlidədir",
+   "Yeriyəndə nəfəsi saxlamırıq"
+  ],
+  "teacher": "skamyada ehtiyatla yeriməyi göstərir.",
+  "child": "müəllimlə birlikdə qolları açıb addımlayır.",
+  "notes": "Müəllim: \"Qollar yana, bax qabağa, barmaq ucu — daban birləşik, yavaş addım.\" Yanımda dayanıb əlimi uşağa uzatırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qoçaq nəyi daşıyır?",
+    "ram"
+   ],
+   [
+    "Çörək nədən olur?",
+    "bread"
+   ],
+   [
+    "Skamyada qollar necə olur?",
+    "open_hands"
+   ],
+   [
+    "Kisəciyi harada tuturuq?",
+    "sandbag"
+   ]
+  ],
+  "teacher": "sual verir, cavabı göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Buğdanı. 2) Buğdadan, undan. 3) Yana açılıb. 4) Başın üstündə."
+ },
+ "more": {
+  "title": "Müvazinət qaydaları",
+  "sub": "Üç düzgün addım.",
+  "cols": [
+   [
+    "eyes",
+    "Baxış",
+    "Qabağa."
+   ],
+   [
+    "open_hands",
+    "Qollar",
+    "Yana açıq."
+   ],
+   [
+    "footprints",
+    "Ayaq",
+    "Birbaşa, yavaş."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı göstərir, təkrar edir.",
+  "notes": "Skamyada uşaqlar növbə ilə yeriyir. Düşsə, \"yenə cəhd edək\" deyirik. Kisəciyi atmırıq."
+ },
+ "life": {
+  "title": "Çörək haradan gəlir?",
+  "sub": "Zəhmət çörəyi.",
+  "items": [
+   [
+    "wheat_ears",
+    "Buğda"
+   ],
+   [
+    "flour_sack",
+    "Un"
+   ],
+   [
+    "dough_bowl",
+    "Xəmir"
+   ],
+   [
+    "tandoor_bread",
+    "Çörək"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Çörək necə olur?\"",
+  "child": "sevdiyini göstərir.",
+  "notes": "Tərbiyəvi an: çörəyi yerə tökmürük, qiymətləndiririk, hörmətlə yeyirik."
+ },
+ "task1": {
+  "title": "Skamyada yeriş!",
+  "sub": "Skamyanın başında dur.",
+  "corner": "ram",
+  "cards": [
+   [
+    "gym_bench",
+    "Skamya",
+    "Alçaq skamyada yeri."
+   ],
+   [
+    "open_hands",
+    "Qollar",
+    "Yana aç."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "skamyanı və matı düzür, uşağı yanından qoruyur.",
+  "child": "skamyada yeriyir, qollarını açır.",
+  "notes": "Skamya 2 m uzun. Hər uşaq iki dəfə yeriyir. Müəllim yanında dayanır. Dərhal tələsən uşağı yavaşladırıq."
+ },
+ "task2": {
+  "title": "Başında kisəcik daşı!",
+  "sub": "Kisəciyi başına qoy.",
+  "cards": [
+   [
+    "sandbag",
+    "Kisəcik",
+    "Başa qoy."
+   ],
+   [
+    "person_walking",
+    "Addım",
+    "Yavaş addımla."
+   ],
+   [
+    "bread",
+    "Un və çörək",
+    "Dəyirmana çat."
+   ]
+  ],
+  "teacher": "kisəciyi göstərir, başının üstündə tarazlığı yoxlayır.",
+  "child": "kisəciyi başında daşıyır.",
+  "notes": "Əvvəl döşək üzərində 3 addım. Kisəcik düşsə, \"yenə\" deyirik. Uşaq 5–6 addım atsın, tələsməsin."
+ },
+ "game": {
+  "title": "Oyun: \"Dəyirmana yol\"",
+  "sub": "Müvazinət · 3–4 dəqiqə",
+  "scene": [
+   "ram",
+   "gym_bench",
+   "flour_sack",
+   "bread"
+  ],
+  "caption": "Skamya — körpü, kisə — buğda",
+  "steps": [
+   [
+    "Buğdanı yükləyirik",
+    "Kisəni başa qoyuruq."
+   ],
+   [
+    "Körpüdən keçirik",
+    "Skamyada yavaş addımlayırıq."
+   ],
+   [
+    "Dəyirmana çatdıq",
+    "Kisəni masaya qoyuruq."
+   ]
+  ],
+  "rule": "skamyada tələsmirik, növbə ilə keçirik.",
+  "teacher": "qoç olur, qapı açır.",
+  "child": "buğda daşıyır, dəyirmana çatdırır.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Hər uşaq bir kisə daşıyır. Sonda \"çörək\" şəkli göstərilir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Skamyada yeridik",
+    "gym_bench"
+   ],
+   [
+    "Kisəcik daşıdıq",
+    "sandbag"
+   ],
+   [
+    "Buğdanı gördük",
+    "wheat_ears"
+   ],
+   [
+    "Çörəyi tanıdıq",
+    "bread"
+   ]
+  ],
+  "question": "Çörək nədən hazırlanır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Qoç yatır\" — uşaqlar oturur, əlləri dizlərə qoyur, 3 dərin nəfəs alır (30 saniyə)."
+ },
+ "final": {
+  "line1": "Sən yaxşı",
+  "line2": "daşıyıcısan!",
+  "chant": "\"Buğda, un, çörək — zəhmətlə, tarazlıqla!\"",
+  "hero": "ram",
+  "row": [
+   "wheat_ears",
+   "bread",
+   "clapping_hands"
+  ],
+  "notes": "Qoçaq: \"Dəyirmanda un hazırdır! Sağ olun!\""
+ }
+}

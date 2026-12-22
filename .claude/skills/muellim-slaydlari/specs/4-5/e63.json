@@ -1,0 +1,300 @@
+{
+ "n": 63,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Milli naxışlar. Xalça",
+ "slug": "e63-milli-naxislar-xalca-4-5-yas",
+ "cover": {
+  "line1": "Milli naxışlar",
+  "line2": "və xalça",
+  "size": 42,
+  "sub": "Pişik Mırıq nənənin xalçasına heyran qalıb!",
+  "icons": [
+   "carpet_xalca",
+   "cat",
+   "girl_national_dress",
+   "boy"
+  ],
+  "row": [
+   "buta_motif",
+   "yarn",
+   "ewe",
+   "old_woman"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "cat",
+   "light_bulb",
+   "carpet_xalca",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pişik Mırıq xalçanı görür"
+   ],
+   [
+    "Xalça nədir?",
+    "Naxışlar nə deyir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Xalça necə toxunur?",
+    "Naxışı tap",
+    "Oyun: \"Xalçanın naxışları\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq xalçanın qoyun yunundan əllə toxunduğunu bilir; buta, dairə, kvadrat və üçbucaq naxışlarını tanıyır; xalçanın Azərbaycan xalqının milli sənəti olduğunu deyir; \"Xalçada ... naxışı var\" cümləsini qurur.",
+  "materials": "oyuncaq pişik, xalça şəkli və ya kiçik xalça parçası, rəngli yun ipləri, buta, dairə, kvadrat, üçbucaq kartları, qoyun şəkli, yerdə hərəkət üçün 4 rəngli fiqur.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Ip və yun ağıza alınmır, ipi boyuna dolamırıq. Döşəmədə fiqurların üstündə yavaş gəzirik. Bu həftə \"Qız qalası\" (Ə.Vəkil) müntəxabatı ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Pişik Mırıq xalçaya baxır",
+  "sub": "Nənənin xalçası çox gözəldir!",
+  "scene": [
+   "cat",
+   "carpet_xalca",
+   "old_woman"
+  ],
+  "bubble": "Bu naxışlar nə deməkdir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Mırıq: \"Mırr, salam!\""
+   ],
+   [
+    "Mırıq soruşur",
+    "\"Xalçanı kim toxuyub?\""
+   ],
+   [
+    "Öyrənək",
+    "\"Gəlin, naxışları tanıyaq!\""
+   ]
+  ],
+  "teacher": "pişiyi və xalçanı göstərir, nənə rolunu oynayır.",
+  "child": "salam verir, xalçada gördüyü rəngləri və şəkilləri deyir.",
+  "notes": "Müəllim: \"Mırıq nənənin evində böyük xalça görüb. Üstündə gül, damla, fiqurlar var. Gəlin, ona izah edək.\""
+ },
+ "concept": {
+  "title": "Xalça nədir?",
+  "sub": "Əl işi, yunla toxunur.",
+  "visual": [
+   [
+    "ewe",
+    "Yun qoyundan"
+   ],
+   [
+    "yarn",
+    "Rəngli ip"
+   ],
+   [
+    "carpet_xalca",
+    "Xalça"
+   ],
+   [
+    "buta_motif",
+    "Buta naxışı"
+   ]
+  ],
+  "facts": [
+   "Xalçanı ustalar əllə toxuyur",
+   "Hər naxışın öz adı var"
+  ],
+  "teacher": "şəkilləri sıra ilə göstərir, qısa izah edir.",
+  "child": "adlandırır, \"Xalça yundandır\" deyir.",
+  "notes": "Əsas sözlər: XALÇA, NAXIŞ, YUN, BUTA, USTA. Azərbaycan xalçası dünyada tanınır. Cümlə: \"Xalçada buta var.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Xalça nədən toxunur?",
+    "yarn"
+   ],
+   [
+    "Yun kimdən alınır?",
+    "ewe"
+   ],
+   [
+    "Bu naxışın adı nədir?",
+    "buta_motif"
+   ],
+   [
+    "Xalçanı harada qoyuruq?",
+    "carpet_xalca"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümlə ilə cavab verməyə yönəldir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yundan, ipdən. 2) Qoyundan. 3) Buta. 4) Yerə və ya divara."
+ },
+ "more": {
+  "title": "Naxışlar nə deyir?",
+  "sub": "Xalçada naxışlar çoxdur.",
+  "cols": [
+   [
+    "buta_motif",
+    "Buta",
+    "Damlaya bənzəyir."
+   ],
+   [
+    "red_circle",
+    "Dairə",
+    "Yumru naxış."
+   ],
+   [
+    "blue_square",
+    "Kvadrat",
+    "Dörd küncü var."
+   ]
+  ],
+  "teacher": "naxışları göstərir, hər birini xalçada axtarır.",
+  "child": "naxışı adlandırır, xalçada tapır.",
+  "notes": "Müqayisə: dairənin küncü yoxdur, kvadratın 4 küncü var. Uşaq deyir: \"Buta damla kimidir.\""
+ },
+ "life": {
+  "title": "Xalça harada olur?",
+  "sub": "Evdə və muzeydə.",
+  "items": [
+   [
+    "carpet_xalca",
+    "Divarda"
+   ],
+   [
+    "rug",
+    "Yerdə"
+   ],
+   [
+    "bed",
+    "Otaqda"
+   ],
+   [
+    "classical_building",
+    "Muzeydə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Xalçanı harada görürük?\"",
+  "child": "yeri deyir, \"mən də görmüşəm\" bölüşür.",
+  "notes": "Bakıda Xalça Muzeyi var. Uşaq deyir: \"Mənim evimdə xalça ... otağındadır.\" Xalçanı ayaqqabı ilə basmırıq."
+ },
+ "task1": {
+  "title": "Xalça necə toxunur?",
+  "sub": "Addım-addım.",
+  "corner": "cat",
+  "cards": [
+   [
+    "ewe",
+    "Yun",
+    "Qoyundan alınır."
+   ],
+   [
+    "yarn",
+    "İp",
+    "Rəngli olur."
+   ],
+   [
+    "carpet_xalca",
+    "Xalça",
+    "Usta toxuyur."
+   ]
+  ],
+  "teacher": "üç mərhələni göstərir, izah edir.",
+  "child": "şəkilləri düzür, hər mərhələni deyir.",
+  "notes": "Uşaq deyir: \"Əvvəl yun, sonra rəngli ip, sonra xalça.\" Gözəl xalçaların hazırlanması çox vaxt aparır."
+ },
+ "task2": {
+  "title": "Naxışı tap",
+  "sub": "Hansı hansıdır?",
+  "cards": [
+   [
+    "buta_motif",
+    "Buta",
+    "Damla kimi."
+   ],
+   [
+    "triangle_shape",
+    "Üçbucaq",
+    "Üç küncü var."
+   ],
+   [
+    "yellow_circle",
+    "Dairə",
+    "Heç küncü yox."
+   ]
+  ],
+  "teacher": "naxış kartlarını göstərir: \"Xalçada hansı var?\"",
+  "child": "naxışı seçir, adını və xüsusiyyətini deyir.",
+  "notes": "Uşaq deyir: \"Bu üçbucaqdır, üç küncü var.\" Xalça şəklində axtarışı təkrar edin."
+ },
+ "game": {
+  "title": "Oyun: \"Xalçanın naxışları\"",
+  "sub": "Naxışı gör, ayağını qoy! · 3–4 dəqiqə",
+  "scene": [
+   "carpet_xalca",
+   "red_circle",
+   "blue_square",
+   "triangle_shape"
+  ],
+  "caption": "Yerdə xalça kimi rəngli fiqurlar",
+  "steps": [
+   [
+    "Siqnal",
+    "Müəllim naxışın adını deyir."
+   ],
+   [
+    "Tapırıq",
+    "Uyğun fiqura gedirik."
+   ],
+   [
+    "Dayanırıq",
+    "Üstündə bir ayaq üstə dururuq."
+   ]
+  ],
+  "rule": "yavaş gəzirik, fiqurların üstündə sürüşmürük.",
+  "teacher": "naxışı deyir, düz seçimi yoxlayır.",
+  "child": "naxışı eşidib uyğun fiqura gedir.",
+  "notes": "Oyunu 3 dəfə təkrar edin, sonda 2 naxışı ard-arda deyin. Mırıq: \"Mırr, çox gözəl xalça oldu!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Xalça yundan toxunur",
+    "ewe",
+    "yarn"
+   ],
+   [
+    "Xalçanı usta toxuyur",
+    "carpet_xalca"
+   ],
+   [
+    "Buta, dairə, kvadrat naxışdır",
+    "buta_motif"
+   ],
+   [
+    "Xalça — milli sənətimizdir",
+    "azerbaijan_flag_45"
+   ]
+  ],
+  "question": "Sən xalçada hansı naxışı sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Xalça nədən toxunur? Buta nə kimidir? Xalça harada olur?\" Evdə xalçadakı naxışı axtarmağı təklif edin."
+ },
+ "final": {
+  "line1": "Xalça — milli",
+  "line2": "sənətimizdir!",
+  "chant": "\"Yun, ip, buta, naxış — xalçamız dünyada tanınır!\"",
+  "hero": "carpet_xalca",
+  "row": [
+   "cat",
+   "buta_motif",
+   "clapping_hands"
+  ],
+  "notes": "Mırıq sevinir: \"Mırr! Mən də naxışları tanıyıram! Sağ olun, dostlar!\""
+ }
+}

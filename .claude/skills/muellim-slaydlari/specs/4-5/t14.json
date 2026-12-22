@@ -1,0 +1,303 @@
+{
+ "n": 14,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Göbələklər\" (gil işi)",
+ "slug": "t14-gobelekler-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Meşədə",
+  "line2": "göbələklər",
+  "size": 44,
+  "sub": "Ayıcıq Pırtıq göbələk düzəldir!",
+  "icons": [
+   "bear",
+   "mushrooms_group",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "mushroom",
+   "plasticine",
+   "clay_ball",
+   "red_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "bear",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq göbələk görür"
+   ],
+   [
+    "Göbələyin hissələri",
+    "Plastilini necə işləyirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ayaq düzəldirik",
+    "Papaq və xallar",
+    "Oyun: \"Göbələk böyüyür\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən topu yuvarlayır, ovucda uzadır (ayaq) və basıb yastılaşdırır (papaq); hissələri birləşdirir; \"papaq\", \"ayaq\", \"xal\" sözlərini işlədir; 3 göbələk düzəldib sayır.",
+  "materials": "plastilin (qırmızı, sarı, ağ, qəhvəyi), lövhə, stek, karton altlıq, nəm salfet, önlük; oyuncaq ayıcıq, göbələk mulyajı, şəkillər.",
+  "notes": "Həftənin mövzusu: «Payız / Payızda təbiət». Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Göbələk plastilindən düzəlir, real göbələyə toxunmuruq. Mütləq deyin: meşədə göbələyi böyüksüz dərmirik və dadmırıq — zəhərli ola bilər. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Ayıcıq göbələk görür",
+  "sub": "Meşədə yağışdan sonra.",
+  "scene": [
+   "bear",
+   "mushroom",
+   "sparkles"
+  ],
+  "bubble": "Uf-uf! Mən Ayıcıq Pırtıqam. Meşədə göbələk çıxıb! Mənə də düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Ayıcıq kimi ağır addımlayırıq."
+   ],
+   [
+    "Yağış yağıb",
+    "Göbələklər çıxıb."
+   ],
+   [
+    "Biz də düzəldək",
+    "Plastilindən göbələk."
+   ]
+  ],
+  "teacher": "ayıcığı və göbələk mulyajını göstərir.",
+  "child": "göbələyə baxır: \"papaq, ayaq\" deyir.",
+  "notes": "Müəllim: \"Yağışdan sonra meşədə göbələklər tez böyüyür. Biz onları dərmirik, yalnız baxırıq.\""
+ },
+ "concept": {
+  "title": "Göbələyin hissələri",
+  "sub": "Papaq yuxarıda, ayaq aşağıda.",
+  "visual": [
+   [
+    "mushroom",
+    "Göbələk"
+   ],
+   [
+    "paper_semicircle",
+    "Papaq"
+   ],
+   [
+    "white_circle",
+    "Xal"
+   ],
+   [
+    "brown_square",
+    "Ayaq"
+   ]
+  ],
+  "facts": [
+   "Papaq yarımdairə kimidir",
+   "Göbələyi dərmirik, dadmırıq"
+  ],
+  "teacher": "mulyajda papağı və ayağı göstərir.",
+  "child": "göstərir: \"papaq\", \"ayaq\".",
+  "notes": "Əsas sözlər: GÖBƏLƏK, PAPAQ, AYAQ, XAL. Müqayisə: papaq yuxarıdadır, ayaq aşağıdadır.",
+  "corner": "mushroom"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Göbələyin papağı harada?",
+    "up_arrow"
+   ],
+   [
+    "Göbələk harada bitir?",
+    "mushrooms_group"
+   ],
+   [
+    "Göbələyi dadırıq?",
+    "prohibited"
+   ],
+   [
+    "Ayıcıq nə axtarır?",
+    "bear"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yuxarıda. 2) Meşədə. 3) Xeyr, dadmırıq. 4) Göbələk."
+ },
+ "more": {
+  "title": "Göbələyi necə düzəldirik?",
+  "sub": "Ayaq → papaq → xallar.",
+  "cols": [
+   [
+    "clay_ball",
+    "1. Ayaq",
+    "Yumru, ovucda uzat."
+   ],
+   [
+    "clay_lump",
+    "2. Papaq",
+    "Topu ovucda bas."
+   ],
+   [
+    "white_circle",
+    "3. Xallar",
+    "Ağdan xırda topcuqlar."
+   ]
+  ],
+  "teacher": "plastilini addım-addım yoğurur, hər hissəni adlandırır.",
+  "child": "ovucda plastilini yuvarlamağı təqlid edir.",
+  "notes": "Papağı ayağın üstünə yüngül basırıq. Birləşmə yerini barmaqla hamarlayırıq."
+ },
+ "life": {
+  "title": "Meşədə daha kim var?",
+  "sub": "Göbələyin qonşuları.",
+  "items": [
+   [
+    "hedgehog",
+    "Kirpi"
+   ],
+   [
+    "snail",
+    "İlbiz"
+   ],
+   [
+    "fallen_leaf",
+    "Yarpaq"
+   ],
+   [
+    "squirrel",
+    "Sincab"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"İlbiz göbələyin yanında.\"",
+  "child": "adını deyir, birini göstərir.",
+  "notes": "Soruşun: \"Göbələyin yanında kim var?\" Hər dəfə cavabı tam cümlə ilə deməyə həvəsləndirin."
+ },
+ "task1": {
+  "title": "Ayaq düzəldirik",
+  "sub": "Yuvarlaq → uzun.",
+  "corner": "clay_ball",
+  "cards": [
+   [
+    "plasticine",
+    "Plastilin",
+    "Kiçik parça qopar."
+   ],
+   [
+    "clay_ball",
+    "Top",
+    "Ovucda yuvarla."
+   ],
+   [
+    "brown_square",
+    "Ayaq",
+    "Uzat, lövhəyə qoy."
+   ]
+  ],
+  "teacher": "ovucda top yuvarlayıb ayağa çevirir.",
+  "child": "ovucda yuvarlayır, ayaq düzəldir.",
+  "notes": "Plastilin yumşaq olsun — əllə qızdırın. Ayaq çox nazik olmasın, yoxsa papağı saxlamaz."
+ },
+ "task2": {
+  "title": "Papaq və xallar",
+  "sub": "Bas və bəzə.",
+  "corner": "paper_semicircle",
+  "cards": [
+   [
+    "red_circle",
+    "Papaq",
+    "Topu ovucla bas."
+   ],
+   [
+    "white_circle",
+    "Xallar",
+    "Ağ topcuqlar yapışdır."
+   ],
+   [
+    "mushrooms_group",
+    "3 göbələk",
+    "Hamısını say."
+   ]
+  ],
+  "teacher": "papağı ayağa qoyur, xalları göstərir.",
+  "child": "papağı basıb ayağa qoyur, 3 göbələk düzəldir.",
+  "notes": "Papağı ayağa bərk yapışdırın. Sonda göbələkləri birlikdə sayın: 1, 2, 3."
+ },
+ "game": {
+  "title": "Oyun: \"Göbələk böyüyür\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "bear",
+   "mushroom",
+   "cloud_with_rain",
+   "sun"
+  ],
+  "caption": "Uşaqlar — kiçik göbələklərdir",
+  "steps": [
+   [
+    "\"Toxum yerdədir\"",
+    "Çömbəlib büzüşürük."
+   ],
+   [
+    "\"Yağış yağır!\"",
+    "Barmaqlarla yağış səsi."
+   ],
+   [
+    "\"Göbələk böyüdü\"",
+    "Ayağa qalxıb əllər — papaq."
+   ]
+  ],
+  "rule": "yavaş qalxırıq, yoldaşa toxunmuruq.",
+  "teacher": "ayıcıq olur, yağış və günəş əlamətini verir.",
+  "child": "göbələk kimi çömbəlir, yavaş qalxıb böyüyür.",
+  "notes": "2 dəfə oynayın. Sonda \"göbələklərin\" sayını deyin. Uşaq ayıcıq rolunu da oynasın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Göbələyin papağı və ayağı var",
+    "mushroom"
+   ],
+   [
+    "Ayağı ovucda uzatdıq",
+    "clay_ball"
+   ],
+   [
+    "Papağı basıb yastıladıq",
+    "clay_lump"
+   ],
+   [
+    "Göbələyi meşədə dərmirik",
+    "prohibited",
+    "bear"
+   ]
+  ],
+  "question": "Sən neçə göbələk düzəltdin?",
+  "teacher": "göbələkləri \"meşə\" lövhəsinə düzür.",
+  "child": "göbələklərini göstərir, sayır.",
+  "notes": "Sərgi: \"Plastilin meşə\". Növbəti dərsdə göy qurşağını kağızdan düzəldəcəyik."
+ },
+ "final": {
+  "line1": "Papaq, ayaq —",
+  "line2": "göbələk hazır!",
+  "chant": "\"Yağış yağdı, göbələk çıxdı, papağı qırmızı oldu!\"",
+  "hero": "mushrooms_group",
+  "row": [
+   "bear",
+   "plasticine",
+   "clapping_hands"
+  ],
+  "notes": "Ayıcıq Pırtıq: \"Uf-uf! Meşəm göbələklə doldu, sağ olun!\""
+ }
+}

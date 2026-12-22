@@ -1,0 +1,302 @@
+{
+ "n": 67,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"İki mərtəbəli ev\" (quraşdırma)",
+ "slug": "t67-iki-mertebeli-ev-quras-3-4-yas",
+ "cover": {
+  "line1": "İki mərtəbəli",
+  "line2": "ev",
+  "size": 42,
+  "sub": "Qunduz Usta iki mərtəbəli ev tikməyi öyrədir!",
+  "icons": [
+   "beaver",
+   "two_story_house",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "brick",
+   "toy_cube",
+   "triangle_shape",
+   "house"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "beaver",
+   "light_bulb",
+   "brick",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qunduz Usta gəldi"
+   ],
+   [
+    "İki mərtəbəli ev",
+    "Evi necə tikirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bir mərtəbə",
+    "İki mərtəbəli ev tik",
+    "Oyun: \"Mərtəbələr\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kərpicləri dik qoyub divar qurur, üstünə lövhə (tavan) qoyub birinci mərtəbəni tikir; eyni qaydada ikinci mərtəbəni üstə qurur; üçbucaq prizma ilə dam qoyur; mərtəbələri aşağıdan yuxarı sayır (birinci, ikinci); \"aşağı\", \"yuxarı\", \"üstündə\" sözlərini işlədir.",
+  "materials": "stolüstü tikinti materialı: kərpiclər (hər uşağa 8 ədəd), 2 lövhə, 1–2 üçbucaq prizma (dam), kiçik kublar; nümunə ev, oyuncaq qunduz, iki mərtəbəli ev şəkli.",
+  "notes": "Həftənin mövzusu: «Ulu öndər / Heydər baba və uşaqlar». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Hər mərtəbə: 4 kərpic dik (künclərdə) + 1 lövhə üstdə. İkinci mərtəbə birincinin tam üstündə olmalıdır — yoxsa ev yıxılar. Təhlükəsizlik: hissələri atmırıq, ağıza almırıq; tikinti uçanda geri çəkilirik; masada sakit işləyirik; işdən sonra hər şeyi yerinə yığırıq."
+ },
+ "motivation": {
+  "title": "Qunduz Usta gəldi",
+  "sub": "Usta ev tikməyi bilir.",
+  "scene": [
+   "beaver",
+   "building_construction",
+   "sparkles"
+  ],
+  "bubble": "Salam, balalar! Mən Qunduz Ustayam. Mən çaylarda ev tikirəm! Bu gün sizinlə iki mərtəbəli ev tikmək istəyirəm. Hazırsınız?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Usta kimi \"tıq-tıq\" çəkic vururuq."
+   ],
+   [
+    "Evə baxırıq",
+    "Aşağıda bir, yuxarıda iki."
+   ],
+   [
+    "Tikək!",
+    "Kərpicdən quraq!"
+   ]
+  ],
+  "teacher": "oyuncaq qunduzu və iki mərtəbəli ev şəklini göstərir.",
+  "child": "qunduzla salamlaşır, mərtəbələri barmaqla göstərir.",
+  "notes": "Müəllim: \"Qunduz çox çalışqandır, budaqlardan ev tikir. Biz də kərpicdən ev tikək.\""
+ },
+ "concept": {
+  "title": "İki mərtəbəli ev",
+  "sub": "Birinci aşağıda, ikinci yuxarıda.",
+  "visual": [
+   [
+    "two_story_house",
+    "İki mərtəbə"
+   ],
+   [
+    "brick",
+    "Divar — kərpic"
+   ],
+   [
+    "triangle_shape",
+    "Dam — üçbucaq"
+   ],
+   [
+    "door",
+    "Qapı"
+   ]
+  ],
+  "facts": [
+   "Birinci mərtəbə aşağıda olur",
+   "İkinci mərtəbə birincinin üstündədir"
+  ],
+  "teacher": "nümunə evdə mərtəbələri aşağıdan yuxarı göstərir.",
+  "child": "\"birinci\", \"ikinci\" deyir, damı göstərir.",
+  "notes": "Əsas sözlər: MƏRTƏBƏ, BİRİNCİ, İKİNCİ, DAM, ÜSTÜNDƏ. Pilləkənlə yuxarı mərtəbəyə qalxırıq.",
+  "corner": "beaver"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu evin neçə mərtəbəsi var?",
+    "two_story_house"
+   ],
+   [
+    "Divarı nədən qururuq?",
+    "brick"
+   ],
+   [
+    "Dam necədir?",
+    "triangle_shape"
+   ],
+   [
+    "Ev tikən kimdir?",
+    "construction_worker"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) İki. 2) Kərpicdən. 3) Üçbucaq. 4) Bənna, usta. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Evi necə tikirik?",
+  "sub": "Divar — tavan — dam.",
+  "cols": [
+   [
+    "brick",
+    "1. Birinci mərtəbə",
+    "4 kərpic dik, üstə lövhə."
+   ],
+   [
+    "two_story_house",
+    "2. İkinci mərtəbə",
+    "Yenə 4 kərpic, lövhə."
+   ],
+   [
+    "triangle_shape",
+    "3. Dam",
+    "Üçbucaq prizma ən üstə."
+   ]
+  ],
+  "teacher": "nümunədə addım-addım tikir, hər addımı deyir.",
+  "child": "baxır, kərpicləri sayır: \"bir, iki, üç, dörd\".",
+  "notes": "Lövhəni yavaşca, iki əllə qoyuruq. Ev yıxılsa — qorxmuruq, yenidən tikirik."
+ },
+ "life": {
+  "title": "Evləri kim tikir?",
+  "sub": "Tikinti peşələri.",
+  "items": [
+   [
+    "construction_worker",
+    "Bənna"
+   ],
+   [
+    "building_construction",
+    "Tikinti"
+   ],
+   [
+    "brick",
+    "Kərpic"
+   ],
+   [
+    "hammer",
+    "Çəkic"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bənna kərpicdən ev tikir.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Keçən həftəki \"Peşələr\" mövzusunu xatırladın: bənna ev tikir, dərzi paltar tikir."
+ },
+ "task1": {
+  "title": "Bir mərtəbə",
+  "sub": "Divar və tavan.",
+  "corner": "brick",
+  "cards": [
+   [
+    "brick",
+    "4 kərpic",
+    "Dik, künclərdə."
+   ],
+   [
+    "green_square",
+    "Lövhə",
+    "Üstə qoy."
+   ],
+   [
+    "index_pointing_up",
+    "Say",
+    "Birinci mərtəbə!"
+   ]
+  ],
+  "teacher": "bir mərtəbəni göstərir, kərpicləri paylayır.",
+  "child": "4 kərpic qoyur, üstə lövhə qoyur, \"birinci\" deyir.",
+  "notes": "Kərpiclər lövhənin altında qalmalıdır. Hissələri atmırıq, ağıza almırıq."
+ },
+ "task2": {
+  "title": "İki mərtəbəli ev tik",
+  "sub": "Qunduzla birlikdə.",
+  "corner": "beaver",
+  "cards": [
+   [
+    "two_story_house",
+    "İkinci mərtəbə",
+    "Birincinin üstünə."
+   ],
+   [
+    "triangle_shape",
+    "Dam",
+    "Ən yuxarıya."
+   ],
+   [
+    "beaver",
+    "Ev hazır!",
+    "Ustaya göstər."
+   ]
+  ],
+  "teacher": "dəstləri paylayır, çətinlik çəkənə nümunəni yenidən göstərir.",
+  "child": "iki mərtəbə tikir, dam qoyur, mərtəbələri sayır.",
+  "notes": "Bacaran uşaq qapı yeri saxlasın, yanına kubdan pilləkən qoysun. Sonda hissələri qutuya yığırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Mərtəbələr\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "two_story_house",
+   "beaver",
+   "up_arrow",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — sakinlər, qunduz — usta",
+  "steps": [
+   [
+    "\"Birinci mərtəbə!\"",
+    "Çömbəlirik."
+   ],
+   [
+    "\"İkinci mərtəbə!\"",
+    "Barmaq ucunda qalxırıq."
+   ],
+   [
+    "\"Dam!\"",
+    "Əlləri başın üstündə üçbucaq edirik."
+   ]
+  ],
+  "rule": "yavaş qalxıb-enirik, toqquşmuruq.",
+  "teacher": "mərtəbəni deyir, şəkildə göstərir.",
+  "child": "sözə uyğun çömbəlir, qalxır, \"dam\" edir.",
+  "notes": "Sözləri gah ardıcıl, gah qarışıq deyin. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Evin iki mərtəbəsi var",
+    "two_story_house"
+   ],
+   [
+    "Kərpiclə divar qurduq",
+    "brick"
+   ],
+   [
+    "Dam üçbucaqdır",
+    "triangle_shape"
+   ],
+   [
+    "Qunduz Usta razı qaldı",
+    "beaver"
+   ]
+  ],
+  "question": "Sənin evinin ikinci mərtəbəsi haradadır?",
+  "teacher": "evləri göstərir, hər uşağı adı ilə tərifləyir.",
+  "child": "öz evini göstərir, \"yuxarıda\" deyir.",
+  "notes": "Sərgi: \"Bizim məhəllə\" (foto çəkin). Valideynlərə: gəzintidə evlərin mərtəbələrini birlikdə saysınlar."
+ },
+ "final": {
+  "line1": "Bir, iki —",
+  "line2": "ev hazırdır!",
+  "chant": "\"Kərpic-kərpic, lövhə-lövhə — ev tikdik biz birlikdə!\"",
+  "hero": "beaver",
+  "row": [
+   "two_story_house",
+   "brick",
+   "clapping_hands"
+  ],
+  "notes": "Qunduz Usta deyir: \"Sağ olun! Siz əsl ustasınız!\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 61,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Neftimiz sərvətlərimiz",
+ "slug": "e61-neftimiz-servetlerimiz-4-5-yas",
+ "cover": {
+  "line1": "Neftimiz —",
+  "line2": "sərvətimiz",
+  "size": 44,
+  "sub": "Ayıcıq Qonur neft ölkəsinə səfər edir!",
+  "icons": [
+   "oil_rocks_platform",
+   "bear",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "oil_derrick",
+   "oil_tanker",
+   "oil_barrel",
+   "automobile"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "bear",
+   "light_bulb",
+   "oil_derrick",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq Qonur sual verir"
+   ],
+   [
+    "Neft nədir?",
+    "Neft haradadır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Neft yolu",
+    "Neft nəyə lazımdır?",
+    "Oyun: \"Neft daşlarına səfər\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq neftin qara, yağlı maye olduğunu bilir; Azərbaycanın neft ölkəsi olduğunu və neftin dənizdə (Neft Daşları) və quruda çıxarıldığını deyir; neftin maşın və təyyarəyə lazım olduğunu izah edir; \"Neft ... üçün lazımdır\" cümləsini qurur.",
+  "materials": "oyuncaq ayıcıq, neft buruğu, Neft Daşları, tanker şəkilləri, maşın, avtobus, təyyarə şəkilləri, dəbilqə, əlcək və çəkmə şəkilləri, mavi parça (dəniz), 3 şəkil kartı.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 4 dəq. Neftlə real təcrübə aparılmır, yalnız şəkil və maketlə işləyirik. Oyunda qaçmırıq, bir-birimizə toxunmuruq. Bu həftə \"Dəniz buruqları\" (M.Quluzadə) ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Ayıcıq Qonur gəldi!",
+  "sub": "O, neft haqqında soruşur.",
+  "scene": [
+   "bear",
+   "oil_rocks_platform",
+   "sparkles"
+  ],
+  "bubble": "Neft nədir? Hardan çıxır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qonur: \"Salam, dostlar!\""
+   ],
+   [
+    "Qonur soruşur",
+    "\"Bakıda dənizdə buruqlar var.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Gəlin, neftimizi tanıyaq!\""
+   ]
+  ],
+  "teacher": "ayıcığı və Neft Daşları şəklini göstərir, maraqla soruşur.",
+  "child": "salam verir, şəkli adlandırır, suala cavab verməyə hazırlaşır.",
+  "notes": "Müəllim: \"Qonur Bakıya gəlib. Dənizin ortasında böyük qurğular görüb. Gəlin, ona neft haqqında danışaq!\""
+ },
+ "concept": {
+  "title": "Neft nədir?",
+  "sub": "Qara, yağlı maye.",
+  "visual": [
+   [
+    "oil_barrel",
+    "Qara maye"
+   ],
+   [
+    "oil_derrick",
+    "Buruq çıxarır"
+   ],
+   [
+    "oil_rocks_platform",
+    "Dənizdə də var"
+   ],
+   [
+    "oil_tanker",
+    "Gəmi daşıyır"
+   ]
+  ],
+  "facts": [
+   "Neft yerin altından çıxarılır",
+   "Azərbaycan neft ölkəsidir"
+  ],
+  "teacher": "şəkilləri göstərir, hər birini qısa cümlə ilə izah edir.",
+  "child": "şəkli adlandırır, \"Neft qaradır\" cümləsini təkrar edir.",
+  "notes": "Əsas sözlər: NEFT, BURUQ, TANKER, NEFTÇİ. Cümlə: \"Buruq neft çıxarır.\" Neftə əl vurmuruq, o, yanar."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Neft hansı rəngdədir?",
+    "oil_barrel"
+   ],
+   [
+    "Neft çıxaran qurğu nədir?",
+    "oil_derrick"
+   ],
+   [
+    "Neftçilər harada işləyir?",
+    "oil_rocks_platform"
+   ],
+   [
+    "Neftin yolu hansıdır?",
+    "oil_tanker"
+   ]
+  ],
+  "teacher": "sual verir, uşağı tam cümlə ilə cavab verməyə həvəsləndirir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Qara. 2) Buruq. 3) Dənizdə və quruda. 4) Tankerlə daşınır."
+ },
+ "more": {
+  "title": "Neft haradadır?",
+  "sub": "Bakı — neft şəhəridir.",
+  "cols": [
+   [
+    "oil_rocks_platform",
+    "Dənizdə",
+    "Neft Daşları dənizin ortasındadır."
+   ],
+   [
+    "oil_derrick",
+    "Quruda",
+    "Buruq quyu qazır."
+   ],
+   [
+    "maiden_tower_45",
+    "Bakıda",
+    "Çox neft çıxarılır."
+   ]
+  ],
+  "teacher": "xəritədə Bakını göstərir: \"Burada neft var.\"",
+  "child": "şəkildə yeri tapır, \"dənizdə\" və \"quruda\" deyir.",
+  "notes": "Müqayisə: dənizdə və quruda. Uşaqdan soruşun: \"Hansı daha uzaqdır?\" Cavabı jestlə göstərmək olar."
+ },
+ "life": {
+  "title": "Neft nəyə lazımdır?",
+  "sub": "Nəqliyyat neftlə işləyir.",
+  "items": [
+   [
+    "automobile",
+    "Maşın"
+   ],
+   [
+    "airplane",
+    "Təyyarə"
+   ],
+   [
+    "bus",
+    "Avtobus"
+   ],
+   [
+    "tractor",
+    "Traktor"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar yanacaqla gedir.\"",
+  "child": "nəqliyyatı adlandırır, \"Maşın gedir\" deyir.",
+  "notes": "Yanacaq neftdən alınır. Sual: \"Maşın yanacaqsız gedərmi?\" Uşaq cavab verir: \"Yox, gedə bilməz.\""
+ },
+ "task1": {
+  "title": "Neft yolu",
+  "sub": "Addım-addım.",
+  "corner": "bear",
+  "cards": [
+   [
+    "oil_derrick",
+    "Quyu",
+    "Buruq neft çıxarır."
+   ],
+   [
+    "oil_tanker",
+    "Tanker",
+    "Neft daşınır."
+   ],
+   [
+    "automobile",
+    "Maşın",
+    "Yanacaq olur."
+   ]
+  ],
+  "teacher": "üç şəkli sıra ilə düzür, yolu izah edir.",
+  "child": "şəkilləri düzür, addımı adlandırır.",
+  "notes": "Uşaq deyir: \"Əvvəl buruq çıxarır, sonra tanker daşıyır.\" 3 şəkli qarışdırıb təkrar sıralamaq olar."
+ },
+ "task2": {
+  "title": "Neftçi necə geyinir?",
+  "sub": "Təhlükəsizlik üçün.",
+  "cards": [
+   [
+    "rescue_workers_helmet",
+    "Dəbilqə",
+    "Başı qoruyur."
+   ],
+   [
+    "gloves",
+    "Əlcək",
+    "Əli qoruyur."
+   ],
+   [
+    "hiking_boot",
+    "Çəkmə",
+    "Ayağı qoruyur."
+   ]
+  ],
+  "teacher": "neftçi şəklini göstərir: \"Hər şey nə üçündür?\"",
+  "child": "geyimi seçir, \"Dəbilqə başı qoruyur\" deyir.",
+  "notes": "Neftçi çətin və vacib iş görür. Əlavə sual: \"Biz velosipeddə nə taxırıq?\" (dəbilqə)."
+ },
+ "game": {
+  "title": "Oyun: \"Neft daşlarına səfər\"",
+  "sub": "Siqnalı gör, hərəkət et! · 3–4 dəqiqə",
+  "scene": [
+   "oil_tanker",
+   "oil_derrick",
+   "automobile",
+   "oil_rocks_platform"
+  ],
+  "caption": "Müəllimin şəkli — uşaqların hərəkəti",
+  "steps": [
+   [
+    "Tanker",
+    "Qolları yanlara açıb \"üzürük\"."
+   ],
+   [
+    "Buruq",
+    "Ayaq üstə, qollar yuxarı."
+   ],
+   [
+    "Maşın",
+    "Əlimizlə sükan fırladırıq."
+   ]
+  ],
+  "rule": "yerimizdə hərəkət edirik, qaçmırıq, yoldaşımıza toxunmuruq.",
+  "teacher": "şəkli göstərir, uşaqların düz hərəkətini yoxlayır.",
+  "child": "şəklə baxıb uyğun hərəkəti edir.",
+  "notes": "Oyunu 3 dəfə təkrar edin, sonda şəkilləri sürətlə dəyişin. Qonur sevinir: \"Neft haqqında çox şey öyrəndim!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Neft qara, yağlı mayedir",
+    "oil_barrel"
+   ],
+   [
+    "Neft buruqla çıxarılır",
+    "oil_derrick",
+    "oil_rocks_platform"
+   ],
+   [
+    "Tanker neft daşıyır",
+    "oil_tanker"
+   ],
+   [
+    "Neft yanacaq üçün lazımdır",
+    "automobile"
+   ]
+  ],
+  "question": "Neft nəyə lazımdır?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Neft hardan çıxır? Neftçi nə taxır? Neft hansı nəqliyyata lazımdır?\" Evdə valideynlə neft şəkli axtarmağı təklif edin."
+ },
+ "final": {
+  "line1": "Neftimiz —",
+  "line2": "sərvətimiz!",
+  "chant": "\"Buruq çıxarır, tanker daşıyır, maşın gedir — neft bizə lazımdır!\"",
+  "hero": "oil_rocks_platform",
+  "row": [
+   "oil_derrick",
+   "oil_tanker",
+   "clapping_hands"
+  ],
+  "notes": "Qonur sevinir: \"Mən artıq neftin yolunu bilirəm! Sağ olun, dostlar!\""
+ }
+}

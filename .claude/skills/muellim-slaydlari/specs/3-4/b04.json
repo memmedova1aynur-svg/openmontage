@@ -1,0 +1,300 @@
+{
+ "n": 4,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Ana Vətən\" (N. Hüseyn)",
+ "slug": "b04-ana-veten-3-4-yas",
+ "cover": {
+  "line1": "\"Ana",
+  "line2": "Vətən\"",
+  "size": 48,
+  "sub": "N. Hüseyn · Göyərçin Ağqanad Vətəni gəzir!",
+  "icons": [
+   "azerbaijan_flag",
+   "dove",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "red_heart",
+   "water_wave",
+   "houses"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dove",
+   "open_book",
+   "azerbaijan_flag",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Göyərçinin məktubu"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Vətən nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bayrağın rəngləri",
+    "Vətənə xoş söz",
+    "Oyun: \"Göyərçinlər uçur\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir; \"Vətən\" sözünün mənasını sadə anlayır (doğulduğumuz, yaşadığımız yer); Vətənimizin adını — Azərbaycan — deyir; bayrağın üç rəngini adlandırır; Vətənə sevgi bildirən söz deyir.",
+  "materials": "N. Hüseynin \"Ana Vətən\" şeiri olan kitab, oyuncaq və ya şəkil göyərçin, Azərbaycan bayrağı, mavi, qırmızı, yaşıl kağız zolaqlar, Bakı və Xəzər şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: Vətən, doğma, bayraq. Bayrağa hörmətlə yanaşırıq: yerə atmırıq, üstünə basmırıq."
+ },
+ "motivation": {
+  "title": "Göyərçin Ağqanad gəldi!",
+  "sub": "Dimdiyində məktub var.",
+  "scene": [
+   "dove",
+   "envelope",
+   "sparkles"
+  ],
+  "bubble": "Qu-qu, salam!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağqanad!\""
+   ],
+   [
+    "Məktubu açırıq",
+    "İçində bayraq şəkli var."
+   ],
+   [
+    "Soruşuruq",
+    "\"Bu, kimin bayrağıdır?\""
+   ]
+  ],
+  "teacher": "göyərçini \"uçurur\", məktubu açıb bayrağı göstərir.",
+  "child": "göyərçini salamlayır, bayrağa baxır.",
+  "notes": "Müəllim: \"Göyərçin Ağqanad bütün ölkəni gəzib. O, bizə Vətənimizin bayrağını gətirib. Gəlin, Vətən haqqında şeir dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Ana Vətən\"",
+  "sub": "N. Hüseyn. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "azerbaijan_flag",
+    "Bayrağımız"
+   ],
+   [
+    "houses",
+    "Evimiz, şəhərimiz"
+   ],
+   [
+    "red_heart",
+    "Vətəni sevirik"
+   ]
+  ],
+  "facts": [
+   "Vətən — doğulduğumuz yerdir",
+   "Vətənimiz — Azərbaycan"
+  ],
+  "teacher": "şeiri kitabdan ifadəli, sakit səslə oxuyur.",
+  "child": "dinləyir, bayrağı göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Müəllim: \"Vətəni ana ilə müqayisə edirlər, çünki onu ana kimi sevirik.\" Şeirdə adı çəkilən yerlərin şəkillərini kitabdan göstərin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir nə haqqındadır?",
+    "red_heart"
+   ],
+   [
+    "Vətənimizin adı nədir?",
+    "azerbaijan_flag"
+   ],
+   [
+    "Biz hansı şəhərdə yaşayırıq?",
+    "houses"
+   ],
+   [
+    "Vətəni necə sevirik?",
+    "people_hugging"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Vətən haqqında. 2) Azərbaycan. 3) Öz şəhərinin adı (Bakı, Gəncə və s.). 4) \"Ana kimi sevirik.\""
+ },
+ "more": {
+  "title": "Bayrağımızın rəngləri",
+  "sub": "Üç rəng.",
+  "cols": [
+   [
+    "blue_square",
+    "Mavi",
+    "Yuxarıda."
+   ],
+   [
+    "red_square",
+    "Qırmızı",
+    "Ortada; ay və ulduz."
+   ],
+   [
+    "green_square",
+    "Yaşıl",
+    "Aşağıda."
+   ]
+  ],
+  "teacher": "bayrağı göstərir, rəngləri yuxarıdan aşağı sayır.",
+  "child": "rəngləri adlandırır, barmağı ilə göstərir.",
+  "notes": "Azərbaycan bayrağı üç rənglidir: mavi, qırmızı, yaşıl. Qırmızı zolaqda ağ aypara və səkkizguşəli ulduz var. 3–4 yaşda rəngləri tanımaq kifayətdir."
+ },
+ "life": {
+  "title": "Mənim Vətənim, mənim şəhərim",
+  "sub": "Vətənimizdə nə var?",
+  "items": [
+   [
+    "water_wave",
+    "Xəzər dənizi"
+   ],
+   [
+    "mountain",
+    "Dağlar"
+   ],
+   [
+    "houses",
+    "Şəhərlər"
+   ],
+   [
+    "sheaf_of_rice",
+    "Tarlalar"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar bizim Vətənimizdədir.\"",
+  "child": "şəkli adlandırır: \"Bu — dəniz.\"",
+  "notes": "Həftənin teması: \"Mənim Vətənim Azərbaycan\", \"Mənim şəhərim\". Uşaqlar öz şəhərinin, kəndinin adını desin."
+ },
+ "task1": {
+  "title": "Bayrağı düzəldək",
+  "sub": "Zolaqları sıra ilə qoyuruq.",
+  "corner": "azerbaijan_flag",
+  "cards": [
+   [
+    "blue_square",
+    "Mavi",
+    "Birinci, yuxarıda."
+   ],
+   [
+    "red_square",
+    "Qırmızı",
+    "İkinci, ortada."
+   ],
+   [
+    "green_square",
+    "Yaşıl",
+    "Üçüncü, aşağıda."
+   ]
+  ],
+  "teacher": "nümunə bayrağı göstərir, zolaqları paylayır.",
+  "child": "zolaqları sıra ilə qoyur, rəngini deyir.",
+  "notes": "Uşaqlar 3–4 nəfərlik qrupda işləyir. Aypara və ulduzu müəllim özü qoyur. Sonda bayraqları nümunə ilə müqayisə edin."
+ },
+ "task2": {
+  "title": "Vətənə xoş söz",
+  "sub": "Ürəkdən deyirik.",
+  "cards": [
+   [
+    "red_heart",
+    "\"Vətənimi sevirəm!\"",
+    "Əl ürəkdə."
+   ],
+   [
+    "azerbaijan_flag",
+    "\"Bayrağım gözəldir!\"",
+    "Bayrağa baxırıq."
+   ],
+   [
+    "dove",
+    "\"Vətənim, var ol!\"",
+    "Göyərçinə deyirik."
+   ]
+  ],
+  "teacher": "uşaqları növbə ilə göyərçinin yanına dəvət edir.",
+  "child": "göyərçinə Vətən haqqında bir xoş söz deyir.",
+  "notes": "Tərbiyəvi an: bayraq qaldırılanda ayağa qalxırıq, sakit dururuq. Utancaq uşağa müəllim sözü başlayır, uşaq tamamlayır."
+ },
+ "game": {
+  "title": "Oyun: \"Göyərçinlər uçur\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "dove",
+   "azerbaijan_flag",
+   "mountain",
+   "water_wave"
+  ],
+  "caption": "Uşaqlar — göyərçinlər",
+  "steps": [
+   [
+    "\"Göyərçinlər uçur!\"",
+    "Qolları açıb yavaş \"uçuruq\"."
+   ],
+   [
+    "\"Dənizin üstündən!\"",
+    "Dalğa kimi qolları yelləyirik."
+   ],
+   [
+    "\"Bayrağa qonun!\"",
+    "Bayrağın yanında dairə qururuq."
+   ]
+  ],
+  "rule": "yavaş \"uçuruq\", bir-birimizə dəymirik.",
+  "teacher": "siqnalları deyir, bayrağı qaldırır.",
+  "child": "göyərçin kimi \"uçur\", bayrağın yanına gəlir.",
+  "notes": "3 dəfə təkrar edin. Sonda hamı bayrağın ətrafında dayanıb birlikdə deyir: \"Azərbaycan!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Ana Vətən\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Vətənimiz — Azərbaycan",
+    "azerbaijan_flag"
+   ],
+   [
+    "Bayrağımız üç rənglidir",
+    "azerbaijan_flag",
+    "sparkles"
+   ],
+   [
+    "Vətəni ana kimi sevirik",
+    "red_heart"
+   ]
+  ],
+  "question": "Vətənimizin adı nədir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, əlini ürəyinə qoyur.",
+  "notes": "Refleksiya: \"Vətən nədir? Bayrağımız hansı rənglərdədir?\" Valideynlərə: şeiri evdə oxusunlar, gəzintidə bayrağı birlikdə tapsınlar."
+ },
+ "final": {
+  "line1": "Vətənimi",
+  "line2": "sevirəm!",
+  "chant": "\"Mavi, qırmızı, yaşıl — gözəl bayrağım, Azərbaycan!\"",
+  "hero": "dove",
+  "row": [
+   "azerbaijan_flag",
+   "red_heart",
+   "clapping_hands"
+  ],
+  "notes": "Göyərçin Ağqanad deyir: \"Siz Vətəninizi çox sevirsiniz. Afərin!\""
+ }
+}

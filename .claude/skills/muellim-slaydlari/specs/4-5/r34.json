@@ -1,0 +1,304 @@
+{
+ "n": 34,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "5 dairəsində məsələ və misal",
+ "slug": "r34-5-dairesinde-mesele-ve-misal-4-5-yas",
+ "cover": {
+  "line1": "Məsələ və",
+  "line2": "misal",
+  "size": 48,
+  "sub": "Kirpi Tikanlı qatar düzəldir!",
+  "icons": [
+   "hedgehog",
+   "toy_train",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "railway_car",
+   "locomotive",
+   "matchbox",
+   "railway_track"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "toy_train",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tikanlının qatarı"
+   ],
+   [
+    "Əlavə, götür",
+    "Misal və məsələ",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Məsələni həll et",
+    "Misal tap",
+    "Oyun: \"Qatar yola düşür\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq 5 dairəsində əlavə etmə və götürmə məsələlərini və sadə misalları vaqonlarla həll edir; cavabı cümlə ilə deyir; \"neçə oldu?\", \"neçə qaldı?\" suallarını başa düşür.",
+  "materials": "oyuncaq kirpi, oyuncaq qatar (lokomotiv və 5 vaqon), boş kibrit qutuları (5 ədəd), rels zolağı, 1–5 rəqəm kartları, rəngli dairələr.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Cəmi 5-dən çox əşya götürmürük. Misal: 2 + 1, 4 − 1 kimi. İşləmək üçün boş kibrit qutularından istifadə olunur, kibrit çöpləri uşağa verilmir. Təhlükəsizlik: qutuları ağıza almırıq; oyunda qatar tutuşunda yavaş gedirik."
+ },
+ "motivation": {
+  "title": "Kirpi Tikanlı gəldi!",
+  "sub": "Qatar yola düşməyə hazırdır.",
+  "scene": [
+   "hedgehog",
+   "toy_train",
+   "railway_track"
+  ],
+  "bubble": "Qatarımda neçə vaqon var?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tikanlı!\""
+   ],
+   [
+    "Qatara baxırıq",
+    "Lokomotiv və vaqonlar."
+   ],
+   [
+    "Sayırıq",
+    "\"Gəlin, vaqonları sayaq!\""
+   ]
+  ],
+  "teacher": "kirpini gətirir, qatarı rels üstünə qoyur.",
+  "child": "vaqonları sayır, nə olduğunu deyir.",
+  "notes": "Müəllim: \"Tikanlı kibrit qutularından qatar düzəltdi. Vaqonlar qoşulur, ayrılır. Hər dəfə neçə vaqon olduğunu bilmək lazımdır. Gəlin, hesablayaq.\""
+ },
+ "concept": {
+  "title": "Qoşuldu, ayrıldı",
+  "sub": "Vaqonlarla hesablayırıq.",
+  "corner": "hedgehog",
+  "visual": [
+   [
+    "locomotive",
+    "Lokomotiv"
+   ],
+   [
+    "railway_car",
+    "Vaqon"
+   ],
+   [
+    "matchbox",
+    "Kibrit qutusu"
+   ],
+   [
+    "toy_train",
+    "Qatar"
+   ]
+  ],
+  "facts": [
+   "Qoşuldu — çoxaldı, 2 + 1",
+   "Ayrıldı — azaldı, 4 − 1"
+  ],
+  "teacher": "qatara vaqon qoşur və ayırır, hər dəfə sayır.",
+  "child": "vaqonları sayır, cavabı deyir.",
+  "notes": "Əsas sözlər: QOŞULDU, AYRILDI, NEÇƏ OLDU, NEÇƏ QALDI. Nümunə: 2 vaqon + 1 vaqon = 3 vaqon. 4 vaqon − 1 vaqon = 3 vaqon. Uşaq hər addımdan sonra sayır."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Qatarda 2 vaqon var, 1 vaqon qoşuldu. Neçə oldu?",
+    "railway_car"
+   ],
+   [
+    "Vaqonda 5 uşaq var, 2-si düşdü. Neçə qaldı?",
+    "child"
+   ],
+   [
+    "3 + 2 neçə edir?",
+    "toy_train"
+   ],
+   [
+    "4 − 1 neçə edir?",
+    "matchbox"
+   ]
+  ],
+  "teacher": "qatarla məsələni göstərib soruşur.",
+  "child": "sayır, cavab verir.",
+  "notes": "Cavablar: 1) 3. 2) 3. 3) 5. 4) 3. Hər misalı əvvəl vaqonlarla yoxlayın, sonra cavabı deyin."
+ },
+ "more": {
+  "title": "Məsələ və misal",
+  "sub": "İki növ tapşırıq.",
+  "cols": [
+   [
+    "toy_train",
+    "Məsələ",
+    "Hekayə kimi danışılır."
+   ],
+   [
+    "matchbox",
+    "Misal",
+    "2 + 1, 4 − 1 kimi."
+   ],
+   [
+    "thinking_face",
+    "Cavab",
+    "Say və cavabı söylə."
+   ]
+  ],
+  "teacher": "məsələ və misalı müqayisə edir.",
+  "child": "fərqini deyir.",
+  "notes": "Məsələ danışıq şəklindədir (\"Qatarda 2 vaqon var idi...\"), misal isə rəqəm və işarələrlə. Əməl işarələrini uşaqlar \"qoşuldu\" və \"ayrıldı\" kimi başa düşsün."
+ },
+ "life": {
+  "title": "Qatar stansiyası",
+  "sub": "Hər şey öz yerində.",
+  "items": [
+   [
+    "matchbox",
+    "Boş kibrit qutusu"
+   ],
+   [
+    "railway_car",
+    "Vaqonlar"
+   ],
+   [
+    "locomotive",
+    "Lokomotiv"
+   ],
+   [
+    "railway_track",
+    "Rels"
+   ]
+  ],
+  "teacher": "qatarın hissələrini göstərir.",
+  "child": "hissənin adını deyir.",
+  "notes": "Qatar relslərlə gedir. Real qatarı gördüklərini soruşun. Sayma: şəkildə 2 vaqon, 1 lokomotiv göstərərək \"neçə hissə var?\" sualı verin (3)."
+ },
+ "task1": {
+  "title": "Məsələni həll et",
+  "sub": "Vaqonlarla yoxla.",
+  "corner": "toy_train",
+  "cards": [
+   [
+    "toy_train",
+    "1-ci məsələ",
+    "3 vaqon var, 2 vaqon qoşuldu."
+   ],
+   [
+    "railway_car",
+    "2-ci məsələ",
+    "5 vaqon var, 2-si ayrıldı."
+   ],
+   [
+    "thinking_face",
+    "Cavab",
+    "Vaqonları say, söylə."
+   ]
+  ],
+  "teacher": "məsələni deyir, vaqonları qoşur və ayırır.",
+  "child": "vaqonları sayır, cavab verir.",
+  "notes": "Cavablar: 1) 5 vaqon. 2) 3 vaqon qaldı. Uşaq cavabı tam cümlə ilə desin: \"Qatarda 5 vaqon oldu.\""
+ },
+ "task2": {
+  "title": "Misal tap",
+  "sub": "Kibrit qutuları ilə say.",
+  "cards": [
+   [
+    "matchbox_x4",
+    "4 − 1",
+    "Qutuları götür."
+   ],
+   [
+    "matchbox_x5",
+    "2 + 3",
+    "Qutuları say."
+   ],
+   [
+    "speech_balloon",
+    "Cavabı de",
+    "Cümlə ilə söylə."
+   ]
+  ],
+  "teacher": "misalı deyir, qutuları verir.",
+  "child": "qutularla yoxlayır, cavab verir.",
+  "notes": "Cavablar: 4 − 1 = 3; 2 + 3 = 5. Hər uşağa bir misal. Qutuları masada düzün, uşaq barmaqla toxunub saysın."
+ },
+ "game": {
+  "title": "Oyun: \"Qatar yola düşür\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "toy_train",
+   "locomotive",
+   "hedgehog",
+   "child"
+  ],
+  "caption": "Uşaqlar vaqon olur",
+  "steps": [
+   [
+    "Qatar qurulur",
+    "3 uşaq sıra ilə dayanır."
+   ],
+   [
+    "Vaqon qoşulur",
+    "2 uşaq daha qoşulur."
+   ],
+   [
+    "Vaqon ayrılır",
+    "1 uşaq ayrılır."
+   ]
+  ],
+  "rule": "çiyindən yüngülcə tuturuq, yavaş gedirik.",
+  "teacher": "lokomotiv rolunda komanda verir, sayı soruşur.",
+  "child": "qatara qoşulur, sayır, cavab verir.",
+  "notes": "Hər mərhələdən sonra soruşun. Cavablar: 3, sonra 5, sonra 4. Uşaqları növbə ilə lokomotiv edin. Qatarda 5-dən çox uşaq olmasın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Qoşuldu — çoxaldı",
+    "toy_train",
+    "railway_car"
+   ],
+   [
+    "Ayrıldı — azaldı",
+    "railway_car",
+    "prohibited"
+   ],
+   [
+    "Misal həll etdik",
+    "matchbox",
+    "thinking_face"
+   ],
+   [
+    "Qatar düzəltdik",
+    "hedgehog",
+    "toy_train"
+   ]
+  ],
+  "question": "3 vaqon və 1 vaqon neçə edir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, vaqonları göstərir.",
+  "notes": "Cavab: 4. Refleksiya: \"Qoşulanda nə olur? Ayrılanda?\" Valideynlərə: evdə düymə və ya qaşıqla 5-ə qədər toplama və çıxma oyunu oynamağı xahiş edin."
+ },
+ "final": {
+  "line1": "5 dairəsində",
+  "line2": "hesablayıram!",
+  "chant": "\"Qoşuldu — çoxaldı, ayrıldı — azaldı, qatar yoluna davam etdi!\"",
+  "hero": "hedgehog",
+  "row": [
+   "toy_train",
+   "railway_car",
+   "matchbox"
+  ],
+  "notes": "Kirpi Tikanlı deyir: \"Sağ olun, qatar yola düşdü!\""
+ }
+}

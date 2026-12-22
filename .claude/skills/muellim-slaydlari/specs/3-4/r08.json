@@ -1,0 +1,303 @@
+{
+ "n": 8,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Ölçü: hündür – alçaq",
+ "slug": "r08-olcu-hundur-alcaq-3-4-yas",
+ "cover": {
+  "line1": "Hündür",
+  "line2": "alçaq",
+  "size": 50,
+  "sub": "Kirpi Tikan alma axtarır!",
+  "icons": [
+   "hedgehog",
+   "red_apple",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "deciduous_tree",
+   "bush",
+   "ladder",
+   "pear"
+  ],
+  "deco": "fallen_leaf"
+ },
+ "plan": {
+  "icons": [
+   "hedgehog",
+   "light_bulb",
+   "deciduous_tree",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tikan alma istəyir"
+   ],
+   [
+    "Hündür nədir?",
+    "Alçaq nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qüllə qur",
+    "Meyvə ağacları",
+    "Oyun: \"Hündür ağac, alçaq kol\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki əşyanı hündürlüyünə görə müqayisə edir: yan-yana qoyub altlarını bərabərləşdirir; \"hündür\", \"alçaq\", \"daha hündür\" sözlərini işlədir; kublardan hündür və alçaq qüllə qurur.",
+  "materials": "oyuncaq kirpi, karton hündür ağac və alçaq kol (stendə), oyuncaq almalar və üzüm salxımları, kublar (hər uşağa 4–5), oyuncaq nərdivan, səbət.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Müqayisədə əşyalar eyni səthdə yan-yana dayanır. Təhlükəsizlik: qülləni üzə tərəf yıxmırıq; hündür yerə çıxmırıq; oyuncaq meyvələri ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Kirpi Tikan alma istəyir!",
+  "sub": "Almalar ağacın başındadır.",
+  "scene": [
+   "hedgehog",
+   "deciduous_tree",
+   "red_apple"
+  ],
+  "bubble": "Ağac çox hündürdür!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Tikan!\""
+   ],
+   [
+    "Ağaca baxırıq",
+    "Ağac hündürdür, alma yuxarıda."
+   ],
+   [
+    "Kola baxırıq",
+    "Kol alçaqdır, üzüm aşağıda."
+   ]
+  ],
+  "teacher": "kirpini göstərir, hündür ağacı və alçaq kolu yan-yana qoyur.",
+  "child": "baxır, almaları və üzümü göstərir.",
+  "notes": "Müəllim: \"Payızda meyvələr yetişir. Tikan almanı çox sevir, amma ağac hündürdür — əli çatmır. Alçaq koldakı meyvəni isə götürə bilir.\""
+ },
+ "concept": {
+  "title": "Hündür və alçaq",
+  "sub": "Yan-yana qoy — hansı yuxarı qalxır?",
+  "corner": "hedgehog",
+  "visual": [
+   [
+    "deciduous_tree",
+    "Hündür ağac"
+   ],
+   [
+    "bush",
+    "Alçaq kol"
+   ],
+   [
+    "giraffe",
+    "Hündür zürafə"
+   ],
+   [
+    "hedgehog",
+    "Alçaq kirpi"
+   ]
+  ],
+  "facts": [
+   "Hündür — başı yuxarıda",
+   "Alçaq — yerə yaxın"
+  ],
+  "teacher": "iki fiquru yan-yana qoyur, əli ilə hündürlüyü göstərir.",
+  "child": "əllərini yuxarı qaldırır: \"hündür\"; aşağı salır: \"alçaq\".",
+  "notes": "Əsas sözlər: HÜNDÜR, ALÇAQ, DAHA HÜNDÜR. Jest: hündür — pəncə üstə qalxıb əlləri yuxarı; alçaq — çömbəlirik."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ağac hündürdür, yoxsa kol?",
+    "deciduous_tree"
+   ],
+   [
+    "Tikan alma götürə bilər?",
+    "red_apple"
+   ],
+   [
+    "Kim hündürdür: sən, yoxsa müəllim?",
+    "teacher"
+   ],
+   [
+    "Ağaca necə çıxaq?",
+    "ladder"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Ağac hündürdür. 2) Yox, ağac hündürdür. 3) Müəllim hündürdür. 4) Nərdivanla, böyüklər çıxır. Uşaqlar ağaca çıxmır!"
+ },
+ "more": {
+  "title": "Payız meyvələri",
+  "sub": "Hansı hündürdə, hansı alçaqda bitir?",
+  "cols": [
+   [
+    "red_apple",
+    "Alma",
+    "Hündür ağacda bitir."
+   ],
+   [
+    "pear",
+    "Armud",
+    "Hündür ağacda bitir."
+   ],
+   [
+    "grapes",
+    "Üzüm",
+    "Alçaq tənəkdə bitir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, meyvənin harada bitdiyini deyir.",
+  "child": "meyvənin adını və yerini deyir.",
+  "notes": "Meyvənin faydası: vitaminlidir, bizi güclü edir. Meyvəni yuyub yeyirik."
+ },
+ "life": {
+  "title": "Ətrafda hündür və alçaq",
+  "sub": "Gəlin, müqayisə edək.",
+  "items": [
+   [
+    "house",
+    "Ev"
+   ],
+   [
+    "chair",
+    "Stul"
+   ],
+   [
+    "table",
+    "Stol"
+   ],
+   [
+    "teddy_bear",
+    "Ayıcıq"
+   ]
+  ],
+  "teacher": "cütləri göstərir: \"Stol hündürdür, stul alçaqdır.\"",
+  "child": "cütü yan-yana görür, \"hündür\", \"alçaq\" deyir.",
+  "notes": "Cütlər: ev — stul, stol — ayıcıq. Qrupda real əşyaları yan-yana qoyub müqayisə edin."
+ },
+ "task1": {
+  "title": "Qüllə qur",
+  "sub": "Biri hündür, biri alçaq.",
+  "corner": "toy_cube",
+  "cards": [
+   [
+    "toy_cube",
+    "Alçaq qüllə",
+    "İki kubdan."
+   ],
+   [
+    "toy_cube",
+    "Hündür qüllə",
+    "Çox kubdan."
+   ],
+   [
+    "index_pointing_up",
+    "Göstər",
+    "\"Bu hündürdür.\""
+   ]
+  ],
+  "teacher": "kubları verir, iki qüllə qurmağı xahiş edir.",
+  "child": "qüllələri qurur, yan-yana qoyub müqayisə edir.",
+  "notes": "Kubları saymaq tələb olunmur, yalnız müqayisə. Qüllə yıxılsa — gülümsəyib yenidən qururuq."
+ },
+ "task2": {
+  "title": "Meyvəni yerinə as",
+  "sub": "Alma ağaca, üzüm tənəyə.",
+  "cards": [
+   [
+    "red_apple",
+    "Alma",
+    "Hündür ağaca."
+   ],
+   [
+    "grapes",
+    "Üzüm",
+    "Alçaq tənəyə."
+   ],
+   [
+    "hedgehog",
+    "Tikana ver",
+    "Alçaqdakını götür."
+   ]
+  ],
+  "teacher": "stenddə hündür ağac və alçaq kol göstərir, meyvələri verir.",
+  "child": "meyvəni uyğun yerə yapışdırır, \"hündür\", \"alçaq\" deyir.",
+  "notes": "Sonda kirpi alçaq koldan bir meyvə götürür: \"Mənim boyum alçaqdır, ona görə alçaqdan götürürəm!\""
+ },
+ "game": {
+  "title": "Oyun: \"Hündür ağac, alçaq kol\"",
+  "sub": "Hərəkətli oyun · 3–4 dəqiqə",
+  "scene": [
+   "deciduous_tree",
+   "bush",
+   "hedgehog",
+   "child"
+  ],
+  "caption": "Uşaqlar — ağac və kol",
+  "steps": [
+   [
+    "\"Hündür ağac!\"",
+    "Pəncə üstə qalxıb əlləri yuxarı."
+   ],
+   [
+    "\"Alçaq kol!\"",
+    "Çömbəlirik, balacalaşırıq."
+   ],
+   [
+    "\"Külək əsir!\"",
+    "Yavaş-yavaş yellənirik."
+   ]
+  ],
+  "rule": "yavaş qalxıb-enirik, yıxılmırıq.",
+  "teacher": "siqnalları növbə ilə, bəzən tez-tez deyir.",
+  "child": "siqnala görə hərəkət edir, sözü deyir.",
+  "notes": "5–6 dəfə təkrar edin. Sonda \"payız yarpaqları\" yavaş-yavaş yerə düşür — uşaqlar xalçada oturur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Hündür — başı yuxarıda",
+    "deciduous_tree",
+    "giraffe"
+   ],
+   [
+    "Alçaq — yerə yaxın",
+    "bush",
+    "hedgehog"
+   ],
+   [
+    "Hündür və alçaq qüllə qurduq",
+    "toy_cube"
+   ],
+   [
+    "Meyvələri yerinə asdıq",
+    "red_apple",
+    "grapes"
+   ]
+  ],
+  "question": "Tikan almanı niyə götürə bilmədi?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, hərəkətlə göstərir.",
+  "notes": "Refleksiya: \"Qülləni necə müqayisə etdik?\" Valideynlərə: gəzintidə ağacları, evləri hündürlüyünə görə müqayisə etsinlər."
+ },
+ "final": {
+  "line1": "Hündür, alçaq —",
+  "line2": "hər şeyi görürəm!",
+  "chant": "\"Hündür ağac — alma, alçaq kol — kirpiyə yaxşı!\"",
+  "hero": "hedgehog",
+  "row": [
+   "red_apple",
+   "pear",
+   "grapes"
+  ],
+  "notes": "Kirpi Tikan deyir: \"Sağ olun! İndi bilirəm, hansı meyvəni özüm götürə bilərəm.\""
+ }
+}

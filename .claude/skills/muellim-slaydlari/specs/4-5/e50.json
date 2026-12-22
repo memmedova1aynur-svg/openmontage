@@ -1,0 +1,301 @@
+{
+ "n": 50,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Analar bayramı",
+ "slug": "e50-analar-bayrami-4-5-yas",
+ "cover": {
+  "line1": "Analar",
+  "line2": "bayramı",
+  "size": 46,
+  "sub": "Ayıcıq Mişa anasına hədiyyə hazırlayır!",
+  "icons": [
+   "teddy_bear",
+   "bouquet",
+   "woman",
+   "girl"
+  ],
+  "row": [
+   "red_heart",
+   "tulip",
+   "birthday_cake",
+   "ribbon"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "woman",
+   "package",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Mişa hədiyyə axtarır"
+   ],
+   [
+    "Anam kimdir?",
+    "Ana nə edir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Anaya xoş söz",
+    "Hədiyyə seç",
+    "Oyun: \"Ana və bala\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq anasına sevgisini sadə cümlələrlə ifadə edir; anasına 2–3 xoş söz deyir; ananın gündəlik işlərini adlandırır; \"Mən anamı sevirəm\" cümləsini qurur.",
+  "materials": "oyuncaq ayıcıq, ana və bala heyvan şəkilləri, ananın işləri şəkilləri, gül və ürək kəsikləri, kiçik qutu, rəngli lent.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Uşağın ailə vəziyyətinə həssas yanaşın: ana yerinə nənə və ya digər yaxın adamdan danışmağa icazə verin. Bu həftə \"Anamın bayramı\" şeiri (A.Babayev) ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Ayıcıq Mişa sevinir!",
+  "sub": "Bu gün anaların bayramıdır.",
+  "scene": [
+   "teddy_bear",
+   "bouquet",
+   "red_heart"
+  ],
+  "bubble": "Anama nə verim?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Mişa: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Bayram var",
+    "\"Bu gün anamın bayramıdır.\""
+   ],
+   [
+    "Kömək edək",
+    "\"Anama nə verim?\""
+   ]
+  ],
+  "teacher": "ayıcığı və gül buketini göstərir, şən danışır.",
+  "child": "Mişaya məsləhət verir, anasından danışır.",
+  "notes": "Müəllim: \"Mart ayında analar bayramı qeyd olunur. Analar bizi sevir, bizə qulluq edir. Gəlin, Mişaya kömək edək.\""
+ },
+ "concept": {
+  "title": "Anam kimdir?",
+  "sub": "Mehriban və qayğıkeş.",
+  "visual": [
+   [
+    "woman",
+    "Anam"
+   ],
+   [
+    "baby",
+    "Mən"
+   ],
+   [
+    "red_heart",
+    "Sevgi"
+   ],
+   [
+    "bouquet",
+    "Gül"
+   ]
+  ],
+  "facts": [
+   "Ana uşağı sevir",
+   "Biz də anamızı sevirik"
+  ],
+  "teacher": "şəkilləri göstərir, hər sözü bir cümləyə salır.",
+  "child": "sözü təkrar edir, anasını təsvir edir.",
+  "notes": "Əsas sözlər: ANA, MEHRİBAN, QAYĞI, SEVGİ. Cümlə: \"Mənim anam mehribandır.\" Uşaq anasının adını deyir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Anan nə bişirir?",
+    "cooking_pot"
+   ],
+   [
+    "Anan sənə nə oxuyur?",
+    "open_book"
+   ],
+   [
+    "Anana nə deyirsən?",
+    "speech_balloon"
+   ],
+   [
+    "Anana nə verirsən?",
+    "bouquet"
+   ]
+  ],
+  "teacher": "sual verir, uşağı mehriban danışmağa yönəldir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yemək bişirir. 2) Nağıl oxuyur. 3) Sağ ol, ana! 4) Gül verirəm."
+ },
+ "more": {
+  "title": "Ana nə edir?",
+  "sub": "Ananın gündəlik qayğıları.",
+  "cols": [
+   [
+    "cooking",
+    "Yemək bişirir",
+    "Bizi doyurur."
+   ],
+   [
+    "washing_machine",
+    "Paltar yuyur",
+    "Təmiz geyinirik."
+   ],
+   [
+    "open_book",
+    "Nağıl oxuyur",
+    "Yatmazdan əvvəl."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Ana bizim üçün nə edir?\"",
+  "child": "şəkli adlandırır, \"Anam ...\" deyir.",
+  "notes": "Uşaq deyir: \"Anam mənim üçün yemək bişirir.\" Ananın zəhmətini qiymətləndiririk."
+ },
+ "life": {
+  "title": "Ana və bala",
+  "sub": "Heyvanlarda da ana var.",
+  "items": [
+   [
+    "cow",
+    "İnək və buzov"
+   ],
+   [
+    "chicken",
+    "Toyuq və cücə"
+   ],
+   [
+    "ewe",
+    "Qoyun və quzu"
+   ],
+   [
+    "woman",
+    "Ana və uşaq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bala anasını necə çağırır?\"",
+  "child": "ana və balanı adlandırır.",
+  "notes": "Uşaq deyir: \"İnəyin balası buzovdur.\" Səsləri təqlid edirik: möö, mee, ciq-ciq."
+ },
+ "task1": {
+  "title": "Anaya xoş söz",
+  "sub": "Gül ver, söz de.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "tulip",
+    "Lalə",
+    "\"Sağ ol, ana!\""
+   ],
+   [
+    "red_heart",
+    "Ürək",
+    "\"Səni sevirəm!\""
+   ],
+   [
+    "bouquet",
+    "Buket",
+    "\"Bayramın mübarək!\""
+   ]
+  ],
+  "teacher": "gülü uşağa verir: \"Anana nə deyirsən?\"",
+  "child": "gülü alır, xoş söz deyir.",
+  "notes": "Xoş sözləri xorla təkrar edin. Utancaq uşağı məcbur etmirik, jestlə də göstərə bilər."
+ },
+ "task2": {
+  "title": "Hədiyyə seç",
+  "sub": "Anaya nə verək?",
+  "cards": [
+   [
+    "bouquet",
+    "Gül",
+    "Buket verərik."
+   ],
+   [
+    "red_heart",
+    "Ürək",
+    "Şəkil çəkərik."
+   ],
+   [
+    "package",
+    "Qutu",
+    "Hədiyyə qoyarıq."
+   ]
+  ],
+  "teacher": "hədiyyə şəkillərini göstərir: \"Anan nəyi sevir?\"",
+  "child": "hədiyyəni seçir, səbəbini deyir.",
+  "notes": "Uşaq deyir: \"Anama gül verəcəm, çünki o, gülü sevir.\" Ən yaxşı hədiyyə qucaq və xoş sözdür."
+ },
+ "game": {
+  "title": "Oyun: \"Ana və bala\"",
+  "sub": "Balanı anasına tap! · 3–4 dəqiqə",
+  "scene": [
+   "ewe",
+   "cow",
+   "calf",
+   "chicken"
+  ],
+  "caption": "Ana heyvan şəkilləri yerdə, bala şəkilləri uşaqlarda",
+  "steps": [
+   [
+    "Bala itib",
+    "Hər uşağın bir bala şəkli var."
+   ],
+   [
+    "Anasını tap",
+    "Balanı anasının yanına aparırıq."
+   ],
+   [
+    "Səs çıxarır",
+    "\"Mee!\" — bala anasını tapdı."
+   ]
+  ],
+  "rule": "qaçmırıq, yavaş gəzirik.",
+  "teacher": "balanın adını deyir: \"Quzunun anası kimdir?\"",
+  "child": "balanı anasının yanına qoyur, səsini çıxarır.",
+  "notes": "Cütlər: qoyun–quzu, inək–buzov, toyuq–cücə. Hər tapılan cütdən sonra \"Afərin, ana sevindi!\" deyin. 2–3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ana bizi sevir",
+    "woman",
+    "red_heart"
+   ],
+   [
+    "Anaya xoş söz deyirik",
+    "speech_balloon"
+   ],
+   [
+    "Anaya gül veririk",
+    "bouquet"
+   ],
+   [
+    "Heyvanların da anası var",
+    "cow",
+    "ewe"
+   ]
+  ],
+  "question": "Sən anana nə deyəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Ana nə edir? Anaya nə verdik?\" Mişa sevinir: \"Anama gül verəcəm!\" Evdə anaya xoş söz deməyi tapşırın."
+ },
+ "final": {
+  "line1": "Anamız",
+  "line2": "çox əzizdir!",
+  "chant": "\"Ana, sən mənim ən əzizimsən, bayramın mübarək!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "bouquet",
+   "red_heart",
+   "tulip"
+  ],
+  "notes": "Mişa sevinir: \"Mən də anama gül aparacağam. Sağ olun, uşaqlar!\""
+ }
+}

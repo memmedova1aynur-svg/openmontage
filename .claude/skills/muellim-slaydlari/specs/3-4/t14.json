@@ -1,0 +1,301 @@
+{
+ "n": 14,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Payız yarpaqları\" (gil işi)",
+ "slug": "t14-payiz-yarpaqlari-gil-isi-3-4-yas",
+ "cover": {
+  "line1": "Gildən",
+  "line2": "payız yarpaqları",
+  "size": 42,
+  "sub": "Tülkü Qızılquyruq yuvasını yarpaqla bəzəmək istəyir!",
+  "icons": [
+   "fox",
+   "maple_leaf",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "clay_ball",
+   "fallen_leaf",
+   "yellow_circle",
+   "red_circle"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "fox",
+   "light_bulb",
+   "clay_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tülkünün yuvası"
+   ],
+   [
+    "Yarpaq necədir?",
+    "Yarpağı necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yarpaq izi",
+    "Tülküyə yarpaqlar",
+    "Oyun: \"Tülkü yarpaq yığır\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilin kürəsini ovucla yastılayır; barmaqla sıxıb yarpaq formasına salır (bir ucu iti); stekin küt ucu ilə damarlar çəkir; real yarpağın izini plastilinə basır.",
+  "materials": "sarı, qırmızı, narıncı plastilin, lövhə, stek, real quru yarpaqlar (iz üçün), karton altlıq, nəm salfet; oyuncaq tülkü.",
+  "notes": "Həftənin mövzusu: «Payız fəsli / Payızda təbiət». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Real yarpağı plastilinə arxa tərəfi ilə basın — damarların izi aydın çıxır. Yarpaqlar təmiz və quru olsun. Təhlükəsizlik: plastilini ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; işdən sonra əllər silinir və yuyulur."
+ },
+ "motivation": {
+  "title": "Tülkünün yuvası",
+  "sub": "Qış üçün isti yuva lazımdır.",
+  "scene": [
+   "fox",
+   "fallen_leaf",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Tülkü Qızılquyruq. Yuvamı yumşaq yarpaqlarla döşəmək istəyirəm. Rəngli yarpaqlar düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tülkü kimi yavaş yeriyirik."
+   ],
+   [
+    "Yarpaq səbəti",
+    "Yarpaqlara toxunuruq."
+   ],
+   [
+    "Gildən düzəldək",
+    "Plastilini isidirik."
+   ]
+  ],
+  "teacher": "tülkünü və yarpaq səbətini göstərir.",
+  "child": "yarpaqlara toxunur, rəngləri deyir.",
+  "notes": "Müəllim: \"Ötən dərsdə payız ağacı çəkdik. Bu gün yarpaqları əlimizlə düzəldəcəyik.\""
+ },
+ "concept": {
+  "title": "Yarpaq necədir?",
+  "sub": "Yastı, ucu iti, damarlı.",
+  "visual": [
+   [
+    "maple_leaf",
+    "Yarpaq"
+   ],
+   [
+    "fallen_leaf",
+    "Quru yarpaq"
+   ],
+   [
+    "leafy_green",
+    "Damarlar"
+   ],
+   [
+    "clay_ball",
+    "Plastilin"
+   ]
+  ],
+  "facts": [
+   "Yarpaq yastı və nazikdir",
+   "Yarpağın damarları var"
+  ],
+  "teacher": "real yarpağı göstərir, damarlara barmaqla toxunur.",
+  "child": "yarpağın damarlarını barmaqla izləyir.",
+  "notes": "Əsas sözlər: YARPAQ, YASTI, NAZİK, DAMAR, UC, İZ.",
+  "corner": "maple_leaf"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "maple_leaf"
+   ],
+   [
+    "Yarpaq hansı rəngdədir?",
+    "fallen_leaf"
+   ],
+   [
+    "Yarpağın üstündə nə var?",
+    "leafy_green"
+   ],
+   [
+    "Yarpaq kimə lazımdır?",
+    "fox"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Yarpaq. 2) Sarı, qırmızı. 3) Damarlar, xətlər. 4) Tülkü Qızılquyruğa."
+ },
+ "more": {
+  "title": "Yarpağı necə düzəldirik?",
+  "sub": "Kürə → yastı → damar.",
+  "cols": [
+   [
+    "clay_ball",
+    "1. Kürə",
+    "Ovucda yuvarla."
+   ],
+   [
+    "open_hands",
+    "2. Yastıla",
+    "Bas, ucunu sıx."
+   ],
+   [
+    "writing_hand",
+    "3. Damar",
+    "Stekla xətt çək."
+   ]
+  ],
+  "teacher": "hər addımı göstərir.",
+  "child": "ovuclarla \"bas\" hərəkətini təkrar edir.",
+  "notes": "Ucunu iki barmaqla sıxıb \"iti\" edin: \"Yarpağın burnu!\""
+ },
+ "life": {
+  "title": "Yarpaqlar nəyə lazımdır?",
+  "sub": "Təbiətdə yarpaq.",
+  "items": [
+   [
+    "hedgehog",
+    "Kirpi yatağı"
+   ],
+   [
+    "fox",
+    "Tülkü yuvası"
+   ],
+   [
+    "worm",
+    "Torpağa yem"
+   ],
+   [
+    "deciduous_tree",
+    "Ağacın kökünü örtür"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Kirpi yarpaq altında yatır.\"",
+  "child": "kimin yarpaqdan istifadə etdiyini deyir.",
+  "notes": "Tökülmüş yarpaqları yandırmırıq — torpağa faydalıdır."
+ },
+ "task1": {
+  "title": "Yarpaq izi",
+  "sub": "Real yarpağı bas.",
+  "corner": "fallen_leaf",
+  "cards": [
+   [
+    "clay_ball",
+    "Yastı plastilin",
+    "Lövhədə."
+   ],
+   [
+    "fallen_leaf",
+    "Yarpağı bas",
+    "Ovucla sıx."
+   ],
+   [
+    "sparkles",
+    "Götür — iz!",
+    "Damarlar göründü."
+   ]
+  ],
+  "teacher": "yarpağı plastilinə basıb qaldırır: \"Bax, iz qaldı!\"",
+  "child": "real yarpağın izini plastilinə basır.",
+  "notes": "Bu, uşaqlar üçün kiçik \"sehrdir\" — sevinclə təkrar edirlər."
+ },
+ "task2": {
+  "title": "Tülküyə yarpaqlar",
+  "sub": "Bir, iki, üç yarpaq.",
+  "cards": [
+   [
+    "yellow_circle",
+    "Sarı yarpaq",
+    "Düzəlt."
+   ],
+   [
+    "red_circle",
+    "Qırmızı yarpaq",
+    "Düzəlt."
+   ],
+   [
+    "fox",
+    "Yuvaya qoy",
+    "Altlığa düz."
+   ]
+  ],
+  "teacher": "plastilini paylayır, nümunəni göstərir.",
+  "child": "2–3 yarpaq düzəldir, damar çəkir, sayır.",
+  "notes": "İki rəngi qarışdırıb \"alabəzək\" yarpaq da etmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Tülkü yarpaq yığır\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "fox",
+   "maple_leaf",
+   "basket",
+   "fallen_leaf"
+  ],
+  "caption": "Yerdə kağız yarpaqlar, uşaqlar — tülkülər",
+  "steps": [
+   [
+    "\"Tülkülər gəzir\"",
+    "Pəncə üstə yavaş yeriyirik."
+   ],
+   [
+    "\"Sarı yarpaq tap!\"",
+    "Sarı yarpaq götürürük."
+   ],
+   [
+    "\"Yuvaya gətir\"",
+    "Səbətə qoyuruq."
+   ]
+  ],
+  "rule": "bir dəfəyə bir yarpaq götürürük.",
+  "teacher": "rəngi deyir, səbəti tutur.",
+  "child": "pəncə üstə gəzir, deyilən rəngdə yarpaq gətirir.",
+  "notes": "Rəngləri növbə ilə dəyişin. Sonda səbətdəki yarpaqları birlikdə sayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yarpaq yastı, ucu itidir",
+    "maple_leaf"
+   ],
+   [
+    "Damarlarını çəkdik",
+    "writing_hand"
+   ],
+   [
+    "Yarpaq izi basdıq",
+    "fallen_leaf"
+   ],
+   [
+    "Tülkünün yuvası isti oldu",
+    "fox"
+   ]
+  ],
+  "question": "Sən neçə yarpaq düzəltdin?",
+  "teacher": "yarpaqları bir \"yuvaya\" yığır.",
+  "child": "yarpaqlarını göstərir, rəngləri deyir.",
+  "notes": "Yarpaqları karton ağacın budaqlarına yapışdırıb qrupda asın."
+ },
+ "final": {
+  "line1": "Bas, sıx —",
+  "line2": "yarpaq oldu!",
+  "chant": "\"Sarı yarpaq, qırmızı yarpaq — tülkü yuvası isti, yumşaq!\"",
+  "hero": "maple_leaf",
+  "row": [
+   "fox",
+   "clay_ball",
+   "clapping_hands"
+  ],
+  "notes": "Tülkü Qızılquyruq: \"Yuvam necə gözəl oldu! Sağ olun!\""
+ }
+}

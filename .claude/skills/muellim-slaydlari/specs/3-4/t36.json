@@ -1,0 +1,302 @@
+{
+ "n": 36,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Qardan adam\" (kəsib-yapışdırma)",
+ "slug": "t36-qardan-adam-kesib-yapisdirma-3-4-yas",
+ "cover": {
+  "line1": "Qardan",
+  "line2": "adam",
+  "size": 46,
+  "sub": "Suiti Sürüşkən qardan adamla oynamaq istəyir!",
+  "icons": [
+   "seal",
+   "snowman",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "white_circle",
+   "colored_paper",
+   "scissors",
+   "glue_stick"
+  ],
+  "deco": "snowflake"
+ },
+ "plan": {
+  "icons": [
+   "seal",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Suitinin qış oyunu"
+   ],
+   [
+    "Qardan adamın hissələri",
+    "Necə yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Şərf kəs",
+    "Suitiyə qardan adam",
+    "Oyun: \"Qartopu\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq üç ağ dairəni ölçüsünə görə seçib fonda üst-üstə yapışdırır; rəngli zolaqdan qayçı ilə şərf kəsir; göz, burun, düymələri yapışdırır; qar dənələrini ağ kağız parçalarından yapışdırır.",
+  "materials": "tünd göy karton fon, ağ kağız dairələr (3 ölçüdə), rəngli zolaqlar (şərf), narıncı üçbucaq (burun), qara dairəciklər (göz, düymə), ağ kağız qırıntıları, yapışqan qələm, küt uclu qayçı, salfet; oyuncaq suiti.",
+  "notes": "Həftənin mövzusu: «Qar yağır / Qardan adam». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Qar dənələrini uşaq ağ kağızı əli ilə xırda cırıb düzəldir — barmaq motorikası üçün faydalıdır. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Suitinin qış oyunu",
+  "sub": "Qardan adam düzəldək!",
+  "scene": [
+   "seal",
+   "snowflake",
+   "snowman"
+  ],
+  "bubble": "Salam! Mən Suiti Sürüşkənəm. Buz üstündə sürüşməyi sevirəm. Qardan adamla oynamaq istəyirəm! Düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Suiti kimi əl çalırıq."
+   ],
+   [
+    "Qar yağır",
+    "Kağız qar səpirik."
+   ],
+   [
+    "Qardan adam",
+    "Dairələrə baxırıq."
+   ]
+  ],
+  "teacher": "suitini göstərir, kağız \"qar\" səpir.",
+  "child": "qarı tutmağa çalışır.",
+  "notes": "Müəllim: \"Bu həftə qardan adam çəkdik, yoğurduq. İndi kağızdan düzəldək!\""
+ },
+ "concept": {
+  "title": "Qardan adamın hissələri",
+  "sub": "Üç dairə və bəzəklər.",
+  "visual": [
+   [
+    "white_circle",
+    "Üç dairə"
+   ],
+   [
+    "carrot",
+    "Burun"
+   ],
+   [
+    "scarf",
+    "Şərf"
+   ],
+   [
+    "top_hat",
+    "Papaq"
+   ]
+  ],
+  "facts": [
+   "Dairələr böyükdən kiçiyə",
+   "Şərfi qayçı ilə kəsirik"
+  ],
+  "teacher": "hissələri fonda düzür.",
+  "child": "hissəni göstərir, adını deyir.",
+  "notes": "Əsas sözlər: DAİRƏ, ŞƏRF, DÜYMƏ, BURUN, CIR, KƏS.",
+  "corner": "snowman"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Ən böyük dairə harada?",
+    "white_circle"
+   ],
+   [
+    "Şərfi necə düzəldirik?",
+    "scissors"
+   ],
+   [
+    "Qar dənəsi necədir?",
+    "snowflake"
+   ],
+   [
+    "Kim qardan adam istəyir?",
+    "seal"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Aşağıda. 2) Zolağı kəsirik. 3) Ağ, kiçik, soyuq. 4) Suiti Sürüşkən."
+ },
+ "more": {
+  "title": "Necə yapışdırırıq?",
+  "sub": "Dairələr → şərf → qar.",
+  "cols": [
+   [
+    "white_circle",
+    "1. Dairələr",
+    "Böyük aşağıdan."
+   ],
+   [
+    "scissors",
+    "2. Şərf",
+    "Zolağı kəs."
+   ],
+   [
+    "snowflake",
+    "3. Qar",
+    "Ağ kağızı cır."
+   ]
+  ],
+  "teacher": "addım-addım düzəldir.",
+  "child": "\"kəs\", \"cır\", \"yapışdır\" deyir.",
+  "notes": "Kağızı cırmaq üçün iki barmaqla tutub \"çəkirik\"."
+ },
+ "life": {
+  "title": "Kim soyuqda yaşayır?",
+  "sub": "Qış heyvanları.",
+  "items": [
+   [
+    "seal",
+    "Suiti"
+   ],
+   [
+    "penguin",
+    "Pinqvin"
+   ],
+   [
+    "polar_bear",
+    "Ağ ayı"
+   ],
+   [
+    "snowman",
+    "Qardan adam"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir.",
+  "child": "adını deyir.",
+  "notes": "Xəzər suitisi bizim dənizdə yaşayır — qışda buz üstündə balası olur."
+ },
+ "task1": {
+  "title": "Şərf kəs",
+  "sub": "Zolaq — iki hissə.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı",
+    "Ucu aşağı."
+   ],
+   [
+    "colored_paper",
+    "Kəs",
+    "Bir dəfə."
+   ],
+   [
+    "scarf",
+    "Şərf oldu",
+    "İki hissə."
+   ]
+  ],
+  "teacher": "kəsməyi göstərir, əli yönəldir.",
+  "child": "zolağı ikiyə kəsir.",
+  "notes": "Bir hissə boyuna, biri aşağı sallanır."
+ },
+ "task2": {
+  "title": "Suitiyə qardan adam",
+  "sub": "Yapışdır və bəzə.",
+  "cards": [
+   [
+    "white_circle",
+    "Dairələr",
+    "Üst-üstə."
+   ],
+   [
+    "scarf",
+    "Şərf, burun",
+    "Yapışdır."
+   ],
+   [
+    "snowflake",
+    "Qar",
+    "Cır, səp."
+   ]
+  ],
+  "teacher": "materialları paylayır.",
+  "child": "qardan adamı yığır, qar dənələri yapışdırır.",
+  "notes": "Düymələri sayırıq: bir, iki, üç."
+ },
+ "game": {
+  "title": "Oyun: \"Qartopu\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "seal",
+   "snowman",
+   "snowflake",
+   "white_circle"
+  ],
+  "caption": "Ağ kağız topalar — \"qartopu\"",
+  "steps": [
+   [
+    "\"Qartopu düzəlt\"",
+    "Kağızı əzib top edirik."
+   ],
+   [
+    "\"At!\"",
+    "Səbətə atırıq."
+   ],
+   [
+    "\"Say!\"",
+    "Neçəsi düşdü?"
+   ]
+  ],
+  "rule": "topu üzə atmırıq, yalnız səbətə.",
+  "teacher": "səbəti qoyur, işarə verir.",
+  "child": "kağızı əzir, səbətə atır.",
+  "notes": "Səbət 1–1,5 m məsafədə olsun. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Üç dairə yapışdırdıq",
+    "white_circle"
+   ],
+   [
+    "Şərfi kəsdik",
+    "scissors",
+    "scarf"
+   ],
+   [
+    "Qarı cırdıq",
+    "snowflake"
+   ],
+   [
+    "Suiti sevindi",
+    "seal"
+   ]
+  ],
+  "question": "Sənin qardan adamının neçə düyməsi var?",
+  "teacher": "işləri sərgiyə asır.",
+  "child": "qardan adamını göstərir, düymələri sayır.",
+  "notes": "Üç işi (rəsm, gil, kağız) yan-yana qoyub müqayisə edin."
+ },
+ "final": {
+  "line1": "Kəs, yapışdır —",
+  "line2": "qardan adam!",
+  "chant": "\"Qar yağır, ağ-ağ, qardan adam şax-şax!\"",
+  "hero": "snowman",
+  "row": [
+   "seal",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Suiti Sürüşkən: \"İndi qardan adamla buzda oynayacağam!\""
+ }
+}

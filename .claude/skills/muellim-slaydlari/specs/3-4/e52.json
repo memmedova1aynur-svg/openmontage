@@ -1,0 +1,301 @@
+{
+ "n": 52,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Mən yolu ehtiyatla keçirəm\"",
+ "slug": "e52-men-yolu-ehtiyatla-kecirem-3-4-yas",
+ "cover": {
+  "line1": "Mən yolu",
+  "line2": "ehtiyatla keçirəm",
+  "size": 40,
+  "sub": "Canavar Tələskən yolda həmişə qaçır!",
+  "icons": [
+   "wolf",
+   "zebra_crossing",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "vertical_traffic_light",
+   "children_crossing",
+   "automobile",
+   "bus"
+  ],
+  "deco": "warning"
+ },
+ "plan": {
+  "icons": [
+   "wolf",
+   "light_bulb",
+   "zebra_crossing",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tələskənə kömək"
+   ],
+   [
+    "Dayan — bax — keç",
+    "Yol nişanları",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Doğru, yoxsa səhv?",
+    "Maşına minirik",
+    "Oyun: \"Səkidə gəzinti\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yolu keçmə qaydasını bilir: dayan, sola-sağa bax, böyüyün əlindən tut, piyada keçidindən keç; 2–3 yol nişanını tanıyır; maşında uşaq oturacağında oturmağı, kəməri bağlamağı bilir.",
+  "materials": "oyuncaq canavar, yerə ağ zolaqlar (\"zebra\"), yol nişanları şəkilləri (piyada keçidi, \"Diqqət, uşaqlar!\", dayanacaq), 2 sıra stul (\"maşın\"), ip (\"səki\"), yaşıl və qırmızı kartlar.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Dekabrda \"Yolu necə keçim?\" mövzusunu keçmişik — indi nişanlar və maşında qayda ilə möhkəmləndiririk. Oyunda yalnız yeriyirik."
+ },
+ "motivation": {
+  "title": "Tələskənə kömək",
+  "sub": "Canavar niyə yolda qaçır?",
+  "scene": [
+   "wolf",
+   "zebra_crossing",
+   "sparkles"
+  ],
+  "bubble": "Mən həmişə tələsirəm! Yolda da!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Tələskən: \"Salam, tez-tez!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Yolu qaçaraq keçirəm!\""
+   ],
+   [
+    "Öyrədirik",
+    "\"Belə olmaz! Gəl, öyrədək!\""
+   ]
+  ],
+  "teacher": "canavarı göstərir, onu \"zebra\"nın yanında qaçırır və dayandırır.",
+  "child": "salamlaşır, \"Olmaz!\" deyir, yolu necə keçdiyini danışır.",
+  "notes": "Müəllim: \"Tələskən həmişə tələsir. Yolda qaçmaq çox təhlükəlidir — maşın birdən dayana bilməz. Gəlin, ona yolu düz keçməyi öyrədək.\""
+ },
+ "concept": {
+  "title": "Dayan — bax — keç",
+  "sub": "Tələskən üçün üç söz.",
+  "visual": [
+   [
+    "raised_hand",
+    "Dayan"
+   ],
+   [
+    "eyes",
+    "Sola, sağa bax"
+   ],
+   [
+    "people_holding_hands",
+    "Böyüyün əlindən tut"
+   ],
+   [
+    "zebra_crossing",
+    "Keç"
+   ]
+  ],
+  "facts": [
+   "Yolu yalnız böyüklə keçirik",
+   "Piyada keçidindən və yaşıl işıqda keçirik"
+  ],
+  "teacher": "hər addımı göstərir: dayanır, başını sola-sağa çevirir, uşağın əlindən tutur.",
+  "child": "sözləri və hərəkətləri təkrar edir.",
+  "notes": "Əsas sözlər: PİYADA, SƏKİ, KEÇİD, DAYAN, BAX. Maşın sürətlə gəlir — o, birdən dayana bilməz. Ona görə əvvəl baxırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Yolda tələsirik?",
+    "wolf"
+   ],
+   [
+    "Yolu kiminlə keçirik?",
+    "people_holding_hands"
+   ],
+   [
+    "Hansı işıqda keçirik?",
+    "green_circle"
+   ],
+   [
+    "Yolu harada keçirik?",
+    "zebra_crossing"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir: \"Böyüklə keçirik.\"",
+  "notes": "Cavablar: 1) Yox, tələsmirik. 2) Böyüklə, əlindən tutub. 3) Yaşıl işıqda. 4) Piyada keçidində, \"zebra\"da."
+ },
+ "more": {
+  "title": "Yol nişanları",
+  "sub": "Nişan bizə nə deyir?",
+  "cols": [
+   [
+    "zebra_crossing",
+    "Piyada keçidi",
+    "Burada keçirik."
+   ],
+   [
+    "children_crossing",
+    "Diqqət, uşaqlar!",
+    "Sürücü yavaşıyır."
+   ],
+   [
+    "bus_stop",
+    "Dayanacaq",
+    "Avtobusu gözləyirik."
+   ]
+  ],
+  "teacher": "nişanı göstərir, mənasını bir cümlə ilə deyir.",
+  "child": "nişanı tapır, adını təkrar edir.",
+  "notes": "Nişanlar yolun kənarında dirəkdə olur. Evə gedəndə valideynlə nişan axtarın: \"Bu, piyada keçididir!\""
+ },
+ "life": {
+  "title": "Maşında da qayda var",
+  "sub": "Maşında da ehtiyatlı oluruq.",
+  "items": [
+   [
+    "seat",
+    "Uşaq oturacağında otururuq"
+   ],
+   [
+    "window",
+    "Pəncərədən əl çıxarmırıq"
+   ],
+   [
+    "driver",
+    "Sürücünü narahat etmirik"
+   ],
+   [
+    "oncoming_bus",
+    "Avtobusda tutacaqdan tuturuq"
+   ]
+  ],
+  "teacher": "şəkli göstərir, qaydanı sadə deyir.",
+  "child": "qaydanı təkrar edir.",
+  "notes": "Müəllim: \"Maşın birdən dayananda biz yıxılmayaq deyə oturacaqda otururuq, kəməri bağlayırıq.\""
+ },
+ "task1": {
+  "title": "Doğru, yoxsa səhv?",
+  "sub": "Tələskənə kömək et.",
+  "corner": "wolf",
+  "cards": [
+   [
+    "people_holding_hands",
+    "Əl-ələ keçir",
+    "Doğru — yaşıl kart."
+   ],
+   [
+    "person_running",
+    "Yolda qaçır",
+    "Səhv — qırmızı kart."
+   ],
+   [
+    "zebra_crossing",
+    "Keçiddən keçir",
+    "Doğru — yaşıl kart."
+   ]
+  ],
+  "teacher": "vəziyyəti danışır, uşaqlar kart qaldırır.",
+  "child": "yaşıl və ya qırmızı kart qaldırır, səbəbini deyir.",
+  "notes": "Hər uşaqda yaşıl və qırmızı kart var. Səhv vəziyyətdə müəllim soruşur: \"Necə etmək lazım idi?\" — uşaq düzgün variantı deyir."
+ },
+ "task2": {
+  "title": "Maşına minirik",
+  "sub": "Rollu oyun.",
+  "cards": [
+   [
+    "seat",
+    "Otururuq",
+    "Uşaq oturacağında."
+   ],
+   [
+    "check_mark_button",
+    "Kəməri bağlayırıq",
+    "\"Çıq!\""
+   ],
+   [
+    "door",
+    "Səki tərəfdən düşürük",
+    "Böyük qapını açır."
+   ]
+  ],
+  "teacher": "stullardan \"maşın\" qurur, sürücü olur, sərnişinlərə kömək edir.",
+  "child": "\"maşına\" minir, kəməri \"bağlayır\", düşəndə səkiyə çıxır.",
+  "notes": "3–4 uşaq bir dəfəyə \"minir\". Müəllim soruşur: \"Maşından hansı tərəfə düşürük? (səki tərəfə)\""
+ },
+ "game": {
+  "title": "Oyun: \"Səkidə gəzinti\"",
+  "sub": "Nişana bax! · 4 dəqiqə",
+  "scene": [
+   "people_holding_hands",
+   "zebra_crossing",
+   "bus_stop",
+   "wolf"
+  ],
+  "caption": "İp — səki, nişanlar — yolun kənarında",
+  "steps": [
+   [
+    "Cüt-cüt gəzirik",
+    "Əl-ələ, səki ilə."
+   ],
+   [
+    "Keçid nişanı",
+    "Dayan, bax, keç."
+   ],
+   [
+    "Dayanacaq nişanı",
+    "Dururuq, \"avtobusu\" gözləyirik."
+   ]
+  ],
+  "rule": "səkidən çıxmırıq, cütümüzün əlini buraxmırıq.",
+  "teacher": "nişanları göstərir, \"Tələskəni\" cütlərin arasında gəzdirir.",
+  "child": "nişana görə dayanır, baxır və ya gözləyir.",
+  "notes": "2–3 dəfə oynayın, nişanların yerini dəyişin. Sonda Tələskən deyir: \"Daha tələsmirəm!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dayan — bax — keç",
+    "raised_hand",
+    "eyes"
+   ],
+   [
+    "Yolu böyüklə keçirik",
+    "people_holding_hands"
+   ],
+   [
+    "Nişanlar: keçid, dayanacaq",
+    "zebra_crossing",
+    "bus_stop"
+   ],
+   [
+    "Maşında oturacaqda otururuq",
+    "seat"
+   ]
+  ],
+  "question": "Bu gün evə gedəndə yolu necə keçəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "qaydanı öz sözləri ilə deyir.",
+  "notes": "Refleksiya: \"Yolu harada keçirik? (keçiddən) Maşında harada otururuq? (uşaq oturacağında)\" Valideynlərə: yolda uşaqla \"Dayan, bax, keç\" deyin."
+ },
+ "final": {
+  "line1": "Yolda",
+  "line2": "tələsmirəm!",
+  "chant": "\"Dayan, bax, əlini ver — yaşıl yandı, indi keç!\"",
+  "hero": "wolf",
+  "row": [
+   "vertical_traffic_light",
+   "zebra_crossing",
+   "clapping_hands"
+  ],
+  "notes": "Tələskən deyir: \"İndi yolda tələsmirəm — dayanıram, baxıram, sonra keçirəm!\""
+ }
+}

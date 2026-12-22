@@ -1,0 +1,301 @@
+{
+ "n": 17,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Üç rəngin sehri",
+ "slug": "e17-uc-rengin-sehri-3-4-yas",
+ "cover": {
+  "line1": "Üç rəngin",
+  "line2": "sehri",
+  "size": 48,
+  "sub": "Tovuz Rəngin bayrağımızın rənglərini axtarır!",
+  "icons": [
+   "azerbaijan_flag",
+   "peacock",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "blue_square",
+   "red_square",
+   "green_square",
+   "crescent_moon"
+  ],
+  "deco": "star"
+ },
+ "plan": {
+  "icons": [
+   "peacock",
+   "light_bulb",
+   "azerbaijan_flag",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Tovuz Rəngin gəldi"
+   ],
+   [
+    "Bayrağımız",
+    "Bayrağı kim qoruyur?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Bayrağı yığ",
+    "Rənginə görə yığ",
+    "Oyun: \"Rəngini tap\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq Azərbaycan bayrağını tanıyır; bayrağın üç rəngini ardıcıllıqla deyir (yuxarıda mavi, ortada qırmızı, aşağıda yaşıl); ortadakı ay-ulduzu göstərir; 9 Noyabr — Bayraq günü haqqında sadə məlumat alır; Vətəni əsgərlərimizin qoruduğunu bilir; bayrağa hörmət etməyi öyrənir.",
+  "materials": "oyuncaq tovuz quşu (və ya şəkli), Azərbaycan bayrağı, üç rəngli kağız zolaq (mavi, qırmızı, yaşıl), ağ kağız ay-ulduz, mavi, qırmızı, yaşıl əşyalar, rəngli lentlər, Bayraq meydanının şəkli.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Bayrağa hörmətlə yanaşırıq: yerə qoymuruq, üstünə basmırıq, oyunda bayraq əvəzinə rəngli lentlərdən istifadə edirik. Bu həftə \"Bayraq\" rəsmi və gil işi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Tovuz Rəngin gəldi!",
+  "sub": "Onun lələkləri rəngbərəngdir.",
+  "scene": [
+   "peacock",
+   "azerbaijan_flag",
+   "sparkles"
+  ],
+  "bubble": "Ən gözəl üç rəng hansıdır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Rəngin: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Sirr",
+    "\"Bir sehrli üç rəng var.\""
+   ],
+   [
+    "Tapaq",
+    "\"O rənglər harada?\""
+   ]
+  ],
+  "teacher": "tovuzu göstərir, bayrağı yavaşca açır.",
+  "child": "salam verir, bayrağa baxır, rəngləri göstərir.",
+  "notes": "Müəllim: \"Rəngin çox rəng bilir, amma ən əziz üç rəngi axtarır. Bu rənglər bizim bayrağımızdadır!\""
+ },
+ "concept": {
+  "title": "Bayrağımız",
+  "sub": "Bayrağımız üç rənglidir.",
+  "visual": [
+   [
+    "blue_square",
+    "Mavi"
+   ],
+   [
+    "red_square",
+    "Qırmızı"
+   ],
+   [
+    "green_square",
+    "Yaşıl"
+   ],
+   [
+    "crescent_moon",
+    "Ay və ulduz"
+   ]
+  ],
+  "facts": [
+   "Mavi yuxarıda, qırmızı ortada, yaşıl aşağıda",
+   "Qırmızı zolaqda ağ ay və ulduz var"
+  ],
+  "teacher": "bayrağı göstərir, zolaqları barmaqla göstərib adlandırır.",
+  "child": "rəngləri ardıcıllıqla deyir, ay-ulduzu göstərir.",
+  "notes": "Əsas sözlər: BAYRAQ, ÜÇRƏNGLİ, AY, ULDUZ. 9 Noyabr — Dövlət Bayrağı Günüdür. Bayraq Vətənimizin rəmzidir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "peacock"
+   ],
+   [
+    "Bayrağımız neçə rənglidir?",
+    "azerbaijan_flag"
+   ],
+   [
+    "Ən yuxarıda hansı rəng var?",
+    "blue_square"
+   ],
+   [
+    "Qırmızı zolaqda nə var?",
+    "crescent_moon"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Tovuz Rəngin. 2) Üç rəngli. 3) Mavi. 4) Ağ ay və ulduz."
+ },
+ "more": {
+  "title": "Bayrağı kim qoruyur?",
+  "sub": "Ordumuz Vətəni qoruyur.",
+  "cols": [
+   [
+    "military_helmet",
+    "Əsgərlər",
+    "Vətəni qoruyur."
+   ],
+   [
+    "azerbaijan_flag",
+    "Bayraq",
+    "Hündürdə dalğalanır."
+   ],
+   [
+    "classical_building",
+    "Bayraq meydanı",
+    "Bakıda, dənizin yanında."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Əsgərlərimiz igiddir, Vətənimizi qoruyur.\"",
+  "child": "\"əsgər\", \"bayraq\" deyir, əsgər kimi düz dayanır.",
+  "notes": "Söz + jest: əsgər — düz dayanıb əli gicgaha qoyuruq. Müəllim: \"Bayraq qaldırılanda ayağa qalxırıq.\""
+ },
+ "life": {
+  "title": "Üç rəng hər yerdə",
+  "sub": "Ətrafımızda bu rənglər var.",
+  "items": [
+   [
+    "water_wave",
+    "Mavi dəniz"
+   ],
+   [
+    "red_apple",
+    "Qırmızı alma"
+   ],
+   [
+    "deciduous_tree",
+    "Yaşıl ağac"
+   ],
+   [
+    "blue_book",
+    "Mavi kitab"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dəniz mavidir — bayrağımızdakı kimi.\"",
+  "child": "əşyanın rəngini deyir, bayraqdakı zolağı göstərir.",
+  "notes": "Uşaq qrupda mavi, qırmızı, yaşıl əşya tapıb göstərir: \"Mənim köynəyim mavidir.\""
+ },
+ "task1": {
+  "title": "Bayrağı yığ",
+  "sub": "Zolaqları yerinə qoy!",
+  "corner": "peacock",
+  "cards": [
+   [
+    "blue_square",
+    "Mavi",
+    "Yuxarıya."
+   ],
+   [
+    "red_square",
+    "Qırmızı",
+    "Ortaya."
+   ],
+   [
+    "green_square",
+    "Yaşıl",
+    "Aşağıya."
+   ]
+  ],
+  "teacher": "kağız zolaqları qarışıq verir, nümunə bayrağı göstərir.",
+  "child": "zolaqları ardıcıl qoyur, ortaya ay-ulduz qoyur.",
+  "notes": "Uşaqlar 2 nəfər birlikdə işləyir. Səhv olanda nümunəyə baxırıq: \"Yuxarıda hansı rəng var?\""
+ },
+ "task2": {
+  "title": "Rənginə görə yığ",
+  "sub": "Üç səbət — üç rəng.",
+  "cards": [
+   [
+    "blue_square",
+    "Mavi səbət",
+    "Mavi əşyalar."
+   ],
+   [
+    "red_square",
+    "Qırmızı səbət",
+    "Qırmızı əşyalar."
+   ],
+   [
+    "green_square",
+    "Yaşıl səbət",
+    "Yaşıl əşyalar."
+   ]
+  ],
+  "teacher": "üç rəngli səbət qoyur, qarışıq oyuncaqları paylayır.",
+  "child": "əşyanı rənginə görə səbətə qoyur, deyir.",
+  "notes": "Uşaq deyir: \"Qırmızı kub qırmızı səbətə.\" Sonda sayırıq: \"Mavi səbətdə neçə əşya var?\" (1–3)."
+ },
+ "game": {
+  "title": "Oyun: \"Rəngini tap\"",
+  "sub": "Rəngə qaç! · 3–4 dəqiqə",
+  "scene": [
+   "peacock",
+   "blue_square",
+   "red_square",
+   "green_square"
+  ],
+  "caption": "Uşaqlarda rəngli lentlər, küncdə rəngli kartlar",
+  "steps": [
+   [
+    "Lent götür",
+    "Mavi, qırmızı və ya yaşıl."
+   ],
+   [
+    "Gəzirik",
+    "Musiqi ilə gəzirik."
+   ],
+   [
+    "\"Rəngini tap!\"",
+    "Öz rənginin yanına gəlirik."
+   ]
+  ],
+  "rule": "qaçanda bir-birimizə dəymirik, yerimizi sakit tuturuq.",
+  "teacher": "musiqini dayandırır, rəng qruplarını yoxlayır.",
+  "child": "öz rənginə gəlir, rəngin adını deyir.",
+  "notes": "Sonda üç qrup yan-yana düzülür: yuxarıda mavi, ortada qırmızı, aşağıda yaşıl — \"canlı bayraq\". Oyunu 3 dəfə, lentləri dəyişərək oynayın."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Bayrağımız üç rənglidir",
+    "azerbaijan_flag"
+   ],
+   [
+    "Mavi, qırmızı, yaşıl",
+    "blue_square",
+    "green_square"
+   ],
+   [
+    "Ortada ay və ulduz",
+    "crescent_moon",
+    "star"
+   ],
+   [
+    "Əsgərlər Vətəni qoruyur",
+    "military_helmet"
+   ]
+  ],
+  "question": "Bayrağımızı harada görmüsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Bayrağımızın rəngləri hansılardır? Yuxarıda hansı rəng var? Vətəni kim qoruyur?\" Gəzintidə valideynlə bayrağı tapmağı tapşırın."
+ },
+ "final": {
+  "line1": "Üç rəngli",
+  "line2": "bayrağım!",
+  "chant": "\"Mavi, qırmızı, yaşıl — ay-ulduzlu bayrağım, sənə hörmət edirəm!\"",
+  "hero": "peacock",
+  "row": [
+   "azerbaijan_flag",
+   "star",
+   "clapping_hands"
+  ],
+  "notes": "Rəngin sevinir: \"Ən gözəl üç rəngi tapdıq!\" Hər uşaq kiçik kağız bayraq boyayır."
+ }
+}

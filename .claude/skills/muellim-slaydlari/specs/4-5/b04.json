@@ -1,0 +1,301 @@
+{
+ "n": 4,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Şəhidlər\" şeiri (D.Musayeva)",
+ "slug": "b04-sehidler-musayeva-seir-4-5-yas",
+ "cover": {
+  "line1": "\"Şəhidlər\"",
+  "line2": "şeiri",
+  "size": 42,
+  "sub": "D.Musayeva · Göyərçin Ağca ilə hörmətlə dinləyirik",
+  "icons": [
+   "dove",
+   "azerbaijan_flag_45",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carnation",
+   "red_heart",
+   "open_book",
+   "folded_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "dove",
+   "open_book",
+   "carnation",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Göyərçin Ağca gəlir"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Şəhid kimdir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qərənfil qoyaq",
+    "Hörmət sözləri",
+    "Oyun: \"Sülh göyərçini\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri sakit dinləyir; şəhidlərin Vətən üçün canını verən insanlar olduğunu sadə sözlə deyir; onlara hörmət əlamətlərini (qərənfil, sükut, bayraq) tanıyır.",
+  "materials": "D.Musayevanın \"Şəhidlər\" şeiri olan kitab, oyuncaq göyərçin, Azərbaycan bayrağı, kağız qərənfillər, ağ və qırmızı kağız, yanmayan oyuncaq şam.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan oxuyun; burada mətn verilmir. Mövzunu sakit, hörmətlə və sadə sözlərlə izah edin; təfərrüata girməyin. Sözlük işi: şəhid, Vətən, hörmət. Həftənin teması: \"Milli qəhrəmanlarımız\", \"27 Sentyabr Anım Günü\". Şam yalnız oyuncaqdır, yanan od yoxdur."
+ },
+ "motivation": {
+  "title": "Göyərçin Ağca gəlib",
+  "sub": "Sakit və kədərli.",
+  "scene": [
+   "dove",
+   "carnation",
+   "sparkles"
+  ],
+  "bubble": "Bu gün sakit olaq.",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Ağca!\""
+   ],
+   [
+    "Göyərçin danışır",
+    "\"Bu gün xatirə günüdür.\""
+   ],
+   [
+    "Hazırlaşırıq",
+    "\"Gəlin, şeiri sakit dinləyək.\""
+   ]
+  ],
+  "teacher": "oyuncaq göyərçini sakit səslə təqdim edir.",
+  "child": "göyərçini salamlayır, səssiz oturur.",
+  "notes": "Müəllim (yumşaq səslə): \"Bəzi insanlar Vətənimiz üçün canını verib. Biz onları unutmuruq və hörmətlə anırıq. Gəlin, onlar haqqında şeiri dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Şəhidlər\"",
+  "sub": "D.Musayeva. Sakit dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "carnation",
+    "Qərənfil"
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq"
+   ],
+   [
+    "red_heart",
+    "Xatirə"
+   ]
+  ],
+  "facts": [
+   "Şəhidlər Vətən üçün canını verənlərdir",
+   "Biz onları hörmətlə xatırlayırıq"
+  ],
+  "teacher": "şeiri kitabdan sakit və ifadəli oxuyur.",
+  "child": "səssiz dinləyir, qərənfil şəklini göstərir.",
+  "notes": "Şeiri 1 dəfə dinlədin, sonra şəkillərə baxın. Uşaqların hisslərinə hörmətlə yanaşın. Müəllim: \"Şeir kimlər haqqındadır? Biz onlara nə deyirik?\" Əzbərləmək tələb olunmur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeir kimlər haqqındadır?",
+    "open_book"
+   ],
+   [
+    "Şəhidlər nə üçün canını verib?",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Onlara hansı gül qoyuruq?",
+    "carnation"
+   ],
+   [
+    "Biz onlara nə deyirik?",
+    "folded_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı sakit təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Şəhidlər haqqında. 2) Vətən üçün. 3) Qərənfil. 4) Hörmət edirik, unutmuruq. Cavabı tam cümlə ilə təkrar edin: \"Biz şəhidləri unutmuruq.\""
+ },
+ "more": {
+  "title": "Hörmət əlamətləri",
+  "sub": "Biz necə xatırlayırıq?",
+  "cols": [
+   [
+    "carnation",
+    "Qərənfil",
+    "Qırmızı gül, hörmət gülüdür."
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq",
+    "Vətənin rəmzidir."
+   ],
+   [
+    "candle",
+    "Sükut",
+    "Bir az susub düşünürük."
+   ]
+  ],
+  "teacher": "hər əlaməti göstərir, səsini alçaldır.",
+  "child": "\"qərənfil\", \"bayraq\", \"sükut\" deyir.",
+  "notes": "Sözlük işi: şəhid — Vətən uğrunda həyatını verən insan; hörmət — hörmətlə, sakit davranmaq. Söz + jest: sükut — barmaq dodaqda. Şam yalnız şəkil/oyuncaqdır, yandırmırıq."
+ },
+ "life": {
+  "title": "Vətən bizim üçündür",
+  "sub": "Biz nə edə bilərik?",
+  "items": [
+   [
+    "azerbaijan_flag_45",
+    "Bayrağa hörmət"
+   ],
+   [
+    "books",
+    "Yaxşı oxumaq"
+   ],
+   [
+    "seedling",
+    "Ağac əkmək"
+   ],
+   [
+    "red_heart",
+    "Vətəni sevmək"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Biz Vətəni sevirik.\"",
+  "child": "şəkli adlandırır: \"Mən yaxşı oxuyuram.\"",
+  "notes": "Həftənin teması: \"Milli qəhrəmanlarımız\", \"27 Sentyabr — Anım Günü\". Tərbiyəvi an: bayraq qarşısında sakit dururuq, bayrağı yerə salmırıq."
+ },
+ "task1": {
+  "title": "Qərənfil qoyaq",
+  "sub": "Hörmət əlaməti.",
+  "corner": "carnation",
+  "cards": [
+   [
+    "colored_paper",
+    "Kağız",
+    "Qırmızı kağız seçirik."
+   ],
+   [
+    "carnation",
+    "Qərənfil",
+    "Kağızdan gül düzəldirik."
+   ],
+   [
+    "azerbaijan_flag_45",
+    "Bayraq yanı",
+    "Gülü yanına qoyuruq."
+   ]
+  ],
+  "teacher": "qırmızı kağız qərənfili göstərir və bayraq yanına qoyur.",
+  "child": "qərənfili sakit qoyur: \"Hörmət edirəm.\"",
+  "notes": "Hər uşaq hazır kağız qərənfili götürüb bayraq yanında lövhəyə qoyur və \"Unutmuruq\" deyir. Sakit musiqi və ya sükut; səs yüksəltmirik."
+ },
+ "task2": {
+  "title": "Hörmət sözləri",
+  "sub": "Nə deyirik?",
+  "corner": "folded_hands",
+  "cards": [
+   [
+    "folded_hands",
+    "Sağ olun",
+    "Vətən üçün sağ olun."
+   ],
+   [
+    "red_heart",
+    "Unutmuruq",
+    "Sizi unutmuruq."
+   ],
+   [
+    "dove",
+    "Sülh olsun",
+    "Hər yerdə sülh olsun."
+   ]
+  ],
+  "teacher": "hər kartı oxuyur, uşaqlarla bir-bir təkrar edir.",
+  "child": "bir cümləni sakit səslə təkrar edir.",
+  "notes": "Uşaq cümləni təkrar edərkən əlini ürəyinə qoya bilər. Heç kimi məcbur etməyin; susmaq istəyən uşağa icazə verin."
+ },
+ "game": {
+  "title": "Oyun: \"Sülh göyərçini\"",
+  "sub": "Sakit hərəkət oyunu · 4–5 dəqiqə",
+  "scene": [
+   "dove",
+   "azerbaijan_flag_45",
+   "carnation",
+   "sun_with_face"
+  ],
+  "caption": "Uşaqlar — göyərçinlər",
+  "steps": [
+   [
+    "\"Göyərçin uçur!\"",
+    "Qollar yumşaq, yavaş gəzirik."
+   ],
+   [
+    "\"Dayan!\"",
+    "Dayanıb səssiz dururuq."
+   ],
+   [
+    "\"Yerə qon!\"",
+    "Çömbəlib sakit oturub nəfəs alırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, sakit hərəkət edirik.",
+  "teacher": "yumşaq səslə komanda verir.",
+  "child": "yavaş hərəkət edir, dayanır, nəfəs alır.",
+  "notes": "Nəfəs: burundan 3 saniyə al, ağızdan yavaş ver. 3 dəfə təkrarlayın. Oyun diqqətlə, sakit əhval ilə keçsin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Şəhidlər\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Şəhidlər Vətən üçün canını verib",
+    "azerbaijan_flag_45"
+   ],
+   [
+    "Qərənfillə hörmət göstəririk",
+    "carnation",
+    "red_heart"
+   ],
+   [
+    "Sakit və hörmətlə dayanırıq",
+    "dove"
+   ]
+  ],
+  "question": "Şəhidlərə necə hörmət edirik?",
+  "teacher": "hər fikri sakit göstərir.",
+  "child": "təkrar edir, qərənfili göstərir.",
+  "notes": "Refleksiya: \"Bu gün nə öyrəndin?\" Valideynlərə: uşaqla Vətən sevgisi haqqında sakit söhbət etsinlər, bayraq və qərənfilin mənasını izah etsinlər."
+ },
+ "final": {
+  "line1": "Unutmuruq,",
+  "line2": "sevirik!",
+  "chant": "\"Qərənfil verirəm, Vətəni sevirəm!\"",
+  "hero": "dove",
+  "row": [
+   "carnation",
+   "azerbaijan_flag_45",
+   "red_heart"
+  ],
+  "notes": "Ağca uşaqlara təşəkkür edir: \"Hörmətli və sakit oldunuz. Sağ olun!\""
+ }
+}

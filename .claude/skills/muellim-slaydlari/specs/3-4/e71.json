@@ -1,0 +1,300 @@
+{
+ "n": 71,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Ətraf mühiti qoruyaq\"",
+ "slug": "e71-etraf-muhiti-qoruyaq-3-4-yas",
+ "cover": {
+  "line1": "Ətraf mühiti",
+  "line2": "qoruyaq",
+  "size": 44,
+  "sub": "Təbiət qəhrəmanı Yaşılca köməyə çağırır!",
+  "icons": [
+   "woman_superhero",
+   "wastebasket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "seedling",
+   "plastic_bottle",
+   "page_facing_up",
+   "deciduous_tree"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "woman_superhero",
+   "light_bulb",
+   "wastebasket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Yaşılcanın çağırışı"
+   ],
+   [
+    "Ətraf mühit nədir?",
+    "Zibil harada olmalıdır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Zibili çeşidlə",
+    "İkinci həyat",
+    "Oyun: \"Parkı təmizləyək\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ətraf mühitin (ağac, su, park, gül) hamımızın evi olduğunu bilir; zibili qutuya atmağı, kağızı və plastiki ayrı yığmağı öyrənir; köhnə əşyanın yenidən işlənə biləcəyini bilir; təbiəti qorumaq üçün sadə işləri adlandırır.",
+  "materials": "superqəhrəman oyuncağı, park şəkli (zibilli və təmiz), üç qutu (kağız, plastik, qalan zibil), kağız topalar, təmiz plastik butulkalar, karton qutu, hazır nümunələr (butulkadan dibçək, qutudan quş evi), uşaq əlcəkləri.",
+  "notes": "Motivasiya 2 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Əsl zibilə əllə toxunmuruq — oyunda təmiz kağız topalar işlədilir, çöldə əlcəklə və böyüklə. Sonda əllər yuyulur. Bu həftə \"Qarağacın kölgəsi\" hekayəsini oxuyuruq."
+ },
+ "motivation": {
+  "title": "Yaşılcanın çağırışı",
+  "sub": "Parkı zibil basıb!",
+  "scene": [
+   "woman_superhero",
+   "wastebasket",
+   "wilted_flower"
+  ],
+  "bubble": "Təbiəti qorumağa kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Yaşılca: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Şəklə baxırıq",
+    "Parkda kağız, butulka var."
+   ],
+   [
+    "Kömək edirik",
+    "\"Gəlin, parkı təmizləyək!\""
+   ]
+  ],
+  "teacher": "superqəhrəman oyuncağını göstərir, zibilli park şəklini açır.",
+  "child": "şəklə baxır, zibili tapıb göstərir.",
+  "notes": "Müəllim: \"Yaşılca təbiəti qoruyur. Kimsə parkda zibil atıb, gül soluxub. Tək başına çatdıra bilmir. Gəlin, Yaşılcaya kömək edək — biz də təbiət qəhrəmanı olaq!\""
+ },
+ "concept": {
+  "title": "Ətraf mühit nədir?",
+  "sub": "Ətrafımızda olan hər şey.",
+  "visual": [
+   [
+    "deciduous_tree",
+    "Ağaclar"
+   ],
+   [
+    "water_wave",
+    "Çay, dəniz"
+   ],
+   [
+    "blossom",
+    "Güllər"
+   ],
+   [
+    "national_park",
+    "Park"
+   ]
+  ],
+  "facts": [
+   "Ətraf mühit hamımızın evidir",
+   "Təmiz olanda hamıya yaxşıdır"
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunların hamısı ətraf mühitdir.\"",
+  "child": "sözü təkrar edir, şəkli göstərir.",
+  "notes": "Əsas sözlər: ƏTRAF MÜHİT, TƏMİZ, ÇİRKLİ, ZİBİL, QORUMAQ. Müqayisə: zibilli park — təmiz park. \"Hansında oynamaq istəyirsən?\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Parkda nə var idi?",
+    "woman_superhero"
+   ],
+   [
+    "Zibili hara atırıq?",
+    "wastebasket"
+   ],
+   [
+    "Plastik butulkanı hara atırıq?",
+    "plastic_bottle"
+   ],
+   [
+    "Gülü qoparmaq olar?",
+    "blossom"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümlə ilə təkrar edir.",
+  "child": "2–5 sözlə cavab verir: \"Zibil qutusuna atırıq.\"",
+  "notes": "Cavablar: 1) Zibil. 2) Zibil qutusuna. 3) Plastik qutusuna. 4) Yox, gülə baxırıq, iyləyirik."
+ },
+ "more": {
+  "title": "Zibil harada olmalıdır?",
+  "sub": "Yalnız qutuda!",
+  "cols": [
+   [
+    "wastebasket",
+    "Qutuya at",
+    "Yerə atmırıq."
+   ],
+   [
+    "backpack",
+    "Özünlə apar",
+    "Qutu yoxdursa."
+   ],
+   [
+    "soap",
+    "Əlini yu",
+    "Sonra mütləq."
+   ]
+  ],
+  "teacher": "kağız topanı qutuya atır: \"Zibil öz evinə getdi!\"",
+  "child": "növbə ilə kağız topanı qutuya atır.",
+  "notes": "Gəzintidə qutu tapmasaq, konfet kağızını çantaya qoyub evə aparırıq. Yerə zibil atan heyvanlara, quşlara ziyan vurur."
+ },
+ "life": {
+  "title": "Biz necə qoruyuruq?",
+  "sub": "Kiçik işlər — böyük kömək.",
+  "items": [
+   [
+    "light_bulb",
+    "İşığı söndürürük"
+   ],
+   [
+    "bicycle",
+    "Velosiped sürürük"
+   ],
+   [
+    "shopping_bags",
+    "Parça çanta götürürük"
+   ],
+   [
+    "page_facing_up",
+    "Kağızın iki üzünü işlədirik"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Otaqdan çıxanda işığı nə edirik?\"",
+  "child": "cavab verir, bir qaydanı seçib deyir.",
+  "notes": "Velosiped havanı çirkləndirmir. Parça çantanı çox dəfə işlətmək olar. Hekayəni xatırlayırıq: qarağac insanlara kölgə verirdi — biz də ağacları qoruyuruq."
+ },
+ "task1": {
+  "title": "Zibili çeşidlə",
+  "sub": "Hər zibilin öz qutusu.",
+  "corner": "woman_superhero",
+  "cards": [
+   [
+    "page_facing_up",
+    "Kağız",
+    "Kağız qutusuna."
+   ],
+   [
+    "plastic_bottle",
+    "Plastik butulka",
+    "Plastik qutusuna."
+   ],
+   [
+    "wastebasket",
+    "Qalan zibil",
+    "Adi qutuya."
+   ]
+  ],
+  "teacher": "üç qutunu qoyur, \"zibili\" növbə ilə göstərir: \"Bu hara?\"",
+  "child": "zibili adlandırır, uyğun qutuya atır.",
+  "notes": "Butulkalar təmiz, boşdur. Müəllim: \"Kağızdan yenə kağız düzəldirlər. Ona görə ayrı yığırıq.\" Sonra əllər yuyulur."
+ },
+ "task2": {
+  "title": "İkinci həyat",
+  "sub": "Köhnə əşya yenə lazımdır.",
+  "cards": [
+   [
+    "package",
+    "Karton qutu",
+    "Quş evi olur."
+   ],
+   [
+    "plastic_bottle",
+    "Butulka",
+    "Dibçək olur."
+   ],
+   [
+    "jar",
+    "Banka",
+    "Karandaş qabı olur."
+   ]
+  ],
+  "teacher": "hazır nümunələri göstərir: \"Bu butulka idi — indi nədir?\"",
+  "child": "nümunəyə baxır, nə olduğunu deyir, öz fikrini əlavə edir.",
+  "notes": "Bankanı yalnız müəllim tutur — şüşədir. Uşaqlar qutu və butulka ilə işləyir. Hər uşaq bir fikir deyir: \"Qutudan maşın olar!\""
+ },
+ "game": {
+  "title": "Oyun: \"Parkı təmizləyək\"",
+  "sub": "Zibil öz evinə! · 4 dəqiqə",
+  "scene": [
+   "woman_superhero",
+   "wastebasket",
+   "national_park",
+   "gloves"
+  ],
+  "caption": "Xalçada kağız topalar — \"zibil\"",
+  "steps": [
+   [
+    "Əlcək tax",
+    "\"Təmizlik dəstəsi\" hazırdır."
+   ],
+   [
+    "Yığ",
+    "Bir-bir kağız topaları götür."
+   ],
+   [
+    "Qutuya at",
+    "\"Park təmiz oldu!\""
+   ]
+  ],
+  "rule": "bir topa götürüb qutuya gedirik, tələsmirik, itələşmirik.",
+  "teacher": "kağız topaları xalçaya səpir, \"Başla!\" deyir, sonra sayır.",
+  "child": "topaları yığır, qutuya atır.",
+  "notes": "Sonda müəllim təmiz park şəklini açır — Yaşılca sevinir. Topalar təmiz kağızdandır. Oyundan sonra əllər yuyulur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Ətraf mühit — hamımızın evi",
+    "deciduous_tree"
+   ],
+   [
+    "Zibili qutuya atırıq",
+    "wastebasket"
+   ],
+   [
+    "Zibili çeşidləyirik",
+    "plastic_bottle",
+    "page_facing_up"
+   ],
+   [
+    "Köhnə əşyaya ikinci həyat",
+    "package"
+   ]
+  ],
+  "question": "Sən təbiətə necə kömək edəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "bir işi deyir: \"Zibili yerə atmayacağam.\"",
+  "notes": "Refleksiya: \"Zibili hara atırıq? (qutuya) Butulkadan nə düzəltmək olar? (dibçək)\" Valideynlərə: evdə kağızı, plastiki ayrı yığın."
+ },
+ "final": {
+  "line1": "Təmiz park —",
+  "line2": "şən uşaq!",
+  "chant": "\"Zibil — qutuya, kağız — ayrı, işıq — sönsün, təbiət — salamat!\"",
+  "hero": "woman_superhero",
+  "row": [
+   "seedling",
+   "plastic_bottle",
+   "clapping_hands"
+  ],
+  "notes": "Yaşılca uşaqlara \"Təbiət dostu\" nişanı verir: \"İndi parkım tərtəmizdir!\""
+ }
+}

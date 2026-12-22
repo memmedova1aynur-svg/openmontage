@@ -1,0 +1,305 @@
+{
+ "n": 4,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Az–çox, yuxarı–aşağı anlayışları",
+ "slug": "r04-az-cox-yuxari-asagi-4-5-yas",
+ "cover": {
+  "line1": "Az – çox,",
+  "line2": "yuxarı – aşağı",
+  "size": 42,
+  "sub": "Sərçə Çik dən axtarır!",
+  "icons": [
+   "sparrow",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "carnation",
+   "wheat_ears",
+   "up_arrow",
+   "down_arrow"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "sparrow",
+   "light_bulb",
+   "deciduous_tree",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Sərçə Çik gəlir"
+   ],
+   [
+    "Az nədir?",
+    "Çox nədir?",
+    "Yuxarı, aşağı"
+   ],
+   [
+    "Az–çox seç",
+    "Yuxarı–aşağı qoy",
+    "Oyun: \"Budaqda və yerdə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki qrupu miqdarına görə müqayisə edir (az, çox); əşyanın yerini \"yuxarıda\", \"aşağıda\" deyir; \"Sərçə budaqda, yuxarıdadır\" kimi 3–5 sözlük cümlə qurur.",
+  "materials": "oyuncaq sərçə, 2 boşqab, 2 və 5 ədəd dən (iri lobya), ağac şəkli və ya budaq, qərənfil (1 və 5 ədəd), \"yuxarı\", \"aşağı\" oxları.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Müqayisədə əşyaları cüt-cüt düzürük: hər dənin qarşısına bir dən. Artığı qalan qrup çoxdur. Təhlükəsizlik: dənləri ağıza almırıq, ağaca dırmaşmırıq, oyunda itələmirik."
+ },
+ "motivation": {
+  "title": "Sərçə Çik dən axtarır",
+  "sub": "Yuxarıda və aşağıda.",
+  "scene": [
+   "sparrow",
+   "deciduous_tree",
+   "wheat_ears"
+  ],
+  "bubble": "Çik-çik! Mənə dən lazımdır!",
+  "steps": [
+   [
+    "Qulaq asırıq",
+    "\"Çik-çik!\" — kim gəlir?"
+   ],
+   [
+    "Baxırıq",
+    "Yuxarıda budaq, aşağıda yer."
+   ],
+   [
+    "Köməyə gedirik",
+    "Dənləri tapıb gətiririk."
+   ]
+  ],
+  "teacher": "sərçəni budağın yanında göstərir, \"çik-çik\" deyir.",
+  "child": "qulaq asır, yuxarı və aşağı baxır.",
+  "notes": "Müəllim: \"Sərçə Çik ağacın budağında oturub. Aşağıda, yerdə dən var. O, hansı boşqabda daha çox dən olduğunu axtarır.\""
+ },
+ "concept": {
+  "title": "Az, çox, yuxarı, aşağı",
+  "sub": "Fərqi görək.",
+  "corner": "sparrow",
+  "visual": [
+   [
+    "carnation",
+    "Az gül"
+   ],
+   [
+    "wheat_ears",
+    "Çox dən"
+   ],
+   [
+    "up_arrow",
+    "Yuxarı"
+   ],
+   [
+    "down_arrow",
+    "Aşağı"
+   ]
+  ],
+  "facts": [
+   "Çox — daha artıq",
+   "Az — daha kiçik say"
+  ],
+  "teacher": "iki boşqabı yanaşı qoyub cüt-cüt düzür.",
+  "child": "göstərir: \"Burada çoxdur, burada azdır.\"",
+  "notes": "Əsas sözlər: AZ, ÇOX, YUXARI, AŞAĞI. Real misal: bir boşqabda 2 dən, digərində 5 dən. Cüt-cüt düzəndə 3 dən artıq qalır — o boşqab çoxdur. Jest: yuxarı — əl yuxarı; aşağı — əl aşağı."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hansı boşqabda dən azdır?",
+    "wheat_ears"
+   ],
+   [
+    "Hansı boşqabda dən çoxdur?",
+    "wheat_ears"
+   ],
+   [
+    "Sərçə yuxarıdadır, yoxsa aşağıda?",
+    "sparrow"
+   ],
+   [
+    "Dən harada yatır?",
+    "down_arrow"
+   ]
+  ],
+  "teacher": "iki boşqabı göstərib soruşur.",
+  "child": "göstərir, qısa cavab verir.",
+  "notes": "Cavablar real əşyaya görədir: 1) İki dənli boşqabda. 2) Beş dənli boşqabda. 3) Budaqda, yuxarıda. 4) Aşağıda, yerdə."
+ },
+ "more": {
+  "title": "Qərənfillər",
+  "sub": "Bir qrupda az, o birində çox.",
+  "cols": [
+   [
+    "carnation",
+    "Az qərənfil",
+    "Bir gül."
+   ],
+   [
+    "carnation",
+    "Çox qərənfil",
+    "Bir buket gül."
+   ],
+   [
+    "up_arrow",
+    "Yuxarı",
+    "Vaza rəfdədir."
+   ]
+  ],
+  "teacher": "bir və beş qərənfili göstərir.",
+  "child": "göstərir: \"Az\", \"çox\".",
+  "notes": "Qərənfil xatirəyə hörmət gülüdür. Müəllim sadə deyir: \"Gülləri ehtiyatla tuturuq, qoparmırıq.\" Real: 1 gül və 5 gül. Cavablar: bir gül — az, beş gül — çox."
+ },
+ "life": {
+  "title": "Qrupda yuxarı, aşağı",
+  "sub": "Yerini deyək.",
+  "items": [
+   [
+    "birdhouse",
+    "Quş evi"
+   ],
+   [
+    "books",
+    "Kitablar"
+   ],
+   [
+    "rug",
+    "Xalça"
+   ],
+   [
+    "potted_plant",
+    "Gül"
+   ]
+  ],
+  "teacher": "qrupda göstərir: \"Bu yuxarıdadır, yoxsa aşağıda?\"",
+  "child": "tapır, \"yuxarıda\", \"aşağıda\" deyir.",
+  "notes": "Cavablar qrupa görədir: məsələn, lampa yuxarıda, xalça aşağıda, kitablar rəfdə, gül pəncərədə. Uşaq özü misal desin."
+ },
+ "task1": {
+  "title": "Az–çox seç",
+  "sub": "Hansı boşqabda çoxdur?",
+  "corner": "sparrow",
+  "cards": [
+   [
+    "wheat_ears",
+    "Dən boşqabı",
+    "Az, yoxsa çox?"
+   ],
+   [
+    "carnation",
+    "Qərənfillər",
+    "Az, yoxsa çox?"
+   ],
+   [
+    "red_apple",
+    "Almalar",
+    "Özün seç, söylə."
+   ]
+  ],
+  "teacher": "iki qrupu göstərir, cüt-cüt düzməyi göstərir.",
+  "child": "cüt-cüt düzür, \"çox\" və \"az\" deyir.",
+  "notes": "Real qruplar: dən 2 və 5; qərənfil 1 və 4; alma 3 və 5. Çox olanlar: 5 dənli, 4 qərənfilli və 5 almalı qrup. Uşaq cüt düzəndə artığı göstərir."
+ },
+ "task2": {
+  "title": "Yuxarı–aşağı qoy",
+  "sub": "Əşyanı yerinə qoy.",
+  "corner": "deciduous_tree",
+  "cards": [
+   [
+    "birdhouse",
+    "Quş evi",
+    "Yuxarıda."
+   ],
+   [
+    "nest_with_eggs",
+    "Yuva",
+    "Budaqda, yuxarıda."
+   ],
+   [
+    "wheat_ears",
+    "Dən",
+    "Aşağıda, yerdə."
+   ]
+  ],
+  "teacher": "tapşırıq verir: \"Sərçəni yuxarı qoy.\"",
+  "child": "oyuncağı qoyur, deyir: \"Yuxarıda.\"",
+  "notes": "Uşaq oyuncaq sərçəni stolun üstünə (yuxarı) və yerə (aşağı) qoyur. Səhv olanda: \"Əlini yuxarı apar, bax, budağın yanındadır.\""
+ },
+ "game": {
+  "title": "Oyun: \"Budaqda və yerdə\"",
+  "sub": "Hərəkətli oyun · 4 dəqiqə",
+  "scene": [
+   "sparrow",
+   "deciduous_tree",
+   "wheat_ears",
+   "child"
+  ],
+  "caption": "Uşaqlar — sərçələr",
+  "steps": [
+   [
+    "Sərçələr budaqda",
+    "Ayaq ucunda dayanırıq."
+   ],
+   [
+    "\"Aşağı!\"",
+    "Çömbəlib dən yeyirik."
+   ],
+   [
+    "\"Yuxarı!\"",
+    "Qalxıb qanad çalırıq."
+   ]
+  ],
+  "rule": "yavaş çömbəlirik, bir-birimizə dəymirik.",
+  "teacher": "\"yuxarı\" və \"aşağı\" siqnalı verir.",
+  "child": "siqnala uyğun hərəkət edir.",
+  "notes": "5–6 dəfə təkrar edin. Sonda sərçə yorulur, hamı sakit oturur. Soruşun: \"Dən yuxarıda idi, yoxsa aşağıda?\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Az — daha kiçik say",
+    "carnation",
+    "wheat_ears"
+   ],
+   [
+    "Çox — daha artıq",
+    "wheat_ears",
+    "carnation"
+   ],
+   [
+    "Yuxarı — budaqda",
+    "sparrow",
+    "up_arrow"
+   ],
+   [
+    "Aşağı — yerdə",
+    "wheat_ears",
+    "down_arrow"
+   ]
+  ],
+  "question": "Sərçə Çik dəni harada tapdı?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, əli ilə göstərir.",
+  "notes": "Cavab: aşağıda, yerdə. Refleksiya: \"Hansı boşqabda dən çox idi?\" Valideynlərə: evdə iki qabdakı əşyaları müqayisə etsinlər."
+ },
+ "final": {
+  "line1": "Az, çox, yuxarı,",
+  "line2": "aşağı bilirəm!",
+  "chant": "\"Az-çox, yuxarı-aşağı — hamısını bilirəm, bax!\"",
+  "hero": "sparrow",
+  "row": [
+   "carnation",
+   "wheat_ears",
+   "deciduous_tree"
+  ],
+  "notes": "Sərçə Çik deyir: \"Çik-çik! Sağ olun, mənə çox dən tapdınız!\""
+ }
+}

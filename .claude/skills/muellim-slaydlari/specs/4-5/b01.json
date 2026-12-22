@@ -1,0 +1,301 @@
+{
+ "n": 1,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "\"Yay\" hekayəsi (N.Sladkov)",
+ "slug": "b01-yay-sladkov-hekaye-4-5-yas",
+ "cover": {
+  "line1": "\"Yay\"",
+  "line2": "hekayəsi",
+  "size": 44,
+  "sub": "N.Sladkov · Arı Zümzümlə yay haqqında dinləyirik!",
+  "icons": [
+   "honeybee",
+   "sun_with_face",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "watermelon",
+   "meadow_flowers",
+   "butterfly",
+   "open_book"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "honeybee",
+   "open_book",
+   "sunflower",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Arı Zümzüm gəlir"
+   ],
+   [
+    "Hekayəni dinləyirik",
+    "Yay necə olur?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yay əlamətləri",
+    "Yay təəssüratları",
+    "Oyun: \"Arılar çiçəkdə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq hekayəni diqqətlə dinləyir, yay fəslinin əlamətlərini (isti, günəşli, çiçəkli) deyir; yay təəssüratlarını 2–4 sözlük cümlə ilə danışır; hekayədəki hadisəni xatırlayır.",
+  "materials": "N.Sladkovun \"Yay\" hekayəsi olan kitab, oyuncaq arı, yay şəkilləri (günəş, qarpız, çiçək, kəpənək), rəngli çiçək kartları, yaşıl parça (çəmən).",
+  "notes": "Motivasiya 4 dəq, Dərketmə 8 dəq, Tətbiqetmə 10 dəq, Yekun 3 dəq. Hekayəni kitabdan ifadəli oxuyun; burada mətn verilmir. Hekayəni 2 dəfə oxuyun. Sözlük işi: yay, isti, çəmən, zümzümə. Həftənin teması: \"Yay təəssüratları\", \"İlin fəsilləri\". Təhlükəsizlik: günəşli gündə papaq geyinirik, arıya toxunmuruq."
+ },
+ "motivation": {
+  "title": "Arı Zümzüm gəlib!",
+  "sub": "Yay haqqında nə bilir?",
+  "scene": [
+   "honeybee",
+   "sun_with_face",
+   "sparkles"
+  ],
+  "bubble": "Zzz, yay gəldi!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Zümzüm!\""
+   ],
+   [
+    "Arı danışır",
+    "\"Çöldə çox çiçək var.\""
+   ],
+   [
+    "Dinləməyə hazırlaşırıq",
+    "\"Gəlin, yay haqqında hekayə dinləyək!\""
+   ]
+  ],
+  "teacher": "oyuncaq arını göstərir, onun adından danışır.",
+  "child": "arını salamlayır, \"Zzz!\" deyib əlləri ilə qanad çalır.",
+  "notes": "Müəllim: \"Zümzüm bütün yay çiçəkdən çiçəyə uçub. İndi o, yay haqqında hekayə eşitmək istəyir. Gəlin, diqqətlə dinləyək!\""
+ },
+ "concept": {
+  "title": "Hekayə: \"Yay\"",
+  "sub": "N.Sladkov. Dinləyirik və baxırıq.",
+  "visual": [
+   [
+    "open_book",
+    "Hekayəni dinləyirik"
+   ],
+   [
+    "sun_with_face",
+    "Yay günəşi"
+   ],
+   [
+    "meadow_flowers",
+    "Çəmən çiçəkləri"
+   ],
+   [
+    "butterfly",
+    "Kəpənək uçur"
+   ]
+  ],
+  "facts": [
+   "Hekayə yay fəsli haqqındadır",
+   "Yayda hava isti, günəşli olur"
+  ],
+  "teacher": "hekayəni kitabdan ifadəli oxuyur, sonra şəkillərə baxdırır.",
+  "child": "sakit oturub dinləyir, yay şəklini göstərir.",
+  "notes": "Əvvəl uşaqlar sadəcə dinləsin, ikinci oxunuşda şəkillərə baxsınlar. Müəllim: \"Hekayə hansı fəsil haqqındadır? Yayda nə görürük?\" Əzbərləmək tələb olunmur."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Hekayə hansı fəsil haqqındadır?",
+    "sun_with_face"
+   ],
+   [
+    "Yayda hava necə olur?",
+    "hot_face"
+   ],
+   [
+    "Çəmənlikdə nə var?",
+    "meadow_flowers"
+   ],
+   [
+    "Yayda nə yeyirik?",
+    "watermelon"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, şəkli göstərir.",
+  "notes": "Cavablar: 1) Yay haqqında. 2) İsti, günəşli. 3) Çiçək, ot, kəpənək. 4) Qarpız, giləmeyvə, meyvə. Cavabı tam cümlə ilə təkrar edin: \"Yayda hava isti olur.\""
+ },
+ "more": {
+  "title": "Yayın əlamətləri",
+  "sub": "Yayda nə dəyişir?",
+  "cols": [
+   [
+    "sun",
+    "Günəş parlaq",
+    "Gün uzundur, isti olur."
+   ],
+   [
+    "sunflower",
+    "Çiçəklər açır",
+    "Çəmən rəngarəngdir."
+   ],
+   [
+    "beach_with_umbrella",
+    "Çimirik",
+    "Sahildə oynayırıq."
+   ]
+  ],
+  "teacher": "hər əlaməti şəkil və jestlə göstərir: \"parlaq\" — barmaqlar açılır.",
+  "child": "\"isti\", \"çiçək\", \"çimirik\" deyir, jesti təkrarlayır.",
+  "notes": "Sözlük işi: çəmən — çiçək və otla örtülü yer; zümzümə — arının səsi. Söz + jest: isti — əllə yelpik; çiçək — ovuclar açılır. Təhlükəsizlik: yayda çox su içirik, papaq qoyuruq."
+ },
+ "life": {
+  "title": "Mənim yayım",
+  "sub": "Yayda nə etdin?",
+  "items": [
+   [
+    "beach_with_umbrella",
+    "Dənizə getdim"
+   ],
+   [
+    "watermelon",
+    "Qarpız yedim"
+   ],
+   [
+    "bicycle",
+    "Velosiped sürdüm"
+   ],
+   [
+    "butterfly",
+    "Kəpənək gördüm"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Mən yayda dənizə getdim.\"",
+  "child": "şəkli seçir: \"Mən qarpız yedim.\"",
+  "notes": "Həftənin teması: \"Yay təəssüratları\", \"İlin fəsilləri\". Hər uşaq bir cümlə deyir. Cavab verməyən uşağa şəkil göstərib sual verin: \"Sən yayda nə gördün?\""
+ },
+ "task1": {
+  "title": "Yay şəkillərini seç",
+  "sub": "Hansı şəkil yayındır?",
+  "corner": "sun_with_face",
+  "cards": [
+   [
+    "watermelon",
+    "Qarpız",
+    "Yayda yetişir."
+   ],
+   [
+    "meadow_flowers",
+    "Çiçəklər",
+    "Çəmən çiçəklənir."
+   ],
+   [
+    "sun",
+    "Günəş",
+    "Gün uzun olur."
+   ]
+  ],
+  "teacher": "yay və qış şəkillərini qarışıq qoyub paylayır.",
+  "child": "yay şəklini seçib yaşıl parçaya qoyur: \"Bu — yaydır!\"",
+  "notes": "Qış şəkilləri də qoyun (qar, şərf): uşaq onları ayrı yerə qoysun. Hər seçimdə \"Niyə yay?\" soruşun: \"Çünki isti.\""
+ },
+ "task2": {
+  "title": "Arının yolu",
+  "sub": "Zümzüm hansı çiçəyə uçur?",
+  "corner": "honeybee",
+  "cards": [
+   [
+    "sunflower",
+    "Sarı çiçək",
+    "Zümzüm əvvəl bura uçur."
+   ],
+   [
+    "rose",
+    "Qırmızı çiçək",
+    "Sonra bura gedir."
+   ],
+   [
+    "tulip",
+    "Çəhrayı çiçək",
+    "Axırda bura qonur."
+   ]
+  ],
+  "teacher": "çiçək kartlarını sıra ilə düzür: \"Arı hara uçdu?\"",
+  "child": "arını çiçəklərə qonduraraq \"əvvəl, sonra, axırda\" deyir.",
+  "notes": "Ardıcıllıq: əvvəl, sonra, axırda. Uşaq oyuncaq arını barmaqla çiçəklərin üstündən keçirir. Çətin olsa, müəllim ilk addımı göstərir."
+ },
+ "game": {
+  "title": "Oyun: \"Arılar çiçəkdə\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "honeybee",
+   "sunflower",
+   "tulip",
+   "butterfly"
+  ],
+  "caption": "Uşaqlar — arılar",
+  "steps": [
+   [
+    "\"Arılar uçur!\"",
+    "Qollar qanad kimi, yavaş gəzirik."
+   ],
+   [
+    "\"Sarı çiçək!\"",
+    "Sarı kartın yanında dayanırıq."
+   ],
+   [
+    "\"Zzz, bal!\"",
+    "Çömbəlib bal yığırıq, sonra qalxırıq."
+   ]
+  ],
+  "rule": "qaçmırıq, çiçək kartlarına basmırıq.",
+  "teacher": "çiçək kartlarını döşəyir, rəngi deyir.",
+  "child": "rəngə görə çiçəyə yaxınlaşır, \"zzz\" deyir.",
+  "notes": "4 dəfə təkrar edin, hər dəfə fərqli rəng deyin. Çömbələndə yavaş oturun, yıxılmayın. Sonda Zümzüm deyir: \"Çox bal yığdıq, sağ olun!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Yay\" hekayəsini dinlədik",
+    "open_book"
+   ],
+   [
+    "Yay isti və günəşlidir",
+    "sun_with_face"
+   ],
+   [
+    "Yayda çiçək və meyvə çoxdur",
+    "sunflower",
+    "watermelon"
+   ],
+   [
+    "Arı kimi çiçəklərə uçduq",
+    "honeybee"
+   ]
+  ],
+  "question": "Yayda nə görürük?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, yay şəkillərini göstərir.",
+  "notes": "Refleksiya: \"Yay necə fəsildir? Sənə nə xoşdur?\" Valideynlərə: yay şəkillərinə birlikdə baxıb uşaqdan yayda nə etdiyini soruşsunlar."
+ },
+ "final": {
+  "line1": "Yay kimi",
+  "line2": "şən ol!",
+  "chant": "\"Zzz, zzz, yay gəldi — çiçək açdı, gün güldü!\"",
+  "hero": "honeybee",
+  "row": [
+   "sunflower",
+   "butterfly",
+   "clapping_hands"
+  ],
+  "notes": "Zümzüm uşaqlara təşəkkür edir: \"Yay haqqında çox şey öyrəndim! Sağ olun!\""
+ }
+}

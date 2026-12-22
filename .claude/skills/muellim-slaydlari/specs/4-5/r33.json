@@ -1,0 +1,304 @@
+{
+ "n": 33,
+ "section": "Məntiqi və riyazi təfəkkürün inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Həftənin günlərinin ardıcıllığı",
+ "slug": "r33-heftenin-gunlerinin-ardicilligi-4-5-yas",
+ "cover": {
+  "line1": "Həftənin",
+  "line2": "günləri",
+  "size": 48,
+  "sub": "Kəpənək Nazlı hər gün bir gülə qonur!",
+  "icons": [
+   "butterfly",
+   "calendar",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "tulip",
+   "rose",
+   "sunflower",
+   "blossom"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "butterfly",
+   "light_bulb",
+   "calendar",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Nazlının səyahəti"
+   ],
+   [
+    "Günlərin sırası",
+    "Bağça və həftəsonu",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Günləri düz",
+    "Nazlı hansı gündə?",
+    "Oyun: \"Gün estafeti\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq həftənin günlərini sırası ilə deyir; \"birinci, ikinci, üçüncü\" gün sözlərini işlədir; bir günün ardınca hansı gün gəldiyini söyləyir.",
+  "materials": "oyuncaq kəpənək, 7 gün kartı (hər gün öz rəngində), lalə, gül, günəbaxan şəkilləri, təqvim, iş günləri və həftəsonu üçün 2 səbət.",
+  "notes": "Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 10 dəq, Yekun 4 dəq. Bu mövzu 17-ci mövzunun möhkəmləndirilməsidir. Həftədə 7 gün var: 5 gün bağçaya gedirik, 2 gün evdəyik. Günlərin adı: Bazar ertəsi, Çərşənbə axşamı, Çərşənbə, Cümə axşamı, Cümə, Şənbə, Bazar. Təhlükəsizlik: oyunda itələşmirik, kartları yerə atmırıq."
+ },
+ "motivation": {
+  "title": "Kəpənək Nazlı gəldi!",
+  "sub": "Nazlı hər gün gəzir.",
+  "scene": [
+   "butterfly",
+   "calendar",
+   "tulip"
+  ],
+  "bubble": "Bu gün həftənin hansı günüdür?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Nazlı!\""
+   ],
+   [
+    "Təqvimə baxırıq",
+    "Günlər sıra ilə gəlir."
+   ],
+   [
+    "Qoşuluruq",
+    "\"Gəlin, günləri sayaq!\""
+   ]
+  ],
+  "teacher": "kəpənəyi və təqvimi göstərir.",
+  "child": "təqvimə baxır, günləri deyir.",
+  "notes": "Müəllim: \"Nazlı hər gün yeni bir gülə qonur. Günləri qarışdırmaq istəmir. Həftənin günləri hansı sıra ilə gəlir? Gəlin, birlikdə deyək.\""
+ },
+ "concept": {
+  "title": "Günlərin sırası",
+  "sub": "Hər gün öz yerində.",
+  "corner": "butterfly",
+  "visual": [
+   [
+    "calendar",
+    "Həftə"
+   ],
+   [
+    "tulip",
+    "1-ci gün"
+   ],
+   [
+    "rose",
+    "3-cü gün"
+   ],
+   [
+    "sunflower",
+    "5-ci gün"
+   ]
+  ],
+  "facts": [
+   "Bazar ertəsi birinci gündür",
+   "Günlər həmişə eyni sıra ilə gəlir"
+  ],
+  "teacher": "günləri sıra ilə göstərir, adlarını deyir.",
+  "child": "günləri təkrar edir.",
+  "notes": "Birinci gün — Bazar ertəsi, üçüncü — Çərşənbə, beşinci — Cümə. Günləri sıra ilə deyin, ritmlə əl çalın. Uşaqlar təkrar edir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Həftənin birinci günü hansıdır?",
+    "calendar"
+   ],
+   [
+    "Çərşənbədən sonra hansı gün gəlir?",
+    "rose"
+   ],
+   [
+    "Evdə qaldığımız günlər hansıdır?",
+    "house"
+   ],
+   [
+    "Həftənin son günü hansıdır?",
+    "sunset"
+   ]
+  ],
+  "teacher": "təqvimi göstərib soruşur.",
+  "child": "günün adını deyir.",
+  "notes": "Cavablar: 1) Bazar ertəsi. 2) Cümə axşamı. 3) Şənbə və bazar. 4) Bazar. Uşaq çaşanda təqvimdən birlikdə sıra ilə sayın."
+ },
+ "more": {
+  "title": "Bağça və həftəsonu",
+  "sub": "İki hissə.",
+  "cols": [
+   [
+    "school",
+    "Bağça günləri",
+    "Bazar ertəsindən cüməyə."
+   ],
+   [
+    "house",
+    "Həftəsonu",
+    "Şənbə və bazar."
+   ],
+   [
+    "calendar",
+    "Həftə",
+    "Günlər ardıcıl gəlir."
+   ]
+  ],
+  "teacher": "günləri iki səbətə ayırır.",
+  "child": "günü doğru səbətə qoyur.",
+  "notes": "Həftədə 5 bağça günü və 2 həftəsonu günü var. Günləri qarışdırmayın: bağça səbətinə 5 kart, həftəsonu səbətinə 2 kart."
+ },
+ "life": {
+  "title": "Gün ərzində",
+  "sub": "Həftə günlərinin işləri.",
+  "items": [
+   [
+    "school",
+    "Bağçaya gedirik"
+   ],
+   [
+    "house",
+    "Evdə dincəlirik"
+   ],
+   [
+    "sunrise",
+    "Sabah oyanırıq"
+   ],
+   [
+    "night_with_stars",
+    "Axşam yatırıq"
+   ]
+  ],
+  "teacher": "gündəlik işləri göstərir.",
+  "child": "işin hansı gündə olduğunu deyir.",
+  "notes": "Cavablar uşağın həyatına görədir: bağçaya iş günləri gedirik, həftəsonu evdəyik. Valideynlərlə birgə gedilən yerləri soruşun."
+ },
+ "task1": {
+  "title": "Günləri düz",
+  "sub": "Kartları sıra ilə qoy.",
+  "corner": "calendar",
+  "cards": [
+   [
+    "calendar",
+    "Kartları götür",
+    "Günlərin adları yazılıb."
+   ],
+   [
+    "right_arrow",
+    "Sıra ilə düz",
+    "Soldan sağa."
+   ],
+   [
+    "thinking_face",
+    "Yoxla",
+    "Hansı gün çatmır?"
+   ]
+  ],
+  "teacher": "qarışıq kartları verir, bir kartı gizlədir.",
+  "child": "kartları düzür, çatışmayan günü tapır.",
+  "notes": "Müəllim Cümə axşamı kartını gizlədir. Cavab: Cümə axşamı. İkinci dəfə başqa kartı çıxarın."
+ },
+ "task2": {
+  "title": "Nazlı hansı gündə?",
+  "sub": "Nömrəyə görə günü tap.",
+  "cards": [
+   [
+    "tulip",
+    "Birinci gün",
+    "Lalə günü."
+   ],
+   [
+    "rose",
+    "Üçüncü gün",
+    "Gül günü."
+   ],
+   [
+    "sunflower",
+    "Beşinci gün",
+    "Günəbaxan günü."
+   ]
+  ],
+  "teacher": "şəkli göstərir: \"Üçüncü gün hansıdır?\"",
+  "child": "günün adını deyir.",
+  "notes": "Cavablar: birinci — Bazar ertəsi, üçüncü — Çərşənbə, beşinci — Cümə. Uşaq günü deyəndə kartı göstərsin."
+ },
+ "game": {
+  "title": "Oyun: \"Gün estafeti\"",
+  "sub": "Hərəkətli oyun · 4–5 dəqiqə",
+  "scene": [
+   "butterfly",
+   "calendar",
+   "tulip",
+   "child"
+  ],
+  "caption": "Uşaqlar günlərin adını daşıyır",
+  "steps": [
+   [
+    "Günlər seçilir",
+    "Uşaqlar gün kartı alır."
+   ],
+   [
+    "Gün çağırılır",
+    "Müəllim: \"Çərşənbə!\" deyir."
+   ],
+   [
+    "Sıra ilə",
+    "Günlər ardıcıl qalxıb dayanır."
+   ]
+  ],
+  "rule": "itələşmirik, öz növbəmizi gözləyirik.",
+  "teacher": "günün adını çağırır, sırasını yoxlayır.",
+  "child": "günün adını eşidir, növbəsi çatanda qalxır.",
+  "notes": "Hər uşağa 1 gün kartı verilir (7 uşaq). Sonra kartları qarışdırıb təkrar edin. Qalanlar kəpənək olub əl çalır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Həftənin günlərini dedik",
+    "calendar",
+    "tulip"
+   ],
+   [
+    "Günlər sıra ilə gəlir",
+    "right_arrow",
+    "rose"
+   ],
+   [
+    "Bağça günlərini seçdik",
+    "school",
+    "sunflower"
+   ],
+   [
+    "Nazlı ilə uçduq",
+    "butterfly",
+    "blossom"
+   ]
+  ],
+  "question": "Çərşənbədən sonra hansı gün gəlir?",
+  "teacher": "hər sətri göstərir, uşaqları tərifləyir.",
+  "child": "cavab verir, günü göstərir.",
+  "notes": "Cavab: Cümə axşamı. Refleksiya: \"Bu gün həftənin hansı günüdür? Sabah?\" Valideynlərə: evdə hər gün təqvimə baxıb günü demək adətini yaradın."
+ },
+ "final": {
+  "line1": "Həftənin günlərini",
+  "line2": "bilirəm!",
+  "chant": "\"Bazar ertəsi, çərşənbə axşamı — günlər gəlir, uçur kəpənək!\"",
+  "hero": "butterfly",
+  "row": [
+   "calendar",
+   "tulip",
+   "rose"
+  ],
+  "notes": "Kəpənək Nazlı deyir: \"Sağ olun, bütün günləri düzgün dediniz!\""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "n": 24,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Böyüyəndə mən",
+ "slug": "e24-boyuyende-men-4-5-yas",
+ "cover": {
+  "line1": "Böyüyəndə",
+  "line2": "mən",
+  "size": 54,
+  "sub": "Zürafə Uca arzularını danışır!",
+  "icons": [
+   "giraffe",
+   "rocket",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "astronaut",
+   "artist_palette",
+   "teacher",
+   "health_worker"
+  ],
+  "deco": "star"
+ },
+ "plan": {
+  "icons": [
+   "giraffe",
+   "light_bulb",
+   "rocket",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Zürafə Uca arzulayır"
+   ],
+   [
+    "Böyüyəndə nə olacağam?",
+    "Peşə geyimi",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Arzumu çəkirəm",
+    "Geyimi tap",
+    "Oyun: \"Mən böyüyəndə\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq böyüyəndə nə olmaq istədiyini deyir; peşəni əməyin faydası ilə əlaqələndirir; \"Mən böyüyəndə ... olacağam\" cümləsini qurur; başqasının arzusuna hörmət göstərir.",
+  "materials": "oyuncaq zürafə, peşə geyimləri (xalat, papaq, önlük), peşə şəkilləri, kiçik güzgü, kağız çərçivələr, karandaş.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Geyim dəyişərkən köməklik edirik, uşağı məcbur etmirik. Hər uşağın arzusuna hörmətlə yanaşırıq, \"yaxşı\" və \"pis\" peşə yoxdur."
+ },
+ "motivation": {
+  "title": "Zürafə Uca arzulayır",
+  "sub": "O kim olmaq istəyir?",
+  "scene": [
+   "giraffe",
+   "rocket",
+   "star"
+  ],
+  "bubble": "Mən kosmosa uçacağam!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Uca: \"Salam, dostlar!\""
+   ],
+   [
+    "Arzusunu deyir",
+    "\"Mən kosmosa uçmaq istəyirəm.\""
+   ],
+   [
+    "Soruşur",
+    "\"Sən kim olmaq istəyirsən?\""
+   ]
+  ],
+  "teacher": "zürafəni göstərir, raket şəklini qaldırır.",
+  "child": "zürafənin arzusunu təkrar edir, öz arzusunu düşünür.",
+  "notes": "Müəllim: \"Uca kosmonavt olmaq istəyir. Hər kəsin arzusu var. Gəlin, öz arzularımızı danışaq.\""
+ },
+ "concept": {
+  "title": "Arzular",
+  "sub": "Böyüyəndə kim olaq?",
+  "visual": [
+   [
+    "astronaut",
+    "Kosmonavt"
+   ],
+   [
+    "health_worker",
+    "Həkim"
+   ],
+   [
+    "teacher",
+    "Müəllim"
+   ],
+   [
+    "artist_palette",
+    "Rəssam"
+   ]
+  ],
+  "facts": [
+   "Hər peşə insanlara fayda verir",
+   "Arzuya çatmaq üçün oxuyuruq"
+  ],
+  "teacher": "şəkilləri göstərir, \"Bu kimdir?\" soruşur.",
+  "child": "peşəni adlandırır, birini seçir.",
+  "notes": "Əsas sözlər: ARZU, BÖYÜMƏK, PEŞƏ, OXUMAQ. Cümlə: \"Mən böyüyəndə ... olacağam.\" Uşaq 2–4 sözlə deyir."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Sən kim olmaq istəyirsən?",
+    "star"
+   ],
+   [
+    "Bu peşədə nə edirlər?",
+    "health_worker"
+   ],
+   [
+    "Bunun üçün nə öyrənmək lazımdır?",
+    "open_book"
+   ],
+   [
+    "Arzumuz kimə kömək edir?",
+    "two_hearts"
+   ]
+  ],
+  "teacher": "sual verir, uşaqdan səbəb soruşur.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar fərdi olur. Nümunə: \"Mən həkim olacağam, çünki xəstələrə kömək edirəm.\" Müəllim hər arzunu tərifləyir."
+ },
+ "more": {
+  "title": "Peşə geyimləri",
+  "sub": "Kim nə geyir?",
+  "cols": [
+   [
+    "lab_coat",
+    "Ağ xalat",
+    "Həkim."
+   ],
+   [
+    "rescue_workers_helmet",
+    "Papaq",
+    "Yanğınsöndürən."
+   ],
+   [
+    "graduation_cap",
+    "Papaq",
+    "Müəllim, məzun."
+   ]
+  ],
+  "teacher": "geyimləri göstərir: \"Bunu kim geyinir?\"",
+  "child": "geyimi adlandırır, sahibini deyir.",
+  "notes": "Müqayisə: həkim ağ xalat, yanğınsöndürən papaq geyinir. Uşaqlar geyimi təhlükəsiz şəkildə geyinib çıxarırlar."
+ },
+ "life": {
+  "title": "Mənim arzum",
+  "sub": "Hər kəsin arzusu var.",
+  "items": [
+   [
+    "girl",
+    "Mən"
+   ],
+   [
+    "boy",
+    "Sən"
+   ],
+   [
+    "woman_teacher",
+    "Müəllim"
+   ],
+   [
+    "man_farmer",
+    "Əkinçi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Hamı fərqli arzulayır.\"",
+  "child": "öz arzusunu bir cümlə ilə deyir.",
+  "notes": "Qrup dairədə oturur. Hər uşaq: \"Mən böyüyəndə ... olacağam.\" Müəllim cavabları yazır və tərifləyir."
+ },
+ "task1": {
+  "title": "Arzumu çəkirəm",
+  "sub": "Mənim peşəm.",
+  "corner": "giraffe",
+  "cards": [
+   [
+    "paintbrush",
+    "Çək",
+    "Peşəni çək."
+   ],
+   [
+    "crayon",
+    "Karandaş",
+    "Rəngləyin."
+   ],
+   [
+    "star",
+    "Arzu",
+    "Adı yaz."
+   ]
+  ],
+  "teacher": "nümunə şəkli göstərir: \"Sən kim olacaqsan?\"",
+  "child": "peşə şəkli çəkir, izah edir.",
+  "notes": "Uşaqlar sadə şəkil çəkir (həkim, polis, aşpaz). Çəkdikdən sonra: \"Mən ... olacağam.\" Şəkillər asılır."
+ },
+ "task2": {
+  "title": "Geyimi tap",
+  "sub": "Kim nə geyinir?",
+  "cards": [
+   [
+    "lab_coat",
+    "Xalat",
+    "Həkimə."
+   ],
+   [
+    "rescue_workers_helmet",
+    "Papaq",
+    "Yanğınsöndürənə."
+   ],
+   [
+    "toolbox",
+    "Alət qutusu",
+    "Ustaya."
+   ]
+  ],
+  "teacher": "geyimləri göstərir: \"Bu kimindir?\"",
+  "child": "geyimi seçib peşəyə uyğunlaşdırır.",
+  "notes": "3 geyim və 3 peşə şəkli qoşalanır. Uşaq: \"Xalat həkimindir.\" Sonda hamı birlikdə təkrar edir."
+ },
+ "game": {
+  "title": "Oyun: \"Mən böyüyəndə\"",
+  "sub": "Arzunu göstər! · 4 dəqiqə",
+  "scene": [
+   "giraffe",
+   "rocket",
+   "astronaut",
+   "star"
+  ],
+  "caption": "Uşaqlar arzu peşəsini hərəkətlə göstərir",
+  "steps": [
+   [
+    "Arzunu seç",
+    "Bir peşəni düşün."
+   ],
+   [
+    "Göstər",
+    "Hərəkətlə göstər."
+   ],
+   [
+    "Tapın",
+    "Dostlar tapır və təkrar edir."
+   ]
+  ],
+  "rule": "növbə ilə göstəririk, güləmirik.",
+  "teacher": "nümunə göstərir, uşaqları dəstəkləyir.",
+  "child": "arzusunu göstərir, dostunu dinləyir.",
+  "notes": "Əvvəl 3 peşə: həkim, sürücü, aşpaz. Uca: \"Hər arzu gözəldir!\" Uşağın arzusunu pisləmirik."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Hər kəsin arzusu var",
+    "star",
+    "giraffe"
+   ],
+   [
+    "Hər peşə insanlara fayda verir",
+    "two_hearts"
+   ],
+   [
+    "Oxumaq lazımdır",
+    "open_book"
+   ],
+   [
+    "Arzuya çatmaq olar",
+    "rocket"
+   ]
+  ],
+  "question": "Sən böyüyəndə kim olacaqsan?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Arzuya çatmaq üçün nə edirik?\" Uca: \"Arzular həyatı gözəlləşdirir!\""
+ },
+ "final": {
+  "line1": "Arzularımız",
+  "line2": "gerçək olsun!",
+  "chant": "\"Mən böyüyəndə arzuma çatacağam!\"",
+  "hero": "star",
+  "row": [
+   "giraffe",
+   "rocket",
+   "clapping_hands"
+  ],
+  "notes": "Uca: \"Sağ olun, mən də arzumu həyata keçirəcəyəm!\""
+ }
+}

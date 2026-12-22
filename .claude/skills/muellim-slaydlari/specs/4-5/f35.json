@@ -1,0 +1,300 @@
+{
+ "n": 35,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Keçi Mekə ilə dar cığırda",
+ "slug": "f35-keci-meke-ile-dar-cigirda-4-5-yas",
+ "cover": {
+  "line1": "Keçi kimi",
+  "line2": "tarazlıq saxla!",
+  "size": 36,
+  "sub": "Keçi Mekə dağ cığırında dostunu gözləyir!",
+  "icons": [
+   "goat",
+   "mountain",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "inclined_board",
+   "balance_beam",
+   "ewe",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "goat",
+   "light_bulb",
+   "balance_beam",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Mekə dostunu gözləyir"
+   ],
+   [
+    "İsinmə: \"Keçilər\"",
+    "Dar cığırda yeriş",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Maili taxtada yeriş",
+    "Dar taxtada yeriş",
+    "Oyun: \"Qayalardan keçid\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq maili taxtada qalxıb enir, dar taxtada qolları açıb yeriyir, tarazlığı saxlayır; keçi və qoyunun dostluğunu sevir.",
+  "materials": "oyuncaq keçi, maili taxta (20–30 sm), dar taxta (10–15 sm hündürlük), 2 döşəkcik, 4 halqa (\"qayalar\"), fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Maili taxtanın altında döşəkcik; müəllim yanda əlindən tutur. Taxtalar sabit, sürüşməyən olmalıdır."
+ },
+ "motivation": {
+  "title": "Mekə dostunu gözləyir!",
+  "sub": "Dağ cığırı dardır.",
+  "scene": [
+   "goat",
+   "mountain",
+   "sparkles"
+  ],
+  "bubble": "Mee-mee! Mənimlə gəlin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Mekə: \"Mee-mee, salam!\""
+   ],
+   [
+    "Cığırı göstərir",
+    "\"Dostum qoyun dağın o üzündədir.\""
+   ],
+   [
+    "İsinirik",
+    "\"Keçilər\": ayaq ucunda dur, dizləri qaldır."
+   ]
+  ],
+  "teacher": "keçini göstərir, onun adından danışır, isinməni aparır.",
+  "child": "keçiyə salam verir, keçi kimi isinir.",
+  "notes": "İsinmə: keçi kimi yerində yüngül hoppanırıq, ayaq ucunda dartınırıq, bir ayaq üstündə 3 saniyə dururuq, qolları yelləyirik."
+ },
+ "concept": {
+  "title": "Dar cığırda necə yeriyirik?",
+  "sub": "Keçi göstərir.",
+  "visual": [
+   [
+    "inclined_board",
+    "Maili taxta"
+   ],
+   [
+    "balance_beam",
+    "Dar taxta"
+   ],
+   [
+    "raised_hand",
+    "Qolları aç"
+   ],
+   [
+    "eyes",
+    "İrəli bax"
+   ]
+  ],
+  "facts": [
+   "Ayağı ayağın qabağına qoyuruq",
+   "Aşağıya yox, irəli baxırıq"
+  ],
+  "teacher": "taxtada yerişi göstərir.",
+  "child": "yerdəki xəttdə yeriyir.",
+  "notes": "Müəllim: \"Qolları yanlara açırıq — qanad kimi. Ayağın pəncəsini taxtanın üstünə düz qoyuruq. Yavaş addımlayırıq.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Mekə kimdir?",
+    "goat"
+   ],
+   [
+    "Mekənin dostu kimdir?",
+    "ewe"
+   ],
+   [
+    "Cığır necədir?",
+    "balance_beam"
+   ],
+   [
+    "Yeriyəndə hara baxırıq?",
+    "eyes"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Keçi. 2) Qoyun. 3) Dar. 4) İrəli, qabağa."
+ },
+ "more": {
+  "title": "Tarazlıq qaydaları",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "person_standing",
+    "Bədən",
+    "Dik, qarın içəri."
+   ],
+   [
+    "raised_hand",
+    "Qollar",
+    "Yanlara açıq."
+   ],
+   [
+    "foot",
+    "Addım",
+    "Ayaq-ayaq arxasında."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydanı təkrar edir, yerdə yeriyir.",
+  "notes": "Taxtadan düşəndə dizləri bükürük. Uşağı tələsdirmirik."
+ },
+ "life": {
+  "title": "Ev heyvanları",
+  "sub": "Keçi və qoyun həyətdə yaşayır.",
+  "items": [
+   [
+    "goat",
+    "Keçi"
+   ],
+   [
+    "ewe",
+    "Qoyun"
+   ],
+   [
+    "cow",
+    "İnək"
+   ],
+   [
+    "horse",
+    "At"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu heyvan necə səs çıxarır?\"",
+  "child": "heyvanın adını və səsini deyir.",
+  "notes": "Tərbiyəvi an: dostlar bir-birinə kömək edir; heyvanlara mehriban davranırıq."
+ },
+ "task1": {
+  "title": "Maili taxtada!",
+  "sub": "Dağa qalx.",
+  "corner": "goat",
+  "cards": [
+   [
+    "inclined_board",
+    "Taxtaya çıx",
+    "Yavaş qalx."
+   ],
+   [
+    "goat",
+    "Yuxarıda dur",
+    "2 saniyə."
+   ],
+   [
+    "person_walking",
+    "Aşağı en",
+    "Qolları aç."
+   ]
+  ],
+  "teacher": "taxtanın yanında durub uşağı sığortalayır.",
+  "child": "maili taxtada qalxıb enir.",
+  "notes": "Taxta 20–30 sm yüksək, maillik azdır. Hər uşaq 2 dəfə. Qorxan uşağa əl verin, məcbur etməyin."
+ },
+ "task2": {
+  "title": "Dar cığırda yeri!",
+  "sub": "Qolları aç, irəli bax.",
+  "cards": [
+   [
+    "balance_beam",
+    "Cığıra çıx",
+    "Taxtanın başında dur."
+   ],
+   [
+    "person_walking",
+    "Yeri",
+    "Ayaq-ayaq qabağında."
+   ],
+   [
+    "clapping_hands",
+    "Düş",
+    "Yumşaq, dizi bük."
+   ]
+  ],
+  "teacher": "taxtanın yanında durur, sığortalayır.",
+  "child": "dar taxtada yeriyir, yumşaq düşür.",
+  "notes": "Taxta 10–15 sm hündürlükdə, altı döşəkcikli. Qolların açıq olmasına diqqət edin."
+ },
+ "game": {
+  "title": "Oyun: \"Qayalardan keçid\"",
+  "sub": "Diqqət · 4–5 dəqiqə",
+  "scene": [
+   "goat",
+   "mountain",
+   "hoop",
+   "ewe"
+  ],
+  "caption": "Halqa — qaya, taxta — körpü",
+  "steps": [
+   [
+    "Qayalara bax",
+    "Halqalar yerdə düzülüb."
+   ],
+   [
+    "Qayadan qayaya",
+    "Hər halqada bir ayaq üstündə dur."
+   ],
+   [
+    "Dostuna çat",
+    "Qoyuna çatıb əl çal."
+   ]
+  ],
+  "rule": "halqada 2 saniyə dayanırıq, itələmirik.",
+  "teacher": "halqaları düzür, keçidi izləyir.",
+  "child": "halqadan halqaya keçir, tarazlıq saxlayır.",
+  "notes": "4 halqa 40–50 sm aralıdır. Hər uşaq halqada bir ayaq üstündə 2 saniyə dayanır. 3 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Maili taxtada yeridik",
+    "inclined_board"
+   ],
+   [
+    "Dar taxtada yeridik",
+    "balance_beam"
+   ],
+   [
+    "Qayalardan keçdik",
+    "hoop"
+   ],
+   [
+    "Keçi və qoyunu tanıdıq",
+    "goat",
+    "ewe"
+   ]
+  ],
+  "question": "Keçinin dostu kimdir?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Cavab: qoyun. Sakitləşdirmə: \"Mekə dincəlir\" — uşaqlar oturub qolları dizdə, 4 dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "keçisən!",
+  "chant": "\"Mee-mee, tarazlıq — dostlar bir yerdə!\"",
+  "hero": "goat",
+  "row": [
+   "balance_beam",
+   "ewe",
+   "clapping_hands"
+  ],
+  "notes": "Mekə: \"Dostumu tapdım! Sağ olun, uşaqlar.\""
+ }
+}

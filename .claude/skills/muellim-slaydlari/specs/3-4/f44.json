@@ -1,0 +1,303 @@
+{
+ "n": 44,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Növbə ilə xətlərin üzərindən hoppanma",
+ "slug": "f44-novbe-ile-xetlerin-uzerinden-hoppanma-3-4-yas",
+ "cover": {
+  "line1": "Xətlər",
+  "line2": "üzərindən hoppan",
+  "size": 42,
+  "sub": "Kloun Şən sirkə dəvət edir!",
+  "icons": [
+   "clown_face",
+   "circus_tent",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "ribbon",
+   "person_juggling",
+   "seal",
+   "clapping_hands"
+  ],
+  "deco": "party_popper"
+ },
+ "plan": {
+  "icons": [
+   "clown_face",
+   "light_bulb",
+   "ribbon",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kloun Şən gəldi",
+    "İsinmə: \"Sirk paradı\""
+   ],
+   [
+    "Necə hoppanırıq?",
+    "Növbə nədir?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Xətlərdən hoppan",
+    "Kloun kimi hoppan",
+    "Oyun: \"Sirk arenası\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq iki ayaqla təkan verərək bir-birindən 30–40 sm aralı 4–5 xəttin (lentin) üzərindən ardıcıl hoppanır, yumşaq yerə düşür; növbəsini gözləyir, qabaqdakı uşaq bitirəndə başlayır.",
+  "materials": "oyuncaq kloun və ya kloun burnu, 5 rəngli lent (və ya ip), dəf, sirk musiqisi.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Lentlər döşəməyə yapışdırılır ki, ayaq altında sürüşməsin. Növbə: bir uşaq bitirir, o biri başlayır — toqquşma olmur."
+ },
+ "motivation": {
+  "title": "Sirk gəlib!",
+  "sub": "Kloun Şənin sirki şəhərə gəlib.",
+  "scene": [
+   "clown_face",
+   "circus_tent",
+   "party_popper"
+  ],
+  "bubble": "Ha-ha! Sirkdə hamı hoppanır! Siz də?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şən: \"Salam, balaca artistlər!\""
+   ],
+   [
+    "Sirki xatırlayırıq",
+    "Kloun, fil, suiti çıxış edir."
+   ],
+   [
+    "İsinirik",
+    "Sirk paradı: dizlər yuxarı, əl çalırıq."
+   ]
+  ],
+  "teacher": "kloun burnunu taxır, musiqi ilə \"parad\" aparır.",
+  "child": "dizlərini qaldıraraq yeriyir, əl çalır.",
+  "notes": "İsinmə 1,5 dəq: parad yerişi, yerində 5 kiçik hoppanma, çöməlib qalxmaq. \"Artistlər həmişə növbə ilə çıxır!\""
+ },
+ "concept": {
+  "title": "Necə hoppanırıq?",
+  "sub": "İki ayaqla — hop! Xətti keçirik.",
+  "visual": [
+   [
+    "person_standing",
+    "Ayaqlar bitişik"
+   ],
+   [
+    "down_arrow",
+    "Dizlər bükülü"
+   ],
+   [
+    "up_arrow",
+    "Hop — təkan"
+   ],
+   [
+    "footprints",
+    "Yumşaq düş"
+   ]
+  ],
+  "facts": [
+   "Lentə basmırıq — üstündən keçirik",
+   "Növbə: biri bitirdi — o biri başladı"
+  ],
+  "teacher": "bir lentin üstündən hoppanaraq hər mərhələni adlandırır.",
+  "child": "yerində dizlərini büküb \"hop!\" deyir.",
+  "notes": "Başlanğıc: ayaqlar bitişik, dizlər bükülü, qollar arxada. Hərəkət: qolları qabağa atıb iki ayaqla təkan. Nəfəs: \"hop!\" deyib veririk. Düşəndə dizlər bükülür."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Kloun harada işləyir?",
+    "circus_tent"
+   ],
+   [
+    "Neçə ayaqla hoppanırıq?",
+    "foot"
+   ],
+   [
+    "Lentə basmaq olar?",
+    "ribbon"
+   ],
+   [
+    "Növbə nədir?",
+    "busts_in_silhouette"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Sirkdə. 2) İki ayaqla. 3) Yox, üstündən hoppanırıq. 4) Biri bitirir, sonra o biri başlayır."
+ },
+ "more": {
+  "title": "Necə düşürük?",
+  "sub": "Yumşaq və sərt düşməni müqayisə edirik.",
+  "cols": [
+   [
+    "thumbs_up",
+    "Yumşaq",
+    "Dizlər bükülü, səssiz."
+   ],
+   [
+    "prohibited",
+    "Sərt",
+    "Düz ayaqla — ağrıdır."
+   ],
+   [
+    "footprints",
+    "Pəncədən",
+    "Əvvəl pəncə, sonra daban."
+   ]
+  ],
+  "teacher": "əvvəl yumşaq, sonra \"sərt\" düşməni (yavaşca) göstərir.",
+  "child": "\"yumşaq\" deyir, pişik kimi səssiz düşür.",
+  "notes": "Yumşaq düşmək dizləri və belini qoruyur. \"Pişik kimi düş — səs çıxmasın!\""
+ },
+ "life": {
+  "title": "Sirkdə kimlər var?",
+  "sub": "Hər artistin öz nömrəsi.",
+  "items": [
+   [
+    "clown_face",
+    "Kloun"
+   ],
+   [
+    "person_juggling",
+    "Jonqlyor"
+   ],
+   [
+    "seal",
+    "Suiti"
+   ],
+   [
+    "elephant",
+    "Fil"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Jonqlyor topları atır, suiti topu burnunda saxlayır.\"",
+  "child": "artisti adlandırır, hərəkətini təqlid edir.",
+  "notes": "Həftənin mövzusu: sirk. Artistlər çox məşq edir. Biz də məşq edirik!"
+ },
+ "task1": {
+  "title": "Xətlərdən hoppan!",
+  "sub": "5 lent — 5 hoppanma, növbə ilə.",
+  "corner": "clown_face",
+  "cards": [
+   [
+    "ribbon",
+    "Başla",
+    "Birinci lentin önündə dur."
+   ],
+   [
+    "up_arrow",
+    "Hoppan",
+    "Hər lentin üstündən."
+   ],
+   [
+    "clapping_hands",
+    "Sona çat",
+    "Klouna əl çal."
+   ]
+  ],
+  "teacher": "lentləri 30–40 sm aralı yapışdırır, uşaqları növbəyə düzür.",
+  "child": "növbəsini gözləyir, lentlərin üstündən hoppanır.",
+  "notes": "Hər uşaq 2–3 dəfə. Növbədəki uşaq qabaqdakı sona çatanda başlayır. Lentə basan — yenidən cəhd edir."
+ },
+ "task2": {
+  "title": "Kloun kimi!",
+  "sub": "Hər hoppanmadan sonra kloun pozası.",
+  "cards": [
+   [
+    "up_arrow",
+    "Hoppan",
+    "Lentin üstündən."
+   ],
+   [
+    "raising_hands",
+    "Poza",
+    "Əllər yuxarı — \"Ta-da!\""
+   ],
+   [
+    "clown_face",
+    "Gülümsə",
+    "Tamaşaçılara baş əy."
+   ]
+  ],
+  "teacher": "\"Ta-da!\" deyib pozanı göstərir, tamaşaçı olan uşaqlarla əl çalır.",
+  "child": "hoppanır, hər lentdən sonra poza verir.",
+  "notes": "Möhkəmləndirmə: hoppan — dayan — poza. Ritm uşağa nəfəs dərməyə imkan verir. Çıxışdan sonra hamı əl çalır."
+ },
+ "game": {
+  "title": "Oyun: \"Sirk arenası\"",
+  "sub": "Musiqi — artistlər çıxış edir · 4 dəqiqə",
+  "scene": [
+   "circus_tent",
+   "clown_face",
+   "ribbon",
+   "seal"
+  ],
+  "caption": "Lentlər — arena, uşaqlar — artistlər",
+  "steps": [
+   [
+    "Artistlər düzülür",
+    "Növbə ilə arena qapısında dururuq."
+   ],
+   [
+    "Çıxış!",
+    "Lentlərdən hoppanıb poza veririk."
+   ],
+   [
+    "Alqış",
+    "Tamaşaçılar əl çalır, artist baş əyir."
+   ]
+  ],
+  "rule": "növbəni gözləyirik, artisti itələmirik.",
+  "teacher": "\"Sirk aparıcısı\" olur, hər artisti adı ilə elan edir.",
+  "child": "adını eşidib çıxış edir, sonra əl çalır.",
+  "notes": "Hər uşaq 1–2 çıxış. \"Arenaya çıxır... Aysel!\" Hamı artistdir, hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Xətlərin üzərindən hoppandıq",
+    "ribbon",
+    "up_arrow"
+   ],
+   [
+    "İki ayaqla təkan verdik",
+    "foot"
+   ],
+   [
+    "Növbəmizi gözlədik",
+    "busts_in_silhouette"
+   ],
+   [
+    "Sirk artistlərini tanıdıq",
+    "clown_face",
+    "seal"
+   ]
+  ],
+  "question": "Sən sirkdə kim olmaq istərdin?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Sirk bağlanır\" — yavaş yeriş, şar şişirdirik (nəfəs al), şar söndü (nəfəs ver) — 3 dəfə. Refleksiya: \"Necə hoppandıq? (iki ayaqla)\""
+ },
+ "final": {
+  "line1": "Sən əsl sirk",
+  "line2": "artistisən!",
+  "chant": "\"Hop, hop, hop — lentləri keçdim, ta-da!\"",
+  "hero": "clown_face",
+  "row": [
+   "circus_tent",
+   "ribbon",
+   "clapping_hands"
+  ],
+  "notes": "Kloun Şən hər uşağa \"Ta-da!\" deyib baş əyir: \"Ən yaxşı artistlər sizsiniz!\""
+ }
+}

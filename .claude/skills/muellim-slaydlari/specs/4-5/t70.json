@@ -1,0 +1,301 @@
+{
+ "n": 70,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Musiqi alətləri\" (gil işi)",
+ "slug": "t70-musiqi-aletleri-gil-ishi-4-5-yas",
+ "cover": {
+  "line1": "Musiqi",
+  "line2": "alətləri",
+  "size": 44,
+  "sub": "Bülbül Cəh milli alətləri sevir!",
+  "icons": [
+   "nightingale",
+   "tar_instrument",
+   "kamancha",
+   "girl"
+  ],
+  "row": [
+   "nagara_drum",
+   "tutek_flute",
+   "plasticine",
+   "musical_notes"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "nightingale",
+   "light_bulb",
+   "plasticine",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bülbül alətlərə baxır"
+   ],
+   [
+    "Milli alətlər hansılardır?",
+    "Necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Nağara düzəlt",
+    "Tütək və ya tar düzəlt",
+    "Oyun: \"Alət tapmacası\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən nağara (silindr), tütək (uzun rulon) və ya tar düzəldir; yumaqlamaq, rulon etmək və yapışdırmaq üsullarını tətbiq edir; \"tar\", \"nağara\", \"tütək\", \"kamança\" sözlərini işlədir.",
+  "materials": "plastilin (və ya gil), taxta lövhəciklər, salfet, nəmli parça; tar, kamança, nağara, tütək şəkilləri və ya real alətlər, oyuncaq bülbül.",
+  "notes": "Həftənin mövzusu: «Yay fəsli; Bağban nə edir». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 13 dəq, Yekun 3 dəq. Təhlükəsizlik: plastilini və gili ağıza almırıq, gözə və buruna toxunmuruq; real alətləri müəllim tutur, uşaqlar baxır və yumşaq toxunur; qırıntıları lövhənin üstündə saxlayırıq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Bülbül alətlərə baxır",
+  "sub": "Bu alətlər necə səslənir?",
+  "scene": [
+   "nightingale",
+   "tar_instrument",
+   "sparkles"
+  ],
+  "bubble": "Cəh-cəh! Mən Cəhəm. Mən oxumağı sevirəm. Alətlərimi düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bülbülə əl yelləyirik."
+   ],
+   [
+    "Alətlərə baxırıq",
+    "Tar və nağaranı göstəririk."
+   ],
+   [
+    "Alət düzəldək!",
+    "Bülbülə kömək edirik."
+   ]
+  ],
+  "teacher": "bülbülü və alət şəkillərini göstərir.",
+  "child": "alətlərə baxır, \"düzəldək\" deyir.",
+  "notes": "Müəllim: \"Tar, kamança, nağara, tütək — Azərbaycanın milli alətləridir.\""
+ },
+ "concept": {
+  "title": "Milli alətlər hansılardır?",
+  "sub": "Tar, kamança, nağara, tütək.",
+  "visual": [
+   [
+    "tar_instrument",
+    "Tar"
+   ],
+   [
+    "kamancha",
+    "Kamança"
+   ],
+   [
+    "nagara_drum",
+    "Nağara"
+   ],
+   [
+    "tutek_flute",
+    "Tütək"
+   ]
+  ],
+  "facts": [
+   "Tar və kamançanın simi var",
+   "Nağaraya vururlar"
+  ],
+  "teacher": "alətləri göstərir, hissələrini adlandırır.",
+  "child": "göstərir: \"tar\", \"nağara\".",
+  "notes": "Əsas sözlər: TAR, KAMANÇA, NAĞARA, TÜTƏK, SİM. Tütəyə üfürürlər, nağaraya vurur, tarın simlərini çalırlar."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu hansı alətdir?",
+    "tar_instrument"
+   ],
+   [
+    "Nağaraya nə edirik?",
+    "nagara_drum"
+   ],
+   [
+    "Tütəyə nə edirik?",
+    "tutek_flute"
+   ],
+   [
+    "Kim oxumağı sevir?",
+    "nightingale"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Tar. 2) Vururuq. 3) Üfürürük. 4) Bülbül Cəh."
+ },
+ "more": {
+  "title": "Necə düzəldirik?",
+  "sub": "Yumaqla → rulon → bas.",
+  "cols": [
+   [
+    "plasticine",
+    "1. Yumaqla",
+    "Plastilindən top düzəlt."
+   ],
+   [
+    "nagara_drum",
+    "2. Silindr",
+    "Avucla yuvarla, basıb düzəlt."
+   ],
+   [
+    "tutek_flute",
+    "3. Rulon",
+    "İp kimi uzun rulon et."
+   ]
+  ],
+  "teacher": "plastilinlə addım-addım göstərir, hər addımı adlandırır.",
+  "child": "barmaqları ilə yumaqlayır və yuvarlayır.",
+  "notes": "Plastilini əvvəlcə avuc arasında isidin. Nağara qısa və yoğun, tütək uzun və nazik olsun. \"Yumaqla — yuvarla — bas.\""
+ },
+ "life": {
+  "title": "Alətlərdə daha nə var?",
+  "sub": "Səs və ritm.",
+  "items": [
+   [
+    "drum",
+    "Baraban"
+   ],
+   [
+    "musical_notes",
+    "Not"
+   ],
+   [
+    "xylophone",
+    "Ksilofon"
+   ],
+   [
+    "ear",
+    "Qulaq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Səsi qulaqla eşidirik.\"",
+  "child": "adını deyir.",
+  "notes": "Soruşun: \"Hansı alət yüksək, hansı yavaş səslənir?\" Real nağara varsa, bir dəfə vurun."
+ },
+ "task1": {
+  "title": "Nağara düzəlt",
+  "sub": "Silindr və üz.",
+  "corner": "nagara_drum",
+  "cards": [
+   [
+    "plasticine",
+    "Top",
+    "Avuclar arasında yumaqla."
+   ],
+   [
+    "nagara_drum",
+    "Silindr",
+    "Basıb qısa silindr düzəlt."
+   ],
+   [
+    "sparkles",
+    "Nağara hazır!",
+    "Üstünə yastı dairə qoy."
+   ]
+  ],
+  "teacher": "nağara düzəldir: \"Silindr, sonra dairə.\"",
+  "child": "nağara düzəldir, hissələrini deyir.",
+  "notes": "Nağaranın üstünə yastı dairə yapışdırın. Yan tərəfdə rulondan naxış olar. Kim bacarırsa, ikinci nağara da düzəltsin."
+ },
+ "task2": {
+  "title": "Tütək və ya tar düzəlt",
+  "sub": "Rulon və boyun.",
+  "cards": [
+   [
+    "tutek_flute",
+    "Tütək",
+    "Uzun nazik rulon."
+   ],
+   [
+    "tar_instrument",
+    "Tar",
+    "İki top və uzun boyun."
+   ],
+   [
+    "musical_notes",
+    "Çalırıq!",
+    "Hər kəs alətini göstərir."
+   ]
+  ],
+  "teacher": "nümunəni göstərir, plastilini paylayır.",
+  "child": "tütək və ya tar düzəldir, adını deyir.",
+  "notes": "Tütəkdə deşikləri barmaqla basın. Tar üçün iki top (böyük və kiçik) və uzun rulon birləşdirin. Alətləri sayın (1–5)."
+ },
+ "game": {
+  "title": "Oyun: \"Alət tapmacası\"",
+  "sub": "Dinləmə oyunu · 3 dəqiqə",
+  "scene": [
+   "nightingale",
+   "tar_instrument",
+   "nagara_drum",
+   "tutek_flute"
+  ],
+  "caption": "Düzəldilmiş alətlər lövhədə, müəllim tapmaca deyir",
+  "steps": [
+   [
+    "\"Tapmaca\"",
+    "Müəllim alətin xüsusiyyətini deyir."
+   ],
+   [
+    "\"Tap!\"",
+    "Uşaq alətini göstərir."
+   ],
+   [
+    "\"Çalırıq!\"",
+    "Alət çalmağı təqlid edirik."
+   ]
+  ],
+  "rule": "növbə ilə cavab veririk.",
+  "teacher": "tapmaca deyir: \"Vururlar, səs verir.\"",
+  "child": "alətini göstərir, adını deyir.",
+  "notes": "Tapmacalar: 1) \"Vururlar, səs verir\" — nağara. 2) \"Üfürürlər, səs verir\" — tütək. 3) \"Simləri var\" — tar. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Tar, kamança, nağara, tütək — milli alətlərimiz",
+    "tar_instrument"
+   ],
+   [
+    "Plastilini yumaqladıq və basdıq",
+    "plasticine"
+   ],
+   [
+    "Alətləri ehtiyatla tutduq",
+    "nagara_drum"
+   ],
+   [
+    "Bülbül alətləri bəyəndi",
+    "nightingale",
+    "clapping_hands"
+   ]
+  ],
+  "question": "Sənin aləti hansıdır?",
+  "teacher": "alətləri sərgiyə düzür.",
+  "child": "alətini göstərir, adını deyir.",
+  "notes": "Sərgi: \"Milli alətlərimiz\". Uşaq alətin adını və necə çalındığını desin."
+ },
+ "final": {
+  "line1": "Tar, nağara —",
+  "line2": "alətlər hazır!",
+  "chant": "\"Tar çalır, nağara vurur, tütək üfürür, Bülbül oxuyur!\"",
+  "hero": "tar_instrument",
+  "row": [
+   "nightingale",
+   "nagara_drum",
+   "clapping_hands"
+  ],
+  "notes": "Bülbül Cəh: \"Mənim alətlərim çox gözəldir, sağ olun!\""
+ }
+}

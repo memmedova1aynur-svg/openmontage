@@ -1,0 +1,301 @@
+{
+ "n": 27,
+ "section": "Bədii təfəkkürün inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "\"Bahar mənəm\" şeiri (Nəbi Xəzri)",
+ "slug": "b27-bahar-menem-3-4-yas",
+ "cover": {
+  "line1": "\"Bahar",
+  "line2": "mənəm\"",
+  "size": 48,
+  "sub": "Nəbi Xəzri · Kəpənək Rəngbərəng baharı gətirdi!",
+  "icons": [
+   "butterfly",
+   "semeni",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "open_book",
+   "xoncha_tray",
+   "candle",
+   "egg"
+  ],
+  "deco": "cherry_blossom"
+ },
+ "plan": {
+  "icons": [
+   "butterfly",
+   "open_book",
+   "semeni",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Kəpənək uçub gəldi"
+   ],
+   [
+    "Şeiri dinləyirik",
+    "Baharın əlamətləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Xonçanı bəzəyək",
+    "Novruz adətləri",
+    "Oyun: \"Papaq atdı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq şeiri dinləyir, onun bahar haqqında olduğunu deyir; baharın əlamətlərini adlandırır; Novruz bayramının rəmzlərini (səməni, şam, boyalı yumurta, xonça) tanıyır; bayram əhvalını ifadə edir.",
+  "materials": "Nəbi Xəzrinin \"Bahar mənəm\" şeiri olan kitab, kəpənək oyuncağı və ya şəkli, səməni (real və ya şəkil), boyalı yumurta (plastik), süni şam, sini, oyuncaq şirniyyat, papaq.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 8 dəq, Yekun 3 dəq. Şeirin mətnini kitabdan ifadəli oxuyun; burada mətn verilmir. Sözlük işi: bahar, səməni, xonça, Novruz. Təhlükəsizlik: şamı yalnız böyük yandırır, uşaqlar odun yanına getmir; qrupda süni şam işlədin. Həftənin teması: \"Bahar bayramı\", \"Bayram xonçası\"."
+ },
+ "motivation": {
+  "title": "Kəpənək uçub gəldi!",
+  "sub": "O, nə xəbər gətirib?",
+  "scene": [
+   "butterfly",
+   "cherry_blossom",
+   "sparkles"
+  ],
+  "bubble": "Bahar gəldi!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "\"Salam, Rəngbərəng!\""
+   ],
+   [
+    "Kəpənək xəbər verir",
+    "\"Bahar gəlir!\""
+   ],
+   [
+    "Səməni görürük",
+    "\"Bu — səmənidir!\""
+   ]
+  ],
+  "teacher": "kəpənəyi \"uçurur\", səmənini göstərir.",
+  "child": "kəpənəyi salamlayır, səməniyə toxunur.",
+  "notes": "Müəllim: \"Kəpənəklər baharda uçur. Bahar gəlir — Novruz bayramı gəlir! Gəlin, şair Nəbi Xəzrinin \"Bahar mənəm\" şeirini dinləyək.\""
+ },
+ "concept": {
+  "title": "Şeir: \"Bahar mənəm\"",
+  "sub": "Nəbi Xəzri. Dinləyirik.",
+  "visual": [
+   [
+    "open_book",
+    "Şeiri dinləyirik"
+   ],
+   [
+    "cherry_blossom",
+    "Çiçəklər"
+   ],
+   [
+    "sun",
+    "İsti günəş"
+   ],
+   [
+    "seedling",
+    "Yaşıllıq"
+   ]
+  ],
+  "facts": [
+   "Şeirdə bahar özü danışır",
+   "Baharda hər yer yaşıllaşır"
+  ],
+  "teacher": "şeiri kitabdan ifadəli oxuyur, \"bahar\" kimi danışır.",
+  "child": "dinləyir, çiçək şəklini göstərir.",
+  "notes": "Şeiri 2 dəfə oxuyun. Şeirdə baharın gətirdiklərini (kitaba görə) uşaqlarla sayın və şəkillərdə göstərin."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Şeirdə kim danışır?",
+    "cherry_blossom"
+   ],
+   [
+    "Baharda nə açır?",
+    "tulip"
+   ],
+   [
+    "Baharda hansı bayram var?",
+    "semeni"
+   ],
+   [
+    "Səməni hansı rəngdədir?",
+    "green_circle"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Bahar. 2) Çiçəklər. 3) Novruz bayramı. 4) Yaşıl."
+ },
+ "more": {
+  "title": "Baharın əlamətləri",
+  "sub": "Bahar gəldi!",
+  "cols": [
+   [
+    "sun",
+    "Günəş isidir",
+    "Hava istiləşir."
+   ],
+   [
+    "cherry_blossom",
+    "Ağaclar çiçəkləyir",
+    "Ağ, çəhrayı çiçəklər."
+   ],
+   [
+    "swallow_bird",
+    "Quşlar qayıdır",
+    "Qaranquşlar gəlir."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir, əlaməti deyir.",
+  "child": "əlaməti təkrar edir.",
+  "notes": "Qış ilə müqayisə edin: \"Qışda qar idi, indi çiçək açır.\" Pəncərədən baxıb əlamət tapın."
+ },
+ "life": {
+  "title": "Novruz adətləri",
+  "sub": "Bayramda nə edirik?",
+  "items": [
+   [
+    "semeni",
+    "Səməni göyərdirik"
+   ],
+   [
+    "egg",
+    "Yumurta boyayırıq"
+   ],
+   [
+    "candle",
+    "Şam yandırırıq"
+   ],
+   [
+    "kosa_hat",
+    "Kosa gəlir"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Novruzda nə edirik?\"",
+  "child": "şəkli adlandırır, evdə nə etdiyini deyir.",
+  "notes": "Novruz — baharın gəlişi bayramıdır. Səməni buğdadan göyərdilir. Kosa — bayramın şən qəhrəmanıdır. Şamı yalnız böyüklər yandırır."
+ },
+ "task1": {
+  "title": "Xonçanı bəzəyək",
+  "sub": "Sininin ortasında səməni.",
+  "corner": "butterfly",
+  "cards": [
+   [
+    "semeni",
+    "Səməni",
+    "Ortaya qoy."
+   ],
+   [
+    "egg",
+    "Boyalı yumurta",
+    "Ətrafa düz."
+   ],
+   [
+    "shekerbura",
+    "Şirniyyat",
+    "Şəkərbura, paxlava."
+   ]
+  ],
+  "teacher": "sinini masaya qoyur, əşyaları paylayır.",
+  "child": "əşyanı xonçaya qoyur, adını deyir.",
+  "notes": "Süni şamı sonda müəllim qoyur. Yumurtaları birlikdə sayın: \"bir, iki, üç\". Real şirniyyat varsa, allergiyanı nəzərə alın."
+ },
+ "task2": {
+  "title": "Bahar, yoxsa qış?",
+  "sub": "Şəkili düz yerə qoy.",
+  "cards": [
+   [
+    "cherry_blossom",
+    "Çiçək",
+    "Bahar."
+   ],
+   [
+    "snowman",
+    "Qar adamı",
+    "Qış."
+   ],
+   [
+    "butterfly",
+    "Kəpənək",
+    "Bahar."
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bu, hansı fəsildə olur?\"",
+  "child": "\"bahar\" və ya \"qış\" deyir.",
+  "notes": "Bacaran uşaq cümlə qursun: \"Baharda kəpənəklər uçur.\""
+ },
+ "game": {
+  "title": "Oyun: \"Papaq atdı\"",
+  "sub": "Novruz oyunu · 3–4 dəqiqə",
+  "scene": [
+   "kosa_hat",
+   "door",
+   "cookie",
+   "semeni"
+  ],
+  "caption": "Stul — qapı, uşaq — qonaq",
+  "steps": [
+   [
+    "\"Papaq atdım!\"",
+    "Uşaq papağı qapının ağzına qoyur."
+   ],
+   [
+    "\"Gizlən!\"",
+    "Qapının arxasında gözləyir."
+   ],
+   [
+    "\"Pay gəldi!\"",
+    "Papaqda pay tapır, \"sağ ol\" deyir."
+   ]
+  ],
+  "rule": "sakit gedirik, papağı atmırıq — qoyuruq.",
+  "teacher": "papağa oyuncaq şirniyyat qoyur.",
+  "child": "papaq qoyur, gizlənir, payı tapıb təşəkkür edir.",
+  "notes": "Xalq adətinə görə Novruzda uşaqlar qapılara papaq atır, ev sahibi pay qoyur. Hər uşaq bir dəfə \"papaq atsın\". Payı bölüşürük."
+ },
+ "summary": {
+  "rows": [
+   [
+    "\"Bahar mənəm\" şeirini dinlədik",
+    "open_book"
+   ],
+   [
+    "Baharda çiçəklər açır",
+    "cherry_blossom",
+    "sun"
+   ],
+   [
+    "Novruzda səməni göyərdirik",
+    "semeni"
+   ],
+   [
+    "Xonçanı bəzədik",
+    "xoncha_tray",
+    "egg"
+   ]
+  ],
+  "question": "Bahar nə gətirir?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "təkrar edir, kəpənək kimi \"uçur\".",
+  "notes": "Refleksiya: \"Şeir nə haqqında idi? Novruzda nə edirik?\" Valideynlərə: evdə uşaqla birlikdə səməni göyərtsinlər, hər gün suvarıb böyüməsini izləsinlər."
+ },
+ "final": {
+  "line1": "Bahar gəldi,",
+  "line2": "bayram gəldi!",
+  "chant": "\"Səməni yaşıl, yumurta rəngli — Novruz bayramınız mübarək!\"",
+  "hero": "butterfly",
+  "row": [
+   "semeni",
+   "xoncha_tray",
+   "clapping_hands"
+  ],
+  "notes": "Kəpənək Rəngbərəng deyir: \"Bahar gəldi! Bayramınız mübarək, balalar!\""
+ }
+}

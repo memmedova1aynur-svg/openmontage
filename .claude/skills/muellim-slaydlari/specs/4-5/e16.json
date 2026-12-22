@@ -1,0 +1,300 @@
+{
+ "n": 16,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Göy qurşağı necə yaranır",
+ "slug": "e16-goy-qursagi-nece-yaranir-4-5-yas",
+ "cover": {
+  "line1": "Göy qurşağı",
+  "line2": "necə yaranır?",
+  "size": 42,
+  "sub": "Qurbağa Qurqur göy qurşağını axtarır!",
+  "icons": [
+   "rainbow",
+   "frog",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sun_behind_rain_cloud",
+   "droplet",
+   "red_circle",
+   "blue_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "frog",
+   "light_bulb",
+   "rainbow",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Qurbağa Qurqur gəlir"
+   ],
+   [
+    "Göy qurşağı nədir?",
+    "Rənglər ardıcıllığı",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Rəngləri düz",
+    "Damla və işıq",
+    "Oyun: \"Rəngləri tap\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq göy qurşağının yağışdan sonra günəş çıxanda göründüyünü bilir; 7 rəngi göstərə bilir (ən azı 5-ni adlandırır); \"Göy qurşağında ... rəngi var\" cümləsini qurur.",
+  "materials": "oyuncaq qurbağa, göy qurşağı şəkli, 7 rəngli lent, su dolu şəffaf qab, fənər (müəllimin əlində), ağ kağız.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 8 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Fənəri uşağın gözünə tuşlamırıq. Suyu tökməmək üçün qab masada dayanır. Hesabdan sonra əllər qurulanır."
+ },
+ "motivation": {
+  "title": "Qurbağa Qurqur kədərlidir",
+  "sub": "Yağış dayandı, amma...",
+  "scene": [
+   "frog",
+   "sun_behind_rain_cloud",
+   "rainbow"
+  ],
+  "bubble": "Qurr, necə görünür?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Qurqur: \"Qurr-qurr, salam!\""
+   ],
+   [
+    "Nə görüb?",
+    "\"Göydə rəngli yol gördüm.\""
+   ],
+   [
+    "Soruşur",
+    "\"O nədir? Necə yarandı?\""
+   ]
+  ],
+  "teacher": "qurbağanı göstərir, rəngli yola işarə edir.",
+  "child": "\"göy qurşağı\" sözünü təkrar edir.",
+  "notes": "Müəllim: \"Qurqur yağışdan sonra göydə rəngli qövs gördü. Gəlin, onun nə olduğunu öyrənək.\""
+ },
+ "concept": {
+  "title": "Göy qurşağı",
+  "sub": "Yağış və günəş.",
+  "visual": [
+   [
+    "cloud_with_rain",
+    "Yağış"
+   ],
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "droplet",
+    "Damla"
+   ],
+   [
+    "rainbow",
+    "Göy qurşağı"
+   ]
+  ],
+  "facts": [
+   "Yağışdan sonra günəş çıxır",
+   "Damlalarda işıq rənglərə ayrılır"
+  ],
+  "teacher": "şəkilləri göstərir, sadə izah verir.",
+  "child": "hər şəkli adlandırır.",
+  "notes": "Əsas sözlər: GÖY QURŞAĞI, DAMLA, İŞIQ, RƏNG. Sadə izah: günəş işığı su damlalarından keçəndə rənglərə ayrılır. Günəşə birbaşa baxmırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Göy qurşağı nə vaxt görünür?",
+    "sun_behind_rain_cloud"
+   ],
+   [
+    "Göy qurşağı hardadır?",
+    "rainbow"
+   ],
+   [
+    "Neçə rəng görürük?",
+    "paintbrush"
+   ],
+   [
+    "Qırmızı rəng hansıdır?",
+    "red_circle"
+   ]
+  ],
+  "teacher": "sual verir, uşağı cavabı tam cümlə ilə deməyə yönəldir.",
+  "child": "2–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yağışdan sonra, günəş çıxanda. 2) Göydə. 3) Çox rəng, 7 rəng. 4) Alma rəngi. Uşağa rəngləri göstərməyi tapşırın."
+ },
+ "more": {
+  "title": "Rənglərin sırası",
+  "sub": "Qırmızıdan bənövşəyiyə.",
+  "cols": [
+   [
+    "red_circle",
+    "Qırmızı",
+    "Alma kimi."
+   ],
+   [
+    "yellow_circle",
+    "Sarı",
+    "Günəş kimi."
+   ],
+   [
+    "blue_circle",
+    "Mavi",
+    "Göy kimi."
+   ]
+  ],
+  "teacher": "rəngli lentləri sıra ilə düzür: \"Bu hansı rəngdir?\"",
+  "child": "rəngi adlandırır, əşya ilə uyğunlaşdırır.",
+  "notes": "Sıra: qırmızı, narıncı, sarı, yaşıl, mavi, göy, bənövşəyi. Üç əsas rəngə diqqət: qırmızı, sarı, mavi. Uşaq: \"Mavi göy kimidir.\""
+ },
+ "life": {
+  "title": "Rəngli dünya",
+  "sub": "Rəng hər yerdədir.",
+  "items": [
+   [
+    "red_apple",
+    "Qırmızı alma"
+   ],
+   [
+    "banana",
+    "Sarı banan"
+   ],
+   [
+    "green_apple",
+    "Yaşıl alma"
+   ],
+   [
+    "blueberries",
+    "Qaragilə"
+   ]
+  ],
+  "teacher": "əşyaları göstərir: \"Bu hansı rəngdədir?\"",
+  "child": "əşyanı və rəngini deyir.",
+  "notes": "Hər uşaq bir rəngli əşya tapır: \"Bu sarıdır.\" Əlavə: otaqda eyni rəngdə başqa əşya tapın."
+ },
+ "task1": {
+  "title": "Rəngləri düz",
+  "sub": "Göy qurşağı yaradaq.",
+  "corner": "frog",
+  "cards": [
+   [
+    "red_square",
+    "Qırmızı",
+    "Birinci."
+   ],
+   [
+    "yellow_square",
+    "Sarı",
+    "İkinci."
+   ],
+   [
+    "blue_square",
+    "Mavi",
+    "Üçüncü."
+   ]
+  ],
+  "teacher": "rəngli kağız zolaqları göstərir: \"Birinci hansı?\"",
+  "child": "zolaqları sıra ilə düzür.",
+  "notes": "Uşaqlar kağız zolaqlardan qövs düzür. Rəngləri düzgün söyləyirlər. Sayılır: 3, sonra 5 zolaq."
+ },
+ "task2": {
+  "title": "Damla və işıq",
+  "sub": "Sehr kimi!",
+  "cards": [
+   [
+    "droplet",
+    "Su damlası",
+    "Şəffaf qaba bax."
+   ],
+   [
+    "flashlight",
+    "İşıq",
+    "Müəllim tutur."
+   ],
+   [
+    "sparkles",
+    "Rəng zolaqları",
+    "Ağ kağızda."
+   ]
+  ],
+  "teacher": "qabdan işıq keçirib ağ kağıza rəng zolaqları göstərir.",
+  "child": "baxır, gördüyünü deyir: \"Rəngli zolaq var.\"",
+  "notes": "İşığı uşaqların gözünə yönəltmirik. Təcrübə hər zaman alınmaya bilər, uşaqlara şəkli və lenti də göstərin. Cümlə: \"Su və işıq rəng yaradır.\""
+ },
+ "game": {
+  "title": "Oyun: \"Rəngləri tap\"",
+  "sub": "Rəngə qaç! · 4 dəqiqə",
+  "scene": [
+   "rainbow",
+   "frog",
+   "red_circle",
+   "green_circle"
+  ],
+  "caption": "Yerdə rəngli halqalar və kartlar",
+  "steps": [
+   [
+    "Rəng çağırılır",
+    "Müəllim: \"Qırmızı!\""
+   ],
+   [
+    "Tap və dayan",
+    "Qırmızıya yaxınlaş."
+   ],
+   [
+    "Rəngi de",
+    "\"Mən qırmızıdayam.\""
+   ]
+  ],
+  "rule": "qaçmırıq, yavaş gedirik.",
+  "teacher": "rəngi çağırır, uşaqlara kömək edir.",
+  "child": "rəngi tapır, adını deyir.",
+  "notes": "3 rənglə başlayın, sonra 5 rəngə keçin. Qurqur: \"Hamı düz tapdı, afərin!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Göy qurşağı yağışdan sonra görünür",
+    "rainbow",
+    "sun_behind_rain_cloud"
+   ],
+   [
+    "Damlada işıq rənglərə ayrılır",
+    "droplet"
+   ],
+   [
+    "Göy qurşağı çox rənglidir",
+    "paintbrush"
+   ],
+   [
+    "Günəşə birbaşa baxmırıq",
+    "sunglasses"
+   ]
+  ],
+  "question": "Göy qurşağında hansı rəngi sevirsən?",
+  "teacher": "hər fikri göstərir, uşaqları tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"Göy qurşağı nə vaxt olur? Rənglər hansılardır?\" Qurqur: \"Artıq mən də bilirəm!\""
+ },
+ "final": {
+  "line1": "Göy qurşağını",
+  "line2": "tanıdıq!",
+  "chant": "\"Yağış getdi, günəş gəldi, göy qurşağı göydə göründü!\"",
+  "hero": "rainbow",
+  "row": [
+   "frog",
+   "sun",
+   "clapping_hands"
+  ],
+  "notes": "Qurqur: \"Qurr-qurr! Rəngli göy mənim dostumdur!\""
+ }
+}

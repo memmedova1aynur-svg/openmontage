@@ -1,0 +1,299 @@
+{
+ "n": 16,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Cərgə, sütun və dairə",
+ "slug": "f16-cerge-sutun-ve-daire-4-5-yas",
+ "cover": {
+  "line1": "Göy qurşağı",
+  "line2": "cərgəsi!",
+  "size": 38,
+  "sub": "Ayıcıq Boz rəngləri düzür!",
+  "icons": [
+   "teddy_bear",
+   "rainbow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "yellow_circle",
+   "blue_circle",
+   "clapping_hands"
+  ],
+  "deco": "sun_behind_rain_cloud"
+ },
+ "plan": {
+  "icons": [
+   "teddy_bear",
+   "light_bulb",
+   "kids_in_line",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Ayıcıq Boz rəngləri axtarır"
+   ],
+   [
+    "İsinmə: \"Rəngli qatar\"",
+    "Cərgə, sütun, dairə",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Cərgə və sütun",
+    "Dairə qurmaq",
+    "Oyun: \"Göy qurşağı qatarı\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq siqnalla cərgə, sütun və dairə qurur; yerini tapır, dostuna yaxınlaşır; göy qurşağının rənglərini xatırlayır.",
+  "materials": "oyuncaq ayıcıq, rəngli lentlər və ya kağız dairələr (qırmızı, sarı, mavi, yaşıl), fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 11 dəq, Sakitləşmə və yekun 3 dəq. Uşaqlar arasında bir qol məsafəsi saxlanılır; dairə qurarkən əl-ələ verməyə məcbur etmirik; tələskən uşağı yavaşlatırıq."
+ },
+ "motivation": {
+  "title": "Boz göy qurşağı axtarır!",
+  "sub": "Göy qurşağında rənglər düzülüb.",
+  "scene": [
+   "teddy_bear",
+   "rainbow",
+   "red_circle"
+  ],
+  "bubble": "Rənglərim itib! Mənə düzməyə kömək edin!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Boz: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Rəngləri göstəririk",
+    "Qırmızı, sarı, mavi, yaşıl."
+   ],
+   [
+    "İsinirik",
+    "\"Rəngli qatar\": hər kəs yerində addımlayır."
+   ]
+  ],
+  "teacher": "ayıcığı göstərir, onun adından danışır, isinməni aparır.",
+  "child": "ayıcığa salam verir, rəngləri adlandırır.",
+  "notes": "İsinmə \"Rəngli qatar\": yerində addımlayırıq, qolları təkər kimi fırladırıq, \"çuf-çuf\" deyirik, sonra yavaşlayıb dayanırıq."
+ },
+ "concept": {
+  "title": "Necə düzülürük?",
+  "sub": "Hər kəs öz yerini tapır.",
+  "visual": [
+   [
+    "kids_in_line",
+    "Cərgə"
+   ],
+   [
+    "person_standing",
+    "Sütun"
+   ],
+   [
+    "kids_in_circle",
+    "Dairə"
+   ],
+   [
+    "whistle",
+    "Siqnal"
+   ]
+  ],
+  "facts": [
+   "Cərgə yan-yana, sütun arxa-arxaya",
+   "Dairədə hamı bir-birini görür"
+  ],
+  "teacher": "uşaqları yan-yana, arxa-arxaya düzür.",
+  "child": "qonşusuna baxıb yerində durur.",
+  "notes": "Müəllim: \"Cərgə — yan-yana dayanırıq. Sütun — biri digərinin arxasında. Dairə — hamı mərkəzə baxır.\" Hər düzülüşdə iki qol aralığı saxlayırıq."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Boz nəyi axtarır?",
+    "teddy_bear"
+   ],
+   [
+    "Cərgə necə düzülür?",
+    "kids_in_line"
+   ],
+   [
+    "Dairədə kim kimə baxır?",
+    "kids_in_circle"
+   ],
+   [
+    "Göy qurşağında hansı rənglər var?",
+    "rainbow"
+   ]
+  ],
+  "teacher": "sual verir, cavabı göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Rəngləri. 2) Yan-yana. 3) Hamı mərkəzə. 4) Qırmızı, sarı, mavi, yaşıl."
+ },
+ "more": {
+  "title": "Düzülmə qaydaları",
+  "sub": "Düzgün düzülürük.",
+  "cols": [
+   [
+    "person_standing",
+    "Dik dur",
+    "Bədən düzdür."
+   ],
+   [
+    "eyes",
+    "Baxış",
+    "Qabaqdakına."
+   ],
+   [
+    "footprints",
+    "Məsafə",
+    "Bir qol aralığı."
+   ]
+  ],
+  "teacher": "qaydaları göstərir, nümunə olur.",
+  "child": "qaydanı göstərir, təkrar edir.",
+  "notes": "Uşağa \"yerini düz tut\" demək əvəzinə yaxınlaşıb yerini göstəririk. Dairə qurarkən böyük uşağı mərkəz seçirik."
+ },
+ "life": {
+  "title": "Hər yerdə cərgə var",
+  "sub": "Gündəlik həyatda düzülürük.",
+  "items": [
+   [
+    "school",
+    "Bağça girişi"
+   ],
+   [
+    "bus_stop",
+    "Avtobus gözləmə"
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Yemək növbəsi"
+   ],
+   [
+    "playground_slide",
+    "Meydança"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Harada cərgəyə düzülürük?\"",
+  "child": "sevdiyi yeri göstərir.",
+  "notes": "Tərbiyəvi an: növbə ilə gözləyirik, itələmirik, bir-birimizə yer veririk."
+ },
+ "task1": {
+  "title": "Cərgə və sütun!",
+  "sub": "Rəngli dairəyə dur.",
+  "corner": "teddy_bear",
+  "cards": [
+   [
+    "kids_in_line",
+    "Cərgə",
+    "Yan-yana düz."
+   ],
+   [
+    "person_walking",
+    "Sütun",
+    "Arxa-arxaya yeri."
+   ],
+   [
+    "whistle",
+    "Fit",
+    "Fit səsində dur."
+   ]
+  ],
+  "teacher": "rəngli dairələri düzür, fitlə siqnal verir.",
+  "child": "siqnalla cərgə və sütun qurur.",
+  "notes": "Fit: bir fit — cərgə, iki fit — sütun. 3–4 dəfə təkrar edirik. Hər dəfə uşaqlar yerlərini dəyişsin."
+ },
+ "task2": {
+  "title": "Dairə quraq!",
+  "sub": "Mərkəzə bax.",
+  "cards": [
+   [
+    "kids_in_circle",
+    "Dairə",
+    "Hamı bir dairədə."
+   ],
+   [
+    "red_circle",
+    "Rəng",
+    "Öz rənginə dur."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "dairə çəkir, rəngləri göstərir.",
+  "child": "dairədə öz rənginə uyğun dayanır.",
+  "notes": "Uşaqlar rəngli dairələrin üstündə dayanır. Dairə qurarkən kənardakıları geri çəkirik. İtələyən uşağa yenidən yer göstəririk."
+ },
+ "game": {
+  "title": "Oyun: \"Göy qurşağı qatarı\"",
+  "sub": "Düzülmə · 3–4 dəqiqə",
+  "scene": [
+   "teddy_bear",
+   "rainbow",
+   "toy_train",
+   "kids_in_line"
+  ],
+  "caption": "Hər rəng — bir vaqon, Boz — lokomotiv",
+  "steps": [
+   [
+    "Vaqonları düzürük",
+    "Hər rəng öz yerində."
+   ],
+   [
+    "\"Çuf-çuf!\"",
+    "Qatar yavaş yola düşür."
+   ],
+   [
+    "Stansiyaya çatdıq",
+    "Dairə olub dayanırıq."
+   ]
+  ],
+  "rule": "qatarı qırmırıq, yavaş gedirik.",
+  "teacher": "lokomotiv olur, qatarı aparır.",
+  "child": "vaqon olur, düzgün yerdə yeriyir.",
+  "notes": "Oyunu 2 dəfə təkrar edin. Hər dəfə başqa uşaq lokomotiv olur."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Cərgəyə düzüldük",
+    "kids_in_line"
+   ],
+   [
+    "Sütun qurduq",
+    "person_walking"
+   ],
+   [
+    "Dairə qurduq",
+    "kids_in_circle"
+   ],
+   [
+    "Rəngləri düzdük",
+    "rainbow"
+   ]
+  ],
+  "question": "Hansı düzülüş xoşuna gəldi?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Qatar stansiyada\" — uşaqlar dairədə oturur, əlləri dizlərə qoyur, 3 dərin nəfəs alır."
+ },
+ "final": {
+  "line1": "Sən nizamlı",
+  "line2": "vaqonsan!",
+  "chant": "\"Cərgə, sütun, dairə — rəngli qatar gedir!\"",
+  "hero": "teddy_bear",
+  "row": [
+   "rainbow",
+   "kids_in_line",
+   "clapping_hands"
+  ],
+  "notes": "Boz: \"Göy qurşağı düzəldi! Sağ olun, dostlar!\""
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "n": 25,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Geyimlər",
+ "slug": "e25-geyimler-3-4-yas",
+ "cover": {
+  "line1": "Geyimlər",
+  "line2": "",
+  "size": 52,
+  "sub": "Keçi Mələş paltar dolabını açıb!",
+  "icons": [
+   "coat",
+   "goat",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "t_shirt",
+   "dress",
+   "jeans",
+   "winter_hat"
+  ],
+  "deco": "socks"
+ },
+ "plan": {
+  "icons": [
+   "goat",
+   "light_bulb",
+   "t_shirt",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Keçi Mələş gəldi"
+   ],
+   [
+    "Bunlar nədir?",
+    "Başa, ələ, ayağa",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Hara geyinirik?",
+    "Çamadan yığaq",
+    "Oyun: \"Paltarında nə var?\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq geyimləri (köynək, şalvar, don, şort, gödəkçə, papaq, şərf, əlcək, corab, çəkmə) adlandırır; geyimi bədənin hissəsi ilə əlaqələndirir (papaq — başa, əlcək — ələ); yay və qış geyimlərini fərqləndirir; geyimin rəngini deyir.",
+  "materials": "oyuncaq keçi (və ya şəkli), real uşaq geyimləri (köynək, şalvar, papaq, əlcək, corab, şərf), geyim şəkilləri, iki çamadan (\"yay\" və \"qış\"), kağız kukla.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Geyimləri bir-birinin başına zorla keçirmirik. Şərfi boğaza bərk bağlamırıq. Bu həftə \"Keçilər\" yanıltmacı ilə əlaqələndirin — yanıltmacı geyim mövzusundan əvvəl birlikdə təkrar etmək olar."
+ },
+ "motivation": {
+  "title": "Keçi Mələş gəldi!",
+  "sub": "Dolabında nə var?",
+  "scene": [
+   "goat",
+   "coat",
+   "sparkles"
+  ],
+  "bubble": "Mə-ə! Hansını geyinim?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Mələş: \"Mə-ə, salam!\""
+   ],
+   [
+    "Dolabı açırıq",
+    "\"Burada çox paltar var!\""
+   ],
+   [
+    "Sual",
+    "\"Bunların adı nədir?\""
+   ]
+  ],
+  "teacher": "keçini göstərir, dolabdan (qutudan) geyimləri çıxarır.",
+  "child": "\"mə-ə\" deyib salam verir, geyimlərə baxır.",
+  "notes": "Müəllim: \"Mələş gəzintiyə çıxmaq istəyir, amma geyimlərin adını bilmir. Gəlin, ona kömək edək!\""
+ },
+ "concept": {
+  "title": "Bunlar nədir?",
+  "sub": "Geyimləri tanıyaq.",
+  "visual": [
+   [
+    "t_shirt",
+    "Köynək"
+   ],
+   [
+    "jeans",
+    "Şalvar"
+   ],
+   [
+    "dress",
+    "Don"
+   ],
+   [
+    "coat",
+    "Gödəkçə"
+   ]
+  ],
+  "facts": [
+   "Geyim bədənimizi qoruyur",
+   "Hər geyimin öz yeri var"
+  ],
+  "teacher": "geyimi göstərir, adını deyir, uşağa toxunmağa verir.",
+  "child": "geyimi adlandırır, rəngini deyir.",
+  "notes": "Əsas sözlər: GEYİM, KÖYNƏK, ŞALVAR, DON, GÖDƏKÇƏ. Nümunə: \"Bu, qırmızı köynəkdir.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "goat"
+   ],
+   [
+    "Papağı hara geyinirik?",
+    "winter_hat"
+   ],
+   [
+    "Əlcəyi hara geyinirik?",
+    "gloves"
+   ],
+   [
+    "Qışda nə geyinirik?",
+    "coat"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Keçi Mələş. 2) Başa. 3) Ələ. 4) Gödəkçə, papaq, şərf, əlcək."
+ },
+ "more": {
+  "title": "Başa, ələ, ayağa",
+  "sub": "Hər geyimin yeri.",
+  "cols": [
+   [
+    "winter_hat",
+    "Papaq",
+    "Başa geyinirik."
+   ],
+   [
+    "gloves",
+    "Əlcək",
+    "Ələ geyinirik."
+   ],
+   [
+    "socks",
+    "Corab",
+    "Ayağa geyinirik."
+   ]
+  ],
+  "teacher": "geyimi göstərir, bədən hissəsinə toxunur.",
+  "child": "geyimi deyir, bədən hissəsini göstərir.",
+  "notes": "Söz + jest: papaq — başa toxunuruq; əlcək — əlləri qaldırırıq; corab — ayağı göstəririk. Müqayisə: corab kiçikdir, şalvar uzundur."
+ },
+ "life": {
+  "title": "Yay və qış geyimi",
+  "sub": "Hava necədirsə, elə geyinirik.",
+  "items": [
+   [
+    "shorts",
+    "Şort — yay"
+   ],
+   [
+    "billed_cap",
+    "Kepka — yay"
+   ],
+   [
+    "scarf",
+    "Şərf — qış"
+   ],
+   [
+    "womans_boot",
+    "Çəkmə — qış"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yayda isti olur — şort geyinirik.\"",
+  "child": "geyimi adlandırır, fəsli deyir.",
+  "notes": "Uşaq cümlə qurur: \"Qışda şərf bağlayıram, çünki soyuqdur.\" İndi hansı geyimi geyindiyimizi deyirik."
+ },
+ "task1": {
+  "title": "Hara geyinirik?",
+  "sub": "Geyimi yerinə apar.",
+  "corner": "goat",
+  "cards": [
+   [
+    "winter_hat",
+    "Papaq",
+    "Başa."
+   ],
+   [
+    "gloves",
+    "Əlcək",
+    "Əllərə."
+   ],
+   [
+    "womans_boot",
+    "Çəkmə",
+    "Ayaqlara."
+   ]
+  ],
+  "teacher": "taxtaya böyük kağız kukla asır, geyim şəkillərini paylayır.",
+  "child": "şəkli kuklanın düz yerinə qoyur, cümlə qurur.",
+  "notes": "Uşaq deyir: \"Papağı başa qoydum.\" Hər uşaq bir geyim qoyur. Sonda kukla tam geyinir."
+ },
+ "task2": {
+  "title": "Çamadan yığaq",
+  "sub": "Yaya, yoxsa qışa?",
+  "cards": [
+   [
+    "shorts",
+    "Yay çamadanı",
+    "Şort, köynək."
+   ],
+   [
+    "coat",
+    "Qış çamadanı",
+    "Gödəkçə, şərf."
+   ],
+   [
+    "package",
+    "Bağla!",
+    "Çamadan hazırdır."
+   ]
+  ],
+  "teacher": "iki çamadan (qutu) qoyur: günəşli və qarlı.",
+  "child": "geyimi götürür, düz çamadana qoyur, səbəbini deyir.",
+  "notes": "Uşaq izah edir: \"Əlcək qış çamadanına, çünki qışda əl üşüyür.\" Sonda birlikdə sayırıq (1–3)."
+ },
+ "game": {
+  "title": "Oyun: \"Paltarında nə var?\"",
+  "sub": "Rəngini eşit — qalx! · 3–4 dəqiqə",
+  "scene": [
+   "goat",
+   "t_shirt",
+   "dress",
+   "socks"
+  ],
+  "caption": "Uşaqlar oturur, Mələş rəng deyir",
+  "steps": [
+   [
+    "\"Qırmızı geyimi olanlar!\"",
+    "Ayağa qalxıb geyimini göstərir."
+   ],
+   [
+    "Adını de",
+    "\"Mənim qırmızı köynəyim var.\""
+   ],
+   [
+    "Otur",
+    "Yenə yerinə otururuq."
+   ]
+  ],
+  "rule": "növbə ilə danışırıq, bir-birimizin sözünü kəsmirik.",
+  "teacher": "rəngləri növbə ilə deyir, geyimləri sayır.",
+  "child": "rəngə görə qalxır, geyimini adlandırır.",
+  "notes": "4–5 rəng çağırın. Sonda: \"Hamının geyimi gözəldir!\" Hamı birlikdə əl çalır."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Köynək, şalvar, don, gödəkçə",
+    "t_shirt",
+    "jeans"
+   ],
+   [
+    "Papaq — başa, əlcək — ələ",
+    "winter_hat",
+    "gloves"
+   ],
+   [
+    "Yay və qış geyimi",
+    "shorts",
+    "scarf"
+   ],
+   [
+    "Geyimin rəngi var",
+    "dress"
+   ]
+  ],
+  "question": "Bu gün sən nə geyinmisən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "geyimini adlandırır, rəngini deyir.",
+  "notes": "Refleksiya: \"Corabı hara geyinirik? Qışda nə geyinirik? Sənin köynəyin hansı rəngdədir?\" Evdə geyimləri dolaba birlikdə yığmağı tapşırın."
+ },
+ "final": {
+  "line1": "Geyimləri",
+  "line2": "tanıyıram!",
+  "chant": "\"Papaq başa, əlcək ələ, corab ayağa — Mələş hazırdır!\"",
+  "hero": "goat",
+  "row": [
+   "coat",
+   "winter_hat",
+   "clapping_hands"
+  ],
+  "notes": "Mələş sevinir: \"Mə-ə! İndi hansı geyimi hara geyinəcəyimi bilirəm!\""
+ }
+}

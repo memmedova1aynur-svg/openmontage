@@ -1,0 +1,303 @@
+{
+ "n": 9,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Təbiət rəsmi\" (rəsm)",
+ "slug": "t09-tebiet-resmi-3-4-yas",
+ "cover": {
+  "line1": "Təbiət",
+  "line2": "rəsmi",
+  "size": 46,
+  "sub": "Bayquş Ağıllı meşə heyvanlarına təbiət şəkli hədiyyə edir!",
+  "icons": [
+   "owl",
+   "deciduous_tree",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sun",
+   "deciduous_tree",
+   "herb",
+   "blossom"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "light_bulb",
+   "paintbrush",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bayquşun hədiyyəsi"
+   ],
+   [
+    "Təbiətdə nə var?",
+    "Necə çəkirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Yer və göy",
+    "Təbiət şəkli",
+    "Oyun: \"Bayquş və quşlar\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq vərəqdə \"yer\" və \"göy\"ü ayırır; aşağıda ot, yuxarıda günəş və bulud çəkir; ortada sadə ağac (gövdə + yaşıl tac) çəkir; təbiəti qorumağın vacibliyini deyir.",
+  "materials": "albom vərəqləri, rəngli karandaşlar və ya mum karandaşları, nümunə təbiət şəkli; oyuncaq bayquş.",
+  "notes": "Həftənin mövzusu: «Heyvanları qoruyaq / Ev heyvanları». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Vərəqi şərti iki hissəyə bölün: \"aşağısı — yer, yuxarısı — göy\". Heyvanları qoruma mövzusu ilə bağlayın. Təhlükəsizlik: karandaşı ağıza almırıq, iti ucu ilə yoldaşa toxunmuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Bayquşun hədiyyəsi",
+  "sub": "Meşə heyvanları şəkil istəyir.",
+  "scene": [
+   "owl",
+   "deciduous_tree",
+   "sparkles"
+  ],
+  "bubble": "Uhu-uhu! Mən Bayquş Ağıllı. Meşə heyvanları təbiəti çox sevir. Gəlin, onlara gözəl təbiət şəkli çəkək!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bayquş kimi gözləri böyüdürük."
+   ],
+   [
+    "Pəncərədən bax",
+    "Göy, ağac, ot."
+   ],
+   [
+    "Rəsm çəkək",
+    "Karandaşları açırıq."
+   ]
+  ],
+  "teacher": "bayquşu göstərir, pəncərəyə baxmağı təklif edir.",
+  "child": "pəncərədən baxır, gördüklərini deyir.",
+  "notes": "Müəllim: \"Heyvanlar təbiətdə yaşayır. Təbiəti qoruyanda heyvanları da qoruyuruq.\""
+ },
+ "concept": {
+  "title": "Təbiətdə nə var?",
+  "sub": "Yuxarıda — göy, aşağıda — yer.",
+  "visual": [
+   [
+    "sun",
+    "Günəş — yuxarıda"
+   ],
+   [
+    "cloud",
+    "Bulud"
+   ],
+   [
+    "deciduous_tree",
+    "Ağac"
+   ],
+   [
+    "herb",
+    "Ot — aşağıda"
+   ]
+  ],
+  "facts": [
+   "Göy yuxarıdadır",
+   "Ot yerdə bitir"
+  ],
+  "teacher": "nümunə şəkildə yuxarı və aşağını göstərir.",
+  "child": "yuxarı-aşağı göstərir, adlandırır.",
+  "notes": "Əsas sözlər: TƏBİƏT, GÖY, YER, AĞAC, OT, YUXARI, AŞAĞI.",
+  "corner": "national_park"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Günəş harada olur?",
+    "sun"
+   ],
+   [
+    "Ot harada bitir?",
+    "herb"
+   ],
+   [
+    "Ağacda kim yaşayır?",
+    "owl"
+   ],
+   [
+    "Təbiəti necə qoruyaq?",
+    "wastebasket"
+   ]
+  ],
+  "teacher": "göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Yuxarıda, göydə. 2) Yerdə, aşağıda. 3) Bayquş, quşlar, dələ. 4) Zibil atmırıq, ağacı sındırmırıq."
+ },
+ "more": {
+  "title": "Necə çəkirik?",
+  "sub": "Aşağıdan yuxarıya.",
+  "cols": [
+   [
+    "herb",
+    "1. Ot",
+    "Aşağıda yaşıl xətlər."
+   ],
+   [
+    "deciduous_tree",
+    "2. Ağac",
+    "Gövdə + yaşıl tac."
+   ],
+   [
+    "sun",
+    "3. Göy",
+    "Günəş, bulud."
+   ]
+  ],
+  "teacher": "lövhədə ardıcıl çəkir.",
+  "child": "barmaqla havada \"aşağı-yuxarı\" göstərir.",
+  "notes": "Ağac gövdəsini aşağıdan yuxarı düz xətlə, tacı dairəvi \"buludcuq\" kimi çəkin."
+ },
+ "life": {
+  "title": "Təbiətdə kim yaşayır?",
+  "sub": "Heyvanlar və quşlar.",
+  "items": [
+   [
+    "squirrel",
+    "Dələ"
+   ],
+   [
+    "rabbit",
+    "Dovşan"
+   ],
+   [
+    "bird",
+    "Quş"
+   ],
+   [
+    "butterfly",
+    "Kəpənək"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Dələ ağacda yaşayır.\"",
+  "child": "adını deyir, harada yaşadığını göstərir.",
+  "notes": "Uşaqlar sevdikləri heyvanı rəsmə əlavə edə bilər (sadə formalarla)."
+ },
+ "task1": {
+  "title": "Yer və göy",
+  "sub": "Vərəqi bölürük.",
+  "corner": "page_facing_up",
+  "cards": [
+   [
+    "green_square",
+    "Aşağı — yaşıl",
+    "Ot zolağı."
+   ],
+   [
+    "blue_square",
+    "Yuxarı — mavi",
+    "Göy."
+   ],
+   [
+    "page_facing_up",
+    "Hazırdır!",
+    "Yer və göy var."
+   ]
+  ],
+  "teacher": "vərəqdə aşağını yaşıl, yuxarını mavi ilə göstərir.",
+  "child": "aşağıda yaşıl ot, yuxarıda mavi xətlər çəkir.",
+  "notes": "Mum karandaşı ilə yan tərəfi ilə rəngləmək tez olur."
+ },
+ "task2": {
+  "title": "Təbiət şəkli",
+  "sub": "Ağac, günəş, bulud.",
+  "cards": [
+   [
+    "deciduous_tree",
+    "Ağac",
+    "Ortada."
+   ],
+   [
+    "sun",
+    "Günəş",
+    "Küncdə."
+   ],
+   [
+    "cloud",
+    "Bulud",
+    "Yanında."
+   ]
+  ],
+  "teacher": "uşaqlara növbə ilə kömək edir, soruşur: \"Günəş harada?\"",
+  "child": "ağac, günəş, bulud çəkir, yerini deyir.",
+  "notes": "İstəyən uşaq çiçək və ya kəpənək əlavə edir. Hər işi tərifləyin."
+ },
+ "game": {
+  "title": "Oyun: \"Bayquş və quşlar\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "owl",
+   "bird",
+   "deciduous_tree",
+   "crescent_moon"
+  ],
+  "caption": "Uşaqlar — quşlar, müəllim — bayquş",
+  "steps": [
+   [
+    "\"Gündüz\"",
+    "Quşlar qanad çalıb uçur."
+   ],
+   [
+    "\"Gecə!\"",
+    "Quşlar donub dayanır."
+   ],
+   [
+    "\"Uhu-uhu\"",
+    "Bayquş tərpənəni axtarır."
+   ]
+  ],
+  "rule": "\"gecə\" deyəndə tərpənmirik.",
+  "teacher": "\"Gündüz!\" və \"Gecə!\" deyir, bayquş olur.",
+  "child": "uçur, işarədə donur.",
+  "notes": "Tərpənən uşaq oyundan çıxmır — sadəcə \"bayquşa salam verir\". Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Göy yuxarıda, yer aşağıda",
+    "up_arrow",
+    "down_arrow"
+   ],
+   [
+    "Ağac, ot, günəş çəkdik",
+    "deciduous_tree",
+    "sun"
+   ],
+   [
+    "Heyvanlar təbiətdə yaşayır",
+    "squirrel"
+   ],
+   [
+    "Təbiəti qoruyuruq",
+    "seedling"
+   ]
+  ],
+  "question": "Sənin rəsmində nələr var?",
+  "teacher": "rəsmləri sərgiyə asır, tərifləyir.",
+  "child": "rəsmini göstərir, 2–3 şeyi adlandırır.",
+  "notes": "Sərgi: \"Bizim təbiət\". Gəzintidə göy və yerə baxıb rəsmlə müqayisə edin."
+ },
+ "final": {
+  "line1": "Göy, ağac, ot —",
+  "line2": "təbiət gözəl!",
+  "chant": "\"Ağac, çiçək, günəş, su — qoruyaq biz təbiəti!\"",
+  "hero": "deciduous_tree",
+  "row": [
+   "owl",
+   "crayon",
+   "clapping_hands"
+  ],
+  "notes": "Bayquş Ağıllı: \"Uhu! Heyvanlar şəklinizi çox bəyəndi!\""
+ }
+}

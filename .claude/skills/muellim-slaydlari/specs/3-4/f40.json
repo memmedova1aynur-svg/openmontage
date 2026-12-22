@@ -1,0 +1,303 @@
+{
+ "n": 40,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Taxta üzərində yeriş",
+ "slug": "f40-taxta-uzerinde-yeris-3-4-yas",
+ "cover": {
+  "line1": "Taxta",
+  "line2": "üzərində yeriş",
+  "size": 44,
+  "sub": "Xoruz Pipiş səhər bizi oyadır!",
+  "icons": [
+   "rooster",
+   "floor_plank",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "sunrise",
+   "alarm_clock",
+   "person_walking",
+   "clapping_hands"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "rooster",
+   "light_bulb",
+   "floor_plank",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Xoruz Pipiş oyadır",
+    "İsinmə: \"Səhər idmanı\""
+   ],
+   [
+    "Taxta yol nədir?",
+    "Müvazinət",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Taxta ilə get",
+    "Əşyanı apar",
+    "Oyun: \"Səhər, gündüz, gecə\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq döşəmədə uzanan enli taxta (eni 20–25 sm, uzunluğu 2–2,5 m) üzərində düz bədənlə, qabağa baxaraq, ayağını taxtadan endirmədən yeriyir; gün rejimi anlarını (səhər, gündüz, gecə) adlandırır.",
+  "materials": "oyuncaq xoruz, döşəmədə 2 enli taxta (və ya gimnastika skamyasının taxtası), zəngli saat, kiçik kisəcik və ya oyuncaq, \"səhər\", \"gündüz\", \"gecə\" şəkilləri.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Taxta döşəmədə möhkəm durmalı, sürüşməməli. Taxtanın yanında müəllim dayanır, lazım olsa əlindən tutur. Uşaqlar taxtaya bir-bir çıxır."
+ },
+ "motivation": {
+  "title": "Xoruz Pipiş bizi oyadır!",
+  "sub": "Səhər oldu — idman vaxtıdır.",
+  "scene": [
+   "rooster",
+   "sunrise",
+   "alarm_clock"
+  ],
+  "bubble": "Quqquluqu! Səhər oldu, qalxın!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pipiş: \"Quqquluqu! Sabahınız xeyir!\""
+   ],
+   [
+    "Gün rejimi",
+    "Səhər qalxırıq, idman edirik."
+   ],
+   [
+    "İsinirik",
+    "Gərnəşirik, yeriyirik, çöməlirik."
+   ]
+  ],
+  "teacher": "xoruzu göstərir, saatı çaldırır, səhər idmanı aparır.",
+  "child": "\"quqquluqu\" deyir, gərnəşir, yeriyir.",
+  "notes": "\"Uşaqlar yatıb, xoruz banladı!\" Uşaqlar \"oyanır\": gərnəşir, əlləri yuxarı qaldırır. İsinmə 1,5 dəq."
+ },
+ "concept": {
+  "title": "Taxta yol",
+  "sub": "Taxta dardır — ayağımızı onun üstünə qoyuruq.",
+  "visual": [
+   [
+    "person_standing",
+    "Başda dur"
+   ],
+   [
+    "open_hands",
+    "Qollar yanda"
+   ],
+   [
+    "person_walking",
+    "Addım-addım get"
+   ],
+   [
+    "footprints",
+    "Sonda düş"
+   ]
+  ],
+  "facts": [
+   "Ayaq taxtadan düşmür",
+   "Qabağa baxırıq, sakit nəfəs alırıq"
+  ],
+  "teacher": "taxtanın üzərində yavaş yeriyib göstərir, qollarını yana açır.",
+  "child": "taxtaya baxır, \"yavaş-yavaş\" deyir, yerində addımlayır.",
+  "notes": "Başlanğıc: taxtanın başında düz dururuq. Hərəkət: addım-addım, ayaq taxtanın ortasına. Nəfəs: sakit, burunla. Sonda taxtadan iki ayaqla yumşaq düşürük."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bizi kim oyatdı?",
+    "rooster"
+   ],
+   [
+    "Səhər nə edirik?",
+    "sunrise"
+   ],
+   [
+    "Taxtadan necə gedirik?",
+    "floor_plank"
+   ],
+   [
+    "Qollar harada olur?",
+    "open_hands"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "qısa cavab verir, hərəkətlə göstərir.",
+  "notes": "Cavablar: 1) Xoruz Pipiş. 2) Qalxırıq, yuyunuruq, idman edirik. 3) Yavaş, addım-addım. 4) Yanda."
+ },
+ "more": {
+  "title": "Necə gedirik?",
+  "sub": "Düzgün və səhv yerişi müqayisə edirik.",
+  "cols": [
+   [
+    "thumbs_up",
+    "Düzgün",
+    "Yavaş, qabağa baxaraq."
+   ],
+   [
+    "prohibited",
+    "Səhv",
+    "Qaçmaq, itələmək olmaz."
+   ],
+   [
+    "open_hands",
+    "Kömək",
+    "Qollar yanda — yıxılmırıq."
+   ]
+  ],
+  "teacher": "əvvəl düzgün yerişi, sonra \"səhv\"i (yerdə, taxtasız) göstərir.",
+  "child": "\"düzgün\", \"olmaz\" deyib başını yelləyir.",
+  "notes": "Taxtadan düşən uşaq yenidən başdan başlayır, danlanmır. Taxtada bir uşaq olur, o biri gözləyir."
+ },
+ "life": {
+  "title": "Bizim gün rejimimiz",
+  "sub": "Gün boyu nə edirik?",
+  "items": [
+   [
+    "sunrise",
+    "Səhər — idman"
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Gündüz — nahar"
+   ],
+   [
+    "playground_slide",
+    "Gəzinti"
+   ],
+   [
+    "crescent_moon",
+    "Gecə — yuxu"
+   ]
+  ],
+  "teacher": "şəkilləri sıra ilə göstərir: \"Səhər nə edirik?\"",
+  "child": "şəkli adlandırır, hərəkətlə göstərir.",
+  "notes": "Həftənin mövzusu: gün rejimi. Səhər idmanı bədəni oyadır. Uşaq hər anı bir sözlə deyir."
+ },
+ "task1": {
+  "title": "Taxta ilə get!",
+  "sub": "Bir-bir, yavaş-yavaş, sona qədər.",
+  "corner": "rooster",
+  "cards": [
+   [
+    "person_standing",
+    "Çıx",
+    "Taxtanın başına dur."
+   ],
+   [
+    "person_walking",
+    "Get",
+    "Qollar yanda, addım-addım."
+   ],
+   [
+    "clapping_hands",
+    "Düş",
+    "İki ayaqla, yumşaq."
+   ]
+  ],
+  "teacher": "taxtanın yanında yeriyir, çətinlik çəkənin əlindən tutur.",
+  "child": "taxta ilə sona qədər gedir, yumşaq düşür.",
+  "notes": "Hər uşaq 2–3 dəfə keçir. İki taxta qoyulsa, növbə qısalır. Tərif: \"Ayağın taxtadan düşmədi!\""
+ },
+ "task2": {
+  "title": "Əşyanı apar",
+  "sub": "Başda kisəcik — taxta ilə Pipişə çatdır.",
+  "cards": [
+   [
+    "sandbag",
+    "Kisəcik",
+    "Başına və ya əlinə al."
+   ],
+   [
+    "floor_plank",
+    "Taxta ilə get",
+    "Düşürməmə!"
+   ],
+   [
+    "rooster",
+    "Pipişə ver",
+    "\"Buyur!\" de."
+   ]
+  ],
+  "teacher": "bir uşağa kisəciyi başda, digərinə əldə aparmağı təklif edir.",
+  "child": "kisəciyi düşürmədən taxta ilə gedir.",
+  "notes": "Çətinləşdirmə: kisəcik başda — bədən daha düz durur. Kisəcik düşsə, uşaq dayanır, götürür, davam edir."
+ },
+ "game": {
+  "title": "Oyun: \"Səhər, gündüz, gecə\"",
+  "sub": "Şəklə bax — hərəkəti et · 4 dəqiqə",
+  "scene": [
+   "rooster",
+   "sunrise",
+   "crescent_moon",
+   "floor_plank"
+  ],
+  "caption": "Müəllim gün rejimi şəklini göstərir",
+  "steps": [
+   [
+    "\"Səhər!\"",
+    "Taxta ilə yeriyib idman edirik."
+   ],
+   [
+    "\"Gündüz!\"",
+    "Yerində \"nahar\" edirik — ham-ham."
+   ],
+   [
+    "\"Gecə!\"",
+    "Çöməlib əlləri yanağa qoyuruq."
+   ]
+  ],
+  "rule": "taxtada itələşmirik, növbə ilə çıxırıq.",
+  "teacher": "şəkilləri növbə ilə göstərir, xoruzun adından danışır.",
+  "child": "şəklə uyğun hərəkəti edir, taxta ilə yeriyir.",
+  "notes": "3 dövr. Hər \"səhər\"də 3–4 uşaq taxtadan keçir. Hamı qalibdir: \"Gün rejimini bilirsiniz!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "Taxta üzərində yeridik",
+    "floor_plank",
+    "person_walking"
+   ],
+   [
+    "Qollar yanda, qabağa baxdıq",
+    "open_hands"
+   ],
+   [
+    "Kisəciyi düşürmədik",
+    "sandbag"
+   ],
+   [
+    "Gün rejimini xatırladıq",
+    "sunrise",
+    "crescent_moon"
+   ]
+  ],
+  "question": "Səhər birinci nə edirsən?",
+  "teacher": "sakitləşmə aparır, hər fikri göstərir.",
+  "child": "nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə: \"Axşam oldu\" — yavaş yeriş, əllər yuxarı — nəfəs al, aşağı — ver (3 dəfə). Refleksiya: \"Taxtadan necə getdik? (yavaş) Səhər nə edirik? (idman)\""
+ },
+ "final": {
+  "line1": "Sən səhər",
+  "line2": "idmançısısan!",
+  "chant": "\"Quqquluqu! Səhər oldu — taxta ilə gedirik, düşmürük!\"",
+  "hero": "rooster",
+  "row": [
+   "sunrise",
+   "floor_plank",
+   "clapping_hands"
+  ],
+  "notes": "Pipiş deyir: \"Sabah səhər yenə sizi oyadacağam — idmana!\""
+ }
+}

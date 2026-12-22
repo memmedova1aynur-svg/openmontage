@@ -1,0 +1,303 @@
+{
+ "n": 52,
+ "section": "Təsviri fəaliyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "neutralLabels": true,
+ "title": "\"Toyuq cücələri ilə\" (kəsib-yapışdırma)",
+ "slug": "t52-toyuq-cuceleri-ile-kesib-3-4-yas",
+ "cover": {
+  "line1": "Toyuq",
+  "line2": "cücələri ilə",
+  "size": 46,
+  "sub": "Toyuq Xanım cücələrini yaşıl çəmənə çıxarır!",
+  "icons": [
+   "chicken",
+   "baby_chick",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "colored_paper",
+   "scissors",
+   "glue_stick",
+   "yellow_circle"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "chicken",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Toyuq Xanım gəzintidə"
+   ],
+   [
+    "Toyuq və cücə",
+    "Necə kəsib yapışdırırıq?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Ot kəs",
+    "Toyuq və cücələr",
+    "Oyun: \"Toyuq və cücələr\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq yaşıl zolağın kənarından qısa kəsiklər edib \"ot\" (saçaq) düzəldir; hazır dairələrdən toyuq və cücələri yapışdırır (gövdə + baş); 3 cücə yapışdırıb sayır; toyuğun və cücənin fərqini deyir (böyük — kiçik, səsi).",
+  "materials": "açıq mavi vərəqlər (fon), yaşıl kağız zolaqları (eni 3 sm), hazır kəsilmiş dairələr: böyük ağ və ya qəhvəyi (toyuq), kiçik sarı (cücələr); uşaq qayçısı (küt uclu), yapışqan qələm, qırmızı və qara flomaster (dimdik, göz), salfet, yağlı parça; oyuncaq toyuq və cücə.",
+  "notes": "Həftənin mövzusu: «Toyuqlar və cücələr / Mən yolu ehtiyatla keçirəm». Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 9 dəq, Yekun 3 dəq. Saçaq: zolağı kənarından ortaya qədər kəsirik, sonuna qədər yox. Cücə — iki dairə: böyük gövdə, kiçik baş. Təhlükəsizlik: uşaq qayçısı (küt uclu) ilə yalnız oturaraq kəsirik, qayçını qapalı halda, dəstəyi ilə uzadırıq; yapışqanı ağıza və gözə toxundurmuruq; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Toyuq Xanım gəzintidə",
+  "sub": "Cücələr çəmənə çıxdı.",
+  "scene": [
+   "chicken",
+   "baby_chick",
+   "sparkles"
+  ],
+  "bubble": "Qıd-qıd! Salam, balalar! Mən Toyuq Xanımam. Cücələrimi çəmənə çıxartmaq istəyirəm, amma burada ot yoxdur! Kömək edərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Toyuq kimi \"qıd-qıd\" deyirik."
+   ],
+   [
+    "Cücələr harada?",
+    "Bir, iki, üç — sayırıq."
+   ],
+   [
+    "Çəmən lazımdır",
+    "Kağızdan ot kəsək!"
+   ]
+  ],
+  "teacher": "oyuncaq toyuğu və cücələri göstərir.",
+  "child": "toyuq və cücələrin səsini təqlid edir, cücələri sayır.",
+  "notes": "Müəllim: \"Toyuq cücələrinin anasıdır. O, cücələrini qoruyur.\""
+ },
+ "concept": {
+  "title": "Toyuq və cücə",
+  "sub": "Böyük ana — kiçik bala.",
+  "visual": [
+   [
+    "chicken",
+    "Toyuq — böyük"
+   ],
+   [
+    "baby_chick",
+    "Cücə — kiçik"
+   ],
+   [
+    "egg",
+    "Yumurta"
+   ],
+   [
+    "hatching_chick",
+    "Cücə çıxır"
+   ]
+  ],
+  "facts": [
+   "Cücə yumurtadan çıxır",
+   "Toyuq \"qıd-qıd\", cücə \"cik-cik\" deyir"
+  ],
+  "teacher": "şəkillərdə toyuğu və cücəni müqayisə edir.",
+  "child": "\"toyuq böyükdür, cücə kiçikdir\" deyir.",
+  "notes": "Əsas sözlər: TOYUQ, CÜCƏ, SAÇAQ, KƏS, YAPIŞDIR. Cücə sarı və tüklüdür.",
+  "corner": "chicken"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "chicken"
+   ],
+   [
+    "Cücə necədir?",
+    "baby_chick"
+   ],
+   [
+    "Cücə haradan çıxır?",
+    "egg"
+   ],
+   [
+    "Toyuq necə səs çıxarır?",
+    "ear"
+   ]
+  ],
+  "teacher": "sual verir, şəkilləri göstərir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Toyuq. 2) Sarı, kiçik, tüklü. 3) Yumurtadan. 4) Qıd-qıd. Uşaq cavab verə bilməsə, müəllim deyir, uşaq təkrar edir."
+ },
+ "more": {
+  "title": "Necə kəsib yapışdırırıq?",
+  "sub": "Saçaq — toyuq — cücələr.",
+  "cols": [
+   [
+    "scissors",
+    "1. Ot kəs",
+    "Zolağa qısa kəsiklər — çıq-çıq."
+   ],
+   [
+    "chicken",
+    "2. Toyuq",
+    "Böyük dairə, kiçik baş."
+   ],
+   [
+    "baby_chick",
+    "3. Cücələr",
+    "Sarı dairələr, dimdik çək."
+   ]
+  ],
+  "teacher": "addım-addım göstərir, hər addımı deyir.",
+  "child": "baxır, qayçını boş əllə açıb-bağlayır.",
+  "notes": "Saçaq zolağını vərəqin aşağısına yapışdırırıq, kəsiklər yuxarı baxır — ot \"qalxır\"."
+ },
+ "life": {
+  "title": "Həyətdə kimlər var?",
+  "sub": "Ev quşları.",
+  "items": [
+   [
+    "chicken",
+    "Toyuq"
+   ],
+   [
+    "rooster",
+    "Xoruz"
+   ],
+   [
+    "duck",
+    "Ördək"
+   ],
+   [
+    "goose",
+    "Qaz"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Bunlar ev quşlarıdır.\"",
+  "child": "şəklə baxır, adını və səsini deyir.",
+  "notes": "Sual verin: \"Xoruz necə banlayır?\" — \"Quq-qulu-qu!\""
+ },
+ "task1": {
+  "title": "Ot kəs",
+  "sub": "Saçaq düzəldirik.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "paper_strips",
+    "Yaşıl zolaq",
+    "Xətlər var."
+   ],
+   [
+    "scissors",
+    "Qısa kəs",
+    "Çıq — dayan!"
+   ],
+   [
+    "herb",
+    "Ot oldu!",
+    "Kəsikləri say."
+   ]
+  ],
+  "teacher": "qayçını necə tutmağı göstərir, zolaqları paylayır.",
+  "child": "zolağın kənarından qısa kəsiklər edir, otu göstərir.",
+  "notes": "Kəsikləri sonuna qədər aparmırıq — zolaq bütöv qalmalıdır. Qayçını qapalı halda masaya qoyuruq."
+ },
+ "task2": {
+  "title": "Toyuq və cücələr",
+  "sub": "Çəmənə yapışdır.",
+  "corner": "baby_chick",
+  "cards": [
+   [
+    "herb",
+    "Çəmən",
+    "Saçağı aşağıya."
+   ],
+   [
+    "chicken",
+    "Toyuq",
+    "Gövdə və baş."
+   ],
+   [
+    "baby_chick",
+    "3 cücə",
+    "Bir, iki, üç."
+   ]
+  ],
+  "teacher": "fonları və dairələri paylayır, yapışqanı göstərir.",
+  "child": "ot, toyuq və 3 cücə yapışdırır, flomasterlə göz və dimdik çəkir.",
+  "notes": "Dimdiyi müəllim göstərsin: kiçik qırmızı üçbucaq. Bacaran uşaq cücələrin altına ayaq çəksin."
+ },
+ "game": {
+  "title": "Oyun: \"Toyuq və cücələr\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "chicken",
+   "baby_chick",
+   "cat",
+   "sparkles"
+  ],
+  "caption": "Uşaqlar — cücələr, müəllim — toyuq",
+  "steps": [
+   [
+    "\"Cücələr, gəzin!\"",
+    "\"Cik-cik\" deyib gəzirik."
+   ],
+   [
+    "\"Pişik gəlir!\"",
+    "Toyuğun yanına qaçırıq."
+   ],
+   [
+    "\"Pişik getdi!\"",
+    "Yenə gəzirik, \"dən\" dənləyirik."
+   ]
+  ],
+  "rule": "qaçanda toxunmuruq, toyuğun yanında sakit dururuq.",
+  "teacher": "toyuq olur, \"qıd-qıd\" deyib cücələri çağırır.",
+  "child": "cücə kimi gəzir, işarəyə görə toyuğa qaçır.",
+  "notes": "Pişiki oyuncaqla və ya bir uşaqla göstərin. Tutulan yoxdur — toyuq hamını qoruyur. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Toyuq böyük, cücə kiçik",
+    "chicken",
+    "baby_chick"
+   ],
+   [
+    "Qayçı ilə ot kəsdik",
+    "scissors"
+   ],
+   [
+    "3 cücə yapışdırdıq",
+    "glue_stick"
+   ],
+   [
+    "Cücələr çəmənə çıxdı",
+    "herb"
+   ]
+  ],
+  "question": "Sənin toyuğunun neçə cücəsi var?",
+  "teacher": "işləri sərgiyə asır, hər uşağı adı ilə tərifləyir.",
+  "child": "öz işini göstərir, cücələri sayır.",
+  "notes": "Sərgi: \"Toyuq Xanımın çəməni\". Valideynlərə: \"Çil toyuq\" nağılını birlikdə xatırlasınlar."
+ },
+ "final": {
+  "line1": "Qıd-qıd, cik-cik —",
+  "line2": "çəmən şən oldu!",
+  "chant": "\"Bir cücə, iki cücə, üç cücə — ananın yanında hamı gülə!\"",
+  "hero": "chicken",
+  "row": [
+   "baby_chick",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Toyuq Xanım deyir: \"Qıd-qıd! Sağ olun, cücələrim çox sevindi!\""
+ }
+}

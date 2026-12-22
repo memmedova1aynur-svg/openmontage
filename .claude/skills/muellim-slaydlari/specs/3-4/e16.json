@@ -1,0 +1,301 @@
+{
+ "n": 16,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Meyvələrin faydası",
+ "slug": "e16-meyvelerin-faydasi-3-4-yas",
+ "cover": {
+  "line1": "Meyvələrin",
+  "line2": "faydası",
+  "size": 48,
+  "sub": "Fil Xortumlu meyvə bazarından gəlib!",
+  "icons": [
+   "shopping_bags",
+   "elephant",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_apple",
+   "tangerine",
+   "cup_with_straw",
+   "flexed_biceps"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "elephant",
+   "light_bulb",
+   "flexed_biceps",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Fil Xortumlu gəldi"
+   ],
+   [
+    "Meyvə nə verir?",
+    "Meyvədən nə hazırlanır?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Meyvəni yuyaq",
+    "Nədən hazırlanıb?",
+    "Oyun: \"Kompot bişiririk\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq meyvələrin sağlamlığa faydalı olduğunu bilir; meyvədən hazırlanan qidaları (şirə, kompot, mürəbbə) adlandırır; meyvəni yumaq qaydasını addım-addım deyir; \"Meyvə yeyəndə ...\" ilə cümlə qurur.",
+  "materials": "oyuncaq fil, meyvələr (alma, naringi, armud), şirə, kompot, mürəbbə (və ya şəkilləri), su qabı, dəsmal, böyük oyuncaq qazan, meyvə maskaları.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 9 dəq, Yekun 2 dəq. Meyvəni dadmazdan əvvəl allergiyanı yoxlayın. Kompot bişirməyi yalnız təqlid edirik — isti qazan yoxdur. Bu həftə \"Payız meyvələri\" kəsib-yapışdırma işi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Fil Xortumlu gəldi!",
+  "sub": "Torbasında nə var?",
+  "scene": [
+   "elephant",
+   "shopping_bags",
+   "red_apple"
+  ],
+  "bubble": "Meyvə yeyirəm — güclüyəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Xortumlu: \"Salam, uşaqlar!\""
+   ],
+   [
+    "Torbaya baxırıq",
+    "\"Bazardan meyvə almışam.\""
+   ],
+   [
+    "Soruşur",
+    "\"Bilirsiniz, meyvə niyə faydalıdır?\""
+   ]
+  ],
+  "teacher": "fili göstərir, torbadan meyvələri çıxarır.",
+  "child": "salam verir, meyvələri adlandırır.",
+  "notes": "Müəllim: \"Fil çox güclüdür, çünki çoxlu meyvə, ot yeyir. Gəlin, öyrənək, meyvələr bizə nə verir!\""
+ },
+ "concept": {
+  "title": "Meyvə nə verir?",
+  "sub": "Meyvə bədənimizə kömək edir.",
+  "visual": [
+   [
+    "flexed_biceps",
+    "Güc verir"
+   ],
+   [
+    "smiling_face",
+    "Şən edir"
+   ],
+   [
+    "eye",
+    "Göz yaxşı görür"
+   ],
+   [
+    "tooth",
+    "Dişlər möhkəm olur"
+   ]
+  ],
+  "facts": [
+   "Meyvədə vitamin var",
+   "Hər gün meyvə yeyirik"
+  ],
+  "teacher": "hər faydanı jestlə göstərir: \"Meyvə yeyirik — güclü oluruq!\"",
+  "child": "jesti təkrarlayır, cümləni deyir.",
+  "notes": "Əsas sözlər: FAYDALI, VİTAMİN, SAĞLAM. Söz + jest: güclü — \"əzələ\"; şən — gülümsəyirik; göz — barmaqla \"dürbün\"."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "elephant"
+   ],
+   [
+    "Meyvə yeyəndə necə oluruq?",
+    "flexed_biceps"
+   ],
+   [
+    "Almadan nə hazırlanır?",
+    "cup_with_straw"
+   ],
+   [
+    "Meyvəni necə yeyirik?",
+    "droplet"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Fil Xortumlu. 2) Güclü, sağlam. 3) Şirə, kompot, mürəbbə. 4) Yuyub yeyirik."
+ },
+ "more": {
+  "title": "Meyvədən nə hazırlanır?",
+  "sub": "Meyvə həm təzə, həm şirə olur.",
+  "cols": [
+   [
+    "cup_with_straw",
+    "Şirə",
+    "Meyvəni sıxırlar."
+   ],
+   [
+    "jar",
+    "Mürəbbə",
+    "Qışa saxlayırlar."
+   ],
+   [
+    "teapot",
+    "Kompot",
+    "Meyvəni qaynadırlar."
+   ]
+  ],
+  "teacher": "şirəni, mürəbbəni göstərir, hansı meyvədən olduğunu deyir.",
+  "child": "məhsulu adlandırır, meyvəni tapır.",
+  "notes": "Uşaq cümlə qurur: \"Almadan şirə hazırlanır.\" Müqayisə: meyvə bərkdir, şirə isə axır — onu içirik."
+ },
+ "life": {
+  "title": "Meyvəni necə yeyirik?",
+  "sub": "Qaydalarımız var.",
+  "items": [
+   [
+    "droplet",
+    "Yuyuruq"
+   ],
+   [
+    "kitchen_knife",
+    "Böyük kəsir"
+   ],
+   [
+    "fork_and_knife_with_plate",
+    "Boşqabda yeyirik"
+   ],
+   [
+    "wastebasket",
+    "Qabığı zibilə"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Meyvəni bıçaqla yalnız böyük kəsir.\"",
+  "child": "qaydanı deyir, hərəkətlə göstərir.",
+  "notes": "Təhlükəsizlik: bıçağa uşaq toxunmur. Uşaq deyir: \"Naringinin qabığını soyuruq, zibilə atırıq.\""
+ },
+ "task1": {
+  "title": "Meyvəni yuyaq",
+  "sub": "Addım-addım.",
+  "corner": "droplet",
+  "cards": [
+   [
+    "droplet",
+    "Suya sal",
+    "Qaba qoy."
+   ],
+   [
+    "hand_with_fingers_splayed",
+    "Ovuşdur",
+    "Yavaşca yu."
+   ],
+   [
+    "paper_napkin",
+    "Qurula",
+    "Dəsmalla sil."
+   ]
+  ],
+  "teacher": "su qabı, alma, dəsmal qoyur, addımları göstərir.",
+  "child": "almanı yuyur, addımları deyir: \"Yuyuram, silirəm.\"",
+  "notes": "Hər uşaq bir meyvə yuyur. Su döşəməyə tökülməsin — altına dəsmal sərin. Sonra kiçik dilimlər dadılır."
+ },
+ "task2": {
+  "title": "Nədən hazırlanıb?",
+  "sub": "Məhsulu meyvəsinə apar.",
+  "cards": [
+   [
+    "cup_with_straw",
+    "Şirə",
+    "Naringiyə."
+   ],
+   [
+    "jar",
+    "Mürəbbə",
+    "Armuda."
+   ],
+   [
+    "teapot",
+    "Kompot",
+    "Almaya."
+   ]
+  ],
+  "teacher": "məhsul şəkillərini paylayır, meyvə şəkillərini taxtaya asır.",
+  "child": "məhsulu meyvənin yanına qoyur, cümlə qurur.",
+  "notes": "Uşaq izah edir: \"Bu naringi şirəsidir — rəngi narıncıdır.\" Rəng ipucu kimi istifadə olunur."
+ },
+ "game": {
+  "title": "Oyun: \"Kompot bişiririk\"",
+  "sub": "Qazana gir! · 3–4 dəqiqə",
+  "scene": [
+   "elephant",
+   "pot_of_food",
+   "red_apple",
+   "pear"
+  ],
+  "caption": "Halqa — qazan, uşaqlar — meyvələr",
+  "steps": [
+   [
+    "Meyvə ol",
+    "Hər uşaq meyvə maskası taxır."
+   ],
+   [
+    "\"Almalar, qazana!\"",
+    "Halqanın içinə keçirik."
+   ],
+   [
+    "\"Qarışdırırıq!\"",
+    "Dairədə yavaş fırlanırıq."
+   ]
+  ],
+  "rule": "qazana sakit giririk, itələşmirik.",
+  "teacher": "meyvələri çağırır, \"qaşıqla qarışdırır\".",
+  "child": "adını eşidəndə dairəyə girir, fırlanır.",
+  "notes": "Sonda: \"Kompot hazırdır — dadlı və faydalı!\" Hamı \"qurtum\" edir. Oyunu 2 dəfə təkrar edin."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Meyvə güc və sağlamlıq verir",
+    "flexed_biceps"
+   ],
+   [
+    "Şirə, kompot, mürəbbə",
+    "cup_with_straw",
+    "jar"
+   ],
+   [
+    "Meyvəni yuyub yeyirik",
+    "droplet"
+   ],
+   [
+    "Hər gün meyvə yeyirik",
+    "red_apple",
+    "tangerine"
+   ]
+  ],
+  "question": "Bu gün hansı meyvəni yeyəcəksən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "meyvəni və faydasını deyir.",
+  "notes": "Refleksiya: \"Meyvə bizə nə verir? Almadan nə hazırlanır? Meyvəni necə yeyirik?\" Evdə ailə ilə meyvə şirəsi hazırlamağı tapşırın."
+ },
+ "final": {
+  "line1": "Meyvə ye —",
+  "line2": "sağlam ol!",
+  "chant": "\"Yudum, sildim, dadına baxdım — meyvə yedim, güclü oldum!\"",
+  "hero": "elephant",
+  "row": [
+   "red_apple",
+   "cup_with_straw",
+   "flexed_biceps"
+  ],
+  "notes": "Xortumlu hər uşağa meyvə dilimi paylayır: \"Nuş olsun, sağlam olun!\""
+ }
+}

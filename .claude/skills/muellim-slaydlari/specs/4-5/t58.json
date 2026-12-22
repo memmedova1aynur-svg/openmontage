@@ -1,0 +1,301 @@
+{
+ "n": 58,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Dondurma\" (gil işi)",
+ "slug": "t58-dondurma-gil-isi-4-5-yas",
+ "cover": {
+  "line1": "Gildən",
+  "line2": "dondurma",
+  "size": 54,
+  "sub": "Pinqvin Buzlu dondurma istəyir!",
+  "icons": [
+   "penguin",
+   "ice_cream_cone",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "clay_ball",
+   "strawberry",
+   "lemon",
+   "blueberries"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "penguin",
+   "light_bulb",
+   "clay_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Pinqvinin istəyi"
+   ],
+   [
+    "Dondurma necədir?",
+    "Dondurmanı necə düzəldirik?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qabıq və kürələr",
+    "Meyvə bəzək",
+    "Oyun: \"Pinqvin dondurma alır\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq plastilindən üçbucaq formalı vafli qabığı düzəldir, üstünə 2–3 rəngli kürə (dondurma) yapışdırır; \"dondurma\", \"kürə\", \"qabıq\" sözlərini işlədir; kürələri 3-ə qədər sayır.",
+  "materials": "sarı (qabıq), çəhrayı, ağ və mavi plastilin, lövhə, stek, nəm salfet; oyuncaq pinqvin, dondurma şəkilləri.",
+  "notes": "Həftənin mövzusu: «Yaz meyvələri / Yaz gəlir». Motivasiya 3 dəq, Dərketmə 6 dəq, Tətbiqetmə 12 dəq, Yekun 4 dəq. Rənglər: çiyələk — çəhrayı, limon — sarı, böyürtkən — mavi-bənövşəyi. Təhlükəsizlik: plastilin yeməli deyil, ağıza almırıq, kiçik parçaları burna, qulağa salmırıq; stekin küt ucu ilə işləyirik; real dondurma dərsdə verilmir; işdən sonra əllər yuyulur."
+ },
+ "motivation": {
+  "title": "Pinqvinin istəyi",
+  "sub": "Pinqvin nə istəyir?",
+  "scene": [
+   "penguin",
+   "ice_cream_cone",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mən Pinqvin Buzluyam. Buzu çox sevirəm! Bu gün isti bir gündür, mənə dondurma lazımdır! Düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Pinqvin kimi yellənirik."
+   ],
+   [
+    "Hava istidir",
+    "Pinqvin istidən yorulur."
+   ],
+   [
+    "Dondurma düzəldək!",
+    "Gildən dondurma."
+   ]
+  ],
+  "teacher": "pinqvin oyuncağını və dondurma şəklini göstərir.",
+  "child": "pinqvinə baxır, \"dondurma düzəldək\" deyir.",
+  "notes": "Müəllim: \"Dondurma soyuqdur, kürə-kürə düzülür.\" Şəkli göstərməklə kifayətlənin."
+ },
+ "concept": {
+  "title": "Dondurma necədir?",
+  "sub": "Qabıq və kürə.",
+  "visual": [
+   [
+    "ice_cream_cone",
+    "Dondurma"
+   ],
+   [
+    "clay_ball",
+    "Kürə — dəyirmi"
+   ],
+   [
+    "yellow_square",
+    "Qabıq — sarı"
+   ],
+   [
+    "strawberry",
+    "Çiyələk — çəhrayı"
+   ]
+  ],
+  "facts": [
+   "Dondurma kürə-kürə olur",
+   "Qabıq üçbucaq kimidir"
+  ],
+  "teacher": "dondurma şəklini göstərir, hissələri adlandırır.",
+  "child": "göstərir: \"kürə\", \"qabıq\".",
+  "notes": "Əsas sözlər: DONDURMA, KÜRƏ, QABIQ, ÇİYƏLƏK, LİMON, RƏNG.",
+  "corner": "ice_cream_cone"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "ice_cream_cone"
+   ],
+   [
+    "Kürə necədir?",
+    "clay_ball"
+   ],
+   [
+    "Çiyələk hansı rəngdədir?",
+    "strawberry"
+   ],
+   [
+    "Kim dondurma istəyir?",
+    "penguin"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "qısa cavab verir.",
+  "notes": "Cavablar: 1) Dondurma. 2) Dəyirmi. 3) Çəhrayı (qırmızı). 4) Pinqvin Buzlu."
+ },
+ "more": {
+  "title": "Dondurmanı necə düzəldirik?",
+  "sub": "Qabıq → kürə → bəzək.",
+  "cols": [
+   [
+    "yellow_square",
+    "1. Qabıq",
+    "Sarı, üçbucaq kimi."
+   ],
+   [
+    "clay_ball",
+    "2. Kürələr",
+    "Ovucda yuvarla."
+   ],
+   [
+    "blueberries",
+    "3. Bəzək",
+    "Kiçik top-top."
+   ]
+  ],
+  "teacher": "addım-addım göstərir.",
+  "child": "\"yuvarla\", \"düz\", \"bas\" deyir.",
+  "notes": "Kürəni qabığın üstünə yüngül basırıq. Üç kürə üst-üstə."
+ },
+ "life": {
+  "title": "Meyvə dadları",
+  "sub": "Kürə rəngləri.",
+  "items": [
+   [
+    "strawberry",
+    "Çiyələk — çəhrayı"
+   ],
+   [
+    "lemon",
+    "Limon — sarı"
+   ],
+   [
+    "blueberries",
+    "Böyürtkən — mavi"
+   ],
+   [
+    "cherries",
+    "Gilas — qırmızı"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Hansı meyvəni sevirsən?\"",
+  "child": "adını deyir.",
+  "notes": "Hər uşaq sevdiyi meyvəni deyir."
+ },
+ "task1": {
+  "title": "Qabıq və kürələr",
+  "sub": "Qabıq və 2–3 kürə.",
+  "corner": "clay_ball",
+  "cards": [
+   [
+    "yellow_square",
+    "Sarı plastilin",
+    "Üçbucaq kimi bas."
+   ],
+   [
+    "clay_ball",
+    "Rəngli kürələr",
+    "Ovucda yuvarla."
+   ],
+   [
+    "thumbs_up",
+    "Say",
+    "Bir, iki, üç."
+   ]
+  ],
+  "teacher": "qabıq düzəltməyi və kürə yuvarlamağı göstərir.",
+  "child": "qabığı düzəldir, 2–3 kürə yuvarlayır.",
+  "notes": "Kürələr bərabər böyüklükdə olsun. Kiçik parçaları ağıza almırıq!"
+ },
+ "task2": {
+  "title": "Meyvə bəzək",
+  "sub": "Üstünə bəzək.",
+  "cards": [
+   [
+    "strawberry",
+    "Çiyələk",
+    "Çəhrayı kiçik top."
+   ],
+   [
+    "blueberries",
+    "Böyürtkən",
+    "Mavi kiçik toplar."
+   ],
+   [
+    "penguin",
+    "Pinqvinə ver",
+    "Dondurma hazır!"
+   ]
+  ],
+  "teacher": "materialları paylayır.",
+  "child": "dondurmanı bəzəyir, pinqvinə göstərir.",
+  "notes": "Bəzək üçün 3 kiçik top kifayətdir. Dondurmaları sıraya düzün."
+ },
+ "game": {
+  "title": "Oyun: \"Pinqvin dondurma alır\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "penguin",
+   "ice_cream_cone",
+   "strawberry",
+   "sparkles"
+  ],
+  "caption": "Masa — dondurma köşkü",
+  "steps": [
+   [
+    "\"Pinqvinlər gəzir\"",
+    "Yelləyərək yeriyirik."
+   ],
+   [
+    "\"Dad seç!\"",
+    "Çiyələk, limon, böyürtkən."
+   ],
+   [
+    "\"Kürə say\"",
+    "Bir, iki, üç."
+   ]
+  ],
+  "rule": "növbə ilə yaxınlaşırıq.",
+  "teacher": "satıcı olub dad adlarını deyir.",
+  "child": "pinqvin kimi gedir, dad seçir.",
+  "notes": "Hər uşaq 1–3 kürə \"alır\" və sayır. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Dondurma qabıq və kürədən ibarətdir",
+    "ice_cream_cone"
+   ],
+   [
+    "Kürələr dəyirmidir",
+    "clay_ball"
+   ],
+   [
+    "Çiyələk çəhrayıdır",
+    "strawberry"
+   ],
+   [
+    "Pinqvin sevindi",
+    "penguin"
+   ]
+  ],
+  "question": "Dondurmanda neçə kürə var?",
+  "teacher": "dondurmaları sərgiyə qoyur.",
+  "child": "dondurmasını göstərir, kürələri sayır.",
+  "notes": "Sərgi: \"Dondurma köşkü\". Gil dondurma yeməli deyil — xatırladın."
+ },
+ "final": {
+  "line1": "Qabıq, kürə —",
+  "line2": "dondurma hazır!",
+  "chant": "\"Dondurma, dondurma, kürə-kürə dondurma!\"",
+  "hero": "ice_cream_cone",
+  "row": [
+   "penguin",
+   "clay_ball",
+   "clapping_hands"
+  ],
+  "notes": "Pinqvin Buzlu: \"Nə gözəl dondurma! Sağ olun!\""
+ }
+}

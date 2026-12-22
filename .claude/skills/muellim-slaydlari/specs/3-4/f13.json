@@ -1,0 +1,301 @@
+{
+ "n": 13,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "Qövsün altından topu diyirlətmək",
+ "slug": "f13-qovsun-altindan-topu-diyirletmek-3-4-yas",
+ "cover": {
+  "line1": "Qövsün altından",
+  "line2": "topu diyirlət!",
+  "size": 38,
+  "sub": "Dələ Fındıq payız qapısından keçir!",
+  "icons": [
+   "squirrel",
+   "arch_gate",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "fallen_leaf",
+   "maple_leaf",
+   "chestnut",
+   "beach_ball"
+  ],
+  "deco": "leaf_fluttering_in_wind"
+ },
+ "plan": {
+  "icons": [
+   "squirrel",
+   "light_bulb",
+   "beach_ball",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Fındıq qapını keçə bilmir"
+   ],
+   [
+    "İsinmə: \"Payız yarpaqları\"",
+    "Topu qövsdən keçir",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Qövsə diyirlət",
+    "Rəngli qapılar",
+    "Oyun: \"Yarpaq tökümü\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq çömbəlib və ya diz üstə topu iki əllə itələyərək 1–1,5 m məsafədən qövsün (hündürlüyü 50 sm) altından diyirlədir; payızın əlamətlərini deyir.",
+  "materials": "oyuncaq dələ, 3 qövs (qırmızı, sarı, yaşıl lentli), orta ölçülü toplar, səbət, kağız yarpaqlar.",
+  "notes": "Motivasiya 2 dəq, İsinmə 3 dəq, Dərketmə 3 dəq, Tətbiqetmə 9 dəq, Sakitləşmə və yekun 3 dəq. Topun ardınca qaçanda qövsün yanından keçirik, altından girmirik."
+ },
+ "motivation": {
+  "title": "Payız qapısı!",
+  "sub": "Fındıq qozları evinə aparır.",
+  "scene": [
+   "squirrel",
+   "arch_gate",
+   "chestnut"
+  ],
+  "bubble": "Fındığımı qapıdan necə keçirim?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Fındıq: \"Salam, payız dostları!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Top kimi diyirlətməyi öyrədin!\""
+   ],
+   [
+    "İsinirik",
+    "\"Payız yarpaqları\": fırlan, düş."
+   ]
+  ],
+  "teacher": "dələni göstərir, onun adından danışır, isinməni aparır.",
+  "child": "dələ ilə salamlaşır, yarpaq kimi hərəkət edir.",
+  "notes": "Müəllim: \"Payız gəldi — yarpaqlar saralır, tökülür.\" İsinmə: yarpaq kimi fırlanırıq, \"külək əsir\" — qollar yellənir, \"yarpaq düşür\" — yavaş çömbəlirik."
+ },
+ "concept": {
+  "title": "Topu qapıdan keçir!",
+  "sub": "Top yerlə gedir, qövsə toxunmur.",
+  "visual": [
+   [
+    "person_kneeling",
+    "Diz üstə otur"
+   ],
+   [
+    "open_hands",
+    "İki əllə tut"
+   ],
+   [
+    "arch_gate",
+    "Qapıya bax"
+   ],
+   [
+    "beach_ball",
+    "İtələ"
+   ]
+  ],
+  "facts": [
+   "Topu atmırıq — diyirlədirik",
+   "İtələyəndə nəfəsi veririk: \"Fuu!\""
+  ],
+  "teacher": "qövsün qarşısında çömbəlib topu iki əllə itələyir.",
+  "child": "çömbəlir, qapıya baxır, topu diyirlədir.",
+  "notes": "Müəllim: \"Ayaqlar azca aralı, çömbəlirik. Topu iki əllə arxadan tuturuq, qapının ortasına baxırıq — itələ!\" Məsafə 1–1,5 m."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Fındıq nə gətirib?",
+    "chestnut"
+   ],
+   [
+    "Topu necə itələyirik?",
+    "open_hands"
+   ],
+   [
+    "Payızda yarpaqlar necə olur?",
+    "maple_leaf"
+   ],
+   [
+    "Bu nədir?",
+    "arch_gate"
+   ]
+  ],
+  "teacher": "sual verir, cavabı birlikdə təkrar edir.",
+  "child": "2–4 sözlə cavab verir, göstərir.",
+  "notes": "Cavablar: 1) Qoz-fındıq. 2) İki əllə, yerlə. 3) Sarı, qırmızı, tökülür. 4) Qövs, qapı."
+ },
+ "more": {
+  "title": "Dəqiq diyirlətmə",
+  "sub": "Üç qayda.",
+  "cols": [
+   [
+    "eyes",
+    "Nişan al",
+    "Qapının ortasına bax."
+   ],
+   [
+    "open_hands",
+    "Yumşaq",
+    "Çox güclü itələmə."
+   ],
+   [
+    "arch_gate",
+    "Düz",
+    "Top qövsə toxunmasın."
+   ]
+  ],
+  "teacher": "hər qaydanı topla göstərir.",
+  "child": "nişan alır, topu diyirlədir.",
+  "notes": "Top keçmirsə, məsafəni 1 m-ə yaxınlaşdırın. Hər uğurda: \"Fındıq evə çatdı!\""
+ },
+ "life": {
+  "title": "Payız gəldi",
+  "sub": "Payızın əlamətləri.",
+  "items": [
+   [
+    "fallen_leaf",
+    "Yarpaq tökülür"
+   ],
+   [
+    "cloud_with_rain",
+    "Yağış yağır"
+   ],
+   [
+    "umbrella",
+    "Çətir götürürük"
+   ],
+   [
+    "mushroom",
+    "Göbələk çıxır"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Payızda havalar soyuyur, yağış yağır.\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: meşədə tanımadığımız göbələyə toxunmuruq, onu yemirik."
+ },
+ "task1": {
+  "title": "Qövsə diyirlət!",
+  "sub": "Fındığı meşə evinə göndər.",
+  "corner": "squirrel",
+  "cards": [
+   [
+    "person_kneeling",
+    "Diz üstə otur",
+    "Xəttin arxasında."
+   ],
+   [
+    "beach_ball",
+    "Diyirlət",
+    "Qövsün altından."
+   ],
+   [
+    "basket",
+    "Topu gətir",
+    "Səbətə qoy."
+   ]
+  ],
+  "teacher": "qövsü 1–1,5 m aralıda qoyur, arxasına səbət.",
+  "child": "topu qövsdən keçirir, ardınca gedib götürür.",
+  "notes": "Hər uşaq 3 dəfə diyirlədir. Topu götürməyə qövsün yanı ilə gedirik."
+ },
+ "task2": {
+  "title": "Rəngli qapılar!",
+  "sub": "Adını eşitdiyin qapıya.",
+  "cards": [
+   [
+    "red_circle",
+    "Qırmızı qapı",
+    "Qırmızı lentli qövs."
+   ],
+   [
+    "yellow_circle",
+    "Sarı qapı",
+    "Sarı lentli qövs."
+   ],
+   [
+    "green_circle",
+    "Yaşıl qapı",
+    "Yaşıl lentli qövs."
+   ]
+  ],
+  "teacher": "üç qövsü yan-yana qoyur, rəngi deyir.",
+  "child": "rəngi eşidib topu həmin qövsdən keçirir.",
+  "notes": "Payız rəngləri: sarı, qırmızı; yaşıl — yayın rəngi. Uşaqla rəngi birlikdə adlandırırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Yarpaq tökümü\"",
+  "sub": "Siqnala diqqət · 3–4 dəqiqə",
+  "scene": [
+   "squirrel",
+   "maple_leaf",
+   "wind_face",
+   "deciduous_tree"
+  ],
+  "caption": "Uşaqlar — yarpaqlar, müəllim — külək",
+  "steps": [
+   [
+    "Yarpaqlar uçur",
+    "Əlində yarpaq — yüngül qaç."
+   ],
+   [
+    "\"Külək dayandı!\"",
+    "Yarpaqlar yerə düşür — çömbəl."
+   ],
+   [
+    "\"Dələ gəlir!\"",
+    "Ağaca — künçə qaç."
+   ]
+  ],
+  "rule": "bir-birimizlə toqquşmuruq.",
+  "teacher": "\"külək\" olub siqnalları verir.",
+  "child": "yarpaqla qaçır, çömbəlir, \"ağaca\" qaçır.",
+  "notes": "Oyunu 3 dəfə təkrar edin. Sonda yarpaqları səbətə yığırıq."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Topu qövsdən keçirdik",
+    "beach_ball",
+    "arch_gate"
+   ],
+   [
+    "Topu iki əllə itələdik",
+    "open_hands"
+   ],
+   [
+    "Rəngləri tapdıq",
+    "yellow_circle",
+    "red_circle"
+   ],
+   [
+    "Payızı tanıdıq",
+    "fallen_leaf"
+   ]
+  ],
+  "question": "Payızda nə olur?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "təkrar edir, hərəkətlə göstərir.",
+  "notes": "Sakitləşdirmə: \"Yarpaq yerə düşür\" — uşaqlar yavaş fırlanıb xalçaya uzanır, ovucdakı yarpağa üfürür (3 dəfə)."
+ },
+ "final": {
+  "line1": "Sən dəqiq",
+  "line2": "oyunçusan!",
+  "chant": "\"Diyir-diyir, top qaçır, payız qapısı açılır!\"",
+  "hero": "squirrel",
+  "row": [
+   "arch_gate",
+   "maple_leaf",
+   "clapping_hands"
+  ],
+  "notes": "Fındıq: \"Qoz-fındıqlarım evimdədir! Qışa hazıram!\""
+ }
+}

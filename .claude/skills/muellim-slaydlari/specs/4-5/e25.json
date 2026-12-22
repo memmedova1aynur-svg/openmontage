@@ -1,0 +1,300 @@
+{
+ "n": 25,
+ "section": "Ətraf aləmlə tanışlıq və nitq inkişafı",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Aylar və həftələr",
+ "slug": "e25-aylar-ve-hefteler-4-5-yas",
+ "cover": {
+  "line1": "Aylar və",
+  "line2": "həftələr",
+  "size": 46,
+  "sub": "Bayquş Bilgə təqvimi gətirib!",
+  "icons": [
+   "calendar",
+   "owl",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "snowflake",
+   "spring_blossom_tree",
+   "sun",
+   "fallen_leaf"
+  ],
+  "deco": "hourglass_done"
+ },
+ "plan": {
+  "icons": [
+   "owl",
+   "light_bulb",
+   "calendar",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Bayquş Bilgə gəldi"
+   ],
+   [
+    "İl və aylar",
+    "Həftə — 7 gün",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Fəsillərin ayları",
+    "Ayı yerinə qoy",
+    "Oyun: \"Ay qatarı\""
+   ],
+   [
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq ilin 12 aydan, fəslin 3 aydan, həftənin 7 gündən ibarət olduğunu bilir; fəsillərin aylarını sırayla deyir (qış — dekabr, yanvar, fevral və s.); \"İndi ... ayıdır\" cümləsini qurur.",
+  "materials": "oyuncaq bayquş (və ya şəkli), divar təqvimi, 12 ay kartı, 4 fəsil şəkli, 7 rəngli kağız zolaq, halqalar.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 7 dəq, Tətbiqetmə 12 dəq, Yekun 3 dəq. Kartları ağıza almırıq, oyunda itələşmirik. Bu həftə \"Mən də mən də\" deyişməsi ilə əlaqələndirin."
+ },
+ "motivation": {
+  "title": "Bayquş Bilgə gəldi!",
+  "sub": "Təqvimdə nə var?",
+  "scene": [
+   "owl",
+   "calendar",
+   "sparkles"
+  ],
+  "bubble": "Hu-hu! İl neçə aydır?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Bilgə: \"Hu-hu, salam!\""
+   ],
+   [
+    "Təqvimi açır",
+    "\"Burada çox rəqəm var!\""
+   ],
+   [
+    "Sual",
+    "\"İl neçə aydır?\""
+   ]
+  ],
+  "teacher": "bayquşu və təqvimi göstərir, təqvimin vərəqlərini çevirir.",
+  "child": "bayquşla salamlaşır, təqvimə baxır.",
+  "notes": "Müəllim: \"Bilgə vaxtı bilir, amma ayların adını unudub. Gəlin, ona kömək edək!\""
+ },
+ "concept": {
+  "title": "İl və aylar",
+  "sub": "12 ay, 4 fəsil.",
+  "visual": [
+   [
+    "snowflake",
+    "Qış — 3 ay"
+   ],
+   [
+    "spring_blossom_tree",
+    "Yaz — 3 ay"
+   ],
+   [
+    "sun",
+    "Yay — 3 ay"
+   ],
+   [
+    "fallen_leaf",
+    "Payız — 3 ay"
+   ]
+  ],
+  "facts": [
+   "İl 12 aydan ibarətdir",
+   "Hər fəsildə 3 ay var"
+  ],
+  "teacher": "təqvimi göstərir, hər fəslin 3 ayını barmaqla sayır.",
+  "child": "fəsli adlandırır, aylarını təkrar edir.",
+  "notes": "Əsas sözlər: İL, AY, FƏSİL, HƏFTƏ. Aylar: qış — dekabr, yanvar, fevral; yaz — mart, aprel, may; yay — iyun, iyul, avqust; payız — sentyabr, oktyabr, noyabr."
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bayquşun adı nədir?",
+    "owl"
+   ],
+   [
+    "İl neçə aydır?",
+    "calendar"
+   ],
+   [
+    "İndi hansı fəsildir?",
+    "snowflake"
+   ],
+   [
+    "Yaz hansı aydan başlayır?",
+    "spring_blossom_tree"
+   ]
+  ],
+  "teacher": "sual verir, cavabı tam cümləyə çevirir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Bilgə. 2) On iki ay. 3) Dekabr, qış fəsli (cari fəsli deyin). 4) Marttan."
+ },
+ "more": {
+  "title": "Həftə — 7 gün",
+  "sub": "Gün ardınca gün gəlir.",
+  "cols": [
+   [
+    "calendar",
+    "Həftə",
+    "Həftədə 7 gün var."
+   ],
+   [
+    "hourglass_done",
+    "Ay",
+    "Ayda təqribən 4 həftə var."
+   ],
+   [
+    "school",
+    "Bağça günləri",
+    "5 gün bağçaya gedirik."
+   ]
+  ],
+  "teacher": "7 rəngli kağız zolağı yan-yana düzür: \"Bu — bir həftədir.\"",
+  "child": "zolaqları sayır: \"yeddi\".",
+  "notes": "Zolaqları birlikdə 1-dən 5-ə qədər, sonra 7-yə qədər sayırıq. Günlərin adını növbəti dərsdə öyrənəcəyik."
+ },
+ "life": {
+  "title": "Təqvim kimə lazımdır?",
+  "sub": "Hamı təqvimə baxır.",
+  "items": [
+   [
+    "teacher",
+    "Müəllim"
+   ],
+   [
+    "woman",
+    "Ana"
+   ],
+   [
+    "health_worker",
+    "Həkim"
+   ],
+   [
+    "child",
+    "Uşaq"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Həkim qəbul gününə baxır.\"",
+  "child": "\"Mən ... üçün təqvimə baxıram\" deyir.",
+  "notes": "Uşaq deyir: \"Mənim ad günüm ... ayındadır.\" Cavabı bilmirsə, valideynlə evdə öyrənəcək."
+ },
+ "task1": {
+  "title": "Fəsillərin ayları",
+  "sub": "Hər fəsil — 3 ay.",
+  "corner": "owl",
+  "cards": [
+   [
+    "snowflake",
+    "Qış",
+    "Dekabr–fevral."
+   ],
+   [
+    "spring_blossom_tree",
+    "Yaz",
+    "Mart–may."
+   ],
+   [
+    "sun",
+    "Yay",
+    "İyun–avqust."
+   ]
+  ],
+  "teacher": "fəsil şəklini asır, ay kartlarını paylayır.",
+  "child": "kartı düz fəslin yanına qoyur.",
+  "notes": "Uşaq izah edir: \"Mart yaz ayıdır.\" Kartların kənarı itidir, ehtiyatla tuturuq."
+ },
+ "task2": {
+  "title": "Ayı yerinə qoy",
+  "sub": "Hansı fəsil?",
+  "cards": [
+   [
+    "fallen_leaf",
+    "Payız",
+    "Sentyabr–noyabr."
+   ],
+   [
+    "calendar",
+    "Dekabr",
+    "Qışın ilk ayı."
+   ],
+   [
+    "spring_blossom_tree",
+    "Mart",
+    "Yazın ilk ayı."
+   ]
+  ],
+  "teacher": "ay kartını göstərir: \"Bu hansı fəsildir?\"",
+  "child": "fəsli deyir, kartı yerinə qoyur.",
+  "notes": "Uşaq: \"Dekabr qış ayıdır.\" Çətinlik çəkənə ipucu verin: \"Hava necə olur?\""
+ },
+ "game": {
+  "title": "Oyun: \"Ay qatarı\"",
+  "sub": "Yerini tap! · 4–5 dəqiqə",
+  "scene": [
+   "calendar",
+   "owl",
+   "snowflake",
+   "sun"
+  ],
+  "caption": "Uşaqlar ay kartlarını tutub sıralanır",
+  "steps": [
+   [
+    "Kart paylanır",
+    "Hər uşaq bir ay alır."
+   ],
+   [
+    "Fəsli tap",
+    "Qış ayları halqaya."
+   ],
+   [
+    "Sıraya düz",
+    "Yanvardan dekabradək."
+   ]
+  ],
+  "rule": "itələşmirik, kartı yırtmırıq.",
+  "teacher": "kartları paylayır, sıranı yoxlayır.",
+  "child": "kartı tutub öz yerini tapır.",
+  "notes": "Oyunu iki dəfə təkrar edin: ikinci dəfə uşaqlar yerlərini dəyişir. Sonda Bilgə sevinir: \"Aylar düzülüb!\""
+ },
+ "summary": {
+  "rows": [
+   [
+    "İl 12 aydır",
+    "calendar"
+   ],
+   [
+    "Fəsil 3 aydan ibarətdir",
+    "snowflake",
+    "sun"
+   ],
+   [
+    "Həftə 7 gündür",
+    "hourglass_done"
+   ],
+   [
+    "Ay qatarı yanvardan dekabradək",
+    "owl"
+   ]
+  ],
+  "question": "Hansı fəslin aylarını bilirsən?",
+  "teacher": "hər fikri göstərir, uşaqları adı ilə tərifləyir.",
+  "child": "cümlə ilə cavab verir.",
+  "notes": "Refleksiya: \"İl neçə aydır? Həftə neçə gündür?\" Evdə təqvimdə ad gününü tapmağı tapşırın."
+ },
+ "final": {
+  "line1": "Biz ayları",
+  "line2": "bilirik!",
+  "chant": "\"On iki ay, dörd fəsil, yeddi gün — bir həftə!\"",
+  "hero": "owl",
+  "row": [
+   "calendar",
+   "sun",
+   "clapping_hands"
+  ],
+  "notes": "Bilgə sevinir: \"Hu-hu, afərin! Siz vaxtı tanıyırsınız!\""
+ }
+}

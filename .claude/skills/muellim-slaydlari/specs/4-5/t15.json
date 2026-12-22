@@ -1,0 +1,303 @@
+{
+ "n": 15,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Göy qurşağı\" (kəsib-yapışdırma)",
+ "slug": "t15-goy-qursagi-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Göy",
+  "line2": "qurşağı",
+  "size": 50,
+  "sub": "Dovşan Pambıq göy qurşağı axtarır!",
+  "icons": [
+   "rabbit",
+   "rainbow",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "red_circle",
+   "yellow_circle",
+   "green_circle",
+   "blue_circle"
+  ],
+  "deco": "sun_behind_rain_cloud"
+ },
+ "plan": {
+  "icons": [
+   "rabbit",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Dovşan yağışda qalıb"
+   ],
+   [
+    "Göy qurşağı nə vaxt olur?",
+    "Rənglərin ardıcıllığı",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Zolaqları kəs",
+    "Qövs düzəlt, yapışdır",
+    "Oyun: \"Rəngli çətirlər\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq rəngli zolağı düz xətt boyu kəsir, zolağı qövs şəklində əyib vərəqə yapışdırır; ən azı 4 rəngi ardıcıllıqla düzür; \"göy qurşağı\", \"qövs\", \"yağış\" sözlərini işlədir.",
+  "materials": "rəngli vərəqlər (qırmızı, narıncı, sarı, yaşıl, mavi) xətlərlə, ağ vərəq, bulud şablonu, uşaq qayçısı, yapışqan qələm, salfet; oyuncaq dovşan, kiçik çətir, göy qurşağı şəkli.",
+  "notes": "Həftənin mövzusu: «Yağış, külək və göy qurşağı». Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Rəngli vərəqlərdə 2 sm enində xətlər çəkilir, uşaq xətt boyu kəsib zolaq alır. Göy qurşağı 7 rəngdir, uşaqlar 4–5 rəngi düzür. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Dovşan yağışda qalıb",
+  "sub": "Yağışdan sonra göydə nə var?",
+  "scene": [
+   "rabbit",
+   "cloud_with_rain",
+   "sparkles"
+  ],
+  "bubble": "Ay-ay, yağış yağdı! Mən Dovşan Pambıqam. Göydə rəngli qövs gördüm! Bu nədir?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Dovşan kimi qulaq tərpədirik."
+   ],
+   [
+    "Yağış kəsildi",
+    "Günəş çölə baxdı."
+   ],
+   [
+    "Göydə rəngli qövs!",
+    "Biz də düzəldək."
+   ]
+  ],
+  "teacher": "dovşanı və çətiri göstərir.",
+  "child": "pəncərəyə baxır, \"yağış\" deyir.",
+  "notes": "Müəllim: \"Yağışdan sonra günəş çıxanda göydə göy qurşağı görünə bilər.\" Soruşun: \"Siz görmüsünüz?\""
+ },
+ "concept": {
+  "title": "Göy qurşağı nədir?",
+  "sub": "Göydə rəngli qövs.",
+  "visual": [
+   [
+    "red_circle",
+    "Qırmızı"
+   ],
+   [
+    "yellow_circle",
+    "Sarı"
+   ],
+   [
+    "green_circle",
+    "Yaşıl"
+   ],
+   [
+    "blue_circle",
+    "Mavi"
+   ]
+  ],
+  "facts": [
+   "Göy qurşağı 7 rəngdir",
+   "Yağışdan sonra, günəşlə görünür"
+  ],
+  "teacher": "rəngli zolaqları ardıcıllıqla göstərir.",
+  "child": "rəngləri göstərib adını deyir.",
+  "notes": "Əsas sözlər: GÖY QURŞAĞI, QÖVS, YAĞIŞ, GÜNƏŞ. Rəngləri ardıcıllıqla təkrar edin: qırmızı, narıncı, sarı, yaşıl.",
+  "corner": "rainbow"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu nədir?",
+    "rainbow"
+   ],
+   [
+    "Yağış yağanda nə açırıq?",
+    "umbrella_with_rain_drops"
+   ],
+   [
+    "Hansı rəngi bilirsən?",
+    "red_circle"
+   ],
+   [
+    "Göy qurşağı hardadır?",
+    "sun_behind_rain_cloud"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Göy qurşağı. 2) Çətir. 3) Qırmızı, sarı, yaşıl... 4) Göydə."
+ },
+ "more": {
+  "title": "Qövsü necə düzəldirik?",
+  "sub": "Zolaq → əy → yapışdır.",
+  "cols": [
+   [
+    "paper_strips",
+    "1. Zolaq",
+    "Düz xətt boyu kəs."
+   ],
+   [
+    "rainbow",
+    "2. Qövs",
+    "Zolağı yüngül əy."
+   ],
+   [
+    "glue_stick",
+    "3. Yapışdır",
+    "Altdan başla."
+   ]
+  ],
+  "teacher": "bir zolağı əyib vərəqə yapışdırır.",
+  "child": "barmağı ilə havada qövs çəkir.",
+  "notes": "Böyük qövs — altda, kiçik qövs — içəridə. Yapışqanı zolağın kənarına sürtürük."
+ },
+ "life": {
+  "title": "Yağışdan sonra nə olur?",
+  "sub": "Hava dəyişdi.",
+  "items": [
+   [
+    "sun",
+    "Günəş"
+   ],
+   [
+    "puddle_rain",
+    "Gölməçə"
+   ],
+   [
+    "rainbow",
+    "Göy qurşağı"
+   ],
+   [
+    "cloud",
+    "Bulud"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Yağışdan sonra gölməçə qalır.\"",
+  "child": "adını deyir, birini göstərir.",
+  "notes": "Gölməçəyə girmirik — islanıb soyuqlaya bilərik. Əgər yağış yağıbsa, pəncərədən baxın."
+ },
+ "task1": {
+  "title": "Zolaqları kəs",
+  "sub": "Düz xətt boyu.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı",
+    "Düzgün tut."
+   ],
+   [
+    "paper_strips",
+    "Zolaq",
+    "Xətt boyu kəs."
+   ],
+   [
+    "sparkles",
+    "Hazırdır",
+    "Hissələr yığ."
+   ]
+  ],
+  "teacher": "zolağı necə kəsməyi göstərir, əlini yönəldir.",
+  "child": "2–3 zolağı xətt boyu kəsir.",
+  "notes": "Qayçını qutuya qaytarırıq. Kəsilmiş parçaları qabda yığırıq, yerə atmırıq."
+ },
+ "task2": {
+  "title": "Göy qurşağını yapışdır",
+  "sub": "Qırmızıdan mavi.",
+  "corner": "rainbow",
+  "cards": [
+   [
+    "red_circle",
+    "Qırmızı — üstdə",
+    "Böyük qövs."
+   ],
+   [
+    "yellow_circle",
+    "Sarı — ortada",
+    "İçəridə yapışdır."
+   ],
+   [
+    "blue_circle",
+    "Mavi — içdə",
+    "Kiçik qövs."
+   ]
+  ],
+  "teacher": "ardıcıllığı lövhədə göstərir.",
+  "child": "4–5 rəngi böyükdən kiçiyə yapışdırır.",
+  "notes": "Sonda bulud kəsilib qövsün ucuna yapışdırılır. Uşaqlar rəngləri saya-saya düzsün."
+ },
+ "game": {
+  "title": "Oyun: \"Rəngli çətirlər\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "rabbit",
+   "umbrella",
+   "red_circle",
+   "blue_circle"
+  ],
+  "caption": "Yerdə rəngli vərəqlər — çətirlərdir",
+  "steps": [
+   [
+    "\"Yağış yağır!\"",
+    "Yerində yüngül hoppanırıq."
+   ],
+   [
+    "\"Qırmızı çətir!\"",
+    "Qırmızı vərəqə gedirik."
+   ],
+   [
+    "\"Günəş çıxdı\"",
+    "Əllər yuxarı, gülümsəyirik."
+   ]
+  ],
+  "rule": "addımla gedirik, qaçmırıq.",
+  "teacher": "dovşan olur, rəngi və hava sözünü deyir.",
+  "child": "deyilən rəngli çətirin altına gedir.",
+  "notes": "Rəngləri növbə ilə dəyişin. Sonda hər çətirin altında neçə uşaq olduğunu sayın. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Göy qurşağı yağışdan sonra görünür",
+    "rainbow"
+   ],
+   [
+    "Zolağı düz xətt boyu kəsdik",
+    "scissors"
+   ],
+   [
+    "Qövsləri böyükdən kiçiyə düzdük",
+    "paper_strips"
+   ],
+   [
+    "Dovşan göy qurşağını tapdı",
+    "rabbit",
+    "sparkles"
+   ]
+  ],
+  "question": "Sənin göy qurşağında neçə rəng var?",
+  "teacher": "işləri göy qurşağı sərgisinə asır.",
+  "child": "işini göstərir, rəngləri sayır.",
+  "notes": "Sərgi: \"Göy qurşağı\". Növbəti dərsdə arı və bal haqqında quraşdırma edəcəyik."
+ },
+ "final": {
+  "line1": "Yağış getdi —",
+  "line2": "göy qurşağı gəldi!",
+  "chant": "\"Göy qurşağı, göy qurşağı, rəngli qövsün çox gözəl!\"",
+  "hero": "rainbow",
+  "row": [
+   "rabbit",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Dovşan Pambıq: \"Yağış getdi, rəngli qövs qaldı, sağ olun!\""
+ }
+}

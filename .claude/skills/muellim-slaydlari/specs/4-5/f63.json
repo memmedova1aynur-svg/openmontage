@@ -1,0 +1,299 @@
+{
+ "n": 63,
+ "section": "Fiziki mədəniyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "title": "Xalça üstündə akrobatika",
+ "slug": "f63-xalca-ustunde-akrobatika-4-5-yas",
+ "cover": {
+  "line1": "Uçan xalça",
+  "line2": "akrobatları!",
+  "size": 38,
+  "sub": "Meymun Şən xalçada oynayır!",
+  "icons": [
+   "monkey",
+   "carpet_xalca",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "gym_mat",
+   "child_rolling",
+   "star",
+   "clapping_hands"
+  ],
+  "deco": "sparkles"
+ },
+ "plan": {
+  "icons": [
+   "monkey",
+   "light_bulb",
+   "gym_mat",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Şən xalçanı gətirir"
+   ],
+   [
+    "İsinmə: \"Xalçanı sərək\"",
+    "Yan yuvarlanma",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Topa dönürük",
+    "Yelləncək",
+    "Oyun: \"Uçan xalça\""
+   ],
+   [
+    "Sakitləşmə, nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq matda yan yuvarlanır, \"top\" duruşuna keçir, arxası üstə yellənir; \"yan, top, yelləncək\" sözlərini bilir.",
+  "materials": "oyuncaq meymun, hər 2 uşağa bir yumşaq mat (xalça), 1 balaca kisə, fit.",
+  "notes": "Motivasiya 3 dəq, İsinmə 4 dəq, Dərketmə 4 dəq, Tətbiqetmə 10 dəq, Sakitləşmə və yekun 4 dəq. Mat sərt döşəməyə qoyulur, kənarlarda 1 m boş yer. Yuvarlanmada başı dizə yaxın, boyun düz saxlanır; kəskin hərəkət yoxdur."
+ },
+ "motivation": {
+  "title": "Şən xalça gətirdi!",
+  "sub": "Xalça uçur, biz də onda!",
+  "scene": [
+   "monkey",
+   "carpet_xalca",
+   "sparkles"
+  ],
+  "bubble": "Salam! Mənim xalçam sehrlidir!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Şən: \"Mənim xalçam nağıl xalçasıdır.\""
+   ],
+   [
+    "Xalçanı göstərir",
+    "\"Üstündə akrobat oluruq.\""
+   ],
+   [
+    "İsinirik",
+    "\"Xalçanı sərək\": əllərlə hamarla."
+   ]
+  ],
+  "teacher": "meymunu göstərir, onun adından danışır, isinməni aparır.",
+  "child": "xalçanı sərir, əlləri ilə hamarlayır.",
+  "notes": "İsinmə: ayaq üstə əlləri yuxarı uzadırıq, sonra aşağı \"xalçanı sərərik\", bel və çiyin əyilməsi, bilək və ayaq biləyi çevirmə."
+ },
+ "concept": {
+  "title": "Üç akrobat hərəkət",
+  "sub": "Yan, top, yelləncək.",
+  "visual": [
+   [
+    "child_rolling",
+    "Yan yuvarlan"
+   ],
+   [
+    "spiral_shell",
+    "Top duruşu"
+   ],
+   [
+    "rocking_horse",
+    "Yelləncək"
+   ],
+   [
+    "gym_mat",
+    "Mat"
+   ]
+  ],
+  "facts": [
+   "Hər dəfə mat üstündə",
+   "Çənəni sinəyə yaxın tuturuq"
+  ],
+  "teacher": "hər hərəkəti göstərir, sözünü deyir.",
+  "child": "sözü təkrar edir, hərəkəti göstərir.",
+  "notes": "Müəllim: \"Yan yuvarlanmada qollar yuxarı, bədən düz xətt. Top duruşunda dizləri qucaqlayırıq. Yelləncək: arxa üstə dizləri qucaqlayıb yan-yana yellənirik.\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Xalçada nə edirik?",
+    "carpet_xalca"
+   ],
+   [
+    "Yan yuvarlananda qollar necədir?",
+    "child_rolling"
+   ],
+   [
+    "Top duruşunda nəyi qucaqlayırıq?",
+    "spiral_shell"
+   ],
+   [
+    "Meymun kimdir?",
+    "monkey"
+   ]
+  ],
+  "teacher": "sual verir, hərəkəti göstərir.",
+  "child": "3–5 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Akrobat oluruq. 2) Yuxarıda, düz. 3) Dizləri. 4) Oyuncaq dostumuz."
+ },
+ "more": {
+  "title": "Şən qaydaları",
+  "sub": "Akrobatın üç sirri.",
+  "cols": [
+   [
+    "person_kneeling",
+    "Diz",
+    "Büküb qucaqla."
+   ],
+   [
+    "face_exhaling",
+    "Nəfəs",
+    "Rahat al-ver."
+   ],
+   [
+    "gym_mat",
+    "Mat",
+    "Yalnız matda."
+   ]
+  ],
+  "teacher": "hər qaydanı göstərir.",
+  "child": "qaydaları təkrar edir.",
+  "notes": "Yuvarlanma yalnız matda, hər uşaq növbə ilə. Baş yerə söykənmir, boyun yük altına girmir. Çaşan uşağa kömək edirik."
+ },
+ "life": {
+  "title": "Xalça nədir?",
+  "sub": "Milli sənətimiz.",
+  "items": [
+   [
+    "carpet_xalca",
+    "Xalça"
+   ],
+   [
+    "thread",
+    "İp"
+   ],
+   [
+    "yarn",
+    "Yun"
+   ],
+   [
+    "beads",
+    "Naxış"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Xalçanı kim toxuyur?\"",
+  "child": "şəklə baxır, adını deyir.",
+  "notes": "Tərbiyəvi an: xalçaya ayaqqabı ilə çıxmırıq, onu qoruyuruq."
+ },
+ "task1": {
+  "title": "Yan yuvarlan!",
+  "sub": "Uzan, qollar yuxarı.",
+  "corner": "monkey",
+  "cards": [
+   [
+    "child_rolling",
+    "Yan yuvarlan",
+    "Matın sonuna qədər."
+   ],
+   [
+    "up_arrow",
+    "Qollar yuxarı",
+    "Bədən düz."
+   ],
+   [
+    "clapping_hands",
+    "Afərin!",
+    "Əl çal."
+   ]
+  ],
+  "teacher": "birinci uşaqla göstərir.",
+  "child": "qollar yuxarıda yan yuvarlanır.",
+  "notes": "Hər uşaq 2 dəfə yuvarlanır, ayaq mata paralel. Başgicəllənmə olsa, oturub dincəlir."
+ },
+ "task2": {
+  "title": "Top və yelləncək!",
+  "sub": "Dizləri qucaqla.",
+  "cards": [
+   [
+    "spiral_shell",
+    "Top",
+    "Dizləri qucaqla."
+   ],
+   [
+    "rocking_horse",
+    "Yelləncək",
+    "Sağa-sola yellən."
+   ],
+   [
+    "person_standing",
+    "Qalx",
+    "Qollarla dəstək."
+   ]
+  ],
+  "teacher": "hərəkəti addım-addım izah edir.",
+  "child": "arxa üstə uzanıb dizləri qucaqlayır, yellənir, qalxır.",
+  "notes": "Yelləncək sakit, 5-ə qədər sayırıq. Qalxarkən əllə yerə dayanırıq."
+ },
+ "game": {
+  "title": "Oyun: \"Uçan xalça\"",
+  "sub": "Çeviklik · 4 dəqiqə",
+  "scene": [
+   "monkey",
+   "carpet_xalca",
+   "gym_mat",
+   "star"
+  ],
+  "caption": "Matlar — uçan xalçalar",
+  "steps": [
+   [
+    "Xalça gəlir",
+    "Yan yuvarlan, mata çat."
+   ],
+   [
+    "Xalça uçur!",
+    "Top ol, yellən."
+   ],
+   [
+    "Yerə enir",
+    "Ayağa qalx, əl çal."
+   ]
+  ],
+  "rule": "yalnız öz xalçamızda oyun, başqasının üstünə çıxmırıq.",
+  "teacher": "Şən olub \"xalça gəlir\" deyir.",
+  "child": "hərəkətləri növbə ilə edir.",
+  "notes": "Hər xalçada 2 uşaq növbə ilə. Oyun 3 dəfə təkrar, hər dəfə hərəkət dəyişir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Yan yuvarlandıq",
+    "child_rolling"
+   ],
+   [
+    "Top olduq",
+    "spiral_shell"
+   ],
+   [
+    "Yelləndik",
+    "rocking_horse"
+   ],
+   [
+    "Xalçanı tanıdıq",
+    "carpet_xalca"
+   ]
+  ],
+  "question": "Hansı hərəkət daha çox xoşuna gəldi?",
+  "teacher": "hər fikri göstərir.",
+  "child": "hərəkətlə göstərir.",
+  "notes": "Sakitləşmə: \"Xalça yerə endi\" — uşaqlar matda arxası üstə uzanır, gözlərini yumur, qarın nəfəsi (30 san.)."
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "akrobatsan!",
+  "chant": "\"Yan, top, yelləncək — xalça uçur!\"",
+  "hero": "monkey",
+  "row": [
+   "carpet_xalca",
+   "gym_mat",
+   "clapping_hands"
+  ],
+  "notes": "Şən: \"Xalçam yenə uçmağa hazırdır! Sabah görüşərik.\""
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "n": 19,
+ "section": "Təsviri fəaliyyət",
+ "age": "4–5 yaş",
+ "minutes": 25,
+ "neutralLabels": true,
+ "title": "\"Kəndimizin evləri\" (kəsib-yapışdırma)",
+ "slug": "t19-kendimizin-evleri-kesib-yapisdirma-4-5-yas",
+ "cover": {
+  "line1": "Kəndimizin",
+  "line2": "evləri",
+  "size": 44,
+  "sub": "Cücə Sarıtük kənddə ev axtarır!",
+  "icons": [
+   "front_facing_baby_chick",
+   "village_house",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "house",
+   "barn",
+   "chicken_coop",
+   "triangle_shape"
+  ],
+  "deco": "sun"
+ },
+ "plan": {
+  "icons": [
+   "front_facing_baby_chick",
+   "light_bulb",
+   "scissors",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Cücə kəndə qonaq gəlib"
+   ],
+   [
+    "Ev nədən ibarətdir?",
+    "Formalar və yerləri",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Divar və dam",
+    "Qapı və pəncərə",
+    "Oyun: \"Kimin evidir?\""
+   ],
+   [
+    "Sərgi və təriflər",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq kvadrat divarı, üçbucaq damı, düzbucaqlı qapını və kiçik pəncərəni düzgün yerdə yapışdırır; qayçı ilə düz xətt boyu kəsir; \"divar\", \"dam\", \"qapı\", \"pəncərə\" sözlərini işlədir.",
+  "materials": "rəngli kağız, ağ vərəq, uşaq qayçısı, yapışqan qələm, hazır kvadrat, üçbucaq, düzbucaqlı formalar, salfet; oyuncaq cücə, kənd evi şəkli.",
+  "notes": "Həftənin mövzusu: «Çörək, taxıl / Kənd həyatı». Motivasiya 4 dəq, Dərketmə 7 dəq, Tətbiqetmə 11 dəq, Yekun 3 dəq. Kənddə ev, tövlə, quş yuvası və it damı olur. Əsas formalar: kvadrat — divar, üçbucaq — dam, düzbucaqlı — qapı. Uşaq 2–3 dəfə kəsir, qalan formalar hazır verilir. Təhlükəsizlik: uşaq qayçısı küt uclu olur; qayçını ucu aşağı tutub ötürürük, barmaqları kəsik xəttindən kənarda saxlayırıq, qayçı ilə gəzmirik; yapışqanı ağıza almırıq."
+ },
+ "motivation": {
+  "title": "Cücə kəndə qonaq gəlib",
+  "sub": "Kənddə evlər çoxdur.",
+  "scene": [
+   "front_facing_baby_chick",
+   "village_house",
+   "sparkles"
+  ],
+  "bubble": "Cik-cik! Mən Cücə Sarıtükəm. Kənddə evlər çoxdur, amma evim yoxdur! Mənə ev düzəldərsiniz?",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Cücə kimi qanad çırpırıq."
+   ],
+   [
+    "Kəndə baxırıq",
+    "Evlər, tövlə, quş yuvası."
+   ],
+   [
+    "Ev düzəldək!",
+    "Kəsib yapışdıraq."
+   ]
+  ],
+  "teacher": "cücəni və kənd evi şəklini göstərir.",
+  "child": "evə baxır: \"ev, dam, qapı\" deyir.",
+  "notes": "Müəllim: \"Kəndimizdə evlərin damı, divarı, qapısı olur.\" Soruşun: \"Sən kənddə olmusan?\""
+ },
+ "concept": {
+  "title": "Ev nədən ibarətdir?",
+  "sub": "Divar, dam, qapı, pəncərə.",
+  "visual": [
+   [
+    "red_square",
+    "Divar — kvadrat"
+   ],
+   [
+    "triangle_shape",
+    "Dam — üçbucaq"
+   ],
+   [
+    "brown_square",
+    "Qapı — düzbucaqlı"
+   ],
+   [
+    "window",
+    "Pəncərə"
+   ]
+  ],
+  "facts": [
+   "Dam yuxarıda, qapı aşağıda",
+   "Pəncərə divarın içində"
+  ],
+  "teacher": "evin hissələrini göstərir: \"Bu dam, bu divar.\"",
+  "child": "hissələri göstərir, adını deyir.",
+  "notes": "Əsas sözlər: EV, DİVAR, DAM, QAPI, PƏNCƏRƏ, KƏND. Müqayisə edin: dam üstdə, qapı altda.",
+  "corner": "house"
+ },
+ "dialog": {
+  "q": [
+   [
+    "Evin damı harada?",
+    "up_arrow"
+   ],
+   [
+    "Evə hansı qapıdan girirsən?",
+    "door"
+   ],
+   [
+    "Pəncərədən nə baxır?",
+    "window"
+   ],
+   [
+    "Kənddə hansı ev var?",
+    "barn"
+   ]
+  ],
+  "teacher": "şəkilləri göstərib soruşur.",
+  "child": "2–4 sözlə cavab verir.",
+  "notes": "Cavablar: 1) Yuxarıda. 2) Qapıdan. 3) İşıq və hava gəlir. 4) Ev, tövlə, quş yuvası."
+ },
+ "more": {
+  "title": "Evi necə yığırıq?",
+  "sub": "Divar → dam → qapı.",
+  "cols": [
+   [
+    "red_square",
+    "1. Divar",
+    "Böyük kvadrat."
+   ],
+   [
+    "triangle_shape",
+    "2. Dam",
+    "Üstdə üçbucaq."
+   ],
+   [
+    "door",
+    "3. Qapı",
+    "Aşağı ortada."
+   ]
+  ],
+  "teacher": "hissələri lövhədə yan-yana yığır.",
+  "child": "formaları havada göstərir.",
+  "notes": "Divarı vərəqin ortasına yapışdırın. Damı divarın üstünə, qapını altına qoyun."
+ },
+ "life": {
+  "title": "Kənddə başqa nə var?",
+  "sub": "Heyvanlar və evlər.",
+  "items": [
+   [
+    "barn",
+    "Tövlə"
+   ],
+   [
+    "chicken_coop",
+    "Quş yuvası"
+   ],
+   [
+    "dog",
+    "İt"
+   ],
+   [
+    "cow",
+    "İnək"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"İnək tövlədə yaşayır.\"",
+  "child": "adını deyir, kimin evi olduğunu göstərir.",
+  "notes": "Soruşun: \"Kimin evi harada?\" Heyvanların səsini də təqlid edin."
+ },
+ "task1": {
+  "title": "Formaları kəs",
+  "sub": "Düz xətt boyu.",
+  "corner": "scissors",
+  "cards": [
+   [
+    "scissors",
+    "Qayçı",
+    "Düzgün tut."
+   ],
+   [
+    "red_square",
+    "Divar",
+    "Kvadratı kəs."
+   ],
+   [
+    "triangle_shape",
+    "Dam",
+    "Üçbucağı kəs."
+   ]
+  ],
+  "teacher": "kvadratı xətt boyu kəsməyi göstərir.",
+  "child": "1–2 forma kəsir.",
+  "notes": "Əvvəlcə düz xətlərlə kəsirik. Üçbucağın ucunu müəllim kəsir və ya hazır verir."
+ },
+ "task2": {
+  "title": "Evi yığ",
+  "sub": "Divar, dam, qapı, pəncərə.",
+  "corner": "house",
+  "cards": [
+   [
+    "red_square",
+    "Divar",
+    "Ortada yapışdır."
+   ],
+   [
+    "triangle_shape",
+    "Dam",
+    "Divarın üstündə."
+   ],
+   [
+    "window",
+    "Qapı və pəncərə",
+    "Hissələri yerinə qoy."
+   ]
+  ],
+  "teacher": "evin quruluşunu göstərir.",
+  "child": "dörd hissəni düz yerdə yapışdırır.",
+  "notes": "Yapışqanı kağızın kənarlarına sürtürük. Ev hazır olandan sonra ətrafına ağac və çəpər çəkmək olar."
+ },
+ "game": {
+  "title": "Oyun: \"Kimin evidir?\"",
+  "sub": "Hərəkətli oyun · 3 dəqiqə",
+  "scene": [
+   "front_facing_baby_chick",
+   "barn",
+   "chicken_coop",
+   "dog"
+  ],
+  "caption": "Kənd şəkilləri yerdə",
+  "steps": [
+   [
+    "\"Səsi tap!\"",
+    "Heyvan səsini təqlid edirik."
+   ],
+   [
+    "\"Evi göstər\"",
+    "Şəkli göstərib deyirik."
+   ],
+   [
+    "\"Evə gedirik\"",
+    "Yavaş addımla gedirik."
+   ]
+  ],
+  "rule": "bir-birini itələmirik, yavaş gedirik.",
+  "teacher": "heyvan səsi çıxarır, şəkilləri göstərir.",
+  "child": "səsi tapır, evinin yanına gedir.",
+  "notes": "Heyvanları növbə ilə dəyişin: inək — tövlə, toyuq — quş yuvası, it — it damı. Sonda hamı evdə. Hamı qalib."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Evin divarı, damı, qapısı var",
+    "house"
+   ],
+   [
+    "Kvadrat — divar, üçbucaq — dam",
+    "triangle_shape"
+   ],
+   [
+    "Qayçı ilə düz xətt boyu kəsdik",
+    "scissors"
+   ],
+   [
+    "Kənddə heyvanların evləri var",
+    "barn",
+    "dog"
+   ]
+  ],
+  "question": "Sənin evində neçə pəncərə var?",
+  "teacher": "işləri \"kəndimiz\" lövhəsinə düzür.",
+  "child": "evini göstərir, hissələrini deyir.",
+  "notes": "Sərgi: \"Bizim kənd\". Növbəti dərsdə boş kibrit qutularından ev quracağıq."
+ },
+ "final": {
+  "line1": "Divar, dam, qapı —",
+  "line2": "ev hazır!",
+  "chant": "\"Ev tikdik, ev tikdik, divar və dam tikdik!\"",
+  "hero": "village_house",
+  "row": [
+   "front_facing_baby_chick",
+   "scissors",
+   "clapping_hands"
+  ],
+  "notes": "Cücə Sarıtük: \"Cik-cik! Evim hazırdır, sağ olun!\""
+ }
+}

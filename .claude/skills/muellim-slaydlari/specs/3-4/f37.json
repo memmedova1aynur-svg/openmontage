@@ -1,0 +1,302 @@
+{
+ "n": 37,
+ "section": "Fiziki mədəniyyət",
+ "age": "3–4 yaş",
+ "minutes": 20,
+ "title": "İlanvari yeriş",
+ "slug": "f37-ilanvari-yeris-3-4-yas",
+ "cover": {
+  "line1": "İlanvari",
+  "line2": "yeriş",
+  "size": 46,
+  "sub": "Balıq Parıltı ilə yosunlar arasından üzürük!",
+  "icons": [
+   "tropical_fish",
+   "water_wave",
+   "girl",
+   "boy"
+  ],
+  "row": [
+   "cone",
+   "fish",
+   "snake",
+   "person_walking"
+  ],
+  "deco": "bubbles"
+ },
+ "plan": {
+  "icons": [
+   "tropical_fish",
+   "light_bulb",
+   "person_walking",
+   "trophy"
+  ],
+  "stages": [
+   [
+    "Balıq Parıltı gəldi",
+    "İsinmə: \"Balıqlar üzür\""
+   ],
+   [
+    "İlanvari yol nədir?",
+    "Necə dönürük?",
+    "Gəlin, danışaq"
+   ],
+   [
+    "Konuslar arasından",
+    "İp üzrə ilanvari",
+    "Oyun: \"Balıqlar və tor\""
+   ],
+   [
+    "Sakitləşmə",
+    "Nə öyrəndik?",
+    "Afərin!"
+   ]
+  ],
+  "goal": "uşaq bir-birindən 50–60 sm aralı düzülmüş 4–5 konus arasından ilanvari (sağa-sola dönərək) yeriyir, əşyalara toxunmur, qabaqdakı uşağın ardınca gedir.",
+  "materials": "oyuncaq balıq, 5 idman konusu (və ya kubik), uzun ip və ya lent (3–4 m), mavi parça (\"dəniz\"), dəf.",
+  "notes": "Motivasiya 3 dəq, Dərketmə 5 dəq, Tətbiqetmə 10 dəq, Yekun 2 dəq. Döşəmə sürüşkən olmasın, uşaqlar idman ayaqqabısında. Bir-birini itələməmək üçün aralarında 2 addım məsafə saxlanır."
+ },
+ "motivation": {
+  "title": "Balıq Parıltı yolu azıb!",
+  "sub": "Dənizdə yosunlar arasından necə üzək?",
+  "scene": [
+   "tropical_fish",
+   "water_wave",
+   "bubbles"
+  ],
+  "bubble": "Yosunlara dəymədən üzmək istəyirəm!",
+  "steps": [
+   [
+    "Salamlaşırıq",
+    "Parıltı: \"Salam, balıqcıqlar!\""
+   ],
+   [
+    "Problemi eşidirik",
+    "\"Yosunlar çoxdur, yolu tapa bilmirəm.\""
+   ],
+   [
+    "İsinirik",
+    "Əllər — üzgəc: yerində addımlayıb \"üzürük\"."
+   ]
+  ],
+  "teacher": "balığı göstərir, isinmə aparır: yeriş, qol yelləmə, çöməlmə.",
+  "child": "qollarını \"üzgəc\" kimi yelləyib addımlayır.",
+  "notes": "Müəllim: \"Balıqcıqlar, üzgəcləri tərpədin!\" İsinmə 1,5 dəq: yeriş, qol hərəkətləri, 3 dəfə çöməlmə."
+ },
+ "concept": {
+  "title": "İlanvari yol",
+  "sub": "Düz getmirik — ilan kimi sağa-sola dönürük.",
+  "visual": [
+   [
+    "person_standing",
+    "Düz dur"
+   ],
+   [
+    "right_arrow",
+    "Sağa dön"
+   ],
+   [
+    "left_arrow",
+    "Sola dön"
+   ],
+   [
+    "snake",
+    "İlan kimi yol"
+   ]
+  ],
+  "facts": [
+   "Konusa toxunmuruq, yanından keçirik",
+   "Sakit addımlayırıq, burnumuzla nəfəs alırıq"
+  ],
+  "teacher": "konusları düzür, aralarından yavaş ilanvari yeriyib göstərir.",
+  "child": "barmağı ilə havada ilanvari xətt çəkir, müəllimin ardınca gedir.",
+  "notes": "Başlanğıc: düz dururuq, qollar sərbəst. Hərəkət: konusun sağından, sonra solundan keçirik. Nəfəs: sakit, burunla. \"İlan necə sürünür? Əyri-üyrü!\""
+ },
+ "dialog": {
+  "q": [
+   [
+    "Bu kimdir?",
+    "tropical_fish"
+   ],
+   [
+    "İlan necə gedir?",
+    "snake"
+   ],
+   [
+    "Konusa dəymək olar?",
+    "raised_hand"
+   ],
+   [
+    "Sən də ilanvari get!",
+    "person_walking"
+   ]
+  ],
+  "teacher": "sual verir, cavabı uşaqlarla birlikdə təkrar edir.",
+  "child": "qısa cavab verir, əli ilə ilanvari xətt göstərir.",
+  "notes": "Cavablar: 1) Balıq Parıltı. 2) Əyri-üyrü, sağa-sola. 3) Yox, yanından keçirik. 4) Uşaq konuslar arasından keçir."
+ },
+ "more": {
+  "title": "Düz və əyri yol",
+  "sub": "İki yolu müqayisə edirik.",
+  "cols": [
+   [
+    "straight_ruler",
+    "Düz yol",
+    "Dönmədən, birbaşa irəli gedirik."
+   ],
+   [
+    "snake",
+    "İlanvari yol",
+    "Hər əşyanın yanında dönürük."
+   ],
+   [
+    "footprints",
+    "Ardınca get",
+    "Qabaqdakının izi ilə, tələsmədən."
+   ]
+  ],
+  "teacher": "bir ipi düz, birini ilanvari qoyur, hər ikisi ilə yeriyib göstərir.",
+  "child": "\"düz\", \"əyri\" deyir, ipin yanınca yeriyir.",
+  "notes": "Yeni sözlər: İLANVARİ, DÖNMƏK. Uşaq iki yolu müqayisə edir: \"Bu düzdür, bu əyridir.\""
+ },
+ "life": {
+  "title": "Harada ilanvari gedirik?",
+  "sub": "Əşyaların arasından keçirik.",
+  "items": [
+   [
+    "deciduous_tree",
+    "Ağaclar arası"
+   ],
+   [
+    "chair",
+    "Stullar arası"
+   ],
+   [
+    "automobile",
+    "Maşın yanında"
+   ],
+   [
+    "fish",
+    "Balıq kimi"
+   ]
+  ],
+  "teacher": "şəkilləri göstərir: \"Stullar arasından necə keçirik? Dəymədən!\"",
+  "child": "şəklə baxır, adını deyir, əli ilə yolu göstərir.",
+  "notes": "Tərbiyəvi an: dayanmış maşınların arasından tək keçmirik — yalnız böyüyün əlindən tutaraq."
+ },
+ "task1": {
+  "title": "Yosunlar arası!",
+  "sub": "5 konus — 5 yosun. Dəymədən keçirik.",
+  "corner": "tropical_fish",
+  "cards": [
+   [
+    "cone",
+    "Başla",
+    "Birinci konusun önündə dur."
+   ],
+   [
+    "person_walking",
+    "İlanvari get",
+    "Sağdan, soldan, yenə sağdan."
+   ],
+   [
+    "tropical_fish",
+    "Balığa çat",
+    "Parıltıya \"salam\" de."
+   ]
+  ],
+  "teacher": "konusları 50–60 sm aralı düzür, sonda balığı qoyur.",
+  "child": "konuslar arasından ilanvari yeriyib balığa çatır.",
+  "notes": "Hər uşaq 2–3 dəfə keçir. Konusa dəyən uşağa: \"Gəl, bir də yavaş gedək.\" Uşaqlar arasında 2 addım məsafə."
+ },
+ "task2": {
+  "title": "İp ilanı ilə get",
+  "sub": "Yerdə ilanvari ip — üstünə basmadan yanınca.",
+  "cards": [
+   [
+    "snake",
+    "İp — ilan",
+    "Yerdə əyri ip var."
+   ],
+   [
+    "footprints",
+    "Yanınca addımla",
+    "İpi tapdalamırıq."
+   ],
+   [
+    "clapping_hands",
+    "Sona çat",
+    "Əl çal, \"bacardım!\" de."
+   ]
+  ],
+  "teacher": "ipi yerə ilanvari qoyur, uşaqların arxasınca yeriyir.",
+  "child": "ipin yanınca əyri yolla yeriyir.",
+  "notes": "Möhkəmləndirmə: indi istiqaməti ip göstərir. Çətinlik çəkən uşağı müəllim əlindən tutur."
+ },
+ "game": {
+  "title": "Oyun: \"Balıqlar və tor\"",
+  "sub": "Yosunlar arasından üzürük · 4 dəqiqə",
+  "scene": [
+   "tropical_fish",
+   "fish",
+   "water_wave",
+   "cone"
+  ],
+  "caption": "Konuslar — yosunlar, iki müəllim əli — tor",
+  "steps": [
+   [
+    "Balıqlar üzür",
+    "Konuslar arasından ilanvari yeriyirik."
+   ],
+   [
+    "\"Tor gəlir!\"",
+    "Dəf səsində yerində dayanırıq."
+   ],
+   [
+    "Tor getdi",
+    "Yenə ilanvari üzürük."
+   ]
+  ],
+  "rule": "qaçmırıq, yeriyirik; konusa dəymirik.",
+  "teacher": "dəf vurur, \"tor\" olur, dayanmayan balığı zarafatla \"tutur\".",
+  "child": "konuslar arasından yeriyir, siqnalda dayanır.",
+  "notes": "3 dəfə təkrar. Tutulan balıq oyundan çıxmır — sadəcə 1 dəfə yerində \"üzgəc\" yelləyir. Hamı qalibdir."
+ },
+ "summary": {
+  "rows": [
+   [
+    "Konuslar arasından ilanvari getdik",
+    "snake",
+    "cone"
+   ],
+   [
+    "Sağa-sola döndük",
+    "left_right_arrow"
+   ],
+   [
+    "Əşyalara dəymədik",
+    "raised_hand"
+   ],
+   [
+    "Parıltıya kömək etdik",
+    "tropical_fish"
+   ]
+  ],
+  "question": "Hansı yol çətin idi: düz, yoxsa ilanvari?",
+  "teacher": "sakitləşmə aparır, sonra hər fikri göstərir.",
+  "child": "dərindən nəfəs alır, qısa cavab verir.",
+  "notes": "Sakitləşmə (1 dəq): \"Balıqlar yuxuya gedir\" — yavaş yeriş, qollar yuxarı — nəfəs al, aşağı — nəfəs ver (3 dəfə). Refleksiya: \"Necə getdik? (ilanvari) Konusa dəydikmi? (yox)\""
+ },
+ "final": {
+  "line1": "Sən çevik",
+  "line2": "balıqcıqsan!",
+  "chant": "\"Sağa, sola, əyri yol — balıq kimi çevik ol!\"",
+  "hero": "tropical_fish",
+  "row": [
+   "snake",
+   "water_wave",
+   "clapping_hands"
+  ],
+  "notes": "Parıltı uşaqlara təşəkkür edir: \"Sizinlə yosunlar arasından yolu tapdım!\""
+ }
+}
