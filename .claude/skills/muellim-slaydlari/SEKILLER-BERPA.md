@@ -13,3 +13,8 @@ istifadəçinin Drive-ında **"Slayd şəkilləri"** qovluğunda saxlanılır (�
 5. Fayl adı: `NN-<slug-sonu>.pdf`, NN = plandakı nömrə. Drive-da köhnə faylı əvəz et.
 
 Hazır PDF-lər Drive-da: "2-3 yaş", "3-4 yaş", "4-5 yaş" qovluqları (bölmələr üzrə alt qovluqlar).
+
+## Endirmə (yoxlanılıb 2026-12-22)
+`download_file_content(fileId)` zip-i base64-süz, birbaşa diskə yazır; nəticənin birinci sətirində yol var
+("Binary content (application/zip, …) saved to <PATH>"). `cp <PATH> $SP/sekil/NN.zip`, `unzip -t`, sonra bir qovluğa aç.
+Hissə 24 sınaqdan keçdi: sha256 eyni, xəta yoxdur.
