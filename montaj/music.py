@@ -76,7 +76,8 @@ MIXKIT = "https://mixkit.co/free-stock-music/"
 MIXKIT_LICENSE = "Mixkit Stock Music Free License (kommersiya istifadəsi pulsuz, müəllif qeydi tələb etmir)"
 # sorğudakı söz → Mixkit kateqoriyası (janr və ya əhval)
 MIXKIT_PAGES = [(("kids", "children", "fairy", "ukulele"), "children/"), (("corporate", "educational", "inspiring", "technology", "soft"), "corporate-music/"),
-                (("happy", "upbeat", "positive", "funny", "motivational", "acoustic", "warm"), "mood/happy/")]
+                (("happy", "upbeat", "positive", "funny", "motivational", "acoustic", "warm"), "mood/happy/"),
+                (("christmas", "holiday", "new year", "winter", "festive"), "tag/christmas/")]
 
 
 def _mixkit_pages(query: str) -> list[str]:

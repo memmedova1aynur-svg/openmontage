@@ -2859,7 +2859,7 @@ def cmd_music(a: argparse.Namespace) -> None:
         max((m.get("duration") or 0) for m in p["media"]) if p["media"] else 60)
     query, avoid = (a.query, music.AVOID) if a.query else music.auto_query(prof, vt, ", ".join((p.get("options") or {}).get("goal") or []))
     lo = 20 if vt == 15 else max(20, min(total, 60) * 0.6)
-    hi = 180 if vt == 15 else max(60, total + 30)
+    hi = 180 if vt == 15 else max(240, total + 30)  # uzun trek qısaldılır; yuxarı hədd yalnız çox uzun treki atır (qısa videoda heç nə tapılmırdı)
     sounds, notes = music.find(query, avoid, lo, hi, a.n)
     for x in notes:
         print("qeyd:", x)
