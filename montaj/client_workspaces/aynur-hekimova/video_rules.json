@@ -154,5 +154,31 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v013",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "color",
+  "cause": "videoda sarı ton qalmışdı",
+  "fix": "divar və köynək neytral ağa çəkildi, dəri qorundu",
+  "rule": "Bu videoda divar və köynək neytral ağ, sarı ton yox",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v014",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "visual",
+  "cause": "girişdəki Tələsməyin sözü çox tez keçirdi (0.7 s)",
+  "fix": "tam cümlə qoyuldu, yazı 2.2 s qalır",
+  "rule": "Bu videoda giriş yazısı ən azı 2 saniyə qalır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
