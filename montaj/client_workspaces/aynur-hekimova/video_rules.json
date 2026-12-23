@@ -128,5 +128,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v011",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "color",
+  "cause": "görüntü nümunə paylaşımdakı kimi canlı və 4K təəssüratlı istənildi",
+  "fix": "dərin qaralar, kontrast, detal itiliyi, dəridə çəhrayılıq azaldıldı, divar bir az tündləşdi",
+  "rule": "Bu videoda canlı, iti görüntü; üz hamarlanmır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
