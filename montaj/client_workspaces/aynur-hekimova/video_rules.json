@@ -76,5 +76,44 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v007",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "other",
+  "cause": "səs effektləri çox və videoya uyğun deyildi",
+  "fix": "15 effektdən 3-ə endirildi, səviyyə azaldıldı",
+  "rule": "Bu videoda ən çox 3 yüngül effekt: giriş, təklif, çağırış",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v008",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "color",
+  "cause": "əvvəlki rəngdə qırmızılıq görünürdü",
+  "fix": "İşıqlı, havadar rəng (4 kadrlıq müqayisədə 4-cü), alt kölgə azaldıldı",
+  "rule": "Bu videoda işıqlı, havadar rəng; istifadəçi tam videoda baxıb təsdiqləyəcək",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v009",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "logic",
+  "cause": "giriş diqqət çəkmirdi",
+  "fix": "iki tam versiya: A Tələsməyin, B Bağçanız var?",
+  "rule": "Giriş ilk kadrdan iri yazı ilə başlasın; seçim istifadəçidədir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
