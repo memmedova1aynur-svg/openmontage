@@ -1,0 +1,41 @@
+[
+ {
+  "id": "v001",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "visual",
+  "cause": "qutulu/ikonlu storyboard «çox AI havasında» sayıldı",
+  "fix": "iri söz başın arxasında, hərəkətli yazı, vurğuda zoom",
+  "rule": "Kart, siyahı, ikon yoxdur; B-roll yoxdur; Aynur xanım həmişə kadrda",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v002",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "framing",
+  "cause": "yuxarıda çox boşluq var idi",
+  "fix": "baş üst zonadan dərhal aşağıda, güzgü kadrdan çıxarıldı",
+  "rule": "Geniş boşluq yalnız iri yazı olanda; yazılar Instagram təhlükəsiz zonasında",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v003",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "color",
+  "cause": "hər şey yaşıl olmasın",
+  "fix": "iri yazı qara, yaşıl yalnız kiçik detal; rəng A təbii",
+  "rule": "Üslub tanınsın, amma hər element yaşıl olmasın",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ }
+]
