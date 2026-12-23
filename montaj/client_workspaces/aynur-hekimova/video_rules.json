@@ -115,5 +115,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v010",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "logic",
+  "cause": "iki giriş arasında seçim",
+  "fix": "istifadəçi A versiyasını (Tələsməyin) seçdi",
+  "rule": "Bu reklamın əsas versiyası A-dır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
