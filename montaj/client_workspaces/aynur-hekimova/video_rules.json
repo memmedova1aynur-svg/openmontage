@@ -141,5 +141,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v012",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "color",
+  "cause": "canlı kontrastlı variant bəyənilmədi; işıqlı və iti nümunə bir az abartılı göründü",
+  "fix": "işıqlı və iti görüntü yumşaldıldı; boz kölgə yalnız altyazının arxasında",
+  "rule": "Bu videoda işıqlı, təmiz, yumşaq itilik; kadr üzərində boz kölgə yox",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
