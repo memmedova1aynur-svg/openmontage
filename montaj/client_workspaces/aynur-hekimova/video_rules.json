@@ -37,5 +37,44 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v004",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "cut",
+  "cause": "sərt keçidlər: nəfəs fasilələri kəsilmişdi, orijinalda 6 gizli kəsim və 10.63 s-də 1 qara kadr var",
+  "fix": "fasilələr qaytarıldı, gizli kəsimlər birləşdirildi, qalanına yumşaq hərəkətli keçid",
+  "rule": "Orijinalı kadr-kadr sıçrayış və tək qara kadra yoxla",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v005",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "other",
+  "cause": "səs effekti istənildi",
+  "fix": "Mixkit pulsuz effektləri başlıq, keçid və vurğularda",
+  "rule": "Effekt danışıqdan aşağı səviyyədə, yalnız səbəbi olan yerdə",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v006",
+  "category": "VIDEO RULE",
+  "date": "2026-12-23",
+  "source_file_id": "1mqZP4ijmjSnEGvg7A-HtWsbc8pwlnwfw",
+  "type": "framing",
+  "cause": "güzgü kadra düşürdü",
+  "fix": "bütün kadrlardan çıxarıldı",
+  "rule": "Bu çəkilişdə güzgü heç bir kadrda görünmür",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
