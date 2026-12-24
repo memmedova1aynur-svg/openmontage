@@ -349,5 +349,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v028",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1axaJ3nRgGPGFfnCPFg2UrpkmTVVERtKx",
+  "type": "subtitle",
+  "cause": "Söhbət videosu üçün eyni qrafik üslub və uzun iş istənilmirdi",
+  "fix": "Yalnız fasilələr çıxarıldı, sadə alt yazı qoyuldu; başlıq, animasiya və effekt yoxdur",
+  "rule": "Bu söhbət videosu: fasilələri çıxar, sadə alt yazı, tez təhvil; əlavə qrafika yoxdur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
