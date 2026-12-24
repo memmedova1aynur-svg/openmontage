@@ -180,5 +180,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v015",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1GhSzFWIDIps4QUVzPL_taPUTulaQ-zHI",
+  "type": "visual",
+  "cause": "Maliyyə xərcləri hissəsi yalnız yazı ilə göstərilmişdi; istifadəçi qəpik/çek, bank kimi görüntü və səs istədi",
+  "fix": "Aynurun arxasında real kağız çek sətir-sətir çap olunur (printer səsi, sonda kassa səsi), girişdə manat sikkələri düşür (sikkə səsi)",
+  "rule": "Bu videoda xərclər çek və qəpiklə, həm görüntü, həm səslə göstərilir; məbləğ uydurulmur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
