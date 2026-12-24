@@ -414,5 +414,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v033",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1axaJ3nRgGPGFfnCPFg2UrpkmTVVERtKx",
+  "type": "logic",
+  "cause": "Söhbət videosunda mövzu bilinmirdi, çünki verilən sual eşidilmir",
+  "fix": "Televizorun üstündə sadə sual yazısı: Hər bağçada hansı fəaliyyət mütləq olmalıdır?",
+  "rule": "Bu videoda verilən sual televizorun üstündə sadə yazı ilə video boyu qalsın",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
