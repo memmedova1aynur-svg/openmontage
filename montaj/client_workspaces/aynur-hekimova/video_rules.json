@@ -206,5 +206,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v017",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "17tbbxkLTg0Sg7KXwxy-0R7hpJAACI30N",
+  "type": "visual",
+  "cause": "Televizorda telefonun əksi görünürdü; istifadəçi televizorda reklam kimi animasiya istədi və karandaşla çəkilən çertyoj üslubunu çox bəyəndi",
+  "fix": "Televizor ekranında göy çertyoj fonunda karandaş hər mövzunu ağ xətlərlə canlı çəkir; əkslər örtülüb, rəsmlər başlığın altındadır",
+  "rule": "Bu videoda televizor animasiyası bütövlükdə karandaş/çertyoj üslubunda qalır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
