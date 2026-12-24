@@ -388,5 +388,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v031",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1axaJ3nRgGPGFfnCPFg2UrpkmTVVERtKx",
+  "type": "color",
+  "cause": "Rəng korreksiyası televizoru orijinaldan tünd etmişdi, yaxın kadr onu böyütmüşdü",
+  "fix": "Ekranın tonu orijinala uyğunlaşdırıldı, kadr genişləndirildi",
+  "rule": "Bu videoda televizorun tonu və ölçüsü orijinal çəkilişə uyğun qalsın",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
