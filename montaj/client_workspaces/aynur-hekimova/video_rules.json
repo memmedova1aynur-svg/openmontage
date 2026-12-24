@@ -323,5 +323,31 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v026",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1FyGBxPauyZPCPocswBwFv7sp-eMEufH9",
+  "type": "music",
+  "cause": "Musiqi 96 saniyəlik faylın 104-cü saniyəsindən başladılmışdı, videoda musiqi və səs effekti yox idi",
+  "fix": "Musiqi 30-cu saniyədən qoyuldu, 9 yumşaq səs effekti əlavə edildi",
+  "rule": "Musiqi videonun əvvəlindən axırına qədər eşidilir; təhvildən əvvəl fasilələrdə musiqi səviyyəsi ölçülür",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v027",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1mdIJv3Qptb4FypVRqow95TBDRjhpjxm5",
+  "type": "music",
+  "cause": "Musiqi 20-ci saniyədən sonra bitirdi",
+  "fix": "Musiqi 45-ci saniyədən qoyuldu, axıra qədər davam edir",
+  "rule": "Musiqi videonun əvvəlindən axırına qədər eşidilir; təhvildən əvvəl fasilələrdə musiqi səviyyəsi ölçülür",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
