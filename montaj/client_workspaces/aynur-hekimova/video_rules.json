@@ -193,5 +193,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v016",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1GhSzFWIDIps4QUVzPL_taPUTulaQ-zHI",
+  "type": "visual",
+  "cause": "Sikkə tökülməsi arxada 2 dəfə təkrarlanırdı",
+  "fix": "Yalnız girişdə bir dəfə saxlanıldı, ikinci tökülmə səsi ilə çıxarıldı",
+  "rule": "Bu videoda sikkə effekti bir dəfə işlənir, təkrarlanmır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
