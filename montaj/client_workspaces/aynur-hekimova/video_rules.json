@@ -284,5 +284,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v023",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1mdIJv3Qptb4FypVRqow95TBDRjhpjxm5",
+  "type": "cut",
+  "cause": "Siyahı hissəsi (komanda, proses, mühit, məmnuniyyət, idarəçilik) yavaş gedirdi",
+  "fix": "Sözlər arasındakı fasilələr kəsildi (38.7 s → 34.4 s), hər punktda kadr dəyişir, daşlar daha cəld gəlir",
+  "rule": "Bu videoda siyahı hissəsi dinamik olmalıdır: fasilələr yalnız sözlər arasında kəsilir, söz sürətləndirilmir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
