@@ -310,5 +310,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v025",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1FyGBxPauyZPCPocswBwFv7sp-eMEufH9",
+  "type": "color",
+  "cause": "Divarda sarılıq və artıq işıq qalmışdı; televizorun altında kabelin ucu görünürdü",
+  "fix": "Rəng orijinaldan yenidən quruldu: neytral divar, azaldılmış işıq, təbii dəri; kabel silindi",
+  "rule": "Divar bir tonda neytral ağ, işıq sakit; televizorun altında kabel görünmür",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
