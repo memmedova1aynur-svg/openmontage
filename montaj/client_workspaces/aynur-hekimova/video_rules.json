@@ -245,5 +245,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v020",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1mdIJv3Qptb4FypVRqow95TBDRjhpjxm5",
+  "type": "visual",
+  "cause": "İki storyboard göstərildi (divarda karandaş rəsmi, rəfdə 3D maket); istifadəçi rəfdə 3D maketi seçdi",
+  "fix": "Divara bərkidilmiş rəfdə 3D bağça: oyuncaqlar, ev, çatlama, beş təməl daşı; güzgü silindi, geniş plan",
+  "rule": "Bu videonun animasiyası rəfdə 3D maket üslubundadır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
