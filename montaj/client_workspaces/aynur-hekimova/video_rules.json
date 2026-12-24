@@ -297,5 +297,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v024",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1FyGBxPauyZPCPocswBwFv7sp-eMEufH9",
+  "type": "visual",
+  "cause": "Televizor üçün 3D animasiya storyboardu abartılı tapıldı; ekrandakı lampa əksi bəyənilmədi",
+  "fix": "Ekran sönülü və təmiz edildi, animasiya yoxdur, kadr keçidləri yumşaq sürüşür",
+  "rule": "Bu video sadə qalır: televizorda heç nə yandırılmır, işıq əksi görünmür",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
