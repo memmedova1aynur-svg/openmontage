@@ -134,7 +134,7 @@ def plan():
     for f0, f1 in C.get('force', []):
         si = next((i for i, (s0, s1) in enumerate(C['segs']) if s0 <= f0 < s1), None)
         if si is None: continue
-        keep.append([f0, f1, si]); keep.sort(key=lambda k: k[0]); mk = []
+        keep.append([f0, f1, si]); keep.sort(key=lambda k: (k[2], k[0])); mk = []  # segs may be listed out of source order
         for k in keep:
             if mk and mk[-1][2] == k[2] and k[0] <= mk[-1][1] + 0.001: mk[-1][1] = max(mk[-1][1], k[1])
             else: mk.append(list(k))
