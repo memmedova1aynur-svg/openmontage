@@ -351,6 +351,17 @@ def framing(fs, sw, sh):
     return res
 
 # ---------------------------------------------------------------- shot changes
+def split_for_shots(keep):
+    """a shot that starts inside a long piece splits it (picture only, on a whole frame, so sound and sync are untouched)"""
+    out = []
+    for a, b, o in offsets(keep):
+        si = next(k[2] for k in keep if k[0] == a and k[1] == b); p = a
+        for t, _, _ in C['shots']:
+            c = a + round((t - o) * FPS) / FPS
+            if c - p > 0.3 and b - c > 0.3 and p < c < b: out.append([p, c, si]); p = c
+        out.append([p, b, si])
+    return out
+
 def shot_plan(keep):
     """C['shots'] = [[cut_time, zoom_from, zoom_to], ...]: reframe on the nearest existing cut and push slowly inside each shot.
     Returns (zoom_from, zoom_to) for every kept piece, or None. Subtitles stay where framing() puts them."""
@@ -499,9 +510,10 @@ def render():
     keep = json.load(open(f'{WD}/keep.json')); words = json.load(open(f'{WD}/words.json'))
     info = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'json', SRC]))['streams'][0]
     sw, sh = info['width'], info['height']
-    fs = face_stats(keep); fr = framing(fs, sw, sh); shots = shot_plan(keep)
+    fs = face_stats(keep); fr = framing(fs, sw, sh)
     for si, g in fr.items(): log(f'seg{si} zoom {g["zoom"]} eyes@{g["eye"]:.2f} chin@{g["chin"]:.2f}')
     L, ev = subtitles(keep, fr, words)
+    full = keep; keep = split_for_shots(keep) if C.get('shots') else keep; shots = shot_plan(keep)
     vf = []
     for i, (a, b, si) in enumerate(keep):
         cw, ch, cl, ct = fr[si]['box']
@@ -539,7 +551,7 @@ def render():
          '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast' if PREVIEW else C.get('x264_preset', 'slow'), '-crf', '21' if PREVIEW else str(C.get('crf', 16)), '-profile:v', 'high', '-pix_fmt', 'yuv420p',
          '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
          '-movflags', '+faststart', OUT])
-    check(OUT, keep)
+    check(OUT, full)
 
 def check(OUT, keep):
     y = read_audio(f'{WD}/cut.wav', SR); e = db10(y, SR); sp = np.percentile(e, 90)
