@@ -362,5 +362,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v029",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1axaJ3nRgGPGFfnCPFg2UrpkmTVVERtKx",
+  "type": "visual",
+  "cause": "Kəsimlərdəki sürətli zoom və bulanıqlıq keçidi çox idi",
+  "fix": "Zoom bulanıqlığı götürüldü, 7 kadrlıq sadə keçid və 2 saniyəlik yavaş yaxınlaşma",
+  "rule": "Söhbət videosunda keçid sadə olsun: zoom effekti və bulanıqlıq yoxdur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
