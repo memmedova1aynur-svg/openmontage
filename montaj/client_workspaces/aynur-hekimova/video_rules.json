@@ -375,5 +375,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v030",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1axaJ3nRgGPGFfnCPFg2UrpkmTVVERtKx",
+  "type": "visual",
+  "cause": "Televizora qoyulan süni sönülü ekran saçın kənarında bilinirdi",
+  "fix": "Süni ekran çıxarıldı, televizor orijinal halında qaldı",
+  "rule": "Bu videoda televizorun ekranı dəyişdirilmir, orijinal qalır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
