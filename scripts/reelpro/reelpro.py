@@ -350,6 +350,36 @@ def framing(fs, sw, sh):
                        eye=o(eye), chin=o(chin), face=o(chin) - o(fh))
     return res
 
+# ---------------------------------------------------------------- shot changes
+def shot_plan(keep):
+    """C['shots'] = [[cut_time, zoom_from, zoom_to], ...]: reframe on the nearest existing cut and push slowly inside each shot.
+    Returns (zoom_from, zoom_to) for every kept piece, or None. Subtitles stay where framing() puts them."""
+    if not C.get('shots'): return None
+    acc = offsets(keep); L = acc[-1][2] + acc[-1][1] - acc[-1][0]; starts = [o for _, _, o in acc]
+    sh = [(min(starts, key=lambda o: abs(o - t)), z0, z1) for t, z0, z1 in C['shots']]
+    for (s, _, _), (t, _, _) in zip(sh, C['shots']):
+        if abs(s - t) > 0.15: log(f'WARNING shot at {t} moved to the cut at {s:.2f}')
+    res = []
+    for a, b, o in acc:
+        k = max((j for j in range(len(sh)) if sh[j][0] <= o + 1e-6), default=0)
+        s0, z0, z1 = sh[k]; s1 = sh[k + 1][0] if k + 1 < len(sh) else L
+        z = lambda t: z0 + (z1 - z0) * (t - s0) / max(s1 - s0, 1e-3)
+        res.append((z(o), z(o + b - a)))
+    return res
+
+def shot_chain(zz, face, dur, sw, sh):
+    """one sub-pixel resample from the top-cropped source to the output, so slow pushes do not jitter"""
+    eye, _, _, fx = face; bh = int(sw * OH2 / OW) // 2 * 2; y0 = sh - bh; q = []
+    for z in zz:
+        w, h = sw / z, bh / z
+        et = float(C.get('eye_to', 0.40)) + 0.15 * max(z - 1.15, 0)  # closer shots sit a little lower: room for the text above the head
+        q.append((min(max(fx * sw - w / 2, 0), sw - w), min(max(eye * sh - y0 - et * h, 0), bh - h), w, h))
+    n = max(round(dur * FPS), 1)
+    e = [f"({p:.3f}+({r - p:.3f})*min(on/{n},1))" for p, r in zip(*q)]
+    x, y, w, h = e
+    return (f"crop={sw}:{bh}:0:{y0},{GRADE}perspective=x0='{x}':y0='{y}':x1='{x}+{w}':y1='{y}':x2='{x}':y2='{y}+{h}'"
+            f":x3='{x}+{w}':y3='{y}+{h}':sense=source:interpolation=cubic:eval=frame,scale={OW}:{OH2}:flags=lanczos")
+
 # ---------------------------------------------------------------- subtitles
 FS = int(C.get('sub_size', 78))   # one size for every reel (1080x1920)
 SUBFONT = C.get('sub_font', 'Montserrat Reel Bold')  # plain white, bold enough to stand out on a light wall
@@ -469,7 +499,7 @@ def render():
     keep = json.load(open(f'{WD}/keep.json')); words = json.load(open(f'{WD}/words.json'))
     info = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'json', SRC]))['streams'][0]
     sw, sh = info['width'], info['height']
-    fr = framing(face_stats(keep), sw, sh)
+    fs = face_stats(keep); fr = framing(fs, sw, sh); shots = shot_plan(keep)
     for si, g in fr.items(): log(f'seg{si} zoom {g["zoom"]} eyes@{g["eye"]:.2f} chin@{g["chin"]:.2f}')
     L, ev = subtitles(keep, fr, words)
     vf = []
@@ -477,7 +507,8 @@ def render():
         cw, ch, cl, ct = fr[si]['box']
         crop = '' if fr[si]['zoom'] == 1.0 and (cw, ch) == (sw, sh) else f'crop={cw}:{ch}:{cl}:{ct},'
         tail = f"scale={OW}:{OH2}:flags=lanczos" if fr[si].get('direct') else f"scale={OW}:{OH}:flags=bicubic,crop={OW}:{OH2}:0:{OH - OH2}"
-        vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{crop}{GRADE}{tail},setsar=1[v{i}]")
+        body = shot_chain(shots[i], fs[si], b - a, sw, sh) if shots else f"{crop}{GRADE}{tail}"
+        vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{body},setsar=1[v{i}]")
     n = len(keep)
     inputs = sum([['-ss', f'{a:.4f}', '-t', f'{b - a + 0.2:.4f}', '-i', SRC] for a, b, _ in keep], [])
     if C.get('title') and C.get('title_style'):
