@@ -401,5 +401,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v032",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1axaJ3nRgGPGFfnCPFg2UrpkmTVVERtKx",
+  "type": "color",
+  "cause": "Dəridə qırmızılıq, artıq kəskinlik və kontrast görüntünü ağırlaşdırırdı",
+  "fix": "Dərinin qırmızısı azaldıldı, əlavə kəskinlik götürüldü, kontrast yumşaldıldı",
+  "rule": "Bu videoda dəri təbii, qırmızılıqsız; əlavə kəskinlik yoxdur, kontrast yumşaqdır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
