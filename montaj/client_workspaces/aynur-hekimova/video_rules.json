@@ -232,5 +232,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v019",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "17tbbxkLTg0Sg7KXwxy-0R7hpJAACI30N",
+  "type": "cut",
+  "cause": "Son cümlədə 'etmək' sözü sürətləndirilmiş kimi hiss olunurdu: sözün içindəki kiçik fasilə də yığılmışdı",
+  "fix": "'uğurla idarə etmək' orijinal sürətinə qaytarıldı; yalnız son 5 saniyə yenidən render edildi",
+  "rule": "Bu videoda fasilələr yalnız sözlər arasında yığılır, sözün içi sürətləndirilmir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
