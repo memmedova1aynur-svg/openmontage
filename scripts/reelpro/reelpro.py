@@ -461,6 +461,7 @@ def subtitles(keep, fr, words):
                 cy = min(max(head_top - 0.12, 0.14), 0.24)
         else:
             cy = (min(max(g['chin'] + 1.5 * g['face'], 0.66), 0.80) - CT) / (1 - CT)
+        cy = float(C.get('sub_y', cy))  # fixed height for the whole video (fraction of the output frame)
         ev.append((s, e, two_lines([toks[j] for j in c]), cy))
     head = f"""[Script Info]
 ScriptType: v4.00+
