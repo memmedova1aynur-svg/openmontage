@@ -219,5 +219,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v018",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "17tbbxkLTg0Sg7KXwxy-0R7hpJAACI30N",
+  "type": "music",
+  "cause": "Karandaş səsi çox sərt idi; son cümlədə sözlər arasında fasilələr nitqi yavaşladırdı; televizor görüntüsünün yaxşılaşdırılması istəndi",
+  "fix": "Yumşaq və sakit karandaş xışıltısı; son cümlədə fasilələr yığıldı, nitq 1.12x, görüntü eyni vaxt xəritəsi ilə uyğunlaşdırıldı; rəsmlər pastel rənglə doldurulur",
+  "rule": "Bu videoda karandaş səsi yumşaq və arxa planda qalır, son cümlə dinamik olur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
