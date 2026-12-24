@@ -516,12 +516,14 @@ def render():
     L, ev = subtitles(keep, fr, words)
     full = keep; keep = split_for_shots(keep) if C.get('shots') else keep; shots = shot_plan(keep)
     vf = []
+    # whole-frame lengths taken from the running total, so rounding never adds up and the picture stays on the sound
+    at = [round(o * FPS) for _, _, o in offsets(keep)] + [round(sum(b - a for a, b, _ in keep) * FPS)]
     for i, (a, b, si) in enumerate(keep):
         cw, ch, cl, ct = fr[si]['box']
         crop = '' if fr[si]['zoom'] == 1.0 and (cw, ch) == (sw, sh) else f'crop={cw}:{ch}:{cl}:{ct},'
         tail = f"scale={OW}:{OH2}:flags=lanczos" if fr[si].get('direct') else f"scale={OW}:{OH}:flags=bicubic,crop={OW}:{OH2}:0:{OH - OH2}"
         body = shot_chain(shots[i], fs[si], b - a, sw, sh) if shots else f"{crop}{GRADE}{tail}"
-        vf.append(f"[{i}:v]trim=0:{b - a:.4f},setpts=PTS-STARTPTS,fps={FPS},{body},setsar=1[v{i}]")
+        vf.append(f"[{i}:v]trim=0:{b - a + 0.1:.4f},setpts=PTS-STARTPTS,fps={FPS},trim=end_frame={at[i + 1] - at[i]},{body},setsar=1[v{i}]")
     n = len(keep)
     inputs = sum([['-ss', f'{a:.4f}', '-t', f'{b - a + 0.2:.4f}', '-i', SRC] for a, b, _ in keep], [])
     if C.get('title') and C.get('title_style'):
