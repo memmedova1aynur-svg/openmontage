@@ -14,7 +14,10 @@
   "Üslub Aytən Cəlilovanınkindən fərqli olmalıdır: krem kartlar, ağ kartlar yox.",
   "Güzgü çəkilişləri ola bilər: əvvəl/sonra kadrı göstər, təsdiqdən sonra çevir.",
   "Zəif/tez deyilən sözləri və eyni cümlənin fərqli çəkilişlərini müqayisə et; aydın olanı götür. Proqram adı: 'Bağça işi proqramı'.",
-  "CTA/son kartlar başın üstünə düşməməlidir (sinə səviyyəsi); kart görünəndə altyazı göstərilmir."
+  "CTA/son kartlar başın üstünə düşməməlidir (sinə səviyyəsi); kart görünəndə altyazı göstərilmir.",
+  "OTURAN KADR: ayaqlar və alt bədən görünməməlidir (müştəri istəmir) — alt kadr sərhədi ətəkdən/dizdən yuxarı, yalnız üst bədən.",
+  "FASİLƏ/SƏHV SÖZ: cümlə içindəki ≥0.23 s boşluqlar sıxılır, dili sürüşən söz başqa dublun təmiz deyilişi ilə əvəz olunur (birləşmə yalnız ölçülmüş sakit nöqtədə).",
+  "SARILIQ: otaq sarı işıqlıdırsa ağ yaxalıq neytral istinad götürülüb ağ balansı ~70% düzəldilir; dəri qızarmasın."
  ],
  "theme_source": "colour family confirmed by the user (burnt orange / orange-cream); exact hex chosen by us",
  "theme": {
@@ -38,7 +41,9 @@
   "kəsim": "Hər cümlədə SON təkrar, yalnız tam cümlə; sərhədlər ölçülmüş sakitlikdə (kənar 'Da/Əm' səsi qalmır, söz sonu -dir/-li kəsilmir). Kəsimlərdə dissolve 0.3 s + səs fade 0.08 s. Sonuncu sözdən sonra ≥0.5 s sakit quyruq; son kadr danışıq bitəndən çox sonra qalmır (~0.5 s). Reklam ≤60 s.",
   "musiqi": "Var, Mixkit; danışıqdan ~12 LU aşağı (under 12); başlanğıcı sakit trek seçilmir; hər videoda fərqli trek. Nitqə afade/söndürmə qoyulmur, yalnız musiqi sönür.",
   "müxtəliflik": "Eyni səhifədə paylaşılır: hər video fərqli üslubda (kart tipi, altyazı qutusu rəngi, yazı girişi, musiqi), rəng ailəsi isə eyni (yanıq narıncı/krem).",
-  "caption": "Job A (videonun öz hook-u var); ilk sətir ≤125 simvol; bir çağırış — ASCII açar söz (TELIM, KOMANDA, PROQRAM, METODIST); 5 hashtag; əlaqə/qiymət/tarix uydurulmur."
+  "caption": "Job A (videonun öz hook-u var); ilk sətir ≤125 simvol; bir çağırış — ASCII açar söz (TELIM, KOMANDA, PROQRAM, METODIST); 5 hashtag; əlaqə/qiymət/tarix uydurulmur.",
+  "kadr_2026_12": "Seriya 'x' (dekabr 2026) üçün istifadəçi istəyi: hər 3–5 saniyədə kadr dəyişsin (geniş/orta/yaxın, cümlə başında sərt kəsim); plan daxilində kamera sabitdir. Çox yaxınlaşma yoxdur.",
+  "mövsüm": "Yeni il videoları: yüngül qar, zınqırov/zəng effekti, bayram musiqisi, abartmadan. Yeni il cütlüyü bəyənildi (24.12.2026: 'qəşəngdir, maraqlı')."
  },
  "history": [
   {
