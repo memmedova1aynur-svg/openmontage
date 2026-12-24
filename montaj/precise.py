@@ -448,6 +448,22 @@ def map_time(t, keep, fps):
 SUB_SCALE, SUB_CHARS = 0.068, 20  # altyazı: 1080-də ~73 px, sətirdə ≤20 simvol (istifadəçi: əvvəlki 54 px çox kiçik idi)
 
 
+def _rebalance(blocks, max_chars, max_lines, short=14):
+    """Cümlənin qısa sonu ("var.", "etmək olar.") və blok sonundakı "və" tək qalmasın: söz növbəti bloka keçir."""
+    def txt(b):
+        return " ".join(x["w"] for x in b)
+
+    for p, b in zip(blocks, blocks[1:]):
+        if re.search(r"[.!?…,;:][”\"»]?$", p[-1]["w"]) or b[0]["s"] - p[-1]["e"] > 0.25:
+            continue
+        moved = False
+        while len(p) > 2 and len(wrap(txt([p[-1]] + b), max_chars)) <= max_lines and (
+                (not moved and p[-1]["w"].lower() == "və")
+                or (len(txt(b)) <= short and not re.search(r"[,;:]$", p[-1]["w"]))):
+            b.insert(0, p.pop())
+            moved = True
+
+
 def subtitle_blocks(words, keep, fps, max_chars=SUB_CHARS, max_lines=2):
     blocks, cur = [], []
 
@@ -463,12 +479,14 @@ def subtitle_blocks(words, keep, fps, max_chars=SUB_CHARS, max_lines=2):
         cur.append(w)
         nxt = words[i + 1] if i + 1 < len(words) else None
         gap = nxt["s"] - w["e"] if nxt else 9.0
-        if re.search(r"[.!?…]$", w["w"]) or (re.search(r"[,;:]$", w["w"]) and len(" ".join(x["w"] for x in cur)) > 14
+        if re.search(r"[.!?…][”\"»]?$", w["w"]) or (re.search(r"[,;:]$", w["w"])
+                                             and len(" ".join(x["w"] for x in cur)) > (8 if w["w"].endswith(":") else 14)
                                              and not (nxt and re.search(r"[.!?…]$", nxt["w"]))):
             flush()
         elif gap > 0.6 or (gap > 0.25 and len(" ".join(x["w"] for x in cur)) >= 10):  # danışıq pauzası = yeni blok
             flush()
     flush()
+    _rebalance(blocks, max_chars, max_lines)
     out = []
     for b in blocks:
         s, e = map_time(b[0]["s"], keep, fps), map_time(b[-1]["e"], keep, fps) + 0.12
