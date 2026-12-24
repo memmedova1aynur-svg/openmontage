@@ -258,5 +258,31 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v021",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1mdIJv3Qptb4FypVRqow95TBDRjhpjxm5",
+  "type": "visual",
+  "cause": "3D maket çox uşaqca və çox böyük idi",
+  "fix": "Memarlıq maketi üslubu: taxta-ağ bina, sakit rənglər, üzsüz fiqurlar; şar, ulduz, sual işarəsi, tullanma yoxdur; ölçü təxminən 30% kiçik",
+  "rule": "Bu videoda maket sakit, peşəkar və kiçik olmalıdır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v022",
+  "category": "VIDEO RULE",
+  "date": "2026-12-24",
+  "source_file_id": "1mdIJv3Qptb4FypVRqow95TBDRjhpjxm5",
+  "type": "other",
+  "cause": "Arxa fon səsi və bir neçə yerdə mikrofon xışıltısı",
+  "fix": "Səs DeepFilterNet ilə təmizləndi, xışıltılı yerlər ayrıca; effektlər azaldıldı və sakitləşdirildi",
+  "rule": "Bu videoda danışıq fon səsindən və xışıltıdan təmizlənmiş olmalıdır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
