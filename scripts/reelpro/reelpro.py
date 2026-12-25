@@ -395,6 +395,8 @@ def shot_chain(zz, face, dur, sw, sh):
 FS = int(C.get('sub_size', 78))   # one size for every reel (1080x1920)
 SUBFONT = C.get('sub_font', 'Montserrat Reel Bold')  # plain white, bold enough to stand out on a light wall
 MAXC = 22        # characters per line
+ENCLITIC = {'da', 'də', 'ki', 'isə'}                            # never start a caption or a line
+PROCLITIC = {'və', 'bir', 'bu', 'o', 'ən', 'daha', 'çox', 'hər', 'heç', 'nə', 'yaxud'}  # never end a caption cut by length
 def chunks(toks):
     out = []; cur = []
     def flush():
@@ -402,7 +404,10 @@ def chunks(toks):
         if cur: out.append(cur); cur = []
     for j, t in enumerate(toks):
         line = ' '.join(toks[k] for k in cur + [j])
-        if cur and len(line) > MAXC * 2 - 4: flush()
+        if cur and len(line) > MAXC * 2 - 4 and not (norm(t) in ENCLITIC and len(line) <= MAXC * 2 + 2):
+            carry = []
+            while len(cur) > 2 and toks[cur[-1]].lower() in PROCLITIC: carry.insert(0, cur.pop())
+            flush(); cur = carry
         cur.append(j)
         if re.search(r'[.?!…]$', t) or (re.search(r'[,:;]$', t) and len(' '.join(toks[k] for k in cur)) >= MAXC * 0.8): flush()
     flush()
@@ -416,7 +421,8 @@ def chunks(toks):
 def two_lines(ws):
     s = ' '.join(ws)
     if len(s) <= MAXC: return s
-    best = min(range(1, len(ws)), key=lambda i: abs(len(' '.join(ws[:i])) - len(' '.join(ws[i:]))))
+    best = min(range(1, len(ws)), key=lambda i: abs(len(' '.join(ws[:i])) - len(' '.join(ws[i:])))
+               + 8 * (norm(ws[i]) in ENCLITIC) + 4 * (ws[i - 1].lower() in PROCLITIC))
     return ' '.join(ws[:best]) + r'\N' + ' '.join(ws[best:])
 
 def subtitles(keep, fr, words):
@@ -479,7 +485,10 @@ Style: T,Montserrat Thin SemiBold,62,&H00222222,&H00222222,&H00FFFFFF,&H00FFFFFF
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     for s, e, t, cy in ev:
-        head += f"Dialogue: 0,{at(s)},{at(e)},S,,0,0,0,,{{\\pos({W // 2},{int(cy * H2)})\\blur0.6}}{t}\n"
+        if C.get('sub_shade'):  # soft dark glow behind the letters, for white text on a light wall (0..1 = strength)
+            head += (f"Dialogue: 0,{at(s)},{at(e)},S,,0,0,0,,{{\\pos({W // 2},{int(cy * H2)})\\1a&HFF&\\shad0\\bord14\\blur16"
+                     f"\\3c&H000000&\\3a&H{int(255 * (1 - float(C['sub_shade']))):02X}&}}{t}\n")
+        head += f"Dialogue: 1,{at(s)},{at(e)},S,,0,0,0,,{{\\pos({W // 2},{int(cy * H2)})\\blur0.6}}{t}\n"
     if C.get('title') and not C.get('title_style'): head += f"Dialogue: 1,{at(0)},{at(L)},T,,0,0,0,,{C['title']}\n"
     open(f'{WD}/subs.ass', 'w').write(head)
     return L, ev
