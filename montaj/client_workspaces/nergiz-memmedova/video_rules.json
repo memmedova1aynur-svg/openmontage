@@ -63,5 +63,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v006",
+  "category": "VIDEO RULE",
+  "date": "2026-12-27",
+  "source_file_id": "19EYOWyh9LOtRNMWAewQbVezEMaQjasIT",
+  "type": "visual",
+  "cause": "Süni stabilləşdirmə və bütün kadra verilən kəskinlik fonu tərpədirdi (v003 və v004-ü əvəz edir)",
+  "fix": "Orijinal kadr və rəng, stabilləşdirmə yoxdur, kəskinlik yalnız danışanın üzərində",
+  "rule": "Bu videoda kadr və rəng orijinaldakı kimi qalır, stabilləşdirmə və rəng korreksiyası olmur, yalnız yüngül kəskinlik verilir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
