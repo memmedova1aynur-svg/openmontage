@@ -11,5 +11,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v002",
+  "category": "VIDEO RULE",
+  "date": "2026-12-27",
+  "source_file_id": "19EYOWyh9LOtRNMWAewQbVezEMaQjasIT",
+  "type": "visual",
+  "cause": "Sadə montaj istənilib",
+  "fix": "Yalnız altyazı, rəng və kəsim",
+  "rule": "Bu videoda yalnız sadə altyazı olur, musiqi və əlavə qrafika yoxdur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]

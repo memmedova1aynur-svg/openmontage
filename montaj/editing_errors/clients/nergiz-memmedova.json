@@ -24,5 +24,18 @@
   "source": "user",
   "status": "approved",
   "note": ""
+ },
+ {
+  "id": "c003",
+  "date": "2026-12-27",
+  "type": "framing",
+  "cause": "Kadrda boş göy çox idi, üz kiçik və aşağıda qalırdı",
+  "fix": "Kadr yaxınlaşdırıldı, gözlər üst üçdə-birə gətirildi",
+  "rule": "Kadraj peşəkar portret kimi qurulur: üz mərkəzdə, gözlər üst üçdə-bir xəttində, artıq boşluq yoxdur",
+  "scope": "client",
+  "client": "Nərgiz Məmmədova",
+  "source": "user",
+  "status": "approved",
+  "note": ""
  }
 ]
