@@ -76,5 +76,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v007",
+  "category": "VIDEO RULE",
+  "date": "2026-12-27",
+  "source_file_id": "19EYOWyh9LOtRNMWAewQbVezEMaQjasIT",
+  "type": "visual",
+  "cause": "Çəkilişdə telefon titrəyirdi, rəf 1-2 piksel silkələnirdi",
+  "fix": "Təmiz fon lövhəsi quruldu və donduruldu, yalnız danışan hərəkət edir",
+  "rule": "Bu videoda arxa fon tam donmuş olur, rəf heç bir kadrda tərpənmir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]

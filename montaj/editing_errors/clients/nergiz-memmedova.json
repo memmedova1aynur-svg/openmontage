@@ -63,5 +63,18 @@
   "source": "user",
   "status": "approved",
   "note": ""
+ },
+ {
+  "id": "c006",
+  "date": "2026-12-27",
+  "type": "cut",
+  "cause": "Sözlərin yumşaq sonluqları və cümlə sonları kəsilirdi",
+  "fix": "Kəsim yalnız tam cümlədən sonra, səs enerjisinin ən aşağı yerində",
+  "rule": "Cümlənin içində kəsim olmur, hər cümlə tam bitir və sözün yumşaq sonluğu saxlanır",
+  "scope": "client",
+  "client": "Nərgiz Məmmədova",
+  "source": "user",
+  "status": "approved",
+  "note": ""
  }
 ]
