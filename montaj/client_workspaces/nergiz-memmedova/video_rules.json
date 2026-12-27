@@ -1,0 +1,15 @@
+[
+ {
+  "id": "v001",
+  "category": "VIDEO RULE",
+  "date": "2026-12-27",
+  "source_file_id": "17FwXBf6-7N7vH4WZWJdr0Kn0Gt5qHxbO",
+  "type": "logic",
+  "cause": "Giriş sualı uzun, video az dinamik",
+  "fix": "Hook, qısa sual, sürətli temp",
+  "rule": "Giriş qısa və hook tipli; video daha dinamik",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ }
+]

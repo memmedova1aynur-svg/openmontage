@@ -1,0 +1,28 @@
+[
+ {
+  "id": "c001",
+  "date": "2026-12-27",
+  "type": "brand",
+  "cause": "Səhifə şərab tonlarında olacaq, rəng sonradan dəyişə bilər",
+  "fix": "Qırmızı elementlər neytral tonlarla əvəz olundu",
+  "rule": "Videolarda neytral rənglər: sümük ağı, qrafit, boz-bej; qırmızı/şərab rəngi elementlərdə işlədilmir",
+  "scope": "client",
+  "client": "Nərgiz Məmmədova",
+  "source": "user",
+  "status": "approved",
+  "note": ""
+ },
+ {
+  "id": "c002",
+  "date": "2026-12-27",
+  "type": "cut",
+  "cause": "Çəkilişlərdə səhvlər və yarımçıq sözlər çoxdur",
+  "fix": "Yarımçıq başlanğıc çıxarıldı",
+  "rule": "Hər videoda yarımçıq söz, büdrəmə və təkrar başlanğıc söz-söz yoxlanıb çıxarılır",
+  "scope": "client",
+  "client": "Nərgiz Məmmədova",
+  "source": "user",
+  "status": "approved",
+  "note": ""
+ }
+]
