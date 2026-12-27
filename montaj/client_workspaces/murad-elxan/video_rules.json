@@ -50,5 +50,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v005",
+  "category": "VIDEO RULE",
+  "date": "2026-12-27",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "cut",
+  "cause": "İstifadəçi rəyi (2026-12-27): danışıq süni yavaşıdılmasın; mətndə «X yox, Y» cümlələri həddən artıqdır, AI mətni kimi səslənir",
+  "fix": "Yaxşı dubl seçimi, orijinal sürət; «yox» cümlələri seyrəldilir; yüngül zoom",
+  "rule": "Danışıq sürəti dəyişdirilmir, sakitlik dubl seçimi ilə alınır. «X yox, Y» qəlibi seyrəldilir (videoda ən çoxu bir-iki dəfə). Telefon kadrında yalnız lazımsız kənarlar kəsilir, güclü yaxınlaşdırma yoxdur; kamera kadrları olduğu kimi qalır. Ağlar və qaralar azca yumşaldılır, dəri rəngi və fon dəyişmir.",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
