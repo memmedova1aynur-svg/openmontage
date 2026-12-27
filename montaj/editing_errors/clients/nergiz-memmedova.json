@@ -37,5 +37,31 @@
   "source": "user",
   "status": "approved",
   "note": ""
+ },
+ {
+  "id": "c004",
+  "date": "2026-12-27",
+  "type": "visual",
+  "cause": "Kartların arasında dekolte görünürdü",
+  "fix": "Dekoltenin üstündə daimi, şəffaf olmayan lövhə",
+  "rule": "Dekolte heç bir kadrda görünmür: yazı lövhəsi onun üstündə daimi qalır, kart dəyişəndə də açılmır",
+  "scope": "client",
+  "client": "Nərgiz Məmmədova",
+  "source": "user",
+  "status": "approved",
+  "note": ""
+ },
+ {
+  "id": "c005",
+  "date": "2026-12-27",
+  "type": "framing",
+  "cause": "Siyahı lövhəsi bədənin çoxunu tuturdu",
+  "fix": "10 sətir 5+5 iki sütunda yığcamlaşdırıldı",
+  "rule": "Lövhələr yığcam olur, Nərgizin bədənini və əllərini örtmür",
+  "scope": "client",
+  "client": "Nərgiz Məmmədova",
+  "source": "user",
+  "status": "approved",
+  "note": ""
  }
 ]

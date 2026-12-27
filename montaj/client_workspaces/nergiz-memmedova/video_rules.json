@@ -24,5 +24,44 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v003",
+  "category": "VIDEO RULE",
+  "date": "2026-12-27",
+  "source_file_id": "19EYOWyh9LOtRNMWAewQbVezEMaQjasIT",
+  "type": "framing",
+  "cause": "Kəsimlərdə dəyişən yaxınlaşma arxa fonu tərpədirdi",
+  "fix": "Sabit kadr və fonun stabilləşdirilməsi",
+  "rule": "Bu videoda yaxınlaşma sabitdir, arxa fon tərpənmir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v004",
+  "category": "VIDEO RULE",
+  "date": "2026-12-27",
+  "source_file_id": "19EYOWyh9LOtRNMWAewQbVezEMaQjasIT",
+  "type": "color",
+  "cause": "Rəng sarımtıl, görüntü yumşaq idi",
+  "fix": "Soyuq ton, kəskinlik çox az artırıldı",
+  "rule": "Bu videoda ton bir az soyuq, kəskinlik çox az artıq olur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v005",
+  "category": "VIDEO RULE",
+  "date": "2026-12-27",
+  "source_file_id": "19EYOWyh9LOtRNMWAewQbVezEMaQjasIT",
+  "type": "visual",
+  "cause": "İstifadəçi suallardan sonra gülməli kadr istədi (v002-ni əvəz edir)",
+  "fix": "Hər sualdan sonra 1-1.7 s pulsuz stok kadr və qısa yazı",
+  "rule": "Bu videoda suallardan sonra qısa gülməli kadrlar olur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
