@@ -89,5 +89,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v008",
+  "category": "VIDEO RULE",
+  "date": "2026-12-27",
+  "source_file_id": "19EYOWyh9LOtRNMWAewQbVezEMaQjasIT",
+  "type": "visual",
+  "cause": "Gülməli kadrların yazısını oxumağa vaxt çatmırdı",
+  "fix": "Hər kadr təxminən 1 saniyə uzadıldı",
+  "rule": "Bu videoda yazılı gülməli kadr ən azı 2 saniyə, uzun yazılı olan 2.5-3 saniyə qalır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
