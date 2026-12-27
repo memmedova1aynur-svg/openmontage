@@ -1,0 +1,54 @@
+[
+ {
+  "id": "v001",
+  "category": "VIDEO RULE",
+  "date": "2026-12-26",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "visual",
+  "cause": "İstifadəçinin çəkiliş üçün ilkin göstərişi (2026-12-26)",
+  "fix": "A-roll = qarşıdan telefon videosu; kamera kadrları (C0001–C0008) az-az kəsimlə",
+  "rule": "Əsas kadr və əsas səs telefon videosudur; kamera görüntüsü yalnız tək-tük hallarda kadr dəyişimi kimi girir, səs A-roll-dan davam edir; aparat səsi (ses1/ses2) yalnız ehtiyac olanda; araya mövzuya uyğun, kodla yaradılmış tam ekran animasiya səhnələri (ekranda müştəri yoxdur), internetdən B-roll yoxdur.",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v002",
+  "category": "VIDEO RULE",
+  "date": "2026-12-27",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "visual",
+  "cause": "İstifadəçi qərarı (2026-12-27): videoların formatı fərqlidir, hamısı eyni cür montaj olunmur",
+  "fix": "Format üzrə ayrı montaj üslubu",
+  "rule": "Reklam tipli: «5 strateji səhv» üslubu (tam ekran 3D animasiya səhnələri, zoom). Söhbət tipli: tam ekran animasiya yoxdur, yalnız zoom və kadr dəyişməsi, ekrana çox az söz çıxır. Kameraya danışıq, reklam olmayan: üslub hələ seçilməyib (bölünmüş ekran, arxada söz, B-roll variantları), istifadəçi qərar verəcək. Montaj yalnız istifadəçi «başla» deyəndən sonra.",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v003",
+  "category": "VIDEO RULE",
+  "date": "2026-12-27",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "visual",
+  "cause": "İstifadəçi rəyi (2026-12-27): «5 strateji səhv» — danışıq sürətlidir, telefon görüntüsü qəşəng görünmür",
+  "fix": "Əsas görüntü kamera (C0007); sakit dubllar, təbii pauzalar, danışıq 5–12% yavaş",
+  "rule": "v001-in görüntü hissəsini əvəz edir: əsas görüntü Sony kameradır, telefon görüntüsü işlədilmir; səs telefon səsidir. Bir neçə dubl varsa hamısı müqayisə olunur, sonuncular öndə, ən sakit və təmiz deyiliş seçilir; pauzalar həddən artıq sıxılmır.",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v004",
+  "category": "VIDEO RULE",
+  "date": "2026-12-27",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "visual",
+  "cause": "İstifadəçi qərarı (2026-12-27): 2-ci versiyada kameranın əsas görüntü olması bəyənilmədi",
+  "fix": "Əsas kadr yenə telefon; düzəlişdən əvvəl plan yazılır",
+  "rule": "v003-ün görüntü hissəsini ləğv edir: əsas kadr telefondur (1-ci versiya kimi). Bu müştərinin videolarında hər düzəlişdən ƏVVƏL istifadəçiyə nələrin olacağı və dəyişəcəyi yazılır, montaj yalnız təsdiqdən sonra başlayır.",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ }
+]
