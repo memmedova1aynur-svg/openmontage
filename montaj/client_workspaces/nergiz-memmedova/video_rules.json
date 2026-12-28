@@ -128,5 +128,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v011",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "19EYOWyh9LOtRNMWAewQbVezEMaQjasIT",
+  "type": "music",
+  "cause": "Saqqallı kişi və durbinli qız kadrlarındakı gülüş effekti bəyənilmədi",
+  "fix": "Hər iki kadrdan bütün səs effektləri çıxarıldı, yalnız fon musiqisi qaldı",
+  "rule": "Bu videoda gülüş effekti yoxdur (v010-dakı gülüş icazəsini əvəz edir); saqqallı kişi və durbinli qız kadrlarında yalnız fon musiqisi olur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
