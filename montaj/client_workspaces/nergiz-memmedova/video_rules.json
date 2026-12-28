@@ -102,5 +102,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v009",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "19EYOWyh9LOtRNMWAewQbVezEMaQjasIT",
+  "type": "visual",
+  "cause": "İkinci reels-in gülməli kadrları, xüsusən ilk ikisi (təəccüblənən kişi, ördək balaları) bəyənilmədi",
+  "fix": "Səkkiz kadrın hamısı yeni stok və yeni zarafat yazısı ilə əvəz olundu",
+  "rule": "İkinci reels-də köhnə səkkiz gülməli kadr geri qaytarılmır; zarafat Nərgizin dediyi cümləyə bağlı olur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
