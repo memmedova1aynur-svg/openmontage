@@ -232,5 +232,31 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v019",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "17FwXBf6-7N7vH4WZWJdr0Kn0Gt5qHxbO",
+  "type": "other",
+  "cause": "İstifadəçi v12 versiyasını təsdiqlədi",
+  "fix": "v12 son versiyadır",
+  "rule": "Bu videonun təsdiqlənmiş versiyası v12-dir; istifadəçi istəyəndə yenidən göndərilir, dəyişdirilmir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v020",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "11WPzRL9t-bV0GLYDPsrT39R-pDIygOyc",
+  "type": "visual",
+  "cause": "Böyük kart, təkrar giriş və sonda gözləmə var idi; istifadəçi 1-ci videodakı üslubu istədi",
+  "fix": "Kiçik kart dekoltenin üzərində, sual və variantlar yuxarıda, birbaşa sualla başlayır, son sözdən sonra bitir",
+  "rule": "Bu video təsdiqlənmiş 1-ci videonun (v12) üslubunda hazırlanır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
