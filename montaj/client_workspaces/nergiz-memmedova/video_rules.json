@@ -310,5 +310,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v025",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1aVbJ6GW0bmIXIs1hotJUPnp1bywlIlLO",
+  "type": "visual",
+  "cause": "İstifadəçi baxdı",
+  "fix": "Komik versiya v3 təsdiqləndi",
+  "rule": "Video 3 (Cümləni tamamla) üçün təsdiqlənmiş versiya: v3 komik",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
