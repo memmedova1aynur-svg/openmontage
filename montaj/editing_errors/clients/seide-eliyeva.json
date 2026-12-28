@@ -37,5 +37,18 @@
   "source": "user",
   "status": "approved",
   "note": ""
+ },
+ {
+  "id": "c004",
+  "date": "2026-12-28",
+  "type": "music",
+  "cause": "Danışıq kompressoru danışığı 3–5 dB salıb, loudnorm mahnını qaldırıb",
+  "fix": "Mahnı və effekt səviyyəsi zəncirdən sonrakı danışığa görə salındı",
+  "rule": "Mahnı danışıqdan ~19–20 LU aşağı; kompressor əlavə ediləndə mahnı səviyyəsini yenidən hesabla",
+  "scope": "client",
+  "client": "Səidə Əliyeva",
+  "source": "user",
+  "status": "approved",
+  "note": ""
  }
 ]

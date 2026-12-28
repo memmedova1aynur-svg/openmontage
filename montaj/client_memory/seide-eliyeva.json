@@ -92,6 +92,15 @@
    "confidence": "user_confirmed",
    "scope": "client",
    "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "mahnının səsi bu səfər həddindən artıq çox olub. Biraz azalt mahnının səsini bütün videolarda",
+   "kind": "musiqi",
+   "rule": "Mahnı danışıqdan ~19–20 LU aşağı (əvvəl 15); danışıq zənciri/kompressor əlavə ediləndə mahnı səviyyəsi zəncirdən SONRAKI danışığa görə yenidən hesablanır",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
   }
  ],
  "recurring_errors": [],
