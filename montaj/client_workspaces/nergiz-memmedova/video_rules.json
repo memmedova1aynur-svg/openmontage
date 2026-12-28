@@ -414,5 +414,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v033",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1vUbvnIVG9Fe41S-8FYSCZfNrzFb3MvDb",
+  "type": "visual",
+  "cause": "'Bir aya sərbəst danışın' / 'Gülməyim gəlir' bölməsi bəyənilmədi",
+  "fix": "Sual, cavab və gülməli kadr birlikdə çıxarıldı (7→6)",
+  "rule": "Bu videoda 'Gülməyim gəlir' bölməsi işlədilmir; qalan hissə dəyişmir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
