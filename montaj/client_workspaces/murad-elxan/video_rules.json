@@ -89,5 +89,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v008",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "visual",
+  "cause": "İstifadəçi (2026-12-28): video keyfiyyətsiz və nöqtəli görünür; əvvəl sadə kəsim istəyir",
+  "fix": "Süni itilik və 1.43x böyütmə götürüldü; rəng maska ilə yox, bir sabit rəng cədvəli ilə; tam kadr (yalnız əyrilik üçün 1.065x)",
+  "rule": "Telefon kadrına süni itilik verilmir və lazımsız böyüdülmür. Sıra: əvvəl sadə kəsilmiş versiya (tam kadr, yazısız, musiqisiz, zoomsuz), təsdiqdən sonra qalanları istifadəçi deyir. Rəng meyli: 3 (Təbii, canlı, bənövşəyi pərdə).",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
