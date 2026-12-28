@@ -91,6 +91,13 @@
     "rule": "27.12.26 çəkilişinin 6 təmiz kəsimi bəyənildi; 1-2 nüans istifadəçidən gözlənilir",
     "confidence": "user_confirmed",
     "scope": "video"
+   },
+   {
+    "date": "2026-12-28",
+    "quote": "çox bəyəndim, mükəmməldir… özümdə biraz düzəlişlər etdim, CapCut-la",
+    "rule": "Kamera arxası gülməli video v4 təsdiqləndi; son düzəlişləri istifadəçi CapCut-da özü edib",
+    "confidence": "user_confirmed",
+    "scope": "video"
    }
   ],
   "other": []
