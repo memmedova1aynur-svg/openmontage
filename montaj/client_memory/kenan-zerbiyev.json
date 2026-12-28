@@ -53,6 +53,11 @@
     "name": "Kamera arxası — gülməli anlar (27.12.26 çəkilişindən, 61 s)",
     "date": "2026-12-28",
     "state": "çatda təhvil verilib (orijinal səs, musiqi/altyazı yox); təsdiq gözlənilir; kadrda ikinci şəxs var — paylaşım razılığı yoxlanmalıdır"
+   },
+   {
+    "name": "Kamera arxası — gülməli anlar v2 (50 s)",
+    "date": "2026-12-28",
+    "state": "çatda təhvil verilib; təsdiq gözlənilir; ikinci şəxs kadrdan çıxarılıb"
    }
   ],
   "videos_not_edited": [],
@@ -89,6 +94,13 @@
    "confidence": "user_confirmed",
    "scope": "video (27.12.26 çəkilişi, 6 video)",
    "source": "istifadəçi mesajı 2026-12-28"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "lazımsız hissələr var… gülməli deyil heç onlar… araya gülməli kadrlar qoy… səs effektləri də əlavə et",
+   "issue": "Kamera arxası videosu xam yığılmışdı: gülməli olmayan hissələr qalmışdı, əlavə kadr və səs effekti yox idi",
+   "fix": "v2: 61 s → 50 s, 5 reaksiya kadrı, 5 gülməli kart, səs effektləri, zoom",
+   "scope": "video"
   }
  ],
  "recurring_errors": [],
