@@ -223,6 +223,24 @@
    "rule": "[VIDEO RULE] Videonun əvvəlindəki qapaq kadrı 0,1–0,2 saniyə olsun",
    "scope": "video",
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "Kənanın səsi niyə belədir? Sanki robot kimi danışır. Normalda belə çəkilməyib",
+   "issue": "Sürətləndirmə (1.08x), kompressor, gate və söz vurğusu səsi süni etdi",
+   "fix": "Bütün səs emalı çıxarıldı, orijinal səs və sürət qaytarıldı; yalnız fasilələr qısaldıldı, dinamika zoom və animasiya ilə verilir",
+   "rule": "[VIDEO RULE] Kənanın səsi sürətləndirilməsin və emal olunmasın; sönük danışıq yalnız fasilə kəsimi, zoom və qrafika ilə canlandırılsın (əvvəlki 1.08x/emal qeydi ləğvdir)",
+   "scope": "video",
+   "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "hələ də uzundur… 0,10 saniyə falan, 0,15 saniyə falan qalsın yaxşı",
+   "issue": "0,17 s qapaq uzun gəldi",
+   "fix": "Qapaq 3 kadr + 1 kadr keçid (təxminən 0,13 s)",
+   "rule": "[VIDEO RULE] Qapaq kadrı 0,10–0,15 saniyə",
+   "scope": "video",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
