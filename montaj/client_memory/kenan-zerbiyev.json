@@ -178,6 +178,15 @@
    "scope": "video",
    "confidence": "user_confirmed",
    "rule": "[VIDEO RULE] istifadəçi təsdiqlədi; 6 videonun son dəsti yenidən göndərildi (1, 3, 4: duz_yazi; 2, 5, 6: duz_yazi_v2)"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "səhifədə paylaşmaq üçün hazır versiyaya gətirək… dinamik zoom, səs effektləri, mövzuya uyğun animation kadrlar; rəng korreksiyası etmirsən",
+   "issue": "6 təmiz kəsim üçün tam edit; istifadəçi səhifə və üslub nümunələri göndərdi (başlıq başın arxasında, tünd fon, qırmızı vurğu)",
+   "fix": "1-ci video üslub nümunəsi kimi yığıldı: Oswald iri başlıq başın arxasında, Poppins altyazı kartda, qara/tünd göy + qırmızı, 4 addım göstəricisi, bölünmüş ekran və tam ekran animasiya, real B-roll, KZ imzası",
+   "rule": "[VIDEO RULE] Üslub nümunəsi istifadəçinin təsdiqini gözləyir; rəng korreksiyası yoxdur",
+   "scope": "video",
+   "confidence": "pending_approval"
   }
  ],
  "recurring_errors": [],
