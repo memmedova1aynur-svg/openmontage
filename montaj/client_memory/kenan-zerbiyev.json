@@ -1,6 +1,6 @@
 {
  "client": "Kənan Zərbiyev",
- "updated": "2026-12-02",
+ "updated": "2026-12-28",
  "sources": [
   {
    "type": "session",
@@ -12,7 +12,44 @@
   "mode": "tam"
  },
  "experience": {
-  "videos_edited": [],
+  "videos_edited": [
+   {
+    "name": "Müştəri cəlbi 4 addım",
+    "source_file_id": "1ixH2APE5SzhtXMEd1dAqidpzn40SdHEX",
+    "date": "2026-12-28",
+    "state": "təmiz kəsim + rakurs çatda təhvil verilib; istifadəçi təsdiqi gözlənilir, Drive linki yoxdur"
+   },
+   {
+    "name": "Baxça doldu, pul niyə yoxdur",
+    "source_file_id": "1zubNx_x1oma66Cz203mLCElYJWp57L3Y",
+    "date": "2026-12-28",
+    "state": "təmiz kəsim + rakurs çatda təhvil verilib; istifadəçi təsdiqi gözlənilir, Drive linki yoxdur"
+   },
+   {
+    "name": "Öz baxçanıza zəng edin",
+    "source_file_id": "1wTMJ2FMAS2ptPbG55XGF2_jnjv78q376",
+    "date": "2026-12-28",
+    "state": "təmiz kəsim + rakurs çatda təhvil verilib; istifadəçi təsdiqi gözlənilir, Drive linki yoxdur"
+   },
+   {
+    "name": "Reklam tək başına doldurmur",
+    "source_file_id": "19guobLtQdNM6MY0nBtv4vSUp4o9k0-Af",
+    "date": "2026-12-28",
+    "state": "təmiz kəsim + rakurs çatda təhvil verilib; istifadəçi təsdiqi gözlənilir, Drive linki yoxdur"
+   },
+   {
+    "name": "Valideyn uşağını çıxaranda",
+    "source_file_id": "1YIERko6JIlN9nrNj_QJheF8pD4_ihgfm",
+    "date": "2026-12-28",
+    "state": "təmiz kəsim + rakurs çatda təhvil verilib; istifadəçi təsdiqi gözlənilir, Drive linki yoxdur"
+   },
+   {
+    "name": "Hər valideyn yoxlama mütəxəssisi",
+    "source_file_id": "1VqiOwRIiftw4Rv2jfAPr9iqpMwo-B5Gj",
+    "date": "2026-12-28",
+    "state": "təmiz kəsim + rakurs çatda təhvil verilib; istifadəçi təsdiqi gözlənilir, Drive linki yoxdur"
+   }
+  ],
   "videos_not_edited": [],
   "archive_unverified": [
    "[ARCHIVE — UNVERIFIED; sessiya sübutu, montaj edilməməsinin təsdiqi deyil] Bu sessiyada heç bir material/tapşırıq verilməyib"
@@ -30,7 +67,17 @@
   "delivery": [],
   "other": []
  },
- "corrections": [],
+ "corrections": [
+  {
+   "date": "2026-12-28",
+   "quote": "mahnı, altyazı falan olmasın. Sadəcə lazımsız hissələr də olmasın",
+   "kind": "təhvil forması",
+   "rule": "Öncə yalnız təmiz kəsim + düzgün rakurs; musiqi, altyazı, qrafika yox",
+   "confidence": "user_confirmed",
+   "scope": "video (27.12.26 çəkilişi, 6 video)",
+   "source": "istifadəçi mesajı 2026-12-28"
+  }
+ ],
  "recurring_errors": [],
  "skills_files": [],
  "registry_dna": null,
