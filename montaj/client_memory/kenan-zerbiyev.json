@@ -58,6 +58,11 @@
     "name": "Kamera arxası — gülməli anlar v2 (50 s)",
     "date": "2026-12-28",
     "state": "çatda təhvil verilib; təsdiq gözlənilir; ikinci şəxs kadrdan çıxarılıb"
+   },
+   {
+    "name": "Kamera arxası — gülməli anlar v3 (41 s)",
+    "date": "2026-12-28",
+    "state": "çatda təhvil verilib; təsdiq gözlənilir"
    }
   ],
   "videos_not_edited": [],
@@ -101,6 +106,14 @@
    "issue": "Kamera arxası videosu xam yığılmışdı: gülməli olmayan hissələr qalmışdı, əlavə kadr və səs effekti yox idi",
    "fix": "v2: 61 s → 50 s, 5 reaksiya kadrı, 5 gülməli kart, səs effektləri, zoom",
    "scope": "video"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "belə biraz aşağılayıcı tərzdə olsun istəmirəm… sadəcə gülmək xətrinə olsun… rahat rejimi çox bəyəndim… Beyin yüklənir əladır… sonda Kənan tərk etdi mükəmməldir… texniki fasilə, oralarını sevmədim",
+   "issue": "v2-də bəzi zarafatlar Kənanı aşağılayan tonda idi",
+   "fix": "v3 (41 s): texniki fasilə, qaçan it, kənan.exe, düsturlar, çaşqın it, 3 saat sonra, popkorn, dubl 48/113 çıxarıldı; bəyənilənlər saxlanıldı",
+   "scope": "video",
+   "confidence": "user_confirmed"
   }
  ],
  "recurring_errors": [],
