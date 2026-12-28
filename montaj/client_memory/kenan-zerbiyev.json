@@ -205,6 +205,15 @@
    "rule": "[VIDEO RULE] Göndərilən mətnin 1-ci cümləsi qapaqda və ilk saniyədə, sonuncu cümləsi son kartda yazılır",
    "scope": "video",
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "Mahnını biraz al. Sanki Kənan videoda sönük danışıb… dinamik olsun",
+   "issue": "Danışıq sönük, musiqi uca hiss olunurdu; altyazıda ı hərfi başqa şriftə düşürdü",
+   "fix": "Nitq 1.08x (ton saxlanılıb), fasilələr ~38% qısa, səsdə EQ+kompressor+vacib sözlərə +2.2 dB, həmin sözlərdə yumşaq zoom zərbəsi, musiqi nitqdən 22 LU aşağı, Poppins ı düzəldildi",
+   "rule": "[VIDEO RULE] Sönük danışıqda tempo, səs emalı və söz vurğusu; musiqi aşağı (təsdiq gözləyir)",
+   "scope": "video",
+   "confidence": "pending_approval"
   }
  ],
  "recurring_errors": [],
