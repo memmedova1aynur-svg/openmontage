@@ -1,0 +1,28 @@
+[
+ {
+  "id": "c001",
+  "date": "2026-12-28",
+  "type": "visual",
+  "cause": "Səhifə rənglərinin videoda çox işlədilməsi",
+  "fix": "Neytral altyazı fonu, kiçik vurğu",
+  "rule": "Səidə: firuzəyi/tünd yaşıl yalnız kiçik vurğu; böyük rəngli panel yox, sadə görünüş.",
+  "scope": "client",
+  "client": "Səidə Əliyeva",
+  "source": "user",
+  "status": "approved",
+  "note": ""
+ },
+ {
+  "id": "c002",
+  "date": "2026-12-28",
+  "type": "visual",
+  "cause": "Selfi çəkilişi güzgülü qalmışdı",
+  "fix": "hflip",
+  "rule": "Səidə: güzgülü çəkiliş hflip ilə düzəldilir, divardakı yazı düz oxunmalıdır.",
+  "scope": "client",
+  "client": "Səidə Əliyeva",
+  "source": "user",
+  "status": "approved",
+  "note": ""
+ }
+]

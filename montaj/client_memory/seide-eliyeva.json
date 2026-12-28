@@ -1,6 +1,6 @@
 {
  "client": "Səidə Əliyeva",
- "updated": "2026-12-02",
+ "updated": "2026-12-28",
  "sources": [
   {
    "type": "session",
@@ -47,7 +47,44 @@
   "delivery": [],
   "other": []
  },
- "corrections": [],
+ "corrections": [
+  {
+   "date": "2026-12-28",
+   "quote": "videoları da bu qədər abartılı bu rənglərdə falan olsun istəmirəm. Daha sadə tutmağını istəyirəm",
+   "kind": "üslub",
+   "rule": "Səhifənin firuzəyi/tünd yaşıl rəngi videoda yalnız kiçik vurğu kimi; böyük rəngli panel yox, sadə görünüş",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "Hamısını çevir",
+   "kind": "güzgü (hflip)",
+   "rule": "Güzgülü (selfi) çəkilmiş Səidə videoları hflip ilə düzəldilir (divardakı yazı düz oxunmalıdır)",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "artıq editlənmiş videodan yox, original videodan götür ki, keyfiyyət sorunu olmasın",
+   "kind": "keyfiyyət",
+   "rule": "Yenidən render həmişə orijinal çəkilişdən, hazır videodan yox",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "söhbət tərzi olanları sadə formada editlə ... ekrana baxıb danışdığı videoları da biraz daha peşəkar editləyərsən ... söhbət videolarından biraz da olsa seçilsin",
+   "kind": "üslub",
+   "rule": "Söhbət videosu sadə; kameraya danışan video bir az daha dinamik, 1–2 animasiya kadrı",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
+  }
+ ],
  "recurring_errors": [],
  "skills_files": [],
  "registry_dna": {
@@ -66,7 +103,7 @@
     "source": "Rəhimə qeydi 2026-11-01 + IS_AXINI",
     "value": "hflip yox / yalnız istifadəçi istəyəndə"
    },
-   "note": "Səidə üçün cari seçimi istifadəçi təsdiqləməlidir",
+   "note": "Səidə üçün cari seçimi istifadəçi təsdiqləməlidir | 2026-12-28: istifadəçi təsdiqlədi — «Hamısını çevir» (güzgülü çəkiliş hflip ilə düzəldilir)",
    "resolution": "Təsdiqli müştəri qaydası yoxdur → Master (m001): hflip yalnız istifadəçi istəyəndə; profil history tarixidir",
    "resolved_by": "precedence (Phase 3 §2)",
    "rule_ids": [
