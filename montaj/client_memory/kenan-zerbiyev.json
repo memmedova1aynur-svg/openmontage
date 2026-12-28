@@ -48,6 +48,11 @@
     "source_file_id": "1VqiOwRIiftw4Rv2jfAPr9iqpMwo-B5Gj",
     "date": "2026-12-28",
     "state": "təmiz kəsim + rakurs çatda təhvil verilib; istifadəçi təsdiqi gözlənilir, Drive linki yoxdur"
+   },
+   {
+    "name": "Kamera arxası — gülməli anlar (27.12.26 çəkilişindən, 61 s)",
+    "date": "2026-12-28",
+    "state": "çatda təhvil verilib (orijinal səs, musiqi/altyazı yox); təsdiq gözlənilir; kadrda ikinci şəxs var — paylaşım razılığı yoxlanmalıdır"
    }
   ],
   "videos_not_edited": [],
@@ -64,7 +69,15 @@
   "hook_cta": [],
   "framing": [],
   "audio": [],
-  "delivery": [],
+  "delivery": [
+   {
+    "date": "2026-12-28",
+    "quote": "Əladır, mükəmməldir. Çox qəşəng kəsmisən. 1-2 nüans var",
+    "rule": "27.12.26 çəkilişinin 6 təmiz kəsimi bəyənildi; 1-2 nüans istifadəçidən gözlənilir",
+    "confidence": "user_confirmed",
+    "scope": "video"
+   }
+  ],
   "other": []
  },
  "corrections": [
