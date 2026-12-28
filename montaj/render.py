@@ -6,7 +6,7 @@ yuvarlaqlaşdırılır, bağlı səs həmin başlanğıcı götürür — sürü
 Klip parametrləri (hamısı istəyə bağlı, yalnız istifadəçi seçəndə):
   frame  — kadraj (reframe.py), rotate — dərəcə
   adjust — {mirror, brightness, contrast, saturation, vibrance, depth, temperature, tint, soften, sharpen, denoise, shadows,
-           gamma, highlights}; "look": "auto" — quality.enhance_params-ın adaptiv dəyərləri
+           gamma, highlights, crisp}; "look": "auto" — quality.enhance_params-ın adaptiv dəyərləri
 Layihə parametrləri:
   aspect, mix {speech, music, sfx, voice, duck}, branding {logo, end}, mirrorAll
 """
@@ -332,6 +332,9 @@ def color_filters(adj: dict[str, Any]) -> list[str]:
 
 def sharpen_filter(adj: dict[str, Any]) -> list[str]:
     """Yüngül kəskinlik (yalnız parlaqlıq), çıxış ölçüsündə tətbiq olunur."""
+    crisp = min(1.0, max(0.0, float(adj.get("crisp") or 0)))
+    if crisp > 0.01:  # aydın görüntü: yerli kontrast + uyğunlaşan kəskinlik; rəng dəyişmir. Adi sharpen-i əvəz edir (iki dəfə kəskinləşmə olmasın)
+        return [f"unsharp=13:13:{0.12 * crisp:.3f}:13:13:0", f"cas={0.45 * crisp:.3f}:planes=1", f"unsharp=5:5:{0.35 * crisp:.3f}:5:5:0"]
     sharp = float(adj.get("sharpen") or 0)
     return [f"unsharp=5:5:{min(1.0, sharp):.2f}:5:5:0"] if sharp > 0.01 else []
 

@@ -1642,3 +1642,11 @@ def test_slate_covers_captions_and_hides_expert(tmp_path, monkeypatch):
     assert all(abs(p[0] - 242) < 14 and abs(p[1] - 228) < 14 and abs(p[2] - 214) < 14 for p in inside[:4]), inside  # krem kartın künc pikselləri
     outside = px(0.3)
     assert not all(abs(p[0] - 242) < 14 and abs(p[1] - 228) < 14 for p in outside[:4]), "kartdan kənarda video görünür"
+
+
+def test_crisp_replaces_plain_sharpen():
+    from montaj import render
+    assert render.sharpen_filter({"sharpen": 0.14}) == ["unsharp=5:5:0.14:5:5:0"]
+    f = render.sharpen_filter({"sharpen": 0.14, "crisp": 1})
+    assert f == ["unsharp=13:13:0.120:13:13:0", "cas=0.450:planes=1", "unsharp=5:5:0.350:5:5:0"], f
+    assert render.sharpen_filter({"crisp": 0}) == [] and render.sharpen_filter({"crisp": 5}) == f

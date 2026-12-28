@@ -119,6 +119,15 @@
    "confidence": "user_confirmed",
    "scope": "client",
    "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "görüntünün azca kəskin və canlı olması ... daha çox sarı, narıncı, qırmızı nəzərdə tutmuram → 3 nümunədən 1-ci (Təmiz) seçildi",
+   "kind": "rəng",
+   "rule": "Görüntü aydın və azca kəskin (adjust.crisp=1), rəng dəyişmir, isti tonlar artmır. Rəng dəyişikliyindən əvvəl eyni kadrda şəkil nümunələri göstərilir",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
   }
  ],
  "recurring_errors": [],
