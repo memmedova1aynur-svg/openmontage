@@ -440,5 +440,31 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v035",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1srkSJVm6Buj-qtNNIJN71gBJtqmOyjhy",
+  "type": "visual",
+  "cause": "Ekranın lövhə ilə bölünməsi bəyənilmədi",
+  "fix": "Tam ekran + üstdə kiçik dərs kartı; iki cümlə sonu uzadıldı (v3)",
+  "rule": "Bu videoda ekran bölünmür, dərs yazıları kiçik kartda çıxır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v036",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1TmrA5KI9NmFAkJIgmMD4k1m8-iCeHDdn",
+  "type": "cut",
+  "cause": "Yarımçıq kəsilən sözlər, video çox qısa (21 s)",
+  "fix": "Cümlə sonları tam saxlandı, iki cümlə əlavə edildi, ~33 s (v3)",
+  "rule": "Bu video ən azı 25 saniyə olmalı, sözlər yarımçıq kəsilməməlidir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
