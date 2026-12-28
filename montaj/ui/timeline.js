@@ -741,8 +741,16 @@ function rebuildSubtitles(p, lay = layout(p)) {
   const keepManual = new Map(p.clips.filter((c) => c.track === 'c1' && c.autoSub && c.manual).map((c) => [c.id, c]));
   p.clips = p.clips.filter((c) => !(c.track === 'c1' && c.autoSub && !c.manual));
   const seen = new Set();
+  // yaxınlaşma/bölmə eyni mənbəni ardıcıl kliplərə ayırır, amma söz ikiyə bölünmür: bitişik kliplər altyazı üçün bir parça sayılır
+  const runs = [];
   for (const v of videoClips(p)) {
+    const last = runs[runs.length - 1];
+    if (last && last.media === v.media && Math.abs(last.srcOut - v.srcIn) < 0.002) { last.srcOut = v.srcOut; last.parts.push(v); }
+    else runs.push({ id: v.id, media: v.media, srcIn: v.srcIn, srcOut: v.srcOut, parts: [v] });
+  }
+  for (const v of runs) {
     const l = lay.get(v.id);
+    const owner = (t) => (v.parts.find((c) => t < c.srcOut) || v.parts[v.parts.length - 1]).id;
     // bölmə bütün mənbə sözləri üzrə bir dəfə aparılır — klip bölünəndə yalnız sərhəddəki parça dəyişir
     const inside = (w) => w.s >= v.srcIn - 0.01 && w.e <= v.srcOut + 0.01;
     const chunks = [];
@@ -769,11 +777,11 @@ function rebuildSubtitles(p, lay = layout(p)) {
         old.srcIn = 0;
         if (!old.durSet) old.srcOut = dur;
         old.hidden = false;
-        old.src = { clip: v.id, s: ch.s };
+        old.src = { clip: owner(ch.s), s: ch.s };
         continue;
       }
       const cl = { id, track: 'c1', media: null, srcIn: 0, srcOut: dur, start, text: ch.text, ...style,
-        origin: 'auto', autoSub: true, manual: false, src: { clip: v.id, s: ch.s } };
+        origin: 'auto', autoSub: true, manual: false, src: { clip: owner(ch.s), s: ch.s } };
       if (style.type === 'caption') cl.words = (ch.words || []).map((w) => ({ w: w.w, s: round(w.s - ch.s), e: round(w.e - ch.s) }));
       for (const k of Object.keys(cl)) if (cl[k] === null) delete cl[k];
       p.clips.push(cl);

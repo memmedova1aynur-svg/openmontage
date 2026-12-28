@@ -254,3 +254,22 @@ test('redaktor düzəlişləri: yazı yeri, klip uzatma, bağlı subtitrlər, k�
   // yanlış layihə
   assert.throws(() => TL.applyEdits({ ...base, id: 'basqa' }, edits), /başqa layihəyə/);
 });
+
+test('altyazı: yaxınlaşma/bölmə anına düşən söz itmir, həqiqi kəsimdə yarımçıq söz göstərilmir', () => {
+  const words = ['bir', 'iki', 'üç', 'dörd', 'beş', 'altı', 'yeddi', 'səkkiz'].map((w, i) => ({ w, s: i + 1, e: i + 1.6 }));
+  let p = TL.migrate(TL.newProject({ id: 'sp', title: 'x' }));
+  p = TL.addMedia(p, media('A', 10));
+  p.clips = [];
+  const sb = { subtitles: true, candidates: { A: [{ words }] }, cards: [
+    { id: 'c1', mediaId: 'A', srcIn: 0.5, srcOut: 4.7, include: true },
+    { id: 'c2', mediaId: 'A', srcIn: 6.3, srcOut: 9.6, include: true }, // "altı" (6.0–6.6) kəsimdə yarımçıqdır
+  ] };
+  p = TL.applyStoryboard(p, sb).project;
+  const text = (q) => q.clips.filter((c) => c.track === 'c1').sort((a, b) => a.start - b.start).map((c) => c.text).join(' ');
+  assert.equal(text(p), 'bir iki üç dörd yeddi səkkiz');
+  const starts = (q) => q.clips.filter((c) => c.track === 'c1').map((c) => [c.id, c.start]);
+  const q = TL.splitAt(p, vids(p)[0].id, 1.8); // mənbədə 2.3 — "iki" sözünün ortası
+  assert.equal(vids(q).length, 3);
+  assert.equal(text(q), text(p));
+  assert.deepEqual(starts(q), starts(p));
+});
