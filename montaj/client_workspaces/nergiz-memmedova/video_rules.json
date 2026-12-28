@@ -323,5 +323,44 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v026",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1vUbvnIVG9Fe41S-8FYSCZfNrzFb3MvDb",
+  "type": "cut",
+  "cause": "Bəzi cümlələr tez kəsilirdi; istifadəçi komik versiya istədi",
+  "fix": "Cümlə sonları uzadıldı, 8 gülməli kadr və səs effekti əlavə edildi",
+  "rule": "Bu videoda cümlələr tam bitsin; komik kadrlar və peşəkar səs effektləri olsun",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v027",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1srkSJVm6Buj-qtNNIJN71gBJtqmOyjhy",
+  "type": "visual",
+  "cause": "Sinədəki yazı lazımsız idi, musiqi dərsə uyğun deyildi, edit digərlərinə bənzəyirdi",
+  "fix": "Dərs lövhəsi dizaynı, yeni musiqi, subtitr başın üstündə",
+  "rule": "Bu videoda sinəyə heç nə qoyulmur; dərs yönümlü musiqi və fərqli edit",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v028",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1TmrA5KI9NmFAkJIgmMD4k1m8-iCeHDdn",
+  "type": "visual",
+  "cause": "İlk kadr yapay idi; istifadəçi güzgü və podkast tərzi istədi",
+  "fix": "Güzgü çevrilməsi, ilk kadr çıxarıldı, VS lövhəsi, səs dalğası, lo-fi musiqi",
+  "rule": "Bu videoda güzgü görüntü, sinədə heç nə yox, müzakirə/podkast tərzi",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
