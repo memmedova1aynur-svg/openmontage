@@ -251,6 +251,26 @@ def _afades(c: dict[str, Any], dur: float, edge_in: float = 0.0, edge_out: float
     return out
 
 
+def _join_audio(aplan: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Mənbədə davamlı danışıq klipləri (yaxınlaşma üçün bölünmüş) bir səs parçası kimi oxunur — sözün ortasında tikiş/klik olmasın."""
+    out: list[dict[str, Any]] = []
+    for a in aplan:
+        c = a["clip"]
+        prev = next((o for o in reversed(out) if o["kind"] == "speech"), None) if a["kind"] == "speech" else None
+        if prev is not None:
+            pc = prev["clip"]
+            plain = not (pc.get("fadeOut") or c.get("fadeIn") or prev.get("edgeOut") or a.get("edgeIn"))
+            vol = [x.get("volume") if x.get("volume") is not None else 1 for x in (pc, c)]
+            if (plain and vol[0] == vol[1] and pc.get("role") == c.get("role") and _continuous(pc, c)
+                    and abs(prev["start"] + prev["dur"] - a["start"]) < 0.02):
+                prev["dur"] = a["start"] + a["dur"] - prev["start"]
+                prev["edgeOut"] = a.get("edgeOut", 0.0)
+                prev["clip"] = {**pc, "srcOut": c["srcOut"], "fadeOut": c.get("fadeOut")}
+                continue
+        out.append(dict(a))
+    return out
+
+
 def output_dims(project: dict[str, Any]) -> tuple[int, int]:
     return _even(project.get("width") or 1280), _even(project.get("height") or 720)
 
@@ -723,18 +743,18 @@ def build_command(project: dict[str, Any], media_root: Path, out: Path, workdir:
         filters.append(f"[{cur}]null[vout]")
     buses: dict[str, list[str]] = {}
     clean = project.get("voiceClean") or {}
-    for i, a in enumerate(plan["audio"]):
+    for i, a in enumerate(_join_audio(plan["audio"])):
         c = a["clip"]
         m = media[c["media"]]
         vc = clean.get(m["id"]) if a["kind"] == "speech" else None
         if vc and vc.get("file") and (media_root / vc["file"]).is_file():
             m = {**m, "file": vc["file"], "isImage": False}  # arxa səsi təmizlənmiş danışıq (orijinal dəyişmir)
         k = add_input(m, float(c["srcIn"]), a["dur"])
-        ms = int(round(a["start"] * 1000))
+        delay = int(round(a["start"] * 48000))  # nümunə dəqiqliyi
         bus = "voice" if c.get("role") == "voiceover" else a["kind"]
         vol = float(c.get("volume", 1) if c.get("volume") is not None else 1) * float(mix.get(bus, 1))
         filters.append(f"[{k}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,"
-                       f"asetpts=PTS-STARTPTS,atrim=0:{a['dur']:.4f},volume={vol:.3f}{_afades(c, a['dur'], a.get('edgeIn', 0.0), a.get('edgeOut', 0.0))},adelay=delays={ms}:all=1[a{i}]")
+                       f"asetpts=PTS-STARTPTS,atrim=0:{a['dur']:.4f},volume={vol:.3f}{_afades(c, a['dur'], a.get('edgeIn', 0.0), a.get('edgeOut', 0.0))},adelay=delays={delay}S:all=1[a{i}]")
         buses.setdefault(bus, []).append(f"[a{i}]")
     bus_out = []
     for bus, labs in buses.items():

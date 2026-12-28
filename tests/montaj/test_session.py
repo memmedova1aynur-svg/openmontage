@@ -1245,6 +1245,15 @@ def test_jl_cut_and_speech_edges(tmp_path, monkeypatch):
     assert ap[0]["edgeOut"] == 0 and ap[1]["edgeIn"] == 0, "davamlı bölünmə — keçid yoxdur"
     assert ap[1]["edgeOut"] == render.EDGE_FADE and ap[2]["edgeIn"] == render.EDGE_FADE, "real kəsim — qısa keçid"
     assert "afade=t=in" in render._afades({}, 2.0, 0.012, 0.0)
+    # yaxınlaşma üçün bölünmüş davamlı danışıq bir səs parçası kimi oxunur, real kəsim ayrı qalır
+    sp = [{"clip": clip("s1", "A", 0, 3), "start": 0.0, "dur": 3.0, "kind": "speech"},
+          {"clip": clip("s2", "A", 3, 5), "start": 3.0, "dur": 2.0, "kind": "speech", "edgeOut": 0.012},
+          {"clip": clip("s3", "A", 6, 8), "start": 5.0, "dur": 2.0, "kind": "speech", "edgeIn": 0.012}]
+    j = render._join_audio(sp)
+    assert [(x["start"], x["dur"]) for x in j] == [(0.0, 5.0), (5.0, 2.0)] and j[0]["edgeOut"] == 0.012
+    assert j[0]["clip"]["srcOut"] == 5 and sp[0]["dur"] == 3.0, "giriş dəyişmir"
+    loud = [dict(sp[0]), {**sp[1], "clip": {**sp[1]["clip"], "volume": 0.5}}]
+    assert len(render._join_audio(loud)) == 2, "səviyyə fərqlidirsə birləşmir"
 
     shots = [{"faces": 0, "face": 0.0, "sharp": 0.7, "bright": 120, "shake": 1}, {"faces": 1, "face": 0.02, "sharp": 0.7, "bright": 120, "shake": 1},
              {"faces": 1, "face": 0.08, "sharp": 0.7, "bright": 120, "shake": 1}]

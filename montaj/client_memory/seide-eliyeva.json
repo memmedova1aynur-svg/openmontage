@@ -83,6 +83,15 @@
    "confidence": "user_confirmed",
    "scope": "client",
    "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "coffee shopda çəkildiyi üçün arxada səslər var, onlara diqqət et ... kəsimlərə çox diqqət et, çünki sözlər bəzilərində yarımçıqdır ... fasilələrə yaxşı diqqət et ... Editini bəyəndim, sadəcə kəsimini bəyənmədim ... çox az dinamik eləyə bilərsən",
+   "kind": "kəsim",
+   "rule": "Kameraya danışan videolar: 0.6 s-dən qısa təbii fasilə kəsilmir; real kəsimdə sözdən əvvəl ≥0.1 s, sonra ≥0.2 s (sakit yerdə) saxlanır; kafe küyü təmizlənir və fasilələrdə əlavə azaldılır; edit üslubu bəyənilib, yaxınlaşma yalnız çox az artırılır",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
   }
  ],
  "recurring_errors": [],
