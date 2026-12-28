@@ -427,5 +427,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v034",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1vUbvnIVG9Fe41S-8FYSCZfNrzFb3MvDb",
+  "type": "visual",
+  "cause": "İstifadəçi baxdı",
+  "fix": "Komik versiya v7 təsdiqləndi",
+  "rule": "Video 4 (Müəllimlərin səbri) üçün təsdiqlənmiş versiya: v7 komik",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
