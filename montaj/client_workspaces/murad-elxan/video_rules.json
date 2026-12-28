@@ -115,5 +115,31 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v010",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "cut",
+  "cause": "İstifadəçi (2026-12-28): Reels maksimum 90 saniyə olmalıdır; 2 dəqiqəlik mövzu 2 ayrı Reels olsun",
+  "fix": "Çətin sual mövzusu 2 Reels-ə bölündü: məsləhət (~62 s) və hadisə (~59 s)",
+  "rule": "Bu çəkilişin Reels-ləri ən çox 90 saniyədir. Uzun çəkilişdə iki mövzu varsa, ayrı-ayrı Reels edilir; hər biri tam cümlə ilə başlayır və bitir.",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v011",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "cut",
+  "cause": "İstifadəçi (2026-12-28): videolarda hələ də yarımçıq, lazımsız hissələr qalıb",
+  "fix": "«əə», nəfəs, təkrar və yarımçıq başlanğıclar səs spektri ilə tapılıb çıxarıldı; qısa pəncərəli ASR ilə oxundu; kadr ardıcıllığı yoxlandı",
+  "rule": "Transkript «əə», təkrar və yarımçıq başlanğıcı gizlədə bilər: göndərməzdən əvvəl spektrlə də yoxlanır. Kadr atlaması/təkrarı ayrıca yoxlanır.",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
