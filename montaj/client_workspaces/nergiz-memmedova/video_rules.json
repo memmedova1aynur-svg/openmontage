@@ -375,5 +375,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v030",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1vUbvnIVG9Fe41S-8FYSCZfNrzFb3MvDb",
+  "type": "visual",
+  "cause": "Dəvə (reklama reaksiya) səhnəsi bəyənilmədi",
+  "fix": "Kinoteatrda ürəkdən gülən tamaşaçı kadrı qoyuldu, səs effekti dəyişdi",
+  "rule": "Bu videoda dəvə kadrı işlədilmir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
