@@ -193,5 +193,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v016",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "17FwXBf6-7N7vH4WZWJdr0Kn0Gt5qHxbO",
+  "type": "cut",
+  "cause": "Sonda 1 saniyə artıq idi, Nərgizin baxışı qəribə görünürdü",
+  "fix": "Son 1 saniyə qısaldıldı, son kadr sakit baxışla əvəz olundu",
+  "rule": "Bu videonun sonunda uzun gözləmə və qəribə baxış olmur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
