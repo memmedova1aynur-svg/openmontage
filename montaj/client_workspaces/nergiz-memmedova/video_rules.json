@@ -297,5 +297,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v024",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1aVbJ6GW0bmIXIs1hotJUPnp1bywlIlLO",
+  "type": "visual",
+  "cause": "Komik versiyada birinci kadr (it) maraqlı deyildi",
+  "fix": "Fənərlə dəftər axtaran valideynlər kadrı qoyuldu, qalan 6 kadr dəyişmədi",
+  "rule": "Bu videoda it kadrı işlədilmir; digər komik kadrlar istifadəçi tərəfindən bəyənilib",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
