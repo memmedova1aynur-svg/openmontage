@@ -141,5 +141,31 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v012",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "17FwXBf6-7N7vH4WZWJdr0Kn0Gt5qHxbO",
+  "type": "visual",
+  "cause": "Cavablardan sonrakı gülüşlər və bəzi üz ifadələri peşəkar görünmürdü",
+  "fix": "Cavab sözü bitən kimi kəsilir, suallar zamanı sakit dinləmə kadrları göstərilir",
+  "rule": "Bu videoda yersiz gülüş və üz ifadəsi olan kadr işlədilmir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v013",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "17FwXBf6-7N7vH4WZWJdr0Kn0Gt5qHxbO",
+  "type": "framing",
+  "cause": "Dekolte üzərindəki kart çox böyük idi, yalnız baş görünürdü",
+  "fix": "Siyahı başın üstünə keçdi, sinədə 320x292 rəqəm kartı qaldı",
+  "rule": "Bu videoda kart yalnız dekolteni örtür; boyun, çiyin və əllər görünür",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
