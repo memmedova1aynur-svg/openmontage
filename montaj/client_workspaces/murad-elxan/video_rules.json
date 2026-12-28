@@ -63,5 +63,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v006",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "visual",
+  "cause": "İstifadəçi (2026-12-28): telefon videoları güzgü effekti ilə çəkilib",
+  "fix": "Telefon kadrı üfüqi çevrilir (hflip)",
+  "rule": "2026-12-25 çəkilişinin telefon videoları güzgü kimidir: montajda həmişə üfüqi çevrilir, mikrofondakı RØDE yazısı düz oxunmalıdır. Kamera kadrları düzdür, çevrilmir. Əsas kadr uzaq kadrda qalır; əvvəlcə yalnız əsas kadr (animasiya, kamera, yazı olmadan) razılaşdırılır.",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
