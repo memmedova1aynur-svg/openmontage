@@ -1,6 +1,6 @@
 {
  "client": "Xalidə Baycan",
- "updated": "2026-12-02",
+ "updated": "2026-12-28",
  "sources": [
   {
    "type": "session",
@@ -95,6 +95,60 @@
    "confidence": "user_confirmed",
    "scope": "client",
    "source": "session_01QtEJT4g5KAwvW1fg6B5zpG"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "Ümumiyyətlə, buradakı həm sarı, həm də turkuaz, həm də çəhrayı rəng Xalidənin səhifəsinin 3 ana rəngidir.",
+   "kind": "rəng",
+   "rule": "Səhifənin 3 ana rəngi (skrinşotdan ölçülüb): turkuaz #03C1C8, çəhrayı #FF87B2, sarı #F7CA0E. Petrol çalarlı #127A80 işlədilmir. 30.11 tarixli '2 əsas ton' qaydası reklamlara aiddir.",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "Başının üstündə falan çox boşluq qalmasın.",
+   "kind": "kadraj",
+   "rule": "27.12 çəkilişinin 5 videosu: yaxın kadr, baş üstündə az boşluq",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "xalidə tərpəndikcə kamerada tərpənməsin... sabit qalsın. Sadəcə yaxınlaşma, uzaqlaşma, zoom effektləri, səs effektləri eyni anda zoomla birgə",
+   "kind": "kadraj",
+   "rule": "27.12 çəkilişinin 5 videosu: üz izləmə yoxdur, sabit mərkəz; hamar zoom + eyni anda səs effekti",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "çöl olduğu üçün arxa səsləri falan varsa kəsəsən",
+   "kind": "səs",
+   "rule": "27.12 çəkilişinin 5 videosu: çöl səsi güclü təmizlənir (atten 24)",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "Üstünə başqa rənglə yazını yazmayasan... Sadəcə ağla yazmağını istəyirəm. Və yaxud da ki, rəngli olacaqsa, arxasındakı kartlar şəffaf olsun. Ağa yaxın və yaxud da ki, ümumiyyətlə şəffaf.",
+   "kind": "rəng",
+   "rule": "Çəhrayı/sarı/turkuaz kartın üstündə yazı yalnız ağ. Yazı rəngli olacaqsa, kart ağa yaxın və ya şəffaf olur.",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "kartlar rəngli olanda uşaqca görünür, amma kartlar şəffaf və yaxud da ki ağa yaxın olub üzərindəki həmin rəngdə yazılar olanda, çəhrayı, sarı və ya turkuaz, onda uşaqca görünmür.",
+   "kind": "rəng",
+   "rule": "Rəngli (dolu) kart işlədilmir. Kart/altyazı fonu ağa yaxın yarışəffaf, yazı brend rəngində (turkuaz #03C1C8, çəhrayı #FF87B2, sarı #F7CA0E). Eyni gün deyilən 'rəngli kartda ağ yazı' variantını əvəz edir.",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
   }
  ],
  "recurring_errors": [
