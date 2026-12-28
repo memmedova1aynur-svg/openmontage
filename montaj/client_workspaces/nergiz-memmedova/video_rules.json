@@ -115,5 +115,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v010",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "19EYOWyh9LOtRNMWAewQbVezEMaQjasIT",
+  "type": "music",
+  "cause": "Karikatura səs effektləri (trombon, keçi, qaçış, fanfar) aşağılayıcı səsləndi",
+  "fix": "Yumşaq keçid, zəng, kamera kliki və yüngül gülüşlə əvəz olundu",
+  "rule": "Bu videoda aşağılayıcı və karikatura səs effekti yoxdur; yalnız yumşaq, peşəkar effektlər və yüngül gülüş",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
