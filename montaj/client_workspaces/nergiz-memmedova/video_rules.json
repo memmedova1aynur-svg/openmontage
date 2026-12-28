@@ -284,5 +284,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v023",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "11WPzRL9t-bV0GLYDPsrT39R-pDIygOyc",
+  "type": "other",
+  "cause": "İstifadəçi v6 versiyasını təsdiqlədi",
+  "fix": "v6 son versiyadır",
+  "rule": "Bu videonun təsdiqlənmiş versiyası v6-dır; dəyişdirilmir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
