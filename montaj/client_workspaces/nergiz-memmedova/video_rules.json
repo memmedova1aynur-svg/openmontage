@@ -206,5 +206,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v017",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "17FwXBf6-7N7vH4WZWJdr0Kn0Gt5qHxbO",
+  "type": "cut",
+  "cause": "Sona əvəz kadr qoyulmuşdu, istifadəçi istəmədi (əvvəlki son kadr qaydasını əvəz edir)",
+  "fix": "Son kadr və yekun yazısı çıxarıldı",
+  "rule": "Bu video son sözdən dərhal sonra bitir, əlavə son kadr qoyulmur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
