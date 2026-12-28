@@ -258,5 +258,31 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v021",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "11WPzRL9t-bV0GLYDPsrT39R-pDIygOyc",
+  "type": "color",
+  "cause": "Orijinal çəkiliş 1-ci videodan işıqlı idi, istifadəçi rəngi bəyənmədi",
+  "fix": "Yalnız parlaqlıq 1-ci videoya uyğunlaşdırıldı",
+  "rule": "Bu videoda rəng effekti yoxdur, görünüş 1-ci videonun (v12) təbii rəngi kimidir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v022",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "11WPzRL9t-bV0GLYDPsrT39R-pDIygOyc",
+  "type": "other",
+  "cause": "Arxada səs-küy çox idi",
+  "fix": "Fon səsi güclü təmizləndi, söz deyiləndə təbii səs saxlanıldı",
+  "rule": "Bu videoda fon səs-küyü güclü təmizlənir, sözlər zəiflədilmir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
