@@ -187,6 +187,24 @@
    "rule": "[VIDEO RULE] Üslub nümunəsi istifadəçinin təsdiqini gözləyir; rəng korreksiyası yoxdur",
    "scope": "video",
    "confidence": "pending_approval"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "əsl istədiyim kimi hazırlamısan… 90% heç nəyi dəyişdirmə, yazı, xətt Kənanın üzərinə düşür",
+   "issue": "Ayırıcı xətt saçın üstündən keçirdi, kadr sürüşəndə altyazı üzə düşürdü",
+   "fix": "Xətt şəxsin arxasına salındı, kamera hərəkətləri nitq fasilələrinə keçirildi, bütün video boyu baş/element toqquşması avtomatik yoxlandı",
+   "rule": "[VIDEO RULE] Üslub bəyənildi; yazı və xətt Kənanın üzünə/başına düşməsin, başlıqlar yalnız başın arxasında",
+   "scope": "video",
+   "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "Birinci və sonuncu cümləni videonun üzərinə yazacağıq… birinci cümləni qapaq şəkli olaraq hazırla… ilk saniyəyə",
+   "issue": "Qapaq və son çağırış yox idi",
+   "fix": "İlk 1 saniyə qapaq (ən yaxşı kadr, gözlər açıq, ağız sakit), sonda DM-ə açar söz kartı; altyazı istifadəçinin mətni ilə tutuşduruldu",
+   "rule": "[VIDEO RULE] Göndərilən mətnin 1-ci cümləsi qapaqda və ilk saniyədə, sonuncu cümləsi son kartda yazılır",
+   "scope": "video",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
