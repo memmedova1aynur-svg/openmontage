@@ -110,6 +110,15 @@
    "confidence": "user_confirmed",
    "scope": "client",
    "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "səhv dediyi yarımçıq sözləri niyə çıxartmamısan",
+   "kind": "kəsim",
+   "rule": "Dil dolaşması, yarımçıq və səhv deyilmiş sözlər videoda qalmır: həmin cümlə çəkilişdəki təmiz təkrarla əvəz olunur. Whisper dolaşmanı gizlədib düzgün yazır, ona görə hər video renderdən əvvəl hərf-hərf (CTC) transkriptlə, sözə uyğun gəlməyən səs parçaları ilə birlikdə yoxlanır. Təmiz təkrar yoxdursa istifadəçiyə deyilir",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
   }
  ],
  "recurring_errors": [],

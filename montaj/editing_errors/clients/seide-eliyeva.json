@@ -63,5 +63,18 @@
   "source": "user",
   "status": "approved",
   "note": ""
+ },
+ {
+  "id": "c006",
+  "date": "2026-12-28",
+  "type": "cut",
+  "cause": "Whisper dil dolaşmasını gizlədib düzgün yazdı, səhv deyilmiş sözlər videoda qaldı",
+  "fix": "Hərf-hərf CTC transkripti ilə tapılıb təmiz təkrarla əvəz olundu",
+  "rule": "Səidə: dolaşıq/yarımçıq/səhv deyilən söz qalmır; renderdən əvvəl CTC (hərf-hərf) transkriptlə yoxla, cümləni təmiz təkrarla əvəz et",
+  "scope": "client",
+  "client": "Səidə Əliyeva",
+  "source": "user",
+  "status": "approved",
+  "note": ""
  }
 ]
