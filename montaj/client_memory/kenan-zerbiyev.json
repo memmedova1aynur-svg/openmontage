@@ -68,6 +68,11 @@
     "name": "Kamera arxası — gülməli anlar v4 (64 s)",
     "date": "2026-12-28",
     "state": "çatda təhvil verilib; təsdiq gözlənilir"
+   },
+   {
+    "name": "6 təmiz kəsim — düz yazı versiyası (çevrilmiş)",
+    "date": "2026-12-28",
+    "state": "çatda təhvil verilib; təsdiq gözlənilir"
    }
   ],
   "videos_not_edited": [],
@@ -133,6 +138,14 @@
    "issue": "v3 çox qısa idi (41 s), barmaqla sayma zarafatının düzgün dublu yox idi",
    "fix": "v4 (64 s): əvvəl düzgün sayma, sonra çaşma; əlavə gülməli anlar və kartlar",
    "scope": "video",
+   "confidence": "user_confirmed"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "Kitabların yazısını çevir, düz oxunsun… 6'sının hamısını güzgü effekti ilə orijinal versiyadan yenidən yığ… 1-2 videolarda arxada tak səsi gəlmişdi",
+   "issue": "Material güzgü kimi çəkilib, kitab yazıları tərsinə idi; 2-ci videoda 13,6 s-də kəskin çıqqıltı",
+   "fix": "6 video orijinaldan üfüqi çevrilərək yenidən yığıldı, kəsimlər eyni; sükutdakı çıqqıltılar söndürüldü",
+   "scope": "video (27.12.26 çəkilişi, 6 video)",
    "confidence": "user_confirmed"
   }
  ],
