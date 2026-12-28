@@ -141,5 +141,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v012",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "color",
+  "cause": "İstifadəçi (2026-12-28): kamera videolarında rəng düzəlişi olmasın; telefon görüntüsü və səsi də olmasın",
+  "fix": "Yalnız yan kamera görüntüsü, üzərində sinxronlaşdırılmış ayrıca səs yazısı; kəsimlər telefon versiyasındakı sözlərlə eynidir",
+  "rule": "Kamera versiyasında kameranın orijinal rəngi saxlanır, rəng korreksiyası yoxdur; səs ayrıca yazıcıdandır; zoom, altyazı, musiqi yoxdur.",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
