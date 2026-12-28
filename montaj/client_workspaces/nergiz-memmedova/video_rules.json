@@ -362,5 +362,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v029",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1vUbvnIVG9Fe41S-8FYSCZfNrzFb3MvDb",
+  "type": "visual",
+  "cause": "Tutuquşu səhnəsi kifayət qədər gülməli deyildi",
+  "fix": "Gün eynəkli pişik kadrı qoyuldu, səs effekti dəyişdi",
+  "rule": "Bu videoda tutuquşu kadrı işlədilmir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
