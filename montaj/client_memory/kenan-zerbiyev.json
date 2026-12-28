@@ -214,6 +214,15 @@
    "rule": "[VIDEO RULE] Sönük danışıqda tempo, səs emalı və söz vurğusu; musiqi aşağı (təsdiq gözləyir)",
    "scope": "video",
    "confidence": "pending_approval"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "qapaq şəkli çox uzun qalır. 0,1 və ya 0,2 saniyə qalsa kifayətdir… izləyici videonun başlamasını gözləməyəcək",
+   "issue": "Qapaq kadrı 1 saniyə qalırdı",
+   "fix": "Qapaq 5 kadra (0,17 s) endirildi, nitq dərhal başlayır",
+   "rule": "[VIDEO RULE] Videonun əvvəlindəki qapaq kadrı 0,1–0,2 saniyə olsun",
+   "scope": "video",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
