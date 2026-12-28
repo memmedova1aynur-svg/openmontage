@@ -167,5 +167,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v014",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "17FwXBf6-7N7vH4WZWJdr0Kn0Gt5qHxbO",
+  "type": "cut",
+  "cause": "Girişdəki ilk sual və kadrlar bəyənilmədi, sual verənin sözləri kəsik idi",
+  "fix": "C1 sualı girişdən çıxarıldı, video bir cəhddə bütöv deyilmiş təqdimat cümləsi ilə başlayır",
+  "rule": "Bu video sual verənin bütöv cümləsi ilə başlayır; cümlə müxtəlif cəhdlərdən yapışdırılmır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
