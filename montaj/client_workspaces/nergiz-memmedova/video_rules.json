@@ -219,5 +219,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v018",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "17FwXBf6-7N7vH4WZWJdr0Kn0Gt5qHxbO",
+  "type": "visual",
+  "cause": "Kart çox yuxarıda idi, boynu və yaxanın yuxarısını lazımsız örtürdü",
+  "fix": "Kart aşağı sürüşdürüldü və bir az kiçildildi (x 350-650, y 1120-1352)",
+  "rule": "Bu videoda kart yalnız dekoltenin aşağı hissəsini örtür, boyun və yaxanın yuxarısı açıq qalır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
