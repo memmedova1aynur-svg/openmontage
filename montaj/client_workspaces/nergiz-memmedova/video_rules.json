@@ -180,5 +180,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v015",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "17FwXBf6-7N7vH4WZWJdr0Kn0Gt5qHxbO",
+  "type": "cut",
+  "cause": "Sual verənin girişində 'əəə' və təkrar söz, cavabların ardınca nəfəs və gülüş qalığı qalmışdı",
+  "fix": "Hər sual və cavab spektrdə yoxlanıldı, doldurucu səslər, təkrar və nəfəslər kəsildi",
+  "rule": "Bu videoda sual verənin və Nərgizin doldurucu səsləri, təkrarları və səhvləri kəsilir; göndərməzdən əvvəl spektrdə yoxlanılır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
