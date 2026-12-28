@@ -101,6 +101,15 @@
    "confidence": "user_confirmed",
    "scope": "client",
    "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "Burada arkada kurtka görünür ... yanlardan biraz kəsməyini istəyirəm ... Rakursu birazcık yaxınlaşdırmağını istəyirəm",
+   "kind": "kadr",
+   "rule": "Fonda artıq əşya (asılqanda kurtka və s.) görünürsə, kadr yanlardan kəsilib yaxınlaşdırılır, danışan ortada qalır",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
   }
  ],
  "recurring_errors": [],

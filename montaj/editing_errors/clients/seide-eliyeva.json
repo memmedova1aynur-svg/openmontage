@@ -50,5 +50,18 @@
   "source": "user",
   "status": "approved",
   "note": ""
+ },
+ {
+  "id": "c005",
+  "date": "2026-12-28",
+  "type": "framing",
+  "cause": "Fonda asılqanda qara kurtka kadrın kənarında qalıb",
+  "fix": "Kadr yaxınlaşdırılıb yana çəkildi",
+  "rule": "Renderdən əvvəl fonun kənarlarını yoxla: kurtka, çanta kimi artıq əşyanı kadrdan çıxar",
+  "scope": "client",
+  "client": "Səidə Əliyeva",
+  "source": "user",
+  "status": "approved",
+  "note": ""
  }
 ]
