@@ -466,5 +466,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v037",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1srkSJVm6Buj-qtNNIJN71gBJtqmOyjhy",
+  "type": "cut",
+  "cause": "'Etmisiniz' sözünün son 'z' səsi kəsilmişdi; kart bir anlıq boş görünürdü",
+  "fix": "Cümlə sonları səs təsvirinə görə uzadıldı, boş kart aradan qaldırıldı (v4)",
+  "rule": "Kəsim yeri təkcə transkriptlə deyil, səs təsviri (spektroqram) ilə yoxlanır: son samit tam bitməlidir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
