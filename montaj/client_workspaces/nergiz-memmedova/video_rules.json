@@ -479,5 +479,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v038",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1TmrA5KI9NmFAkJIgmMD4k1m8-iCeHDdn",
+  "type": "other",
+  "cause": "İstifadəçi bu videonu paylaşmaq istəmir",
+  "fix": "Paylaşım siyahısından çıxarıldı",
+  "rule": "'Uşaqlar, yoxsa böyüklər?' videosu paylaşılmır; istifadəçi istəməsə təklif olunmur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
