@@ -76,5 +76,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v007",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "framing",
+  "cause": "İstifadəçi (2026-12-28): telefon əyri qoyulub",
+  "fix": "22495CA1: çevrildikdən sonra 1.9° döndərmə + dik xətlərin perspektiv düzəlişi",
+  "rule": "Telefon videolarında əyrilik hər faylda ayrıca ölçülür (rəf dirəyi, pərdə, masa kənarı) və düzəldilir; 22495CA1 üçün təxminən 1.9°.",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
