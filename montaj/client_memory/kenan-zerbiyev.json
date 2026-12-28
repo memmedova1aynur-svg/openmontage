@@ -147,6 +147,14 @@
    "fix": "6 video orijinaldan üfüqi çevrilərək yenidən yığıldı, kəsimlər eyni; sükutdakı çıqqıltılar söndürüldü",
    "scope": "video (27.12.26 çəkilişi, 6 video)",
    "confidence": "user_confirmed"
+  },
+  {
+   "date": "2026-12-28",
+   "quote": "re-qiymət yox, qiymətdir… o 0,1 saniyəni kəsməyini istəyirəm",
+   "issue": "2-ci videoda 9,48–9,62 s: 'qiymət'dən əvvəl qaçan 're' hecası qalmışdı",
+   "fix": "heca otaq sükutu ilə əvəz olundu (v2), görüntü və müddət dəyişmədi; 1-ci video istifadəçi tərəfindən təsdiqləndi",
+   "scope": "video",
+   "confidence": "user_confirmed"
   }
  ],
  "recurring_errors": [],
