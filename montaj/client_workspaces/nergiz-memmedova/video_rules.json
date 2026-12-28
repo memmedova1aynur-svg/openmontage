@@ -401,5 +401,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v032",
+  "category": "VIDEO RULE",
+  "date": "2026-12-28",
+  "source_file_id": "1vUbvnIVG9Fe41S-8FYSCZfNrzFb3MvDb",
+  "type": "visual",
+  "cause": "'Gülməyim gəlir' üçün kinoteatr kadrı bəyənilmədi",
+  "fix": "Gülən emoji başlı ofis işçisi kadrı qoyuldu",
+  "rule": "Bu videoda dəvə və kinoteatr kadrları işlədilmir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
