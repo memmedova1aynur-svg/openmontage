@@ -367,6 +367,15 @@
    "rule": "[VIDEO RULE] Mövzuya uyğun tək vizual metafora + mövzunun öz səsləri (printer, möhür, zəng) işləyir",
    "scope": "video",
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Wow, resmen harikalar yaradırsan da, çox bəyənirəm sənin bu editlərini. Keç 4-cüyə. / 4-ü göndərəndən sonra təsdiq gözləmədən 5-ə başlaya bilərsən",
+   "issue": "—",
+   "fix": "3-cü video v1 (canlı zəng) təsdiqləndi; 4-cü video v1 (bir yol) göndərildi, baxış gözləyir; 5-ciyə başlandı",
+   "rule": "[VIDEO RULE] Bu seriyada növbəti videoya əvvəlkinin təsdiqini gözləmədən başlamağa icazə 5-ci video üçün verilib",
+   "scope": "video",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
