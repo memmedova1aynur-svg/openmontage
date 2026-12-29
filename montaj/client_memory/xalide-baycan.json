@@ -185,6 +185,24 @@
    "confidence": "user_confirmed",
    "scope": "video",
    "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Drive'a heç nə yükləməyəcəyik. Hər dəfə bunu deməyinə ehtiyac yoxdur.",
+   "kind": "çatdırılma",
+   "rule": "27.12 çəkilişi: Drive-a yüklənmir, bunu hər dəfə xatırlatmaq lazım deyil",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Bu 5 videonu başdan sona özün bir dənə analiz eləyəsən... Hər hansısa bir səhvlik varsa onları düzəldib son versiyasını mənə göndərəsən.",
+   "kind": "yoxlama",
+   "rule": "27.12 çəkilişi: göndərməzdən əvvəl tam yoxlama aparıldı (altyazı vaxtı, yazılış, musiqinin sonu)",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
   }
  ],
  "recurring_errors": [
