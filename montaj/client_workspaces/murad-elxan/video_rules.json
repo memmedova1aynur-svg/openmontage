@@ -245,5 +245,31 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v020",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "logic",
+  "cause": "Bütün videolar «mentor yazın» ilə bitirdi, təkrar görünürdü",
+  "fix": "2-ci video sual ilə, 3A «Sakit.» ilə bitir",
+  "rule": "«DM-ə yazın / mentor» sonluğu yalnız reklam tipli videolarda olsun; digər videoların hər birinin öz mövzusuna uyğun ayrı sonluğu olsun",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v021",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "color",
+  "cause": "Bütün videolarda sarı vurğu rəngi idi",
+  "fix": "2-ci video göy, 3A mərcan rəngi",
+  "rule": "Vurğu rəngi hər videoda eyni olmasın; çəkilişin işığına uyğun ara-ara dəyişsin, krem yazı və şrift ümumi üslub kimi qalsın",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
