@@ -219,5 +219,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v018",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "visual",
+  "cause": "9-cu video təsdiqləndi",
+  "fix": "Yumşaq zoom, hərəkətli ilk kadr, bulanıq sonluq",
+  "rule": "Zoom yumşaq və sadə olsun, ilk kadr hərəkətlə açılsın; son sözdən sonra gözləmə olmadan kadr bulanıqlaşsın və dəvət yazısı çıxsın; hər videodan əvvəl storyboard göndərilsin",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
