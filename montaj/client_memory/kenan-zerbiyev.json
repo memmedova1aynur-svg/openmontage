@@ -421,6 +421,15 @@
    "rule": "[CLIENT RULE] Kənan: B-roll ilk baxışdan sözün mənasını göstərməlidir; seçimdən əvvəl hər klipin kommersiya lisenziyası səhifəsində yoxlanılır, Mixkit Restricted işlədilmir",
    "scope": "client",
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "İndi bu 6 videoya başdan sona yenidən bax... 6-sını da mənə yenidən göndər",
+   "issue": "Tam yoxlama: V1-də 3 kiçik şəkil Mixkit Restricted lisenziyalı idi; V3 xətt və ox yazıdan kənara çıxırdı; V4 altyazıda adımlara, ev xətti üzdən keçirdi; V5 kağız başa toxunurdu; V6 boş qırmızı çərçivə, altyazıda bir sözü çatmırdı",
+   "fix": "Son versiyalar: V1 v13, V2 v4, V3 v3, V4 v3, V5 v3, V6 v3. V5 altyazısı danışığa uyğun verilməyir edildi (istifadəçi cavabı gözlənilir). Köhnə versiyalar paylaşılmamalıdır",
+   "rule": "[VIDEO RULE] keçid kadrlarında da xətt və kağız Kənanın üzünə dəymir; boş çərçivə qalmır",
+   "scope": "video",
+   "confidence": "pending_review"
   }
  ],
  "recurring_errors": [],
