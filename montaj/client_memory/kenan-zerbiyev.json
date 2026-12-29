@@ -340,6 +340,15 @@
    "rule": "[VIDEO RULE] Qapaq yazısının yuxarısı 1080x1920-də y>=245 olsun",
    "scope": "video",
    "confidence": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "İstəyirəm ki, hər bir video fərqli edit olsun... brendə məxsusluğu hiss olunsun... xüsusən də sonda çıxan o kart... bütün videolar bir-birinin təkrarı olsun istəmirəm",
+   "issue": "2-ci video (v1) 1-cinin təkrarı kimi görünürdü",
+   "fix": "2-6-cı videolar üçün 5 ayrı ideyalı storyboard hazırlandı; təsdiq gözləyir, yığım başlamayıb",
+   "rule": "[CLIENT RULE] Hər video ayrı vizual ideya və ayrı son kartla qurulur; şrift, qırmızı vurğu, altyazı üslubu və kadraj ortaq qalır. Yığımdan əvvəl storyboard göndərilir",
+   "scope": "client",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
