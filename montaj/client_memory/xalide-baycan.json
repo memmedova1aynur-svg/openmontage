@@ -230,6 +230,24 @@
    "confidence": "user_confirmed",
    "scope": "video",
    "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "5. videoda həddindən artıq çox ıııı var",
+   "kind": "ııı/əəə səsləri",
+   "rule": "27.12 çəkilişi, 5-ci video: 20-yə yaxın «ııı/əəə» və bir təkrar («bir hissəsi») kəsildi. Səbəb: yoxlama yalnız səssizlik və nəfəs axtarırdı; səsli «ııı» transkriptdə görünmür, spektroqramda sabit tonlu səs kimi axtarılmalıdır",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Digərləri okeydir, təsdiqləndi. Digərləri üçün caption yaz, planlayım.",
+   "kind": "təsdiq",
+   "rule": "27.12 çəkilişi: 1, 2, 3 və 4-cü videoların YEKUN versiyaları təsdiqləndi; caption istənildi",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
   }
  ],
  "recurring_errors": [
