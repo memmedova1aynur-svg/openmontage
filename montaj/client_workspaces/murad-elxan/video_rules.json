@@ -271,5 +271,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v022",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "other",
+  "cause": "Hər video üçün ayrıca təsdiq vaxt aparırdı",
+  "fix": "8 storyboard birlikdə təsdiqləndi, montaj növbə ilə gedir",
+  "rule": "Təsdiqlənmiş storyboardlar üzrə videolar ardıcıl, ayrıca təsdiq istəmədən yığılır; hər video yoxlanan kimi dərhal göndərilir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
