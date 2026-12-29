@@ -284,5 +284,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v023",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "color",
+  "cause": "Yaşıl/taxta fonlu kamera kadrlarında ağ geyim və üz həddindən artıq parlaq idi (video 9, 10, 11)",
+  "fix": "Yalnız işıqlı hissələr azaldıldı (B variantı, istifadəçi seçdi); rəng dəyişmədi, telefon kadrlarına toxunulmadı",
+  "rule": "Bu çəkilişin yaşıl fonlu kamera kadrlarında B işıq ayarı istifadə olunsun; digər kamera videoları istifadəçiyə görə yaxşıdır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
