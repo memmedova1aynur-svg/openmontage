@@ -394,6 +394,15 @@
    "rule": "[CLIENT RULE] Kənan üçün Oswald (dar, hündür şrift) işlədilmir; başlıqlar Poppins və ya Montserrat (seçim gözlənilir), bütün videolara tətbiq ediləcək",
    "scope": "client",
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Hə, Montserrat olsun. Hamısını değiş. / 6-cı videoya da başla",
+   "issue": "Böyük yazılarda Oswald bəyənilmədi",
+   "fix": "5 videonun hamısı və qapaqları Montserrat ExtraBold ilə yenidən render edildi (V1 v12, V2 v3, V3 v2, V4 v2, V5 v2)",
+   "rule": "[CLIENT RULE] Kənan: başlıq, böyük yazı və son kartlar Montserrat ExtraBold (800); altyazı Poppins Bold. Oswald işlədilmir",
+   "scope": "client",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
