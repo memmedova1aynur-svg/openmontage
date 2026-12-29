@@ -596,5 +596,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v047",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-video-01",
+  "type": "framing",
+  "cause": "Bölünmüş ekranda telefon və kamera kadrında baş ölçüsü, boşluq və keyfiyyət fərqli idi",
+  "fix": "Baş hündürlüyü və kənar boşluqlar bərabərləşdirildi, telefon kadrı kameraya uyğunlaşdırıldı",
+  "rule": "Bölünmüş ekranda hər iki kadrda baş eyni ölçüdə, boşluqlar bərabər olsun",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
