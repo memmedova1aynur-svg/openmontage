@@ -412,6 +412,15 @@
    "rule": "[VIDEO RULE] V6: kamera çərçivəsi, REC və qırmızı fokus künclər; künclər Kənanın üzərindən keçmir",
    "scope": "video",
    "confidence": "pending_review"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Gözləyir deyəndə qoyduğun kadr var. Bu nədir? Bunu bəyənmədim... anlaşılmır buradakı şəkil",
+   "issue": "B-roll kadrının mənası anlaşılmırdı; əlavə olaraq V6-dakı 4 klip (Mixkit 35954, 36011, 36046, 48147) və V2-dəki nöqtəli şəkil Mixkit Restricted (qeyri-kommersiya) lisenziyalı idi",
+   "fix": "V6 v2: kadrlar Coverr 3435, 7049, 9704 və Mixkit Free 49947 ilə əvəz edildi; V2 v4: uşaq qrupu öz çəkilişimizdir. V2 v3 və V6 v1 paylaşılmamalıdır",
+   "rule": "[CLIENT RULE] Kənan: B-roll ilk baxışdan sözün mənasını göstərməlidir; seçimdən əvvəl hər klipin kommersiya lisenziyası səhifəsində yoxlanılır, Mixkit Restricted işlədilmir",
+   "scope": "client",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
