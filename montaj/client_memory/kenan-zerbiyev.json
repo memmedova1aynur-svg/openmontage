@@ -358,6 +358,15 @@
    "rule": "[VIDEO RULE] 2-6-cı videolar təsdiqlənmiş storyboard üzrə, sıra ilə yığılır",
    "scope": "video",
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Wow, çox bəyəndim, çox qəşəngdir, mükəmməldir... İndi üçüncüyə keçirik",
+   "issue": "—",
+   "fix": "2-ci video v2 (kassa qəbzi) təsdiqləndi; 3-cü video v1 (canlı zəng) göndərildi, baxış gözləyir",
+   "rule": "[VIDEO RULE] Mövzuya uyğun tək vizual metafora + mövzunun öz səsləri (printer, möhür, zəng) işləyir",
+   "scope": "video",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
