@@ -583,5 +583,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v046",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-video-03b",
+  "type": "color",
+  "cause": "Kamera kadrları köhnə işıqda idi",
+  "fix": "Bütün video A işığı ilə yığıldı",
+  "rule": "Editli videolarda kamera kadrı A işığında olur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
