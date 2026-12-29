@@ -322,6 +322,24 @@
    "rule": "[VIDEO RULE] Nitqdə fasilə saxlama (0.1 s belə); 'vacib sözdən əvvəl nəfəs' qeydi ləğv olunur; musiqi dramaturgiyası qalır",
    "scope": "video",
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "birinci videoya baxdım, superdir, möhtəşəmdir, əladır. İndi ikinciyə keçirik",
+   "issue": "—",
+   "fix": "1-ci video (v11) təsdiqləndi",
+   "rule": "[VIDEO RULE] v11 üslubu 2-6-cı videolar üçün nümunədir: orijinal kadraj, variant C altyazı, sadə animasiya, fasiləsiz nitq, musiqi dramaturgiyası",
+   "scope": "video",
+   "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "(öz yoxlamam)",
+   "issue": "1-ci qapaqda üst yazı 3:4 grid kəsimində azca kəsilirdi",
+   "fix": "Qapaq v6: yazı 48 px aşağı",
+   "rule": "[VIDEO RULE] Qapaq yazısının yuxarısı 1080x1920-də y>=245 olsun",
+   "scope": "video",
+   "confidence": "pending"
   }
  ],
  "recurring_errors": [],
