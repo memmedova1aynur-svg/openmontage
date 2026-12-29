@@ -609,5 +609,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v048",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-video-01",
+  "type": "framing",
+  "cause": "İstifadəçi bölünmüş ekranı bəyənmədi; video reklam videosudur",
+  "fix": "Bölünmüş ekran çıxarıldı, qısa reklam quruluşu: problem, həll, təklif, çağırış",
+  "rule": "Bu videoda iki kadr eyni anda göstərilmir; reklam kimi qurulur. Əvvəlki bölünmüş ekran qaydasını əvəz edir",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
