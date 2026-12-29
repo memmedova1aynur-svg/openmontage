@@ -401,5 +401,57 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v032",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-video-01",
+  "type": "visual",
+  "cause": "4 storyboarddan seçim edildi",
+  "fix": "4-cü (İki kamera) hazırlanır, qara-ağ variant dayandırıldı",
+  "rule": "Video 1 iki kamera, təmiz kəsmə üslubunda olsun; qara-ağ variant istifadəçi istəmədən davam etdirilməsin",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v033",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-video-05",
+  "type": "framing",
+  "cause": "Murad kamera kadrında kənarda idi, elementlər başqa videonu təkrarlayırdı",
+  "fix": "Yaxın plan, ortalanmış; alqış şkalası",
+  "rule": "Kamera kadrında Murad ortada, digər videoların elementi təkrarlanmasın",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v034",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-video-06",
+  "type": "framing",
+  "cause": "Murad kamera kadrında kənarda idi, son kart təkrar idi",
+  "fix": "Yaxın plan, ortalanmış; kağız sertifikat",
+  "rule": "Kamera kadrında Murad ortada, digər videoların elementi təkrarlanmasın",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v035",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-video-07",
+  "type": "color",
+  "cause": "Çəhrayı rəng bəyənilmədi",
+  "fix": "Yazı və studiya işığı maviyə çevrildi",
+  "rule": "Video 7-də çəhrayı rəng olmasın",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
