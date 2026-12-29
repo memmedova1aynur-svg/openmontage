@@ -203,6 +203,33 @@
    "confidence": "user_confirmed",
    "scope": "video",
    "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Birinci videoya baxdım, axı fasilələr var, onları kəsməmsən, yəni hələ düşünür 1 saniyə falan, nə bilim 0,1 saniyə falan.",
+   "kind": "fasilə",
+   "rule": "27.12 çəkilişi: düşünmə fasilələri və aradakı nəfəslər kəsildi (qalan ara ~0,15 s). Səbəb: fasilə musiqi ilə birgə ölçülmüşdü; ölçmə yalnız təmiz səsdə aparılmalıdır, zəif s/ş/ç səsləri nəfəs kimi kəsilməməlidir",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Aha, birinci video təsdiqləndi.",
+   "kind": "təsdiq",
+   "rule": "27.12 çəkilişi, 1-ci video (SON2, 1:20) təsdiqləndi",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Üçüncü videoya baxdım. Yanına in yazmısan... Azərbaycan dilində belə bir söz yoxdur. Göz hizasına, uşaqla göz hizasına enmək... yaza bilərsən. Geri qalan hər şey okeydir.",
+   "kind": "kart mətni",
+   "rule": "27.12 çəkilişi, 3-cü video: kart «Yanına in. Göz təması qur.» → «Uşaqla göz hizasına enin»; qalan hər şey təsdiqləndi",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
   }
  ],
  "recurring_errors": [
