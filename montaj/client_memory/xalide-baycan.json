@@ -1,6 +1,6 @@
 {
  "client": "Xalidə Baycan",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "sources": [
   {
    "type": "session",
@@ -148,6 +148,15 @@
    "rule": "Rəngli (dolu) kart işlədilmir. Kart/altyazı fonu ağa yaxın yarışəffaf, yazı brend rəngində (turkuaz #03C1C8, çəhrayı #FF87B2, sarı #F7CA0E). Eyni gün deyilən 'rəngli kartda ağ yazı' variantını əvəz edir.",
    "confidence": "user_confirmed",
    "scope": "client",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Uşağa stimul versin deyəndən sonra videonu kəs. Çünki Xalidə orada telefona doğru yaxınlaşır və kaydı durdurur. O hissəsinə ehtiyac yoxdur.",
+   "kind": "kəsim",
+   "rule": "27.12 çəkilişi, 1-ci video: son sözdən sonra, telefona yaxınlaşma başlamadan kəsilir (2, 3, 5-ci videolara da tətbiq olundu)",
+   "confidence": "user_confirmed",
+   "scope": "video",
    "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
   }
  ],
