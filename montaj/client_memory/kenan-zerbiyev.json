@@ -385,6 +385,15 @@
    "rule": "[VIDEO RULE] Kağız səhnələrində yazı kağızın kənarından ən azı 60 px içəridə olsun",
    "scope": "video",
    "confidence": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Əla, bütün editləri çox bəyəndim... böyük yazdığın şriftlərin şriftini bəyənmirəm. Montserrat ola bilər... kiçik şriftlərin fontunu böyüklər üçün də istifadə edə bilərsən. Öncə mənə göstər şəkil kimi, sonra bütün videoları başdan sona dəyişək",
+   "issue": "Başlıqların şrifti (Oswald) bəyənilmədi",
+   "fix": "4-cü və 5-ci videonun editi bəyənildi; A Poppins / B Montserrat / C Poppins adi hərflərlə nümunələri göndərildi, seçim gözlənilir",
+   "rule": "[CLIENT RULE] Kənan üçün Oswald (dar, hündür şrift) işlədilmir; başlıqlar Poppins və ya Montserrat (seçim gözlənilir), bütün videolara tətbiq ediləcək",
+   "scope": "client",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
