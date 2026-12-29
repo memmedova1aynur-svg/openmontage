@@ -295,6 +295,24 @@
    "rule": "[VIDEO RULE] Əsas kadr çəkilişdəki kadrajdır; yalnız döşəməni gizlətmək və əyriliyi düzəltmək üçün az kəs; zoom ara-sıra və qısa olsun",
    "scope": "video",
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Editi bəyəndim, amma sanki nəsə çatmır, Kənan mı videoda sönük danışıb… Sonda çıxan kartı lap çox bəyəndim",
+   "issue": "Musiqi başdan sona eyni səviyyədə idi, pauzalar çox sıxılmışdı, 5-10-cu saniyələr zəif idi",
+   "fix": "Musiqi sakit başlayır, '4 addım'da ritm girir, 'itki də oradadır'dan əvvəl kəsilir, son kartda güclənir; iki vacib sözdən əvvəl pauza; 5-10-cu saniyələrdə əlavə qısa zoom; səsə emal yoxdur",
+   "rule": "[VIDEO RULE] Musiqi dramaturgiyası və vacib sözdən əvvəl nəfəs (v10, istifadəçinin təsdiqini gözləyir)",
+   "scope": "video",
+   "confidence": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Bağçadan real kadra ehtiyac yoxdur, çox qəşəngdir indiki kadrlar. Son cümləni də Kənan xüsusilə bu cür etməyimizi istəmişdi. Səslə yox",
+   "issue": "Real bağça kadrı və son cümlənin səslə deyilməsi təklif olunmuşdu",
+   "fix": "Hər ikisi rədd edildi, olduğu kimi qaldı",
+   "rule": "[VIDEO RULE] Son cümlə yalnız yazılı kartdır, səslə deyilmir (Kənanın öz istəyi); indiki B-roll kadrları qalır, real bağça kadrı istənmir",
+   "scope": "video",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
