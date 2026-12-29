@@ -158,6 +158,33 @@
    "confidence": "user_confirmed",
    "scope": "video",
    "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Orada dördüncü ve sonra tekrar deyir ki dördüncü məqam. Orada yəni 2 dəfə var... kəsilməmiş hissə var.",
+   "kind": "kəsim",
+   "rule": "27.12 çəkilişi, 2-ci video: çaşıb yenidən başlanan cümlənin birinci cəhdi çıxarıldı; 5-ci videoda oxşar iki yer də kəsildi",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Girişdə keyfiyyətsiz giriş edilir. 1 saniyə falan sonra video düzəlir.",
+   "kind": "kadraj",
+   "rule": "27.12 çəkilişi, 5-ci video: giriş yaxın kadrla başlayır, ilk 3 saniyəyə yüksək bitreyt",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "İki və 5-dən başqa, yəni 1, 3 və 4 təsdiqlənib.",
+   "kind": "təsdiq",
+   "rule": "27.12 çəkilişi: 1, 3 və 4-cü videolar təsdiqləndi",
+   "confidence": "user_confirmed",
+   "scope": "video",
+   "source": "session_01QtEJT7yxgPaGwZ7iTYmLBx"
   }
  ],
  "recurring_errors": [
