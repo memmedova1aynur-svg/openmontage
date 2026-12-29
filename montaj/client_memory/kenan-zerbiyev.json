@@ -349,6 +349,15 @@
    "rule": "[CLIENT RULE] Hər video ayrı vizual ideya və ayrı son kartla qurulur; şrift, qırmızı vurğu, altyazı üslubu və kadraj ortaq qalır. Yığımdan əvvəl storyboard göndərilir",
    "scope": "client",
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Hamısı olar, ikinci videodan başla",
+   "issue": "—",
+   "fix": "2-6-cı videoların storyboardları təsdiqləndi (2 kassa qəbzi, 3 canlı zəng, 4 bir yol, 5 qeyd kağızları, 6 valideynin gözü ilə). 2-ci video v2 yığılıb göndərildi, baxış gözləyir",
+   "rule": "[VIDEO RULE] 2-6-cı videolar təsdiqlənmiş storyboard üzrə, sıra ilə yığılır",
+   "scope": "video",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
