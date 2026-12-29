@@ -1,6 +1,6 @@
 {
  "client": "Səidə Əliyeva",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "sources": [
   {
    "type": "session",
@@ -45,7 +45,9 @@
   ],
   "audio": [],
   "delivery": [],
-  "other": []
+  "other": [
+   "2026-12-29: 15 Reels söhbətdə təhvil verilib. Təsdiqlənib: 6 söhbət videosu və kameraya danışıq №1, 4, 6. Təsdiq gözləyir: №2, 3, 5, 7, 8, 9 (yeni versiya), hazır videoların Drive linki yoxdur"
+  ]
  },
  "corrections": [
   {
@@ -125,6 +127,33 @@
    "quote": "görüntünün azca kəskin və canlı olması ... daha çox sarı, narıncı, qırmızı nəzərdə tutmuram → 3 nümunədən 1-ci (Təmiz) seçildi",
    "kind": "rəng",
    "rule": "Görüntü aydın və azca kəskin (adjust.crisp=1), rəng dəyişmir, isti tonlar artmır. Rəng dəyişikliyindən əvvəl eyni kadrda şəkil nümunələri göstərilir",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Üçüncü video birincinin birebir eynisidir ... Editi birazcık fərqləndir. Mövzuya uygun olarak",
+   "kind": "üslub",
+   "rule": "Eyni gündə/eyni yerdə çəkilmiş videolar eyni şablonla montaj olunmur: hər videonun başlıq, altyazı, qrafika və plan (yaxın/uzaq) tərzi mövzusuna görə fərqlənir, rənglər ortaq qalır (firuzəyi, ağ, tünd)",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "arkada adam keçir ... səidəni yaxınlaşdıra bilərsən ki, adam oturduqdan sonra uzaqlaşdırarsan",
+   "kind": "kadr",
+   "rule": "Fonda adam keçirsə: əvvəl başqa dubl axtarılır; yoxdursa həmin hissə yaxın planda saxlanır, adam kadrdan çıxandan sonra yumşaq uzaqlaşır",
+   "confidence": "user_confirmed",
+   "scope": "client",
+   "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Video dinamik olsun, ama sade edit et ... alt yazıları sade et",
+   "kind": "üslub",
+   "rule": "Söhbət videoları: sadə altyazı, artıq effekt yox; güclü giriş, uzun sual yığcamlaşdırılır, təkrar və zəif cümlə kəsilir",
    "confidence": "user_confirmed",
    "scope": "client",
    "source": "session_01QtEJT7Z5x5AzRZH6nYhqvo"
