@@ -154,5 +154,57 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v013",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "visual",
+  "cause": "3D səhnələr və kartlar həddən artıq idi",
+  "fix": "Marker və lövhə tərzi",
+  "rule": "Təsdiqlənmiş tərz: fonda krem/sarı marker çizgiləri, başın arxasında başlıq, sviterdə kartsız tünd altyazı; 3D və kart yoxdur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v014",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "sync",
+  "cause": "Səs effekti danışığı baskılayırdı",
+  "fix": "Marker səsi 13 dB, musiqi 4 dB azaldıldı",
+  "rule": "Marker səsi nitqdən təxminən 30 dB, musiqi 25 dB aşağı olsun",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v015",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "cut",
+  "cause": "Sözlərin əvvəli/sonu kəsilmişdi, fasilələr qalmışdı",
+  "fix": "Kəsim nöqtələri xam səsə görə düzəldildi",
+  "rule": "Hər kəsimdə sözün əvvəli və pıçıltılı son hecası xam səslə yoxlanılsın; duraksama qalmasın; kəsimdə morf yox, yüngül zoom",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v016",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "logic",
+  "cause": "Video birdən bitirdi",
+  "fix": "Son cümlədən sonra sakit kadr və yekun yazı",
+  "rule": "Video son sözdə qəfil kəsilməsin, qısa sonluq olsun",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
