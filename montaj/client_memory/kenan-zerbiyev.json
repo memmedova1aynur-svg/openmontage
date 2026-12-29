@@ -286,6 +286,15 @@
    "rule": "[VIDEO RULE] Animasiya sadə olsun: bir qısa başlıq + bir şəkil; altyazının dediyini ekranda təkrar yazma; ağ/boz + bir vurğu rəngi",
    "scope": "video",
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Kənanı çəkdiyim kadrda saxla… ana kadr kimi yaxınlaşdırılmış versiyanı götürmə… zoomlar edə bilərsən ara-ara… yer görünür, Kənanın qoluna qədər olsun… əyrilik varsa düzəlt",
+   "issue": "Kənan çox yaxın kadrda idi (təmiz kəsim 14% kəsilmişdi, üstəlik daimi zoom)",
+   "fix": "Orijinaldan yenidən kəsildi: kadrın 89%-i saxlanır, 0.5 dərəcə düzləndirmə, döşəmə görünmür, sağ kənar qolda; daimi zoom yoxdur, yalnız 5-6 qısa vurğu zoomu; qrafika başın üstündəki boş yerdə",
+   "rule": "[VIDEO RULE] Əsas kadr çəkilişdəki kadrajdır; yalnız döşəməni gizlətmək və əyriliyi düzəltmək üçün az kəs; zoom ara-sıra və qısa olsun",
+   "scope": "video",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
