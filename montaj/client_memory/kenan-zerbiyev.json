@@ -313,6 +313,15 @@
    "rule": "[VIDEO RULE] Son cümlə yalnız yazılı kartdır, səslə deyilmir (Kənanın öz istəyi); indiki B-roll kadrları qalır, real bağça kadrı istənmir",
    "scope": "video",
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "İndi daha yaxşıdır, amma fasilələri kəs. 0,1 saniyə belə fasilə olsa ona ehtiyac yoxdur",
+   "issue": "v10-da vacib sözlərdən əvvəl pauza əlavə olunmuşdu və sözlər arasında 0.2-0.5 s boşluqlar qalmışdı",
+   "fix": "Bütün nitq boşluqları kəsildi (41.2 s -> 34.6 s), səs sürətləndirilmədi; animasiyaların vaxtı ayrıca hamarlandı",
+   "rule": "[VIDEO RULE] Nitqdə fasilə saxlama (0.1 s belə); 'vacib sözdən əvvəl nəfəs' qeydi ləğv olunur; musiqi dramaturgiyası qalır",
+   "scope": "video",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
