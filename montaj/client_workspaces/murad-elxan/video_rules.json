@@ -232,5 +232,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v019",
+  "category": "VIDEO RULE",
+  "date": "2026-12-29",
+  "source_file_id": "murad-cekilis-2026-12-25",
+  "type": "logic",
+  "cause": "8-ci video təsdiqləndi; istifadəçi iş ardıcıllığını dəqiqləşdirdi",
+  "fix": "Video göndəriləndən dərhal sonra növbəti storyboard hazırlanır",
+  "rule": "Hazır video göndərildikdən sonra təsdiq gözlənilmədən növbəti videonun storyboardu hazırlansın; montaj isə storyboard bəyəniləndən sonra başlasın",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
