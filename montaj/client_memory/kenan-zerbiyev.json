@@ -268,6 +268,24 @@
    "rule": "[VIDEO RULE] Qırmızı az işlənsin: altyazıda heç, qrafikdə yalnız bir əsas vurğu; qalanı ağ/boz",
    "scope": "video",
    "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "Videodan logonu çıxart, xüsusən də qapaq şəklindən",
+   "issue": "KZ loqosu istənilmir",
+   "fix": "Loqo və ad bloku qapaqdan, nəticə səhnəsindən və son ekrandan çıxarıldı",
+   "rule": "[VIDEO RULE] Videoda və qapaqda loqo olmasın",
+   "scope": "video",
+   "confidence": "confirmed"
+  },
+  {
+   "date": "2026-12-29",
+   "quote": "animation kadrda çox yazılar var, sadələşdir… Rənglər də çoxdur, yazılar da çoxdur",
+   "issue": "Animasiyalarda yazı və rəng çox idi",
+   "fix": "Hər səhnədə bir qısa başlıq və bir şəkil; altyazını təkrarlayan yazılar çıxarıldı; fon düz tünd, rənglər ağ/boz, bir qırmızı vurğu; kadrlar ağ-qara",
+   "rule": "[VIDEO RULE] Animasiya sadə olsun: bir qısa başlıq + bir şəkil; altyazının dediyini ekranda təkrar yazma; ağ/boz + bir vurğu rəngi",
+   "scope": "video",
+   "confidence": "confirmed"
   }
  ],
  "recurring_errors": [],
