@@ -7,7 +7,16 @@ description: Peşəkar Instagram grid və Reels cover istehsalı — Blender il�
 
 Bir `config.json` → `grid.jpg` (3 sütun, 3:4) + hər post üçün ayrıca 1080x1920 cover + avtomatik yoxlama. Hamısı pulsuzdur.
 
-## Dizayner rejimi (əsas yol)
+## Art direktor rejimi (düz rəng blokları, serif vurğu: yalnız müştəri bu üslubu istəsə)
+Şablon yox, hər cover ayrıca plakat kimi qurulur: `scripts/art.py` kitabxanası ilə `covers.py` yaz (istifadə qaydası faylın başındadır).
+- **Bir cover, bir ideya:** mövzunu göstərən obyekt və ya arayüz: səbir → 1% batareya, onlayn dərs → zəng pəncərəsi, səviyyə → pilləkən, ailə → telefon bildirişləri, nəticə → nəhəng rəqəm.
+- **İyerarxiya:** bir nəhəng söz (200–380 px, rəqəm 800+), qalanı kiçik (110–150). Qalın sans + serif kursiv vurğu.
+- **Fon:** düz marka rəngi və 1–2 həndəsi blok. Bulanıq foto, insan ətrafında işıq halqası, hər sözdə dairə qoyma.
+- **Ritm:** yan-yana və alt-alta eyni rəng gəlməsin; insanlı, əşyalı, sırf yazılı coverlər növbələşsin; çərçivə, tağ, böyük plan kimi kompozisiyalar təkrarlanmasın.
+- **Yoxlama gözlə aparılır:** üz və başlıq örtülmür, söz kənara çıxmır, «ə, ı, ğ, ş» eyni şriftdədir, 9:16-nın aşağı hissəsində ayaq görünmür.
+`designer.py` rəng düzülüşünü ölçmək və tez variantlar üçün qalır.
+
+## Dizayner rejimi (avtomatik variantlar)
 Qrafik dizayner kimi işlə: konsept → variantlar → ölçü → seçim → öz gözünlə tənqid → düzəliş.
 1. **Nümunəni oxu.** İstifadəçinin bəyəndiyi şəkil varsa, ona yaxından bax: insan ölçüsü, şrift, rəng dünyası, başlığın yeri, köməkçi elementlər. `designer.py measure grid.jpg --reference nümunə.png` rəng payını, ritmi, balansı ölçür.
 2. **Hər post üçün konsept.** Mövzunu bir baxışda deyən bir fikir tap: emosiya (başını tutur), əşya (qum saatı), dialoq (buludlar). Mənasız bəzək qoyma.
@@ -21,9 +30,9 @@ Brief: `style:"people"` (insan üzlü səhifə), `target:[göy,şərab,açıq,di
 
 ### `collage` — reklam üslubu
 Böyük insan, bir rəngli bulanıq fon, qalın başlıq, əllə çəkilmiş dairə, uçan kartlar.
-`world`, `world_colors`, `photo`, `place:[üzün x, y, miqyas]` (≈1.6), `back` (səhnə adı və ya foto; fonda insan silueti olmasın → `sinif`), `title` (`\n` ilə), `ring` (dairəyə alınan söz), `accent_lines`, `front:true`+`top` (yazı aşağıda, insanın önündə), `sticker:{text,x,y,rot,size}`, `cards:[…]`:
+`world`, `world_colors`, `photo`, `place:[üzün x, y, miqyas]` (≈1.6), `back` (səhnə adı və ya foto; fonda insan silueti olmasın; hər coverdə mövzuya uyğun başqa fon: `sinif`, `perde`, `onlayn`, `kreslo`, `otaq`), `blur` (7–13), `back_opacity`, `fade:[y0,y1]` (aşağını tam örtür: ayaq/çəkmə görünməsin; 9:16-da 3:4-dən aşağı hissəyə də bax), `title` (`\n` ilə), `ring` (dairəyə alınan söz; `mark:"line"` ilə alt xətt; dairə 12 coverin 3–4-ündə), `sizes:[…]` (hər sətrin ölçüsü: əsas söz 200–270, qalanı ~120), `gaps:[…]` (sətir arası əlavə boşluq, dairə qonşu sözə dəyməsin), `glow`, `raw` (öz HTML elementin: batareya, zəng düymələri, bildirişlər), `accent_lines`, `front:true`+`top` (yazı aşağıda, insanın önündə), `sticker:{text,x,y,rot,size}`, `cards:[…]`:
 danışıq buludu `{text,x,y,rot,tail:"l|r",icon:"x|ok",size}` · fonsuz 3D əşya `{prop:"qum|saat|ordek|alma|kub|lovhe|dalagir",x,y,w,rot}` · ox `{arrow:1,x,y,w}` · foto `{photo,x,y,w,h}`.
-Qayda: 12 postda 2–3 əşyalı (insansız), 1–2 `front` cover olsun. Buludlar üzü örtməsin. Uydurma nəticə, rəqəm, tanınmış loqo və təsdiq nişanı qoyma.
+Qayda: 12 postda 2–3 əşyalı (insansız), 3–4 `front` (başlıq aşağıda) cover olsun, 1–2 başlıq sola düzülsün (`align:"left"`), üz iri olsun (miqyas 1.7–1.95). Saç və ya əşya başlığın hərfini örtməsin: yoxlama bunu tutmur, gözlə bax. Buludlar üzü örtməsin. Uydurma nəticə, rəqəm, tanınmış loqo və təsdiq nişanı qoyma.
 
 ## Birbaşa config ilə iş qaydası
 1. `bash scripts/setup.sh` — konteynerdə bir dəfə (təkrarı təhlükəsizdir).
