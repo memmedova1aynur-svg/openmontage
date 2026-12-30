@@ -635,5 +635,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v050",
+  "category": "VIDEO RULE",
+  "date": "2026-12-30",
+  "source_file_id": "murad-video-11",
+  "type": "color",
+  "cause": "9 və 10-un tonu A ilə dəyişdi, 11-də kamera solğun qalmışdı",
+  "fix": "11 də A tonuna keçir, kamera telefona uyğunlaşdırılır",
+  "rule": "9, 10 və 11 eyni A tonunda olur; yığım istifadəçinin icazəsindən sonra",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
