@@ -1,0 +1,9 @@
+{
+  "colors": {"navy": "#0E1F33", "wine": "#5B1C2C", "cream": "#F6F0E8", "gold": "#DDBE9F"},
+  "photos": {},
+  "posts": [
+    {"type": "scene", "scene": "perde", "title": "Başlıq iki\nsətirdə olsun", "sub": "Qısa izah", "fade": [420, 900]},
+    {"type": "scene", "scene": "qum", "tone": "dark", "title": "Səbrin nə vaxt\ntükənir?"},
+    {"type": "number", "title": "12 il", "sub": "təcrübə", "foot": "Yalnız təsdiqlənmiş rəqəm yaz"}
+  ]
+}
