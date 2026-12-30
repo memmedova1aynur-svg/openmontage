@@ -622,5 +622,18 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v049",
+  "category": "VIDEO RULE",
+  "date": "2026-12-30",
+  "source_file_id": "murad-video-09-10",
+  "type": "color",
+  "cause": "Taxta fonlu 9 və 10-da rəng solğun, 10-da kamera telefona uyğun deyildi",
+  "fix": "11-ci videonun rəngi, üstündə çox az soyuq A dərəcəsi",
+  "rule": "9 və 10: A rəngi seçilib, yığım istifadəçinin icazəsini gözləyir; 13-ə toxunulmur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
