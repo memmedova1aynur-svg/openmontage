@@ -83,6 +83,12 @@ WhisperModel(os.environ.get("MONTAJ_WHISPER_MODEL", "large-v3-turbo"), device="c
 '
 fi
 
+step "Üz/saç modelləri (sürətli montaj və analiz)" python3 -c '
+from montaj.agency import ekspert
+for n in ekspert.URLS:
+    ekspert._model(n)
+'
+
 if command -v npm >/dev/null 2>&1 && [ -f remotion-composer/package-lock.json ]; then
   step "remotion-composer npm paketləri (montaj üçün məcburi deyil)" bash -c "cd remotion-composer && npm ci --no-audit --no-fund --loglevel=error"
 fi

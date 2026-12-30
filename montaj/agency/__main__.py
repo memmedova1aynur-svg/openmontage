@@ -10,6 +10,60 @@ from pathlib import Path
 from montaj.agency import dna, reports, tasks
 
 
+def _ekspert(a: argparse.Namespace) -> int:
+    from montaj.agency import ekspert as e
+
+    if a.sub == "oyret":
+        if not a.client:
+            print("--client lazımdır", file=sys.stderr)
+            return 2
+        good, bad = [e.measure(v) for v in a.video], [e.measure(v) for v in a.pis]
+        prof, r = e.learn(good), e.validate(good, bad)
+        p = e.profile_path(a.client)
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(prof, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        print(f"profil: {p} | bəyənilən {len(good)}, yalan həyəcan {len(r['yalan_heyecan'])} | qaytarılmış {len(bad)}, tutulan {len(r['tutulan'])}")
+        return 0
+    prof, rc = e.load_profile(a.client), 0
+    if a.client and not prof:
+        print("müştərinin profili yoxdur — yalnız ümumi yoxlamalar (öyrətmək: ekspert oyret)")
+    for v in a.video:
+        m = e.measure(v)
+        if a.sub == "xam":
+            print(f"{m['fayl']}\n" + "\n".join("  • " + x for x in e.raw_advice(m, prof)))
+            continue
+        res = e.judge(m, prof, a.max_s)
+        stop = [x for x in res if x["blok"]]
+        rc |= bool(stop)
+        print(f"{m['fayl']}: {'KEÇMƏDİ' if stop else 'KEÇDİ'}")
+        for x in res:
+            print(f"  {'✗' if x['blok'] else '!'} {x['t']:.1f} s — {x['ad']} → {x['duzelis']}")
+        print("  gözlə/qulaqla bax: " + "; ".join(e.LOOK))
+        if a.sekil:
+            d = m["probe"]["dur"]
+            e.sheet(v, [x["t"] for x in res] + [d * (i + 0.5) / 10 for i in range(10)], a.sekil)
+            print(f"  şəkil: {a.sekil}")
+    return rc
+
+
+def _tez(a: argparse.Namespace) -> int:
+    from montaj.agency import suretli, tez
+
+    f = Path(a.fayl)
+    if a.sub == "hazirla":
+        out = Path(a.out or f.with_suffix("").name + "_is")
+        p = tez.prepare(f, out, a.srift, a.client, a.start, a.end, a.sozler)
+        print(json.dumps({"plan": str(out / "plan.json"), "uzunluq_s": p["son"], "hisse": len(p["hisseler"]), "subheli_sozler": p["_subheli"], "atilan_tekrar": p["_atilan_tekrar"], "meslehet": p["_meslehet"]}, ensure_ascii=False, indent=1))
+    elif a.sub == "ses":
+        print(tez.sound(json.loads(f.read_text(encoding="utf-8"))))
+    elif a.sub == "yig":
+        print(json.dumps(suretli.render(f, Path(a.out)), ensure_ascii=False))
+    else:
+        print("\n".join(suretli.still(f, [int(float(x) * suretli.F) for x in a.t.split(",")], a.out or "kadr")))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="python -m montaj.agency")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -92,7 +146,28 @@ def main(argv: list[str] | None = None) -> int:
     gf.add_argument("--md5", default="")
     gf.add_argument("--status", default="WAITING APPROVAL")
     gf.add_argument("--qc", help="JSON: {passed:bool, unverified:[…]}")
+    ek = sub.add_parser("ekspert", help="Video analizi: yoxla (hazır), xam (montajdan əvvəl), oyret (bəyənilənlərdən profil)")
+    ek.add_argument("sub", choices=["yoxla", "xam", "oyret"])
+    ek.add_argument("video", nargs="+", help="yoxla/xam: video; oyret: bəyənilən videolar")
+    ek.add_argument("--client")
+    ek.add_argument("--pis", nargs="*", default=[], help="oyret: qaytarılmış versiyalar (profilin sınağı)")
+    ek.add_argument("--sekil", help="yoxla: gözlə baxmaq üçün kadr cədvəli (jpg)")
+    ek.add_argument("--max-s", type=float, default=90)
+    tz = sub.add_parser("tez", help="Sürətli montaj: hazirla (xam → plan), ses, yig, kadr")
+    tz.add_argument("sub", choices=["hazirla", "ses", "yig", "kadr"])
+    tz.add_argument("fayl", help="hazirla: xam video; digərləri: plan.json")
+    tz.add_argument("--out", help="hazirla: iş qovluğu; yig: mp4; kadr: şəkil prefiksi")
+    tz.add_argument("--client")
+    tz.add_argument("--start", type=float, default=0)
+    tz.add_argument("--end", type=float)
+    tz.add_argument("--sozler", help="hazirla: müştərinin terminləri (tanınma üçün)")
+    tz.add_argument("--t", help="kadr: saniyələr, vergüllə")
+    tz.add_argument("--srift", default=str(Path(__file__).resolve().parents[1] / "assets/fonts/Onest.ttf"))
     a = ap.parse_args(argv)
+    if a.cmd == "ekspert":
+        return _ekspert(a)
+    if a.cmd == "tez":
+        return _tez(a)
     if a.cmd == "automation" and a.sub == "dispatch-plan":
         from montaj.agency import dispatch
 

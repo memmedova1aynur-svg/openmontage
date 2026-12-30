@@ -1,0 +1,81 @@
+{
+ "versiya": 1,
+ "video_sayi": 9,
+ "hedler": {
+  "uz_boy": {
+   "min": 227.94,
+   "max": 388.62,
+   "orta": 283.07
+  },
+  "uz_maks": {
+   "min": 254.11,
+   "max": 527.57,
+   "orta": 393.61
+  },
+  "bas_boslugu": {
+   "min": 325.7,
+   "max": 893.3,
+   "orta": 709.0
+  },
+  "merkez": {
+   "min": 13.37,
+   "max": 109.3,
+   "orta": 57.58
+  },
+  "deri_L": {
+   "min": 47.75,
+   "max": 60.56,
+   "orta": 55.53
+  },
+  "deri_a": {
+   "min": 9.84,
+   "max": 15.99,
+   "orta": 13.86
+  },
+  "deri_b": {
+   "min": 14.47,
+   "max": 19.31,
+   "orta": 16.54
+  },
+  "geyim_b": {
+   "min": 1.47,
+   "max": 4.41,
+   "orta": 3.13
+  },
+  "sac_parilti": {
+   "min": 7.01,
+   "max": 15.74,
+   "orta": 10.94
+  },
+  "sac_L": {
+   "min": 9.27,
+   "max": 23.16,
+   "orta": 18.51
+  },
+  "yanmis_ag": {
+   "min": -1.0,
+   "max": 1.79,
+   "orta": 0.0
+  },
+  "keskinlik": {
+   "min": 4.44,
+   "max": 7.43,
+   "orta": 5.31
+  },
+  "nitq_fon": {
+   "min": 13.34,
+   "max": 24.86,
+   "orta": 16.6
+  },
+  "hadise_10s": {
+   "min": 6.62,
+   "max": 14.88,
+   "orta": 11.36
+  },
+  "en_uzun_bos": {
+   "min": 0.4,
+   "max": 5.13,
+   "orta": 3.33
+  }
+ }
+}
