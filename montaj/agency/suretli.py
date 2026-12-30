@@ -580,10 +580,15 @@ def _ordered(p: dict[str, Any], idx: list[int], real: list[int]):
         i = j
 
 
+def tail(i: int, n: int) -> int:
+    """Özül bitəndən sonra (son kart) sonuncu kadrdan başlayıb geri-irəli: sıçrayış yoxdur."""
+    return i if i < n else max(0, n - 41 + abs((i - n) % 80 - 40))
+
+
 def _base_frames(p: dict[str, Any], idx: list[int]):
     """Özül kadrları + maska; özüldən uzun hissədə (son kart) sonuncu kadrlar geri-irəli gedir (donmuş kadr yoxdur)."""
     n, d = _sizes(p)[0], Path(p["is"])
-    real = [i if i < n else n - 1 - abs((i - n) % 80 - 40) for i in idx]
+    real = [tail(i, n) for i in idx]
     q0 = order(p)
     if q0 is not None:
         real = [q0[r] for r in real]

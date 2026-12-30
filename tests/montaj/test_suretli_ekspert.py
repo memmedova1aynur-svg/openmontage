@@ -178,3 +178,8 @@ def test_long_videos_get_a_lower_rate_so_the_file_stays_sendable(tmp_path):
     p.update(ozul_kadr=2700, sira=None, son=90.0)
     r = suretli._rate(p)
     assert r < 14000 and (r + 260) * 1000 / 8 * 90 < 100e6
+
+
+def test_end_card_background_continues_from_the_last_frame_without_a_jump():
+    r = [suretli.tail(i, 100) for i in range(90, 300)]
+    assert r[9:12] == [99, 99, 98] and all(abs(a - b) <= 1 for a, b in zip(r, r[1:])) and max(r) == 99
