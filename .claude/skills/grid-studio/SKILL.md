@@ -1,13 +1,31 @@
 ---
 name: grid-studio
-description: Peşəkar Instagram grid və Reels cover istehsalı — Blender ilə 3D əşya səhnələri (Poly Haven, CC0), müştərinin öz fotosu, avtomatik başlıq ölçüsü və keyfiyyət yoxlaması; bir config-dən grid önizləməsi + 1080x1920 coverlər. "grid hazırla", "səhifənin görünüşü", "cover hazırla", "səhifə dizaynı", "feed", "daha peşəkar grid" deyiləndə işlət.
+description: Peşəkar Instagram grid və Reels cover istehsalı — Blender ilə 3D əşya səhnələri (Poly Haven, CC0), müştərinin öz fotosu, avtomatik başlıq ölçüsü və keyfiyyət yoxlaması; bir config-dən grid önizləməsi + 1080x1920 coverlər. "grid hazırla", "səhifənin görünüşü", "cover hazırla", "səhifə dizaynı", "feed", "daha peşəkar grid", "dizayner kimi", "reklam üslubunda cover" deyiləndə işlət.
 ---
 
 # Grid Studio
 
 Bir `config.json` → `grid.jpg` (3 sütun, 3:4) + hər post üçün ayrıca 1080x1920 cover + avtomatik yoxlama. Hamısı pulsuzdur.
 
-## İş qaydası
+## Dizayner rejimi (əsas yol)
+Qrafik dizayner kimi işlə: konsept → variantlar → ölçü → seçim → öz gözünlə tənqid → düzəliş.
+1. **Nümunəni oxu.** İstifadəçinin bəyəndiyi şəkil varsa, ona yaxından bax: insan ölçüsü, şrift, rəng dünyası, başlığın yeri, köməkçi elementlər. `designer.py measure grid.jpg --reference nümunə.png` rəng payını, ritmi, balansı ölçür.
+2. **Hər post üçün konsept.** Mövzunu bir baxışda deyən bir fikir tap: emosiya (başını tutur), əşya (qum saatı), dialoq (buludlar). Mənasız bəzək qoyma.
+3. **Emosiyalı kadr seç.** Çəkiliş videosundan kontakt vərəqi çıxar (ffmpeg `fps`+`tile`), mövzuya uyğun mimika və əl hərəkəti tap, ətrafında ən kəskin kadrı götür. Gözü yumulu, ağzı əyilmiş kadr olmaz.
+4. **Kəs:** `python3 scripts/cutout.py kadr.png --out DIR` (lokal, ~10 san/foto, 8+ GB yaddaş: eyni vaxtda render işlətmə).
+5. **brief.json yaz** və işlət: `python3 scripts/designer.py brief.json --out DIR`. Hər postu bir neçə rəngdə/kompozisiyada qurur, oxunaqlıq, telefon ölçüsü, boşluq, tarazlıq ölçür, sonra on minlərlə düzülüşdən ən yaxşısını seçir → `top1.jpg`, `final.json`, `hesabat.json`.
+6. **Art direktor baxışı (məcburi).** top1.jpg-yə bax və tənqid et: əşya buludun altında qalıb? kadr kəsikdir? başlıqlar hamısında eyni yerdədir? üz tutqundur? Bal estetikanı ölçmür; brief-i düzəldib təkrar et (adətən 2–3 dövrə).
+7. **Final:** `python3 scripts/grid.py DIR/final.json --out DIR/son --final`.
+
+Brief: `style:"people"` (insan üzlü səhifə), `target:[göy,şərab,açıq,digər]` və ya `reference`, `photos`, `posts`. Postda `first:true` birinci xanaya bağlayır, `worlds:["wine","navy","cream"]` rəng seçimini dizaynerə verir, `options:[…]` alternativlərdir. Paylaşım sırası sabitdirsə `--fixed-order`.
+
+### `collage` — reklam üslubu
+Böyük insan, bir rəngli bulanıq fon, qalın başlıq, əllə çəkilmiş dairə, uçan kartlar.
+`world`, `world_colors`, `photo`, `place:[üzün x, y, miqyas]` (≈1.6), `back` (səhnə adı və ya foto; fonda insan silueti olmasın → `sinif`), `title` (`\n` ilə), `ring` (dairəyə alınan söz), `accent_lines`, `front:true`+`top` (yazı aşağıda, insanın önündə), `sticker:{text,x,y,rot,size}`, `cards:[…]`:
+danışıq buludu `{text,x,y,rot,tail:"l|r",icon:"x|ok",size}` · fonsuz 3D əşya `{prop:"qum|saat|ordek|alma|kub|lovhe|dalagir",x,y,w,rot}` · ox `{arrow:1,x,y,w}` · foto `{photo,x,y,w,h}`.
+Qayda: 12 postda 2–3 əşyalı (insansız), 1–2 `front` cover olsun. Buludlar üzü örtməsin. Uydurma nəticə, rəqəm, tanınmış loqo və təsdiq nişanı qoyma.
+
+## Birbaşa config ilə iş qaydası
 1. `bash scripts/setup.sh` — konteynerdə bir dəfə (təkrarı təhlükəsizdir).
 2. Müştərinin rəng və qaydalarını oxu (`instagram-clients/<müştəri>/`, `python -m montaj.agency dna brief`). Başqa müştərinin rəngini, fotosunu, səhnə kombinasiyasını köçürmə.
 3. Config-i `instagram-clients/<müştəri>/grid.json`-da yaz (git-ə düşmür). Nümunə: `example.json`.

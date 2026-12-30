@@ -11,6 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import assets
 ap = argparse.ArgumentParser(); ap.add_argument("scene"); ap.add_argument("--out", required=True)
 ap.add_argument("--quick", action="store_true"); ap.add_argument("--final", action="store_true"); ap.add_argument("--palette")
+ap.add_argument("--tone", choices=["light", "navy", "wine"]); ap.add_argument("--view", default="wide", choices=["wide", "close", "up"]); ap.add_argument("--name"); ap.add_argument("--prop", action="store_true", help="fonsuz tək əşya (PNG)")
 A = ap.parse_args()
 PAL = dict(navy="#0E1E3A", wine="#54101F", wine_wall="#44121F", navy_wall="#12233F", cream="#E9DCCB", wall="#EFE6DA", desk="#EADFD0")
 if A.palette: PAL.update(json.load(open(A.palette)))
@@ -209,15 +210,27 @@ def gobo(s,dist=9,tgt=(0,0,1),pw=2.2,ph=3.2,gap=.22,nx=2,nz=2,leaves=True):
         for i in range(12):leaf(e,(random.uniform(-X/2,X/2*.1),random.uniform(-Y/2,Y/2),1.5+random.random()*2),random.uniform(-1,1.5),0,random.uniform(.8,1.5),random.uniform(.2,.34),BLACK)
     for o in S.objects:
         if o.parent==e:o.visible_camera=False;o.visible_diffuse=False;o.visible_glossy=False
+FOC=dict(perde=(.6,.64),dalagir=(.56,.64),qum=(.55,.66),saat=(.54,.665),vereq=(.55,.65),onlayn=(.55,.63),kub=(.5,.72),lovhe=(.5,.63))
 def cam(loc,tgt,lens=60,f=None,focus=None):
     c=bpy.data.cameras.new('c');o=bpy.data.objects.new('c',c);S.collection.objects.link(o);o.location=loc;o.rotation_euler=(Vector(tgt)-Vector(loc)).to_track_quat('-Z','Y').to_euler();c.lens=lens*.75;c.sensor_width=36;c.sensor_fit='VERTICAL';c.sensor_height=36;S.camera=o
-    if f:c.dof.use_dof=True;c.dof.focus_distance=(Vector(focus or tgt)-Vector(loc)).length;c.dof.aperture_fstop=f*2.3
+    # kadrın yaxınlığı: obyektin mərkəzi (FOC) lazım olan yerə gəlir
+    if A.view!='wide':
+        fx,fy=FOC.get(A.scene,(.5,.67));z,ty=(1.55,.70) if A.view=='close' else (1.2,.36)
+        c.lens*=z;c.shift_y=ty-.5-z*(fy-.5);c.shift_x=(z*(fx-.5)-(.56 if A.view=='close' else .5)+.5)*1080/1920
+    if f and not A.prop:c.dof.use_dof=True;c.dof.focus_distance=(Vector(focus or tgt)-Vector(loc)).length;c.dof.aperture_fstop=f*2.3
 def room(wall=WALL,desk=DESK,wy=3.2):
+    if A.prop:return
+    if A.tone=='light':wall,desk=WALL,DESK
+    elif A.tone=='navy':wall,desk=mat('tnw',PAL['navy_wall'],.9,.1,12),mat('tnd','#0F1D35',.4,.04,20)
+    elif A.tone=='wine':wall,desk=mat('tww',PAL['wine_wall'],.9,.1,14),mat('twd','#390F1B',.4,.04,30)
     box(0,wy+.1,40,160,.2,100,wall);box(0,wy-60,-.1,160,120.4,.2,desk)
 exec(compile(open(os.path.join(HERE,'scenes.py')).read(),'scenes.py','exec'))
 if A.scene not in SC: sys.exit("səhnələr: "+" ".join(SC))
 SC[A.scene]()
 os.makedirs(A.out, exist_ok=True)
 S.render.image_settings.file_format = "JPEG"; S.render.image_settings.quality = 96
-S.render.filepath = os.path.join(os.path.abspath(A.out), A.scene + ".jpg")
+if A.prop:
+    S.render.film_transparent = True; S.render.image_settings.file_format = "PNG"; S.render.image_settings.color_mode = "RGBA"
+    for l in [o for o in S.objects if o.type == "LIGHT"]: l.data.energy *= 1.15
+S.render.filepath = os.path.join(os.path.abspath(A.out), (A.name or A.scene) + (".png" if A.prop else ".jpg"))
 bpy.ops.render.render(write_still=True)

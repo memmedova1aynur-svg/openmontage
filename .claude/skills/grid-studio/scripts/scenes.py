@@ -30,6 +30,7 @@ def dalagir():
     cam((0,-37,12),(0,0,9.6),54,.12,(0,-1,7))
 def lovhe():
     room(wy=9);e=asset('standing_chalkboard_01',.8,1.5,0,.22);CH=mat('ch','#F3EEE4',.95)
+    b=empty(.8,1.5,0,.22);t=empty(-.1,-2.65,9.6);t.parent=b;t.rotation_euler=(-.2,0,0);text('Lesson 1',3.3,(0,0,0),(math.pi/2,0,0),'hand',par=t,m=CH,al='CENTER')
     asset('potted_plant_01',-5.6,4.5,0,.4,.9)
     s=sun((56,0,-52));gobo(s,22,(.5,8,9),6,8,.6);area((-15,-16,18),(0,0,5),10,2200)
     cam((0,-42,11),(0,0,11.6),54,.12,(0,0,7))
@@ -210,4 +211,8 @@ def sohbet():
     bub(-.55,-.2,0,1.9,1.15,NAVY,-1,.16,PAPER);bub(.95,.7,.0,1.7,1.9,WINE,1,-.2,mat('gd','#E5C7A4',.5))
     s=sun((56,0,-52));gobo(s,tgt=(.2,2.8,2.8));area((-6,-5,7),(0,0,1),5,260)
     cam((.1,-10.5,2.9),(.1,0,2.4),60,.05,(0,-.2,.9))
-SC=dict(dalagir=dalagir,lovhe=lovhe,kreslo=kreslo,meqafon=meqafon,perde=perde,vereq=vereq,qum=qum,kub=kub,teyyare=teyyare,saat=saat,sohbet=sohbet,kitab=kitab,defter=defter,sinif=sinif,imtahan=imtahan,onlayn=onlayn,usaq=usaq,kitab2=kitab2,otaq=otaq,masa=masa,sertifikat=sertifikat)
+def ordek():
+    room();asset('rubber_duck_toy',0,0,0,.45,1);sun((50,0,-40),4);area((-8,-8,8),(0,0,1.5),5,500);area((6,-8,3),(0,0,1.5),4,200);cam((0,-14,4),(0,0,1.5),80)
+def alma():
+    room();asset('food_apple_01',0,0,0,.4,3);sun((50,0,-40),4);area((-8,-8,8),(0,0,1.5),5,500);area((6,-8,3),(0,0,1.5),4,200);cam((0,-14,4),(0,0,1.5),80)
+SC=dict(ordek=ordek,alma=alma,dalagir=dalagir,lovhe=lovhe,kreslo=kreslo,meqafon=meqafon,perde=perde,vereq=vereq,qum=qum,kub=kub,teyyare=teyyare,saat=saat,sohbet=sohbet,kitab=kitab,defter=defter,sinif=sinif,imtahan=imtahan,onlayn=onlayn,usaq=usaq,kitab2=kitab2,otaq=otaq,masa=masa,sertifikat=sertifikat)
