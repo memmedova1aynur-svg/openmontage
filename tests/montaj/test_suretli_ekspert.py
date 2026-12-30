@@ -122,3 +122,59 @@ def test_render_is_frame_exact_and_small_fix_rerenders_one_chunk(tmp_path, monke
     f.write_text(json.dumps(p))
     assert suretli.render(f, out)["yenilenen_hisse"] == "1/3"
     assert src.read_bytes() == before
+
+
+def _prebuilt(tmp_path):
+    p = _plan(tmp_path, "x.mp4")
+    p.update(ozul_kadr=100, sira=[[2.0, 3.0], [0.0, 2.0]], son=3.0, kart_s=0, kart=[], kecid=[])
+    return p
+
+
+def test_hook_order_moves_a_sentence_to_the_front(tmp_path):
+    p = _prebuilt(tmp_path)
+    assert suretli.order({}) is None and suretli.base_count(p) == 100
+    q = suretli.order(p)
+    assert len(q) == 90 and q[0] == 60 and q[30] == 0 and q[-1] == 59
+    assert max(suretli.order({**p, "sira": [[3.0, 9.0]]})) == 99   # özüldən kənara çıxmır
+
+
+def test_reordering_changes_only_the_reordered_chunks(tmp_path):
+    p = {**_prebuilt(tmp_path), "sira": [[0.0, 3.0]]}
+    q = {**p, "sira": [[0.0, 2.0], [2.2, 3.2]]}
+    ch = suretli._chunks(90)
+    assert [u for u, a, b in ch if suretli.chunk_key(p, a, b, "k") != suretli.chunk_key(q, a, b, "k")] == [1]
+
+
+def test_prebuilt_base_refuses_missing_chunks(tmp_path):
+    p = _prebuilt(tmp_path)
+    d = suretli.Path(p["is"])
+    d.mkdir()
+    for u in range(2):
+        for k in "bm":
+            (d / f"{k}{u:03d}.mkv").touch()
+    f = tmp_path / "p.json"
+    f.write_text(json.dumps(p))
+    with pytest.raises(RuntimeError, match="çatmır"):
+        suretli.build_base(f)
+    for k in "bm":
+        (d / f"{k}002.mkv").touch()
+    assert suretli.build_base(f)["yeni"] == 0
+
+
+def test_ready_png_layers_show_only_in_their_time_and_stay_in_frame(tmp_path):
+    o = np.zeros((40, 60, 4), np.uint8)
+    o[...] = (0, 0, 200, 128)
+    cv2.imwrite(str(tmp_path / "k.png"), o)
+    p = {"qatlar": [{"qovluq": str(tmp_path), "a": 1.0, "b": 2.0, "yer": [1050, 1900], "fayllar": {"0": "k.png"}}]}
+    assert suretli._layers(p, 29, 1.0) == [] and suretli._layers(p, 31, 1.0) == []
+    (r, x, y, back), = suretli._layers(p, 30, 1.0)
+    assert (x, y, back) == (1050, 1900, False) and r.shape == (20, 30, 4)
+    assert abs(r[0, 0, 2] - 200 * 128 / 255) < 1   # premultiplied
+
+
+def test_long_videos_get_a_lower_rate_so_the_file_stays_sendable(tmp_path):
+    p = _prebuilt(tmp_path)
+    assert suretli._rate(p) == 14000
+    p.update(ozul_kadr=2700, sira=None, son=90.0)
+    r = suretli._rate(p)
+    assert r < 14000 and (r + 260) * 1000 / 8 * 90 < 100e6

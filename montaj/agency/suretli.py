@@ -25,7 +25,7 @@ from typing import Any
 import cv2
 import numpy as np
 
-W, H, F, HISSE = 1080, 1920, 30, 45
+W, H, F, HISSE = 1080, 1920, int(os.environ.get("MONTAJ_FPS", "30")), 45
 VER = "4"
 ALT_CEKI = 750
 GVER = "8"   # qrafika kodunun versiyası: görünüşü dəyişən hər düzəlişdə artır
@@ -75,7 +75,8 @@ def view(p: dict[str, Any], t: float) -> tuple[np.ndarray, float]:
     g = zoom_at(p.get("zoom", []), t)
     q, x, y = p.get("kadr", [1, 0, 0])
     m = np.float64(p["homoqrafiya"]) if p.get("homoqrafiya") else np.eye(3)
-    return _z(g, *p.get("merkez", [540, 790])) @ np.float64([[q, 0, -x * W * q], [0, q, -y * H * q], [0, 0, 1]]) @ m, g
+    c = next((x[2:] for x in p.get("merkezler", []) if x[0] <= t < x[1]), p.get("merkez", [540, 790]))
+    return _z(g, *c) @ np.float64([[q, 0, -x * W * q], [0, q, -y * H * q], [0, 0, 1]]) @ m, g
 
 
 # ------------------------------------------------------------------ A: özül
@@ -401,6 +402,33 @@ def _blend(f: np.ndarray, o: np.ndarray, x0: int, y0: int, mask: np.ndarray | No
     r[:] = np.clip(r * (1 - o[..., 3:] / 255) + o[..., :3] + 0.5, 0, 255).astype(np.uint8)
 
 
+def _layers(p: dict[str, Any], i: int, g: float) -> list[tuple[np.ndarray, int, int, bool]]:
+    """`qatlar`: [{"qovluq","ad" (kadr nömrəsi üçün {}), "a","b","ilk","yer":[x,y],"arxada","olcu","sur":[dx,dy]}] → premultiplied BGRA."""
+    out = []
+    for e in p.get("qatlar", []):
+        t = (i + 0.5) / F
+        if not e["a"] <= t < e["b"]:
+            continue
+        f = e["fayllar"].get(str(i - round(e["a"] * F) + e.get("ilk", 0)))
+        o = cv2.imread(os.path.join(e["qovluq"], f), -1) if f else None
+        if o is None or o.ndim != 3 or o.shape[2] != 4:
+            continue
+        o = o.astype(np.float32)
+        o[..., :3] *= o[..., 3:] / 255
+        x, y = e.get("yer", [0, 0])
+        q, (dx, dy) = e.get("olcu", 1.0) * (1 + (g - 1) * 0.35 if e.get("arxada") else 1), e.get("sur", [0, 0])
+        if e.get("arxada") or q != 1:
+            D = np.zeros((H, W, 4), np.float32)
+            m = _z(1 + (g - 1) * 0.35 if e.get("arxada") else 1, 540, 480) @ np.float64([[e.get("olcu", 1.0), 0, dx + x * e.get("olcu", 1.0)], [0, e.get("olcu", 1.0), dy + y * e.get("olcu", 1.0)], [0, 0, 1]])
+            o, x, y = cv2.warpAffine(o, m[:2], (W, H), dst=D, flags=cv2.INTER_LINEAR), 0, 0
+        else:
+            x, y = x + dx, y + dy
+        c0, r0 = max(0, -x), max(0, -y)
+        o = o[r0:max(r0, H - y), c0:max(c0, W - x)]
+        out.append((o, x + c0, y + r0, bool(e.get("arxada"))))
+    return out
+
+
 @lru_cache(64)
 def _caption(font: str, lines: tuple[str, ...], size: int, color: tuple[int, int, int], under: str, accent: tuple[int, int, int], arc: float) -> tuple[np.ndarray, list[Any]]:
     D, bars, lh = np.zeros((420, 1000, 4), np.float32), [], int(size * 1.24)
@@ -470,6 +498,12 @@ def compose(p: dict[str, Any], i: int, base: np.ndarray, mask: np.ndarray, bl: i
     if p.get("kesk", 0.16):
         f = cv2.addWeighted(f, 1 + p.get("kesk", 0.16), cv2.GaussianBlur(f, (7, 7), 1.6), -p.get("kesk", 0.16), 0)
     if i <= bl:
+        lay = _layers(p, i, g)
+        if any(z[3] for z in lay):
+            full = cv2.warpPerspective(mask, M @ np.diag([2.0, 2.0, 1.0]), (W, H), flags=cv2.INTER_LINEAR)
+            for o, x, y, back in lay:
+                if back:
+                    _blend(f, o, x, y, full)
         D = _canvas(p.get("ust", []), t, font, 960)
         if D is not None:
             q = 1 + (g - 1) * 0.35
@@ -478,16 +512,19 @@ def compose(p: dict[str, Any], i: int, base: np.ndarray, mask: np.ndarray, bl: i
             _blend(f, D, 0, 0, cv2.warpPerspective(mask, M @ np.diag([2.0, 2.0, 1.0]), (W, 960), flags=cv2.INTER_LINEAR))
         for k in p.get("kecid", []):
             f = _transition(f, k, t)
+        for o, x, y, back in lay:
+            if not back:
+                _blend(f, o, x, y)
         for e in p.get("alt", []):
             if e["a"] <= t < e["b"]:
-                D, bars = _caption(font, tuple(e["setir"]), p.get("alt_olcu", 50), tuple(p.get("alt_reng", (20, 33, 58))), e.get("xett", ""), tuple(p.get("vurgu", (255, 184, 60))), e.get("qovs", 0))
+                D, bars = _caption(font, tuple(e["setir"]), e.get("olcu", p.get("alt_olcu", 50)), tuple(p.get("alt_reng", (20, 33, 58))), e.get("xett", ""), tuple(p.get("vurgu", (255, 184, 60))), e.get("qovs", 0))
                 al = min(1.0, (t - e["a"]) / 0.1, (e["b"] - t) / 0.08 + 0.2)
                 D = D * al
                 for x0, x1, y in bars:
                     q = ease((t - e.get("xett_a", e["a"])) / 0.3)
                     if q > 0:
                         draw_line(D, [(x0, y), (x0 + (x1 - x0) * q, y)], p.get("vurgu", (255, 184, 60)), 6, al)
-                cx, cy = p.get("alt_yer", [520, 1340])
+                cx, cy = e.get("yer", p.get("alt_yer", [520, 1340]))
                 _blend(f, D, cx - 480, cy - 210 + int(14 * (1 - ease((t - e["a"]) / 0.16))))
                 break
     else:
@@ -497,22 +534,61 @@ def compose(p: dict[str, Any], i: int, base: np.ndarray, mask: np.ndarray, bl: i
         x = cv2.addWeighted(f, 1 - u, s, u, 0).astype(np.float32) * (1 - 0.72 * u) + np.float32([44, 26, 18]) * 0.72 * u
         x += np.random.default_rng(i).random((H, W, 1), np.float32) - 0.5
         f = np.clip(x + 0.5, 0, 255).astype(np.uint8)
+        for o, x, y, _ in _layers(p, i, 1.0):
+            _blend(f, o, x, y)
         D = _canvas(p.get("kart", []), (i - bl) / F, font, H)
         if D is not None:
             _blend(f, D, 0, 0)
     return f
 
 
+def _rate(p: dict[str, Any]) -> int:
+    """Hissənin ən yüksək axını (kbit/s): hazır fayl ~97 MB-ı keçməsin (telefonla göndərmə həddi)."""
+    return min(14000, int(97e6 * 8 / (_sizes(p)[2] / F) / 1000 - 260) * 88 // 10000 * 100)
+
+
+def base_count(p: dict[str, Any]) -> int:
+    """Diskdəki özülün kadr sayı."""
+    return int(p["ozul_kadr"]) if p.get("ozul_kadr") else len(frame_sources(p["hisseler"]))
+
+
+def order(p: dict[str, Any]) -> list[int] | None:
+    """`sira`: [[a, b], …] — özülün vaxtı ilə (s) göstərilən hissələr bu ardıcıllıqla (məs. hook cümləsi əvvələ). Yoxdursa None."""
+    if not p.get("sira"):
+        return None
+    n = base_count(p)
+    return [i for a, b in p["sira"] for i in range(round(a * F), min(n, round(b * F)))]
+
+
 def _sizes(p: dict[str, Any]) -> tuple[int, int, int]:
-    n = len(frame_sources(p["hisseler"]))
+    q = order(p)
+    n = base_count(p) if q is None else len(q)
     bl = int(p.get("son", n / F) * F)
     return n, bl, bl + round(p.get("kart_s", 0) * F)
+
+
+def _ordered(p: dict[str, Any], idx: list[int], real: list[int]):
+    """Sıra dəyişəndə: ardıcıl parçalar ayrıca oxunur."""
+    s = {**p, "sira": None, "hisseler": [[0, base_count(p) / F + 1e-6]]}
+    i = 0
+    while i < len(idx):
+        j = i + 1
+        while j < len(idx) and real[j] == real[j - 1] + 1:
+            j += 1
+        for k, (_, x, m) in enumerate(_base_frames(s, real[i:j])):
+            yield idx[i + k], x, m
+        i = j
 
 
 def _base_frames(p: dict[str, Any], idx: list[int]):
     """Özül kadrları + maska; özüldən uzun hissədə (son kart) sonuncu kadrlar geri-irəli gedir (donmuş kadr yoxdur)."""
     n, d = _sizes(p)[0], Path(p["is"])
     real = [i if i < n else n - 1 - abs((i - n) % 80 - 40) for i in idx]
+    q0 = order(p)
+    if q0 is not None:
+        real = [q0[r] for r in real]
+        yield from _ordered(p, idx, real)
+        return
     need = {}
     for u in sorted({r // HISSE for r in real}):
         rs = [r - u * HISSE for r in real if r // HISSE == u]
@@ -535,15 +611,19 @@ def chunk_key(p: dict[str, Any], a: int, b: int, bk: str) -> str:
     t0, t1, bl = a / F, b / F, _sizes(p)[1]
     inr = lambda L, ex=0.25: [e for e in L if e["a"] <= t1 and e["b"] + ex >= t0]
     d: list[Any] = [VER, bk, a, b, [round(zoom_at(p.get("zoom", []), (i + 0.5) / F), 5) for i in range(a, b)], p.get("kadr"), p.get("merkez"), p.get("homoqrafiya"), p.get("kesk", 0.16), p["srift"],
-                    p.get("crf", 16), inr(p.get("ust", [])) if a <= bl else 0, inr(p.get("alt", [])) if a <= bl else 0, [x for x in p.get("kecid", []) if t0 - 0.3 < (x["t"] if isinstance(x, dict) else x) < t1 + 0.3],
+                    p.get("crf", 16) if _rate(p) == 14000 else [p.get("crf", 16), _rate(p)], inr(p.get("ust", [])) if a <= bl else 0, inr(p.get("alt", [])) if a <= bl else 0, [x for x in p.get("kecid", []) if t0 - 0.3 < (x["t"] if isinstance(x, dict) else x) < t1 + 0.3],
                     [p.get(k) for k in ("alt_olcu", "alt_reng", "alt_yer", "vurgu")], (p.get("kart"), bl) if b > bl else 0]
     d.append(GVER)
+    if p.get("ozul_kadr"):
+        q = order(p)
+        n = _sizes(p)[0]
+        d.append([None if q is None else [q[i] for i in range(a, min(b, n))], [[{k: v for k, v in e.items() if k != "fayllar"}, [e["fayllar"].get(str(i - round(e["a"] * F) + e.get("ilk", 0))) for i in range(a, b)]] for e in inr(p.get("qatlar", []))], p.get("merkezler")])
     return hashlib.md5(json.dumps(d, sort_keys=True).encode()).hexdigest()[:16]
 
 
 def _gfx_chunk(p: dict[str, Any], a: int, b: int, out: Path) -> None:
     bl, tmp = _sizes(p)[1], out.with_suffix(f".{os.getpid()}.tmp.mkv")
-    e = _enc(tmp, W, H, "bgr24", p.get("crf", 16), "veryfast", 60, ("-maxrate", "14000k", "-bufsize", "14000k", "-profile:v", "high", "-level", "4.2", "-aq-mode", "3", "-bf", "0", "-flags", "+cgop"))
+    e = _enc(tmp, W, H, "bgr24", p.get("crf", 16), "veryfast", 60, ("-maxrate", f"{_rate(p)}k", "-bufsize", f"{_rate(p) if _rate(p) == 14000 else _rate(p) // 3}k", "-profile:v", "high", "-level", "4.2", "-aq-mode", "3", "-bf", "0", "-flags", "+cgop"))
     n = 0
     for i, x, m in _base_frames(p, list(range(a, b))):
         e.stdin.write(compose(p, i, x, m, bl).tobytes())
@@ -567,6 +647,12 @@ def _workers(plan: Path, kind: str, jobs: list[Any], n: int = 4) -> None:
 
 def build_base(plan: Path) -> dict[str, Any]:
     p, t0 = json.loads(plan.read_text()), time.time()
+    if p.get("ozul_kadr"):   # özül xaricdə yığılıb: yalnız tamlığı yoxlanılır
+        d, n = Path(p["is"]), len(_chunks(base_count(p)))
+        lost = [u for u in range(n) if not all((d / f"{k}{u:03d}.mkv").exists() for k in "bm")]
+        if lost:
+            raise RuntimeError(f"hazır özüldə hissə çatmır: {lost[:5]}")
+        return {"key": f"hazir-{p.get('ozul_versiya', 1)}", "yeni": 0, "cemi": n, "san": 0}
     d, key = Path(p["is"]), base_key(p)
     d.mkdir(parents=True, exist_ok=True)
     kf, ch = d / "ozul.json", _chunks(_sizes(p)[0])
@@ -604,7 +690,7 @@ def render(plan: Path, out: Path) -> dict[str, Any]:
 def mux(h264: Path, audio: Path | None, nf: int, out: Path) -> None:
     """Hər kadra dəqiq 1/30 s vaxt damğası (ikiqat sıxılma yoxdur)."""
     v = out.with_suffix(".v.mp4")
-    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-fflags", "+genpts", "-r", str(F), "-i", str(h264), "-c", "copy", "-video_track_timescale", "15360", str(v)], check=True)
+    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-fflags", "+genpts", "-r", str(F), "-i", str(h264), "-c", "copy", "-video_track_timescale", str(F * 512), str(v)], check=True)
     cmd = ["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(v)] + (["-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "256k"] if audio else []) + ["-c:v", "copy", "-t", f"{nf / F:.4f}", "-movflags", "+faststart", str(out)]
     subprocess.run(cmd, check=True)
     v.unlink()
