@@ -1,0 +1,1129 @@
+{
+ "_note": "Hazır montaj reseptləri. Yoxlama: python -m montaj.playbook check. Rədd edilmiş üslub dəsti yazılmır (kit_decisions.json).",
+ "groups": {
+  "reklam": "Reklam",
+  "danisiq": "Kameraya danışıq",
+  "sual": "Sual-cavab və söhbət",
+  "ferqli": "Kameraya danışmadan"
+ },
+ "goals": [
+  "satış",
+  "güvən",
+  "maarifləndirmə",
+  "yadda saxlama",
+  "dəvət",
+  "atmosfer",
+  "qarşılıqlı əlaqə"
+ ],
+ "materials": [
+  "danışıq",
+  "söhbət",
+  "seminar",
+  "rəy",
+  "b-roll",
+  "səsləndirmə",
+  "ekran yazısı",
+  "mətn"
+ ],
+ "recipes": {
+  "R1": {
+   "group": "reklam",
+   "name": "Problem və həll",
+   "about": "Ekspert izləyicinin problemini adlandırır, səbəbini deyir, həlli təklif edir.",
+   "when": "xidmət və ya təlim satılır, ekspert özü danışır",
+   "type": 3,
+   "approach": "M01+M02",
+   "goals": [
+    "satış"
+   ],
+   "needs": [
+    "danışıq"
+   ],
+   "length": "30–60 s",
+   "shoot": "sinədən yuxarı, bir rakurs, əsas cümlələr 2 dəfə",
+   "beats": [
+    {
+     "share": 10,
+     "what": "problem: izləyicinin öz sözü ilə, ekranda qısa yazı"
+    },
+    {
+     "share": 25,
+     "what": "niyə belə olur"
+    },
+    {
+     "share": 40,
+     "what": "həll və nə alacağı, 2–3 bənd"
+    },
+    {
+     "share": 15,
+     "what": "kimin üçündür, şərt"
+    },
+    {
+     "share": 10,
+     "what": "bir çağırış"
+    }
+   ],
+   "cut": "təkrar və alınmayan cəhd çıxır, kəsim cümlə sonunda və sakitlikdə, cümlələrin sırası dəyişmir",
+   "kits": [
+    "glasscaps",
+    "notification",
+    "editorial"
+   ],
+   "captions": "var, 2 sətirə qədər",
+   "motion": "hamar yaxınlaşma yalnız problem və çağırışda",
+   "music": {
+    "use": true,
+    "query": "corporate upbeat background",
+    "under": 12
+   },
+   "sfx": "yalnız bənd açılanda yumşaq pop",
+   "check": "qiymət, tarix və nəticə danışıqda deyilibmi; çağırış birdir",
+   "status": "ready"
+  },
+  "R2": {
+   "group": "reklam",
+   "name": "Tədbir və təlim elanı",
+   "about": "Nə, kimə, nə vaxt, necə qoşulmalı: məlumat aydın kartlarda qalır.",
+   "when": "seminar, kurs, vebinar elan olunur",
+   "type": 3,
+   "approach": "M01+M03",
+   "goals": [
+    "satış",
+    "dəvət"
+   ],
+   "needs": [
+    "danışıq"
+   ],
+   "length": "25–45 s",
+   "shoot": "tarix, yer və qiymət kamerada aydın deyilsin",
+   "beats": [
+    {
+     "share": 12,
+     "what": "kim üçün və nə qazanır"
+    },
+    {
+     "share": 30,
+     "what": "proqramdan 3 mövzu"
+    },
+    {
+     "share": 18,
+     "what": "təlimçi niyə bu mövzunu deyir"
+    },
+    {
+     "share": 28,
+     "what": "tarix, yer, qiymət kartı"
+    },
+    {
+     "share": 12,
+     "what": "qeydiyyat çağırışı"
+    }
+   ],
+   "cut": "təkrar və alınmayan cəhd çıxır, kəsim cümlə sonunda və sakitlikdə",
+   "kits": [
+    "milkglass",
+    "frame"
+   ],
+   "captions": "var, kart vaxtı gizlənir",
+   "motion": "siyahı bəndləri sözlə birgə açılır",
+   "music": {
+    "use": true,
+    "query": "corporate upbeat background",
+    "under": 12
+   },
+   "sfx": "kart açılanda bir pop",
+   "check": "tarix, saat, qiymət danışıqla hərf-hərf tutuşdurulub; məlumat kartı ən azı 3 s qalır",
+   "status": "ready"
+  },
+  "R3": {
+   "group": "reklam",
+   "name": "Rəy üzərində reklam",
+   "about": "İştirakçının real sözü əsasdır, ekspert yalnız tamamlayır.",
+   "when": "real iştirakçı və ya müştəri rəyi var",
+   "type": 14,
+   "approach": "M01+M04",
+   "goals": [
+    "satış",
+    "güvən"
+   ],
+   "needs": [
+    "rəy"
+   ],
+   "length": "25–45 s",
+   "shoot": "rəy verən işıqlı yerdə, sual ona kadr arxasından verilsin",
+   "beats": [
+    {
+     "share": 15,
+     "what": "rəyin ən konkret cümləsi"
+    },
+    {
+     "share": 25,
+     "what": "əvvəl nə çətin idi"
+    },
+    {
+     "share": 40,
+     "what": "nə dəyişdi, imkan varsa prosesdən kadr"
+    },
+    {
+     "share": 20,
+     "what": "xidmətin adı və çağırış"
+    }
+   ],
+   "cut": "danışığın təbii ləngiməsi qalır, yalnız kənar söhbət çıxır",
+   "kits": [
+    "editorial",
+    "frame"
+   ],
+   "captions": "var",
+   "motion": "kadr sakitdir, yalnız B-roll girişi yumşaqdır",
+   "music": {
+    "use": true,
+    "query": "warm acoustic background",
+    "under": 16
+   },
+   "sfx": "yoxdur",
+   "check": "demədiyi nəticə yaranmayıb; paylaşım icazəsi var",
+   "status": "ready"
+  },
+  "R4": {
+   "group": "reklam",
+   "name": "Səsləndirmə və görüntü reklamı",
+   "about": "Kamerada danışan yoxdur: səs hekayəni aparır, real görüntülər göstərir.",
+   "when": "məkan, məhsul və ya proses görüntüsü var",
+   "type": 8,
+   "approach": "M11+M04",
+   "goals": [
+    "satış",
+    "atmosfer"
+   ],
+   "needs": [
+    "b-roll",
+    "səsləndirmə"
+   ],
+   "length": "20–40 s",
+   "shoot": "hər fikrə 2 plan: ümumi və yaxın, hər biri 5 s",
+   "beats": [
+    {
+     "share": 12,
+     "what": "ən güclü görüntü və bir sual"
+    },
+    {
+     "share": 55,
+     "what": "hər fikrə uyğun ayrıca kadr"
+    },
+    {
+     "share": 20,
+     "what": "nəticə və ya fərq"
+    },
+    {
+     "share": 13,
+     "what": "ad və çağırış"
+    }
+   ],
+   "cut": "kadr səsləndirmədəki fikir bitəndə dəyişir",
+   "kits": [
+    "pblur",
+    "frame"
+   ],
+   "captions": "qısa, aşağıda",
+   "motion": "yavaş kamera hərəkəti, kadrlar arasında yumşaq keçid",
+   "music": {
+    "use": true,
+    "query": "inspiring corporate background",
+    "under": 14
+   },
+   "sfx": "mühit səsi varsa yüngül",
+   "check": "görüntü deyilən fikrə uyğundur; stok kadr real nəticə kimi görünmür",
+   "status": "partial",
+   "gap": "kadrları səsə görə agent əl ilə düzür"
+  },
+  "R5": {
+   "group": "reklam",
+   "name": "Danışansız qrafik reklam",
+   "about": "Yalnız hərəkətli qrafika, yazı və səs. Çəkiliş lazım deyil.",
+   "when": "çəkiliş yoxdur və ya qısa elan lazımdır",
+   "type": 16,
+   "approach": "M03",
+   "goals": [
+    "satış",
+    "dəvət"
+   ],
+   "needs": [
+    "mətn"
+   ],
+   "length": "12–25 s",
+   "shoot": "çəkiliş yoxdur; təsdiqlənmiş mətn və loqo faylı",
+   "beats": [
+    {
+     "share": 20,
+     "what": "bir güclü cümlə, tam kadr"
+    },
+    {
+     "share": 50,
+     "what": "2–3 səhnə: hər səhnədə bir fikir"
+    },
+    {
+     "share": 18,
+     "what": "təklif"
+    },
+    {
+     "share": 12,
+     "what": "loqo və çağırış"
+    }
+   ],
+   "cut": "səhnə musiqi vuruşunda dəyişir",
+   "kits": [
+    "frame",
+    "pblur"
+   ],
+   "captions": "yoxdur",
+   "motion": "hər səhnə əvvəlkindən doğur, sərt sıçrayış yoxdur",
+   "music": {
+    "use": true,
+    "query": "technology corporate upbeat",
+    "under": 0
+   },
+   "sfx": "keçid və açılışa bağlı",
+   "check": "hər yazı iki dəfə oxunacaq qədər qalır; mətn təsdiqlidir",
+   "status": "partial",
+   "gap": "hər reklam üçün səhnə ayrıca yazılır (bəzək rejimi, montaj/atelier.py)"
+  },
+  "D1": {
+   "group": "danisiq",
+   "name": "Təmiz ekspert",
+   "about": "Diqqət yalnız fikirdə: yaxşı kadr, təmiz səs, dəqiq altyazı.",
+   "when": "fikir özü güclüdür, effekt lazım deyil",
+   "type": 1,
+   "approach": "M01",
+   "goals": [
+    "güvən",
+    "maarifləndirmə"
+   ],
+   "needs": [
+    "danışıq"
+   ],
+   "length": "25–60 s",
+   "shoot": "göz səviyyəsi, başın üstündə az boşluq, sakit fon",
+   "beats": [
+    {
+     "share": 12,
+     "what": "əsas iddia"
+    },
+    {
+     "share": 63,
+     "what": "izah və bir nümunə"
+    },
+    {
+     "share": 25,
+     "what": "nəticə cümləsi"
+    }
+   ],
+   "cut": "təkrar və alınmayan cəhd çıxır, kəsim cümlə sonunda və sakitlikdə",
+   "kits": [
+    "classic",
+    "pblur"
+   ],
+   "captions": "var",
+   "motion": "1–2 hamar yaxınlaşma",
+   "music": {
+    "use": true,
+    "query": "upbeat positive background",
+    "under": 16
+   },
+   "sfx": "yoxdur",
+   "check": "kadr düzdür, səs təmizdir, son söz tamdır",
+   "status": "ready"
+  },
+  "D2": {
+   "group": "danisiq",
+   "name": "Redaksiya üslublu fikir",
+   "about": "Jurnal kimi sakit və bahalı görünüş: böyük serif yazı, az element.",
+   "when": "ekspertin mövqeyi, psixologiya, düşündürən mövzu",
+   "type": 1,
+   "approach": "M01+M02",
+   "goals": [
+    "güvən"
+   ],
+   "needs": [
+    "danışıq"
+   ],
+   "length": "30–60 s",
+   "shoot": "fonda dərinlik, sola və ya sağa az boşluq",
+   "beats": [
+    {
+     "share": 15,
+     "what": "sual və ya gözlənilməz fikir, serif yazı"
+    },
+    {
+     "share": 60,
+     "what": "danışıq, təmiz kadr"
+    },
+    {
+     "share": 25,
+     "what": "yekun fikir yazı ilə"
+    }
+   ],
+   "cut": "mənalı pauza saxlanılır",
+   "kits": [
+    "editorial",
+    "frame"
+   ],
+   "captions": "var, sadə",
+   "motion": "yavaş yaxınlaşma",
+   "music": {
+    "use": true,
+    "query": "inspiring corporate background",
+    "under": 16
+   },
+   "sfx": "yoxdur",
+   "check": "yazı üzə dəymir; videoda 3-dən çox iri yazı yoxdur",
+   "status": "ready"
+  },
+  "D3": {
+   "group": "danisiq",
+   "name": "Siyahı və addımlar",
+   "about": "3–5 bənd, izləyici harada olduğunu bilir və sona qədər qalır.",
+   "when": "məsləhət, yoxlama siyahısı, təlimat",
+   "type": 1,
+   "approach": "M01+M03",
+   "goals": [
+    "maarifləndirmə",
+    "yadda saxlama"
+   ],
+   "needs": [
+    "danışıq"
+   ],
+   "length": "30–60 s",
+   "shoot": "hər bənd ayrıca cümlə ilə başlasın",
+   "beats": [
+    {
+     "share": 10,
+     "what": "neçə bənd və nə verəcək"
+    },
+    {
+     "share": 78,
+     "what": "bəndlər: hər birində ad, səbəb, nümunə"
+    },
+    {
+     "share": 12,
+     "what": "hansından başlamalı"
+    }
+   ],
+   "cut": "təkrar və alınmayan cəhd çıxır, kəsim cümlə sonunda və sakitlikdə",
+   "kits": [
+    "glasscaps",
+    "milkglass"
+   ],
+   "captions": "var",
+   "motion": "bənd sözlə birgə açılır",
+   "music": {
+    "use": true,
+    "query": "upbeat positive background",
+    "under": 16
+   },
+   "sfx": "bənd açılanda yumşaq pop",
+   "check": "bəndlərin sayı danışıqdakı sayla eynidir",
+   "status": "ready"
+  },
+  "D4": {
+   "group": "danisiq",
+   "name": "Yanlış və doğru",
+   "about": "Yayılmış fikir göstərilir, sonra səbəbi ilə düzəldilir.",
+   "when": "mövzuda çox yayılmış səhv inanc var",
+   "type": 1,
+   "approach": "M01+M02",
+   "goals": [
+    "maarifləndirmə",
+    "güvən"
+   ],
+   "needs": [
+    "danışıq"
+   ],
+   "length": "25–45 s",
+   "shoot": "yanlış fikri ayrıca cümlə kimi de, 1 s dayan",
+   "beats": [
+    {
+     "share": 20,
+     "what": "yanlış fikir"
+    },
+    {
+     "share": 20,
+     "what": "niyə inandırıcı görünür"
+    },
+    {
+     "share": 45,
+     "what": "əslində necədir və səbəbi"
+    },
+    {
+     "share": 15,
+     "what": "nə etməli"
+    }
+   ],
+   "cut": "təkrar və alınmayan cəhd çıxır, kəsim cümlə sonunda və sakitlikdə",
+   "kits": [
+    "editorial",
+    "notification"
+   ],
+   "captions": "var",
+   "motion": "düzəliş anında bir hərəkət",
+   "music": {
+    "use": true,
+    "query": "light corporate background",
+    "under": 16
+   },
+   "sfx": "düzəlişdə bir yumşaq səs",
+   "check": "yanlış fikir ayrıca kəsiləndə ekspertin sözü kimi anlaşılmır",
+   "status": "ready"
+  },
+  "D5": {
+   "group": "danisiq",
+   "name": "Şəxsi hekayə",
+   "about": "Hadisə, dönüş nöqtəsi, nəticə. Ritmi danışan qurur.",
+   "when": "ekspert öz təcrübəsindən danışır",
+   "type": 1,
+   "approach": "M07",
+   "goals": [
+    "güvən"
+   ],
+   "needs": [
+    "danışıq"
+   ],
+   "length": "40–75 s",
+   "shoot": "fasiləsiz danışıq, sual kadr arxasından",
+   "beats": [
+    {
+     "share": 12,
+     "what": "hadisənin ortasından bir cümlə"
+    },
+    {
+     "share": 38,
+     "what": "nə baş verdi"
+    },
+    {
+     "share": 25,
+     "what": "dönüş nöqtəsi, pauza saxlanılır"
+    },
+    {
+     "share": 25,
+     "what": "nə öyrəndi"
+    }
+   ],
+   "cut": "az kəsim, pauza və jest qalır",
+   "kits": [
+    "pblur",
+    "frame"
+   ],
+   "captions": "var, sadə",
+   "motion": "dönüş nöqtəsində çox yavaş yaxınlaşma",
+   "music": {
+    "use": true,
+    "query": "warm acoustic background",
+    "under": 18
+   },
+   "sfx": "yoxdur",
+   "check": "emosional pauza kəsilməyib",
+   "status": "ready"
+  },
+  "D6": {
+   "group": "danisiq",
+   "name": "Seminardan güclü an",
+   "about": "Uzun çıxışdan tək başına anlaşılan hissə.",
+   "when": "seminar və ya canlı çıxış yazısı var",
+   "type": 4,
+   "approach": "M01+M07",
+   "goals": [
+    "güvən",
+    "dəvət"
+   ],
+   "needs": [
+    "seminar"
+   ],
+   "length": "30–60 s",
+   "shoot": "yaxa mikrofonu; kamera səhnəyə yaxın",
+   "beats": [
+    {
+     "share": 15,
+     "what": "ən güclü cümlə və ya sual"
+    },
+    {
+     "share": 65,
+     "what": "izah, zalın reaksiyası qalır"
+    },
+    {
+     "share": 20,
+     "what": "nəticə"
+    }
+   ],
+   "cut": "fikir bütöv qalır, zal səsi kəsilmir",
+   "kits": [
+    "frame",
+    "classic"
+   ],
+   "captions": "var",
+   "motion": "kadr danışanı izləmir, sabit plan",
+   "music": {
+    "use": true,
+    "query": "inspiring corporate background",
+    "under": 18
+   },
+   "sfx": "yoxdur",
+   "check": "kontekstsiz də aydındır; iştirakçı üzlərinə icazə var",
+   "status": "ready"
+  },
+  "S1": {
+   "group": "sual",
+   "name": "Kadrarxası sual",
+   "about": "Sual eşidilir və ya yazılır, cavab bütöv qalır.",
+   "when": "müsahibə tipli çəkiliş",
+   "type": 2,
+   "approach": "M01+M02",
+   "goals": [
+    "güvən",
+    "maarifləndirmə"
+   ],
+   "needs": [
+    "danışıq"
+   ],
+   "length": "25–50 s",
+   "shoot": "sual verən də mikrofonla; sualdan sonra 1 s pauza",
+   "beats": [
+    {
+     "share": 15,
+     "what": "sual yazı ilə"
+    },
+    {
+     "share": 70,
+     "what": "cavab"
+    },
+    {
+     "share": 15,
+     "what": "yekun cümlə"
+    }
+   ],
+   "cut": "sual və cavab arasında az nəfəs qalır",
+   "kits": [
+    "notification",
+    "editorial"
+   ],
+   "captions": "var",
+   "motion": "sual gedəndə kadr təmizlənir",
+   "music": {
+    "use": true,
+    "query": "upbeat positive background",
+    "under": 16
+   },
+   "sfx": "sual gələndə yumşaq bildiriş",
+   "check": "sual çıxsa cavab aydın qalırmı",
+   "status": "ready"
+  },
+  "S2": {
+   "group": "sual",
+   "name": "İzləyici sualına cavab",
+   "about": "Rəydən və ya mesajdan gələn real sual, ekspert ona cavab verir.",
+   "when": "şərhlərdə təkrarlanan sual var",
+   "type": 2,
+   "approach": "M01+M02",
+   "goals": [
+    "güvən",
+    "qarşılıqlı əlaqə"
+   ],
+   "needs": [
+    "danışıq"
+   ],
+   "length": "20–40 s",
+   "shoot": "ekspert sualı kameraya oxusun və ya ona baxsın",
+   "beats": [
+    {
+     "share": 15,
+     "what": "sual banner kimi gəlir"
+    },
+    {
+     "share": 65,
+     "what": "birbaşa cavab, sonra səbəb"
+    },
+    {
+     "share": 20,
+     "what": "növbəti sualı istə"
+    }
+   ],
+   "cut": "təkrar və alınmayan cəhd çıxır, kəsim cümlə sonunda və sakitlikdə",
+   "kits": [
+    "notification"
+   ],
+   "captions": "var",
+   "motion": "banner yumşaq gəlir və gedir",
+   "music": {
+    "use": true,
+    "query": "light corporate background",
+    "under": 16
+   },
+   "sfx": "bildiriş səsi bir dəfə",
+   "check": "sual realdır; ad və şəkil icazəsiz görünmür",
+   "status": "ready"
+  },
+  "S3": {
+   "group": "sual",
+   "name": "Sürətli əyləncəli sual-cavab",
+   "about": "Qısa sual, spontan cavab, reaksiya saxlanılır.",
+   "when": "yüngül format, uşaqlar və ya komanda ilə",
+   "type": 10,
+   "approach": "M10+M02",
+   "goals": [
+    "qarşılıqlı əlaqə",
+    "atmosfer"
+   ],
+   "needs": [
+    "danışıq"
+   ],
+   "length": "20–40 s",
+   "shoot": "suallar ardıcıl, gülüş kəsilməsin",
+   "beats": [
+    {
+     "share": 10,
+     "what": "ən gülməli reaksiya və ya ilk sual"
+    },
+    {
+     "share": 80,
+     "what": "5–8 qısa sual-cavab"
+    },
+    {
+     "share": 10,
+     "what": "sonuncu, gözlənilməz cavab"
+    }
+   ],
+   "cut": "sürətli ritm, gülüş və tərəddüd qalır",
+   "kits": [
+    "classic",
+    "glasscaps"
+   ],
+   "captions": "var",
+   "motion": "reaksiyada hamar yaxınlaşma",
+   "music": {
+    "use": true,
+    "query": "funny happy ukulele",
+    "under": 14
+   },
+   "sfx": "reaksiyaya bağlı, az",
+   "check": "heç kim alçaldılmır; uşaq üçün valideyn icazəsi var",
+   "status": "partial",
+   "gap": "suallar avtomatik tapılır, agent yoxlayır"
+  },
+  "S4": {
+   "group": "sual",
+   "name": "İki nəfərin söhbəti",
+   "about": "Söhbətdən bir mübahisə və ya razılıq anı.",
+   "when": "podkast və ya iki ekspert",
+   "type": 11,
+   "approach": "M01+M06",
+   "goals": [
+    "güvən"
+   ],
+   "needs": [
+    "söhbət"
+   ],
+   "length": "35–75 s",
+   "shoot": "iki mikrofon, ikisi də bir geniş kadrda",
+   "beats": [
+    {
+     "share": 15,
+     "what": "ən maraqlı cümlə"
+    },
+    {
+     "share": 70,
+     "what": "fikir və cavab"
+    },
+    {
+     "share": 15,
+     "what": "yekun"
+    }
+   ],
+   "cut": "reaksiya planları saxlanılır",
+   "kits": [
+    "classic",
+    "frame"
+   ],
+   "captions": "var, sadə ağ",
+   "motion": "kadr danışana keçir",
+   "music": {
+    "use": false
+   },
+   "sfx": "yoxdur",
+   "check": "hər iki tərəfin fikri təhrif olunmayıb",
+   "status": "partial",
+   "gap": "iki ayrı kameranın avtomatik sinxronu yoxdur"
+  },
+  "F1": {
+   "group": "ferqli",
+   "name": "Qrafik izah",
+   "about": "Mövzu rəqəm, sxem və proses kimi canlanır.",
+   "when": "mürəkkəb fikir, rəqəm, proses",
+   "type": 16,
+   "approach": "M03",
+   "goals": [
+    "maarifləndirmə",
+    "yadda saxlama"
+   ],
+   "needs": [
+    "səsləndirmə"
+   ],
+   "length": "25–60 s",
+   "shoot": "yalnız təmiz səs yazısı",
+   "beats": [
+    {
+     "share": 12,
+     "what": "sual və ya rəqəm tam kadr"
+    },
+    {
+     "share": 68,
+     "what": "sxem addım-addım qurulur"
+    },
+    {
+     "share": 20,
+     "what": "bütün sxem bir baxışda"
+    }
+   ],
+   "cut": "səhnə fikir bitəndə dəyişir",
+   "kits": [
+    "pblur",
+    "frame"
+   ],
+   "captions": "qısa",
+   "motion": "element sözlə eyni anda görünür",
+   "music": {
+    "use": true,
+    "query": "technology corporate upbeat",
+    "under": 16
+   },
+   "sfx": "element açılışına bağlı",
+   "check": "rəqəm səsləndirmədə var; yazı oxunur",
+   "status": "ready"
+  },
+  "F2": {
+   "group": "ferqli",
+   "name": "Video-karusel",
+   "about": "Səhifə-səhifə hərəkətli kartlar.",
+   "when": "saxlanılacaq məlumat, siyahı",
+   "type": 12,
+   "approach": "M13",
+   "goals": [
+    "yadda saxlama",
+    "maarifləndirmə"
+   ],
+   "needs": [
+    "danışıq"
+   ],
+   "length": "5–8 səhifə, hər biri 4–7 s",
+   "shoot": "qısa, bir fikirlik cümlələr",
+   "beats": [
+    {
+     "share": 15,
+     "what": "örtük: vəd"
+    },
+    {
+     "share": 70,
+     "what": "hər səhifədə bir fikir"
+    },
+    {
+     "share": 15,
+     "what": "yekun və çağırış"
+    }
+   ],
+   "cut": "hər səhifə bitmiş fikirdir",
+   "kits": [
+    "editorial",
+    "milkglass"
+   ],
+   "captions": "səhifə mətni",
+   "motion": "səhifə içində bir hərəkət",
+   "music": {
+    "use": false
+   },
+   "sfx": "yoxdur",
+   "check": "1080×1350; səhifə səssiz də anlaşılır",
+   "status": "partial",
+   "gap": "danışansız, yalnız kart səhifələri üçün ayrıca alət yoxdur"
+  },
+  "F3": {
+   "group": "ferqli",
+   "name": "Kino kadrları ilə hekayə",
+   "about": "Məkan, əl, detal, işıq: az söz, çox atmosfer.",
+   "when": "marka hissi və peşəkarlıq göstərmək",
+   "type": 8,
+   "approach": "M11",
+   "goals": [
+    "atmosfer",
+    "güvən"
+   ],
+   "needs": [
+    "b-roll",
+    "səsləndirmə"
+   ],
+   "length": "20–45 s",
+   "shoot": "hər səhnə: ümumi, orta, detal; yavaş hərəkət, 50–60 fps",
+   "beats": [
+    {
+     "share": 15,
+     "what": "detal kadrı ilə maraq"
+    },
+    {
+     "share": 60,
+     "what": "proses, plan ölçüsü dəyişir"
+    },
+    {
+     "share": 25,
+     "what": "insan və bir cümlə"
+    }
+   ],
+   "cut": "kadr hərəkətin sonunda dəyişir",
+   "kits": [
+    "frame",
+    "pblur"
+   ],
+   "captions": "çox az",
+   "motion": "yavaşlatma yalnız 50 fps və yuxarı materialda",
+   "music": {
+    "use": true,
+    "query": "inspiring corporate background",
+    "under": 14
+   },
+   "sfx": "real mühit səsi",
+   "check": "rənglər kadrdan-kadra eynidir",
+   "status": "partial",
+   "gap": "kadrları səsə görə agent düzür"
+  },
+  "F4": {
+   "group": "ferqli",
+   "name": "Kameraarxası proses",
+   "about": "İş necə görülür: hazırlıq, səhv, düzəliş, nəticə.",
+   "when": "müştərinin iş prosesi maraqlıdır",
+   "type": 7,
+   "approach": "M09",
+   "goals": [
+    "atmosfer",
+    "güvən"
+   ],
+   "needs": [
+    "b-roll"
+   ],
+   "length": "12–30 s",
+   "shoot": "işi pozmadan qısa planlar, nəticəni ayrıca çək",
+   "beats": [
+    {
+     "share": 15,
+     "what": "nəticədən və ya gərgin andan bir kadr"
+    },
+    {
+     "share": 65,
+     "what": "proses ardıcıllığı"
+    },
+    {
+     "share": 20,
+     "what": "hazır nəticə"
+    }
+   ],
+   "cut": "musiqi vuruşuna uyğun",
+   "kits": [
+    "classic",
+    "frame"
+   ],
+   "captions": "yoxdur və ya çox az",
+   "motion": "sürətli başlanğıc, sakit son",
+   "music": {
+    "use": true,
+    "query": "upbeat motivational",
+    "under": 0
+   },
+   "sfx": "real iş səsləri",
+   "check": "səhnələşdirilmiş nəticə real kimi təqdim olunmur; başqa müştəri görünmür",
+   "status": "partial",
+   "gap": "şəkillər hərəkətsizdir, seçimi agent yoxlayır"
+  },
+  "F5": {
+   "group": "ferqli",
+   "name": "Tədbir icmalı",
+   "about": "Gəliş, enerji, əsas an, son.",
+   "when": "seminar və ya tədbir çəkilib",
+   "type": 5,
+   "approach": "M09",
+   "goals": [
+    "atmosfer",
+    "dəvət"
+   ],
+   "needs": [
+    "b-roll"
+   ],
+   "length": "20–40 s",
+   "shoot": "giriş, zal, əllər, üzlər, alqış, qrup şəkli",
+   "beats": [
+    {
+     "share": 15,
+     "what": "ən canlı an"
+    },
+    {
+     "share": 20,
+     "what": "gəliş və məkan"
+    },
+    {
+     "share": 45,
+     "what": "fəaliyyət və reaksiya"
+    },
+    {
+     "share": 20,
+     "what": "alqış, qrup, növbəti tarix"
+    }
+   ],
+   "cut": "musiqi vuruşuna uyğun",
+   "kits": [
+    "frame",
+    "classic"
+   ],
+   "captions": "yoxdur",
+   "motion": "enerji ortada artır",
+   "music": {
+    "use": true,
+    "query": "upbeat motivational",
+    "under": 0
+   },
+   "sfx": "alqış və gülüş real",
+   "check": "üzlərə paylaşım icazəsi var",
+   "status": "partial",
+   "gap": "real alqış səsi əl ilə seçilir"
+  },
+  "F6": {
+   "group": "ferqli",
+   "name": "Telefon hekayəsi",
+   "about": "Hekayə mesajlaşma və ya telefon ekranında gedir, danışan yoxdur.",
+   "when": "dialoq kimi danışıla bilən situasiya",
+   "type": 16,
+   "approach": "M03",
+   "goals": [
+    "qarşılıqlı əlaqə",
+    "satış"
+   ],
+   "needs": [
+    "mətn"
+   ],
+   "length": "15–30 s",
+   "shoot": "çəkiliş yoxdur; təsdiqlənmiş dialoq mətni",
+   "beats": [
+    {
+     "share": 20,
+     "what": "ilk mesaj: problem"
+    },
+    {
+     "share": 55,
+     "what": "yazışma, gözləmə anları"
+    },
+    {
+     "share": 25,
+     "what": "dönüş və çağırış"
+    }
+   ],
+   "cut": "mesaj oxunandan sonra növbəti gəlir",
+   "kits": [
+    "notification"
+   ],
+   "captions": "yoxdur",
+   "motion": "mesajlar bir-bir gəlir",
+   "music": {
+    "use": true,
+    "query": "light corporate background",
+    "under": 0
+   },
+   "sfx": "yumşaq mesaj səsi",
+   "check": "uydurma yazışma real müştəri rəyi kimi təqdim olunmur",
+   "status": "ready"
+  },
+  "F7": {
+   "group": "ferqli",
+   "name": "Cizgi nağılı",
+   "about": "Obrazlar və səhnələr səsləndirmə ilə.",
+   "when": "uşaq mövzusu, tərbiyəvi hekayə",
+   "type": 9,
+   "approach": "M12",
+   "goals": [
+    "maarifləndirmə",
+    "atmosfer"
+   ],
+   "needs": [
+    "səsləndirmə"
+   ],
+   "length": "30–60 s",
+   "shoot": "ifadəli səs yazısı",
+   "beats": [
+    {
+     "share": 15,
+     "what": "obraz və məkan"
+    },
+    {
+     "share": 60,
+     "what": "hadisə"
+    },
+    {
+     "share": 25,
+     "what": "nəticə və sual"
+    }
+   ],
+   "cut": "səhnə hadisə ilə dəyişir",
+   "kits": [
+    "classic"
+   ],
+   "captions": "var, iri",
+   "motion": "obraz sözlə hərəkət edir",
+   "music": {
+    "use": true,
+    "query": "children fairy tale happy",
+    "under": 16
+   },
+   "sfx": "obraz hərəkətinə bağlı",
+   "check": "obraz bütün səhnələrdə eynidir",
+   "status": "ready"
+  },
+  "F8": {
+   "group": "ferqli",
+   "name": "Ekran və material izahı",
+   "about": "Sənəd, sayt və ya iş nümunəsi tam kadr, ekspert kiçik pəncərədə.",
+   "when": "konkret material təhlil olunur",
+   "type": 13,
+   "approach": "M05+M03",
+   "goals": [
+    "maarifləndirmə"
+   ],
+   "needs": [
+    "danışıq",
+    "ekran yazısı"
+   ],
+   "length": "30–75 s",
+   "shoot": "ekran yazısı böyük şriftlə, siçan yavaş",
+   "beats": [
+    {
+     "share": 12,
+     "what": "materialdakı problem"
+    },
+    {
+     "share": 68,
+     "what": "izah, hər dəfə bir yerə yaxınlaşma"
+    },
+    {
+     "share": 20,
+     "what": "düzəlmiş variant"
+    }
+   ],
+   "cut": "ekran hərəkəti danışıqla uyğun",
+   "kits": [
+    "classic",
+    "pblur"
+   ],
+   "captions": "var",
+   "motion": "baxılan yerə hamar yaxınlaşma",
+   "music": {
+    "use": true,
+    "query": "light corporate background",
+    "under": 18
+   },
+   "sfx": "yoxdur",
+   "check": "pəncərə materialı örtmür; şəxsi məlumat gizlədilib",
+   "status": "partial",
+   "gap": "pəncərənin materialı örtməsi avtomatik yoxlanmır"
+  }
+ }
+}

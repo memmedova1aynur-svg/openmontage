@@ -479,11 +479,12 @@ def cmd_render(a: argparse.Namespace) -> None:
           f"{out.stat().st_size / 1e6:.1f} MB")
     for c in conversions(p):
         print("-", c)
-    from montaj.render import delivery_copy, measure_loudness
+    from montaj.incremental import delivery_copy
+    from montaj.render import measure_loudness
     lo = measure_loudness(out)
     if lo:
         print(f"- səs: {lo['input_i']:.1f} LUFS, pik {lo['input_tp']:.1f} dBTP")
-    ig = delivery_copy(out, out.with_name(out.stem + "_ig.mp4"))
+    ig = delivery_copy(store.project_dir(a.pid), out, out.with_name(out.stem + "_ig.mp4"))
     if ig:
         print(f"telefon/Instagram nüsxəsi: {ig}  {ig.stat().st_size / 1e6:.1f} MB (eyni ölçü və kadr tezliyi)")
 
