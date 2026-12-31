@@ -648,5 +648,57 @@
   "source": "user",
   "status": "approved",
   "promoted_to": null
+ },
+ {
+  "id": "v051",
+  "category": "VIDEO RULE",
+  "date": "2026-12-31",
+  "source_file_id": "Murad_02_Auditoriya_REKLAM",
+  "type": "visual",
+  "cause": "Qalın kənarlı yaşıl hərflər, ulduz və dairə fiqurları ucuz görünürdü",
+  "fix": "Ağ + qızılı təmiz iri yazı, kontur qatları, yumşaq keçidlər",
+  "rule": "Reklam montajı Premiere Pro tərzində: 1 vurğu rəngi, qat-qat motion dizayn, bəzək fiquru yoxdur",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v052",
+  "category": "VIDEO RULE",
+  "date": "2026-12-31",
+  "source_file_id": "Murad_05_Mentorluq_danisiq",
+  "type": "visual",
+  "cause": "Başlığın ikinci sətri və altyazı sözdən gec çıxırdı, izləyicini tutmurdu",
+  "fix": "Hər sətir deyilən sözlə eyni anda, daha çox keçid və yaxınlaşma",
+  "rule": "Başlığın sətirləri arasında gözləmə olmur; yazı deyilən sözlə eyni anda çıxır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v053",
+  "category": "VIDEO RULE",
+  "date": "2026-12-31",
+  "source_file_id": "Murad_06_Alqis",
+  "type": "cut",
+  "cause": "Sakit deyilən son söz növbəti cümlə dərhal başladığı üçün yarımçıq eşidilirdi",
+  "fix": "Sözün sonu orijinaldan qaytarıldı, səsi qaldırıldı, 0.2 s nəfəs əlavə olundu",
+  "rule": "Cümlənin sonuncu sözü sakitdirsə səsi qaldırılır və növbəti cümlədən əvvəl qısa nəfəs qalır",
+  "source": "user",
+  "status": "approved",
+  "promoted_to": null
+ },
+ {
+  "id": "v054",
+  "category": "VIDEO RULE",
+  "date": "2026-12-31",
+  "source_file_id": "Murad_09_5_strateji_sehv",
+  "type": "visual",
+  "cause": "Altyazı qara yaxanın üstünə düşüb oxunmurdu",
+  "fix": "Altyazı yaxadan aşağı salındı",
+  "rule": "Tünd altyazı yalnız açıq geyimin üstündə dayanır, yaxaya və fona keçmir",
+  "source": "qc",
+  "status": "approved",
+  "promoted_to": null
  }
 ]
