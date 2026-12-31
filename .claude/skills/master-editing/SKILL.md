@@ -38,3 +38,6 @@ Vaxt: endirmədən QC-dən keçmiş MP4-ə — standart 4–5 dəq, mürəkkəb 
 
 ## PHASE 6 — Management ↔ müştəri iş mühitləri (MONTAJ_QAYDALARI.md §15)
 Bu söhbət yalnız sistem/qayda/skill/avtomatlaşdırma üçündür; müştəri montajı burada icra olunmur. Müştəri söhbətində: `automation next --client "<ad>"` (növbə), `dna brief`, `feedback rules --client … --file-id …` oxu; iş bitəndə `automation complete` (COMPLETED yalnız link + QC keçib). Düzəlişi GLOBAL/CLIENT/VIDEO RULE kimi yaz (defolt VIDEO; daimiləşdirmə yalnız istifadəçi qərarı). Dublikat/arxiv növbəyə düşmür; icra qapısı bağlıdır.
+
+## Sürətli mühərrik və reseptlər (MONTAJ_QAYDALARI.md §16)
+Yeni müştəri/video: `python -m montaj.playbook suggest|starter|show|plan` ilə hazır reseptdən başla (sıfırdan dizayn etmə). Düzəliş: yalnız istənilən şeyi dəyiş, bütün düzəlişləri bir renderdə topla; `render` dəyişməyən hissələri keşdən götürür. Sonra `verify`.
